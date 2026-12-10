@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-Concept-Premier-IP66-Panelboard-CPR72MCCB200G-DWG-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-concept-premier-ip66-panelboard-cpr72mccb200g-026de519d5%3Anhp-206764/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-concept-premier-ip66-panelboard-cpr72mccb200g-026de519d5/nhp-206764)
 - Redistribution: unknown
 - Original SHA-256: df594f03e7f79ca5bfd93205c02d24a4ab4a61c5a32d8f138131c2f3b5bec815
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:14.432752+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-Concept-Premier-IP66-Panelboard-CPR72MCCB200G-DWG-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-concept-premier-ip66-panelboard-cpr72mccb200g-026de519d5%3Anhp-206764/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-Concept-Premier-IP66-Panelboard-CPR72MCCB200G-DWG-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-concept-premier-ip66-panelboard-cpr72mccb200g-026de519d5%3Anhp-206764/download?source=1)
 - Delivery: original; ZIP; 39368 bytes
 - Delivery SHA-256: df594f03e7f79ca5bfd93205c02d24a4ab4a61c5a32d8f138131c2f3b5bec815
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-Concept-Premier-IP66-Panelboard-CPR72MCCB200G-DWG-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-concept-premier-ip66-panelboard-cpr72mccb200g-026de519d5%3Anhp-206767/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-concept-premier-ip66-panelboard-cpr72mccb200g-026de519d5/nhp-206767)
 - Redistribution: unknown
 - Original SHA-256: 39d42041b72b02a06dc5da1c3a869f15d33cb1a52881d105ab3e124d87c86d1b
@@ -131,9 +131,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:19.808852+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-Concept-Premier-IP66-Panelboard-CPR72MCCB200G-DWG-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-concept-premier-ip66-panelboard-cpr72mccb200g-026de519d5%3Anhp-206767/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-Concept-Premier-IP66-Panelboard-CPR72MCCB200G-DWG-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-concept-premier-ip66-panelboard-cpr72mccb200g-026de519d5%3Anhp-206767/download?source=1)
 - Delivery: original; ZIP; 46567 bytes
 - Delivery SHA-256: 39d42041b72b02a06dc5da1c3a869f15d33cb1a52881d105ab3e124d87c86d1b
 

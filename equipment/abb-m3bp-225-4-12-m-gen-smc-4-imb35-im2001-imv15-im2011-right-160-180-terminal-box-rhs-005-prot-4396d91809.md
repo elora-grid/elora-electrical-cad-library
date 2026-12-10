@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 3GZF500022-1463
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500022-1463&LanguageCode=en&DocumentPartId=M3BP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bp-225-4-12-m-gen-smc-4-imb35-im2001-imv15-im2011-right-160-180-terminal-box-rhs-005-prot-4396d91809%3Ad1dcf5af55d6a3eaa0d2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-m3bp-225-4-12-m-gen-smc-4-imb35-im2001-imv15-im2011-right-160-180-terminal-box-rhs-005-prot-4396d91809/d1dcf5af55d6a3eaa0d2)
 - Redistribution: unknown
 - Original SHA-256: d1dcf5af55d6a3eaa0d2e65f71d421026bddf7675c68f91c93b1cd840e736869
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:45:35Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500022-1463&LanguageCode=en&DocumentPartId=M3BP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bp-225-4-12-m-gen-smc-4-imb35-im2001-imv15-im2011-right-160-180-terminal-box-rhs-005-prot-4396d91809%3Ad1dcf5af55d6a3eaa0d2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500022-1463&LanguageCode=en&DocumentPartId=M3BP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bp-225-4-12-m-gen-smc-4-imb35-im2001-imv15-im2011-right-160-180-terminal-box-rhs-005-prot-4396d91809%3Ad1dcf5af55d6a3eaa0d2/download?source=1)
 - Delivery: original; PDF; 639444 bytes
 - Delivery SHA-256: d1dcf5af55d6a3eaa0d2e65f71d421026bddf7675c68f91c93b1cd840e736869
 

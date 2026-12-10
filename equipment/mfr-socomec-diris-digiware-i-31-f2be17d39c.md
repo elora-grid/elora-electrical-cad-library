@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-Digiware-I-31-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-i-31-f2be17d39c%3Anhp-173056/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-digiware-i-31-f2be17d39c/nhp-173056)
 - Redistribution: unknown
 - Original SHA-256: 3aff29dca2c783f4c8c862ed8a74afa877c55dc243ed2027301d618c85653d89
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:56:24.429575+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-Digiware-I-31-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-i-31-f2be17d39c%3Anhp-173056/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-Digiware-I-31-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-i-31-f2be17d39c%3Anhp-173056/download?source=1)
 - Delivery: original; ZIP; 539744 bytes
 - Delivery SHA-256: 3aff29dca2c783f4c8c862ed8a74afa877c55dc243ed2027301d618c85653d89
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-Digiware-I-31-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-i-31-f2be17d39c%3Anhp-160198/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-digiware-i-31-f2be17d39c/nhp-160198)
 - Redistribution: unknown
 - Original SHA-256: c8fae9db6541dde122631d812da72ff5cb5dea61c913b4d0227a727f048a86ac
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:53:44.797371+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-Digiware-I-31-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-i-31-f2be17d39c%3Anhp-160198/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-Digiware-I-31-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-i-31-f2be17d39c%3Anhp-160198/download?source=1)
 - Delivery: original; ZIP; 443482 bytes
 - Delivery SHA-256: c8fae9db6541dde122631d812da72ff5cb5dea61c913b4d0227a727f048a86ac
 

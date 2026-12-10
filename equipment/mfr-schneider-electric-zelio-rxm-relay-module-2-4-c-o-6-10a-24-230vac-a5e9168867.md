@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001897_2D-front.dxf&p_Doc_Ref=MCADID0001897_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxm-relay-module-2-4-c-o-6-10a-24-230vac-a5e9168867%3Anative-dba6528449f37082f3cde6ff-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-rxm-relay-module-2-4-c-o-6-10a-24-230vac-a5e9168867/native-dba6528449f37082f3cde6ff-dxf)
 - Redistribution: unknown
 - Original SHA-256: dba6528449f37082f3cde6ff45b27b302e5c7c002320e37ef6cd86f60c3b0922
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001897_2D-front.dxf&p_Doc_Ref=MCADID0001897_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxm-relay-module-2-4-c-o-6-10a-24-230vac-a5e9168867%3Anative-dba6528449f37082f3cde6ff-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001897_2D-front.dxf&p_Doc_Ref=MCADID0001897_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxm-relay-module-2-4-c-o-6-10a-24-230vac-a5e9168867%3Anative-dba6528449f37082f3cde6ff-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 19237 bytes
 - Delivery SHA-256: 9e6a3818c3bed5e9fe044ab4e06a6edf1637fa8e636d1db7c7e1536f2c9854e5
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001897_3D-simplified.stp&p_Doc_Ref=MCADID0001897_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxm-relay-module-2-4-c-o-6-10a-24-230vac-a5e9168867%3Anative-fd5cbdf3ef1a4a1dcee10872-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-rxm-relay-module-2-4-c-o-6-10a-24-230vac-a5e9168867/native-fd5cbdf3ef1a4a1dcee10872-step)
 - Redistribution: unknown
 - Original SHA-256: fd5cbdf3ef1a4a1dcee10872908ef6be6392d28726ee297172900775842ae8e6
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001897_3D-simplified.stp&p_Doc_Ref=MCADID0001897_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxm-relay-module-2-4-c-o-6-10a-24-230vac-a5e9168867%3Anative-fd5cbdf3ef1a4a1dcee10872-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001897_3D-simplified.stp&p_Doc_Ref=MCADID0001897_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxm-relay-module-2-4-c-o-6-10a-24-230vac-a5e9168867%3Anative-fd5cbdf3ef1a4a1dcee10872-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3049407 bytes
 - Delivery SHA-256: 18baa77978dda58d580c3b8e121338271ac177b1177796d7a07af724efdd4a6a
 

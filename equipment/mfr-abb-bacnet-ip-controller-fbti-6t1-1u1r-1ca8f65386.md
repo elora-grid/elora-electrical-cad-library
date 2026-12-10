@@ -34,7 +34,7 @@ Use the manufacturer configuration named BACnet IP Controller FBTi-6T1-1U1R.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BACnet IP Controller FBTi-6T1-1U1R ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3762&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A3762; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3762&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A3762; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-fbti-6t1-1u1r-1ca8f65386%3Aabb-fc1e976bcc48292f2e64/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3762&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-fbti-6t1-1u1r-1ca8f65386%3Aabb-fc1e976bcc48292f2e64/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bacnet-ip-controller-fbti-6t1-1u1r-1ca8f65386/abb-fc1e976bcc48292f2e64)
 - Redistribution: unknown
 - Original SHA-256: 88c65a6b35452e8886a6665638ee2ea0c15f839f33ebaba4f453cae223563493
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3762&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3762&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-fbti-6t1-1u1r-1ca8f65386%3Aabb-fc1e976bcc48292f2e64/download?source=1)
 - Delivery: original; DWG; 719358 bytes
 - Delivery SHA-256: 88c65a6b35452e8886a6665638ee2ea0c15f839f33ebaba4f453cae223563493
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108471A3762.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3762&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-fbti-6t1-1u1r-1ca8f65386%3Aabb-fc1e976bcc48292f2e64/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 88c65a6b35452e8886a6665638ee2ea0c15f839f33ebaba4f453cae223563493
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3762&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3762&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-fbti-6t1-1u1r-1ca8f65386%3Aabb-fc1e976bcc48292f2e64/download?source=1)
 - Delivery: converted; DXF; 516149 bytes
 - Delivery SHA-256: f1fa67d4348aa8a18fc260f12ab377f8785c7d0f68bf298951d44094dab8cb53
 

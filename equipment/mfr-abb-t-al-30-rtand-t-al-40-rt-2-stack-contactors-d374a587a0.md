@@ -37,8 +37,8 @@ Dimensions and drilling plan
 
 - Manufacturer configuration: Dimensions and drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307916_F2&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: (T)AL 30..RTand (T)AL 40..RT 2-stack Contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307916_F2&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307916\_F2.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307916_F2.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307916\_F2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307916_F2&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307916\_F2.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-30-rtand-t-al-40-rt-2-stack-contactors-d374a587a0%3Aabb-f24c36b62e159f93f79d/download?source=1))
+- Source document: FPTE307916\_F2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-30-rtand-t-al-40-rt-2-stack-contactors-d374a587a0%3Aabb-8ff767983384e39d1366/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307916_F2.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-30-rtand-t-al-40-rt-2-stack-contactors-d374a587a0%3Aabb-f24c36b62e159f93f79d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-al-30-rtand-t-al-40-rt-2-stack-contactors-d374a587a0/abb-f24c36b62e159f93f79d)
 - Redistribution: unknown
 - Original SHA-256: b8ccfdba2131f474f86ce69181d35c1f4c17cf60d2ee7b372727bffea2cd5eaa
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307916_F2.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307916_F2.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-30-rtand-t-al-40-rt-2-stack-contactors-d374a587a0%3Aabb-f24c36b62e159f93f79d/download?source=1)
 - Delivery: source-bundle; ZIP; 373556 bytes
 - Delivery SHA-256: 1d49ff49856ee452297bd096f2be9228384acf1559c813c5820e0503560d41ee
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307916_F2&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-30-rtand-t-al-40-rt-2-stack-contactors-d374a587a0%3Aabb-8ff767983384e39d1366/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-al-30-rtand-t-al-40-rt-2-stack-contactors-d374a587a0/abb-8ff767983384e39d1366)
 - Redistribution: unknown
 - Original SHA-256: 88f3caa769a713754f883d00663aa103758bd0e16861509aec749044919f2cab
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307916_F2&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307916_F2&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-30-rtand-t-al-40-rt-2-stack-contactors-d374a587a0%3Aabb-8ff767983384e39d1366/download?source=1)
 - Delivery: original; PDF; 146815 bytes
 - Delivery SHA-256: 88f3caa769a713754f883d00663aa103758bd0e16861509aec749044919f2cab
 

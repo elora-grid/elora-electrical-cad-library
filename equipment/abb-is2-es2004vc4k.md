@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4155&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-is2-es2004vc4k%3Anative-eb1541572536ee725d92c2c6-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-is2-es2004vc4k/native-eb1541572536ee725d92c2c6-dwg)
 - Redistribution: unknown
 - Original SHA-256: eb1541572536ee725d92c2c6e9798430b5b3dd81071daf54f48a1861b102cdb9
@@ -128,9 +128,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4155&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-is2-es2004vc4k%3Anative-eb1541572536ee725d92c2c6-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4155&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-is2-es2004vc4k%3Anative-eb1541572536ee725d92c2c6-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 941948 bytes
 - Delivery SHA-256: 0f674b55313373456adc5eba4b7fc261ecddbc356d98560a27603446c85ffb3f
 

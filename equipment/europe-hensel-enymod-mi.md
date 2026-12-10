@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Berührungsschutzabdeckung / Protection covers Mi\_BSA\_geschlossen.zip 333,26 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_BSA_geschlossen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-e13603f6a785/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 348158a09f38f3477c34805220cc3053ba7799290bc431c3af696852dae04211
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Connection Box Mi\_Connection\_Box.zip 253,06 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Connection_Box.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-391e3e4bde6f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5440686ba675500d83803e2bcef4b196627f1ef7ded2d6eff0541cf16fd8a9e9
@@ -139,7 +139,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Deckel / Lid Mi\_Deckel.zip 264,35 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Deckel.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-8bab416db828/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d87c6cb534b6c072befbfc0143c255a6f8c0a2435a3c3df217b3eec5f3532764
@@ -169,7 +169,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Distanzstücke / Spacers Mi\_Distanzstuecke.zip 49,19 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Distanzstuecke.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-aae77b9d7a52/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ab60eea98f011f97541d68ffa5048bd80c0353f8466618bf36bf9e619b2f35e4
@@ -191,7 +191,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: FIXCONNECT Mi\_Fixconnect\_Klemmen.zip 6,07 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Fixconnect_Klemmen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-f3b0b204b7ef/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9d5e93882473cf51d4db11216ad220303b5121f921eb42a6d91fd7d2a3692a66
@@ -219,7 +219,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Anbauflansche / Flanges Mi\_Flansche.zip 1,57 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Flansche.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-7534ab9f8761/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 37407e64d7b3b7fec19e80b0898dc2e1001d5a94f30be6942229b6f6644f4a2b
@@ -254,7 +254,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Gehäuse / Enclosures Mi\_Gehaeuse.zip 3,57 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Gehaeuse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-107bb3a8381f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: fd5cfb65d5d9c65473bfac32d8df0d730508a5983ad48273116279d639e28234
@@ -283,7 +283,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Gesamt / Complete Mi\_gesamt.zip 13,19 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-9c951f694ec7/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a5c5b8df6bcb0127f97d6c4c0a15b1bc74c4e299f7089c1f0a53cad46b30ec4a
@@ -385,7 +385,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Sammelschienenträger / Busbar support Mi\_Sammelschienentraeger.zip 276,64 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Sammelschienentraeger.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-3474e696fec6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 37f65d94a6398bf700efcde05a06373b831068827b23e489e932cfc8cba4f82c
@@ -408,7 +408,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Unterteile / Bottom parts Mi\_Unterteile.zip 1,93 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Unterteile.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-53d4bd79e81a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d6a5555906e072e1b5c7969d3088e8c253864d0c17ea4deb8b60a16a0a5e5dd6
@@ -434,7 +434,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Zwischenrahmen / Extension frame Mi\_Zwischenrahmen.zip 250,24 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Zwischenrahmen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-7ce31a2f2138/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 51327eebdbd08769114979ca21dc3fbe0022f43a69e9c449c1f040928b8a4ae4
@@ -456,7 +456,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Türverschlüsse / Door lock Mi\_Verschluss.zip 57,32 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Verschluss.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-a87cd77dd0a6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b9d91e08ee227f22802e2f1f499a9d6e60e302cbab987946e20b606b9aa6798a
@@ -477,7 +477,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Zubehör / Accessories Mi\_Zubehoer.zip 1,43 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Zubehoer.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enymod-mi%3Aeurope-hensel-enymod-mi-9496587c6d5e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: efb34a07f02a149e82ea69bf6ca91aa5369fd0a3238bdd1ea06487b2aeb641c7

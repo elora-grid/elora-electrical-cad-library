@@ -2,7 +2,7 @@
 
 Eaton T0-3-8901/EZ — On-Off switch, 3 pole + N + 1 N/O + 1 N/C, 20 A, 90 °, center mounting. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-231939) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-231939.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-231939.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-231939) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-231939.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-231939.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-231939)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 231939 ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Manufacturer type: T0-3-8901/EZ ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
+- Manufacturer reference: 231939 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-231939))
+- Manufacturer type: T0-3-8901/EZ ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-231939))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-231939))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t0\_3\_ez.stp to place the original solid geometry in your 3D assembly. The 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-231939)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_3_ez.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-231939%3Anative-7c78033eb84aee6af47a0879-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-231939/native-7c78033eb84aee6af47a0879-step)
 - Redistribution: unknown
 - Original SHA-256: 7c78033eb84aee6af47a08791b49e13b5fc6c18a7f6cbaf8b0ee79381de8e72a
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_3_ez.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-231939%3Anative-7c78033eb84aee6af47a0879-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_3_ez.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-231939%3Anative-7c78033eb84aee6af47a0879-step/download?source=1)
 - Delivery: source-bundle; ZIP; 329213 bytes
 - Delivery SHA-256: 38c3e461a9583ac7b6e8ef6cddc4548d5e93c76f2739e2c51d597a58e102aaa2
 

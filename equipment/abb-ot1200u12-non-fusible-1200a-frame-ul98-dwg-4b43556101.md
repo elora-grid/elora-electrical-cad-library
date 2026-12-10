@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference D 2501 8003-020PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208003-020PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot1200u12-non-fusible-1200a-frame-ul98-dwg-4b43556101%3A49b7061a049ad310421d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot1200u12-non-fusible-1200a-frame-ul98-dwg-4b43556101/49b7061a049ad310421d)
 - Redistribution: unknown
 - Original SHA-256: 49b7061a049ad310421d8804214593e31164bd0389b8384969043199f83ad2db
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:26:46Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208003-020PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot1200u12-non-fusible-1200a-frame-ul98-dwg-4b43556101%3A49b7061a049ad310421d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208003-020PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot1200u12-non-fusible-1200a-frame-ul98-dwg-4b43556101%3A49b7061a049ad310421d/download?source=1)
 - Delivery: original; PDF; 71071 bytes
 - Delivery SHA-256: 49b7061a049ad310421d8804214593e31164bd0389b8384969043199f83ad2db
 

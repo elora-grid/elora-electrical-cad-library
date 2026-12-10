@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB115130_2D-front.dxf&p_Doc_Ref=SB115130_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easergy-p3f30-110-230v-16di-9do-4arc-3ct-4vt-2io-2rj45-di24v-be41c24e83%3Anative-2cbc114864fccf8ef5c35f99-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easergy-p3f30-110-230v-16di-9do-4arc-3ct-4vt-2io-2rj45-di24v-be41c24e83/native-2cbc114864fccf8ef5c35f99-dxf)
 - Redistribution: unknown
 - Original SHA-256: 2cbc114864fccf8ef5c35f9960963a58e6e0c51d01d3b427195bae4a4b0ec858
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=SB115130_2D-front.dxf&p_Doc_Ref=SB115130_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easergy-p3f30-110-230v-16di-9do-4arc-3ct-4vt-2io-2rj45-di24v-be41c24e83%3Anative-2cbc114864fccf8ef5c35f99-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115130_2D-front.dxf&p_Doc_Ref=SB115130_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easergy-p3f30-110-230v-16di-9do-4arc-3ct-4vt-2io-2rj45-di24v-be41c24e83%3Anative-2cbc114864fccf8ef5c35f99-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 5824 bytes
 - Delivery SHA-256: da299d839455d40fca306828a88ad68dc22724c65e0e6516e99eae9335a6fd58
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB115130_3D-simplified.stp&p_Doc_Ref=SB115130_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easergy-p3f30-110-230v-16di-9do-4arc-3ct-4vt-2io-2rj45-di24v-be41c24e83%3Anative-7fa317d9c9e5fa8aa47c8fd0-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easergy-p3f30-110-230v-16di-9do-4arc-3ct-4vt-2io-2rj45-di24v-be41c24e83/native-7fa317d9c9e5fa8aa47c8fd0-step)
 - Redistribution: unknown
 - Original SHA-256: 7fa317d9c9e5fa8aa47c8fd00413a4f05f0149c2bb012495baccdb684a832437
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=SB115130_3D-simplified.stp&p_Doc_Ref=SB115130_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easergy-p3f30-110-230v-16di-9do-4arc-3ct-4vt-2io-2rj45-di24v-be41c24e83%3Anative-7fa317d9c9e5fa8aa47c8fd0-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115130_3D-simplified.stp&p_Doc_Ref=SB115130_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easergy-p3f30-110-230v-16di-9do-4arc-3ct-4vt-2io-2rj45-di24v-be41c24e83%3Anative-7fa317d9c9e5fa8aa47c8fd0-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1220117 bytes
 - Delivery SHA-256: bed5a0944dd5d8f72f05152af84c4d64f82f47d5259ab4bebf855cd57810fb4c
 

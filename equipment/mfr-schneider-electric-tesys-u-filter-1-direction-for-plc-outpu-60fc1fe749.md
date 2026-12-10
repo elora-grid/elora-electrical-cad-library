@@ -36,9 +36,9 @@ Use the manufacturer configuration named TESYS U FILTER 1 DIRECTION FOR PLC OUTP
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TESYS U FILTER 1 DIRECTION FOR PLC OUTPU ([source](https://www.se.com/us/en/download/document/SB115117_3D-CAD/))
-- Source document: SB115117\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115117_2D-front.dxf&p_Doc_Ref=SB115117_3D-CAD&p_enDocType=CAD))
-- Source document: SB115117\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115117_3D-simplified.stp&p_Doc_Ref=SB115117_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 57.2 × 32 mm ([source](https://download.se.com/files?p_File_Name=SB115117_3D-simplified.stp&p_Doc_Ref=SB115117_3D-CAD&p_enDocType=CAD))
+- Source document: SB115117\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-filter-1-direction-for-plc-outpu-60fc1fe749%3Ase-c32120bccd49f77faef2/download?source=1))
+- Source document: SB115117\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-filter-1-direction-for-plc-outpu-60fc1fe749%3Ase-bbba96b105832752cb97/download?source=1))
+- Source-model envelope: 44.8 × 57.2 × 32 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-filter-1-direction-for-plc-outpu-60fc1fe749%3Ase-bbba96b105832752cb97/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115117_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115117_2D-front.dxf&p_Doc_Ref=SB115117_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-filter-1-direction-for-plc-outpu-60fc1fe749%3Ase-c32120bccd49f77faef2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-filter-1-direction-for-plc-outpu-60fc1fe749/se-c32120bccd49f77faef2)
 - Redistribution: unknown
 - Original SHA-256: 1d56cce38aecc200bad59c9117a174df570dba45d023c566a19ca0194ea22b64
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115117_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115117_2D-front.dxf&p_Doc_Ref=SB115117_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-filter-1-direction-for-plc-outpu-60fc1fe749%3Ase-c32120bccd49f77faef2/download?source=1)
 - Delivery: original; DXF; 21808 bytes
 - Delivery SHA-256: 1d56cce38aecc200bad59c9117a174df570dba45d023c566a19ca0194ea22b64
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115117_3D-simplified.stp&p_Doc_Ref=SB115117_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-filter-1-direction-for-plc-outpu-60fc1fe749%3Ase-bbba96b105832752cb97/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-filter-1-direction-for-plc-outpu-60fc1fe749/se-bbba96b105832752cb97)
 - Redistribution: unknown
 - Original SHA-256: 32476a15b68bc2eadf4732a009f5464f6c19a6536b4912a47727c8e949526ced
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115117_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115117_3D-simplified.stp&p_Doc_Ref=SB115117_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-filter-1-direction-for-plc-outpu-60fc1fe749%3Ase-bbba96b105832752cb97/download?source=1)
 - Delivery: source-bundle; ZIP; 99003 bytes
 - Delivery SHA-256: 2dbad317c71393669bd7a705a595ce78c80eba4041805349279932109e5331e1
 

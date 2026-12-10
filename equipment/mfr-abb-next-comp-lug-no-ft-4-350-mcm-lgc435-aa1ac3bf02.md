@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900474D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT COMP LUG NO FT 4 - 350 mcm - LGC435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900474D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900474D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900474D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 369.8 × 84.4 × 309 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900474D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900474D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-4-350-mcm-lgc435-aa1ac3bf02%3Aabb-31453eba9a5024848376/download?source=1))
+- Source-model envelope: 369.8 × 84.4 × 309 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-4-350-mcm-lgc435-aa1ac3bf02%3Aabb-31453eba9a5024848376/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900474D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900474D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-4-350-mcm-lgc435-aa1ac3bf02%3Aabb-31453eba9a5024848376/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-comp-lug-no-ft-4-350-mcm-lgc435-aa1ac3bf02/abb-31453eba9a5024848376)
 - Redistribution: unknown
 - Original SHA-256: c382a8aaccade8338a816d327551da461e3e339326eb53463e6f2aed2edb2d33
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900474D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900474D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-4-350-mcm-lgc435-aa1ac3bf02%3Aabb-31453eba9a5024848376/download?source=1)
 - Delivery: original; ZIP; 201586 bytes
 - Delivery SHA-256: c382a8aaccade8338a816d327551da461e3e339326eb53463e6f2aed2edb2d33
 

@@ -2,7 +2,7 @@
 
 Eaton Z-RC/AK-4TE — FI lead-seal cap set, 4HP. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101062) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101062.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101062.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101062) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101062.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101062.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101062)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 101062 ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Manufacturer type: Z-RC/AK-4TE ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
+- Manufacturer reference: 101062 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101062))
+- Manufacturer type: Z-RC/AK-4TE ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101062))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101062))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp to place the original
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101062)
 
 ## Choosing a file
 
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-c22fd6283fd4d8583a3ae08f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-101062/native-c22fd6283fd4d8583a3ae08f-step)
 - Redistribution: unknown
 - Original SHA-256: c22fd6283fd4d8583a3ae08f2c730b84cd3a87d7f52d94b67f29e4bde2757b92
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-c22fd6283fd4d8583a3ae08f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-c22fd6283fd4d8583a3ae08f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 6156 bytes
 - Delivery SHA-256: 6f57a82827742b1390bad7bbe6db2b29f07c2241b1b34c170831e678c37e8e41
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-101062/native-fd684e8406dcbab0a3d0e159-step)
 - Redistribution: unknown
 - Original SHA-256: fd684e8406dcbab0a3d0e159b1bc9de41c71c89aaf6600fee97ebe73794d3c1d
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - Delivery: source-bundle; ZIP; 4754 bytes
 - Delivery SHA-256: 8abdfa26b286def5bc50a3957033cec550375897c2d47a7432864a467f6d7dfd
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-8e39e6ac7ee1961c19d13b80-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-101062/native-8e39e6ac7ee1961c19d13b80-dwg)
 - Redistribution: unknown
 - Original SHA-256: 8e39e6ac7ee1961c19d13b804973783b5a037eabc09c4b1c983217adc52b7c27
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-8e39e6ac7ee1961c19d13b80-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-8e39e6ac7ee1961c19d13b80-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 400578 bytes
 - Delivery SHA-256: c1d04d88bfc4126a85f91383ce40f51cdf55347605f9bd0d184329aaf3e21a6c
 
@@ -156,7 +156,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: 3MF
 - Purpose: mesh converted from eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp.
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fd684e8406dcbab0a3d0e159b1bc9de41c71c89aaf6600fee97ebe73794d3c1d
@@ -165,9 +165,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - Delivery: converted; 3MF; 14170 bytes
 - Delivery SHA-256: 9663620f24dfcaaddf15549732d1646357b8c9d664ff65dc0d773b5d4de97d6b
 
@@ -175,7 +175,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: brep solid converted from eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp.
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fd684e8406dcbab0a3d0e159b1bc9de41c71c89aaf6600fee97ebe73794d3c1d
@@ -184,9 +184,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - Delivery: converted; IGES; 37908 bytes
 - Delivery SHA-256: 3592f183d84af5c53a64fdcae2c3e51aa719494b0693f496a28f5bf2637bcd89
 
@@ -194,7 +194,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STL
 - Purpose: mesh converted from eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp.
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fd684e8406dcbab0a3d0e159b1bc9de41c71c89aaf6600fee97ebe73794d3c1d
@@ -203,9 +203,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101062%3Anative-fd684e8406dcbab0a3d0e159-step/download?source=1)
 - Delivery: converted; STL; 52484 bytes
 - Delivery SHA-256: 9ef0decf657958f4a17ddf4efe9e3c97e516ec98e6e3f612a741935aca68e456
 

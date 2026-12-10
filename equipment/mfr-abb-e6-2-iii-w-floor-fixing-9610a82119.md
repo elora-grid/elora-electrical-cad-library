@@ -38,8 +38,8 @@ E6.2 3D Drawing Emax 2
 
 - Manufacturer configuration: E6.2 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0239&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E6.2 III W FLOOR FIXING ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0239&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0239; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0239&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 820 × 348 × 10 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0239&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0239; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iii-w-floor-fixing-9610a82119%3Aabb-c99f91388cffc353b2d8/download?source=1))
+- Source-model envelope: 820 × 348 × 10 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iii-w-floor-fixing-9610a82119%3Aabb-c99f91388cffc353b2d8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0239&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0239&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iii-w-floor-fixing-9610a82119%3Aabb-c99f91388cffc353b2d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e6-2-iii-w-floor-fixing-9610a82119/abb-c99f91388cffc353b2d8)
 - Redistribution: unknown
 - Original SHA-256: 5c92251cfac43ec84133ccc9d8f3d6f981265b8f81c6148476badfe2b7bdcb11
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0239&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0239&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iii-w-floor-fixing-9610a82119%3Aabb-c99f91388cffc353b2d8/download?source=1)
 - Delivery: original; STEP; 35751 bytes
 - Delivery SHA-256: 5c92251cfac43ec84133ccc9d8f3d6f981265b8f81c6148476badfe2b7bdcb11
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0239.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0239&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iii-w-floor-fixing-9610a82119%3Aabb-c99f91388cffc353b2d8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 5c92251cfac43ec84133ccc9d8f3d6f981265b8f81c6148476badfe2b7bdcb11
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0239&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0239&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iii-w-floor-fixing-9610a82119%3Aabb-c99f91388cffc353b2d8/download?source=1)
 - Delivery: converted; DXF; 32525 bytes
 - Delivery SHA-256: cd8d9ddef7c4b7816f7c331b2df8f061dda6b278de8fd88b541c117afdfd06e3
 

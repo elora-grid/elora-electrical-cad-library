@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-ALT561-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-alt561-50d0d08453%3Anhp-178646/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-alt561-50d0d08453/nhp-178646)
 - Redistribution: unknown
 - Original SHA-256: 3cb71df1a76a565b6cf6c747ef5ed160899f0794ae67e610b5600a79ddafacd5
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:51:35.644377+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-ALT561-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-alt561-50d0d08453%3Anhp-178646/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-ALT561-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-alt561-50d0d08453%3Anhp-178646/download?source=1)
 - Delivery: source-bundle; ZIP; 59351 bytes
 - Delivery SHA-256: a69564a249d79154cc6bd50f29704f168581c7ad1c449175b8a2ec096195e33b
 

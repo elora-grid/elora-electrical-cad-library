@@ -39,14 +39,14 @@ The supplied configuration is “05LYH015\_12.54”. Keep those frame, mounting 
 - Source configurations grouped on this page: 05LYH015\_12.54; 05LYH015: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Manufacturer reference: 05LYH015\_12.54; 05LYH015 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 05LYH015 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 05LYH015\_12.54; 05LYH015 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 05LYH015\_12.54; 05LYH015 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 05LYH015\_12.54; 05LYH015 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D))
+- Manufacturer reference: 05LYH015 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A097aa7a9b66f31aed270/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A097aa7a9b66f31aed270/download?source=1))
+- Manufacturer reference: 05LYH015\_12.54; 05LYH015 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A86e882ab6d45e0433b99/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A86e882ab6d45e0433b99/download?source=1))
+- Manufacturer reference: 05LYH015\_12.54; 05LYH015 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A92bb791105b9c53d8e65/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A92bb791105b9c53d8e65/download?source=1))
+- Manufacturer reference: 05LYH015\_12.54; 05LYH015 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3Acebdc83c64943e9c94ce/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3Acebdc83c64943e9c94ce/download?source=1))
 
 ## What the equipment does
 
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 05LYH015
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A097aa7a9b66f31aed270/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221/097aa7a9b66f31aed270)
 - Redistribution: unknown
 - Original SHA-256: 097aa7a9b66f31aed270b22e802c634f7c1c2849c4df4f4737c2f05db90ae751
@@ -156,9 +156,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:35:16Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A097aa7a9b66f31aed270/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A097aa7a9b66f31aed270/download?source=1)
 - Delivery: original; PDF; 146416 bytes
 - Delivery SHA-256: 097aa7a9b66f31aed270b22e802c634f7c1c2849c4df4f4737c2f05db90ae751
 
@@ -166,7 +166,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 05LYH015\_12.54
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3Acebdc83c64943e9c94ce/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221/cebdc83c64943e9c94ce)
 - Redistribution: unknown
 - Original SHA-256: cebdc83c64943e9c94ce23d2c81a3b52c24a6446a48888bf6cca86f1c00ec535
@@ -175,9 +175,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:12Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3Acebdc83c64943e9c94ce/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3Acebdc83c64943e9c94ce/download?source=1)
 - Delivery: original; STEP; 15147133 bytes
 - Delivery SHA-256: cebdc83c64943e9c94ce23d2c81a3b52c24a6446a48888bf6cca86f1c00ec535
 
@@ -185,7 +185,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 05LYH015\_12.54
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A86e882ab6d45e0433b99/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221/86e882ab6d45e0433b99)
 - Redistribution: unknown
 - Original SHA-256: 86e882ab6d45e0433b993415a98aee10c2f41e4b3a4476183083c58398531ee8
@@ -194,9 +194,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:14Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A86e882ab6d45e0433b99/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A86e882ab6d45e0433b99/download?source=1)
 - Delivery: original; SAT; 16353184 bytes
 - Delivery SHA-256: 86e882ab6d45e0433b993415a98aee10c2f41e4b3a4476183083c58398531ee8
 
@@ -204,7 +204,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 05LYH015\_12.54
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A92bb791105b9c53d8e65/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221/92bb791105b9c53d8e65)
 - Redistribution: unknown
 - Original SHA-256: 92bb791105b9c53d8e6597b027ade43966c00910ed0fb2a2b2e73c3f0ec17361
@@ -213,9 +213,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A92bb791105b9c53d8e65/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3A92bb791105b9c53d8e65/download?source=1)
 - Delivery: original; SLDPRT; 5230532 bytes
 - Delivery SHA-256: 92bb791105b9c53d8e6597b027ade43966c00910ed0fb2a2b2e73c3f0ec17361
 
@@ -223,7 +223,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 05LYH015\_12.54, revision D. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221%3Aofficial-dxf-b7e2c2a2dd4dc0e6c4f9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

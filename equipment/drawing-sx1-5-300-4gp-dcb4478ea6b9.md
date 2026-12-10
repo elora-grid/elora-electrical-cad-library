@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SX1.5\_300 4GP.STEP; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/218/SX1.5_4GP.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sx1-5-300-4gp-dcb4478ea6b9%3Areviewed-fad4b65fc9d5996bfb1a/download?source=1)
 - Archive member: SX1.5\_300 4GP.STEP
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-sx1-5-300-4gp-dcb4478ea6b9/reviewed-fad4b65fc9d5996bfb1a)
 - Redistribution: unknown

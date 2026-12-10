@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: \[2D - 3D\] ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0079&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: T6 III W F LTC ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0079&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001291R0079 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0079&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 180 × 10 × 45 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0079&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SDH001291R0079 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iii-w-f-ltc-e102a32db0%3Aabb-b9ef7621f3a146eb18b7/download?source=1))
+- Source-model envelope: 180 × 10 × 45 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iii-w-f-ltc-e102a32db0%3Aabb-b9ef7621f3a146eb18b7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0079&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0079&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iii-w-f-ltc-e102a32db0%3Aabb-b9ef7621f3a146eb18b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t6-iii-w-f-ltc-e102a32db0/abb-b9ef7621f3a146eb18b7)
 - Redistribution: unknown
 - Original SHA-256: 7a9cf0ae4c8498676db896e09cdac598e23a91aaa3bb8480ea7ba8084d5ea9be
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0079&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0079&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iii-w-f-ltc-e102a32db0%3Aabb-b9ef7621f3a146eb18b7/download?source=1)
 - Delivery: original; ZIP; 6687 bytes
 - Delivery SHA-256: 7a9cf0ae4c8498676db896e09cdac598e23a91aaa3bb8480ea7ba8084d5ea9be
 

@@ -38,8 +38,8 @@ CONNECTION BAR, OZXA39, 1SCA022790R3820, stp-file
 
 - Manufacturer configuration: CONNECTION BAR, OZXA39, 1SCA022790R3820, stp-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZXA39.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OZXA39 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZXA39.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OZXA39.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZXA39.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 31.9 × 23 × 140 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZXA39.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OZXA39.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ozxa39-531ef97eb9%3Aabb-7f8de219e57e2e352ec1/download?source=1))
+- Source-model envelope: 31.9 × 23 × 140 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ozxa39-531ef97eb9%3Aabb-7f8de219e57e2e352ec1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZXA39.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OZXA39.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ozxa39-531ef97eb9%3Aabb-7f8de219e57e2e352ec1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ozxa39-531ef97eb9/abb-7f8de219e57e2e352ec1)
 - Redistribution: unknown
 - Original SHA-256: 73e9b7e2b9cfcbf0ec4940462d9c0978a804c7526604c28023b0fbb3d281ba10
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OZXA39.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OZXA39.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ozxa39-531ef97eb9%3Aabb-7f8de219e57e2e352ec1/download?source=1)
 - Delivery: source-bundle; ZIP; 37143 bytes
 - Delivery SHA-256: 9042359d2a682887d1c14494eec419fd415a8ab889869fe1a7325b978a8c0fa3
 

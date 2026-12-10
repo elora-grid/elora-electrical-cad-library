@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=SSM1A130BD-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-30-a-din-rail-mount-input-4-32-v-dc-output-24-280-v-ac-1-no-5f489a7b7a%3Anative-9765a12f33df895a791d130c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-30-a-din-rail-mount-input-4-32-v-dc-output-24-280-v-ac-1-no-5f489a7b7a/native-9765a12f33df895a791d130c-step)
 - Redistribution: unknown
 - Original SHA-256: 9765a12f33df895a791d130cf4788f37b12eccd753bf14f176d75178e018a94b
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=SSM1A130BD-3d&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-30-a-din-rail-mount-input-4-32-v-dc-output-24-280-v-ac-1-no-5f489a7b7a%3Anative-9765a12f33df895a791d130c-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SSM1A130BD-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-30-a-din-rail-mount-input-4-32-v-dc-output-24-280-v-ac-1-no-5f489a7b7a%3Anative-9765a12f33df895a791d130c-step/download?source=1)
 - Delivery: source-bundle; ZIP; 80683 bytes
 - Delivery SHA-256: 779762312fe9335474918155b86247fb0c32a3bba40310c1e9f8626c027a5e59
 

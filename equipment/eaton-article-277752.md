@@ -2,7 +2,7 @@
 
 Eaton DILM32-XHIC22 — Auxiliary contact module, 4 pole, Ith= 16 A, 2 N/O, 2 NC, Front fixing, Spring-loaded terminals, DILM7-10 - DILM38-10. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277752) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-277752.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-277752.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277752) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-277752.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-277752.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277752)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 277752 ([source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip))
-- Manufacturer type: DILM32-XHIC22 ([source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip))
+- Manufacturer reference: 277752 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277752))
+- Manufacturer type: DILM32-XHIC22 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277752))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277752))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dil\_m32\_xhic\_4.stp to place the original solid geometry in your 3D assemb
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277752)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m32_xhic_4.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-277752%3Anative-a57768196df276da76f09dea-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-277752/native-a57768196df276da76f09dea-step)
 - Redistribution: unknown
 - Original SHA-256: a57768196df276da76f09deaee106c98498e7b813ee9a79e550554b5c9040282
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m32_xhic_4.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-277752%3Anative-a57768196df276da76f09dea-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m32_xhic_4.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-277752%3Anative-a57768196df276da76f09dea-step/download?source=1)
 - Delivery: source-bundle; ZIP; 113074 bytes
 - Delivery SHA-256: 48dc0052d35716ed18f1d2ec9785c8af847b73c2ed2bffa2115b77d11e62fc35
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-m32-xhic-4.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-277752%3Anative-28d878840185c2bdfd934a73-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-277752/native-28d878840185c2bdfd934a73-dwg)
 - Redistribution: unknown
 - Original SHA-256: 28d878840185c2bdfd934a73d56a8bf19ed593f889186ba90a679449bd93cac7
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-m32-xhic-4.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-277752%3Anative-28d878840185c2bdfd934a73-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-m32-xhic-4.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-277752%3Anative-28d878840185c2bdfd934a73-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 438768 bytes
 - Delivery SHA-256: 659dd257d4f74d7d4cb225a41cb2579c6c79fc789c17d69f7a54f4a344afec3d
 

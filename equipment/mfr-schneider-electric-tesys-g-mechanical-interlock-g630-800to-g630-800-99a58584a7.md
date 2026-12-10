@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys G - Mechanical Interlock G630-800
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys G - Mechanical Interlock G630-800to G630-800 ([source](https://www.se.com/us/en/download/document/MCADPD0004316_3D-CAD/))
-- Source document: MCADPD0004316\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004316_2D-front.dxf&p_Doc_Ref=MCADPD0004316_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004316\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004316_3D-simplified.stp&p_Doc_Ref=MCADPD0004316_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 42.5 × 74.8 × 170.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004316_3D-simplified.stp&p_Doc_Ref=MCADPD0004316_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004316\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g630-800to-g630-800-99a58584a7%3Ase-de25f0b1e442dfbd2a40/download?source=1))
+- Source document: MCADPD0004316\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g630-800to-g630-800-99a58584a7%3Ase-2ffeb5d96f77d5039565/download?source=1))
+- Source-model envelope: 42.5 × 74.8 × 170.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g630-800to-g630-800-99a58584a7%3Ase-2ffeb5d96f77d5039565/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004316_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004316_2D-front.dxf&p_Doc_Ref=MCADPD0004316_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g630-800to-g630-800-99a58584a7%3Ase-de25f0b1e442dfbd2a40/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-mechanical-interlock-g630-800to-g630-800-99a58584a7/se-de25f0b1e442dfbd2a40)
 - Redistribution: unknown
 - Original SHA-256: 6383cddacb738bcb7385cf7db4168efef908c3a96846e9a1a6ea90bf2691ef6e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004316_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004316_2D-front.dxf&p_Doc_Ref=MCADPD0004316_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g630-800to-g630-800-99a58584a7%3Ase-de25f0b1e442dfbd2a40/download?source=1)
 - Delivery: original; DXF; 14851 bytes
 - Delivery SHA-256: 6383cddacb738bcb7385cf7db4168efef908c3a96846e9a1a6ea90bf2691ef6e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004316_3D-simplified.stp&p_Doc_Ref=MCADPD0004316_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g630-800to-g630-800-99a58584a7%3Ase-2ffeb5d96f77d5039565/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-mechanical-interlock-g630-800to-g630-800-99a58584a7/se-2ffeb5d96f77d5039565)
 - Redistribution: unknown
 - Original SHA-256: 2f86678fa83732c69fd27a33c3433cc23ab877dab2dc5eba7d77d80778a0d598
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004316_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004316_3D-simplified.stp&p_Doc_Ref=MCADPD0004316_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g630-800to-g630-800-99a58584a7%3Ase-2ffeb5d96f77d5039565/download?source=1)
 - Delivery: original; STEP; 31331 bytes
 - Delivery SHA-256: 2f86678fa83732c69fd27a33c3433cc23ab877dab2dc5eba7d77d80778a0d598
 

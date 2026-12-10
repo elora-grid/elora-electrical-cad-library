@@ -2,7 +2,7 @@
 
 Eaton DB1-124D3FN-N2CC — Variable frequency drive, 240 V AC, 1-phase, 9.1 A, IP20, NEMA Other, FS1, Radio interference. Retained manufacturer CAD files and drawings for power quality design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197194) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-197194.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-197194.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197194) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-197194.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-197194.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197194)
 
 - Category: Power quality & drives
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 197194 ([source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip))
-- Manufacturer type: DB1-124D3FN-N2CC ([source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip))
+- Manufacturer reference: 197194 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197194))
+- Manufacturer type: DB1-124D3FN-N2CC ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197194))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197194))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use db1\_fs1.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197194)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/db1_fs1.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-197194%3Anative-87cdac2f37e8488b0e9fc8f2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-197194/native-87cdac2f37e8488b0e9fc8f2-step)
 - Redistribution: unknown
 - Original SHA-256: 87cdac2f37e8488b0e9fc8f2a9c5260ad50aaab0c7c62416d30e5cd80720a202
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/db1_fs1.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-197194%3Anative-87cdac2f37e8488b0e9fc8f2-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/db1_fs1.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-197194%3Anative-87cdac2f37e8488b0e9fc8f2-step/download?source=1)
 - Delivery: source-bundle; ZIP; 157092 bytes
 - Delivery SHA-256: 3bf10036dbda09573eb7afc16468983fb13b7f1330fc93fd9aabe5a551797504
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-general-purpose-drives-mcad-drawings-db1-fs1.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-197194%3Anative-c88940bce14fdb864407ba85-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-197194/native-c88940bce14fdb864407ba85-dwg)
 - Redistribution: unknown
 - Original SHA-256: c88940bce14fdb864407ba8561417e1456fd2103ca2e938516a0478229329ffe
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-general-purpose-drives-mcad-drawings-db1-fs1.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-197194%3Anative-c88940bce14fdb864407ba85-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-general-purpose-drives-mcad-drawings-db1-fs1.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-197194%3Anative-c88940bce14fdb864407ba85-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 425474 bytes
 - Delivery SHA-256: f7cad52ea98906fef3b88f2ec0f56095c50d0a74b748f89fbe1f41f768a1f730
 

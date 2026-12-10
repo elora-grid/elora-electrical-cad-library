@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IQ32-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-iq32-766d81986c%3Anative-e4db2e8496ba502440298cff-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2085-iq32-766d81986c/native-e4db2e8496ba502440298cff-dxf)
 - Redistribution: unknown
 - Original SHA-256: e4db2e8496ba502440298cffd325abac20459fa8a3a8ae812ef866af2b679bd7
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IQ32-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-iq32-766d81986c%3Anative-e4db2e8496ba502440298cff-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IQ32-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-iq32-766d81986c%3Anative-e4db2e8496ba502440298cff-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 105693 bytes
 - Delivery SHA-256: f3ca559ab70106e3647feb4620b74a5f7f2a8c74422892fefcfc65c053e786f6
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IQ32-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-iq32-766d81986c%3Anative-33a816943b2c93b1e6308e72-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2085-iq32-766d81986c/native-33a816943b2c93b1e6308e72-zip)
 - Redistribution: unknown
 - Original SHA-256: 33a816943b2c93b1e6308e723a81fba553551c406d8c0e80e08c6a1b0c006dc2
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IQ32-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-iq32-766d81986c%3Anative-33a816943b2c93b1e6308e72-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IQ32-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-iq32-766d81986c%3Anative-33a816943b2c93b1e6308e72-zip/download?source=1)
 - Delivery: original; ZIP; 5427351 bytes
 - Delivery SHA-256: 33a816943b2c93b1e6308e723a81fba553551c406d8c0e80e08c6a1b0c006dc2
 

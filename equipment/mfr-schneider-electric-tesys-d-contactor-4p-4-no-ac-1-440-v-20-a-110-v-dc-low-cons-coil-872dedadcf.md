@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys D contactor - 4P(4 NO) - AC-1 - \
 
 - Manufacturer drawing identity: TeSys D contactor - 4P(4 NO) - AC-1 - \<= 440 V 20 A - 110 V DC low cons coil ([source](https://www.se.com/us/en/download/document/LC1DT203FL_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/LC1DT203FL_3D-CAD/))
-- Source document: LC1DT203FL\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1DT203FL_2D-front.dxf&p_Doc_Ref=LC1DT203FL_3D-CAD&p_enDocType=CAD))
-- Source document: LC1DT203FL\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1DT203FL_3D-simplified.stp&p_Doc_Ref=LC1DT203FL_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 98.8 × 100.8 mm ([source](https://download.se.com/files?p_File_Name=LC1DT203FL_3D-simplified.stp&p_Doc_Ref=LC1DT203FL_3D-CAD&p_enDocType=CAD))
+- Source document: LC1DT203FL\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-20-a-110-v-dc-low-cons-coil-872dedadcf%3Ase-865a2e8cd93d091ef1ce/download?source=1))
+- Source document: LC1DT203FL\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-20-a-110-v-dc-low-cons-coil-872dedadcf%3Ase-4361ed71285591be4038/download?source=1))
+- Source-model envelope: 44.8 × 98.8 × 100.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-20-a-110-v-dc-low-cons-coil-872dedadcf%3Ase-4361ed71285591be4038/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1DT203FL_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1DT203FL_2D-front.dxf&p_Doc_Ref=LC1DT203FL_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-20-a-110-v-dc-low-cons-coil-872dedadcf%3Ase-865a2e8cd93d091ef1ce/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-20-a-110-v-dc-low-cons-coil-872dedadcf/se-865a2e8cd93d091ef1ce)
 - Redistribution: unknown
 - Original SHA-256: aa87eae5090259701efe26629b7bbb09e9a2ccf69d4ef360876fce3fd5394918
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1DT203FL_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1DT203FL_2D-front.dxf&p_Doc_Ref=LC1DT203FL_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-20-a-110-v-dc-low-cons-coil-872dedadcf%3Ase-865a2e8cd93d091ef1ce/download?source=1)
 - Delivery: original; DXF; 81449 bytes
 - Delivery SHA-256: aa87eae5090259701efe26629b7bbb09e9a2ccf69d4ef360876fce3fd5394918
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1DT203FL_3D-simplified.stp&p_Doc_Ref=LC1DT203FL_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-20-a-110-v-dc-low-cons-coil-872dedadcf%3Ase-4361ed71285591be4038/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-20-a-110-v-dc-low-cons-coil-872dedadcf/se-4361ed71285591be4038)
 - Redistribution: unknown
 - Original SHA-256: 1b237076e6727c13a3e161f649f7a73548c8e7b2efb68b8119089243b117b470
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1DT203FL_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1DT203FL_3D-simplified.stp&p_Doc_Ref=LC1DT203FL_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-20-a-110-v-dc-low-cons-coil-872dedadcf%3Ase-4361ed71285591be4038/download?source=1)
 - Delivery: source-bundle; ZIP; 209528 bytes
 - Delivery SHA-256: 213aa76b64a874b98e31e819100525379a0bfac424eebf1321541dba58aaa745
 

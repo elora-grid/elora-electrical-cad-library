@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XE400NS-3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xe400ns-3p-bottom-b0bc0f2d7c33%3Acad-motor-xe400ns-3p-bottom-dwg-853d044d3d717f/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XE400NS-3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xe400ns-3p-bottom-b0bc0f2d7c33/cad-motor-xe400ns-3p-bottom-dwg-853d044d3d717f)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XE400NS-3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xe400ns-3p-bottom-b0bc0f2d7c33%3Acad-motor-xe400ns-3p-bottom-dwg-853d044d3d717f/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XE400NS-3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xe400ns-3p-bottom-b0bc0f2d7c33/cad-motor-xe400ns-3p-front-dwg-e66ba34fa89516)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XE400NS-3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xe400ns-3p-bottom-b0bc0f2d7c33%3Acad-motor-xe400ns-3p-bottom-dwg-853d044d3d717f/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XE400NS-3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xe400ns-3p-bottom-b0bc0f2d7c33/cad-motor-xe400ns-3p-top-dwg-8e090ddcd32aa2)
 - Redistribution: unknown

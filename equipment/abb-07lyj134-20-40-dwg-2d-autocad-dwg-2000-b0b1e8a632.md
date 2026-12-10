@@ -40,15 +40,15 @@ The supplied configuration is “07LYJ134\_20.40”. Keep those frame, mounting 
 - Source configurations grouped on this page: 07LYJ134\_20.40; 07LYJ134: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 07LYJ134\_20.40; 07LYJ134 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Motor drawing designation (07LYJ134): STD HORZ 213-5TC TENV 307M VECTOR (THRU-SHAFT ENCODER) ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYJ134 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYJ134\_20.40; 07LYJ134 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYJ134\_20.40; 07LYJ134 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYJ134\_20.40; 07LYJ134 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
+- Motor drawing designation (07LYJ134): STD HORZ 213-5TC TENV 307M VECTOR (THRU-SHAFT ENCODER) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Ad6e39581820231645cb8/download?source=1))
+- Manufacturer reference: 07LYJ134 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Ad6e39581820231645cb8/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Ad6e39581820231645cb8/download?source=1))
+- Manufacturer reference: 07LYJ134\_20.40; 07LYJ134 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Afe410fcd23d6b4006c7c/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Afe410fcd23d6b4006c7c/download?source=1))
+- Manufacturer reference: 07LYJ134\_20.40; 07LYJ134 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A0d7e0796b920188425e0/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A0d7e0796b920188425e0/download?source=1))
+- Manufacturer reference: 07LYJ134\_20.40; 07LYJ134 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A788c39501327e6e59e65/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A788c39501327e6e59e65/download?source=1))
 
 ## What the equipment does
 
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 07LYJ134
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Ad6e39581820231645cb8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632/d6e39581820231645cb8)
 - Redistribution: unknown
 - Original SHA-256: d6e39581820231645cb8f318c27b7d412c4b3666c002d816e0ae38befdc0212a
@@ -159,9 +159,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:39:14Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Ad6e39581820231645cb8/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Ad6e39581820231645cb8/download?source=1)
 - Delivery: original; PDF; 199891 bytes
 - Delivery SHA-256: d6e39581820231645cb8f318c27b7d412c4b3666c002d816e0ae38befdc0212a
 
@@ -169,7 +169,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 07LYJ134\_20.40
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A01d4596a45c9837970d2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632/01d4596a45c9837970d2)
 - Redistribution: unknown
 - Original SHA-256: 01d4596a45c9837970d2d6b9472c9946ceafbf12b1019df433acad23c1d12f3f
@@ -178,9 +178,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:42Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A01d4596a45c9837970d2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A01d4596a45c9837970d2/download?source=1)
 - Delivery: original; STEP; 5305586 bytes
 - Delivery SHA-256: 01d4596a45c9837970d2d6b9472c9946ceafbf12b1019df433acad23c1d12f3f
 
@@ -188,7 +188,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 07LYJ134\_20.40
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Afe410fcd23d6b4006c7c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632/fe410fcd23d6b4006c7c)
 - Redistribution: unknown
 - Original SHA-256: fe410fcd23d6b4006c7cc980bf607c0737eb4be29bb1c728df45f712a546ef50
@@ -197,9 +197,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:12Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Afe410fcd23d6b4006c7c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Afe410fcd23d6b4006c7c/download?source=1)
 - Delivery: original; IGS; 13176088 bytes
 - Delivery SHA-256: fe410fcd23d6b4006c7cc980bf607c0737eb4be29bb1c728df45f712a546ef50
 
@@ -207,7 +207,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 07LYJ134\_20.40
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A0d7e0796b920188425e0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632/0d7e0796b920188425e0)
 - Redistribution: unknown
 - Original SHA-256: 0d7e0796b920188425e025b2bfd2c06bb61791703ae8cd3c2789036f0027f342
@@ -216,9 +216,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:08Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A0d7e0796b920188425e0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A0d7e0796b920188425e0/download?source=1)
 - Delivery: original; SAT; 6856225 bytes
 - Delivery SHA-256: 0d7e0796b920188425e025b2bfd2c06bb61791703ae8cd3c2789036f0027f342
 
@@ -226,7 +226,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 07LYJ134\_20.40
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A788c39501327e6e59e65/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632/788c39501327e6e59e65)
 - Redistribution: unknown
 - Original SHA-256: 788c39501327e6e59e6589d31e5605aa16004b47dce4c408bfff03be15c60bbe
@@ -235,9 +235,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A788c39501327e6e59e65/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3A788c39501327e6e59e65/download?source=1)
 - Delivery: original; SLDPRT; 1912029 bytes
 - Delivery SHA-256: 788c39501327e6e59e6589d31e5605aa16004b47dce4c408bfff03be15c60bbe
 
@@ -245,7 +245,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 07LYJ134\_20.40, revision C. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ134_20.40&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyj134-20-40-dwg-2d-autocad-dwg-2000-b0b1e8a632%3Aofficial-dxf-1d730ce85b711283bfda/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/panelmeters.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-panelmeters%3Aad-panelmeters-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9ed6d6e4f34e0912a18ac1a33963350cb8ac05e0eb589d5faf0ad39ec06b818f

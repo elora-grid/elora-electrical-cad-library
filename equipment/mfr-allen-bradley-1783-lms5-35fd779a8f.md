@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1783 LMS5.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1783 LMS5 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 38.1 × 144.8 × 115.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS5-STP-3D-CAD-Block.zip))
+- Source-model envelope: 38.1 × 144.8 × 115.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms5-35fd779a8f%3Anhp-204239/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms5-35fd779a8f%3Anhp-204231/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1783-lms5-35fd779a8f/nhp-204231)
 - Redistribution: unknown
 - Original SHA-256: b636ed9fd7bd52e59d1baaea54c49fd062f404752791a008914265237742679e
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:00:03.357313+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms5-35fd779a8f%3Anhp-204231/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms5-35fd779a8f%3Anhp-204231/download?source=1)
 - Delivery: original; DWG; 683455 bytes
 - Delivery SHA-256: b636ed9fd7bd52e59d1baaea54c49fd062f404752791a008914265237742679e
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms5-35fd779a8f%3Anhp-204231/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b636ed9fd7bd52e59d1baaea54c49fd062f404752791a008914265237742679e
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:00:03.357313+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms5-35fd779a8f%3Anhp-204231/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms5-35fd779a8f%3Anhp-204231/download?source=1)
 - Delivery: converted; DXF; 1782845 bytes
 - Delivery SHA-256: ce16d5e87629252525196484966066e035ff66610e6cc41ca93a8c8ee7b82724
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS5-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms5-35fd779a8f%3Anhp-204239/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1783-lms5-35fd779a8f/nhp-204239)
 - Redistribution: unknown
 - Original SHA-256: ec54cc6a8ee1773e974f7449d04d3729ab82979f68692a645f1b64bc399ab010
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:26:59.999098+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS5-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms5-35fd779a8f%3Anhp-204239/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS5-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms5-35fd779a8f%3Anhp-204239/download?source=1)
 - Delivery: original; ZIP; 3099953 bytes
 - Delivery SHA-256: ec54cc6a8ee1773e974f7449d04d3729ab82979f68692a645f1b64bc399ab010
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named NEMA Square D 9007 Limit Switches, 9007
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NEMA Square D 9007 Limit Switches, 9007C Heavy Duty SemiModular 39mm Metal Body, 9007D metal top roller plunger, spring return, std. rtn plunger + LED ([source](https://www.se.com/us/en/download/document/MCADID0002584_3D-CAD/))
-- Source document: MCADID0002584\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002584_2D-front.dxf&p_Doc_Ref=MCADID0002584_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002584\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002584_3D-simplified.stp&p_Doc_Ref=MCADID0002584_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 39.4 × 48.6 × 143.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002584_3D-simplified.stp&p_Doc_Ref=MCADID0002584_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002584\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-9007c-heavy-duty-semimodular-39mm-metal-body-9007d-m-7fb8547168%3Ase-899df26fd7167b5af18e/download?source=1))
+- Source document: MCADID0002584\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-9007c-heavy-duty-semimodular-39mm-metal-body-9007d-m-7fb8547168%3Ase-57337ab06cfafa1d467c/download?source=1))
+- Source-model envelope: 39.4 × 48.6 × 143.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-9007c-heavy-duty-semimodular-39mm-metal-body-9007d-m-7fb8547168%3Ase-57337ab06cfafa1d467c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002584_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002584_2D-front.dxf&p_Doc_Ref=MCADID0002584_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-9007c-heavy-duty-semimodular-39mm-metal-body-9007d-m-7fb8547168%3Ase-899df26fd7167b5af18e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nema-square-d-9007-limit-switches-9007c-heavy-duty-semimodular-39mm-metal-body-9007d-m-7fb8547168/se-899df26fd7167b5af18e)
 - Redistribution: unknown
 - Original SHA-256: f7226fdfc89ca83f865e29472882c2dac9f2b40174af9cc9af4fec5ccc59455e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002584_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002584_2D-front.dxf&p_Doc_Ref=MCADID0002584_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-9007c-heavy-duty-semimodular-39mm-metal-body-9007d-m-7fb8547168%3Ase-899df26fd7167b5af18e/download?source=1)
 - Delivery: original; DXF; 18934 bytes
 - Delivery SHA-256: f7226fdfc89ca83f865e29472882c2dac9f2b40174af9cc9af4fec5ccc59455e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002584_3D-simplified.stp&p_Doc_Ref=MCADID0002584_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-9007c-heavy-duty-semimodular-39mm-metal-body-9007d-m-7fb8547168%3Ase-57337ab06cfafa1d467c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nema-square-d-9007-limit-switches-9007c-heavy-duty-semimodular-39mm-metal-body-9007d-m-7fb8547168/se-57337ab06cfafa1d467c)
 - Redistribution: unknown
 - Original SHA-256: 1cfd7fd9cf70ba6cafb6c8e5ee0f85e24238f4391032a5fa08df2a02baf75b3c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002584_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002584_3D-simplified.stp&p_Doc_Ref=MCADID0002584_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-9007c-heavy-duty-semimodular-39mm-metal-body-9007d-m-7fb8547168%3Ase-57337ab06cfafa1d467c/download?source=1)
 - Delivery: source-bundle; ZIP; 68931 bytes
 - Delivery SHA-256: c698aa44e927b2ecd89c2af5c5b76b095d9d1e76e6cc49272392f344f6311ef6
 

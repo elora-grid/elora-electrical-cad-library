@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.westermo.com/-/media/Files/Dimension-CAD/westermo_cad_sandcat-MC-3502-f1g-t1g-lv.DWG?hash=B58AFDE23B1F63888F2C65B566601F7D&rev=0813e60be7b349769d7c1a90379027b0)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/westermo-article-sandcat-mc-3502-f1g-t1g-lv%3Anative-e3d316f0c0b952059fc3bf67-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/westermo-article-sandcat-mc-3502-f1g-t1g-lv/native-e3d316f0c0b952059fc3bf67-dwg)
 - Redistribution: unknown
 - Original SHA-256: e3d316f0c0b952059fc3bf67e023dc5167163113bf29e2eb8f0b3ee655a08d9d
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Westermo
 - [Hosting evidence](https://www.westermo.com/products/converters/ethernet-media-converters/sandcat-mc-3502-f1g-t1g-lv)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.westermo.com/-/media/Files/Dimension-CAD/westermo_cad_sandcat-MC-3502-f1g-t1g-lv.DWG?hash=B58AFDE23B1F63888F2C65B566601F7D&rev=0813e60be7b349769d7c1a90379027b0)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/westermo-article-sandcat-mc-3502-f1g-t1g-lv%3Anative-e3d316f0c0b952059fc3bf67-dwg/download?source=1)
 - [Rights evidence](https://www.westermo.com/products/converters/ethernet-media-converters/sandcat-mc-3502-f1g-t1g-lv)
 - Delivery: original; DWG; 3389218 bytes
 - Delivery SHA-256: e3d316f0c0b952059fc3bf67e023dc5167163113bf29e2eb8f0b3ee655a08d9d

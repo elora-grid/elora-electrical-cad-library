@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LR.D - Thermal overload relays - 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LR.D - Thermal overload relays - 80...140 A - class 10A ([source](https://www.se.com/us/en/download/document/MCADPD0004661_3D-CAD/))
-- Source document: MCADPD0004661\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004661_2D-front.dxf&p_Doc_Ref=MCADPD0004661_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004661\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004661_3D-simplified.stp&p_Doc_Ref=MCADPD0004661_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 96 × 115.5 × 133 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004661_3D-simplified.stp&p_Doc_Ref=MCADPD0004661_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004661\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-thermal-overload-relays-80-140-a-class-10a-eb284025ae%3Ase-ca5240f403b808fb3011/download?source=1))
+- Source document: MCADPD0004661\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-thermal-overload-relays-80-140-a-class-10a-eb284025ae%3Ase-8ab20ec608ca0a4249a0/download?source=1))
+- Source-model envelope: 96 × 115.5 × 133 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-thermal-overload-relays-80-140-a-class-10a-eb284025ae%3Ase-8ab20ec608ca0a4249a0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004661_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004661_2D-front.dxf&p_Doc_Ref=MCADPD0004661_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-thermal-overload-relays-80-140-a-class-10a-eb284025ae%3Ase-ca5240f403b808fb3011/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr-d-thermal-overload-relays-80-140-a-class-10a-eb284025ae/se-ca5240f403b808fb3011)
 - Redistribution: unknown
 - Original SHA-256: 93dbb3af0d3c208b1fca6d80ef055ecad629d3c6599909854b76a7f1ea464f31
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004661_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004661_2D-front.dxf&p_Doc_Ref=MCADPD0004661_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-thermal-overload-relays-80-140-a-class-10a-eb284025ae%3Ase-ca5240f403b808fb3011/download?source=1)
 - Delivery: original; DXF; 23713 bytes
 - Delivery SHA-256: 93dbb3af0d3c208b1fca6d80ef055ecad629d3c6599909854b76a7f1ea464f31
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004661_3D-simplified.stp&p_Doc_Ref=MCADPD0004661_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-thermal-overload-relays-80-140-a-class-10a-eb284025ae%3Ase-8ab20ec608ca0a4249a0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr-d-thermal-overload-relays-80-140-a-class-10a-eb284025ae/se-8ab20ec608ca0a4249a0)
 - Redistribution: unknown
 - Original SHA-256: aaa6a6ca293dab4e2e50cdc76ceef929c42605ddf8983d25f06783d253c0b9bb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004661_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004661_3D-simplified.stp&p_Doc_Ref=MCADPD0004661_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-thermal-overload-relays-80-140-a-class-10a-eb284025ae%3Ase-8ab20ec608ca0a4249a0/download?source=1)
 - Delivery: source-bundle; ZIP; 87395 bytes
 - Delivery SHA-256: 77d580904f2297d828fb62b06335c8e1d53097b4cf8f250192eb1fc4cca3a954
 

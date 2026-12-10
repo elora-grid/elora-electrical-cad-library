@@ -36,9 +36,9 @@ Use the manufacturer configuration named REINFORCED DOOR STRIKER PrismaSeT P.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: REINFORCED DOOR STRIKER PrismaSeT P ([source](https://www.se.com/us/en/download/document/LVS01114_3D-CAD/))
-- Source document: LVS01114\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVS01114_2D-front.dxf&p_Doc_Ref=LVS01114_3D-CAD&p_enDocType=CAD))
-- Source document: LVS01114\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVS01114_3D-simplified.stp&p_Doc_Ref=LVS01114_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.8 × 72 × 35.9 mm ([source](https://download.se.com/files?p_File_Name=LVS01114_3D-simplified.stp&p_Doc_Ref=LVS01114_3D-CAD&p_enDocType=CAD))
+- Source document: LVS01114\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reinforced-door-striker-prismaset-p-b1bd40fbba%3Ase-5c6d495be0e1cde361b5/download?source=1))
+- Source document: LVS01114\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reinforced-door-striker-prismaset-p-b1bd40fbba%3Ase-b830b0e85d750525a49b/download?source=1))
+- Source-model envelope: 28.8 × 72 × 35.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reinforced-door-striker-prismaset-p-b1bd40fbba%3Ase-b830b0e85d750525a49b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LVS01114_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVS01114_2D-front.dxf&p_Doc_Ref=LVS01114_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reinforced-door-striker-prismaset-p-b1bd40fbba%3Ase-5c6d495be0e1cde361b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reinforced-door-striker-prismaset-p-b1bd40fbba/se-5c6d495be0e1cde361b5)
 - Redistribution: unknown
 - Original SHA-256: 8c1d4b8cabc7d31cae812fab34251119b84212a1c9fa13ced80d8ba085a014df
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVS01114_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVS01114_2D-front.dxf&p_Doc_Ref=LVS01114_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reinforced-door-striker-prismaset-p-b1bd40fbba%3Ase-5c6d495be0e1cde361b5/download?source=1)
 - Delivery: original; DXF; 18497 bytes
 - Delivery SHA-256: 8c1d4b8cabc7d31cae812fab34251119b84212a1c9fa13ced80d8ba085a014df
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVS01114_3D-simplified.stp&p_Doc_Ref=LVS01114_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reinforced-door-striker-prismaset-p-b1bd40fbba%3Ase-b830b0e85d750525a49b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reinforced-door-striker-prismaset-p-b1bd40fbba/se-b830b0e85d750525a49b)
 - Redistribution: unknown
 - Original SHA-256: 9c7e83ad5480a75c857f63000ad3ceb079a3f0b62ed9774594b4ce725d44b436
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVS01114_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVS01114_3D-simplified.stp&p_Doc_Ref=LVS01114_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reinforced-door-striker-prismaset-p-b1bd40fbba%3Ase-b830b0e85d750525a49b/download?source=1)
 - Delivery: original; STEP; 115721 bytes
 - Delivery SHA-256: 9c7e83ad5480a75c857f63000ad3ceb079a3f0b62ed9774594b4ce725d44b436
 

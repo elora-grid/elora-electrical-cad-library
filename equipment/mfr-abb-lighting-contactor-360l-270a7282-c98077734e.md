@@ -34,8 +34,8 @@ Use the manufacturer configuration named Lighting Contactor 360L (270A7282).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Lighting Contactor 360L (270A7282) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912553D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC912553D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912553D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Source document: 1SQC912553D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912553D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC912553D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-360l-270a7282-c98077734e%3Aabb-a09ce908ad50c9ff31a7/download?source=1))
+- Source document: 1SQC912553D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-360l-270a7282-c98077734e%3Aabb-529d11cab2799d48f65d/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912553D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-360l-270a7282-c98077734e%3Aabb-a09ce908ad50c9ff31a7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-lighting-contactor-360l-270a7282-c98077734e/abb-a09ce908ad50c9ff31a7)
 - Redistribution: unknown
 - Original SHA-256: 40e12ffdd0dbbbbac39eb1b7970f3d46ee0a4ce5f181074cd8056b12e6a34df0
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912553D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912553D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-360l-270a7282-c98077734e%3Aabb-a09ce908ad50c9ff31a7/download?source=1)
 - Delivery: source-bundle; ZIP; 511002 bytes
 - Delivery SHA-256: 183c3f72b5082bd428e239a38fa83722303a06cbbcf0c94b167f818348ad7ff8
 
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912553D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-360l-270a7282-c98077734e%3Aabb-529d11cab2799d48f65d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-lighting-contactor-360l-270a7282-c98077734e/abb-529d11cab2799d48f65d)
 - Redistribution: unknown
 - Original SHA-256: f97fd4b3c5724d2fadcec48ed7ae284f663642aa6b8d363ea3089ddbdcb100b0
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912553D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912553D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-360l-270a7282-c98077734e%3Aabb-529d11cab2799d48f65d/download?source=1)
 - Delivery: original; PDF; 342834 bytes
 - Delivery SHA-256: f97fd4b3c5724d2fadcec48ed7ae284f663642aa6b8d363ea3089ddbdcb100b0
 

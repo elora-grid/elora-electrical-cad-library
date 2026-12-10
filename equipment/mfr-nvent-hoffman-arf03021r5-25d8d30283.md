@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-ARF03021R5-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-arf03021r5-25d8d30283%3Anhp-178682/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-arf03021r5-25d8d30283/nhp-178682)
 - Redistribution: unknown
 - Original SHA-256: 686034b4913dae7bd8a7c53defe8628fde8f32798ba3aaec70a5057a5022ce12
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:56.842741+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-ARF03021R5-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-arf03021r5-25d8d30283%3Anhp-178682/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-ARF03021R5-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-arf03021r5-25d8d30283%3Anhp-178682/download?source=1)
 - Delivery: original; DXF; 188912 bytes
 - Delivery SHA-256: 686034b4913dae7bd8a7c53defe8628fde8f32798ba3aaec70a5057a5022ce12
 

@@ -2,7 +2,7 @@
 
 Current manufacturer datasheet links CAD routes. The 45 mm alias returned 404; the 75 mm alias resolves to a manufacturer-hosted 3D ZIP larger than the bounded 20 MB collection limit. Neither is represented as collected.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/audit-carlo-rsgd) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/audit-carlo-rsgd.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/audit-carlo-rsgd.json) · [Official manufacturer source](https://www.gavazziautomation.com/fileadmin/images/PIM/DATASHEET/ENG/MC_RSGD_DS_45_75MM_DS_ENG.pdf)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/audit-carlo-rsgd) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/audit-carlo-rsgd.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/audit-carlo-rsgd.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/audit-carlo-rsgd)
 
 - Category: Automation & controls
 - Entry type: family
@@ -48,7 +48,7 @@ Current manufacturer datasheet links CAD routes. The 45 mm alias returned 404; t
 
 Carlo Gavazzi supplied the original files through https://www.gavazziautomation.com/fileadmin/images/PIM/DATASHEET/ENG/MC\_RSGD\_DS\_45\_75MM\_DS\_ENG.pdf. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Carlo Gavazzi official source](https://www.gavazziautomation.com/fileadmin/images/PIM/DATASHEET/ENG/MC_RSGD_DS_45_75MM_DS_ENG.pdf)
+- [Carlo Gavazzi official source](https://eloragrid.ai/tools/cad-library/equipment/audit-carlo-rsgd)
 
 ## Choosing a file
 

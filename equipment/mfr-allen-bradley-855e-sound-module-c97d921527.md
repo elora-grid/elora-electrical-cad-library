@@ -36,7 +36,7 @@ Use the manufacturer configuration named 855E SOUND MODULE.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 855E SOUND MODULE ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 51.9 × 74.3 × 52 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-855E-SOUND-MODULE-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 51.9 × 74.3 × 52 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-855e-sound-module-c97d921527%3Anhp-205186/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-855E-SOUND-MODULE-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-855e-sound-module-c97d921527%3Anhp-205186/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-855e-sound-module-c97d921527/nhp-205186)
 - Redistribution: unknown
 - Original SHA-256: 014ac8c15617dd530bddc19adda46c498e768c49ef5e15bac274cb61909c51a5
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:35:48.928482+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-855E-SOUND-MODULE-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-855e-sound-module-c97d921527%3Anhp-205186/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-855E-SOUND-MODULE-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-855e-sound-module-c97d921527%3Anhp-205186/download?source=1)
 - Delivery: original; ZIP; 74098 bytes
 - Delivery SHA-256: 014ac8c15617dd530bddc19adda46c498e768c49ef5e15bac274cb61909c51a5
 

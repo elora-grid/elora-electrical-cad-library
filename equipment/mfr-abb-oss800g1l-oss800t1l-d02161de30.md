@@ -34,7 +34,7 @@ Use the manufacturer configuration named OSS800G1L, OSS800T1L.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OSS800G1L, OSS800T1L ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390206F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC390206F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390206F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC390206F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss800g1l-oss800t1l-d02161de30%3Aabb-eb378250d354b53622b9/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390206F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss800g1l-oss800t1l-d02161de30%3Aabb-eb378250d354b53622b9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oss800g1l-oss800t1l-d02161de30/abb-eb378250d354b53622b9)
 - Redistribution: unknown
 - Original SHA-256: 8f7bdddfabd5f2fc775171b4af7411655720648342469a884f6a0338520e5008
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390206F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390206F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss800g1l-oss800t1l-d02161de30%3Aabb-eb378250d354b53622b9/download?source=1)
 - Delivery: source-bundle; ZIP; 26193 bytes
 - Delivery SHA-256: 408fd45cd6d3db70b1aac3890d8e58f15910502f070b2807123b50a5d463e16e
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Black Selector switch head Ã˜22 2-pos
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Black Selector switch head Ã˜22 2-position stay put ([source](https://www.se.com/us/en/download/document/MCADID0005574_3D-CAD/))
-- Source document: MCADID0005574\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005574_2D-front.dxf&p_Doc_Ref=MCADID0005574_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005574\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005574_3D-simplified.stp&p_Doc_Ref=MCADID0005574_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 33.7 × 33.7 × 46.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005574_3D-simplified.stp&p_Doc_Ref=MCADID0005574_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005574\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-2-position-stay-put-1d6695fd04%3Ase-9966170894e5da6625c3/download?source=1))
+- Source document: MCADID0005574\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-2-position-stay-put-1d6695fd04%3Ase-ce9a8e415d93f98ab0d5/download?source=1))
+- Source-model envelope: 33.7 × 33.7 × 46.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-2-position-stay-put-1d6695fd04%3Ase-ce9a8e415d93f98ab0d5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005574_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005574_2D-front.dxf&p_Doc_Ref=MCADID0005574_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-2-position-stay-put-1d6695fd04%3Ase-9966170894e5da6625c3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-selector-switch-head-22-2-position-stay-put-1d6695fd04/se-9966170894e5da6625c3)
 - Redistribution: unknown
 - Original SHA-256: 34efcb3baa4ae123153afd614c0b87407838351d5fc058c3c356dc2b3e242e5e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005574_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005574_2D-front.dxf&p_Doc_Ref=MCADID0005574_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-2-position-stay-put-1d6695fd04%3Ase-9966170894e5da6625c3/download?source=1)
 - Delivery: original; DXF; 45789 bytes
 - Delivery SHA-256: 34efcb3baa4ae123153afd614c0b87407838351d5fc058c3c356dc2b3e242e5e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005574_3D-simplified.stp&p_Doc_Ref=MCADID0005574_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-2-position-stay-put-1d6695fd04%3Ase-ce9a8e415d93f98ab0d5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-selector-switch-head-22-2-position-stay-put-1d6695fd04/se-ce9a8e415d93f98ab0d5)
 - Redistribution: unknown
 - Original SHA-256: 3b044e90ad9db8d0792b948017f571b42e1a90719a4794b891085edaccc57d87
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005574_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005574_3D-simplified.stp&p_Doc_Ref=MCADID0005574_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-2-position-stay-put-1d6695fd04%3Ase-ce9a8e415d93f98ab0d5/download?source=1)
 - Delivery: source-bundle; ZIP; 283319 bytes
 - Delivery SHA-256: 734591b9b39e782d8e4c3d1c1610cb4dd7cdba8dec90fdddd7a92c6c1dc322af
 

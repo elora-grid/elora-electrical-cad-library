@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, lug - connector, grey, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, lug - connector, grey, 2pts, 95mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010629_3D-CAD/))
-- Source document: MCADPE0010629\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010629_2D-front.dxf&p_Doc_Ref=MCADPE0010629_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010629\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010629_3D-simplified.stp&p_Doc_Ref=MCADPE0010629_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 39.9 × 114 × 78.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010629_3D-simplified.stp&p_Doc_Ref=MCADPE0010629_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010629\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-lug-connector-grey-2pts-95mm-6a37c0395b%3Ase-3a8ae25518c43dc555bf/download?source=1))
+- Source document: MCADPE0010629\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-lug-connector-grey-2pts-95mm-6a37c0395b%3Ase-d5eec58f0d910c68f309/download?source=1))
+- Source-model envelope: 39.9 × 114 × 78.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-lug-connector-grey-2pts-95mm-6a37c0395b%3Ase-d5eec58f0d910c68f309/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010629_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010629_2D-front.dxf&p_Doc_Ref=MCADPE0010629_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-lug-connector-grey-2pts-95mm-6a37c0395b%3Ase-3a8ae25518c43dc555bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-lug-connector-grey-2pts-95mm-6a37c0395b/se-3a8ae25518c43dc555bf)
 - Redistribution: unknown
 - Original SHA-256: c931bd101633576ca192a9f37d23ad9c0cbaaebe6cc657b548fa15e77817c70d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010629_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010629_2D-front.dxf&p_Doc_Ref=MCADPE0010629_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-lug-connector-grey-2pts-95mm-6a37c0395b%3Ase-3a8ae25518c43dc555bf/download?source=1)
 - Delivery: original; DXF; 104512 bytes
 - Delivery SHA-256: c931bd101633576ca192a9f37d23ad9c0cbaaebe6cc657b548fa15e77817c70d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010629_3D-simplified.stp&p_Doc_Ref=MCADPE0010629_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-lug-connector-grey-2pts-95mm-6a37c0395b%3Ase-d5eec58f0d910c68f309/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-lug-connector-grey-2pts-95mm-6a37c0395b/se-d5eec58f0d910c68f309)
 - Redistribution: unknown
 - Original SHA-256: 4c192f62561c3798e128c9c1ced2ac357978ec3f060f9b51e236a3bc45b1c58f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010629_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010629_3D-simplified.stp&p_Doc_Ref=MCADPE0010629_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-lug-connector-grey-2pts-95mm-6a37c0395b%3Ase-d5eec58f0d910c68f309/download?source=1)
 - Delivery: source-bundle; ZIP; 499620 bytes
 - Delivery SHA-256: e5566206f5b7f275f044c569236efee16b5a8d7739c9960ad075f90c280df06e
 

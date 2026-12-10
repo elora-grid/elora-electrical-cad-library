@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=MCADPP0000700_3D-simplified.stp&p_Doc_Ref=MCADPP0000700_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-lv429462%3Anative-d8a794a3d8f2b167eb02f6a4-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d8a794a3d8f2b167eb02f6a4a90a3793f88447db06b435e436519cd721a6ca93
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=MCADPP0000700_3D-simplified.stp&p_Doc_Ref=MCADPP0000700_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-lv429462%3Anative-d8a794a3d8f2b167eb02f6a4-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=MCADPP0000700_2D-front.dxf&p_Doc_Ref=MCADPP0000700_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-lv429462%3Anative-e04deca9d33a1e634c7df7a5-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e04deca9d33a1e634c7df7a52456bfc6062ffaa76d35028b2aface6a4539b352
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=MCADPP0000700_2D-front.dxf&p_Doc_Ref=MCADPP0000700_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-lv429462%3Anative-e04deca9d33a1e634c7df7a5-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

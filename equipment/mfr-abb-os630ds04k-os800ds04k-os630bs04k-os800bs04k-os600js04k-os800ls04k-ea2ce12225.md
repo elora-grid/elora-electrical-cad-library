@@ -37,7 +37,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC318121F001, OS630DS04K, OS800DS04K, OS630BS04K, OS800BS04K, OS600JS04K, OS800LS04K, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318121F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS630DS04K OS800DS04K OS630BS04K OS800BS04K OS600JS04K OS800LS04K ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318121F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318121F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318121F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318121F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os630ds04k-os800ds04k-os630bs04k-os800bs04k-os600js04k-os800ls04k-ea2ce12225%3Aabb-745d196c37d3b687bac6/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318121F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os630ds04k-os800ds04k-os630bs04k-os800bs04k-os600js04k-os800ls04k-ea2ce12225%3Aabb-745d196c37d3b687bac6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os630ds04k-os800ds04k-os630bs04k-os800bs04k-os600js04k-os800ls04k-ea2ce12225/abb-745d196c37d3b687bac6)
 - Redistribution: unknown
 - Original SHA-256: 2c903d3a1537104822e56c853bc43214cac636c6e5ef10e343e1fce337e6f07e
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318121F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318121F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os630ds04k-os800ds04k-os630bs04k-os800bs04k-os600js04k-os800ls04k-ea2ce12225%3Aabb-745d196c37d3b687bac6/download?source=1)
 - Delivery: source-bundle; ZIP; 844403 bytes
 - Delivery SHA-256: d82dfcb62a31e0d32c2a0895bc5f5ae54363911ad555f68aaf002fedf971b0cb
 

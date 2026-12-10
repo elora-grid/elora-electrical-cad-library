@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000229_2D-front.dxf&p_Doc_Ref=MCADDE0000229_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm533x-meter-modbus-up-to-31st-h-3c4ee2f40d%3Anative-666786451dc7dcf0d6d4358d-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm533x-meter-modbus-up-to-31st-h-3c4ee2f40d/native-666786451dc7dcf0d6d4358d-dxf)
 - Redistribution: unknown
 - Original SHA-256: 666786451dc7dcf0d6d4358ddcea65feab7d0090f95fb1c12864a789a23fc769
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000229_2D-front.dxf&p_Doc_Ref=MCADDE0000229_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm533x-meter-modbus-up-to-31st-h-3c4ee2f40d%3Anative-666786451dc7dcf0d6d4358d-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000229_2D-front.dxf&p_Doc_Ref=MCADDE0000229_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm533x-meter-modbus-up-to-31st-h-3c4ee2f40d%3Anative-666786451dc7dcf0d6d4358d-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 51301 bytes
 - Delivery SHA-256: 1943696eabaad55369a1535ac60750fdfe06d0253a3f0e111e0e275d4f9e9493
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000229_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000229_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm533x-meter-modbus-up-to-31st-h-3c4ee2f40d%3Anative-e39d7f210916057a0ca9026d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm533x-meter-modbus-up-to-31st-h-3c4ee2f40d/native-e39d7f210916057a0ca9026d-step)
 - Redistribution: unknown
 - Original SHA-256: e39d7f210916057a0ca9026d7c3b954ce7bf964b83b60869c5ea47c946f4c623
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000229_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000229_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm533x-meter-modbus-up-to-31st-h-3c4ee2f40d%3Anative-e39d7f210916057a0ca9026d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000229_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000229_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm533x-meter-modbus-up-to-31st-h-3c4ee2f40d%3Anative-e39d7f210916057a0ca9026d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1265380 bytes
 - Delivery SHA-256: af91a58857117fbda039f6e8dd882c7e9f02dd86c23a0b2b305a76fd24108491
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=za2bs834-3dCAD_2D-front.DXF&p_Doc_Ref=ZA2BS834-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-emergency-stop-head-red-mushroom-30-latching-turn-to-release-810d8316c3%3Anative-6f835954cc5d23328aa17c06-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-emergency-stop-head-red-mushroom-30-latching-turn-to-release-810d8316c3/native-6f835954cc5d23328aa17c06-dxf)
 - Redistribution: unknown
 - Original SHA-256: 6f835954cc5d23328aa17c0650ca5acc0a1d8dd80afebf0e7037ff4c9e50dc23
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=za2bs834-3dCAD_2D-front.DXF&p_Doc_Ref=ZA2BS834-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-emergency-stop-head-red-mushroom-30-latching-turn-to-release-810d8316c3%3Anative-6f835954cc5d23328aa17c06-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=za2bs834-3dCAD_2D-front.DXF&p_Doc_Ref=ZA2BS834-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-emergency-stop-head-red-mushroom-30-latching-turn-to-release-810d8316c3%3Anative-6f835954cc5d23328aa17c06-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 10606 bytes
 - Delivery SHA-256: df8c3c2a4739242f3ecb67ad9ddb04359c633cc7e2af72d1af40aab16d0e451b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=za2bs834-3dCAD.stp&p_Doc_Ref=ZA2BS834-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-emergency-stop-head-red-mushroom-30-latching-turn-to-release-810d8316c3%3Anative-5802f2832c6a8c1f63a11b6b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-emergency-stop-head-red-mushroom-30-latching-turn-to-release-810d8316c3/native-5802f2832c6a8c1f63a11b6b-step)
 - Redistribution: unknown
 - Original SHA-256: 5802f2832c6a8c1f63a11b6b9e217ed2a556a54430b58ee59388f330f5f9294d
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=za2bs834-3dCAD.stp&p_Doc_Ref=ZA2BS834-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-emergency-stop-head-red-mushroom-30-latching-turn-to-release-810d8316c3%3Anative-5802f2832c6a8c1f63a11b6b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=za2bs834-3dCAD.stp&p_Doc_Ref=ZA2BS834-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-emergency-stop-head-red-mushroom-30-latching-turn-to-release-810d8316c3%3Anative-5802f2832c6a8c1f63a11b6b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1240028 bytes
 - Delivery SHA-256: f2a4136536b3c120d58f22b03e58df9f71f2653fbd3b2598423fcb18151bfb29
 

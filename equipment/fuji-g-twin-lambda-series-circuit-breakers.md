@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BW50RBGU-2P official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BW50RBGU-2P.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-g-twin-lambda-series-circuit-breakers%3Afuji-g-twin-lambda-series-circuit-breakers-c21670844c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2090d72e7a1f644f7842c7a0e3d266f9e8a814b8bdc594d0612b089bfe4f9a82
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BW50RBGU-3P official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BW50RBGU-3P.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-g-twin-lambda-series-circuit-breakers%3Afuji-g-twin-lambda-series-circuit-breakers-afafe719f0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 793b6eb5bcacec30ff78761532cb8c4c7586e5bf8bf3b69bb7a94a36c6750130
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BW9N0BA official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2016/07/BW9N0BA.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-g-twin-lambda-series-circuit-breakers%3Afuji-g-twin-lambda-series-circuit-breakers-129eefdad1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a0e0a80dcfa138611977f96bedf340a1c910d364241420d008e9e09ab8722ca1
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BW9V0BA official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BW9V0BA.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-g-twin-lambda-series-circuit-breakers%3Afuji-g-twin-lambda-series-circuit-breakers-a337588066/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b0fb704a375c1367d56e087c89435b38ca9b38846ab310755c013ef97479201d
@@ -167,7 +167,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: EW50RBGU-2P official CAD archive
-- [Official source](https://americas.fujielectric.com/files/EW50RBGU-2P.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-g-twin-lambda-series-circuit-breakers%3Afuji-g-twin-lambda-series-circuit-breakers-0cc0b57918/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 19684884138ed362e4ef0f23843c31c281eb4498f14232fc8465a24d9a4d2a5b
@@ -188,7 +188,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: EW50RBGU-3P official CAD archive
-- [Official source](https://americas.fujielectric.com/files/EW50RBGU-3P.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-g-twin-lambda-series-circuit-breakers%3Afuji-g-twin-lambda-series-circuit-breakers-c1d99b8133/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: bab3cfb96b65f5a490d4650799c3703ecff5df871c63b9faefc5bccf12b41ed0

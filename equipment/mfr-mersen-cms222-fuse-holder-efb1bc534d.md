@@ -36,7 +36,7 @@ Use the manufacturer configuration named CMS222 Fuse Holder.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CMS222 Fuse Holder ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 76.5 × 130.5 × 70 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS222-STP-3D-CAD-Block.stp))
+- Source-model envelope: 76.5 × 130.5 × 70 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms222-fuse-holder-efb1bc534d%3Anhp-196051/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS222-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms222-fuse-holder-efb1bc534d%3Anhp-196052/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-mersen-cms222-fuse-holder-efb1bc534d/nhp-196052)
 - Redistribution: unknown
 - Original SHA-256: d6eda89cb5036a2b2ded5100c3c0d574a2382a683562e51863a4c97eb79b0c14
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:13.943726+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS222-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms222-fuse-holder-efb1bc534d%3Anhp-196052/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS222-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms222-fuse-holder-efb1bc534d%3Anhp-196052/download?source=1)
 - Delivery: original; DWG; 102841 bytes
 - Delivery SHA-256: d6eda89cb5036a2b2ded5100c3c0d574a2382a683562e51863a4c97eb79b0c14
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Mersen-CMS222-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS222-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms222-fuse-holder-efb1bc534d%3Anhp-196052/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d6eda89cb5036a2b2ded5100c3c0d574a2382a683562e51863a4c97eb79b0c14
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:13.943726+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS222-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms222-fuse-holder-efb1bc534d%3Anhp-196052/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS222-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms222-fuse-holder-efb1bc534d%3Anhp-196052/download?source=1)
 - Delivery: converted; DXF; 433819 bytes
 - Delivery SHA-256: bb76e8a0d6a646b4f97c09646500fa0b2ab4264d39436a3c5ff99bd630494165
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS222-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms222-fuse-holder-efb1bc534d%3Anhp-196051/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-mersen-cms222-fuse-holder-efb1bc534d/nhp-196051)
 - Redistribution: unknown
 - Original SHA-256: 77681770e8d1ffceee1a05da1b5db1d5d6b167eac1b4430e810d31c5bf148c7c
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:10:56.234645+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS222-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms222-fuse-holder-efb1bc534d%3Anhp-196051/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS222-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms222-fuse-holder-efb1bc534d%3Anhp-196051/download?source=1)
 - Delivery: source-bundle; ZIP; 250984 bytes
 - Delivery SHA-256: fe7991ebe6627275274638e1e2316087c2aca597163898e092c9fc7e53e033ba
 

@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “XT2 4p PLUG-IN EXT
 - Manufacturer reference: 1SDH001295R0355 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0355&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0355&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0355\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp: 113.1 × 39.8 × 48.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0355&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0401 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0401&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0401&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0401\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_TERMINALI\_ESTE.stp: 113.1 × 39.8 × 48.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0401&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0401 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-external-terminals-up-5c273ab51c%3Ac37e575e9ee8405a1aab/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-external-terminals-up-5c273ab51c%3Ac37e575e9ee8405a1aab/download?source=1))
+- Model envelope: 1SDH001295R0401\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_TERMINALI\_ESTE.stp: 113.1 × 39.8 × 48.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-external-terminals-up-5c273ab51c%3Ac37e575e9ee8405a1aab/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0401
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0401&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-external-terminals-up-5c273ab51c%3Ac37e575e9ee8405a1aab/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-4p-plug-in-external-terminals-up-5c273ab51c/c37e575e9ee8405a1aab)
 - Redistribution: unknown
 - Original SHA-256: c37e575e9ee8405a1aaba2a7a994a82db22e936778e629742dcb877c437d5639
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:47:09.984098Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0401&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-external-terminals-up-5c273ab51c%3Ac37e575e9ee8405a1aab/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0401&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-external-terminals-up-5c273ab51c%3Ac37e575e9ee8405a1aab/download?source=1)
 - Delivery: original; STEP; 124762 bytes
 - Delivery SHA-256: c37e575e9ee8405a1aaba2a7a994a82db22e936778e629742dcb877c437d5639
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0401\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_TERMINALI\_ESTE.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0401&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-external-terminals-up-5c273ab51c%3Ac37e575e9ee8405a1aab/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c37e575e9ee8405a1aaba2a7a994a82db22e936778e629742dcb877c437d5639
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:47:09.984098Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0401&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-external-terminals-up-5c273ab51c%3Ac37e575e9ee8405a1aab/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0401&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-external-terminals-up-5c273ab51c%3Ac37e575e9ee8405a1aab/download?source=1)
 - Delivery: converted; DXF; 66437 bytes
 - Delivery SHA-256: 05ae9b9671b94c4ff2c291b0d9cc8b6d339ab894349bad23ceeb3b8c0b991787
 

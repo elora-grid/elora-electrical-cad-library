@@ -39,8 +39,8 @@ SWITCH FUSE, OS400D04N2K, 1SCA022763R7250, OS400D04N2K.stp, stp-file
 
 - Manufacturer configuration: SWITCH FUSE, OS400D04N2K, 1SCA022763R7250, OS400D04N2K.stp, stp-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D04N2K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS400D04N2K ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D04N2K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS400D04N2K.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D04N2K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 229.6 × 319.1 × 235.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D04N2K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS400D04N2K.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d04n2k-ebf90f2b58%3Aabb-25663f91fed89f865a53/download?source=1))
+- Source-model envelope: 229.6 × 319.1 × 235.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d04n2k-ebf90f2b58%3Aabb-25663f91fed89f865a53/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D04N2K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D04N2K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d04n2k-ebf90f2b58%3Aabb-25663f91fed89f865a53/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400d04n2k-ebf90f2b58/abb-25663f91fed89f865a53)
 - Redistribution: unknown
 - Original SHA-256: 9a50157e0852260924e4e6d3ffcd73536394d121ae62295f217a1718a6e3eea0
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400D04N2K.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400D04N2K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d04n2k-ebf90f2b58%3Aabb-25663f91fed89f865a53/download?source=1)
 - Delivery: source-bundle; ZIP; 806644 bytes
 - Delivery SHA-256: 65b5e74e7f808a9be4d45352cf558704879023a7dc0128a50c88c4a5e48ad9a1
 

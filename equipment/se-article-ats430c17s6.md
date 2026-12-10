@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ATS430_SIZE_2_3D-simpl.step&p_Doc_Ref=ATS430_S2_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ats430c17s6%3Anative-ce9fcf454c25f8410ea07c5c-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ce9fcf454c25f8410ea07c5cd927eec10b504033c33ecab00f68bb2834d0f25e
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ATS430_SIZE_2_3D-simpl.step&p_Doc_Ref=ATS430_S2_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ats430c17s6%3Anative-ce9fcf454c25f8410ea07c5c-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys G - Straight Terminal Extension 4
 
 - Manufacturer drawing identity: TeSys G - Straight Terminal Extension 4P G265-500 ([source](https://www.se.com/us/en/download/document/MCADPD0004287_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0004287_3D-CAD/))
-- Source document: MCADPD0004287\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004287_2D-front.dxf&p_Doc_Ref=MCADPD0004287_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004287\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004287_3D-simplified.stp&p_Doc_Ref=MCADPD0004287_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 165 × 65 × 8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004287_3D-simplified.stp&p_Doc_Ref=MCADPD0004287_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004287\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-straight-terminal-extension-4p-g265-500-d4b0b935c7%3Ase-8009acd5ce88b2bd8d2a/download?source=1))
+- Source document: MCADPD0004287\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-straight-terminal-extension-4p-g265-500-d4b0b935c7%3Ase-8f3b53bd7c97e9ae49c8/download?source=1))
+- Source-model envelope: 165 × 65 × 8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-straight-terminal-extension-4p-g265-500-d4b0b935c7%3Ase-8f3b53bd7c97e9ae49c8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004287_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004287_2D-front.dxf&p_Doc_Ref=MCADPD0004287_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-straight-terminal-extension-4p-g265-500-d4b0b935c7%3Ase-8009acd5ce88b2bd8d2a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-straight-terminal-extension-4p-g265-500-d4b0b935c7/se-8009acd5ce88b2bd8d2a)
 - Redistribution: unknown
 - Original SHA-256: 3b665afd5399f0a64703bb2433e24a6b13c9538ecaf60c23e68e5cc962b9c291
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004287_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004287_2D-front.dxf&p_Doc_Ref=MCADPD0004287_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-straight-terminal-extension-4p-g265-500-d4b0b935c7%3Ase-8009acd5ce88b2bd8d2a/download?source=1)
 - Delivery: original; DXF; 22192 bytes
 - Delivery SHA-256: 3b665afd5399f0a64703bb2433e24a6b13c9538ecaf60c23e68e5cc962b9c291
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004287_3D-simplified.stp&p_Doc_Ref=MCADPD0004287_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-straight-terminal-extension-4p-g265-500-d4b0b935c7%3Ase-8f3b53bd7c97e9ae49c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-straight-terminal-extension-4p-g265-500-d4b0b935c7/se-8f3b53bd7c97e9ae49c8)
 - Redistribution: unknown
 - Original SHA-256: ae9ec0a90d6072ae59c1601f63e8bbabe0fe3dae16cc0e945b4d73731dc410fe
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004287_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004287_3D-simplified.stp&p_Doc_Ref=MCADPD0004287_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-straight-terminal-extension-4p-g265-500-d4b0b935c7%3Ase-8f3b53bd7c97e9ae49c8/download?source=1)
 - Delivery: source-bundle; ZIP; 36046 bytes
 - Delivery SHA-256: 3a1cbc63eaf1ac542412f7d97c9a6f2817b40f2e724de316a7b9022fec63e5a0
 

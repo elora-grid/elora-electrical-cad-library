@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Manufacturer IGES CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2356&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-xlbm1000-1p-din-d0fb128d78%3Anative-0692a2fef85f0fa8f132e5ac-iges/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline-xlbm1000-1p-din-d0fb128d78/native-0692a2fef85f0fa8f132e5ac-iges)
 - Redistribution: unknown
 - Original SHA-256: 0692a2fef85f0fa8f132e5ac56981b3a3002b798acf29fb3621b5690669b79f9
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2356&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-xlbm1000-1p-din-d0fb128d78%3Anative-0692a2fef85f0fa8f132e5ac-iges/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2356&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-xlbm1000-1p-din-d0fb128d78%3Anative-0692a2fef85f0fa8f132e5ac-iges/download?source=1)
 - Delivery: source-bundle; ZIP; 1048518 bytes
 - Delivery SHA-256: 4a2c0101a44b408764aa645cb8e040f1ce97f1dcc4472ca499364ac163fe7f9f
 

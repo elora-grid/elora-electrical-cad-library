@@ -39,8 +39,8 @@ OT160-250E22Y\_palikka.igs, OT160E22Y, OT200E22Y, OT250E22Y, OT160E22YP, OT200E2
 
 - Manufacturer configuration: OT160-250E22Y\_palikka.igs, OT160E22Y, OT200E22Y, OT250E22Y, OT160E22YP, OT200E22YP, OT250E22YP, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT160-250E22Y ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT160-250E22Y\_PALIKKA.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 150 × 247.5 × 229 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT160-250E22Y\_PALIKKA.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160-250e22y-b85ebbb117%3Aabb-18b4206bf41c7bf0aa41/download?source=1))
+- Source-model envelope: 150 × 247.5 × 229 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160-250e22y-b85ebbb117%3Aabb-18b4206bf41c7bf0aa41/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160-250e22y-b85ebbb117%3Aabb-18b4206bf41c7bf0aa41/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot160-250e22y-b85ebbb117/abb-18b4206bf41c7bf0aa41)
 - Redistribution: unknown
 - Original SHA-256: eea580ddc4cd51ac89b58fb625ed8510ceb7cea82a2cac0a959a4f0f6cd0108b
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160-250e22y-b85ebbb117%3Aabb-18b4206bf41c7bf0aa41/download?source=1)
 - Delivery: source-bundle; ZIP; 387998 bytes
 - Delivery SHA-256: 7f8536fd8386ea10cf6be7177a9ab045ef77c82a6084fa99f24ea1ca8336a5f0
 

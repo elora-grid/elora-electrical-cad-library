@@ -39,10 +39,10 @@ The supplied configuration is “10LYT004\_34.48”. Keep those frame, mounting 
 - Source configurations grouped on this page: 10LYT004\_34.48; 10LYT004: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004_34.48&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 10LYT004\_34.48; 10LYT004 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004_34.48&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004_34.48&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 10LYT004 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 10LYT004\_34.48; 10LYT004 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004_34.48&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004_34.48&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
+- Manufacturer reference: 10LYT004 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37%3A1978ca3299d09fa8746a/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37%3A1978ca3299d09fa8746a/download?source=1))
+- Manufacturer reference: 10LYT004\_34.48; 10LYT004 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37%3Ac241b7295a0864096b4e/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37%3Ac241b7295a0864096b4e/download?source=1))
 
 ## What the equipment does
 
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 10LYT004
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37%3A1978ca3299d09fa8746a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37/1978ca3299d09fa8746a)
 - Redistribution: unknown
 - Original SHA-256: 1978ca3299d09fa8746a29981864f920f5258a77204753060168416126203d27
@@ -150,9 +150,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:32Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37%3A1978ca3299d09fa8746a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37%3A1978ca3299d09fa8746a/download?source=1)
 - Delivery: original; PDF; 127770 bytes
 - Delivery SHA-256: 1978ca3299d09fa8746a29981864f920f5258a77204753060168416126203d27
 
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 10LYT004\_34.48
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004_34.48&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37%3Ac241b7295a0864096b4e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37/c241b7295a0864096b4e)
 - Redistribution: unknown
 - Original SHA-256: c241b7295a0864096b4e47dc3fd12d5408a185e6679da89c194d712a81aa964b
@@ -169,9 +169,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:10:54Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004_34.48&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37%3Ac241b7295a0864096b4e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004_34.48&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37%3Ac241b7295a0864096b4e/download?source=1)
 - Delivery: original; SLDPRT; 9528819 bytes
 - Delivery SHA-256: c241b7295a0864096b4e47dc3fd12d5408a185e6679da89c194d712a81aa964b
 
@@ -179,7 +179,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 10LYT004\_34.48, revision B. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYT004_34.48&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyt004-34-48-dwg-2d-autocad-dwg-2000-daf2e25e37%3Aofficial-dxf-7431b1339a4956f42d5a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

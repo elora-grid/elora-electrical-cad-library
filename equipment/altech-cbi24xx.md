@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D mechanical model
-- [Official source](https://legacy.altechcorp.com/CAD/20A/DC_UPS/CBI24xx/CBI24xx.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-cbi24xx%3Aaltech-cbi24xx-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-cbi24xx/altech-cbi24xx-step)
 - Redistribution: unknown
 - Original SHA-256: 7b972d3b9bd48217689f98d5d98864d679a0d347d8d37dc7e9902d7b11e61adf
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech Corporation
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20A/DC_UPS/CBI24xx/CBI24xx.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-cbi24xx%3Aaltech-cbi24xx-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20A/DC_UPS/CBI24xx/CBI24xx.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-cbi24xx%3Aaltech-cbi24xx-step/download?source=1)
 - Delivery: original; STEP; 9182844 bytes
 - Delivery SHA-256: 7b972d3b9bd48217689f98d5d98864d679a0d347d8d37dc7e9902d7b11e61adf
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20A/DC_UPS/CBI24xx/CBI24xx_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-cbi24xx%3Aaltech-cbi24xx-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2692ca957664baf428f0fdd9bc491f4b0f0159ab6e07eb33a3b4a2e9234445b4
@@ -115,13 +115,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official CBI24xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20A/DC_UPS/CBI24xx/CBI24xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-cbi24xx%3Aaltech-cbi24xx-dxf/download?source=1)
 
 ### CBI24xx\_D.dxf
 
 - Format: DXF
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20A/DC_UPS/CBI24xx/CBI24xx_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-cbi24xx%3Aaltech-cbi24xx-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 28134a61684c53075d625c3ec1c6ae2721912e5134596abd39a3e3e6c4e272ca
@@ -130,6 +130,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official CBI24xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20A/DC_UPS/CBI24xx/CBI24xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-cbi24xx%3Aaltech-cbi24xx-dxf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

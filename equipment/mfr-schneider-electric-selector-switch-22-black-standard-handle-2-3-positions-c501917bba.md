@@ -36,9 +36,9 @@ Use the manufacturer configuration named Selector switch - Ø 22 black standard 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Selector switch - Ø 22 black standard handle, 2/3 positions ([source](https://www.se.com/us/en/download/document/MCADID0005479_3D-CAD/))
-- Source document: MCADID0005479\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005479_2D-front.dxf&p_Doc_Ref=MCADID0005479_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005479\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005479_3D-simplified.stp&p_Doc_Ref=MCADID0005479_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 67.9 × 28.1 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005479_3D-simplified.stp&p_Doc_Ref=MCADID0005479_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005479\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-22-black-standard-handle-2-3-positions-c501917bba%3Ase-8bf19b5b4b8a38454da0/download?source=1))
+- Source document: MCADID0005479\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-22-black-standard-handle-2-3-positions-c501917bba%3Ase-2cf54b927d38642788b4/download?source=1))
+- Source-model envelope: 28.5 × 67.9 × 28.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-22-black-standard-handle-2-3-positions-c501917bba%3Ase-2cf54b927d38642788b4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005479_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005479_2D-front.dxf&p_Doc_Ref=MCADID0005479_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-22-black-standard-handle-2-3-positions-c501917bba%3Ase-8bf19b5b4b8a38454da0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-22-black-standard-handle-2-3-positions-c501917bba/se-8bf19b5b4b8a38454da0)
 - Redistribution: unknown
 - Original SHA-256: a7221b95689ae88bbacaba62a338557d31918e5bd73993997ad54196782a56d7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005479_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005479_2D-front.dxf&p_Doc_Ref=MCADID0005479_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-22-black-standard-handle-2-3-positions-c501917bba%3Ase-8bf19b5b4b8a38454da0/download?source=1)
 - Delivery: original; DXF; 36835 bytes
 - Delivery SHA-256: a7221b95689ae88bbacaba62a338557d31918e5bd73993997ad54196782a56d7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005479_3D-simplified.stp&p_Doc_Ref=MCADID0005479_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-22-black-standard-handle-2-3-positions-c501917bba%3Ase-2cf54b927d38642788b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-22-black-standard-handle-2-3-positions-c501917bba/se-2cf54b927d38642788b4)
 - Redistribution: unknown
 - Original SHA-256: bccdc5947556ddba2a426db2af7e5df0773ad592d066c2b450c3ad4fb27e690f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005479_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005479_3D-simplified.stp&p_Doc_Ref=MCADID0005479_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-22-black-standard-handle-2-3-positions-c501917bba%3Ase-2cf54b927d38642788b4/download?source=1)
 - Delivery: source-bundle; ZIP; 65393 bytes
 - Delivery SHA-256: 0d83a08617b4aeb85cb07c0e862b953e82e652f6b1f11ece893028894d4a4c9e
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys DF fuse-disconnector 3P 25A - fus
 
 - Manufacturer drawing identity: TeSys DF fuse-disconnector 3P 25A - fuse size 8.5 x 31.5 mm ([source](https://www.se.com/us/en/download/document/MCADPP0003431_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0003431_3D-CAD/))
-- Source document: MCADPP0003431\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003431_2D-front.dxf&p_Doc_Ref=MCADPP0003431_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003431\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003431_3D-simplified.stp&p_Doc_Ref=MCADPP0003431_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 79.3 × 61.1 × 52.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003431_3D-simplified.stp&p_Doc_Ref=MCADPP0003431_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003431\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-fuse-disconnector-3p-25a-fuse-size-8-5-x-31-5-mm-a88c9dfb5f%3Ase-92ddf6910a49b88b1bb0/download?source=1))
+- Source document: MCADPP0003431\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-fuse-disconnector-3p-25a-fuse-size-8-5-x-31-5-mm-a88c9dfb5f%3Ase-6a6ffa72fc2893c53c78/download?source=1))
+- Source-model envelope: 79.3 × 61.1 × 52.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-fuse-disconnector-3p-25a-fuse-size-8-5-x-31-5-mm-a88c9dfb5f%3Ase-6a6ffa72fc2893c53c78/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003431_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003431_2D-front.dxf&p_Doc_Ref=MCADPP0003431_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-fuse-disconnector-3p-25a-fuse-size-8-5-x-31-5-mm-a88c9dfb5f%3Ase-92ddf6910a49b88b1bb0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-df-fuse-disconnector-3p-25a-fuse-size-8-5-x-31-5-mm-a88c9dfb5f/se-92ddf6910a49b88b1bb0)
 - Redistribution: unknown
 - Original SHA-256: 406c28cb2fdf2c182b333fbebc5aa4ab4506413d881cfca2dd65c9ba3f6f45b9
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003431_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003431_2D-front.dxf&p_Doc_Ref=MCADPP0003431_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-fuse-disconnector-3p-25a-fuse-size-8-5-x-31-5-mm-a88c9dfb5f%3Ase-92ddf6910a49b88b1bb0/download?source=1)
 - Delivery: original; DXF; 27079 bytes
 - Delivery SHA-256: 406c28cb2fdf2c182b333fbebc5aa4ab4506413d881cfca2dd65c9ba3f6f45b9
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003431_3D-simplified.stp&p_Doc_Ref=MCADPP0003431_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-fuse-disconnector-3p-25a-fuse-size-8-5-x-31-5-mm-a88c9dfb5f%3Ase-6a6ffa72fc2893c53c78/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-df-fuse-disconnector-3p-25a-fuse-size-8-5-x-31-5-mm-a88c9dfb5f/se-6a6ffa72fc2893c53c78)
 - Redistribution: unknown
 - Original SHA-256: 323f9aee9797ad00349904b6890cdf3fd43a4a473119ea0fcfed2aa4f301d910
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003431_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003431_3D-simplified.stp&p_Doc_Ref=MCADPP0003431_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-fuse-disconnector-3p-25a-fuse-size-8-5-x-31-5-mm-a88c9dfb5f%3Ase-6a6ffa72fc2893c53c78/download?source=1)
 - Delivery: source-bundle; ZIP; 198518 bytes
 - Delivery SHA-256: 4be21a432cc46109df3bb3aca4ca925de60ab205c964b7d5732198623f7e1584
 

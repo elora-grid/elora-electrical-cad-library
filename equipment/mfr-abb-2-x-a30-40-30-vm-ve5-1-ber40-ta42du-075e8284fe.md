@@ -35,8 +35,8 @@ Use the manufacturer configuration named 2 x A30/40-30-.. + VM/VE5-1 + BER40.. +
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 2 x A30/40-30-.. + VM/VE5-1 + BER40.. + TA42DU ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307946.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307946.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307946.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307946.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307946.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307946.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-a30-40-30-vm-ve5-1-ber40-ta42du-075e8284fe%3Aabb-e1fbe38e08b76e29b719/download?source=1))
+- Source document: FPTE307946.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-a30-40-30-vm-ve5-1-ber40-ta42du-075e8284fe%3Aabb-44b085febc2576f17a06/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307946.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-a30-40-30-vm-ve5-1-ber40-ta42du-075e8284fe%3Aabb-e1fbe38e08b76e29b719/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-2-x-a30-40-30-vm-ve5-1-ber40-ta42du-075e8284fe/abb-e1fbe38e08b76e29b719)
 - Redistribution: unknown
 - Original SHA-256: e424c3f713e089ecd2bf3e4b50e6399ed13ab18c9e2d411d8188ebc653f5ebf8
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307946.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307946.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-a30-40-30-vm-ve5-1-ber40-ta42du-075e8284fe%3Aabb-e1fbe38e08b76e29b719/download?source=1)
 - Delivery: source-bundle; ZIP; 193171 bytes
 - Delivery SHA-256: 45a80a68aa02dfdb654aa202120980a6ef9ee1102a635cdeacdbc8bddcacbee7
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307946.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-a30-40-30-vm-ve5-1-ber40-ta42du-075e8284fe%3Aabb-44b085febc2576f17a06/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-2-x-a30-40-30-vm-ve5-1-ber40-ta42du-075e8284fe/abb-44b085febc2576f17a06)
 - Redistribution: unknown
 - Original SHA-256: 7b579b6a9b99739068e31489c3be3ee8a84fa798785fd096fe23c7ec778fea79
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307946.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307946.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-a30-40-30-vm-ve5-1-ber40-ta42du-075e8284fe%3Aabb-44b085febc2576f17a06/download?source=1)
 - Delivery: original; PDF; 211681 bytes
 - Delivery SHA-256: 7b579b6a9b99739068e31489c3be3ee8a84fa798785fd096fe23c7ec778fea79
 

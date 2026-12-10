@@ -38,8 +38,8 @@ OTZC4/1, Bridging bars, MOUNTING PIECE
 
 - Manufacturer configuration: OTZC4/1, Bridging bars, MOUNTING PIECE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC4_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTZC4/1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC4_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTZC4\_1.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC4_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 68 × 50 × 136 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC4_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTZC4\_1.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc4-1-f994578f0b%3Aabb-ff342255b1ebe426919c/download?source=1))
+- Source-model envelope: 68 × 50 × 136 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc4-1-f994578f0b%3Aabb-ff342255b1ebe426919c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC4_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC4_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc4-1-f994578f0b%3Aabb-ff342255b1ebe426919c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otzc4-1-f994578f0b/abb-ff342255b1ebe426919c)
 - Redistribution: unknown
 - Original SHA-256: 4c2f391a2b0c97e6f7401779780a3be4502b9c892fed94669a602fa0344978f0
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTZC4_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTZC4_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc4-1-f994578f0b%3Aabb-ff342255b1ebe426919c/download?source=1)
 - Delivery: original; STEP; 45238 bytes
 - Delivery SHA-256: 4c2f391a2b0c97e6f7401779780a3be4502b9c892fed94669a602fa0344978f0
 

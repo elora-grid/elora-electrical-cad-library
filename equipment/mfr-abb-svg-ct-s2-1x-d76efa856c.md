@@ -34,7 +34,7 @@ Use the manufacturer configuration named (.SVG) CT S2.1x.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: (.SVG) CT S2.1x ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E4182&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch))
-- Source document: 2CKA000097E4182; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E4182&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CKA000097E4182; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-svg-ct-s2-1x-d76efa856c%3Aabb-3c51cf4b647d5844eccf/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E4182&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-svg-ct-s2-1x-d76efa856c%3Aabb-3c51cf4b647d5844eccf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-svg-ct-s2-1x-d76efa856c/abb-3c51cf4b647d5844eccf)
 - Redistribution: unknown
 - Original SHA-256: 7d5dfc8a5292d2bb4a05c2e5a011f76b606146659cb425ab540ada7ce00a921d
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E4182&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E4182&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-svg-ct-s2-1x-d76efa856c%3Aabb-3c51cf4b647d5844eccf/download?source=1)
 - Delivery: original; SVG; 12740 bytes
 - Delivery SHA-256: 7d5dfc8a5292d2bb4a05c2e5a011f76b606146659cb425ab540ada7ce00a921d
 

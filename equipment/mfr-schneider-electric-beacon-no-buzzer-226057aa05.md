@@ -36,9 +36,9 @@ Use the manufacturer configuration named Beacon, No buzzer.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Beacon, No buzzer ([source](https://www.se.com/us/en/download/document/MCADID0002321_3D-CAD/))
-- Source document: MCADID0002321\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002321_2D-front.dxf&p_Doc_Ref=MCADID0002321_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002321\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002321_3D-simplified.stp&p_Doc_Ref=MCADID0002321_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 101.2 × 155.3 × 101.2 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002321_3D-simplified.stp&p_Doc_Ref=MCADID0002321_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002321\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-no-buzzer-226057aa05%3Ase-2a31e4e469064b2e2508/download?source=1))
+- Source document: MCADID0002321\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-no-buzzer-226057aa05%3Ase-bf21388a597f44fd051d/download?source=1))
+- Source-model envelope: 101.2 × 155.3 × 101.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-no-buzzer-226057aa05%3Ase-bf21388a597f44fd051d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002321_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002321_2D-front.dxf&p_Doc_Ref=MCADID0002321_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-no-buzzer-226057aa05%3Ase-2a31e4e469064b2e2508/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-beacon-no-buzzer-226057aa05/se-2a31e4e469064b2e2508)
 - Redistribution: unknown
 - Original SHA-256: 5c4593c60e076c25152524345de2ab80b43186f2eeba886c21ebce892b92586d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002321_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002321_2D-front.dxf&p_Doc_Ref=MCADID0002321_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-no-buzzer-226057aa05%3Ase-2a31e4e469064b2e2508/download?source=1)
 - Delivery: original; DXF; 17788 bytes
 - Delivery SHA-256: 5c4593c60e076c25152524345de2ab80b43186f2eeba886c21ebce892b92586d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002321_3D-simplified.stp&p_Doc_Ref=MCADID0002321_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-no-buzzer-226057aa05%3Ase-bf21388a597f44fd051d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-beacon-no-buzzer-226057aa05/se-bf21388a597f44fd051d)
 - Redistribution: unknown
 - Original SHA-256: 0ee6b6cc8ebb25e6275a5a49782f66f228204644c64ebed739d555d83fa1dc57
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002321_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002321_3D-simplified.stp&p_Doc_Ref=MCADID0002321_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-no-buzzer-226057aa05%3Ase-bf21388a597f44fd051d/download?source=1)
 - Delivery: original; STEP; 50162 bytes
 - Delivery SHA-256: 0ee6b6cc8ebb25e6275a5a49782f66f228204644c64ebed739d555d83fa1dc57
 

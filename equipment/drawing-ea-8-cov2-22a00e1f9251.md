@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA-8-COV2.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore_acc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea-8-cov2-22a00e1f9251%3Acad-ea-8-cov2-dwg-d794ef7485c43b/download?source=1)
 - Archive member: Operator Interface/Cmore Accessories/EA-8-COV2.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

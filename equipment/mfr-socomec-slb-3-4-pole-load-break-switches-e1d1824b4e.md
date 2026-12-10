@@ -35,7 +35,7 @@ Use the manufacturer configuration named SLB 3 4 Pole Load Break Switches.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SLB 3 4 Pole Load Break Switches ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 372 × 380.4 × 166 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-SLB-3-4-Pole-Load-Break-Switches-3D-STP-CAD-Block.ZIP))
+- Source-model envelope: 372 × 380.4 × 166 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-slb-3-4-pole-load-break-switches-e1d1824b4e%3Anhp-37634/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-SLB-3-4-Pole-Load-Break-Switches-3D-STP-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-slb-3-4-pole-load-break-switches-e1d1824b4e%3Anhp-37634/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-slb-3-4-pole-load-break-switches-e1d1824b4e/nhp-37634)
 - Redistribution: unknown
 - Original SHA-256: a37d75a2064c878e6966c16ccb8f8fed460114bc9ce94bf0e72f3473285f9650
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:23:49.596311+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-SLB-3-4-Pole-Load-Break-Switches-3D-STP-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-slb-3-4-pole-load-break-switches-e1d1824b4e%3Anhp-37634/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-SLB-3-4-Pole-Load-Break-Switches-3D-STP-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-slb-3-4-pole-load-break-switches-e1d1824b4e%3Anhp-37634/download?source=1)
 - Delivery: original; ZIP; 2622474 bytes
 - Delivery SHA-256: a37d75a2064c878e6966c16ccb8f8fed460114bc9ce94bf0e72f3473285f9650
 

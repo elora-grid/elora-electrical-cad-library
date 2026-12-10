@@ -36,9 +36,9 @@ Use the manufacturer configuration named Key switch selector, plastic, black, Ø
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Key switch selector, plastic, black, Ø22, key n°455, 2 positions, stay put, 1 NO + 1 NC ([source](https://www.se.com/us/en/download/document/xb5ag25-3d/))
-- Source document: xb5ag25-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xb5ag25-3d_2D-front.DXF&p_Doc_Ref=xb5ag25-3d&p_enDocType=CAD))
-- Source document: xb5ag25-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xb5ag25-3d.stp&p_Doc_Ref=xb5ag25-3d&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 41.2 × 96.6 mm ([source](https://download.se.com/files?p_File_Name=xb5ag25-3d.stp&p_Doc_Ref=xb5ag25-3d&p_enDocType=CAD))
+- Source document: xb5ag25-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-plastic-black-22-key-n-455-2-positions-stay-put-1-no-1-nc-d2d93c7434%3Ase-3a00c4cd7a92ad704806/download?source=1))
+- Source document: xb5ag25-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-plastic-black-22-key-n-455-2-positions-stay-put-1-no-1-nc-d2d93c7434%3Ase-b7eb5c58bdab1cd1ee1e/download?source=1))
+- Source-model envelope: 29.9 × 41.2 × 96.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-plastic-black-22-key-n-455-2-positions-stay-put-1-no-1-nc-d2d93c7434%3Ase-b7eb5c58bdab1cd1ee1e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/xb5ag25-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xb5ag25-3d_2D-front.DXF&p_Doc_Ref=xb5ag25-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-plastic-black-22-key-n-455-2-positions-stay-put-1-no-1-nc-d2d93c7434%3Ase-3a00c4cd7a92ad704806/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-key-switch-selector-plastic-black-22-key-n-455-2-positions-stay-put-1-no-1-nc-d2d93c7434/se-3a00c4cd7a92ad704806)
 - Redistribution: unknown
 - Original SHA-256: 4c39fb4b1fde14c61819a66a5c2d64c328a3ccc9b7891e3abe415b8b33915ee0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xb5ag25-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xb5ag25-3d_2D-front.DXF&p_Doc_Ref=xb5ag25-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-plastic-black-22-key-n-455-2-positions-stay-put-1-no-1-nc-d2d93c7434%3Ase-3a00c4cd7a92ad704806/download?source=1)
 - Delivery: original; DXF; 127777 bytes
 - Delivery SHA-256: 4c39fb4b1fde14c61819a66a5c2d64c328a3ccc9b7891e3abe415b8b33915ee0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=xb5ag25-3d.stp&p_Doc_Ref=xb5ag25-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-plastic-black-22-key-n-455-2-positions-stay-put-1-no-1-nc-d2d93c7434%3Ase-b7eb5c58bdab1cd1ee1e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-key-switch-selector-plastic-black-22-key-n-455-2-positions-stay-put-1-no-1-nc-d2d93c7434/se-b7eb5c58bdab1cd1ee1e)
 - Redistribution: unknown
 - Original SHA-256: 2e91c4a48f9a6a5b3a60565e64335578084b5545f97cb7afefa6bd0a674a2d6c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xb5ag25-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xb5ag25-3d.stp&p_Doc_Ref=xb5ag25-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-plastic-black-22-key-n-455-2-positions-stay-put-1-no-1-nc-d2d93c7434%3Ase-b7eb5c58bdab1cd1ee1e/download?source=1)
 - Delivery: source-bundle; ZIP; 237589 bytes
 - Delivery SHA-256: 5011d732e745d2d41bb7879a669faafc211d78f64de72cef7a2d25e6ff2050b0
 

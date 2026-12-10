@@ -79,7 +79,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Configured station DC system geometry
-- [Official source](https://www.sens-usa.com/hubfs/Controlled%20Files/CAD%20Drawings/3DCAD-PC2-FH-VRLA.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-power-sens-powercab2-10-vrla-battery-two-cabinet-dc-ups%3Aaudit-power-sens-powercab2-10-vrla-battery-two-cabinet-dc-ups-3dcad-pc2-fh-vrla-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e9bd85db86e9f45e868fada24cd80e6e425bae10eb28e73e3ec40279f95ad50b

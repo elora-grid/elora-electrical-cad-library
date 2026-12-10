@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/NHP-Protek-NEF-motor-protection-relays-2D-DWG-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-protek-nef-motor-protection-relays-5c6ffafdd1%3Anhp-37622/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-protek-nef-motor-protection-relays-5c6ffafdd1/nhp-37622)
 - Redistribution: unknown
 - Original SHA-256: 6ef380037893cfcb94cdf094332cc6b0a4ff7e5a7c5e9b31ef6afc91169cb8db
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:45:23.023358+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/NHP-Protek-NEF-motor-protection-relays-2D-DWG-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-protek-nef-motor-protection-relays-5c6ffafdd1%3Anhp-37622/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/NHP-Protek-NEF-motor-protection-relays-2D-DWG-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-protek-nef-motor-protection-relays-5c6ffafdd1%3Anhp-37622/download?source=1)
 - Delivery: original; ZIP; 33917 bytes
 - Delivery SHA-256: 6ef380037893cfcb94cdf094332cc6b0a4ff7e5a7c5e9b31ef6afc91169cb8db
 

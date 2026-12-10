@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted selector switch Ø30.5 2 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted selector switch Ø30.5 2 pos return right to left 1NO screw clamp ([source](https://www.se.com/us/en/download/document/MCADID0002143_3D-CAD/))
-- Source document: MCADID0002143\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002143_2D-front.dxf&p_Doc_Ref=MCADID0002143_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002143\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002143_3D-simplified.stp&p_Doc_Ref=MCADID0002143_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35.9 × 69.7 × 53.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002143_3D-simplified.stp&p_Doc_Ref=MCADID0002143_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002143\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-return-right-to-left-1no-screw-clamp-563c673a8d%3Ase-eb463c886f6aee0012c9/download?source=1))
+- Source document: MCADID0002143\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-return-right-to-left-1no-screw-clamp-563c673a8d%3Ase-b41df76e7c24ba4d96b1/download?source=1))
+- Source-model envelope: 35.9 × 69.7 × 53.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-return-right-to-left-1no-screw-clamp-563c673a8d%3Ase-b41df76e7c24ba4d96b1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002143_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002143_2D-front.dxf&p_Doc_Ref=MCADID0002143_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-return-right-to-left-1no-screw-clamp-563c673a8d%3Ase-eb463c886f6aee0012c9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-return-right-to-left-1no-screw-clamp-563c673a8d/se-eb463c886f6aee0012c9)
 - Redistribution: unknown
 - Original SHA-256: 2910ce7634a76c16056a836479a7551566f0bd43631dd2c04e40185f4e01ef70
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002143_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002143_2D-front.dxf&p_Doc_Ref=MCADID0002143_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-return-right-to-left-1no-screw-clamp-563c673a8d%3Ase-eb463c886f6aee0012c9/download?source=1)
 - Delivery: original; DXF; 113878 bytes
 - Delivery SHA-256: 2910ce7634a76c16056a836479a7551566f0bd43631dd2c04e40185f4e01ef70
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002143_3D-simplified.stp&p_Doc_Ref=MCADID0002143_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-return-right-to-left-1no-screw-clamp-563c673a8d%3Ase-b41df76e7c24ba4d96b1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-return-right-to-left-1no-screw-clamp-563c673a8d/se-b41df76e7c24ba4d96b1)
 - Redistribution: unknown
 - Original SHA-256: cc7b06f1905f387e68fb0758f71c6e414968657cb45a5b8bd23b2a2dcb4e0fe4
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002143_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002143_3D-simplified.stp&p_Doc_Ref=MCADID0002143_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-return-right-to-left-1no-screw-clamp-563c673a8d%3Ase-b41df76e7c24ba4d96b1/download?source=1)
 - Delivery: source-bundle; ZIP; 450229 bytes
 - Delivery SHA-256: 83afd67543e2af76a02437dc8fdd6172cf58407dff54f147e14e378e16d86e37
 

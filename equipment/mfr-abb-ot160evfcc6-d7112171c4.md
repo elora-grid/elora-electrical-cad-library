@@ -39,8 +39,8 @@ OT160EVFCC6A, OT160EVFCC6T, igs-file
 
 - Manufacturer configuration: OT160EVFCC6A, OT160EVFCC6T, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EVFCC6_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT160EVFCC6 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EVFCC6_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT160EVFCC6\_STEP.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EVFCC6_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 757 × 559 × 295.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EVFCC6_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT160EVFCC6\_STEP.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160evfcc6-d7112171c4%3Aabb-1b2f5665f82ab1641f1a/download?source=1))
+- Source-model envelope: 757 × 559 × 295.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160evfcc6-d7112171c4%3Aabb-1b2f5665f82ab1641f1a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EVFCC6_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EVFCC6_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160evfcc6-d7112171c4%3Aabb-1b2f5665f82ab1641f1a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot160evfcc6-d7112171c4/abb-1b2f5665f82ab1641f1a)
 - Redistribution: unknown
 - Original SHA-256: 05a1acda7e1672bb5b5172ff48efc6d85ce70abd60bfe922276082d6879a7964
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT160EVFCC6_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT160EVFCC6_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160evfcc6-d7112171c4%3Aabb-1b2f5665f82ab1641f1a/download?source=1)
 - Delivery: source-bundle; ZIP; 471118 bytes
 - Delivery SHA-256: 10cf1c02f5cadfc439eedbefb3f2e42178f119a1026da058bd6f641069e8f012
 

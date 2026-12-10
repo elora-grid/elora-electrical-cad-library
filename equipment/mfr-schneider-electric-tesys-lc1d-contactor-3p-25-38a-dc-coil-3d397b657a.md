@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys LC1D contactor 3P 25-38A DC coil.
 
 - Manufacturer drawing identity: TeSys LC1D contactor 3P 25-38A DC coil ([source](https://www.se.com/us/en/download/document/MCADPP0003727_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0003727_3D-CAD/))
-- Source document: MCADPP0003727\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003727_2D-front.dxf&p_Doc_Ref=MCADPP0003727_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003727\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003727_3D-simplified.stp&p_Doc_Ref=MCADPP0003727_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 84.8 × 101.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003727_3D-simplified.stp&p_Doc_Ref=MCADPP0003727_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003727\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d-contactor-3p-25-38a-dc-coil-3d397b657a%3Ase-15045c2c03d0014c4984/download?source=1))
+- Source document: MCADPP0003727\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d-contactor-3p-25-38a-dc-coil-3d397b657a%3Ase-7bad039e1044b0e82c72/download?source=1))
+- Source-model envelope: 44.8 × 84.8 × 101.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d-contactor-3p-25-38a-dc-coil-3d397b657a%3Ase-7bad039e1044b0e82c72/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003727_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003727_2D-front.dxf&p_Doc_Ref=MCADPP0003727_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d-contactor-3p-25-38a-dc-coil-3d397b657a%3Ase-15045c2c03d0014c4984/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lc1d-contactor-3p-25-38a-dc-coil-3d397b657a/se-15045c2c03d0014c4984)
 - Redistribution: unknown
 - Original SHA-256: 29794a8e2fa1c5fe2975e57149950bdf27ff521df0e571658fd0fbd9a249c1e5
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003727_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003727_2D-front.dxf&p_Doc_Ref=MCADPP0003727_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d-contactor-3p-25-38a-dc-coil-3d397b657a%3Ase-15045c2c03d0014c4984/download?source=1)
 - Delivery: original; DXF; 40651 bytes
 - Delivery SHA-256: 29794a8e2fa1c5fe2975e57149950bdf27ff521df0e571658fd0fbd9a249c1e5
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003727_3D-simplified.stp&p_Doc_Ref=MCADPP0003727_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d-contactor-3p-25-38a-dc-coil-3d397b657a%3Ase-7bad039e1044b0e82c72/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lc1d-contactor-3p-25-38a-dc-coil-3d397b657a/se-7bad039e1044b0e82c72)
 - Redistribution: unknown
 - Original SHA-256: 0559c59e20665e694c026a0e86e907729c2677ce86c491f07e09f04ad2020aac
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003727_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003727_3D-simplified.stp&p_Doc_Ref=MCADPP0003727_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d-contactor-3p-25-38a-dc-coil-3d397b657a%3Ase-7bad039e1044b0e82c72/download?source=1)
 - Delivery: source-bundle; ZIP; 79033 bytes
 - Delivery SHA-256: e3e1baf5671ce07e7f7ae378c8e224d126746909eadcd70fab81982422cc2de2
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-K-TC3L-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-k-tc3l-891c38bc5d%3Anative-c0fbd472cafe676fe2a472e2-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-140g-k-tc3l-891c38bc5d/native-c0fbd472cafe676fe2a472e2-zip)
 - Redistribution: unknown
 - Original SHA-256: c0fbd472cafe676fe2a472e2e732d36a1671fb6fac65d46e55eacb32c81c7b30
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-K-TC3L-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-k-tc3l-891c38bc5d%3Anative-c0fbd472cafe676fe2a472e2-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-K-TC3L-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-k-tc3l-891c38bc5d%3Anative-c0fbd472cafe676fe2a472e2-zip/download?source=1)
 - Delivery: original; ZIP; 9384322 bytes
 - Delivery SHA-256: c0fbd472cafe676fe2a472e2e732d36a1671fb6fac65d46e55eacb32c81c7b30
 

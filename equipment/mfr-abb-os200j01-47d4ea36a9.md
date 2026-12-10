@@ -37,7 +37,7 @@ Fusible disconnect switch OS200J01
 
 - Manufacturer configuration: Fusible disconnect switch OS200J01 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311550F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS200J01 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311550F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311550F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311550F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC311550F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j01-47d4ea36a9%3Aabb-9505efd375f49abba802/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311550F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j01-47d4ea36a9%3Aabb-9505efd375f49abba802/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200j01-47d4ea36a9/abb-9505efd375f49abba802)
 - Redistribution: unknown
 - Original SHA-256: a0cd6effeb05b75ffd3024c139753862404e39d6e515506499e334f028c5366b
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311550F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311550F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j01-47d4ea36a9%3Aabb-9505efd375f49abba802/download?source=1)
 - Delivery: source-bundle; ZIP; 159669 bytes
 - Delivery SHA-256: f67119709c56027098d3c3cd74bd4bdfa2c95484e043fd475a764fc313d76c06
 

@@ -2,7 +2,7 @@
 
 Eaton T0-2-1/E/SVA(S)-RT — Panic switches, T0, 20 A, flush mounting, 3 pole, with red thumb grip and yellow front plate, Cylinder lock SVA. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-228291) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-228291.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-228291.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-228291) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-228291.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-228291.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-228291)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 228291 ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
-- Manufacturer type: T0-2-1/E/SVA(S)-RT ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
+- Manufacturer reference: 228291 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-228291))
+- Manufacturer type: T0-2-1/E/SVA(S)-RT ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-228291))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-228291))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t0zz56.stp to place the original solid geometry in your 3D assembly. The ZIP
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-228291)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0zz56.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-228291%3Anative-93787f6f8e56f2ccfd66d23f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-228291/native-93787f6f8e56f2ccfd66d23f-step)
 - Redistribution: unknown
 - Original SHA-256: 93787f6f8e56f2ccfd66d23ff35f683794d5fb611052555574738325b69a3dfd
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0zz56.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-228291%3Anative-93787f6f8e56f2ccfd66d23f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0zz56.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-228291%3Anative-93787f6f8e56f2ccfd66d23f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 481069 bytes
 - Delivery SHA-256: 98ad1b850d154f868a52c818269f002dc01ab14e0130a1c58a9b33902593eb51
 

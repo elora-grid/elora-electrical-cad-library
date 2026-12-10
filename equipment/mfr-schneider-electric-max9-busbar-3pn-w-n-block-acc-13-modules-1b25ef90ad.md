@@ -37,9 +37,9 @@ Use the manufacturer configuration named MAX9 Busbar 3PN w N Block Acc 13 module
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MAX9 Busbar 3PN w N Block Acc 13 modules ([source](https://www.se.com/us/en/download/document/MX9B313N_3D-CAD/))
-- Source document: MX9B313N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MX9B313N_2D-front.dxf&p_Doc_Ref=MX9B313N_3D-CAD&p_enDocType=CAD))
-- Source document: MX9B313N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MX9B313N_3D-simplified.stp&p_Doc_Ref=MX9B313N_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 242 × 36.1 × 26.8 mm ([source](https://download.se.com/files?p_File_Name=MX9B313N_3D-simplified.stp&p_Doc_Ref=MX9B313N_3D-CAD&p_enDocType=CAD))
+- Source document: MX9B313N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-3pn-w-n-block-acc-13-modules-1b25ef90ad%3Ase-3ae1b7fcd7feb47b1dcb/download?source=1))
+- Source document: MX9B313N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-3pn-w-n-block-acc-13-modules-1b25ef90ad%3Ase-a4a491461253cbc52068/download?source=1))
+- Source-model envelope: 242 × 36.1 × 26.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-3pn-w-n-block-acc-13-modules-1b25ef90ad%3Ase-a4a491461253cbc52068/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MX9B313N_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MX9B313N_2D-front.dxf&p_Doc_Ref=MX9B313N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-3pn-w-n-block-acc-13-modules-1b25ef90ad%3Ase-3ae1b7fcd7feb47b1dcb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-busbar-3pn-w-n-block-acc-13-modules-1b25ef90ad/se-3ae1b7fcd7feb47b1dcb)
 - Redistribution: unknown
 - Original SHA-256: 77d045d0b051555b3d5ecc02813da635f9f7495cbf1ace92e1339e85f900fd71
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MX9B313N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9B313N_2D-front.dxf&p_Doc_Ref=MX9B313N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-3pn-w-n-block-acc-13-modules-1b25ef90ad%3Ase-3ae1b7fcd7feb47b1dcb/download?source=1)
 - Delivery: original; DXF; 35755 bytes
 - Delivery SHA-256: 77d045d0b051555b3d5ecc02813da635f9f7495cbf1ace92e1339e85f900fd71
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MX9B313N_3D-simplified.stp&p_Doc_Ref=MX9B313N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-3pn-w-n-block-acc-13-modules-1b25ef90ad%3Ase-a4a491461253cbc52068/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-busbar-3pn-w-n-block-acc-13-modules-1b25ef90ad/se-a4a491461253cbc52068)
 - Redistribution: unknown
 - Original SHA-256: f253593aa6714f4da638a8bc95b9f3d26aa9cf5d70d539f0874b85e8e52e342f
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MX9B313N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9B313N_3D-simplified.stp&p_Doc_Ref=MX9B313N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-3pn-w-n-block-acc-13-modules-1b25ef90ad%3Ase-a4a491461253cbc52068/download?source=1)
 - Delivery: source-bundle; ZIP; 347904 bytes
 - Delivery SHA-256: 03fc48af2ae7c67031e7aeb7dc0e3f4628a7fffd437c5a43134b33e03751438a
 

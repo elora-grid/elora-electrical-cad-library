@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 9AKK106930A2169
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb000457-zlbm2-3-bc-dimension-drawing-buscouper-inline-834130516b%3Afb2c1af57ef79039eaf7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-1seb000457-zlbm2-3-bc-dimension-drawing-buscouper-inline-834130516b/fb2c1af57ef79039eaf7)
 - Redistribution: unknown
 - Original SHA-256: fb2c1af57ef79039eaf71637e00ae800723f8048c88f0232e3d8987723126eb5
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:47:46Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb000457-zlbm2-3-bc-dimension-drawing-buscouper-inline-834130516b%3Afb2c1af57ef79039eaf7/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb000457-zlbm2-3-bc-dimension-drawing-buscouper-inline-834130516b%3Afb2c1af57ef79039eaf7/download?source=1)
 - Delivery: original; PDF; 1096358 bytes
 - Delivery SHA-256: fb2c1af57ef79039eaf71637e00ae800723f8048c88f0232e3d8987723126eb5
 

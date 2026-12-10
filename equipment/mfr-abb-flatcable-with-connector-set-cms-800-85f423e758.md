@@ -36,8 +36,8 @@ Use the manufacturer configuration named Flatcable with connector set CMS-800.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flatcable with connector set CMS-800 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3065&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK10103A3065 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3065&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 13.5 × 11.5 × 55.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3065&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK10103A3065 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flatcable-with-connector-set-cms-800-85f423e758%3Aabb-1e863bbb608343df9696/download?source=1))
+- Source-model envelope: 13.5 × 11.5 × 55.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flatcable-with-connector-set-cms-800-85f423e758%3Aabb-1e863bbb608343df9696/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3065&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3065&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flatcable-with-connector-set-cms-800-85f423e758%3Aabb-1e863bbb608343df9696/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-flatcable-with-connector-set-cms-800-85f423e758/abb-1e863bbb608343df9696)
 - Redistribution: unknown
 - Original SHA-256: b4793027f38ac04e972e2a5095e28e5f6936430bbe3ca891d772ac0e67ca32b7
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3065&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3065&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flatcable-with-connector-set-cms-800-85f423e758%3Aabb-1e863bbb608343df9696/download?source=1)
 - Delivery: source-bundle; ZIP; 317599 bytes
 - Delivery SHA-256: affbddbc0364cf50f5de036858189c5dc1009b626537a66afe00e5a39c7a8cac
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Stanilite-Nexus-Pro-SinglePoint-IP44-Batten-Maintained-Pro-Revit2022-2026-BIM.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d%3Anative-1cea25a1f2debc34cef9beb8-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d/native-1cea25a1f2debc34cef9beb8-zip)
 - Redistribution: unknown
 - Original SHA-256: 1cea25a1f2debc34cef9beb8c5481cb4229e41be59408e3f79bcce1d51ac4cac
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Stanilite
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Stanilite-Nexus-Pro-SinglePoint-IP44-Batten-Maintained-Pro-Revit2022-2026-BIM.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d%3Anative-1cea25a1f2debc34cef9beb8-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Stanilite-Nexus-Pro-SinglePoint-IP44-Batten-Maintained-Pro-Revit2022-2026-BIM.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d%3Anative-1cea25a1f2debc34cef9beb8-zip/download?source=1)
 - Delivery: original; ZIP; 5607958 bytes
 - Delivery SHA-256: 1cea25a1f2debc34cef9beb8c5481cb4229e41be59408e3f79bcce1d51ac4cac
 

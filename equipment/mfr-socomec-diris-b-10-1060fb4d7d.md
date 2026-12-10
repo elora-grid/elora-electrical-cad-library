@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-B-10-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-b-10-1060fb4d7d%3Anhp-173045/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-b-10-1060fb4d7d/nhp-173045)
 - Redistribution: unknown
 - Original SHA-256: a1a9f215ff0c90a50fef50d7575028cc628bbc5b86dc6d4f7c47d1452748d7cc
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:08:08.724522+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-B-10-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-b-10-1060fb4d7d%3Anhp-173045/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-B-10-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-b-10-1060fb4d7d%3Anhp-173045/download?source=1)
 - Delivery: original; ZIP; 1055084 bytes
 - Delivery SHA-256: a1a9f215ff0c90a50fef50d7575028cc628bbc5b86dc6d4f7c47d1452748d7cc
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-B-10-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-b-10-1060fb4d7d%3Anhp-160187/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-b-10-1060fb4d7d/nhp-160187)
 - Redistribution: unknown
 - Original SHA-256: 9e613f20320e4497e848c32510671b61491c6c324ffe371a88f21131547442ee
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:12:02.626180+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-B-10-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-b-10-1060fb4d7d%3Anhp-160187/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-B-10-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-b-10-1060fb4d7d%3Anhp-160187/download?source=1)
 - Delivery: original; ZIP; 1325934 bytes
 - Delivery SHA-256: 9e613f20320e4497e848c32510671b61491c6c324ffe371a88f21131547442ee
 

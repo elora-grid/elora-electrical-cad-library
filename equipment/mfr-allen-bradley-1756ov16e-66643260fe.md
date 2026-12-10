@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OV16E-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756ov16e-66643260fe%3Anhp-198634/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756ov16e-66643260fe/nhp-198634)
 - Redistribution: unknown
 - Original SHA-256: 9020adff380c10122d0de63ee8b6e47c9987c71ff38cb74596b6eeb2364c142a
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:18.840212+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OV16E-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756ov16e-66643260fe%3Anhp-198634/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OV16E-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756ov16e-66643260fe%3Anhp-198634/download?source=1)
 - Delivery: original; DWG; 41245 bytes
 - Delivery SHA-256: 9020adff380c10122d0de63ee8b6e47c9987c71ff38cb74596b6eeb2364c142a
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1756OV16E-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OV16E-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756ov16e-66643260fe%3Anhp-198634/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 9020adff380c10122d0de63ee8b6e47c9987c71ff38cb74596b6eeb2364c142a
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:18.840212+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OV16E-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756ov16e-66643260fe%3Anhp-198634/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OV16E-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756ov16e-66643260fe%3Anhp-198634/download?source=1)
 - Delivery: converted; DXF; 188324 bytes
 - Delivery SHA-256: 46de92c29b38ab6cbb1e6e31ebca2ec9e04218987701ee5c93f39a296e5aeee2
 

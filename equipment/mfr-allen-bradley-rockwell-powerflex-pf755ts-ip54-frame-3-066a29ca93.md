@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-IP54-Frame-3-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-ip54-frame-3-066a29ca93%3Anative-bd35d81e1740355ed99d7d5f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-rockwell-powerflex-pf755ts-ip54-frame-3-066a29ca93/native-bd35d81e1740355ed99d7d5f-step)
 - Redistribution: unknown
 - Original SHA-256: bd35d81e1740355ed99d7d5fb92026e864e5d86a998d3df87602cbc3b824cade
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-IP54-Frame-3-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-ip54-frame-3-066a29ca93%3Anative-bd35d81e1740355ed99d7d5f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-IP54-Frame-3-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-ip54-frame-3-066a29ca93%3Anative-bd35d81e1740355ed99d7d5f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2401764 bytes
 - Delivery SHA-256: c4bad6a41568339861d0e5f4733c1fbdfea0f86666d77fe034947e64920d82bc
 

@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OF4-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756of4-voltage-41b593dead%3Anhp-198628/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756of4-voltage-41b593dead/nhp-198628)
 - Redistribution: unknown
 - Original SHA-256: 37abbacb7dbb89298a0000907ba8f950e91eca7314df9dff36fe5a2b432d2176
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:05.049837+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OF4-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756of4-voltage-41b593dead%3Anhp-198628/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OF4-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756of4-voltage-41b593dead%3Anhp-198628/download?source=1)
 - Delivery: original; DWG; 37336 bytes
 - Delivery SHA-256: 37abbacb7dbb89298a0000907ba8f950e91eca7314df9dff36fe5a2b432d2176
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1756OF4-VOLTAGE-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OF4-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756of4-voltage-41b593dead%3Anhp-198628/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 37abbacb7dbb89298a0000907ba8f950e91eca7314df9dff36fe5a2b432d2176
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:05.049837+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OF4-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756of4-voltage-41b593dead%3Anhp-198628/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756OF4-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756of4-voltage-41b593dead%3Anhp-198628/download?source=1)
 - Delivery: converted; DXF; 164705 bytes
 - Delivery SHA-256: 51192f78ef3cb601c8c150c2fc87d272be15333b790f95457f9638874616a7c0
 

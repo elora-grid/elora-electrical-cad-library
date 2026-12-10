@@ -36,9 +36,9 @@ Use the manufacturer configuration named Pendant control station XAC-A - 4 pushb
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Pendant control station XAC-A - 4 pushbuttons ([source](https://www.se.com/us/en/download/document/MCADID0002084_3D-CAD/))
-- Source document: MCADID0002084\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002084_2D-front.dxf&p_Doc_Ref=MCADID0002084_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002084\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002084_3D-simplified.stp&p_Doc_Ref=MCADID0002084_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 437.8 × 67.5 × 80 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002084_3D-simplified.stp&p_Doc_Ref=MCADID0002084_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002084\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-4-pushbuttons-11087d1636%3Ase-9016245542acd0d8191a/download?source=1))
+- Source document: MCADID0002084\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-4-pushbuttons-11087d1636%3Ase-9124dfad9734524e1218/download?source=1))
+- Source-model envelope: 437.8 × 67.5 × 80 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-4-pushbuttons-11087d1636%3Ase-9124dfad9734524e1218/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002084_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002084_2D-front.dxf&p_Doc_Ref=MCADID0002084_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-4-pushbuttons-11087d1636%3Ase-9016245542acd0d8191a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pendant-control-station-xac-a-4-pushbuttons-11087d1636/se-9016245542acd0d8191a)
 - Redistribution: unknown
 - Original SHA-256: 4c9e46efb45687b432c3ce55191e3d0651fe7436b5a132129c7612f5f0f250bc
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002084_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002084_2D-front.dxf&p_Doc_Ref=MCADID0002084_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-4-pushbuttons-11087d1636%3Ase-9016245542acd0d8191a/download?source=1)
 - Delivery: source-bundle; ZIP; 24749 bytes
 - Delivery SHA-256: c3982489ed4f9c3357430f78495f7edc5265497be3ce580710fe6c4cecb729ac
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002084_3D-simplified.stp&p_Doc_Ref=MCADID0002084_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-4-pushbuttons-11087d1636%3Ase-9124dfad9734524e1218/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pendant-control-station-xac-a-4-pushbuttons-11087d1636/se-9124dfad9734524e1218)
 - Redistribution: unknown
 - Original SHA-256: 54e707d1c785774f4f4302eb4bc809863a5455039ea082d759df329e86f16e65
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002084_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002084_3D-simplified.stp&p_Doc_Ref=MCADID0002084_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-4-pushbuttons-11087d1636%3Ase-9124dfad9734524e1218/download?source=1)
 - Delivery: source-bundle; ZIP; 849803 bytes
 - Delivery SHA-256: 94736e7434b1c8b7a09e4fe1b7e0d4b32a9ec473a0da472ccf53689438494a6d
 

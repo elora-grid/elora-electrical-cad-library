@@ -37,9 +37,9 @@ Use the manufacturer configuration named Auxiliary contact block, TeSys Deca.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Auxiliary contact block, TeSys Deca ([source](https://www.se.com/us/en/download/document/LADN22S_3D-CAD/))
-- Source document: LADN22S\_3D-CAD; revision 2.0 ([source](https://download.se.com/files?p_File_Name=SB115807_2D-front.dxf&p_Doc_Ref=LADN22S_3D-CAD&p_enDocType=CAD))
-- Source document: LADN409\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LADN409_3D-simplified.stp&p_Doc_Ref=LADN409_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.2 × 66.9 × 40.5 mm ([source](https://download.se.com/files?p_File_Name=LADN409_3D-simplified.stp&p_Doc_Ref=LADN409_3D-CAD&p_enDocType=CAD))
+- Source document: LADN22S\_3D-CAD; revision 2.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-block-tesys-deca-d7b7f38bc9%3Ase-b0e7b7ba351018180f31/download?source=1))
+- Source document: LADN409\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-block-tesys-deca-d7b7f38bc9%3Ase-7b85a44cb5d20ab1be47/download?source=1))
+- Source-model envelope: 44.2 × 66.9 × 40.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-block-tesys-deca-d7b7f38bc9%3Ase-7b85a44cb5d20ab1be47/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LADN22S_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115807_2D-front.dxf&p_Doc_Ref=LADN22S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-block-tesys-deca-d7b7f38bc9%3Ase-b0e7b7ba351018180f31/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-auxiliary-contact-block-tesys-deca-d7b7f38bc9/se-b0e7b7ba351018180f31)
 - Redistribution: unknown
 - Original SHA-256: a09f23e5b99fcc89b9f3e2df07fa8a2eb77dc6054efaaa6d2b3c643ba1b905c8
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LADN22S_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115807_2D-front.dxf&p_Doc_Ref=LADN22S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-block-tesys-deca-d7b7f38bc9%3Ase-b0e7b7ba351018180f31/download?source=1)
 - Delivery: original; DXF; 99354 bytes
 - Delivery SHA-256: a09f23e5b99fcc89b9f3e2df07fa8a2eb77dc6054efaaa6d2b3c643ba1b905c8
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LADN409_3D-simplified.stp&p_Doc_Ref=LADN409_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-block-tesys-deca-d7b7f38bc9%3Ase-7b85a44cb5d20ab1be47/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-auxiliary-contact-block-tesys-deca-d7b7f38bc9/se-7b85a44cb5d20ab1be47)
 - Redistribution: unknown
 - Original SHA-256: 67a63589be4d91e545e422c99dc292f2f4a5b0b1ce731019460ae33d5307796e
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LADN409_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LADN409_3D-simplified.stp&p_Doc_Ref=LADN409_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-block-tesys-deca-d7b7f38bc9%3Ase-7b85a44cb5d20ab1be47/download?source=1)
 - Delivery: source-bundle; ZIP; 176474 bytes
 - Delivery SHA-256: a531efa0e417eb641ca9cdef38aab9c8879da1f97f206715e0b716ef91947429
 

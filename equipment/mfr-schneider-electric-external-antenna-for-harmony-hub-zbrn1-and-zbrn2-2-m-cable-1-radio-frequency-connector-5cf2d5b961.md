@@ -36,8 +36,8 @@ Use the manufacturer configuration named External antenna for harmony Hub ZBRN1 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: External antenna for harmony Hub ZBRN1 and ZBRN2, 2 m cable, 1 radio frequency connector ([source](https://www.se.com/us/en/download/document/zbra2-3d/))
-- Source document: zbra2-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=zbra2-3d&p_enDocType=CAD))
-- Source-model envelope: 34 × 107 × 33.5 mm ([source](https://download.se.com/files?p_Doc_Ref=zbra2-3d&p_enDocType=CAD))
+- Source document: zbra2-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-external-antenna-for-harmony-hub-zbrn1-and-zbrn2-2-m-cable-1-radio-frequency-connector-5cf2d5b961%3Ase-1dc813ae30745cd27e6f/download?source=1))
+- Source-model envelope: 34 × 107 × 33.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-external-antenna-for-harmony-hub-zbrn1-and-zbrn2-2-m-cable-1-radio-frequency-connector-5cf2d5b961%3Ase-1dc813ae30745cd27e6f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zbra2-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=zbra2-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-external-antenna-for-harmony-hub-zbrn1-and-zbrn2-2-m-cable-1-radio-frequency-connector-5cf2d5b961%3Ase-1dc813ae30745cd27e6f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-external-antenna-for-harmony-hub-zbrn1-and-zbrn2-2-m-cable-1-radio-frequency-connector-5cf2d5b961/se-1dc813ae30745cd27e6f)
 - Redistribution: unknown
 - Original SHA-256: d2bd0d4b288a5f5f3e73bd9f25ec593fd30249a937434808bc3473232d75dd73
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbra2-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=zbra2-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-external-antenna-for-harmony-hub-zbrn1-and-zbrn2-2-m-cable-1-radio-frequency-connector-5cf2d5b961%3Ase-1dc813ae30745cd27e6f/download?source=1)
 - Delivery: source-bundle; ZIP; 413554 bytes
 - Delivery SHA-256: cd28c9c90c1ae4303465085b0e2ea14bfdfb5ed66f15ff6188170181922f58e5
 

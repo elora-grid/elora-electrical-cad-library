@@ -2,7 +2,7 @@
 
 Eaton NZMH3-VEF450-NA — Circuit-breaker, 3p, 450A. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-269320) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-269320.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-269320.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-269320) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-269320.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-269320.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-269320)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 269320 ([source](https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad_files_001.zip))
-- Manufacturer type: NZMH3-VEF450-NA ([source](https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad_files_001.zip))
+- Manufacturer reference: 269320 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-269320))
+- Manufacturer type: NZMH3-VEF450-NA ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-269320))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-269320))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm3-3p-na.stp to place the origin
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-269320)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p-na.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-269320%3Anative-a57d5eacc1e8b445c8e654c1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-269320/native-a57d5eacc1e8b445c8e654c1-step)
 - Redistribution: unknown
 - Original SHA-256: a57d5eacc1e8b445c8e654c11cff4f131e5948a9be5caded69b23c6588cfc483
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p-na.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-269320%3Anative-a57d5eacc1e8b445c8e654c1-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p-na.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-269320%3Anative-a57d5eacc1e8b445c8e654c1-step/download?source=1)
 - Delivery: source-bundle; ZIP; 43295 bytes
 - Delivery SHA-256: 28a38b37e93a010fb6d5088cac6d6ebe5f4c6a308888004d7b0f7e4190b459d9
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-3p-na.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-269320%3Anative-110c48a04b98f8e4b15c7b37-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-269320/native-110c48a04b98f8e4b15c7b37-dwg)
 - Redistribution: unknown
 - Original SHA-256: 110c48a04b98f8e4b15c7b37a1fc02e1de7eff8c6c56e4f0cd7ed7d503b531b0
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-3p-na.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-269320%3Anative-110c48a04b98f8e4b15c7b37-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-3p-na.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-269320%3Anative-110c48a04b98f8e4b15c7b37-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 467736 bytes
 - Delivery SHA-256: 7dbac6974b08fba13e147ce669a9b0903aed4b281e002bad99ac7d4b3447be7b
 

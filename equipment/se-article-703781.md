@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=70-378-1_3D.stp&p_Doc_Ref=70-378-1_3D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-703781%3Anative-feb27fa67d51aafd79a733cb-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: feb27fa67d51aafd79a733cb681ed34dd07b9b5c7d5a119ed8d3f2e6a8ae7aa0
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=70-378-1_3D.stp&p_Doc_Ref=70-378-1_3D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-703781%3Anative-feb27fa67d51aafd79a733cb-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=70-378-1_3D.dxf&p_Doc_Ref=70-378-1_3D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-703781%3Anative-c1b4132c56493e04636b01ed-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c1b4132c56493e04636b01ed3d37676d83afb9d2c716d23acfb7d67e302ef7a4
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=70-378-1_3D.dxf&p_Doc_Ref=70-378-1_3D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-703781%3Anative-c1b4132c56493e04636b01ed-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

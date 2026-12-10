@@ -34,7 +34,7 @@ Use the manufacturer configuration named MAIN DIMENSIONS SHAFT GENERATOR 1120 MN
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MAIN DIMENSIONS SHAFT GENERATOR 1120 MNM ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9314820&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AFP9314820; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9314820&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 3AFP9314820; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4%3Aabb-aee65c48a65b34d72777/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9314820&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4%3Aabb-aee65c48a65b34d72777/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4/abb-aee65c48a65b34d72777)
 - Redistribution: unknown
 - Original SHA-256: c454de900c996bccae9667f2e8ce130b03efd7d6f9a29ec18e32a7721804a983
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9314820&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9314820&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4%3Aabb-aee65c48a65b34d72777/download?source=1)
 - Delivery: original; PDF; 277997 bytes
 - Delivery SHA-256: c454de900c996bccae9667f2e8ce130b03efd7d6f9a29ec18e32a7721804a983
 

@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D mechanical model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSB_120xx/PSB_120xx.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psb-120xx%3Aaltech-psb-120xx-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-psb-120xx/altech-psb-120xx-step)
 - Redistribution: unknown
 - Original SHA-256: 670f0a7c69916baf77a71d36af12bf75c64cb1d6fab57db667359474f28690ce
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech Corporation
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSB_120xx/PSB_120xx.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psb-120xx%3Aaltech-psb-120xx-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSB_120xx/PSB_120xx.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psb-120xx%3Aaltech-psb-120xx-step/download?source=1)
 - Delivery: original; STEP; 3516678 bytes
 - Delivery SHA-256: 670f0a7c69916baf77a71d36af12bf75c64cb1d6fab57db667359474f28690ce
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSB_120xx/PSB_120xx_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psb-120xx%3Aaltech-psb-120xx-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2c73a37e22162f5cd052f862fe11ff55c694235fb19896923b7b789f51b65a18
@@ -115,13 +115,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PSB\_120xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSB_120xx/PSB_120xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psb-120xx%3Aaltech-psb-120xx-dxf/download?source=1)
 
 ### PSB\_120xx\_D.dxf
 
 - Format: DXF
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSB_120xx/PSB_120xx_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psb-120xx%3Aaltech-psb-120xx-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 45c063ab2d20fce2bb4dbe4127f94375e7088cd80314197d3957943f91ccd269
@@ -130,6 +130,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PSB\_120xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSB_120xx/PSB_120xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psb-120xx%3Aaltech-psb-120xx-dxf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

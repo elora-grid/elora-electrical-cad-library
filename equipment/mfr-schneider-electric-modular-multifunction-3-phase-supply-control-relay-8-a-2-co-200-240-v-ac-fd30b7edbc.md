@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=rm22ta31-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-multifunction-3-phase-supply-control-relay-8-a-2-co-200-240-v-ac-fd30b7edbc%3Anative-128e96e5ad1efc3dc1adb48a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-multifunction-3-phase-supply-control-relay-8-a-2-co-200-240-v-ac-fd30b7edbc/native-128e96e5ad1efc3dc1adb48a-step)
 - Redistribution: unknown
 - Original SHA-256: 128e96e5ad1efc3dc1adb48a4d3b12b45d74ee326ef67b76578b357424d32ccd
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=rm22ta31-3d&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-multifunction-3-phase-supply-control-relay-8-a-2-co-200-240-v-ac-fd30b7edbc%3Anative-128e96e5ad1efc3dc1adb48a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=rm22ta31-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-multifunction-3-phase-supply-control-relay-8-a-2-co-200-240-v-ac-fd30b7edbc%3Anative-128e96e5ad1efc3dc1adb48a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 512997 bytes
 - Delivery SHA-256: 0117180f1ea12c4d52571dfc50716370304e88f83059957a118d66f06a0dc26e
 

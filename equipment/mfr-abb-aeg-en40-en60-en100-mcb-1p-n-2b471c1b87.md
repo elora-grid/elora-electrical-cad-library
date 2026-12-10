@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A5033&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-en40-en60-en100-mcb-1p-n-2b471c1b87%3Anative-83b10bfcf513fa77d83256cb-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-aeg-en40-en60-en100-mcb-1p-n-2b471c1b87/native-83b10bfcf513fa77d83256cb-step)
 - Redistribution: unknown
 - Original SHA-256: 83b10bfcf513fa77d83256cbd449279ee709eee74e03a0e4ff206c5880c81e5a
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A5033&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-en40-en60-en100-mcb-1p-n-2b471c1b87%3Anative-83b10bfcf513fa77d83256cb-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A5033&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-en40-en60-en100-mcb-1p-n-2b471c1b87%3Anative-83b10bfcf513fa77d83256cb-step/download?source=1)
 - Delivery: source-bundle; ZIP; 7218996 bytes
 - Delivery SHA-256: 0e0c1ae0fcf6c4aa50deddb8ceda6f01e51b0a2b2d361dcf3ee07aa6886f13e9
 

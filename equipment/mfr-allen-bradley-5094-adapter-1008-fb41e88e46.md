@@ -36,7 +36,7 @@ Use the manufacturer configuration named 5094 ADAPTER 1008.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 5094 ADAPTER 1008 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 98.2 × 97.3 × 92.7 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-5094-ADAPTER-1008-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 98.2 × 97.3 × 92.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-adapter-1008-fb41e88e46%3Anhp-205313/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-5094-ADAPTER-1008-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-adapter-1008-fb41e88e46%3Anhp-205313/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-5094-adapter-1008-fb41e88e46/nhp-205313)
 - Redistribution: unknown
 - Original SHA-256: 34619eece74e9871be906ceba44af8b414c5a6ad233c6b262e130e469e6a3baa
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:15:37.940138+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-5094-ADAPTER-1008-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-adapter-1008-fb41e88e46%3Anhp-205313/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-5094-ADAPTER-1008-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-adapter-1008-fb41e88e46%3Anhp-205313/download?source=1)
 - Delivery: original; ZIP; 1657370 bytes
 - Delivery SHA-256: 34619eece74e9871be906ceba44af8b414c5a6ad233c6b262e130e469e6a3baa
 

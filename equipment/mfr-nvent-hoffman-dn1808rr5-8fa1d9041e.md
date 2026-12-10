@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-DN1808RR5-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-dn1808rr5-8fa1d9041e%3Anhp-178830/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-dn1808rr5-8fa1d9041e/nhp-178830)
 - Redistribution: unknown
 - Original SHA-256: ad1dff3f01297e0b2c63302c90fc919313d60a335e98c4c42973b0a9fc291c28
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:14:48.043833+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-DN1808RR5-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-dn1808rr5-8fa1d9041e%3Anhp-178830/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-DN1808RR5-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-dn1808rr5-8fa1d9041e%3Anhp-178830/download?source=1)
 - Delivery: source-bundle; ZIP; 181526 bytes
 - Delivery SHA-256: d02ece24428b037f0111aab64b5f4f4de1caa85820098addb023842eb1865d21
 

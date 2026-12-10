@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spring terminal, Basic Disconnect, grey
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spring terminal, Basic Disconnect, grey, 2pts, 4mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010511_3D-CAD/))
-- Source document: MCADPE0010511\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010511_2D-front.dxf&p_Doc_Ref=MCADPE0010511_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010511\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010511_3D-simplified.stp&p_Doc_Ref=MCADPE0010511_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.2 × 60.4 × 35.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010511_3D-simplified.stp&p_Doc_Ref=MCADPE0010511_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010511\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-basic-disconnect-grey-2pts-4mm-aec7a0388e%3Ase-1cfc908552621968def9/download?source=1))
+- Source document: MCADPE0010511\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-basic-disconnect-grey-2pts-4mm-aec7a0388e%3Ase-daf6487ba40e658543ea/download?source=1))
+- Source-model envelope: 5.2 × 60.4 × 35.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-basic-disconnect-grey-2pts-4mm-aec7a0388e%3Ase-daf6487ba40e658543ea/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010511_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010511_2D-front.dxf&p_Doc_Ref=MCADPE0010511_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-basic-disconnect-grey-2pts-4mm-aec7a0388e%3Ase-1cfc908552621968def9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-basic-disconnect-grey-2pts-4mm-aec7a0388e/se-1cfc908552621968def9)
 - Redistribution: unknown
 - Original SHA-256: 33627814a42fafa1104cb8cece73a4c0f1674872412c0846439f6d5cbafcf103
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010511_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010511_2D-front.dxf&p_Doc_Ref=MCADPE0010511_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-basic-disconnect-grey-2pts-4mm-aec7a0388e%3Ase-1cfc908552621968def9/download?source=1)
 - Delivery: original; DXF; 34138 bytes
 - Delivery SHA-256: 33627814a42fafa1104cb8cece73a4c0f1674872412c0846439f6d5cbafcf103
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010511_3D-simplified.stp&p_Doc_Ref=MCADPE0010511_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-basic-disconnect-grey-2pts-4mm-aec7a0388e%3Ase-daf6487ba40e658543ea/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-basic-disconnect-grey-2pts-4mm-aec7a0388e/se-daf6487ba40e658543ea)
 - Redistribution: unknown
 - Original SHA-256: 241d304ef652e352df60713bc2d3966cedd81946c2623856e42b420d6e1403a9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010511_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010511_3D-simplified.stp&p_Doc_Ref=MCADPE0010511_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-basic-disconnect-grey-2pts-4mm-aec7a0388e%3Ase-daf6487ba40e658543ea/download?source=1)
 - Delivery: source-bundle; ZIP; 106202 bytes
 - Delivery SHA-256: 79e1b96c53259a63a9aeb6670c13caa4badaef5ae0cd58484e2f81a15f1b8194
 

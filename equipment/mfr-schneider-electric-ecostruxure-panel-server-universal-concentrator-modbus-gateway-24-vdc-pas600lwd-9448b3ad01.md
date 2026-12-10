@@ -37,9 +37,9 @@ Use the manufacturer configuration named EcoStruxure Panel Server - universal, c
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EcoStruxure Panel Server - universal, concentrator modbus gateway 24 VDC - PAS600LWD ([source](https://www.se.com/us/en/download/document/PAS600LWD_3D-CAD/))
-- Source document: PAS600LWD\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PAS600LWD_2D-front.dxf&p_Doc_Ref=PAS600LWD_3D-CAD&p_enDocType=CAD))
-- Source document: PAS600LWD\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PAS600LWD_3D-simplified.stp&p_Doc_Ref=PAS600LWD_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 71.8 × 104.3 × 70.2 mm ([source](https://download.se.com/files?p_File_Name=PAS600LWD_3D-simplified.stp&p_Doc_Ref=PAS600LWD_3D-CAD&p_enDocType=CAD))
+- Source document: PAS600LWD\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-concentrator-modbus-gateway-24-vdc-pas600lwd-9448b3ad01%3Ase-9c304aeecb702f5d8f4b/download?source=1))
+- Source document: PAS600LWD\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-concentrator-modbus-gateway-24-vdc-pas600lwd-9448b3ad01%3Ase-38a4808997b159ab52b1/download?source=1))
+- Source-model envelope: 71.8 × 104.3 × 70.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-concentrator-modbus-gateway-24-vdc-pas600lwd-9448b3ad01%3Ase-38a4808997b159ab52b1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/PAS600LWD_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=PAS600LWD_2D-front.dxf&p_Doc_Ref=PAS600LWD_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-concentrator-modbus-gateway-24-vdc-pas600lwd-9448b3ad01%3Ase-9c304aeecb702f5d8f4b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ecostruxure-panel-server-universal-concentrator-modbus-gateway-24-vdc-pas600lwd-9448b3ad01/se-9c304aeecb702f5d8f4b)
 - Redistribution: unknown
 - Original SHA-256: 9bff9739f888a052de3fffc9d3a87d2ad8661041902e0f6dbc6dd2cb6372151d
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PAS600LWD_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PAS600LWD_2D-front.dxf&p_Doc_Ref=PAS600LWD_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-concentrator-modbus-gateway-24-vdc-pas600lwd-9448b3ad01%3Ase-9c304aeecb702f5d8f4b/download?source=1)
 - Delivery: source-bundle; ZIP; 24232 bytes
 - Delivery SHA-256: 0e5ce0b3a0b9281f632db78fbcfabb6c337957893f878416eef86362c9158d90
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=PAS600LWD_3D-simplified.stp&p_Doc_Ref=PAS600LWD_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-concentrator-modbus-gateway-24-vdc-pas600lwd-9448b3ad01%3Ase-38a4808997b159ab52b1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ecostruxure-panel-server-universal-concentrator-modbus-gateway-24-vdc-pas600lwd-9448b3ad01/se-38a4808997b159ab52b1)
 - Redistribution: unknown
 - Original SHA-256: f733c686d9e017e7267534639c90a54f5ce1662d5aad2c7b14c2539cadcff44b
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PAS600LWD_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PAS600LWD_3D-simplified.stp&p_Doc_Ref=PAS600LWD_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-concentrator-modbus-gateway-24-vdc-pas600lwd-9448b3ad01%3Ase-38a4808997b159ab52b1/download?source=1)
 - Delivery: source-bundle; ZIP; 516409 bytes
 - Delivery SHA-256: d4c28bd16321c77b946387cf02f99522566ae188a494907087d36fefea0dc129
 

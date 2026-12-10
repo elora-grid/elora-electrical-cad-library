@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/Greenheck_Damper_FSD.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-fsd-211-dampers%3Agreenheck-greenheck-damper-fsd-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-fsd-211-dampers/greenheck-greenheck-damper-fsd-zip)
 - Redistribution: unknown
 - Original SHA-256: 662de5b43ba24e94be5ccde253d514553f8c1c3bcc3392dfa3e219ef1e8ed6e6
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimensional CAD
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10006/FSD-200_series.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-fsd-211-dampers%3Agreenheck-fsd-200-series-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-fsd-211-dampers/greenheck-fsd-200-series-dwg)
 - Redistribution: unknown
 - Original SHA-256: 4a32d5175fbb543af680568424e80a5c35c859be633719f7221790bd880494c6
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (FSD-200\_series.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10006/FSD-200_series.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-fsd-211-dampers%3Agreenheck-fsd-200-series-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 4a32d5175fbb543af680568424e80a5c35c859be633719f7221790bd880494c6

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003747_2D-front.dxf&p_Doc_Ref=MCADPD0003747_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-tesys-thermal-overload-relays-dper-8e422fa21d%3Anative-1abf84b63226ae0a5870866d-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easy-tesys-thermal-overload-relays-dper-8e422fa21d/native-1abf84b63226ae0a5870866d-dxf)
 - Redistribution: unknown
 - Original SHA-256: 1abf84b63226ae0a5870866d37ff76df31ae77dfb06c142e6e2a41ca065eb8ca
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0003747_2D-front.dxf&p_Doc_Ref=MCADPD0003747_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-tesys-thermal-overload-relays-dper-8e422fa21d%3Anative-1abf84b63226ae0a5870866d-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003747_2D-front.dxf&p_Doc_Ref=MCADPD0003747_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-tesys-thermal-overload-relays-dper-8e422fa21d%3Anative-1abf84b63226ae0a5870866d-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 23316 bytes
 - Delivery SHA-256: dd9d8bfd9e0740e2605b8b40a48c854d0dde0e6a93845e26103a139814c6e4be
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003747_3D-simplified.stp&p_Doc_Ref=MCADPD0003747_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-tesys-thermal-overload-relays-dper-8e422fa21d%3Anative-637b87e4839ee968a1fb5775-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easy-tesys-thermal-overload-relays-dper-8e422fa21d/native-637b87e4839ee968a1fb5775-step)
 - Redistribution: unknown
 - Original SHA-256: 637b87e4839ee968a1fb5775d7ca3efe9c32b94ba93eaa64695305fdc3fea1d4
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0003747_3D-simplified.stp&p_Doc_Ref=MCADPD0003747_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-tesys-thermal-overload-relays-dper-8e422fa21d%3Anative-637b87e4839ee968a1fb5775-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003747_3D-simplified.stp&p_Doc_Ref=MCADPD0003747_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-tesys-thermal-overload-relays-dper-8e422fa21d%3Anative-637b87e4839ee968a1fb5775-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1823268 bytes
 - Delivery SHA-256: e576d885be19adba6c02d7c833fa9d264e8b1b152b047f5c9134fe59dc4e7c70
 

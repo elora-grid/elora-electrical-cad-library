@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference application-notes-interfacing-deif-equipment-4189340670-fr.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/2dmkwd3h/application-notes-interfacing-deif-equipment-4189340670-fr.pdf?rnd=133651783061230000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-gpu-3-gas-4876cca1de%3Aa360f20711b885e5cf64/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a360f20711b885e5cf6407f0bdc2d1e59a2012b2183434eabec610189227951d
@@ -101,14 +101,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:13Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/2dmkwd3h/application-notes-interfacing-deif-equipment-4189340670-fr.pdf?rnd=133651783061230000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-gpu-3-gas-4876cca1de%3Aa360f20711b885e5cf64/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### option-m15-ea-erweiterungskarten-4x-4-20-ma-eing-4189340542d-de.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference option-m15-ea-erweiterungskarten-4x-4-20-ma-eing-4189340542d-de.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/kulduylz/option-m15-ea-erweiterungskarten-4x-4-20-ma-eing-4189340542d-de.pdf?rnd=133632604560800000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-gpu-3-gas-4876cca1de%3A3b64b4a1741449ef6b4c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3b64b4a1741449ef6b4ce5ec2517cf29d298c35a17ce24f4669e1e5ec9258a9d
@@ -116,14 +116,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:21Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/kulduylz/option-m15-ea-erweiterungskarten-4x-4-20-ma-eing-4189340542d-de.pdf?rnd=133632604560800000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-gpu-3-gas-4876cca1de%3A3b64b4a1741449ef6b4c/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ml-2-2d-cad-drawings.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference ml-2-2d-cad-drawings.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/2j3ezggw/ml-2-2d-cad-drawings.zip?rnd=133627573532730000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-gpu-3-gas-4876cca1de%3A608a79b0102251d23b8d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 608a79b0102251d23b8d74b2d650d8cf5a6a919341130e378c5a707fcca52b08
@@ -131,14 +131,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:17Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/2j3ezggw/ml-2-2d-cad-drawings.zip?rnd=133627573532730000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-gpu-3-gas-4876cca1de%3A608a79b0102251d23b8d/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### option-m15-io-extension-card-4-analogue-inputs-4189340683d-uk.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference option-m15-io-extension-card-4-analogue-inputs-4189340683d-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/equlfe04/option-m15-io-extension-card-4-analogue-inputs-4189340683d-uk.pdf?rnd=133632598265330000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-gpu-3-gas-4876cca1de%3A5d45c47d12d4fa45dbea/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5d45c47d12d4fa45dbeac392e7fa0672e8ae619fe75d1bb464976c6e130d71f0
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:57Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/equlfe04/option-m15-io-extension-card-4-analogue-inputs-4189340683d-uk.pdf?rnd=133632598265330000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-gpu-3-gas-4876cca1de%3A5d45c47d12d4fa45dbea/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

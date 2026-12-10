@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADUE0001176_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-eva1rfkes%3Anative-7aa38bdb84d549d591145b26-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-eva1rfkes/native-7aa38bdb84d549d591145b26-zip)
 - Redistribution: unknown
 - Original SHA-256: 7aa38bdb84d549d591145b26f179c4010ed6a1c6f1737337c4c6084fb6abe492
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/enclosure-ip66-pedestal-mount-in-metallic-kit-enclosure-for-25mm-to-35mm-cable-eva1rfkes?itemno=EVA1RFKES)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADUE0001176_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-eva1rfkes%3Anative-7aa38bdb84d549d591145b26-zip/download?source=1)
 - [Rights evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/enclosure-ip66-pedestal-mount-in-metallic-kit-enclosure-for-25mm-to-35mm-cable-eva1rfkes?itemno=EVA1RFKES)
 - Delivery: original; ZIP; 966834 bytes
 - Delivery SHA-256: 7aa38bdb84d549d591145b26f179c4010ed6a1c6f1737337c4c6084fb6abe492

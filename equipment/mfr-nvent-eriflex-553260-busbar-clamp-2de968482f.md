@@ -36,7 +36,7 @@ Use the manufacturer configuration named 553260 Busbar Clamp.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 553260 Busbar Clamp ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 144 × 41.2 × 144 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553260-Busbar-Clamp-STEP-3D-CAD-Block.step))
+- Source-model envelope: 144 × 41.2 × 144 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f%3Anhp-199186/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553260-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f%3Anhp-198838/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f/nhp-198838)
 - Redistribution: unknown
 - Original SHA-256: 713eb0746ea88c8351a7e2b24482ef3ff90429bba4a6206f898b31da752a8c71
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:24.055826+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553260-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f%3Anhp-198838/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553260-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f%3Anhp-198838/download?source=1)
 - Delivery: original; DWG; 48979 bytes
 - Delivery SHA-256: 713eb0746ea88c8351a7e2b24482ef3ff90429bba4a6206f898b31da752a8c71
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (553260-Busbar-Clamp-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553260-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f%3Anhp-198838/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 713eb0746ea88c8351a7e2b24482ef3ff90429bba4a6206f898b31da752a8c71
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:24.055826+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553260-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f%3Anhp-198838/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553260-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f%3Anhp-198838/download?source=1)
 - Delivery: converted; DXF; 92039 bytes
 - Delivery SHA-256: acabd22a616b8c2ad472cfa5a4a70904263b71edd3c3376150453f74485d5736
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553260-Busbar-Clamp-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f%3Anhp-199186/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f/nhp-199186)
 - Redistribution: unknown
 - Original SHA-256: 65921c870b33400fd31cb5ddf636fdc01ae85574509f733c27c0b4bb59a6c047
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:56:47.309835+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553260-Busbar-Clamp-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f%3Anhp-199186/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553260-Busbar-Clamp-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553260-busbar-clamp-2de968482f%3Anhp-199186/download?source=1)
 - Delivery: original; STEP; 555647 bytes
 - Delivery SHA-256: 65921c870b33400fd31cb5ddf636fdc01ae85574509f733c27c0b4bb59a6c047
 

@@ -38,8 +38,8 @@ UL 3D FORMULA A2 low terminal cover drawing
 
 - Manufacturer configuration: UL 3D FORMULA A2 low terminal cover drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_LTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UL A2 LTC ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_LTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UL\_A2\_3P\_LTC\_SUP.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_LTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 105 × 60 × 27 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_LTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: UL\_A2\_3P\_LTC\_SUP.IGS ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-ltc-8d3177e149%3Aabb-853a3b78d5b28ebebc8b/download?source=1))
+- Source-model envelope: 105 × 60 × 27 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-ltc-8d3177e149%3Aabb-853a3b78d5b28ebebc8b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_LTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_LTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-ltc-8d3177e149%3Aabb-853a3b78d5b28ebebc8b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ul-a2-ltc-8d3177e149/abb-853a3b78d5b28ebebc8b)
 - Redistribution: unknown
 - Original SHA-256: 4b9552219cd4f3a5eaa8fac9f7e02143172b9c9bb15977252b52f5398328dec2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_LTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_LTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-ltc-8d3177e149%3Aabb-853a3b78d5b28ebebc8b/download?source=1)
 - Delivery: source-bundle; ZIP; 16300 bytes
 - Delivery SHA-256: 605326a260e9cd8589fea87fa5ef80dce5d02e333dc69d367b5eadebba19f61a
 

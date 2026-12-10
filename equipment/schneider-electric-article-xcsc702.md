@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003601_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsc702%3Anative-85c90840ed1e8d46b86fb669-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsc702/native-85c90840ed1e8d46b86fb669-step)
 - Redistribution: unknown
 - Original SHA-256: 85c90840ed1e8d46b86fb669ebf04b7ee79690ea4a109e830896b3b3d79d2ea7
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSC702)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003601_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsc702%3Anative-85c90840ed1e8d46b86fb669-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSC702)
 - Delivery: original; STEP; 727389 bytes
 - Delivery SHA-256: 85c90840ed1e8d46b86fb669ebf04b7ee79690ea4a109e830896b3b3d79d2ea7
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003601_3D-CAD_4?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsc702%3Anative-9da3df325c3117c96aada0d1-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsc702/native-9da3df325c3117c96aada0d1-dwg)
 - Redistribution: unknown
 - Original SHA-256: 9da3df325c3117c96aada0d112d963a0b415854d32dc6073b17b15ac7716af78
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSC702)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003601_3D-CAD_4?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsc702%3Anative-9da3df325c3117c96aada0d1-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSC702)
 - Delivery: original; DWG; 20277 bytes
 - Delivery SHA-256: 9da3df325c3117c96aada0d112d963a0b415854d32dc6073b17b15ac7716af78

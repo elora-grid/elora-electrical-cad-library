@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/422267.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-422270%3Anative-e3bf5788567777f4b27ce428-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-422270/native-e3bf5788567777f4b27ce428-dwg)
 - Redistribution: unknown
 - Original SHA-256: e3bf5788567777f4b27ce428e166006d2558b9b505a87d17cdab1e1447ff756d
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx31600-pouvoir-de-coupure-50ka-400v-4p-1000a)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/422267.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-422270%3Anative-e3bf5788567777f4b27ce428-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx31600-pouvoir-de-coupure-50ka-400v-4p-1000a)
 - Delivery: original; DWG; 183082 bytes
 - Delivery SHA-256: e3bf5788567777f4b27ce428e166006d2558b9b505a87d17cdab1e1447ff756d

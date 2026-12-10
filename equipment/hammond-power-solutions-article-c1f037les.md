@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://engprd01.hammondpowersolutions.com/info/en/pn/C1F037LES)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-c1f037les%3Anative-5f0c2230fe4517f73efd9835-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-c1f037les/native-5f0c2230fe4517f73efd9835-pdf)
 - Redistribution: unknown
 - Original SHA-256: 5f0c2230fe4517f73efd983579e711d4c72f939d67680c46d741d4efe0a6899b
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://americas.hammondpowersolutions.com/products/low-voltage-distribution/encapsulated-transformer-for-commercial-applications)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://engprd01.hammondpowersolutions.com/info/en/pn/C1F037LES)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-c1f037les%3Anative-5f0c2230fe4517f73efd9835-pdf/download?source=1)
 - [Rights evidence](https://americas.hammondpowersolutions.com/products/low-voltage-distribution/encapsulated-transformer-for-commercial-applications)
 - Delivery: original; PDF; 696871 bytes
 - Delivery SHA-256: 5f0c2230fe4517f73efd983579e711d4c72f939d67680c46d741d4efe0a6899b

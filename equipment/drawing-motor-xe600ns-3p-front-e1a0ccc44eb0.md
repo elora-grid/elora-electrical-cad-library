@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XE600NS-3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xe600ns-3p-front-e1a0ccc44eb0%3Acad-motor-xe600ns-3p-front-dwg-aaf1b8741e5a78/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XE600NS-3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xe600ns-3p-front-e1a0ccc44eb0/cad-motor-xe600ns-3p-front-dwg-aaf1b8741e5a78)
 - Redistribution: unknown
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XE600NS-3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xe600ns-3p-front-e1a0ccc44eb0%3Acad-motor-xe600ns-3p-front-dwg-aaf1b8741e5a78/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XE600NS-3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xe600ns-3p-front-e1a0ccc44eb0/cad-motor-xe600ns-3p-top-dwg-9663f9faed343e)
 - Redistribution: unknown

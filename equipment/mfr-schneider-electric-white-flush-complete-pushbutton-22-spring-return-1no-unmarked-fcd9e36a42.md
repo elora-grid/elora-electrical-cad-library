@@ -36,9 +36,9 @@ Use the manufacturer configuration named White flush complete pushbutton Ø22 sp
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: White flush complete pushbutton Ø22 spring return 1NO "unmarked" ([source](https://www.se.com/us/en/download/document/MCADID0002106_3D-CAD/))
-- Source document: MCADID0002106\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002106_2D-front.dxf&p_Doc_Ref=MCADID0002106_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002106\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002106_3D-simplified.stp&p_Doc_Ref=MCADID0002106_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 45.5 × 52.2 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002106_3D-simplified.stp&p_Doc_Ref=MCADID0002106_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002106\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-complete-pushbutton-22-spring-return-1no-unmarked-fcd9e36a42%3Ase-d20ffd8191d30ee6905b/download?source=1))
+- Source document: MCADID0002106\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-complete-pushbutton-22-spring-return-1no-unmarked-fcd9e36a42%3Ase-522fe0adb590acb2bcdd/download?source=1))
+- Source-model envelope: 29.9 × 45.5 × 52.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-complete-pushbutton-22-spring-return-1no-unmarked-fcd9e36a42%3Ase-522fe0adb590acb2bcdd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002106_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002106_2D-front.dxf&p_Doc_Ref=MCADID0002106_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-complete-pushbutton-22-spring-return-1no-unmarked-fcd9e36a42%3Ase-d20ffd8191d30ee6905b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-white-flush-complete-pushbutton-22-spring-return-1no-unmarked-fcd9e36a42/se-d20ffd8191d30ee6905b)
 - Redistribution: unknown
 - Original SHA-256: 4faad7c928d2da948a0fd27bca530bd2b8e6983220a16c332052b256e57b3891
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002106_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002106_2D-front.dxf&p_Doc_Ref=MCADID0002106_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-complete-pushbutton-22-spring-return-1no-unmarked-fcd9e36a42%3Ase-d20ffd8191d30ee6905b/download?source=1)
 - Delivery: original; DXF; 30941 bytes
 - Delivery SHA-256: 4faad7c928d2da948a0fd27bca530bd2b8e6983220a16c332052b256e57b3891
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002106_3D-simplified.stp&p_Doc_Ref=MCADID0002106_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-complete-pushbutton-22-spring-return-1no-unmarked-fcd9e36a42%3Ase-522fe0adb590acb2bcdd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-white-flush-complete-pushbutton-22-spring-return-1no-unmarked-fcd9e36a42/se-522fe0adb590acb2bcdd)
 - Redistribution: unknown
 - Original SHA-256: ecb79b0eb160738e20fcb71ee534bbf4a61ac868c24f3ff0216bfa14b67adb73
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002106_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002106_3D-simplified.stp&p_Doc_Ref=MCADID0002106_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-complete-pushbutton-22-spring-return-1no-unmarked-fcd9e36a42%3Ase-522fe0adb590acb2bcdd/download?source=1)
 - Delivery: source-bundle; ZIP; 60504 bytes
 - Delivery SHA-256: 38006bb4db96c498b0d97d8bc2d0b2d0a3dce4d75546d22ad4eedbe6af344f3e
 

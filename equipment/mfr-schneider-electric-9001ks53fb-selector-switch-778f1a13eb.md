@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=9001KS53FB_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001ks53fb-selector-switch-778f1a13eb%3Anative-18aec2c696b660c66be17212-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-9001ks53fb-selector-switch-778f1a13eb/native-18aec2c696b660c66be17212-step)
 - Redistribution: unknown
 - Original SHA-256: 18aec2c696b660c66be17212ce06491b3764d4e3ed00c7df12b28b251f31a1e7
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=9001KS53FB_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001ks53fb-selector-switch-778f1a13eb%3Anative-18aec2c696b660c66be17212-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=9001KS53FB_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001ks53fb-selector-switch-778f1a13eb%3Anative-18aec2c696b660c66be17212-step/download?source=1)
 - Delivery: source-bundle; ZIP; 84811 bytes
 - Delivery SHA-256: aea89da1816295702106d0b39737047e25020b01000ffcc7d0e0b1147aa9de77
 

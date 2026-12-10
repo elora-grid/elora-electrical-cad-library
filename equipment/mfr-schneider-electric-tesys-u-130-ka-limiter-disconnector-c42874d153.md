@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys U - 130 KA LIMITER DISCONNECTOR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys U - 130 KA LIMITER DISCONNECTOR ([source](https://www.se.com/us/en/download/document/MCADPD0004717_3D-CAD/))
-- Source document: MCADPD0004717\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004717_2D-front.dxf&p_Doc_Ref=MCADPD0004717_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004717\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004717_3D-simplified.stp&p_Doc_Ref=MCADPD0004717_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45.2 × 105 × 111.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004717_3D-simplified.stp&p_Doc_Ref=MCADPD0004717_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004717\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-130-ka-limiter-disconnector-c42874d153%3Ase-0cac6e6b5f1b26b7ba62/download?source=1))
+- Source document: MCADPD0004717\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-130-ka-limiter-disconnector-c42874d153%3Ase-0d37b70b9b31f2e9acca/download?source=1))
+- Source-model envelope: 45.2 × 105 × 111.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-130-ka-limiter-disconnector-c42874d153%3Ase-0d37b70b9b31f2e9acca/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004717_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004717_2D-front.dxf&p_Doc_Ref=MCADPD0004717_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-130-ka-limiter-disconnector-c42874d153%3Ase-0cac6e6b5f1b26b7ba62/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-130-ka-limiter-disconnector-c42874d153/se-0cac6e6b5f1b26b7ba62)
 - Redistribution: unknown
 - Original SHA-256: a9f93eb5907110174555010388d9dd6881b115996edb408c0d3de6249a4f63ef
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004717_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004717_2D-front.dxf&p_Doc_Ref=MCADPD0004717_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-130-ka-limiter-disconnector-c42874d153%3Ase-0cac6e6b5f1b26b7ba62/download?source=1)
 - Delivery: original; DXF; 37495 bytes
 - Delivery SHA-256: a9f93eb5907110174555010388d9dd6881b115996edb408c0d3de6249a4f63ef
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004717_3D-simplified.stp&p_Doc_Ref=MCADPD0004717_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-130-ka-limiter-disconnector-c42874d153%3Ase-0d37b70b9b31f2e9acca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-130-ka-limiter-disconnector-c42874d153/se-0d37b70b9b31f2e9acca)
 - Redistribution: unknown
 - Original SHA-256: 9f10a2df4b49a32b0045c84ca35ec7ba8db65844e8216abb1f586a9701e20ce5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004717_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004717_3D-simplified.stp&p_Doc_Ref=MCADPD0004717_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-130-ka-limiter-disconnector-c42874d153%3Ase-0d37b70b9b31f2e9acca/download?source=1)
 - Delivery: source-bundle; ZIP; 161927 bytes
 - Delivery SHA-256: 51dc5ceb90b86c8ba63a4d2ac63bb6e6ce2c7c5671bbe2f325d77d76fdc80210
 

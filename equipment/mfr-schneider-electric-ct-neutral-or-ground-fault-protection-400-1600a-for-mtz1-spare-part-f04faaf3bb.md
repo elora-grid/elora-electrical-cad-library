@@ -36,8 +36,8 @@ Use the manufacturer configuration named CT neutral or ground fault protection, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT neutral or ground fault protection, 400/1600A for MTZ1 spare part ([source](https://www.se.com/us/en/download/document/LV833576SP_CAD/))
-- Source document: LV833576SP\_CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=LV833576SP_CAD&p_enDocType=CAD))
-- Source-model envelope: 98.2 × 107.8 × 208.3 mm ([source](https://download.se.com/files?p_Doc_Ref=LV833576SP_CAD&p_enDocType=CAD))
+- Source document: LV833576SP\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-neutral-or-ground-fault-protection-400-1600a-for-mtz1-spare-part-f04faaf3bb%3Ase-b71c1752964bc3b0c8d3/download?source=1))
+- Source-model envelope: 98.2 × 107.8 × 208.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-neutral-or-ground-fault-protection-400-1600a-for-mtz1-spare-part-f04faaf3bb%3Ase-b71c1752964bc3b0c8d3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LV833576SP_CAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=LV833576SP_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-neutral-or-ground-fault-protection-400-1600a-for-mtz1-spare-part-f04faaf3bb%3Ase-b71c1752964bc3b0c8d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-neutral-or-ground-fault-protection-400-1600a-for-mtz1-spare-part-f04faaf3bb/se-b71c1752964bc3b0c8d3)
 - Redistribution: unknown
 - Original SHA-256: 176147e8ce6a056f64f3d54bbfd6a11d8eb14a6f6b3844c2c985f11edfbe2b24
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LV833576SP_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LV833576SP_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-neutral-or-ground-fault-protection-400-1600a-for-mtz1-spare-part-f04faaf3bb%3Ase-b71c1752964bc3b0c8d3/download?source=1)
 - Delivery: source-bundle; ZIP; 94310 bytes
 - Delivery SHA-256: ac5a8fd2d21d9f73e274b0bf8e10bea7f04f765e2fc295452fcd160d62305f6a
 

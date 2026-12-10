@@ -34,7 +34,7 @@ Use the manufacturer configuration named 35mm DIN Rail 9080 MH.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 35mm DIN Rail 9080 MH ([source](https://www.se.com/us/en/download/document/E0804701-01/))
-- Source document: E0804701-01; revision 1.2 ([source](https://download.se.com/files?p_File_Name=E0804701-01.dxf&p_Doc_Ref=E0804701-01&p_enDocType=CAD))
+- Source document: E0804701-01; revision 1.2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-35mm-din-rail-9080-mh-438dad456c%3Ase-1a615bc20a95059ff9db/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=E0804701-01.dxf&p_Doc_Ref=E0804701-01&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-35mm-din-rail-9080-mh-438dad456c%3Ase-1a615bc20a95059ff9db/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-35mm-din-rail-9080-mh-438dad456c/se-1a615bc20a95059ff9db)
 - Redistribution: unknown
 - Original SHA-256: 870f3157b3e4000411f519d6ba5efa156c13080e65a960d34f3d2ec6c9b864f7
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/E0804701-01/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=E0804701-01.dxf&p_Doc_Ref=E0804701-01&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-35mm-din-rail-9080-mh-438dad456c%3Ase-1a615bc20a95059ff9db/download?source=1)
 - Delivery: source-bundle; ZIP; 49757 bytes
 - Delivery SHA-256: 0cd71be06bdbefd76d074332885ba114c99481ede80b9878cf251f2493e877fb
 

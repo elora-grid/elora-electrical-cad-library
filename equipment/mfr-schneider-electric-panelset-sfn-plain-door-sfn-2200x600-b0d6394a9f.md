@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN Plain door SFN 2200x600.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN Plain door SFN 2200x600 ([source](https://www.se.com/us/en/download/document/NSYSFND226_3D-CAD/))
-- Source document: NSYSFND226\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND226_2D-front.dxf&p_Doc_Ref=NSYSFND226_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFND226\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND226_3D-simplified.stp&p_Doc_Ref=NSYSFND226_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 572 × 2182 × 82.7 mm ([source](https://download.se.com/files?p_Doc_Ref=NSYSFND226_3D-CAD&p_enDocType=CAD&p_Archive_Name=NSYSFND226_3D-CAD.zip))
+- Source document: NSYSFND226\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x600-b0d6394a9f%3Ase-854bd65af4fa7a508bc4/download?source=1))
+- Source document: NSYSFND226\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x600-b0d6394a9f%3Ase-8c73a7715d1f23105eeb/download?source=1))
+- Source-model envelope: 572 × 2182 × 82.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x600-b0d6394a9f%3Ase-8c73a7715d1f23105eeb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFND226_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND226_2D-front.dxf&p_Doc_Ref=NSYSFND226_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x600-b0d6394a9f%3Ase-854bd65af4fa7a508bc4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x600-b0d6394a9f/se-854bd65af4fa7a508bc4)
 - Redistribution: unknown
 - Original SHA-256: 665be5824575e0e3cf947796a1977c6df80da8dec473ffcb42a9857c9a47956b
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND226_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND226_2D-front.dxf&p_Doc_Ref=NSYSFND226_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x600-b0d6394a9f%3Ase-854bd65af4fa7a508bc4/download?source=1)
 - Delivery: original; DXF; 28684 bytes
 - Delivery SHA-256: 665be5824575e0e3cf947796a1977c6df80da8dec473ffcb42a9857c9a47956b
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND226_3D-simplified.stp&p_Doc_Ref=NSYSFND226_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x600-b0d6394a9f%3Ase-8c73a7715d1f23105eeb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x600-b0d6394a9f/se-8c73a7715d1f23105eeb)
 - Redistribution: unknown
 - Original SHA-256: db2c9cf74d52e932ffe56e86b4523542ffb9c33abcb9af2b2870fe6423a4d72c
@@ -130,8 +130,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND226_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND226_3D-simplified.stp&p_Doc_Ref=NSYSFND226_3D-CAD&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=NSYSFND226_3D-CAD&p_enDocType=CAD&p_Archive_Name=NSYSFND226_3D-CAD.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x600-b0d6394a9f%3Ase-8c73a7715d1f23105eeb/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x600-b0d6394a9f%3Ase-8c73a7715d1f23105eeb/download?source=1)
 - Delivery: source-bundle; ZIP; 720221 bytes
 - Delivery SHA-256: 8604ce5160e04d00ad74f5092806c6383b6acf9be3a96961e3415291c6e04743
 

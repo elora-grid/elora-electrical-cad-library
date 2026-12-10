@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-1715N2S-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1715n2s-45d14b68d1%3Anhp-208606/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1715n2s-45d14b68d1/nhp-208606)
 - Redistribution: unknown
 - Original SHA-256: dc5a15362310fc73a0ba22dae668c4656888b29c912403cca4fe0ddd651376f6
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:40:07.328014+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-1715N2S-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1715n2s-45d14b68d1%3Anhp-208606/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-1715N2S-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1715n2s-45d14b68d1%3Anhp-208606/download?source=1)
 - Delivery: original; DXF; 126939 bytes
 - Delivery SHA-256: dc5a15362310fc73a0ba22dae668c4656888b29c912403cca4fe0ddd651376f6
 

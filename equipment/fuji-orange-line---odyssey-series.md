@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 4GC0A0, 4GC0F0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/4GC0A0%2C%204GC0F0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-e11d18050e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3d07d78add93e5ffe6969f6f152ee22aecbf9933a59d01c7b9beaaf27b94af59
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 4GC0G0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/4GC0G0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-f07f43638e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 263d9655cb06372d50e786d09fa33f13db90461f672843adb46afd8aba56047e
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 4GC0Q0, 4GC0R0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/4GC0Q0%2C%204GC0R0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-037c71f4b9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2935ddde5161a6697d3d60b172d38aeccc376ef539e81d52b6f945885a2c0e83
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 4GC0H0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/4GC0H0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-b7f2835af1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 070786d0d5c7e4803d42fa0215ac3daaf4058c3a31a4762e2fd4fd98ab3022a6
@@ -179,7 +179,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3NC0T0, 3NC1Q0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/3NC0T0%2C%203NC1Q0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-01c4540eb0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4108c8e0d5629bb1f2033341cc6de5b7f75e623498b92563afcac1face7cfb61
@@ -200,7 +200,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3NC2F0, 3NC2H0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/3NC2F0%2C%203NC2H0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-399d400706/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 25424ad080b4c215f95e0471aca3c5845b06aa4b8d1a1d9b692c3aa4c6d2f3ef
@@ -221,7 +221,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3NC2T0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/3NC2T0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-fa831d4d1f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a396dae7f5a90446bc8bc1e12b60423a90d4f1de41a4267d46845f2b261093be
@@ -242,7 +242,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3NC3F0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/3NC3F0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-80b4ca9bb0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e2f7dff86d13e689d61514d2512d382d8702d35959673f3bb9dd5cf4efbca58d
@@ -263,7 +263,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3NC3H0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/3NC3H0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-642bcecce5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: de025bc0cb959ddf5ab065af342f3c29044c25c96a48e976a7ddf94ec54c4db3
@@ -284,7 +284,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3NC4F0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/3NC4F0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-88b2b5ede7/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 57f731cfe543df6efd525f0e4e7efbe1b112701789ee5503a36ff63a293a64e0
@@ -305,7 +305,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3NC4Q0, 3NC4H0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/3NC4Q0%2C%203NC4H0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-1ed29d41c1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1db99090d5f85404d2943a1cef1169b9b15a1e1637c02dc9dc55d95e17306c66
@@ -326,7 +326,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3NC5F0, 3NC5H0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/3NC5F0%2C%203NC5H0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-bdc7ea34eb/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3fa0b83db7bd689722b70cb90107b461ef567ba3261b53054b68fb6207b6489b
@@ -347,7 +347,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3NC6F0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/3NC6F0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-00ea698fd3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: cbe7c54c70e93f3b8abe064e5d6b802e855d25507b637c14ca76e9b2e019547b
@@ -368,7 +368,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3NC6H0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/3NC6H0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-5b23d186d4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 835b725f018ca5041b50cedd8cc0241f5de66d43c387721f5fe524d8f160da00
@@ -389,7 +389,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 4NC0A0, 4NC0F0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/4NC0A0%2C%204NC0F0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-bf1d8c2404/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 697c82040bd8da07ae9e3af9527f437378bbcfd46329e816a05931abd4644e64
@@ -410,7 +410,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 4NC0G0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/4NC0G0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-2dc8f3592d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3f322ec658b28cad7be398b0e26cc91a8479991095f74995d5fa0a0d4d3d867e
@@ -431,7 +431,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 4NC0H0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/4NC0H0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-5cb1caa7e2/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 18f882d71af5e03878e1335d0de928accff9d67c5c8126bde7f1c9e9b908f239
@@ -452,7 +452,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 4NC0Q0, 4NC0R0 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/4NC0Q0%2C%204NC0R0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-orange-line---odyssey-series%3Afuji-orange-line---odyssey-series-27d77174c4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f357d69fcd52fb15f14b0fed9bd11a4eb7805283d8ade8473cc95e6b9fd53e93

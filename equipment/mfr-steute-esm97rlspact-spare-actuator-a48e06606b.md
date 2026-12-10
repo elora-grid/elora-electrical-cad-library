@@ -36,7 +36,7 @@ Use the manufacturer configuration named ESM97RLSPACT Spare Actuator.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ESM97RLSPACT Spare Actuator ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 20 × 33.5 × 20 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ESM97RLSPACT-Spare-Actuator-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 20 × 33.5 × 20 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-esm97rlspact-spare-actuator-a48e06606b%3Anhp-185985/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ESM97RLSPACT-Spare-Actuator-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-esm97rlspact-spare-actuator-a48e06606b%3Anhp-185985/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-esm97rlspact-spare-actuator-a48e06606b/nhp-185985)
 - Redistribution: unknown
 - Original SHA-256: 38b79c6d35c67c915336f6f83fe77a5782d8bcdc4254e16351352a70b5ed3697
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:04:55.406523+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ESM97RLSPACT-Spare-Actuator-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-esm97rlspact-spare-actuator-a48e06606b%3Anhp-185985/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ESM97RLSPACT-Spare-Actuator-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-esm97rlspact-spare-actuator-a48e06606b%3Anhp-185985/download?source=1)
 - Delivery: original; ZIP; 919382 bytes
 - Delivery SHA-256: 38b79c6d35c67c915336f6f83fe77a5782d8bcdc4254e16351352a70b5ed3697
 

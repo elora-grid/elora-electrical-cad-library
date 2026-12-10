@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SR22-12.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/softstarters.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sr22-12-22fb750ea92f%3Acad-sr22-12-dwg-d5178f1b07ee90/download?source=1)
 - Archive member: Drives-Motors-Motion/Compact Soft Starters/SR22-12.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

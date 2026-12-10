@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 9AKK105408A1475
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105408A1475&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot600u11-non-fusible-600a-frame-ul98-dwg-d671807bb0%3Abeb0c61bd248ca2eee88/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot600u11-non-fusible-600a-frame-ul98-dwg-d671807bb0/beb0c61bd248ca2eee88)
 - Redistribution: unknown
 - Original SHA-256: beb0c61bd248ca2eee88213cbf44649579454ae2a6db7d86e7b95289db5fcdb3
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:26:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105408A1475&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot600u11-non-fusible-600a-frame-ul98-dwg-d671807bb0%3Abeb0c61bd248ca2eee88/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105408A1475&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot600u11-non-fusible-600a-frame-ul98-dwg-d671807bb0%3Abeb0c61bd248ca2eee88/download?source=1)
 - Delivery: original; PDF; 63631 bytes
 - Delivery SHA-256: beb0c61bd248ca2eee88213cbf44649579454ae2a6db7d86e7b95289db5fcdb3
 

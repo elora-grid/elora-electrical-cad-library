@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900569D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT NEUT 1200A XT7 DU MN 750MCM AL - NL12I0ND7X7AL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900569D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900569D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900569D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 291.3 × 528.7 × 145.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900569D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900569D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-1200a-xt7-du-mn-750mcm-al-nl12i0nd7x7al-be1ab71778%3Aabb-cb1caf914325d822612a/download?source=1))
+- Source-model envelope: 291.3 × 528.7 × 145.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-1200a-xt7-du-mn-750mcm-al-nl12i0nd7x7al-be1ab71778%3Aabb-cb1caf914325d822612a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900569D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900569D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-1200a-xt7-du-mn-750mcm-al-nl12i0nd7x7al-be1ab71778%3Aabb-cb1caf914325d822612a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-neut-1200a-xt7-du-mn-750mcm-al-nl12i0nd7x7al-be1ab71778/abb-cb1caf914325d822612a)
 - Redistribution: unknown
 - Original SHA-256: afd57d4f28d6524d1c2c4667a146bf185e8382994c10ee22af307fc051eff68c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900569D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900569D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-1200a-xt7-du-mn-750mcm-al-nl12i0nd7x7al-be1ab71778%3Aabb-cb1caf914325d822612a/download?source=1)
 - Delivery: original; ZIP; 1286343 bytes
 - Delivery SHA-256: afd57d4f28d6524d1c2c4667a146bf185e8382994c10ee22af307fc051eff68c
 

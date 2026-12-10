@@ -38,8 +38,8 @@ E6.2 3D Drawing Emax 2
 
 - Manufacturer configuration: E6.2 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E6.2/E6.3 III W TERMINALS HR UPPER 5000A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0243; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 710 × 57 × 70 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0243; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-e6-3-iii-w-terminals-hr-upper-5000a-81c2d67dff%3Aabb-5c5e24b9d67aef9ab785/download?source=1))
+- Source-model envelope: 710 × 57 × 70 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-e6-3-iii-w-terminals-hr-upper-5000a-81c2d67dff%3Aabb-5c5e24b9d67aef9ab785/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-e6-3-iii-w-terminals-hr-upper-5000a-81c2d67dff%3Aabb-5c5e24b9d67aef9ab785/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e6-2-e6-3-iii-w-terminals-hr-upper-5000a-81c2d67dff/abb-5c5e24b9d67aef9ab785)
 - Redistribution: unknown
 - Original SHA-256: 5f96afdc9e5e7d03b64957ec297a8524b27456cd435e6b900d03aa5256ed876f
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-e6-3-iii-w-terminals-hr-upper-5000a-81c2d67dff%3Aabb-5c5e24b9d67aef9ab785/download?source=1)
 - Delivery: original; STEP; 1117159 bytes
 - Delivery SHA-256: 5f96afdc9e5e7d03b64957ec297a8524b27456cd435e6b900d03aa5256ed876f
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0243.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-e6-3-iii-w-terminals-hr-upper-5000a-81c2d67dff%3Aabb-5c5e24b9d67aef9ab785/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 5f96afdc9e5e7d03b64957ec297a8524b27456cd435e6b900d03aa5256ed876f
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-e6-3-iii-w-terminals-hr-upper-5000a-81c2d67dff%3Aabb-5c5e24b9d67aef9ab785/download?source=1)
 - Delivery: converted; DXF; 292032 bytes
 - Delivery SHA-256: 757832bfdfd971e470a6cd5616bccaaeb60cbc74c865840b4a0843c27cfbb43a
 

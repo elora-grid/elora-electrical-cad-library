@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-549.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-549-3b2ed676630e%3Acad-px-549-dwg-da0e56db583715/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-549.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -41,16 +41,16 @@ The supplied configuration is “05LYE532\_14.65”. Keep those frame, mounting 
 - Source configurations grouped on this page: 05LYE532\_14.65; 05LYE532: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 05LYE532\_14.65; 05LYE532 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Model envelope: 05LYE532\_14.65.step: 372.2 × 190.1 × 263.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
-- Motor drawing designation (05LYE532): STD HORZ 143-5TC TENV VECTOR W/STD "BA" (THRU-SHAFT ENCODER) ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 05LYE532\_14.65; 05LYE532 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 05LYE532 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 05LYE532\_14.65; 05LYE532 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 05LYE532\_14.65; 05LYE532 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
+- Model envelope: 05LYE532\_14.65.step: 372.2 × 190.1 × 263.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A9fce32c360ed24b1bcbc/download?source=1))
+- Motor drawing designation (05LYE532): STD HORZ 143-5TC TENV VECTOR W/STD "BA" (THRU-SHAFT ENCODER) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A443eeee5ee0369b79ea3/download?source=1))
+- Manufacturer reference: 05LYE532\_14.65; 05LYE532 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A9fce32c360ed24b1bcbc/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A9fce32c360ed24b1bcbc/download?source=1))
+- Manufacturer reference: 05LYE532 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A443eeee5ee0369b79ea3/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A443eeee5ee0369b79ea3/download?source=1))
+- Manufacturer reference: 05LYE532\_14.65; 05LYE532 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3Ae4cbe2e868034b70eb42/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3Ae4cbe2e868034b70eb42/download?source=1))
+- Manufacturer reference: 05LYE532\_14.65; 05LYE532 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3Aa25c26e99ce9c4d2f602/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3Aa25c26e99ce9c4d2f602/download?source=1))
 
 ## What the equipment does
 
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 05LYE532
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A443eeee5ee0369b79ea3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff/443eeee5ee0369b79ea3)
 - Redistribution: unknown
 - Original SHA-256: 443eeee5ee0369b79ea3d6e857df6bbd46e7c7c0e824eaea422b960af34bf042
@@ -160,9 +160,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:37:02Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A443eeee5ee0369b79ea3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A443eeee5ee0369b79ea3/download?source=1)
 - Delivery: original; PDF; 167923 bytes
 - Delivery SHA-256: 443eeee5ee0369b79ea3d6e857df6bbd46e7c7c0e824eaea422b960af34bf042
 
@@ -170,7 +170,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 05LYE532\_14.65
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A9fce32c360ed24b1bcbc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff/9fce32c360ed24b1bcbc)
 - Redistribution: unknown
 - Original SHA-256: 9fce32c360ed24b1bcbc6768f13a3dad6ae7f69733c0e2a44f17763071b2a5b6
@@ -179,9 +179,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:22:56Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A9fce32c360ed24b1bcbc/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3A9fce32c360ed24b1bcbc/download?source=1)
 - Delivery: original; STEP; 3608150 bytes
 - Delivery SHA-256: 9fce32c360ed24b1bcbc6768f13a3dad6ae7f69733c0e2a44f17763071b2a5b6
 
@@ -189,7 +189,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 05LYE532\_14.65
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3Ae4cbe2e868034b70eb42/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff/e4cbe2e868034b70eb42)
 - Redistribution: unknown
 - Original SHA-256: e4cbe2e868034b70eb42dfb1807aa120c5a87777e0e55452fb227dd235c9534d
@@ -198,9 +198,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3Ae4cbe2e868034b70eb42/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3Ae4cbe2e868034b70eb42/download?source=1)
 - Delivery: original; SAT; 4796643 bytes
 - Delivery SHA-256: e4cbe2e868034b70eb42dfb1807aa120c5a87777e0e55452fb227dd235c9534d
 
@@ -208,7 +208,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 05LYE532\_14.65
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3Aa25c26e99ce9c4d2f602/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff/a25c26e99ce9c4d2f602)
 - Redistribution: unknown
 - Original SHA-256: a25c26e99ce9c4d2f602e38653cffe5312da2d26505508dbb6a823b629e2e0ea
@@ -217,9 +217,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:22:55Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3Aa25c26e99ce9c4d2f602/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3Aa25c26e99ce9c4d2f602/download?source=1)
 - Delivery: original; SLDPRT; 1202297 bytes
 - Delivery SHA-256: a25c26e99ce9c4d2f602e38653cffe5312da2d26505508dbb6a823b629e2e0ea
 
@@ -227,7 +227,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 05LYE532\_14.65, revision C. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE532_14.65&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye532-14-65-dwg-2d-autocad-dwg-2000-4e54fc6eff%3Aofficial-dxf-b0896135b21165257bef/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

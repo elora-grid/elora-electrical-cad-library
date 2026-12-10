@@ -38,9 +38,9 @@ Use the manufacturer configuration named Mounting plate + cover - 3P - 12x5 to 3
 
 - Manufacturer drawing identity: Mounting plate + cover - 3P - 12x5 to 30x10 busbars - 440 A max - 35 to 120 mm² ([source](https://www.se.com/us/en/download/document/MCADPE0011827_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPE0011827_3D-CAD/))
-- Source document: MCADPE0011827\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011827_2D-front.dxf&p_Doc_Ref=MCADPE0011827_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0011827\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011827_3D-simplified.stp&p_Doc_Ref=MCADPE0011827_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 81 × 113.8 × 200 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0011827_3D-simplified.stp&p_Doc_Ref=MCADPE0011827_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0011827\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-cover-3p-12x5-to-30x10-busbars-440-a-max-35-to-120-mm-e2b468b31c%3Ase-3ed22bd682c7684edb8d/download?source=1))
+- Source document: MCADPE0011827\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-cover-3p-12x5-to-30x10-busbars-440-a-max-35-to-120-mm-e2b468b31c%3Ase-24da7e929fe2762e1142/download?source=1))
+- Source-model envelope: 81 × 113.8 × 200 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-cover-3p-12x5-to-30x10-busbars-440-a-max-35-to-120-mm-e2b468b31c%3Ase-24da7e929fe2762e1142/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0011827_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011827_2D-front.dxf&p_Doc_Ref=MCADPE0011827_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-cover-3p-12x5-to-30x10-busbars-440-a-max-35-to-120-mm-e2b468b31c%3Ase-3ed22bd682c7684edb8d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-cover-3p-12x5-to-30x10-busbars-440-a-max-35-to-120-mm-e2b468b31c/se-3ed22bd682c7684edb8d)
 - Redistribution: unknown
 - Original SHA-256: 99932f6b78a6a3f28837ba6e3e7c2dbcd4e743ccf010101a7baf4b20973db2e0
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011827_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011827_2D-front.dxf&p_Doc_Ref=MCADPE0011827_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-cover-3p-12x5-to-30x10-busbars-440-a-max-35-to-120-mm-e2b468b31c%3Ase-3ed22bd682c7684edb8d/download?source=1)
 - Delivery: original; DXF; 31949 bytes
 - Delivery SHA-256: 99932f6b78a6a3f28837ba6e3e7c2dbcd4e743ccf010101a7baf4b20973db2e0
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011827_3D-simplified.stp&p_Doc_Ref=MCADPE0011827_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-cover-3p-12x5-to-30x10-busbars-440-a-max-35-to-120-mm-e2b468b31c%3Ase-24da7e929fe2762e1142/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-cover-3p-12x5-to-30x10-busbars-440-a-max-35-to-120-mm-e2b468b31c/se-24da7e929fe2762e1142)
 - Redistribution: unknown
 - Original SHA-256: 76c846a42001a8cb7a9ae42d4dace307ae107adf89113467fd06c3c7ceec0b80
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011827_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011827_3D-simplified.stp&p_Doc_Ref=MCADPE0011827_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-cover-3p-12x5-to-30x10-busbars-440-a-max-35-to-120-mm-e2b468b31c%3Ase-24da7e929fe2762e1142/download?source=1)
 - Delivery: source-bundle; ZIP; 151638 bytes
 - Delivery SHA-256: 7e62f7c4978490df370fcddc6caf3640f97643df2f4a303c572d751b5745e9b2
 

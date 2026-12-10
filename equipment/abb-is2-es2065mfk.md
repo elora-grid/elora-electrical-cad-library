@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4155&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-is2-es2065mfk%3Anative-fdc987a23a42fbcb779d6131-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-is2-es2065mfk/native-fdc987a23a42fbcb779d6131-dwg)
 - Redistribution: unknown
 - Original SHA-256: fdc987a23a42fbcb779d6131f527d96c719ef3ff0584c3e46b0b9953ad82d538
@@ -128,9 +128,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4155&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-is2-es2065mfk%3Anative-fdc987a23a42fbcb779d6131-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4155&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-is2-es2065mfk%3Anative-fdc987a23a42fbcb779d6131-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 800916 bytes
 - Delivery SHA-256: 1e871774ffbd8aab9e6120927b3c99528e337958041dbd0bc2194ced60a7a836
 

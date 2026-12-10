@@ -36,9 +36,9 @@ Use the manufacturer configuration named Acti9 Pro iDPN Vigi+ 1PN C 6A 30mA RCBO
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Acti9 Pro iDPN Vigi+ 1PN C 6A 30mA RCBO ([source](https://www.se.com/us/en/download/document/SB115458_3D-CAD/))
-- Source document: SB115458\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115458_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115458_3D-CAD&p_enDocType=CAD))
-- Source document: SB115458\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115458_3D-simplified.stp&p_Doc_Ref=SB115458_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.5 × 97.3 × 71.7 mm ([source](https://download.se.com/files?p_File_Name=SB115458_3D-simplified.stp&p_Doc_Ref=SB115458_3D-CAD&p_enDocType=CAD))
+- Source document: SB115458\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpn-vigi-1pn-c-6a-30ma-rcbo-767bc8ca18%3Ase-f51cb579ba1b46d8ef50/download?source=1))
+- Source document: SB115458\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpn-vigi-1pn-c-6a-30ma-rcbo-767bc8ca18%3Ase-5c5902e04b850c9ff3f5/download?source=1))
+- Source-model envelope: 17.5 × 97.3 × 71.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpn-vigi-1pn-c-6a-30ma-rcbo-767bc8ca18%3Ase-5c5902e04b850c9ff3f5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115458_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115458_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115458_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpn-vigi-1pn-c-6a-30ma-rcbo-767bc8ca18%3Ase-f51cb579ba1b46d8ef50/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-idpn-vigi-1pn-c-6a-30ma-rcbo-767bc8ca18/se-f51cb579ba1b46d8ef50)
 - Redistribution: unknown
 - Original SHA-256: bb9d2ed255a4311e15fd15448a29476279b6801652488de691d5a859b2b71ba1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115458_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115458_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115458_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpn-vigi-1pn-c-6a-30ma-rcbo-767bc8ca18%3Ase-f51cb579ba1b46d8ef50/download?source=1)
 - Delivery: original; DXF; 33873 bytes
 - Delivery SHA-256: bb9d2ed255a4311e15fd15448a29476279b6801652488de691d5a859b2b71ba1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115458_3D-simplified.stp&p_Doc_Ref=SB115458_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpn-vigi-1pn-c-6a-30ma-rcbo-767bc8ca18%3Ase-5c5902e04b850c9ff3f5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-idpn-vigi-1pn-c-6a-30ma-rcbo-767bc8ca18/se-5c5902e04b850c9ff3f5)
 - Redistribution: unknown
 - Original SHA-256: d8cf425d7dbc676fb43559a774128e47fe62e45a15de6a4a4d53cae562158b72
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115458_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115458_3D-simplified.stp&p_Doc_Ref=SB115458_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpn-vigi-1pn-c-6a-30ma-rcbo-767bc8ca18%3Ase-5c5902e04b850c9ff3f5/download?source=1)
 - Delivery: source-bundle; ZIP; 179162 bytes
 - Delivery SHA-256: e51148e1d691114d42281caae3a168ee8f22b54618bb4fce01756afa60394156
 

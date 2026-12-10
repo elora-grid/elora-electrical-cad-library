@@ -36,9 +36,9 @@ Use the manufacturer configuration named Mains Terminal Extension Plates for Sin
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mains Terminal Extension Plates for Single Drives with UL certification ([source](https://www.se.com/us/en/download/document/MCADID0005960_3D-CAD/))
-- Source document: MCADID0005960\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005960_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005960_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005960\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005960_3D-simplified.stp&p_Doc_Ref=MCADID0005960_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 287.7 × 510 × 37 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005960_3D-simplified.stp&p_Doc_Ref=MCADID0005960_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005960\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-terminal-extension-plates-for-single-drives-with-ul-certification-fb70ddf34c%3Ase-cbf856caa9bc1e2b2da8/download?source=1))
+- Source document: MCADID0005960\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-terminal-extension-plates-for-single-drives-with-ul-certification-fb70ddf34c%3Ase-4655e8cff35a1acbbd29/download?source=1))
+- Source-model envelope: 287.7 × 510 × 37 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-terminal-extension-plates-for-single-drives-with-ul-certification-fb70ddf34c%3Ase-4655e8cff35a1acbbd29/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005960_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005960_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005960_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-terminal-extension-plates-for-single-drives-with-ul-certification-fb70ddf34c%3Ase-cbf856caa9bc1e2b2da8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mains-terminal-extension-plates-for-single-drives-with-ul-certification-fb70ddf34c/se-cbf856caa9bc1e2b2da8)
 - Redistribution: unknown
 - Original SHA-256: e23050ce9bad2853eaafaecedb8d79a0a177a2cbbab0f1d77a1bced5aaf2174e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005960_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005960_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005960_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-terminal-extension-plates-for-single-drives-with-ul-certification-fb70ddf34c%3Ase-cbf856caa9bc1e2b2da8/download?source=1)
 - Delivery: original; DXF; 25916 bytes
 - Delivery SHA-256: e23050ce9bad2853eaafaecedb8d79a0a177a2cbbab0f1d77a1bced5aaf2174e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005960_3D-simplified.stp&p_Doc_Ref=MCADID0005960_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-terminal-extension-plates-for-single-drives-with-ul-certification-fb70ddf34c%3Ase-4655e8cff35a1acbbd29/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mains-terminal-extension-plates-for-single-drives-with-ul-certification-fb70ddf34c/se-4655e8cff35a1acbbd29)
 - Redistribution: unknown
 - Original SHA-256: 8e7f945cc32fe3476555319f73f4e9425d69b833edb4d3c0bd9e53bf03a57bed
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005960_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005960_3D-simplified.stp&p_Doc_Ref=MCADID0005960_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-terminal-extension-plates-for-single-drives-with-ul-certification-fb70ddf34c%3Ase-4655e8cff35a1acbbd29/download?source=1)
 - Delivery: source-bundle; ZIP; 37713 bytes
 - Delivery SHA-256: 0f84ad7186936d684b74d8424e80f64db4c6ffa9be905ae3426c585963050c49
 

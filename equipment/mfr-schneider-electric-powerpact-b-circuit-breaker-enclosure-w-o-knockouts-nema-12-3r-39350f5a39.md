@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerPact B Circuit Breaker Enclosure w
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerPact B Circuit Breaker Enclosure w/o Knockouts Nema 12/3R ([source](https://www.se.com/us/en/download/document/MCADPP0003215_3D-CAD/))
-- Source document: MCADPP0003215\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003215_2D-front.dxf&p_Doc_Ref=MCADPP0003215_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003215\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003215_3D-simplified.stp&p_Doc_Ref=MCADPP0003215_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 234.8 × 190.9 × 552.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003215_3D-simplified.stp&p_Doc_Ref=MCADPP0003215_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003215\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-w-o-knockouts-nema-12-3r-39350f5a39%3Ase-f6b08534dc8780e5817a/download?source=1))
+- Source document: MCADPP0003215\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-w-o-knockouts-nema-12-3r-39350f5a39%3Ase-8cc9c51bf67ff2d744de/download?source=1))
+- Source-model envelope: 234.8 × 190.9 × 552.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-w-o-knockouts-nema-12-3r-39350f5a39%3Ase-8cc9c51bf67ff2d744de/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003215_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003215_2D-front.dxf&p_Doc_Ref=MCADPP0003215_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-w-o-knockouts-nema-12-3r-39350f5a39%3Ase-f6b08534dc8780e5817a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-w-o-knockouts-nema-12-3r-39350f5a39/se-f6b08534dc8780e5817a)
 - Redistribution: unknown
 - Original SHA-256: 43ebaf2c4f1d9726e529094ea4b5d8ab3e5dcf73000d210cf9f946b298ec0497
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003215_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003215_2D-front.dxf&p_Doc_Ref=MCADPP0003215_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-w-o-knockouts-nema-12-3r-39350f5a39%3Ase-f6b08534dc8780e5817a/download?source=1)
 - Delivery: source-bundle; ZIP; 31226 bytes
 - Delivery SHA-256: ca846cfe39b4e0ca5a29c1cc0c027d01b3ad00ec9905510d9bb645d8e99f5191
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003215_3D-simplified.stp&p_Doc_Ref=MCADPP0003215_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-w-o-knockouts-nema-12-3r-39350f5a39%3Ase-8cc9c51bf67ff2d744de/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-w-o-knockouts-nema-12-3r-39350f5a39/se-8cc9c51bf67ff2d744de)
 - Redistribution: unknown
 - Original SHA-256: fe2552f05aa1201aa4f3b1309a0a50f56a48dc48a76877fa8f1c517e900290e1
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003215_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003215_3D-simplified.stp&p_Doc_Ref=MCADPP0003215_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-w-o-knockouts-nema-12-3r-39350f5a39%3Ase-8cc9c51bf67ff2d744de/download?source=1)
 - Delivery: source-bundle; ZIP; 967530 bytes
 - Delivery SHA-256: 7fdd060bf4bb8f2d99285c44a550da7d5310ccdb6aed922ca55dd2f06293de55
 

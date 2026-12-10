@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003448_2D-front.dxf&p_Doc_Ref=MCADPP0003448_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earth-leakage-module-h-frame-781e45ad03%3Anative-7754ba4517e567235afb4909-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-earth-leakage-module-h-frame-781e45ad03/native-7754ba4517e567235afb4909-dxf)
 - Redistribution: unknown
 - Original SHA-256: 7754ba4517e567235afb4909a90cdbe03c05d154a48b07789d2c540cc4e6d332
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPP0003448_2D-front.dxf&p_Doc_Ref=MCADPP0003448_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earth-leakage-module-h-frame-781e45ad03%3Anative-7754ba4517e567235afb4909-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003448_2D-front.dxf&p_Doc_Ref=MCADPP0003448_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earth-leakage-module-h-frame-781e45ad03%3Anative-7754ba4517e567235afb4909-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 18401 bytes
 - Delivery SHA-256: 4b1939bd0d4530b055226cedbe86bdc3d6fd738420d86e7f7c988751c9475947
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003448_3D-simplified.stp&p_Doc_Ref=MCADPP0003448_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earth-leakage-module-h-frame-781e45ad03%3Anative-18526061a666d8a9f2585634-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-earth-leakage-module-h-frame-781e45ad03/native-18526061a666d8a9f2585634-step)
 - Redistribution: unknown
 - Original SHA-256: 18526061a666d8a9f25856347d9df22e1f5c27fa56f879716a4459b4cae38eb9
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPP0003448_3D-simplified.stp&p_Doc_Ref=MCADPP0003448_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earth-leakage-module-h-frame-781e45ad03%3Anative-18526061a666d8a9f2585634-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003448_3D-simplified.stp&p_Doc_Ref=MCADPP0003448_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earth-leakage-module-h-frame-781e45ad03%3Anative-18526061a666d8a9f2585634-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1656987 bytes
 - Delivery SHA-256: baf8204210d78eee6fda082a00604c18ffdd2e2c56a02eaaa358a469c10bafa4
 

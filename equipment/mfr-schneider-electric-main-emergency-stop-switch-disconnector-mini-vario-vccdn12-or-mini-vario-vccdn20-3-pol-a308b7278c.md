@@ -37,9 +37,9 @@ Use the manufacturer configuration named Main & Emergency stop switch-disconnect
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Main & Emergency stop switch-disconnector Mini-VARIO VCCDN12 or Mini-VARIO VCCDN20, 3 poles, 12A to 20A, 60x60 ([source](https://www.se.com/us/en/download/document/MCADPD0005318_3D-CAD/))
-- Source document: MCADPD0005318\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005318_2D-front.dxf&p_Doc_Ref=MCADPD0005318_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005318\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005318_3D-simplified.stp&p_Doc_Ref=MCADPD0005318_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 60 × 348.2 × 61.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005318_3D-simplified.stp&p_Doc_Ref=MCADPD0005318_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005318\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-mini-vario-vccdn12-or-mini-vario-vccdn20-3-pol-a308b7278c%3Ase-91211a4f51494b2f0038/download?source=1))
+- Source document: MCADPD0005318\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-mini-vario-vccdn12-or-mini-vario-vccdn20-3-pol-a308b7278c%3Ase-0319a557ccfae9e8c9d3/download?source=1))
+- Source-model envelope: 60 × 348.2 × 61.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-mini-vario-vccdn12-or-mini-vario-vccdn20-3-pol-a308b7278c%3Ase-0319a557ccfae9e8c9d3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005318_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005318_2D-front.dxf&p_Doc_Ref=MCADPD0005318_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-mini-vario-vccdn12-or-mini-vario-vccdn20-3-pol-a308b7278c%3Ase-91211a4f51494b2f0038/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-emergency-stop-switch-disconnector-mini-vario-vccdn12-or-mini-vario-vccdn20-3-pol-a308b7278c/se-91211a4f51494b2f0038)
 - Redistribution: unknown
 - Original SHA-256: a350f1d89e14683f0401c5e1cfc5158de982e5aacd756bd87c027ff879f95e59
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005318_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005318_2D-front.dxf&p_Doc_Ref=MCADPD0005318_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-mini-vario-vccdn12-or-mini-vario-vccdn20-3-pol-a308b7278c%3Ase-91211a4f51494b2f0038/download?source=1)
 - Delivery: original; DXF; 36951 bytes
 - Delivery SHA-256: a350f1d89e14683f0401c5e1cfc5158de982e5aacd756bd87c027ff879f95e59
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005318_3D-simplified.stp&p_Doc_Ref=MCADPD0005318_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-mini-vario-vccdn12-or-mini-vario-vccdn20-3-pol-a308b7278c%3Ase-0319a557ccfae9e8c9d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-emergency-stop-switch-disconnector-mini-vario-vccdn12-or-mini-vario-vccdn20-3-pol-a308b7278c/se-0319a557ccfae9e8c9d3)
 - Redistribution: unknown
 - Original SHA-256: 041be90b3c95f1aa4309e0fd9a33536ab563fdf885c901b47eb4ab90d405e9db
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005318_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005318_3D-simplified.stp&p_Doc_Ref=MCADPD0005318_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-mini-vario-vccdn12-or-mini-vario-vccdn20-3-pol-a308b7278c%3Ase-0319a557ccfae9e8c9d3/download?source=1)
 - Delivery: source-bundle; ZIP; 113817 bytes
 - Delivery SHA-256: e27c51648bf016e283abd6920bc6570dd15061f4c01e86ecc01199514d03e962
 

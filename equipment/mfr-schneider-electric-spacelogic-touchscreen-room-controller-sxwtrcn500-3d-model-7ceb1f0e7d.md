@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=TRC_CAD3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-touchscreen-room-controller-sxwtrcn500-3d-model-7ceb1f0e7d%3Anative-4a5c9f3522142bd3f0ac64e7-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-touchscreen-room-controller-sxwtrcn500-3d-model-7ceb1f0e7d/native-4a5c9f3522142bd3f0ac64e7-step)
 - Redistribution: unknown
 - Original SHA-256: 4a5c9f3522142bd3f0ac64e7ba91488b33b1ac18f64596509c2aa9589fdbb5cd
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=TRC_CAD3D&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-touchscreen-room-controller-sxwtrcn500-3d-model-7ceb1f0e7d%3Anative-4a5c9f3522142bd3f0ac64e7-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=TRC_CAD3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-touchscreen-room-controller-sxwtrcn500-3d-model-7ceb1f0e7d%3Anative-4a5c9f3522142bd3f0ac64e7-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1791353 bytes
 - Delivery SHA-256: 95c301bfb6662b5e6ccdac8daf37716f425a6f007a862b95c542163f9d4b9a91
 

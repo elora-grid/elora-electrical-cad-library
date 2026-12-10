@@ -36,8 +36,8 @@ Use the manufacturer configuration named InLine123 a meter housing.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: InLine123 a meter housing ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2379&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK105152A2379 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2379&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 96 × 96 × 68 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2379&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK105152A2379 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-a-meter-housing-31b0ba2d9b%3Aabb-453debf52b6838ef4543/download?source=1))
+- Source-model envelope: 96 × 96 × 68 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-a-meter-housing-31b0ba2d9b%3Aabb-453debf52b6838ef4543/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2379&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2379&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-a-meter-housing-31b0ba2d9b%3Aabb-453debf52b6838ef4543/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline123-a-meter-housing-31b0ba2d9b/abb-453debf52b6838ef4543)
 - Redistribution: unknown
 - Original SHA-256: b06fe88ad2ec9dc45f3b4ebb6573158bb711337e1cdeba5eea68eacf084dd906
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2379&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2379&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-a-meter-housing-31b0ba2d9b%3Aabb-453debf52b6838ef4543/download?source=1)
 - Delivery: source-bundle; ZIP; 17516 bytes
 - Delivery SHA-256: ab29cec1279ee223b232a2fc7e7ae8626219e39e16f34b0edd5fd18863d6eab1
 

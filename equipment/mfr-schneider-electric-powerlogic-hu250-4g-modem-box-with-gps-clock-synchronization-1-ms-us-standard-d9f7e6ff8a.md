@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic HU250: 4G modem box with GPS
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic HU250: 4G modem box with GPS clock synchronization (1 ms) - US standard ([source](https://www.se.com/us/en/download/document/EMS59154_3D-CAD/))
-- Source document: EMS59154\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59154_2D-front.dxf&p_Doc_Ref=EMS59154_3D-CAD&p_enDocType=CAD))
-- Source document: EMS59154\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59154_3D-simplified.stp&p_Doc_Ref=EMS59154_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 22.1 × 110.3 × 122.7 mm ([source](https://download.se.com/files?p_File_Name=EMS59154_3D-simplified.stp&p_Doc_Ref=EMS59154_3D-CAD&p_enDocType=CAD))
+- Source document: EMS59154\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-4g-modem-box-with-gps-clock-synchronization-1-ms-us-standard-d9f7e6ff8a%3Ase-52d3b74cc6a25081e765/download?source=1))
+- Source document: EMS59154\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-4g-modem-box-with-gps-clock-synchronization-1-ms-us-standard-d9f7e6ff8a%3Ase-8bb43b8175ef117fc07f/download?source=1))
+- Source-model envelope: 22.1 × 110.3 × 122.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-4g-modem-box-with-gps-clock-synchronization-1-ms-us-standard-d9f7e6ff8a%3Ase-8bb43b8175ef117fc07f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EMS59154_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59154_2D-front.dxf&p_Doc_Ref=EMS59154_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-4g-modem-box-with-gps-clock-synchronization-1-ms-us-standard-d9f7e6ff8a%3Ase-52d3b74cc6a25081e765/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-hu250-4g-modem-box-with-gps-clock-synchronization-1-ms-us-standard-d9f7e6ff8a/se-52d3b74cc6a25081e765)
 - Redistribution: unknown
 - Original SHA-256: e32acf1195caa191e76c90a0fb731c512ba97cff1aec14a9276fead7ed0431c9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59154_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59154_2D-front.dxf&p_Doc_Ref=EMS59154_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-4g-modem-box-with-gps-clock-synchronization-1-ms-us-standard-d9f7e6ff8a%3Ase-52d3b74cc6a25081e765/download?source=1)
 - Delivery: original; DXF; 19653 bytes
 - Delivery SHA-256: e32acf1195caa191e76c90a0fb731c512ba97cff1aec14a9276fead7ed0431c9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59154_3D-simplified.stp&p_Doc_Ref=EMS59154_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-4g-modem-box-with-gps-clock-synchronization-1-ms-us-standard-d9f7e6ff8a%3Ase-8bb43b8175ef117fc07f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-hu250-4g-modem-box-with-gps-clock-synchronization-1-ms-us-standard-d9f7e6ff8a/se-8bb43b8175ef117fc07f)
 - Redistribution: unknown
 - Original SHA-256: c15edc8246f273d205582c12c7fd499edcb71bf7235f6ef09abc9d25e7ac9667
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59154_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59154_3D-simplified.stp&p_Doc_Ref=EMS59154_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-4g-modem-box-with-gps-clock-synchronization-1-ms-us-standard-d9f7e6ff8a%3Ase-8bb43b8175ef117fc07f/download?source=1)
 - Delivery: source-bundle; ZIP; 73348 bytes
 - Delivery SHA-256: e11d9eece1cbb135f90e4a6f35d682deba824806b0421b425371fa3086c7b5ba
 

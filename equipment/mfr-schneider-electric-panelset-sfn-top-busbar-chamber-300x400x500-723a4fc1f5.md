@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN Top busbar chamber 300x400
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN Top busbar chamber 300x400x500 ([source](https://www.se.com/us/en/download/document/NSYTBCN345_3D-CAD/))
-- Source document: NSYTBCN345\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYTBCN345_2D-front.dxf&p_Doc_Ref=NSYTBCN345_3D-CAD&p_enDocType=CAD))
-- Source document: NSYTBCN345\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYTBCN345_3D-simplified.stp&p_Doc_Ref=NSYTBCN345_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 400 × 350.5 × 500 mm ([source](https://download.se.com/files?p_File_Name=NSYTBCN345_3D-simplified.stp&p_Doc_Ref=NSYTBCN345_3D-CAD&p_enDocType=CAD))
+- Source document: NSYTBCN345\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-top-busbar-chamber-300x400x500-723a4fc1f5%3Ase-da3201cb2523b9a26036/download?source=1))
+- Source document: NSYTBCN345\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-top-busbar-chamber-300x400x500-723a4fc1f5%3Ase-812ea87c7f67eadc14f6/download?source=1))
+- Source-model envelope: 400 × 350.5 × 500 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-top-busbar-chamber-300x400x500-723a4fc1f5%3Ase-812ea87c7f67eadc14f6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYTBCN345_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYTBCN345_2D-front.dxf&p_Doc_Ref=NSYTBCN345_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-top-busbar-chamber-300x400x500-723a4fc1f5%3Ase-da3201cb2523b9a26036/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-top-busbar-chamber-300x400x500-723a4fc1f5/se-da3201cb2523b9a26036)
 - Redistribution: unknown
 - Original SHA-256: 0610174fbb46fdd195c48de71cf93e1a2b36b89df4757b3fe900b8f656305fc1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYTBCN345_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYTBCN345_2D-front.dxf&p_Doc_Ref=NSYTBCN345_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-top-busbar-chamber-300x400x500-723a4fc1f5%3Ase-da3201cb2523b9a26036/download?source=1)
 - Delivery: original; DXF; 22415 bytes
 - Delivery SHA-256: 0610174fbb46fdd195c48de71cf93e1a2b36b89df4757b3fe900b8f656305fc1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYTBCN345_3D-simplified.stp&p_Doc_Ref=NSYTBCN345_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-top-busbar-chamber-300x400x500-723a4fc1f5%3Ase-812ea87c7f67eadc14f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-top-busbar-chamber-300x400x500-723a4fc1f5/se-812ea87c7f67eadc14f6)
 - Redistribution: unknown
 - Original SHA-256: 5f5bdf47c6e75d7566a94dd85db82f07207d87b7e2e9eb5df962a1f6df326006
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYTBCN345_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYTBCN345_3D-simplified.stp&p_Doc_Ref=NSYTBCN345_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-top-busbar-chamber-300x400x500-723a4fc1f5%3Ase-812ea87c7f67eadc14f6/download?source=1)
 - Delivery: source-bundle; ZIP; 329889 bytes
 - Delivery SHA-256: 42d70d6f7dd00ec1c60723193464a25e299004a387dc10f673374f21e352f6f9
 

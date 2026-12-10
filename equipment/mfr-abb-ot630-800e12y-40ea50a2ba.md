@@ -40,9 +40,9 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC304161F0001, OT630E12CY OT630E12YP, OT800E12Y, OT800E12YP, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304161F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT630-800E12Y ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304161F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC304161F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304161F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OT630-800E12Y\_PALIKKA.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 250 × 432 × 315 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC304161F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot630-800e12y-40ea50a2ba%3Aabb-1fdceb730d1e0db971e5/download?source=1))
+- Source document: OT630-800E12Y\_PALIKKA.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot630-800e12y-40ea50a2ba%3Aabb-26dd786390370e288acf/download?source=1))
+- Source-model envelope: 250 × 432 × 315 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot630-800e12y-40ea50a2ba%3Aabb-26dd786390370e288acf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304161F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304161F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot630-800e12y-40ea50a2ba%3Aabb-1fdceb730d1e0db971e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot630-800e12y-40ea50a2ba/abb-1fdceb730d1e0db971e5)
 - Redistribution: unknown
 - Original SHA-256: 639fc12e0273614e4fb140dd08e40ad9a0619242e148894662888bf0f8d91be7
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304161F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304161F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot630-800e12y-40ea50a2ba%3Aabb-1fdceb730d1e0db971e5/download?source=1)
 - Delivery: source-bundle; ZIP; 256066 bytes
 - Delivery SHA-256: a53b2323514e678e65e38a0fa26276fc91b0c8065a99c0f89f6a76bdf872b929
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot630-800e12y-40ea50a2ba%3Aabb-26dd786390370e288acf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot630-800e12y-40ea50a2ba/abb-26dd786390370e288acf)
 - Redistribution: unknown
 - Original SHA-256: e6f499bfe5bcaceec7dd137353ccb9a05e756989a7050aa52286d0bc3564ba85
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12Y_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot630-800e12y-40ea50a2ba%3Aabb-26dd786390370e288acf/download?source=1)
 - Delivery: source-bundle; ZIP; 360967 bytes
 - Delivery SHA-256: 257b191c4d7b092b0e98655d1cf2ab2c0dc9eb4a6e90a5c3933b5f3884a09082
 

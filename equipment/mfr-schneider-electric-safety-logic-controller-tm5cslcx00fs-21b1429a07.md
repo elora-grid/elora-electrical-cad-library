@@ -37,9 +37,9 @@ Use the manufacturer configuration named Safety Logic Controller TM5CSLCx00FS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Safety Logic Controller TM5CSLCx00FS ([source](https://www.se.com/us/en/download/document/TM5SLC400FS_3DCAD/))
-- Source document: TM5CSLC300FS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SLC300FS_DUMMY_2D-front.dxf&p_Doc_Ref=TM5CSLC300FS_3DCAD&p_enDocType=CAD))
-- Source document: TM5SLC400FS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SLC400FS_DUMMY_3D-Simplified.stp&p_Doc_Ref=TM5SLC400FS_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 66.5 × 104.8 × 82.6 mm ([source](https://download.se.com/files?p_File_Name=SLC400FS_DUMMY_3D-Simplified.stp&p_Doc_Ref=TM5SLC400FS_3DCAD&p_enDocType=CAD))
+- Source document: TM5CSLC300FS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-logic-controller-tm5cslcx00fs-21b1429a07%3Ase-b21601413e4f04d277e3/download?source=1))
+- Source document: TM5SLC400FS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-logic-controller-tm5cslcx00fs-21b1429a07%3Ase-cbb09025aaef526e4924/download?source=1))
+- Source-model envelope: 66.5 × 104.8 × 82.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-logic-controller-tm5cslcx00fs-21b1429a07%3Ase-cbb09025aaef526e4924/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/TM5SLC400FS_3DCAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SLC300FS_DUMMY_2D-front.dxf&p_Doc_Ref=TM5CSLC300FS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-logic-controller-tm5cslcx00fs-21b1429a07%3Ase-b21601413e4f04d277e3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-safety-logic-controller-tm5cslcx00fs-21b1429a07/se-b21601413e4f04d277e3)
 - Redistribution: unknown
 - Original SHA-256: 7c0646a6ffaed61352cc620264915e942055558dd4d76a2ba747b9ddc170e8fa
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/TM5CSLC300FS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SLC300FS_DUMMY_2D-front.dxf&p_Doc_Ref=TM5CSLC300FS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-logic-controller-tm5cslcx00fs-21b1429a07%3Ase-b21601413e4f04d277e3/download?source=1)
 - Delivery: original; DXF; 112088 bytes
 - Delivery SHA-256: 7c0646a6ffaed61352cc620264915e942055558dd4d76a2ba747b9ddc170e8fa
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SLC400FS_DUMMY_3D-Simplified.stp&p_Doc_Ref=TM5SLC400FS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-logic-controller-tm5cslcx00fs-21b1429a07%3Ase-cbb09025aaef526e4924/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-safety-logic-controller-tm5cslcx00fs-21b1429a07/se-cbb09025aaef526e4924)
 - Redistribution: unknown
 - Original SHA-256: bb374463d90f427404741460c72a58beba2b9db2938fe77cfab9f04c76fa2ef5
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/TM5SLC400FS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SLC400FS_DUMMY_3D-Simplified.stp&p_Doc_Ref=TM5SLC400FS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-logic-controller-tm5cslcx00fs-21b1429a07%3Ase-cbb09025aaef526e4924/download?source=1)
 - Delivery: source-bundle; ZIP; 230243 bytes
 - Delivery SHA-256: b99d73b9dab5062cd8b692cb231bf4c89a0ebbd7feb6342a1fc725354794dc01
 

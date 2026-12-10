@@ -37,9 +37,9 @@ Use the manufacturer configuration named RJ45 interface, Ethernet connection typ
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RJ45 interface, Ethernet connection type ([source](https://www.se.com/us/en/download/document/MCADID0002202_3D-CAD/))
-- Source document: MCADID0002202\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002202_2D-front.dxf&p_Doc_Ref=MCADID0002202_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002202\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002202_3D-simplified.stp&p_Doc_Ref=MCADID0002202_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.9 × 29 × 35.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002202_3D-simplified.stp&p_Doc_Ref=MCADID0002202_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002202\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a%3Ase-8acdefff4dff4148b092/download?source=1))
+- Source document: MCADID0002202\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a%3Ase-59215fffe37e71455dda/download?source=1))
+- Source-model envelope: 28.9 × 29 × 35.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a%3Ase-59215fffe37e71455dda/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002202_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002202_2D-front.dxf&p_Doc_Ref=MCADID0002202_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a%3Ase-8acdefff4dff4148b092/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a/se-8acdefff4dff4148b092)
 - Redistribution: unknown
 - Original SHA-256: 099f2403abcfbc134a0c090671c6c8cd17cd3df1d778f0c10eeb930f0c354344
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002202_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002202_2D-front.dxf&p_Doc_Ref=MCADID0002202_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a%3Ase-8acdefff4dff4148b092/download?source=1)
 - Delivery: original; DXF; 110157 bytes
 - Delivery SHA-256: 099f2403abcfbc134a0c090671c6c8cd17cd3df1d778f0c10eeb930f0c354344
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002202_3D-simplified.stp&p_Doc_Ref=MCADID0002202_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a%3Ase-59215fffe37e71455dda/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a/se-59215fffe37e71455dda)
 - Redistribution: unknown
 - Original SHA-256: c886a746ed954f4133ec67b3d140ba469f61b4fbafdf79008c8c1534498f21af
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002202_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002202_3D-simplified.stp&p_Doc_Ref=MCADID0002202_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a%3Ase-59215fffe37e71455dda/download?source=1)
 - Delivery: source-bundle; ZIP; 345672 bytes
 - Delivery SHA-256: f1d560197024ee258e774ae9df646e2b73263e36599c872e2f14bb069fe9da7e
 

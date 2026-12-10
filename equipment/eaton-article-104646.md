@@ -2,7 +2,7 @@
 
 Eaton NZM1-XCI43/2-TVDVR — Insulated enclosure, box size HxWxD=375x250x225mm, for NZM size 1. Retained manufacturer CAD files and drawings for enclosures design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104646) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-104646.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-104646.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104646) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-104646.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-104646.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104646)
 
 - Category: Enclosures & hardware
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 104646 ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
-- Manufacturer type: NZM1-XCI43/2-TVDVR ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
+- Manufacturer reference: 104646 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104646))
+- Manufacturer type: NZM1-XCI43/2-TVDVR ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104646))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104646))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use nzm1\_xci43\_2\_tvdvr.stp to place the original solid geometry in your 3D as
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104646)
 
 ## Choosing a file
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm1_xci43_2_tvdvr.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104646%3Anative-3b1e9694aa7f6b5b878378d8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-104646/native-3b1e9694aa7f6b5b878378d8-step)
 - Redistribution: unknown
 - Original SHA-256: 3b1e9694aa7f6b5b878378d89c9384d3a92beb9dca6759b619b028755045c59a
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm1_xci43_2_tvdvr.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104646%3Anative-3b1e9694aa7f6b5b878378d8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm1_xci43_2_tvdvr.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104646%3Anative-3b1e9694aa7f6b5b878378d8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 942604 bytes
 - Delivery SHA-256: 09765d81a9f7c7df4eec799fb6438403f156f3c593b539aec120ffef37f52ec6
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosure-mcad-drawings-nzm1-xci23-tvdvr.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104646%3Anative-86c9c00b8a2a7e9787d90227-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-104646/native-86c9c00b8a2a7e9787d90227-dwg)
 - Redistribution: unknown
 - Original SHA-256: 86c9c00b8a2a7e9787d902270a60cc764ea2ed9beeaf52f1ddd8482f3f6d3820
@@ -124,9 +124,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosure-mcad-drawings-nzm1-xci23-tvdvr.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104646%3Anative-86c9c00b8a2a7e9787d90227-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosure-mcad-drawings-nzm1-xci23-tvdvr.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104646%3Anative-86c9c00b8a2a7e9787d90227-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 493057 bytes
 - Delivery SHA-256: 9e15e50da64928664768f5227608d5ecfe4fb089a51220bc37059fc63b6937b4
 
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-insulated-switchboard-mcad-drawings-nzm1-xci43-2-tvdvr-tvd.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104646%3Anative-ced805e473fe8da09243e16c-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-104646/native-ced805e473fe8da09243e16c-dwg)
 - Redistribution: unknown
 - Original SHA-256: ced805e473fe8da09243e16c2c48f9127cb9f224fdc9dc7d96328fad6a0ca743
@@ -143,9 +143,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-insulated-switchboard-mcad-drawings-nzm1-xci43-2-tvdvr-tvd.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104646%3Anative-ced805e473fe8da09243e16c-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-insulated-switchboard-mcad-drawings-nzm1-xci43-2-tvdvr-tvd.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104646%3Anative-ced805e473fe8da09243e16c-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 373022 bytes
 - Delivery SHA-256: 1c65dc6c62d360e272aab94da0fc1ea169db5e174feaf11bc86d1fcaa80a147e
 

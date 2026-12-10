@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys DF, LS1/GK1 - 4th pole for TeSys 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys DF, LS1/GK1 - 4th pole for TeSys GK fuse carrier ([source](https://www.se.com/us/en/download/document/MCADPD0004215_3D-CAD/))
-- Source document: MCADPD0004215\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004215_2D-front.dxf&p_Doc_Ref=MCADPD0004215_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004215\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004215_3D-simplified.stp&p_Doc_Ref=MCADPD0004215_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 20 × 87.5 × 57.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004215_3D-simplified.stp&p_Doc_Ref=MCADPD0004215_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004215\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-4th-pole-for-tesys-gk-fuse-carrier-3a277bdda3%3Ase-ab7d1e50e43aca740721/download?source=1))
+- Source document: MCADPD0004215\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-4th-pole-for-tesys-gk-fuse-carrier-3a277bdda3%3Ase-e966847818ac068e743d/download?source=1))
+- Source-model envelope: 20 × 87.5 × 57.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-4th-pole-for-tesys-gk-fuse-carrier-3a277bdda3%3Ase-e966847818ac068e743d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004215_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004215_2D-front.dxf&p_Doc_Ref=MCADPD0004215_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-4th-pole-for-tesys-gk-fuse-carrier-3a277bdda3%3Ase-ab7d1e50e43aca740721/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-df-ls1-gk1-4th-pole-for-tesys-gk-fuse-carrier-3a277bdda3/se-ab7d1e50e43aca740721)
 - Redistribution: unknown
 - Original SHA-256: 41be496521736b1e127d0d93fe2f0724cb7a8b34feaae435a37ee2acd9ebf406
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004215_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004215_2D-front.dxf&p_Doc_Ref=MCADPD0004215_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-4th-pole-for-tesys-gk-fuse-carrier-3a277bdda3%3Ase-ab7d1e50e43aca740721/download?source=1)
 - Delivery: original; DXF; 20431 bytes
 - Delivery SHA-256: 41be496521736b1e127d0d93fe2f0724cb7a8b34feaae435a37ee2acd9ebf406
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004215_3D-simplified.stp&p_Doc_Ref=MCADPD0004215_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-4th-pole-for-tesys-gk-fuse-carrier-3a277bdda3%3Ase-e966847818ac068e743d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-df-ls1-gk1-4th-pole-for-tesys-gk-fuse-carrier-3a277bdda3/se-e966847818ac068e743d)
 - Redistribution: unknown
 - Original SHA-256: d12e9c111868510d3ac7d04e2d46616d0851a8c23ca80510eb84678e49d03219
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004215_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004215_3D-simplified.stp&p_Doc_Ref=MCADPD0004215_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-4th-pole-for-tesys-gk-fuse-carrier-3a277bdda3%3Ase-e966847818ac068e743d/download?source=1)
 - Delivery: source-bundle; ZIP; 31788 bytes
 - Delivery SHA-256: ac090c0e98980374e8a8be8f18d72ae1dac492538cdd344ee88df2f680bb0f2a
 

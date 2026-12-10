@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains CFS-2PCC30.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cfsdisconnects.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-cfs-2pcc30-808054d211f0%3Acad-cfs-2pcc30-dwg-99e5db7d08970a/download?source=1)
 - Archive member: Power Products/Gladiator CFS Series Disconnects/CFS-2PCC30.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains CFS-2PM30.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cfsdisconnects.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-cfs-2pcc30-808054d211f0%3Acad-cfs-2pcc30-dwg-99e5db7d08970a/download?source=1)
 - Archive member: Power Products/Gladiator CFS Series Disconnects/CFS-2PM30.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

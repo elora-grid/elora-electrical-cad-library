@@ -34,7 +34,7 @@ Use the manufacturer configuration named Technical - TwinLine Plinth.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Technical - TwinLine Plinth ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000026D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CPC000026D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000026D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CPC000026D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-plinth-19413ee7f0%3Aabb-a2abb4a209b9d1bed648/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000026D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-plinth-19413ee7f0%3Aabb-a2abb4a209b9d1bed648/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-technical-twinline-plinth-19413ee7f0/abb-a2abb4a209b9d1bed648)
 - Redistribution: unknown
 - Original SHA-256: a860dc7e7fe2615236a843f70dc42abb4ceee495e02082f05b16e3a199fca54c
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000026D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000026D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-plinth-19413ee7f0%3Aabb-a2abb4a209b9d1bed648/download?source=1)
 - Delivery: original; SVG; 407169 bytes
 - Delivery SHA-256: a860dc7e7fe2615236a843f70dc42abb4ceee495e02082f05b16e3a199fca54c
 

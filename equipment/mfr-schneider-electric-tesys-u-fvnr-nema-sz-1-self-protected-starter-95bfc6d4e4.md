@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys U - FVNR NEMA SZ 1 SELF PROTECTED
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys U - FVNR NEMA SZ 1 SELF PROTECTED STARTER ([source](https://www.se.com/us/en/download/document/MCADPD0004720_3D-CAD/))
-- Source document: MCADPD0004720\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004720_2D-front.dxf&p_Doc_Ref=MCADPD0004720_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004720\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004720_3D-simplified.stp&p_Doc_Ref=MCADPD0004720_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 158.6 × 130.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004720_3D-simplified.stp&p_Doc_Ref=MCADPD0004720_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004720\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-fvnr-nema-sz-1-self-protected-starter-95bfc6d4e4%3Ase-bc55b219171fbea18fa5/download?source=1))
+- Source document: MCADPD0004720\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-fvnr-nema-sz-1-self-protected-starter-95bfc6d4e4%3Ase-1296d2c201216beb8e87/download?source=1))
+- Source-model envelope: 45 × 158.6 × 130.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-fvnr-nema-sz-1-self-protected-starter-95bfc6d4e4%3Ase-1296d2c201216beb8e87/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004720_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004720_2D-front.dxf&p_Doc_Ref=MCADPD0004720_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-fvnr-nema-sz-1-self-protected-starter-95bfc6d4e4%3Ase-bc55b219171fbea18fa5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-fvnr-nema-sz-1-self-protected-starter-95bfc6d4e4/se-bc55b219171fbea18fa5)
 - Redistribution: unknown
 - Original SHA-256: 3b4fec5ef1b6c956d63812e5b8bdc74592106370056e255b546cc235b138158d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004720_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004720_2D-front.dxf&p_Doc_Ref=MCADPD0004720_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-fvnr-nema-sz-1-self-protected-starter-95bfc6d4e4%3Ase-bc55b219171fbea18fa5/download?source=1)
 - Delivery: original; DXF; 51867 bytes
 - Delivery SHA-256: 3b4fec5ef1b6c956d63812e5b8bdc74592106370056e255b546cc235b138158d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004720_3D-simplified.stp&p_Doc_Ref=MCADPD0004720_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-fvnr-nema-sz-1-self-protected-starter-95bfc6d4e4%3Ase-1296d2c201216beb8e87/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-fvnr-nema-sz-1-self-protected-starter-95bfc6d4e4/se-1296d2c201216beb8e87)
 - Redistribution: unknown
 - Original SHA-256: 606e4f685cf4fddba7743b23eb0b6ec7fb9ca3ac8a426b38403dc9d86c0b11a5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004720_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004720_3D-simplified.stp&p_Doc_Ref=MCADPD0004720_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-fvnr-nema-sz-1-self-protected-starter-95bfc6d4e4%3Ase-1296d2c201216beb8e87/download?source=1)
 - Delivery: source-bundle; ZIP; 171749 bytes
 - Delivery SHA-256: 7929685e895e70d26b94eddee7f6b2363ae7ab180ffdbfbaf69af77dd74433a5
 

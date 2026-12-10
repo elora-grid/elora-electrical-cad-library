@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE TP NT40163 S 9MM.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP NT40163 S 9MM ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40163%20S&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE NT40163 S ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40163%20S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 92.5 × 76.5 × 16.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40163%20S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE NT40163 S ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-nt40163-s-9mm-d40c67da08%3Aabb-5146d8fe7156108f13e5/download?source=1))
+- Source-model envelope: 92.5 × 76.5 × 16.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-nt40163-s-9mm-d40c67da08%3Aabb-5146d8fe7156108f13e5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40163%20S&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40163%20S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-nt40163-s-9mm-d40c67da08%3Aabb-5146d8fe7156108f13e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-nt40163-s-9mm-d40c67da08/abb-5146d8fe7156108f13e5)
 - Redistribution: unknown
 - Original SHA-256: 947deaa958933f6043bfea48bb8acc231ca4a85be1fb21649a5c21832919a268
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40163%20S&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40163%20S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-nt40163-s-9mm-d40c67da08%3Aabb-5146d8fe7156108f13e5/download?source=1)
 - Delivery: source-bundle; ZIP; 100484 bytes
 - Delivery SHA-256: cddb9a98cfd07ee30c56ec609e1e8b6603b4048866e9ece70fabbb43ab266afb
 

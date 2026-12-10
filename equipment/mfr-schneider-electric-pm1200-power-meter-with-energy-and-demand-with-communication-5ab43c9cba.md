@@ -37,9 +37,9 @@ Use the manufacturer configuration named PM1200 power meter with energy and dema
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM1200 power meter with energy and demand - with communication ([source](https://www.se.com/us/en/download/document/MCADDE0000205_3D-CAD/))
-- Source document: MCADDE0000205\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000205_2D-front.dxf&p_Doc_Ref=MCADDE0000205_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000205\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000205_3D-simplified.stp&p_Doc_Ref=MCADDE0000205_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 110.8 × 96.3 × 91.4 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000205_3D-simplified.stp&p_Doc_Ref=MCADDE0000205_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000205\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm1200-power-meter-with-energy-and-demand-with-communication-5ab43c9cba%3Ase-14289594eee07d751eac/download?source=1))
+- Source document: MCADDE0000205\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm1200-power-meter-with-energy-and-demand-with-communication-5ab43c9cba%3Ase-a2358bd9c1e55db00911/download?source=1))
+- Source-model envelope: 110.8 × 96.3 × 91.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm1200-power-meter-with-energy-and-demand-with-communication-5ab43c9cba%3Ase-a2358bd9c1e55db00911/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000205_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000205_2D-front.dxf&p_Doc_Ref=MCADDE0000205_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm1200-power-meter-with-energy-and-demand-with-communication-5ab43c9cba%3Ase-14289594eee07d751eac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm1200-power-meter-with-energy-and-demand-with-communication-5ab43c9cba/se-14289594eee07d751eac)
 - Redistribution: unknown
 - Original SHA-256: 029e9852e25b091eeecc10c313fee58168e23de5973dcce38ccedb7a2ad6a5cc
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000205_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000205_2D-front.dxf&p_Doc_Ref=MCADDE0000205_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm1200-power-meter-with-energy-and-demand-with-communication-5ab43c9cba%3Ase-14289594eee07d751eac/download?source=1)
 - Delivery: original; DXF; 16077 bytes
 - Delivery SHA-256: 029e9852e25b091eeecc10c313fee58168e23de5973dcce38ccedb7a2ad6a5cc
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000205_3D-simplified.stp&p_Doc_Ref=MCADDE0000205_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm1200-power-meter-with-energy-and-demand-with-communication-5ab43c9cba%3Ase-a2358bd9c1e55db00911/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm1200-power-meter-with-energy-and-demand-with-communication-5ab43c9cba/se-a2358bd9c1e55db00911)
 - Redistribution: unknown
 - Original SHA-256: ba83826b483e0209853181a03b7c75ded32d15b3a16fe5d406407a244efeda75
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000205_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000205_3D-simplified.stp&p_Doc_Ref=MCADDE0000205_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm1200-power-meter-with-energy-and-demand-with-communication-5ab43c9cba%3Ase-a2358bd9c1e55db00911/download?source=1)
 - Delivery: source-bundle; ZIP; 133848 bytes
 - Delivery SHA-256: 00e87babb7dfb303b50cb12d8ade468438d6213fbfec158c3ed068d297374011
 

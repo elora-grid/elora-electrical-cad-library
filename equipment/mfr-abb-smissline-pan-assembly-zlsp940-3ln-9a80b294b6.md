@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CCC451314Z0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-pan-assembly-zlsp940-3ln-9a80b294b6%3Anative-37a5acda834f11d77ce7232f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-pan-assembly-zlsp940-3ln-9a80b294b6/native-37a5acda834f11d77ce7232f-dxf)
 - Redistribution: unknown
 - Original SHA-256: 37a5acda834f11d77ce7232f7439b4cce029665690f2c0428e0e88135ec901f6
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CCC451314Z0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-pan-assembly-zlsp940-3ln-9a80b294b6%3Anative-37a5acda834f11d77ce7232f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CCC451314Z0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-pan-assembly-zlsp940-3ln-9a80b294b6%3Anative-37a5acda834f11d77ce7232f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 1769000 bytes
 - Delivery SHA-256: 678aeb8808935595aebc377e943e8d54ed4a4637de531322dc3c96fe80a41579
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4818&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-pan-assembly-zlsp940-3ln-9a80b294b6%3Anative-8f7aebef3f11e7882c788015-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-pan-assembly-zlsp940-3ln-9a80b294b6/native-8f7aebef3f11e7882c788015-step)
 - Redistribution: unknown
 - Original SHA-256: 8f7aebef3f11e7882c7880150d5933774feb973f23287eddc3bf72a4241f4515
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4818&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-pan-assembly-zlsp940-3ln-9a80b294b6%3Anative-8f7aebef3f11e7882c788015-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4818&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-pan-assembly-zlsp940-3ln-9a80b294b6%3Anative-8f7aebef3f11e7882c788015-step/download?source=1)
 - Delivery: source-bundle; ZIP; 37391321 bytes
 - Delivery SHA-256: 3064bcbbb340eeb002b4705ffbe056b1dc47e77ab484a0777f38c3bfa278bf52
 

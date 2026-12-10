@@ -36,9 +36,9 @@ Use the manufacturer configuration named Selector switch, Harmony 9001K, metal, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Selector switch, Harmony 9001K, metal, long handle, black, 30mm, 2 positions, stay put, 1 NO ([source](https://www.se.com/us/en/download/document/9001KS11FBH5_3DCAD/))
-- Source document: 9001KS11FBH5\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001KS11FBH5_2D-front.dwg.DXF&p_Doc_Ref=9001KS11FBH5_3DCAD&p_enDocType=CAD))
-- Source document: 9001KS11FBH5\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001KS11FBH5.STEP&p_Doc_Ref=9001KS11FBH5_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 46.6 × 51.3 × 88.2 mm ([source](https://download.se.com/files?p_Doc_Ref=9001KS11FBH5_3DCAD&p_enDocType=CAD&p_Archive_Name=9001KS11FBH5_3DCAD.zip))
+- Source document: 9001KS11FBH5\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-positions-stay-put-1-no-830179d951%3Ase-8ea35d31eed640097d55/download?source=1))
+- Source document: 9001KS11FBH5\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-positions-stay-put-1-no-830179d951%3Ase-9350b77cd89051ea5c26/download?source=1))
+- Source-model envelope: 46.6 × 51.3 × 88.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-positions-stay-put-1-no-830179d951%3Ase-9350b77cd89051ea5c26/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001KS11FBH5_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001KS11FBH5_2D-front.dwg.DXF&p_Doc_Ref=9001KS11FBH5_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-positions-stay-put-1-no-830179d951%3Ase-8ea35d31eed640097d55/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-positions-stay-put-1-no-830179d951/se-8ea35d31eed640097d55)
 - Redistribution: unknown
 - Original SHA-256: 1b3d0e138157c086fa5f17c964667cfe565496b226ace513ee5713b013561caf
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001KS11FBH5_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KS11FBH5_2D-front.dwg.DXF&p_Doc_Ref=9001KS11FBH5_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-positions-stay-put-1-no-830179d951%3Ase-8ea35d31eed640097d55/download?source=1)
 - Delivery: source-bundle; ZIP; 81167 bytes
 - Delivery SHA-256: 34fe079cd2cc6962b8b7618ec7c6d7c4a3280b5564adadcb625f47a72f1cd0ef
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001KS11FBH5.STEP&p_Doc_Ref=9001KS11FBH5_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-positions-stay-put-1-no-830179d951%3Ase-9350b77cd89051ea5c26/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-positions-stay-put-1-no-830179d951/se-9350b77cd89051ea5c26)
 - Redistribution: unknown
 - Original SHA-256: 5125457cc57624fdee405305c27cd76f1c6ddb89d4613ae7dc07a2f4982eeeaa
@@ -129,8 +129,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001KS11FBH5_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KS11FBH5.STEP&p_Doc_Ref=9001KS11FBH5_3DCAD&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=9001KS11FBH5_3DCAD&p_enDocType=CAD&p_Archive_Name=9001KS11FBH5_3DCAD.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-positions-stay-put-1-no-830179d951%3Ase-9350b77cd89051ea5c26/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-positions-stay-put-1-no-830179d951%3Ase-9350b77cd89051ea5c26/download?source=1)
 - Delivery: source-bundle; ZIP; 1142915 bytes
 - Delivery SHA-256: 6d0b92c75bb8515dfffe3d3647817a07ed0f2d267f5ff3b2d8375f98e90e19ca
 

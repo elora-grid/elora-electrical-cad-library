@@ -2,7 +2,7 @@
 
 Eaton NHI-E-10-PKZ0-PI — Standard auxiliary contact, NHI-E, 1 N/O, Can be fitted to the front, Push in terminals. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199327) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199327.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199327.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199327) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199327.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199327.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199327)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 199327 ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
-- Manufacturer type: NHI-E-10-PKZ0-PI ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
+- Manufacturer reference: 199327 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199327))
+- Manufacturer type: NHI-E-10-PKZ0-PI ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199327))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199327))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use nhi\_e\_1\_pi.stp to place the original solid geometry in your 3D assembly. 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199327)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nhi_e_1_pi.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199327%3Anative-f152eebbca351b1e2419d7f7-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199327/native-f152eebbca351b1e2419d7f7-step)
 - Redistribution: unknown
 - Original SHA-256: f152eebbca351b1e2419d7f7c6f232f8daf3f9a1753149dbdb55e2015fd49b7d
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nhi_e_1_pi.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199327%3Anative-f152eebbca351b1e2419d7f7-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nhi_e_1_pi.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199327%3Anative-f152eebbca351b1e2419d7f7-step/download?source=1)
 - Delivery: source-bundle; ZIP; 129724 bytes
 - Delivery SHA-256: d1627b9dfecd4efcd03d06d85a80654ec9c7cbaa4469e1e63e6d5537c6f93c72
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-nhi-e-1-pi.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199327%3Anative-4c4520c43cb14537559b1bc8-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199327/native-4c4520c43cb14537559b1bc8-dwg)
 - Redistribution: unknown
 - Original SHA-256: 4c4520c43cb14537559b1bc8a52b200002328c23a41e3bfe06ed613937bbd301
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-nhi-e-1-pi.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199327%3Anative-4c4520c43cb14537559b1bc8-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-nhi-e-1-pi.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199327%3Anative-4c4520c43cb14537559b1bc8-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 471317 bytes
 - Delivery SHA-256: 3789843f4a6556b5eb853d366ee1569612cd06c680f69331f4602904bba71315
 

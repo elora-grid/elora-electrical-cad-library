@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900359D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT GTR CVR 30W CTR 24 NN STD LK - GC30C24NNS ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900359D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900359D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900359D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 748.1 × 958.2 × 86.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900359D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900359D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-gtr-cvr-30w-ctr-24-nn-std-lk-gc30c24nns-a40aa16f4b%3Aabb-de6546aabf3c991d1989/download?source=1))
+- Source-model envelope: 748.1 × 958.2 × 86.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-gtr-cvr-30w-ctr-24-nn-std-lk-gc30c24nns-a40aa16f4b%3Aabb-de6546aabf3c991d1989/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900359D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900359D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-gtr-cvr-30w-ctr-24-nn-std-lk-gc30c24nns-a40aa16f4b%3Aabb-de6546aabf3c991d1989/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-gtr-cvr-30w-ctr-24-nn-std-lk-gc30c24nns-a40aa16f4b/abb-de6546aabf3c991d1989)
 - Redistribution: unknown
 - Original SHA-256: 4e07ea546c473f2f89578fc30ad53ca73dda01376e11329cb334c28fd4775a6d
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900359D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900359D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-gtr-cvr-30w-ctr-24-nn-std-lk-gc30c24nns-a40aa16f4b%3Aabb-de6546aabf3c991d1989/download?source=1)
 - Delivery: original; ZIP; 2627771 bytes
 - Delivery SHA-256: 4e07ea546c473f2f89578fc30ad53ca73dda01376e11329cb334c28fd4775a6d
 

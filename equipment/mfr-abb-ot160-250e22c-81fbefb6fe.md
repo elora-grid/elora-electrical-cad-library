@@ -39,8 +39,8 @@ OT160E22C, OT200E22C, OT250E22C, OT160E22CP, OT200E22CP, OT250E22CP, transfer sw
 
 - Manufacturer configuration: OT160E22C, OT200E22C, OT250E22C, OT160E22CP, OT200E22CP, OT250E22CP, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT160-250E22C ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT160-250E22C.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 150 × 205 × 161 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT160-250E22C.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160-250e22c-81fbefb6fe%3Aabb-52504b828869afcdd020/download?source=1))
+- Source-model envelope: 150 × 205 × 161 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160-250e22c-81fbefb6fe%3Aabb-52504b828869afcdd020/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160-250e22c-81fbefb6fe%3Aabb-52504b828869afcdd020/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot160-250e22c-81fbefb6fe/abb-52504b828869afcdd020)
 - Redistribution: unknown
 - Original SHA-256: ccffb91beccee3987576648f7ee453a2632f5c466223098f57cc387654fddd09
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT160-250E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160-250e22c-81fbefb6fe%3Aabb-52504b828869afcdd020/download?source=1)
 - Delivery: source-bundle; ZIP; 294721 bytes
 - Delivery SHA-256: 8c02c516173ea5d749440c9751d680de336dc90ed30857c58e01b1431f914681
 

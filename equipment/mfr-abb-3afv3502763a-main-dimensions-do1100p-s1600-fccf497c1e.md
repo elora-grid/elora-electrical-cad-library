@@ -34,7 +34,7 @@ Use the manufacturer configuration named 3AFV3502763A Main dimensions DO1100P-S1
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 3AFV3502763A Main dimensions DO1100P-S1600 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A3018&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107680A3018; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A3018&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107680A3018; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3afv3502763a-main-dimensions-do1100p-s1600-fccf497c1e%3Aabb-316ce3b9472494741a9f/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A3018&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3afv3502763a-main-dimensions-do1100p-s1600-fccf497c1e%3Aabb-316ce3b9472494741a9f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-3afv3502763a-main-dimensions-do1100p-s1600-fccf497c1e/abb-316ce3b9472494741a9f)
 - Redistribution: unknown
 - Original SHA-256: 7a02c13e575d742e7c1ada530cd5178f353b1ee08390b8223120be0f2672e7c6
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A3018&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A3018&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3afv3502763a-main-dimensions-do1100p-s1600-fccf497c1e%3Aabb-316ce3b9472494741a9f/download?source=1)
 - Delivery: original; PDF; 470653 bytes
 - Delivery SHA-256: 7a02c13e575d742e7c1ada530cd5178f353b1ee08390b8223120be0f2672e7c6
 

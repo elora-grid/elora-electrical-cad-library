@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-ASR0504021316-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-asr0504021316-99c3bcdeda%3Anhp-178707/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-asr0504021316-99c3bcdeda/nhp-178707)
 - Redistribution: unknown
 - Original SHA-256: f19d7776f2cb2604668a037b0da6337d612bd2c73d7fafc54665bc0a05500d9c
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:56:55.454290+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-ASR0504021316-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-asr0504021316-99c3bcdeda%3Anhp-178707/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-ASR0504021316-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-asr0504021316-99c3bcdeda%3Anhp-178707/download?source=1)
 - Delivery: source-bundle; ZIP; 76534 bytes
 - Delivery SHA-256: 6b965d6ffa685a71e203be957db8d5f37895af6a8a90a50fd19e3e8ebeb312db
 

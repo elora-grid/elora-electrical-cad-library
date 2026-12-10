@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912701D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c%3Anative-e1d011286b66ef7479fdd139-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c/native-e1d011286b66ef7479fdd139-dwg)
 - Redistribution: unknown
 - Original SHA-256: e1d011286b66ef7479fdd13922c4c28a0d599ee69d993044a80181ffbd5ead11
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912701D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c%3Anative-e1d011286b66ef7479fdd139-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912701D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c%3Anative-e1d011286b66ef7479fdd139-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 262656 bytes
 - Delivery SHA-256: d8c7f2f5cc8851f0f7d282698d0b63c8bd7b107e1c4cdddb55c7e1c14fc8edb5
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912701D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c%3Anative-bf8904f937b99c92468d3e5f-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c/native-bf8904f937b99c92468d3e5f-pdf)
 - Redistribution: unknown
 - Original SHA-256: bf8904f937b99c92468d3e5f10cd97e23ea2e6587daec63757f812de297a1465
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912701D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c%3Anative-bf8904f937b99c92468d3e5f-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912701D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c%3Anative-bf8904f937b99c92468d3e5f-pdf/download?source=1)
 - Delivery: original; PDF; 124936 bytes
 - Delivery SHA-256: bf8904f937b99c92468d3e5f10cd97e23ea2e6587daec63757f812de297a1465
 

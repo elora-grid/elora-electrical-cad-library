@@ -36,9 +36,9 @@ Use the manufacturer configuration named TransferPacT transfer switches - OF for
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TransferPacT transfer switches - OF for Ruby for Off position-TBD ([source](https://www.se.com/us/en/download/document/MCADPD0005295_3D-CAD/))
-- Source document: MCADPD0005295\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115842_2D-front.dxf&p_Doc_Ref=MCADPD0005295_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005295\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115842_3D-simplified.stp&p_Doc_Ref=MCADPD0005295_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 24.6 × 91 × 61.2 mm ([source](https://download.se.com/files?p_File_Name=SB115842_3D-simplified.stp&p_Doc_Ref=MCADPD0005295_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005295\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-transfer-switches-of-for-ruby-for-off-position-tbd-9da26f1e90%3Ase-0e96d533b0b4141a4cf3/download?source=1))
+- Source document: MCADPD0005295\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-transfer-switches-of-for-ruby-for-off-position-tbd-9da26f1e90%3Ase-5d8e9c70e3215c6e888c/download?source=1))
+- Source-model envelope: 24.6 × 91 × 61.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-transfer-switches-of-for-ruby-for-off-position-tbd-9da26f1e90%3Ase-5d8e9c70e3215c6e888c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005295_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115842_2D-front.dxf&p_Doc_Ref=MCADPD0005295_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-transfer-switches-of-for-ruby-for-off-position-tbd-9da26f1e90%3Ase-0e96d533b0b4141a4cf3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-transferpact-transfer-switches-of-for-ruby-for-off-position-tbd-9da26f1e90/se-0e96d533b0b4141a4cf3)
 - Redistribution: unknown
 - Original SHA-256: 17b2ab2b9c6f2c4c83ff3b660ac7d2d07f903f3ea42ac8af03489cb567b3e6d9
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005295_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115842_2D-front.dxf&p_Doc_Ref=MCADPD0005295_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-transfer-switches-of-for-ruby-for-off-position-tbd-9da26f1e90%3Ase-0e96d533b0b4141a4cf3/download?source=1)
 - Delivery: original; DXF; 19534 bytes
 - Delivery SHA-256: 17b2ab2b9c6f2c4c83ff3b660ac7d2d07f903f3ea42ac8af03489cb567b3e6d9
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115842_3D-simplified.stp&p_Doc_Ref=MCADPD0005295_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-transfer-switches-of-for-ruby-for-off-position-tbd-9da26f1e90%3Ase-5d8e9c70e3215c6e888c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-transferpact-transfer-switches-of-for-ruby-for-off-position-tbd-9da26f1e90/se-5d8e9c70e3215c6e888c)
 - Redistribution: unknown
 - Original SHA-256: e637a31721114ac18bf4b3fbc79a28a56a13c2f3ef09ba51cef336766e39f221
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005295_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115842_3D-simplified.stp&p_Doc_Ref=MCADPD0005295_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-transfer-switches-of-for-ruby-for-off-position-tbd-9da26f1e90%3Ase-5d8e9c70e3215c6e888c/download?source=1)
 - Delivery: source-bundle; ZIP; 59785 bytes
 - Delivery SHA-256: 2f589e88d1cd1c00c99ec105d1d2851cf65424ac1ba64b7262f0e579b0bc68be
 

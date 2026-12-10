@@ -37,7 +37,7 @@ Use the manufacturer configuration named NHP MD6MH MCBs.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NHP MD6MH MCBs ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 91.5 × 76 × 27 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6MH-MCBs-3D-CAD-Block.zip))
+- Source-model envelope: 91.5 × 76 × 27 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6mh-mcbs-8025f4aa5e%3Anhp-160283/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6MH-MCBs-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6mh-mcbs-8025f4aa5e%3Anhp-157738/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6mh-mcbs-8025f4aa5e/nhp-157738)
 - Redistribution: unknown
 - Original SHA-256: a574909afa31bd3fc76c0dba8273e79ac258ea3a6de5b3f8c5117bbcdafa66e7
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:46:17.256661+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6MH-MCBs-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6mh-mcbs-8025f4aa5e%3Anhp-157738/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6MH-MCBs-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6mh-mcbs-8025f4aa5e%3Anhp-157738/download?source=1)
 - Delivery: original; ZIP; 232282 bytes
 - Delivery SHA-256: a574909afa31bd3fc76c0dba8273e79ac258ea3a6de5b3f8c5117bbcdafa66e7
 
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6MH-MCBs-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6mh-mcbs-8025f4aa5e%3Anhp-160283/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6mh-mcbs-8025f4aa5e/nhp-160283)
 - Redistribution: unknown
 - Original SHA-256: 83e4ec1d2be2ecf51c9234053c2f5fa2ed21f52743a3042a259a6081f4d21b28
@@ -135,9 +135,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:08:14.946056+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6MH-MCBs-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6mh-mcbs-8025f4aa5e%3Anhp-160283/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6MH-MCBs-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6mh-mcbs-8025f4aa5e%3Anhp-160283/download?source=1)
 - Delivery: original; ZIP; 1059429 bytes
 - Delivery SHA-256: 83e4ec1d2be2ecf51c9234053c2f5fa2ed21f52743a3042a259a6081f4d21b28
 

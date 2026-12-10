@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/RS-25/RS-25-SPEC.PDF#page=1))
-- Rated Current: 0.57A ([source](https://www.meanwell.com/Upload/PDF/RS-25/RS-25-SPEC.PDF#page=1))
-- Rated Power: 27.36W ([source](https://www.meanwell.com/Upload/PDF/RS-25/RS-25-SPEC.PDF#page=1))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-25-datasheet/download))
+- Rated Current: 0.57A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-25-datasheet/download))
+- Rated Power: 27.36W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-25-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ RS-25-3D.zip is the original MEAN WELL archive. Open RS-25.stp inside it to plac
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=RS-25. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/RS-25/RS-25-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-25-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the RS-25 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/RS-25/RS-25-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-rs-25-48%3Afamily-cad-7304626626c8ab33/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 7304626626c8ab333502c248744bc7eada5c2b90fe50b291a6fd4e0ae1f747c5

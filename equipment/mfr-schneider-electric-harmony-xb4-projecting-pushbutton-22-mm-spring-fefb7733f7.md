@@ -37,9 +37,9 @@ Use the manufacturer configuration named Harmony XB4, projecting pushbutton Ø22
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony XB4, projecting pushbutton Ø22 mm spring ([source](https://www.se.com/us/en/download/document/MCADID0005940_3D-CAD/))
-- Source document: MCADID0005940\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005940_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005940_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005940\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005940_3D-simplified.stp&p_Doc_Ref=MCADID0005940_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.1 × 31.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005940_3D-simplified.stp&p_Doc_Ref=MCADID0005940_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005940\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-projecting-pushbutton-22-mm-spring-fefb7733f7%3Ase-c3b180b4cfa612a0838c/download?source=1))
+- Source document: MCADID0005940\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-projecting-pushbutton-22-mm-spring-fefb7733f7%3Ase-370b9d85618bff08c834/download?source=1))
+- Source-model envelope: 28.5 × 28.1 × 31.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-projecting-pushbutton-22-mm-spring-fefb7733f7%3Ase-370b9d85618bff08c834/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005940_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005940_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005940_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-projecting-pushbutton-22-mm-spring-fefb7733f7%3Ase-c3b180b4cfa612a0838c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb4-projecting-pushbutton-22-mm-spring-fefb7733f7/se-c3b180b4cfa612a0838c)
 - Redistribution: unknown
 - Original SHA-256: 9ba80b101a5caf69fc6b06a12cf6c3ab02de4662c3fdaf1c5bd00dd171a3b2d9
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005940_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005940_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005940_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-projecting-pushbutton-22-mm-spring-fefb7733f7%3Ase-c3b180b4cfa612a0838c/download?source=1)
 - Delivery: original; DXF; 13101 bytes
 - Delivery SHA-256: 9ba80b101a5caf69fc6b06a12cf6c3ab02de4662c3fdaf1c5bd00dd171a3b2d9
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005940_3D-simplified.stp&p_Doc_Ref=MCADID0005940_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-projecting-pushbutton-22-mm-spring-fefb7733f7%3Ase-370b9d85618bff08c834/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb4-projecting-pushbutton-22-mm-spring-fefb7733f7/se-370b9d85618bff08c834)
 - Redistribution: unknown
 - Original SHA-256: 304b93a99b0f109bb8402aa2abddc57be973506fd3631225d5e5b38772d2250b
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005940_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005940_3D-simplified.stp&p_Doc_Ref=MCADID0005940_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-projecting-pushbutton-22-mm-spring-fefb7733f7%3Ase-370b9d85618bff08c834/download?source=1)
 - Delivery: original; STEP; 49565 bytes
 - Delivery SHA-256: 304b93a99b0f109bb8402aa2abddc57be973506fd3631225d5e5b38772d2250b
 

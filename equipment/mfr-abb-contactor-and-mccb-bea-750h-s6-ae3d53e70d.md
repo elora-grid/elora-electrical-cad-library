@@ -35,8 +35,8 @@ Use the manufacturer configuration named Contactor and MCCB, BEA 750H/S6.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor and MCCB, BEA 750H/S6 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-70.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-70.DXF; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-70.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source document: 53540919-70.PDF; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-70.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 53540919-70.DXF; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-750h-s6-ae3d53e70d%3Aabb-f29df38216cdd60d7d06/download?source=1))
+- Source document: 53540919-70.PDF; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-750h-s6-ae3d53e70d%3Aabb-6890952b523174bdab67/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-70.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-750h-s6-ae3d53e70d%3Aabb-f29df38216cdd60d7d06/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-mccb-bea-750h-s6-ae3d53e70d/abb-f29df38216cdd60d7d06)
 - Redistribution: unknown
 - Original SHA-256: dd1a4c98aed0efe3ad726150958556e19d084418147e0d34cffd55eb0bcc1c86
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-70.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-70.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-750h-s6-ae3d53e70d%3Aabb-f29df38216cdd60d7d06/download?source=1)
 - Delivery: source-bundle; ZIP; 138208 bytes
 - Delivery SHA-256: 12b2c46a03afacfc0fe05342ac3e7d9d2b6ad1d37815f551f562429a129124f3
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-70.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-750h-s6-ae3d53e70d%3Aabb-6890952b523174bdab67/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-mccb-bea-750h-s6-ae3d53e70d/abb-6890952b523174bdab67)
 - Redistribution: unknown
 - Original SHA-256: f3f212c2f4f00eb19e746cff294234d9d62831350f7a9ec75f6e5c075fa86fc7
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-70.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-70.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-750h-s6-ae3d53e70d%3Aabb-6890952b523174bdab67/download?source=1)
 - Delivery: original; PDF; 67286 bytes
 - Delivery SHA-256: f3f212c2f4f00eb19e746cff294234d9d62831350f7a9ec75f6e5c075fa86fc7
 

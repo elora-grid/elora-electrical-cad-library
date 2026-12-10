@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic HU250: Head Unit gateway.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic HU250: Head Unit gateway ([source](https://www.se.com/us/en/download/document/EMS59000_3D-CAD/))
-- Source document: EMS59000\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59000_2D-front.dxf&p_Doc_Ref=EMS59000_3D-CAD&p_enDocType=CAD))
-- Source document: EMS59000\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59000_3D-simplified.stp&p_Doc_Ref=EMS59000_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90 × 145 × 146.7 mm ([source](https://download.se.com/files?p_File_Name=EMS59000_3D-simplified.stp&p_Doc_Ref=EMS59000_3D-CAD&p_enDocType=CAD))
+- Source document: EMS59000\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-head-unit-gateway-ae6a312b0f%3Ase-19686920aa0a331410a6/download?source=1))
+- Source document: EMS59000\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-head-unit-gateway-ae6a312b0f%3Ase-8f9d7c5c9ab4f7ea5ba9/download?source=1))
+- Source-model envelope: 90 × 145 × 146.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-head-unit-gateway-ae6a312b0f%3Ase-8f9d7c5c9ab4f7ea5ba9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EMS59000_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59000_2D-front.dxf&p_Doc_Ref=EMS59000_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-head-unit-gateway-ae6a312b0f%3Ase-19686920aa0a331410a6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-hu250-head-unit-gateway-ae6a312b0f/se-19686920aa0a331410a6)
 - Redistribution: unknown
 - Original SHA-256: cfd55e4d27e230dc011ee895cfd866aefbde24bed0fdb5757b260602f0c3db5f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59000_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59000_2D-front.dxf&p_Doc_Ref=EMS59000_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-head-unit-gateway-ae6a312b0f%3Ase-19686920aa0a331410a6/download?source=1)
 - Delivery: source-bundle; ZIP; 16449 bytes
 - Delivery SHA-256: 5049b475095d387dd61e9d59ed58f51b124d7982e06e64db0065334c9d7beabb
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59000_3D-simplified.stp&p_Doc_Ref=EMS59000_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-head-unit-gateway-ae6a312b0f%3Ase-8f9d7c5c9ab4f7ea5ba9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-hu250-head-unit-gateway-ae6a312b0f/se-8f9d7c5c9ab4f7ea5ba9)
 - Redistribution: unknown
 - Original SHA-256: 194db40b8bf500b9973d1b4d69be2ef89fbc7e131cd826680952a1f3fc69526b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59000_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59000_3D-simplified.stp&p_Doc_Ref=EMS59000_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-head-unit-gateway-ae6a312b0f%3Ase-8f9d7c5c9ab4f7ea5ba9/download?source=1)
 - Delivery: source-bundle; ZIP; 493136 bytes
 - Delivery SHA-256: e1f4e15c5838077e4ef0a78ca181fcd82aa44cc006dc296d9974c6d94c31f0d7
 

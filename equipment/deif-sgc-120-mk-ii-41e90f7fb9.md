@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference sgc-120-mk-ii-data-sheet-4921240652-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/y5nb3dz1/sgc-120-mk-ii-data-sheet-4921240652-uk.pdf?rnd=134221041369130000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-sgc-120-mk-ii-data-sheet-4921240652-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 884ca41002598c62b04e1a1f6d7a9b0b02881fab1dbe60e04a9377ef80dcb06e
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:46Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/y5nb3dz1/sgc-120-mk-ii-data-sheet-4921240652-uk.pdf?rnd=134221041369130000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-sgc-120-mk-ii-data-sheet-4921240652-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sgc-120-mk-ii-user-manual-4189341364-uk.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference sgc-120-mk-ii-user-manual-4189341364-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/pf3dpmxu/sgc-120-mk-ii-user-manual-4189341364-uk.pdf?rnd=134257430499300000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-sgc-120-mk-ii-user-manual-4189341364-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 6c3c15865fca2cd7c9bcd2c38fc015cfdf271e63e454f90770feb4bc251513d7
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:50Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/pf3dpmxu/sgc-120-mk-ii-user-manual-4189341364-uk.pdf?rnd=134257430499300000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-sgc-120-mk-ii-user-manual-4189341364-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sgc-120-mk-ii-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference sgc-120-mk-ii-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/ig1lh0x1/sgc-120-mk-ii-3d-step-file.stp?rnd=133650916028030000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sgc-120-mk-ii-41e90f7fb9%3A7f7f556cfabf43ad7e17/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7f7f556cfabf43ad7e17aa2854cb93b9b61cc6156c194215573dfeb264ab0d8e
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:01Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/ig1lh0x1/sgc-120-mk-ii-3d-step-file.stp?rnd=133650916028030000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sgc-120-mk-ii-41e90f7fb9%3A7f7f556cfabf43ad7e17/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sgc-120-mk-ii-2d-cad-drawing.dwg
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference sgc-120-mk-ii-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/tgzhzbo2/sgc-120-mk-ii-2d-cad-drawing.dwg?rnd=133650912611130000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sgc-120-mk-ii-41e90f7fb9%3A52d6f7277ad37fbf5ba8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 52d6f7277ad37fbf5ba8066d9a0c3fd87d5b08b0c80d5f924f7c617c47b1469d
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:06Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/tgzhzbo2/sgc-120-mk-ii-2d-cad-drawing.dwg?rnd=133650912611130000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sgc-120-mk-ii-41e90f7fb9%3A52d6f7277ad37fbf5ba8/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

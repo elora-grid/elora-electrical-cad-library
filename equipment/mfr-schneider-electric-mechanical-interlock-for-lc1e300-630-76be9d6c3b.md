@@ -36,9 +36,9 @@ Use the manufacturer configuration named Mechanical interlock for LC1E300-630.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mechanical interlock for LC1E300-630 ([source](https://www.se.com/us/en/download/document/SB115920_3D-CAD/))
-- Source document: SB115920\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115920_2D-front.dxf&p_Doc_Ref=SB115920_3D-CAD&p_enDocType=CAD))
-- Source document: SB115920\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115920_3D-simplified.stp&p_Doc_Ref=SB115920_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 66 × 93.5 × 87.8 mm ([source](https://download.se.com/files?p_File_Name=SB115920_3D-simplified.stp&p_Doc_Ref=SB115920_3D-CAD&p_enDocType=CAD))
+- Source document: SB115920\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mechanical-interlock-for-lc1e300-630-76be9d6c3b%3Ase-bb4fe539fc1b2287ad2f/download?source=1))
+- Source document: SB115920\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mechanical-interlock-for-lc1e300-630-76be9d6c3b%3Ase-ed64523fe3d957fde0c8/download?source=1))
+- Source-model envelope: 66 × 93.5 × 87.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mechanical-interlock-for-lc1e300-630-76be9d6c3b%3Ase-ed64523fe3d957fde0c8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115920_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115920_2D-front.dxf&p_Doc_Ref=SB115920_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mechanical-interlock-for-lc1e300-630-76be9d6c3b%3Ase-bb4fe539fc1b2287ad2f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mechanical-interlock-for-lc1e300-630-76be9d6c3b/se-bb4fe539fc1b2287ad2f)
 - Redistribution: unknown
 - Original SHA-256: a2368015ba731099abab5aed6d4207154838bffd8cf70656c2adee9a13e5f321
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115920_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115920_2D-front.dxf&p_Doc_Ref=SB115920_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mechanical-interlock-for-lc1e300-630-76be9d6c3b%3Ase-bb4fe539fc1b2287ad2f/download?source=1)
 - Delivery: original; DXF; 19466 bytes
 - Delivery SHA-256: a2368015ba731099abab5aed6d4207154838bffd8cf70656c2adee9a13e5f321
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115920_3D-simplified.stp&p_Doc_Ref=SB115920_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mechanical-interlock-for-lc1e300-630-76be9d6c3b%3Ase-ed64523fe3d957fde0c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mechanical-interlock-for-lc1e300-630-76be9d6c3b/se-ed64523fe3d957fde0c8)
 - Redistribution: unknown
 - Original SHA-256: 12c1f9243502d3706ae0e491a78299642c4b15ad893ad526d487266de0102497
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115920_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115920_3D-simplified.stp&p_Doc_Ref=SB115920_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mechanical-interlock-for-lc1e300-630-76be9d6c3b%3Ase-ed64523fe3d957fde0c8/download?source=1)
 - Delivery: source-bundle; ZIP; 58537 bytes
 - Delivery SHA-256: 939a487dad330a41ac413ce39d66d6a8f6e7c4a40ce0df0e4c5a86d98b9d1132
 

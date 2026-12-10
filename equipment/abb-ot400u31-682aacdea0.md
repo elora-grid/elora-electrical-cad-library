@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT400U31.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U31.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot400u31-682aacdea0%3A43d21d4c767842959913/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot400u31-682aacdea0/43d21d4c767842959913)
 - Redistribution: unknown
 - Original SHA-256: 43d21d4c767842959913d8c0883a5aa6c8145ef18832c7afb82ab1c26703f391
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:21Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT400U31.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot400u31-682aacdea0%3A43d21d4c767842959913/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT400U31.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot400u31-682aacdea0%3A43d21d4c767842959913/download?source=1)
 - Delivery: original; STEP; 6118761 bytes
 - Delivery SHA-256: 43d21d4c767842959913d8c0883a5aa6c8145ef18832c7afb82ab1c26703f391
 

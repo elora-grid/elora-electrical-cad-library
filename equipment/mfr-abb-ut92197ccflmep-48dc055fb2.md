@@ -36,7 +36,7 @@ UT92197CCFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UT92197CCFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UT92197CCFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UT92197CCFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UT92197CCFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UT92197CCFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UT92197CCFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UT92197CCFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ut92197ccflmep-48dc055fb2%3Aabb-f89cee88c29c77e0b55d/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UT92197CCFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ut92197ccflmep-48dc055fb2%3Aabb-f89cee88c29c77e0b55d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ut92197ccflmep-48dc055fb2/abb-f89cee88c29c77e0b55d)
 - Redistribution: unknown
 - Original SHA-256: 3fd5f04edd196be1da7f4e5ad75bd5042f08338208b15f726690cad402253b61
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UT92197CCFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UT92197CCFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ut92197ccflmep-48dc055fb2%3Aabb-f89cee88c29c77e0b55d/download?source=1)
 - Delivery: original; PDF; 145127 bytes
 - Delivery SHA-256: 3fd5f04edd196be1da7f4e5ad75bd5042f08338208b15f726690cad402253b61
 

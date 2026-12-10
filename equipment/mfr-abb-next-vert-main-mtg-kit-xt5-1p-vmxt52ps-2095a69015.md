@@ -40,8 +40,8 @@ CAD model
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900804D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT VERT MAIN MTG KIT XT5 1P - VMXT52PS ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900804D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 1P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900804D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900804D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900804D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 363.3 × 629.1 × 248.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900804D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900804D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt5-1p-vmxt52ps-2095a69015%3Aabb-b6b4c7b0fe7ac509d3d7/download?source=1))
+- Source-model envelope: 363.3 × 629.1 × 248.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt5-1p-vmxt52ps-2095a69015%3Aabb-b6b4c7b0fe7ac509d3d7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900804D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900804D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt5-1p-vmxt52ps-2095a69015%3Aabb-b6b4c7b0fe7ac509d3d7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-vert-main-mtg-kit-xt5-1p-vmxt52ps-2095a69015/abb-b6b4c7b0fe7ac509d3d7)
 - Redistribution: unknown
 - Original SHA-256: e91d4432c9a4d064189516c6025d080d87ca20476e2fe8807c0b2496f162281f
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900804D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900804D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt5-1p-vmxt52ps-2095a69015%3Aabb-b6b4c7b0fe7ac509d3d7/download?source=1)
 - Delivery: original; ZIP; 478778 bytes
 - Delivery SHA-256: e91d4432c9a4d064189516c6025d080d87ca20476e2fe8807c0b2496f162281f
 

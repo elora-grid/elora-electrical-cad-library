@@ -37,7 +37,7 @@ Use the manufacturer configuration named D7PP/D7MP Pilot Light.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: D7PP/D7MP Pilot Light ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 29.3 × 29.6 × 32.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PP-D7MP-Pilot-Light-STP-3D-CAD-Block.stp))
+- Source-model envelope: 29.3 × 29.6 × 32.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pp-d7mp-pilot-light-a5bc62378e%3Anhp-192469/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PP-D7MP-Pilot-Light-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pp-d7mp-pilot-light-a5bc62378e%3Anhp-192469/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7pp-d7mp-pilot-light-a5bc62378e/nhp-192469)
 - Redistribution: unknown
 - Original SHA-256: 09b4e6b960c7db83fe9725ab924fc7299aa54937afe75b33faed06ea51848210
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:05:57.215267+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PP-D7MP-Pilot-Light-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pp-d7mp-pilot-light-a5bc62378e%3Anhp-192469/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PP-D7MP-Pilot-Light-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pp-d7mp-pilot-light-a5bc62378e%3Anhp-192469/download?source=1)
 - Delivery: source-bundle; ZIP; 206783 bytes
 - Delivery SHA-256: 623d3c89a8d450bfb3c2f03cf27a64d49d48535f29c1a7852ad47c63f86de41e
 

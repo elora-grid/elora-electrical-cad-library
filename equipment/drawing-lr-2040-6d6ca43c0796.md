@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains LR-2040.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/ac_linereactors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-lr-2040-6d6ca43c0796%3Acad-lr-2040-dwg-a88812375308cc/download?source=1)
 - Archive member: Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-2040.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains LR-4075.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/ac_linereactors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-lr-2040-6d6ca43c0796%3Acad-lr-2040-dwg-a88812375308cc/download?source=1)
 - Archive member: Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-4075.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

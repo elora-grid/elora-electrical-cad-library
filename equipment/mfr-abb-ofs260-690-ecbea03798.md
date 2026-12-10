@@ -38,8 +38,8 @@ stp-file, OFS260, 1SCA022716R0180, OFS690, 1SCA022715R9920, ELECTRONIC FUSE MONI
 
 - Manufacturer configuration: stp-file, OFS260, 1SCA022716R0180, OFS690, 1SCA022715R9920, ELECTRONIC FUSE MONITOR, OFS260-690.stp ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1729&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OFS260-690 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1729&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108470A1729; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1729&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 100 × 67.6 × 31.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1729&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108470A1729; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofs260-690-ecbea03798%3Aabb-031c641d637b0d2cc2b4/download?source=1))
+- Source-model envelope: 100 × 67.6 × 31.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofs260-690-ecbea03798%3Aabb-031c641d637b0d2cc2b4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1729&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1729&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofs260-690-ecbea03798%3Aabb-031c641d637b0d2cc2b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ofs260-690-ecbea03798/abb-031c641d637b0d2cc2b4)
 - Redistribution: unknown
 - Original SHA-256: 10bd2ea70d6451ae9a73f506662981b9c84e98a8a07a17ee09675ea493f62d98
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1729&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1729&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofs260-690-ecbea03798%3Aabb-031c641d637b0d2cc2b4/download?source=1)
 - Delivery: original; STEP; 1737589 bytes
 - Delivery SHA-256: 10bd2ea70d6451ae9a73f506662981b9c84e98a8a07a17ee09675ea493f62d98
 

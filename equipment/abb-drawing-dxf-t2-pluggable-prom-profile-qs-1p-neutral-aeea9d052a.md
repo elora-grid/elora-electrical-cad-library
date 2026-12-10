@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800021F1700
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1700&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-1p-neutral-aeea9d052a%3A7170192faa04670da74b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t2-pluggable-prom-profile-qs-1p-neutral-aeea9d052a/7170192faa04670da74b)
 - Redistribution: unknown
 - Original SHA-256: 7170192faa04670da74b67df5fb8174f60655905a1273dbd1f0b52b2b8529aea
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:26:44Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1700&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-1p-neutral-aeea9d052a%3A7170192faa04670da74b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1700&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-1p-neutral-aeea9d052a%3A7170192faa04670da74b/download?source=1)
 - Delivery: original; PDF; 72014 bytes
 - Delivery SHA-256: 7170192faa04670da74b67df5fb8174f60655905a1273dbd1f0b52b2b8529aea
 

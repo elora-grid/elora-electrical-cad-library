@@ -37,7 +37,7 @@ OS125GDT30, OS160GDT30, OS125GDT30P, OS160GDT30P, dwg-file, 1SCC318267F0001
 
 - Manufacturer configuration: OS125GDT30, OS160GDT30, OS125GDT30P, OS160GDT30P, dwg-file, 1SCC318267F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318267F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS125-160GDT30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318267F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318267F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318267F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318267F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gdt30-70f51b43ec%3Aabb-537326de0ad58efe84dd/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318267F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gdt30-70f51b43ec%3Aabb-537326de0ad58efe84dd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os125-160gdt30-70f51b43ec/abb-537326de0ad58efe84dd)
 - Redistribution: unknown
 - Original SHA-256: 8b1fa5f45d07a65537e6dbb2dd4c62b27c5450396039e2ce4ac0e7307336f532
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318267F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318267F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gdt30-70f51b43ec%3Aabb-537326de0ad58efe84dd/download?source=1)
 - Delivery: source-bundle; ZIP; 192590 bytes
 - Delivery SHA-256: bc3b4194aaa8c7433974f7c80b0abde3824a24ba774fc5d7ae330922009e3a1c
 

@@ -36,7 +36,7 @@ UATRS202BFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UATRS202BFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS202BFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UATRS202BFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS202BFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UATRS202BFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS202BFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UATRS202BFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatrs202bflmep-32a3a2fcee%3Aabb-bd58d0acd3a74ebfdc9a/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS202BFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatrs202bflmep-32a3a2fcee%3Aabb-bd58d0acd3a74ebfdc9a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uatrs202bflmep-32a3a2fcee/abb-bd58d0acd3a74ebfdc9a)
 - Redistribution: unknown
 - Original SHA-256: 91a5fabf8470edf87b2955a204df02be84a153fed81ba7e76c13369ceb1b77eb
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATRS202BFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATRS202BFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatrs202bflmep-32a3a2fcee%3Aabb-bd58d0acd3a74ebfdc9a/download?source=1)
 - Delivery: original; PDF; 131484 bytes
 - Delivery SHA-256: 91a5fabf8470edf87b2955a204df02be84a153fed81ba7e76c13369ceb1b77eb
 

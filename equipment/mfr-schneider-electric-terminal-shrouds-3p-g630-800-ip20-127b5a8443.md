@@ -40,9 +40,9 @@ Use the manufacturer configuration named Terminal Shrouds 3P G630-800 IP20.
 - Manufacturer drawing identity: Terminal Shrouds 3P G630-800 IP20 ([source](https://www.se.com/us/en/download/document/LA9G3703-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LA9G3703-CAD/))
 - Named ingress-protection rating: IP20 ([source](https://www.se.com/us/en/download/document/LA9G3703-CAD/))
-- Source document: LA9G3703-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=LA9G3703_2D-front.dxf&p_Doc_Ref=LA9G3703-CAD&p_enDocType=CAD))
-- Source document: LA9G3703-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=FR7_3P_TES_simplified_00.stp&p_Doc_Ref=LA9G3703-CAD&p_enDocType=CAD))
-- Source-model envelope: 210.6 × 115 × 163.5 mm ([source](https://download.se.com/files?p_File_Name=FR7_3P_TES_simplified_00.stp&p_Doc_Ref=LA9G3703-CAD&p_enDocType=CAD))
+- Source document: LA9G3703-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shrouds-3p-g630-800-ip20-127b5a8443%3Ase-785715939886ddd01a4d/download?source=1))
+- Source document: LA9G3703-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shrouds-3p-g630-800-ip20-127b5a8443%3Ase-bd62ce0b485c08f18f62/download?source=1))
+- Source-model envelope: 210.6 × 115 × 163.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shrouds-3p-g630-800-ip20-127b5a8443%3Ase-bd62ce0b485c08f18f62/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LA9G3703-CAD/))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9G3703_2D-front.dxf&p_Doc_Ref=LA9G3703-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shrouds-3p-g630-800-ip20-127b5a8443%3Ase-785715939886ddd01a4d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-shrouds-3p-g630-800-ip20-127b5a8443/se-785715939886ddd01a4d)
 - Redistribution: unknown
 - Original SHA-256: 033c88b6e00cd1e65336e043152d5fabb5bdd68bbc16cafe7423d8a9c6bc45d0
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G3703-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9G3703_2D-front.dxf&p_Doc_Ref=LA9G3703-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shrouds-3p-g630-800-ip20-127b5a8443%3Ase-785715939886ddd01a4d/download?source=1)
 - Delivery: original; DXF; 24151 bytes
 - Delivery SHA-256: 033c88b6e00cd1e65336e043152d5fabb5bdd68bbc16cafe7423d8a9c6bc45d0
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=FR7_3P_TES_simplified_00.stp&p_Doc_Ref=LA9G3703-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shrouds-3p-g630-800-ip20-127b5a8443%3Ase-bd62ce0b485c08f18f62/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-shrouds-3p-g630-800-ip20-127b5a8443/se-bd62ce0b485c08f18f62)
 - Redistribution: unknown
 - Original SHA-256: e89a38d22a9cb4eb327c11af69a322643cab816dfc1dd7e1d8bff7ed899530a0
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G3703-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=FR7_3P_TES_simplified_00.stp&p_Doc_Ref=LA9G3703-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shrouds-3p-g630-800-ip20-127b5a8443%3Ase-bd62ce0b485c08f18f62/download?source=1)
 - Delivery: source-bundle; ZIP; 206075 bytes
 - Delivery SHA-256: 2e39a1418d43e8f6b94dbaea2a3ce0345db3f506287fcc29cb163e462e2ae5f1
 

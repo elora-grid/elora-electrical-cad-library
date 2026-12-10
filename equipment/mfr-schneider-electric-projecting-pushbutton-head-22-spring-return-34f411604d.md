@@ -36,9 +36,9 @@ Use the manufacturer configuration named projecting pushbutton head Ø22 spring 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: projecting pushbutton head Ø22 spring return ([source](https://www.se.com/us/en/download/document/MCADID0005541_3D-CAD/))
-- Source document: MCADID0005541\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005541_2D-front.dxf&p_Doc_Ref=MCADID0005541_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005541\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005541_3D-simplified.stp&p_Doc_Ref=MCADID0005541_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.1 × 31.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005541_3D-simplified.stp&p_Doc_Ref=MCADID0005541_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005541\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-projecting-pushbutton-head-22-spring-return-34f411604d%3Ase-0545421384f055fb3c34/download?source=1))
+- Source document: MCADID0005541\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-projecting-pushbutton-head-22-spring-return-34f411604d%3Ase-ec68d0d2c71f7c2b46ab/download?source=1))
+- Source-model envelope: 28.5 × 28.1 × 31.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-projecting-pushbutton-head-22-spring-return-34f411604d%3Ase-ec68d0d2c71f7c2b46ab/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005541_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005541_2D-front.dxf&p_Doc_Ref=MCADID0005541_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-projecting-pushbutton-head-22-spring-return-34f411604d%3Ase-0545421384f055fb3c34/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-projecting-pushbutton-head-22-spring-return-34f411604d/se-0545421384f055fb3c34)
 - Redistribution: unknown
 - Original SHA-256: f60589b9b77a3f18dc60b0055711a640e5a292a5a6ac20a7b9c56498e894c093
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005541_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005541_2D-front.dxf&p_Doc_Ref=MCADID0005541_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-projecting-pushbutton-head-22-spring-return-34f411604d%3Ase-0545421384f055fb3c34/download?source=1)
 - Delivery: original; DXF; 13081 bytes
 - Delivery SHA-256: f60589b9b77a3f18dc60b0055711a640e5a292a5a6ac20a7b9c56498e894c093
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005541_3D-simplified.stp&p_Doc_Ref=MCADID0005541_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-projecting-pushbutton-head-22-spring-return-34f411604d%3Ase-ec68d0d2c71f7c2b46ab/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-projecting-pushbutton-head-22-spring-return-34f411604d/se-ec68d0d2c71f7c2b46ab)
 - Redistribution: unknown
 - Original SHA-256: 5c7c10e7153aa984ed6ed2e006232cd5e5b9820b598a5f52bd2d530accb40be1
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005541_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005541_3D-simplified.stp&p_Doc_Ref=MCADID0005541_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-projecting-pushbutton-head-22-spring-return-34f411604d%3Ase-ec68d0d2c71f7c2b46ab/download?source=1)
 - Delivery: original; STEP; 61606 bytes
 - Delivery SHA-256: 5c7c10e7153aa984ed6ed2e006232cd5e5b9820b598a5f52bd2d530accb40be1
 

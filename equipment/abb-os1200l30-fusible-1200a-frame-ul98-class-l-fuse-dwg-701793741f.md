@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference D 2501 8013-022\_PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-022_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-os1200l30-fusible-1200a-frame-ul98-class-l-fuse-dwg-701793741f%3Aec9cceb504b222283b37/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-os1200l30-fusible-1200a-frame-ul98-class-l-fuse-dwg-701793741f/ec9cceb504b222283b37)
 - Redistribution: unknown
 - Original SHA-256: ec9cceb504b222283b3773033e6fc3a8ce4d7ac2c65a6c1786bbad4dd3e907ef
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-022_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os1200l30-fusible-1200a-frame-ul98-class-l-fuse-dwg-701793741f%3Aec9cceb504b222283b37/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-022_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os1200l30-fusible-1200a-frame-ul98-class-l-fuse-dwg-701793741f%3Aec9cceb504b222283b37/download?source=1)
 - Delivery: original; PDF; 87593 bytes
 - Delivery SHA-256: ec9cceb504b222283b3773033e6fc3a8ce4d7ac2c65a6c1786bbad4dd3e907ef
 

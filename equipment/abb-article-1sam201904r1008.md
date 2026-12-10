@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://cdn.omnical.co/doc/482f973f-1617-4c72-b473-888ae04c3013/18305264)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam201904r1008%3Anative-dc536d85827e60e048f77a4f-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-1sam201904r1008/native-dc536d85827e60e048f77a4f-edz)
 - Redistribution: unknown
 - Original SHA-256: dc536d85827e60e048f77a4f049d9888041adcc2b3faeb8ded0559e818ab9e64
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://new.abb.com/products/1SAM201904R1008/ua1-208)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://cdn.omnical.co/doc/482f973f-1617-4c72-b473-888ae04c3013/18305264)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam201904r1008%3Anative-dc536d85827e60e048f77a4f-edz/download?source=1)
 - [Rights evidence](https://new.abb.com/products/1SAM201904R1008/ua1-208)
 - Delivery: original; EDZ; 32385501 bytes
 - Delivery SHA-256: dc536d85827e60e048f77a4f049d9888041adcc2b3faeb8ded0559e818ab9e64

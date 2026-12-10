@@ -36,9 +36,9 @@ Use the manufacturer configuration named Warning Label for 6mm² spring terminal
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Warning Label for 6mm² spring terminals ([source](https://www.se.com/us/en/download/document/MCADPE0010379_3D-CAD/))
-- Source document: MCADPE0010379\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010379_2D-front.dxf&p_Doc_Ref=MCADPE0010379_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010379\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010379_3D-simplified.stp&p_Doc_Ref=MCADPE0010379_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 4.5 × 4.5 × 30.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010379_3D-simplified.stp&p_Doc_Ref=MCADPE0010379_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010379\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-6mm-spring-terminals-04cb56b80b%3Ase-25b7f3e8a33aa0f442cb/download?source=1))
+- Source document: MCADPE0010379\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-6mm-spring-terminals-04cb56b80b%3Ase-233fd5f46ffad93ae6e8/download?source=1))
+- Source-model envelope: 4.5 × 4.5 × 30.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-6mm-spring-terminals-04cb56b80b%3Ase-233fd5f46ffad93ae6e8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010379_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010379_2D-front.dxf&p_Doc_Ref=MCADPE0010379_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-6mm-spring-terminals-04cb56b80b%3Ase-25b7f3e8a33aa0f442cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-warning-label-for-6mm-spring-terminals-04cb56b80b/se-25b7f3e8a33aa0f442cb)
 - Redistribution: unknown
 - Original SHA-256: 9d8960511d57eadeab0cfeda2a98950a1a111b7d00c044a1bde57eb2ae5b2c0c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010379_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010379_2D-front.dxf&p_Doc_Ref=MCADPE0010379_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-6mm-spring-terminals-04cb56b80b%3Ase-25b7f3e8a33aa0f442cb/download?source=1)
 - Delivery: original; DXF; 23748 bytes
 - Delivery SHA-256: 9d8960511d57eadeab0cfeda2a98950a1a111b7d00c044a1bde57eb2ae5b2c0c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010379_3D-simplified.stp&p_Doc_Ref=MCADPE0010379_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-6mm-spring-terminals-04cb56b80b%3Ase-233fd5f46ffad93ae6e8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-warning-label-for-6mm-spring-terminals-04cb56b80b/se-233fd5f46ffad93ae6e8)
 - Redistribution: unknown
 - Original SHA-256: 9c4dde76eb5a1bfb25223486a81ddc1d6f38e8ed33b883127caf7f1b5182c3e3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010379_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010379_3D-simplified.stp&p_Doc_Ref=MCADPE0010379_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-6mm-spring-terminals-04cb56b80b%3Ase-233fd5f46ffad93ae6e8/download?source=1)
 - Delivery: source-bundle; ZIP; 100567 bytes
 - Delivery SHA-256: a1d7e3323ab07fabfe19553c7e3a69dbc6e826a325c13c97f2591aaa5db7a701
 

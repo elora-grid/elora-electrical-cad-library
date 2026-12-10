@@ -38,9 +38,9 @@ Use the manufacturer configuration named Connector 1P for flat bars size 5 mm - 
 
 - Manufacturer drawing identity: Connector 1P for flat bars size 5 mm - max 400 A - 16 to 70 mm2 ([source](https://www.se.com/us/en/download/document/MCADPE0011831_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADPE0011831_3D-CAD/))
-- Source document: MCADPE0011831\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011831_2D-front.dxf&p_Doc_Ref=MCADPE0011831_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0011831\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011831_3D-simplified.stp&p_Doc_Ref=MCADPE0011831_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 21 × 53 × 32 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0011831_3D-simplified.stp&p_Doc_Ref=MCADPE0011831_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0011831\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-for-flat-bars-size-5-mm-max-400-a-16-to-70-mm2-a398766b54%3Ase-018af6472c0b69e3ccc5/download?source=1))
+- Source document: MCADPE0011831\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-for-flat-bars-size-5-mm-max-400-a-16-to-70-mm2-a398766b54%3Ase-2225588e230515fcf871/download?source=1))
+- Source-model envelope: 21 × 53 × 32 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-for-flat-bars-size-5-mm-max-400-a-16-to-70-mm2-a398766b54%3Ase-2225588e230515fcf871/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0011831_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011831_2D-front.dxf&p_Doc_Ref=MCADPE0011831_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-for-flat-bars-size-5-mm-max-400-a-16-to-70-mm2-a398766b54%3Ase-018af6472c0b69e3ccc5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-connector-1p-for-flat-bars-size-5-mm-max-400-a-16-to-70-mm2-a398766b54/se-018af6472c0b69e3ccc5)
 - Redistribution: unknown
 - Original SHA-256: 031694d7904065ef2b32a9a72aecef03efa59b07d6e5381082f342361face2ee
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011831_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011831_2D-front.dxf&p_Doc_Ref=MCADPE0011831_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-for-flat-bars-size-5-mm-max-400-a-16-to-70-mm2-a398766b54%3Ase-018af6472c0b69e3ccc5/download?source=1)
 - Delivery: original; DXF; 20168 bytes
 - Delivery SHA-256: 031694d7904065ef2b32a9a72aecef03efa59b07d6e5381082f342361face2ee
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011831_3D-simplified.stp&p_Doc_Ref=MCADPE0011831_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-for-flat-bars-size-5-mm-max-400-a-16-to-70-mm2-a398766b54%3Ase-2225588e230515fcf871/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-connector-1p-for-flat-bars-size-5-mm-max-400-a-16-to-70-mm2-a398766b54/se-2225588e230515fcf871)
 - Redistribution: unknown
 - Original SHA-256: 02f4f4f4e6423d9d8d4d4c5344f74485ec15635791629af6e1c1b389fe63fe88
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011831_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011831_3D-simplified.stp&p_Doc_Ref=MCADPE0011831_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-for-flat-bars-size-5-mm-max-400-a-16-to-70-mm2-a398766b54%3Ase-2225588e230515fcf871/download?source=1)
 - Delivery: source-bundle; ZIP; 26817 bytes
 - Delivery SHA-256: cc7904b7ef901dc3f72c5a6e84334731c289df5eff5339cfaef0f7638ced2681
 

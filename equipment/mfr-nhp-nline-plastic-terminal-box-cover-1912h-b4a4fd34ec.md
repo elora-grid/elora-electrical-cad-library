@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/NHP-NLINE-Plastic-Terminal-Box-Cover-1912H-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-plastic-terminal-box-cover-1912h-b4a4fd34ec%3Anhp-198163/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-nline-plastic-terminal-box-cover-1912h-b4a4fd34ec/nhp-198163)
 - Redistribution: unknown
 - Original SHA-256: f021ba4c1e5e9ac342cf1c2645d91392d0f0f8ddd1eb8da77f4690bc0445cbc9
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:52:44.497976+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/NHP-NLINE-Plastic-Terminal-Box-Cover-1912H-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-plastic-terminal-box-cover-1912h-b4a4fd34ec%3Anhp-198163/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/NHP-NLINE-Plastic-Terminal-Box-Cover-1912H-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-plastic-terminal-box-cover-1912h-b4a4fd34ec%3Anhp-198163/download?source=1)
 - Delivery: original; DWG; 415002 bytes
 - Delivery SHA-256: f021ba4c1e5e9ac342cf1c2645d91392d0f0f8ddd1eb8da77f4690bc0445cbc9
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-NLINE-Plastic-Terminal-Box-Cover-1912H-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/NHP-NLINE-Plastic-Terminal-Box-Cover-1912H-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-plastic-terminal-box-cover-1912h-b4a4fd34ec%3Anhp-198163/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f021ba4c1e5e9ac342cf1c2645d91392d0f0f8ddd1eb8da77f4690bc0445cbc9
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:52:44.497976+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/NHP-NLINE-Plastic-Terminal-Box-Cover-1912H-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-plastic-terminal-box-cover-1912h-b4a4fd34ec%3Anhp-198163/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/NHP-NLINE-Plastic-Terminal-Box-Cover-1912H-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-plastic-terminal-box-cover-1912h-b4a4fd34ec%3Anhp-198163/download?source=1)
 - Delivery: converted; DXF; 482731 bytes
 - Delivery SHA-256: d2b6acfbe2408965f8f36553ba2b90cc20a89541e3a31536e71159bff87773b4
 

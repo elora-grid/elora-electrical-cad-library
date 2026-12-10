@@ -36,7 +36,7 @@ Tipico impianto chiamata ospedaliera con prodotti Clinos
 
 - Manufacturer configuration: Tipico impianto chiamata ospedaliera con prodotti Clinos ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8921&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: BLD007 Hospital call system solution with display (no audio) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8921&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A8921; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8921&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 9AKK108471A8921; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld007-hospital-call-system-solution-with-display-no-audio-b503853ad0%3Aabb-a31bcc4ea9471bb3073d/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8921&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld007-hospital-call-system-solution-with-display-no-audio-b503853ad0%3Aabb-a31bcc4ea9471bb3073d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bld007-hospital-call-system-solution-with-display-no-audio-b503853ad0/abb-a31bcc4ea9471bb3073d)
 - Redistribution: unknown
 - Original SHA-256: e5a2269df599712faaf5dc15e8f16c50f33764c1a59230d44882c36af20044ae
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8921&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8921&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld007-hospital-call-system-solution-with-display-no-audio-b503853ad0%3Aabb-a31bcc4ea9471bb3073d/download?source=1)
 - Delivery: original; DWG; 1241625 bytes
 - Delivery SHA-256: e5a2269df599712faaf5dc15e8f16c50f33764c1a59230d44882c36af20044ae
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108471A8921.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8921&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld007-hospital-call-system-solution-with-display-no-audio-b503853ad0%3Aabb-a31bcc4ea9471bb3073d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: e5a2269df599712faaf5dc15e8f16c50f33764c1a59230d44882c36af20044ae
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8921&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8921&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld007-hospital-call-system-solution-with-display-no-audio-b503853ad0%3Aabb-a31bcc4ea9471bb3073d/download?source=1)
 - Delivery: converted; DXF; 6327144 bytes
 - Delivery SHA-256: fe6fa0d1a451453dea34ba43c289c0e9226f69140e3111018dc1c6c0d605de3d
 

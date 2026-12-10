@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTM3200E3M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm3200e3m-0ebae3c781%3Anative-008869a6e4b753ca40469c44-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm3200e3m-0ebae3c781/native-008869a6e4b753ca40469c44-step)
 - Redistribution: unknown
 - Original SHA-256: 008869a6e4b753ca40469c441e27806366b2038a62e30a579b508784ca1891d8
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM3200E3M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm3200e3m-0ebae3c781%3Anative-008869a6e4b753ca40469c44-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM3200E3M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm3200e3m-0ebae3c781%3Anative-008869a6e4b753ca40469c44-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1482411 bytes
 - Delivery SHA-256: ee2a4619ae6ce48be6e91a1d3fabfed8de965ad59cbdd10dca988cdd34cc028a
 

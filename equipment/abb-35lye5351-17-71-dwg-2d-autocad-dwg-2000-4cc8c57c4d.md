@@ -40,13 +40,13 @@ The supplied configuration is “35LYE5351\_17.71”. Keep those frame, mounting
 - Source configurations grouped on this page: 35LYE5351\_17.71; 35LYE5351: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Manufacturer reference: 35LYE5351\_17.71; 35LYE5351 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Motor drawing designation (35LYE5351): HOR 143-5TC TEFC 35B ECS, ODE MOUNT DRV, BALDOR INT SH GND ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 35LYE5351 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 35LYE5351\_17.71; 35LYE5351 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 35LYE5351\_17.71; 35LYE5351 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
+- Motor drawing designation (35LYE5351): HOR 143-5TC TEFC 35B ECS, ODE MOUNT DRV, BALDOR INT SH GND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Aeee8e9c35a519ecce2bc/download?source=1))
+- Manufacturer reference: 35LYE5351 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Aeee8e9c35a519ecce2bc/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Aeee8e9c35a519ecce2bc/download?source=1))
+- Manufacturer reference: 35LYE5351\_17.71; 35LYE5351 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Af6f05d66f58b06fbac7c/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Af6f05d66f58b06fbac7c/download?source=1))
+- Manufacturer reference: 35LYE5351\_17.71; 35LYE5351 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Ac9464d517e26c9c53082/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Ac9464d517e26c9c53082/download?source=1))
 
 ## What the equipment does
 
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 35LYE5351
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Aeee8e9c35a519ecce2bc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d/eee8e9c35a519ecce2bc)
 - Redistribution: unknown
 - Original SHA-256: eee8e9c35a519ecce2bc7a98204f4a46b7ae079915eae65bdf65380d3113c391
@@ -156,9 +156,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:41Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Aeee8e9c35a519ecce2bc/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Aeee8e9c35a519ecce2bc/download?source=1)
 - Delivery: original; PDF; 123197 bytes
 - Delivery SHA-256: eee8e9c35a519ecce2bc7a98204f4a46b7ae079915eae65bdf65380d3113c391
 
@@ -166,7 +166,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 35LYE5351\_17.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3A30d9bc0b6960ba62883b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d/30d9bc0b6960ba62883b)
 - Redistribution: unknown
 - Original SHA-256: 30d9bc0b6960ba62883b3382130aab110acadd7316f7f779849aa65bb3fc479e
@@ -175,9 +175,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3A30d9bc0b6960ba62883b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3A30d9bc0b6960ba62883b/download?source=1)
 - Delivery: original; STEP; 6177112 bytes
 - Delivery SHA-256: 30d9bc0b6960ba62883b3382130aab110acadd7316f7f779849aa65bb3fc479e
 
@@ -185,7 +185,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 35LYE5351\_17.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Af6f05d66f58b06fbac7c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d/f6f05d66f58b06fbac7c)
 - Redistribution: unknown
 - Original SHA-256: f6f05d66f58b06fbac7c020c69c1dfaaf985af6a7b653fbc6350ebb95819ab55
@@ -194,9 +194,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:14:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Af6f05d66f58b06fbac7c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Af6f05d66f58b06fbac7c/download?source=1)
 - Delivery: original; IGS; 12801594 bytes
 - Delivery SHA-256: f6f05d66f58b06fbac7c020c69c1dfaaf985af6a7b653fbc6350ebb95819ab55
 
@@ -204,7 +204,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LYE5351\_17.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Ac9464d517e26c9c53082/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d/c9464d517e26c9c53082)
 - Redistribution: unknown
 - Original SHA-256: c9464d517e26c9c5308218d3c8fe82003473398b7e77927870306642b53419ec
@@ -213,9 +213,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Ac9464d517e26c9c53082/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Ac9464d517e26c9c53082/download?source=1)
 - Delivery: original; SLDPRT; 2426454 bytes
 - Delivery SHA-256: c9464d517e26c9c5308218d3c8fe82003473398b7e77927870306642b53419ec
 
@@ -223,7 +223,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 35LYE5351\_17.71, revision D. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5351_17.71&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5351-17-71-dwg-2d-autocad-dwg-2000-4cc8c57c4d%3Aofficial-dxf-313ff7d59dcf139121f5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

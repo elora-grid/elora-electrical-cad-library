@@ -36,7 +36,7 @@ Use the manufacturer configuration named 440PM18001 Limit Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 440PM18001 Limit Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 32.3 × 111.9 × 44.2 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/440PM18001-Limit-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 32.3 × 111.9 × 44.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b%3Anhp-189054/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/440P-M18001-Limit-Switch-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b%3Anhp-189137/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b/nhp-189137)
 - Redistribution: unknown
 - Original SHA-256: 0e3d7b30959289f280ea6a8f12b941002eb562e315d63613ef40e6bece391d43
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:43.144219+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/440P-M18001-Limit-Switch-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b%3Anhp-189137/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/440P-M18001-Limit-Switch-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b%3Anhp-189137/download?source=1)
 - Delivery: source-bundle; ZIP; 174911 bytes
 - Delivery SHA-256: a2bfa0457efde936665f2e4fcd61d6c8c199769a240728e5885447f57bab141b
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (440P-M18001-Limit-Switch-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/440P-M18001-Limit-Switch-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b%3Anhp-189137/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0e3d7b30959289f280ea6a8f12b941002eb562e315d63613ef40e6bece391d43
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:43.144219+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/440P-M18001-Limit-Switch-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b%3Anhp-189137/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/440P-M18001-Limit-Switch-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b%3Anhp-189137/download?source=1)
 - Delivery: converted; DXF; 2097448 bytes
 - Delivery SHA-256: b3c35b00b07a9ae8f225d83e5468eec5ada5dd2e457a2269b358c72207d5535d
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/440PM18001-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b%3Anhp-189054/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b/nhp-189054)
 - Redistribution: unknown
 - Original SHA-256: 1b5a26af34e1eca713695e7b6a5580e4cb56e899b808228260079f59cefc4ba5
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:36:31.773924+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/440PM18001-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b%3Anhp-189054/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/440PM18001-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pm18001-limit-switch-46abe4223b%3Anhp-189054/download?source=1)
 - Delivery: original; ZIP; 91877 bytes
 - Delivery SHA-256: 1b5a26af34e1eca713695e7b6a5580e4cb56e899b808228260079f59cefc4ba5
 

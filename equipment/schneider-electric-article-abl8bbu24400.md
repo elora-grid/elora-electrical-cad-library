@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=ABL8BBU24400_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8bbu24400%3Anative-82fab334d7d662c317002b76-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl8bbu24400/native-82fab334d7d662c317002b76-zip)
 - Redistribution: unknown
 - Original SHA-256: 82fab334d7d662c317002b76f3ccb21b97ebb2cda9d87ab5e659d3b285eba662
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/ABL8BBU24400/battery-control-module-24-28-8-v-dc-24-v-40-a-for-regulated-smps/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ABL8BBU24400_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8bbu24400%3Anative-82fab334d7d662c317002b76-zip/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/ABL8BBU24400/battery-control-module-24-28-8-v-dc-24-v-40-a-for-regulated-smps/)
 - Delivery: original; ZIP; 1759311 bytes
 - Delivery SHA-256: 82fab334d7d662c317002b76f3ccb21b97ebb2cda9d87ab5e659d3b285eba662
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=ABL8BBU24400_2D_Drwng)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8bbu24400%3Anative-9b3382c954d813eb5a99d5c2-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl8bbu24400/native-9b3382c954d813eb5a99d5c2-pdf)
 - Redistribution: unknown
 - Original SHA-256: 9b3382c954d813eb5a99d5c2a9b1786271703f3847b48f379451dbad3f23fb72
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/ABL8BBU24400/battery-control-module-24-28-8-v-dc-24-v-40-a-for-regulated-smps/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ABL8BBU24400_2D_Drwng)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8bbu24400%3Anative-9b3382c954d813eb5a99d5c2-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/ABL8BBU24400/battery-control-module-24-28-8-v-dc-24-v-40-a-for-regulated-smps/)
 - Delivery: original; PDF; 24080 bytes
 - Delivery SHA-256: 9b3382c954d813eb5a99d5c2a9b1786271703f3847b48f379451dbad3f23fb72

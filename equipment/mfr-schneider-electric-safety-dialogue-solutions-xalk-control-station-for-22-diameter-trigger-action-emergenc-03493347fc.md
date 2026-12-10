@@ -36,9 +36,9 @@ Use the manufacturer configuration named Safety dialogue solutions. XALK control
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Safety dialogue solutions. XALK control station for 22 diameter trigger action emergency stop mushroom head pushbuttons with 2 ISO M20 x 1,5 cable entries or n° 13 (Pg13,5) cable gland ([source](https://www.se.com/us/en/download/document/MCADID0002103_3D-CAD/))
-- Source document: MCADID0002103\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002103_2D-front.dxf&p_Doc_Ref=MCADID0002103_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002103\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002103_3D-simplified.stp&p_Doc_Ref=MCADID0002103_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 68 × 68 × 113 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002103_3D-simplified.stp&p_Doc_Ref=MCADID0002103_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002103\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-dialogue-solutions-xalk-control-station-for-22-diameter-trigger-action-emergenc-03493347fc%3Ase-bf1e8d8c1cc1d81b5e8f/download?source=1))
+- Source document: MCADID0002103\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-dialogue-solutions-xalk-control-station-for-22-diameter-trigger-action-emergenc-03493347fc%3Ase-b6caf72ca981c990e565/download?source=1))
+- Source-model envelope: 68 × 68 × 113 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-dialogue-solutions-xalk-control-station-for-22-diameter-trigger-action-emergenc-03493347fc%3Ase-b6caf72ca981c990e565/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002103_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002103_2D-front.dxf&p_Doc_Ref=MCADID0002103_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-dialogue-solutions-xalk-control-station-for-22-diameter-trigger-action-emergenc-03493347fc%3Ase-bf1e8d8c1cc1d81b5e8f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-safety-dialogue-solutions-xalk-control-station-for-22-diameter-trigger-action-emergenc-03493347fc/se-bf1e8d8c1cc1d81b5e8f)
 - Redistribution: unknown
 - Original SHA-256: 6f0a20920e44f579659241500ee6d4d0b9d3ab8361e76b870fb1fb6a9a80ab13
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002103_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002103_2D-front.dxf&p_Doc_Ref=MCADID0002103_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-dialogue-solutions-xalk-control-station-for-22-diameter-trigger-action-emergenc-03493347fc%3Ase-bf1e8d8c1cc1d81b5e8f/download?source=1)
 - Delivery: original; DXF; 18001 bytes
 - Delivery SHA-256: 6f0a20920e44f579659241500ee6d4d0b9d3ab8361e76b870fb1fb6a9a80ab13
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002103_3D-simplified.stp&p_Doc_Ref=MCADID0002103_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-dialogue-solutions-xalk-control-station-for-22-diameter-trigger-action-emergenc-03493347fc%3Ase-b6caf72ca981c990e565/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-safety-dialogue-solutions-xalk-control-station-for-22-diameter-trigger-action-emergenc-03493347fc/se-b6caf72ca981c990e565)
 - Redistribution: unknown
 - Original SHA-256: 576eb4516cf5863e166793af64ae268a944b05480e56a52e241b314580c27e5e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002103_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002103_3D-simplified.stp&p_Doc_Ref=MCADID0002103_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-dialogue-solutions-xalk-control-station-for-22-diameter-trigger-action-emergenc-03493347fc%3Ase-b6caf72ca981c990e565/download?source=1)
 - Delivery: original; STEP; 119250 bytes
 - Delivery SHA-256: 576eb4516cf5863e166793af64ae268a944b05480e56a52e241b314580c27e5e
 

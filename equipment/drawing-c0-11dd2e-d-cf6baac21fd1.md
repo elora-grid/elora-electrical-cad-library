@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-11DD2E-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-11DD2E-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12ARE-1-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12ARE-1-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12ARE-2-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12ARE-2-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -174,7 +174,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12ARE-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12ARE-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -196,7 +196,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12DD1E-1-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12DD1E-1-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -218,7 +218,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12DD1E-2-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12DD1E-2-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -240,7 +240,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12DD1E-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12DD1E-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -262,7 +262,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12DD2E-1-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12DD2E-1-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -284,7 +284,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12DD2E-2-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12DD2E-2-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -306,7 +306,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12DD2E-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12DD2E-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -328,7 +328,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12DRE-1-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12DRE-1-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -350,7 +350,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12DRE-2-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12DRE-2-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -372,7 +372,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-12DRE-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dd2e-d-cf6baac21fd1%3Acad-c0-11dd2e-d-dwg-f0792381443509/download?source=1)
 - Archive member: PLC Families/CLICK/C0-12DRE-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

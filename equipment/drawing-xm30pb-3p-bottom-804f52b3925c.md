@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XM30PB-3p-bottom.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xm30pb-3p-bottom-804f52b3925c%3Acad-xm30pb-3p-bottom-dwg-d74c4b796dd5d7/download?source=1)
 - Archive member: Tembreak 1/MCCB/XM30PB-3p-bottom.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xm30pb-3p-bottom-804f52b3925c/cad-xm30pb-3p-bottom-dwg-d74c4b796dd5d7)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XM30PB-3p-front.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xm30pb-3p-bottom-804f52b3925c%3Acad-xm30pb-3p-bottom-dwg-d74c4b796dd5d7/download?source=1)
 - Archive member: Tembreak 1/MCCB/XM30PB-3p-front.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xm30pb-3p-bottom-804f52b3925c/cad-xm30pb-3p-front-dwg-d628a62d8f31a3)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XM30PB-3p-top.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xm30pb-3p-bottom-804f52b3925c%3Acad-xm30pb-3p-bottom-dwg-d74c4b796dd5d7/download?source=1)
 - Archive member: Tembreak 1/MCCB/XM30PB-3p-top.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xm30pb-3p-bottom-804f52b3925c/cad-xm30pb-3p-top-dwg-dda2640b2fd0c6)
 - Redistribution: unknown

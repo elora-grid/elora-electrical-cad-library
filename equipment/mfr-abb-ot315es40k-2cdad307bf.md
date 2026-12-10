@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Manufacturer IGES CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT315ES40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315es40k-2cdad307bf%3Anative-94ed0cba4cad732f753aa3b3-iges/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot315es40k-2cdad307bf/native-94ed0cba4cad732f753aa3b3-iges)
 - Redistribution: unknown
 - Original SHA-256: 94ed0cba4cad732f753aa3b35a50d4261ed62a948faa5776c4e8c0116048776a
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT315ES40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315es40k-2cdad307bf%3Anative-94ed0cba4cad732f753aa3b3-iges/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT315ES40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315es40k-2cdad307bf%3Anative-94ed0cba4cad732f753aa3b3-iges/download?source=1)
 - Delivery: source-bundle; ZIP; 238610 bytes
 - Delivery SHA-256: e12a87071ef7379a29aaacce3000116c996daab71f0c41d3b9e4636a23dd830b
 

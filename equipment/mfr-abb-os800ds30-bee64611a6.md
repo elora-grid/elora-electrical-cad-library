@@ -39,8 +39,8 @@ OS800DS30, OS800DS30P, igs-file
 
 - Manufacturer configuration: OS800DS30, OS800DS30P, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS800DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS800DS30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS800DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS800DS30.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS800DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 305.7 × 246.7 × 381 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS800DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: OS800DS30.IGS ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os800ds30-bee64611a6%3Aabb-397c9dd6dcdb5a412da6/download?source=1))
+- Source-model envelope: 305.7 × 246.7 × 381 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os800ds30-bee64611a6%3Aabb-397c9dd6dcdb5a412da6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS800DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS800DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os800ds30-bee64611a6%3Aabb-397c9dd6dcdb5a412da6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os800ds30-bee64611a6/abb-397c9dd6dcdb5a412da6)
 - Redistribution: unknown
 - Original SHA-256: 47230bb86a220ea4490d46fd299b72303fbb55c67eeec372e18656167eb9e70b
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS800DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS800DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os800ds30-bee64611a6%3Aabb-397c9dd6dcdb5a412da6/download?source=1)
 - Delivery: source-bundle; ZIP; 293453 bytes
 - Delivery SHA-256: bf42d98bcf7628ae83ac52996fb2a314856102d5d15cb1eeec3d5bc62d85da97
 

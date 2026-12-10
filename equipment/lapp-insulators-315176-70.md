@@ -38,12 +38,12 @@ Use the 315176-70 column on PDF page 13. The download is the complete catalogue,
 
 ## Source-linked technical facts
 
-- Leakage Distance, Reference Standard, in. \[mm\]: 198 \[5029\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/06/Lapp-North-America_Cap-and-Pin-Replacement-Catalog.pdf#page=13))
-- Cantilever Strength, Upright, lbs. \[kN\]: 1170 \[5.2\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/06/Lapp-North-America_Cap-and-Pin-Replacement-Catalog.pdf#page=13))
-- Tensile Strength, lbs. \[kN\]: 25000 \[111.2\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/06/Lapp-North-America_Cap-and-Pin-Replacement-Catalog.pdf#page=13))
-- Compression Strength, lbs. \[kN\]: 75000 \[333.6\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/06/Lapp-North-America_Cap-and-Pin-Replacement-Catalog.pdf#page=13))
-- Impulse Withstand, kV: 1050 ([source](https://us.lappinsulators.com/wp-content/uploads/2026/06/Lapp-North-America_Cap-and-Pin-Replacement-Catalog.pdf#page=13))
-- Net Weight, Each, lbs. \[kg\]: 391.9 \[177.8\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/06/Lapp-North-America_Cap-and-Pin-Replacement-Catalog.pdf#page=13))
+- Leakage Distance, Reference Standard, in. \[mm\]: 198 \[5029\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315176-70%3Acatalogue/download?source=1))
+- Cantilever Strength, Upright, lbs. \[kN\]: 1170 \[5.2\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315176-70%3Acatalogue/download?source=1))
+- Tensile Strength, lbs. \[kN\]: 25000 \[111.2\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315176-70%3Acatalogue/download?source=1))
+- Compression Strength, lbs. \[kN\]: 75000 \[333.6\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315176-70%3Acatalogue/download?source=1))
+- Impulse Withstand, kV: 1050 ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315176-70%3Acatalogue/download?source=1))
+- Net Weight, Each, lbs. \[kg\]: 391.9 \[177.8\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315176-70%3Acatalogue/download?source=1))
 
 ## What the equipment does
 
@@ -67,7 +67,7 @@ Use Lapp-North-America\_Cap-and-Pin-Replacement-Catalog.pdf to read the original
 
 LAPP Insulators supplied the original files through https://us.lappinsulators.com/documentation/. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [LAPP Insulators official source](https://us.lappinsulators.com/wp-content/uploads/2026/06/Lapp-North-America_Cap-and-Pin-Replacement-Catalog.pdf#page=13)
+- [LAPP Insulators official source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315176-70%3Acatalogue/download?source=1)
 
 ## Choosing a file
 
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer catalogue with 315176-70 data and outline references on PDF page 13
-- [Official source](https://us.lappinsulators.com/wp-content/uploads/2026/06/Lapp-North-America_Cap-and-Pin-Replacement-Catalog.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315176-70%3Acatalogue/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/lapp-insulators-315176-70/catalogue)
 - Redistribution: unknown
 - Original SHA-256: 17822b1ba7c6ddb509667aa0122652c7abb69f63ddfbc67014baa98a3f856ae3
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://us.lappinsulators.com/documentation/)
 - Rights review: Current manufacturer download listing and the complete catalogue text were inspected. No explicit reproduction prohibition was identified in this catalogue. Copyright remains with the named manufacturer; no redistribution licence is asserted.
 - [Rights evidence](https://us.lappinsulators.com/documentation/)
-- [Rights evidence](https://us.lappinsulators.com/wp-content/uploads/2026/06/Lapp-North-America_Cap-and-Pin-Replacement-Catalog.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315176-70%3Acatalogue/download?source=1)
 - Delivery: original; PDF; 2921612 bytes
 - Delivery SHA-256: 17822b1ba7c6ddb509667aa0122652c7abb69f63ddfbc67014baa98a3f856ae3
 

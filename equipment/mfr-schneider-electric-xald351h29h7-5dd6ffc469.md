@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XALD351H29H7_2D-front.DXF&p_Doc_Ref=XALD351H29H7_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald351h29h7-5dd6ffc469%3Anative-9563405f28d8499738ece753-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald351h29h7-5dd6ffc469/native-9563405f28d8499738ece753-dxf)
 - Redistribution: unknown
 - Original SHA-256: 9563405f28d8499738ece75303afe4ea771428c737a72d4a31fdd46e69a38b42
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XALD351H29H7_2D-front.DXF&p_Doc_Ref=XALD351H29H7_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald351h29h7-5dd6ffc469%3Anative-9563405f28d8499738ece753-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD351H29H7_2D-front.DXF&p_Doc_Ref=XALD351H29H7_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald351h29h7-5dd6ffc469%3Anative-9563405f28d8499738ece753-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 35044 bytes
 - Delivery SHA-256: 9d0daf8e6aac1c1d5acf6c1261f7dbfa6de97fc6c13e2c09f2b121bef7e0eaf4
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XALD351H29H7_3D-simplified.STEP&p_Doc_Ref=XALD351H29H7_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald351h29h7-5dd6ffc469%3Anative-f1cd1f32dbc4dd33c9ecd36d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald351h29h7-5dd6ffc469/native-f1cd1f32dbc4dd33c9ecd36d-step)
 - Redistribution: unknown
 - Original SHA-256: f1cd1f32dbc4dd33c9ecd36d252d2b0a5479517906e2f3a1227dffc8b427bc6b
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XALD351H29H7_3D-simplified.STEP&p_Doc_Ref=XALD351H29H7_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald351h29h7-5dd6ffc469%3Anative-f1cd1f32dbc4dd33c9ecd36d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD351H29H7_3D-simplified.STEP&p_Doc_Ref=XALD351H29H7_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald351h29h7-5dd6ffc469%3Anative-f1cd1f32dbc4dd33c9ecd36d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 8917805 bytes
 - Delivery SHA-256: 3c489f4b4331dec17d6e7d7f1ef55ba25ad9076b02b9a72aa44975d0f90fe12c
 

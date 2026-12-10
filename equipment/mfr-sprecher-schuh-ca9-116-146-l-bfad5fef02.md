@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-CA9-116-146-L-3D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-116-146-l-bfad5fef02%3Anative-789cdd8d054f494c6c788274-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-ca9-116-146-l-bfad5fef02/native-789cdd8d054f494c6c788274-dwg)
 - Redistribution: unknown
 - Original SHA-256: 789cdd8d054f494c6c7882744e15162fec09bc59fa188bf9335fc18944417169
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Sprecher + Schuh
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-CA9-116-146-L-3D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-116-146-l-bfad5fef02%3Anative-789cdd8d054f494c6c788274-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-CA9-116-146-L-3D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-116-146-l-bfad5fef02%3Anative-789cdd8d054f494c6c788274-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1358152 bytes
 - Delivery SHA-256: 88f304c7358044a2d8762848729d78f4e1c7f40ae3aed5396e1f148e3e065d8d
 

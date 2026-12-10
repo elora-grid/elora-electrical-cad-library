@@ -2,7 +2,7 @@
 
 Eaton NZMH3-VX630-S1 — NZM3 PXR20 circuit breaker, 630A, 3p, screw terminal. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191345) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-191345.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-191345.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/6d271404-86e2-48e3-bb79-a075ed25b753/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191345) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-191345.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-191345.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191345)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 191345 ([source](https://ecat.eaton.com/downloads/6d271404-86e2-48e3-bb79-a075ed25b753/cad_files_001.zip))
-- Manufacturer type: NZMH3-VX630-S1 ([source](https://ecat.eaton.com/downloads/6d271404-86e2-48e3-bb79-a075ed25b753/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/6d271404-86e2-48e3-bb79-a075ed25b753/cad_files_001.zip))
+- Manufacturer reference: 191345 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191345))
+- Manufacturer type: NZMH3-VX630-S1 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191345))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191345))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp to place the original 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/6d271404-86e2-48e3-bb79-a075ed25b753/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/6d271404-86e2-48e3-bb79-a075ed25b753/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191345)
 
 ## Choosing a file
 
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-191345/native-1cfa9a2b6359db402aa28f4b-step)
 - Redistribution: unknown
 - Original SHA-256: 1cfa9a2b6359db402aa28f4b05708b0473374b9520dc42c07892d5a640835a09
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 26823 bytes
 - Delivery SHA-256: 19e15d6616f3b275ca4f834a2d57fab0fa146d8e7b49b5727bc91b3d6a0cf60c
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-3p.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-44699687e9367220c203daac-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-191345/native-44699687e9367220c203daac-dwg)
 - Redistribution: unknown
 - Original SHA-256: 44699687e9367220c203daace7f8e4bcb55443ed6f18725b7184e0e9a9d92be8
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-3p.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-44699687e9367220c203daac-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-3p.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-44699687e9367220c203daac-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 447112 bytes
 - Delivery SHA-256: 05bc9cd16c2e9aab89989d2ef650b171f1d68b9c154f89256ba4bd7af84c1f3d
 
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: 3MF
 - Purpose: mesh converted from eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp.
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 1cfa9a2b6359db402aa28f4b05708b0473374b9520dc42c07892d5a640835a09
@@ -144,9 +144,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - Delivery: converted; 3MF; 267166 bytes
 - Delivery SHA-256: 6c20c2e23675bce80928f8f33fabcb8728527af6f1d118408958dd9d5c0e7bf2
 
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: brep solid converted from eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp.
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 1cfa9a2b6359db402aa28f4b05708b0473374b9520dc42c07892d5a640835a09
@@ -163,9 +163,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - Delivery: converted; IGES; 500823 bytes
 - Delivery SHA-256: aadbc47dc455a996ed0a847341a7b4142f0aef1905e9244fc648ac571a8e9dc2
 
@@ -173,7 +173,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STL
 - Purpose: mesh converted from eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp.
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 1cfa9a2b6359db402aa28f4b05708b0473374b9520dc42c07892d5a640835a09
@@ -182,9 +182,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191345%3Anative-1cfa9a2b6359db402aa28f4b-step/download?source=1)
 - Delivery: converted; STL; 743684 bytes
 - Delivery SHA-256: c7e1da23adb725692ea3051628b76275943061adb29a79d5db43a6e930b3a864
 

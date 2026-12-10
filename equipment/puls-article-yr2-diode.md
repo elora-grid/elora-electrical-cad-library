@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/1154/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr2-diode%3Anative-9c8dd2a97edd585e4d7b8d3c-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-yr2-diode/native-9c8dd2a97edd585e4d7b8d3c-zip)
 - Redistribution: unknown
 - Original SHA-256: 9c8dd2a97edd585e4d7b8d3c1a8c12e3326f8d7b72a357cd03b043e7a1fcfcc0
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/us/yr2-diode.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/us/mwdownloads/download/link/id/1154/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr2-diode%3Anative-9c8dd2a97edd585e4d7b8d3c-zip/download?source=1)
 - [Rights evidence](https://products.pulspower.com/us/yr2-diode.html)
 - Delivery: original; ZIP; 3585199 bytes
 - Delivery SHA-256: 9c8dd2a97edd585e4d7b8d3c1a8c12e3326f8d7b72a357cd03b043e7a1fcfcc0
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/sam/mwdownloads/download/link/id/664/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr2-diode%3Anative-9f328ade561d543d4f32da8d-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-yr2-diode/native-9f328ade561d543d4f32da8d-dxf)
 - Redistribution: unknown
 - Original SHA-256: 9f328ade561d543d4f32da8d15e06aaecf1224bb91ed46b628a0f90237c80a6c
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/us/yr2-diode.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/sam/mwdownloads/download/link/id/664/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr2-diode%3Anative-9f328ade561d543d4f32da8d-dxf/download?source=1)
 - [Rights evidence](https://products.pulspower.com/us/yr2-diode.html)
 - Delivery: original; DXF; 2365858 bytes
 - Delivery SHA-256: 9f328ade561d543d4f32da8d15e06aaecf1224bb91ed46b628a0f90237c80a6c
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/sam/mwdownloads/download/link/id/923/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr2-diode%3Anative-7ed0c77ba3dbfbdcfa0873b7-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-yr2-diode/native-7ed0c77ba3dbfbdcfa0873b7-dwg)
 - Redistribution: unknown
 - Original SHA-256: 7ed0c77ba3dbfbdcfa0873b796f05c42c2a98315e0078cbc412c0fb208faf0f0
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/us/yr2-diode.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/sam/mwdownloads/download/link/id/923/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr2-diode%3Anative-7ed0c77ba3dbfbdcfa0873b7-dwg/download?source=1)
 - [Rights evidence](https://products.pulspower.com/us/yr2-diode.html)
 - Delivery: original; DWG; 505568 bytes
 - Delivery SHA-256: 7ed0c77ba3dbfbdcfa0873b796f05c42c2a98315e0078cbc412c0fb208faf0f0
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/sam/mwdownloads/download/link/id/388/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr2-diode%3Anative-f8f5a65fd555c9997c241d58-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-yr2-diode/native-f8f5a65fd555c9997c241d58-edz)
 - Redistribution: unknown
 - Original SHA-256: f8f5a65fd555c9997c241d5814a3cf5ce59d9dc231e7805c8606a379a2167629
@@ -172,7 +172,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/us/yr2-diode.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/sam/mwdownloads/download/link/id/388/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr2-diode%3Anative-f8f5a65fd555c9997c241d58-edz/download?source=1)
 - [Rights evidence](https://products.pulspower.com/us/yr2-diode.html)
 - Delivery: original; EDZ; 56116 bytes
 - Delivery SHA-256: f8f5a65fd555c9997c241d5814a3cf5ce59d9dc231e7805c8606a379a2167629

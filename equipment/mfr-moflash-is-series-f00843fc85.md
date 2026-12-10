@@ -35,7 +35,7 @@ Use the manufacturer configuration named IS Series.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: IS Series ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 101.8 × 106.9 × 97.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Moflash-IS-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 101.8 × 106.9 × 97.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-is-series-f00843fc85%3Anhp-206916/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Moflash-IS-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-is-series-f00843fc85%3Anhp-206916/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-moflash-is-series-f00843fc85/nhp-206916)
 - Redistribution: unknown
 - Original SHA-256: 33bc1cfcc9aa9c95b58ce06f1219565b1fd1346980d43be287a13987cadb2e5a
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:03:12.505368+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Moflash-IS-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-is-series-f00843fc85%3Anhp-206916/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Moflash-IS-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-is-series-f00843fc85%3Anhp-206916/download?source=1)
 - Delivery: original; ZIP; 857814 bytes
 - Delivery SHA-256: 33bc1cfcc9aa9c95b58ce06f1219565b1fd1346980d43be287a13987cadb2e5a
 

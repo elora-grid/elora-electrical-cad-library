@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains HFWDR20C.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-hfwdr20c-78bcee21b00b%3Acad-hfwdr20c-dwg-1e4c93042a7733/download?source=1)
 - Archive member: Enclosures and Wiring/Enclosure Accessories/HFWDR20C.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -36,8 +36,8 @@ Use the manufacturer configuration named ZLBM123 Hooked clamp kit.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ZLBM123 Hooked clamp kit ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5113&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108466A5113; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5113&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 180.6 × 71.6 × 87.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5113&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108466A5113; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-zlbm123-hooked-clamp-kit-289668e202%3Aabb-3f0259afc478bab2478c/download?source=1))
+- Source-model envelope: 180.6 × 71.6 × 87.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-zlbm123-hooked-clamp-kit-289668e202%3Aabb-3f0259afc478bab2478c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5113&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5113&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-zlbm123-hooked-clamp-kit-289668e202%3Aabb-3f0259afc478bab2478c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-zlbm123-hooked-clamp-kit-289668e202/abb-3f0259afc478bab2478c)
 - Redistribution: unknown
 - Original SHA-256: 1ea7da3e9cb6ded50ddaf86893625229a8192344b68aba5d691c4469eb836b5a
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5113&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5113&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-zlbm123-hooked-clamp-kit-289668e202%3Aabb-3f0259afc478bab2478c/download?source=1)
 - Delivery: original; STEP; 3363373 bytes
 - Delivery SHA-256: 1ea7da3e9cb6ded50ddaf86893625229a8192344b68aba5d691c4469eb836b5a
 

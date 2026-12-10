@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted white illuminated selecto
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted white illuminated selector switch head 2 positions stay put ([source](https://www.se.com/us/en/download/document/MCADID0002791_3D-CAD/))
-- Source document: MCADID0002791\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002791_2D-front.dxf&p_Doc_Ref=MCADID0002791_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002791\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002791_3D-simplified.stp&p_Doc_Ref=MCADID0002791_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.4 × 46.1 × 36 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002791_3D-simplified.stp&p_Doc_Ref=MCADID0002791_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002791\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-illuminated-selector-switch-head-2-positions-stay-put-1562bdc0f2%3Ase-75983ccabb5e74985cfb/download?source=1))
+- Source document: MCADID0002791\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-illuminated-selector-switch-head-2-positions-stay-put-1562bdc0f2%3Ase-76704cdcef02d80aed3c/download?source=1))
+- Source-model envelope: 36.4 × 46.1 × 36 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-illuminated-selector-switch-head-2-positions-stay-put-1562bdc0f2%3Ase-76704cdcef02d80aed3c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002791_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002791_2D-front.dxf&p_Doc_Ref=MCADID0002791_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-illuminated-selector-switch-head-2-positions-stay-put-1562bdc0f2%3Ase-75983ccabb5e74985cfb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-white-illuminated-selector-switch-head-2-positions-stay-put-1562bdc0f2/se-75983ccabb5e74985cfb)
 - Redistribution: unknown
 - Original SHA-256: 5a79a114912d76a3e3d536bbcd06b29e8ece86cdcba63ceb2bd645fa87f707b0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002791_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002791_2D-front.dxf&p_Doc_Ref=MCADID0002791_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-illuminated-selector-switch-head-2-positions-stay-put-1562bdc0f2%3Ase-75983ccabb5e74985cfb/download?source=1)
 - Delivery: original; DXF; 28895 bytes
 - Delivery SHA-256: 5a79a114912d76a3e3d536bbcd06b29e8ece86cdcba63ceb2bd645fa87f707b0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002791_3D-simplified.stp&p_Doc_Ref=MCADID0002791_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-illuminated-selector-switch-head-2-positions-stay-put-1562bdc0f2%3Ase-76704cdcef02d80aed3c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-white-illuminated-selector-switch-head-2-positions-stay-put-1562bdc0f2/se-76704cdcef02d80aed3c)
 - Redistribution: unknown
 - Original SHA-256: 31add7a5fee792ed91dde9d277b928fc2f9a1a78d3dd3c9ff13441b88dbe5281
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002791_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002791_3D-simplified.stp&p_Doc_Ref=MCADID0002791_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-illuminated-selector-switch-head-2-positions-stay-put-1562bdc0f2%3Ase-76704cdcef02d80aed3c/download?source=1)
 - Delivery: source-bundle; ZIP; 71185 bytes
 - Delivery SHA-256: e1e000876b6cd06219d2693cf390a92628be070ccabac1468a7d3ca95ac9e057
 

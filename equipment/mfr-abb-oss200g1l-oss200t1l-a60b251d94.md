@@ -36,7 +36,7 @@ OSS200G1L, 1SCA022731R8910, OSS200T1L, 1SCA022726R0050, dxf-file, 1SCC390210F000
 
 - Manufacturer configuration: OSS200G1L, 1SCA022731R8910, OSS200T1L, 1SCA022726R0050, dxf-file, 1SCC390210F0001, TERMINAL SHROUD ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390200F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSS200G1L, OSS200T1L ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390200F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC390200F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390200F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC390200F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss200g1l-oss200t1l-a60b251d94%3Aabb-c4acf005ff33dbbe8c2b/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390200F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss200g1l-oss200t1l-a60b251d94%3Aabb-c4acf005ff33dbbe8c2b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oss200g1l-oss200t1l-a60b251d94/abb-c4acf005ff33dbbe8c2b)
 - Redistribution: unknown
 - Original SHA-256: b1c3902c625f9aa38e88b8ddd1579692c2fa674fa2716d2d4583790d808fc2da
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390200F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390200F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss200g1l-oss200t1l-a60b251d94%3Aabb-c4acf005ff33dbbe8c2b/download?source=1)
 - Delivery: source-bundle; ZIP; 20846 bytes
 - Delivery SHA-256: ea1cf56d255e4af713443c0d5d986d436beab4e352119d6cf5e095d266a42fae
 

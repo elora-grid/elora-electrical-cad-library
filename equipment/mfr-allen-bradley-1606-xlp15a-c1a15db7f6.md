@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLP15A-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xlp15a-c1a15db7f6%3Anhp-195356/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1606-xlp15a-c1a15db7f6/nhp-195356)
 - Redistribution: unknown
 - Original SHA-256: a4b8528e4362f3bba3125a5454c2cb8b3231e5dbb41fda56c2844046c1b9772f
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:12:15.052720+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLP15A-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xlp15a-c1a15db7f6%3Anhp-195356/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLP15A-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xlp15a-c1a15db7f6%3Anhp-195356/download?source=1)
 - Delivery: original; DXF; 1349690 bytes
 - Delivery SHA-256: a4b8528e4362f3bba3125a5454c2cb8b3231e5dbb41fda56c2844046c1b9772f
 

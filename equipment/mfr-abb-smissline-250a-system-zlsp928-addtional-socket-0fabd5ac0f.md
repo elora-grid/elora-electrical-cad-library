@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE 250A System ZLSP928 addtional
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE 250A System ZLSP928 addtional socket ([source](https://search.abb.com/library/Download.aspx?DocumentID=ADDITIONAL%20SOCKET%20ZLSP928&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: ADDITIONAL SOCKET ZLSP928; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=ADDITIONAL%20SOCKET%20ZLSP928&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 151 × 53.7 × 31.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=ADDITIONAL%20SOCKET%20ZLSP928&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: ADDITIONAL SOCKET ZLSP928; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-zlsp928-addtional-socket-0fabd5ac0f%3Aabb-f06acc60ea11c77292c5/download?source=1))
+- Source-model envelope: 151 × 53.7 × 31.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-zlsp928-addtional-socket-0fabd5ac0f%3Aabb-f06acc60ea11c77292c5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=ADDITIONAL%20SOCKET%20ZLSP928&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ADDITIONAL%20SOCKET%20ZLSP928&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-zlsp928-addtional-socket-0fabd5ac0f%3Aabb-f06acc60ea11c77292c5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-250a-system-zlsp928-addtional-socket-0fabd5ac0f/abb-f06acc60ea11c77292c5)
 - Redistribution: unknown
 - Original SHA-256: 33f8cc93ae9416d97aca406f6752d240b0072b9fa9ea5409f86114983ea92593
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ADDITIONAL%20SOCKET%20ZLSP928&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ADDITIONAL%20SOCKET%20ZLSP928&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-zlsp928-addtional-socket-0fabd5ac0f%3Aabb-f06acc60ea11c77292c5/download?source=1)
 - Delivery: original; STEP; 638364 bytes
 - Delivery SHA-256: 33f8cc93ae9416d97aca406f6752d240b0072b9fa9ea5409f86114983ea92593
 

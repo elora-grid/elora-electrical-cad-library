@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains LR-11P0-1PH.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/ac_linereactors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-lr-11p0-1ph-e26c4589e956%3Acad-lr-11p0-1ph-dwg-d07ff1f35582fc/download?source=1)
 - Archive member: Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-11P0-1PH.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains LR-22P0-1PH.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/ac_linereactors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-lr-11p0-1ph-e26c4589e956%3Acad-lr-11p0-1ph-dwg-d07ff1f35582fc/download?source=1)
 - Archive member: Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-22P0-1PH.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains LR-23P0-1PH.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/ac_linereactors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-lr-11p0-1ph-e26c4589e956%3Acad-lr-11p0-1ph-dwg-d07ff1f35582fc/download?source=1)
 - Archive member: Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-23P0-1PH.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

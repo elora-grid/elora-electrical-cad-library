@@ -36,7 +36,7 @@ Use the manufacturer configuration named 800F POT B.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 800F POT B ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 52.2 × 39.9 × 70.8 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-800F-POT-B-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 52.2 × 39.9 × 70.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-pot-b-ca3f0b9c23%3Anhp-205200/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-800F-POT-B-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-pot-b-ca3f0b9c23%3Anhp-205200/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800f-pot-b-ca3f0b9c23/nhp-205200)
 - Redistribution: unknown
 - Original SHA-256: 7b6e898f963f29e063ba9576483808b71d38420033ffdcb1b00616a5971d03c7
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:58:28.423872+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-800F-POT-B-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-pot-b-ca3f0b9c23%3Anhp-205200/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-800F-POT-B-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-pot-b-ca3f0b9c23%3Anhp-205200/download?source=1)
 - Delivery: original; ZIP; 627495 bytes
 - Delivery SHA-256: 7b6e898f963f29e063ba9576483808b71d38420033ffdcb1b00616a5971d03c7
 

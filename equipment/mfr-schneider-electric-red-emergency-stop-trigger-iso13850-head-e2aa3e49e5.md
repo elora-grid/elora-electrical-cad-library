@@ -36,8 +36,8 @@ Use the manufacturer configuration named red emergency stop trigger iso13850 hea
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: red emergency stop trigger iso13850 head ([source](https://www.se.com/us/en/download/document/zb5as844s71-3d/))
-- Source document: zb5as844s71-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=zb5as844s71-3d&p_enDocType=CAD))
-- Source-model envelope: 39.4 × 40 × 57.1 mm ([source](https://download.se.com/files?p_Doc_Ref=zb5as844s71-3d&p_enDocType=CAD))
+- Source document: zb5as844s71-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-emergency-stop-trigger-iso13850-head-e2aa3e49e5%3Ase-661b6aaad38289fd9e2a/download?source=1))
+- Source-model envelope: 39.4 × 40 × 57.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-emergency-stop-trigger-iso13850-head-e2aa3e49e5%3Ase-661b6aaad38289fd9e2a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zb5as844s71-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=zb5as844s71-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-emergency-stop-trigger-iso13850-head-e2aa3e49e5%3Ase-661b6aaad38289fd9e2a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-red-emergency-stop-trigger-iso13850-head-e2aa3e49e5/se-661b6aaad38289fd9e2a)
 - Redistribution: unknown
 - Original SHA-256: a86bb8f636c137c0140f95634f0a60a5e894b91555e9f75e2b54d2c8b82641bf
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zb5as844s71-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=zb5as844s71-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-emergency-stop-trigger-iso13850-head-e2aa3e49e5%3Ase-661b6aaad38289fd9e2a/download?source=1)
 - Delivery: source-bundle; ZIP; 425152 bytes
 - Delivery SHA-256: a302a9e118a43364d3ce5d9bdf961012920617b3e7683cfc8b1bd3cb98aa9442
 

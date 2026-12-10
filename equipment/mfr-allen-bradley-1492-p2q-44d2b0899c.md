@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1492-P2Q.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1492-P2Q ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 3.5 × 67.2 × 33.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-P2Q-STP-3D-CAD-Block.zip))
+- Source-model envelope: 3.5 × 67.2 × 33.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p2q-44d2b0899c%3Anhp-194358/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-P2Q-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p2q-44d2b0899c%3Anhp-194358/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-p2q-44d2b0899c/nhp-194358)
 - Redistribution: unknown
 - Original SHA-256: bdc34943cb1bff15f806442d4e40435f58220ae9d57da65d80872a3284df6092
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:09.349227+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-P2Q-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p2q-44d2b0899c%3Anhp-194358/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-P2Q-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p2q-44d2b0899c%3Anhp-194358/download?source=1)
 - Delivery: original; ZIP; 144139 bytes
 - Delivery SHA-256: bdc34943cb1bff15f806442d4e40435f58220ae9d57da65d80872a3284df6092
 

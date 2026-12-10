@@ -35,8 +35,8 @@ Use the manufacturer configuration named E800DU DT800 AF750 short.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: E800DU DT800 AF750 short ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX807003P0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SAX807003P0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX807003P0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: 9AKK108471A8121; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SAX807003P0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e800du-dt800-af750-short-bcf3fa74cc%3Aabb-e2c5cb9505354b58aefe/download?source=1))
+- Source document: 9AKK108471A8121; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e800du-dt800-af750-short-bcf3fa74cc%3Aabb-bbe40305d67980000400/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX807003P0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e800du-dt800-af750-short-bcf3fa74cc%3Aabb-e2c5cb9505354b58aefe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e800du-dt800-af750-short-bcf3fa74cc/abb-e2c5cb9505354b58aefe)
 - Redistribution: unknown
 - Original SHA-256: 7f9b07f95c9c680b4f5d8ef9294236e313a931a57f4794772c646c8060cd7373
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAX807003P0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAX807003P0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e800du-dt800-af750-short-bcf3fa74cc%3Aabb-e2c5cb9505354b58aefe/download?source=1)
 - Delivery: source-bundle; ZIP; 787325 bytes
 - Delivery SHA-256: bd3dcecd75191fc94fc20a034cc29966599ffc62318869c39f9eaea3ac49a19b
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e800du-dt800-af750-short-bcf3fa74cc%3Aabb-bbe40305d67980000400/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e800du-dt800-af750-short-bcf3fa74cc/abb-bbe40305d67980000400)
 - Redistribution: unknown
 - Original SHA-256: 5fdb2d1fb32e20b8149fe252d2691573f7b041ef839300e20d33b98d4f6db63f
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8121&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e800du-dt800-af750-short-bcf3fa74cc%3Aabb-bbe40305d67980000400/download?source=1)
 - Delivery: original; PDF; 474654 bytes
 - Delivery SHA-256: 5fdb2d1fb32e20b8149fe252d2691573f7b041ef839300e20d33b98d4f6db63f
 

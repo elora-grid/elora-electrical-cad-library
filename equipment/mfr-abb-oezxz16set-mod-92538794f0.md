@@ -36,8 +36,8 @@ Use the manufacturer configuration named oezxz16set-mod.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: oezxz16set-mod ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXZ16SET-MOD.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXZ16SET-MOD.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXZ16SET-MOD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 360 × 360 × 177 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXZ16SET-MOD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXZ16SET-MOD.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxz16set-mod-92538794f0%3Aabb-7ab9fb7061cd305ec9c9/download?source=1))
+- Source-model envelope: 360 × 360 × 177 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxz16set-mod-92538794f0%3Aabb-7ab9fb7061cd305ec9c9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXZ16SET-MOD.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXZ16SET-MOD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxz16set-mod-92538794f0%3Aabb-7ab9fb7061cd305ec9c9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxz16set-mod-92538794f0/abb-7ab9fb7061cd305ec9c9)
 - Redistribution: unknown
 - Original SHA-256: 219b2e84d1f54a19c3723f6b8a8865f2954986585a9bea1409fd374e21ebb4d7
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXZ16SET-MOD.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXZ16SET-MOD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxz16set-mod-92538794f0%3Aabb-7ab9fb7061cd305ec9c9/download?source=1)
 - Delivery: original; STEP; 481146 bytes
 - Delivery SHA-256: 219b2e84d1f54a19c3723f6b8a8865f2954986585a9bea1409fd374e21ebb4d7
 

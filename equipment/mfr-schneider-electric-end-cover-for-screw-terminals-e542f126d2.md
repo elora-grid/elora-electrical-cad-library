@@ -37,9 +37,9 @@ Use the manufacturer configuration named End Cover, for screw terminals.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: End Cover, for screw terminals ([source](https://www.se.com/us/en/download/document/MCADPE0010332_3D-CAD/))
-- Source document: MCADPE0010332\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010332_2D-front.dxf&p_Doc_Ref=MCADPE0010332_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010329\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010329_3D-simplified.stp&p_Doc_Ref=MCADPE0010329_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2.2 × 47 × 39.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010329_3D-simplified.stp&p_Doc_Ref=MCADPE0010329_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010332\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-screw-terminals-e542f126d2%3Ase-0b29f9b1ff62da65836d/download?source=1))
+- Source document: MCADPE0010329\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-screw-terminals-e542f126d2%3Ase-2d09fce6c1bf8c5f845b/download?source=1))
+- Source-model envelope: 2.2 × 47 × 39.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-screw-terminals-e542f126d2%3Ase-2d09fce6c1bf8c5f845b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010332_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010332_2D-front.dxf&p_Doc_Ref=MCADPE0010332_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-screw-terminals-e542f126d2%3Ase-0b29f9b1ff62da65836d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-cover-for-screw-terminals-e542f126d2/se-0b29f9b1ff62da65836d)
 - Redistribution: unknown
 - Original SHA-256: 093bd5e6fc92cd0d9f86017ff668aa95004d9da9f395cf4d27b4ce248860af95
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010332_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010332_2D-front.dxf&p_Doc_Ref=MCADPE0010332_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-screw-terminals-e542f126d2%3Ase-0b29f9b1ff62da65836d/download?source=1)
 - Delivery: original; DXF; 16508 bytes
 - Delivery SHA-256: 093bd5e6fc92cd0d9f86017ff668aa95004d9da9f395cf4d27b4ce248860af95
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010329_3D-simplified.stp&p_Doc_Ref=MCADPE0010329_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-screw-terminals-e542f126d2%3Ase-2d09fce6c1bf8c5f845b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-cover-for-screw-terminals-e542f126d2/se-2d09fce6c1bf8c5f845b)
 - Redistribution: unknown
 - Original SHA-256: f799583b4d2f21a6c2d29d8c80a8ad27c53577670e5c31d252a152c6fbb120fe
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010329_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010329_3D-simplified.stp&p_Doc_Ref=MCADPE0010329_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-screw-terminals-e542f126d2%3Ase-2d09fce6c1bf8c5f845b/download?source=1)
 - Delivery: original; STEP; 74779 bytes
 - Delivery SHA-256: f799583b4d2f21a6c2d29d8c80a8ad27c53577670e5c31d252a152c6fbb120fe
 

@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-10007849339-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-10007849339-06d239ae13%3Anhp-198326/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-load-break-switch-10007849339-06d239ae13/nhp-198326)
 - Redistribution: unknown
 - Original SHA-256: 202ebfdeca8e3abb1c06429d2c609ea8d66621a219381eb496ac8d585f0c26e1
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:22:22.439785+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-10007849339-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-10007849339-06d239ae13%3Anhp-198326/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-10007849339-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-10007849339-06d239ae13%3Anhp-198326/download?source=1)
 - Delivery: original; DXF; 2447657 bytes
 - Delivery SHA-256: 202ebfdeca8e3abb1c06429d2c609ea8d66621a219381eb496ac8d585f0c26e1
 

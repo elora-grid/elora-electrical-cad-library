@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “E4.2 III W TERMINA
 - Manufacturer reference: 1SDH001252R0467 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0467&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0467&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0467.stp: 420 × 78.4 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0467&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001252R0459 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0459&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0459&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001252R0459.stp: 420 × 78.4 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0459&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001252R0459 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-iii-w-terminals-shr-lower-4000a-989affb98b%3Ac132e5515687ead9eb14/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-iii-w-terminals-shr-lower-4000a-989affb98b%3Ac132e5515687ead9eb14/download?source=1))
+- Model envelope: 1SDH001252R0459.stp: 420 × 78.4 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-iii-w-terminals-shr-lower-4000a-989affb98b%3Ac132e5515687ead9eb14/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001252R0459
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0459&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-iii-w-terminals-shr-lower-4000a-989affb98b%3Ac132e5515687ead9eb14/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e4-2-iii-w-terminals-shr-lower-4000a-989affb98b/c132e5515687ead9eb14)
 - Redistribution: unknown
 - Original SHA-256: c132e5515687ead9eb1431dab7fc3ba6a3f43c344c00a2d117043078724e4b11
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:54:24.894799Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0459&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-iii-w-terminals-shr-lower-4000a-989affb98b%3Ac132e5515687ead9eb14/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0459&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-iii-w-terminals-shr-lower-4000a-989affb98b%3Ac132e5515687ead9eb14/download?source=1)
 - Delivery: original; STEP; 1046063 bytes
 - Delivery SHA-256: c132e5515687ead9eb1431dab7fc3ba6a3f43c344c00a2d117043078724e4b11
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0459.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0459&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-iii-w-terminals-shr-lower-4000a-989affb98b%3Ac132e5515687ead9eb14/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c132e5515687ead9eb1431dab7fc3ba6a3f43c344c00a2d117043078724e4b11
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:54:24.894799Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0459&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-iii-w-terminals-shr-lower-4000a-989affb98b%3Ac132e5515687ead9eb14/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0459&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-iii-w-terminals-shr-lower-4000a-989affb98b%3Ac132e5515687ead9eb14/download?source=1)
 - Delivery: converted; DXF; 311743 bytes
 - Delivery SHA-256: 9405b22bafdcab8c004520eac2e342c1582a533f8c363ad40cba7320a13ab532
 

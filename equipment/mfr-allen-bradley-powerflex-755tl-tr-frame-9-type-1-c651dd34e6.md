@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TL-TR-Frame-9-Type-1-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-9-type-1-c651dd34e6%3Anative-f662908c40a20d02ec13793a-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-powerflex-755tl-tr-frame-9-type-1-c651dd34e6/native-f662908c40a20d02ec13793a-dxf)
 - Redistribution: unknown
 - Original SHA-256: f662908c40a20d02ec13793a0395e4056722ca48048c7e268adb491b0fbaaec0
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TL-TR-Frame-9-Type-1-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-9-type-1-c651dd34e6%3Anative-f662908c40a20d02ec13793a-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TL-TR-Frame-9-Type-1-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-9-type-1-c651dd34e6%3Anative-f662908c40a20d02ec13793a-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 2133323 bytes
 - Delivery SHA-256: e5182efb245633642ffec356797ce0a9b15b4c0e8cc7d50d3415a8267fc8fcd6
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TL-TR-Frame-9-TYPE-1-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-9-type-1-c651dd34e6%3Anative-4356e554e9f286d0cb54a213-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-powerflex-755tl-tr-frame-9-type-1-c651dd34e6/native-4356e554e9f286d0cb54a213-zip)
 - Redistribution: unknown
 - Original SHA-256: 4356e554e9f286d0cb54a213ded09b54c0d2634f335a73b538d4b318d233c033
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TL-TR-Frame-9-TYPE-1-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-9-type-1-c651dd34e6%3Anative-4356e554e9f286d0cb54a213-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TL-TR-Frame-9-TYPE-1-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-9-type-1-c651dd34e6%3Anative-4356e554e9f286d0cb54a213-zip/download?source=1)
 - Delivery: original; ZIP; 15635518 bytes
 - Delivery SHA-256: 4356e554e9f286d0cb54a213ded09b54c0d2634f335a73b538d4b318d233c033
 

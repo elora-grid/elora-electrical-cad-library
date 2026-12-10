@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://engprd01.hammondpowersolutions.com/info/en/pn/C1FC50PE)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-c1fc50pe%3Anative-b5c57d44c1a0a58655daa2e6-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-c1fc50pe/native-b5c57d44c1a0a58655daa2e6-pdf)
 - Redistribution: unknown
 - Original SHA-256: b5c57d44c1a0a58655daa2e6842ad42109113e497cf4241df10a9125ffdbf333
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://www.gordonelectricsupply.com/p/Hammond-C1Fc50Pe-Potted-1Ph-500Va-600-120-X240/5943884)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://engprd01.hammondpowersolutions.com/info/en/pn/C1FC50PE)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-c1fc50pe%3Anative-b5c57d44c1a0a58655daa2e6-pdf/download?source=1)
 - [Rights evidence](https://www.gordonelectricsupply.com/p/Hammond-C1Fc50Pe-Potted-1Ph-500Va-600-120-X240/5943884)
 - Delivery: original; PDF; 669436 bytes
 - Delivery SHA-256: b5c57d44c1a0a58655daa2e6842ad42109113e497cf4241df10a9125ffdbf333

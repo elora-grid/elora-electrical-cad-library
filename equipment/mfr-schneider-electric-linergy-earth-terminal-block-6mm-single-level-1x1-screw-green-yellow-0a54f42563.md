@@ -36,9 +36,9 @@ Use the manufacturer configuration named Linergy earth terminal block - 6mm² si
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Linergy earth terminal block - 6mm² single-level 1x1 screw - green-yellow ([source](https://www.se.com/us/en/download/document/MCADPE0010624_3D-CAD/))
-- Source document: MCADPE0010624\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010624_2D-front.dxf&p_Doc_Ref=MCADPE0010624_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010624\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010624_3D-simplified.stp&p_Doc_Ref=MCADPE0010624_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 8 × 47 × 47.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010624_3D-simplified.stp&p_Doc_Ref=MCADPE0010624_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010624\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-6mm-single-level-1x1-screw-green-yellow-0a54f42563%3Ase-ec2d4a11991def2351a1/download?source=1))
+- Source document: MCADPE0010624\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-6mm-single-level-1x1-screw-green-yellow-0a54f42563%3Ase-6c7986d6b2ab69b4e8a3/download?source=1))
+- Source-model envelope: 8 × 47 × 47.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-6mm-single-level-1x1-screw-green-yellow-0a54f42563%3Ase-6c7986d6b2ab69b4e8a3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010624_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010624_2D-front.dxf&p_Doc_Ref=MCADPE0010624_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-6mm-single-level-1x1-screw-green-yellow-0a54f42563%3Ase-ec2d4a11991def2351a1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-earth-terminal-block-6mm-single-level-1x1-screw-green-yellow-0a54f42563/se-ec2d4a11991def2351a1)
 - Redistribution: unknown
 - Original SHA-256: b27d51f02623ef78c6e2459c59eb647e0ab6dd5f146fd06caf828d75efd0bdd1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010624_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010624_2D-front.dxf&p_Doc_Ref=MCADPE0010624_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-6mm-single-level-1x1-screw-green-yellow-0a54f42563%3Ase-ec2d4a11991def2351a1/download?source=1)
 - Delivery: original; DXF; 16345 bytes
 - Delivery SHA-256: b27d51f02623ef78c6e2459c59eb647e0ab6dd5f146fd06caf828d75efd0bdd1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010624_3D-simplified.stp&p_Doc_Ref=MCADPE0010624_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-6mm-single-level-1x1-screw-green-yellow-0a54f42563%3Ase-6c7986d6b2ab69b4e8a3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-earth-terminal-block-6mm-single-level-1x1-screw-green-yellow-0a54f42563/se-6c7986d6b2ab69b4e8a3)
 - Redistribution: unknown
 - Original SHA-256: 4659fb8f6093cedab1d242826c3a34504414a519ef33224fc98eb3705d5bfad9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010624_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010624_3D-simplified.stp&p_Doc_Ref=MCADPE0010624_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-6mm-single-level-1x1-screw-green-yellow-0a54f42563%3Ase-6c7986d6b2ab69b4e8a3/download?source=1)
 - Delivery: source-bundle; ZIP; 43527 bytes
 - Delivery SHA-256: ffc67f1eaa132495f24421b7301b19698a52511705bc2da848b982dece5955ec
 

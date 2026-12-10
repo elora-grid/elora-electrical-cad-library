@@ -38,8 +38,8 @@ E4.2 3D Drawing Emax 2
 
 - Manufacturer configuration: E4.2 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0189&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E4.2/E4.3 III W TERMINALS HR LOWER 3200A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0189&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0189; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0189&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 332 × 57 × 70 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0189&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0189; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-e4-3-iii-w-terminals-hr-lower-3200a-abf0080138%3Aabb-1c0a1fca4b75f3207b90/download?source=1))
+- Source-model envelope: 332 × 57 × 70 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-e4-3-iii-w-terminals-hr-lower-3200a-abf0080138%3Aabb-1c0a1fca4b75f3207b90/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0189&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0189&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-e4-3-iii-w-terminals-hr-lower-3200a-abf0080138%3Aabb-1c0a1fca4b75f3207b90/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e4-2-e4-3-iii-w-terminals-hr-lower-3200a-abf0080138/abb-1c0a1fca4b75f3207b90)
 - Redistribution: unknown
 - Original SHA-256: 3e224576e2f2e37381fb11c7f04baec962aff4de0c71ef01078e92e909b4e350
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0189&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0189&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-e4-3-iii-w-terminals-hr-lower-3200a-abf0080138%3Aabb-1c0a1fca4b75f3207b90/download?source=1)
 - Delivery: source-bundle; ZIP; 80271 bytes
 - Delivery SHA-256: 0fbe3373b27d28bac0351970a12968649a7eefc43a36b2bdbfbf5db351a149b9
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0189.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0189&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-e4-3-iii-w-terminals-hr-lower-3200a-abf0080138%3Aabb-1c0a1fca4b75f3207b90/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3e224576e2f2e37381fb11c7f04baec962aff4de0c71ef01078e92e909b4e350
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0189&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0189&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-e4-3-iii-w-terminals-hr-lower-3200a-abf0080138%3Aabb-1c0a1fca4b75f3207b90/download?source=1)
 - Delivery: converted; DXF; 162312 bytes
 - Delivery SHA-256: 067b966cafd70a0c2abed316c4e5b474c5bd8cee6736368f59242a68c2664465
 

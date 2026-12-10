@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS125NJ\_NS-3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs125nj-ns-3p-bottom-162f1f9333a8%3Acad-motor-xs125nj-ns-3p-bottom-dwg-784d571a7b9244/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS125NJ\_NS-3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs125nj-ns-3p-bottom-162f1f9333a8/cad-motor-xs125nj-ns-3p-bottom-dwg-784d571a7b9244)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS125NJ\_NS-3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs125nj-ns-3p-bottom-162f1f9333a8%3Acad-motor-xs125nj-ns-3p-bottom-dwg-784d571a7b9244/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS125NJ\_NS-3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs125nj-ns-3p-bottom-162f1f9333a8/cad-motor-xs125nj-ns-3p-front-dwg-7cc7c10464c8ff)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS125NJ\_NS-3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs125nj-ns-3p-bottom-162f1f9333a8%3Acad-motor-xs125nj-ns-3p-bottom-dwg-784d571a7b9244/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS125NJ\_NS-3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs125nj-ns-3p-bottom-162f1f9333a8/cad-motor-xs125nj-ns-3p-top-dwg-d25e0539c3123f)
 - Redistribution: unknown

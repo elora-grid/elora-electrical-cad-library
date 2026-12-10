@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/HEP-600/HEP-600-SPEC.PDF#page=2))
-- Rated Current: 25A ([source](https://www.meanwell.com/Upload/PDF/HEP-600/HEP-600-SPEC.PDF#page=2))
-- Rated Power: 600W ([source](https://www.meanwell.com/Upload/PDF/HEP-600/HEP-600-SPEC.PDF#page=2))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-600-datasheet/download))
+- Rated Current: 25A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-600-datasheet/download))
+- Rated Power: 600W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-600-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HEP-600-3D.zip is the original MEAN WELL archive. Open HEP-600.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HEP-600. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HEP-600/HEP-600-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-600-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HEP-600 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HEP-600/HEP-600-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hep-600-24%3Afamily-cad-5e3267a2813c81b4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 5e3267a2813c81b411e826c3835ca968f80e74ef9d0e0a1206fdae4801af6678

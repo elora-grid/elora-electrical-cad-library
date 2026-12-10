@@ -39,8 +39,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 10 STAINLESS STEEL TIE RODS L=160MM - 3D DRAWING ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: System pro E power - 1STQ007435A0000 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1STD001169; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 250 × 10 × 9.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1STD001169; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007435a0000-a3c0211718%3Aabb-0aec619a40cc5dadd1f7/download?source=1))
+- Source-model envelope: 250 × 10 × 9.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007435a0000-a3c0211718%3Aabb-0aec619a40cc5dadd1f7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007435a0000-a3c0211718%3Aabb-0aec619a40cc5dadd1f7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-system-pro-e-power-1stq007435a0000-a3c0211718/abb-0aec619a40cc5dadd1f7)
 - Redistribution: unknown
 - Original SHA-256: 96222f6fc183514c7721da703a41fdca3df5238ac0365a4c45eff68976622257
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007435a0000-a3c0211718%3Aabb-0aec619a40cc5dadd1f7/download?source=1)
 - Delivery: original; STEP; 12498 bytes
 - Delivery SHA-256: 96222f6fc183514c7721da703a41fdca3df5238ac0365a4c45eff68976622257
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: 3MF
 - Purpose: mesh converted from 1STD001169.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007435a0000-a3c0211718%3Aabb-0aec619a40cc5dadd1f7/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 96222f6fc183514c7721da703a41fdca3df5238ac0365a4c45eff68976622257
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007435a0000-a3c0211718%3Aabb-0aec619a40cc5dadd1f7/download?source=1)
 - Delivery: converted; 3MF; 20602 bytes
 - Delivery SHA-256: 622a537536352a5c14bf1376a1500d295ea2d2e0d5809f6b9c9719fd2ce79af3
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: brep solid converted from 1STD001169.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007435a0000-a3c0211718%3Aabb-0aec619a40cc5dadd1f7/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 96222f6fc183514c7721da703a41fdca3df5238ac0365a4c45eff68976622257
@@ -153,7 +153,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007435a0000-a3c0211718%3Aabb-0aec619a40cc5dadd1f7/download?source=1)
 - Delivery: converted; IGES; 26082 bytes
 - Delivery SHA-256: d255329f2eab171d9c80c6dc6c3ca8bca07edf7524ce4e2f7c9cd6fd4c836679
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STL
 - Purpose: mesh converted from 1STD001169.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007435a0000-a3c0211718%3Aabb-0aec619a40cc5dadd1f7/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 96222f6fc183514c7721da703a41fdca3df5238ac0365a4c45eff68976622257
@@ -172,7 +172,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001169&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007435a0000-a3c0211718%3Aabb-0aec619a40cc5dadd1f7/download?source=1)
 - Delivery: converted; STL; 75084 bytes
 - Delivery SHA-256: 10fbf2326bb04c508de1796ee8c8150bbfb708785de626770af7fbd6e68b6048
 

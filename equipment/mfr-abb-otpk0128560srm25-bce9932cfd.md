@@ -39,8 +39,8 @@ OTPK0128560SRM25.stp OTP16H3M25 1SCA022699R3000 OTP16H3M251 1SCA022699R3340 OTP1
 
 - Manufacturer configuration: OTPK0128560SRM25.stp OTP16H3M25 1SCA022699R3000 OTP16H3M251 1SCA022699R3340 OTP16H3M251/10 1SCA022699R3420 OTP16HB3M25 1SCA022699R3690 OTP16HT3M25 1SCA022699R3770 OTP16HT3M25/10 1SCA022699R3850 OTP16HT3M251 1SCA022699R4070 OTP16HT3M251/10 1SCA022699R4150 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK0128560SRM25.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTPK0128560SRM25 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK0128560SRM25.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTPK0128560SRM25.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK0128560SRM25.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 85.2 × 146.2 × 94.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK0128560SRM25.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTPK0128560SRM25.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk0128560srm25-bce9932cfd%3Aabb-f101d55112bad4f1d536/download?source=1))
+- Source-model envelope: 85.2 × 146.2 × 94.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk0128560srm25-bce9932cfd%3Aabb-f101d55112bad4f1d536/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK0128560SRM25.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK0128560SRM25.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk0128560srm25-bce9932cfd%3Aabb-f101d55112bad4f1d536/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otpk0128560srm25-bce9932cfd/abb-f101d55112bad4f1d536)
 - Redistribution: unknown
 - Original SHA-256: 9ba96b7cb255102f5f9ef9fbd3a520b39c08000e761b0053d18e94124fc83e84
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTPK0128560SRM25.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTPK0128560SRM25.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk0128560srm25-bce9932cfd%3Aabb-f101d55112bad4f1d536/download?source=1)
 - Delivery: original; STEP; 3860628 bytes
 - Delivery SHA-256: 9ba96b7cb255102f5f9ef9fbd3a520b39c08000e761b0053d18e94124fc83e84
 

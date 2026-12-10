@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT250E12WK.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT250E12WK.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot250e12wk-igs-file-bd04d994ad%3Af875336d841ea5b078fb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot250e12wk-igs-file-bd04d994ad/f875336d841ea5b078fb)
 - Redistribution: unknown
 - Original SHA-256: f875336d841ea5b078fb2ff267f25c04be55f94cbb5f72346f957e9576f1ef5c
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:02Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT250E12WK.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot250e12wk-igs-file-bd04d994ad%3Af875336d841ea5b078fb/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT250E12WK.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot250e12wk-igs-file-bd04d994ad%3Af875336d841ea5b078fb/download?source=1)
 - Delivery: original; STEP; 5213310 bytes
 - Delivery SHA-256: f875336d841ea5b078fb2ff267f25c04be55f94cbb5f72346f957e9576f1ef5c
 

@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P1-15CDD1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p1000.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p1-15cdd1-fc519fb9abd9%3Acad-p1-15cdd1-dwg-3f17b34d25e82e/download?source=1)
 - Archive member: PLC Families/P1000/P1-15CDD1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

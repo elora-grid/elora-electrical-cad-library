@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://assets.dam.weidmueller.com/assets/api/10a3e719-2bf3-4e17-b9c6-23eada1b76e7/original/1037700000_DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/weidmueller-article-1037700000%3Anative-e2c6190c02be9da207a25b3b-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/weidmueller-article-1037700000/native-e2c6190c02be9da207a25b3b-zip)
 - Redistribution: unknown
 - Original SHA-256: e2c6190c02be9da207a25b3b8c866dc7d3934795989144d797b16e27ac2f317f
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Weidmüller
-- [Hosting evidence](https://assets.dam.weidmueller.com/assets/api/10a3e719-2bf3-4e17-b9c6-23eada1b76e7/original/1037700000_DXF.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/weidmueller-article-1037700000%3Anative-e2c6190c02be9da207a25b3b-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://assets.dam.weidmueller.com/assets/api/10a3e719-2bf3-4e17-b9c6-23eada1b76e7/original/1037700000_DXF.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/weidmueller-article-1037700000%3Anative-e2c6190c02be9da207a25b3b-zip/download?source=1)
 - Delivery: original; ZIP; 42714 bytes
 - Delivery SHA-256: e2c6190c02be9da207a25b3b8c866dc7d3934795989144d797b16e27ac2f317f
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://assets.dam.weidmueller.com/assets/api/77233e64-ff5c-4e73-a37f-869d5beb16b3/original/1037700000_DWG.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/weidmueller-article-1037700000%3Anative-5cff6e301a07a52eaf6dfeb9-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/weidmueller-article-1037700000/native-5cff6e301a07a52eaf6dfeb9-zip)
 - Redistribution: unknown
 - Original SHA-256: 5cff6e301a07a52eaf6dfeb96ae6d0d83fe9d8789c4a1bf8d3b015a1eaf95d6e
@@ -129,9 +129,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Weidmüller
-- [Hosting evidence](https://assets.dam.weidmueller.com/assets/api/77233e64-ff5c-4e73-a37f-869d5beb16b3/original/1037700000_DWG.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/weidmueller-article-1037700000%3Anative-5cff6e301a07a52eaf6dfeb9-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://assets.dam.weidmueller.com/assets/api/77233e64-ff5c-4e73-a37f-869d5beb16b3/original/1037700000_DWG.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/weidmueller-article-1037700000%3Anative-5cff6e301a07a52eaf6dfeb9-zip/download?source=1)
 - Delivery: original; ZIP; 68804 bytes
 - Delivery SHA-256: 5cff6e301a07a52eaf6dfeb96ae6d0d83fe9d8789c4a1bf8d3b015a1eaf95d6e
 
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://assets.dam.weidmueller.com/assets/api/c98da6b9-ccb4-4d40-812b-9fbdb3f4fbe9/original/1037700000.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/weidmueller-article-1037700000%3Anative-8562321ffab607b7c2ce0c95-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/weidmueller-article-1037700000/native-8562321ffab607b7c2ce0c95-step)
 - Redistribution: unknown
 - Original SHA-256: 8562321ffab607b7c2ce0c956b15795a930ecca785de80260c67588cb191dc7d
@@ -160,9 +160,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Weidmüller
-- [Hosting evidence](https://assets.dam.weidmueller.com/assets/api/c98da6b9-ccb4-4d40-812b-9fbdb3f4fbe9/original/1037700000.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/weidmueller-article-1037700000%3Anative-8562321ffab607b7c2ce0c95-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://assets.dam.weidmueller.com/assets/api/c98da6b9-ccb4-4d40-812b-9fbdb3f4fbe9/original/1037700000.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/weidmueller-article-1037700000%3Anative-8562321ffab607b7c2ce0c95-step/download?source=1)
 - Delivery: source-bundle; ZIP; 106015 bytes
 - Delivery SHA-256: 5f1341c46ad9219f1974cd24c2784df65eeaae364f1aeb03046023cb8e98fe0c
 

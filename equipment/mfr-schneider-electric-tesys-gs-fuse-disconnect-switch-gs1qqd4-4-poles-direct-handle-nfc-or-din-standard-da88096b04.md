@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - Fuse disconnect switch GS1QQ
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - Fuse disconnect switch GS1QQD4, 4 poles, direct handle, NFC or DIN standard ([source](https://www.se.com/us/en/download/document/MCADPD0003842_3D-CAD/))
-- Source document: MCADPD0003842\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003842_2D-front.dxf&p_Doc_Ref=MCADPD0003842_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003842\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003842_3D-simplified.stp&p_Doc_Ref=MCADPD0003842_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 62.2 × 173.8 × 374 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003842_3D-simplified.stp&p_Doc_Ref=MCADPD0003842_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003842\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs1qqd4-4-poles-direct-handle-nfc-or-din-standard-da88096b04%3Ase-b7ebdbb920529a308300/download?source=1))
+- Source document: MCADPD0003842\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs1qqd4-4-poles-direct-handle-nfc-or-din-standard-da88096b04%3Ase-50791d0c374172072cd4/download?source=1))
+- Source-model envelope: 62.2 × 173.8 × 374 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs1qqd4-4-poles-direct-handle-nfc-or-din-standard-da88096b04%3Ase-50791d0c374172072cd4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003842_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003842_2D-front.dxf&p_Doc_Ref=MCADPD0003842_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs1qqd4-4-poles-direct-handle-nfc-or-din-standard-da88096b04%3Ase-b7ebdbb920529a308300/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs1qqd4-4-poles-direct-handle-nfc-or-din-standard-da88096b04/se-b7ebdbb920529a308300)
 - Redistribution: unknown
 - Original SHA-256: d785c6bb309cd4206e5e6355a8fca64c19554fae94c5a47600ce4dabdda6bb7e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003842_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003842_2D-front.dxf&p_Doc_Ref=MCADPD0003842_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs1qqd4-4-poles-direct-handle-nfc-or-din-standard-da88096b04%3Ase-b7ebdbb920529a308300/download?source=1)
 - Delivery: original; DXF; 25113 bytes
 - Delivery SHA-256: d785c6bb309cd4206e5e6355a8fca64c19554fae94c5a47600ce4dabdda6bb7e
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003842_3D-simplified.stp&p_Doc_Ref=MCADPD0003842_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs1qqd4-4-poles-direct-handle-nfc-or-din-standard-da88096b04%3Ase-50791d0c374172072cd4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs1qqd4-4-poles-direct-handle-nfc-or-din-standard-da88096b04/se-50791d0c374172072cd4)
 - Redistribution: unknown
 - Original SHA-256: 72d8a7f3280781eec2fd0b036b4226a1723f63f44e401b4a7fcc327498ddd7d0
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003842_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003842_3D-simplified.stp&p_Doc_Ref=MCADPD0003842_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs1qqd4-4-poles-direct-handle-nfc-or-din-standard-da88096b04%3Ase-50791d0c374172072cd4/download?source=1)
 - Delivery: source-bundle; ZIP; 97224 bytes
 - Delivery SHA-256: ee1c569e71bc70153934525de9a0110add9367b7c5f237b1177f37e665b3c7a9
 

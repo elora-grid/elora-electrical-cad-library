@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - CONTACT BLOCK.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - CONTACT BLOCK ([source](https://www.se.com/us/en/download/document/MCADPD0004168_3D-CAD/))
-- Source document: MCADPD0004168\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004168_2D-front.dxf&p_Doc_Ref=MCADPD0004168_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004168\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004168_3D-simplified.stp&p_Doc_Ref=MCADPD0004168_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 43.9 × 48 × 38.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004168_3D-simplified.stp&p_Doc_Ref=MCADPD0004168_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004168\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contact-block-d8b854f7ad%3Ase-73f6e2cb8f0dd1251dc6/download?source=1))
+- Source document: MCADPD0004168\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contact-block-d8b854f7ad%3Ase-ed17be8ecadaa9c154e5/download?source=1))
+- Source-model envelope: 43.9 × 48 × 38.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contact-block-d8b854f7ad%3Ase-ed17be8ecadaa9c154e5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004168_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004168_2D-front.dxf&p_Doc_Ref=MCADPD0004168_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contact-block-d8b854f7ad%3Ase-73f6e2cb8f0dd1251dc6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contact-block-d8b854f7ad/se-73f6e2cb8f0dd1251dc6)
 - Redistribution: unknown
 - Original SHA-256: 9378b78a4f32c69185c50f3aa9bbb6006ec5b26d68f1dfa2273d88a818d044cc
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004168_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004168_2D-front.dxf&p_Doc_Ref=MCADPD0004168_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contact-block-d8b854f7ad%3Ase-73f6e2cb8f0dd1251dc6/download?source=1)
 - Delivery: original; DXF; 46699 bytes
 - Delivery SHA-256: 9378b78a4f32c69185c50f3aa9bbb6006ec5b26d68f1dfa2273d88a818d044cc
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004168_3D-simplified.stp&p_Doc_Ref=MCADPD0004168_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contact-block-d8b854f7ad%3Ase-ed17be8ecadaa9c154e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contact-block-d8b854f7ad/se-ed17be8ecadaa9c154e5)
 - Redistribution: unknown
 - Original SHA-256: 2c8adccb866540744411e519fb70bc1cdc297ba2f8ee47a2e985ef79be1ab89a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004168_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004168_3D-simplified.stp&p_Doc_Ref=MCADPD0004168_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contact-block-d8b854f7ad%3Ase-ed17be8ecadaa9c154e5/download?source=1)
 - Delivery: source-bundle; ZIP; 180754 bytes
 - Delivery SHA-256: d9095969148934bf4ad9af685b549a7b714324ca47daecaa6227fd3d08a76622
 

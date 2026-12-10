@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.niedax.de/media/leaflet/de/de/pdf_documents//OPK_StepDateien/NDX_GRC_60-300_MED_214.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-grc-60-300%3Anative-b93dcd96435ab841241d89d3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/niedax-article-grc-60-300/native-b93dcd96435ab841241d89d3-step)
 - Redistribution: unknown
 - Original SHA-256: b93dcd96435ab841241d89d39b1017b3cb96838dc2a6c7d9481d2a5a5df05742
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Niedax
 - [Hosting evidence](https://products.niedax.de/niedax_de/leafletproduct/catalog/leafletproduct/product_id/88756/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.niedax.de/media/leaflet/de/de/pdf_documents//OPK_StepDateien/NDX_GRC_60-300_MED_214.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-grc-60-300%3Anative-b93dcd96435ab841241d89d3-step/download?source=1)
 - [Rights evidence](https://products.niedax.de/niedax_de/leafletproduct/catalog/leafletproduct/product_id/88756/)
 - Delivery: original; STEP; 3230059 bytes
 - Delivery SHA-256: b93dcd96435ab841241d89d39b1017b3cb96838dc2a6c7d9481d2a5a5df05742

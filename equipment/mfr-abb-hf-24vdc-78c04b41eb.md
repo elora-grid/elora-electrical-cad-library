@@ -36,7 +36,7 @@ Massbild HF ... -24VDC Elektronische Kompaktstarter der Baureihe HF Direktstarte
 
 - Manufacturer configuration: Massbild HF ... -24VDC Elektronische Kompaktstarter der Baureihe HF Direktstarter/Wendestarter mit Motorschutz ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC242003F0017&LanguageCode=de&DocumentPartId=_PDF&Action=Launch))
 - Manufacturer drawing identity: HF ... -24VDC ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC242003F0017&LanguageCode=de&DocumentPartId=_PDF&Action=Launch))
-- Source document: 2CDC242003F0017; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC242003F0017&LanguageCode=de&DocumentPartId=_PDF&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CDC242003F0017; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-hf-24vdc-78c04b41eb%3Aabb-02670dab49184f7d59ad/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC242003F0017&LanguageCode=de&DocumentPartId=_PDF&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-hf-24vdc-78c04b41eb%3Aabb-02670dab49184f7d59ad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-hf-24vdc-78c04b41eb/abb-02670dab49184f7d59ad)
 - Redistribution: unknown
 - Original SHA-256: 5a156555d25e8f412e6d0cd36848394320ad44fee41eaa5addd1ea19e0d7bf31
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC242003F0017&LanguageCode=de&DocumentPartId=_PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC242003F0017&LanguageCode=de&DocumentPartId=_PDF&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-hf-24vdc-78c04b41eb%3Aabb-02670dab49184f7d59ad/download?source=1)
 - Delivery: original; PDF; 112032 bytes
 - Delivery SHA-256: 5a156555d25e8f412e6d0cd36848394320ad44fee41eaa5addd1ea19e0d7bf31
 

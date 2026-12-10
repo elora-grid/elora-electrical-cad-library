@@ -38,8 +38,8 @@ OEZXR134.stp OEZXR134 1SCA022277R5610
 
 - Manufacturer configuration: OEZXR134.stp OEZXR134 1SCA022277R5610 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR134.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXR134 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR134.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXR134.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR134.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 87 × 58 × 87 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR134.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXR134.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxr134-67e6bc0075%3Aabb-099a2625ddc9c8997ad4/download?source=1))
+- Source-model envelope: 87 × 58 × 87 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxr134-67e6bc0075%3Aabb-099a2625ddc9c8997ad4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR134.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR134.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxr134-67e6bc0075%3Aabb-099a2625ddc9c8997ad4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxr134-67e6bc0075/abb-099a2625ddc9c8997ad4)
 - Redistribution: unknown
 - Original SHA-256: 804959c779922681df05405a053040a2368e74dedecdf296cb8e62ae5f97ef50
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR134.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR134.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxr134-67e6bc0075%3Aabb-099a2625ddc9c8997ad4/download?source=1)
 - Delivery: source-bundle; ZIP; 79669 bytes
 - Delivery SHA-256: 94f79729afa54e030440fcc84d4c6b498856cf013bc0046b4b2541812f3b781c
 

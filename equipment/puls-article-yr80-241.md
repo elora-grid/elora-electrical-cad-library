@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/en/mwdownloads/download/link/id/928/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr80-241%3Anative-bb543ab19bbf38bca9b8542b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-yr80-241/native-bb543ab19bbf38bca9b8542b-dwg)
 - Redistribution: unknown
 - Original SHA-256: bb543ab19bbf38bca9b8542baff061642c98791d49b405da7e01e7d2e3787ccf
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/en/yr80-241.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/en/mwdownloads/download/link/id/928/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr80-241%3Anative-bb543ab19bbf38bca9b8542b-dwg/download?source=1)
 - [Rights evidence](https://products.pulspower.com/en/yr80-241.html)
 - Delivery: original; DWG; 388736 bytes
 - Delivery SHA-256: bb543ab19bbf38bca9b8542baff061642c98791d49b405da7e01e7d2e3787ccf
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/en/mwdownloads/download/link/id/669/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr80-241%3Anative-578a23a36dca3f9e83a07bb3-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-yr80-241/native-578a23a36dca3f9e83a07bb3-dxf)
 - Redistribution: unknown
 - Original SHA-256: 578a23a36dca3f9e83a07bb3c5b3b638521a6a64428a5e4a2de8e0230e96de3e
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/en/yr80-241.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/en/mwdownloads/download/link/id/669/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yr80-241%3Anative-578a23a36dca3f9e83a07bb3-dxf/download?source=1)
 - [Rights evidence](https://products.pulspower.com/en/yr80-241.html)
 - Delivery: original; DXF; 1511407 bytes
 - Delivery SHA-256: 578a23a36dca3f9e83a07bb3c5b3b638521a6a64428a5e4a2de8e0230e96de3e

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Mounting Plate RP-C Expansion Modules.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mounting Plate RP-C Expansion Modules ([source](https://www.se.com/us/en/download/document/SXWREMPK510001_3D-CAD/))
-- Source document: SXWREMPK510001\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWREMPK510001_2D-front.dxf&p_Doc_Ref=SXWREMPK510001_3D-CAD&p_enDocType=CAD))
-- Source document: SXWREMPK510001\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWREMPK510001_3D-simplified.stp&p_Doc_Ref=SXWREMPK510001_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 212 × 268.3 × 17.8 mm ([source](https://download.se.com/files?p_File_Name=SXWREMPK510001_3D-simplified.stp&p_Doc_Ref=SXWREMPK510001_3D-CAD&p_enDocType=CAD))
+- Source document: SXWREMPK510001\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb%3Ase-3e26211684038c341bb3/download?source=1))
+- Source document: SXWREMPK510001\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb%3Ase-64c499bbf5ab712fecad/download?source=1))
+- Source-model envelope: 212 × 268.3 × 17.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb%3Ase-64c499bbf5ab712fecad/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SXWREMPK510001_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWREMPK510001_2D-front.dxf&p_Doc_Ref=SXWREMPK510001_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb%3Ase-3e26211684038c341bb3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb/se-3e26211684038c341bb3)
 - Redistribution: unknown
 - Original SHA-256: 039bf5ec3d8ec0787722b954ac901b3e248e357d67ff1762769c0e31154591a1
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWREMPK510001_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWREMPK510001_2D-front.dxf&p_Doc_Ref=SXWREMPK510001_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb%3Ase-3e26211684038c341bb3/download?source=1)
 - Delivery: original; DXF; 83320 bytes
 - Delivery SHA-256: 039bf5ec3d8ec0787722b954ac901b3e248e357d67ff1762769c0e31154591a1
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWREMPK510001_3D-simplified.stp&p_Doc_Ref=SXWREMPK510001_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb%3Ase-64c499bbf5ab712fecad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb/se-64c499bbf5ab712fecad)
 - Redistribution: unknown
 - Original SHA-256: 543ca13ce4eb47cbe4db15dcf1655be66f3be0601968639aef6b55983878b5f8
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWREMPK510001_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWREMPK510001_3D-simplified.stp&p_Doc_Ref=SXWREMPK510001_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb%3Ase-64c499bbf5ab712fecad/download?source=1)
 - Delivery: source-bundle; ZIP; 140385 bytes
 - Delivery SHA-256: 962400c63211b942d07fdebf091392fa214d92e3e3b4ffae4710f06aec14befb
 

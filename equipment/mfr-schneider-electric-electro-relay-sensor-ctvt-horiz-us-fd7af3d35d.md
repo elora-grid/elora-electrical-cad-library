@@ -36,9 +36,9 @@ Use the manufacturer configuration named Electro relay sensor CTVT Horiz US.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Electro relay sensor CTVT Horiz US ([source](https://www.se.com/us/en/download/document/SB115309_3D-CAD/))
-- Source document: SB115309\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115309_2D-front.dxf&p_Doc_Ref=SB115309_3D-CAD&p_enDocType=CAD))
-- Source document: SB115309\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115309_3D-simplified.stp&p_Doc_Ref=SB115309_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 129.8 × 63.7 × 60.5 mm ([source](https://download.se.com/files?p_File_Name=SB115309_3D-simplified.stp&p_Doc_Ref=SB115309_3D-CAD&p_enDocType=CAD))
+- Source document: SB115309\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-horiz-us-fd7af3d35d%3Ase-32ae9da449c34c50b70f/download?source=1))
+- Source document: SB115309\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-horiz-us-fd7af3d35d%3Ase-1faacd39b2d9894b60ca/download?source=1))
+- Source-model envelope: 129.8 × 63.7 × 60.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-horiz-us-fd7af3d35d%3Ase-1faacd39b2d9894b60ca/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115309_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115309_2D-front.dxf&p_Doc_Ref=SB115309_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-horiz-us-fd7af3d35d%3Ase-32ae9da449c34c50b70f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ctvt-horiz-us-fd7af3d35d/se-32ae9da449c34c50b70f)
 - Redistribution: unknown
 - Original SHA-256: dab2d3dca3d443b5ca55bc9da8bb4890781786483483985d65983e5f2e13b7eb
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115309_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115309_2D-front.dxf&p_Doc_Ref=SB115309_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-horiz-us-fd7af3d35d%3Ase-32ae9da449c34c50b70f/download?source=1)
 - Delivery: original; DXF; 27054 bytes
 - Delivery SHA-256: dab2d3dca3d443b5ca55bc9da8bb4890781786483483985d65983e5f2e13b7eb
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115309_3D-simplified.stp&p_Doc_Ref=SB115309_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-horiz-us-fd7af3d35d%3Ase-1faacd39b2d9894b60ca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ctvt-horiz-us-fd7af3d35d/se-1faacd39b2d9894b60ca)
 - Redistribution: unknown
 - Original SHA-256: a2ed118e7c4f10d392a505a3c28de23697bec256a616d4ecf4c1c732c3a9677e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115309_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115309_3D-simplified.stp&p_Doc_Ref=SB115309_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-horiz-us-fd7af3d35d%3Ase-1faacd39b2d9894b60ca/download?source=1)
 - Delivery: source-bundle; ZIP; 168667 bytes
 - Delivery SHA-256: a128faef740560212314fd13a7216a5a7e3284dde510f70ecdb8bb54ccbd7280
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named SpaceLogic Central I/O UI-16.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SpaceLogic Central I/O UI-16 ([source](https://www.se.com/us/en/download/document/SXWUI16XX10002_3D-CAD/))
-- Source document: SXWUI16XX10002\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWUI16XX10002_2D-front.dxf&p_Doc_Ref=SXWUI16XX10002_3D-CAD&p_enDocType=CAD))
-- Source document: SXWUI16XX10002\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWUI16XX10002_3D-simplified.stp&p_Doc_Ref=SXWUI16XX10002_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90.4 × 114 × 54.1 mm ([source](https://download.se.com/files?p_File_Name=SXWUI16XX10002_3D-simplified.stp&p_Doc_Ref=SXWUI16XX10002_3D-CAD&p_enDocType=CAD))
+- Source document: SXWUI16XX10002\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-16-6d10f79bbc%3Ase-587b686c97d888b5b0b4/download?source=1))
+- Source document: SXWUI16XX10002\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-16-6d10f79bbc%3Ase-de545f92dbed37d0d82a/download?source=1))
+- Source-model envelope: 90.4 × 114 × 54.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-16-6d10f79bbc%3Ase-de545f92dbed37d0d82a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SXWUI16XX10002_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWUI16XX10002_2D-front.dxf&p_Doc_Ref=SXWUI16XX10002_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-16-6d10f79bbc%3Ase-587b686c97d888b5b0b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-central-i-o-ui-16-6d10f79bbc/se-587b686c97d888b5b0b4)
 - Redistribution: unknown
 - Original SHA-256: 3fc30650be0644bfc4f1a548235586d393de5bde8b028c5bf75894e5bff65dcf
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWUI16XX10002_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWUI16XX10002_2D-front.dxf&p_Doc_Ref=SXWUI16XX10002_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-16-6d10f79bbc%3Ase-587b686c97d888b5b0b4/download?source=1)
 - Delivery: original; DXF; 27992 bytes
 - Delivery SHA-256: 3fc30650be0644bfc4f1a548235586d393de5bde8b028c5bf75894e5bff65dcf
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWUI16XX10002_3D-simplified.stp&p_Doc_Ref=SXWUI16XX10002_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-16-6d10f79bbc%3Ase-de545f92dbed37d0d82a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-central-i-o-ui-16-6d10f79bbc/se-de545f92dbed37d0d82a)
 - Redistribution: unknown
 - Original SHA-256: 2cc1a99626f0bf9e0cd0b3b9b64c1343a16ca1dee2ee7217efa5627ecf94170c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWUI16XX10002_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWUI16XX10002_3D-simplified.stp&p_Doc_Ref=SXWUI16XX10002_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-16-6d10f79bbc%3Ase-de545f92dbed37d0d82a/download?source=1)
 - Delivery: source-bundle; ZIP; 222347 bytes
 - Delivery SHA-256: 78ff4a9877d001ff17330c6879dc3cb1f53b65432d34ad80cb1285bc8f4f7297
 

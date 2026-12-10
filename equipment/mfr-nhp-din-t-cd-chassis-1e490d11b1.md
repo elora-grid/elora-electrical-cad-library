@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/CD-Chassis-2D-CAD-Blocks-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-cd-chassis-1e490d11b1%3Anhp-46704/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-cd-chassis-1e490d11b1/nhp-46704)
 - Redistribution: unknown
 - Original SHA-256: cb921122c930594f212cdf1f5dd02e86f8366bddbfbebc44cfc43695296e2f9c
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:21:57.960534+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/CD-Chassis-2D-CAD-Blocks-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-cd-chassis-1e490d11b1%3Anhp-46704/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/CD-Chassis-2D-CAD-Blocks-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-cd-chassis-1e490d11b1%3Anhp-46704/download?source=1)
 - Delivery: original; ZIP; 2375748 bytes
 - Delivery SHA-256: cb921122c930594f212cdf1f5dd02e86f8366bddbfbebc44cfc43695296e2f9c
 

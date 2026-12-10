@@ -34,8 +34,8 @@ Use the manufacturer configuration named NEMA SIZE 3, 4, 5 POLE(55-194089S1).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NEMA SIZE 3, 4, 5 POLE(55-194089S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913435D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC913435D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC913435D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc%3Aabb-e13b46e2c24616eda202/download?source=1))
+- Source document: 1SQC913435D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc%3Aabb-e9859c97ca67e11c1f33/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc%3Aabb-e13b46e2c24616eda202/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc/abb-e13b46e2c24616eda202)
 - Redistribution: unknown
 - Original SHA-256: 3741bea0f951bb4cf991d2e4943b90076db30ca1245ffcdff96f278851e99bf3
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc%3Aabb-e13b46e2c24616eda202/download?source=1)
 - Delivery: original; DWG; 173496 bytes
 - Delivery SHA-256: 3741bea0f951bb4cf991d2e4943b90076db30ca1245ffcdff96f278851e99bf3
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913435D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc%3Aabb-e13b46e2c24616eda202/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3741bea0f951bb4cf991d2e4943b90076db30ca1245ffcdff96f278851e99bf3
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc%3Aabb-e13b46e2c24616eda202/download?source=1)
 - Delivery: converted; DXF; 527688 bytes
 - Delivery SHA-256: 88f27e4b16903d825ebee479708fa1254f175bc9a94873ac369d33791f574469
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc%3Aabb-e9859c97ca67e11c1f33/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc/abb-e9859c97ca67e11c1f33)
 - Redistribution: unknown
 - Original SHA-256: f09087540b7dbb9752829e93ae4dddf9037de2d138c3b44a19f6ececda58a1e5
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913435D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc%3Aabb-e9859c97ca67e11c1f33/download?source=1)
 - Delivery: original; PDF; 56304 bytes
 - Delivery SHA-256: f09087540b7dbb9752829e93ae4dddf9037de2d138c3b44a19f6ececda58a1e5
 

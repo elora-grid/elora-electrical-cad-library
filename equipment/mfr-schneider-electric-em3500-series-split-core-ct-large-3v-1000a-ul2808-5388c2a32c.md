@@ -37,9 +37,9 @@ Use the manufacturer configuration named EM3500 series Split core CT, Large, .3V
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EM3500 series Split core CT, Large, .3V, 1000A UL2808 ([source](https://www.se.com/us/en/download/document/METSECTLV4100U_3D-CAD/))
-- Source document: METSECTLV4100U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTLV4100U_2D-front.dxf&p_Doc_Ref=METSECTLV4100U_3D-CAD&p_enDocType=CAD))
-- Source document: METSECTLV4100U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTLV4100U_3D-simplified.stp&p_Doc_Ref=METSECTLV4100U_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 125.1 × 264.2 × 42 mm ([source](https://download.se.com/files?p_File_Name=METSECTLV4100U_3D-simplified.stp&p_Doc_Ref=METSECTLV4100U_3D-CAD&p_enDocType=CAD))
+- Source document: METSECTLV4100U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-3v-1000a-ul2808-5388c2a32c%3Ase-8804d3ec031444193557/download?source=1))
+- Source document: METSECTLV4100U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-3v-1000a-ul2808-5388c2a32c%3Ase-d8847b1c581e31f6c216/download?source=1))
+- Source-model envelope: 125.1 × 264.2 × 42 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-3v-1000a-ul2808-5388c2a32c%3Ase-d8847b1c581e31f6c216/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSECTLV4100U_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTLV4100U_2D-front.dxf&p_Doc_Ref=METSECTLV4100U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-3v-1000a-ul2808-5388c2a32c%3Ase-8804d3ec031444193557/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3500-series-split-core-ct-large-3v-1000a-ul2808-5388c2a32c/se-8804d3ec031444193557)
 - Redistribution: unknown
 - Original SHA-256: 1c7f8dd6f1d02a4dbb91d07321d54685ce0fa88cf9e2f7e00dbee344bad90b3e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTLV4100U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTLV4100U_2D-front.dxf&p_Doc_Ref=METSECTLV4100U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-3v-1000a-ul2808-5388c2a32c%3Ase-8804d3ec031444193557/download?source=1)
 - Delivery: original; DXF; 42258 bytes
 - Delivery SHA-256: 1c7f8dd6f1d02a4dbb91d07321d54685ce0fa88cf9e2f7e00dbee344bad90b3e
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTLV4100U_3D-simplified.stp&p_Doc_Ref=METSECTLV4100U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-3v-1000a-ul2808-5388c2a32c%3Ase-d8847b1c581e31f6c216/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3500-series-split-core-ct-large-3v-1000a-ul2808-5388c2a32c/se-d8847b1c581e31f6c216)
 - Redistribution: unknown
 - Original SHA-256: 6bf9c13e5703def40fce609193f08e19e98f82ec042de160f310f9764ba48dd7
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTLV4100U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTLV4100U_3D-simplified.stp&p_Doc_Ref=METSECTLV4100U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-3v-1000a-ul2808-5388c2a32c%3Ase-d8847b1c581e31f6c216/download?source=1)
 - Delivery: source-bundle; ZIP; 98652 bytes
 - Delivery SHA-256: 79853eb5c7e1544b70dd1d7f62fc385982e2f7edde8378b051c83104fee95cfe
 

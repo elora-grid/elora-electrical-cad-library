@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BX-05TRS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/brx.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bx-05trs-f8d93c07264c%3Acad-bx-05trs-dwg-b70e0d76a5e3b6/download?source=1)
 - Archive member: PLC Families/BRX/BX-05TRS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

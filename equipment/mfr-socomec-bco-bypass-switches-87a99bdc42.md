@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-BCO-Bypass-Switches-2D-DXF-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-bco-bypass-switches-87a99bdc42%3Anative-998992d0a775f30b7ef2d626-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-bco-bypass-switches-87a99bdc42/native-998992d0a775f30b7ef2d626-zip)
 - Redistribution: unknown
 - Original SHA-256: 998992d0a775f30b7ef2d6266532ddfa4be79a7ae3b77fdbb7e4db971d951cb7
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Socomec
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-BCO-Bypass-Switches-2D-DXF-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-bco-bypass-switches-87a99bdc42%3Anative-998992d0a775f30b7ef2d626-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-BCO-Bypass-Switches-2D-DXF-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-bco-bypass-switches-87a99bdc42%3Anative-998992d0a775f30b7ef2d626-zip/download?source=1)
 - Delivery: original; ZIP; 2032677 bytes
 - Delivery SHA-256: 998992d0a775f30b7ef2d6266532ddfa4be79a7ae3b77fdbb7e4db971d951cb7
 

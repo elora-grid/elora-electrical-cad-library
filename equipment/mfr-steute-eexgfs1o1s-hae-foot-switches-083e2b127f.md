@@ -37,7 +37,7 @@ Use the manufacturer configuration named EEXGFS1O1S HAE Foot Switches.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EEXGFS1O1S HAE Foot Switches ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 155.9 × 138 × 307.3 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXGFS1O1S-HAE-Foot-Switches-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 155.9 × 138 × 307.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexgfs1o1s-hae-foot-switches-083e2b127f%3Anhp-185803/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXGFS1O1S-HAE-Foot-Switches-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexgfs1o1s-hae-foot-switches-083e2b127f%3Anhp-185803/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-eexgfs1o1s-hae-foot-switches-083e2b127f/nhp-185803)
 - Redistribution: unknown
 - Original SHA-256: 376b30f2c6e364202effbfa252906361af3b795a6a2968bb48629d2f0bea82d8
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:01:46.734701+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXGFS1O1S-HAE-Foot-Switches-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexgfs1o1s-hae-foot-switches-083e2b127f%3Anhp-185803/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXGFS1O1S-HAE-Foot-Switches-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexgfs1o1s-hae-foot-switches-083e2b127f%3Anhp-185803/download?source=1)
 - Delivery: original; ZIP; 774206 bytes
 - Delivery SHA-256: 376b30f2c6e364202effbfa252906361af3b795a6a2968bb48629d2f0bea82d8
 

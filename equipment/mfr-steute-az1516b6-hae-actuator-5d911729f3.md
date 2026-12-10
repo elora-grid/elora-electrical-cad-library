@@ -36,7 +36,7 @@ Use the manufacturer configuration named AZ1516B6 HAE Actuator.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: AZ1516B6 HAE Actuator ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 56 × 16 × 34 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-AZ1516B6-HAE-Actuator-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 56 × 16 × 34 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-az1516b6-hae-actuator-5d911729f3%3Anhp-185714/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-AZ1516B6-HAE-Actuator-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-az1516b6-hae-actuator-5d911729f3%3Anhp-185714/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-az1516b6-hae-actuator-5d911729f3/nhp-185714)
 - Redistribution: unknown
 - Original SHA-256: 4ca4bc94eeee905a4ddd8644789311b34fe302cb35412bb6289c60feea12d83e
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:09.641468+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-AZ1516B6-HAE-Actuator-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-az1516b6-hae-actuator-5d911729f3%3Anhp-185714/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-AZ1516B6-HAE-Actuator-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-az1516b6-hae-actuator-5d911729f3%3Anhp-185714/download?source=1)
 - Delivery: original; ZIP; 56506 bytes
 - Delivery SHA-256: 4ca4bc94eeee905a4ddd8644789311b34fe302cb35412bb6289c60feea12d83e
 

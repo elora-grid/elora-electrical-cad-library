@@ -38,9 +38,9 @@ Use the manufacturer configuration named Tesys Deca Contactor.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Tesys Deca Contactor ([source](https://www.se.com/us/en/download/document/LC1D253B7_3D-CAD/))
-- Source document: LC1DT25BD\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1DT25BD_2D-front.dxf&p_Doc_Ref=LC1DT25BD_3D-CAD&p_enDocType=CAD))
-- Source document: LC1DT403E7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1DT403E7_3D-simplified.stp&p_Doc_Ref=LC1DT403E7_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.9 × 104.8 × 99.4 mm ([source](https://download.se.com/files?p_File_Name=LC1DT403E7_3D-simplified.stp&p_Doc_Ref=LC1DT403E7_3D-CAD&p_enDocType=CAD))
+- Source document: LC1DT25BD\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-e22ed9969e%3Ase-fe468b8b5870ef8e1725/download?source=1))
+- Source document: LC1DT403E7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-e22ed9969e%3Ase-6f77a0e97f749ad309be/download?source=1))
+- Source-model envelope: 44.9 × 104.8 × 99.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-e22ed9969e%3Ase-6f77a0e97f749ad309be/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D253B7_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1DT25BD_2D-front.dxf&p_Doc_Ref=LC1DT25BD_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-e22ed9969e%3Ase-fe468b8b5870ef8e1725/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-contactor-e22ed9969e/se-fe468b8b5870ef8e1725)
 - Redistribution: unknown
 - Original SHA-256: 203489f07175103cc55dfcb750357f95091555eb58cda08c964990ad1c94a1de
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1DT25BD_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1DT25BD_2D-front.dxf&p_Doc_Ref=LC1DT25BD_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-e22ed9969e%3Ase-fe468b8b5870ef8e1725/download?source=1)
 - Delivery: original; DXF; 42370 bytes
 - Delivery SHA-256: 203489f07175103cc55dfcb750357f95091555eb58cda08c964990ad1c94a1de
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1DT403E7_3D-simplified.stp&p_Doc_Ref=LC1DT403E7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-e22ed9969e%3Ase-6f77a0e97f749ad309be/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-contactor-e22ed9969e/se-6f77a0e97f749ad309be)
 - Redistribution: unknown
 - Original SHA-256: 261e79bcb6e0fa9727182e6d802cbb1854e738afa39e85399533a9d639798103
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1DT403E7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1DT403E7_3D-simplified.stp&p_Doc_Ref=LC1DT403E7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-e22ed9969e%3Ase-6f77a0e97f749ad309be/download?source=1)
 - Delivery: source-bundle; ZIP; 187047 bytes
 - Delivery SHA-256: d170fbad85068effadcb400225ed7dbe157887c73a4635f94522af50da699dc1
 

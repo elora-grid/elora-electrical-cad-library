@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001841_2D-front.dxf&p_Doc_Ref=MCADID0001841_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-2c-o-8a-120-220-230vac-3bb54f6130%3Anative-0495979eebbcbaa95ea546ca-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-rsb-relay-module-2c-o-8a-120-220-230vac-3bb54f6130/native-0495979eebbcbaa95ea546ca-dxf)
 - Redistribution: unknown
 - Original SHA-256: 0495979eebbcbaa95ea546caa70f9f7ba98e75b0afed3f407dc66f42ff7af846
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001841_2D-front.dxf&p_Doc_Ref=MCADID0001841_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-2c-o-8a-120-220-230vac-3bb54f6130%3Anative-0495979eebbcbaa95ea546ca-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001841_2D-front.dxf&p_Doc_Ref=MCADID0001841_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-2c-o-8a-120-220-230vac-3bb54f6130%3Anative-0495979eebbcbaa95ea546ca-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 6718 bytes
 - Delivery SHA-256: 1199f7901b47e5f434f933e83dc392a56b6f1d8aab708f142cb6fcf9a92a5edc
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001841_3D-simplified.stp&p_Doc_Ref=MCADID0001841_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-2c-o-8a-120-220-230vac-3bb54f6130%3Anative-ce32f556998827dbc19923f6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-rsb-relay-module-2c-o-8a-120-220-230vac-3bb54f6130/native-ce32f556998827dbc19923f6-step)
 - Redistribution: unknown
 - Original SHA-256: ce32f556998827dbc19923f662904eb2c3f89e019c6cc2be192bae436f383f48
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001841_3D-simplified.stp&p_Doc_Ref=MCADID0001841_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-2c-o-8a-120-220-230vac-3bb54f6130%3Anative-ce32f556998827dbc19923f6-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001841_3D-simplified.stp&p_Doc_Ref=MCADID0001841_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-2c-o-8a-120-220-230vac-3bb54f6130%3Anative-ce32f556998827dbc19923f6-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1516251 bytes
 - Delivery SHA-256: 5a29e48d1092fa73438b4f901907a25074e8f63347cd90d48cd190ac75ac33c0
 

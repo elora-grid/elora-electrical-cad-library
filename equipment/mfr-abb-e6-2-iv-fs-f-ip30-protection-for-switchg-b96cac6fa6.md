@@ -41,8 +41,8 @@ E6.2 3D Drawing Emax 2
 - Manufacturer configuration: E6.2 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E6.2 IV FS F IP30 PROTECTION FOR SWITCHG ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named ingress-protection rating: IP30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0255; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 334 × 20 × 382 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0255; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iv-fs-f-ip30-protection-for-switchg-b96cac6fa6%3Aabb-a683ac35fda754e8d69a/download?source=1))
+- Source-model envelope: 334 × 20 × 382 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iv-fs-f-ip30-protection-for-switchg-b96cac6fa6%3Aabb-a683ac35fda754e8d69a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iv-fs-f-ip30-protection-for-switchg-b96cac6fa6%3Aabb-a683ac35fda754e8d69a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e6-2-iv-fs-f-ip30-protection-for-switchg-b96cac6fa6/abb-a683ac35fda754e8d69a)
 - Redistribution: unknown
 - Original SHA-256: 2f20c1cf422eae619bc2cdabfec38f5d780484d9590039e9a0e4c1225d6b0ba2
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iv-fs-f-ip30-protection-for-switchg-b96cac6fa6%3Aabb-a683ac35fda754e8d69a/download?source=1)
 - Delivery: original; STEP; 126933 bytes
 - Delivery SHA-256: 2f20c1cf422eae619bc2cdabfec38f5d780484d9590039e9a0e4c1225d6b0ba2
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0255.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iv-fs-f-ip30-protection-for-switchg-b96cac6fa6%3Aabb-a683ac35fda754e8d69a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2f20c1cf422eae619bc2cdabfec38f5d780484d9590039e9a0e4c1225d6b0ba2
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0255&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e6-2-iv-fs-f-ip30-protection-for-switchg-b96cac6fa6%3Aabb-a683ac35fda754e8d69a/download?source=1)
 - Delivery: converted; DXF; 41980 bytes
 - Delivery SHA-256: 28e1cc6efe23907be3bf24057c9b0623d74ab6bfc74c80cc0454c18589ac7b97
 

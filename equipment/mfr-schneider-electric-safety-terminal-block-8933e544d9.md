@@ -36,9 +36,9 @@ Use the manufacturer configuration named Safety terminal block.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Safety terminal block ([source](https://www.se.com/us/en/download/document/MCADID0001984_3D-CAD/))
-- Source document: MCADID0001984\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001984_2D-front.dxf&p_Doc_Ref=MCADID0001984_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001984\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001984_3D-simplified.stp&p_Doc_Ref=MCADID0001984_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 12.5 × 28.2 × 73.2 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001984_3D-simplified.stp&p_Doc_Ref=MCADID0001984_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001984\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-terminal-block-8933e544d9%3Ase-1994585d28b25f1b4384/download?source=1))
+- Source document: MCADID0001984\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-terminal-block-8933e544d9%3Ase-aa15d97a4c8a894299ca/download?source=1))
+- Source-model envelope: 12.5 × 28.2 × 73.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-terminal-block-8933e544d9%3Ase-aa15d97a4c8a894299ca/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001984_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001984_2D-front.dxf&p_Doc_Ref=MCADID0001984_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-terminal-block-8933e544d9%3Ase-1994585d28b25f1b4384/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-safety-terminal-block-8933e544d9/se-1994585d28b25f1b4384)
 - Redistribution: unknown
 - Original SHA-256: 5b3f1246ef730e3df1b5c4b4f8d4d7dd4f8e59756604dae4e26ac8cbb9233162
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001984_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001984_2D-front.dxf&p_Doc_Ref=MCADID0001984_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-terminal-block-8933e544d9%3Ase-1994585d28b25f1b4384/download?source=1)
 - Delivery: original; DXF; 13260 bytes
 - Delivery SHA-256: 5b3f1246ef730e3df1b5c4b4f8d4d7dd4f8e59756604dae4e26ac8cbb9233162
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001984_3D-simplified.stp&p_Doc_Ref=MCADID0001984_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-terminal-block-8933e544d9%3Ase-aa15d97a4c8a894299ca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-safety-terminal-block-8933e544d9/se-aa15d97a4c8a894299ca)
 - Redistribution: unknown
 - Original SHA-256: 7307db9212c333c27a11c714783810dd0e40fe125865afef958bf5f1877606e6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001984_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001984_3D-simplified.stp&p_Doc_Ref=MCADID0001984_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safety-terminal-block-8933e544d9%3Ase-aa15d97a4c8a894299ca/download?source=1)
 - Delivery: original; STEP; 10422 bytes
 - Delivery SHA-256: 7307db9212c333c27a11c714783810dd0e40fe125865afef958bf5f1877606e6
 

@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-XH250\_XH250-3P4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-xh250-xh250-3p4p-bottom-0a3ba3851134%3Acad-mts-xh250-xh250-3p4p-bottom-dwg-f9c0a66015cabe/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-XH250\_XH250-3P4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-xh250-xh250-3p4p-bottom-0a3ba3851134/cad-mts-xh250-xh250-3p4p-bottom-dwg-f9c0a66015cabe)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-XH250\_XH250-3P4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-xh250-xh250-3p4p-bottom-0a3ba3851134%3Acad-mts-xh250-xh250-3p4p-bottom-dwg-f9c0a66015cabe/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-XH250\_XH250-3P4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-xh250-xh250-3p4p-bottom-0a3ba3851134/cad-mts-xh250-xh250-3p4p-front-dwg-0f14529f392e22)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-XH250\_XH250-3P4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-xh250-xh250-3p4p-bottom-0a3ba3851134%3Acad-mts-xh250-xh250-3p4p-bottom-dwg-f9c0a66015cabe/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-XH250\_XH250-3P4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-xh250-xh250-3p4p-bottom-0a3ba3851134/cad-mts-xh250-xh250-3p4p-top-dwg-e47a1654123268)
 - Redistribution: unknown

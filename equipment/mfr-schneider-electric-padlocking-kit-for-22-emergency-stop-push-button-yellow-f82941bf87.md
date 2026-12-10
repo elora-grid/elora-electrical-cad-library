@@ -36,9 +36,9 @@ Use the manufacturer configuration named Padlocking kit for Ø22 emergency stop 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Padlocking kit for Ø22 emergency stop push button, yellow ([source](https://www.se.com/us/en/download/document/zbz3605-3d/))
-- Source document: zbz3605-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zbz3605-3d_2D-front.DXF&p_Doc_Ref=zbz3605-3d&p_enDocType=CAD))
-- Source document: zbz3605-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zbz3605-3d.stp&p_Doc_Ref=zbz3605-3d&p_enDocType=CAD))
-- Source-model envelope: 45 × 37.9 × 45 mm ([source](https://download.se.com/files?p_Doc_Ref=zbz3605-3d&p_enDocType=CAD&p_Archive_Name=zbz3605-3d.zip))
+- Source document: zbz3605-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlocking-kit-for-22-emergency-stop-push-button-yellow-f82941bf87%3Ase-b76836e68aa7f6420b04/download?source=1))
+- Source document: zbz3605-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlocking-kit-for-22-emergency-stop-push-button-yellow-f82941bf87%3Ase-6473f369d3ff27b83610/download?source=1))
+- Source-model envelope: 45 × 37.9 × 45 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlocking-kit-for-22-emergency-stop-push-button-yellow-f82941bf87%3Ase-6473f369d3ff27b83610/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zbz3605-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=zbz3605-3d_2D-front.DXF&p_Doc_Ref=zbz3605-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlocking-kit-for-22-emergency-stop-push-button-yellow-f82941bf87%3Ase-b76836e68aa7f6420b04/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-padlocking-kit-for-22-emergency-stop-push-button-yellow-f82941bf87/se-b76836e68aa7f6420b04)
 - Redistribution: unknown
 - Original SHA-256: 31e1aff51427bbab61ffb3575727830d5e6b71f67b5ca2ecbb34e03469618ff9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbz3605-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zbz3605-3d_2D-front.DXF&p_Doc_Ref=zbz3605-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlocking-kit-for-22-emergency-stop-push-button-yellow-f82941bf87%3Ase-b76836e68aa7f6420b04/download?source=1)
 - Delivery: source-bundle; ZIP; 19223 bytes
 - Delivery SHA-256: 61c529e1bee1c71570ce21ed7437a2dc940c953989bc2cf315a62f1c8a1b0f99
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=zbz3605-3d.stp&p_Doc_Ref=zbz3605-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlocking-kit-for-22-emergency-stop-push-button-yellow-f82941bf87%3Ase-6473f369d3ff27b83610/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-padlocking-kit-for-22-emergency-stop-push-button-yellow-f82941bf87/se-6473f369d3ff27b83610)
 - Redistribution: unknown
 - Original SHA-256: f47b16c3fb7aa6f9f0602696e484e508e99ed40fa5e25f76a12278a08007bb9c
@@ -129,8 +129,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbz3605-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zbz3605-3d.stp&p_Doc_Ref=zbz3605-3d&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=zbz3605-3d&p_enDocType=CAD&p_Archive_Name=zbz3605-3d.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlocking-kit-for-22-emergency-stop-push-button-yellow-f82941bf87%3Ase-6473f369d3ff27b83610/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlocking-kit-for-22-emergency-stop-push-button-yellow-f82941bf87%3Ase-6473f369d3ff27b83610/download?source=1)
 - Delivery: source-bundle; ZIP; 873485 bytes
 - Delivery SHA-256: 4f5843fa097d58caf70e835603aba7db73ca1aa351ba72c1286442e2f0b300bd
 

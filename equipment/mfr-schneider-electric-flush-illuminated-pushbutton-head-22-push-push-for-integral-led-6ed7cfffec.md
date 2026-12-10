@@ -36,9 +36,9 @@ Use the manufacturer configuration named flush illuminated pushbutton head Ø22 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: flush illuminated pushbutton head Ø22 push-push for integral LED ([source](https://www.se.com/us/en/download/document/MCADID0002732_3D-CAD/))
-- Source document: MCADID0002732\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002732_2D-front.dxf&p_Doc_Ref=MCADID0002732_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002732\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002732_3D-simplified.stp&p_Doc_Ref=MCADID0002732_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.1 × 28.6 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002732_3D-simplified.stp&p_Doc_Ref=MCADID0002732_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002732\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-illuminated-pushbutton-head-22-push-push-for-integral-led-6ed7cfffec%3Ase-1a8ca7e9ecc2be0d2074/download?source=1))
+- Source document: MCADID0002732\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-illuminated-pushbutton-head-22-push-push-for-integral-led-6ed7cfffec%3Ase-740e8dfc78275bed0100/download?source=1))
+- Source-model envelope: 28.5 × 28.1 × 28.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-illuminated-pushbutton-head-22-push-push-for-integral-led-6ed7cfffec%3Ase-740e8dfc78275bed0100/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002732_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002732_2D-front.dxf&p_Doc_Ref=MCADID0002732_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-illuminated-pushbutton-head-22-push-push-for-integral-led-6ed7cfffec%3Ase-1a8ca7e9ecc2be0d2074/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-illuminated-pushbutton-head-22-push-push-for-integral-led-6ed7cfffec/se-1a8ca7e9ecc2be0d2074)
 - Redistribution: unknown
 - Original SHA-256: b4909c72943783e9ec24224800e54ae576bf8f0d564bc4314f3791d231680564
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002732_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002732_2D-front.dxf&p_Doc_Ref=MCADID0002732_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-illuminated-pushbutton-head-22-push-push-for-integral-led-6ed7cfffec%3Ase-1a8ca7e9ecc2be0d2074/download?source=1)
 - Delivery: original; DXF; 13652 bytes
 - Delivery SHA-256: b4909c72943783e9ec24224800e54ae576bf8f0d564bc4314f3791d231680564
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002732_3D-simplified.stp&p_Doc_Ref=MCADID0002732_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-illuminated-pushbutton-head-22-push-push-for-integral-led-6ed7cfffec%3Ase-740e8dfc78275bed0100/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-illuminated-pushbutton-head-22-push-push-for-integral-led-6ed7cfffec/se-740e8dfc78275bed0100)
 - Redistribution: unknown
 - Original SHA-256: 41f21312eb03d0e8c496ebc1d2ac18d95590ce8075fa964aece4bc4599ef5cbd
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002732_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002732_3D-simplified.stp&p_Doc_Ref=MCADID0002732_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-illuminated-pushbutton-head-22-push-push-for-integral-led-6ed7cfffec%3Ase-740e8dfc78275bed0100/download?source=1)
 - Delivery: original; STEP; 68664 bytes
 - Delivery SHA-256: 41f21312eb03d0e8c496ebc1d2ac18d95590ce8075fa964aece4bc4599ef5cbd
 

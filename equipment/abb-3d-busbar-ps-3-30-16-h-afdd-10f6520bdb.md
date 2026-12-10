@@ -42,9 +42,9 @@ Manufacturer reference 9AKK107992A7096 identifies this busbar-system reference.
 - Manufacturer reference: 9AKK107992A7096 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7096&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7096&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 9AKK107992A7096.stp: 23.4 × 30.5 × 902 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7096&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 9AKK107992A7095 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7095&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7095&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 9AKK107992A7095.stp: 23.4 × 30.5 × 902 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7095&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 9AKK107992A7095 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-3d-busbar-ps-3-30-16-h-afdd-10f6520bdb%3A653fa89b2333fcc74794/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-3d-busbar-ps-3-30-16-h-afdd-10f6520bdb%3A653fa89b2333fcc74794/download?source=1))
+- Model envelope: 9AKK107992A7095.stp: 23.4 × 30.5 × 902 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-3d-busbar-ps-3-30-16-h-afdd-10f6520bdb%3A653fa89b2333fcc74794/download?source=1))
 
 ## What the equipment does
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 9AKK107992A7095
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7095&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-3d-busbar-ps-3-30-16-h-afdd-10f6520bdb%3A653fa89b2333fcc74794/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-3d-busbar-ps-3-30-16-h-afdd-10f6520bdb/653fa89b2333fcc74794)
 - Redistribution: unknown
 - Original SHA-256: 653fa89b2333fcc747941eeb74bac955c8003abe23743760e7b895400aa05f5b
@@ -130,9 +130,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:58:32Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7095&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-3d-busbar-ps-3-30-16-h-afdd-10f6520bdb%3A653fa89b2333fcc74794/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7095&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-3d-busbar-ps-3-30-16-h-afdd-10f6520bdb%3A653fa89b2333fcc74794/download?source=1)
 - Delivery: original; STEP; 385850 bytes
 - Delivery SHA-256: 653fa89b2333fcc747941eeb74bac955c8003abe23743760e7b895400aa05f5b
 

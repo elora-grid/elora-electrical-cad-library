@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900955D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT EIF FRAME 24 45 CENTER - EIF2445C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900955D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900955D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900955D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 1066.8 × 962 × 29.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900955D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900955D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-eif-frame-24-45-center-eif2445c-f5c7c4ec7b%3Aabb-0991f529bd3473d15fac/download?source=1))
+- Source-model envelope: 1066.8 × 962 × 29.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-eif-frame-24-45-center-eif2445c-f5c7c4ec7b%3Aabb-0991f529bd3473d15fac/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900955D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900955D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-eif-frame-24-45-center-eif2445c-f5c7c4ec7b%3Aabb-0991f529bd3473d15fac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-eif-frame-24-45-center-eif2445c-f5c7c4ec7b/abb-0991f529bd3473d15fac)
 - Redistribution: unknown
 - Original SHA-256: 19fdcf207ef05977ce1b2fffe0251001c57b819477ab8c4f7faba3b4b0c6111e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900955D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900955D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-eif-frame-24-45-center-eif2445c-f5c7c4ec7b%3Aabb-0991f529bd3473d15fac/download?source=1)
 - Delivery: original; ZIP; 1256029 bytes
 - Delivery SHA-256: 19fdcf207ef05977ce1b2fffe0251001c57b819477ab8c4f7faba3b4b0c6111e
 

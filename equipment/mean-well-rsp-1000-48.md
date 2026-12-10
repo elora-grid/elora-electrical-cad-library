@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/RSP-1000/RSP-1000-SPEC.PDF#page=2))
-- Rated Current: 21A ([source](https://www.meanwell.com/Upload/PDF/RSP-1000/RSP-1000-SPEC.PDF#page=2))
-- Rated Power: 1008W ([source](https://www.meanwell.com/Upload/PDF/RSP-1000/RSP-1000-SPEC.PDF#page=2))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-1000-datasheet/download))
+- Rated Current: 21A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-1000-datasheet/download))
+- Rated Power: 1008W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-1000-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ RSP-1000-3D.zip is the original MEAN WELL archive. Open RSP-1000..stp inside it 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=RSP-1000. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/RSP-1000/RSP-1000-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-1000-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the RSP-1000 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/RSP-1000/RSP-1000-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-rsp-1000-48%3Afamily-cad-37d393248519f7e2/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 37d393248519f7e2336fa3f1225c76ed9645ec3a68b601784a79d9a27d31dcdf

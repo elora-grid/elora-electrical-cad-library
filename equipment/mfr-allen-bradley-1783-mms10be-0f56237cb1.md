@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1783 MMS10BE.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1783 MMS10BE ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 91.4 × 160.7 × 140.7 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-MMS10BE-STP-3D-CAD-Block.zip))
+- Source-model envelope: 91.4 × 160.7 × 140.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-mms10be-0f56237cb1%3Anhp-204253/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-MMS10BE-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-mms10be-0f56237cb1%3Anhp-204245/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1783-mms10be-0f56237cb1/nhp-204245)
 - Redistribution: unknown
 - Original SHA-256: fc55cf95b68dd9e63222b55d52d65946b087643fefe8057fa12bb449d6950c6a
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:19:18.248510+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-MMS10BE-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-mms10be-0f56237cb1%3Anhp-204245/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-MMS10BE-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-mms10be-0f56237cb1%3Anhp-204245/download?source=1)
 - Delivery: source-bundle; ZIP; 1019557 bytes
 - Delivery SHA-256: c51d2584f7fc51100746096a212204597819920a3c93fd51e6e656068957ab3e
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-MMS10BE-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-mms10be-0f56237cb1%3Anhp-204253/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1783-mms10be-0f56237cb1/nhp-204253)
 - Redistribution: unknown
 - Original SHA-256: f9259a87a0f258aea3a2dd24e10433e4e58c9917817a44d17f9973d983745029
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:21:08.307755+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-MMS10BE-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-mms10be-0f56237cb1%3Anhp-204253/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-MMS10BE-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-mms10be-0f56237cb1%3Anhp-204253/download?source=1)
 - Delivery: original; ZIP; 2290430 bytes
 - Delivery SHA-256: f9259a87a0f258aea3a2dd24e10433e4e58c9917817a44d17f9973d983745029
 

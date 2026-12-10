@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 2D чертежи ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A9624&LanguageCode=ru&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: S200 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A9624&LanguageCode=ru&DocumentPartId=&Action=Launch))
-- Source document: 9AKK106713A9624 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A9624&LanguageCode=ru&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK106713A9624 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s200-d31d6cfdeb%3Aabb-1d5877dcfd479fc5fe4c/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A9624&LanguageCode=ru&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s200-d31d6cfdeb%3Aabb-1d5877dcfd479fc5fe4c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s200-d31d6cfdeb/abb-1d5877dcfd479fc5fe4c)
 - Redistribution: unknown
 - Original SHA-256: 45ea212dcf505955dbd992cb025635176bcf60c027393a5337e1521bf625dafe
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A9624&LanguageCode=ru&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A9624&LanguageCode=ru&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s200-d31d6cfdeb%3Aabb-1d5877dcfd479fc5fe4c/download?source=1)
 - Delivery: original; ZIP; 206030 bytes
 - Delivery SHA-256: 45ea212dcf505955dbd992cb025635176bcf60c027393a5337e1521bf625dafe
 

@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900054D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT Barrier Post 45W Center - BP45C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900054D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900054D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900054D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 1066.8 × 54.9 × 227.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900054D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900054D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-barrier-post-45w-center-bp45c-ac7eae44fa%3Aabb-34c574a7b6ed025568df/download?source=1))
+- Source-model envelope: 1066.8 × 54.9 × 227.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-barrier-post-45w-center-bp45c-ac7eae44fa%3Aabb-34c574a7b6ed025568df/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900054D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900054D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-barrier-post-45w-center-bp45c-ac7eae44fa%3Aabb-34c574a7b6ed025568df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-barrier-post-45w-center-bp45c-ac7eae44fa/abb-34c574a7b6ed025568df)
 - Redistribution: unknown
 - Original SHA-256: 91b49222e26f9b7150b82e42a06295683af3d09bf60d5493a2287bf8c45962d5
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900054D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900054D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-barrier-post-45w-center-bp45c-ac7eae44fa%3Aabb-34c574a7b6ed025568df/download?source=1)
 - Delivery: original; ZIP; 270962 bytes
 - Delivery SHA-256: 91b49222e26f9b7150b82e42a06295683af3d09bf60d5493a2287bf8c45962d5
 

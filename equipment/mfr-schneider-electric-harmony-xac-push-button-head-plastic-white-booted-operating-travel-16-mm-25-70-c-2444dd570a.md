@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XACB9211-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-head-plastic-white-booted-operating-travel-16-mm-25-70-c-2444dd570a%3Anative-afcfb8006c7eeb813f927a09-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-push-button-head-plastic-white-booted-operating-travel-16-mm-25-70-c-2444dd570a/native-afcfb8006c7eeb813f927a09-step)
 - Redistribution: unknown
 - Original SHA-256: afcfb8006c7eeb813f927a09febca63fbc1a1233400b4496b6d6eb9faf7c242d
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=XACB9211-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-head-plastic-white-booted-operating-travel-16-mm-25-70-c-2444dd570a%3Anative-afcfb8006c7eeb813f927a09-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XACB9211-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-head-plastic-white-booted-operating-travel-16-mm-25-70-c-2444dd570a%3Anative-afcfb8006c7eeb813f927a09-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1239355 bytes
 - Delivery SHA-256: f08cfd62b0ff4ef2a34525f2cb411d890838fd06810fd235e9d1543ade2bd4b2
 

@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/MD6PO60MCCB160LG-MOD6plus-One-Panelboard-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-md6po60mccb160lg-mod6plus-one-panelboard-f9d273496d%3Anhp-179754/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-md6po60mccb160lg-mod6plus-one-panelboard-f9d273496d/nhp-179754)
 - Redistribution: unknown
 - Original SHA-256: b358babfca03c1e3739a8662342cae0a04d7817bba5790427f88f692408d0a4f
@@ -102,9 +102,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:26:44.945949+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/MD6PO60MCCB160LG-MOD6plus-One-Panelboard-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-md6po60mccb160lg-mod6plus-one-panelboard-f9d273496d%3Anhp-179754/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/MD6PO60MCCB160LG-MOD6plus-One-Panelboard-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-md6po60mccb160lg-mod6plus-one-panelboard-f9d273496d%3Anhp-179754/download?source=1)
 - Delivery: original; DWG; 3058718 bytes
 - Delivery SHA-256: b358babfca03c1e3739a8662342cae0a04d7817bba5790427f88f692408d0a4f
 
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (MD6PO60MCCB160LG-MOD6plus-One-Panelboard-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/MD6PO60MCCB160LG-MOD6plus-One-Panelboard-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-md6po60mccb160lg-mod6plus-one-panelboard-f9d273496d%3Anhp-179754/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b358babfca03c1e3739a8662342cae0a04d7817bba5790427f88f692408d0a4f
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:26:44.945949+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/MD6PO60MCCB160LG-MOD6plus-One-Panelboard-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-md6po60mccb160lg-mod6plus-one-panelboard-f9d273496d%3Anhp-179754/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/MD6PO60MCCB160LG-MOD6plus-One-Panelboard-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-md6po60mccb160lg-mod6plus-one-panelboard-f9d273496d%3Anhp-179754/download?source=1)
 - Delivery: converted; DXF; 20869508 bytes
 - Delivery SHA-256: 89e0e3abd63bb572a17611054721c30ce6f5ff521536c30b552763b04feb60e8
 

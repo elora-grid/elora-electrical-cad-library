@@ -36,9 +36,9 @@ Use the manufacturer configuration named XALK178GTH29\_CAD\_2023.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XALK178GTH29\_CAD\_2023 ([source](https://www.se.com/us/en/download/document/XALK178GTH29_CAD_2023/))
-- Source document: XALK178GTH29\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xalk178gth29_2d-front.dxf&p_Doc_Ref=XALK178GTH29_CAD_2023&p_enDocType=CAD))
-- Source document: XALK178GTH29\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALK178GTH29.stp&p_Doc_Ref=XALK178GTH29_CAD_2023&p_enDocType=CAD))
-- Source-model envelope: 68 × 68 × 86.4 mm ([source](https://download.se.com/files?p_File_Name=XALK178GTH29.stp&p_Doc_Ref=XALK178GTH29_CAD_2023&p_enDocType=CAD))
+- Source document: XALK178GTH29\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk178gth29-cad-2023-4d5238df62%3Ase-53d70b3a17e4642f76de/download?source=1))
+- Source document: XALK178GTH29\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk178gth29-cad-2023-4d5238df62%3Ase-315081843f22808edb23/download?source=1))
+- Source-model envelope: 68 × 68 × 86.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk178gth29-cad-2023-4d5238df62%3Ase-315081843f22808edb23/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALK178GTH29_CAD_2023/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xalk178gth29_2d-front.dxf&p_Doc_Ref=XALK178GTH29_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk178gth29-cad-2023-4d5238df62%3Ase-53d70b3a17e4642f76de/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xalk178gth29-cad-2023-4d5238df62/se-53d70b3a17e4642f76de)
 - Redistribution: unknown
 - Original SHA-256: 7e6f13ae83139a4160e2dc71b0ac92d7ffb74768ab78d6355d7bef5a2a6bb1ae
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALK178GTH29_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xalk178gth29_2d-front.dxf&p_Doc_Ref=XALK178GTH29_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk178gth29-cad-2023-4d5238df62%3Ase-53d70b3a17e4642f76de/download?source=1)
 - Delivery: original; DXF; 21509 bytes
 - Delivery SHA-256: 7e6f13ae83139a4160e2dc71b0ac92d7ffb74768ab78d6355d7bef5a2a6bb1ae
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALK178GTH29.stp&p_Doc_Ref=XALK178GTH29_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk178gth29-cad-2023-4d5238df62%3Ase-315081843f22808edb23/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xalk178gth29-cad-2023-4d5238df62/se-315081843f22808edb23)
 - Redistribution: unknown
 - Original SHA-256: 1bb84d6a2fb6e75f732393053860693a5cec599d0a67c9429b91ed99d0b5b35a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALK178GTH29_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALK178GTH29.stp&p_Doc_Ref=XALK178GTH29_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk178gth29-cad-2023-4d5238df62%3Ase-315081843f22808edb23/download?source=1)
 - Delivery: source-bundle; ZIP; 221004 bytes
 - Delivery SHA-256: e35b2cad46b623b2c4f1b19fb4fbc213cb0558fba7db1bf19865823b45ecae1e
 

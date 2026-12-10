@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_01xx\_Handbetaetigung\_ohneVerschlussplatten.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-01xx-handbetaetigung-ohneverschlussplatten-8590773c3cf4%3Areviewed-63bb5b47c48be5f9f3e6/download?source=1)
 - Archive member: ENYSTAR\_Leergehaeuse.zip!/ENYSTAR\_Leergehaeuse/Leergehaeuse Handbetaetigung ohne Verschlussplatten/FP\_01xx\_Handbetaetigung\_ohneVerschlussplatten.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_01xx\_Handbetaetigung\_ohneVerschlussplatten.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Leergehaeuse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-01xx-handbetaetigung-ohneverschlussplatten-8590773c3cf4%3Areviewed-69534faa2265ae7b1ad6/download?source=1)
 - Archive member: ENYSTAR\_Leergehaeuse/Leergehaeuse Handbetaetigung ohne Verschlussplatten/FP\_01xx\_Handbetaetigung\_ohneVerschlussplatten.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

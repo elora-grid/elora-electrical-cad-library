@@ -2,7 +2,7 @@
 
 Eaton Z5/FF250-XHB — Terminal shroud, for Z5/FF250. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-215217) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-215217.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-215217.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-215217) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-215217.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-215217.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-215217)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 215217 ([source](https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad_files_001.zip))
-- Manufacturer type: Z5/FF250-XHB ([source](https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad_files_001.zip))
+- Manufacturer reference: 215217 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-215217))
+- Manufacturer type: Z5/FF250-XHB ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-215217))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-215217))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use z5\_xhb.stp to place the original solid geometry in your 3D assembly. The ZI
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-215217)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/z5_xhb.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-215217%3Anative-2a4e55741f95c6ae7568ec95-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-215217/native-2a4e55741f95c6ae7568ec95-step)
 - Redistribution: unknown
 - Original SHA-256: 2a4e55741f95c6ae7568ec953a3c4a0368ee9c8b121680035f24b53cb5943a7c
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/z5_xhb.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-215217%3Anative-2a4e55741f95c6ae7568ec95-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/z5_xhb.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-215217%3Anative-2a4e55741f95c6ae7568ec95-step/download?source=1)
 - Delivery: source-bundle; ZIP; 46627 bytes
 - Delivery SHA-256: 92b34f1bfc1a277ea4f28b88351a3527cd66d577c3ac04e43500efc14599f3df
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-protection-accessories-mcad-drawings-z5-xhb.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-215217%3Anative-43d252616b02e80df43066b3-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-215217/native-43d252616b02e80df43066b3-dwg)
 - Redistribution: unknown
 - Original SHA-256: 43d252616b02e80df43066b32a9a716684df4449e5a00724f14584a9a750d261
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-protection-accessories-mcad-drawings-z5-xhb.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-215217%3Anative-43d252616b02e80df43066b3-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-protection-accessories-mcad-drawings-z5-xhb.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-215217%3Anative-43d252616b02e80df43066b3-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 354759 bytes
 - Delivery SHA-256: 6ffc96d6cf89c3a2752d301d00682bb83c674aa3679f2f3e44c3399ff7bb7e30
 

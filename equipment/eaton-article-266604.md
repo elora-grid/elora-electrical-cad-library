@@ -2,7 +2,7 @@
 
 Eaton NZM4-XUVHIV20 — Undervoltage release, 2early N/O, for delay unit. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266604) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266604.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266604.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/54b65622-563e-475d-b227-1d4e4f618369/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266604) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266604.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266604.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266604)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 266604 ([source](https://ecat.eaton.com/downloads/54b65622-563e-475d-b227-1d4e4f618369/cad_files_001.zip))
-- Manufacturer type: NZM4-XUVHIV20 ([source](https://ecat.eaton.com/downloads/54b65622-563e-475d-b227-1d4e4f618369/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/54b65622-563e-475d-b227-1d4e4f618369/cad_files_001.zip))
+- Manufacturer reference: 266604 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266604))
+- Manufacturer type: NZM4-XUVHIV20 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266604))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266604))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-int-tripping-acc-mcad-3d-models-nzm4-xuhiv20.stp to place the original
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/54b65622-563e-475d-b227-1d4e4f618369/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/54b65622-563e-475d-b227-1d4e4f618369/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266604)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-int-tripping-acc-mcad-3d-models-nzm4-xuhiv20.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266604%3Anative-88ce522d8a6e3acb343a470f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-266604/native-88ce522d8a6e3acb343a470f-step)
 - Redistribution: unknown
 - Original SHA-256: 88ce522d8a6e3acb343a470ff8cb727c0bf23153bca5df22395f80923f05595f
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-int-tripping-acc-mcad-3d-models-nzm4-xuhiv20.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266604%3Anative-88ce522d8a6e3acb343a470f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-int-tripping-acc-mcad-3d-models-nzm4-xuhiv20.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266604%3Anative-88ce522d8a6e3acb343a470f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 76600 bytes
 - Delivery SHA-256: b1da325008b8804be143622ccb22299334bf2a7a3652fd7cd3f06dc663bc84e6
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-int-tripping-acc-mcad-drawings-nzm4-xuhiv20.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266604%3Anative-8012976192dc3555feaa8376-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-266604/native-8012976192dc3555feaa8376-dwg)
 - Redistribution: unknown
 - Original SHA-256: 8012976192dc3555feaa8376b8b49e86718cdc34615f3124bfa4e29068f5261c
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-int-tripping-acc-mcad-drawings-nzm4-xuhiv20.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266604%3Anative-8012976192dc3555feaa8376-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-int-tripping-acc-mcad-drawings-nzm4-xuhiv20.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266604%3Anative-8012976192dc3555feaa8376-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 438673 bytes
 - Delivery SHA-256: 3e26e602b65a51437b4654fbff03ed5de7d115935a6e66dd07bd858ca6378149
 

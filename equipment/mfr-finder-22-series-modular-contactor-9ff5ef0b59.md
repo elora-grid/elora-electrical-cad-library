@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-22-Series-Modular-Contactor-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-22-series-modular-contactor-9ff5ef0b59%3Anative-0a6c6df06d63cbf687c54cb5-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-22-series-modular-contactor-9ff5ef0b59/native-0a6c6df06d63cbf687c54cb5-zip)
 - Redistribution: unknown
 - Original SHA-256: 0a6c6df06d63cbf687c54cb54d4b11e438f1018b79564976bba661514ff4f359
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-22-Series-Modular-Contactor-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-22-series-modular-contactor-9ff5ef0b59%3Anative-0a6c6df06d63cbf687c54cb5-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-22-Series-Modular-Contactor-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-22-series-modular-contactor-9ff5ef0b59%3Anative-0a6c6df06d63cbf687c54cb5-zip/download?source=1)
 - Delivery: original; ZIP; 9564804 bytes
 - Delivery SHA-256: 0a6c6df06d63cbf687c54cb54d4b11e438f1018b79564976bba661514ff4f359
 
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-22-Series-Modular-Contactor-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-22-series-modular-contactor-9ff5ef0b59%3Anative-0a5a288f4d1536b5af4a6ac0-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-22-series-modular-contactor-9ff5ef0b59/native-0a5a288f4d1536b5af4a6ac0-zip)
 - Redistribution: unknown
 - Original SHA-256: 0a5a288f4d1536b5af4a6ac082c89850920a4eb30d7455c9c08db6fc17e2bc2f
@@ -135,9 +135,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-22-Series-Modular-Contactor-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-22-series-modular-contactor-9ff5ef0b59%3Anative-0a5a288f4d1536b5af4a6ac0-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-22-Series-Modular-Contactor-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-22-series-modular-contactor-9ff5ef0b59%3Anative-0a5a288f4d1536b5af4a6ac0-zip/download?source=1)
 - Delivery: original; ZIP; 173277275 bytes
 - Delivery SHA-256: 0a5a288f4d1536b5af4a6ac082c89850920a4eb30d7455c9c08db6fc17e2bc2f
 

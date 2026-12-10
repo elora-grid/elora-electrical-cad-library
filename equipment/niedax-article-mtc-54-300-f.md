@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.niedax.de/media/leaflet/de/de/pdf_documents//OPK_StepDateien/NDX_MTC_54-300_F_MED_214.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-mtc-54-300-f%3Anative-078ceb6d2243222cd2850567-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/niedax-article-mtc-54-300-f/native-078ceb6d2243222cd2850567-step)
 - Redistribution: unknown
 - Original SHA-256: 078ceb6d2243222cd28505670350127ecf169f0762ee87dfdf27559bdec4d386
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Niedax
 - [Hosting evidence](https://products.niedax.de/leafletproduct/catalog/leafletproduct/product_id/86751/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.niedax.de/media/leaflet/de/de/pdf_documents//OPK_StepDateien/NDX_MTC_54-300_F_MED_214.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-mtc-54-300-f%3Anative-078ceb6d2243222cd2850567-step/download?source=1)
 - [Rights evidence](https://products.niedax.de/leafletproduct/catalog/leafletproduct/product_id/86751/)
 - Delivery: original; STEP; 1016527 bytes
 - Delivery SHA-256: 078ceb6d2243222cd28505670350127ecf169f0762ee87dfdf27559bdec4d386

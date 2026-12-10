@@ -36,9 +36,9 @@ Use the manufacturer configuration named square pushbutton head Ø22.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: square pushbutton head Ø22 ([source](https://www.se.com/us/en/download/document/MCADID0002765_3D-CAD/))
-- Source document: MCADID0002765\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002765_2D-front.dxf&p_Doc_Ref=MCADID0002765_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002765\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002765_3D-simplified.stp&p_Doc_Ref=MCADID0002765_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.7 × 29.7 × 27.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002765_3D-simplified.stp&p_Doc_Ref=MCADID0002765_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002765\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-square-pushbutton-head-22-14ac2591d4%3Ase-836103a96391e34a5499/download?source=1))
+- Source document: MCADID0002765\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-square-pushbutton-head-22-14ac2591d4%3Ase-829e18908acbe818a8fc/download?source=1))
+- Source-model envelope: 29.7 × 29.7 × 27.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-square-pushbutton-head-22-14ac2591d4%3Ase-829e18908acbe818a8fc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002765_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002765_2D-front.dxf&p_Doc_Ref=MCADID0002765_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-square-pushbutton-head-22-14ac2591d4%3Ase-836103a96391e34a5499/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-square-pushbutton-head-22-14ac2591d4/se-836103a96391e34a5499)
 - Redistribution: unknown
 - Original SHA-256: 963841bc1ad67e14c1e4c2c8af07b1adcfb253da44fb6dd7ea7941a4860abbcf
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002765_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002765_2D-front.dxf&p_Doc_Ref=MCADID0002765_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-square-pushbutton-head-22-14ac2591d4%3Ase-836103a96391e34a5499/download?source=1)
 - Delivery: original; DXF; 13786 bytes
 - Delivery SHA-256: 963841bc1ad67e14c1e4c2c8af07b1adcfb253da44fb6dd7ea7941a4860abbcf
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002765_3D-simplified.stp&p_Doc_Ref=MCADID0002765_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-square-pushbutton-head-22-14ac2591d4%3Ase-829e18908acbe818a8fc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-square-pushbutton-head-22-14ac2591d4/se-829e18908acbe818a8fc)
 - Redistribution: unknown
 - Original SHA-256: 76e1e67dcde1281e6935d0493c41f04c3e40f18e2e4f50bd4b847852415bcdfd
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002765_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002765_3D-simplified.stp&p_Doc_Ref=MCADID0002765_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-square-pushbutton-head-22-14ac2591d4%3Ase-829e18908acbe818a8fc/download?source=1)
 - Delivery: original; STEP; 60400 bytes
 - Delivery SHA-256: 76e1e67dcde1281e6935d0493c41f04c3e40f18e2e4f50bd4b847852415bcdfd
 

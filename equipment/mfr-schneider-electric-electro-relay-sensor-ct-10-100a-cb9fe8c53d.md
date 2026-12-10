@@ -36,9 +36,9 @@ Use the manufacturer configuration named Electro relay sensor CT 10-100A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Electro relay sensor CT 10-100A ([source](https://www.se.com/us/en/download/document/LTMTCT100L_3D-CAD/))
-- Source document: LTMTCT100L\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LTMTCT100L_2D-front.dxf&p_Doc_Ref=LTMTCT100L_3D-CAD&p_enDocType=CAD))
-- Source document: LTMTCT100L\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LTMTCT100L_3D-simplified.stp&p_Doc_Ref=LTMTCT100L_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90 × 125.9 × 59.8 mm ([source](https://download.se.com/files?p_File_Name=LTMTCT100L_3D-simplified.stp&p_Doc_Ref=LTMTCT100L_3D-CAD&p_enDocType=CAD))
+- Source document: LTMTCT100L\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-10-100a-cb9fe8c53d%3Ase-e331daec8483f8623cab/download?source=1))
+- Source document: LTMTCT100L\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-10-100a-cb9fe8c53d%3Ase-ff6600f8a8d08ef8cb73/download?source=1))
+- Source-model envelope: 90 × 125.9 × 59.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-10-100a-cb9fe8c53d%3Ase-ff6600f8a8d08ef8cb73/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LTMTCT100L_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LTMTCT100L_2D-front.dxf&p_Doc_Ref=LTMTCT100L_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-10-100a-cb9fe8c53d%3Ase-e331daec8483f8623cab/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ct-10-100a-cb9fe8c53d/se-e331daec8483f8623cab)
 - Redistribution: unknown
 - Original SHA-256: c01593e982a398cc702a95cbaaa6e5ad4710af161f12fb2e1f1f724af43c1467
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LTMTCT100L_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LTMTCT100L_2D-front.dxf&p_Doc_Ref=LTMTCT100L_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-10-100a-cb9fe8c53d%3Ase-e331daec8483f8623cab/download?source=1)
 - Delivery: original; DXF; 23499 bytes
 - Delivery SHA-256: c01593e982a398cc702a95cbaaa6e5ad4710af161f12fb2e1f1f724af43c1467
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LTMTCT100L_3D-simplified.stp&p_Doc_Ref=LTMTCT100L_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-10-100a-cb9fe8c53d%3Ase-ff6600f8a8d08ef8cb73/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ct-10-100a-cb9fe8c53d/se-ff6600f8a8d08ef8cb73)
 - Redistribution: unknown
 - Original SHA-256: 83f495f65e9b090e673208f7d8ee62bfd7eb2447978b8433cb5a73fa5ebf4380
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LTMTCT100L_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LTMTCT100L_3D-simplified.stp&p_Doc_Ref=LTMTCT100L_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-10-100a-cb9fe8c53d%3Ase-ff6600f8a8d08ef8cb73/download?source=1)
 - Delivery: source-bundle; ZIP; 143108 bytes
 - Delivery SHA-256: c6f5a71504cdd8d55cb513b67e3100ec2fb82dd9efa09951d5a336ddb4050204
 

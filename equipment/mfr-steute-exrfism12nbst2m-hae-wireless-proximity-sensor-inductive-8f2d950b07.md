@@ -36,7 +36,7 @@ Use the manufacturer configuration named EXRFISM12NBST2M HAE Wireless Proximity 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EXRFISM12NBST2M HAE Wireless Proximity Sensor Inductive ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 17 × 42.4 × 183.8 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EXRFISM12NBST2M-HAE-Wireless-Proximity-Sensor-Inductive-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 17 × 42.4 × 183.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-exrfism12nbst2m-hae-wireless-proximity-sensor-inductive-8f2d950b07%3Anhp-185997/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EXRFISM12NBST2M-HAE-Wireless-Proximity-Sensor-Inductive-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-exrfism12nbst2m-hae-wireless-proximity-sensor-inductive-8f2d950b07%3Anhp-185997/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-exrfism12nbst2m-hae-wireless-proximity-sensor-inductive-8f2d950b07/nhp-185997)
 - Redistribution: unknown
 - Original SHA-256: 039cd658bcd37506c8e1d50fd56903b4a8124b86bfc26bb78f5682028bf57b14
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:54:38.548841+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EXRFISM12NBST2M-HAE-Wireless-Proximity-Sensor-Inductive-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-exrfism12nbst2m-hae-wireless-proximity-sensor-inductive-8f2d950b07%3Anhp-185997/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EXRFISM12NBST2M-HAE-Wireless-Proximity-Sensor-Inductive-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-exrfism12nbst2m-hae-wireless-proximity-sensor-inductive-8f2d950b07%3Anhp-185997/download?source=1)
 - Delivery: original; ZIP; 474455 bytes
 - Delivery SHA-256: 039cd658bcd37506c8e1d50fd56903b4a8124b86bfc26bb78f5682028bf57b14
 

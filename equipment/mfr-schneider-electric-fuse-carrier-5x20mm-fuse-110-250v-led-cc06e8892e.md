@@ -36,9 +36,9 @@ Use the manufacturer configuration named Fuse Carrier, 5x20mm fuse, 110-250V LED
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Fuse Carrier, 5x20mm fuse, 110-250V LED ([source](https://www.se.com/us/en/download/document/MCADPE0010451_3D-CAD/))
-- Source document: MCADPE0010451\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010451_2D-front.dxf&p_Doc_Ref=MCADPE0010451_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010451\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010451_3D-simplified.stp&p_Doc_Ref=MCADPE0010451_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.5 × 34.9 × 6 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010451_3D-simplified.stp&p_Doc_Ref=MCADPE0010451_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010451\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-carrier-5x20mm-fuse-110-250v-led-cc06e8892e%3Ase-6ed2a6963f4369d73e07/download?source=1))
+- Source document: MCADPE0010451\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-carrier-5x20mm-fuse-110-250v-led-cc06e8892e%3Ase-1dd978423620b3f75158/download?source=1))
+- Source-model envelope: 29.5 × 34.9 × 6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-carrier-5x20mm-fuse-110-250v-led-cc06e8892e%3Ase-1dd978423620b3f75158/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010451_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010451_2D-front.dxf&p_Doc_Ref=MCADPE0010451_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-carrier-5x20mm-fuse-110-250v-led-cc06e8892e%3Ase-6ed2a6963f4369d73e07/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fuse-carrier-5x20mm-fuse-110-250v-led-cc06e8892e/se-6ed2a6963f4369d73e07)
 - Redistribution: unknown
 - Original SHA-256: 5e0320111038d48bb1252504a08b71ba072851647d7ca43e7817d2490996aa88
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010451_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010451_2D-front.dxf&p_Doc_Ref=MCADPE0010451_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-carrier-5x20mm-fuse-110-250v-led-cc06e8892e%3Ase-6ed2a6963f4369d73e07/download?source=1)
 - Delivery: original; DXF; 25608 bytes
 - Delivery SHA-256: 5e0320111038d48bb1252504a08b71ba072851647d7ca43e7817d2490996aa88
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010451_3D-simplified.stp&p_Doc_Ref=MCADPE0010451_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-carrier-5x20mm-fuse-110-250v-led-cc06e8892e%3Ase-1dd978423620b3f75158/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fuse-carrier-5x20mm-fuse-110-250v-led-cc06e8892e/se-1dd978423620b3f75158)
 - Redistribution: unknown
 - Original SHA-256: a5b2a8e6d7bef7a41b7c34e337f702bd03e5cc2978749871573de83840ad96fe
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010451_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010451_3D-simplified.stp&p_Doc_Ref=MCADPE0010451_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-carrier-5x20mm-fuse-110-250v-led-cc06e8892e%3Ase-1dd978423620b3f75158/download?source=1)
 - Delivery: source-bundle; ZIP; 44512 bytes
 - Delivery SHA-256: 7b88bc0662870357f09078eb864482910fdb339f2c53cdd7df010cec80fc8f23
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912185D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=J)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-188266-1329ff5e07%3Anative-2e2cf126a7153e6a14f11a43-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-00-0-1-55-188266-1329ff5e07/native-2e2cf126a7153e6a14f11a43-pdf)
 - Redistribution: unknown
 - Original SHA-256: 2e2cf126a7153e6a14f11a431b72ef659b3a13ce5444d51d059a7779ac249817
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912185D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=J)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-188266-1329ff5e07%3Anative-2e2cf126a7153e6a14f11a43-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912185D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=J)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-188266-1329ff5e07%3Anative-2e2cf126a7153e6a14f11a43-pdf/download?source=1)
 - Delivery: original; PDF; 418402 bytes
 - Delivery SHA-256: 2e2cf126a7153e6a14f11a431b72ef659b3a13ce5444d51d059a7779ac249817
 

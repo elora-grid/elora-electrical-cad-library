@@ -41,16 +41,16 @@ The supplied configuration is “12LYG931\_30.34”. Keep those frame, mounting 
 - Source configurations grouped on this page: 12LYG931\_30.34; 12LYG931: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
 - Manufacturer reference: 12LYG931\_30.34; 12LYG931 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
-- Motor drawing designation (12LYG931): HORZ TEFC 324-6T W/ABB INT SH GND ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Drawing views (12LYG931.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 12LYG931 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 12LYG931\_30.34; 12LYG931 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 12LYG931\_30.34; 12LYG931 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 12LYG931\_30.34; 12LYG931 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
+- Motor drawing designation (12LYG931): HORZ TEFC 324-6T W/ABB INT SH GND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A00dcf443f4dcdf903259/download?source=1))
+- Drawing views (12LYG931.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A00dcf443f4dcdf903259/download?source=1))
+- Manufacturer reference: 12LYG931 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A00dcf443f4dcdf903259/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A00dcf443f4dcdf903259/download?source=1))
+- Manufacturer reference: 12LYG931\_30.34; 12LYG931 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A1a7d84b19464676a0766/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A1a7d84b19464676a0766/download?source=1))
+- Manufacturer reference: 12LYG931\_30.34; 12LYG931 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A084f26618f14a37576a3/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A084f26618f14a37576a3/download?source=1))
+- Manufacturer reference: 12LYG931\_30.34; 12LYG931 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A179c8c00fbfbe6a609e7/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A179c8c00fbfbe6a609e7/download?source=1))
 
 ## What the equipment does
 
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 12LYG931
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A00dcf443f4dcdf903259/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4/00dcf443f4dcdf903259)
 - Redistribution: unknown
 - Original SHA-256: 00dcf443f4dcdf90325947dc01d481c36b0ec60f7a38d0390b5b97bedc489990
@@ -160,9 +160,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:40:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A00dcf443f4dcdf903259/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A00dcf443f4dcdf903259/download?source=1)
 - Delivery: original; PDF; 226819 bytes
 - Delivery SHA-256: 00dcf443f4dcdf90325947dc01d481c36b0ec60f7a38d0390b5b97bedc489990
 
@@ -170,7 +170,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 12LYG931\_30.34
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A179c8c00fbfbe6a609e7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4/179c8c00fbfbe6a609e7)
 - Redistribution: unknown
 - Original SHA-256: 179c8c00fbfbe6a609e7ec0c004e4db8ac55e65642c46f2a5ce091b805e40028
@@ -179,9 +179,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:17:59Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A179c8c00fbfbe6a609e7/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A179c8c00fbfbe6a609e7/download?source=1)
 - Delivery: original; STEP; 16297952 bytes
 - Delivery SHA-256: 179c8c00fbfbe6a609e7ec0c004e4db8ac55e65642c46f2a5ce091b805e40028
 
@@ -189,7 +189,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 12LYG931\_30.34
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A1a7d84b19464676a0766/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4/1a7d84b19464676a0766)
 - Redistribution: unknown
 - Original SHA-256: 1a7d84b19464676a0766b5e4bbddd33dfdab2f562c658e911891e5d6da300d92
@@ -198,9 +198,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:20:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A1a7d84b19464676a0766/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A1a7d84b19464676a0766/download?source=1)
 - Delivery: original; SAT; 18639554 bytes
 - Delivery SHA-256: 1a7d84b19464676a0766b5e4bbddd33dfdab2f562c658e911891e5d6da300d92
 
@@ -208,7 +208,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 12LYG931\_30.34
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A084f26618f14a37576a3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4/084f26618f14a37576a3)
 - Redistribution: unknown
 - Original SHA-256: 084f26618f14a37576a350bbc7dd023824930ca2672a61b917000f45b317f32a
@@ -217,9 +217,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:07:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A084f26618f14a37576a3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3A084f26618f14a37576a3/download?source=1)
 - Delivery: original; SLDPRT; 5538403 bytes
 - Delivery SHA-256: 084f26618f14a37576a350bbc7dd023824930ca2672a61b917000f45b317f32a
 
@@ -227,7 +227,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 12LYG931\_30.34, revision F. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4%3Aofficial-dxf-015ede670eb09a75cbc3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

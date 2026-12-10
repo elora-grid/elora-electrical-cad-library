@@ -36,7 +36,7 @@ Use the manufacturer configuration named AMDRg 500 2p "Frame S" Antifriction IM2
 
 - Manufacturer drawing identity: AMDRg 500 2p "Frame S" Antifriction IM2001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9197689-003&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 2p ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9197689-003&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AFP9197689-003; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9197689-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 3AFP9197689-003; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amdrg-500-2p-frame-s-antifriction-im2001-f57724c10d%3Aabb-5b4569553abd8ffd297d/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9197689-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amdrg-500-2p-frame-s-antifriction-im2001-f57724c10d%3Aabb-5b4569553abd8ffd297d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-amdrg-500-2p-frame-s-antifriction-im2001-f57724c10d/abb-5b4569553abd8ffd297d)
 - Redistribution: unknown
 - Original SHA-256: 0b117c90c021d82b1a5036b769ec8feb9e6b3f7d90a73b49dfe22e799b23c4bd
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9197689-003&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9197689-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amdrg-500-2p-frame-s-antifriction-im2001-f57724c10d%3Aabb-5b4569553abd8ffd297d/download?source=1)
 - Delivery: original; PDF; 297532 bytes
 - Delivery SHA-256: 0b117c90c021d82b1a5036b769ec8feb9e6b3f7d90a73b49dfe22e799b23c4bd
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named BCPM Solid core CT 333mV 100A 10mm Dia 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BCPM Solid core CT 333mV 100A 10mm Dia UL2808 ([source](https://www.se.com/us/en/download/document/METSECTLV10010U_3D-CAD/))
-- Source document: METSECTLV10010U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTLV10010U_2D-front.dxf&p_Doc_Ref=METSECTLV10010U_3D-CAD&p_enDocType=CAD))
-- Source document: METSECTLV10010U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTLV10010U_3D-simplified.stp&p_Doc_Ref=METSECTLV10010U_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.7 × 68.5 × 15.2 mm ([source](https://download.se.com/files?p_File_Name=METSECTLV10010U_3D-simplified.stp&p_Doc_Ref=METSECTLV10010U_3D-CAD&p_enDocType=CAD))
+- Source document: METSECTLV10010U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-100a-10mm-dia-ul2808-ee02d4ebc6%3Ase-b95b942be6a2013fa72b/download?source=1))
+- Source document: METSECTLV10010U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-100a-10mm-dia-ul2808-ee02d4ebc6%3Ase-f9b530407039d1b42117/download?source=1))
+- Source-model envelope: 29.7 × 68.5 × 15.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-100a-10mm-dia-ul2808-ee02d4ebc6%3Ase-f9b530407039d1b42117/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSECTLV10010U_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTLV10010U_2D-front.dxf&p_Doc_Ref=METSECTLV10010U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-100a-10mm-dia-ul2808-ee02d4ebc6%3Ase-b95b942be6a2013fa72b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bcpm-solid-core-ct-333mv-100a-10mm-dia-ul2808-ee02d4ebc6/se-b95b942be6a2013fa72b)
 - Redistribution: unknown
 - Original SHA-256: 165bbdc231c34a6fefad683c640c86a9cf02105081dd7a3aa3fe3b0352cd2d36
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTLV10010U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTLV10010U_2D-front.dxf&p_Doc_Ref=METSECTLV10010U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-100a-10mm-dia-ul2808-ee02d4ebc6%3Ase-b95b942be6a2013fa72b/download?source=1)
 - Delivery: original; DXF; 35217 bytes
 - Delivery SHA-256: 165bbdc231c34a6fefad683c640c86a9cf02105081dd7a3aa3fe3b0352cd2d36
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTLV10010U_3D-simplified.stp&p_Doc_Ref=METSECTLV10010U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-100a-10mm-dia-ul2808-ee02d4ebc6%3Ase-f9b530407039d1b42117/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bcpm-solid-core-ct-333mv-100a-10mm-dia-ul2808-ee02d4ebc6/se-f9b530407039d1b42117)
 - Redistribution: unknown
 - Original SHA-256: 52793c9ca075771df7472174a25b61f736d10c41b582467548fb84454b92e2fe
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTLV10010U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTLV10010U_3D-simplified.stp&p_Doc_Ref=METSECTLV10010U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-100a-10mm-dia-ul2808-ee02d4ebc6%3Ase-f9b530407039d1b42117/download?source=1)
 - Delivery: source-bundle; ZIP; 41545 bytes
 - Delivery SHA-256: c057bb2f8230666ce0ff838e3b42de4099b19ba6b0b0d18c215c4066d43ea2d5
 

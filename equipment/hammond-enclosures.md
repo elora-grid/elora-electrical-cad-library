@@ -48,7 +48,7 @@ Official product guide links enclosure families; official technical whitepaper d
 
 Hammond Manufacturing supplied the original files through https://www.hammfg.com/electrical/product-guide. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Hammond Manufacturing official source](https://www.hammfg.com/files/downloads/whitepapers/selection-whitepaper.pdf)
+- [Hammond Manufacturing official source](https://eloragrid.ai/tools/cad-library/equipment/hammond-enclosures)
 
 ## Choosing a file
 

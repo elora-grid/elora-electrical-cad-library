@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D09P7_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d09p7%3Anative-b80833ad85fd5017906e7270-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d09p7/native-b80833ad85fd5017906e7270-zip)
 - Redistribution: unknown
 - Original SHA-256: b80833ad85fd5017906e727001bad86d7d9e8b3d2c60c0f12f974c1de526afc6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/nl/en/product/LC1D09P7/contactor-tesys-deca-3p3no-ac3-3e-440v-9a-230v-ac-50-60hz-coil-screw-clamp-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D09P7_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d09p7%3Anative-b80833ad85fd5017906e7270-zip/download?source=1)
 - [Rights evidence](https://www.se.com/nl/en/product/LC1D09P7/contactor-tesys-deca-3p3no-ac3-3e-440v-9a-230v-ac-50-60hz-coil-screw-clamp-terminals/)
 - Delivery: original; ZIP; 129872 bytes
 - Delivery SHA-256: b80833ad85fd5017906e727001bad86d7d9e8b3d2c60c0f12f974c1de526afc6
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D09P7_2DSalesDrawing)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d09p7%3Anative-959a9d784b62101006482d88-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d09p7/native-959a9d784b62101006482d88-pdf)
 - Redistribution: unknown
 - Original SHA-256: 959a9d784b62101006482d88a53c7c482dd67ad30ecb523413dea39b3593ab54
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/nl/en/product/LC1D09P7/contactor-tesys-deca-3p3no-ac3-3e-440v-9a-230v-ac-50-60hz-coil-screw-clamp-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D09P7_2DSalesDrawing)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d09p7%3Anative-959a9d784b62101006482d88-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/nl/en/product/LC1D09P7/contactor-tesys-deca-3p3no-ac3-3e-440v-9a-230v-ac-50-60hz-coil-screw-clamp-terminals/)
 - Delivery: original; PDF; 27480 bytes
 - Delivery SHA-256: 959a9d784b62101006482d88a53c7c482dd67ad30ecb523413dea39b3593ab54

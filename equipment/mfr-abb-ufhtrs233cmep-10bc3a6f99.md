@@ -36,7 +36,7 @@ UFHTRS233CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UFHTRS233CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UFHTRS233CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UFHTRS233CMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UFHTRS233CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UFHTRS233CMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UFHTRS233CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UFHTRS233CMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ufhtrs233cmep-10bc3a6f99%3Aabb-f27952b8b02cfdd4476f/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UFHTRS233CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ufhtrs233cmep-10bc3a6f99%3Aabb-f27952b8b02cfdd4476f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ufhtrs233cmep-10bc3a6f99/abb-f27952b8b02cfdd4476f)
 - Redistribution: unknown
 - Original SHA-256: 35ed7ccda4cceb5b9223f4a99ee10123c24d1f12c2b6249e89dee402d4ccee58
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UFHTRS233CMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UFHTRS233CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ufhtrs233cmep-10bc3a6f99%3Aabb-f27952b8b02cfdd4476f/download?source=1)
 - Delivery: original; PDF; 147672 bytes
 - Delivery SHA-256: 35ed7ccda4cceb5b9223f4a99ee10123c24d1f12c2b6249e89dee402d4ccee58
 

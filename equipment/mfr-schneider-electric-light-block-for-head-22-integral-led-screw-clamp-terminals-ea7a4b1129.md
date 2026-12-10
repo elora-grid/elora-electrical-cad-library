@@ -36,9 +36,9 @@ Use the manufacturer configuration named light block for head Ø22 integral LED 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: light block for head Ø22 integral LED screw clamp terminals ([source](https://www.se.com/us/en/download/document/MCADID0005598_3D-CAD/))
-- Source document: MCADID0005598\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005598_2D-front.dxf&p_Doc_Ref=MCADID0005598_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005598\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005598_3D-simplified.stp&p_Doc_Ref=MCADID0005598_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 9.8 × 32 × 43.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005598_3D-simplified.stp&p_Doc_Ref=MCADID0005598_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005598\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-light-block-for-head-22-integral-led-screw-clamp-terminals-ea7a4b1129%3Ase-ac8d862f5b6c323e6300/download?source=1))
+- Source document: MCADID0005598\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-light-block-for-head-22-integral-led-screw-clamp-terminals-ea7a4b1129%3Ase-22be54901361d19bdc35/download?source=1))
+- Source-model envelope: 9.8 × 32 × 43.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-light-block-for-head-22-integral-led-screw-clamp-terminals-ea7a4b1129%3Ase-22be54901361d19bdc35/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005598_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005598_2D-front.dxf&p_Doc_Ref=MCADID0005598_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-light-block-for-head-22-integral-led-screw-clamp-terminals-ea7a4b1129%3Ase-ac8d862f5b6c323e6300/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-light-block-for-head-22-integral-led-screw-clamp-terminals-ea7a4b1129/se-ac8d862f5b6c323e6300)
 - Redistribution: unknown
 - Original SHA-256: a410ebc689f4bdb62b9db771edfbdcd21666ed9dc7600961fbcd09b77cd3e7cc
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005598_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005598_2D-front.dxf&p_Doc_Ref=MCADID0005598_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-light-block-for-head-22-integral-led-screw-clamp-terminals-ea7a4b1129%3Ase-ac8d862f5b6c323e6300/download?source=1)
 - Delivery: original; DXF; 22365 bytes
 - Delivery SHA-256: a410ebc689f4bdb62b9db771edfbdcd21666ed9dc7600961fbcd09b77cd3e7cc
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005598_3D-simplified.stp&p_Doc_Ref=MCADID0005598_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-light-block-for-head-22-integral-led-screw-clamp-terminals-ea7a4b1129%3Ase-22be54901361d19bdc35/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-light-block-for-head-22-integral-led-screw-clamp-terminals-ea7a4b1129/se-22be54901361d19bdc35)
 - Redistribution: unknown
 - Original SHA-256: 8ef51cd7b72becc38e15aade58261482cc45a736fd2b24b3dcc8cf246228186c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005598_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005598_3D-simplified.stp&p_Doc_Ref=MCADID0005598_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-light-block-for-head-22-integral-led-screw-clamp-terminals-ea7a4b1129%3Ase-22be54901361d19bdc35/download?source=1)
 - Delivery: original; STEP; 125772 bytes
 - Delivery SHA-256: 8ef51cd7b72becc38e15aade58261482cc45a736fd2b24b3dcc8cf246228186c
 

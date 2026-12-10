@@ -37,9 +37,9 @@ Use the manufacturer configuration named 800V HORIZONTAL MOUNTING PLATE 7M.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 800V HORIZONTAL MOUNTING PLATE 7M ([source](https://www.se.com/us/en/download/document/LVS03448_3D-CAD/))
-- Source document: LVS03448\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVS03448_2D-front.dxf&p_Doc_Ref=LVS03448_3D-CAD&p_enDocType=CAD))
-- Source document: LVS03448\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVS03448_3D-simplified.stp&p_Doc_Ref=LVS03448_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 600 × 349 × 365 mm ([source](https://download.se.com/files?p_File_Name=LVS03448_3D-simplified.stp&p_Doc_Ref=LVS03448_3D-CAD&p_enDocType=CAD))
+- Source document: LVS03448\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-800v-horizontal-mounting-plate-7m-d52934a9b3%3Ase-c82d6c12f5183fe9ce75/download?source=1))
+- Source document: LVS03448\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-800v-horizontal-mounting-plate-7m-d52934a9b3%3Ase-d2e1e51b5e7ab1e52cd0/download?source=1))
+- Source-model envelope: 600 × 349 × 365 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-800v-horizontal-mounting-plate-7m-d52934a9b3%3Ase-d2e1e51b5e7ab1e52cd0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LVS03448_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVS03448_2D-front.dxf&p_Doc_Ref=LVS03448_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-800v-horizontal-mounting-plate-7m-d52934a9b3%3Ase-c82d6c12f5183fe9ce75/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-800v-horizontal-mounting-plate-7m-d52934a9b3/se-c82d6c12f5183fe9ce75)
 - Redistribution: unknown
 - Original SHA-256: 464933a9d0872a5f375af9bc83e867018f9a74654926b9802cb5ed7466a201f7
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVS03448_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVS03448_2D-front.dxf&p_Doc_Ref=LVS03448_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-800v-horizontal-mounting-plate-7m-d52934a9b3%3Ase-c82d6c12f5183fe9ce75/download?source=1)
 - Delivery: original; DXF; 66295 bytes
 - Delivery SHA-256: 464933a9d0872a5f375af9bc83e867018f9a74654926b9802cb5ed7466a201f7
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVS03448_3D-simplified.stp&p_Doc_Ref=LVS03448_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-800v-horizontal-mounting-plate-7m-d52934a9b3%3Ase-d2e1e51b5e7ab1e52cd0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-800v-horizontal-mounting-plate-7m-d52934a9b3/se-d2e1e51b5e7ab1e52cd0)
 - Redistribution: unknown
 - Original SHA-256: 053ae23f6027c55ce6646ce81a40bcd3c2b8c8968825a1272fa7e862fbfcd07f
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVS03448_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVS03448_3D-simplified.stp&p_Doc_Ref=LVS03448_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-800v-horizontal-mounting-plate-7m-d52934a9b3%3Ase-d2e1e51b5e7ab1e52cd0/download?source=1)
 - Delivery: source-bundle; ZIP; 153263 bytes
 - Delivery SHA-256: e491f2bde92f1a001c8f2327d48a6fe7a9be6144848e14cb82f9d946136d1eef
 

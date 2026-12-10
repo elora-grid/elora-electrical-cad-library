@@ -36,7 +36,7 @@ MicroFLO w/ RS-232 Communication Terminal Board to UCI2 w/ Internal Switched Pow
 
 - Manufacturer configuration: MicroFLO w/ RS-232 Communication Terminal Board to UCI2 w/ Internal Switched Power ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101725&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: User - 2101725 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101725&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UD/2101725; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101725&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: UD/2101725; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2101725-97e18ffb9e%3Aabb-f39ed79a4e0627b85e18/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101725&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2101725-97e18ffb9e%3Aabb-f39ed79a4e0627b85e18/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-user-2101725-97e18ffb9e/abb-f39ed79a4e0627b85e18)
 - Redistribution: unknown
 - Original SHA-256: fff0db8b98d9d83b5a6b71541ba2da9a17ea4e29f6da68d5af83075ffb3632a6
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101725&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101725&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2101725-97e18ffb9e%3Aabb-f39ed79a4e0627b85e18/download?source=1)
 - Delivery: original; PDF; 95865 bytes
 - Delivery SHA-256: fff0db8b98d9d83b5a6b71541ba2da9a17ea4e29f6da68d5af83075ffb3632a6
 

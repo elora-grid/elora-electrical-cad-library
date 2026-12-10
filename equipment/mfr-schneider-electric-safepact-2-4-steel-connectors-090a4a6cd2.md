@@ -36,9 +36,9 @@ Use the manufacturer configuration named Safepact 2 - 4 STEEL CONNECTORS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Safepact 2 - 4 STEEL CONNECTORS ([source](https://www.se.com/us/en/download/document/MCADPD0004742_3D-CAD/))
-- Source document: MCADPD0004742\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004742_2D-front.dxf&p_Doc_Ref=MCADPD0004742_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004742\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004742_3D-simplified.stp&p_Doc_Ref=MCADPD0004742_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 27.4 × 31.5 × 53.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004742_3D-simplified.stp&p_Doc_Ref=MCADPD0004742_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004742\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safepact-2-4-steel-connectors-090a4a6cd2%3Ase-afd945922636632f84a7/download?source=1))
+- Source document: MCADPD0004742\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safepact-2-4-steel-connectors-090a4a6cd2%3Ase-6f63afc4d65e8fcf57e0/download?source=1))
+- Source-model envelope: 27.4 × 31.5 × 53.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safepact-2-4-steel-connectors-090a4a6cd2%3Ase-6f63afc4d65e8fcf57e0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004742_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004742_2D-front.dxf&p_Doc_Ref=MCADPD0004742_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safepact-2-4-steel-connectors-090a4a6cd2%3Ase-afd945922636632f84a7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-safepact-2-4-steel-connectors-090a4a6cd2/se-afd945922636632f84a7)
 - Redistribution: unknown
 - Original SHA-256: a13459418a6858d1adbd1b6e0438f87ab44689a1bbcc30ab15a55905b6e58193
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004742_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004742_2D-front.dxf&p_Doc_Ref=MCADPD0004742_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safepact-2-4-steel-connectors-090a4a6cd2%3Ase-afd945922636632f84a7/download?source=1)
 - Delivery: original; DXF; 19522 bytes
 - Delivery SHA-256: a13459418a6858d1adbd1b6e0438f87ab44689a1bbcc30ab15a55905b6e58193
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004742_3D-simplified.stp&p_Doc_Ref=MCADPD0004742_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safepact-2-4-steel-connectors-090a4a6cd2%3Ase-6f63afc4d65e8fcf57e0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-safepact-2-4-steel-connectors-090a4a6cd2/se-6f63afc4d65e8fcf57e0)
 - Redistribution: unknown
 - Original SHA-256: 4716bff416755204113481d7191f369bf2d1675dcf5544da246815bdf29690b1
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004742_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004742_3D-simplified.stp&p_Doc_Ref=MCADPD0004742_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safepact-2-4-steel-connectors-090a4a6cd2%3Ase-6f63afc4d65e8fcf57e0/download?source=1)
 - Delivery: source-bundle; ZIP; 54955 bytes
 - Delivery SHA-256: 5a2868f6fab0cf41422e82a03c96ef0a9ee2f0685d925350f5563c8f65a57247
 

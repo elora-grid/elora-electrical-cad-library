@@ -41,14 +41,14 @@ The supplied configuration is “07LYN555\_18.45”. Keep those frame, mounting 
 - Source configurations grouped on this page: 07LYN555\_18.45; 07LYN555: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
 - Manufacturer reference: 07LYN555\_18.45; 07LYN555 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
-- Motor drawing designation (07LYN555): HORZ 213-5T TEFC M W/BALDOR SH INT GRD (DE) ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Drawing views (07LYN555.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 07LYN555 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 07LYN555\_18.45; 07LYN555 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 07LYN555\_18.45; 07LYN555 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
+- Motor drawing designation (07LYN555): HORZ 213-5T TEFC M W/BALDOR SH INT GRD (DE) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A266fbb970b0debb4c230/download?source=1))
+- Drawing views (07LYN555.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A266fbb970b0debb4c230/download?source=1))
+- Manufacturer reference: 07LYN555 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A266fbb970b0debb4c230/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A266fbb970b0debb4c230/download?source=1))
+- Manufacturer reference: 07LYN555\_18.45; 07LYN555 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A94d65f26ba4cb4c28a10/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A94d65f26ba4cb4c28a10/download?source=1))
+- Manufacturer reference: 07LYN555\_18.45; 07LYN555 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3Ab9bb6bb3095cd14fadba/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3Ab9bb6bb3095cd14fadba/download?source=1))
 
 ## What the equipment does
 
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 07LYN555
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A266fbb970b0debb4c230/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83/266fbb970b0debb4c230)
 - Redistribution: unknown
 - Original SHA-256: 266fbb970b0debb4c230951e0d738682d4a89bf5993851fcde955b6f430fa866
@@ -136,9 +136,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:39:17Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A266fbb970b0debb4c230/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A266fbb970b0debb4c230/download?source=1)
 - Delivery: original; PDF; 194988 bytes
 - Delivery SHA-256: 266fbb970b0debb4c230951e0d738682d4a89bf5993851fcde955b6f430fa866
 
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 07LYN555\_18.45
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A94d65f26ba4cb4c28a10/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83/94d65f26ba4cb4c28a10)
 - Redistribution: unknown
 - Original SHA-256: 94d65f26ba4cb4c28a1060b5b74876449016f78763fa61fe24718d91057a4ae3
@@ -155,9 +155,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T03:59:28Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A94d65f26ba4cb4c28a10/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3A94d65f26ba4cb4c28a10/download?source=1)
 - Delivery: original; IGS; 37105656 bytes
 - Delivery SHA-256: 94d65f26ba4cb4c28a1060b5b74876449016f78763fa61fe24718d91057a4ae3
 
@@ -165,7 +165,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 07LYN555\_18.45
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3Ab9bb6bb3095cd14fadba/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83/b9bb6bb3095cd14fadba)
 - Redistribution: unknown
 - Original SHA-256: b9bb6bb3095cd14fadba68c1230b00237878221d0519bb838851828fdaabda54
@@ -174,9 +174,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:39Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3Ab9bb6bb3095cd14fadba/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYN555_18.45&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyn555-18-45-dxf-2d-autocad-dxf-2000-838bcfee83%3Ab9bb6bb3095cd14fadba/download?source=1)
 - Delivery: original; SAT; 21312891 bytes
 - Delivery SHA-256: b9bb6bb3095cd14fadba68c1230b00237878221d0519bb838851828fdaabda54
 

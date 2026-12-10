@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT2 4p Fixed Side connector for Ekip To
 
 - Manufacturer drawing identity: XT2 4p Fixed Side connector for Ekip Touch/Hi-Touch ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0905&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0905&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0905; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Source-model envelope: 10 × 37.5 × 14.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SDH001295R0905; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-fixed-side-connector-for-ekip-touch-hi-touch-9e822c427b%3Aabb-013ba85f64bc69c83ce4/download?source=1))
+- Source-model envelope: 10 × 37.5 × 14.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-fixed-side-connector-for-ekip-touch-hi-touch-9e822c427b%3Aabb-013ba85f64bc69c83ce4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0905&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-fixed-side-connector-for-ekip-touch-hi-touch-9e822c427b%3Aabb-013ba85f64bc69c83ce4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt2-4p-fixed-side-connector-for-ekip-touch-hi-touch-9e822c427b/abb-013ba85f64bc69c83ce4)
 - Redistribution: unknown
 - Original SHA-256: dffaae1cb4857ad60548fb2192419b90ba97f35264148643e73d77709597d16a
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0905&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-fixed-side-connector-for-ekip-touch-hi-touch-9e822c427b%3Aabb-013ba85f64bc69c83ce4/download?source=1)
 - Delivery: original; STEP; 157549 bytes
 - Delivery SHA-256: dffaae1cb4857ad60548fb2192419b90ba97f35264148643e73d77709597d16a
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0905.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-fixed-side-connector-for-ekip-touch-hi-touch-9e822c427b%3Aabb-013ba85f64bc69c83ce4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: dffaae1cb4857ad60548fb2192419b90ba97f35264148643e73d77709597d16a
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0905&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-fixed-side-connector-for-ekip-touch-hi-touch-9e822c427b%3Aabb-013ba85f64bc69c83ce4/download?source=1)
 - Delivery: converted; DXF; 76438 bytes
 - Delivery SHA-256: f7c4cfb720cc9aeba845de35b690ffdebed0efeb0e63e3a12b6c8953d9502e56
 

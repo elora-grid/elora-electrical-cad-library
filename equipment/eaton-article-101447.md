@@ -2,7 +2,7 @@
 
 Eaton DILM32-XTEY20(RAC130) — Timer module, 100-130VAC, 1-30s, star-delta. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101447) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101447.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101447.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101447) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101447.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101447.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101447)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 101447 ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Manufacturer type: DILM32-XTEY20(RAC130) ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
+- Manufacturer reference: 101447 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101447))
+- Manufacturer type: DILM32-XTEY20(RAC130) ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101447))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101447))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dilm32\_xtey20.stp to place the original solid geometry in your 3D assembly.
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101447)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dilm32_xtey20.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101447%3Anative-fcdce691226abed56b7f70e8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-101447/native-fcdce691226abed56b7f70e8-step)
 - Redistribution: unknown
 - Original SHA-256: fcdce691226abed56b7f70e8bdf11a596b0ff750b5c364d1ce378d4e9bb474ea
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dilm32_xtey20.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101447%3Anative-fcdce691226abed56b7f70e8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dilm32_xtey20.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101447%3Anative-fcdce691226abed56b7f70e8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 239605 bytes
 - Delivery SHA-256: e188f8d7af89914e3df66cb8f196f62598cf9e11d22c4597c12abb859951a4ad
 

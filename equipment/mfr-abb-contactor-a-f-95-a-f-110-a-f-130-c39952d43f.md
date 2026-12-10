@@ -34,7 +34,7 @@ Use the manufacturer configuration named Contactor, A(F)95, A(F)110, A(F)130.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor, A(F)95, A(F)110, A(F)130 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-1.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540923-1.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-1.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540923-1.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-a-f-95-a-f-110-a-f-130-c39952d43f%3Aabb-4eeb53abdb1de7e79d08/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-1.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-a-f-95-a-f-110-a-f-130-c39952d43f%3Aabb-4eeb53abdb1de7e79d08/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-a-f-95-a-f-110-a-f-130-c39952d43f/abb-4eeb53abdb1de7e79d08)
 - Redistribution: unknown
 - Original SHA-256: 58cdb8c4a8ba4d9593ab1fdf3cd64d713977737f7cc3bf602a530d8018d41bad
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540923-1.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540923-1.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-a-f-95-a-f-110-a-f-130-c39952d43f%3Aabb-4eeb53abdb1de7e79d08/download?source=1)
 - Delivery: original; PDF; 84177 bytes
 - Delivery SHA-256: 58cdb8c4a8ba4d9593ab1fdf3cd64d713977737f7cc3bf602a530d8018d41bad
 

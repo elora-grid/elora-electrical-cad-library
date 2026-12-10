@@ -36,9 +36,9 @@ Use the manufacturer configuration named Time delay relay 9 functions - 1 s..100
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Time delay relay 9 functions - 1 s..100 h - 24..240 V AC - 1 OC ([source](https://www.se.com/us/en/download/document/MCADID0001743_3D-CAD/))
-- Source document: MCADID0001743\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001743_2D-front.dxf&p_Doc_Ref=MCADID0001743_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001743\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001743_3D-simplified.stp&p_Doc_Ref=MCADID0001743_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.5 × 92.7 × 71.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001743_3D-simplified.stp&p_Doc_Ref=MCADID0001743_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001743\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-9-functions-1-s-100-h-24-240-v-ac-1-oc-06ac3870d5%3Ase-3f4297ba2b954b74383f/download?source=1))
+- Source document: MCADID0001743\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-9-functions-1-s-100-h-24-240-v-ac-1-oc-06ac3870d5%3Ase-08ba24e08d6b7c64016f/download?source=1))
+- Source-model envelope: 17.5 × 92.7 × 71.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-9-functions-1-s-100-h-24-240-v-ac-1-oc-06ac3870d5%3Ase-08ba24e08d6b7c64016f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001743_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001743_2D-front.dxf&p_Doc_Ref=MCADID0001743_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-9-functions-1-s-100-h-24-240-v-ac-1-oc-06ac3870d5%3Ase-3f4297ba2b954b74383f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-time-delay-relay-9-functions-1-s-100-h-24-240-v-ac-1-oc-06ac3870d5/se-3f4297ba2b954b74383f)
 - Redistribution: unknown
 - Original SHA-256: 99233a695516e8c5c28fa09cbdd06abe0655de29897356db92b2f774c90e2144
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001743_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001743_2D-front.dxf&p_Doc_Ref=MCADID0001743_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-9-functions-1-s-100-h-24-240-v-ac-1-oc-06ac3870d5%3Ase-3f4297ba2b954b74383f/download?source=1)
 - Delivery: original; DXF; 14082 bytes
 - Delivery SHA-256: 99233a695516e8c5c28fa09cbdd06abe0655de29897356db92b2f774c90e2144
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001743_3D-simplified.stp&p_Doc_Ref=MCADID0001743_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-9-functions-1-s-100-h-24-240-v-ac-1-oc-06ac3870d5%3Ase-08ba24e08d6b7c64016f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-time-delay-relay-9-functions-1-s-100-h-24-240-v-ac-1-oc-06ac3870d5/se-08ba24e08d6b7c64016f)
 - Redistribution: unknown
 - Original SHA-256: e65116e37da66b48a1a6fc9837746595d31a4592a5049afbec32030237c706cb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001743_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001743_3D-simplified.stp&p_Doc_Ref=MCADID0001743_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-9-functions-1-s-100-h-24-240-v-ac-1-oc-06ac3870d5%3Ase-08ba24e08d6b7c64016f/download?source=1)
 - Delivery: original; STEP; 27893 bytes
 - Delivery SHA-256: e65116e37da66b48a1a6fc9837746595d31a4592a5049afbec32030237c706cb
 

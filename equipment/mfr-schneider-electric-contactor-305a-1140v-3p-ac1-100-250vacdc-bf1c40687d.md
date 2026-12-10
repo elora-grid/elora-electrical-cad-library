@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005405_2D-front.dxf&p_Doc_Ref=MCADPD0005405_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-305a-1140v-3p-ac1-100-250vacdc-bf1c40687d%3Anative-1d6804f5a2e904b9d15d43ca-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-305a-1140v-3p-ac1-100-250vacdc-bf1c40687d/native-1d6804f5a2e904b9d15d43ca-dxf)
 - Redistribution: unknown
 - Original SHA-256: 1d6804f5a2e904b9d15d43ca88570090c6c323e0f170390def5ec6cde17c7b9a
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005405_2D-front.dxf&p_Doc_Ref=MCADPD0005405_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-305a-1140v-3p-ac1-100-250vacdc-bf1c40687d%3Anative-1d6804f5a2e904b9d15d43ca-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005405_2D-front.dxf&p_Doc_Ref=MCADPD0005405_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-305a-1140v-3p-ac1-100-250vacdc-bf1c40687d%3Anative-1d6804f5a2e904b9d15d43ca-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 16914 bytes
 - Delivery SHA-256: f969fe7dc641005fdb7d07e46f0426f1c04dff009fa26c12451e213ca1a0fdb0
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005405_3D-simplified.stp&p_Doc_Ref=MCADPD0005405_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-305a-1140v-3p-ac1-100-250vacdc-bf1c40687d%3Anative-5226b4198c2d11aaf1633642-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-305a-1140v-3p-ac1-100-250vacdc-bf1c40687d/native-5226b4198c2d11aaf1633642-step)
 - Redistribution: unknown
 - Original SHA-256: 5226b4198c2d11aaf163364290e70618051a36e4921e592f45b5072a9f760f15
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005405_3D-simplified.stp&p_Doc_Ref=MCADPD0005405_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-305a-1140v-3p-ac1-100-250vacdc-bf1c40687d%3Anative-5226b4198c2d11aaf1633642-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005405_3D-simplified.stp&p_Doc_Ref=MCADPD0005405_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-305a-1140v-3p-ac1-100-250vacdc-bf1c40687d%3Anative-5226b4198c2d11aaf1633642-step/download?source=1)
 - Delivery: source-bundle; ZIP; 4380003 bytes
 - Delivery SHA-256: d791b95c3b72b8ec1f362db11be10dd1a8df93f665a250c544597d6344c18ec9
 

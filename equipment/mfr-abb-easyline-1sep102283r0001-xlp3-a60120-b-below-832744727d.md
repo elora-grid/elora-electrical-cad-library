@@ -36,8 +36,8 @@ Use the manufacturer configuration named Easyline 1SEP102283R0001 XLP3-A60120-B-
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Easyline 1SEP102283R0001 XLP3-A60120-B-below ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5506&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108466A5506; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5506&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 288.7 × 348.2 × 101.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5506&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108466A5506; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-easyline-1sep102283r0001-xlp3-a60120-b-below-832744727d%3Aabb-dc3c5f05049874eb06c5/download?source=1))
+- Source-model envelope: 288.7 × 348.2 × 101.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-easyline-1sep102283r0001-xlp3-a60120-b-below-832744727d%3Aabb-dc3c5f05049874eb06c5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5506&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5506&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-easyline-1sep102283r0001-xlp3-a60120-b-below-832744727d%3Aabb-dc3c5f05049874eb06c5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-easyline-1sep102283r0001-xlp3-a60120-b-below-832744727d/abb-dc3c5f05049874eb06c5)
 - Redistribution: unknown
 - Original SHA-256: 5d39c994231a289c6cffe0ce2d404094bcf15b8e5664a7b1827f813b4445a8f5
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5506&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5506&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-easyline-1sep102283r0001-xlp3-a60120-b-below-832744727d%3Aabb-dc3c5f05049874eb06c5/download?source=1)
 - Delivery: source-bundle; ZIP; 231785 bytes
 - Delivery SHA-256: b50471534b66ecde2676dddc652e73e74963be5b41506851ba34f98896acc0ed
 

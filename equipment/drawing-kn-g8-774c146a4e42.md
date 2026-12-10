@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-G8.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-g8-774c146a4e42%3Acad-kn-g8-dwg-16c39c9e606bb7/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-G8.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

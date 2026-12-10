@@ -40,8 +40,8 @@ CAD model
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900801D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT VERT MAIN MTG KIT XT7 3P - VMXT73PS ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900801D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900801D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900801D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900801D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 375.7 × 699.3 × 299.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900801D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900801D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt7-3p-vmxt73ps-ca8b16c8db%3Aabb-576d2591fabb9cbd2acc/download?source=1))
+- Source-model envelope: 375.7 × 699.3 × 299.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt7-3p-vmxt73ps-ca8b16c8db%3Aabb-576d2591fabb9cbd2acc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900801D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900801D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt7-3p-vmxt73ps-ca8b16c8db%3Aabb-576d2591fabb9cbd2acc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-vert-main-mtg-kit-xt7-3p-vmxt73ps-ca8b16c8db/abb-576d2591fabb9cbd2acc)
 - Redistribution: unknown
 - Original SHA-256: 4fefae09fb376b422c2b9be5323b52a62d307051d5f5c6124be06560588617b3
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900801D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900801D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt7-3p-vmxt73ps-ca8b16c8db%3Aabb-576d2591fabb9cbd2acc/download?source=1)
 - Delivery: original; ZIP; 372405 bytes
 - Delivery SHA-256: 4fefae09fb376b422c2b9be5323b52a62d307051d5f5c6124be06560588617b3
 

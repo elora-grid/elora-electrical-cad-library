@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference sgc-420-mk-ii-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/naqjs0o0/sgc-420-mk-ii-2d-cad-drawing.dwg?rnd=133650916954600000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sgc-420-mk-ii-be6948ac15%3Ab900963aa31a1172ebf8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b900963aa31a1172ebf868a3eb26d0c55ef9a4a7c22beaf541b273c3647b3894
@@ -97,14 +97,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:49Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/naqjs0o0/sgc-420-mk-ii-2d-cad-drawing.dwg?rnd=133650916954600000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sgc-420-mk-ii-be6948ac15%3Ab900963aa31a1172ebf8/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sgc-420-mk-ii-2d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference sgc-420-mk-ii-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/5iwnonaj/sgc-420-mk-ii-2d-pdf.pdf?rnd=133650917926400000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sgc-420-mk-ii-be6948ac15%3A1a67e207004691da0726/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1a67e207004691da072651bf545ec68d53f0685722c1187ef453dec0b5952e1a
@@ -112,14 +112,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:51Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/5iwnonaj/sgc-420-mk-ii-2d-pdf.pdf?rnd=133650917926400000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sgc-420-mk-ii-be6948ac15%3A1a67e207004691da0726/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sgc-420-mk-ii-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference sgc-420-mk-ii-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/p20g3wim/sgc-420-mk-ii-3d-pdf.pdf?rnd=133650919683800000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sgc-420-mk-ii-be6948ac15%3Acd9d0477d44ba080e7b5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: cd9d0477d44ba080e7b569765219bd43133ea88a968e84845286f9319febda56
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:03Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/p20g3wim/sgc-420-mk-ii-3d-pdf.pdf?rnd=133650919683800000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sgc-420-mk-ii-be6948ac15%3Acd9d0477d44ba080e7b5/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

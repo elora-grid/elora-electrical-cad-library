@@ -36,9 +36,9 @@ Use the manufacturer configuration named Single Phase Volt meter with Frequency.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Single Phase Volt meter with Frequency ([source](https://www.se.com/us/en/download/document/METSEDM1102C5N_3D-CAD/))
-- Source document: METSEDM1102C5N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEDM1102C5N_2D-front.dxf&p_Doc_Ref=METSEDM1102C5N_3D-CAD&p_enDocType=CAD))
-- Source document: METSEDM1102C5N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEDM1102C5N_3D-simplified.stp&p_Doc_Ref=METSEDM1102C5N_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 99.4 × 96 × 46.9 mm ([source](https://download.se.com/files?p_File_Name=METSEDM1102C5N_3D-simplified.stp&p_Doc_Ref=METSEDM1102C5N_3D-CAD&p_enDocType=CAD))
+- Source document: METSEDM1102C5N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-volt-meter-with-frequency-337930e033%3Ase-784c48b7291485a8a151/download?source=1))
+- Source document: METSEDM1102C5N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-volt-meter-with-frequency-337930e033%3Ase-cd35b379b2682203f10e/download?source=1))
+- Source-model envelope: 99.4 × 96 × 46.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-volt-meter-with-frequency-337930e033%3Ase-cd35b379b2682203f10e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEDM1102C5N_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEDM1102C5N_2D-front.dxf&p_Doc_Ref=METSEDM1102C5N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-volt-meter-with-frequency-337930e033%3Ase-784c48b7291485a8a151/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-single-phase-volt-meter-with-frequency-337930e033/se-784c48b7291485a8a151)
 - Redistribution: unknown
 - Original SHA-256: 9bfd5ba30042d47320dc51005ee8b16043cfc89a5585e4124b7ea1f86e25ec07
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEDM1102C5N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEDM1102C5N_2D-front.dxf&p_Doc_Ref=METSEDM1102C5N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-volt-meter-with-frequency-337930e033%3Ase-784c48b7291485a8a151/download?source=1)
 - Delivery: original; DXF; 37473 bytes
 - Delivery SHA-256: 9bfd5ba30042d47320dc51005ee8b16043cfc89a5585e4124b7ea1f86e25ec07
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEDM1102C5N_3D-simplified.stp&p_Doc_Ref=METSEDM1102C5N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-volt-meter-with-frequency-337930e033%3Ase-cd35b379b2682203f10e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-single-phase-volt-meter-with-frequency-337930e033/se-cd35b379b2682203f10e)
 - Redistribution: unknown
 - Original SHA-256: 385060965c8fbf4b325e27f33c7549273de68a98335a0f3e4d698246da9cf1ca
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEDM1102C5N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEDM1102C5N_3D-simplified.stp&p_Doc_Ref=METSEDM1102C5N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-volt-meter-with-frequency-337930e033%3Ase-cd35b379b2682203f10e/download?source=1)
 - Delivery: source-bundle; ZIP; 264893 bytes
 - Delivery SHA-256: 864d0d7188cd6d0d0f233178c566fe9f6be0351ea08e27da5db9206c1283db9b
 

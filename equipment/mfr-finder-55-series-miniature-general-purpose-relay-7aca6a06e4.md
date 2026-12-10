@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-55-Series-Miniature-General-Purpose-Relay-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-55-series-miniature-general-purpose-relay-7aca6a06e4%3Anative-64179a144d32a048c9bc851b-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-55-series-miniature-general-purpose-relay-7aca6a06e4/native-64179a144d32a048c9bc851b-zip)
 - Redistribution: unknown
 - Original SHA-256: 64179a144d32a048c9bc851b0de9258ad79de422a7f41d8862fa63b2cb2adf6d
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-55-Series-Miniature-General-Purpose-Relay-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-55-series-miniature-general-purpose-relay-7aca6a06e4%3Anative-64179a144d32a048c9bc851b-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-55-Series-Miniature-General-Purpose-Relay-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-55-series-miniature-general-purpose-relay-7aca6a06e4%3Anative-64179a144d32a048c9bc851b-zip/download?source=1)
 - Delivery: original; ZIP; 2970434 bytes
 - Delivery SHA-256: 64179a144d32a048c9bc851b0de9258ad79de422a7f41d8862fa63b2cb2adf6d
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-55-Series-Miniature-General-Purpose-Relay-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-55-series-miniature-general-purpose-relay-7aca6a06e4%3Anative-323cca0046f5d380954f7368-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-55-series-miniature-general-purpose-relay-7aca6a06e4/native-323cca0046f5d380954f7368-zip)
 - Redistribution: unknown
 - Original SHA-256: 323cca0046f5d380954f7368927608e5838c5d73de84eb824e2e202c6a26aabf
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-55-Series-Miniature-General-Purpose-Relay-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-55-series-miniature-general-purpose-relay-7aca6a06e4%3Anative-323cca0046f5d380954f7368-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-55-Series-Miniature-General-Purpose-Relay-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-55-series-miniature-general-purpose-relay-7aca6a06e4%3Anative-323cca0046f5d380954f7368-zip/download?source=1)
 - Delivery: original; ZIP; 11321022 bytes
 - Delivery SHA-256: 323cca0046f5d380954f7368927608e5838c5d73de84eb824e2e202c6a26aabf
 

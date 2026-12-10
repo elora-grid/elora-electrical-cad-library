@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7BQ01-Screwless-Base-Mount-Contact-Block-DXF-3D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7bq01-screwless-base-mount-contact-block-3c8fc8cae1%3Anhp-193147/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7bq01-screwless-base-mount-contact-block-3c8fc8cae1/nhp-193147)
 - Redistribution: unknown
 - Original SHA-256: 5e1a1f122540537dadf02a9dabe6d84ae24902b54b7f9a9f8106188b65085ff7
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:50:34.164194+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7BQ01-Screwless-Base-Mount-Contact-Block-DXF-3D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7bq01-screwless-base-mount-contact-block-3c8fc8cae1%3Anhp-193147/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7BQ01-Screwless-Base-Mount-Contact-Block-DXF-3D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7bq01-screwless-base-mount-contact-block-3c8fc8cae1%3Anhp-193147/download?source=1)
 - Delivery: original; DXF; 345033 bytes
 - Delivery SHA-256: 5e1a1f122540537dadf02a9dabe6d84ae24902b54b7f9a9f8106188b65085ff7
 

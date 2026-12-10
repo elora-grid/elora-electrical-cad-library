@@ -2,7 +2,7 @@
 
 Eaton NZM1-XDV-MODAN — Rotary drive, Modan door coupling, rotary handle, size 1. Retained manufacturer CAD files and drawings for power quality design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285763) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-285763.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-285763.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285763) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-285763.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-285763.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285763)
 
 - Category: Power quality & drives
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 285763 ([source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip))
-- Manufacturer type: NZM1-XDV-MODAN ([source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip))
+- Manufacturer reference: 285763 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285763))
+- Manufacturer type: NZM1-XDV-MODAN ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285763))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285763))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-handle-mechanisms-mcad-3d-models-nzm1-xdv-modan.stp to place the origi
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285763)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm1-xdv-modan.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285763%3Anative-36de110e5cd3aa87007e155a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-285763/native-36de110e5cd3aa87007e155a-step)
 - Redistribution: unknown
 - Original SHA-256: 36de110e5cd3aa87007e155a2b41b0f7afad5ce6f0b5d0806f3fde9aac534ab3
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm1-xdv-modan.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285763%3Anative-36de110e5cd3aa87007e155a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm1-xdv-modan.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285763%3Anative-36de110e5cd3aa87007e155a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 40011 bytes
 - Delivery SHA-256: 746cbffb74b0bfd4f366f6db961732b54e24ceb8f8aec62cf77e3395791a091d
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm1-xdv-modan.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285763%3Anative-fa020c5d1a202aeb928fc2b2-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-285763/native-fa020c5d1a202aeb928fc2b2-dwg)
 - Redistribution: unknown
 - Original SHA-256: fa020c5d1a202aeb928fc2b2a5603a6adbbb035348bd83365e3a7d73be0ce386
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm1-xdv-modan.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285763%3Anative-fa020c5d1a202aeb928fc2b2-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm1-xdv-modan.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285763%3Anative-fa020c5d1a202aeb928fc2b2-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 420535 bytes
 - Delivery SHA-256: 3f200f455e0e49919884f1393cbdb3e95fd510d747cfcc96bacc587f08b1caab
 

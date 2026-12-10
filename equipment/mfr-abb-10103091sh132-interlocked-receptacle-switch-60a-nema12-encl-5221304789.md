@@ -34,7 +34,7 @@ Use the manufacturer configuration named 10103091SH132 - Interlocked Receptacle 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 10103091SH132 - Interlocked Receptacle Switch-60A NEMA12 Encl ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920031D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC920031D0201; revision F ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920031D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
+- Source document: 1SQC920031D0201; revision F ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-10103091sh132-interlocked-receptacle-switch-60a-nema12-encl-5221304789%3Aabb-abe3c8b68d95f3f582e9/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920031D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-10103091sh132-interlocked-receptacle-switch-60a-nema12-encl-5221304789%3Aabb-abe3c8b68d95f3f582e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-10103091sh132-interlocked-receptacle-switch-60a-nema12-encl-5221304789/abb-abe3c8b68d95f3f582e9)
 - Redistribution: unknown
 - Original SHA-256: e9f4f194ce1b2880b20ba12dbab79b57d1a0f90a812878bf9c6a995fd50749ae
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920031D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920031D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-10103091sh132-interlocked-receptacle-switch-60a-nema12-encl-5221304789%3Aabb-abe3c8b68d95f3f582e9/download?source=1)
 - Delivery: original; PDF; 639495 bytes
 - Delivery SHA-256: e9f4f194ce1b2880b20ba12dbab79b57d1a0f90a812878bf9c6a995fd50749ae
 

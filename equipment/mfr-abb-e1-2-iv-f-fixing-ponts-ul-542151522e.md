@@ -38,8 +38,8 @@ E1.2 3D Drawing Emax 2 UL
 
 - Manufacturer configuration: E1.2 3D Drawing Emax 2 UL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0044&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E1.2 IV F FIXING PONTS - UL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0044&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001336R0044; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0044&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 320 × 121 × 265.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0044&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001336R0044; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-fixing-ponts-ul-542151522e%3Aabb-de0de894ac30bf5e8c56/download?source=1))
+- Source-model envelope: 320 × 121 × 265.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-fixing-ponts-ul-542151522e%3Aabb-de0de894ac30bf5e8c56/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0044&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0044&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-fixing-ponts-ul-542151522e%3Aabb-de0de894ac30bf5e8c56/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e1-2-iv-f-fixing-ponts-ul-542151522e/abb-de0de894ac30bf5e8c56)
 - Redistribution: unknown
 - Original SHA-256: 2bec076d90cb68ae648ae5fe823ee622ede2582842441dbf4e6d2e16203f77b9
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0044&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0044&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-fixing-ponts-ul-542151522e%3Aabb-de0de894ac30bf5e8c56/download?source=1)
 - Delivery: source-bundle; ZIP; 29898 bytes
 - Delivery SHA-256: 82eb28645c3070da303b2263427b413b16dc5545eb35f52a7e74a5c66eee550c
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0044.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0044&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-fixing-ponts-ul-542151522e%3Aabb-de0de894ac30bf5e8c56/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2bec076d90cb68ae648ae5fe823ee622ede2582842441dbf4e6d2e16203f77b9
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0044&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0044&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-fixing-ponts-ul-542151522e%3Aabb-de0de894ac30bf5e8c56/download?source=1)
 - Delivery: converted; DXF; 71470 bytes
 - Delivery SHA-256: 201d2a1a3cd16c0b6c263ce7d8790452a0623d99efad4329b7cccfd881d75c39
 

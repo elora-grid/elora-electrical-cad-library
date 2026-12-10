@@ -36,9 +36,9 @@ Use the manufacturer configuration named Main & Emergency stop switch disconnect
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Main & Emergency stop switch disconnector VCCF3 or VCCF4 for mounting at back of an enclosure with red handle, 60x60 ([source](https://www.se.com/us/en/download/document/MCADPD0005319_3D-CAD/))
-- Source document: MCADPD0005319\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005319_2D-front.dxf&p_Doc_Ref=MCADPD0005319_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005319\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005319_3D-simplified.stp&p_Doc_Ref=MCADPD0005319_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 97 × 354.8 × 80 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005319_3D-simplified.stp&p_Doc_Ref=MCADPD0005319_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005319\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf3-or-vccf4-for-mounting-at-back-of-an-encl-30bb237fbd%3Ase-d794dee4aadd58805da5/download?source=1))
+- Source document: MCADPD0005319\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf3-or-vccf4-for-mounting-at-back-of-an-encl-30bb237fbd%3Ase-770c6e11d616612dddcf/download?source=1))
+- Source-model envelope: 97 × 354.8 × 80 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf3-or-vccf4-for-mounting-at-back-of-an-encl-30bb237fbd%3Ase-770c6e11d616612dddcf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005319_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005319_2D-front.dxf&p_Doc_Ref=MCADPD0005319_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf3-or-vccf4-for-mounting-at-back-of-an-encl-30bb237fbd%3Ase-d794dee4aadd58805da5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf3-or-vccf4-for-mounting-at-back-of-an-encl-30bb237fbd/se-d794dee4aadd58805da5)
 - Redistribution: unknown
 - Original SHA-256: e60ef20c56665013e44cad928ac939f08a09a4799321032c569d13cec6f8736a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005319_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005319_2D-front.dxf&p_Doc_Ref=MCADPD0005319_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf3-or-vccf4-for-mounting-at-back-of-an-encl-30bb237fbd%3Ase-d794dee4aadd58805da5/download?source=1)
 - Delivery: original; DXF; 39538 bytes
 - Delivery SHA-256: e60ef20c56665013e44cad928ac939f08a09a4799321032c569d13cec6f8736a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005319_3D-simplified.stp&p_Doc_Ref=MCADPD0005319_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf3-or-vccf4-for-mounting-at-back-of-an-encl-30bb237fbd%3Ase-770c6e11d616612dddcf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf3-or-vccf4-for-mounting-at-back-of-an-encl-30bb237fbd/se-770c6e11d616612dddcf)
 - Redistribution: unknown
 - Original SHA-256: 7ca5680b406fb739554b9f56e6575625c2e771e35e0b6829763f57efb3615108
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005319_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005319_3D-simplified.stp&p_Doc_Ref=MCADPD0005319_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf3-or-vccf4-for-mounting-at-back-of-an-encl-30bb237fbd%3Ase-770c6e11d616612dddcf/download?source=1)
 - Delivery: source-bundle; ZIP; 112554 bytes
 - Delivery SHA-256: 086273b2b2c1eea5953674add9bc0e9c5b87574516af5c6d32e971ffb7aa825c
 

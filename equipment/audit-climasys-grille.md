@@ -80,7 +80,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Customised CAD drawing; local retrieval blocked
-- [Official source](https://download.se.com/files?p_Doc_Ref=UE_CAD_Customized_NSYCAG223LPF)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-climasys-grille%3Aaudit-climasys-custom/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0ca3dfada5534979f6a8ea5f7d9b34bca17fb2493b6dc83bad2fc0b00703c127
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3D CAD model; local retrieval blocked
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADUE0000110_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-climasys-grille%3Aaudit-climasys-3d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 136d092689823bdbe9a5db339211f8197e9b1552f1ef15ede97dd02cf0e7e6cd

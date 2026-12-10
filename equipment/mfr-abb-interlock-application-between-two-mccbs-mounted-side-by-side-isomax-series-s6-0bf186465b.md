@@ -34,7 +34,7 @@ Use the manufacturer configuration named Interlock application between two MCCBs
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Interlock application between two MCCBs mounted side by side Isomax series S6 ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840381&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-601840381; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840381&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-601840381; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interlock-application-between-two-mccbs-mounted-side-by-side-isomax-series-s6-0bf186465b%3Aabb-4747f99043c119030e23/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840381&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interlock-application-between-two-mccbs-mounted-side-by-side-isomax-series-s6-0bf186465b%3Aabb-4747f99043c119030e23/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-interlock-application-between-two-mccbs-mounted-side-by-side-isomax-series-s6-0bf186465b/abb-4747f99043c119030e23)
 - Redistribution: unknown
 - Original SHA-256: d0d087c425848117d426cc6b3fd5773b965577b0be2fc5099db5c08e6151188a
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840381&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840381&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interlock-application-between-two-mccbs-mounted-side-by-side-isomax-series-s6-0bf186465b%3Aabb-4747f99043c119030e23/download?source=1)
 - Delivery: source-bundle; ZIP; 116176 bytes
 - Delivery SHA-256: a891d95c69201409585676073dc6b42175f4fcde6530026c58e0bcc8352f2ace
 

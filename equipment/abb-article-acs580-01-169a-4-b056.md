@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.precision-elec.com/wp-content/uploads/2020/11/ACS580-01-IP55-R7-3D-Model.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-acs580-01-169a-4-b056%3Anative-2bc05582d05c8e49e52c208a-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-acs580-01-169a-4-b056/native-2bc05582d05c8e49e52c208a-zip)
 - Redistribution: unknown
 - Original SHA-256: 2bc05582d05c8e49e52c208a3d9b4e8c89dc3a7904f736f71e5cb9b04826b7dd
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://www.abb.com/global/en/products/3aua0000083580)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.precision-elec.com/wp-content/uploads/2020/11/ACS580-01-IP55-R7-3D-Model.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-acs580-01-169a-4-b056%3Anative-2bc05582d05c8e49e52c208a-zip/download?source=1)
 - [Rights evidence](https://www.abb.com/global/en/products/3aua0000083580)
 - Delivery: original; ZIP; 1366462 bytes
 - Delivery SHA-256: 2bc05582d05c8e49e52c208a3d9b4e8c89dc3a7904f736f71e5cb9b04826b7dd

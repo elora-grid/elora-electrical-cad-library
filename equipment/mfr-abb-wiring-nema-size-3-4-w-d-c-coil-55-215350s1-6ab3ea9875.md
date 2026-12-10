@@ -34,8 +34,8 @@ Use the manufacturer configuration named WIRING NEMA SIZE 3 & 4 W/D.C. COIL(55-2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING NEMA SIZE 3 & 4 W/D.C. COIL(55-215350S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913591D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Source document: 1SQC913591D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D))
+- Source document: 1SQC913591D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-215350s1-6ab3ea9875%3Aabb-320fa820d8a62f69bb10/download?source=1))
+- Source document: 1SQC913591D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-215350s1-6ab3ea9875%3Aabb-e6b53baa7ef79a964344/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-215350s1-6ab3ea9875%3Aabb-320fa820d8a62f69bb10/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-215350s1-6ab3ea9875/abb-320fa820d8a62f69bb10)
 - Redistribution: unknown
 - Original SHA-256: fcc3f6c063fe028bd97223dc06ace1ae6d454b0c64b31ac48c868044b8f425a9
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-215350s1-6ab3ea9875%3Aabb-320fa820d8a62f69bb10/download?source=1)
 - Delivery: original; DWG; 284954 bytes
 - Delivery SHA-256: fcc3f6c063fe028bd97223dc06ace1ae6d454b0c64b31ac48c868044b8f425a9
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913591D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-215350s1-6ab3ea9875%3Aabb-320fa820d8a62f69bb10/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fcc3f6c063fe028bd97223dc06ace1ae6d454b0c64b31ac48c868044b8f425a9
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-215350s1-6ab3ea9875%3Aabb-320fa820d8a62f69bb10/download?source=1)
 - Delivery: converted; DXF; 882070 bytes
 - Delivery SHA-256: 21a022aa012a5bc2112f0c0cbe5793f423a22e966853e2790b995237c1b8e2d6
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-215350s1-6ab3ea9875%3Aabb-e6b53baa7ef79a964344/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-215350s1-6ab3ea9875/abb-e6b53baa7ef79a964344)
 - Redistribution: unknown
 - Original SHA-256: e3e5594f3c9802b5983b69e1d5c8ca282e5179d24c676648d3cebcae6988a647
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913591D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-215350s1-6ab3ea9875%3Aabb-e6b53baa7ef79a964344/download?source=1)
 - Delivery: original; PDF; 132308 bytes
 - Delivery SHA-256: e3e5594f3c9802b5983b69e1d5c8ca282e5179d24c676648d3cebcae6988a647
 

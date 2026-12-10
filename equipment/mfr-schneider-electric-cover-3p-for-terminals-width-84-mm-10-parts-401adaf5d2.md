@@ -38,9 +38,9 @@ Use the manufacturer configuration named Cover 3P for terminals - width 84 mm - 
 
 - Manufacturer drawing identity: Cover 3P for terminals - width 84 mm - 10 parts ([source](https://www.se.com/us/en/download/document/MCADPE0011832_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPE0011832_3D-CAD/))
-- Source document: MCADPE0011832\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011832_2D-front.dxf&p_Doc_Ref=MCADPE0011832_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0011832\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011832_3D-simplified.stp&p_Doc_Ref=MCADPE0011832_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 200 × 55.5 × 84 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0011832_3D-simplified.stp&p_Doc_Ref=MCADPE0011832_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0011832\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-3p-for-terminals-width-84-mm-10-parts-401adaf5d2%3Ase-386d2d57cb83f9bb8869/download?source=1))
+- Source document: MCADPE0011832\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-3p-for-terminals-width-84-mm-10-parts-401adaf5d2%3Ase-0b08d96dccee57f12f72/download?source=1))
+- Source-model envelope: 200 × 55.5 × 84 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-3p-for-terminals-width-84-mm-10-parts-401adaf5d2%3Ase-0b08d96dccee57f12f72/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0011832_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011832_2D-front.dxf&p_Doc_Ref=MCADPE0011832_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-3p-for-terminals-width-84-mm-10-parts-401adaf5d2%3Ase-386d2d57cb83f9bb8869/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-cover-3p-for-terminals-width-84-mm-10-parts-401adaf5d2/se-386d2d57cb83f9bb8869)
 - Redistribution: unknown
 - Original SHA-256: 7d298220814088a5228cbf6d192a3174bf4ba41ca74b96d0dcf23ae38a110b27
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011832_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011832_2D-front.dxf&p_Doc_Ref=MCADPE0011832_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-3p-for-terminals-width-84-mm-10-parts-401adaf5d2%3Ase-386d2d57cb83f9bb8869/download?source=1)
 - Delivery: original; DXF; 16072 bytes
 - Delivery SHA-256: 7d298220814088a5228cbf6d192a3174bf4ba41ca74b96d0dcf23ae38a110b27
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011832_3D-simplified.stp&p_Doc_Ref=MCADPE0011832_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-3p-for-terminals-width-84-mm-10-parts-401adaf5d2%3Ase-0b08d96dccee57f12f72/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-cover-3p-for-terminals-width-84-mm-10-parts-401adaf5d2/se-0b08d96dccee57f12f72)
 - Redistribution: unknown
 - Original SHA-256: df4f361d1546e1eee486c965e111e4c4b3c6dbd4e4b7cd3ac25485bfc2cab825
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011832_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011832_3D-simplified.stp&p_Doc_Ref=MCADPE0011832_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-3p-for-terminals-width-84-mm-10-parts-401adaf5d2%3Ase-0b08d96dccee57f12f72/download?source=1)
 - Delivery: original; STEP; 91862 bytes
 - Delivery SHA-256: df4f361d1546e1eee486c965e111e4c4b3c6dbd4e4b7cd3ac25485bfc2cab825
 

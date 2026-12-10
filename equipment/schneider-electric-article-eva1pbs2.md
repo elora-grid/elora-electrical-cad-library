@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=EVA1PBS2_3D-Simplified)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-eva1pbs2%3Anative-d79d77ef153ec58354d79308-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-eva1pbs2/native-d79d77ef153ec58354d79308-step)
 - Redistribution: unknown
 - Original SHA-256: d79d77ef153ec58354d79308180deae417417b0d5e8ea7da9f9530336cdaae94
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/pedestal-for-2-charging-stations-eva1pbs2?itemno=EVA1PBS2)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVA1PBS2_3D-Simplified)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-eva1pbs2%3Anative-d79d77ef153ec58354d79308-step/download?source=1)
 - [Rights evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/pedestal-for-2-charging-stations-eva1pbs2?itemno=EVA1PBS2)
 - Delivery: original; STEP; 168611 bytes
 - Delivery SHA-256: d79d77ef153ec58354d79308180deae417417b0d5e8ea7da9f9530336cdaae94

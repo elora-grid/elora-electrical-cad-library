@@ -34,7 +34,7 @@ Use the manufacturer configuration named CP620.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CP620 ([source](https://search.abb.com/library/Download.aspx?DocumentID=CP620-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: CP620-20120214DWG ([source](https://search.abb.com/library/Download.aspx?DocumentID=CP620-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: CP620-20120214DWG ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp620-c02d692d9c%3Aabb-984a0462bbfa86d4dcf9/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=CP620-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp620-c02d692d9c%3Aabb-984a0462bbfa86d4dcf9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cp620-c02d692d9c/abb-984a0462bbfa86d4dcf9)
 - Redistribution: unknown
 - Original SHA-256: 2c534eefdd5d02ac004d346735810072d8a079b761543b50c1f07bdf1c2e44bc
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP620-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP620-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp620-c02d692d9c%3Aabb-984a0462bbfa86d4dcf9/download?source=1)
 - Delivery: original; DWG; 1531106 bytes
 - Delivery SHA-256: 2c534eefdd5d02ac004d346735810072d8a079b761543b50c1f07bdf1c2e44bc
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (CP620-20120214DWG.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=CP620-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp620-c02d692d9c%3Aabb-984a0462bbfa86d4dcf9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2c534eefdd5d02ac004d346735810072d8a079b761543b50c1f07bdf1c2e44bc
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP620-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP620-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp620-c02d692d9c%3Aabb-984a0462bbfa86d4dcf9/download?source=1)
 - Delivery: converted; DXF; 9711778 bytes
 - Delivery SHA-256: 228a109040ef388cc25ba9aa80e592610d3d38a55079064c81abe3a4f901ec45
 

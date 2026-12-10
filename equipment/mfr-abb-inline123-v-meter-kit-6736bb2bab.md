@@ -36,8 +36,8 @@ Use the manufacturer configuration named InLine123 v meter kit.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: InLine123 v meter kit ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2375&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK105152A2375 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2375&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 96 × 96 × 73 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2375&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK105152A2375 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-v-meter-kit-6736bb2bab%3Aabb-fa70532d3c0f2560220f/download?source=1))
+- Source-model envelope: 96 × 96 × 73 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-v-meter-kit-6736bb2bab%3Aabb-fa70532d3c0f2560220f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2375&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2375&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-v-meter-kit-6736bb2bab%3Aabb-fa70532d3c0f2560220f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline123-v-meter-kit-6736bb2bab/abb-fa70532d3c0f2560220f)
 - Redistribution: unknown
 - Original SHA-256: 2d62b853610e001622c414681ab3c0fcc5a5dc6ffbbc3cb2a5347a48a31d4d84
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2375&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2375&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-v-meter-kit-6736bb2bab%3Aabb-fa70532d3c0f2560220f/download?source=1)
 - Delivery: original; IGES; 787774 bytes
 - Delivery SHA-256: 2d62b853610e001622c414681ab3c0fcc5a5dc6ffbbc3cb2a5347a48a31d4d84
 

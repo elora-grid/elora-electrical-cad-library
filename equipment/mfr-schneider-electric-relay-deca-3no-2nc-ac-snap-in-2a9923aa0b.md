@@ -36,9 +36,9 @@ Use the manufacturer configuration named Relay Deca 3NO 2NC AC Snap-in.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Relay Deca 3NO 2NC AC Snap-in ([source](https://www.se.com/us/en/download/document/SB115275_3D-CAD/))
-- Source document: SB115275\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115275_2D-front.dxf&p_Doc_Ref=SB115275_3D-CAD&p_enDocType=CAD))
-- Source document: SB115275\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115275_3D-simplified.stp&p_Doc_Ref=SB115275_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 106.9 × 85.4 mm ([source](https://download.se.com/files?p_File_Name=SB115275_3D-simplified.stp&p_Doc_Ref=SB115275_3D-CAD&p_enDocType=CAD))
+- Source document: SB115275\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-ac-snap-in-2a9923aa0b%3Ase-0933de116b96dba27a0a/download?source=1))
+- Source document: SB115275\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-ac-snap-in-2a9923aa0b%3Ase-d832c23adedb4efcb604/download?source=1))
+- Source-model envelope: 44.8 × 106.9 × 85.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-ac-snap-in-2a9923aa0b%3Ase-d832c23adedb4efcb604/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115275_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115275_2D-front.dxf&p_Doc_Ref=SB115275_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-ac-snap-in-2a9923aa0b%3Ase-0933de116b96dba27a0a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-relay-deca-3no-2nc-ac-snap-in-2a9923aa0b/se-0933de116b96dba27a0a)
 - Redistribution: unknown
 - Original SHA-256: c0201ee3ff16c0dcaa686dd511aae2bd6ab52835ca98cdb19bd41db588fa7e28
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115275_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115275_2D-front.dxf&p_Doc_Ref=SB115275_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-ac-snap-in-2a9923aa0b%3Ase-0933de116b96dba27a0a/download?source=1)
 - Delivery: source-bundle; ZIP; 13299 bytes
 - Delivery SHA-256: 6d0375fbcb7bcc05344f7b1d2743d6490f9f28c1cfb5a2e3cf309e813905ff13
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115275_3D-simplified.stp&p_Doc_Ref=SB115275_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-ac-snap-in-2a9923aa0b%3Ase-d832c23adedb4efcb604/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-relay-deca-3no-2nc-ac-snap-in-2a9923aa0b/se-d832c23adedb4efcb604)
 - Redistribution: unknown
 - Original SHA-256: 8c9cd1b0d9824e1b7ce75dd42192bcd4e589b0ce5236cb63a111e2f477254a0b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115275_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115275_3D-simplified.stp&p_Doc_Ref=SB115275_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-ac-snap-in-2a9923aa0b%3Ase-d832c23adedb4efcb604/download?source=1)
 - Delivery: source-bundle; ZIP; 326104 bytes
 - Delivery SHA-256: b01e09c12cfc2695500012d25c078df8570fe711d5cf7bfb724df0cb7be8f247
 

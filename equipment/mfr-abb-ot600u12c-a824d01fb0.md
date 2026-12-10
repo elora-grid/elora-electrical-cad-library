@@ -38,8 +38,8 @@ OT600U12C, OT600U12CP, transfer switch, transfer switches
 
 - Manufacturer configuration: OT600U12C, OT600U12CP, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT600U12C ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT600U12C.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 509 × 281 × 311 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT600U12C.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u12c-a824d01fb0%3Aabb-c857b52ce50cd56ff81e/download?source=1))
+- Source-model envelope: 509 × 281 × 311 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u12c-a824d01fb0%3Aabb-c857b52ce50cd56ff81e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u12c-a824d01fb0%3Aabb-c857b52ce50cd56ff81e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot600u12c-a824d01fb0/abb-c857b52ce50cd56ff81e)
 - Redistribution: unknown
 - Original SHA-256: 1d5774051e827a4dd75225e53841d45f835c568ac656b5517275e93373233ba5
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT600U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT600U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u12c-a824d01fb0%3Aabb-c857b52ce50cd56ff81e/download?source=1)
 - Delivery: source-bundle; ZIP; 260880 bytes
 - Delivery SHA-256: acfdf083503189f5b9e3bc62f9ecbf768bba647a188905897f212d2bf2fe0453
 

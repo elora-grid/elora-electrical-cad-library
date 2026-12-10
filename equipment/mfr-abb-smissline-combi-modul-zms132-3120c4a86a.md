@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE Combi modul ZMS132.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE Combi modul ZMS132 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS132-3LAB_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZMS132-3LAB\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS132-3LAB_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZMS132-3LAB\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-combi-modul-zms132-3120c4a86a%3Aabb-94d4120b6dcd3277b946/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS132-3LAB_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-combi-modul-zms132-3120c4a86a%3Aabb-94d4120b6dcd3277b946/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-combi-modul-zms132-3120c4a86a/abb-94d4120b6dcd3277b946)
 - Redistribution: unknown
 - Original SHA-256: 94d26f1fb9bd4e9ce38e79c0297f0f293bd70b0c74060acc29a3fa3a72c6e9e4
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS132-3LAB_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS132-3LAB_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-combi-modul-zms132-3120c4a86a%3Aabb-94d4120b6dcd3277b946/download?source=1)
 - Delivery: source-bundle; ZIP; 76033 bytes
 - Delivery SHA-256: 591d8064b4a4e45530b3d70fd104a7d42a18e67a8b4ea89f5e09b78f6dffb259
 

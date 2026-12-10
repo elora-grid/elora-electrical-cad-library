@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Ewon-Remote-Access-Cosy-Plus-WiFi-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5%3Anative-5264797a7ef9bdd25e5d042b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5/native-5264797a7ef9bdd25e5d042b-step)
 - Redistribution: unknown
 - Original SHA-256: 5264797a7ef9bdd25e5d042be603fc7986214ecd0ac1233db42da7781239d74f
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Ewon
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Ewon-Remote-Access-Cosy-Plus-WiFi-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5%3Anative-5264797a7ef9bdd25e5d042b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Ewon-Remote-Access-Cosy-Plus-WiFi-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5%3Anative-5264797a7ef9bdd25e5d042b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 7835641 bytes
 - Delivery SHA-256: 60a9a957e5b70322c521bd752e736a7bea4f526ac4e2eac607ca87b092a5f874
 

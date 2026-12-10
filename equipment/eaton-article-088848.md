@@ -2,7 +2,7 @@
 
 Eaton PKZM0-20/NHI-E-11-GVP2 — Motor-protective circuit-breaker, 3p+1N/O+1N/C, Ir=16-20A, screw connection, large packaging. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-088848) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-088848.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-088848.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-088848) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-088848.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-088848.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-088848)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 088848 ([source](https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad_files_001.zip))
-- Manufacturer type: PKZM0-20/NHI-E-11-GVP2 ([source](https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad_files_001.zip))
+- Manufacturer reference: 088848 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-088848))
+- Manufacturer type: PKZM0-20/NHI-E-11-GVP2 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-088848))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-088848))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pkzm0\_16\_nhi\_e\_11.stp to place the original solid geometry in your 3D as
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-088848)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_16_nhi_e_11.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-088848%3Anative-b2d2066bd7f9301ca7791508-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-088848/native-b2d2066bd7f9301ca7791508-step)
 - Redistribution: unknown
 - Original SHA-256: b2d2066bd7f9301ca7791508f4d8581c3cb78144970f57177f69db83e0cef13c
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_16_nhi_e_11.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-088848%3Anative-b2d2066bd7f9301ca7791508-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_16_nhi_e_11.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-088848%3Anative-b2d2066bd7f9301ca7791508-step/download?source=1)
 - Delivery: source-bundle; ZIP; 165679 bytes
 - Delivery SHA-256: 69a827ad959df6f1648207a622bc92d3f0f5466d6f6fb3dcca9238daf4663d72
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm0-016-nhi-e-11.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-088848%3Anative-eca1469c512b311cade79350-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-088848/native-eca1469c512b311cade79350-dwg)
 - Redistribution: unknown
 - Original SHA-256: eca1469c512b311cade79350aeac5baeced0e99b4101e97be7ea3db2e3a8a022
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm0-016-nhi-e-11.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-088848%3Anative-eca1469c512b311cade79350-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm0-016-nhi-e-11.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-088848%3Anative-eca1469c512b311cade79350-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 380711 bytes
 - Delivery SHA-256: d5ace54f051579608ef9771874f28c6777970fe9ea701bcc587a8947ee416e15
 

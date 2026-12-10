@@ -34,7 +34,7 @@ Use the manufacturer configuration named Circuit Breaker QOU 10 60 AMP.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Circuit Breaker QOU 10 60 AMP ([source](https://www.se.com/us/en/download/document/QOU_1_3P_70A_OUTLINE-CA/))
-- Source document: QOU\_1\_3P\_70A\_OUTLINE-CA; revision 1.0 ([source](https://download.se.com/files?p_File_Name=QOU_1_3P_70A_OUTLINE_001.dxf&p_Doc_Ref=QOU_1_3P_70A_OUTLINE-CA&p_enDocType=CAD))
+- Source document: QOU\_1\_3P\_70A\_OUTLINE-CA; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-qou-10-60-amp-08ccd64c6d%3Ase-29fb419df4138c24c896/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=QOU_1_3P_70A_OUTLINE_001.dxf&p_Doc_Ref=QOU_1_3P_70A_OUTLINE-CA&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-qou-10-60-amp-08ccd64c6d%3Ase-29fb419df4138c24c896/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-qou-10-60-amp-08ccd64c6d/se-29fb419df4138c24c896)
 - Redistribution: unknown
 - Original SHA-256: 9f121c091923c49e62347f8fa36c113bc19ef80a22b005ccc65de7ca680dc972
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/QOU_1_3P_70A_OUTLINE-CA/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=QOU_1_3P_70A_OUTLINE_001.dxf&p_Doc_Ref=QOU_1_3P_70A_OUTLINE-CA&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-qou-10-60-amp-08ccd64c6d%3Ase-29fb419df4138c24c896/download?source=1)
 - Delivery: source-bundle; ZIP; 47374 bytes
 - Delivery SHA-256: adaf2f1aba5a3838232e96fb3a6e10991e144bb49bac1f7c2dc3c2447d7b7a8d
 

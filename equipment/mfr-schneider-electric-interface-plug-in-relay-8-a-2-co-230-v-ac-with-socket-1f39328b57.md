@@ -37,8 +37,8 @@ Use the manufacturer configuration named Interface plug-in relay, 8 A, 2 CO, 230
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Interface plug-in relay, 8 A, 2 CO, 230 V AC, with socket ([source](https://www.se.com/us/en/download/document/RSB2A080P7S-3d/))
-- Source document: RSB2A080P7S-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=RSB2A080P7S-3d&p_enDocType=CAD))
-- Source-model envelope: 15.6 × 79.6 × 61 mm ([source](https://download.se.com/files?p_Doc_Ref=RSB2A080P7S-3d&p_enDocType=CAD))
+- Source document: RSB2A080P7S-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-8-a-2-co-230-v-ac-with-socket-1f39328b57%3Ase-5b1e811e3ff77b30d722/download?source=1))
+- Source-model envelope: 15.6 × 79.6 × 61 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-8-a-2-co-230-v-ac-with-socket-1f39328b57%3Ase-5b1e811e3ff77b30d722/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RSB2A080P7S-3d/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=RSB2A080P7S-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-8-a-2-co-230-v-ac-with-socket-1f39328b57%3Ase-5b1e811e3ff77b30d722/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-interface-plug-in-relay-8-a-2-co-230-v-ac-with-socket-1f39328b57/se-5b1e811e3ff77b30d722)
 - Redistribution: unknown
 - Original SHA-256: 49344e6d18282ab640f4d3384a0e835d91f8870cfdbcee79723bded266a4c2a2
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RSB2A080P7S-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=RSB2A080P7S-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-8-a-2-co-230-v-ac-with-socket-1f39328b57%3Ase-5b1e811e3ff77b30d722/download?source=1)
 - Delivery: source-bundle; ZIP; 491951 bytes
 - Delivery SHA-256: a84b1ca2b926d63f055d6483126c6762f5c5c4ac78ae6c17ebac8e9f28a9266f
 

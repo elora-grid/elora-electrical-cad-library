@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXCPS2010_3D-Simpl.stp&p_Doc_Ref=BMXCPS2010_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxcps2010%3Anative-25f627b094c3271fe97b1f1b-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 25f627b094c3271fe97b1f1b59cdffcff78eaadf068a4fbccc1ca9e914503950
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXCPS2010_3D-Simpl.stp&p_Doc_Ref=BMXCPS2010_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxcps2010%3Anative-25f627b094c3271fe97b1f1b-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXCPS3020_2d-front.dxf&p_Doc_Ref=BMXCPS3020_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxcps2010%3Anative-74023dd5e68c45aea7116444-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 74023dd5e68c45aea7116444efbd4ebc926948091f1a7c142189f21d6ae3c641
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXCPS3020_2d-front.dxf&p_Doc_Ref=BMXCPS3020_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxcps2010%3Anative-74023dd5e68c45aea7116444-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

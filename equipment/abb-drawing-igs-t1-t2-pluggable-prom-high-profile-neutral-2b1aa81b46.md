@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F4000.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F4000.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-pluggable-prom-high-profile-neutral-2b1aa81b46%3A0dbc9b6ee8ff6268382a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-igs-t1-t2-pluggable-prom-high-profile-neutral-2b1aa81b46/0dbc9b6ee8ff6268382a)
 - Redistribution: unknown
 - Original SHA-256: 0dbc9b6ee8ff6268382a196ea7a3822f21660aba2ee673f00fb9f8f46be5c31f
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:20Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F4000.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-pluggable-prom-high-profile-neutral-2b1aa81b46%3A0dbc9b6ee8ff6268382a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F4000.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-pluggable-prom-high-profile-neutral-2b1aa81b46%3A0dbc9b6ee8ff6268382a/download?source=1)
 - Delivery: original; PDF; 85374 bytes
 - Delivery SHA-256: 0dbc9b6ee8ff6268382a196ea7a3822f21660aba2ee673f00fb9f8f46be5c31f
 

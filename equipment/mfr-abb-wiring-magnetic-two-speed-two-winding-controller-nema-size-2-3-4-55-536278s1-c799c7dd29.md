@@ -34,8 +34,8 @@ Use the manufacturer configuration named WIRING MAGNETIC TWO SPEED-TWO WINDING C
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING MAGNETIC TWO SPEED-TWO WINDING CONTROLLER NEMA SIZE 2, 3 & 4(55-536278S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913796D0201; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Source document: 1SQC913796D0201; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=E))
+- Source document: 1SQC913796D0201; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-two-speed-two-winding-controller-nema-size-2-3-4-55-536278s1-c799c7dd29%3Aabb-b367cc6f5fc9df6658bc/download?source=1))
+- Source document: 1SQC913796D0201; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-two-speed-two-winding-controller-nema-size-2-3-4-55-536278s1-c799c7dd29%3Aabb-a3640f8a26d68b13db5f/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-two-speed-two-winding-controller-nema-size-2-3-4-55-536278s1-c799c7dd29%3Aabb-b367cc6f5fc9df6658bc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-magnetic-two-speed-two-winding-controller-nema-size-2-3-4-55-536278s1-c799c7dd29/abb-b367cc6f5fc9df6658bc)
 - Redistribution: unknown
 - Original SHA-256: ab1b4555a9a8ae75fdd489a229cdac1308e77b8e0f7a92bccc8bb5709b45a04a
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-two-speed-two-winding-controller-nema-size-2-3-4-55-536278s1-c799c7dd29%3Aabb-b367cc6f5fc9df6658bc/download?source=1)
 - Delivery: original; DWG; 207203 bytes
 - Delivery SHA-256: ab1b4555a9a8ae75fdd489a229cdac1308e77b8e0f7a92bccc8bb5709b45a04a
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913796D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-two-speed-two-winding-controller-nema-size-2-3-4-55-536278s1-c799c7dd29%3Aabb-b367cc6f5fc9df6658bc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ab1b4555a9a8ae75fdd489a229cdac1308e77b8e0f7a92bccc8bb5709b45a04a
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-two-speed-two-winding-controller-nema-size-2-3-4-55-536278s1-c799c7dd29%3Aabb-b367cc6f5fc9df6658bc/download?source=1)
 - Delivery: converted; DXF; 651065 bytes
 - Delivery SHA-256: da45b73adb3358eb47bb72f4d76601d7574ede20431e03281e40f53a9f74531a
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-two-speed-two-winding-controller-nema-size-2-3-4-55-536278s1-c799c7dd29%3Aabb-a3640f8a26d68b13db5f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-magnetic-two-speed-two-winding-controller-nema-size-2-3-4-55-536278s1-c799c7dd29/abb-a3640f8a26d68b13db5f)
 - Redistribution: unknown
 - Original SHA-256: 6170b9ef4f507597bccc57592a97b86284a1cf092716f1aad2c8fa2cf76556c2
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913796D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-two-speed-two-winding-controller-nema-size-2-3-4-55-536278s1-c799c7dd29%3Aabb-a3640f8a26d68b13db5f/download?source=1)
 - Delivery: original; PDF; 73701 bytes
 - Delivery SHA-256: 6170b9ef4f507597bccc57592a97b86284a1cf092716f1aad2c8fa2cf76556c2
 

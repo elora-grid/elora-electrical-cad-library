@@ -36,9 +36,9 @@ Use the manufacturer configuration named joystick controller head Ø22.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: joystick controller head Ø22 ([source](https://www.se.com/us/en/download/document/MCADID0002873_3D-CAD/))
-- Source document: MCADID0002873\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002873_2D-front.dxf&p_Doc_Ref=MCADID0002873_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002873\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002873_3D-simplified.stp&p_Doc_Ref=MCADID0002873_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.3 × 29.8 × 84.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002873_3D-simplified.stp&p_Doc_Ref=MCADID0002873_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002873\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-head-22-1ab168cdf0%3Ase-74798c7543d817ae2b8c/download?source=1))
+- Source document: MCADID0002873\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-head-22-1ab168cdf0%3Ase-0e44e859bdeabafea54f/download?source=1))
+- Source-model envelope: 29.3 × 29.8 × 84.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-head-22-1ab168cdf0%3Ase-0e44e859bdeabafea54f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002873_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002873_2D-front.dxf&p_Doc_Ref=MCADID0002873_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-head-22-1ab168cdf0%3Ase-74798c7543d817ae2b8c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-joystick-controller-head-22-1ab168cdf0/se-74798c7543d817ae2b8c)
 - Redistribution: unknown
 - Original SHA-256: 427d8f94566bb5b1fd1aff2dc31d6d4a869c5943925909371724d6ca761a7981
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002873_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002873_2D-front.dxf&p_Doc_Ref=MCADID0002873_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-head-22-1ab168cdf0%3Ase-74798c7543d817ae2b8c/download?source=1)
 - Delivery: original; DXF; 13674 bytes
 - Delivery SHA-256: 427d8f94566bb5b1fd1aff2dc31d6d4a869c5943925909371724d6ca761a7981
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002873_3D-simplified.stp&p_Doc_Ref=MCADID0002873_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-head-22-1ab168cdf0%3Ase-0e44e859bdeabafea54f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-joystick-controller-head-22-1ab168cdf0/se-0e44e859bdeabafea54f)
 - Redistribution: unknown
 - Original SHA-256: 585da680cfad43833334647776a7f1b3d089c900dff3ae5a8ee063eaab3428f9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002873_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002873_3D-simplified.stp&p_Doc_Ref=MCADID0002873_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-head-22-1ab168cdf0%3Ase-0e44e859bdeabafea54f/download?source=1)
 - Delivery: original; STEP; 90025 bytes
 - Delivery SHA-256: 585da680cfad43833334647776a7f1b3d089c900dff3ae5a8ee063eaab3428f9
 

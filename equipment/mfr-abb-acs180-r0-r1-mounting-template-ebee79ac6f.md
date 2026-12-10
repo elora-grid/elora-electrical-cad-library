@@ -33,7 +33,7 @@ Use the manufacturer configuration named ACS180 R0&R1 MOUNTING TEMPLATE.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ACS180 R0&R1 MOUNTING TEMPLATE ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001323624&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AXD10001323624; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001323624&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 3AXD10001323624; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs180-r0-r1-mounting-template-ebee79ac6f%3Aabb-6c3d28d6550e860ac3ca/download?source=1))
 
 ## What the equipment does
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001323624&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs180-r0-r1-mounting-template-ebee79ac6f%3Aabb-6c3d28d6550e860ac3ca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs180-r0-r1-mounting-template-ebee79ac6f/abb-6c3d28d6550e860ac3ca)
 - Redistribution: unknown
 - Original SHA-256: 3ced6825788b5b917026ca614f9851236faaf366ffbdaaf3b815d9e89c020841
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001323624&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001323624&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs180-r0-r1-mounting-template-ebee79ac6f%3Aabb-6c3d28d6550e860ac3ca/download?source=1)
 - Delivery: original; PDF; 62496 bytes
 - Delivery SHA-256: 3ced6825788b5b917026ca614f9851236faaf366ffbdaaf3b815d9e89c020841
 

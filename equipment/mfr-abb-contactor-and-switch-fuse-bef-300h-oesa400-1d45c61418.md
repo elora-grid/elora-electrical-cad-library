@@ -34,7 +34,7 @@ Use the manufacturer configuration named Contactor and Switch Fuse, BEF 300H/OES
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor and Switch Fuse, BEF 300H/OESA400 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-37.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-37.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-37.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-37.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-switch-fuse-bef-300h-oesa400-1d45c61418%3Aabb-c090097a6c938b2b1e2e/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-37.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-switch-fuse-bef-300h-oesa400-1d45c61418%3Aabb-c090097a6c938b2b1e2e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-switch-fuse-bef-300h-oesa400-1d45c61418/abb-c090097a6c938b2b1e2e)
 - Redistribution: unknown
 - Original SHA-256: ac0ac3108b0697db75e390c74e1c18ae599d49573e58d5ff0f4c10fe231e39ce
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-37.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-37.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-switch-fuse-bef-300h-oesa400-1d45c61418%3Aabb-c090097a6c938b2b1e2e/download?source=1)
 - Delivery: original; PDF; 46446 bytes
 - Delivery SHA-256: ac0ac3108b0697db75e390c74e1c18ae599d49573e58d5ff0f4c10fe231e39ce
 

@@ -37,9 +37,9 @@ Use the manufacturer configuration named PM8000 Panel Mount Meter 3D - Simplifie
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM8000 Panel Mount Meter 3D - Simplified ([source](https://www.se.com/us/en/download/document/MCADDE0000239_3D-CAD/))
-- Source document: MCADDE0000239\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000239_2D-front.dxf&p_Doc_Ref=MCADDE0000239_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000239\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000239_3D-simplified.stp&p_Doc_Ref=MCADDE0000239_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 96 × 106.2 × 95 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000239_3D-simplified.stp&p_Doc_Ref=MCADDE0000239_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000239\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-panel-mount-meter-3d-simplified-474333701e%3Ase-d25a39563741412237ff/download?source=1))
+- Source document: MCADDE0000239\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-panel-mount-meter-3d-simplified-474333701e%3Ase-613f7b770163501f1ade/download?source=1))
+- Source-model envelope: 96 × 106.2 × 95 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-panel-mount-meter-3d-simplified-474333701e%3Ase-613f7b770163501f1ade/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000239_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000239_2D-front.dxf&p_Doc_Ref=MCADDE0000239_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-panel-mount-meter-3d-simplified-474333701e%3Ase-d25a39563741412237ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm8000-panel-mount-meter-3d-simplified-474333701e/se-d25a39563741412237ff)
 - Redistribution: unknown
 - Original SHA-256: 56f9acfb86141d5ffe9d144b9ba0e7a2b1638148cbb837ad561ed0c14c5b9d2b
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000239_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000239_2D-front.dxf&p_Doc_Ref=MCADDE0000239_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-panel-mount-meter-3d-simplified-474333701e%3Ase-d25a39563741412237ff/download?source=1)
 - Delivery: original; DXF; 22973 bytes
 - Delivery SHA-256: 56f9acfb86141d5ffe9d144b9ba0e7a2b1638148cbb837ad561ed0c14c5b9d2b
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000239_3D-simplified.stp&p_Doc_Ref=MCADDE0000239_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-panel-mount-meter-3d-simplified-474333701e%3Ase-613f7b770163501f1ade/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm8000-panel-mount-meter-3d-simplified-474333701e/se-613f7b770163501f1ade)
 - Redistribution: unknown
 - Original SHA-256: 597c381e17601e4f5951e33901ef7b3b8e9ac16a5c30f209750ef23b79f451ca
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000239_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000239_3D-simplified.stp&p_Doc_Ref=MCADDE0000239_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-panel-mount-meter-3d-simplified-474333701e%3Ase-613f7b770163501f1ade/download?source=1)
 - Delivery: source-bundle; ZIP; 136879 bytes
 - Delivery SHA-256: b153cb151bfd95ae125c62e63a3d80b95cbcf43f8db6faaca476db4f03fcab31
 

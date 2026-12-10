@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 9AKK106930A2173
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2173&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb000459-bzh1600-2000a-bc-dimension-drawing-buscouper-inline-d4c7fc210b%3A065241b562f2fa0be94a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-1seb000459-bzh1600-2000a-bc-dimension-drawing-buscouper-inline-d4c7fc210b/065241b562f2fa0be94a)
 - Redistribution: unknown
 - Original SHA-256: 065241b562f2fa0be94a3249c1fcfd66f52bb74817f76a8b129b23885e712904
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:49:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2173&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb000459-bzh1600-2000a-bc-dimension-drawing-buscouper-inline-d4c7fc210b%3A065241b562f2fa0be94a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2173&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb000459-bzh1600-2000a-bc-dimension-drawing-buscouper-inline-d4c7fc210b%3A065241b562f2fa0be94a/download?source=1)
 - Delivery: original; PDF; 1779042 bytes
 - Delivery SHA-256: 065241b562f2fa0be94a3249c1fcfd66f52bb74817f76a8b129b23885e712904
 

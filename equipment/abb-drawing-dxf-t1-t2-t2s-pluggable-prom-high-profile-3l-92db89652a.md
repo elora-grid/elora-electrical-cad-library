@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F1800.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F1800.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-t2-t2s-pluggable-prom-high-profile-3l-92db89652a%3Aa1fe83fc6ec577404cd5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t1-t2-t2s-pluggable-prom-high-profile-3l-92db89652a/a1fe83fc6ec577404cd5)
 - Redistribution: unknown
 - Original SHA-256: a1fe83fc6ec577404cd503257952b1208e6020fdeb577162dd3fad1566a0a984
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:29Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F1800.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-t2-t2s-pluggable-prom-high-profile-3l-92db89652a%3Aa1fe83fc6ec577404cd5/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F1800.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-t2-t2s-pluggable-prom-high-profile-3l-92db89652a%3Aa1fe83fc6ec577404cd5/download?source=1)
 - Delivery: original; PDF; 122225 bytes
 - Delivery SHA-256: a1fe83fc6ec577404cd503257952b1208e6020fdeb577162dd3fad1566a0a984
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named Double-headed push button, plastic, Ø2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Double-headed push button, plastic, Ø22, 1 green flush marked I + 1 red projecting marked O, spring clamp terminal, 1 NO + 1 NC ([source](https://www.se.com/us/en/download/document/xb5al734155-3d/))
-- Source document: xb5al734155-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=xb5al734155-3d&p_enDocType=CAD))
-- Source-model envelope: 29.8 × 49.4 × 56 mm ([source](https://download.se.com/files?p_Doc_Ref=xb5al734155-3d&p_enDocType=CAD))
+- Source document: xb5al734155-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-double-headed-push-button-plastic-22-1-green-flush-marked-i-1-red-projecting-marked-o-aed34ea017%3Ase-838af16ba88444a4a0ae/download?source=1))
+- Source-model envelope: 29.8 × 49.4 × 56 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-double-headed-push-button-plastic-22-1-green-flush-marked-i-1-red-projecting-marked-o-aed34ea017%3Ase-838af16ba88444a4a0ae/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/xb5al734155-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=xb5al734155-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-double-headed-push-button-plastic-22-1-green-flush-marked-i-1-red-projecting-marked-o-aed34ea017%3Ase-838af16ba88444a4a0ae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-double-headed-push-button-plastic-22-1-green-flush-marked-i-1-red-projecting-marked-o-aed34ea017/se-838af16ba88444a4a0ae)
 - Redistribution: unknown
 - Original SHA-256: 2a96e6775dec2fb1479b7d95f0d276192f56bdaae2a6b4883479b8777ece6bdc
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xb5al734155-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=xb5al734155-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-double-headed-push-button-plastic-22-1-green-flush-marked-i-1-red-projecting-marked-o-aed34ea017%3Ase-838af16ba88444a4a0ae/download?source=1)
 - Delivery: source-bundle; ZIP; 552094 bytes
 - Delivery SHA-256: bc498887a2b9c12517555f11d15992da63c7233a83494a365d872bec5975b4bf
 

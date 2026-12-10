@@ -34,7 +34,7 @@ Use the manufacturer configuration named DMS132 Door Mounting Set.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: DMS132 Door Mounting Set ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200440F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SAM200440F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200440F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SAM200440F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dms132-door-mounting-set-d8883f9d7d%3Aabb-2dcba25220efc695752c/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200440F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dms132-door-mounting-set-d8883f9d7d%3Aabb-2dcba25220efc695752c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-dms132-door-mounting-set-d8883f9d7d/abb-2dcba25220efc695752c)
 - Redistribution: unknown
 - Original SHA-256: 9dd2ddcee9661259251aad94758818cdbe96685f228fbf3f96dc1e54bf740c92
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200440F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200440F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dms132-door-mounting-set-d8883f9d7d%3Aabb-2dcba25220efc695752c/download?source=1)
 - Delivery: original; PDF; 397758 bytes
 - Delivery SHA-256: 9dd2ddcee9661259251aad94758818cdbe96685f228fbf3f96dc1e54bf740c92
 

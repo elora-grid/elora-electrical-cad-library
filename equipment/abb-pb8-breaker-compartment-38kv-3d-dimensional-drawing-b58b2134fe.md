@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2RDA032669.A0000\_2D
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RDA032669.A0000_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-pb8-breaker-compartment-38kv-3d-dimensional-drawing-b58b2134fe%3A9de17722beb145278a25/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9de17722beb145278a25869c8e89e231221ca1c6dc657c2c921bc71ef082cbd5
@@ -114,6 +114,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: A
 - Retrieved: 2026-11-04T00:45:15Z
 - Rights review: Copying or disclosure expressly prohibited. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RDA032669.A0000_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-pb8-breaker-compartment-38kv-3d-dimensional-drawing-b58b2134fe%3A9de17722beb145278a25/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

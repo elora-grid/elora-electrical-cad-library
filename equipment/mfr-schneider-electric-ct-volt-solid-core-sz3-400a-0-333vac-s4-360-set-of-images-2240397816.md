@@ -36,9 +36,9 @@ Use the manufacturer configuration named CT, Volt, Solid Core, Sz3, 400A:0.333VA
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT, Volt, Solid Core, Sz3, 400A:0.333VAC, S4 - 360 Set of Images ([source](https://www.se.com/us/en/download/document/LVCT20403S_3D-CAD/))
-- Source document: LVCT20403S\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVCT20403S_2D-front.dxf&p_Doc_Ref=LVCT20403S_3D-CAD&p_enDocType=CAD))
-- Source document: LVCT20403S\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVCT20403S_3D-simplified.stp&p_Doc_Ref=LVCT20403S_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 67.8 × 110.3 × 20.9 mm ([source](https://download.se.com/files?p_File_Name=LVCT20403S_3D-simplified.stp&p_Doc_Ref=LVCT20403S_3D-CAD&p_enDocType=CAD))
+- Source document: LVCT20403S\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz3-400a-0-333vac-s4-360-set-of-images-2240397816%3Ase-02243313b632118144b4/download?source=1))
+- Source document: LVCT20403S\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz3-400a-0-333vac-s4-360-set-of-images-2240397816%3Ase-f2c975252d7daa8600fc/download?source=1))
+- Source-model envelope: 67.8 × 110.3 × 20.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz3-400a-0-333vac-s4-360-set-of-images-2240397816%3Ase-f2c975252d7daa8600fc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LVCT20403S_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVCT20403S_2D-front.dxf&p_Doc_Ref=LVCT20403S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz3-400a-0-333vac-s4-360-set-of-images-2240397816%3Ase-02243313b632118144b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-volt-solid-core-sz3-400a-0-333vac-s4-360-set-of-images-2240397816/se-02243313b632118144b4)
 - Redistribution: unknown
 - Original SHA-256: 5503ac5458b2198ec2e63b6e8ec34e0d7b4a2abe5706720d67c766d48d56c0f2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVCT20403S_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVCT20403S_2D-front.dxf&p_Doc_Ref=LVCT20403S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz3-400a-0-333vac-s4-360-set-of-images-2240397816%3Ase-02243313b632118144b4/download?source=1)
 - Delivery: original; DXF; 39173 bytes
 - Delivery SHA-256: 5503ac5458b2198ec2e63b6e8ec34e0d7b4a2abe5706720d67c766d48d56c0f2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVCT20403S_3D-simplified.stp&p_Doc_Ref=LVCT20403S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz3-400a-0-333vac-s4-360-set-of-images-2240397816%3Ase-f2c975252d7daa8600fc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-volt-solid-core-sz3-400a-0-333vac-s4-360-set-of-images-2240397816/se-f2c975252d7daa8600fc)
 - Redistribution: unknown
 - Original SHA-256: 15bbf93848f8b0ef508e20625c3e9290eb7024a485f0eecf58a408ac780caeb8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVCT20403S_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVCT20403S_3D-simplified.stp&p_Doc_Ref=LVCT20403S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz3-400a-0-333vac-s4-360-set-of-images-2240397816%3Ase-f2c975252d7daa8600fc/download?source=1)
 - Delivery: source-bundle; ZIP; 41700 bytes
 - Delivery SHA-256: 20037cab6c9c410aeb43ad547614365abebbdccc773a2441183e3f46014b119b
 

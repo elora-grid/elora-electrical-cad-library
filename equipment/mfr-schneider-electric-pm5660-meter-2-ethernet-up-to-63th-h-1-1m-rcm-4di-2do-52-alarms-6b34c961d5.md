@@ -37,8 +37,8 @@ Use the manufacturer configuration named PM5660 Meter, 2 ethernet, up to 63th H,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM5660 Meter, 2 ethernet, up to 63th H, 1,1M, RCM, 4DI/2DO 52 alarms ([source](https://www.se.com/us/en/download/document/METSEPM5660_3D/))
-- Source document: METSEPM5660\_3D; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5660_3D&p_enDocType=CAD))
-- Source-model envelope: 110.1 × 105.5 × 93.9 mm ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5660_3D&p_enDocType=CAD))
+- Source document: METSEPM5660\_3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5660-meter-2-ethernet-up-to-63th-h-1-1m-rcm-4di-2do-52-alarms-6b34c961d5%3Ase-e1177db052a1462944a5/download?source=1))
+- Source-model envelope: 110.1 × 105.5 × 93.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5660-meter-2-ethernet-up-to-63th-h-1-1m-rcm-4di-2do-52-alarms-6b34c961d5%3Ase-e1177db052a1462944a5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEPM5660_3D/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=METSEPM5660_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5660-meter-2-ethernet-up-to-63th-h-1-1m-rcm-4di-2do-52-alarms-6b34c961d5%3Ase-e1177db052a1462944a5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5660-meter-2-ethernet-up-to-63th-h-1-1m-rcm-4di-2do-52-alarms-6b34c961d5/se-e1177db052a1462944a5)
 - Redistribution: unknown
 - Original SHA-256: 2588b12e37483ac23afc3957878d6085f6d21041e29c661ec2e728f08753bc73
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEPM5660_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=METSEPM5660_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5660-meter-2-ethernet-up-to-63th-h-1-1m-rcm-4di-2do-52-alarms-6b34c961d5%3Ase-e1177db052a1462944a5/download?source=1)
 - Delivery: source-bundle; ZIP; 809513 bytes
 - Delivery SHA-256: 581f6c0b4ddda9e055f959a2e74234b02bad7cd4e908aa98e2e5b660b98be488
 

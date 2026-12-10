@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/228/schneider_synd_json/3181a8fd76442c8c74229873bf40fd6dc7fb856c)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv432490%3Anative-9be0bd042a03b964ee598400-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv432490/native-9be0bd042a03b964ee598400-step)
 - Redistribution: unknown
 - Original SHA-256: 9be0bd042a03b964ee598400bf44e58515737fdcde984f4980284495ec52c2c9
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/LV432490/spreaders-45-mm-to-52-5-mm-pitch-compact-nsx-400-630-3-poles-set-of-3-parts/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/228/schneider_synd_json/3181a8fd76442c8c74229873bf40fd6dc7fb856c)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv432490%3Anative-9be0bd042a03b964ee598400-step/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/LV432490/spreaders-45-mm-to-52-5-mm-pitch-compact-nsx-400-630-3-poles-set-of-3-parts/)
 - Delivery: original; STEP; 87923 bytes
 - Delivery SHA-256: 9be0bd042a03b964ee598400bf44e58515737fdcde984f4980284495ec52c2c9
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/228/schneider_synd_json/6653d1c248a00365a21f80421328d1429b78aa1a)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv432490%3Anative-763125d199d54475fb437f1f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv432490/native-763125d199d54475fb437f1f-dxf)
 - Redistribution: unknown
 - Original SHA-256: 763125d199d54475fb437f1fdd32a77d1e3bee21393a5616e05acac641bd9792
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/LV432490/spreaders-45-mm-to-52-5-mm-pitch-compact-nsx-400-630-3-poles-set-of-3-parts/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/228/schneider_synd_json/6653d1c248a00365a21f80421328d1429b78aa1a)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv432490%3Anative-763125d199d54475fb437f1f-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/LV432490/spreaders-45-mm-to-52-5-mm-pitch-compact-nsx-400-630-3-poles-set-of-3-parts/)
 - Delivery: original; DXF; 87338 bytes
 - Delivery SHA-256: 763125d199d54475fb437f1fdd32a77d1e3bee21393a5616e05acac641bd9792
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/228/schneider_synd_json/c16ad911adcddd667b95b583d5753c38becf9cc7)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv432490%3Anative-b89d90ff179e721230653ffb-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv432490/native-b89d90ff179e721230653ffb-dxf)
 - Redistribution: unknown
 - Original SHA-256: b89d90ff179e721230653ffb785ea5fee2e8e4f8577eaada1282cc517c5d3574
@@ -153,7 +153,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/LV432490/spreaders-45-mm-to-52-5-mm-pitch-compact-nsx-400-630-3-poles-set-of-3-parts/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/228/schneider_synd_json/c16ad911adcddd667b95b583d5753c38becf9cc7)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv432490%3Anative-b89d90ff179e721230653ffb-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/LV432490/spreaders-45-mm-to-52-5-mm-pitch-compact-nsx-400-630-3-poles-set-of-3-parts/)
 - Delivery: original; DXF; 25463 bytes
 - Delivery SHA-256: b89d90ff179e721230653ffb785ea5fee2e8e4f8577eaada1282cc517c5d3574

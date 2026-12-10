@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900449D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT FRAME 24 30 CENTER - IF2430C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900449D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900449D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900449D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 685.8 × 962 × 29.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900449D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900449D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-frame-24-30-center-if2430c-2678f28ccd%3Aabb-075248e731e27e908a4e/download?source=1))
+- Source-model envelope: 685.8 × 962 × 29.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-frame-24-30-center-if2430c-2678f28ccd%3Aabb-075248e731e27e908a4e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900449D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900449D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-frame-24-30-center-if2430c-2678f28ccd%3Aabb-075248e731e27e908a4e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-frame-24-30-center-if2430c-2678f28ccd/abb-075248e731e27e908a4e)
 - Redistribution: unknown
 - Original SHA-256: f8cde888878006c4b9b243c18755c5e5237f1e40f4f11091c018502de7dd5c41
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900449D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900449D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-frame-24-30-center-if2430c-2678f28ccd%3Aabb-075248e731e27e908a4e/download?source=1)
 - Delivery: original; ZIP; 663288 bytes
 - Delivery SHA-256: f8cde888878006c4b9b243c18755c5e5237f1e40f4f11091c018502de7dd5c41
 

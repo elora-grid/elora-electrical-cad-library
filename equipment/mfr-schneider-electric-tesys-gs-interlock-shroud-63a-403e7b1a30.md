@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - INTERLOCK SHROUD 63A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - INTERLOCK SHROUD 63A ([source](https://www.se.com/us/en/download/document/MCADPD0003817_3D-CAD/))
-- Source document: MCADPD0003817\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003817_2D-front.dxf&p_Doc_Ref=MCADPD0003817_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003817\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003817_3D-simplified.stp&p_Doc_Ref=MCADPD0003817_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 13.6 × 32.5 × 29.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003817_3D-simplified.stp&p_Doc_Ref=MCADPD0003817_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003817\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-interlock-shroud-63a-403e7b1a30%3Ase-34c881875adde1a96a96/download?source=1))
+- Source document: MCADPD0003817\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-interlock-shroud-63a-403e7b1a30%3Ase-847a9bebf5a2ea7b448a/download?source=1))
+- Source-model envelope: 13.6 × 32.5 × 29.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-interlock-shroud-63a-403e7b1a30%3Ase-847a9bebf5a2ea7b448a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003817_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003817_2D-front.dxf&p_Doc_Ref=MCADPD0003817_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-interlock-shroud-63a-403e7b1a30%3Ase-34c881875adde1a96a96/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-interlock-shroud-63a-403e7b1a30/se-34c881875adde1a96a96)
 - Redistribution: unknown
 - Original SHA-256: 10d935f270ebeb70fb2bc3a40482c958532543f7fe8d72d1b64e30182c38d31d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003817_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003817_2D-front.dxf&p_Doc_Ref=MCADPD0003817_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-interlock-shroud-63a-403e7b1a30%3Ase-34c881875adde1a96a96/download?source=1)
 - Delivery: original; DXF; 14535 bytes
 - Delivery SHA-256: 10d935f270ebeb70fb2bc3a40482c958532543f7fe8d72d1b64e30182c38d31d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003817_3D-simplified.stp&p_Doc_Ref=MCADPD0003817_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-interlock-shroud-63a-403e7b1a30%3Ase-847a9bebf5a2ea7b448a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-interlock-shroud-63a-403e7b1a30/se-847a9bebf5a2ea7b448a)
 - Redistribution: unknown
 - Original SHA-256: dc00c7b6f0f9596b31025e41a7f34b2b56a10c9d5392c72f05246c8d5cb8404c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003817_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003817_3D-simplified.stp&p_Doc_Ref=MCADPD0003817_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-interlock-shroud-63a-403e7b1a30%3Ase-847a9bebf5a2ea7b448a/download?source=1)
 - Delivery: original; STEP; 57885 bytes
 - Delivery SHA-256: dc00c7b6f0f9596b31025e41a7f34b2b56a10c9d5392c72f05246c8d5cb8404c
 

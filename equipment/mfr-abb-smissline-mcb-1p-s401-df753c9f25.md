@@ -39,9 +39,9 @@ Use the manufacturer configuration named SMISSLINE MCB 1P S401.
 
 - Manufacturer drawing identity: SMISSLINE MCB 1P S401 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20MCB_S401_1P&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 1P ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20MCB_S401_1P&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_S401\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_S401_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: SMISSLINE MCB\_S401\_1P ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20MCB_S401_1P&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 90.7 × 81.9 × 17.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20MCB_S401_1P&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE TP\_S401\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-1p-s401-df753c9f25%3Aabb-602986b218304e850cc1/download?source=1))
+- Source document: SMISSLINE MCB\_S401\_1P ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-1p-s401-df753c9f25%3Aabb-eeef048edeefd5953da7/download?source=1))
+- Source-model envelope: 90.7 × 81.9 × 17.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-1p-s401-df753c9f25%3Aabb-eeef048edeefd5953da7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20MCB_S401_1P&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_S401_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-1p-s401-df753c9f25%3Aabb-602986b218304e850cc1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-mcb-1p-s401-df753c9f25/abb-602986b218304e850cc1)
 - Redistribution: unknown
 - Original SHA-256: 370d5f68b824f9ed313debd6d4e03f8f3baa4088c01d194a56d88ecc6646ef9a
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_S401_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_S401_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-1p-s401-df753c9f25%3Aabb-602986b218304e850cc1/download?source=1)
 - Delivery: source-bundle; ZIP; 102591 bytes
 - Delivery SHA-256: b2b4450d11bc982bd47bf039cac05c96b3478b610e8a0e0df68cfadc491a41d1
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20MCB_S401_1P&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-1p-s401-df753c9f25%3Aabb-eeef048edeefd5953da7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-mcb-1p-s401-df753c9f25/abb-eeef048edeefd5953da7)
 - Redistribution: unknown
 - Original SHA-256: b5c10f581c279746549f1b6ebe923ac36a45d1ad260067c33ac32b16dda538d7
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20MCB_S401_1P&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20MCB_S401_1P&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-1p-s401-df753c9f25%3Aabb-eeef048edeefd5953da7/download?source=1)
 - Delivery: source-bundle; ZIP; 72252 bytes
 - Delivery SHA-256: dd81c5189a2be2bbc1f54bec0256885f5c70b8b506104c98ebf9cfbacc7e41c7
 

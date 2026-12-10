@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/556600-Earth-Braid-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-556600-earth-braid-8eba8f665b%3Anhp-198894/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-556600-earth-braid-8eba8f665b/nhp-198894)
 - Redistribution: unknown
 - Original SHA-256: 15a377c71743dc506004e98ea11c18e1e25302a89453a6bc3360f60732ee0601
@@ -101,9 +101,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:51.909316+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/556600-Earth-Braid-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-556600-earth-braid-8eba8f665b%3Anhp-198894/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/556600-Earth-Braid-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-556600-earth-braid-8eba8f665b%3Anhp-198894/download?source=1)
 - Delivery: original; DWG; 32475 bytes
 - Delivery SHA-256: 15a377c71743dc506004e98ea11c18e1e25302a89453a6bc3360f60732ee0601
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (556600-Earth-Braid-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/556600-Earth-Braid-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-556600-earth-braid-8eba8f665b%3Anhp-198894/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 15a377c71743dc506004e98ea11c18e1e25302a89453a6bc3360f60732ee0601
@@ -120,9 +120,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:51.909316+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/556600-Earth-Braid-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-556600-earth-braid-8eba8f665b%3Anhp-198894/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/556600-Earth-Braid-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-556600-earth-braid-8eba8f665b%3Anhp-198894/download?source=1)
 - Delivery: converted; DXF; 36843 bytes
 - Delivery SHA-256: 3b69a779bed94fedb667153dfcdcd4b207ae145dfa480e6e321e34583b550ed5
 

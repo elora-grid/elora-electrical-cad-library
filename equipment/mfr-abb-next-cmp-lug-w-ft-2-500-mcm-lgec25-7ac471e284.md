@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900503D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT CMP LUG W FT 2 - 500 mcm - LGEC25 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900503D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900503D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900503D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 376.2 × 48.1 × 328 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900503D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900503D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-cmp-lug-w-ft-2-500-mcm-lgec25-7ac471e284%3Aabb-fb8032d915831761aab2/download?source=1))
+- Source-model envelope: 376.2 × 48.1 × 328 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-cmp-lug-w-ft-2-500-mcm-lgec25-7ac471e284%3Aabb-fb8032d915831761aab2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900503D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900503D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-cmp-lug-w-ft-2-500-mcm-lgec25-7ac471e284%3Aabb-fb8032d915831761aab2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-cmp-lug-w-ft-2-500-mcm-lgec25-7ac471e284/abb-fb8032d915831761aab2)
 - Redistribution: unknown
 - Original SHA-256: 2053bf356e727d6b4084ba5d531a8d91517ebcb20b11c9d194cf25a6306c05ef
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900503D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900503D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-cmp-lug-w-ft-2-500-mcm-lgec25-7ac471e284%3Aabb-fb8032d915831761aab2/download?source=1)
 - Delivery: original; ZIP; 179528 bytes
 - Delivery SHA-256: 2053bf356e727d6b4084ba5d531a8d91517ebcb20b11c9d194cf25a6306c05ef
 

@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://kz.obo-bettermann.com/out/pictures/master/product/11/6001840_KSTP1.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6001840%3Anative-98bf778eb6ed2d73a8d1afaa-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/obo-bettermann-article-6001840/native-98bf778eb6ed2d73a8d1afaa-step)
 - Redistribution: unknown
 - Original SHA-256: 98bf778eb6ed2d73a8d1afaab3323f9cab22946e95d00f0d5646525e5e2362b8
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: OBO Bettermann
 - [Hosting evidence](https://www.obo-bettermann.com/en-xi/products/cover-for-mesh-cable-tray-latchable-fs-3000-50-0-75-6001840.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://kz.obo-bettermann.com/out/pictures/master/product/11/6001840_KSTP1.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6001840%3Anative-98bf778eb6ed2d73a8d1afaa-step/download?source=1)
 - [Rights evidence](https://www.obo-bettermann.com/en-xi/products/cover-for-mesh-cable-tray-latchable-fs-3000-50-0-75-6001840.html)
 - Delivery: original; STEP; 137474 bytes
 - Delivery SHA-256: 98bf778eb6ed2d73a8d1afaab3323f9cab22946e95d00f0d5646525e5e2362b8

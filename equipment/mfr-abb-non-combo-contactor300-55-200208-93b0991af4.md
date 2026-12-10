@@ -34,8 +34,8 @@ Use the manufacturer configuration named Non Combo Contactor300 (55-200208).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Non Combo Contactor300 (55-200208) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC911024D0201; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Source document: 1SQC911024D0201; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: 1SQC911024D0201; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-non-combo-contactor300-55-200208-93b0991af4%3Aabb-845d9407a70874f5de29/download?source=1))
+- Source document: 1SQC911024D0201; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-non-combo-contactor300-55-200208-93b0991af4%3Aabb-ce49390a8db4f1d726d8/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-non-combo-contactor300-55-200208-93b0991af4%3Aabb-845d9407a70874f5de29/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-non-combo-contactor300-55-200208-93b0991af4/abb-845d9407a70874f5de29)
 - Redistribution: unknown
 - Original SHA-256: dc066e72b7102272396a5458c32f1ad077689c4cd10bc1de44dfb61e15fc7662
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-non-combo-contactor300-55-200208-93b0991af4%3Aabb-845d9407a70874f5de29/download?source=1)
 - Delivery: original; DWG; 341289 bytes
 - Delivery SHA-256: dc066e72b7102272396a5458c32f1ad077689c4cd10bc1de44dfb61e15fc7662
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC911024D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-non-combo-contactor300-55-200208-93b0991af4%3Aabb-845d9407a70874f5de29/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: dc066e72b7102272396a5458c32f1ad077689c4cd10bc1de44dfb61e15fc7662
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-non-combo-contactor300-55-200208-93b0991af4%3Aabb-845d9407a70874f5de29/download?source=1)
 - Delivery: converted; DXF; 1100594 bytes
 - Delivery SHA-256: f696566c4bd241934d0ea654ad2ef637f30b38c8e511fb8a958cf2ca31a9ea39
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-non-combo-contactor300-55-200208-93b0991af4%3Aabb-ce49390a8db4f1d726d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-non-combo-contactor300-55-200208-93b0991af4/abb-ce49390a8db4f1d726d8)
 - Redistribution: unknown
 - Original SHA-256: cd8f671b3f611655f177f8ee8276e790de81012dd30fb15c924fc7bd369e5287
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911024D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-non-combo-contactor300-55-200208-93b0991af4%3Aabb-ce49390a8db4f1d726d8/download?source=1)
 - Delivery: original; PDF; 75554 bytes
 - Delivery SHA-256: cd8f671b3f611655f177f8ee8276e790de81012dd30fb15c924fc7bd369e5287
 

@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1794 TB32.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1794 TB32 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 98.4 × 93.6 × 57.7 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1794-TB32-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 98.4 × 93.6 × 57.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794-tb32-05a90f0e80%3Anhp-205298/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1794-TB32-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794-tb32-05a90f0e80%3Anhp-205298/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1794-tb32-05a90f0e80/nhp-205298)
 - Redistribution: unknown
 - Original SHA-256: bf6424354cfd725f8b08db959db7a00ea0bb769ad0c7cbb73faa2f536fcda781
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:17:00.228828+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1794-TB32-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794-tb32-05a90f0e80%3Anhp-205298/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1794-TB32-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794-tb32-05a90f0e80%3Anhp-205298/download?source=1)
 - Delivery: original; ZIP; 1802516 bytes
 - Delivery SHA-256: bf6424354cfd725f8b08db959db7a00ea0bb769ad0c7cbb73faa2f536fcda781
 

@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-39-Series-Master-Relay-Interface-Module-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-39-series-master-relay-interface-module-4ed285c4f4%3Anative-ff7ae6588bd097547446a96f-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-39-series-master-relay-interface-module-4ed285c4f4/native-ff7ae6588bd097547446a96f-zip)
 - Redistribution: unknown
 - Original SHA-256: ff7ae6588bd097547446a96fd63ef8fb7f57aad357ff6164c555ba7dfc18e861
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-39-Series-Master-Relay-Interface-Module-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-39-series-master-relay-interface-module-4ed285c4f4%3Anative-ff7ae6588bd097547446a96f-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-39-Series-Master-Relay-Interface-Module-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-39-series-master-relay-interface-module-4ed285c4f4%3Anative-ff7ae6588bd097547446a96f-zip/download?source=1)
 - Delivery: original; ZIP; 58472582 bytes
 - Delivery SHA-256: ff7ae6588bd097547446a96fd63ef8fb7f57aad357ff6164c555ba7dfc18e861
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-39-Series-Master-Relay-Interface-Module-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-39-series-master-relay-interface-module-4ed285c4f4%3Anative-453179940946d5027a074a03-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-39-series-master-relay-interface-module-4ed285c4f4/native-453179940946d5027a074a03-zip)
 - Redistribution: unknown
 - Original SHA-256: 453179940946d5027a074a035995951aab3856a486da681077f3030955d79aa0
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-39-Series-Master-Relay-Interface-Module-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-39-series-master-relay-interface-module-4ed285c4f4%3Anative-453179940946d5027a074a03-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-39-Series-Master-Relay-Interface-Module-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-39-series-master-relay-interface-module-4ed285c4f4%3Anative-453179940946d5027a074a03-zip/download?source=1)
 - Delivery: original; ZIP; 82046517 bytes
 - Delivery SHA-256: 453179940946d5027a074a035995951aab3856a486da681077f3030955d79aa0
 

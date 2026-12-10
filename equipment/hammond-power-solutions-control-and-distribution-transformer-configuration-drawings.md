@@ -48,7 +48,7 @@ Official HPS online-tools flyer confirms CAD, PDF and STEP drawings through prod
 
 Hammond Power Solutions supplied the original files through https://americas.hammondpowersolutions.com/resources/hps-toolbox. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Hammond Power Solutions official source](https://documents.hammondpowersolutions.com/documents/Literature/Tools_and_Training_Brochures/HPS-Online-Tools-Flyer.pdf)
+- [Hammond Power Solutions official source](https://eloragrid.ai/tools/cad-library/equipment/hammond-power-solutions-control-and-distribution-transformer-configuration-drawings)
 
 ## Choosing a file
 

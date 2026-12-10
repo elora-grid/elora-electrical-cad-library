@@ -39,9 +39,9 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC303422F0001, OTM315, OTM400, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303422F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTM315-400E4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303422F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC303422F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303422F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OT315-400E4.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 185 × 385.5 × 214 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC303422F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm315-400e4-4a1f6f4e0d%3Aabb-363062db42a29c398c46/download?source=1))
+- Source document: OT315-400E4.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm315-400e4-4a1f6f4e0d%3Aabb-82f9b618228e8e6eeddc/download?source=1))
+- Source-model envelope: 185 × 385.5 × 214 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm315-400e4-4a1f6f4e0d%3Aabb-82f9b618228e8e6eeddc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303422F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303422F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm315-400e4-4a1f6f4e0d%3Aabb-363062db42a29c398c46/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm315-400e4-4a1f6f4e0d/abb-363062db42a29c398c46)
 - Redistribution: unknown
 - Original SHA-256: 4c8b06e1d506bad5a265a78322c308e00c90a7088b1d4981861ce014fc2b2065
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303422F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303422F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm315-400e4-4a1f6f4e0d%3Aabb-363062db42a29c398c46/download?source=1)
 - Delivery: source-bundle; ZIP; 605602 bytes
 - Delivery SHA-256: 1d5cde6a0eacdffacb9564a5ed5ae8841e389264518ff628b73d7e57dae9a358
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm315-400e4-4a1f6f4e0d%3Aabb-82f9b618228e8e6eeddc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm315-400e4-4a1f6f4e0d/abb-82f9b618228e8e6eeddc)
 - Redistribution: unknown
 - Original SHA-256: 073d9553059a4889de50f9f897e7a450e0e1083fdee99ec6d73bc076cd69ca34
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm315-400e4-4a1f6f4e0d%3Aabb-82f9b618228e8e6eeddc/download?source=1)
 - Delivery: source-bundle; ZIP; 181571 bytes
 - Delivery SHA-256: e6a2d73b18ed0dd4522a5a5ba7d1f05a35f6b393005d353765958906884ad4c4
 

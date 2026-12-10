@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 3XAA024447\_2D
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3XAA024447_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-iec-vacuum-circuit-breaker-vd4-fixed-12-17-5kv-3d-dimensional-drawing-61e0f9bcd8%3Aae60557e982fedfb1587/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ae60557e982fedfb1587dd37a783ccaf0c243797580325c52bdc36d8b30867d9
@@ -115,6 +115,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: A
 - Retrieved: 2026-11-04T00:42:16Z
 - Rights review: Unauthorised reproduction expressly forbidden. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3XAA024447_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-iec-vacuum-circuit-breaker-vd4-fixed-12-17-5kv-3d-dimensional-drawing-61e0f9bcd8%3Aae60557e982fedfb1587/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

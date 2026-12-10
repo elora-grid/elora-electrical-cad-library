@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADID0002205_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5s2b2l2%3Anative-5f01f78c24dfdb0a6988a2d8-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb5s2b2l2/native-5f01f78c24dfdb0a6988a2d8-zip)
 - Redistribution: unknown
 - Original SHA-256: 5f01f78c24dfdb0a6988a2d8cc136c9928dc99a8bd8b6d315413206e9235e237
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/XB5S2B2L2/biometric-switch-monostable-harmony-xb5s-plastic-22mm-connection-by-2m-cable-24v-ac-dc/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADID0002205_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5s2b2l2%3Anative-5f01f78c24dfdb0a6988a2d8-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/XB5S2B2L2/biometric-switch-monostable-harmony-xb5s-plastic-22mm-connection-by-2m-cable-24v-ac-dc/)
 - Delivery: original; ZIP; 362133 bytes
 - Delivery SHA-256: 5f01f78c24dfdb0a6988a2d8cc136c9928dc99a8bd8b6d315413206e9235e237

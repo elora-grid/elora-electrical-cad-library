@@ -35,8 +35,8 @@ Use the manufacturer configuration named Star-Delta Starter, BED 210.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Star-Delta Starter, BED 210 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-32.DXF&LanguageCode=en&DocumentPartId=1&Action=Launch))
-- Source document: 53540919-32.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-32.DXF&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-))
-- Source document: 53540919-32.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-32.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-32.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed-210-6c8e59adec%3Aabb-d6107851c0ba3b0d07f1/download?source=1))
+- Source document: 53540919-32.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed-210-6c8e59adec%3Aabb-61df9ecf02f78bd8a2f4/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-32.DXF&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed-210-6c8e59adec%3Aabb-d6107851c0ba3b0d07f1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-star-delta-starter-bed-210-6c8e59adec/abb-d6107851c0ba3b0d07f1)
 - Redistribution: unknown
 - Original SHA-256: f8e9d040b9f46502442ee4ae4c0b5fce789f2570ddf84b417e6dae76691d1586
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-32.DXF&LanguageCode=en&DocumentPartId=1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-32.DXF&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed-210-6c8e59adec%3Aabb-d6107851c0ba3b0d07f1/download?source=1)
 - Delivery: source-bundle; ZIP; 215308 bytes
 - Delivery SHA-256: 0737df06cd7e95ca59c1ef8278c8df6427febcee837b24880f81461fd3252974
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-32.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed-210-6c8e59adec%3Aabb-61df9ecf02f78bd8a2f4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-star-delta-starter-bed-210-6c8e59adec/abb-61df9ecf02f78bd8a2f4)
 - Redistribution: unknown
 - Original SHA-256: 2fb0707c9dc52bd6b78ab7e3afacd2de70509a5c3d71ee404e8da96884ed887c
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-32.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-32.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed-210-6c8e59adec%3Aabb-61df9ecf02f78bd8a2f4/download?source=1)
 - Delivery: original; PDF; 59943 bytes
 - Delivery SHA-256: 2fb0707c9dc52bd6b78ab7e3afacd2de70509a5c3d71ee404e8da96884ed887c
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named 3 phases voltage indicator pilot light 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 3 phases voltage indicator pilot light with LED 400VAC ([source](https://www.se.com/us/en/download/document/MCADID0002178_3D-CAD/))
-- Source document: MCADID0002178\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002178_2D-front.dxf&p_Doc_Ref=MCADID0002178_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002178\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002178_3D-simplified.stp&p_Doc_Ref=MCADID0002178_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 76.5 × 38.7 × 39.1 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002178_3D-simplified.stp&p_Doc_Ref=MCADID0002178_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002178\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-phases-voltage-indicator-pilot-light-with-led-400vac-6f1ecb6152%3Ase-d83c803c19d57a2e3729/download?source=1))
+- Source document: MCADID0002178\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-phases-voltage-indicator-pilot-light-with-led-400vac-6f1ecb6152%3Ase-c7bcbe5542d936b18bc8/download?source=1))
+- Source-model envelope: 76.5 × 38.7 × 39.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-phases-voltage-indicator-pilot-light-with-led-400vac-6f1ecb6152%3Ase-c7bcbe5542d936b18bc8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002178_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002178_2D-front.dxf&p_Doc_Ref=MCADID0002178_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-phases-voltage-indicator-pilot-light-with-led-400vac-6f1ecb6152%3Ase-d83c803c19d57a2e3729/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-3-phases-voltage-indicator-pilot-light-with-led-400vac-6f1ecb6152/se-d83c803c19d57a2e3729)
 - Redistribution: unknown
 - Original SHA-256: c43b945b3b930ac905b355dfe8a10ced3189d244d869a72ecadc8656ff3320c4
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002178_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002178_2D-front.dxf&p_Doc_Ref=MCADID0002178_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-phases-voltage-indicator-pilot-light-with-led-400vac-6f1ecb6152%3Ase-d83c803c19d57a2e3729/download?source=1)
 - Delivery: source-bundle; ZIP; 36588 bytes
 - Delivery SHA-256: 91d60fcc3cdd9598f94356a47b695b53ae666931acde13202045e20d15b6f300
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002178_3D-simplified.stp&p_Doc_Ref=MCADID0002178_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-phases-voltage-indicator-pilot-light-with-led-400vac-6f1ecb6152%3Ase-c7bcbe5542d936b18bc8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-3-phases-voltage-indicator-pilot-light-with-led-400vac-6f1ecb6152/se-c7bcbe5542d936b18bc8)
 - Redistribution: unknown
 - Original SHA-256: df2eec1d0600eeed6562c7b992c56910fb6c55ec5b7840a731d9cbc941d0f134
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002178_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002178_3D-simplified.stp&p_Doc_Ref=MCADID0002178_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-phases-voltage-indicator-pilot-light-with-led-400vac-6f1ecb6152%3Ase-c7bcbe5542d936b18bc8/download?source=1)
 - Delivery: source-bundle; ZIP; 476132 bytes
 - Delivery SHA-256: f7f499586771fbfacdceb9a1b8abe641d336f85827385f31873c5ac5255ded44
 

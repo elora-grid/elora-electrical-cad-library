@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4859&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s203m-na-s204m-9b3e5e0c1a%3Anative-c0ce2667878696f676c2e6b1-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s203m-na-s204m-9b3e5e0c1a/native-c0ce2667878696f676c2e6b1-dwg)
 - Redistribution: unknown
 - Original SHA-256: c0ce2667878696f676c2e6b1c20d06fa985687a8857262039ff5089ba6c6488e
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4859&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s203m-na-s204m-9b3e5e0c1a%3Anative-c0ce2667878696f676c2e6b1-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4859&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s203m-na-s204m-9b3e5e0c1a%3Anative-c0ce2667878696f676c2e6b1-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 537228 bytes
 - Delivery SHA-256: 68c138c4649d54f184e2c3068fd07a6d2d5ad64c59459f031e2bb088d57d7793
 

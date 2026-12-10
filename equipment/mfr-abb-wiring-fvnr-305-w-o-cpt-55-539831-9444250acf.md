@@ -34,8 +34,8 @@ Use the manufacturer configuration named Wiring , FVNR, 305, W/O CPT -(55-539831
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Wiring , FVNR, 305, W/O CPT -(55-539831) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC912827D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Source document: 1SQC912827D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC912827D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539831-9444250acf%3Aabb-009b7df7db0f3c0428d3/download?source=1))
+- Source document: 1SQC912827D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539831-9444250acf%3Aabb-85b7ece651675b8dea4d/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539831-9444250acf%3Aabb-009b7df7db0f3c0428d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539831-9444250acf/abb-009b7df7db0f3c0428d3)
 - Redistribution: unknown
 - Original SHA-256: 6764cc9d85677d8bf85450673f9c8a61bd1a211fa95f4f24704088fb388cdb22
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539831-9444250acf%3Aabb-009b7df7db0f3c0428d3/download?source=1)
 - Delivery: source-bundle; ZIP; 126818 bytes
 - Delivery SHA-256: 64d51f465689e6cd1c8269aed2279dd5cb01eb15c13878b12f1724c14c54804b
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC912827D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539831-9444250acf%3Aabb-009b7df7db0f3c0428d3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6764cc9d85677d8bf85450673f9c8a61bd1a211fa95f4f24704088fb388cdb22
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539831-9444250acf%3Aabb-009b7df7db0f3c0428d3/download?source=1)
 - Delivery: converted; DXF; 652671 bytes
 - Delivery SHA-256: a7120fe1f28a5b4206e3999da675b7db00a67b52374847b0571c5c522a37aa75
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539831-9444250acf%3Aabb-85b7ece651675b8dea4d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539831-9444250acf/abb-85b7ece651675b8dea4d)
 - Redistribution: unknown
 - Original SHA-256: cba14097377e7dc7601329e89869c5410aaeb75f63335713ff96d5bf9d278498
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912827D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539831-9444250acf%3Aabb-85b7ece651675b8dea4d/download?source=1)
 - Delivery: original; PDF; 60681 bytes
 - Delivery SHA-256: cba14097377e7dc7601329e89869c5410aaeb75f63335713ff96d5bf9d278498
 

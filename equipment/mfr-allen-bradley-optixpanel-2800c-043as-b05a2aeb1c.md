@@ -35,7 +35,7 @@ Use the manufacturer configuration named OptixPanel 2800C 043AS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OptixPanel 2800C 043AS ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 136.2 × 95.4 × 37.2 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Allen-Bradley-OptixPanel-2800C-043AS-3D-CAD-Block.zip))
+- Source-model envelope: 136.2 × 95.4 × 37.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-optixpanel-2800c-043as-b05a2aeb1c%3Anhp-182548/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Allen-Bradley-OptixPanel-2800C-043AS-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-optixpanel-2800c-043as-b05a2aeb1c%3Anhp-182548/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-optixpanel-2800c-043as-b05a2aeb1c/nhp-182548)
 - Redistribution: unknown
 - Original SHA-256: a1d6347613d231d64e64c22a2970fb814814a24d13787b4b25731203373a2284
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:14:05.011037+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Allen-Bradley-OptixPanel-2800C-043AS-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-optixpanel-2800c-043as-b05a2aeb1c%3Anhp-182548/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Allen-Bradley-OptixPanel-2800C-043AS-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-optixpanel-2800c-043as-b05a2aeb1c%3Anhp-182548/download?source=1)
 - Delivery: original; ZIP; 1523265 bytes
 - Delivery SHA-256: a1d6347613d231d64e64c22a2970fb814814a24d13787b4b25731203373a2284
 

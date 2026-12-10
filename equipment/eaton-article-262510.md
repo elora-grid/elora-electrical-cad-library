@@ -2,7 +2,7 @@
 
 Eaton M22-CK01D — Contact element M22, 1 N/C, 1 N/CL, Front fastening, Cage Clamp, Single contact, Front fixing. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262510) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-262510.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-262510.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262510) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-262510.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-262510.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262510)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 262510 ([source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip))
-- Manufacturer type: M22-CK01D ([source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip))
+- Manufacturer reference: 262510 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262510))
+- Manufacturer type: M22-CK01D ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262510))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262510))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use kontaktelement\_cage\_front.stp to place the original solid geometry in your
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262510)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/kontaktelement_cage_front.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262510%3Anative-e193330a77174da4f66ae207-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-262510/native-e193330a77174da4f66ae207-step)
 - Redistribution: unknown
 - Original SHA-256: e193330a77174da4f66ae207f666c77ad56f65c5ed18ce96b846fa9d24291206
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/kontaktelement_cage_front.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262510%3Anative-e193330a77174da4f66ae207-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/kontaktelement_cage_front.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262510%3Anative-e193330a77174da4f66ae207-step/download?source=1)
 - Delivery: source-bundle; ZIP; 71198 bytes
 - Delivery SHA-256: d95d423569bb2078fff28c9639595cefaa6d8d1c50660e923af757f601cc1697
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-cage-front.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262510%3Anative-eab1a26ff1c50815aa23a35f-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-262510/native-eab1a26ff1c50815aa23a35f-dwg)
 - Redistribution: unknown
 - Original SHA-256: eab1a26ff1c50815aa23a35f7a5091511fad6fd1be7e6eebe2de03bd75f89c64
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-cage-front.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262510%3Anative-eab1a26ff1c50815aa23a35f-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-cage-front.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262510%3Anative-eab1a26ff1c50815aa23a35f-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 460457 bytes
 - Delivery SHA-256: c1c3eac40ffb1cc48fc2c39316201e032019cbff3e07584c1980fdd466bf9691
 

@@ -38,8 +38,8 @@ OEZXRE158.stp 1SCA022399R1360
 
 - Manufacturer configuration: OEZXRE158.stp 1SCA022399R1360 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXRE158.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXRE158 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXRE158.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXRE158.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXRE158.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 87.5 × 87.5 × 99.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXRE158.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXRE158.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxre158-c80fa42e1f%3Aabb-ea8a4e5b5a8dff974a8e/download?source=1))
+- Source-model envelope: 87.5 × 87.5 × 99.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxre158-c80fa42e1f%3Aabb-ea8a4e5b5a8dff974a8e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXRE158.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXRE158.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxre158-c80fa42e1f%3Aabb-ea8a4e5b5a8dff974a8e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxre158-c80fa42e1f/abb-ea8a4e5b5a8dff974a8e)
 - Redistribution: unknown
 - Original SHA-256: decb6ef367e58d1cddf208988da21b15aed4353e9334b047b9492478407b54f6
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXRE158.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXRE158.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxre158-c80fa42e1f%3Aabb-ea8a4e5b5a8dff974a8e/download?source=1)
 - Delivery: source-bundle; ZIP; 96215 bytes
 - Delivery SHA-256: 6d0569263ea6cb06e05f227cbf813d56d7963238a983793b40412f71b2cb3657
 

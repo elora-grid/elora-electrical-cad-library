@@ -35,7 +35,7 @@ Use the manufacturer configuration named BKS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BKS ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 58.5 × 66.2 × 39.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BKS-3D-CAD-Block.step))
+- Source-model envelope: 58.5 × 66.2 × 39.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bks-55fe2ce973%3Anhp-201849/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BKS-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bks-55fe2ce973%3Anhp-201811/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-bks-55fe2ce973/nhp-201811)
 - Redistribution: unknown
 - Original SHA-256: 3c0c207a0f9953266afa0f3c5fc7b66dd2ec41a62e840a882e070a372af01963
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:17.119703+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BKS-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bks-55fe2ce973%3Anhp-201811/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BKS-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bks-55fe2ce973%3Anhp-201811/download?source=1)
 - Delivery: original; DWG; 26569 bytes
 - Delivery SHA-256: 3c0c207a0f9953266afa0f3c5fc7b66dd2ec41a62e840a882e070a372af01963
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-BKS-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BKS-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bks-55fe2ce973%3Anhp-201811/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3c0c207a0f9953266afa0f3c5fc7b66dd2ec41a62e840a882e070a372af01963
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:17.119703+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BKS-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bks-55fe2ce973%3Anhp-201811/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BKS-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bks-55fe2ce973%3Anhp-201811/download?source=1)
 - Delivery: converted; DXF; 117558 bytes
 - Delivery SHA-256: 7119d9ffac86616e3c95bed697416d60be619c118d729ff4d7c39493d8d232bc
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BKS-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bks-55fe2ce973%3Anhp-201849/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-bks-55fe2ce973/nhp-201849)
 - Redistribution: unknown
 - Original SHA-256: 0619ee2c90f9d25b99e47a96a227f5264f681efcaf6ac8c2ae74a662c2ff8a01
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:35:50.995832+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BKS-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bks-55fe2ce973%3Anhp-201849/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BKS-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bks-55fe2ce973%3Anhp-201849/download?source=1)
 - Delivery: original; STEP; 77698 bytes
 - Delivery SHA-256: 0619ee2c90f9d25b99e47a96a227f5264f681efcaf6ac8c2ae74a662c2ff8a01
 

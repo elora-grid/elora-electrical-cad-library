@@ -38,9 +38,9 @@ Use the manufacturer configuration named Acti9 Pro iC65 UL489 1P B 1A MCB.
 
 - Manufacturer drawing identity: Acti9 Pro iC65 UL489 1P B 1A MCB ([source](https://www.se.com/us/en/download/document/A92LC163UL_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/A92LC163UL_3D-CAD/))
-- Source document: A92LC163UL\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=A92LC163UL_3D-simplified_2D-front.dxf&p_Doc_Ref=A92LC163UL_3D-CAD&p_enDocType=CAD))
-- Source document: A92LC163UL\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=A92LC163UL_3D-simplified.stp&p_Doc_Ref=A92LC163UL_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.7 × 107 × 73.6 mm ([source](https://download.se.com/files?p_File_Name=A92LC163UL_3D-simplified.stp&p_Doc_Ref=A92LC163UL_3D-CAD&p_enDocType=CAD))
+- Source document: A92LC163UL\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-ul489-1p-b-1a-mcb-958d36f674%3Ase-77219264d600970597ff/download?source=1))
+- Source document: A92LC163UL\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-ul489-1p-b-1a-mcb-958d36f674%3Ase-dc5e0e3e4f39fc92816f/download?source=1))
+- Source-model envelope: 17.7 × 107 × 73.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-ul489-1p-b-1a-mcb-958d36f674%3Ase-dc5e0e3e4f39fc92816f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/A92LC163UL_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=A92LC163UL_3D-simplified_2D-front.dxf&p_Doc_Ref=A92LC163UL_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-ul489-1p-b-1a-mcb-958d36f674%3Ase-77219264d600970597ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-ic65-ul489-1p-b-1a-mcb-958d36f674/se-77219264d600970597ff)
 - Redistribution: unknown
 - Original SHA-256: 663481b327bf21b098783836cb39ee05ac650b15ee2ed039145bd25f627df798
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/A92LC163UL_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=A92LC163UL_3D-simplified_2D-front.dxf&p_Doc_Ref=A92LC163UL_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-ul489-1p-b-1a-mcb-958d36f674%3Ase-77219264d600970597ff/download?source=1)
 - Delivery: original; DXF; 31301 bytes
 - Delivery SHA-256: 663481b327bf21b098783836cb39ee05ac650b15ee2ed039145bd25f627df798
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=A92LC163UL_3D-simplified.stp&p_Doc_Ref=A92LC163UL_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-ul489-1p-b-1a-mcb-958d36f674%3Ase-dc5e0e3e4f39fc92816f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-ic65-ul489-1p-b-1a-mcb-958d36f674/se-dc5e0e3e4f39fc92816f)
 - Redistribution: unknown
 - Original SHA-256: 96c14bc8c2563fac2f0187a8fd935c09bf71ec29bc0ec282ebc238aab8f8087f
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/A92LC163UL_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=A92LC163UL_3D-simplified.stp&p_Doc_Ref=A92LC163UL_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-ul489-1p-b-1a-mcb-958d36f674%3Ase-dc5e0e3e4f39fc92816f/download?source=1)
 - Delivery: source-bundle; ZIP; 130203 bytes
 - Delivery SHA-256: d760624b97fb8d11967b88e8762162002249729f64216747c338a29e3c545881
 

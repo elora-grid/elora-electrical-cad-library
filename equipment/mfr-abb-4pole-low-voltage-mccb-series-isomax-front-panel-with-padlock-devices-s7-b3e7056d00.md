@@ -34,7 +34,7 @@ Use the manufacturer configuration named 4Pole low voltage MCCB series Isomax - 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 4Pole low voltage MCCB series Isomax - front panel with padlock devices S7 ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-601840251; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-601840251; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4pole-low-voltage-mccb-series-isomax-front-panel-with-padlock-devices-s7-b3e7056d00%3Aabb-a38894fac9a23d3e3249/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4pole-low-voltage-mccb-series-isomax-front-panel-with-padlock-devices-s7-b3e7056d00%3Aabb-a38894fac9a23d3e3249/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-4pole-low-voltage-mccb-series-isomax-front-panel-with-padlock-devices-s7-b3e7056d00/abb-a38894fac9a23d3e3249)
 - Redistribution: unknown
 - Original SHA-256: df0f9c21d1120c8c18aecd483ec3865c80fee174cf331bdf5faa370e8c599331
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4pole-low-voltage-mccb-series-isomax-front-panel-with-padlock-devices-s7-b3e7056d00%3Aabb-a38894fac9a23d3e3249/download?source=1)
 - Delivery: source-bundle; ZIP; 36302 bytes
 - Delivery SHA-256: 335dccbc356e2619541dca46045d43582da4c248f370fb741faef62ca9e9543f
 

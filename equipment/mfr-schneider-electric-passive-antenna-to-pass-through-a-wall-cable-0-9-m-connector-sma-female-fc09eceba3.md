@@ -36,9 +36,9 @@ Use the manufacturer configuration named Passive antenna to pass through a wall,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Passive antenna to pass through a wall, cable 0.9 m, connector SMA female ([source](https://www.se.com/us/en/download/document/zbra3-3d/))
-- Source document: zbra3-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zbra3-3d_2D-front.DXF&p_Doc_Ref=zbra3-3d&p_enDocType=CAD))
-- Source document: zbra3-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zbra3-3d.stp&p_Doc_Ref=zbra3-3d&p_enDocType=CAD))
-- Source-model envelope: 10 × 107.5 × 9.8 mm ([source](https://download.se.com/files?p_File_Name=zbra3-3d.stp&p_Doc_Ref=zbra3-3d&p_enDocType=CAD))
+- Source document: zbra3-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-passive-antenna-to-pass-through-a-wall-cable-0-9-m-connector-sma-female-fc09eceba3%3Ase-5c1836b7c23b5e8ab9f5/download?source=1))
+- Source document: zbra3-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-passive-antenna-to-pass-through-a-wall-cable-0-9-m-connector-sma-female-fc09eceba3%3Ase-0462ea3823910c78fe60/download?source=1))
+- Source-model envelope: 10 × 107.5 × 9.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-passive-antenna-to-pass-through-a-wall-cable-0-9-m-connector-sma-female-fc09eceba3%3Ase-0462ea3823910c78fe60/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zbra3-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=zbra3-3d_2D-front.DXF&p_Doc_Ref=zbra3-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-passive-antenna-to-pass-through-a-wall-cable-0-9-m-connector-sma-female-fc09eceba3%3Ase-5c1836b7c23b5e8ab9f5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-passive-antenna-to-pass-through-a-wall-cable-0-9-m-connector-sma-female-fc09eceba3/se-5c1836b7c23b5e8ab9f5)
 - Redistribution: unknown
 - Original SHA-256: 1c66cec04dbd7a15b83559bf4291cb7eabd7bb1a150d4c2a3a8a6b19c2787148
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbra3-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zbra3-3d_2D-front.DXF&p_Doc_Ref=zbra3-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-passive-antenna-to-pass-through-a-wall-cable-0-9-m-connector-sma-female-fc09eceba3%3Ase-5c1836b7c23b5e8ab9f5/download?source=1)
 - Delivery: original; DXF; 112577 bytes
 - Delivery SHA-256: 1c66cec04dbd7a15b83559bf4291cb7eabd7bb1a150d4c2a3a8a6b19c2787148
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=zbra3-3d.stp&p_Doc_Ref=zbra3-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-passive-antenna-to-pass-through-a-wall-cable-0-9-m-connector-sma-female-fc09eceba3%3Ase-0462ea3823910c78fe60/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-passive-antenna-to-pass-through-a-wall-cable-0-9-m-connector-sma-female-fc09eceba3/se-0462ea3823910c78fe60)
 - Redistribution: unknown
 - Original SHA-256: 52ee53b17da4d5b137dee15c502a0bb4c342e89e271aa2ca42cce494dece6159
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbra3-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zbra3-3d.stp&p_Doc_Ref=zbra3-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-passive-antenna-to-pass-through-a-wall-cable-0-9-m-connector-sma-female-fc09eceba3%3Ase-0462ea3823910c78fe60/download?source=1)
 - Delivery: source-bundle; ZIP; 416452 bytes
 - Delivery SHA-256: b234cdbb21b146fb115d5fea8e9d17acfbf5131ee238786349cf6262fa9bc6ac
 

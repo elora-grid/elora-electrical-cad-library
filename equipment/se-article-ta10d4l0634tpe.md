@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=LCD_4P_Frame_100.stp&p_Doc_Ref=TA10D4L0634TPE-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ta10d4l0634tpe%3Anative-5d3eb00f890547f4c34ee487-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5d3eb00f890547f4c34ee487f01587975bc367c9eb1140353bef4eab89707b53
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=LCD_4P_Frame_100.stp&p_Doc_Ref=TA10D4L0634TPE-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ta10d4l0634tpe%3Anative-5d3eb00f890547f4c34ee487-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=lcd_4p_frame_100-front-view.dxf&p_Doc_Ref=TA10D4L0634TPE-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ta10d4l0634tpe%3Anative-1fa1ef54cab4f5ad5e3e38c2-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1fa1ef54cab4f5ad5e3e38c2a967603d9c58fc0c26af77dbff81e67f521a6d49
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=lcd_4p_frame_100-front-view.dxf&p_Doc_Ref=TA10D4L0634TPE-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ta10d4l0634tpe%3Anative-1fa1ef54cab4f5ad5e3e38c2-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

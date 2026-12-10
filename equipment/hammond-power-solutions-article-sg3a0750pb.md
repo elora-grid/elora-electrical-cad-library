@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://engprd01.hammondpowersolutions.com/info/en/pn/SG3A0750PB)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-sg3a0750pb%3Anative-19672b0259ccd89a4665cff0-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-sg3a0750pb/native-19672b0259ccd89a4665cff0-pdf)
 - Redistribution: unknown
 - Original SHA-256: 19672b0259ccd89a4665cff05848005d5917f698e6302047aa4f1216ef13a3aa
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://essentialparts.com/products/sg3a0750pb)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://engprd01.hammondpowersolutions.com/info/en/pn/SG3A0750PB)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-sg3a0750pb%3Anative-19672b0259ccd89a4665cff0-pdf/download?source=1)
 - [Rights evidence](https://essentialparts.com/products/sg3a0750pb)
 - Delivery: original; PDF; 893631 bytes
 - Delivery SHA-256: 19672b0259ccd89a4665cff05848005d5917f698e6302047aa4f1216ef13a3aa
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://engprd01.hammondpowersolutions.com/encl/pn/DH7-N3R/pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-sg3a0750pb%3Anative-11cefbfab7af80a017acad15-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-sg3a0750pb/native-11cefbfab7af80a017acad15-pdf)
 - Redistribution: unknown
 - Original SHA-256: 11cefbfab7af80a017acad154c6694d27393adde1b59ae60ecededb75bb1134e
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://essentialparts.com/products/sg3a0750pb)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://engprd01.hammondpowersolutions.com/encl/pn/DH7-N3R/pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-sg3a0750pb%3Anative-11cefbfab7af80a017acad15-pdf/download?source=1)
 - [Rights evidence](https://essentialparts.com/products/sg3a0750pb)
 - Delivery: original; PDF; 57962 bytes
 - Delivery SHA-256: 11cefbfab7af80a017acad154c6694d27393adde1b59ae60ecededb75bb1134e

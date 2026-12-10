@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LV849408_2D-front.dxf&p_Doc_Ref=LV849408_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-masterpact-mtz2-drawout-4200a-h1-h2-type-4-poles-45f5af6d8c%3Anative-c8ff9b34ec8bae712120dbb5-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-chassis-masterpact-mtz2-drawout-4200a-h1-h2-type-4-poles-45f5af6d8c/native-c8ff9b34ec8bae712120dbb5-dxf)
 - Redistribution: unknown
 - Original SHA-256: c8ff9b34ec8bae712120dbb55cd6c3a6e9e08a6e53d5b75cb4e16f9ba8b417c0
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LV849408_2D-front.dxf&p_Doc_Ref=LV849408_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-masterpact-mtz2-drawout-4200a-h1-h2-type-4-poles-45f5af6d8c%3Anative-c8ff9b34ec8bae712120dbb5-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV849408_2D-front.dxf&p_Doc_Ref=LV849408_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-masterpact-mtz2-drawout-4200a-h1-h2-type-4-poles-45f5af6d8c%3Anative-c8ff9b34ec8bae712120dbb5-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 215191 bytes
 - Delivery SHA-256: fa8c2fb8a9184d35e52da7d0358ab74c39abcd4300cf60cdac51f0f4a218457c
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LV849408_3D-simplified.stp&p_Doc_Ref=LV849408_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-masterpact-mtz2-drawout-4200a-h1-h2-type-4-poles-45f5af6d8c%3Anative-ee454286487bd668a788ed87-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-chassis-masterpact-mtz2-drawout-4200a-h1-h2-type-4-poles-45f5af6d8c/native-ee454286487bd668a788ed87-step)
 - Redistribution: unknown
 - Original SHA-256: ee454286487bd668a788ed873eef7010c3d2580baea44ff064b2bdaa3e288c6e
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LV849408_3D-simplified.stp&p_Doc_Ref=LV849408_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-masterpact-mtz2-drawout-4200a-h1-h2-type-4-poles-45f5af6d8c%3Anative-ee454286487bd668a788ed87-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV849408_3D-simplified.stp&p_Doc_Ref=LV849408_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-masterpact-mtz2-drawout-4200a-h1-h2-type-4-poles-45f5af6d8c%3Anative-ee454286487bd668a788ed87-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3120054 bytes
 - Delivery SHA-256: 7a6d697f70464d6f2b9249093e4aac97d859ed78ba459135a0ca8474257b999a
 

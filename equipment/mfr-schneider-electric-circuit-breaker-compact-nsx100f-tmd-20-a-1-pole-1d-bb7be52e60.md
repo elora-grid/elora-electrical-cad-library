@@ -36,9 +36,9 @@ Use the manufacturer configuration named circuit breaker ComPact NSX100F - TMD -
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: circuit breaker ComPact NSX100F - TMD - 20 A - 1 pole 1d ([source](https://www.se.com/us/en/download/document/MCADPP0000787_3D-CAD/))
-- Source document: MCADPP0000787\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000787_2D-front.dxf&p_Doc_Ref=MCADPP0000787_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0000787\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000787_3D-simplified.stp&p_Doc_Ref=MCADPP0000787_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35 × 161 × 119 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0000787_3D-simplified.stp&p_Doc_Ref=MCADPP0000787_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0000787\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100f-tmd-20-a-1-pole-1d-bb7be52e60%3Ase-f54dbca0930dca2231fb/download?source=1))
+- Source document: MCADPP0000787\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100f-tmd-20-a-1-pole-1d-bb7be52e60%3Ase-b0184ca461885945a48a/download?source=1))
+- Source-model envelope: 35 × 161 × 119 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100f-tmd-20-a-1-pole-1d-bb7be52e60%3Ase-b0184ca461885945a48a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0000787_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000787_2D-front.dxf&p_Doc_Ref=MCADPP0000787_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100f-tmd-20-a-1-pole-1d-bb7be52e60%3Ase-f54dbca0930dca2231fb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-compact-nsx100f-tmd-20-a-1-pole-1d-bb7be52e60/se-f54dbca0930dca2231fb)
 - Redistribution: unknown
 - Original SHA-256: 148a1b8a00212b33b4906f1f222c815b03683e27d4d6d04c4b111a38834d7767
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000787_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000787_2D-front.dxf&p_Doc_Ref=MCADPP0000787_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100f-tmd-20-a-1-pole-1d-bb7be52e60%3Ase-f54dbca0930dca2231fb/download?source=1)
 - Delivery: original; DXF; 27420 bytes
 - Delivery SHA-256: 148a1b8a00212b33b4906f1f222c815b03683e27d4d6d04c4b111a38834d7767
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000787_3D-simplified.stp&p_Doc_Ref=MCADPP0000787_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100f-tmd-20-a-1-pole-1d-bb7be52e60%3Ase-b0184ca461885945a48a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-compact-nsx100f-tmd-20-a-1-pole-1d-bb7be52e60/se-b0184ca461885945a48a)
 - Redistribution: unknown
 - Original SHA-256: fc74a91b328c25c6621d70d4fc1132701f11413ed9b82546fabf17fa57b1016f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000787_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000787_3D-simplified.stp&p_Doc_Ref=MCADPP0000787_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100f-tmd-20-a-1-pole-1d-bb7be52e60%3Ase-b0184ca461885945a48a/download?source=1)
 - Delivery: source-bundle; ZIP; 29866 bytes
 - Delivery SHA-256: c103ed1ffcb8a931da6ae315af4ebb3b6af91aac8a843b7686557b6f7904358e
 

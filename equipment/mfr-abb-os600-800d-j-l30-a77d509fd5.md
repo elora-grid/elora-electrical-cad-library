@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318075F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os600-800d-j-l30-a77d509fd5%3Anative-16010060854378801d27dba1-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os600-800d-j-l30-a77d509fd5/native-16010060854378801d27dba1-dxf)
 - Redistribution: unknown
 - Original SHA-256: 16010060854378801d27dba163a4525b59671850b835a2ff8c048c5484b419b8
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318075F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os600-800d-j-l30-a77d509fd5%3Anative-16010060854378801d27dba1-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318075F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os600-800d-j-l30-a77d509fd5%3Anative-16010060854378801d27dba1-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 493354 bytes
 - Delivery SHA-256: 1c93e27f51ff38780e06f029dfa9ad326b72ddaadaf3cc091866ca333c164173
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS600-800D_J_L30.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os600-800d-j-l30-a77d509fd5%3Anative-540a8a650be7bbbc22a4eb5c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os600-800d-j-l30-a77d509fd5/native-540a8a650be7bbbc22a4eb5c-step)
 - Redistribution: unknown
 - Original SHA-256: 540a8a650be7bbbc22a4eb5c6555a77d999250d85603e96776cd0c6fb924a0f4
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS600-800D_J_L30.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os600-800d-j-l30-a77d509fd5%3Anative-540a8a650be7bbbc22a4eb5c-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS600-800D_J_L30.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os600-800d-j-l30-a77d509fd5%3Anative-540a8a650be7bbbc22a4eb5c-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1409475 bytes
 - Delivery SHA-256: 36ffe87efb1822232562124ab115ab53f5011a4ea6c7b7fc85a0c15b7fdaee63
 

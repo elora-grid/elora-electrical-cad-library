@@ -35,8 +35,8 @@ Use the manufacturer configuration named MS116 + BEA26/116 + 2 x A26 + BER40.. +
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MS116 + BEA26/116 + 2 x A26 + BER40.. + PM26-23 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307914.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307914.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307914.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307914.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307914.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307914.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-bea26-116-2-x-a26-ber40-pm26-23-c68c5a0af6%3Aabb-67604bdc2cfbb95c9b09/download?source=1))
+- Source document: FPTE307914.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-bea26-116-2-x-a26-ber40-pm26-23-c68c5a0af6%3Aabb-6c9f296cf53a793e2365/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307914.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-bea26-116-2-x-a26-ber40-pm26-23-c68c5a0af6%3Aabb-67604bdc2cfbb95c9b09/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ms116-bea26-116-2-x-a26-ber40-pm26-23-c68c5a0af6/abb-67604bdc2cfbb95c9b09)
 - Redistribution: unknown
 - Original SHA-256: 4e8e13b79ce8be86625be600e7105df4c652dd4b5547e0327fc89d11ed1ca1c8
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307914.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307914.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-bea26-116-2-x-a26-ber40-pm26-23-c68c5a0af6%3Aabb-67604bdc2cfbb95c9b09/download?source=1)
 - Delivery: source-bundle; ZIP; 214193 bytes
 - Delivery SHA-256: c8e3d835ba88f4829fda77fc26b927ae35885ccd8ea3d648c7bbbf0a7176f9d0
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307914.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-bea26-116-2-x-a26-ber40-pm26-23-c68c5a0af6%3Aabb-6c9f296cf53a793e2365/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ms116-bea26-116-2-x-a26-ber40-pm26-23-c68c5a0af6/abb-6c9f296cf53a793e2365)
 - Redistribution: unknown
 - Original SHA-256: 5a356ba09660b16e6125252c691ce91b53ebf932c6737dce0f9cacfe6cfbb120
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307914.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307914.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-bea26-116-2-x-a26-ber40-pm26-23-c68c5a0af6%3Aabb-6c9f296cf53a793e2365/download?source=1)
 - Delivery: original; PDF; 87654 bytes
 - Delivery SHA-256: 5a356ba09660b16e6125252c691ce91b53ebf932c6737dce0f9cacfe6cfbb120
 

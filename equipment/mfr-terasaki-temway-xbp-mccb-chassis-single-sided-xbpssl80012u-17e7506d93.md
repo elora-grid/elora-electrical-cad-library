@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XBPSSL80012U-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xbp-mccb-chassis-single-sided-xbpssl80012u-17e7506d93%3Anhp-182497/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-temway-xbp-mccb-chassis-single-sided-xbpssl80012u-17e7506d93/nhp-182497)
 - Redistribution: unknown
 - Original SHA-256: 2793fcf56af317c263982bb0855201049b9f8c9065cb7d344de2b605f2495aec
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:09.638100+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XBPSSL80012U-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xbp-mccb-chassis-single-sided-xbpssl80012u-17e7506d93%3Anhp-182497/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XBPSSL80012U-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xbp-mccb-chassis-single-sided-xbpssl80012u-17e7506d93%3Anhp-182497/download?source=1)
 - Delivery: original; DWG; 56999 bytes
 - Delivery SHA-256: 2793fcf56af317c263982bb0855201049b9f8c9065cb7d344de2b605f2495aec
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Terasaki-XBPSSL80012U-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XBPSSL80012U-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xbp-mccb-chassis-single-sided-xbpssl80012u-17e7506d93%3Anhp-182497/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2793fcf56af317c263982bb0855201049b9f8c9065cb7d344de2b605f2495aec
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:09.638100+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XBPSSL80012U-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xbp-mccb-chassis-single-sided-xbpssl80012u-17e7506d93%3Anhp-182497/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XBPSSL80012U-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xbp-mccb-chassis-single-sided-xbpssl80012u-17e7506d93%3Anhp-182497/download?source=1)
 - Delivery: converted; DXF; 110176 bytes
 - Delivery SHA-256: 374a27df978e13d9488210472d5ae0b269f9c673fd6ad5eaed6abbf1e68ccd45
 

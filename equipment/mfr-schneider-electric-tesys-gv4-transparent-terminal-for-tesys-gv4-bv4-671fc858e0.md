@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV4 - Transparent terminal for Te
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV4 - Transparent terminal for TeSys GV4/BV4 ([source](https://www.se.com/us/en/download/document/MCADPD0004358_3D-CAD/))
-- Source document: MCADPD0004358\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004358_2D-front.dxf&p_Doc_Ref=MCADPD0004358_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004358\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004358_3D-simplified.stp&p_Doc_Ref=MCADPD0004358_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 81 × 75.9 × 78.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004358_3D-simplified.stp&p_Doc_Ref=MCADPD0004358_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004358\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv4-transparent-terminal-for-tesys-gv4-bv4-671fc858e0%3Ase-6bb92cf1baf2fc2613f0/download?source=1))
+- Source document: MCADPD0004358\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv4-transparent-terminal-for-tesys-gv4-bv4-671fc858e0%3Ase-e0fa96b650420ef12dd8/download?source=1))
+- Source-model envelope: 81 × 75.9 × 78.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv4-transparent-terminal-for-tesys-gv4-bv4-671fc858e0%3Ase-e0fa96b650420ef12dd8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004358_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004358_2D-front.dxf&p_Doc_Ref=MCADPD0004358_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv4-transparent-terminal-for-tesys-gv4-bv4-671fc858e0%3Ase-6bb92cf1baf2fc2613f0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv4-transparent-terminal-for-tesys-gv4-bv4-671fc858e0/se-6bb92cf1baf2fc2613f0)
 - Redistribution: unknown
 - Original SHA-256: c8324abd9ac496971fb4b135996814e1d4b579a1b025fc2c844ac63eaf34d258
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004358_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004358_2D-front.dxf&p_Doc_Ref=MCADPD0004358_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv4-transparent-terminal-for-tesys-gv4-bv4-671fc858e0%3Ase-6bb92cf1baf2fc2613f0/download?source=1)
 - Delivery: original; DXF; 16901 bytes
 - Delivery SHA-256: c8324abd9ac496971fb4b135996814e1d4b579a1b025fc2c844ac63eaf34d258
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004358_3D-simplified.stp&p_Doc_Ref=MCADPD0004358_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv4-transparent-terminal-for-tesys-gv4-bv4-671fc858e0%3Ase-e0fa96b650420ef12dd8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv4-transparent-terminal-for-tesys-gv4-bv4-671fc858e0/se-e0fa96b650420ef12dd8)
 - Redistribution: unknown
 - Original SHA-256: 8f5f83cd9e429b8177a899b53845f508f436acacece9c2050f7b01dd4d54307a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004358_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004358_3D-simplified.stp&p_Doc_Ref=MCADPD0004358_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv4-transparent-terminal-for-tesys-gv4-bv4-671fc858e0%3Ase-e0fa96b650420ef12dd8/download?source=1)
 - Delivery: source-bundle; ZIP; 223154 bytes
 - Delivery SHA-256: d0feded3cd660096707a4d5274ec26c581d384f8c6af570d0a951f0e634e7974
 

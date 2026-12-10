@@ -34,8 +34,8 @@ Use the manufacturer configuration named WIRING 160 MC LIGHTING CONTACTOR(55-686
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING 160 MC LIGHTING CONTACTOR(55-686609S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC911110D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Source document: 1SQC911110D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D))
+- Source document: 1SQC911110D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-160-mc-lighting-contactor-55-686609s1-fd715172be%3Aabb-5548ee2f710cde9bc884/download?source=1))
+- Source document: 1SQC911110D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-160-mc-lighting-contactor-55-686609s1-fd715172be%3Aabb-bcf2ab65ecb1228365d6/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-160-mc-lighting-contactor-55-686609s1-fd715172be%3Aabb-5548ee2f710cde9bc884/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-160-mc-lighting-contactor-55-686609s1-fd715172be/abb-5548ee2f710cde9bc884)
 - Redistribution: unknown
 - Original SHA-256: d2b8a1e0af6eba3a790636e5075f6c61dc3e301c46a2c1b7262dad86eb0b5b07
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-160-mc-lighting-contactor-55-686609s1-fd715172be%3Aabb-5548ee2f710cde9bc884/download?source=1)
 - Delivery: original; DWG; 582418 bytes
 - Delivery SHA-256: d2b8a1e0af6eba3a790636e5075f6c61dc3e301c46a2c1b7262dad86eb0b5b07
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC911110D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-160-mc-lighting-contactor-55-686609s1-fd715172be%3Aabb-5548ee2f710cde9bc884/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d2b8a1e0af6eba3a790636e5075f6c61dc3e301c46a2c1b7262dad86eb0b5b07
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-160-mc-lighting-contactor-55-686609s1-fd715172be%3Aabb-5548ee2f710cde9bc884/download?source=1)
 - Delivery: converted; DXF; 2017066 bytes
 - Delivery SHA-256: b9fda6e11d31021a2017b98259c8583a423b53a2ce4755f1fd57723e8ddf3978
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-160-mc-lighting-contactor-55-686609s1-fd715172be%3Aabb-bcf2ab65ecb1228365d6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-160-mc-lighting-contactor-55-686609s1-fd715172be/abb-bcf2ab65ecb1228365d6)
 - Redistribution: unknown
 - Original SHA-256: 8c90d098e41e355b670481ccfeed1d6fdcffec2fa0435eeb3d1e1bb64bb17c4f
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911110D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-160-mc-lighting-contactor-55-686609s1-fd715172be%3Aabb-bcf2ab65ecb1228365d6/download?source=1)
 - Delivery: original; PDF; 60129 bytes
 - Delivery SHA-256: 8c90d098e41e355b670481ccfeed1d6fdcffec2fa0435eeb3d1e1bb64bb17c4f
 

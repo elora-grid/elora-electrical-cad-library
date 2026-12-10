@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing_Skylla-IP65-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-skylla-ip65%3Avictron-energy-dimensiondrawing-skylla-ip65-3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-skylla-ip65/victron-energy-dimensiondrawing-skylla-ip65-3d-step)
 - Redistribution: unknown
 - Original SHA-256: 099b0bcd56f65d1e6637092fbb62e6a4c2601594fd98052b0a714911b463de13
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-skylla-ip65)
 - Delivery: original; STEP; 1724628 bytes
 - Delivery SHA-256: 099b0bcd56f65d1e6637092fbb62e6a4c2601594fd98052b0a714911b463de13
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D mounting/dimensional CAD
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing_Skylla-IP65.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-skylla-ip65%3Avictron-energy-dimensiondrawing-skylla-ip65-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-skylla-ip65/victron-energy-dimensiondrawing-skylla-ip65-dwg)
 - Redistribution: unknown
 - Original SHA-256: d84049810436c03c5e8b2add5d510b00cf48e337f4871e96928dab790095f435
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-skylla-ip65)
 - Delivery: original; DWG; 448408 bytes
 - Delivery SHA-256: d84049810436c03c5e8b2add5d510b00cf48e337f4871e96928dab790095f435
 
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (DimensionDrawing\_Skylla-IP65.DWG).
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing_Skylla-IP65.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-skylla-ip65%3Avictron-energy-dimensiondrawing-skylla-ip65-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d84049810436c03c5e8b2add5d510b00cf48e337f4871e96928dab790095f435
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-skylla-ip65)
 - Delivery: converted; DXF; 2436976 bytes
 - Delivery SHA-256: a3957e56e5b98c60319624bd8638f434dee03776f5943ca08086358e9bb29fb9
 

@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1492 A1E.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1492 A1E ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 4.9 × 14 × 9.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-A1E-STP-3D-CAD-Block.zip))
+- Source-model envelope: 4.9 × 14 × 9.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-a1e-f697a28d2d%3Anhp-197511/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-A1E-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-a1e-f697a28d2d%3Anhp-197511/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-a1e-f697a28d2d/nhp-197511)
 - Redistribution: unknown
 - Original SHA-256: efab329b5cb1408a4007978f6ea110e1a5ef43788991fcf6061e54f693723f1f
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:29:24.565243+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-A1E-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-a1e-f697a28d2d%3Anhp-197511/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-A1E-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-a1e-f697a28d2d%3Anhp-197511/download?source=1)
 - Delivery: original; ZIP; 8912 bytes
 - Delivery SHA-256: efab329b5cb1408a4007978f6ea110e1a5ef43788991fcf6061e54f693723f1f
 

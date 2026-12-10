@@ -38,9 +38,9 @@ Use the manufacturer configuration named Acti9 Pro Vigi iC65 ELE 3P 40A 30mA A.
 
 - Manufacturer drawing identity: Acti9 Pro Vigi iC65 ELE 3P 40A 30mA A ([source](https://www.se.com/us/en/download/document/SB115452_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/SB115452_3D-CAD/))
-- Source document: SB115452\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115452_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115452_3D-CAD&p_enDocType=CAD))
-- Source document: SB115452\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115452_3D-simplified.stp&p_Doc_Ref=SB115452_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 115.7 × 100.6 × 73.1 mm ([source](https://download.se.com/files?p_File_Name=SB115452_3D-simplified.stp&p_Doc_Ref=SB115452_3D-CAD&p_enDocType=CAD))
+- Source document: SB115452\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-vigi-ic65-ele-3p-40a-30ma-a-7e71fe2460%3Ase-b980b57c6692fdfe0769/download?source=1))
+- Source document: SB115452\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-vigi-ic65-ele-3p-40a-30ma-a-7e71fe2460%3Ase-6c76da51b5f93aaaa2b8/download?source=1))
+- Source-model envelope: 115.7 × 100.6 × 73.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-vigi-ic65-ele-3p-40a-30ma-a-7e71fe2460%3Ase-6c76da51b5f93aaaa2b8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115452_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115452_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115452_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-vigi-ic65-ele-3p-40a-30ma-a-7e71fe2460%3Ase-b980b57c6692fdfe0769/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-vigi-ic65-ele-3p-40a-30ma-a-7e71fe2460/se-b980b57c6692fdfe0769)
 - Redistribution: unknown
 - Original SHA-256: 57c553f5e5a083dc1676756bebe798c200ddc460106b6a084df3daaed01ee859
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115452_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115452_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115452_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-vigi-ic65-ele-3p-40a-30ma-a-7e71fe2460%3Ase-b980b57c6692fdfe0769/download?source=1)
 - Delivery: original; DXF; 88721 bytes
 - Delivery SHA-256: 57c553f5e5a083dc1676756bebe798c200ddc460106b6a084df3daaed01ee859
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115452_3D-simplified.stp&p_Doc_Ref=SB115452_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-vigi-ic65-ele-3p-40a-30ma-a-7e71fe2460%3Ase-6c76da51b5f93aaaa2b8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-vigi-ic65-ele-3p-40a-30ma-a-7e71fe2460/se-6c76da51b5f93aaaa2b8)
 - Redistribution: unknown
 - Original SHA-256: e5bf36b65a9c4dda6bc038f32f7b23cd6c37ffec1eaeea8862f41c8109822d3e
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115452_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115452_3D-simplified.stp&p_Doc_Ref=SB115452_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-vigi-ic65-ele-3p-40a-30ma-a-7e71fe2460%3Ase-6c76da51b5f93aaaa2b8/download?source=1)
 - Delivery: source-bundle; ZIP; 273648 bytes
 - Delivery SHA-256: d4d17d6789bfdfe4e90de346ac2abd6bf3bd055d889396f6082f257db9662efa
 

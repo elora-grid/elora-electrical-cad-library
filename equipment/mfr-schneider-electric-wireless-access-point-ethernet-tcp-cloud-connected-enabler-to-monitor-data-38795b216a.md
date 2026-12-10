@@ -36,9 +36,9 @@ Use the manufacturer configuration named Wireless access point Ethernet TCP clou
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Wireless access point Ethernet TCP cloud connected enabler to monitor data ([source](https://www.se.com/us/en/download/document/MCADID0002829_3D-CAD/))
-- Source document: MCADID0002829\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002829_2D-front.dxf&p_Doc_Ref=MCADID0002829_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002829\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002829_3D-simplified.stp&p_Doc_Ref=MCADID0002829_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 122.5 × 62.4 × 105.8 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002829_3D-simplified.stp&p_Doc_Ref=MCADID0002829_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002829\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a%3Ase-fa55959baf317661f675/download?source=1))
+- Source document: MCADID0002829\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a%3Ase-dd547dd8daa964506dd9/download?source=1))
+- Source-model envelope: 122.5 × 62.4 × 105.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a%3Ase-dd547dd8daa964506dd9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002829_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002829_2D-front.dxf&p_Doc_Ref=MCADID0002829_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a%3Ase-fa55959baf317661f675/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a/se-fa55959baf317661f675)
 - Redistribution: unknown
 - Original SHA-256: c127481bf8971958fb3fc01ff99c344aaf95ea47bc995fa17fd4bc03a17a6185
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002829_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002829_2D-front.dxf&p_Doc_Ref=MCADID0002829_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a%3Ase-fa55959baf317661f675/download?source=1)
 - Delivery: original; DXF; 36140 bytes
 - Delivery SHA-256: c127481bf8971958fb3fc01ff99c344aaf95ea47bc995fa17fd4bc03a17a6185
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002829_3D-simplified.stp&p_Doc_Ref=MCADID0002829_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a%3Ase-dd547dd8daa964506dd9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a/se-dd547dd8daa964506dd9)
 - Redistribution: unknown
 - Original SHA-256: 51a67f4ba15d7803ce05a5b9a8cd32a7c10177c8a4c3cfdb7553612bc835b02d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002829_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002829_3D-simplified.stp&p_Doc_Ref=MCADID0002829_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a%3Ase-dd547dd8daa964506dd9/download?source=1)
 - Delivery: source-bundle; ZIP; 114103 bytes
 - Delivery SHA-256: c6487ce0de12c70931e33a16290ccc2de445406716d3580a07a24ad73faca7a2
 

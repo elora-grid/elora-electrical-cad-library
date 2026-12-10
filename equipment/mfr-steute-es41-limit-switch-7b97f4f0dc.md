@@ -37,7 +37,7 @@ Use the manufacturer configuration named ES41 Limit Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ES41 Limit Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 49 × 29.4 × 78.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES41-Limit-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 49 × 29.4 × 78.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es41-limit-switch-7b97f4f0dc%3Anhp-186152/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES41-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es41-limit-switch-7b97f4f0dc%3Anhp-186152/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-es41-limit-switch-7b97f4f0dc/nhp-186152)
 - Redistribution: unknown
 - Original SHA-256: 4b46b54cd08a0209b027a0af4c2767776558bcdc8516d38c30613b424a56e75d
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:35:04.899157+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES41-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es41-limit-switch-7b97f4f0dc%3Anhp-186152/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES41-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es41-limit-switch-7b97f4f0dc%3Anhp-186152/download?source=1)
 - Delivery: original; ZIP; 73284 bytes
 - Delivery SHA-256: 4b46b54cd08a0209b027a0af4c2767776558bcdc8516d38c30613b424a56e75d
 

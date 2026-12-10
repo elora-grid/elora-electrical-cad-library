@@ -36,9 +36,9 @@ Use the manufacturer configuration named 60mm,110 – 240V,R,No Buzzer,L bracket
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 60mm,110 – 240V,R,No Buzzer,L bracket with Pole ([source](https://www.se.com/us/en/download/document/XV6_C4_1_LENS_3DCAD/))
-- Source document: XV6\_C4\_1\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV6_C4_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C4_1_LENS_3DCAD&p_enDocType=CAD))
-- Source document: XV6\_C4\_1\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV6_C4_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C4_1_LENS_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 60 × 457 × 90.3 mm ([source](https://download.se.com/files?p_File_Name=XV6_C4_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C4_1_LENS_3DCAD&p_enDocType=CAD))
+- Source document: XV6\_C4\_1\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-r-no-buzzer-l-bracket-with-pole-2e74e02b8f%3Ase-1b6a057c3ca51cc19e35/download?source=1))
+- Source document: XV6\_C4\_1\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-r-no-buzzer-l-bracket-with-pole-2e74e02b8f%3Ase-735471eb2b94b3f33760/download?source=1))
+- Source-model envelope: 60 × 457 × 90.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-r-no-buzzer-l-bracket-with-pole-2e74e02b8f%3Ase-735471eb2b94b3f33760/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XV6_C4_1_LENS_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C4_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C4_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-r-no-buzzer-l-bracket-with-pole-2e74e02b8f%3Ase-1b6a057c3ca51cc19e35/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-110-240v-r-no-buzzer-l-bracket-with-pole-2e74e02b8f/se-1b6a057c3ca51cc19e35)
 - Redistribution: unknown
 - Original SHA-256: 7144574efdb929a6e6a435f2ce997a9b2e96c4fafbbcb3ef6ed821c4a1ae7872
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV6_C4_1_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C4_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C4_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-r-no-buzzer-l-bracket-with-pole-2e74e02b8f%3Ase-1b6a057c3ca51cc19e35/download?source=1)
 - Delivery: source-bundle; ZIP; 86808 bytes
 - Delivery SHA-256: a70e98d6324d8669a19f3f9c3f80cc233e7d3d7a1b52dad7dc47fba6ace69e02
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C4_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C4_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-r-no-buzzer-l-bracket-with-pole-2e74e02b8f%3Ase-735471eb2b94b3f33760/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-110-240v-r-no-buzzer-l-bracket-with-pole-2e74e02b8f/se-735471eb2b94b3f33760)
 - Redistribution: unknown
 - Original SHA-256: 40847ba4ba5a988c45fc6226b91d31cae343e85a8649b22f995d1be7dcb46056
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV6_C4_1_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C4_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C4_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-r-no-buzzer-l-bracket-with-pole-2e74e02b8f%3Ase-735471eb2b94b3f33760/download?source=1)
 - Delivery: source-bundle; ZIP; 904646 bytes
 - Delivery SHA-256: 5b19083948325034849e2d7a4d1b6e434b9c1a67801ad6fb12d35d090004fb33
 

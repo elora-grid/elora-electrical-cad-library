@@ -36,9 +36,9 @@ Use the manufacturer configuration named Control station, plastic, dark grey, 1 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control station, plastic, dark grey, 1 selector switch, Ø22, 1 NO, legend holder marked ARRET / MARCHE ([source](https://www.se.com/us/en/download/document/xald132-3d/))
-- Source document: xald132-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xald132-3d_2D-front.DXF&p_Doc_Ref=xald132-3d&p_enDocType=CAD))
-- Source document: xald132-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xald132-3d.stp&p_Doc_Ref=xald132-3d&p_enDocType=CAD))
-- Source-model envelope: 68 × 68 × 81.5 mm ([source](https://download.se.com/files?p_File_Name=xald132-3d.stp&p_Doc_Ref=xald132-3d&p_enDocType=CAD))
+- Source document: xald132-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-selector-switch-22-1-no-legend-holder-marked-arret-3bb3e479f1%3Ase-0c1207087d0ec44a6c93/download?source=1))
+- Source document: xald132-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-selector-switch-22-1-no-legend-holder-marked-arret-3bb3e479f1%3Ase-b0768f593eaffb8e18e0/download?source=1))
+- Source-model envelope: 68 × 68 × 81.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-selector-switch-22-1-no-legend-holder-marked-arret-3bb3e479f1%3Ase-b0768f593eaffb8e18e0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/xald132-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xald132-3d_2D-front.DXF&p_Doc_Ref=xald132-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-selector-switch-22-1-no-legend-holder-marked-arret-3bb3e479f1%3Ase-0c1207087d0ec44a6c93/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-dark-grey-1-selector-switch-22-1-no-legend-holder-marked-arret-3bb3e479f1/se-0c1207087d0ec44a6c93)
 - Redistribution: unknown
 - Original SHA-256: aa01b5fafa8a17feafae70d34f5203a802b066770673ea135035d687e741c08d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xald132-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xald132-3d_2D-front.DXF&p_Doc_Ref=xald132-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-selector-switch-22-1-no-legend-holder-marked-arret-3bb3e479f1%3Ase-0c1207087d0ec44a6c93/download?source=1)
 - Delivery: source-bundle; ZIP; 27956 bytes
 - Delivery SHA-256: d30e29f1605e7494c5f0cc1c82508f4276a11b650a9ed28ce9c7056be19f769d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=xald132-3d.stp&p_Doc_Ref=xald132-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-selector-switch-22-1-no-legend-holder-marked-arret-3bb3e479f1%3Ase-b0768f593eaffb8e18e0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-dark-grey-1-selector-switch-22-1-no-legend-holder-marked-arret-3bb3e479f1/se-b0768f593eaffb8e18e0)
 - Redistribution: unknown
 - Original SHA-256: 7ca2fd1624867106f47dc05f3e06ae5a6ec80193f069700f16398bdbb597216c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xald132-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xald132-3d.stp&p_Doc_Ref=xald132-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-selector-switch-22-1-no-legend-holder-marked-arret-3bb3e479f1%3Ase-b0768f593eaffb8e18e0/download?source=1)
 - Delivery: source-bundle; ZIP; 661030 bytes
 - Delivery SHA-256: e1b19dcdb495efb595cdca6a78158c8c239209671c21285d94e82cb01997805c
 

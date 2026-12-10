@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: Revit family / Revit project / STEP / PDF archive
 - Purpose: Manufacturer BIM family archive. Check exact bay/option and revision before use.
-- [Official source](https://www.ormazabal.com/wp-content/uploads/2026/09/BIM_Ormazabal_cpg.0_36kV_v2026.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cpg-0-bim%3Aarchive-566a42b3f9e4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: e5d1ef74f117d5fabaeb2afffa18950b61e8506dc523ef2108afc5812271ef3c
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: Revit family / Revit project / STEP / PDF archive
 - Purpose: Manufacturer BIM family archive. Check exact bay/option and revision before use.
-- [Official source](https://www.ormazabal.com/wp-content/uploads/2026/09/BIM_Ormazabal_cpg.0_405kV_v2026.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cpg-0-bim%3Aarchive-ce5467e59835/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 82d0bec5313bb35a19b44eab73d1e7cfe4b8ff9aeaf5bb2eb2c7ec7f8c76d711
@@ -156,7 +156,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.ormazabal.com/wp-content/uploads/2026/09/BIM_Ormazabal_cpg.0_36kV_v2026.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cpg-0-bim%3Aarchive-566a42b3f9e4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/market-ormazabal-cpg-0-bim/native-e5d1ef74f117d5fabaeb2aff-zip)
 - Redistribution: unknown
 - Original SHA-256: e5d1ef74f117d5fabaeb2afffa18950b61e8506dc523ef2108afc5812271ef3c
@@ -165,9 +165,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Ormazabal
-- [Hosting evidence](https://www.ormazabal.com/wp-content/uploads/2026/09/BIM_Ormazabal_cpg.0_36kV_v2026.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cpg-0-bim%3Aarchive-566a42b3f9e4/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.ormazabal.com/wp-content/uploads/2026/09/BIM_Ormazabal_cpg.0_36kV_v2026.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cpg-0-bim%3Aarchive-566a42b3f9e4/download?source=1)
 - Delivery: original; ZIP; 61941059 bytes
 - Delivery SHA-256: e5d1ef74f117d5fabaeb2afffa18950b61e8506dc523ef2108afc5812271ef3c
 
@@ -200,7 +200,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.ormazabal.com/wp-content/uploads/2026/09/BIM_Ormazabal_cpg.0_405kV_v2026.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cpg-0-bim%3Aarchive-ce5467e59835/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/market-ormazabal-cpg-0-bim/native-82d0bec5313bb35a19b44eab-zip)
 - Redistribution: unknown
 - Original SHA-256: 82d0bec5313bb35a19b44eab73d1e7cfe4b8ff9aeaf5bb2eb2c7ec7f8c76d711
@@ -209,9 +209,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Ormazabal
-- [Hosting evidence](https://www.ormazabal.com/wp-content/uploads/2026/09/BIM_Ormazabal_cpg.0_405kV_v2026.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cpg-0-bim%3Aarchive-ce5467e59835/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.ormazabal.com/wp-content/uploads/2026/09/BIM_Ormazabal_cpg.0_405kV_v2026.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cpg-0-bim%3Aarchive-ce5467e59835/download?source=1)
 - Delivery: original; ZIP; 21569509 bytes
 - Delivery SHA-256: 82d0bec5313bb35a19b44eab73d1e7cfe4b8ff9aeaf5bb2eb2c7ec7f8c76d711
 

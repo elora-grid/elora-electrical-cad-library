@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-D10GRY.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-d10gry-121a15f17c75%3Acad-kn-d10gry-dwg-f7a028f0e9bc51/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-D10GRY.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-D10BLK.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-d10gry-121a15f17c75%3Acad-kn-d10gry-dwg-f7a028f0e9bc51/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-D10BLK.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -140,7 +140,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-D10BLU.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-d10gry-121a15f17c75%3Acad-kn-d10gry-dwg-f7a028f0e9bc51/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-D10BLU.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -162,7 +162,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-D10GRN.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-d10gry-121a15f17c75%3Acad-kn-d10gry-dwg-f7a028f0e9bc51/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-D10GRN.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -184,7 +184,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-D10ORG.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-d10gry-121a15f17c75%3Acad-kn-d10gry-dwg-f7a028f0e9bc51/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-D10ORG.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -206,7 +206,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-D10RED.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-d10gry-121a15f17c75%3Acad-kn-d10gry-dwg-f7a028f0e9bc51/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-D10RED.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -228,7 +228,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-D10YEL.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-d10gry-121a15f17c75%3Acad-kn-d10gry-dwg-f7a028f0e9bc51/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-D10YEL.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

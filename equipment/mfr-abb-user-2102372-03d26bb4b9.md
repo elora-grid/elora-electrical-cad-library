@@ -36,7 +36,7 @@ XFC (2100204 BD) to Multitech Modem (Model MTCBA-C) RS-232
 
 - Manufacturer configuration: XFC (2100204 BD) to Multitech Modem (Model MTCBA-C) RS-232 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102372&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: User - 2102372 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102372&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UD/2102372; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UD/2102372; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2102372-03d26bb4b9%3Aabb-05f22f9de28e2efeb629/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2102372-03d26bb4b9%3Aabb-05f22f9de28e2efeb629/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-user-2102372-03d26bb4b9/abb-05f22f9de28e2efeb629)
 - Redistribution: unknown
 - Original SHA-256: 24c99b4b1924476b959c91ae561dc0f9d0f8e9b057bae6ec555649f1c16fd4de
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102372&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2102372-03d26bb4b9%3Aabb-05f22f9de28e2efeb629/download?source=1)
 - Delivery: original; PDF; 94157 bytes
 - Delivery SHA-256: 24c99b4b1924476b959c91ae561dc0f9d0f8e9b057bae6ec555649f1c16fd4de
 

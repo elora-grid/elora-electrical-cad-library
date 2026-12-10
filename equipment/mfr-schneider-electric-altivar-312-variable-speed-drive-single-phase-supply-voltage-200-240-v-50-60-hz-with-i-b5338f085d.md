@@ -35,9 +35,9 @@ Use the manufacturer configuration named Altivar 312 - Variable speed drive, sin
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Altivar 312 - Variable speed drive, single-phase supply voltage: 200…240 V 50/60 Hz, with integrated EMC filter ([source](https://www.se.com/us/en/download/document/MCADID0001650_3D-CAD/))
-- Source document: MCADID0001654\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001654_2D-front.dxf&p_Doc_Ref=MCADID0001654_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001654\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001654_3D-simplified.stp&p_Doc_Ref=MCADID0001654_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 72.5 × 144.8 × 147.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001654_3D-simplified.stp&p_Doc_Ref=MCADID0001654_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001654\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-single-phase-supply-voltage-200-240-v-50-60-hz-with-i-b5338f085d%3Ase-0a31032059428deec557/download?source=1))
+- Source document: MCADID0001654\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-single-phase-supply-voltage-200-240-v-50-60-hz-with-i-b5338f085d%3Ase-1c38e820e54b6ef3f002/download?source=1))
+- Source-model envelope: 72.5 × 144.8 × 147.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-single-phase-supply-voltage-200-240-v-50-60-hz-with-i-b5338f085d%3Ase-1c38e820e54b6ef3f002/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001650_3D-CAD/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001654_2D-front.dxf&p_Doc_Ref=MCADID0001654_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-single-phase-supply-voltage-200-240-v-50-60-hz-with-i-b5338f085d%3Ase-0a31032059428deec557/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-altivar-312-variable-speed-drive-single-phase-supply-voltage-200-240-v-50-60-hz-with-i-b5338f085d/se-0a31032059428deec557)
 - Redistribution: unknown
 - Original SHA-256: 47c1978683a2e7b57bf16992bd11e5d8acbb70bea28ea1bc4ac6922c034b73e1
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001654_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001654_2D-front.dxf&p_Doc_Ref=MCADID0001654_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-single-phase-supply-voltage-200-240-v-50-60-hz-with-i-b5338f085d%3Ase-0a31032059428deec557/download?source=1)
 - Delivery: original; DXF; 22460 bytes
 - Delivery SHA-256: 47c1978683a2e7b57bf16992bd11e5d8acbb70bea28ea1bc4ac6922c034b73e1
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001654_3D-simplified.stp&p_Doc_Ref=MCADID0001654_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-single-phase-supply-voltage-200-240-v-50-60-hz-with-i-b5338f085d%3Ase-1c38e820e54b6ef3f002/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-altivar-312-variable-speed-drive-single-phase-supply-voltage-200-240-v-50-60-hz-with-i-b5338f085d/se-1c38e820e54b6ef3f002)
 - Redistribution: unknown
 - Original SHA-256: 29324256afe6688a1429bbe4cae4cce4170d12b9558203263a9127a4d8dae4eb
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001654_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001654_3D-simplified.stp&p_Doc_Ref=MCADID0001654_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-single-phase-supply-voltage-200-240-v-50-60-hz-with-i-b5338f085d%3Ase-1c38e820e54b6ef3f002/download?source=1)
 - Delivery: source-bundle; ZIP; 68099 bytes
 - Delivery SHA-256: af8dad288ae9ea7ed35a216e6e03bc60e35149d4454afc33caffcd58bc47f0a9
 

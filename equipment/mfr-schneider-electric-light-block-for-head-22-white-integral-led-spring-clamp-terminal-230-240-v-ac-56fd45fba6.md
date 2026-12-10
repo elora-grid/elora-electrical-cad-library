@@ -36,8 +36,8 @@ Use the manufacturer configuration named Light block for head Ø22, white, integ
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Light block for head Ø22, white, integral LED, spring clamp terminal, 230…240 V AC ([source](https://www.se.com/us/en/download/document/zbvm15-3d/))
-- Source document: zbvm15-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=zbvm15-3d&p_enDocType=CAD))
-- Source-model envelope: 45.9 × 39.6 × 9.8 mm ([source](https://download.se.com/files?p_Doc_Ref=zbvm15-3d&p_enDocType=CAD))
+- Source document: zbvm15-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-light-block-for-head-22-white-integral-led-spring-clamp-terminal-230-240-v-ac-56fd45fba6%3Ase-c5cd2a7f54d722cd6236/download?source=1))
+- Source-model envelope: 45.9 × 39.6 × 9.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-light-block-for-head-22-white-integral-led-spring-clamp-terminal-230-240-v-ac-56fd45fba6%3Ase-c5cd2a7f54d722cd6236/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zbvm15-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=zbvm15-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-light-block-for-head-22-white-integral-led-spring-clamp-terminal-230-240-v-ac-56fd45fba6%3Ase-c5cd2a7f54d722cd6236/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-light-block-for-head-22-white-integral-led-spring-clamp-terminal-230-240-v-ac-56fd45fba6/se-c5cd2a7f54d722cd6236)
 - Redistribution: unknown
 - Original SHA-256: c7e79f14b53cc750193ea6fa6a8899f6026ee2d6dd2b6f0de47c8aa92a8e50f8
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbvm15-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=zbvm15-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-light-block-for-head-22-white-integral-led-spring-clamp-terminal-230-240-v-ac-56fd45fba6%3Ase-c5cd2a7f54d722cd6236/download?source=1)
 - Delivery: source-bundle; ZIP; 631811 bytes
 - Delivery SHA-256: e92892d98a32b0bbca5024e77f923253efe9c45a93ee7edb0e634f35c57b5b4c
 

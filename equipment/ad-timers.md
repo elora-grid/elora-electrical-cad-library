@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/timers.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-timers%3Aad-timers-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8e44c52bd533016492fcd2190bce85f6e8a26cb7c416add96f8c9b84927966df

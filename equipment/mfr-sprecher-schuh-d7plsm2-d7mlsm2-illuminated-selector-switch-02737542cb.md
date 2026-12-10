@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PLSM2-D7MLSM2-Illuminated-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7plsm2-d7mlsm2-illuminated-selector-switch-02737542cb%3Anhp-192464/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7plsm2-d7mlsm2-illuminated-selector-switch-02737542cb/nhp-192464)
 - Redistribution: unknown
 - Original SHA-256: c87af8abecf44fbaeaf2624d6dd37fa90661e762d38bcf136ce806f5bafd21f4
@@ -101,9 +101,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:10.465953+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PLSM2-D7MLSM2-Illuminated-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7plsm2-d7mlsm2-illuminated-selector-switch-02737542cb%3Anhp-192464/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PLSM2-D7MLSM2-Illuminated-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7plsm2-d7mlsm2-illuminated-selector-switch-02737542cb%3Anhp-192464/download?source=1)
 - Delivery: original; DWG; 21734 bytes
 - Delivery SHA-256: c87af8abecf44fbaeaf2624d6dd37fa90661e762d38bcf136ce806f5bafd21f4
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Sprecher-Schuh-D7PLSM2-D7MLSM2-Illuminated-Selector-Switch-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PLSM2-D7MLSM2-Illuminated-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7plsm2-d7mlsm2-illuminated-selector-switch-02737542cb%3Anhp-192464/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c87af8abecf44fbaeaf2624d6dd37fa90661e762d38bcf136ce806f5bafd21f4
@@ -120,9 +120,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:10.465953+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PLSM2-D7MLSM2-Illuminated-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7plsm2-d7mlsm2-illuminated-selector-switch-02737542cb%3Anhp-192464/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PLSM2-D7MLSM2-Illuminated-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7plsm2-d7mlsm2-illuminated-selector-switch-02737542cb%3Anhp-192464/download?source=1)
 - Delivery: converted; DXF; 80531 bytes
 - Delivery SHA-256: bd28170445f70126da9ea0fb15eb5862655b582e8db47896985213e128ddb0a9
 

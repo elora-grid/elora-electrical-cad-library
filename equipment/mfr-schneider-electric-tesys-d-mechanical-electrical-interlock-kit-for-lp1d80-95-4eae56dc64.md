@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D mechanical electrical interlock
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D mechanical electrical interlock kit for LP1D80/95 ([source](https://www.se.com/us/en/download/document/MCADPD0004220_3D-CAD/))
-- Source document: MCADPD0004220\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004220_2D-front.dxf&p_Doc_Ref=MCADPD0004220_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004220\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004220_3D-simplified.stp&p_Doc_Ref=MCADPD0004220_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 171 × 71.4 × 142.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004220_3D-simplified.stp&p_Doc_Ref=MCADPD0004220_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004220\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mechanical-electrical-interlock-kit-for-lp1d80-95-4eae56dc64%3Ase-d03a7891fccc7ee0cb81/download?source=1))
+- Source document: MCADPD0004220\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mechanical-electrical-interlock-kit-for-lp1d80-95-4eae56dc64%3Ase-8af26b2a042a703614ff/download?source=1))
+- Source-model envelope: 171 × 71.4 × 142.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mechanical-electrical-interlock-kit-for-lp1d80-95-4eae56dc64%3Ase-8af26b2a042a703614ff/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004220_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004220_2D-front.dxf&p_Doc_Ref=MCADPD0004220_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mechanical-electrical-interlock-kit-for-lp1d80-95-4eae56dc64%3Ase-d03a7891fccc7ee0cb81/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-mechanical-electrical-interlock-kit-for-lp1d80-95-4eae56dc64/se-d03a7891fccc7ee0cb81)
 - Redistribution: unknown
 - Original SHA-256: b57227f1dbb08ba730f487843dce209a2a7fec0d8a167eacfe7c6a549ec1bd84
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004220_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004220_2D-front.dxf&p_Doc_Ref=MCADPD0004220_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mechanical-electrical-interlock-kit-for-lp1d80-95-4eae56dc64%3Ase-d03a7891fccc7ee0cb81/download?source=1)
 - Delivery: original; DXF; 28239 bytes
 - Delivery SHA-256: b57227f1dbb08ba730f487843dce209a2a7fec0d8a167eacfe7c6a549ec1bd84
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004220_3D-simplified.stp&p_Doc_Ref=MCADPD0004220_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mechanical-electrical-interlock-kit-for-lp1d80-95-4eae56dc64%3Ase-8af26b2a042a703614ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-mechanical-electrical-interlock-kit-for-lp1d80-95-4eae56dc64/se-8af26b2a042a703614ff)
 - Redistribution: unknown
 - Original SHA-256: b84b66839244ad1d5134ccda451f25b1ed83d866321b5db2805237386939e7c6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004220_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004220_3D-simplified.stp&p_Doc_Ref=MCADPD0004220_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mechanical-electrical-interlock-kit-for-lp1d80-95-4eae56dc64%3Ase-8af26b2a042a703614ff/download?source=1)
 - Delivery: source-bundle; ZIP; 75501 bytes
 - Delivery SHA-256: d1f8330565cbd6e1d4ec8b0348143cdc4bbac3ccc2172f34bf1c43dd21f104b5
 

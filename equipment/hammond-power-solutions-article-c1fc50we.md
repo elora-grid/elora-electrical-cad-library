@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://engprd01.hammondpowersolutions.com/info/en/pn/C1FC50WE)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-c1fc50we%3Anative-e7e85a00264cd1c20625188a-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-c1fc50we/native-e7e85a00264cd1c20625188a-pdf)
 - Redistribution: unknown
 - Original SHA-256: e7e85a00264cd1c20625188a846a3da0567c30d46984fff3d505ca06f4ba97c0
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://essentialparts.com/collections/hammond-power-solutions/products/c1fc50we)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://engprd01.hammondpowersolutions.com/info/en/pn/C1FC50WE)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-c1fc50we%3Anative-e7e85a00264cd1c20625188a-pdf/download?source=1)
 - [Rights evidence](https://essentialparts.com/collections/hammond-power-solutions/products/c1fc50we)
 - Delivery: original; PDF; 672543 bytes
 - Delivery SHA-256: e7e85a00264cd1c20625188a846a3da0567c30d46984fff3d505ca06f4ba97c0

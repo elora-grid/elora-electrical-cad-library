@@ -39,8 +39,8 @@ stp-file, OS40FDS30000, 1SCA108942R1001, OS40FDS30000-2, 1SCA108945R1001, SWITCH
 
 - Manufacturer configuration: stp-file, OS40FDS30000, 1SCA108942R1001, OS40FDS30000-2, 1SCA108945R1001, SWITCH FUSE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS40FDS30000.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS40FDS30000 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS40FDS30000.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS40FDS30000.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS40FDS30000.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 126.4 × 95.2 × 141.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS40FDS30000.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS40FDS30000.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os40fds30000-4e25d5b12c%3Aabb-d31897280e9dc812735a/download?source=1))
+- Source-model envelope: 126.4 × 95.2 × 141.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os40fds30000-4e25d5b12c%3Aabb-d31897280e9dc812735a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS40FDS30000.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS40FDS30000.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os40fds30000-4e25d5b12c%3Aabb-d31897280e9dc812735a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os40fds30000-4e25d5b12c/abb-d31897280e9dc812735a)
 - Redistribution: unknown
 - Original SHA-256: 8100fddd60979c86768cc4bb385140f5556d33c5906855b388009cd8fd8ba661
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS40FDS30000.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS40FDS30000.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os40fds30000-4e25d5b12c%3Aabb-d31897280e9dc812735a/download?source=1)
 - Delivery: original; STEP; 3689788 bytes
 - Delivery SHA-256: 8100fddd60979c86768cc4bb385140f5556d33c5906855b388009cd8fd8ba661
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV2 - GV2ME-LE MOUNTING PLATE - S
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2 - GV2ME-LE MOUNTING PLATE - SCREW ([source](https://www.se.com/us/en/download/document/MCADPD0003961_3D-CAD/))
-- Source document: MCADPD0003961\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003961_2D-front.dxf&p_Doc_Ref=MCADPD0003961_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003961\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003961_3D-simplified.stp&p_Doc_Ref=MCADPD0003961_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 12.1 × 68 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003961_3D-simplified.stp&p_Doc_Ref=MCADPD0003961_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003961\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2me-le-mounting-plate-screw-71216b1836%3Ase-7f0ed0b1d16ab7e980a0/download?source=1))
+- Source document: MCADPD0003961\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2me-le-mounting-plate-screw-71216b1836%3Ase-de754cebc58bc4a80fc2/download?source=1))
+- Source-model envelope: 44.8 × 12.1 × 68 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2me-le-mounting-plate-screw-71216b1836%3Ase-de754cebc58bc4a80fc2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003961_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003961_2D-front.dxf&p_Doc_Ref=MCADPD0003961_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2me-le-mounting-plate-screw-71216b1836%3Ase-7f0ed0b1d16ab7e980a0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-gv2me-le-mounting-plate-screw-71216b1836/se-7f0ed0b1d16ab7e980a0)
 - Redistribution: unknown
 - Original SHA-256: dfeb9115b20feee47d140247dd9bef882fa1cff99e6790ee5aef94e06fe3ca26
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003961_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003961_2D-front.dxf&p_Doc_Ref=MCADPD0003961_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2me-le-mounting-plate-screw-71216b1836%3Ase-7f0ed0b1d16ab7e980a0/download?source=1)
 - Delivery: original; DXF; 17093 bytes
 - Delivery SHA-256: dfeb9115b20feee47d140247dd9bef882fa1cff99e6790ee5aef94e06fe3ca26
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003961_3D-simplified.stp&p_Doc_Ref=MCADPD0003961_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2me-le-mounting-plate-screw-71216b1836%3Ase-de754cebc58bc4a80fc2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-gv2me-le-mounting-plate-screw-71216b1836/se-de754cebc58bc4a80fc2)
 - Redistribution: unknown
 - Original SHA-256: 23a78ac6dd2026e867cc612a6f6a2cae64f02983190bed0d7298386b90cd34be
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003961_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003961_3D-simplified.stp&p_Doc_Ref=MCADPD0003961_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2me-le-mounting-plate-screw-71216b1836%3Ase-de754cebc58bc4a80fc2/download?source=1)
 - Delivery: source-bundle; ZIP; 26355 bytes
 - Delivery SHA-256: b783e137fe298e892ef5f66d81c64c5614a8364dbad8b0b80c25aff61b410280
 

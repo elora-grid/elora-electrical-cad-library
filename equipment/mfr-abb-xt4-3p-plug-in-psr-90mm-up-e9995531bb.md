@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT4 3p PLUG-IN PSR 90mm UP.
 
 - Manufacturer drawing identity: XT4 3p PLUG-IN PSR 90mm UP ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0613&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0613&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0613; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0613&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 44 × 103 × 55.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0613&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0613; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-psr-90mm-up-e9995531bb%3Aabb-a61169a8277822decd51/download?source=1))
+- Source-model envelope: 44 × 103 × 55.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-psr-90mm-up-e9995531bb%3Aabb-a61169a8277822decd51/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0613&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0613&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-psr-90mm-up-e9995531bb%3Aabb-a61169a8277822decd51/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt4-3p-plug-in-psr-90mm-up-e9995531bb/abb-a61169a8277822decd51)
 - Redistribution: unknown
 - Original SHA-256: 7e0d92ceb08b9426d7299f69db05e36163c84f49df58fd8aed7f6badc8f6bb54
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0613&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0613&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-psr-90mm-up-e9995531bb%3Aabb-a61169a8277822decd51/download?source=1)
 - Delivery: original; STEP; 45964 bytes
 - Delivery SHA-256: 7e0d92ceb08b9426d7299f69db05e36163c84f49df58fd8aed7f6badc8f6bb54
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0613.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0613&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-psr-90mm-up-e9995531bb%3Aabb-a61169a8277822decd51/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 7e0d92ceb08b9426d7299f69db05e36163c84f49df58fd8aed7f6badc8f6bb54
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0613&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0613&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-psr-90mm-up-e9995531bb%3Aabb-a61169a8277822decd51/download?source=1)
 - Delivery: converted; DXF; 33180 bytes
 - Delivery SHA-256: ac07eb94ee5c5055b86a0d6ba7ffc922e42e3c1f4407957179ad9f5bce60bf59
 

@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/softstarters.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-softstarters%3Aad-softstarters-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3534a86d9bacdadcd8e85fa898f66eee947e6a65859b4b69cfe047aed67d33e4

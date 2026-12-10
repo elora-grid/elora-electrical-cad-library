@@ -2,7 +2,7 @@
 
 Eaton Z-D63 — Entry for N-connductor. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248267) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248267.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248267.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248267) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248267.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248267.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248267)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 248267 ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Manufacturer type: Z-D63 ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
+- Manufacturer reference: 248267 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248267))
+- Manufacturer type: Z-D63 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248267))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248267))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-auxiliary-switches-mcad-3d-models-zd63.stp to place the original solid
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248267)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-auxiliary-switches-mcad-3d-models-zd63.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248267%3Anative-edc18a1bb40e63a59ff31baf-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-248267/native-edc18a1bb40e63a59ff31baf-step)
 - Redistribution: unknown
 - Original SHA-256: edc18a1bb40e63a59ff31baf523540b2992a143737ed3515f0c7dfd6a7124298
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-auxiliary-switches-mcad-3d-models-zd63.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248267%3Anative-edc18a1bb40e63a59ff31baf-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-auxiliary-switches-mcad-3d-models-zd63.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248267%3Anative-edc18a1bb40e63a59ff31baf-step/download?source=1)
 - Delivery: source-bundle; ZIP; 31491 bytes
 - Delivery SHA-256: 9fdbaaa537a8c7df80a9bb2aff46468a5a6eee0a7049507bf6bf5bb047868e3b
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-auxiliary-switches-mcad-drawings-zd63.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248267%3Anative-baee64b5a899bdfd395cc0af-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-248267/native-baee64b5a899bdfd395cc0af-dwg)
 - Redistribution: unknown
 - Original SHA-256: baee64b5a899bdfd395cc0af6e50b0ca5ee65eea307ddcf6946a51750855055b
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-auxiliary-switches-mcad-drawings-zd63.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248267%3Anative-baee64b5a899bdfd395cc0af-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-auxiliary-switches-mcad-drawings-zd63.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248267%3Anative-baee64b5a899bdfd395cc0af-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 428820 bytes
 - Delivery SHA-256: 0290da2a11a1baa168632c0ad83dd42f7070644280f9a9e1c7b44b366a226f66
 

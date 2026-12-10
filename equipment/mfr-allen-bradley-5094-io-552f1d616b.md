@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-IO-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-io-552f1d616b%3Anative-2ab445dbb97981a62739803a-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-5094-io-552f1d616b/native-2ab445dbb97981a62739803a-dxf)
 - Redistribution: unknown
 - Original SHA-256: 2ab445dbb97981a62739803aa39d0c05b3f6bdc0c0e48aef36d1117e5f9f1a23
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-IO-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-io-552f1d616b%3Anative-2ab445dbb97981a62739803a-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-IO-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-io-552f1d616b%3Anative-2ab445dbb97981a62739803a-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 1503039 bytes
 - Delivery SHA-256: 83ce26a4e97d5ea80359714b68775e0ef76aa9b6fb78dafc2d8bd953464ec330
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-5094-IO-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-io-552f1d616b%3Anative-6e2600b547e0de6b8bb9729f-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-5094-io-552f1d616b/native-6e2600b547e0de6b8bb9729f-zip)
 - Redistribution: unknown
 - Original SHA-256: 6e2600b547e0de6b8bb9729f5a3551fc3f621a377c41246684db058091c696a7
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-5094-IO-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-io-552f1d616b%3Anative-6e2600b547e0de6b8bb9729f-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-5094-IO-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-io-552f1d616b%3Anative-6e2600b547e0de6b8bb9729f-zip/download?source=1)
 - Delivery: original; ZIP; 1760906 bytes
 - Delivery SHA-256: 6e2600b547e0de6b8bb9729f5a3551fc3f621a377c41246684db058091c696a7
 

@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/534034-Tinned-Copper-Flexibar-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-534034-tinned-copper-flexibar-6800a1ef72%3Anhp-198822/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-534034-tinned-copper-flexibar-6800a1ef72/nhp-198822)
 - Redistribution: unknown
 - Original SHA-256: 92b7b356fce8a44cec8f222b7e3530cb63cf37594e97a626cc0f52f6912a39b7
@@ -101,9 +101,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:56.604239+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/534034-Tinned-Copper-Flexibar-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-534034-tinned-copper-flexibar-6800a1ef72%3Anhp-198822/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/534034-Tinned-Copper-Flexibar-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-534034-tinned-copper-flexibar-6800a1ef72%3Anhp-198822/download?source=1)
 - Delivery: original; DWG; 34262 bytes
 - Delivery SHA-256: 92b7b356fce8a44cec8f222b7e3530cb63cf37594e97a626cc0f52f6912a39b7
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (534034-Tinned-Copper-Flexibar-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/534034-Tinned-Copper-Flexibar-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-534034-tinned-copper-flexibar-6800a1ef72%3Anhp-198822/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 92b7b356fce8a44cec8f222b7e3530cb63cf37594e97a626cc0f52f6912a39b7
@@ -120,9 +120,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:56.604239+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/534034-Tinned-Copper-Flexibar-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-534034-tinned-copper-flexibar-6800a1ef72%3Anhp-198822/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/534034-Tinned-Copper-Flexibar-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-534034-tinned-copper-flexibar-6800a1ef72%3Anhp-198822/download?source=1)
 - Delivery: converted; DXF; 43172 bytes
 - Delivery SHA-256: 743650c0e81e9a5eda832d94de530a33e0754572386403a9daef562eae2d34dc
 

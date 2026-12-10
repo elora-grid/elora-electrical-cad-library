@@ -36,9 +36,9 @@ Use the manufacturer configuration named WARNING LABEL FOR 10MM² SCREW TERMINAL
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WARNING LABEL FOR 10MM² SCREW TERMINAL B ([source](https://www.se.com/us/en/download/document/MCADPE0010371_3D-CAD/))
-- Source document: MCADPE0010371\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010371_2D-front.dxf&p_Doc_Ref=MCADPE0010371_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010371\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010371_3D-simplified.stp&p_Doc_Ref=MCADPE0010371_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 51 × 25.3 × 4 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010371_3D-simplified.stp&p_Doc_Ref=MCADPE0010371_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010371\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-10mm-screw-terminal-b-9099ded768%3Ase-c5dfaca2bd8803289e98/download?source=1))
+- Source document: MCADPE0010371\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-10mm-screw-terminal-b-9099ded768%3Ase-ed8b82c7dd404357d01d/download?source=1))
+- Source-model envelope: 51 × 25.3 × 4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-10mm-screw-terminal-b-9099ded768%3Ase-ed8b82c7dd404357d01d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010371_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010371_2D-front.dxf&p_Doc_Ref=MCADPE0010371_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-10mm-screw-terminal-b-9099ded768%3Ase-c5dfaca2bd8803289e98/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-warning-label-for-10mm-screw-terminal-b-9099ded768/se-c5dfaca2bd8803289e98)
 - Redistribution: unknown
 - Original SHA-256: 1cfa2fa24e470a689f74cbe3cb2ece6d653178da19399b7a1dc01a33b2f6a47c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010371_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010371_2D-front.dxf&p_Doc_Ref=MCADPE0010371_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-10mm-screw-terminal-b-9099ded768%3Ase-c5dfaca2bd8803289e98/download?source=1)
 - Delivery: original; DXF; 47314 bytes
 - Delivery SHA-256: 1cfa2fa24e470a689f74cbe3cb2ece6d653178da19399b7a1dc01a33b2f6a47c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010371_3D-simplified.stp&p_Doc_Ref=MCADPE0010371_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-10mm-screw-terminal-b-9099ded768%3Ase-ed8b82c7dd404357d01d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-warning-label-for-10mm-screw-terminal-b-9099ded768/se-ed8b82c7dd404357d01d)
 - Redistribution: unknown
 - Original SHA-256: 3888db65ecc299ffba689619ab9f9f9f630f053558fbae107c1413d3b0325d2d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010371_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010371_3D-simplified.stp&p_Doc_Ref=MCADPE0010371_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-warning-label-for-10mm-screw-terminal-b-9099ded768%3Ase-ed8b82c7dd404357d01d/download?source=1)
 - Delivery: source-bundle; ZIP; 150625 bytes
 - Delivery SHA-256: 10cfbec95298a794d741aed5fe094c026de82c636edf0b0d4a88f1556a85ae15
 

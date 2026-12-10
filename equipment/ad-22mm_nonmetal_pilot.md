@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/22mm_nonmetal_pilot.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-22mm_nonmetal_pilot%3Aad-22mm_nonmetal_pilot-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5509404c7c683d010ce30b46fe2d023acee8f6bfe2c5e62bade4b74cca128860

@@ -2,7 +2,7 @@
 
 Eaton T0-5-8237/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 10, Maintained, 1-10, Design: 8237. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-057194) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-057194.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-057194.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-057194) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-057194.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-057194.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-057194)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 057194 ([source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip))
-- Manufacturer type: T0-5-8237/E ([source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip))
+- Manufacturer reference: 057194 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-057194))
+- Manufacturer type: T0-5-8237/E ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-057194))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-057194))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t0\_5\_e.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-057194)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_5_e.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-057194%3Anative-38e85edb30a5ce77f1ec2138-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-057194/native-38e85edb30a5ce77f1ec2138-step)
 - Redistribution: unknown
 - Original SHA-256: 38e85edb30a5ce77f1ec21388262fb399ee346a7368f3f7da9a752f3b383db6e
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_5_e.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-057194%3Anative-38e85edb30a5ce77f1ec2138-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_5_e.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-057194%3Anative-38e85edb30a5ce77f1ec2138-step/download?source=1)
 - Delivery: source-bundle; ZIP; 277851 bytes
 - Delivery SHA-256: 43ecf8d553f79185d418443c6cc2e021e3b2ff7539f1636ad58a7c5b095ac4c6
 

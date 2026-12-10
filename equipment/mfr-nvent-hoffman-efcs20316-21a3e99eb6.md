@@ -36,7 +36,7 @@ Use the manufacturer configuration named EFCS20316.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EFCS20316 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 175 × 275 × 114 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-EFCS20316-3D-CAD-Block.stp))
+- Source-model envelope: 175 × 275 × 114 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-efcs20316-21a3e99eb6%3Anhp-204833/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-EFCS20316-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-efcs20316-21a3e99eb6%3Anhp-178863/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-efcs20316-21a3e99eb6/nhp-178863)
 - Redistribution: unknown
 - Original SHA-256: dc42a29c76cbcd538c94f7b90ad0bc18c9a839982b96c4d9e14a52ff639a9780
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:44:05.037921+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-EFCS20316-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-efcs20316-21a3e99eb6%3Anhp-178863/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-EFCS20316-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-efcs20316-21a3e99eb6%3Anhp-178863/download?source=1)
 - Delivery: source-bundle; ZIP; 19841 bytes
 - Delivery SHA-256: 7de327710ebb8db263390da0eae050ae2f35973a41281435b8ee7bcd48ccbcbc
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-EFCS20316-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-efcs20316-21a3e99eb6%3Anhp-204833/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-efcs20316-21a3e99eb6/nhp-204833)
 - Redistribution: unknown
 - Original SHA-256: 64445ed4f1487989c875d8d2b7660a53ec23dbdad4194cbaff64aa3f3c8e28f1
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:36:31.676756+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-EFCS20316-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-efcs20316-21a3e99eb6%3Anhp-204833/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-EFCS20316-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-efcs20316-21a3e99eb6%3Anhp-204833/download?source=1)
 - Delivery: original; STEP; 90551 bytes
 - Delivery SHA-256: 64445ed4f1487989c875d8d2b7660a53ec23dbdad4194cbaff64aa3f3c8e28f1
 

@@ -37,7 +37,7 @@ Switch-fuse OS250D21N3
 
 - Manufacturer configuration: Switch-fuse OS250D21N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311650F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS250D21N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311650F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311650F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311650F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC311650F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d21n3-b7f8ca5723%3Aabb-1605e8b2585b35890f4f/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311650F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d21n3-b7f8ca5723%3Aabb-1605e8b2585b35890f4f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os250d21n3-b7f8ca5723/abb-1605e8b2585b35890f4f)
 - Redistribution: unknown
 - Original SHA-256: 7b8b41a264b80f30d7ae392ead34c068b46636dabc400a4bf091e71d0d5854fb
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311650F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311650F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d21n3-b7f8ca5723%3Aabb-1605e8b2585b35890f4f/download?source=1)
 - Delivery: original; DXF; 1887095 bytes
 - Delivery SHA-256: 7b8b41a264b80f30d7ae392ead34c068b46636dabc400a4bf091e71d0d5854fb
 

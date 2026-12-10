@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4783&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s204pr-5a3d4ffbac%3Anative-c78e5f98f1ad20a5c44ea863-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s204pr-5a3d4ffbac/native-c78e5f98f1ad20a5c44ea863-dxf)
 - Redistribution: unknown
 - Original SHA-256: c78e5f98f1ad20a5c44ea8632f4dbdda80aff7afb6e407c1dfcdc959002d8977
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4783&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s204pr-5a3d4ffbac%3Anative-c78e5f98f1ad20a5c44ea863-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4783&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s204pr-5a3d4ffbac%3Anative-c78e5f98f1ad20a5c44ea863-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 181006 bytes
 - Delivery SHA-256: 1813900a6c3f69094b2f8c62a9b75c350ea1ef3fa957e1451a7c993263e4845e
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Manufacturer IGES CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4787&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s204pr-5a3d4ffbac%3Anative-a5e0ae223193760efb2100d6-iges/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s204pr-5a3d4ffbac/native-a5e0ae223193760efb2100d6-iges)
 - Redistribution: unknown
 - Original SHA-256: a5e0ae223193760efb2100d67fdd71619be1a5b647eee87270f2bccc5e8c5e0a
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4787&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s204pr-5a3d4ffbac%3Anative-a5e0ae223193760efb2100d6-iges/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4787&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s204pr-5a3d4ffbac%3Anative-a5e0ae223193760efb2100d6-iges/download?source=1)
 - Delivery: source-bundle; ZIP; 14632003 bytes
 - Delivery SHA-256: b067a0ba6c804d01fc8fe954ce8a8859b4be0513035f91cac26d25402be3a8c4
 

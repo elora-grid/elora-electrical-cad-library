@@ -2,7 +2,7 @@
 
 Eaton XN-2DO-R-NC — Digital output module XI/ON, 24 V DC, 2DO(relays), N/C. Manufacturer CAD files for protection equipment selection and layout, identified by article 140061.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140061) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-140061.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-140061.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140061) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-140061.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-140061.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-140061%3Anative-e9df1613bf431a1e5e4adb60-step/download?source=1)
 
 - Category: Protection & metering
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 140061 ([source](https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad_files_001.zip))
-- Manufacturer type: XN-2DO-R-NC ([source](https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad_files_001.zip))
+- Manufacturer reference: 140061 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-140061%3Anative-e9df1613bf431a1e5e4adb60-step/download?source=1))
+- Manufacturer type: XN-2DO-R-NC ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-140061%3Anative-e9df1613bf431a1e5e4adb60-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-140061%3Anative-e9df1613bf431a1e5e4adb60-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use xn\_1rs485\_422.stp to place the original solid geometry in your 3D assembly
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-140061%3Anative-e9df1613bf431a1e5e4adb60-step/download?source=1)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-140061%3Anative-e9df1613bf431a1e5e4adb60-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-140061/native-e9df1613bf431a1e5e4adb60-step)
 - Redistribution: unknown
 - Original SHA-256: e9df1613bf431a1e5e4adb606bbac018d46eb349486964fe37e89c75b9bf94f1
@@ -96,10 +96,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140061)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-140061%3Anative-e9df1613bf431a1e5e4adb60-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140061)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 20794 bytes
 - Delivery SHA-256: dd0379dbf8cf665c386744292842268c37b154790d0fb01ba72fc3406e3dac84

@@ -37,9 +37,9 @@ Use the manufacturer configuration named SMISSLINE TP ZLS926 addtional socket.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP ZLS926 addtional socket ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS926_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLS926\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS926_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: SMISSLINE ZLS926\_ADDTIONAL SOCKET\_6\_POLIG ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS926_ADDTIONAL%20SOCKET_6_POLIG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 114.5 × 51.8 × 16 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS926_ADDTIONAL%20SOCKET_6_POLIG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE TP\_ZLS926\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zls926-addtional-socket-0e1bd75416%3Aabb-1af8fb9f00c5093a6c48/download?source=1))
+- Source document: SMISSLINE ZLS926\_ADDTIONAL SOCKET\_6\_POLIG ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zls926-addtional-socket-0e1bd75416%3Aabb-77928127c1b2c21cf302/download?source=1))
+- Source-model envelope: 114.5 × 51.8 × 16 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zls926-addtional-socket-0e1bd75416%3Aabb-77928127c1b2c21cf302/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS926_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS926_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zls926-addtional-socket-0e1bd75416%3Aabb-1af8fb9f00c5093a6c48/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-zls926-addtional-socket-0e1bd75416/abb-1af8fb9f00c5093a6c48)
 - Redistribution: unknown
 - Original SHA-256: f2a88842e3ec22cd417ea84b5da0b1d460527480ba94e8d14eadebadb95680c8
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS926_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS926_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zls926-addtional-socket-0e1bd75416%3Aabb-1af8fb9f00c5093a6c48/download?source=1)
 - Delivery: original; DXF; 2703021 bytes
 - Delivery SHA-256: f2a88842e3ec22cd417ea84b5da0b1d460527480ba94e8d14eadebadb95680c8
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS926_ADDTIONAL%20SOCKET_6_POLIG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zls926-addtional-socket-0e1bd75416%3Aabb-77928127c1b2c21cf302/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-zls926-addtional-socket-0e1bd75416/abb-77928127c1b2c21cf302)
 - Redistribution: unknown
 - Original SHA-256: 8e37de7a242f8af2961deead2e40eab301215acce97bd288fb1cf4f32ee662fa
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS926_ADDTIONAL%20SOCKET_6_POLIG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS926_ADDTIONAL%20SOCKET_6_POLIG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zls926-addtional-socket-0e1bd75416%3Aabb-77928127c1b2c21cf302/download?source=1)
 - Delivery: original; STEP; 302044 bytes
 - Delivery SHA-256: 8e37de7a242f8af2961deead2e40eab301215acce97bd288fb1cf4f32ee662fa
 

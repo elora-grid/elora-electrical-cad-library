@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - 3x100 A Switch disconnector.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - 3x100 A Switch disconnector ([source](https://www.se.com/us/en/download/document/MCADPD0004637_3D-CAD/))
-- Source document: MCADPD0004637\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004637_2D-front.dxf&p_Doc_Ref=MCADPD0004637_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004637\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004637_3D-simplified.stp&p_Doc_Ref=MCADPD0004637_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 149.3 × 101.7 × 153 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004637_3D-simplified.stp&p_Doc_Ref=MCADPD0004637_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004637\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-3x100-a-switch-disconnector-0e235d62fd%3Ase-58e7332f7a538552b959/download?source=1))
+- Source document: MCADPD0004637\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-3x100-a-switch-disconnector-0e235d62fd%3Ase-1c43d33d2ae780d01f9d/download?source=1))
+- Source-model envelope: 149.3 × 101.7 × 153 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-3x100-a-switch-disconnector-0e235d62fd%3Ase-1c43d33d2ae780d01f9d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004637_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004637_2D-front.dxf&p_Doc_Ref=MCADPD0004637_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-3x100-a-switch-disconnector-0e235d62fd%3Ase-58e7332f7a538552b959/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-3x100-a-switch-disconnector-0e235d62fd/se-58e7332f7a538552b959)
 - Redistribution: unknown
 - Original SHA-256: aa94f034c1f51edaaba62f0e64c1ca497a75d172cc259b41bf98bcaf80c7bda6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004637_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004637_2D-front.dxf&p_Doc_Ref=MCADPD0004637_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-3x100-a-switch-disconnector-0e235d62fd%3Ase-58e7332f7a538552b959/download?source=1)
 - Delivery: original; DXF; 22869 bytes
 - Delivery SHA-256: aa94f034c1f51edaaba62f0e64c1ca497a75d172cc259b41bf98bcaf80c7bda6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004637_3D-simplified.stp&p_Doc_Ref=MCADPD0004637_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-3x100-a-switch-disconnector-0e235d62fd%3Ase-1c43d33d2ae780d01f9d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-3x100-a-switch-disconnector-0e235d62fd/se-1c43d33d2ae780d01f9d)
 - Redistribution: unknown
 - Original SHA-256: ef9ab573a5990a9b28964af89386a96476796ac291aed1dfbac53c8df874713f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004637_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004637_3D-simplified.stp&p_Doc_Ref=MCADPD0004637_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-3x100-a-switch-disconnector-0e235d62fd%3Ase-1c43d33d2ae780d01f9d/download?source=1)
 - Delivery: source-bundle; ZIP; 141700 bytes
 - Delivery SHA-256: 086bd303d18f70dbd111753475d16457e36bf61385398b6ba1b2ea3febe0fc1f
 

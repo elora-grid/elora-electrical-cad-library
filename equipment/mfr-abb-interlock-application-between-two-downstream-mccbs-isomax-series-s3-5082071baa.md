@@ -34,7 +34,7 @@ Use the manufacturer configuration named Interlock application between two downs
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Interlock application between two downstream MCCBs Isomax series S3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812641&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-601812641; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812641&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-601812641; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interlock-application-between-two-downstream-mccbs-isomax-series-s3-5082071baa%3Aabb-c9c72d195412875576d5/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812641&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interlock-application-between-two-downstream-mccbs-isomax-series-s3-5082071baa%3Aabb-c9c72d195412875576d5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-interlock-application-between-two-downstream-mccbs-isomax-series-s3-5082071baa/abb-c9c72d195412875576d5)
 - Redistribution: unknown
 - Original SHA-256: c80babc696d606adbaffbadafbc2bbdbc0e13a8e9089c61b2407858c3f3a5027
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812641&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812641&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interlock-application-between-two-downstream-mccbs-isomax-series-s3-5082071baa%3Aabb-c9c72d195412875576d5/download?source=1)
 - Delivery: original; DXF; 296826 bytes
 - Delivery SHA-256: c80babc696d606adbaffbadafbc2bbdbc0e13a8e9089c61b2407858c3f3a5027
 

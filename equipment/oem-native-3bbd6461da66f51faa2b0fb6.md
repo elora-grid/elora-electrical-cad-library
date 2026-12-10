@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://americas.fujielectric.com/files/f54003655.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-3bbd6461da66f51faa2b0fb6%3Anative-7d40a3e15bca1a7531899a4e-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-3bbd6461da66f51faa2b0fb6/native-7d40a3e15bca1a7531899a4e-zip)
 - Redistribution: unknown
 - Original SHA-256: 7d40a3e15bca1a7531899a4e8c6f0f0f4cd18095c8a34b9e5bab775b280d285a
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/files/f54003655.dxf.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-3bbd6461da66f51faa2b0fb6%3Anative-7d40a3e15bca1a7531899a4e-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/files/f54003655.dxf.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-3bbd6461da66f51faa2b0fb6%3Anative-7d40a3e15bca1a7531899a4e-zip/download?source=1)
 - Delivery: original; ZIP; 34950 bytes
 - Delivery SHA-256: 7d40a3e15bca1a7531899a4e8c6f0f0f4cd18095c8a34b9e5bab775b280d285a
 

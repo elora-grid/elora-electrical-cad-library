@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BX-32TD1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/brx.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bx-32td1-cc636f2accf7%3Acad-bx-32td1-dwg-362fba5386241b/download?source=1)
 - Archive member: PLC Families/BRX/BX-32TD1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

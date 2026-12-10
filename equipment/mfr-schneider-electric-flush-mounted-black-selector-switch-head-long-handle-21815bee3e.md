@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002789_2D-front.dxf&p_Doc_Ref=MCADID0002789_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-selector-switch-head-long-handle-21815bee3e%3Anative-53d400f4f7d250a1f6f238b4-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-black-selector-switch-head-long-handle-21815bee3e/native-53d400f4f7d250a1f6f238b4-dxf)
 - Redistribution: unknown
 - Original SHA-256: 53d400f4f7d250a1f6f238b437890de5811e065f2e99f867a1bedf1c4c2f003f
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002789_2D-front.dxf&p_Doc_Ref=MCADID0002789_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-selector-switch-head-long-handle-21815bee3e%3Anative-53d400f4f7d250a1f6f238b4-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002789_2D-front.dxf&p_Doc_Ref=MCADID0002789_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-selector-switch-head-long-handle-21815bee3e%3Anative-53d400f4f7d250a1f6f238b4-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 42858 bytes
 - Delivery SHA-256: ea2da467203c9f36a0ba1a1fcacad97031a57c6abb0ec2f1a79c7f3d17fa4a92
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002789_3D-simplified.stp&p_Doc_Ref=MCADID0002789_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-selector-switch-head-long-handle-21815bee3e%3Anative-82a8e214bf31449e13e25229-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-black-selector-switch-head-long-handle-21815bee3e/native-82a8e214bf31449e13e25229-step)
 - Redistribution: unknown
 - Original SHA-256: 82a8e214bf31449e13e2522957115f35dfc5a5e4ecb0d3f1cdc157bc52619c67
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002789_3D-simplified.stp&p_Doc_Ref=MCADID0002789_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-selector-switch-head-long-handle-21815bee3e%3Anative-82a8e214bf31449e13e25229-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002789_3D-simplified.stp&p_Doc_Ref=MCADID0002789_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-selector-switch-head-long-handle-21815bee3e%3Anative-82a8e214bf31449e13e25229-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1253806 bytes
 - Delivery SHA-256: aad4b5f663b1e0a51fead6c4d3b3a280c673d452d8c5dbc779c9b880aa2feec2
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Maintaining clamp, plastic, for interfa
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Maintaining clamp, plastic, for interface relay socket RSZ ([source](https://www.se.com/us/en/download/document/rszr215-3d/))
-- Source document: rszr215-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=rszr215-3d1_2D-front.DXF&p_Doc_Ref=rszr215-3d&p_enDocType=CAD))
-- Source document: rszr215-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=rszr215-3d.stp&p_Doc_Ref=rszr215-3d&p_enDocType=CAD))
-- Source-model envelope: 15.7 × 36.9 × 23.5 mm ([source](https://download.se.com/files?p_File_Name=rszr215-3d.stp&p_Doc_Ref=rszr215-3d&p_enDocType=CAD))
+- Source document: rszr215-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-plastic-for-interface-relay-socket-rsz-919711f431%3Ase-417e692ae5684ce99561/download?source=1))
+- Source document: rszr215-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-plastic-for-interface-relay-socket-rsz-919711f431%3Ase-9e334c8265d3154ebce3/download?source=1))
+- Source-model envelope: 15.7 × 36.9 × 23.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-plastic-for-interface-relay-socket-rsz-919711f431%3Ase-9e334c8265d3154ebce3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/rszr215-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=rszr215-3d1_2D-front.DXF&p_Doc_Ref=rszr215-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-plastic-for-interface-relay-socket-rsz-919711f431%3Ase-417e692ae5684ce99561/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-maintaining-clamp-plastic-for-interface-relay-socket-rsz-919711f431/se-417e692ae5684ce99561)
 - Redistribution: unknown
 - Original SHA-256: e8322f0248d25e671b6a7de85d1f117d665a3e03af336f63b38bcbed3fddb60f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rszr215-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=rszr215-3d1_2D-front.DXF&p_Doc_Ref=rszr215-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-plastic-for-interface-relay-socket-rsz-919711f431%3Ase-417e692ae5684ce99561/download?source=1)
 - Delivery: original; DXF; 109040 bytes
 - Delivery SHA-256: e8322f0248d25e671b6a7de85d1f117d665a3e03af336f63b38bcbed3fddb60f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=rszr215-3d.stp&p_Doc_Ref=rszr215-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-plastic-for-interface-relay-socket-rsz-919711f431%3Ase-9e334c8265d3154ebce3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-maintaining-clamp-plastic-for-interface-relay-socket-rsz-919711f431/se-9e334c8265d3154ebce3)
 - Redistribution: unknown
 - Original SHA-256: 4800afa9b232e84ab2142b09456ed8b864444944ce224e65272dcc2a05bb0c2b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rszr215-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=rszr215-3d.stp&p_Doc_Ref=rszr215-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-plastic-for-interface-relay-socket-rsz-919711f431%3Ase-9e334c8265d3154ebce3/download?source=1)
 - Delivery: source-bundle; ZIP; 428219 bytes
 - Delivery SHA-256: 018baa78ba321e20511a9eb239ff56dcb1b6cd2e3db43f9b18257b0eb86524ab
 

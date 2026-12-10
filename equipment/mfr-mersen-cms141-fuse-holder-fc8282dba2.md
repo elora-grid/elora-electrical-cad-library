@@ -36,7 +36,7 @@ Use the manufacturer configuration named CMS141 Fuse Holder.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CMS141 Fuse Holder ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 76.5 × 110.5 × 26.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS141-STP-3D-CAD-Block.stp))
+- Source-model envelope: 76.5 × 110.5 × 26.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms141-fuse-holder-fc8282dba2%3Anhp-196042/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS141-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms141-fuse-holder-fc8282dba2%3Anhp-196043/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-mersen-cms141-fuse-holder-fc8282dba2/nhp-196043)
 - Redistribution: unknown
 - Original SHA-256: c8cba7d4265f9c56da68ad9e10ae2d8b2bc0dcaffb6f2d0fbd4438fb05c5626f
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:37.518870+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS141-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms141-fuse-holder-fc8282dba2%3Anhp-196043/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS141-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms141-fuse-holder-fc8282dba2%3Anhp-196043/download?source=1)
 - Delivery: source-bundle; ZIP; 52312 bytes
 - Delivery SHA-256: e5f839bd77d66bd9661c815308926bfdf64576890958fd9f1c6cdcaae74711c7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Mersen-CMS141-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS141-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms141-fuse-holder-fc8282dba2%3Anhp-196043/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c8cba7d4265f9c56da68ad9e10ae2d8b2bc0dcaffb6f2d0fbd4438fb05c5626f
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:37.518870+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS141-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms141-fuse-holder-fc8282dba2%3Anhp-196043/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS141-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms141-fuse-holder-fc8282dba2%3Anhp-196043/download?source=1)
 - Delivery: converted; DXF; 359768 bytes
 - Delivery SHA-256: 3ba2404f244b0d7ab90f0c70dc80ad05e616b0be264d68d300d6d7457d65a7bc
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS141-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms141-fuse-holder-fc8282dba2%3Anhp-196042/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-mersen-cms141-fuse-holder-fc8282dba2/nhp-196042)
 - Redistribution: unknown
 - Original SHA-256: e99802943aaa09da7c7f307863e3652cee4a9d1e054c7ce4dd14d368087d89ff
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:53:16.821974+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS141-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms141-fuse-holder-fc8282dba2%3Anhp-196042/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMS141-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cms141-fuse-holder-fc8282dba2%3Anhp-196042/download?source=1)
 - Delivery: original; STEP; 434521 bytes
 - Delivery SHA-256: e99802943aaa09da7c7f307863e3652cee4a9d1e054c7ce4dd14d368087d89ff
 

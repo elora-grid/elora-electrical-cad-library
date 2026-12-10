@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Socomec-ATyS-r-3P-and-4P-Transfer-Swicthes-2D-CAD-Blocks-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atys-r-3p-and-4p-transfer-swicthes-317cfc4cec%3Anative-fde48f38d38a445fc66b975d-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-atys-r-3p-and-4p-transfer-swicthes-317cfc4cec/native-fde48f38d38a445fc66b975d-zip)
 - Redistribution: unknown
 - Original SHA-256: fde48f38d38a445fc66b975d496d20e2b962c2f59b847f27525abb0ee08f3964
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Socomec
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Socomec-ATyS-r-3P-and-4P-Transfer-Swicthes-2D-CAD-Blocks-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atys-r-3p-and-4p-transfer-swicthes-317cfc4cec%3Anative-fde48f38d38a445fc66b975d-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Socomec-ATyS-r-3P-and-4P-Transfer-Swicthes-2D-CAD-Blocks-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atys-r-3p-and-4p-transfer-swicthes-317cfc4cec%3Anative-fde48f38d38a445fc66b975d-zip/download?source=1)
 - Delivery: original; ZIP; 12546306 bytes
 - Delivery SHA-256: fde48f38d38a445fc66b975d496d20e2b962c2f59b847f27525abb0ee08f3964
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000578041&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r1-1ph-230v-4dafc0bf34%3Anative-db57bd2ce9051cb3d9880304-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs380-r1-1ph-230v-4dafc0bf34/native-db57bd2ce9051cb3d9880304-zip)
 - Redistribution: unknown
 - Original SHA-256: db57bd2ce9051cb3d9880304070b15d0e72d9b1435967724f0e8beff44c2d46a
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000578041&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r1-1ph-230v-4dafc0bf34%3Anative-db57bd2ce9051cb3d9880304-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000578041&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r1-1ph-230v-4dafc0bf34%3Anative-db57bd2ce9051cb3d9880304-zip/download?source=1)
 - Delivery: original; ZIP; 3534307 bytes
 - Delivery SHA-256: db57bd2ce9051cb3d9880304070b15d0e72d9b1435967724f0e8beff44c2d46a
 

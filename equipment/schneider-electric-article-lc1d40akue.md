@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004430_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40akue%3Anative-ad07f0233e0a75e062831529-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d40akue/native-ad07f0233e0a75e062831529-zip)
 - Redistribution: unknown
 - Original SHA-256: ad07f0233e0a75e062831529067f01e0204f20d99a52fc1072afc7ec996559da
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/LC1D40AKUE/tesys-d-contactor-3p-440-v-40-a-ac3-100-250-v-ac-dc-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004430_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40akue%3Anative-ad07f0233e0a75e062831529-zip/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/LC1D40AKUE/tesys-d-contactor-3p-440-v-40-a-ac3-100-250-v-ac-dc-coil/)
 - Delivery: original; ZIP; 347051 bytes
 - Delivery SHA-256: ad07f0233e0a75e062831529067f01e0204f20d99a52fc1072afc7ec996559da

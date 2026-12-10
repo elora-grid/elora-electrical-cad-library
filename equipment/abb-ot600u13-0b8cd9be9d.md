@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT600U13.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U13.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot600u13-0b8cd9be9d%3A1890dbe0a2c3939dd0d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot600u13-0b8cd9be9d/1890dbe0a2c3939dd0d9)
 - Redistribution: unknown
 - Original SHA-256: 1890dbe0a2c3939dd0d9f58f5c613527cef0df681f98cd4e2915d59c4b7b8245
@@ -142,9 +142,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:41Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT600U13.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot600u13-0b8cd9be9d%3A1890dbe0a2c3939dd0d9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT600U13.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot600u13-0b8cd9be9d%3A1890dbe0a2c3939dd0d9/download?source=1)
 - Delivery: original; STEP; 10063638 bytes
 - Delivery SHA-256: 1890dbe0a2c3939dd0d9f58f5c613527cef0df681f98cd4e2915d59c4b7b8245
 

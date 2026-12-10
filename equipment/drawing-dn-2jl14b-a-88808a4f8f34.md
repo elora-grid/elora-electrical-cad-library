@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-2JL14B-A.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-2jl14b-a-88808a4f8f34%3Acad-dn-2jl14b-a-dwg-4d1e5b867ae262/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Jumpers/DN-2JL14B-A.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-2JL14B-AMN.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-2jl14b-a-88808a4f8f34%3Acad-dn-2jl14b-a-dwg-4d1e5b867ae262/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Jumpers/DN-2JL14B-AMN.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

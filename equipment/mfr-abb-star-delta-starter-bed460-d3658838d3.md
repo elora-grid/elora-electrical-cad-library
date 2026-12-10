@@ -34,7 +34,7 @@ Use the manufacturer configuration named Star-Delta Starter, BED460.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Star-Delta Starter, BED460 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-48.DXF&LanguageCode=en&DocumentPartId=1&Action=Launch))
-- Source document: 53540919-48.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-48.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-48.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed460-d3658838d3%3Aabb-732661a9976550df3f5b/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-48.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed460-d3658838d3%3Aabb-732661a9976550df3f5b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-star-delta-starter-bed460-d3658838d3/abb-732661a9976550df3f5b)
 - Redistribution: unknown
 - Original SHA-256: 1983204c10444ab64f8b1fd9ab668412f22be75d64e682680c4427d5482c31ed
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-48.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-48.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed460-d3658838d3%3Aabb-732661a9976550df3f5b/download?source=1)
 - Delivery: original; PDF; 49335 bytes
 - Delivery SHA-256: 1983204c10444ab64f8b1fd9ab668412f22be75d64e682680c4427d5482c31ed
 

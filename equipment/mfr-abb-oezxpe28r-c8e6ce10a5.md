@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE28R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe28r-c8e6ce10a5%3Anative-e4aafde4d27244fa7a037e8c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxpe28r-c8e6ce10a5/native-e4aafde4d27244fa7a037e8c-step)
 - Redistribution: unknown
 - Original SHA-256: e4aafde4d27244fa7a037e8ce0f443e4124812ea8f808c99f7a285c824d6eff1
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE28R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe28r-c8e6ce10a5%3Anative-e4aafde4d27244fa7a037e8c-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE28R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe28r-c8e6ce10a5%3Anative-e4aafde4d27244fa7a037e8c-step/download?source=1)
 - Delivery: source-bundle; ZIP; 301305 bytes
 - Delivery SHA-256: 50bfe93e8ae848f24910f70d1241c88fa70605bb39082f75ab85859ba5bdff4b
 

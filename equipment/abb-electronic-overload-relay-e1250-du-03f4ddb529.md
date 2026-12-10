@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 5627694-A.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=5627694-A.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-electronic-overload-relay-e1250-du-03f4ddb529%3A34746c56ade82ec9a118/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-electronic-overload-relay-e1250-du-03f4ddb529/34746c56ade82ec9a118)
 - Redistribution: unknown
 - Original SHA-256: 34746c56ade82ec9a11882adccaae91b58f7630c4b38208a91f1310caa44ca95
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:22Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=5627694-A.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-electronic-overload-relay-e1250-du-03f4ddb529%3A34746c56ade82ec9a118/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=5627694-A.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-electronic-overload-relay-e1250-du-03f4ddb529%3A34746c56ade82ec9a118/download?source=1)
 - Delivery: original; PDF; 82136 bytes
 - Delivery SHA-256: 34746c56ade82ec9a11882adccaae91b58f7630c4b38208a91f1310caa44ca95
 

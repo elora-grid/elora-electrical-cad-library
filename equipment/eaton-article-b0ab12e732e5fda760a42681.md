@@ -2,7 +2,7 @@
 
 Eaton 315LMT — Fuse-link, high speed, 315 A, AC 240 V, DC 150 V, BS88, 38 x 84 mm, aR, BS. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b0ab12e732e5fda760a42681) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-b0ab12e732e5fda760a42681.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-b0ab12e732e5fda760a42681.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/b6748515-ebd4-4c6c-ad59-8029f285b027/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b0ab12e732e5fda760a42681) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-b0ab12e732e5fda760a42681.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-b0ab12e732e5fda760a42681.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b0ab12e732e5fda760a42681)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -33,8 +33,8 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 315LMT ([source](https://ecat.eaton.com/downloads/b6748515-ebd4-4c6c-ad59-8029f285b027/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/b6748515-ebd4-4c6c-ad59-8029f285b027/cad_files_001.zip))
+- Manufacturer reference: 315LMT ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b0ab12e732e5fda760a42681))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b0ab12e732e5fda760a42681))
 
 ## What the equipment does
 
@@ -58,7 +58,7 @@ Use eaton-hs-bs88-body-fuses-mcad-3d-models-160-450a-lmt.stp to place the origin
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/b6748515-ebd4-4c6c-ad59-8029f285b027/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/b6748515-ebd4-4c6c-ad59-8029f285b027/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b0ab12e732e5fda760a42681)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-bs88-body-fuses-mcad-3d-models-160-450a-lmt.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-b0ab12e732e5fda760a42681%3Anative-376916c588f4fdb45028b81e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-b0ab12e732e5fda760a42681/native-376916c588f4fdb45028b81e-step)
 - Redistribution: unknown
 - Original SHA-256: 376916c588f4fdb45028b81e0b95435691c9a039453efcd61b22b286d30a8c98
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-bs88-body-fuses-mcad-3d-models-160-450a-lmt.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-b0ab12e732e5fda760a42681%3Anative-376916c588f4fdb45028b81e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-bs88-body-fuses-mcad-3d-models-160-450a-lmt.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-b0ab12e732e5fda760a42681%3Anative-376916c588f4fdb45028b81e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 16098 bytes
 - Delivery SHA-256: a7d4e0b73d3dbb75d1552a43c487d2ac3ef8d1a9a60bf343e33cc62e28b8c943
 

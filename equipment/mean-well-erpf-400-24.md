@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/ERPF-400/ERPF-400-SPEC.PDF#page=2))
-- Rated Current: 16.7A ([source](https://www.meanwell.com/Upload/PDF/ERPF-400/ERPF-400-SPEC.PDF#page=2))
-- Rated Power: 400.8W ([source](https://www.meanwell.com/Upload/PDF/ERPF-400/ERPF-400-SPEC.PDF#page=2))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-erpf-400-datasheet/download))
+- Rated Current: 16.7A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-erpf-400-datasheet/download))
+- Rated Power: 400.8W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-erpf-400-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ ERPF-400-3D.zip is the original MEAN WELL archive. Open ERPF-400.stp inside it t
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=ERPF-400. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/ERPF-400/ERPF-400-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-erpf-400-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the ERPF-400 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/ERPF-400/ERPF-400-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-erpf-400-24%3Afamily-cad-926835b1adee0083/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 926835b1adee0083cec2cf58573c26914360f80c434b92d496553b534f785798

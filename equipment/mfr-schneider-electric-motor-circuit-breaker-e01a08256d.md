@@ -36,9 +36,9 @@ Use the manufacturer configuration named MOTOR CIRCUIT BREAKER.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MOTOR CIRCUIT BREAKER ([source](https://www.se.com/us/en/download/document/GV2P06AE11TQ_3D-CAD/))
-- Source document: GV2P06AE11TQ\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2P06AE11TQ_2D-front.dxf&p_Doc_Ref=GV2P06AE11TQ_3D-CAD&p_enDocType=CAD))
-- Source document: GV2P06AE11TQ\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2P06AE11TQ_3D-simplified.stp&p_Doc_Ref=GV2P06AE11TQ_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 89 × 97.1 mm ([source](https://download.se.com/files?p_File_Name=GV2P06AE11TQ_3D-simplified.stp&p_Doc_Ref=GV2P06AE11TQ_3D-CAD&p_enDocType=CAD))
+- Source document: GV2P06AE11TQ\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-e01a08256d%3Ase-cec5d715bc6a9f35a51f/download?source=1))
+- Source document: GV2P06AE11TQ\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-e01a08256d%3Ase-6b5456a1ccfc8f1df32c/download?source=1))
+- Source-model envelope: 44.5 × 89 × 97.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-e01a08256d%3Ase-6b5456a1ccfc8f1df32c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GV2P06AE11TQ_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2P06AE11TQ_2D-front.dxf&p_Doc_Ref=GV2P06AE11TQ_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-e01a08256d%3Ase-cec5d715bc6a9f35a51f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-motor-circuit-breaker-e01a08256d/se-cec5d715bc6a9f35a51f)
 - Redistribution: unknown
 - Original SHA-256: 631ccefa55bf9b425da0cfca008956fb5c0ed1993b7c24cf95edc3c0c4f54aa9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2P06AE11TQ_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2P06AE11TQ_2D-front.dxf&p_Doc_Ref=GV2P06AE11TQ_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-e01a08256d%3Ase-cec5d715bc6a9f35a51f/download?source=1)
 - Delivery: original; DXF; 62503 bytes
 - Delivery SHA-256: 631ccefa55bf9b425da0cfca008956fb5c0ed1993b7c24cf95edc3c0c4f54aa9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2P06AE11TQ_3D-simplified.stp&p_Doc_Ref=GV2P06AE11TQ_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-e01a08256d%3Ase-6b5456a1ccfc8f1df32c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-motor-circuit-breaker-e01a08256d/se-6b5456a1ccfc8f1df32c)
 - Redistribution: unknown
 - Original SHA-256: 6a3c9c4153e0b2eb9d9dd46c14a93b49ad161c0ca26e4f8eb3b662fbae3e75cc
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2P06AE11TQ_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2P06AE11TQ_3D-simplified.stp&p_Doc_Ref=GV2P06AE11TQ_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-e01a08256d%3Ase-6b5456a1ccfc8f1df32c/download?source=1)
 - Delivery: source-bundle; ZIP; 315508 bytes
 - Delivery SHA-256: 7b488e9d6e2b279ebe1b2dc3074441f04929198a32912c55cd7dca7b979a0d58
 

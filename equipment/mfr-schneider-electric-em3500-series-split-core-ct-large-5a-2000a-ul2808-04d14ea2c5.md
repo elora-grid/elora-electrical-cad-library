@@ -37,9 +37,9 @@ Use the manufacturer configuration named EM3500 series Split core CT, Large, 5A,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EM3500 series Split core CT, Large, 5A, 2000A UL2808 ([source](https://www.se.com/us/en/download/document/METSECTSP5A4200U_3D-CAD/))
-- Source document: METSECTSP5A4200U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTSP5A4200U_2D-front.dxf&p_Doc_Ref=METSECTSP5A4200U_3D-CAD&p_enDocType=CAD))
-- Source document: METSECTSP5A4200U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTSP5A4200U_3D-simplified.stp&p_Doc_Ref=METSECTSP5A4200U_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 125.1 × 264.2 × 42 mm ([source](https://download.se.com/files?p_File_Name=METSECTSP5A4200U_3D-simplified.stp&p_Doc_Ref=METSECTSP5A4200U_3D-CAD&p_enDocType=CAD))
+- Source document: METSECTSP5A4200U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-5a-2000a-ul2808-04d14ea2c5%3Ase-5b15d788659104b00383/download?source=1))
+- Source document: METSECTSP5A4200U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-5a-2000a-ul2808-04d14ea2c5%3Ase-1651008cdc6c3498c8b4/download?source=1))
+- Source-model envelope: 125.1 × 264.2 × 42 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-5a-2000a-ul2808-04d14ea2c5%3Ase-1651008cdc6c3498c8b4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSECTSP5A4200U_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTSP5A4200U_2D-front.dxf&p_Doc_Ref=METSECTSP5A4200U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-5a-2000a-ul2808-04d14ea2c5%3Ase-5b15d788659104b00383/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3500-series-split-core-ct-large-5a-2000a-ul2808-04d14ea2c5/se-5b15d788659104b00383)
 - Redistribution: unknown
 - Original SHA-256: 8f8d42e4d2e89a2a11ebe89cc972b9d5cd02a2610855dbecf8523175fe701596
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTSP5A4200U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTSP5A4200U_2D-front.dxf&p_Doc_Ref=METSECTSP5A4200U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-5a-2000a-ul2808-04d14ea2c5%3Ase-5b15d788659104b00383/download?source=1)
 - Delivery: original; DXF; 42260 bytes
 - Delivery SHA-256: 8f8d42e4d2e89a2a11ebe89cc972b9d5cd02a2610855dbecf8523175fe701596
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTSP5A4200U_3D-simplified.stp&p_Doc_Ref=METSECTSP5A4200U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-5a-2000a-ul2808-04d14ea2c5%3Ase-1651008cdc6c3498c8b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3500-series-split-core-ct-large-5a-2000a-ul2808-04d14ea2c5/se-1651008cdc6c3498c8b4)
 - Redistribution: unknown
 - Original SHA-256: f7b1d86417348d2f5bddc366cd555ce736ce57b9450e7a970a17454a76f4f940
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTSP5A4200U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTSP5A4200U_3D-simplified.stp&p_Doc_Ref=METSECTSP5A4200U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-large-5a-2000a-ul2808-04d14ea2c5%3Ase-1651008cdc6c3498c8b4/download?source=1)
 - Delivery: source-bundle; ZIP; 98658 bytes
 - Delivery SHA-256: f69dd810bc3906d9a901710e37472696e472f711448b7fcad48cb19c5bf29a6e
 

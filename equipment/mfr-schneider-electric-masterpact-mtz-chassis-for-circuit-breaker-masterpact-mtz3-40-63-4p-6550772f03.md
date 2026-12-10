@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005143_2D-front.dxf&p_Doc_Ref=MCADPD0005143_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-circuit-breaker-masterpact-mtz3-40-63-4p-6550772f03%3Anative-a1c179427eba430f24320a1e-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-chassis-for-circuit-breaker-masterpact-mtz3-40-63-4p-6550772f03/native-a1c179427eba430f24320a1e-dxf)
 - Redistribution: unknown
 - Original SHA-256: a1c179427eba430f24320a1eb2475f9187c4d6d1b6b7d2495c61127d8dc3ac25
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005143_2D-front.dxf&p_Doc_Ref=MCADPD0005143_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-circuit-breaker-masterpact-mtz3-40-63-4p-6550772f03%3Anative-a1c179427eba430f24320a1e-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005143_2D-front.dxf&p_Doc_Ref=MCADPD0005143_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-circuit-breaker-masterpact-mtz3-40-63-4p-6550772f03%3Anative-a1c179427eba430f24320a1e-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 106221 bytes
 - Delivery SHA-256: 6e398ae28f2472d9313d66a90b5da1ebbcf3d58f82af2978f9294264e5809367
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005143_3D-simplified.stp&p_Doc_Ref=MCADPD0005143_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-circuit-breaker-masterpact-mtz3-40-63-4p-6550772f03%3Anative-58881c969dfd2bd9714eb3dc-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-chassis-for-circuit-breaker-masterpact-mtz3-40-63-4p-6550772f03/native-58881c969dfd2bd9714eb3dc-step)
 - Redistribution: unknown
 - Original SHA-256: 58881c969dfd2bd9714eb3dcf23795e71e0a15fb2324aca1ab40338fc917386b
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005143_3D-simplified.stp&p_Doc_Ref=MCADPD0005143_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-circuit-breaker-masterpact-mtz3-40-63-4p-6550772f03%3Anative-58881c969dfd2bd9714eb3dc-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005143_3D-simplified.stp&p_Doc_Ref=MCADPD0005143_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-circuit-breaker-masterpact-mtz3-40-63-4p-6550772f03%3Anative-58881c969dfd2bd9714eb3dc-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3309630 bytes
 - Delivery SHA-256: c8d27ce0eaa0c8bde794f7f53b116992792ae6034a6225a2d1d3b5e89af66e84
 

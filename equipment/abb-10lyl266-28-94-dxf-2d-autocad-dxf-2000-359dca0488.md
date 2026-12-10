@@ -40,11 +40,11 @@ The supplied configuration is “10LYL266\_28.94”. Keep those frame, mounting 
 - Source configurations grouped on this page: 10LYL266\_28.94; 10LYL266: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 10LYL266\_28.94; 10LYL266 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- Drawing views (10LYL266.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 10LYL266 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 10LYL266\_28.94; 10LYL266 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
+- Drawing views (10LYL266.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488%3Aa3cd1d16f54fd5a79636/download?source=1))
+- Manufacturer reference: 10LYL266 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488%3Aa3cd1d16f54fd5a79636/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488%3Aa3cd1d16f54fd5a79636/download?source=1))
+- Manufacturer reference: 10LYL266\_28.94; 10LYL266 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488%3Ae8acce23fa6a7cd985ff/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488%3Ae8acce23fa6a7cd985ff/download?source=1))
 
 ## What the equipment does
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 10LYL266
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488%3Aa3cd1d16f54fd5a79636/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488/a3cd1d16f54fd5a79636)
 - Redistribution: unknown
 - Original SHA-256: a3cd1d16f54fd5a796362f2ead6cf17a9742ba9c02481d807c78ffb469c46481
@@ -131,9 +131,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:39:55Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488%3Aa3cd1d16f54fd5a79636/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488%3Aa3cd1d16f54fd5a79636/download?source=1)
 - Delivery: original; PDF; 207665 bytes
 - Delivery SHA-256: a3cd1d16f54fd5a796362f2ead6cf17a9742ba9c02481d807c78ffb469c46481
 
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 10LYL266\_28.94
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488%3Ae8acce23fa6a7cd985ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488/e8acce23fa6a7cd985ff)
 - Redistribution: unknown
 - Original SHA-256: e8acce23fa6a7cd985ff90e14dacd77205a32a861fd6d6bb71e3e16bb8f6df59
@@ -150,9 +150,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:10:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488%3Ae8acce23fa6a7cd985ff/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488%3Ae8acce23fa6a7cd985ff/download?source=1)
 - Delivery: original; SLDPRT; 9353151 bytes
 - Delivery SHA-256: e8acce23fa6a7cd985ff90e14dacd77205a32a861fd6d6bb71e3e16bb8f6df59
 

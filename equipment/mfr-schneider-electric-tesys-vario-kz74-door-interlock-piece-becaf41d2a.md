@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Vario - KZ74 DOOR INTERLOCK PIECE
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Vario - KZ74 DOOR INTERLOCK PIECE ([source](https://www.se.com/us/en/download/document/KZ74_3D-CAD/))
-- Source document: KZ74\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=KZ74_2D-front.dxf&p_Doc_Ref=KZ74_3D-CAD&p_enDocType=CAD))
-- Source document: KZ74\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=KZ74_3D-simplified.stp&p_Doc_Ref=KZ74_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 80 × 80 × 15 mm ([source](https://download.se.com/files?p_File_Name=KZ74_3D-simplified.stp&p_Doc_Ref=KZ74_3D-CAD&p_enDocType=CAD))
+- Source document: KZ74\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-kz74-door-interlock-piece-becaf41d2a%3Ase-321edc1173db18ff22b4/download?source=1))
+- Source document: KZ74\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-kz74-door-interlock-piece-becaf41d2a%3Ase-1f9d4240f42ddfb15785/download?source=1))
+- Source-model envelope: 80 × 80 × 15 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-kz74-door-interlock-piece-becaf41d2a%3Ase-1f9d4240f42ddfb15785/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/KZ74_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=KZ74_2D-front.dxf&p_Doc_Ref=KZ74_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-kz74-door-interlock-piece-becaf41d2a%3Ase-321edc1173db18ff22b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-vario-kz74-door-interlock-piece-becaf41d2a/se-321edc1173db18ff22b4)
 - Redistribution: unknown
 - Original SHA-256: 7d7dc06b79a05118975fe59ae580f80d1e41c33430fb1f3c0f6ecd1cadca204b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/KZ74_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=KZ74_2D-front.dxf&p_Doc_Ref=KZ74_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-kz74-door-interlock-piece-becaf41d2a%3Ase-321edc1173db18ff22b4/download?source=1)
 - Delivery: original; DXF; 16140 bytes
 - Delivery SHA-256: 7d7dc06b79a05118975fe59ae580f80d1e41c33430fb1f3c0f6ecd1cadca204b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=KZ74_3D-simplified.stp&p_Doc_Ref=KZ74_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-kz74-door-interlock-piece-becaf41d2a%3Ase-1f9d4240f42ddfb15785/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-vario-kz74-door-interlock-piece-becaf41d2a/se-1f9d4240f42ddfb15785)
 - Redistribution: unknown
 - Original SHA-256: 431dda48d49c4d1b221494a05fffa7eecbf415095a7043464dfa1dc196874bcb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/KZ74_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=KZ74_3D-simplified.stp&p_Doc_Ref=KZ74_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-kz74-door-interlock-piece-becaf41d2a%3Ase-1f9d4240f42ddfb15785/download?source=1)
 - Delivery: source-bundle; ZIP; 51227 bytes
 - Delivery SHA-256: 1531da0c31125637e2e4f8f07d1a9b8ecab8cdc9e964ba3d5cfed60920e5385f
 

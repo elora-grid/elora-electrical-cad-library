@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCSM3910L1R?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsm3910l2%3Anative-687667823f42af530412f6f9-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsm3910l2/native-687667823f42af530412f6f9-dwg)
 - Redistribution: unknown
 - Original SHA-256: 687667823f42af530412f6f93620a7f0162ed1550ec358be708ec9dfc9734d9e
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSM3910L2)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCSM3910L1R?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsm3910l2%3Anative-687667823f42af530412f6f9-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSM3910L2)
 - Delivery: original; DWG; 10376 bytes
 - Delivery SHA-256: 687667823f42af530412f6f93620a7f0162ed1550ec358be708ec9dfc9734d9e
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCSM3910L1F?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsm3910l2%3Anative-11cffaa751d1dc3fbfe3fb86-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsm3910l2/native-11cffaa751d1dc3fbfe3fb86-dwg)
 - Redistribution: unknown
 - Original SHA-256: 11cffaa751d1dc3fbfe3fb869e4071ebb20ba2aacfc86d41d8e2ade078f5dac9
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSM3910L2)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCSM3910L1F?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsm3910l2%3Anative-11cffaa751d1dc3fbfe3fb86-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSM3910L2)
 - Delivery: original; DWG; 15222 bytes
 - Delivery SHA-256: 11cffaa751d1dc3fbfe3fb869e4071ebb20ba2aacfc86d41d8e2ade078f5dac9

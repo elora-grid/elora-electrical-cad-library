@@ -36,7 +36,7 @@ Use the manufacturer configuration named 100-C FS3 100-F 4POL.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 100-C FS3 100-F 4POL ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 71.6 × 122.1 × 156.1 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS3-100-F-4POL-STP-3D-CAD-Block.zip))
+- Source-model envelope: 71.6 × 122.1 × 156.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs3-100-f-4pol-cbf1a8fcfb%3Anhp-197730/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS3-100-F-4POL-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs3-100-f-4pol-cbf1a8fcfb%3Anhp-197728/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-c-fs3-100-f-4pol-cbf1a8fcfb/nhp-197728)
 - Redistribution: unknown
 - Original SHA-256: 21734178a53e041dce3ca6c44d671ff5d1fa55331e7b24904009d35b8a26c661
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:44:00.787668+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS3-100-F-4POL-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs3-100-f-4pol-cbf1a8fcfb%3Anhp-197728/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS3-100-F-4POL-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs3-100-f-4pol-cbf1a8fcfb%3Anhp-197728/download?source=1)
 - Delivery: original; DXF; 190063 bytes
 - Delivery SHA-256: 21734178a53e041dce3ca6c44d671ff5d1fa55331e7b24904009d35b8a26c661
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS3-100-F-4POL-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs3-100-f-4pol-cbf1a8fcfb%3Anhp-197730/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-c-fs3-100-f-4pol-cbf1a8fcfb/nhp-197730)
 - Redistribution: unknown
 - Original SHA-256: b70f981956fd277f7b5fe7b8d031909e98d5475e478b51fd42bed72273838925
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:39:18.438206+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS3-100-F-4POL-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs3-100-f-4pol-cbf1a8fcfb%3Anhp-197730/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS3-100-F-4POL-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs3-100-f-4pol-cbf1a8fcfb%3Anhp-197730/download?source=1)
 - Delivery: original; ZIP; 120297 bytes
 - Delivery SHA-256: b70f981956fd277f7b5fe7b8d031909e98d5475e478b51fd42bed72273838925
 

@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA9-T7CL-R.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea9-t7cl-r-fc15f81d53a9%3Acad-ea9-t7cl-r-dwg-79376e95780c1b/download?source=1)
 - Archive member: Operator Interface/Cmore/EA9-T7CL-R.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

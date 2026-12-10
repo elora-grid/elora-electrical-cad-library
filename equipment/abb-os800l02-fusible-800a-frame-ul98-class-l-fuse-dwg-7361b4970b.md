@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference D 2501 8012-009\_PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208012-009_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-os800l02-fusible-800a-frame-ul98-class-l-fuse-dwg-7361b4970b%3Acc26c09ec0c015d0279a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-os800l02-fusible-800a-frame-ul98-class-l-fuse-dwg-7361b4970b/cc26c09ec0c015d0279a)
 - Redistribution: unknown
 - Original SHA-256: cc26c09ec0c015d0279acb3d478fcaca41a7b8f9678053f77bea622d2688039c
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:24Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208012-009_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os800l02-fusible-800a-frame-ul98-class-l-fuse-dwg-7361b4970b%3Acc26c09ec0c015d0279a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208012-009_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os800l02-fusible-800a-frame-ul98-class-l-fuse-dwg-7361b4970b%3Acc26c09ec0c015d0279a/download?source=1)
 - Delivery: original; PDF; 84816 bytes
 - Delivery SHA-256: cc26c09ec0c015d0279acb3d478fcaca41a7b8f9678053f77bea622d2688039c
 

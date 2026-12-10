@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys GV2 - Tesys GV2-ME thermal-magnet
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2 - Tesys GV2-ME thermal-magnetic motor circuit breaker ([source](https://www.se.com/us/en/download/document/MCADPD0004000_3D-CAD/))
-- Source document: MCADPD0004001\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004001_2D-front.dxf&p_Doc_Ref=MCADPD0004001_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004001\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004001_3D-simplified.stp&p_Doc_Ref=MCADPD0004001_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 89 × 78.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004001_3D-simplified.stp&p_Doc_Ref=MCADPD0004001_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004001\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-gv2-me-thermal-magnetic-motor-circuit-breaker-5f0497ca85%3Ase-b53739ca4f906ddb7108/download?source=1))
+- Source document: MCADPD0004001\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-gv2-me-thermal-magnetic-motor-circuit-breaker-5f0497ca85%3Ase-7804ef31176d06bcd22d/download?source=1))
+- Source-model envelope: 44.5 × 89 × 78.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-gv2-me-thermal-magnetic-motor-circuit-breaker-5f0497ca85%3Ase-7804ef31176d06bcd22d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004000_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004001_2D-front.dxf&p_Doc_Ref=MCADPD0004001_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-gv2-me-thermal-magnetic-motor-circuit-breaker-5f0497ca85%3Ase-b53739ca4f906ddb7108/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-tesys-gv2-me-thermal-magnetic-motor-circuit-breaker-5f0497ca85/se-b53739ca4f906ddb7108)
 - Redistribution: unknown
 - Original SHA-256: 7d8faf35918b44197484bd2becd883bb9df24019a7738b46f86a6559473735f8
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004001_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004001_2D-front.dxf&p_Doc_Ref=MCADPD0004001_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-gv2-me-thermal-magnetic-motor-circuit-breaker-5f0497ca85%3Ase-b53739ca4f906ddb7108/download?source=1)
 - Delivery: original; DXF; 56285 bytes
 - Delivery SHA-256: 7d8faf35918b44197484bd2becd883bb9df24019a7738b46f86a6559473735f8
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004001_3D-simplified.stp&p_Doc_Ref=MCADPD0004001_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-gv2-me-thermal-magnetic-motor-circuit-breaker-5f0497ca85%3Ase-7804ef31176d06bcd22d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-tesys-gv2-me-thermal-magnetic-motor-circuit-breaker-5f0497ca85/se-7804ef31176d06bcd22d)
 - Redistribution: unknown
 - Original SHA-256: 0b6a885bdedefaf158d445b759e8d5fd4d85a1c23be8357d5f529f3c5b8ef1b2
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004001_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004001_3D-simplified.stp&p_Doc_Ref=MCADPD0004001_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-gv2-me-thermal-magnetic-motor-circuit-breaker-5f0497ca85%3Ase-7804ef31176d06bcd22d/download?source=1)
 - Delivery: source-bundle; ZIP; 177573 bytes
 - Delivery SHA-256: f20a89fc8f0cdec8bb94a16c109392933598f08ae63c994e0ccb05991f363ef9
 

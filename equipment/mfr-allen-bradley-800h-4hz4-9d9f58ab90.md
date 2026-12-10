@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-4HZ4-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-4hz4-9d9f58ab90%3Anhp-192288/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800h-4hz4-9d9f58ab90/nhp-192288)
 - Redistribution: unknown
 - Original SHA-256: 171b2016c4b39e724c7de2c4f7446de7595e0ef70d73893930a0d9b261d81ef8
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:39:20.051535+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-4HZ4-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-4hz4-9d9f58ab90%3Anhp-192288/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-4HZ4-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-4hz4-9d9f58ab90%3Anhp-192288/download?source=1)
 - Delivery: original; DWG; 121740 bytes
 - Delivery SHA-256: 171b2016c4b39e724c7de2c4f7446de7595e0ef70d73893930a0d9b261d81ef8
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-800H-4HZ4-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-4HZ4-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-4hz4-9d9f58ab90%3Anhp-192288/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 171b2016c4b39e724c7de2c4f7446de7595e0ef70d73893930a0d9b261d81ef8
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:39:20.051535+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-4HZ4-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-4hz4-9d9f58ab90%3Anhp-192288/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-4HZ4-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-4hz4-9d9f58ab90%3Anhp-192288/download?source=1)
 - Delivery: converted; DXF; 465090 bytes
 - Delivery SHA-256: 3e40175154896ea62c3d9f8772a8ef327b4e0eeda6094f2758e8601e91592f7e
 

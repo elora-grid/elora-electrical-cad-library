@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPE0007687_3D-CAD&p_File_Name=MCADPE0007687_3D-simplified.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-kta2000et53f%3Anative-4e230cc6697d5bc705594934-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-kta2000et53f/native-4e230cc6697d5bc705594934-step)
 - Redistribution: unknown
 - Original SHA-256: 4e230cc6697d5bc705594934d9c1167e65e61765961f6e686845c827f663c35e
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/KTA2000ET53F/canalis-kt-5x2000al-feeder-length/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPE0007687_3D-CAD&p_File_Name=MCADPE0007687_3D-simplified.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-kta2000et53f%3Anative-4e230cc6697d5bc705594934-step/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/KTA2000ET53F/canalis-kt-5x2000al-feeder-length/)
 - Delivery: original; STEP; 454463 bytes
 - Delivery SHA-256: 4e230cc6697d5bc705594934d9c1167e65e61765961f6e686845c827f663c35e
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPE0007687_3D-CAD&p_File_Name=MCADPE0007687_2D-front.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-kta2000et53f%3Anative-8e8f7dd68185c7c36babb0b5-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-kta2000et53f/native-8e8f7dd68185c7c36babb0b5-dwg)
 - Redistribution: unknown
 - Original SHA-256: 8e8f7dd68185c7c36babb0b5f8fe4a5fcdfda42d65942ab83eba0f1f127ebd06
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/KTA2000ET53F/canalis-kt-5x2000al-feeder-length/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPE0007687_3D-CAD&p_File_Name=MCADPE0007687_2D-front.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-kta2000et53f%3Anative-8e8f7dd68185c7c36babb0b5-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/KTA2000ET53F/canalis-kt-5x2000al-feeder-length/)
 - Delivery: original; DWG; 21172 bytes
 - Delivery SHA-256: 8e8f7dd68185c7c36babb0b5f8fe4a5fcdfda42d65942ab83eba0f1f127ebd06
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPE0007687_3D-CAD&p_File_Name=MCADPE0007687_2D-top.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-kta2000et53f%3Anative-3b07e8bafb1f2e4fef00a1b2-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-kta2000et53f/native-3b07e8bafb1f2e4fef00a1b2-dwg)
 - Redistribution: unknown
 - Original SHA-256: 3b07e8bafb1f2e4fef00a1b28708e722317496c2de10fd540ad7db806949451e
@@ -156,7 +156,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/KTA2000ET53F/canalis-kt-5x2000al-feeder-length/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPE0007687_3D-CAD&p_File_Name=MCADPE0007687_2D-top.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-kta2000et53f%3Anative-3b07e8bafb1f2e4fef00a1b2-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/KTA2000ET53F/canalis-kt-5x2000al-feeder-length/)
 - Delivery: original; DWG; 22556 bytes
 - Delivery SHA-256: 3b07e8bafb1f2e4fef00a1b28708e722317496c2de10fd540ad7db806949451e

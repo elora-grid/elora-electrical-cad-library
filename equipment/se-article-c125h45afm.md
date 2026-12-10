@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=C063H45AFM_3D-simplified.stp&p_Doc_Ref=C063H45AFM_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-c125h45afm%3Anative-6ff52a2fa8d26f0364e63def-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 6ff52a2fa8d26f0364e63def3c8c96b36cc1cd1fbbb3eb22ee508d728c038573
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=C063H45AFM_3D-simplified.stp&p_Doc_Ref=C063H45AFM_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-c125h45afm%3Anative-6ff52a2fa8d26f0364e63def-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=C063H45AFM_2D-front.dxf&p_Doc_Ref=C063H45AFM_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-c125h45afm%3Anative-e187ddd7bbfc28b58507b69a-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e187ddd7bbfc28b58507b69a717ebe132bea4064b45e5e59e6d7094c2b1ff36e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=C063H45AFM_2D-front.dxf&p_Doc_Ref=C063H45AFM_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-c125h45afm%3Anative-e187ddd7bbfc28b58507b69a-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

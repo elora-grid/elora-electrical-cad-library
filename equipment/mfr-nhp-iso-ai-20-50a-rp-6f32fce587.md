@@ -36,7 +36,7 @@ Use the manufacturer configuration named AI 20 50A RP.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: AI 20 50A RP ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 101 × 210.1 × 202.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-3D-CAD-Block.step))
+- Source-model envelope: 101 × 210.1 × 202.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-6f32fce587%3Anhp-201547/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-6f32fce587%3Anhp-201573/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ai-20-50a-rp-6f32fce587/nhp-201573)
 - Redistribution: unknown
 - Original SHA-256: 165057e3e2369a07a3c15e3542446d1018c1eaa26acf6d2f95979dc9534dd10e
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:07:42.693523+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-6f32fce587%3Anhp-201573/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-6f32fce587%3Anhp-201573/download?source=1)
 - Delivery: original; DWG; 1024481 bytes
 - Delivery SHA-256: 165057e3e2369a07a3c15e3542446d1018c1eaa26acf6d2f95979dc9534dd10e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-AI-20-50A-RP-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-6f32fce587%3Anhp-201573/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 165057e3e2369a07a3c15e3542446d1018c1eaa26acf6d2f95979dc9534dd10e
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:07:42.693523+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-6f32fce587%3Anhp-201573/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-6f32fce587%3Anhp-201573/download?source=1)
 - Delivery: converted; DXF; 4153763 bytes
 - Delivery SHA-256: 820277c971514ef4701aa16484dc1e1ce17c5ca6c00b472685e9f9bb04cd1196
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-6f32fce587%3Anhp-201547/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ai-20-50a-rp-6f32fce587/nhp-201547)
 - Redistribution: unknown
 - Original SHA-256: b064e7d1cab6c2ca1e9cf5573bbc74b02c5e92efd01be2f8f1429cb5b6693033
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:34:45.643578+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-6f32fce587%3Anhp-201547/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-6f32fce587%3Anhp-201547/download?source=1)
 - Delivery: source-bundle; ZIP; 1187135 bytes
 - Delivery SHA-256: 5baa1fcf9fd5068f8b1e0e8c052b8504de35f1be0652ea7197fe05c3d32259b2
 

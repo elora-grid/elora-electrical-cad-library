@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2510G11_CAD2D-MECHANICAL_SIDE?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2110p16%3Anative-f888313f5ff8ba9285f018e6-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xckp2110p16/native-f888313f5ff8ba9285f018e6-dwg)
 - Redistribution: unknown
 - Original SHA-256: f888313f5ff8ba9285f018e66831681678bb28a9be5bbfe78d89038401c56014
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCKP2110P16)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2510G11_CAD2D-MECHANICAL_SIDE?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2110p16%3Anative-f888313f5ff8ba9285f018e6-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCKP2110P16)
 - Delivery: original; DWG; 40506 bytes
 - Delivery SHA-256: f888313f5ff8ba9285f018e66831681678bb28a9be5bbfe78d89038401c56014

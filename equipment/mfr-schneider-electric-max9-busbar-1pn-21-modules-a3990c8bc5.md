@@ -37,9 +37,9 @@ Use the manufacturer configuration named MAX9 Busbar 1PN 21 modules.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MAX9 Busbar 1PN 21 modules ([source](https://www.se.com/us/en/download/document/MX9B121_3D-CAD/))
-- Source document: MX9B121\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MX9B121_2D-front.dxf&p_Doc_Ref=MX9B121_3D-CAD&p_enDocType=CAD))
-- Source document: MX9B121\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MX9B121_3D-simplified.stp&p_Doc_Ref=MX9B121_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 382 × 25.2 × 33.3 mm ([source](https://download.se.com/files?p_File_Name=MX9B121_3D-simplified.stp&p_Doc_Ref=MX9B121_3D-CAD&p_enDocType=CAD))
+- Source document: MX9B121\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-21-modules-a3990c8bc5%3Ase-b062e9d0793d8a7222ac/download?source=1))
+- Source document: MX9B121\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-21-modules-a3990c8bc5%3Ase-386fe292c5d26266f869/download?source=1))
+- Source-model envelope: 382 × 25.2 × 33.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-21-modules-a3990c8bc5%3Ase-386fe292c5d26266f869/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MX9B121_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MX9B121_2D-front.dxf&p_Doc_Ref=MX9B121_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-21-modules-a3990c8bc5%3Ase-b062e9d0793d8a7222ac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-busbar-1pn-21-modules-a3990c8bc5/se-b062e9d0793d8a7222ac)
 - Redistribution: unknown
 - Original SHA-256: 3e825c7098c1f35fc7cf06e7814b6e3f75b74a7cdf33ec5d209c82456c66e90c
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MX9B121_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9B121_2D-front.dxf&p_Doc_Ref=MX9B121_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-21-modules-a3990c8bc5%3Ase-b062e9d0793d8a7222ac/download?source=1)
 - Delivery: original; DXF; 47666 bytes
 - Delivery SHA-256: 3e825c7098c1f35fc7cf06e7814b6e3f75b74a7cdf33ec5d209c82456c66e90c
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MX9B121_3D-simplified.stp&p_Doc_Ref=MX9B121_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-21-modules-a3990c8bc5%3Ase-386fe292c5d26266f869/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-busbar-1pn-21-modules-a3990c8bc5/se-386fe292c5d26266f869)
 - Redistribution: unknown
 - Original SHA-256: f522e86808ed1f276a40c8dcaafef432d77f2049679877c60a4ca6f3e9e642c2
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MX9B121_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9B121_3D-simplified.stp&p_Doc_Ref=MX9B121_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-21-modules-a3990c8bc5%3Ase-386fe292c5d26266f869/download?source=1)
 - Delivery: source-bundle; ZIP; 253333 bytes
 - Delivery SHA-256: bf19578abb75b231cc0c359f58603985c396c7eb2a8c62ff4479cadfcbf17d27
 

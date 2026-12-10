@@ -2,7 +2,7 @@
 
 Eaton AGM2-10-PKZ0 — Trip indicator, 2 x 1 N/O, Screw terminals. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072898) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-072898.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-072898.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072898) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-072898.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-072898.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072898)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 072898 ([source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip))
-- Manufacturer type: AGM2-10-PKZ0 ([source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip))
+- Manufacturer reference: 072898 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072898))
+- Manufacturer type: AGM2-10-PKZ0 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072898))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072898))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use agm2.stp to place the original solid geometry in your 3D assembly. The ZIP c
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072898)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/agm2.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-072898%3Anative-cba1f7304c725fa072bd8920-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-072898/native-cba1f7304c725fa072bd8920-step)
 - Redistribution: unknown
 - Original SHA-256: cba1f7304c725fa072bd8920bc4589acdf064bf5bb282b4a0b3ee69fd7697440
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/agm2.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-072898%3Anative-cba1f7304c725fa072bd8920-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/agm2.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-072898%3Anative-cba1f7304c725fa072bd8920-step/download?source=1)
 - Delivery: source-bundle; ZIP; 54556 bytes
 - Delivery SHA-256: 3706167285d5455f3ce628180a2037a118386bb0c4999f689ac8cc88434bab4a
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-agm2.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-072898%3Anative-265c1f917bff3984cc4ec8ba-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-072898/native-265c1f917bff3984cc4ec8ba-dwg)
 - Redistribution: unknown
 - Original SHA-256: 265c1f917bff3984cc4ec8ba618407c0206cb1f0c2fcb2868817babc6a7ed201
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-agm2.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-072898%3Anative-265c1f917bff3984cc4ec8ba-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-agm2.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-072898%3Anative-265c1f917bff3984cc4ec8ba-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 417112 bytes
 - Delivery SHA-256: 102096f065f829b3c3fa6b8ca7ab312904b28bb247668cc1df2cc31e57a42a64
 

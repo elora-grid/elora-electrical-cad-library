@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT4 4p PLUG-IN FCCuAl LOW.
 
 - Manufacturer drawing identity: XT4 4p PLUG-IN FCCuAl LOW ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0716&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0716&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0716; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0716&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 129 × 51 × 20 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0716&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0716; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-fccual-low-265d62443e%3Aabb-311c37ba42fc59fb5be3/download?source=1))
+- Source-model envelope: 129 × 51 × 20 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-fccual-low-265d62443e%3Aabb-311c37ba42fc59fb5be3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0716&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0716&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-fccual-low-265d62443e%3Aabb-311c37ba42fc59fb5be3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt4-4p-plug-in-fccual-low-265d62443e/abb-311c37ba42fc59fb5be3)
 - Redistribution: unknown
 - Original SHA-256: bf4ecee2cb6973f7dec232d8c048817ee6dabad0a4455214050ca11b3c2fb378
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0716&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0716&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-fccual-low-265d62443e%3Aabb-311c37ba42fc59fb5be3/download?source=1)
 - Delivery: source-bundle; ZIP; 36067 bytes
 - Delivery SHA-256: 77f3b545ac7a9c669f0c02d99d71e4a4825bd4eaa2bd0d45eea2e7a94669d320
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0716.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0716&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-fccual-low-265d62443e%3Aabb-311c37ba42fc59fb5be3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: bf4ecee2cb6973f7dec232d8c048817ee6dabad0a4455214050ca11b3c2fb378
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0716&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0716&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-fccual-low-265d62443e%3Aabb-311c37ba42fc59fb5be3/download?source=1)
 - Delivery: converted; DXF; 94713 bytes
 - Delivery SHA-256: 64bf2fa44079a2017d99b1bbc3c460a8dcdd8da3ecf832a0fc6ba3d128628e85
 

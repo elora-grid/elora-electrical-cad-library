@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088057D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-55-offset-if4055f4u-71cd4ff85c%3Anative-bc45cccfdf54e642c8bd825f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-40x-55-offset-if4055f4u-71cd4ff85c/native-bc45cccfdf54e642c8bd825f-step)
 - Redistribution: unknown
 - Original SHA-256: bc45cccfdf54e642c8bd825f9249c78f274992200d0f94362e9fe26c97970148
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088057D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-55-offset-if4055f4u-71cd4ff85c%3Anative-bc45cccfdf54e642c8bd825f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088057D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-55-offset-if4055f4u-71cd4ff85c%3Anative-bc45cccfdf54e642c8bd825f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 948108 bytes
 - Delivery SHA-256: d193a9f1f72d6b1e726da5ccd89036f33e8aa1ecb318a627a8f73634bfe1b30b
 

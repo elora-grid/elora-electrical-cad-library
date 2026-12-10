@@ -40,8 +40,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Manufacturer configuration: .STP FILE FOR: RCOV\_4000-3P\_top-bot\_ANSI\_ONLY ([source](https://www.se.com/us/en/download/document/RCOV_4000-3P_top-bot_ANSI_ONLY/))
 - Manufacturer drawing identity: RCOV TOP\_BOTTOM MASTERPACT MTZ2 4000 A 3P ANSI ONLY ([source](https://www.se.com/us/en/download/document/RCOV_4000-3P_top-bot_ANSI_ONLY/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/RCOV_4000-3P_top-bot_ANSI_ONLY/))
-- Source document: RCOV\_4000-3P\_top-bot\_ANSI\_ONLY; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=RCOV_4000-3P_top-bot_ANSI_ONLY&p_enDocType=CAD))
-- Source-model envelope: 493.9 × 451.1 × 192 mm ([source](https://download.se.com/files?p_Doc_Ref=RCOV_4000-3P_top-bot_ANSI_ONLY&p_enDocType=CAD))
+- Source document: RCOV\_4000-3P\_top-bot\_ANSI\_ONLY; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-4000-a-3p-ansi-only-fde851e704%3Ase-e20b3e839508ea6f88f9/download?source=1))
+- Source-model envelope: 493.9 × 451.1 × 192 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-4000-a-3p-ansi-only-fde851e704%3Ase-e20b3e839508ea6f88f9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RCOV_4000-3P_top-bot_ANSI_ONLY/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=RCOV_4000-3P_top-bot_ANSI_ONLY&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-4000-a-3p-ansi-only-fde851e704%3Ase-e20b3e839508ea6f88f9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-4000-a-3p-ansi-only-fde851e704/se-e20b3e839508ea6f88f9)
 - Redistribution: unknown
 - Original SHA-256: 6de048f325a510e6b3935ec3c4f950b6cd29ef38fdaef509d07a53a05efbe5a2
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RCOV_4000-3P_top-bot_ANSI_ONLY/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=RCOV_4000-3P_top-bot_ANSI_ONLY&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-4000-a-3p-ansi-only-fde851e704%3Ase-e20b3e839508ea6f88f9/download?source=1)
 - Delivery: source-bundle; ZIP; 150158 bytes
 - Delivery SHA-256: ff59cda3d8fcbd4a30328b48ff7263c0ad092d0230dddb91e12d41186b35a473
 

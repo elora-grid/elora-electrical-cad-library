@@ -36,9 +36,9 @@ Use the manufacturer configuration named Red flush pushbutton head Ø22 spring r
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Red flush pushbutton head Ø22 spring return "ARRET" ([source](https://www.se.com/us/en/download/document/MCADID0002707_3D-CAD/))
-- Source document: MCADID0002707\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002707_2D-front.dxf&p_Doc_Ref=MCADID0002707_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002707\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002707_3D-simplified.stp&p_Doc_Ref=MCADID0002707_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.1 × 26.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002707_3D-simplified.stp&p_Doc_Ref=MCADID0002707_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002707\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-flush-pushbutton-head-22-spring-return-arret-e4c87d6eac%3Ase-249af2a7ace0ee05f941/download?source=1))
+- Source document: MCADID0002707\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-flush-pushbutton-head-22-spring-return-arret-e4c87d6eac%3Ase-1cc2e708fe5ad709b9ed/download?source=1))
+- Source-model envelope: 28.5 × 28.1 × 26.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-flush-pushbutton-head-22-spring-return-arret-e4c87d6eac%3Ase-1cc2e708fe5ad709b9ed/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002707_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002707_2D-front.dxf&p_Doc_Ref=MCADID0002707_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-flush-pushbutton-head-22-spring-return-arret-e4c87d6eac%3Ase-249af2a7ace0ee05f941/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-red-flush-pushbutton-head-22-spring-return-arret-e4c87d6eac/se-249af2a7ace0ee05f941)
 - Redistribution: unknown
 - Original SHA-256: c9d3dc0f730b9e1e8e3cf8c3221a3fb0f949178f14147d41019e0d1e5abe394d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002707_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002707_2D-front.dxf&p_Doc_Ref=MCADID0002707_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-flush-pushbutton-head-22-spring-return-arret-e4c87d6eac%3Ase-249af2a7ace0ee05f941/download?source=1)
 - Delivery: original; DXF; 13232 bytes
 - Delivery SHA-256: c9d3dc0f730b9e1e8e3cf8c3221a3fb0f949178f14147d41019e0d1e5abe394d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002707_3D-simplified.stp&p_Doc_Ref=MCADID0002707_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-flush-pushbutton-head-22-spring-return-arret-e4c87d6eac%3Ase-1cc2e708fe5ad709b9ed/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-red-flush-pushbutton-head-22-spring-return-arret-e4c87d6eac/se-1cc2e708fe5ad709b9ed)
 - Redistribution: unknown
 - Original SHA-256: ed446299e4b3c1519a3eaa6a73913d8d7b32adaddce2e900198e9e78bddf6195
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002707_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002707_3D-simplified.stp&p_Doc_Ref=MCADID0002707_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-flush-pushbutton-head-22-spring-return-arret-e4c87d6eac%3Ase-1cc2e708fe5ad709b9ed/download?source=1)
 - Delivery: original; STEP; 71977 bytes
 - Delivery SHA-256: ed446299e4b3c1519a3eaa6a73913d8d7b32adaddce2e900198e9e78bddf6195
 

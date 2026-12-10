@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT1 4p PLUG-IN FLANGE OPTIONAL.
 
 - Manufacturer drawing identity: XT1 4p PLUG-IN FLANGE OPTIONAL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0135&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0135&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0135; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0135&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 61 × 5.6 × 78 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0135&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0135; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-plug-in-flange-optional-fa51b15960%3Aabb-a6dc3312575c735f2159/download?source=1))
+- Source-model envelope: 61 × 5.6 × 78 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-plug-in-flange-optional-fa51b15960%3Aabb-a6dc3312575c735f2159/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0135&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0135&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-plug-in-flange-optional-fa51b15960%3Aabb-a6dc3312575c735f2159/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt1-4p-plug-in-flange-optional-fa51b15960/abb-a6dc3312575c735f2159)
 - Redistribution: unknown
 - Original SHA-256: d1ae756d1409be2ec243b9ef471bab46f5002fa1b2243eec9f6b98fffb2b08ba
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0135&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0135&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-plug-in-flange-optional-fa51b15960%3Aabb-a6dc3312575c735f2159/download?source=1)
 - Delivery: original; STEP; 26426 bytes
 - Delivery SHA-256: d1ae756d1409be2ec243b9ef471bab46f5002fa1b2243eec9f6b98fffb2b08ba
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0135.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0135&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-plug-in-flange-optional-fa51b15960%3Aabb-a6dc3312575c735f2159/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d1ae756d1409be2ec243b9ef471bab46f5002fa1b2243eec9f6b98fffb2b08ba
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0135&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0135&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-plug-in-flange-optional-fa51b15960%3Aabb-a6dc3312575c735f2159/download?source=1)
 - Delivery: converted; DXF; 32853 bytes
 - Delivery SHA-256: 8806af0a49e580ba9446cd90dbb2de263c7ae173a16b556ba0a0c087b703dfd5
 

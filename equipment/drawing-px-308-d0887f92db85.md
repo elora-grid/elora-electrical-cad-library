@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-308.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-308-d0887f92db85%3Acad-px-308-dwg-8d93dfa6a18260/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-308.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

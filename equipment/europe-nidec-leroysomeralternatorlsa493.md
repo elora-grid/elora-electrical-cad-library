@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-008_d.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-d0b28f3aac21/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a31baf41147c192e848e6f6825f362b2bbb11ce42bad267a9f53f7da4ed6c059
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-007_c.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-95d8cb973ac5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3abf3d20939925ae19bf8400cfe739ba52ab5793484163f4b5d63e8143494c04
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-006_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-df8b5339ebd5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: fd30e233b70f40dfd9500c80f8d8c63935b4cdd6e55b245b2239b5f37d3ce2b1
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 S.M.L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-7-005_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-4e184faf2d70/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 17e879543871458a9cfa073261ba8e3c3392f40404a176bde1406cbc16377138
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 S.M.L.
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-7-007_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-6e15aadaba06/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: af1df8056925c0ece5852ca924d016ab0836d60d8ec2b044aeb4bfafe7ba5f95
@@ -162,7 +162,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 S.M.L.
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-7-006_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-c89f8cea5ba9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f4fab0a362d2b5665e83b5164f0d7dcbf3905f8f8f836b23e593b0610ec51339
@@ -176,7 +176,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-012_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-359846a01db5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 23f38cbedb1db3032d146aa93229a66f45b7c4429e3b3bc5050a12915280c460
@@ -190,7 +190,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-011_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-792ccdb77d51/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a2bc49bd48343c560395172e6cad799299443ff5e34138f5c1de8ddcc0a4b548
@@ -204,7 +204,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-010_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-270ff39949c6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 61ef9e5fa41a724039b7a7e0dfb6f09cb4b5de2c95fdd317663b52f9a12fe041
@@ -218,7 +218,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-046_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-493c30e82fdd/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ebc1f104d947e17de7b373592aed18bc4611c12c31207aa7c866fd2610868974
@@ -232,7 +232,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-045_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-e2ebf1740308/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5efca3d878daa4601e51a85cbdfac8ddb8e3235374db2e54b6d702eda183557a
@@ -246,7 +246,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-044_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-725bf4f5b0b2/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 17c83ce02ba5dfa1c6c4b093983e39fb395f0680c6a6923c689fd4fc9c5b7df3
@@ -260,7 +260,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-031_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-e0d2f299e3cf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: add79d608825fc5c0414e9ee3d55779c27e848f0c115746d452da8d62d87cdc6
@@ -274,7 +274,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-030_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-c7345e565006/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0d7d148a61d039a98712eaad15fb368404719d64afe2a0908b6e3c936cff7afa
@@ -288,7 +288,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 493 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa493-8-029_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa493%3Aeurope-nidec-leroysomeralternatorlsa493-9e4cc2c1c58d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e50f3cec160ed06b0869793245662079c0307c5d08bf82ef56816148055eb7f1

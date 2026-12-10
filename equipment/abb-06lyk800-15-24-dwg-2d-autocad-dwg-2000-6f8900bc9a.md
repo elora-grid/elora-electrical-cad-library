@@ -40,13 +40,13 @@ The supplied configuration is “06LYK800\_15.24”. Keep those frame, mounting 
 - Source configurations grouped on this page: 06LYK800\_15.24; 06LYK800: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 06LYK800\_15.24; 06LYK800 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Drawing views (06LYK800.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 06LYK800 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 06LYK800\_15.24; 06LYK800 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 06LYK800\_15.24; 06LYK800 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
+- Drawing views (06LYK800.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3A1858c979eaa1c87c2759/download?source=1))
+- Manufacturer reference: 06LYK800 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3A1858c979eaa1c87c2759/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3A1858c979eaa1c87c2759/download?source=1))
+- Manufacturer reference: 06LYK800\_15.24; 06LYK800 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3Aed086ead22974334c788/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3Aed086ead22974334c788/download?source=1))
+- Manufacturer reference: 06LYK800\_15.24; 06LYK800 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3A3658e67aca318879a4d9/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3A3658e67aca318879a4d9/download?source=1))
 
 ## What the equipment does
 
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 06LYK800
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3A1858c979eaa1c87c2759/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a/1858c979eaa1c87c2759)
 - Redistribution: unknown
 - Original SHA-256: 1858c979eaa1c87c2759bec9aff71616230f7728a4330c79aa1aa5cd693942ed
@@ -155,9 +155,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:37:56Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3A1858c979eaa1c87c2759/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3A1858c979eaa1c87c2759/download?source=1)
 - Delivery: original; PDF; 173744 bytes
 - Delivery SHA-256: 1858c979eaa1c87c2759bec9aff71616230f7728a4330c79aa1aa5cd693942ed
 
@@ -165,7 +165,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 06LYK800\_15.24
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3Aed086ead22974334c788/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a/ed086ead22974334c788)
 - Redistribution: unknown
 - Original SHA-256: ed086ead22974334c7886848f02edce8cd5b025f278dff30d1d1b7dd9d1f80f9
@@ -174,9 +174,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3Aed086ead22974334c788/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3Aed086ead22974334c788/download?source=1)
 - Delivery: original; SAT; 16594972 bytes
 - Delivery SHA-256: ed086ead22974334c7886848f02edce8cd5b025f278dff30d1d1b7dd9d1f80f9
 
@@ -184,7 +184,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 06LYK800\_15.24
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3A3658e67aca318879a4d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a/3658e67aca318879a4d9)
 - Redistribution: unknown
 - Original SHA-256: 3658e67aca318879a4d968da8176c3f966854c0422f7654f018f05c256c3f61b
@@ -193,9 +193,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:41Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3A3658e67aca318879a4d9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3A3658e67aca318879a4d9/download?source=1)
 - Delivery: original; SLDPRT; 5191263 bytes
 - Delivery SHA-256: 3658e67aca318879a4d968da8176c3f966854c0422f7654f018f05c256c3f61b
 
@@ -203,7 +203,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 06LYK800\_15.24, revision C. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a%3Aofficial-dxf-56937a712c12dddd1412/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

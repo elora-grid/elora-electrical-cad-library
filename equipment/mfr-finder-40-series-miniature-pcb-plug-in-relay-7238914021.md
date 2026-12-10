@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-40-Series-Miniature-PCB-Plug-In-Relay-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-40-series-miniature-pcb-plug-in-relay-7238914021%3Anative-6b3bd5994c7fc1e3c2163834-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-40-series-miniature-pcb-plug-in-relay-7238914021/native-6b3bd5994c7fc1e3c2163834-zip)
 - Redistribution: unknown
 - Original SHA-256: 6b3bd5994c7fc1e3c21638343d109dea777f77f152db11d17d5b90d75cfcd16d
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-40-Series-Miniature-PCB-Plug-In-Relay-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-40-series-miniature-pcb-plug-in-relay-7238914021%3Anative-6b3bd5994c7fc1e3c2163834-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-40-Series-Miniature-PCB-Plug-In-Relay-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-40-series-miniature-pcb-plug-in-relay-7238914021%3Anative-6b3bd5994c7fc1e3c2163834-zip/download?source=1)
 - Delivery: original; ZIP; 2524956 bytes
 - Delivery SHA-256: 6b3bd5994c7fc1e3c21638343d109dea777f77f152db11d17d5b90d75cfcd16d
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-40-Series-Miniature-PCB-Plug-In-Relay-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-40-series-miniature-pcb-plug-in-relay-7238914021%3Anative-077252fead7eca226d6c8b05-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-40-series-miniature-pcb-plug-in-relay-7238914021/native-077252fead7eca226d6c8b05-zip)
 - Redistribution: unknown
 - Original SHA-256: 077252fead7eca226d6c8b052b1a7d58a0667c3e2caf22b7e5a3f7215a7c8679
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-40-Series-Miniature-PCB-Plug-In-Relay-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-40-series-miniature-pcb-plug-in-relay-7238914021%3Anative-077252fead7eca226d6c8b05-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-40-Series-Miniature-PCB-Plug-In-Relay-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-40-series-miniature-pcb-plug-in-relay-7238914021%3Anative-077252fead7eca226d6c8b05-zip/download?source=1)
 - Delivery: original; ZIP; 36194579 bytes
 - Delivery SHA-256: 077252fead7eca226d6c8b052b1a7d58a0667c3e2caf22b7e5a3f7215a7c8679
 

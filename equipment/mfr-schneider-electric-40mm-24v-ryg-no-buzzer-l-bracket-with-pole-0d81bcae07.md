@@ -36,9 +36,9 @@ Use the manufacturer configuration named 40mm,24V,RYG,No Buzzer,L bracket with P
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 40mm,24V,RYG,No Buzzer,L bracket with Pole ([source](https://www.se.com/us/en/download/document/XV4_C1_3_LENS_3DCAD/))
-- Source document: XV4\_C1\_3\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV4CB3_front.dxf&p_Doc_Ref=XV4_C1_3_LENS_3DCAD&p_enDocType=CAD))
-- Source document: XV4\_C1\_3\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV4_C1_3_LENS_3DCAD.stp&p_Doc_Ref=XV4_C1_3_LENS_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 41.5 × 524 × 80.7 mm ([source](https://download.se.com/files?p_File_Name=XV4_C1_3_LENS_3DCAD.stp&p_Doc_Ref=XV4_C1_3_LENS_3DCAD&p_enDocType=CAD))
+- Source document: XV4\_C1\_3\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-no-buzzer-l-bracket-with-pole-0d81bcae07%3Ase-97fb045feee9ba036a14/download?source=1))
+- Source document: XV4\_C1\_3\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-no-buzzer-l-bracket-with-pole-0d81bcae07%3Ase-a7fd27de80277afdd362/download?source=1))
+- Source-model envelope: 41.5 × 524 × 80.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-no-buzzer-l-bracket-with-pole-0d81bcae07%3Ase-a7fd27de80277afdd362/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XV4_C1_3_LENS_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV4CB3_front.dxf&p_Doc_Ref=XV4_C1_3_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-no-buzzer-l-bracket-with-pole-0d81bcae07%3Ase-97fb045feee9ba036a14/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-40mm-24v-ryg-no-buzzer-l-bracket-with-pole-0d81bcae07/se-97fb045feee9ba036a14)
 - Redistribution: unknown
 - Original SHA-256: 0e50ec3da12b60f927d8b67dda82d825e627c8c6ca4e4872ab69872869dbd8f1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV4_C1_3_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV4CB3_front.dxf&p_Doc_Ref=XV4_C1_3_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-no-buzzer-l-bracket-with-pole-0d81bcae07%3Ase-97fb045feee9ba036a14/download?source=1)
 - Delivery: source-bundle; ZIP; 136503 bytes
 - Delivery SHA-256: 446602d01b0d9bf20cc61bb4cc8c927f8de2c702e56b08cc2467729e86560cb5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV4_C1_3_LENS_3DCAD.stp&p_Doc_Ref=XV4_C1_3_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-no-buzzer-l-bracket-with-pole-0d81bcae07%3Ase-a7fd27de80277afdd362/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-40mm-24v-ryg-no-buzzer-l-bracket-with-pole-0d81bcae07/se-a7fd27de80277afdd362)
 - Redistribution: unknown
 - Original SHA-256: 71337c131817fd4b1491190035b7a616c0a6ad37478226a60bfadf9a6f936a96
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV4_C1_3_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV4_C1_3_LENS_3DCAD.stp&p_Doc_Ref=XV4_C1_3_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-no-buzzer-l-bracket-with-pole-0d81bcae07%3Ase-a7fd27de80277afdd362/download?source=1)
 - Delivery: source-bundle; ZIP; 903376 bytes
 - Delivery SHA-256: 612379f50c9e2a45a13041c225025f94879683f67a3f46ad8a5953960b6441b3
 

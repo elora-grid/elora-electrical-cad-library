@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/ELP-75/ELP-75-SPEC.PDF#page=1))
-- Rated Current: 1.6A ([source](https://www.meanwell.com/Upload/PDF/ELP-75/ELP-75-SPEC.PDF#page=1))
-- Rated Power: 76.8W ([source](https://www.meanwell.com/Upload/PDF/ELP-75/ELP-75-SPEC.PDF#page=1))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-elp-75-datasheet/download))
+- Rated Current: 1.6A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-elp-75-datasheet/download))
+- Rated Power: 76.8W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-elp-75-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ ELP-75-3D.zip is the original MEAN WELL archive. Open ELP-75.stp inside it to pl
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=ELP-75. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/ELP-75/ELP-75-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-elp-75-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the ELP-75 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/ELP-75/ELP-75-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-elp-75-48%3Afamily-cad-8f28fee4912ca662/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 8f28fee4912ca662c503b469d8dcb50442bc32ded66aedd895f4a4381e435977

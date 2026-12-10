@@ -35,7 +35,7 @@ Use the manufacturer configuration named DC720 kW ranges of EV charger. Dispense
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: DC720 kW ranges of EV charger. Dispensers with 2 CCS2 and 10m cable range ([source](https://www.se.com/us/en/download/document/SB116057_CAD/))
-- Source document: SB116057\_CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB116057_2D-front.dxf&p_Doc_Ref=SB116057_CAD&p_enDocType=CAD))
+- Source document: SB116057\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc720-kw-ranges-of-ev-charger-dispensers-with-2-ccs2-and-10m-cable-range-37c92f1af2%3Ase-1d35cdce55237e9443c2/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB116057_2D-front.dxf&p_Doc_Ref=SB116057_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc720-kw-ranges-of-ev-charger-dispensers-with-2-ccs2-and-10m-cable-range-37c92f1af2%3Ase-1d35cdce55237e9443c2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dc720-kw-ranges-of-ev-charger-dispensers-with-2-ccs2-and-10m-cable-range-37c92f1af2/se-1d35cdce55237e9443c2)
 - Redistribution: unknown
 - Original SHA-256: b44b82468a58eb7dbce893992a023a6281cceeef8a51f0a3cb16ad71a97f286e
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB116057_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB116057_2D-front.dxf&p_Doc_Ref=SB116057_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc720-kw-ranges-of-ev-charger-dispensers-with-2-ccs2-and-10m-cable-range-37c92f1af2%3Ase-1d35cdce55237e9443c2/download?source=1)
 - Delivery: source-bundle; ZIP; 114430 bytes
 - Delivery SHA-256: 592c1a4bb6470f038b89c72e9e1bcefeff41e161e0a82f16f2cfc822b224f6bf
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307898.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-reversing-starter-without-mechanical-interlock-unit-protected-by-manual-motor-starter-ff74a3a1d3%3Anative-807339351c0a181f14a738b2-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-reversing-starter-without-mechanical-interlock-unit-protected-by-manual-motor-starter-ff74a3a1d3/native-807339351c0a181f14a738b2-pdf)
 - Redistribution: unknown
 - Original SHA-256: 807339351c0a181f14a738b2637b70fc34baeb749cee9b62f36b950f84ddd86f
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307898.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-reversing-starter-without-mechanical-interlock-unit-protected-by-manual-motor-starter-ff74a3a1d3%3Anative-807339351c0a181f14a738b2-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307898.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-reversing-starter-without-mechanical-interlock-unit-protected-by-manual-motor-starter-ff74a3a1d3%3Anative-807339351c0a181f14a738b2-pdf/download?source=1)
 - Delivery: original; PDF; 111632 bytes
 - Delivery SHA-256: 807339351c0a181f14a738b2637b70fc34baeb749cee9b62f36b950f84ddd86f
 

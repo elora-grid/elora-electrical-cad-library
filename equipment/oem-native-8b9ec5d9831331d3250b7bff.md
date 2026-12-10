@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://americas.fujielectric.com/files/SK06AHR.DXF)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-8b9ec5d9831331d3250b7bff%3Anative-16ee0381306c4582551e443c-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-8b9ec5d9831331d3250b7bff/native-16ee0381306c4582551e443c-dxf)
 - Redistribution: unknown
 - Original SHA-256: 16ee0381306c4582551e443c41192329132b40957f10b6327ab2ac0b102ca971
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/files/SK06AHR.DXF)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-8b9ec5d9831331d3250b7bff%3Anative-16ee0381306c4582551e443c-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/files/SK06AHR.DXF)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-8b9ec5d9831331d3250b7bff%3Anative-16ee0381306c4582551e443c-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 30490 bytes
 - Delivery SHA-256: 86e4546ad0424ebeadfd5b96771a9c6deed6e2ed0404edf1fb5c848d704a0f29
 

@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374900&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-03-door-mounting-platform-surface-71e9368b65%3Anative-efac802b511292982a9f7bb6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-dpmp-03-door-mounting-platform-surface-71e9368b65/native-efac802b511292982a9f7bb6-step)
 - Redistribution: unknown
 - Original SHA-256: efac802b511292982a9f7bb6d0860d922a2ee44a283ecb73ef7276f8eb12f688
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374900&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-03-door-mounting-platform-surface-71e9368b65%3Anative-efac802b511292982a9f7bb6-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374900&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-03-door-mounting-platform-surface-71e9368b65%3Anative-efac802b511292982a9f7bb6-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1888648 bytes
 - Delivery SHA-256: a9d7f461be860533eae923acbd57c1b048f065e7c06b7e6aa212e4f012d464e3
 

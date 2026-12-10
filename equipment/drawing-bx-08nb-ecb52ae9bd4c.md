@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BX-08NB.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/brx.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bx-08nb-ecb52ae9bd4c%3Acad-bx-08nb-dwg-b129a2eaa72b33/download?source=1)
 - Archive member: PLC Families/BRX/BX-08NB.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

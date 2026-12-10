@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT200-250E03DD.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT200-250E03DD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot200-ot250e03dd-igs-file-4ee4a618ae%3A9dd9a7a3797ac610d070/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot200-ot250e03dd-igs-file-4ee4a618ae/9dd9a7a3797ac610d070)
 - Redistribution: unknown
 - Original SHA-256: 9dd9a7a3797ac610d070ddb4e27759c871ac7d84bda493833949b1f6704a17bd
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:16Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT200-250E03DD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot200-ot250e03dd-igs-file-4ee4a618ae%3A9dd9a7a3797ac610d070/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT200-250E03DD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot200-ot250e03dd-igs-file-4ee4a618ae%3A9dd9a7a3797ac610d070/download?source=1)
 - Delivery: original; STEP; 10256887 bytes
 - Delivery SHA-256: 9dd9a7a3797ac610d070ddb4e27759c871ac7d84bda493833949b1f6704a17bd
 

@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=ABL8RPS24030_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8rps24030%3Anative-77c8768d3663e5baf5cb05cb-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl8rps24030/native-77c8768d3663e5baf5cb05cb-zip)
 - Redistribution: unknown
 - Original SHA-256: 77c8768d3663e5baf5cb05cb2c393add15d9c755ffedf82b6871b721a264f3c8
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ABL8RPS24030/universal-power-supply-phaseo-1-or-2-phase-100-to-500-v-24-v-3-a/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ABL8RPS24030_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8rps24030%3Anative-77c8768d3663e5baf5cb05cb-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ABL8RPS24030/universal-power-supply-phaseo-1-or-2-phase-100-to-500-v-24-v-3-a/)
 - Delivery: original; ZIP; 568584 bytes
 - Delivery SHA-256: 77c8768d3663e5baf5cb05cb2c393add15d9c755ffedf82b6871b721a264f3c8
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=ABL8RPS24030_2D_Drwng)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8rps24030%3Anative-8fb5fa36dc7e7ef32b559291-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl8rps24030/native-8fb5fa36dc7e7ef32b559291-pdf)
 - Redistribution: unknown
 - Original SHA-256: 8fb5fa36dc7e7ef32b5592914c5d65a361f1d7d2d4a2cad08e09c5e376214b83
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ABL8RPS24030/universal-power-supply-phaseo-1-or-2-phase-100-to-500-v-24-v-3-a/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ABL8RPS24030_2D_Drwng)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8rps24030%3Anative-8fb5fa36dc7e7ef32b559291-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ABL8RPS24030/universal-power-supply-phaseo-1-or-2-phase-100-to-500-v-24-v-3-a/)
 - Delivery: original; PDF; 21826 bytes
 - Delivery SHA-256: 8fb5fa36dc7e7ef32b5592914c5d65a361f1d7d2d4a2cad08e09c5e376214b83

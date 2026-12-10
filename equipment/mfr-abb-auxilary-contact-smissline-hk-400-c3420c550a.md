@@ -34,7 +34,7 @@ Use the manufacturer configuration named auxilary contact SMISSLINE HK 400.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: auxilary contact SMISSLINE HK 400 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_HK400_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_HK400\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_HK400_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_HK400\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-auxilary-contact-smissline-hk-400-c3420c550a%3Aabb-cacb5831944229ccef53/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_HK400_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-auxilary-contact-smissline-hk-400-c3420c550a%3Aabb-cacb5831944229ccef53/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-auxilary-contact-smissline-hk-400-c3420c550a/abb-cacb5831944229ccef53)
 - Redistribution: unknown
 - Original SHA-256: fdaaae2fff66c0d8c27dbbb4ca888294ac09b747380ad80633e543785a19933d
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_HK400_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_HK400_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-auxilary-contact-smissline-hk-400-c3420c550a%3Aabb-cacb5831944229ccef53/download?source=1)
 - Delivery: original; DXF; 388230 bytes
 - Delivery SHA-256: fdaaae2fff66c0d8c27dbbb4ca888294ac09b747380ad80633e543785a19933d
 

@@ -35,8 +35,8 @@ Use the manufacturer configuration named PowerLogic PFC - VarPlus Can Capacitor 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic PFC - VarPlus Can Capacitor - 3D-simplified ([source](https://www.se.com/us/en/download/document/TC_3D-CAD/))
-- Source document: TC\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=TC_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 116.1 × 261.8 × 115.7 mm ([source](https://download.se.com/files?p_Doc_Ref=TC_3D-CAD&p_enDocType=CAD))
+- Source document: TC\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pfc-varplus-can-capacitor-3d-simplified-fa462d3ae8%3Ase-ee22f0e1af33053ce4ec/download?source=1))
+- Source-model envelope: 116.1 × 261.8 × 115.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pfc-varplus-can-capacitor-3d-simplified-fa462d3ae8%3Ase-ee22f0e1af33053ce4ec/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/TC_3D-CAD/))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=TC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pfc-varplus-can-capacitor-3d-simplified-fa462d3ae8%3Ase-ee22f0e1af33053ce4ec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-pfc-varplus-can-capacitor-3d-simplified-fa462d3ae8/se-ee22f0e1af33053ce4ec)
 - Redistribution: unknown
 - Original SHA-256: e7f62b9de01017978515c1f51c19b4ab8a863301c4a9524b5da2b51200ccc7da
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/TC_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=TC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pfc-varplus-can-capacitor-3d-simplified-fa462d3ae8%3Ase-ee22f0e1af33053ce4ec/download?source=1)
 - Delivery: source-bundle; ZIP; 285985 bytes
 - Delivery SHA-256: c8c4e96449cbe36ee4c6e35f7ad72b3352d17f9d162d137ab8be2b4c3eb3ea1b
 

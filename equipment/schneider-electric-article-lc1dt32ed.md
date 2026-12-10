@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPP0003737_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1dt32ed%3Anative-33ff36cbcae12e49a75de4e3-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1dt32ed/native-33ff36cbcae12e49a75de4e3-zip)
 - Redistribution: unknown
 - Original SHA-256: 33ff36cbcae12e49a75de4e3077f498d09bc627bac8265e57644bae5b935513b
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/ae/en/product/LC1DT32ED/contactor-tesys-deca-4p4-no-ac1-440v-32a-48vdc-standard-coil-screw-clamp-terminal/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPP0003737_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1dt32ed%3Anative-33ff36cbcae12e49a75de4e3-zip/download?source=1)
 - [Rights evidence](https://www.se.com/ae/en/product/LC1DT32ED/contactor-tesys-deca-4p4-no-ac1-440v-32a-48vdc-standard-coil-screw-clamp-terminal/)
 - Delivery: original; ZIP; 437761 bytes
 - Delivery SHA-256: 33ff36cbcae12e49a75de4e3077f498d09bc627bac8265e57644bae5b935513b

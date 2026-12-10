@@ -2,7 +2,7 @@
 
 Eaton NZMS2-VX160 — NZM2 PXR20 circuit breaker, 160A, 3p, screw terminal. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191648) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-191648.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-191648.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/0da9a135-1293-452c-bafc-adc0b5a94a9e/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191648) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-191648.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-191648.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191648)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 191648 ([source](https://ecat.eaton.com/downloads/0da9a135-1293-452c-bafc-adc0b5a94a9e/cad_files_001.zip))
-- Manufacturer type: NZMS2-VX160 ([source](https://ecat.eaton.com/downloads/0da9a135-1293-452c-bafc-adc0b5a94a9e/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/0da9a135-1293-452c-bafc-adc0b5a94a9e/cad_files_001.zip))
+- Manufacturer reference: 191648 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191648))
+- Manufacturer type: NZMS2-VX160 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191648))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191648))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp to place the original 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/0da9a135-1293-452c-bafc-adc0b5a94a9e/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/0da9a135-1293-452c-bafc-adc0b5a94a9e/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191648)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191648%3Anative-3854eb3b5a6b41403fe3875a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-191648/native-3854eb3b5a6b41403fe3875a-step)
 - Redistribution: unknown
 - Original SHA-256: 3854eb3b5a6b41403fe3875a1263e60827650b55c1a805cf708b78ed98297dc3
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191648%3Anative-3854eb3b5a6b41403fe3875a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191648%3Anative-3854eb3b5a6b41403fe3875a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 27652 bytes
 - Delivery SHA-256: c7f92c078d1c4797455348e7873412c5a6b411dc28b37353e216bb7e105e1dd7
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191648%3Anative-8246ef88eb7214247f436f2d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-191648/native-8246ef88eb7214247f436f2d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 8246ef88eb7214247f436f2dee4b2e5e71289456dee18752a55ee324fe9a0fff
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191648%3Anative-8246ef88eb7214247f436f2d-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-191648%3Anative-8246ef88eb7214247f436f2d-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 450448 bytes
 - Delivery SHA-256: e9657e7758bd2504710da6c5f96236590cb48be84f4a7ac75f95fac38dee3a06
 

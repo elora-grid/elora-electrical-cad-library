@@ -36,8 +36,8 @@ Use the manufacturer configuration named Push button head, plastic, Ø22, spring
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push button head, plastic, Ø22, spring return,without cap ([source](https://www.se.com/us/en/download/document/zb5aa0-3d/))
-- Source document: zb5aa0-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=zb5aa0-3d&p_enDocType=CAD))
-- Source-model envelope: 62.6 × 29 × 28.1 mm ([source](https://download.se.com/files?p_Doc_Ref=zb5aa0-3d&p_enDocType=CAD))
+- Source document: zb5aa0-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-head-plastic-22-spring-return-without-cap-1e8274e6cf%3Ase-ebdc135dfab05baf7e99/download?source=1))
+- Source-model envelope: 62.6 × 29 × 28.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-head-plastic-22-spring-return-without-cap-1e8274e6cf%3Ase-ebdc135dfab05baf7e99/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zb5aa0-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=zb5aa0-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-head-plastic-22-spring-return-without-cap-1e8274e6cf%3Ase-ebdc135dfab05baf7e99/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-head-plastic-22-spring-return-without-cap-1e8274e6cf/se-ebdc135dfab05baf7e99)
 - Redistribution: unknown
 - Original SHA-256: 0a076605921610eb03b632fbc6745502794cac916100fc91a66f7eb1c481be9a
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zb5aa0-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=zb5aa0-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-head-plastic-22-spring-return-without-cap-1e8274e6cf%3Ase-ebdc135dfab05baf7e99/download?source=1)
 - Delivery: source-bundle; ZIP; 250503 bytes
 - Delivery SHA-256: 00a9b5c3af785ace5ee785082a52455dba681530d7de2590c31d15e3a4f9fc9f
 

@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "wiring",
+  "page": 82,
+  "entries": [
+    {
+      "id": "nexans-article-10071394",
+      "name": "10071394 — TSLI 12kV 1x240AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10071394",
+      "recordPath": "equipment/nexans-article-10071394.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10071394.json"
+    },
+    {
+      "id": "prysmian-article-11289-415300",
+      "name": "11289.415300 — VERTITECK® TECK90 Cable - SPEC 8550",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-11289-415300",
+      "recordPath": "equipment/prysmian-article-11289-415300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-11289-415300.json"
+    },
+    {
+      "id": "southwire-article-672259",
+      "name": "672259 — SPEC 45264",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-672259",
+      "recordPath": "equipment/southwire-article-672259.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-672259.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btl-75fb-1cz-r3t-m",
+      "name": "Spec U15BTL-75FB-1CZ-R3T-M (CN 15w x #10)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btl-75fb-1cz-r3t-m",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btl-75fb-1cz-r3t-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btl-75fb-1cz-r3t-m.json"
+    },
+    {
+      "id": "nexans-article-10071395",
+      "name": "10071395 — TSLI 12kV 1x 50AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10071395",
+      "recordPath": "equipment/nexans-article-10071395.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10071395.json"
+    },
+    {
+      "id": "prysmian-article-11289-415400",
+      "name": "11289.415400 — VERTITECK® TECK90 Cable - SPEC 8550",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-11289-415400",
+      "recordPath": "equipment/prysmian-article-11289-415400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-11289-415400.json"
+    },
+    {
+      "id": "southwire-article-673253",
+      "name": "673253 — SPEC 45263",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673253",
+      "recordPath": "equipment/southwire-article-673253.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673253.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btl-75fb-1cz-r62-m",
+      "name": "Spec U15BTL-75FB-1CZ-R62-M — TR-XLPE/CN/LLDPE Power, Type MV-90, Primary UD, 15kV 133%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btl-75fb-1cz-r62-m",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btl-75fb-1cz-r62-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btl-75fb-1cz-r62-m.json"
+    },
+    {
+      "id": "nexans-article-10071397",
+      "name": "10071397 — TSLI 24kV 1x150AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10071397",
+      "recordPath": "equipment/nexans-article-10071397.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10071397.json"
+    },
+    {
+      "id": "prysmian-article-11289-416000",
+      "name": "11289.416000 — VERTITECK® TECK90 Cable - SPEC 8550",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-11289-416000",
+      "recordPath": "equipment/prysmian-article-11289-416000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-11289-416000.json"
+    },
+    {
+      "id": "southwire-article-673497",
+      "name": "673497 — SPEC 45263",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673497",
+      "recordPath": "equipment/southwire-article-673497.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673497.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btl-a1ab-1cz-r6z-z",
+      "name": "Spec U15BTL-A1AB-1CZ-R6Z-Z (CN 25w x #14)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btl-a1ab-1cz-r6z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btl-a1ab-1cz-r6z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btl-a1ab-1cz-r6z-z.json"
+    },
+    {
+      "id": "nexans-article-10202731",
+      "name": "10202731 — TSLI 24kV 1x 50AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10202731",
+      "recordPath": "equipment/nexans-article-10202731.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10202731.json"
+    },
+    {
+      "id": "prysmian-article-11289-416200",
+      "name": "11289.416200 — VERTITECK® TECK90 Cable - SPEC 8550",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-11289-416200",
+      "recordPath": "equipment/prysmian-article-11289-416200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-11289-416200.json"
+    },
+    {
+      "id": "southwire-article-673535",
+      "name": "673535 — SPEC 45261",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673535",
+      "recordPath": "equipment/southwire-article-673535.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673535.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btl-a1fb-1cz-r3t-m",
+      "name": "Spec U15BTL-A1FB-1CZ-R3T-M — TR-XLPE/CN/LLDPE Power, MV-90 Type Primary UD, 15kV–35kV",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btl-a1fb-1cz-r3t-m",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btl-a1fb-1cz-r3t-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btl-a1fb-1cz-r3t-m.json"
+    },
+    {
+      "id": "nexans-article-10202732",
+      "name": "10202732 — TSL I24kV 1x630AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10202732",
+      "recordPath": "equipment/nexans-article-10202732.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10202732.json"
+    },
+    {
+      "id": "prysmian-article-11289-416500",
+      "name": "11289.416500 — VERTITECK® TECK90 Cable - SPEC 8550",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-11289-416500",
+      "recordPath": "equipment/prysmian-article-11289-416500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-11289-416500.json"
+    },
+    {
+      "id": "southwire-article-673550",
+      "name": "673550 — SPEC 45261",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673550",
+      "recordPath": "equipment/southwire-article-673550.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673550.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btl-a1ft-1cz-r3z-m",
+      "name": "Spec U15BTL-A1FT-1CZ-R3Z-M — TR-XLPE/CN/LLDPE Power, MV-90 Type Primary UD, 15kV–35kV",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btl-a1ft-1cz-r3z-m",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btl-a1ft-1cz-r3z-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btl-a1ft-1cz-r3z-m.json"
+    },
+    {
+      "id": "nexans-article-10203265",
+      "name": "10203265 — TSLI 24kV 1x400AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10203265",
+      "recordPath": "equipment/nexans-article-10203265.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10203265.json"
+    },
+    {
+      "id": "prysmian-article-11289-417000",
+      "name": "11289.417000 — VERTITECK® TECK90 Cable - SPEC 8550",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-11289-417000",
+      "recordPath": "equipment/prysmian-article-11289-417000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-11289-417000.json"
+    },
+    {
+      "id": "southwire-article-674038",
+      "name": "674038 — SPEC 45255",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-674038",
+      "recordPath": "equipment/southwire-article-674038.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-674038.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-1aeb-1cz-r3z-z",
+      "name": "Spec U15BTX-1AEB-1CZ-R3Z-Z (CN 6w x #14)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-1aeb-1cz-r3z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-1aeb-1cz-r3z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-1aeb-1cz-r3z-z.json"
+    },
+    {
+      "id": "nexans-article-10218072",
+      "name": "10218072 — TSLI 24kV 1x 95AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10218072",
+      "recordPath": "equipment/nexans-article-10218072.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10218072.json"
+    },
+    {
+      "id": "prysmian-article-11289-417500",
+      "name": "11289.417500 — VERTITECK® TECK90 Cable - SPEC 8550",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-11289-417500",
+      "recordPath": "equipment/prysmian-article-11289-417500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-11289-417500.json"
+    },
+    {
+      "id": "southwire-article-675018",
+      "name": "675018 — SPEC 45264",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675018",
+      "recordPath": "equipment/southwire-article-675018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675018.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-1afb-1cz-r3z-m",
+      "name": "Spec U15BTX-1AFB-1CZ-R3Z-M (CN 6w x #14)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-1afb-1cz-r3z-m",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-1afb-1cz-r3z-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-1afb-1cz-r3z-m.json"
+    },
+    {
+      "id": "nexans-article-10227777",
+      "name": "10227777 — TSLI 12kV 1x630AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10227777",
+      "recordPath": "equipment/nexans-article-10227777.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10227777.json"
+    },
+    {
+      "id": "prysmian-article-17451-316781",
+      "name": "17451.316781 — HVTECK Cable - SPEC 8450",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17451-316781",
+      "recordPath": "equipment/prysmian-article-17451-316781.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17451-316781.json"
+    },
+    {
+      "id": "southwire-article-675613",
+      "name": "675613 — SPEC 45263",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675613",
+      "recordPath": "equipment/southwire-article-675613.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675613.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-25ct-1cz-r3z-m",
+      "name": "Spec U15BTX-25CT-1CZ-R3Z-M (CN 14w x 14)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-25ct-1cz-r3z-m",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-25ct-1cz-r3z-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-25ct-1cz-r3z-m.json"
+    },
+    {
+      "id": "nexans-article-10243556",
+      "name": "10243556 — TSLI 36kV 1x400AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10243556",
+      "recordPath": "equipment/nexans-article-10243556.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10243556.json"
+    },
+    {
+      "id": "prysmian-article-17469-75100",
+      "name": "17469.75100 — HVTECK Cable - SPEC 8350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-75100",
+      "recordPath": "equipment/prysmian-article-17469-75100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-75100.json"
+    },
+    {
+      "id": "southwire-article-675618",
+      "name": "675618 — SPEC 45263",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675618",
+      "recordPath": "equipment/southwire-article-675618.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675618.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-2aab-1cz-r3z-z",
+      "name": "Spec U15BTX-2AAB-1CZ-R3Z-Z — TR-XLPE/CN/XLPE Power, MV-105 Type Primary UD, 15kV 133%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-2aab-1cz-r3z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-2aab-1cz-r3z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-2aab-1cz-r3z-z.json"
+    },
+    {
+      "id": "nexans-article-10251789",
+      "name": "10251789 — TSLI 24kV 1x240AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10251789",
+      "recordPath": "equipment/nexans-article-10251789.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10251789.json"
+    },
+    {
+      "id": "prysmian-article-17469-75200",
+      "name": "17469.75200 — HVTECK Cable - SPEC 8350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-75200",
+      "recordPath": "equipment/prysmian-article-17469-75200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-75200.json"
+    },
+    {
+      "id": "southwire-article-675620",
+      "name": "675620 — SPEC 45263 – 1/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675620",
+      "recordPath": "equipment/southwire-article-675620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675620.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-2afb-1cz-r3z-z",
+      "name": "Spec U15BTX-2AFB-1CZ-R3Z-Z — TR-XLPE/CN/XLPE Power, MV-105 Type Primary UD, 15 kV 133%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-2afb-1cz-r3z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-2afb-1cz-r3z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-2afb-1cz-r3z-z.json"
+    },
+    {
+      "id": "nexans-article-10255017",
+      "name": "10255017 — TXSI 24kV 1x25 mm² CU",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10255017",
+      "recordPath": "equipment/nexans-article-10255017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10255017.json"
+    },
+    {
+      "id": "prysmian-article-17469-75500",
+      "name": "17469.75500 — HVTECK Cable - SPEC 8350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-75500",
+      "recordPath": "equipment/prysmian-article-17469-75500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-75500.json"
+    },
+    {
+      "id": "southwire-article-675622",
+      "name": "675622 — SPEC 45263 – 2/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675622",
+      "recordPath": "equipment/southwire-article-675622.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675622.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-35fb-1cz-r3z-m",
+      "name": "Spec U15BTX-35FB-1CZ-R3Z-M — TR-XLPE/CN/XLPE, Type MV-105, Primary UD, 15 kV 133%, 220 mils",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-35fb-1cz-r3z-m",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-35fb-1cz-r3z-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-35fb-1cz-r3z-m.json"
+    },
+    {
+      "id": "nexans-article-10265007",
+      "name": "10265007 — TSLI 36kV 1x150AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10265007",
+      "recordPath": "equipment/nexans-article-10265007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10265007.json"
+    },
+    {
+      "id": "prysmian-article-17469-755100",
+      "name": "17469.755100 — HVTECK Cable - SPEC 8350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-755100",
+      "recordPath": "equipment/prysmian-article-17469-755100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-755100.json"
+    },
+    {
+      "id": "southwire-article-675624",
+      "name": "675624 — SPEC 45263 – 3/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675624",
+      "recordPath": "equipment/southwire-article-675624.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675624.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-3afb-1cz-r3z-m",
+      "name": "Spec U15BTX-3AFB-1CZ-R3Z-M (CN 6w x #14)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-3afb-1cz-r3z-m",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-3afb-1cz-r3z-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-3afb-1cz-r3z-m.json"
+    },
+    {
+      "id": "nexans-article-10265197",
+      "name": "10265197 — TSLI 36kV 1x630AQ",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10265197",
+      "recordPath": "equipment/nexans-article-10265197.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10265197.json"
+    },
+    {
+      "id": "prysmian-article-17469-755200",
+      "name": "17469.755200 — HVTECK Cable - SPEC 8350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-755200",
+      "recordPath": "equipment/prysmian-article-17469-755200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-755200.json"
+    },
+    {
+      "id": "southwire-article-675626",
+      "name": "675626 — SPEC 45263 – 250 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675626",
+      "recordPath": "equipment/southwire-article-675626.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675626.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-4aab-1cz-r3z-z",
+      "name": "Spec U15BTX-4AAB-1CZ-R3Z-Z (CN 8w x #14)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-4aab-1cz-r3z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-4aab-1cz-r3z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-4aab-1cz-r3z-z.json"
+    },
+    {
+      "id": "nexans-article-10275611",
+      "name": "10275611 — TSLI 36kV 1x400A/35",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10275611",
+      "recordPath": "equipment/nexans-article-10275611.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10275611.json"
+    },
+    {
+      "id": "prysmian-article-17469-755300",
+      "name": "17469.755300 — HVTECK Cable - SPEC 8350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-755300",
+      "recordPath": "equipment/prysmian-article-17469-755300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-755300.json"
+    },
+    {
+      "id": "southwire-article-675706",
+      "name": "675706 — SPEC 45258",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675706",
+      "recordPath": "equipment/southwire-article-675706.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675706.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-4afb-1cz-r3z-z",
+      "name": "Spec U15BTX-4AFB-1CZ-R3Z-Z — TR-XLPE/CN/XLPE Power, MV-105 Type Primary UD, 15 kV 133%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-4afb-1cz-r3z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-4afb-1cz-r3z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-4afb-1cz-r3z-z.json"
+    },
+    {
+      "id": "nexans-article-10557029",
+      "name": "10557029 — TSLI 24kV 3x1x95A MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10557029",
+      "recordPath": "equipment/nexans-article-10557029.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10557029.json"
+    },
+    {
+      "id": "prysmian-article-17469-755400",
+      "name": "17469.755400 — HVTECK Cable - SPEC 8350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-755400",
+      "recordPath": "equipment/prysmian-article-17469-755400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-755400.json"
+    },
+    {
+      "id": "southwire-article-675708",
+      "name": "675708 — SPEC 45258",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675708",
+      "recordPath": "equipment/southwire-article-675708.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675708.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-50cb-1cz-r3z-z",
+      "name": "Spec U15BTX-50CB-1CZ-R3Z-Z — TR-XLPE/CN/XLPE Power, MV-105 Type Primary UD, 15 kV 133%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-50cb-1cz-r3z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-50cb-1cz-r3z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-50cb-1cz-r3z-z.json"
+    },
+    {
+      "id": "nexans-article-10569681",
+      "name": "10569681 — TSLI 24kV 3x1x150A MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10569681",
+      "recordPath": "equipment/nexans-article-10569681.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10569681.json"
+    },
+    {
+      "id": "prysmian-article-17469-755600",
+      "name": "17469.755600 — HVTECK Cable - SPEC 8350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-755600",
+      "recordPath": "equipment/prysmian-article-17469-755600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-755600.json"
+    },
+    {
+      "id": "southwire-article-675711",
+      "name": "675711 — SPEC 45258",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675711",
+      "recordPath": "equipment/southwire-article-675711.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675711.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-50fb-1cz-r3z-m",
+      "name": "Spec U15BTX-50FB-1CZ-R3Z-M — TR-XLPE/CN/XLPE, Type MV-105, Primary UD, 15 kV 133%, 220 mils",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-50fb-1cz-r3z-m",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-50fb-1cz-r3z-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-50fb-1cz-r3z-m.json"
+    },
+    {
+      "id": "nexans-article-10193652",
+      "name": "10193652 — TSLF(HD) 24kV 1x95A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10193652",
+      "recordPath": "equipment/nexans-article-10193652.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10193652.json"
+    },
+    {
+      "id": "prysmian-article-17469-756200",
+      "name": "17469.756200 — HVTECK Cable - SPEC 8350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-756200",
+      "recordPath": "equipment/prysmian-article-17469-756200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-756200.json"
+    },
+    {
+      "id": "southwire-article-675713",
+      "name": "675713 — SPEC 45258",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675713",
+      "recordPath": "equipment/southwire-article-675713.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675713.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-75cb-1cz-r3z-z",
+      "name": "Spec U15BTX-75CB-1CZ-R3Z-Z — TR-XLPE/CN/XLPE Power, MV-105 Type Primary UD, 15 kV 133%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-75cb-1cz-r3z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-75cb-1cz-r3z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-75cb-1cz-r3z-z.json"
+    },
+    {
+      "id": "nexans-article-10196975",
+      "name": "10196975 — TSLF (HD) 24kV 3x1x95A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10196975",
+      "recordPath": "equipment/nexans-article-10196975.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10196975.json"
+    },
+    {
+      "id": "prysmian-article-17469-757000",
+      "name": "17469.757000 — HVTECK Cable - SPEC 8350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-757000",
+      "recordPath": "equipment/prysmian-article-17469-757000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-757000.json"
+    },
+    {
+      "id": "southwire-article-675715",
+      "name": "675715 — SPEC 45258",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675715",
+      "recordPath": "equipment/southwire-article-675715.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675715.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15btx-a1cb-1cz-r3z-z",
+      "name": "Spec U15BTX-A1CB-1CZ-R3Z-Z (CN 22w x #10)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15btx-a1cb-1cz-r3z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15btx-a1cb-1cz-r3z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15btx-a1cb-1cz-r3z-z.json"
+    },
+    {
+      "id": "nexans-article-10198341",
+      "name": "10198341 — TSLF(HD) 24kV 1x50A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10198341",
+      "recordPath": "equipment/nexans-article-10198341.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10198341.json"
+    },
+    {
+      "id": "prysmian-article-17469-757500",
+      "name": "17469.757500 — HVTECK Cable - SPEC 8350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-757500",
+      "recordPath": "equipment/prysmian-article-17469-757500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-757500.json"
+    },
+    {
+      "id": "southwire-article-677400",
+      "name": "677400 — SPEC 45263",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-677400",
+      "recordPath": "equipment/southwire-article-677400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-677400.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9hwu-a63f01ca00",
+      "name": "E9HWU-A63F01CA00 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9hwu-a63f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9hwu-a63f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9hwu-a63f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10219656",
+      "name": "10219656 — TSLF(HD) 24kV 1x240A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10219656",
+      "recordPath": "equipment/nexans-article-10219656.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10219656.json"
+    },
+    {
+      "id": "prysmian-article-17469-810200",
+      "name": "17469.810200 — HVTECK Cable - SPEC 8375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17469-810200",
+      "recordPath": "equipment/prysmian-article-17469-810200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17469-810200.json"
+    },
+    {
+      "id": "southwire-article-678099",
+      "name": "678099 — SPEC 45263",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-678099",
+      "recordPath": "equipment/southwire-article-678099.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-678099.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9jwu-4a3f01ca00",
+      "name": "E9JWU-4A3F01CA00 — TR-XLPE/CN/XLPE, Type MV-105, Primary UD, 15kV 133%, 220-MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9jwu-4a3f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9jwu-4a3f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9jwu-4a3f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10230173",
+      "name": "10230173 — TSLF(HD) 24kV 1x400A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10230173",
+      "recordPath": "equipment/nexans-article-10230173.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10230173.json"
+    },
+    {
+      "id": "prysmian-article-17496-010100",
+      "name": "17496.010100 — HVTECK Cable - SPEC 8450",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-010100",
+      "recordPath": "equipment/prysmian-article-17496-010100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-010100.json"
+    },
+    {
+      "id": "southwire-article-679401",
+      "name": "679401 — SPEC 45264",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-679401",
+      "recordPath": "equipment/southwire-article-679401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-679401.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9kku-1a6f01ca20",
+      "name": "E9KKU-1A6F01CA20 — TR-XLPE/CN/LLDPE Power, MV-90 Type Primary UD (Filled)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9kku-1a6f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9kku-1a6f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9kku-1a6f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10263375",
+      "name": "10263375 — TSLF(HD) 24kV 1x150A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10263375",
+      "recordPath": "equipment/nexans-article-10263375.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10263375.json"
+    },
+    {
+      "id": "prysmian-article-17496-010300",
+      "name": "17496.010300 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-010300",
+      "recordPath": "equipment/prysmian-article-17496-010300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-010300.json"
+    },
+    {
+      "id": "southwire-article-890670",
+      "name": "890670 — SPEC 45253 – 8 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890670",
+      "recordPath": "equipment/southwire-article-890670.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890670.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mku-1a3f01ca00",
+      "name": "E9MKU-1A3F01CA00 — TR-XLPE/CN/LLDPE, Type Primary UD, 35 kV 100%, 345 mils",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mku-1a3f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mku-1a3f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mku-1a3f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543384",
+      "name": "10543384 — TSLF (HD) 24kV 3x1x240A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543384",
+      "recordPath": "equipment/nexans-article-10543384.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543384.json"
+    },
+    {
+      "id": "prysmian-article-17496-015200",
+      "name": "17496.015200 — HVTECK Cable - SPEC 8450",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-015200",
+      "recordPath": "equipment/prysmian-article-17496-015200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-015200.json"
+    },
+    {
+      "id": "southwire-article-890671",
+      "name": "890671 — SPEC 45253 – 6 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890671",
+      "recordPath": "equipment/southwire-article-890671.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890671.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mku-1a6f01ca00",
+      "name": "E9MKU-1A6F01CA00 — TR-XLPE/CN/LLDPE, Type Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mku-1a6f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mku-1a6f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mku-1a6f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10556598",
+      "name": "10556598 — TSLF (HD) 24kV 3x1x150A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10556598",
+      "recordPath": "equipment/nexans-article-10556598.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10556598.json"
+    },
+    {
+      "id": "prysmian-article-17496-017500",
+      "name": "17496.017500 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-017500",
+      "recordPath": "equipment/prysmian-article-17496-017500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-017500.json"
+    },
+    {
+      "id": "southwire-article-890672",
+      "name": "890672 — SPEC 45253",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890672",
+      "recordPath": "equipment/southwire-article-890672.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890672.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mku-1a6f01ca20",
+      "name": "E9MKU-1A6F01CA20 — TR-XLPE/CN/LLDPE, Type MV-90, Primary UD, 35kV 100%, 345-MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mku-1a6f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mku-1a6f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mku-1a6f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10559234",
+      "name": "10559234 — TSLF (HD) 24kV 3x1x400A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10559234",
+      "recordPath": "equipment/nexans-article-10559234.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10559234.json"
+    },
+    {
+      "id": "prysmian-article-17496-020100",
+      "name": "17496.020100 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-020100",
+      "recordPath": "equipment/prysmian-article-17496-020100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-020100.json"
+    },
+    {
+      "id": "southwire-article-890673",
+      "name": "890673 — SPEC 45253",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890673",
+      "recordPath": "equipment/southwire-article-890673.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890673.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mku-3a6f01ca00",
+      "name": "E9MKU-3A6F01CA00 — TRXLPE/CN/LLDPE, Type MV-90, Primary UD, 35kV 100%, 345-mils",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mku-3a6f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mku-3a6f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mku-3a6f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10562288",
+      "name": "10562288 — TSLF (HD) 24kV 3x1x50A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10562288",
+      "recordPath": "equipment/nexans-article-10562288.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10562288.json"
+    },
+    {
+      "id": "prysmian-article-17496-020200",
+      "name": "17496.020200 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-020200",
+      "recordPath": "equipment/prysmian-article-17496-020200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-020200.json"
+    },
+    {
+      "id": "southwire-article-890701",
+      "name": "890701 — SPEC 45253",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890701",
+      "recordPath": "equipment/southwire-article-890701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890701.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mku-4a3f01ca00",
+      "name": "E9MKU-4A3F01CA00 — TR-XLPE/CN/LLDPE, Type Primary UD, 35kV 100%, 345-mils",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mku-4a3f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mku-4a3f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mku-4a3f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10564393",
+      "name": "10564393 — TSLF(HD) 24kV 3x1x50A MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10564393",
+      "recordPath": "equipment/nexans-article-10564393.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10564393.json"
+    },
+    {
+      "id": "prysmian-article-17496-020400",
+      "name": "17496.020400 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-020400",
+      "recordPath": "equipment/prysmian-article-17496-020400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-020400.json"
+    },
+    {
+      "id": "southwire-article-890702",
+      "name": "890702 — SPEC 45253",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890702",
+      "recordPath": "equipment/southwire-article-890702.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890702.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mku-4a6f01ca00",
+      "name": "E9MKU-4A6F01CA00 — TR-XLPE/CN/LLDPE, Type MV-90, Primary UD, 35kV 100%, 345MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mku-4a6f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mku-4a6f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mku-4a6f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10573368",
+      "name": "10573368 — TSLF(HD)-OFJ 24kV 2x1x50A G144 KGF50 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10573368",
+      "recordPath": "equipment/nexans-article-10573368.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10573368.json"
+    },
+    {
+      "id": "prysmian-article-17496-020600",
+      "name": "17496.020600 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-020600",
+      "recordPath": "equipment/prysmian-article-17496-020600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-020600.json"
+    },
+    {
+      "id": "southwire-article-890704",
+      "name": "890704 — SPEC 45253 – 3/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890704",
+      "recordPath": "equipment/southwire-article-890704.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890704.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mku-4a6f01ca20",
+      "name": "E9MKU-4A6F01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mku-4a6f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mku-4a6f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mku-4a6f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10164094",
+      "name": "10164094 — TSLF-OJ 24kV 3x1x50A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10164094",
+      "recordPath": "equipment/nexans-article-10164094.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10164094.json"
+    },
+    {
+      "id": "prysmian-article-17496-025100",
+      "name": "17496.025100 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-025100",
+      "recordPath": "equipment/prysmian-article-17496-025100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-025100.json"
+    },
+    {
+      "id": "southwire-article-890705",
+      "name": "890705 — SPEC 45253 – 4/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890705",
+      "recordPath": "equipment/southwire-article-890705.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890705.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35bex-1acb-1cz-r3z-z-cn-7w-x-14",
+      "name": "Spec U35BEX-1ACB-1CZ-R3Z-Z (CN 7w x #14) — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35bex-1acb-1cz-r3z-z-cn-7w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35bex-1acb-1cz-r3z-z-cn-7w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35bex-1acb-1cz-r3z-z-cn-7w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10164095",
+      "name": "10164095 — TSLF-OJ 24kV 3x1x95A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10164095",
+      "recordPath": "equipment/nexans-article-10164095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10164095.json"
+    },
+    {
+      "id": "prysmian-article-17496-025200",
+      "name": "17496.025200 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-025200",
+      "recordPath": "equipment/prysmian-article-17496-025200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-025200.json"
+    },
+    {
+      "id": "southwire-article-890706",
+      "name": "890706 — SPEC 45253 – 250 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890706",
+      "recordPath": "equipment/southwire-article-890706.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890706.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35bex-1afb-1cz-r1z-z-cn-12w-x-14",
+      "name": "Spec U35BEX-1AFB-1CZ-R1Z-Z (CN 12w x #14) — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35bex-1afb-1cz-r1z-z-cn-12w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35bex-1afb-1cz-r1z-z-cn-12w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35bex-1afb-1cz-r1z-z-cn-12w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10164096",
+      "name": "10164096 — TSLF-OJ 24kV 3x1x150A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10164096",
+      "recordPath": "equipment/nexans-article-10164096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10164096.json"
+    },
+    {
+      "id": "prysmian-article-17496-025300",
+      "name": "17496.025300 — HVTECK Cable - SPEC 8450",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-025300",
+      "recordPath": "equipment/prysmian-article-17496-025300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-025300.json"
+    },
+    {
+      "id": "southwire-article-890708",
+      "name": "890708 — SPEC 45253 – 350 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890708",
+      "recordPath": "equipment/southwire-article-890708.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890708.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35bex-1afb-1cz-r3z-z-cn-6w-x-14",
+      "name": "Spec U35BEX-1AFB-1CZ-R3Z-Z (CN 6w x #14) — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35bex-1afb-1cz-r3z-z-cn-6w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35bex-1afb-1cz-r3z-z-cn-6w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35bex-1afb-1cz-r3z-z-cn-6w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10164097",
+      "name": "10164097 — TSLF-OJ 24kV 3x1x240A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10164097",
+      "recordPath": "equipment/nexans-article-10164097.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10164097.json"
+    },
+    {
+      "id": "prysmian-article-17496-025400",
+      "name": "17496.025400 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-025400",
+      "recordPath": "equipment/prysmian-article-17496-025400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-025400.json"
+    },
+    {
+      "id": "southwire-article-890712",
+      "name": "890712 — SPEC 45253 – 750 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890712",
+      "recordPath": "equipment/southwire-article-890712.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890712.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35bex-25cb-1cz-r3z-z-cn-15w-x-14",
+      "name": "Spec U35BEX-25CB-1CZ-R3Z-Z (CN 15w x #14) — U35BEX-25CB-1CZ-R3Z-Z",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35bex-25cb-1cz-r3z-z-cn-15w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35bex-25cb-1cz-r3z-z-cn-15w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35bex-25cb-1cz-r3z-z-cn-15w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10174447",
+      "name": "10174447 — TSLF-OJ 24kV 3x1x50A KGF25",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10174447",
+      "recordPath": "equipment/nexans-article-10174447.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10174447.json"
+    },
+    {
+      "id": "prysmian-article-17496-026000",
+      "name": "17496.026000 — HVTECK Cable - SPEC 8450",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-026000",
+      "recordPath": "equipment/prysmian-article-17496-026000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-026000.json"
+    },
+    {
+      "id": "southwire-article-959718",
+      "name": "959718 — SPEC 45254 – 4/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-959718",
+      "recordPath": "equipment/southwire-article-959718.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-959718.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35bex-2acb-1cz-r3z-z-cn-8w-x-14",
+      "name": "Spec U35BEX-2ACB-1CZ-R3Z-Z (CN 8w x #14) — U35BEX-2ACB-1CZ-R3Z-Z",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35bex-2acb-1cz-r3z-z-cn-8w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35bex-2acb-1cz-r3z-z-cn-8w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35bex-2acb-1cz-r3z-z-cn-8w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10174448",
+      "name": "10174448 — TSLF-OJ 24kV 3x1x95A KGF25",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10174448",
+      "recordPath": "equipment/nexans-article-10174448.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10174448.json"
+    },
+    {
+      "id": "prysmian-article-17496-026200",
+      "name": "17496.026200 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-026200",
+      "recordPath": "equipment/prysmian-article-17496-026200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-026200.json"
+    },
+    {
+      "id": "southwire-article-457379",
+      "name": "457379 — SPEC 46454",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-457379",
+      "recordPath": "equipment/southwire-article-457379.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-457379.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35bex-35cb-1cz-r3z-z-cn-21w-x-14",
+      "name": "Spec U35BEX-35CB-1CZ-R3Z-Z (CN 21w x #14) — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35bex-35cb-1cz-r3z-z-cn-21w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35bex-35cb-1cz-r3z-z-cn-21w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35bex-35cb-1cz-r3z-z-cn-21w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10174449",
+      "name": "10174449 — TSLF-OJ 24kV 3x1x150A KGF25",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10174449",
+      "recordPath": "equipment/nexans-article-10174449.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10174449.json"
+    },
+    {
+      "id": "prysmian-article-17496-030200",
+      "name": "17496.030200 — HVTECK - SPEC 8425",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-030200",
+      "recordPath": "equipment/prysmian-article-17496-030200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-030200.json"
+    },
+    {
+      "id": "southwire-article-584304",
+      "name": "584304 — SPEC 46854",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-584304",
+      "recordPath": "equipment/southwire-article-584304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-584304.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35bex-3acb-1cz-r3z-z-cn-10w-x-14",
+      "name": "Spec U35BEX-3ACB-1CZ-R3Z-Z (CN 10w x #14) — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35bex-3acb-1cz-r3z-z-cn-10w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35bex-3acb-1cz-r3z-z-cn-10w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35bex-3acb-1cz-r3z-z-cn-10w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10174451",
+      "name": "10174451 — TSLF-OJ 24kV 3x1x240A KGF25",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10174451",
+      "recordPath": "equipment/nexans-article-10174451.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10174451.json"
+    },
+    {
+      "id": "prysmian-article-17496-035300",
+      "name": "17496.035300 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-035300",
+      "recordPath": "equipment/prysmian-article-17496-035300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-035300.json"
+    },
+    {
+      "id": "southwire-article-591154",
+      "name": "591154 — SPEC 46862",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-591154",
+      "recordPath": "equipment/southwire-article-591154.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-591154.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35bex-4aab-1cz-r3z-z-cn-8w-x-14",
+      "name": "Spec U35BEX-4AAB-1CZ-R3Z-Z (CN 8w x #14) — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35bex-4aab-1cz-r3z-z-cn-8w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35bex-4aab-1cz-r3z-z-cn-8w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35bex-4aab-1cz-r3z-z-cn-8w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10252165",
+      "name": "10252165 — TSLF-OF 24kV 3x1x95A G48",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10252165",
+      "recordPath": "equipment/nexans-article-10252165.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10252165.json"
+    },
+    {
+      "id": "prysmian-article-17496-037000",
+      "name": "17496.037000 — HVTECK Cable - SPEC 8450",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-037000",
+      "recordPath": "equipment/prysmian-article-17496-037000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-037000.json"
+    },
+    {
+      "id": "southwire-article-591219",
+      "name": "591219 — SPEC 46454",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-591219",
+      "recordPath": "equipment/southwire-article-591219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-591219.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35bex-4acb-1cz-r3z-z-cn-13w-x-14",
+      "name": "Spec U35BEX-4ACB-1CZ-R3Z-Z (CN 13w x #14) — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35bex-4acb-1cz-r3z-z-cn-13w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35bex-4acb-1cz-r3z-z-cn-13w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35bex-4acb-1cz-r3z-z-cn-13w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10255690",
+      "name": "10255690 — TSLF-OF 24kV 3x1x95A G24",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10255690",
+      "recordPath": "equipment/nexans-article-10255690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10255690.json"
+    },
+    {
+      "id": "prysmian-article-17496-046200",
+      "name": "17496.046200 — HVTECK Cable - SPEC 8450",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-046200",
+      "recordPath": "equipment/prysmian-article-17496-046200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-046200.json"
+    },
+    {
+      "id": "southwire-article-596385",
+      "name": "596385 — SPEC 46854",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-596385",
+      "recordPath": "equipment/southwire-article-596385.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-596385.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35bex-4afb-1cz-r1z-z-cn-22w-x-14",
+      "name": "Spec U35BEX-4AFB-1CZ-R1Z-Z (CN 22w x #14) — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35bex-4afb-1cz-r1z-z-cn-22w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35bex-4afb-1cz-r1z-z-cn-22w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35bex-4afb-1cz-r1z-z-cn-22w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258906",
+      "name": "10258906 — TSLF-OF 24kV 3x1x50A G24",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258906",
+      "recordPath": "equipment/nexans-article-10258906.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258906.json"
+    },
+    {
+      "id": "prysmian-article-17496-046500",
+      "name": "17496.046500 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-046500",
+      "recordPath": "equipment/prysmian-article-17496-046500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-046500.json"
+    },
+    {
+      "id": "southwire-article-596395",
+      "name": "596395 — SPEC 46854",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-596395",
+      "recordPath": "equipment/southwire-article-596395.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-596395.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35bex-50ab-1cz-r3z-z-cn-18w-x-14",
+      "name": "Spec U35BEX-50AB-1CZ-R3Z-Z (CN 18w x #14) — Series U35BEX — EPR/CN/XLPE Power, MV-105 Type Primary UD, 35kV 133%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35bex-50ab-1cz-r3z-z-cn-18w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35bex-50ab-1cz-r3z-z-cn-18w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35bex-50ab-1cz-r3z-z-cn-18w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258917",
+      "name": "10258917 — TSLF-OF 24kV 3x1x240A G24",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258917",
+      "recordPath": "equipment/nexans-article-10258917.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258917.json"
+    },
+    {
+      "id": "prysmian-article-17496-055400",
+      "name": "17496.055400 — HVTECK Cable - SPEC 8450",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-055400",
+      "recordPath": "equipment/prysmian-article-17496-055400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-055400.json"
+    },
+    {
+      "id": "southwire-article-653665",
+      "name": "653665 — SPEC 46854",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-653665",
+      "recordPath": "equipment/southwire-article-653665.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-653665.json"
+    },
+    {
+      "id": "nexans-article-10258918",
+      "name": "10258918 — TSLF-OF 24kV 3x1x50A G48",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258918",
+      "recordPath": "equipment/nexans-article-10258918.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258918.json"
+    },
+    {
+      "id": "prysmian-article-17496-056000",
+      "name": "17496.056000 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-056000",
+      "recordPath": "equipment/prysmian-article-17496-056000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-056000.json"
+    },
+    {
+      "id": "southwire-article-668261",
+      "name": "668261 — SPEC 46854",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-668261",
+      "recordPath": "equipment/southwire-article-668261.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-668261.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-1acb-1cz-r3z-z-cn-7w-x-14",
+      "name": "Spec U35BTX-1ACB-1CZ-R3Z-Z (CN 7w x #14) — U35BTX-1ACB-1CZ-R3Z-Z",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-1acb-1cz-r3z-z-cn-7w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-1acb-1cz-r3z-z-cn-7w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-1acb-1cz-r3z-z-cn-7w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258919",
+      "name": "10258919 — TSLF-OF 24kV 3x1x150A G48",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258919",
+      "recordPath": "equipment/nexans-article-10258919.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258919.json"
+    },
+    {
+      "id": "prysmian-article-17496-056500",
+      "name": "17496.056500 — HVTECK Cable - SPEC 8450",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-056500",
+      "recordPath": "equipment/prysmian-article-17496-056500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-056500.json"
+    },
+    {
+      "id": "southwire-article-890636",
+      "name": "890636 — SPEC 46255",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890636",
+      "recordPath": "equipment/southwire-article-890636.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890636.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-1afb-1cz-r1z-m-cn-12w-x-14",
+      "name": "Spec U35BTX-1AFB-1CZ-R1Z-M (CN 12w x #14) — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-1afb-1cz-r1z-m-cn-12w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-1afb-1cz-r1z-m-cn-12w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-1afb-1cz-r1z-m-cn-12w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258920",
+      "name": "10258920 — TSLF-OF 24kV 3x1x240A G48",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258920",
+      "recordPath": "equipment/nexans-article-10258920.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258920.json"
+    },
+    {
+      "id": "prysmian-article-17496-077000",
+      "name": "17496.077000 — TECK90 Cable - SPEC 8250",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-077000",
+      "recordPath": "equipment/prysmian-article-17496-077000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-077000.json"
+    },
+    {
+      "id": "southwire-article-890637",
+      "name": "890637 — SPEC 46255",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890637",
+      "recordPath": "equipment/southwire-article-890637.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890637.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-1afb-1cz-r3z-z-cn-6w-x-14",
+      "name": "Spec U35BTX-1AFB-1CZ-R3Z-Z (CN 6w x #14) — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-1afb-1cz-r3z-z-cn-6w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-1afb-1cz-r3z-z-cn-6w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-1afb-1cz-r3z-z-cn-6w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258951",
+      "name": "10258951 — TSLF-OFJ 24kV 3x1x50A KGF50 G24",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258951",
+      "recordPath": "equipment/nexans-article-10258951.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258951.json"
+    },
+    {
+      "id": "prysmian-article-17496-216500",
+      "name": "17496.216500 — HVTECK Cable - SPEC 8400",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-216500",
+      "recordPath": "equipment/prysmian-article-17496-216500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-216500.json"
+    },
+    {
+      "id": "southwire-article-890638",
+      "name": "890638 — SPEC 46255 – CU Compressed 5/8kV NLEPR Insulation 133/100% IL ARMOR-X® PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890638",
+      "recordPath": "equipment/southwire-article-890638.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890638.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-25cb-1cz-r3z-m-cn-15w-x-14",
+      "name": "Spec U35BTX-25CB-1CZ-R3Z-M (CN 15w x #14) — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-25cb-1cz-r3z-m-cn-15w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-25cb-1cz-r3z-m-cn-15w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-25cb-1cz-r3z-m-cn-15w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258952",
+      "name": "10258952 — TSLF-OFJ 24kV 3x1x95A KGF50 G24",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258952",
+      "recordPath": "equipment/nexans-article-10258952.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258952.json"
+    },
+    {
+      "id": "prysmian-article-17496-230200",
+      "name": "17496.230200 — HVTECK Cable - SPEC 8450",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-230200",
+      "recordPath": "equipment/prysmian-article-17496-230200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-230200.json"
+    },
+    {
+      "id": "southwire-article-890639",
+      "name": "890639 — SPEC 46255 – CU Compressed 5/8kV NLEPR Insulation 133/100% IL ARMOR-X® PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890639",
+      "recordPath": "equipment/southwire-article-890639.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890639.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-25cb-1cz-r3z-z-cn-15w-x-14",
+      "name": "Spec U35BTX-25CB-1CZ-R3Z-Z (CN 15w x #14) — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-25cb-1cz-r3z-z-cn-15w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-25cb-1cz-r3z-z-cn-15w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-25cb-1cz-r3z-z-cn-15w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258953",
+      "name": "10258953 — TSLF-OFJ 24kV 3x1x150A KGF50 G24",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258953",
+      "recordPath": "equipment/nexans-article-10258953.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258953.json"
+    },
+    {
+      "id": "prysmian-article-17496-700100",
+      "name": "17496.700100 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-700100",
+      "recordPath": "equipment/prysmian-article-17496-700100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-700100.json"
+    },
+    {
+      "id": "southwire-article-890640",
+      "name": "890640 — CU Compressed 5/8kV NLEPR Insulation 133/100% IL ARMOR-X® PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890640",
+      "recordPath": "equipment/southwire-article-890640.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890640.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-25db-1cz-r3z-m-cn-15w-x-14",
+      "name": "Spec U35BTX-25DB-1CZ-R3Z-M (CN 15w x #14) — TR-XLPE/CN/XLPE Power, MV-105 Type Primary UD, 35kV 133% — U35BTX-25DB-1CZ-R3Z-M",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-25db-1cz-r3z-m-cn-15w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-25db-1cz-r3z-m-cn-15w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-25db-1cz-r3z-m-cn-15w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258955",
+      "name": "10258955 — TSLF-OFJ 24kV 3x1x50A KGF25 G24",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258955",
+      "recordPath": "equipment/nexans-article-10258955.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258955.json"
+    },
+    {
+      "id": "prysmian-article-17496-700200",
+      "name": "17496.700200 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-700200",
+      "recordPath": "equipment/prysmian-article-17496-700200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-700200.json"
+    },
+    {
+      "id": "southwire-article-890641",
+      "name": "890641 — CU Compressed 5/8kV NLEPR Insulation 133/100% IL ARMOR-X® PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890641",
+      "recordPath": "equipment/southwire-article-890641.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890641.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-2acb-1cz-r3z-z-cn-8w-x-14",
+      "name": "Spec U35BTX-2ACB-1CZ-R3Z-Z (CN 8w x #14) — TR-XLPE/CN/XLPE Power, MV-105 Type Primary UD, 35kV 133% — U35BTX-2ACB-1CZ-R3Z-Z",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-2acb-1cz-r3z-z-cn-8w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-2acb-1cz-r3z-z-cn-8w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-2acb-1cz-r3z-z-cn-8w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258956",
+      "name": "10258956 — TSLF-OFJ 24kV 3x1x95A KGF25 G24",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258956",
+      "recordPath": "equipment/nexans-article-10258956.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258956.json"
+    },
+    {
+      "id": "prysmian-article-17496-700400",
+      "name": "17496.700400 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-700400",
+      "recordPath": "equipment/prysmian-article-17496-700400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-700400.json"
+    },
+    {
+      "id": "southwire-article-890642",
+      "name": "890642 — SPEC 46255",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890642",
+      "recordPath": "equipment/southwire-article-890642.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890642.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-2afb-1cz-r3z-m-cn-6w-x-14",
+      "name": "Spec U35BTX-2AFB-1CZ-R3Z-M (CN 6w x #14) — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-2afb-1cz-r3z-m-cn-6w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-2afb-1cz-r3z-m-cn-6w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-2afb-1cz-r3z-m-cn-6w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258957",
+      "name": "10258957 — TSLF-OFJ 24kV 3x1x150A KGF25 G24",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258957",
+      "recordPath": "equipment/nexans-article-10258957.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258957.json"
+    },
+    {
+      "id": "prysmian-article-17496-700600",
+      "name": "17496.700600 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-700600",
+      "recordPath": "equipment/prysmian-article-17496-700600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-700600.json"
+    },
+    {
+      "id": "southwire-article-890643",
+      "name": "890643 — SPEC 46255",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890643",
+      "recordPath": "equipment/southwire-article-890643.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890643.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-35cb-1cz-r3z-z-cn-21w-x-14",
+      "name": "Spec U35BTX-35CB-1CZ-R3Z-Z (CN 21w x #14) — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-35cb-1cz-r3z-z-cn-21w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-35cb-1cz-r3z-z-cn-21w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-35cb-1cz-r3z-z-cn-21w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258958",
+      "name": "10258958 — TSLF-OFJ 24kV 3x1x240A KGF25 G24",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258958",
+      "recordPath": "equipment/nexans-article-10258958.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258958.json"
+    },
+    {
+      "id": "prysmian-article-17496-705100",
+      "name": "17496.705100 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-705100",
+      "recordPath": "equipment/prysmian-article-17496-705100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-705100.json"
+    },
+    {
+      "id": "southwire-article-890644",
+      "name": "890644 — SPEC 46255",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890644",
+      "recordPath": "equipment/southwire-article-890644.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890644.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-35fb-1cz-r3z-m-cn-13w-x-14",
+      "name": "Spec U35BTX-35FB-1CZ-R3Z-M (CN 13w x #14) — U35BTX-35FB-1CZ-R3Z-M (CN 13w x #14)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-35fb-1cz-r3z-m-cn-13w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-35fb-1cz-r3z-m-cn-13w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-35fb-1cz-r3z-m-cn-13w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258959",
+      "name": "10258959 — TSLF-OFJ 24kV 3x1x50A KGF25 G48",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258959",
+      "recordPath": "equipment/nexans-article-10258959.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258959.json"
+    },
+    {
+      "id": "prysmian-article-17496-705200",
+      "name": "17496.705200 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-705200",
+      "recordPath": "equipment/prysmian-article-17496-705200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-705200.json"
+    },
+    {
+      "id": "southwire-article-890663",
+      "name": "890663 — SPEC 46454",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890663",
+      "recordPath": "equipment/southwire-article-890663.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890663.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-3aab-1cz-r3z-z-cn-7w-x-14",
+      "name": "Spec U35BTX-3AAB-1CZ-R3Z-Z (CN 7w x #14) — U35BTX-3AAB-1CZ-R3Z-Z (CN 7w x #14)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-3aab-1cz-r3z-z-cn-7w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-3aab-1cz-r3z-z-cn-7w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-3aab-1cz-r3z-z-cn-7w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258960",
+      "name": "10258960 — TSLF-OFJ 24kV 3x1x95A KGF25 G48",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258960",
+      "recordPath": "equipment/nexans-article-10258960.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258960.json"
+    },
+    {
+      "id": "prysmian-article-17496-705300",
+      "name": "17496.705300 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-705300",
+      "recordPath": "equipment/prysmian-article-17496-705300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-705300.json"
+    },
+    {
+      "id": "southwire-article-890664",
+      "name": "890664 — SPEC 46454",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890664",
+      "recordPath": "equipment/southwire-article-890664.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890664.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-3afb-1cz-r3z-m-cn-7w-x-14",
+      "name": "Spec U35BTX-3AFB-1CZ-R3Z-M (CN 7w x #14) — U35BTX-3AFB-1CZ-R3Z-M",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-3afb-1cz-r3z-m-cn-7w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-3afb-1cz-r3z-m-cn-7w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-3afb-1cz-r3z-m-cn-7w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258961",
+      "name": "10258961 — TSLF-OFJ 24kV 3x1x150A KGF25 G48",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258961",
+      "recordPath": "equipment/nexans-article-10258961.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258961.json"
+    },
+    {
+      "id": "prysmian-article-17496-705400",
+      "name": "17496.705400 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-705400",
+      "recordPath": "equipment/prysmian-article-17496-705400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-705400.json"
+    },
+    {
+      "id": "southwire-article-890665",
+      "name": "890665 — SPEC 46454",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890665",
+      "recordPath": "equipment/southwire-article-890665.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890665.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-4aab-1cz-r3z-z-cn-8w-x-14",
+      "name": "Spec U35BTX-4AAB-1CZ-R3Z-Z (CN 8w x #14) — U35BTX-4AAB-1CZ-R3Z-Z",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-4aab-1cz-r3z-z-cn-8w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-4aab-1cz-r3z-z-cn-8w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-4aab-1cz-r3z-z-cn-8w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10258962",
+      "name": "10258962 — TSLF-OFJ 24kV 3x1x240A KGF25 G48",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10258962",
+      "recordPath": "equipment/nexans-article-10258962.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10258962.json"
+    },
+    {
+      "id": "prysmian-article-17496-706000",
+      "name": "17496.706000 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-706000",
+      "recordPath": "equipment/prysmian-article-17496-706000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-706000.json"
+    },
+    {
+      "id": "southwire-article-890666",
+      "name": "890666 — SPEC 46454",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890666",
+      "recordPath": "equipment/southwire-article-890666.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890666.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-4acb-1cz-r1z-z-cn-23w-x-12",
+      "name": "Spec U35BTX-4ACB-1CZ-R1Z-Z (CN 23w x #12) — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-4acb-1cz-r1z-z-cn-23w-x-12",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-4acb-1cz-r1z-z-cn-23w-x-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-4acb-1cz-r1z-z-cn-23w-x-12.json"
+    },
+    {
+      "id": "nexans-article-10259134",
+      "name": "10259134 — TSLF-OFJ 24kV 3x1x240A 24 fiber KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10259134",
+      "recordPath": "equipment/nexans-article-10259134.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10259134.json"
+    },
+    {
+      "id": "prysmian-article-17496-706200",
+      "name": "17496.706200 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-706200",
+      "recordPath": "equipment/prysmian-article-17496-706200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-706200.json"
+    },
+    {
+      "id": "southwire-article-890667",
+      "name": "890667 — SPEC 46454",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890667",
+      "recordPath": "equipment/southwire-article-890667.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890667.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-4afb-1cz-r3z-m-cn-8w-x-14",
+      "name": "Spec U35BTX-4AFB-1CZ-R3Z-M (CN 8w x #14) — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-4afb-1cz-r3z-m-cn-8w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-4afb-1cz-r3z-m-cn-8w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-4afb-1cz-r3z-m-cn-8w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10259135",
+      "name": "10259135 — TSLF-OFJ 24kV 3x1x50A 48 fiber KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10259135",
+      "recordPath": "equipment/nexans-article-10259135.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10259135.json"
+    },
+    {
+      "id": "prysmian-article-17496-706500",
+      "name": "17496.706500 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-706500",
+      "recordPath": "equipment/prysmian-article-17496-706500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-706500.json"
+    },
+    {
+      "id": "southwire-article-890668",
+      "name": "890668 — SPEC 46454",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890668",
+      "recordPath": "equipment/southwire-article-890668.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890668.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-4afb-1cz-r3z-z-cn-8w-x-14",
+      "name": "Spec U35BTX-4AFB-1CZ-R3Z-Z (CN 8w x #14) — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-4afb-1cz-r3z-z-cn-8w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-4afb-1cz-r3z-z-cn-8w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-4afb-1cz-r3z-z-cn-8w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10259136",
+      "name": "10259136 — TSLF-OFJ 24kV 3x1x95A 48 fiber KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10259136",
+      "recordPath": "equipment/nexans-article-10259136.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10259136.json"
+    },
+    {
+      "id": "prysmian-article-17496-707000",
+      "name": "17496.707000 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-707000",
+      "recordPath": "equipment/prysmian-article-17496-707000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-707000.json"
+    },
+    {
+      "id": "southwire-article-890669",
+      "name": "890669 — SPEC 46454",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890669",
+      "recordPath": "equipment/southwire-article-890669.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890669.json"
+    },
+    {
+      "id": "nexans-article-10259137",
+      "name": "10259137 — TSLF-OFJ 24kV 3x1x150A 48 fiber KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10259137",
+      "recordPath": "equipment/nexans-article-10259137.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10259137.json"
+    },
+    {
+      "id": "prysmian-article-17496-707500",
+      "name": "17496.707500 — HVTECK Cable - SPEC 8275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-707500",
+      "recordPath": "equipment/prysmian-article-17496-707500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-707500.json"
+    },
+    {
+      "id": "southwire-article-10552813",
+      "name": "10552813 — 500 AL 95 MILS 600VUD EMORY/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-10552813",
+      "recordPath": "equipment/southwire-article-10552813.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-10552813.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-50fb-1cz-r3z-z-cn-18w-x-14",
+      "name": "Spec U35BTX-50FB-1CZ-R3Z-Z (CN 18w x #14) — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-50fb-1cz-r3z-z-cn-18w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-50fb-1cz-r3z-z-cn-18w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-50fb-1cz-r3z-z-cn-18w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10259138",
+      "name": "10259138 — TSLF-OFJ 24kV 3x1x240A 48 fiber KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10259138",
+      "recordPath": "equipment/nexans-article-10259138.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10259138.json"
+    },
+    {
+      "id": "prysmian-article-17496-710100",
+      "name": "17496.710100 — HVTECK Cable - SPEC 8300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-710100",
+      "recordPath": "equipment/prysmian-article-17496-710100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-710100.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-75ab-1cz-r3z-z-cn-26w-x-14",
+      "name": "Spec U35BTX-75AB-1CZ-R3Z-Z (CN 26w x #14) — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-75ab-1cz-r3z-z-cn-26w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-75ab-1cz-r3z-z-cn-26w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-75ab-1cz-r3z-z-cn-26w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10548295",
+      "name": "10548295 — TSLF-OJ 24kV 3x1x50A KGF25 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10548295",
+      "recordPath": "equipment/nexans-article-10548295.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10548295.json"
+    },
+    {
+      "id": "prysmian-article-17496-710200",
+      "name": "17496.710200 — HVTECK Cable - SPEC 8300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-710200",
+      "recordPath": "equipment/prysmian-article-17496-710200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-710200.json"
+    },
+    {
+      "id": "southwire-article-55414801",
+      "name": "55414801 — 1/0 AL 600VUD QX NOTRE DAME/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55414801",
+      "recordPath": "equipment/southwire-article-55414801.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55414801.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-75fb-1cz-r3z-z-cn-26w-x-14",
+      "name": "Spec U35BTX-75FB-1CZ-R3Z-Z (CN 26w x #14) — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-75fb-1cz-r3z-z-cn-26w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-75fb-1cz-r3z-z-cn-26w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-75fb-1cz-r3z-z-cn-26w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10548296",
+      "name": "10548296 — TSLF-OJ 24kV 3x1x50A KGF50 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10548296",
+      "recordPath": "equipment/nexans-article-10548296.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10548296.json"
+    },
+    {
+      "id": "prysmian-article-17496-710400",
+      "name": "17496.710400 — HVTECK Cable - SPEC 8300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-710400",
+      "recordPath": "equipment/prysmian-article-17496-710400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-710400.json"
+    },
+    {
+      "id": "southwire-article-55415001",
+      "name": "55415001 — 1/0 AL 600VUD TX BERGEN/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55415001",
+      "recordPath": "equipment/southwire-article-55415001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55415001.json"
+    },
+    {
+      "id": "nexans-article-10548297",
+      "name": "10548297 — TSLF-OJ 24kV 3x1x95A KGF25 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10548297",
+      "recordPath": "equipment/nexans-article-10548297.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10548297.json"
+    },
+    {
+      "id": "prysmian-article-17496-710600",
+      "name": "17496.710600 — HVTECK Cable - SPEC 8300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-710600",
+      "recordPath": "equipment/prysmian-article-17496-710600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-710600.json"
+    },
+    {
+      "id": "southwire-article-55415209",
+      "name": "55415209 — 1/0 AL 600VUD TX BRENAU/YS/USE-2 500 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55415209",
+      "recordPath": "equipment/southwire-article-55415209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55415209.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-a1fb-1cz-r3z-m-cn-23w-x-12",
+      "name": "Spec U35BTX-A1FB-1CZ-R3Z-M (CN 23w x #12) — U35BTX-A1FB-1CZ-R3Z-M",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-a1fb-1cz-r3z-m-cn-23w-x-12",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-a1fb-1cz-r3z-m-cn-23w-x-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-a1fb-1cz-r3z-m-cn-23w-x-12.json"
+    },
+    {
+      "id": "nexans-article-10548298",
+      "name": "10548298 — TSLF-OJ 24kV 3x1x95A KGF50 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10548298",
+      "recordPath": "equipment/nexans-article-10548298.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10548298.json"
+    },
+    {
+      "id": "prysmian-article-17496-715100",
+      "name": "17496.715100 — HVTECK Cable - SPEC 8300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-715100",
+      "recordPath": "equipment/prysmian-article-17496-715100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-715100.json"
+    },
+    {
+      "id": "southwire-article-55415601",
+      "name": "55415601 — 2/0 3EAL 600VUD TX CONVERSE/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55415601",
+      "recordPath": "equipment/southwire-article-55415601.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55415601.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u35btx-a2ab-1cz-r3z-z-cn-28w-x-12",
+      "name": "Spec U35BTX-A2AB-1CZ-R3Z-Z (CN 28w x #12) — U35BTX-A2AB-1CZ-R3Z-Z",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u35btx-a2ab-1cz-r3z-z-cn-28w-x-12",
+      "recordPath": "equipment/ls-cable-system-article-spec-u35btx-a2ab-1cz-r3z-z-cn-28w-x-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u35btx-a2ab-1cz-r3z-z-cn-28w-x-12.json"
+    },
+    {
+      "id": "nexans-article-10548299",
+      "name": "10548299 — TSLF-OJ 24kV 3x1x150A KGF25 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10548299",
+      "recordPath": "equipment/nexans-article-10548299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10548299.json"
+    },
+    {
+      "id": "prysmian-article-17496-715200",
+      "name": "17496.715200 — HVTECK Cable - SPEC 8300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17496-715200",
+      "recordPath": "equipment/prysmian-article-17496-715200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17496-715200.json"
+    }
+  ]
+}

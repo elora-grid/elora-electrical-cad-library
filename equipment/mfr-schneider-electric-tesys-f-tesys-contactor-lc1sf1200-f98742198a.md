@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys F - TeSys Contactor LC1SF1200.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys F - TeSys Contactor LC1SF1200 ([source](https://www.se.com/us/en/download/document/MCADPD0004535_3D-CAD/))
-- Source document: MCADPD0004535\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004535_2D-front.dxf&p_Doc_Ref=MCADPD0004535_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004535\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004535_3D-simplified.stp&p_Doc_Ref=MCADPD0004535_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 230.4 × 338 × 236.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004535_3D-simplified.stp&p_Doc_Ref=MCADPD0004535_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004535\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactor-lc1sf1200-f98742198a%3Ase-20801b56a85abca98858/download?source=1))
+- Source document: MCADPD0004535\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactor-lc1sf1200-f98742198a%3Ase-f9f2c9d60f7594a3f755/download?source=1))
+- Source-model envelope: 230.4 × 338 × 236.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactor-lc1sf1200-f98742198a%3Ase-f9f2c9d60f7594a3f755/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004535_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004535_2D-front.dxf&p_Doc_Ref=MCADPD0004535_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactor-lc1sf1200-f98742198a%3Ase-20801b56a85abca98858/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-tesys-contactor-lc1sf1200-f98742198a/se-20801b56a85abca98858)
 - Redistribution: unknown
 - Original SHA-256: 2aa8f7b9a4450fb764382939e8cbad0034c6f0b2641b362c303d66d974179962
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004535_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004535_2D-front.dxf&p_Doc_Ref=MCADPD0004535_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactor-lc1sf1200-f98742198a%3Ase-20801b56a85abca98858/download?source=1)
 - Delivery: original; DXF; 68520 bytes
 - Delivery SHA-256: 2aa8f7b9a4450fb764382939e8cbad0034c6f0b2641b362c303d66d974179962
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004535_3D-simplified.stp&p_Doc_Ref=MCADPD0004535_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactor-lc1sf1200-f98742198a%3Ase-f9f2c9d60f7594a3f755/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-tesys-contactor-lc1sf1200-f98742198a/se-f9f2c9d60f7594a3f755)
 - Redistribution: unknown
 - Original SHA-256: 57623f718b6262c8ad46c19af3b01643f12c50773e9c37416ab3296add9a6aaf
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004535_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004535_3D-simplified.stp&p_Doc_Ref=MCADPD0004535_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactor-lc1sf1200-f98742198a%3Ase-f9f2c9d60f7594a3f755/download?source=1)
 - Delivery: source-bundle; ZIP; 297584 bytes
 - Delivery SHA-256: 3bac092370de269b6565953d79d0b4e6b052882b8d53e27879e423a2599a003b
 

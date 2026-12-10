@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0004116_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xub0bnsnl2%3Anative-6e4b147a528ef1e8e8eab9d6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xub0bnsnl2/native-6e4b147a528ef1e8e8eab9d6-step)
 - Redistribution: unknown
 - Original SHA-256: 6e4b147a528ef1e8e8eab9d65fa151ff925d43ca7a4556fa1b3224bf034e4882
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XUB0BNSNL2)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0004116_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xub0bnsnl2%3Anative-6e4b147a528ef1e8e8eab9d6-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XUB0BNSNL2)
 - Delivery: original; STEP; 222328 bytes
 - Delivery SHA-256: 6e4b147a528ef1e8e8eab9d65fa151ff925d43ca7a4556fa1b3224bf034e4882

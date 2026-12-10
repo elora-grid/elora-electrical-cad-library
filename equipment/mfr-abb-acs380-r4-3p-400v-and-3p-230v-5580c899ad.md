@@ -37,8 +37,8 @@ Use the manufacturer configuration named ACS380, R4 3P 400V and 3P 230V.
 
 - Manufacturer drawing identity: ACS380, R4 3P 400V and 3P 230V ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000658472&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000658472&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AXD10000658472; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000658472&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 260 × 239.8 × 181 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000658472&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 3AXD10000658472; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r4-3p-400v-and-3p-230v-5580c899ad%3Aabb-481252c24a9547d16b51/download?source=1))
+- Source-model envelope: 260 × 239.8 × 181 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r4-3p-400v-and-3p-230v-5580c899ad%3Aabb-481252c24a9547d16b51/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000658472&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000658472&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r4-3p-400v-and-3p-230v-5580c899ad%3Aabb-481252c24a9547d16b51/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs380-r4-3p-400v-and-3p-230v-5580c899ad/abb-481252c24a9547d16b51)
 - Redistribution: unknown
 - Original SHA-256: 5df68f0f86d8c7005a12d099c34b902e12678f7e899c38a32c54895472ba9272
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000658472&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000658472&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r4-3p-400v-and-3p-230v-5580c899ad%3Aabb-481252c24a9547d16b51/download?source=1)
 - Delivery: original; ZIP; 3312786 bytes
 - Delivery SHA-256: 5df68f0f86d8c7005a12d099c34b902e12678f7e899c38a32c54895472ba9272
 

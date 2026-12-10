@@ -38,8 +38,8 @@ Use the manufacturer configuration named SMISSLINE UL MCB 1P SU401.
 
 - Manufacturer drawing identity: SMISSLINE UL MCB 1P SU401 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SU401%20UL%20MCB&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 1P ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SU401%20UL%20MCB&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE SU401 UL MCB; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SU401%20UL%20MCB&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 102.3 × 81.9 × 17.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SU401%20UL%20MCB&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE SU401 UL MCB; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-ul-mcb-1p-su401-6be1f26f97%3Aabb-fa2694abf5b7d06e6064/download?source=1))
+- Source-model envelope: 102.3 × 81.9 × 17.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-ul-mcb-1p-su401-6be1f26f97%3Aabb-fa2694abf5b7d06e6064/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SU401%20UL%20MCB&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SU401%20UL%20MCB&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-ul-mcb-1p-su401-6be1f26f97%3Aabb-fa2694abf5b7d06e6064/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-ul-mcb-1p-su401-6be1f26f97/abb-fa2694abf5b7d06e6064)
 - Redistribution: unknown
 - Original SHA-256: 1e9af7e8e1f3fdcd24c5caf4eb97cb298a02dc23f7c9eaf4fa9b90bcbcfbbfec
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SU401%20UL%20MCB&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SU401%20UL%20MCB&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-ul-mcb-1p-su401-6be1f26f97%3Aabb-fa2694abf5b7d06e6064/download?source=1)
 - Delivery: original; STEP; 539320 bytes
 - Delivery SHA-256: 1e9af7e8e1f3fdcd24c5caf4eb97cb298a02dc23f7c9eaf4fa9b90bcbcfbbfec
 

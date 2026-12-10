@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=EVD1S60TBBC7_3D-simplified)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evd1s60tbbc7%3Anative-f09c3f1911ff420d50e61324-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-evd1s60tbbc7/native-f09c3f1911ff420d50e61324-step)
 - Redistribution: unknown
 - Original SHA-256: f09c3f1911ff420d50e61324d2799d2393e7797f39dba46ee18efe443e6a7a8d
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/EVD1S60TBBC7/fast-charging-station-evlink-pro-dc-60kw-ccs2-%2B-ccs2-connectors-7m-cable-without-cable-management-system/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVD1S60TBBC7_3D-simplified)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evd1s60tbbc7%3Anative-f09c3f1911ff420d50e61324-step/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/EVD1S60TBBC7/fast-charging-station-evlink-pro-dc-60kw-ccs2-%2B-ccs2-connectors-7m-cable-without-cable-management-system/)
 - Delivery: original; STEP; 9496782 bytes
 - Delivery SHA-256: f09c3f1911ff420d50e61324d2799d2393e7797f39dba46ee18efe443e6a7a8d

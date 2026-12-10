@@ -37,8 +37,8 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307660.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: A9, A12, A16 + VE5-1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307660.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307660.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307660.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307660.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307660.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307660.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-ve5-1-3b943ec01b%3Aabb-2efacd83a16f8b73e77c/download?source=1))
+- Source document: FPTE307660.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-ve5-1-3b943ec01b%3Aabb-115cc57fe402886f0f30/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307660.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-ve5-1-3b943ec01b%3Aabb-2efacd83a16f8b73e77c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a9-a12-a16-ve5-1-3b943ec01b/abb-2efacd83a16f8b73e77c)
 - Redistribution: unknown
 - Original SHA-256: ab95114ec8d1c2ce2a2deb8e4867c24d70b9fd7da77f6459b1bf79c9da89fa3d
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307660.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307660.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-ve5-1-3b943ec01b%3Aabb-2efacd83a16f8b73e77c/download?source=1)
 - Delivery: source-bundle; ZIP; 35043 bytes
 - Delivery SHA-256: 61f2c7578a602d2b6d0a8dcc690f3e896dc9f17d3377e7432935d18ec2be38c3
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307660.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-ve5-1-3b943ec01b%3Aabb-115cc57fe402886f0f30/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a9-a12-a16-ve5-1-3b943ec01b/abb-115cc57fe402886f0f30)
 - Redistribution: unknown
 - Original SHA-256: 3cdc74233a55ee99cbdfd0286f0c3a42d8e9fad6ec75699ceac0b9b61fea052a
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307660.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307660.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-ve5-1-3b943ec01b%3Aabb-115cc57fe402886f0f30/download?source=1)
 - Delivery: original; PDF; 116515 bytes
 - Delivery SHA-256: 3cdc74233a55ee99cbdfd0286f0c3a42d8e9fad6ec75699ceac0b9b61fea052a
 

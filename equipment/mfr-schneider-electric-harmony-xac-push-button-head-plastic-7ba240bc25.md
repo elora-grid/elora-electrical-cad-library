@@ -37,8 +37,8 @@ Use the manufacturer configuration named Harmony XAC, Push button head, plastic.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony XAC, Push button head, plastic ([source](https://www.se.com/us/en/download/document/XACA9414-3dCAD/))
-- Source document: XACA9414-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XACA9414-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 29.1 × 28.7 × 21.1 mm ([source](https://download.se.com/files?p_Doc_Ref=XACA9414-3dCAD&p_enDocType=CAD))
+- Source document: XACA9414-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-head-plastic-7ba240bc25%3Ase-867d0de254f5c5ab3e96/download?source=1))
+- Source-model envelope: 29.1 × 28.7 × 21.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-head-plastic-7ba240bc25%3Ase-867d0de254f5c5ab3e96/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XACA9414-3dCAD/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XACA9414-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-head-plastic-7ba240bc25%3Ase-867d0de254f5c5ab3e96/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-push-button-head-plastic-7ba240bc25/se-867d0de254f5c5ab3e96)
 - Redistribution: unknown
 - Original SHA-256: bc6a8f01b54a852d86da80b23dcca0c3f510f54b3aeeea3d1604ba9e0b5c2056
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XACA9414-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XACA9414-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-head-plastic-7ba240bc25%3Ase-867d0de254f5c5ab3e96/download?source=1)
 - Delivery: source-bundle; ZIP; 415806 bytes
 - Delivery SHA-256: 88a626abf14437e07350d1d69ee7d32574a60b6dfbd979032ed9b5c682a2bf70
 

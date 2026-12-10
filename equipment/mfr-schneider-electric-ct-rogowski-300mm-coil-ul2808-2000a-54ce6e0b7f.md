@@ -36,9 +36,9 @@ Use the manufacturer configuration named CT Rogowski 300mm coil UL2808 2000A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT Rogowski 300mm coil UL2808 2000A ([source](https://www.se.com/us/en/download/document/METSECTR30500U_3D-CAD/))
-- Source document: METSECTR30500U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTR30500U_2D-front.dxf&p_Doc_Ref=METSECTR30500U_3D-CAD&p_enDocType=CAD))
-- Source document: METSECTR30500U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTR30500U_3D-simplified.stp&p_Doc_Ref=METSECTR30500U_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 187.6 × 84.1 × 26.5 mm ([source](https://download.se.com/files?p_File_Name=METSECTR30500U_3D-simplified.stp&p_Doc_Ref=METSECTR30500U_3D-CAD&p_enDocType=CAD))
+- Source document: METSECTR30500U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-300mm-coil-ul2808-2000a-54ce6e0b7f%3Ase-376915486eb572e10899/download?source=1))
+- Source document: METSECTR30500U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-300mm-coil-ul2808-2000a-54ce6e0b7f%3Ase-fd20532a36aa489e16b4/download?source=1))
+- Source-model envelope: 187.6 × 84.1 × 26.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-300mm-coil-ul2808-2000a-54ce6e0b7f%3Ase-fd20532a36aa489e16b4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSECTR30500U_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTR30500U_2D-front.dxf&p_Doc_Ref=METSECTR30500U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-300mm-coil-ul2808-2000a-54ce6e0b7f%3Ase-376915486eb572e10899/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-rogowski-300mm-coil-ul2808-2000a-54ce6e0b7f/se-376915486eb572e10899)
 - Redistribution: unknown
 - Original SHA-256: a932f10c77437528811262901058852942c8f5d8869c395d4fd49c5e157e4bd3
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTR30500U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTR30500U_2D-front.dxf&p_Doc_Ref=METSECTR30500U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-300mm-coil-ul2808-2000a-54ce6e0b7f%3Ase-376915486eb572e10899/download?source=1)
 - Delivery: original; DXF; 34951 bytes
 - Delivery SHA-256: a932f10c77437528811262901058852942c8f5d8869c395d4fd49c5e157e4bd3
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTR30500U_3D-simplified.stp&p_Doc_Ref=METSECTR30500U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-300mm-coil-ul2808-2000a-54ce6e0b7f%3Ase-fd20532a36aa489e16b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-rogowski-300mm-coil-ul2808-2000a-54ce6e0b7f/se-fd20532a36aa489e16b4)
 - Redistribution: unknown
 - Original SHA-256: 222f433608bcdf2b3b73390d8ecf741737cfbc571c3dd47db437ce0b99f77768
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTR30500U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTR30500U_3D-simplified.stp&p_Doc_Ref=METSECTR30500U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-300mm-coil-ul2808-2000a-54ce6e0b7f%3Ase-fd20532a36aa489e16b4/download?source=1)
 - Delivery: original; STEP; 115311 bytes
 - Delivery SHA-256: 222f433608bcdf2b3b73390d8ecf741737cfbc571c3dd47db437ce0b99f77768
 

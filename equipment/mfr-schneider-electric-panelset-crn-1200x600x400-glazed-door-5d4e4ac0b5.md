@@ -37,9 +37,9 @@ Use the manufacturer configuration named PanelSeT CRN - 1200x600x400 glazed door
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT CRN - 1200x600x400 glazed door ([source](https://www.se.com/us/en/download/document/NSYCRN126400T_3D-CAD/))
-- Source document: NSYCRN126400T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYCRN126400T_2D-front.dxf&p_Doc_Ref=NSYCRN126400T_3D-CAD&p_enDocType=CAD))
-- Source document: NSYCRN126400T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYCRN126400T_3D-Simplified.stp&p_Doc_Ref=NSYCRN126400T_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 600 × 1204.6 × 412.1 mm ([source](https://download.se.com/files?p_File_Name=NSYCRN126400T_3D-Simplified.stp&p_Doc_Ref=NSYCRN126400T_3D-CAD&p_enDocType=CAD))
+- Source document: NSYCRN126400T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x400-glazed-door-5d4e4ac0b5%3Ase-3b859aa08d065b34ae7a/download?source=1))
+- Source document: NSYCRN126400T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x400-glazed-door-5d4e4ac0b5%3Ase-04b63b3ba83c08b565df/download?source=1))
+- Source-model envelope: 600 × 1204.6 × 412.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x400-glazed-door-5d4e4ac0b5%3Ase-04b63b3ba83c08b565df/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYCRN126400T_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN126400T_2D-front.dxf&p_Doc_Ref=NSYCRN126400T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x400-glazed-door-5d4e4ac0b5%3Ase-3b859aa08d065b34ae7a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-1200x600x400-glazed-door-5d4e4ac0b5/se-3b859aa08d065b34ae7a)
 - Redistribution: unknown
 - Original SHA-256: 33d156ae7ba0081cce12bb022796909dc32ee24aa6de8a829ebc27b054aeb8a9
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYCRN126400T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN126400T_2D-front.dxf&p_Doc_Ref=NSYCRN126400T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x400-glazed-door-5d4e4ac0b5%3Ase-3b859aa08d065b34ae7a/download?source=1)
 - Delivery: original; DXF; 47235 bytes
 - Delivery SHA-256: 33d156ae7ba0081cce12bb022796909dc32ee24aa6de8a829ebc27b054aeb8a9
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN126400T_3D-Simplified.stp&p_Doc_Ref=NSYCRN126400T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x400-glazed-door-5d4e4ac0b5%3Ase-04b63b3ba83c08b565df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-1200x600x400-glazed-door-5d4e4ac0b5/se-04b63b3ba83c08b565df)
 - Redistribution: unknown
 - Original SHA-256: f1778ff424ffd174a4f19a1aa8bfc1249fba277abac5cf2ccb7db406590473e0
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYCRN126400T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN126400T_3D-Simplified.stp&p_Doc_Ref=NSYCRN126400T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x400-glazed-door-5d4e4ac0b5%3Ase-04b63b3ba83c08b565df/download?source=1)
 - Delivery: source-bundle; ZIP; 702710 bytes
 - Delivery SHA-256: adede6781e9695010fe6d6405211b2412e3ca7b5f54e850c2b5650bc421afa1c
 

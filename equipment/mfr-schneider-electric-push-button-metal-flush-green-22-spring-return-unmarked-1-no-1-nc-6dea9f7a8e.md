@@ -37,9 +37,9 @@ Use the manufacturer configuration named Push button, metal, flush, green, Ø22,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push button, metal, flush, green, Ø22, spring return, unmarked, 1 NO + 1 NC ([source](https://www.se.com/us/en/download/document/XB4BA35-3d/))
-- Source document: XB4BA35-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XB4BA35-3d_2D-front.DXF&p_Doc_Ref=XB4BA35-3d&p_enDocType=CAD))
-- Source document: XB4BA35-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XB4BA35-3d.stp&p_Doc_Ref=XB4BA35-3d&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 45.5 × 52.2 mm ([source](https://download.se.com/files?p_File_Name=XB4BA35-3d.stp&p_Doc_Ref=XB4BA35-3d&p_enDocType=CAD))
+- Source document: XB4BA35-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-flush-green-22-spring-return-unmarked-1-no-1-nc-6dea9f7a8e%3Ase-08e15ff1a41c108c2745/download?source=1))
+- Source document: XB4BA35-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-flush-green-22-spring-return-unmarked-1-no-1-nc-6dea9f7a8e%3Ase-8bf278c7bfb28cb53965/download?source=1))
+- Source-model envelope: 29.9 × 45.5 × 52.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-flush-green-22-spring-return-unmarked-1-no-1-nc-6dea9f7a8e%3Ase-8bf278c7bfb28cb53965/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB4BA35-3d/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XB4BA35-3d_2D-front.DXF&p_Doc_Ref=XB4BA35-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-flush-green-22-spring-return-unmarked-1-no-1-nc-6dea9f7a8e%3Ase-08e15ff1a41c108c2745/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-metal-flush-green-22-spring-return-unmarked-1-no-1-nc-6dea9f7a8e/se-08e15ff1a41c108c2745)
 - Redistribution: unknown
 - Original SHA-256: 30d9456393111596cd8d3317fa3c59c7c9ff88126a6a045c31849bfb28501491
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB4BA35-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XB4BA35-3d_2D-front.DXF&p_Doc_Ref=XB4BA35-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-flush-green-22-spring-return-unmarked-1-no-1-nc-6dea9f7a8e%3Ase-08e15ff1a41c108c2745/download?source=1)
 - Delivery: original; DXF; 119740 bytes
 - Delivery SHA-256: 30d9456393111596cd8d3317fa3c59c7c9ff88126a6a045c31849bfb28501491
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XB4BA35-3d.stp&p_Doc_Ref=XB4BA35-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-flush-green-22-spring-return-unmarked-1-no-1-nc-6dea9f7a8e%3Ase-8bf278c7bfb28cb53965/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-metal-flush-green-22-spring-return-unmarked-1-no-1-nc-6dea9f7a8e/se-8bf278c7bfb28cb53965)
 - Redistribution: unknown
 - Original SHA-256: 50dacd58f8416ba4ddc4432681f2891fb339d6249bd6f8700e4f8adefc80a4fd
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB4BA35-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XB4BA35-3d.stp&p_Doc_Ref=XB4BA35-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-flush-green-22-spring-return-unmarked-1-no-1-nc-6dea9f7a8e%3Ase-8bf278c7bfb28cb53965/download?source=1)
 - Delivery: source-bundle; ZIP; 55381 bytes
 - Delivery SHA-256: 92c251ec9fc0c31a96b36aefe1ca669ea78ed9d04ed8bfc9500e11d04afde431
 

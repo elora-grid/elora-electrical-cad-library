@@ -38,9 +38,9 @@ Use the manufacturer configuration named Mini-contactors TeSys SK for use in mod
 
 - Manufacturer drawing identity: Mini-contactors TeSys SK for use in modular panels, width 45 mm, number of phases: 4P, auxiliary contacts ([source](https://www.se.com/us/en/download/document/MCADPD0004537_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0004537_3D-CAD/))
-- Source document: MCADPD0004537\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004537_2D-front.dxf&p_Doc_Ref=MCADPD0004537_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004537\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004537_3D-simplified.stp&p_Doc_Ref=MCADPD0004537_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 56 × 55.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004537_3D-simplified.stp&p_Doc_Ref=MCADPD0004537_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004537\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mini-contactors-tesys-sk-for-use-in-modular-panels-width-45-mm-number-of-phases-4p-aux-2574484c5b%3Ase-0ec2eb772e3e11366fa8/download?source=1))
+- Source document: MCADPD0004537\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mini-contactors-tesys-sk-for-use-in-modular-panels-width-45-mm-number-of-phases-4p-aux-2574484c5b%3Ase-04c6ac76c5525d995616/download?source=1))
+- Source-model envelope: 45 × 56 × 55.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mini-contactors-tesys-sk-for-use-in-modular-panels-width-45-mm-number-of-phases-4p-aux-2574484c5b%3Ase-04c6ac76c5525d995616/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004537_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004537_2D-front.dxf&p_Doc_Ref=MCADPD0004537_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mini-contactors-tesys-sk-for-use-in-modular-panels-width-45-mm-number-of-phases-4p-aux-2574484c5b%3Ase-0ec2eb772e3e11366fa8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mini-contactors-tesys-sk-for-use-in-modular-panels-width-45-mm-number-of-phases-4p-aux-2574484c5b/se-0ec2eb772e3e11366fa8)
 - Redistribution: unknown
 - Original SHA-256: 261ec7b52a522417c9f0d73474516d930d0f621c1d6057a77e67dedb5b0a4564
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004537_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004537_2D-front.dxf&p_Doc_Ref=MCADPD0004537_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mini-contactors-tesys-sk-for-use-in-modular-panels-width-45-mm-number-of-phases-4p-aux-2574484c5b%3Ase-0ec2eb772e3e11366fa8/download?source=1)
 - Delivery: original; DXF; 29215 bytes
 - Delivery SHA-256: 261ec7b52a522417c9f0d73474516d930d0f621c1d6057a77e67dedb5b0a4564
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004537_3D-simplified.stp&p_Doc_Ref=MCADPD0004537_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mini-contactors-tesys-sk-for-use-in-modular-panels-width-45-mm-number-of-phases-4p-aux-2574484c5b%3Ase-04c6ac76c5525d995616/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mini-contactors-tesys-sk-for-use-in-modular-panels-width-45-mm-number-of-phases-4p-aux-2574484c5b/se-04c6ac76c5525d995616)
 - Redistribution: unknown
 - Original SHA-256: 3084ab8593bf0672d3e843a85f380b278c8533268f140dae47fa8b8a9709f969
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004537_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004537_3D-simplified.stp&p_Doc_Ref=MCADPD0004537_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mini-contactors-tesys-sk-for-use-in-modular-panels-width-45-mm-number-of-phases-4p-aux-2574484c5b%3Ase-04c6ac76c5525d995616/download?source=1)
 - Delivery: source-bundle; ZIP; 99749 bytes
 - Delivery SHA-256: ed50ae89e8d526f4a00ad4d31e700f176286e5de5700546ec7fcf88cdb3c7b6d
 

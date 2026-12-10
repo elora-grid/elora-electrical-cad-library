@@ -39,9 +39,9 @@ Use the manufacturer configuration named TeSys D contactor - 4P - AC-1 - \<= 440
 
 - Manufacturer drawing identity: TeSys D contactor - 4P - AC-1 - \<= 440 V 32 & 40 A - AC coil ([source](https://www.se.com/us/en/download/document/MCADPP0003722_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPP0003722_3D-CAD/))
-- Source document: MCADPP0003722\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003722_2D-front.dxf&p_Doc_Ref=MCADPP0003722_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003722\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003722_3D-simplified.stp&p_Doc_Ref=MCADPP0003722_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 90.8 × 108.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003722_3D-simplified.stp&p_Doc_Ref=MCADPP0003722_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003722\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-ac-1-440-v-32-40-a-ac-coil-f8e950c954%3Ase-8e8805953ff2efeef1ef/download?source=1))
+- Source document: MCADPP0003722\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-ac-1-440-v-32-40-a-ac-coil-f8e950c954%3Ase-3b019c624b8379cceb3f/download?source=1))
+- Source-model envelope: 44.8 × 90.8 × 108.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-ac-1-440-v-32-40-a-ac-coil-f8e950c954%3Ase-3b019c624b8379cceb3f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003722_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003722_2D-front.dxf&p_Doc_Ref=MCADPP0003722_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-ac-1-440-v-32-40-a-ac-coil-f8e950c954%3Ase-8e8805953ff2efeef1ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-4p-ac-1-440-v-32-40-a-ac-coil-f8e950c954/se-8e8805953ff2efeef1ef)
 - Redistribution: unknown
 - Original SHA-256: 057278d3b2281b907a4d021abe8ac76322865ad396f177683a0847e37b5a11a1
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003722_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003722_2D-front.dxf&p_Doc_Ref=MCADPP0003722_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-ac-1-440-v-32-40-a-ac-coil-f8e950c954%3Ase-8e8805953ff2efeef1ef/download?source=1)
 - Delivery: original; DXF; 45344 bytes
 - Delivery SHA-256: 057278d3b2281b907a4d021abe8ac76322865ad396f177683a0847e37b5a11a1
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003722_3D-simplified.stp&p_Doc_Ref=MCADPP0003722_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-ac-1-440-v-32-40-a-ac-coil-f8e950c954%3Ase-3b019c624b8379cceb3f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-4p-ac-1-440-v-32-40-a-ac-coil-f8e950c954/se-3b019c624b8379cceb3f)
 - Redistribution: unknown
 - Original SHA-256: 3dcc32dee2257b467e3fd61de768e38b8a117e36db0d28ebcc23e6a692da9e36
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003722_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003722_3D-simplified.stp&p_Doc_Ref=MCADPP0003722_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-ac-1-440-v-32-40-a-ac-coil-f8e950c954%3Ase-3b019c624b8379cceb3f/download?source=1)
 - Delivery: source-bundle; ZIP; 138052 bytes
 - Delivery SHA-256: 397c370af917d43daee600a59afef6541170c2e75479484116e76da31abcd5b8
 

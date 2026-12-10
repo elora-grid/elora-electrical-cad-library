@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT7-XT7M 3p Fixed VR bottom.
 
 - Manufacturer drawing identity: XT7-XT7M 3p Fixed VR bottom ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH002065A1507; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 198.5 × 93.8 × 57.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH002065A1507; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt7-xt7m-3p-fixed-vr-bottom-6d4155dac9%3Aabb-7a22016c8a6cf47295cf/download?source=1))
+- Source-model envelope: 198.5 × 93.8 × 57.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt7-xt7m-3p-fixed-vr-bottom-6d4155dac9%3Aabb-7a22016c8a6cf47295cf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt7-xt7m-3p-fixed-vr-bottom-6d4155dac9%3Aabb-7a22016c8a6cf47295cf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt7-xt7m-3p-fixed-vr-bottom-6d4155dac9/abb-7a22016c8a6cf47295cf)
 - Redistribution: unknown
 - Original SHA-256: b25ef9c307dc0b07546d672c1353788198d6832aedf40059d08e6de9092fa45a
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt7-xt7m-3p-fixed-vr-bottom-6d4155dac9%3Aabb-7a22016c8a6cf47295cf/download?source=1)
 - Delivery: source-bundle; ZIP; 172867 bytes
 - Delivery SHA-256: 0ce1e6917a920f1cb9eb9bc4070e49b8a0d1b9b02d90a2d0fc21c8b45c4d419f
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH002065A1507.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt7-xt7m-3p-fixed-vr-bottom-6d4155dac9%3Aabb-7a22016c8a6cf47295cf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b25ef9c307dc0b07546d672c1353788198d6832aedf40059d08e6de9092fa45a
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt7-xt7m-3p-fixed-vr-bottom-6d4155dac9%3Aabb-7a22016c8a6cf47295cf/download?source=1)
 - Delivery: converted; DXF; 199010 bytes
 - Delivery SHA-256: bc3c57ca95dbe2e19ca678448d9f5e292004d036078cf344610b62cdd68011c8
 

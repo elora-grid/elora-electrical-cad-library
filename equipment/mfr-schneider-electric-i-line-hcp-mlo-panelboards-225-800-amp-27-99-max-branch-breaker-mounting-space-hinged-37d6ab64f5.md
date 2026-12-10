@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 2D CAD DRAWING FOR: HC4286DB, HC4250DB, HC4268DB, HC4259DB, HCP14504, HCP14506, HCP14508, HCP23594, HCP23596, HCP23598, HCP32688, HCP50868, HCP32686, HCP32684, HCP14506, HCP14504, HCP14508 ([source](https://www.se.com/us/en/download/document/PBA418HR/))
 - Manufacturer drawing identity: I-LINE HCP MLO PANELBOARDS 225-800 AMP 27"-99" MAX BRANCH BREAKER MOUNTING SPACE HINGED TRIM - NEMA TYPE 1 ([source](https://www.se.com/us/en/download/document/PBA418HR/))
-- Source document: PBA418HR; revision 1.2 ([source](https://download.se.com/files?p_File_Name=PBA418HR.dxf&p_Doc_Ref=PBA418HR&p_enDocType=CAD))
+- Source document: PBA418HR; revision 1.2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcp-mlo-panelboards-225-800-amp-27-99-max-branch-breaker-mounting-space-hinged-37d6ab64f5%3Ase-fd7bcdeb5ddc384ffbbc/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=PBA418HR.dxf&p_Doc_Ref=PBA418HR&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcp-mlo-panelboards-225-800-amp-27-99-max-branch-breaker-mounting-space-hinged-37d6ab64f5%3Ase-fd7bcdeb5ddc384ffbbc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-i-line-hcp-mlo-panelboards-225-800-amp-27-99-max-branch-breaker-mounting-space-hinged-37d6ab64f5/se-fd7bcdeb5ddc384ffbbc)
 - Redistribution: unknown
 - Original SHA-256: 6910db06049d60df9ca848baa07ea6733dde8d23ec0dc163199e447a6e738f33
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PBA418HR/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PBA418HR.dxf&p_Doc_Ref=PBA418HR&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcp-mlo-panelboards-225-800-amp-27-99-max-branch-breaker-mounting-space-hinged-37d6ab64f5%3Ase-fd7bcdeb5ddc384ffbbc/download?source=1)
 - Delivery: source-bundle; ZIP; 543225 bytes
 - Delivery SHA-256: 581f7f7af7b65798f479cbaf0cce0641dad2f3ca2e051c3bb9d84ba310dd2216
 

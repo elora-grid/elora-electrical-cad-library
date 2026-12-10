@@ -33,7 +33,7 @@ Use the manufacturer configuration named ACS280 R1 mounting template.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ACS280 R1 mounting template ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002120090&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AXD10002120090; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002120090&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 3AXD10002120090; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs280-r1-mounting-template-0fde0d9c2f%3Aabb-3f90de3c128fa9b64c64/download?source=1))
 
 ## What the equipment does
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002120090&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs280-r1-mounting-template-0fde0d9c2f%3Aabb-3f90de3c128fa9b64c64/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs280-r1-mounting-template-0fde0d9c2f/abb-3f90de3c128fa9b64c64)
 - Redistribution: unknown
 - Original SHA-256: 6ea5ecf0c53955a7296dd250a2f97ec5a62106a386f89b1e00760b80a4c72d1b
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002120090&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002120090&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs280-r1-mounting-template-0fde0d9c2f%3Aabb-3f90de3c128fa9b64c64/download?source=1)
 - Delivery: original; PDF; 46779 bytes
 - Delivery SHA-256: 6ea5ecf0c53955a7296dd250a2f97ec5a62106a386f89b1e00760b80a4c72d1b
 

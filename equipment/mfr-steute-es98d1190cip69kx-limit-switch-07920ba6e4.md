@@ -37,7 +37,7 @@ Use the manufacturer configuration named ES98D1190CIP69KX Limit Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ES98D1190CIP69KX Limit Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 41.3 × 62.4 × 160.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES98D1190CIP69KX-Limit-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 41.3 × 62.4 × 160.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es98d1190cip69kx-limit-switch-07920ba6e4%3Anhp-185952/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES98D1190CIP69KX-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es98d1190cip69kx-limit-switch-07920ba6e4%3Anhp-185952/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-es98d1190cip69kx-limit-switch-07920ba6e4/nhp-185952)
 - Redistribution: unknown
 - Original SHA-256: 4e9b9a0f8e2cabc097927f2d269c7b25dc80f3c2e3e8730419758ba56316cbe3
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:27:07.399630+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES98D1190CIP69KX-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es98d1190cip69kx-limit-switch-07920ba6e4%3Anhp-185952/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES98D1190CIP69KX-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es98d1190cip69kx-limit-switch-07920ba6e4%3Anhp-185952/download?source=1)
 - Delivery: original; ZIP; 3127488 bytes
 - Delivery SHA-256: 4e9b9a0f8e2cabc097927f2d269c7b25dc80f3c2e3e8730419758ba56316cbe3
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys D - LAD9P33 LC1D40A-D65A 3P PARAL
 
 - Manufacturer drawing identity: TeSys D - LAD9P33 LC1D40A-D65A 3P PARALLEL BUSBAR ([source](https://www.se.com/us/en/download/document/LAD9P33_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LAD9P33_3D-CAD/))
-- Source document: LAD9P33\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LAD9P33_2D-front.dxf&p_Doc_Ref=LAD9P33_3D-CAD&p_enDocType=CAD))
-- Source document: LAD9P33\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LAD9P33_3D-simplified.stp&p_Doc_Ref=LAD9P33_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 43.4 × 45 × 3 mm ([source](https://download.se.com/files?p_File_Name=LAD9P33_3D-simplified.stp&p_Doc_Ref=LAD9P33_3D-CAD&p_enDocType=CAD))
+- Source document: LAD9P33\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lad9p33-lc1d40a-d65a-3p-parallel-busbar-76d20b37d6%3Ase-839d0388ca17b6650609/download?source=1))
+- Source document: LAD9P33\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lad9p33-lc1d40a-d65a-3p-parallel-busbar-76d20b37d6%3Ase-ae470899d16b60834735/download?source=1))
+- Source-model envelope: 43.4 × 45 × 3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lad9p33-lc1d40a-d65a-3p-parallel-busbar-76d20b37d6%3Ase-ae470899d16b60834735/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LAD9P33_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD9P33_2D-front.dxf&p_Doc_Ref=LAD9P33_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lad9p33-lc1d40a-d65a-3p-parallel-busbar-76d20b37d6%3Ase-839d0388ca17b6650609/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-lad9p33-lc1d40a-d65a-3p-parallel-busbar-76d20b37d6/se-839d0388ca17b6650609)
 - Redistribution: unknown
 - Original SHA-256: 00ba3020260567a7e8acb8dee39828a2ec7b5e35362c2f6c27f5d6983a8f4d4c
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD9P33_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD9P33_2D-front.dxf&p_Doc_Ref=LAD9P33_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lad9p33-lc1d40a-d65a-3p-parallel-busbar-76d20b37d6%3Ase-839d0388ca17b6650609/download?source=1)
 - Delivery: original; DXF; 19245 bytes
 - Delivery SHA-256: 00ba3020260567a7e8acb8dee39828a2ec7b5e35362c2f6c27f5d6983a8f4d4c
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD9P33_3D-simplified.stp&p_Doc_Ref=LAD9P33_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lad9p33-lc1d40a-d65a-3p-parallel-busbar-76d20b37d6%3Ase-ae470899d16b60834735/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-lad9p33-lc1d40a-d65a-3p-parallel-busbar-76d20b37d6/se-ae470899d16b60834735)
 - Redistribution: unknown
 - Original SHA-256: 0ff7349dc98b3be44b418b9ba44154acbd4fe518d2251302fa32fe20643a9468
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD9P33_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD9P33_3D-simplified.stp&p_Doc_Ref=LAD9P33_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lad9p33-lc1d40a-d65a-3p-parallel-busbar-76d20b37d6%3Ase-ae470899d16b60834735/download?source=1)
 - Delivery: original; STEP; 70937 bytes
 - Delivery SHA-256: 0ff7349dc98b3be44b418b9ba44154acbd4fe518d2251302fa32fe20643a9468
 

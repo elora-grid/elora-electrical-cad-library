@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-ASB2-10.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-asb2-10-f34819179a83%3Acad-dn-asb2-10-dwg-e7e0f971999187/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Accessories and DIN Rail/DN-ASB2-10.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

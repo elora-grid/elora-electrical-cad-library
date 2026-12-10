@@ -39,8 +39,8 @@ OTKM604023PBL4RDD.stp, OT125GAUR6AZ 1SCA148496R1001 OT125GAUR6TZ 1SCA148497R1001
 
 - Manufacturer configuration: OTKM604023PBL4RDD.stp, OT125GAUR6AZ 1SCA148496R1001 OT125GAUR6TZ 1SCA148497R1001 OT160EVAUR3AZ 1SCA147979R1001 OT160EVAUR3TZ 1SCA147980R1001 OT160EVUUR3AZ 1SCA147981R1001 OT160EVUUR3TZ 1SCA147982R1001 OT200KAUR3AZ 1SCA022513R1090 OT200KAUR3TZ 1SCA022281R6820 OT200KAUR4AZ 1SCA022815R9710 OT200KAUR4TZ 1SCA022815R3510 OT200KUUR3AZ 1SCA022700R6340 OT200KUUR3TZ 1SCA022513R8340 OT250KAUR4TZ 1SCA022717R3910 OT90GAUR6AZ 1SCA148492R1001 OT90GAUR6TZ 1SCA148493R1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBL4R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTKM604023PBL4RDD ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBL4R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTKM604023PBL4R.STP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBL4R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 400 × 277.3 × 683 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBL4R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: OTKM604023PBL4R.STP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm604023pbl4rdd-0ac3707314%3Aabb-054c1de54c5ae3d7165d/download?source=1))
+- Source-model envelope: 400 × 277.3 × 683 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm604023pbl4rdd-0ac3707314%3Aabb-054c1de54c5ae3d7165d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBL4R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBL4R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm604023pbl4rdd-0ac3707314%3Aabb-054c1de54c5ae3d7165d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otkm604023pbl4rdd-0ac3707314/abb-054c1de54c5ae3d7165d)
 - Redistribution: unknown
 - Original SHA-256: a7aa300f2a6eba51b28446d1bb8fa47b892dc11fa60120ad5dfdf7fc886e3e2e
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBL4R.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBL4R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm604023pbl4rdd-0ac3707314%3Aabb-054c1de54c5ae3d7165d/download?source=1)
 - Delivery: original; STEP; 669318 bytes
 - Delivery SHA-256: a7aa300f2a6eba51b28446d1bb8fa47b892dc11fa60120ad5dfdf7fc886e3e2e
 

@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0005867_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xub0bksnm12t%3Anative-7562cdd6e81658fae7ccc255-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xub0bksnm12t/native-7562cdd6e81658fae7ccc255-step)
 - Redistribution: unknown
 - Original SHA-256: 7562cdd6e81658fae7ccc255f9356a6d1fc8e7db4598f54e0320d2f25667c9ae
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XUB0BKSNM12T)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0005867_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xub0bksnm12t%3Anative-7562cdd6e81658fae7ccc255-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XUB0BKSNM12T)
 - Delivery: original; STEP; 236844 bytes
 - Delivery SHA-256: 7562cdd6e81658fae7ccc255f9356a6d1fc8e7db4598f54e0320d2f25667c9ae
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0005867_3D-CAD_12?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xub0bksnm12t%3Anative-ad29b74736911fa08ba4618a-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xub0bksnm12t/native-ad29b74736911fa08ba4618a-dwg)
 - Redistribution: unknown
 - Original SHA-256: ad29b74736911fa08ba4618afc2a43d977c0d20ec81e98f8b4c18a5ecdac508c
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XUB0BKSNM12T)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0005867_3D-CAD_12?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xub0bksnm12t%3Anative-ad29b74736911fa08ba4618a-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XUB0BKSNM12T)
 - Delivery: original; DWG; 19706 bytes
 - Delivery SHA-256: ad29b74736911fa08ba4618afc2a43d977c0d20ec81e98f8b4c18a5ecdac508c

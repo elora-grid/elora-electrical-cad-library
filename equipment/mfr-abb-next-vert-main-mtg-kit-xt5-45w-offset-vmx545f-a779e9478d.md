@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900604D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT VERT MAIN MTG KIT XT5 45W OFFSET - VMX545F ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900604D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900604D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900604D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 363.3 × 629.1 × 248.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900604D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900604D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt5-45w-offset-vmx545f-a779e9478d%3Aabb-f4741bb3d1f1ddf3997f/download?source=1))
+- Source-model envelope: 363.3 × 629.1 × 248.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt5-45w-offset-vmx545f-a779e9478d%3Aabb-f4741bb3d1f1ddf3997f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900604D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900604D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt5-45w-offset-vmx545f-a779e9478d%3Aabb-f4741bb3d1f1ddf3997f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-vert-main-mtg-kit-xt5-45w-offset-vmx545f-a779e9478d/abb-f4741bb3d1f1ddf3997f)
 - Redistribution: unknown
 - Original SHA-256: ed11495ec6be33bf5a236656a01427e3deb0a2b6c2a8c899cd4bd5385aa3b7f1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900604D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900604D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt5-45w-offset-vmx545f-a779e9478d%3Aabb-f4741bb3d1f1ddf3997f/download?source=1)
 - Delivery: original; ZIP; 435032 bytes
 - Delivery SHA-256: ed11495ec6be33bf5a236656a01427e3deb0a2b6c2a8c899cd4bd5385aa3b7f1
 

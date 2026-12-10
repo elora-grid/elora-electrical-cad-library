@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-F10L24AC.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-f10l24ac-61a1a2775868%3Acad-kn-f10l24ac-dwg-10d492983739f7/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-F10L24AC.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-F10L24DC.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-f10l24ac-61a1a2775868%3Acad-kn-f10l24ac-dwg-10d492983739f7/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-F10L24DC.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -139,7 +139,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-F10L110AC.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-f10l24ac-61a1a2775868%3Acad-kn-f10l24ac-dwg-10d492983739f7/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-F10L110AC.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-F10L110DC.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-f10l24ac-61a1a2775868%3Acad-kn-f10l24ac-dwg-10d492983739f7/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-F10L110DC.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -183,7 +183,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-F10L220AC.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-f10l24ac-61a1a2775868%3Acad-kn-f10l24ac-dwg-10d492983739f7/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-F10L220AC.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -205,7 +205,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-F10L220DC.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-f10l24ac-61a1a2775868%3Acad-kn-f10l24ac-dwg-10d492983739f7/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-F10L220DC.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

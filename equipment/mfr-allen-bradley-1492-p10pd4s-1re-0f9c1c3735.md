@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1492-P10PD4S 1RE.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1492-P10PD4S 1RE ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 12 × 81.8 × 53.1 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P10PD4S-1RE-STP-3D-CAD-Block.zip))
+- Source-model envelope: 12 × 81.8 × 53.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p10pd4s-1re-0f9c1c3735%3Anhp-194440/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P10PD4S-1RE-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p10pd4s-1re-0f9c1c3735%3Anhp-194442/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-p10pd4s-1re-0f9c1c3735/nhp-194442)
 - Redistribution: unknown
 - Original SHA-256: b9ebae93568a4665c598d17bf74747d541034e1ba25df1b192a458f5b40b193c
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:36:58.266055+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P10PD4S-1RE-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p10pd4s-1re-0f9c1c3735%3Anhp-194442/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P10PD4S-1RE-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p10pd4s-1re-0f9c1c3735%3Anhp-194442/download?source=1)
 - Delivery: source-bundle; ZIP; 429438 bytes
 - Delivery SHA-256: b070b9fb39465019e976daacc6be8810186da9893edb479164b9e71ce1e9aae3
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P10PD4S-1RE-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p10pd4s-1re-0f9c1c3735%3Anhp-194440/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-p10pd4s-1re-0f9c1c3735/nhp-194440)
 - Redistribution: unknown
 - Original SHA-256: 66cd5e4792c2ed42af542fb2d35a2a12682ca0fa10492bb41418f7d7e518bcb0
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:07.616388+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P10PD4S-1RE-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p10pd4s-1re-0f9c1c3735%3Anhp-194440/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P10PD4S-1RE-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p10pd4s-1re-0f9c1c3735%3Anhp-194440/download?source=1)
 - Delivery: original; ZIP; 141555 bytes
 - Delivery SHA-256: 66cd5e4792c2ed42af542fb2d35a2a12682ca0fa10492bb41418f7d7e518bcb0
 

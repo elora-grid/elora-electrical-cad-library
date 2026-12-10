@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 5V ([source](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF#page=2))
-- Rated Current: 40A ([source](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF#page=2))
-- Rated Power: 200W ([source](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF#page=2))
+- Dc Voltage: 5V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-200-datasheet/download))
+- Rated Current: 40A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-200-datasheet/download))
+- Rated Power: 200W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-200-datasheet/download))
 
 ## What the equipment does
 
@@ -57,7 +57,7 @@ MEAN WELL LRS-200-5 power supply: 5V DC output, 40A rated current and 200W rated
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-200. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-200-datasheet/download)
 
 ## Choosing a file
 

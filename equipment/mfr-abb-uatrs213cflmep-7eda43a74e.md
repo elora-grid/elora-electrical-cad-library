@@ -36,7 +36,7 @@ UATRS213CFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UATRS213CFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS213CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UATRS213CFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS213CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UATRS213CFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS213CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UATRS213CFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatrs213cflmep-7eda43a74e%3Aabb-4a8d56a05a82a6ae48e0/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS213CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatrs213cflmep-7eda43a74e%3Aabb-4a8d56a05a82a6ae48e0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uatrs213cflmep-7eda43a74e/abb-4a8d56a05a82a6ae48e0)
 - Redistribution: unknown
 - Original SHA-256: 41fcc56380ad7e0191b8f5ac55806cacdbbe8adbb34778c53ce23854a4806418
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATRS213CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATRS213CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatrs213cflmep-7eda43a74e%3Aabb-4a8d56a05a82a6ae48e0/download?source=1)
 - Delivery: original; PDF; 136105 bytes
 - Delivery SHA-256: 41fcc56380ad7e0191b8f5ac55806cacdbbe8adbb34778c53ce23854a4806418
 

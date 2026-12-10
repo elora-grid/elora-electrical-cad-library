@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ZS92SR22P4085C-Belt-Drift-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-zs92sr22p4085c-belt-drift-switch-700d101790%3Anative-fcda0c260ceb5faace96bd4d-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-zs92sr22p4085c-belt-drift-switch-700d101790/native-fcda0c260ceb5faace96bd4d-zip)
 - Redistribution: unknown
 - Original SHA-256: fcda0c260ceb5faace96bd4ddf6e78fa5a14165e977db78f40b8b67a6c3586b6
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Steute
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ZS92SR22P4085C-Belt-Drift-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-zs92sr22p4085c-belt-drift-switch-700d101790%3Anative-fcda0c260ceb5faace96bd4d-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ZS92SR22P4085C-Belt-Drift-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-zs92sr22p4085c-belt-drift-switch-700d101790%3Anative-fcda0c260ceb5faace96bd4d-zip/download?source=1)
 - Delivery: original; ZIP; 5163819 bytes
 - Delivery SHA-256: fcda0c260ceb5faace96bd4ddf6e78fa5a14165e977db78f40b8b67a6c3586b6
 

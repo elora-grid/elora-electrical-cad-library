@@ -2,7 +2,7 @@
 
 Eaton NZM3-XDV — Rotary handle, lockable, size 3. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260129) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-260129.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-260129.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260129) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-260129.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-260129.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260129)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 260129 ([source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip))
-- Manufacturer type: NZM3-XDV ([source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip))
+- Manufacturer reference: 260129 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260129))
+- Manufacturer type: NZM3-XDV ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260129))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260129))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-handle-mechanisms-mcad-3d-models-nzm3-xdv.stp to place the original so
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260129)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm3-xdv.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260129%3Anative-8d169a56a7f42e3bacdf9a39-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-260129/native-8d169a56a7f42e3bacdf9a39-step)
 - Redistribution: unknown
 - Original SHA-256: 8d169a56a7f42e3bacdf9a3980596ece6cf53b79b556412be816762dfffa2cbe
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm3-xdv.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260129%3Anative-8d169a56a7f42e3bacdf9a39-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm3-xdv.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260129%3Anative-8d169a56a7f42e3bacdf9a39-step/download?source=1)
 - Delivery: source-bundle; ZIP; 42763 bytes
 - Delivery SHA-256: 63bf391ebf9643efdae58a200d8b67c92134ff71441e77f95ec7edab14aa007b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xdv.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260129%3Anative-4486fb8e79a0ed7a896b71e7-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-260129/native-4486fb8e79a0ed7a896b71e7-dwg)
 - Redistribution: unknown
 - Original SHA-256: 4486fb8e79a0ed7a896b71e79facf6b6d9bdfc4af781780339e0362c9e56b609
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xdv.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260129%3Anative-4486fb8e79a0ed7a896b71e7-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xdv.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260129%3Anative-4486fb8e79a0ed7a896b71e7-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 439855 bytes
 - Delivery SHA-256: 521fa28e05d8640a1bbab3e41034c82fb265a75810f1f1737bec4538184955de
 

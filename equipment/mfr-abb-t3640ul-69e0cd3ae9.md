@@ -36,7 +36,7 @@ T3640UL Outline Drawing - For Midwest Terminal Boxes Product
 
 - Manufacturer configuration: T3640UL Outline Drawing - For Midwest Terminal Boxes Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=T3640UL&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: T3640UL ([source](https://search.abb.com/library/Download.aspx?DocumentID=T3640UL&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: T3640UL; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=T3640UL&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: T3640UL; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t3640ul-69e0cd3ae9%3Aabb-9470c23f10d2203a19a0/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=T3640UL&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t3640ul-69e0cd3ae9%3Aabb-9470c23f10d2203a19a0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t3640ul-69e0cd3ae9/abb-9470c23f10d2203a19a0)
 - Redistribution: unknown
 - Original SHA-256: d30219b19c8769930934876193cb2441883dfd953c238c0e56c324ef9c249c28
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=T3640UL&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=T3640UL&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t3640ul-69e0cd3ae9%3Aabb-9470c23f10d2203a19a0/download?source=1)
 - Delivery: original; PDF; 93937 bytes
 - Delivery SHA-256: d30219b19c8769930934876193cb2441883dfd953c238c0e56c324ef9c249c28
 

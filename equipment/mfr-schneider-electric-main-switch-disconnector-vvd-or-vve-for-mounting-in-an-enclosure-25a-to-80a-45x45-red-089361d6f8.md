@@ -36,9 +36,9 @@ Use the manufacturer configuration named Main switch disconnector VVD or VVE for
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Main switch disconnector VVD or VVE for mounting in an enclosure,25A to 80A, 45x45, red or black handle ([source](https://www.se.com/us/en/download/document/MCADPD0005426_3D-CAD/))
-- Source document: MCADPD0005426\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005426_2D-front.dxf&p_Doc_Ref=MCADPD0005426_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005426\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005426_3D-simplified.stp&p_Doc_Ref=MCADPD0005426_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 73 × 103.5 × 45 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005426_3D-simplified.stp&p_Doc_Ref=MCADPD0005426_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005426\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vvd-or-vve-for-mounting-in-an-enclosure-25a-to-80a-45x45-red-089361d6f8%3Ase-f481520ad70fdba43b0c/download?source=1))
+- Source document: MCADPD0005426\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vvd-or-vve-for-mounting-in-an-enclosure-25a-to-80a-45x45-red-089361d6f8%3Ase-1cd07e197475a44efa97/download?source=1))
+- Source-model envelope: 73 × 103.5 × 45 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vvd-or-vve-for-mounting-in-an-enclosure-25a-to-80a-45x45-red-089361d6f8%3Ase-1cd07e197475a44efa97/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005426_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005426_2D-front.dxf&p_Doc_Ref=MCADPD0005426_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vvd-or-vve-for-mounting-in-an-enclosure-25a-to-80a-45x45-red-089361d6f8%3Ase-f481520ad70fdba43b0c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-switch-disconnector-vvd-or-vve-for-mounting-in-an-enclosure-25a-to-80a-45x45-red-089361d6f8/se-f481520ad70fdba43b0c)
 - Redistribution: unknown
 - Original SHA-256: f0d16f80fe42b6fc06fd814c9173d2ee67f172411bf173035c98945c8974ae88
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005426_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005426_2D-front.dxf&p_Doc_Ref=MCADPD0005426_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vvd-or-vve-for-mounting-in-an-enclosure-25a-to-80a-45x45-red-089361d6f8%3Ase-f481520ad70fdba43b0c/download?source=1)
 - Delivery: original; DXF; 24766 bytes
 - Delivery SHA-256: f0d16f80fe42b6fc06fd814c9173d2ee67f172411bf173035c98945c8974ae88
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005426_3D-simplified.stp&p_Doc_Ref=MCADPD0005426_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vvd-or-vve-for-mounting-in-an-enclosure-25a-to-80a-45x45-red-089361d6f8%3Ase-1cd07e197475a44efa97/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-switch-disconnector-vvd-or-vve-for-mounting-in-an-enclosure-25a-to-80a-45x45-red-089361d6f8/se-1cd07e197475a44efa97)
 - Redistribution: unknown
 - Original SHA-256: 1eac49161c7ded54b5214ae98a07f799d410bf810dc2f7890673f99f9ff92733
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005426_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005426_3D-simplified.stp&p_Doc_Ref=MCADPD0005426_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vvd-or-vve-for-mounting-in-an-enclosure-25a-to-80a-45x45-red-089361d6f8%3Ase-1cd07e197475a44efa97/download?source=1)
 - Delivery: source-bundle; ZIP; 69142 bytes
 - Delivery SHA-256: 7edaa54ab12937a29140f3f795385c2932ecfb1ff936c8d0df586401471f4c6f
 

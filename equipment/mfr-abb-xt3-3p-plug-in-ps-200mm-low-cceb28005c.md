@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT3 3p PLUG-IN PS 200mm LOW.
 
 - Manufacturer drawing identity: XT3 3p PLUG-IN PS 200mm LOW ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0474&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0474&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0474; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0474&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 52.4 × 68 × 203.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0474&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0474; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-ps-200mm-low-cceb28005c%3Aabb-1fee0728ca3e2253537c/download?source=1))
+- Source-model envelope: 52.4 × 68 × 203.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-ps-200mm-low-cceb28005c%3Aabb-1fee0728ca3e2253537c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0474&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0474&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-ps-200mm-low-cceb28005c%3Aabb-1fee0728ca3e2253537c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt3-3p-plug-in-ps-200mm-low-cceb28005c/abb-1fee0728ca3e2253537c)
 - Redistribution: unknown
 - Original SHA-256: 09bf9f6a2e38d8755d299f941efd263cd91b755da720244db7e3e55c977ebd65
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0474&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0474&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-ps-200mm-low-cceb28005c%3Aabb-1fee0728ca3e2253537c/download?source=1)
 - Delivery: original; STEP; 69195 bytes
 - Delivery SHA-256: 09bf9f6a2e38d8755d299f941efd263cd91b755da720244db7e3e55c977ebd65
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0474.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0474&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-ps-200mm-low-cceb28005c%3Aabb-1fee0728ca3e2253537c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 09bf9f6a2e38d8755d299f941efd263cd91b755da720244db7e3e55c977ebd65
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0474&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0474&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-ps-200mm-low-cceb28005c%3Aabb-1fee0728ca3e2253537c/download?source=1)
 - Delivery: converted; DXF; 42194 bytes
 - Delivery SHA-256: b99fd151674932f2784f8a4a30aeb0bbe73f702afc23b23c8f0abdca6a76d67a
 

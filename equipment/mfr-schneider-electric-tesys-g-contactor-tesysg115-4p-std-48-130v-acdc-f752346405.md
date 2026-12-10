@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys G - Contactor TeSysG115 4P Std 48
 
 - Manufacturer drawing identity: TeSys G - Contactor TeSysG115 4P Std 48-130V ACDC ([source](https://www.se.com/us/en/download/document/MCADPD0004525_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0004525_3D-CAD/))
-- Source document: MCADPD0004525\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004525_2D-front.dxf&p_Doc_Ref=MCADPD0004525_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004525\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004525_3D-simplified.stp&p_Doc_Ref=MCADPD0004525_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 142.7 × 193 × 197.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004525_3D-simplified.stp&p_Doc_Ref=MCADPD0004525_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004525\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg115-4p-std-48-130v-acdc-f752346405%3Ase-bea8d2d11d49a6301e5a/download?source=1))
+- Source document: MCADPD0004525\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg115-4p-std-48-130v-acdc-f752346405%3Ase-e75db856ed7fe442ba35/download?source=1))
+- Source-model envelope: 142.7 × 193 × 197.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg115-4p-std-48-130v-acdc-f752346405%3Ase-e75db856ed7fe442ba35/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004525_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004525_2D-front.dxf&p_Doc_Ref=MCADPD0004525_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg115-4p-std-48-130v-acdc-f752346405%3Ase-bea8d2d11d49a6301e5a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-contactor-tesysg115-4p-std-48-130v-acdc-f752346405/se-bea8d2d11d49a6301e5a)
 - Redistribution: unknown
 - Original SHA-256: 49f4fa3cab8349c74e4d666fa70483e25368badc14531525bab6d0d7bbe54ce5
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004525_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004525_2D-front.dxf&p_Doc_Ref=MCADPD0004525_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg115-4p-std-48-130v-acdc-f752346405%3Ase-bea8d2d11d49a6301e5a/download?source=1)
 - Delivery: source-bundle; ZIP; 25969 bytes
 - Delivery SHA-256: c8d78eb365a1fc90b3349b4301e26d7fa841ecca92b0715f4ec01bdecc51f8cc
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004525_3D-simplified.stp&p_Doc_Ref=MCADPD0004525_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg115-4p-std-48-130v-acdc-f752346405%3Ase-e75db856ed7fe442ba35/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-contactor-tesysg115-4p-std-48-130v-acdc-f752346405/se-e75db856ed7fe442ba35)
 - Redistribution: unknown
 - Original SHA-256: da2322d9db437333594edd6a8771629dcb751ab62a9660754363981d6e82d8c4
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004525_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004525_3D-simplified.stp&p_Doc_Ref=MCADPD0004525_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg115-4p-std-48-130v-acdc-f752346405%3Ase-e75db856ed7fe442ba35/download?source=1)
 - Delivery: source-bundle; ZIP; 882221 bytes
 - Delivery SHA-256: 70bff0ec788a0bdc4cfcc07eb5eee97fd869064c821fb364f7b511302fd80e08
 

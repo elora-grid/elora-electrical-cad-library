@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Finder-8A-Series-Logic-Relay-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-8a-series-logic-relay-30b5bfcd10%3Anative-71901e4122755be0c4f1dad7-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-8a-series-logic-relay-30b5bfcd10/native-71901e4122755be0c4f1dad7-zip)
 - Redistribution: unknown
 - Original SHA-256: 71901e4122755be0c4f1dad752732820afdc87e6a311729f79f28dbfe41ab7bc
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Finder-8A-Series-Logic-Relay-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-8a-series-logic-relay-30b5bfcd10%3Anative-71901e4122755be0c4f1dad7-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Finder-8A-Series-Logic-Relay-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-8a-series-logic-relay-30b5bfcd10%3Anative-71901e4122755be0c4f1dad7-zip/download?source=1)
 - Delivery: original; ZIP; 2399201 bytes
 - Delivery SHA-256: 71901e4122755be0c4f1dad752732820afdc87e6a311729f79f28dbfe41ab7bc
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Finder-8A-Series-Logic-Relay-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-8a-series-logic-relay-30b5bfcd10%3Anative-e4cb059ffe12dcdb10cd73e5-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-8a-series-logic-relay-30b5bfcd10/native-e4cb059ffe12dcdb10cd73e5-zip)
 - Redistribution: unknown
 - Original SHA-256: e4cb059ffe12dcdb10cd73e5afb2a61b63c76807b9554b594679a8e25308200d
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Finder-8A-Series-Logic-Relay-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-8a-series-logic-relay-30b5bfcd10%3Anative-e4cb059ffe12dcdb10cd73e5-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Finder-8A-Series-Logic-Relay-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-8a-series-logic-relay-30b5bfcd10%3Anative-e4cb059ffe12dcdb10cd73e5-zip/download?source=1)
 - Delivery: original; ZIP; 49609360 bytes
 - Delivery SHA-256: e4cb059ffe12dcdb10cd73e5afb2a61b63c76807b9554b594679a8e25308200d
 

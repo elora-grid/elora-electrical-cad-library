@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic HU250 empty box for modem co
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic HU250 empty box for modem connector protection ([source](https://www.se.com/us/en/download/document/EMS59150_3D-CAD/))
-- Source document: EMS59150\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59150_2D-front.dxf&p_Doc_Ref=EMS59150_3D-CAD&p_enDocType=CAD))
-- Source document: EMS59150\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59150_3D-simplified.stp&p_Doc_Ref=EMS59150_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 21.8 × 108.8 × 110.6 mm ([source](https://download.se.com/files?p_File_Name=EMS59150_3D-simplified.stp&p_Doc_Ref=EMS59150_3D-CAD&p_enDocType=CAD))
+- Source document: EMS59150\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-empty-box-for-modem-connector-protection-40618f45fd%3Ase-f0b70c2864e8a1787253/download?source=1))
+- Source document: EMS59150\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-empty-box-for-modem-connector-protection-40618f45fd%3Ase-2cca2e875b7a01e8d437/download?source=1))
+- Source-model envelope: 21.8 × 108.8 × 110.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-empty-box-for-modem-connector-protection-40618f45fd%3Ase-2cca2e875b7a01e8d437/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EMS59150_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59150_2D-front.dxf&p_Doc_Ref=EMS59150_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-empty-box-for-modem-connector-protection-40618f45fd%3Ase-f0b70c2864e8a1787253/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-hu250-empty-box-for-modem-connector-protection-40618f45fd/se-f0b70c2864e8a1787253)
 - Redistribution: unknown
 - Original SHA-256: bad1c15bf36028b88a86dbbb66a5eadbd47061715c735d22583840e0c03395ed
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59150_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59150_2D-front.dxf&p_Doc_Ref=EMS59150_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-empty-box-for-modem-connector-protection-40618f45fd%3Ase-f0b70c2864e8a1787253/download?source=1)
 - Delivery: original; DXF; 18019 bytes
 - Delivery SHA-256: bad1c15bf36028b88a86dbbb66a5eadbd47061715c735d22583840e0c03395ed
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59150_3D-simplified.stp&p_Doc_Ref=EMS59150_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-empty-box-for-modem-connector-protection-40618f45fd%3Ase-2cca2e875b7a01e8d437/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-hu250-empty-box-for-modem-connector-protection-40618f45fd/se-2cca2e875b7a01e8d437)
 - Redistribution: unknown
 - Original SHA-256: 5c979107ee556a2bd1686e510034e7a1472d6c87ee1de053f9faa7af1536b6c8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59150_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59150_3D-simplified.stp&p_Doc_Ref=EMS59150_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-hu250-empty-box-for-modem-connector-protection-40618f45fd%3Ase-2cca2e875b7a01e8d437/download?source=1)
 - Delivery: source-bundle; ZIP; 50767 bytes
 - Delivery SHA-256: f52ab7fb440c5a9f94049007d584f50d145abae1554e0a54eea800e8a317ac67
 

@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Manufacturer IGES CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS100GJS40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gjs40k-15ccfe696c%3Anative-7a7472cb90d13e17aec78fe9-iges/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os100gjs40k-15ccfe696c/native-7a7472cb90d13e17aec78fe9-iges)
 - Redistribution: unknown
 - Original SHA-256: 7a7472cb90d13e17aec78fe9bdb03b4bd5a13939f6c5ef41fdee4441495ac8ba
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS100GJS40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gjs40k-15ccfe696c%3Anative-7a7472cb90d13e17aec78fe9-iges/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS100GJS40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gjs40k-15ccfe696c%3Anative-7a7472cb90d13e17aec78fe9-iges/download?source=1)
 - Delivery: source-bundle; ZIP; 801198 bytes
 - Delivery SHA-256: df8ddc4a739e9769d418c1f9d5241cea33d54eee2a7153e13d7a2370b29026e9
 

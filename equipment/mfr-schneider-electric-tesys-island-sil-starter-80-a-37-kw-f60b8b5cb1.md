@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys island SIL Starter 80 A / 37 kW.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys island SIL Starter 80 A / 37 kW ([source](https://www.se.com/us/en/download/document/MCADPD0005287_3D-CAD/))
-- Source document: MCADPD0005287\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005287_2D-front.dxf&p_Doc_Ref=MCADPD0005287_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005287\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005287_3D-simplified.stp&p_Doc_Ref=MCADPD0005287_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 62.6 × 166.9 × 124.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005287_3D-simplified.stp&p_Doc_Ref=MCADPD0005287_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005287\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-sil-starter-80-a-37-kw-f60b8b5cb1%3Ase-e0d6f8068d7d832cb91b/download?source=1))
+- Source document: MCADPD0005287\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-sil-starter-80-a-37-kw-f60b8b5cb1%3Ase-d1666461143e0de4468c/download?source=1))
+- Source-model envelope: 62.6 × 166.9 × 124.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-sil-starter-80-a-37-kw-f60b8b5cb1%3Ase-d1666461143e0de4468c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005287_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005287_2D-front.dxf&p_Doc_Ref=MCADPD0005287_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-sil-starter-80-a-37-kw-f60b8b5cb1%3Ase-e0d6f8068d7d832cb91b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-island-sil-starter-80-a-37-kw-f60b8b5cb1/se-e0d6f8068d7d832cb91b)
 - Redistribution: unknown
 - Original SHA-256: 63e8bd42ac9218e446bbb087e8e89c453bdb435ea0efd86bd9ec940027eaa768
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005287_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005287_2D-front.dxf&p_Doc_Ref=MCADPD0005287_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-sil-starter-80-a-37-kw-f60b8b5cb1%3Ase-e0d6f8068d7d832cb91b/download?source=1)
 - Delivery: original; DXF; 51869 bytes
 - Delivery SHA-256: 63e8bd42ac9218e446bbb087e8e89c453bdb435ea0efd86bd9ec940027eaa768
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005287_3D-simplified.stp&p_Doc_Ref=MCADPD0005287_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-sil-starter-80-a-37-kw-f60b8b5cb1%3Ase-d1666461143e0de4468c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-island-sil-starter-80-a-37-kw-f60b8b5cb1/se-d1666461143e0de4468c)
 - Redistribution: unknown
 - Original SHA-256: ecefc907b229fb9e940e4327f940688dce7888134327e7d5c05ef20f792f8be6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005287_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005287_3D-simplified.stp&p_Doc_Ref=MCADPD0005287_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-sil-starter-80-a-37-kw-f60b8b5cb1%3Ase-d1666461143e0de4468c/download?source=1)
 - Delivery: source-bundle; ZIP; 224569 bytes
 - Delivery SHA-256: 4d859a029858ff9cb6c89f7d5c36642420dee0060ef638e987dcfa7173207f85
 

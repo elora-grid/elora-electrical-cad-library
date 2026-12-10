@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN Partial door compart 4M 20
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN Partial door compart 4M 200x600 ([source](https://www.se.com/us/en/download/document/NSYMPD4M6_3D-CAD/))
-- Source document: NSYMPD4M6\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYMPD4M6_2D-front.dxf&p_Doc_Ref=NSYMPD4M6_3D-CAD&p_enDocType=CAD))
-- Source document: NSYMPD4M6\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYMPD4M6_3D-simplified.stp&p_Doc_Ref=NSYMPD4M6_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 569 × 194 × 40.8 mm ([source](https://download.se.com/files?p_File_Name=NSYMPD4M6_3D-simplified.stp&p_Doc_Ref=NSYMPD4M6_3D-CAD&p_enDocType=CAD))
+- Source document: NSYMPD4M6\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-partial-door-compart-4m-200x600-88435a4f2a%3Ase-263725d33de233545fda/download?source=1))
+- Source document: NSYMPD4M6\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-partial-door-compart-4m-200x600-88435a4f2a%3Ase-4f6121011a1a9a0466cf/download?source=1))
+- Source-model envelope: 569 × 194 × 40.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-partial-door-compart-4m-200x600-88435a4f2a%3Ase-4f6121011a1a9a0466cf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYMPD4M6_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYMPD4M6_2D-front.dxf&p_Doc_Ref=NSYMPD4M6_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-partial-door-compart-4m-200x600-88435a4f2a%3Ase-263725d33de233545fda/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-partial-door-compart-4m-200x600-88435a4f2a/se-263725d33de233545fda)
 - Redistribution: unknown
 - Original SHA-256: c50d6f694b2cbd112e2da095f273c5a8b6705791500c4d995e174430baaf60ab
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYMPD4M6_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYMPD4M6_2D-front.dxf&p_Doc_Ref=NSYMPD4M6_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-partial-door-compart-4m-200x600-88435a4f2a%3Ase-263725d33de233545fda/download?source=1)
 - Delivery: original; DXF; 15000 bytes
 - Delivery SHA-256: c50d6f694b2cbd112e2da095f273c5a8b6705791500c4d995e174430baaf60ab
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYMPD4M6_3D-simplified.stp&p_Doc_Ref=NSYMPD4M6_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-partial-door-compart-4m-200x600-88435a4f2a%3Ase-4f6121011a1a9a0466cf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-partial-door-compart-4m-200x600-88435a4f2a/se-4f6121011a1a9a0466cf)
 - Redistribution: unknown
 - Original SHA-256: 2e0a03fdeb4fd8f3456f1a0360c970a4f04536265db429820fef64ad90d83b55
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYMPD4M6_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYMPD4M6_3D-simplified.stp&p_Doc_Ref=NSYMPD4M6_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-partial-door-compart-4m-200x600-88435a4f2a%3Ase-4f6121011a1a9a0466cf/download?source=1)
 - Delivery: source-bundle; ZIP; 197410 bytes
 - Delivery SHA-256: ccc75d885079c9ba303bf2cf8bd79a2ad96b36f4287c3e97654a7cc01746cfab
 

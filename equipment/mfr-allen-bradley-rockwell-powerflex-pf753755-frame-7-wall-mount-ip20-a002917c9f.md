@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-7-Wall-Mount-IP20-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-7-wall-mount-ip20-a002917c9f%3Anative-ecfa3320c279d51847327c2b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-7-wall-mount-ip20-a002917c9f/native-ecfa3320c279d51847327c2b-step)
 - Redistribution: unknown
 - Original SHA-256: ecfa3320c279d51847327c2b1e3d9d718bab1101c8f1dbea365d8e988efcd8b9
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-7-Wall-Mount-IP20-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-7-wall-mount-ip20-a002917c9f%3Anative-ecfa3320c279d51847327c2b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-7-Wall-Mount-IP20-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-7-wall-mount-ip20-a002917c9f%3Anative-ecfa3320c279d51847327c2b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1248654 bytes
 - Delivery SHA-256: 457cb2ac596994158434b7f535d7524c8edb0dc3dc161cec276a59176aacddc3
 

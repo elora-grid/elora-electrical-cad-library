@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TA1AD3L16H4TPE_3D-simplified.stp&p_Doc_Ref=TA1AD3L16H4TPE_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ta1ad3l16h4tpe%3Anative-5ab88c916d4ad6af81e2e326-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5ab88c916d4ad6af81e2e3266f9071b2e44cfe2d61427d89c6466f99ec5d2db2
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TA1AD3L16H4TPE_3D-simplified.stp&p_Doc_Ref=TA1AD3L16H4TPE_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ta1ad3l16h4tpe%3Anative-5ab88c916d4ad6af81e2e326-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TA1AD3L16H4TPE_2D-front.dxf&p_Doc_Ref=TA1AD3L16H4TPE_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ta1ad3l16h4tpe%3Anative-7b01aa1b3ba68d2ad8f1f939-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7b01aa1b3ba68d2ad8f1f9391be8c15accfff8fe5011c3496fb7e4e39b0d351b
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TA1AD3L16H4TPE_2D-front.dxf&p_Doc_Ref=TA1AD3L16H4TPE_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ta1ad3l16h4tpe%3Anative-7b01aa1b3ba68d2ad8f1f939-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

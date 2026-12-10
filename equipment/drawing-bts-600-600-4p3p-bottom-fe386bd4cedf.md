@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-600\_600-4P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-600-600-4p3p-bottom-fe386bd4cedf%3Acad-bts-600-600-4p3p-bottom-dwg-04ecb5bcbbf290/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-600\_600-4P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-600-600-4p3p-bottom-fe386bd4cedf/cad-bts-600-600-4p3p-bottom-dwg-04ecb5bcbbf290)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-600\_600-4P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-600-600-4p3p-bottom-fe386bd4cedf%3Acad-bts-600-600-4p3p-bottom-dwg-04ecb5bcbbf290/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-600\_600-4P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-600-600-4p3p-bottom-fe386bd4cedf/cad-bts-600-600-4p3p-front-dwg-590ad8b9d10f80)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-600\_600-4P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-600-600-4p3p-bottom-fe386bd4cedf%3Acad-bts-600-600-4p3p-bottom-dwg-04ecb5bcbbf290/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-600\_600-4P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-600-600-4p3p-bottom-fe386bd4cedf/cad-bts-600-600-4p3p-top-dwg-444c418470a0f2)
 - Redistribution: unknown

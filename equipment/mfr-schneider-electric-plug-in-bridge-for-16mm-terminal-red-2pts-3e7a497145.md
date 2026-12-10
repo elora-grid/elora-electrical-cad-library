@@ -36,9 +36,9 @@ Use the manufacturer configuration named Plug-in Bridge, for 16mm² terminal, re
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Plug-in Bridge, for 16mm² terminal, red, 2pts ([source](https://www.se.com/us/en/download/document/MCADPE0010391_3D-CAD/))
-- Source document: MCADPE0010391\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010391_2D-front.dxf&p_Doc_Ref=MCADPE0010391_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010391\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010391_3D-simplified.stp&p_Doc_Ref=MCADPE0010391_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 20.6 × 35.9 × 5.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010391_3D-simplified.stp&p_Doc_Ref=MCADPE0010391_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010391\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-16mm-terminal-red-2pts-3e7a497145%3Ase-2ee37a5ba3644685e5b2/download?source=1))
+- Source document: MCADPE0010391\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-16mm-terminal-red-2pts-3e7a497145%3Ase-094194301f0ff8b593cf/download?source=1))
+- Source-model envelope: 20.6 × 35.9 × 5.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-16mm-terminal-red-2pts-3e7a497145%3Ase-094194301f0ff8b593cf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010391_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010391_2D-front.dxf&p_Doc_Ref=MCADPE0010391_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-16mm-terminal-red-2pts-3e7a497145%3Ase-2ee37a5ba3644685e5b2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-plug-in-bridge-for-16mm-terminal-red-2pts-3e7a497145/se-2ee37a5ba3644685e5b2)
 - Redistribution: unknown
 - Original SHA-256: 4ae28bfa2cf41eca61e88297311f67f709b5eccf55e6b623a118e6b2dc295703
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010391_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010391_2D-front.dxf&p_Doc_Ref=MCADPE0010391_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-16mm-terminal-red-2pts-3e7a497145%3Ase-2ee37a5ba3644685e5b2/download?source=1)
 - Delivery: original; DXF; 17767 bytes
 - Delivery SHA-256: 4ae28bfa2cf41eca61e88297311f67f709b5eccf55e6b623a118e6b2dc295703
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010391_3D-simplified.stp&p_Doc_Ref=MCADPE0010391_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-16mm-terminal-red-2pts-3e7a497145%3Ase-094194301f0ff8b593cf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-plug-in-bridge-for-16mm-terminal-red-2pts-3e7a497145/se-094194301f0ff8b593cf)
 - Redistribution: unknown
 - Original SHA-256: fbee62d8e93978a0eb0eb9278b1e8d166f6e73c404340c96ed4e53d7c5e63016
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010391_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010391_3D-simplified.stp&p_Doc_Ref=MCADPE0010391_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-16mm-terminal-red-2pts-3e7a497145%3Ase-094194301f0ff8b593cf/download?source=1)
 - Delivery: original; STEP; 55368 bytes
 - Delivery SHA-256: fbee62d8e93978a0eb0eb9278b1e8d166f6e73c404340c96ed4e53d7c5e63016
 

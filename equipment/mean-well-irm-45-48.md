@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/IRM-45/IRM-45-SPEC.PDF#page=2))
-- Rated Current: 0.94A ([source](https://www.meanwell.com/Upload/PDF/IRM-45/IRM-45-SPEC.PDF#page=2))
-- Rated Power: 45.12W ([source](https://www.meanwell.com/Upload/PDF/IRM-45/IRM-45-SPEC.PDF#page=2))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-irm-45-datasheet/download))
+- Rated Current: 0.94A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-irm-45-datasheet/download))
+- Rated Power: 45.12W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-irm-45-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ IRM-45-3D.zip is the original MEAN WELL archive. Its 2 indexed drawing/model mem
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=IRM-45. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/IRM-45/IRM-45-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-irm-45-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the IRM-45 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/IRM-45/IRM-45-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-irm-45-48%3Afamily-cad-f542e51b4482bd28/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f542e51b4482bd282bf56705708dcb99d44cacbe9e65dff9b5f72bde5f19efe6

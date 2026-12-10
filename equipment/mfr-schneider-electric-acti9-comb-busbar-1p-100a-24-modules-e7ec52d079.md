@@ -38,9 +38,9 @@ Use the manufacturer configuration named Acti9 COMB BUSBAR 1P 100A 24 MODULES.
 
 - Manufacturer drawing identity: Acti9 COMB BUSBAR 1P 100A 24 MODULES ([source](https://www.se.com/us/en/download/document/MCADFD0001780_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADFD0001780_3D-CAD/))
-- Source document: MCADFD0001780\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0001780_2D-front.dxf&p_Doc_Ref=MCADFD0001780_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0001780\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0001780_3D-simplified.stp&p_Doc_Ref=MCADFD0001780_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 430.3 × 29.4 × 4.9 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0001780_3D-simplified.stp&p_Doc_Ref=MCADFD0001780_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0001780\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-comb-busbar-1p-100a-24-modules-e7ec52d079%3Ase-08adc2ffcd2b8cf65d45/download?source=1))
+- Source document: MCADFD0001780\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-comb-busbar-1p-100a-24-modules-e7ec52d079%3Ase-861b83cc8175ee214116/download?source=1))
+- Source-model envelope: 430.3 × 29.4 × 4.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-comb-busbar-1p-100a-24-modules-e7ec52d079%3Ase-861b83cc8175ee214116/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0001780_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0001780_2D-front.dxf&p_Doc_Ref=MCADFD0001780_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-comb-busbar-1p-100a-24-modules-e7ec52d079%3Ase-08adc2ffcd2b8cf65d45/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-comb-busbar-1p-100a-24-modules-e7ec52d079/se-08adc2ffcd2b8cf65d45)
 - Redistribution: unknown
 - Original SHA-256: 8c4255ec5db77a498dedb4706e4dcde6758f06026a93b359d22faf646751afaf
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0001780_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0001780_2D-front.dxf&p_Doc_Ref=MCADFD0001780_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-comb-busbar-1p-100a-24-modules-e7ec52d079%3Ase-08adc2ffcd2b8cf65d45/download?source=1)
 - Delivery: original; DXF; 51864 bytes
 - Delivery SHA-256: 8c4255ec5db77a498dedb4706e4dcde6758f06026a93b359d22faf646751afaf
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0001780_3D-simplified.stp&p_Doc_Ref=MCADFD0001780_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-comb-busbar-1p-100a-24-modules-e7ec52d079%3Ase-861b83cc8175ee214116/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-comb-busbar-1p-100a-24-modules-e7ec52d079/se-861b83cc8175ee214116)
 - Redistribution: unknown
 - Original SHA-256: a340331a6968c72cc3a4199ef690d0fc57a9a8b53549aac9b490fd53ed6a7866
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0001780_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0001780_3D-simplified.stp&p_Doc_Ref=MCADFD0001780_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-comb-busbar-1p-100a-24-modules-e7ec52d079%3Ase-861b83cc8175ee214116/download?source=1)
 - Delivery: source-bundle; ZIP; 166158 bytes
 - Delivery SHA-256: ac1772f22ddf5773a0a9355ad89ecdb23236c67d7cca523558972c714adb1c3c
 

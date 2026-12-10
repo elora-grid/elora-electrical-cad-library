@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088114D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-45-offset-if4045f2l-6047a56801%3Anative-947624854dc3fd30a682cf64-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-40x-45-offset-if4045f2l-6047a56801/native-947624854dc3fd30a682cf64-step)
 - Redistribution: unknown
 - Original SHA-256: 947624854dc3fd30a682cf644b47c1a871eedb81f40af52dc925d2e97c1bed20
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088114D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-45-offset-if4045f2l-6047a56801%3Anative-947624854dc3fd30a682cf64-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088114D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-45-offset-if4045f2l-6047a56801%3Anative-947624854dc3fd30a682cf64-step/download?source=1)
 - Delivery: source-bundle; ZIP; 798128 bytes
 - Delivery SHA-256: a08863b1006b6337d6ca7fbb9fd41cddbc593e827d309943cd629b765d4de9c6
 

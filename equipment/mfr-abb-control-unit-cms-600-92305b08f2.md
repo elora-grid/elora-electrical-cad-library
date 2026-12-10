@@ -36,8 +36,8 @@ Use the manufacturer configuration named Control Unit CMS-600.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control Unit CMS-600 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3052&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK10103A3052 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3052&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 91.1 × 64.9 × 71.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3052&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK10103A3052 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-control-unit-cms-600-92305b08f2%3Aabb-9fc62cdc52617dc827ec/download?source=1))
+- Source-model envelope: 91.1 × 64.9 × 71.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-control-unit-cms-600-92305b08f2%3Aabb-9fc62cdc52617dc827ec/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3052&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3052&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-control-unit-cms-600-92305b08f2%3Aabb-9fc62cdc52617dc827ec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-control-unit-cms-600-92305b08f2/abb-9fc62cdc52617dc827ec)
 - Redistribution: unknown
 - Original SHA-256: 93d7c6529cd1561b929b8497f97cd451fa9384cab068a7d0d2ca3f58fbc065c6
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3052&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3052&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-control-unit-cms-600-92305b08f2%3Aabb-9fc62cdc52617dc827ec/download?source=1)
 - Delivery: source-bundle; ZIP; 881403 bytes
 - Delivery SHA-256: a1cd65515fc0684b363d68582cc403d137961499c25d2add79ab853a74c3837e
 

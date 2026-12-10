@@ -2,7 +2,7 @@
 
 Eaton FRBM6-D6/3N/01-A — RCD/MCB combination, 6 A, 100 mA, MCB trip characteristic: D, 3p+N, RCD trip characteristic: A. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170938) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170938.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170938.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/eefb62e1-e051-42e8-9e04-338cab9f1526/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170938) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170938.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170938.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170938)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170938 ([source](https://ecat.eaton.com/downloads/eefb62e1-e051-42e8-9e04-338cab9f1526/cad_files_001.zip))
-- Manufacturer type: FRBM6-D6/3N/01-A ([source](https://ecat.eaton.com/downloads/eefb62e1-e051-42e8-9e04-338cab9f1526/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/eefb62e1-e051-42e8-9e04-338cab9f1526/cad_files_001.zip))
+- Manufacturer reference: 170938 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170938))
+- Manufacturer type: FRBM6-D6/3N/01-A ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170938))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170938))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-rcd-with-overcurrent-protection-3d-models-frbm-3n-rcbo.stp to place th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/eefb62e1-e051-42e8-9e04-338cab9f1526/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/eefb62e1-e051-42e8-9e04-338cab9f1526/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170938)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-rcd-with-overcurrent-protection-3d-models-frbm-3n-rcbo.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170938%3Anative-0c5e256b5299babcb1848864-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-170938/native-0c5e256b5299babcb1848864-step)
 - Redistribution: unknown
 - Original SHA-256: 0c5e256b5299babcb1848864d8d33cc34f6bd533842dbd3a796079e80baea401
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-rcd-with-overcurrent-protection-3d-models-frbm-3n-rcbo.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170938%3Anative-0c5e256b5299babcb1848864-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-rcd-with-overcurrent-protection-3d-models-frbm-3n-rcbo.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170938%3Anative-0c5e256b5299babcb1848864-step/download?source=1)
 - Delivery: source-bundle; ZIP; 92853 bytes
 - Delivery SHA-256: b27150bc4176981e20dab8ba2996f79cb808fa8df4b168c0075f156ca32a20b3
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-rcbo-mcad-drawings-frbm-3n-rcbo.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170938%3Anative-5be491ecbef20cf7bcc9c1f7-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-170938/native-5be491ecbef20cf7bcc9c1f7-dwg)
 - Redistribution: unknown
 - Original SHA-256: 5be491ecbef20cf7bcc9c1f7d4f8347291cf80d97e59b60c1c97c462402784bb
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-rcbo-mcad-drawings-frbm-3n-rcbo.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170938%3Anative-5be491ecbef20cf7bcc9c1f7-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-rcbo-mcad-drawings-frbm-3n-rcbo.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170938%3Anative-5be491ecbef20cf7bcc9c1f7-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 469133 bytes
 - Delivery SHA-256: f40b8f3f9cc94d9d00b37acbfcd02191ba89f2b2e30e9277b32ab705207632f2
 

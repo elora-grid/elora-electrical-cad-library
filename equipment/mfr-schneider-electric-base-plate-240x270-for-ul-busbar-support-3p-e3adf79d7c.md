@@ -38,9 +38,9 @@ Use the manufacturer configuration named Base plate 240x270 for UL busbar suppor
 
 - Manufacturer drawing identity: Base plate 240x270 for UL busbar support - 3P ([source](https://www.se.com/us/en/download/document/MCADPE0010900_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPE0010900_3D-CAD/))
-- Source document: MCADPE0010900\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010900_2D-front.dxf&p_Doc_Ref=MCADPE0010900_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010900\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010900_3D-simplified.stp&p_Doc_Ref=MCADPE0010900_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 700 × 240 × 4 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010900_3D-simplified.stp&p_Doc_Ref=MCADPE0010900_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010900\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-base-plate-240x270-for-ul-busbar-support-3p-e3adf79d7c%3Ase-f3c2e14941ff52f20ff5/download?source=1))
+- Source document: MCADPE0010900\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-base-plate-240x270-for-ul-busbar-support-3p-e3adf79d7c%3Ase-5f0443538d244c026e7f/download?source=1))
+- Source-model envelope: 700 × 240 × 4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-base-plate-240x270-for-ul-busbar-support-3p-e3adf79d7c%3Ase-5f0443538d244c026e7f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010900_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010900_2D-front.dxf&p_Doc_Ref=MCADPE0010900_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-base-plate-240x270-for-ul-busbar-support-3p-e3adf79d7c%3Ase-f3c2e14941ff52f20ff5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-base-plate-240x270-for-ul-busbar-support-3p-e3adf79d7c/se-f3c2e14941ff52f20ff5)
 - Redistribution: unknown
 - Original SHA-256: 07336ad6cb9f0586076df4d0dbd8a0bc48e09bbb32e4d65c6a5de6143198286d
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010900_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010900_2D-front.dxf&p_Doc_Ref=MCADPE0010900_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-base-plate-240x270-for-ul-busbar-support-3p-e3adf79d7c%3Ase-f3c2e14941ff52f20ff5/download?source=1)
 - Delivery: original; DXF; 14626 bytes
 - Delivery SHA-256: 07336ad6cb9f0586076df4d0dbd8a0bc48e09bbb32e4d65c6a5de6143198286d
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010900_3D-simplified.stp&p_Doc_Ref=MCADPE0010900_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-base-plate-240x270-for-ul-busbar-support-3p-e3adf79d7c%3Ase-5f0443538d244c026e7f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-base-plate-240x270-for-ul-busbar-support-3p-e3adf79d7c/se-5f0443538d244c026e7f)
 - Redistribution: unknown
 - Original SHA-256: 6d199c30e6fafa080ac4473085f32fe38d8bed8579070ab3e2c7a4fa90199700
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010900_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010900_3D-simplified.stp&p_Doc_Ref=MCADPE0010900_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-base-plate-240x270-for-ul-busbar-support-3p-e3adf79d7c%3Ase-5f0443538d244c026e7f/download?source=1)
 - Delivery: original; STEP; 43809 bytes
 - Delivery SHA-256: 6d199c30e6fafa080ac4473085f32fe38d8bed8579070ab3e2c7a4fa90199700
 

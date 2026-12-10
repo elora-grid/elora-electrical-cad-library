@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Mini-VARIO - enclosed emergency s
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Mini-VARIO - enclosed emergency stop switch disconnector ([source](https://www.se.com/us/en/download/document/MCADPD0004146_3D-CAD/))
-- Source document: MCADPD0004146\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004146_2D-front.dxf&p_Doc_Ref=MCADPD0004146_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004146\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004146_3D-simplified.stp&p_Doc_Ref=MCADPD0004146_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 131 × 106.3 × 82.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004146_3D-simplified.stp&p_Doc_Ref=MCADPD0004146_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004146\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-enclosed-emergency-stop-switch-disconnector-21e5f3e3e9%3Ase-4ad345dd7223ef783e78/download?source=1))
+- Source document: MCADPD0004146\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-enclosed-emergency-stop-switch-disconnector-21e5f3e3e9%3Ase-cfb5f935406a993f8ef1/download?source=1))
+- Source-model envelope: 131 × 106.3 × 82.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-enclosed-emergency-stop-switch-disconnector-21e5f3e3e9%3Ase-cfb5f935406a993f8ef1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004146_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004146_2D-front.dxf&p_Doc_Ref=MCADPD0004146_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-enclosed-emergency-stop-switch-disconnector-21e5f3e3e9%3Ase-4ad345dd7223ef783e78/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-enclosed-emergency-stop-switch-disconnector-21e5f3e3e9/se-4ad345dd7223ef783e78)
 - Redistribution: unknown
 - Original SHA-256: 8ef3b99828e8a03c379c07062d84fdaada88abdc2f2814a281c5d3cede15c173
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004146_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004146_2D-front.dxf&p_Doc_Ref=MCADPD0004146_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-enclosed-emergency-stop-switch-disconnector-21e5f3e3e9%3Ase-4ad345dd7223ef783e78/download?source=1)
 - Delivery: original; DXF; 58956 bytes
 - Delivery SHA-256: 8ef3b99828e8a03c379c07062d84fdaada88abdc2f2814a281c5d3cede15c173
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004146_3D-simplified.stp&p_Doc_Ref=MCADPD0004146_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-enclosed-emergency-stop-switch-disconnector-21e5f3e3e9%3Ase-cfb5f935406a993f8ef1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-enclosed-emergency-stop-switch-disconnector-21e5f3e3e9/se-cfb5f935406a993f8ef1)
 - Redistribution: unknown
 - Original SHA-256: 1db0e40a0029b792d05abb2a65465169b959e7b71df21d0d4a387f2347b21967
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004146_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004146_3D-simplified.stp&p_Doc_Ref=MCADPD0004146_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-enclosed-emergency-stop-switch-disconnector-21e5f3e3e9%3Ase-cfb5f935406a993f8ef1/download?source=1)
 - Delivery: source-bundle; ZIP; 116559 bytes
 - Delivery SHA-256: a774a33c38aa282a6b7df1695c8c3fdec28ccc68c0792cd57d9eb28268d9218f
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named pilot light head Ø22 with 5-colour gro
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: pilot light head Ø22 with 5-colour grooved lenses for integral LED ([source](https://www.se.com/us/en/download/document/MCADID0002746_3D-CAD/))
-- Source document: MCADID0002746\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002746_2D-front.dxf&p_Doc_Ref=MCADID0002746_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002746\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002746_3D-simplified.stp&p_Doc_Ref=MCADID0002746_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.1 × 28.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002746_3D-simplified.stp&p_Doc_Ref=MCADID0002746_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002746\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-head-22-with-5-colour-grooved-lenses-for-integral-led-b600d9f021%3Ase-19dfbfe7fb55087451fa/download?source=1))
+- Source document: MCADID0002746\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-head-22-with-5-colour-grooved-lenses-for-integral-led-b600d9f021%3Ase-a1abca791ca5aae64c51/download?source=1))
+- Source-model envelope: 28.5 × 28.1 × 28.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-head-22-with-5-colour-grooved-lenses-for-integral-led-b600d9f021%3Ase-a1abca791ca5aae64c51/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002746_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002746_2D-front.dxf&p_Doc_Ref=MCADID0002746_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-head-22-with-5-colour-grooved-lenses-for-integral-led-b600d9f021%3Ase-19dfbfe7fb55087451fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pilot-light-head-22-with-5-colour-grooved-lenses-for-integral-led-b600d9f021/se-19dfbfe7fb55087451fa)
 - Redistribution: unknown
 - Original SHA-256: b2ef622727ed05273904a52accf7aec21e1581a7fa26459ec77d7444dd45f0ee
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002746_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002746_2D-front.dxf&p_Doc_Ref=MCADID0002746_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-head-22-with-5-colour-grooved-lenses-for-integral-led-b600d9f021%3Ase-19dfbfe7fb55087451fa/download?source=1)
 - Delivery: original; DXF; 12685 bytes
 - Delivery SHA-256: b2ef622727ed05273904a52accf7aec21e1581a7fa26459ec77d7444dd45f0ee
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002746_3D-simplified.stp&p_Doc_Ref=MCADID0002746_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-head-22-with-5-colour-grooved-lenses-for-integral-led-b600d9f021%3Ase-a1abca791ca5aae64c51/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pilot-light-head-22-with-5-colour-grooved-lenses-for-integral-led-b600d9f021/se-a1abca791ca5aae64c51)
 - Redistribution: unknown
 - Original SHA-256: 24df7822b4c4083ca40f1c9457594b85490307d2a736fe5ee97bba2d69c0d135
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002746_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002746_3D-simplified.stp&p_Doc_Ref=MCADID0002746_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-head-22-with-5-colour-grooved-lenses-for-integral-led-b600d9f021%3Ase-a1abca791ca5aae64c51/download?source=1)
 - Delivery: original; STEP; 42571 bytes
 - Delivery SHA-256: 24df7822b4c4083ca40f1c9457594b85490307d2a736fe5ee97bba2d69c0d135
 

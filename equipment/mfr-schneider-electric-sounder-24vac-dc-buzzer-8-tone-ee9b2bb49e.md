@@ -36,9 +36,9 @@ Use the manufacturer configuration named Sounder 24VAC/DC, Buzzer, 8 tone.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Sounder 24VAC/DC, Buzzer, 8 tone ([source](https://www.se.com/us/en/download/document/XVB7C9T_3DCAD/))
-- Source document: XVB7C9T\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XVB7C9T_2D-front.dxf&p_Doc_Ref=XVB7C9T_3DCAD&p_enDocType=CAD))
-- Source document: XVB7C9T\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XVB7C9T_3D-simplified.stp&p_Doc_Ref=XVB7C9T_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 70 × 52.6 × 70.3 mm ([source](https://download.se.com/files?p_File_Name=XVB7C9T_3D-simplified.stp&p_Doc_Ref=XVB7C9T_3DCAD&p_enDocType=CAD))
+- Source document: XVB7C9T\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-buzzer-8-tone-ee9b2bb49e%3Ase-8f2bc6024e94f124cd51/download?source=1))
+- Source document: XVB7C9T\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-buzzer-8-tone-ee9b2bb49e%3Ase-85339e75147784ba0881/download?source=1))
+- Source-model envelope: 70 × 52.6 × 70.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-buzzer-8-tone-ee9b2bb49e%3Ase-85339e75147784ba0881/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XVB7C9T_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XVB7C9T_2D-front.dxf&p_Doc_Ref=XVB7C9T_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-buzzer-8-tone-ee9b2bb49e%3Ase-8f2bc6024e94f124cd51/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sounder-24vac-dc-buzzer-8-tone-ee9b2bb49e/se-8f2bc6024e94f124cd51)
 - Redistribution: unknown
 - Original SHA-256: 4effee64673c47b585a6022c95d4e5bd18a34c59da2acd1e4588cbea6a9deb2b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XVB7C9T_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XVB7C9T_2D-front.dxf&p_Doc_Ref=XVB7C9T_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-buzzer-8-tone-ee9b2bb49e%3Ase-8f2bc6024e94f124cd51/download?source=1)
 - Delivery: source-bundle; ZIP; 26785 bytes
 - Delivery SHA-256: 5445b4505b09c4c031de87bc93d7223f8aab7ca3eed15e3da9b1747d5a86c3ab
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XVB7C9T_3D-simplified.stp&p_Doc_Ref=XVB7C9T_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-buzzer-8-tone-ee9b2bb49e%3Ase-85339e75147784ba0881/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sounder-24vac-dc-buzzer-8-tone-ee9b2bb49e/se-85339e75147784ba0881)
 - Redistribution: unknown
 - Original SHA-256: 4d9ddd1c7a495e58a520001ffd626a3c193b0f3f94a5587aff988d59ce1ea701
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XVB7C9T_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XVB7C9T_3D-simplified.stp&p_Doc_Ref=XVB7C9T_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-buzzer-8-tone-ee9b2bb49e%3Ase-85339e75147784ba0881/download?source=1)
 - Delivery: source-bundle; ZIP; 369977 bytes
 - Delivery SHA-256: edc14268d414ec1ed55a96c518f58583034754253ba1d053a4f1056ca5dd7620
 

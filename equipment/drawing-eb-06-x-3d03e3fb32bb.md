@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EB 06 x.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYFLEX_EB-Gehaeuse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-eb-06-x-3d03e3fb32bb%3Areviewed-3a625ee4256636b048a8/download?source=1)
 - Archive member: EB Gehäuse\_STP/EB 06 x.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

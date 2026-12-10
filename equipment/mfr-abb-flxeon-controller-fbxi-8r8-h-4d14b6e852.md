@@ -34,7 +34,7 @@ Use the manufacturer configuration named FLXeon Controller FBXi-8R8-H.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: FLXeon Controller FBXi-8R8-H ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3767&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A3767; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3767&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A3767; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flxeon-controller-fbxi-8r8-h-4d14b6e852%3Aabb-ba290394bc03642e57f8/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3767&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flxeon-controller-fbxi-8r8-h-4d14b6e852%3Aabb-ba290394bc03642e57f8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-flxeon-controller-fbxi-8r8-h-4d14b6e852/abb-ba290394bc03642e57f8)
 - Redistribution: unknown
 - Original SHA-256: fb958aadf72b3f44c680987b173800e7796b07ec38d4a37a7fa0d9016d2b7143
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3767&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3767&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flxeon-controller-fbxi-8r8-h-4d14b6e852%3Aabb-ba290394bc03642e57f8/download?source=1)
 - Delivery: original; DWG; 284819 bytes
 - Delivery SHA-256: fb958aadf72b3f44c680987b173800e7796b07ec38d4a37a7fa0d9016d2b7143
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108471A3767.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3767&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flxeon-controller-fbxi-8r8-h-4d14b6e852%3Aabb-ba290394bc03642e57f8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fb958aadf72b3f44c680987b173800e7796b07ec38d4a37a7fa0d9016d2b7143
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3767&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3767&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flxeon-controller-fbxi-8r8-h-4d14b6e852%3Aabb-ba290394bc03642e57f8/download?source=1)
 - Delivery: converted; DXF; 539461 bytes
 - Delivery SHA-256: d9ed3c0a15cb52681712102524dc303cb7ea9f2ef43fe41bbc98b6bb95c214e2
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LC1G5004KUEN_2D-front.dxf&p_Doc_Ref=LC1G5004EHEN-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-4p-std-b8df3e8723%3Anative-a57ea3fff323a78198eccb55-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-500-4p-std-b8df3e8723/native-a57ea3fff323a78198eccb55-dxf)
 - Redistribution: unknown
 - Original SHA-256: a57ea3fff323a78198eccb55712b570e867c0a96695e6cb00229394fe2c07350
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LC1G5004KUEN_2D-front.dxf&p_Doc_Ref=LC1G5004EHEN-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-4p-std-b8df3e8723%3Anative-a57ea3fff323a78198eccb55-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1G5004KUEN_2D-front.dxf&p_Doc_Ref=LC1G5004EHEN-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-4p-std-b8df3e8723%3Anative-a57ea3fff323a78198eccb55-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 69823 bytes
 - Delivery SHA-256: 77e39da4abfd3bc818e7def2bed8d599ddcd31fe1301afdb336bded79c6b6930
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=fr6_500_4p_std_asm_20211210.stp&p_Doc_Ref=LC1G5004EHEN-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-4p-std-b8df3e8723%3Anative-e8f356f6dc7b10bc2f5e0cf0-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-500-4p-std-b8df3e8723/native-e8f356f6dc7b10bc2f5e0cf0-step)
 - Redistribution: unknown
 - Original SHA-256: e8f356f6dc7b10bc2f5e0cf0f95bd374d3cf1aa86a344aebe1f13cf18dfda138
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=fr6_500_4p_std_asm_20211210.stp&p_Doc_Ref=LC1G5004EHEN-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-4p-std-b8df3e8723%3Anative-e8f356f6dc7b10bc2f5e0cf0-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=fr6_500_4p_std_asm_20211210.stp&p_Doc_Ref=LC1G5004EHEN-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-4p-std-b8df3e8723%3Anative-e8f356f6dc7b10bc2f5e0cf0-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2060893 bytes
 - Delivery SHA-256: 12e3dca7b5eece8aa2e39a9c41a74f2c09d7a8c18f7aa336f2948ad35d593783
 

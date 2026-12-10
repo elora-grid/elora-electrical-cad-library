@@ -2,7 +2,7 @@
 
 Eaton T5B-4-41/I4 — Changeover switch, 63 A, surface mounting, 4 contact units, Contacts: 8, 45 °, maintained, 0 (Off) position, Netz-0-Notstrom, Design no. 41. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-223024) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-223024.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-223024.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-223024) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-223024.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-223024.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-223024)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 223024 ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
-- Manufacturer type: T5B-4-41/I4 ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
+- Manufacturer reference: 223024 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-223024))
+- Manufacturer type: T5B-4-41/I4 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-223024))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-223024))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use bauform14.stp to place the original solid geometry in your 3D assembly. The 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-223024)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/bauform14.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-223024%3Anative-47921ab6ff95a7225091e887-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-223024/native-47921ab6ff95a7225091e887-step)
 - Redistribution: unknown
 - Original SHA-256: 47921ab6ff95a7225091e887b0702d89db57f5a40308b73a17d1c74d6660a9f6
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/bauform14.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-223024%3Anative-47921ab6ff95a7225091e887-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/bauform14.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-223024%3Anative-47921ab6ff95a7225091e887-step/download?source=1)
 - Delivery: source-bundle; ZIP; 289634 bytes
 - Delivery SHA-256: c499080c55cb8f2b4b3a225215b549a83e23637ae5ebc541bb6c005c63561847
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-bauform14.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-223024%3Anative-804c00e36605570bad1aae73-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-223024/native-804c00e36605570bad1aae73-dwg)
 - Redistribution: unknown
 - Original SHA-256: 804c00e36605570bad1aae7316d1c81cbbe4c46cf915f08005f0892f36887f90
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-bauform14.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-223024%3Anative-804c00e36605570bad1aae73-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-bauform14.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-223024%3Anative-804c00e36605570bad1aae73-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 488435 bytes
 - Delivery SHA-256: a1bdcfef78610b249d49c9ff79b639532ca98b6477316492e49eee68973f8120
 

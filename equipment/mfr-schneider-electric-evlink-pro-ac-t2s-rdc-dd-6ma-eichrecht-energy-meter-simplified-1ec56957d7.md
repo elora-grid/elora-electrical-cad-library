@@ -36,8 +36,8 @@ Use the manufacturer configuration named EVlink Pro AC T2S RDC-DD 6mA Eichrecht 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EVlink Pro AC T2S RDC-DD 6mA Eichrecht Energy Meter-Simplified ([source](https://www.se.com/us/en/download/document/EVB3I22N40M_3D-Simplified/))
-- Source document: EVB3I22N40M\_3D-Simplified; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=EVB3I22N40M_3D-Simplified&p_enDocType=CAD))
-- Source-model envelope: 317 × 529.4 × 150.3 mm ([source](https://download.se.com/files?p_Doc_Ref=EVB3I22N40M_3D-Simplified&p_enDocType=CAD))
+- Source document: EVB3I22N40M\_3D-Simplified; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2s-rdc-dd-6ma-eichrecht-energy-meter-simplified-1ec56957d7%3Ase-a9109191a1c61aa763ac/download?source=1))
+- Source-model envelope: 317 × 529.4 × 150.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2s-rdc-dd-6ma-eichrecht-energy-meter-simplified-1ec56957d7%3Ase-a9109191a1c61aa763ac/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EVB3I22N40M_3D-Simplified/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=EVB3I22N40M_3D-Simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2s-rdc-dd-6ma-eichrecht-energy-meter-simplified-1ec56957d7%3Ase-a9109191a1c61aa763ac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-evlink-pro-ac-t2s-rdc-dd-6ma-eichrecht-energy-meter-simplified-1ec56957d7/se-a9109191a1c61aa763ac)
 - Redistribution: unknown
 - Original SHA-256: 42146e9a66b815c9cefd82ff6cbc40931e3018f514d608ab8a5644c40845ae27
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EVB3I22N40M_3D-Simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVB3I22N40M_3D-Simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2s-rdc-dd-6ma-eichrecht-energy-meter-simplified-1ec56957d7%3Ase-a9109191a1c61aa763ac/download?source=1)
 - Delivery: source-bundle; ZIP; 391917 bytes
 - Delivery SHA-256: d2a44256633273542385c9cec75c62a5d161ae7149c57453fc064f64039d77e7
 

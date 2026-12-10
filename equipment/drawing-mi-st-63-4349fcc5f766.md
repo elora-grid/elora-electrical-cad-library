@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_ST\_63.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-st-63-4349fcc5f766%3Areviewed-080c936ff6fd9e503671/download?source=1)
 - Archive member: Mi\_Sammelschienentraeger.zip!/Mi\_Sammelschienentraeger/Mi\_ST\_63.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_ST\_63.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Sammelschienentraeger.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-st-63-4349fcc5f766%3Areviewed-c8afaa45f95c2cc7ba6f/download?source=1)
 - Archive member: Mi\_Sammelschienentraeger/Mi\_ST\_63.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

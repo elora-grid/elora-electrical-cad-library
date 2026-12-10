@@ -36,7 +36,7 @@ rev01
 
 - Manufacturer configuration: rev01 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A8896&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: / , FlexGripper Clamp, rev01 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A8896&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107045A8896; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A8896&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107045A8896; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flexgripper-clamp-rev01-02267b25f7%3Aabb-97be1074f1748350f05c/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A8896&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flexgripper-clamp-rev01-02267b25f7%3Aabb-97be1074f1748350f05c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-flexgripper-clamp-rev01-02267b25f7/abb-97be1074f1748350f05c)
 - Redistribution: unknown
 - Original SHA-256: a3015391307d4f69dd38331c5725990f1cc7dfaa6bba47fe7c791d594b3797a0
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A8896&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A8896&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flexgripper-clamp-rev01-02267b25f7%3Aabb-97be1074f1748350f05c/download?source=1)
 - Delivery: original; ZIP; 1990230 bytes
 - Delivery SHA-256: a3015391307d4f69dd38331c5725990f1cc7dfaa6bba47fe7c791d594b3797a0
 

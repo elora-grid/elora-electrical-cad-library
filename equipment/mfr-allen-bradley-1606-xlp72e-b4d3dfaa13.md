@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1606-XLP72E.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1606-XLP72E ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 45.1 × 97.1 × 91.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLP72E-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 45.1 × 97.1 × 91.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xlp72e-b4d3dfaa13%3Anhp-195309/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLP72E-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xlp72e-b4d3dfaa13%3Anhp-195350/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1606-xlp72e-b4d3dfaa13/nhp-195350)
 - Redistribution: unknown
 - Original SHA-256: b2c573fc2a754bada8c7e6761cb929add4c1f8a32d0eab6a5dd1e59f20dddbb5
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:19:02.041025+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLP72E-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xlp72e-b4d3dfaa13%3Anhp-195350/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLP72E-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xlp72e-b4d3dfaa13%3Anhp-195350/download?source=1)
 - Delivery: source-bundle; ZIP; 243599 bytes
 - Delivery SHA-256: bd67cf77493db105beec9c9b4ab0813d85b35728540595182082a2bab680acb4
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLP72E-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xlp72e-b4d3dfaa13%3Anhp-195309/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1606-xlp72e-b4d3dfaa13/nhp-195309)
 - Redistribution: unknown
 - Original SHA-256: a996fbaf29790a39d65cc1ccd7dc9e276da64669ef39fb346deaf263e0e1e476
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:39:19.328252+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLP72E-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xlp72e-b4d3dfaa13%3Anhp-195309/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLP72E-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xlp72e-b4d3dfaa13%3Anhp-195309/download?source=1)
 - Delivery: original; ZIP; 121144 bytes
 - Delivery SHA-256: a996fbaf29790a39d65cc1ccd7dc9e276da64669ef39fb346deaf263e0e1e476
 

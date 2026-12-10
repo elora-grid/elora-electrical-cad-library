@@ -38,9 +38,9 @@ Use the manufacturer configuration named Limiter block, Acti9 LMT50, 1P, 63A, 50
 
 - Manufacturer drawing identity: Limiter block, Acti9 LMT50, 1P, 63A, 50kA, for Acti9 iC60P MCB ([source](https://www.se.com/us/en/download/document/SB115983_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/SB115983_3D-CAD/))
-- Source document: SB115983\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115983_2D-front.dxf&p_Doc_Ref=SB115983_3D-CAD&p_enDocType=CAD))
-- Source document: SB115983\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115983_3D-simplified.stp&p_Doc_Ref=SB115983_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.7 × 93.6 × 71 mm ([source](https://download.se.com/files?p_File_Name=SB115983_3D-simplified.stp&p_Doc_Ref=SB115983_3D-CAD&p_enDocType=CAD))
+- Source document: SB115983\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-limiter-block-acti9-lmt50-1p-63a-50ka-for-acti9-ic60p-mcb-d7fd4b0e98%3Ase-d10ac4eb5f045c248bdc/download?source=1))
+- Source document: SB115983\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-limiter-block-acti9-lmt50-1p-63a-50ka-for-acti9-ic60p-mcb-d7fd4b0e98%3Ase-b3b863af458859f65c00/download?source=1))
+- Source-model envelope: 17.7 × 93.6 × 71 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-limiter-block-acti9-lmt50-1p-63a-50ka-for-acti9-ic60p-mcb-d7fd4b0e98%3Ase-b3b863af458859f65c00/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115983_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115983_2D-front.dxf&p_Doc_Ref=SB115983_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-limiter-block-acti9-lmt50-1p-63a-50ka-for-acti9-ic60p-mcb-d7fd4b0e98%3Ase-d10ac4eb5f045c248bdc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-limiter-block-acti9-lmt50-1p-63a-50ka-for-acti9-ic60p-mcb-d7fd4b0e98/se-d10ac4eb5f045c248bdc)
 - Redistribution: unknown
 - Original SHA-256: e2239b7761ef5c2a14183327f115840a295da707f5ae2ff3c0150181c48a6a46
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115983_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115983_2D-front.dxf&p_Doc_Ref=SB115983_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-limiter-block-acti9-lmt50-1p-63a-50ka-for-acti9-ic60p-mcb-d7fd4b0e98%3Ase-d10ac4eb5f045c248bdc/download?source=1)
 - Delivery: original; DXF; 70231 bytes
 - Delivery SHA-256: e2239b7761ef5c2a14183327f115840a295da707f5ae2ff3c0150181c48a6a46
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115983_3D-simplified.stp&p_Doc_Ref=SB115983_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-limiter-block-acti9-lmt50-1p-63a-50ka-for-acti9-ic60p-mcb-d7fd4b0e98%3Ase-b3b863af458859f65c00/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-limiter-block-acti9-lmt50-1p-63a-50ka-for-acti9-ic60p-mcb-d7fd4b0e98/se-b3b863af458859f65c00)
 - Redistribution: unknown
 - Original SHA-256: 713321cc0378aaaf237eac88a8880f0b2cfab95f3f3b84c06b1857d6ed3d004a
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115983_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115983_3D-simplified.stp&p_Doc_Ref=SB115983_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-limiter-block-acti9-lmt50-1p-63a-50ka-for-acti9-ic60p-mcb-d7fd4b0e98%3Ase-b3b863af458859f65c00/download?source=1)
 - Delivery: source-bundle; ZIP; 297818 bytes
 - Delivery SHA-256: 4ce0fc2147c6fc31481a3972c5b3d12ef18892b36d06ac92e390d0a85b62d7e7
 

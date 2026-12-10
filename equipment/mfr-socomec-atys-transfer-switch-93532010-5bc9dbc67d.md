@@ -36,7 +36,7 @@ Use the manufacturer configuration named ATyS Transfer Switch 93532010.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ATyS Transfer Switch 93532010 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 234.1 × 258.8 × 73 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-ATyS-Transfer-Switch-93532010-STEP-CAD-Block.zip))
+- Source-model envelope: 234.1 × 258.8 × 73 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atys-transfer-switch-93532010-5bc9dbc67d%3Anhp-170955/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-ATyS-Transfer-Switch-93532010-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atys-transfer-switch-93532010-5bc9dbc67d%3Anhp-170970/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-atys-transfer-switch-93532010-5bc9dbc67d/nhp-170970)
 - Redistribution: unknown
 - Original SHA-256: 4fd5eaeb251951b5138aad495b94fe53e0b5359f5f0096f3734b168a9ed22d61
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:05.441126+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-ATyS-Transfer-Switch-93532010-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atys-transfer-switch-93532010-5bc9dbc67d%3Anhp-170970/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-ATyS-Transfer-Switch-93532010-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atys-transfer-switch-93532010-5bc9dbc67d%3Anhp-170970/download?source=1)
 - Delivery: original; ZIP; 94591 bytes
 - Delivery SHA-256: 4fd5eaeb251951b5138aad495b94fe53e0b5359f5f0096f3734b168a9ed22d61
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-ATyS-Transfer-Switch-93532010-STEP-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atys-transfer-switch-93532010-5bc9dbc67d%3Anhp-170955/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-atys-transfer-switch-93532010-5bc9dbc67d/nhp-170955)
 - Redistribution: unknown
 - Original SHA-256: 8594046071cf06b93c46d7c96ac112c51d3913f97edc2e5911ffc6b3f0cb1335
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:50:54.763704+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-ATyS-Transfer-Switch-93532010-STEP-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atys-transfer-switch-93532010-5bc9dbc67d%3Anhp-170955/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-ATyS-Transfer-Switch-93532010-STEP-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atys-transfer-switch-93532010-5bc9dbc67d%3Anhp-170955/download?source=1)
 - Delivery: original; ZIP; 349837 bytes
 - Delivery SHA-256: 8594046071cf06b93c46d7c96ac112c51d3913f97edc2e5911ffc6b3f0cb1335
 

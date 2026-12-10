@@ -38,8 +38,8 @@ OEZXPK380.stp 1SCA022647R3510
 
 - Manufacturer configuration: OEZXPK380.stp 1SCA022647R3510 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK380.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXPK380 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK380.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXPK380.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK380.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 842.5 × 149.7 × 380 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK380.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXPK380.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpk380-72b16a49c7%3Aabb-83812c8d48a75e1427cb/download?source=1))
+- Source-model envelope: 842.5 × 149.7 × 380 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpk380-72b16a49c7%3Aabb-83812c8d48a75e1427cb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK380.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK380.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpk380-72b16a49c7%3Aabb-83812c8d48a75e1427cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxpk380-72b16a49c7/abb-83812c8d48a75e1427cb)
 - Redistribution: unknown
 - Original SHA-256: be1d0573396d973dce4d29f53bf6472929305539787d244b18fda9e680f4c366
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK380.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK380.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpk380-72b16a49c7%3Aabb-83812c8d48a75e1427cb/download?source=1)
 - Delivery: source-bundle; ZIP; 38051 bytes
 - Delivery SHA-256: bd124cd0ff1d941e33aa1aa86868814f35023229388b20809061ed493d5c80d5
 

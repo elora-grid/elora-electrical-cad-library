@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Archive_Name=MCADPE0006245_3D-CAD.zip&p_Doc_Ref=MCADPE0006245_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ksa-250ab4%3Anative-089bcd00744b0ee5958530e6-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-ksa-250ab4/native-089bcd00744b0ee5958530e6-zip)
 - Redistribution: unknown
 - Original SHA-256: 089bcd00744b0ee5958530e62a24a263e4e557027911b18ef1753adce7332144
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/ae/en/product/KSA250AB4/end-feed-unit-canalis-ksa250-aluminium-160-250a-right-or-left-mounting-without-line-protection-3l%2Bn%2Bpe-ral9001/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Archive_Name=MCADPE0006245_3D-CAD.zip&p_Doc_Ref=MCADPE0006245_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ksa-250ab4%3Anative-089bcd00744b0ee5958530e6-zip/download?source=1)
 - [Rights evidence](https://www.se.com/ae/en/product/KSA250AB4/end-feed-unit-canalis-ksa250-aluminium-160-250a-right-or-left-mounting-without-line-protection-3l%2Bn%2Bpe-ral9001/)
 - Delivery: original; ZIP; 177351 bytes
 - Delivery SHA-256: 089bcd00744b0ee5958530e62a24a263e4e557027911b18ef1753adce7332144

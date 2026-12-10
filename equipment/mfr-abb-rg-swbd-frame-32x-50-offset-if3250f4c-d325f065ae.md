@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088051D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-32x-50-offset-if3250f4c-d325f065ae%3Anative-af2084c76245dd653b4190e4-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-32x-50-offset-if3250f4c-d325f065ae/native-af2084c76245dd653b4190e4-step)
 - Redistribution: unknown
 - Original SHA-256: af2084c76245dd653b4190e45cc7742dd6e8e5404e9ff178a73e7417fc19dcef
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088051D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-32x-50-offset-if3250f4c-d325f065ae%3Anative-af2084c76245dd653b4190e4-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088051D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-32x-50-offset-if3250f4c-d325f065ae%3Anative-af2084c76245dd653b4190e4-step/download?source=1)
 - Delivery: source-bundle; ZIP; 775722 bytes
 - Delivery SHA-256: e7fb7f91f5ab03828d66d80a7b4699e9a0a9fca5bded088693d8716027cea65a
 

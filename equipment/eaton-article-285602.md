@@ -2,7 +2,7 @@
 
 Eaton PFR-W-105 — Current transformer for earth-leakage circuit-breaker inner diameter 105mm. Retained manufacturer CAD files and drawings for transformers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285602) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-285602.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-285602.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/7af09c2e-e7a9-4ad5-aaaa-b56ee2d30793/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285602) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-285602.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-285602.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285602)
 
 - Category: Transformers & earthing
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 285602 ([source](https://ecat.eaton.com/downloads/7af09c2e-e7a9-4ad5-aaaa-b56ee2d30793/cad_files_001.zip))
-- Manufacturer type: PFR-W-105 ([source](https://ecat.eaton.com/downloads/7af09c2e-e7a9-4ad5-aaaa-b56ee2d30793/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/7af09c2e-e7a9-4ad5-aaaa-b56ee2d30793/cad_files_001.zip))
+- Manufacturer reference: 285602 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285602))
+- Manufacturer type: PFR-W-105 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285602))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285602))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pfr\_w\_105.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/7af09c2e-e7a9-4ad5-aaaa-b56ee2d30793/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/7af09c2e-e7a9-4ad5-aaaa-b56ee2d30793/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-285602)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pfr_w_105.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285602%3Anative-a7f354f2bba6bd6e9a788588-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-285602/native-a7f354f2bba6bd6e9a788588-step)
 - Redistribution: unknown
 - Original SHA-256: a7f354f2bba6bd6e9a788588565ae02543eb28897d236d2defcb12d3face8ceb
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pfr_w_105.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285602%3Anative-a7f354f2bba6bd6e9a788588-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pfr_w_105.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285602%3Anative-a7f354f2bba6bd6e9a788588-step/download?source=1)
 - Delivery: source-bundle; ZIP; 12973 bytes
 - Delivery SHA-256: 973eeae1321b3d2425910d4bee8a64c515107be827d8679058cadd12facea42a
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-mccb-rcd-elm-mcad-drawings-pfr-w-105.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285602%3Anative-da47749bc8e2186b2b602675-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-285602/native-da47749bc8e2186b2b602675-dwg)
 - Redistribution: unknown
 - Original SHA-256: da47749bc8e2186b2b60267512fc749ffe5920d03f18c067e7ae92a20c68a480
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-mccb-rcd-elm-mcad-drawings-pfr-w-105.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285602%3Anative-da47749bc8e2186b2b602675-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-mccb-rcd-elm-mcad-drawings-pfr-w-105.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-285602%3Anative-da47749bc8e2186b2b602675-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 361184 bytes
 - Delivery SHA-256: da263fa5aaaa7f85b26184245af0bf66c1de6b07b480929c3a43a6f1ab6dd514
 

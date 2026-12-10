@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10009/SBE_LOD200_AllSizes.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sbe-fans%3Agreenheck-sbe-lod200-allsizes-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-sbe-fans/greenheck-sbe-lod200-allsizes-zip)
 - Redistribution: unknown
 - Original SHA-256: 9221c49ae321b587204b21c96351050e41574fc385cd410f85a13a2ad3cf9389
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 3D CAD geometry
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10003/SBE-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sbe-fans%3Agreenheck-sbe-3d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-sbe-fans/greenheck-sbe-3d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 02b8ce8f3dd036c6f33191667e8a6e5efd449356a15039cac18fcc50e981a285
@@ -138,7 +138,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SBE-3D.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10003/SBE-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sbe-fans%3Agreenheck-sbe-3d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 02b8ce8f3dd036c6f33191667e8a6e5efd449356a15039cac18fcc50e981a285
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimensional CAD
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10003/SBE-1-20.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sbe-fans%3Agreenheck-sbe-1-20-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-sbe-fans/greenheck-sbe-1-20-dwg)
 - Redistribution: unknown
 - Original SHA-256: de4e1a2346fdbf73c57da524f5c06d5174e0c5c9201e7041019e9acc690fa726
@@ -178,7 +178,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SBE-1-20.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10003/SBE-1-20.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sbe-fans%3Agreenheck-sbe-1-20-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: de4e1a2346fdbf73c57da524f5c06d5174e0c5c9201e7041019e9acc690fa726

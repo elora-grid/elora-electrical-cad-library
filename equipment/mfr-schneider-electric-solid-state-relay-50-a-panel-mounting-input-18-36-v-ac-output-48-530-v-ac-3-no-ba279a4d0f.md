@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=ssp3a250b7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-18-36-v-ac-output-48-530-v-ac-3-no-ba279a4d0f%3Anative-80b6006c1da4b23ba1e4dfe4-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-18-36-v-ac-output-48-530-v-ac-3-no-ba279a4d0f/native-80b6006c1da4b23ba1e4dfe4-step)
 - Redistribution: unknown
 - Original SHA-256: 80b6006c1da4b23ba1e4dfe4ea84320fe2d4096ab9ff9bbc5b791de63f4ec920
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=ssp3a250b7-3d&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-18-36-v-ac-output-48-530-v-ac-3-no-ba279a4d0f%3Anative-80b6006c1da4b23ba1e4dfe4-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ssp3a250b7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-18-36-v-ac-output-48-530-v-ac-3-no-ba279a4d0f%3Anative-80b6006c1da4b23ba1e4dfe4-step/download?source=1)
 - Delivery: source-bundle; ZIP; 494664 bytes
 - Delivery SHA-256: d11c871509575fa73614fd53c9f12e7b9cd4ef6ad99be3ca973547a15a7323c5
 

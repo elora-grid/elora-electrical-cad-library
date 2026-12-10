@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900511D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT MAIN LG (2) 500 mcmW FT - LGFL25 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900511D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900511D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900511D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 322.8 × 97.4 × 270.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900511D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900511D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-main-lg-2-500-mcmw-ft-lgfl25-ad93593ba5%3Aabb-9c39364e7a8dbd90602b/download?source=1))
+- Source-model envelope: 322.8 × 97.4 × 270.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-main-lg-2-500-mcmw-ft-lgfl25-ad93593ba5%3Aabb-9c39364e7a8dbd90602b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900511D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900511D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-main-lg-2-500-mcmw-ft-lgfl25-ad93593ba5%3Aabb-9c39364e7a8dbd90602b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-main-lg-2-500-mcmw-ft-lgfl25-ad93593ba5/abb-9c39364e7a8dbd90602b)
 - Redistribution: unknown
 - Original SHA-256: 752b295b119cf24ee5827156d96b667f5809a523e2a6755c7ab482c11153fa53
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900511D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900511D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-main-lg-2-500-mcmw-ft-lgfl25-ad93593ba5%3Aabb-9c39364e7a8dbd90602b/download?source=1)
 - Delivery: original; ZIP; 157874 bytes
 - Delivery SHA-256: 752b295b119cf24ee5827156d96b667f5809a523e2a6755c7ab482c11153fa53
 

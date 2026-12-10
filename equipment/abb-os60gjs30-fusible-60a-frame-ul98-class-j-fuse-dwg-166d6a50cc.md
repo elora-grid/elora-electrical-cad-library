@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference D 2501 8013-013 - OS60GJS30
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-013%20-%20OS60GJS30&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-os60gjs30-fusible-60a-frame-ul98-class-j-fuse-dwg-166d6a50cc%3A98cb9cb70de4773963a0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-os60gjs30-fusible-60a-frame-ul98-class-j-fuse-dwg-166d6a50cc/98cb9cb70de4773963a0)
 - Redistribution: unknown
 - Original SHA-256: 98cb9cb70de4773963a055baf20a4ee92c1a84b2aabb98af507e537a46fdccde
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-013%20-%20OS60GJS30&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os60gjs30-fusible-60a-frame-ul98-class-j-fuse-dwg-166d6a50cc%3A98cb9cb70de4773963a0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-013%20-%20OS60GJS30&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os60gjs30-fusible-60a-frame-ul98-class-j-fuse-dwg-166d6a50cc%3A98cb9cb70de4773963a0/download?source=1)
 - Delivery: original; PDF; 82168 bytes
 - Delivery SHA-256: 98cb9cb70de4773963a055baf20a4ee92c1a84b2aabb98af507e537a46fdccde
 

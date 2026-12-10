@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRS-RCBO-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrs-rcbo-a7254fdf73%3Anative-767e59d7fb124fc93dedc27b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtrs-rcbo-a7254fdf73/native-767e59d7fb124fc93dedc27b-dwg)
 - Redistribution: unknown
 - Original SHA-256: 767e59d7fb124fc93dedc27b04ffc78ed6f62ae859abb790ac69f7cb53dfb8f5
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRS-RCBO-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrs-rcbo-a7254fdf73%3Anative-767e59d7fb124fc93dedc27b-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRS-RCBO-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrs-rcbo-a7254fdf73%3Anative-767e59d7fb124fc93dedc27b-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 302614 bytes
 - Delivery SHA-256: cec8d6f2fb4e08ed9d5ee6bcdf4cfd7a7f59522ccb560cf13ec2846fb456201e
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRS-RCBO-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrs-rcbo-a7254fdf73%3Anative-d271b97b55e280374b22f8ee-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtrs-rcbo-a7254fdf73/native-d271b97b55e280374b22f8ee-step)
 - Redistribution: unknown
 - Original SHA-256: d271b97b55e280374b22f8ee24e5fa335cb13beca086ed1937fa6240aef2dd43
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRS-RCBO-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrs-rcbo-a7254fdf73%3Anative-d271b97b55e280374b22f8ee-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRS-RCBO-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrs-rcbo-a7254fdf73%3Anative-d271b97b55e280374b22f8ee-step/download?source=1)
 - Delivery: source-bundle; ZIP; 249913 bytes
 - Delivery SHA-256: 8f34070e2a4a5b8c3d0f5a9311addd4eacc4ad4f494dc588b384b305f9c41e01
 

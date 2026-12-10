@@ -34,7 +34,7 @@ Use the manufacturer configuration named Star-Delta Starter, BED 750.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Star-Delta Starter, BED 750 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-50.DXF&LanguageCode=en&DocumentPartId=2&Action=Launch))
-- Source document: 53540919-50.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-50.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-50.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed-750-d019ab9567%3Aabb-ed80a97e74065f27942d/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-50.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed-750-d019ab9567%3Aabb-ed80a97e74065f27942d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-star-delta-starter-bed-750-d019ab9567/abb-ed80a97e74065f27942d)
 - Redistribution: unknown
 - Original SHA-256: 8410830e31acc04541fa335f0dc15c1a0237a0ef4f244750c5d07feb08ca69cd
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-50.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-50.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed-750-d019ab9567%3Aabb-ed80a97e74065f27942d/download?source=1)
 - Delivery: original; PDF; 38521 bytes
 - Delivery SHA-256: 8410830e31acc04541fa335f0dc15c1a0237a0ef4f244750c5d07feb08ca69cd
 

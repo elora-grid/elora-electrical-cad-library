@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FAJ12.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os30faj12-24777b0a4a%3Anative-1723a4b67861a3a5a4d71307-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os30faj12-24777b0a4a/native-1723a4b67861a3a5a4d71307-step)
 - Redistribution: unknown
 - Original SHA-256: 1723a4b67861a3a5a4d71307c2e83e928c3bfd2aacf629e181fc56545d72fb3b
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS30FAJ12.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os30faj12-24777b0a4a%3Anative-1723a4b67861a3a5a4d71307-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS30FAJ12.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os30faj12-24777b0a4a%3Anative-1723a4b67861a3a5a4d71307-step/download?source=1)
 - Delivery: source-bundle; ZIP; 997499 bytes
 - Delivery SHA-256: 52614a13abd3af42d668a603fdc8cc359b9e741966647158b26613668112598e
 

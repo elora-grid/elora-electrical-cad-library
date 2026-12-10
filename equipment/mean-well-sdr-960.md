@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer 3D mechanical STEP archive
-- [Official source](https://www.meanwell.com.cn/upload/pdf/SDR-960/SDR-960-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-sdr-960%3Amean-well-sdr-960-3d-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-sdr-960/mean-well-sdr-960-3d-zip)
 - Redistribution: unknown
 - Original SHA-256: 805e5a7c9e08174295601b3039e0c00e2a9ab3488bc005b49f32bb215ed50d88
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: MEAN WELL
-- [Hosting evidence](https://www.meanwell.com.cn/upload/pdf/SDR-960/SDR-960-3D.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-sdr-960%3Amean-well-sdr-960-3d-zip/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://www.meanwell.com.cn/upload/pdf/SDR-960/SDR-960-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-sdr-960%3Amean-well-sdr-960-3d-zip/download?source=1)
 - Delivery: original; ZIP; 1638956 bytes
 - Delivery SHA-256: 805e5a7c9e08174295601b3039e0c00e2a9ab3488bc005b49f32bb215ed50d88
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original 3D model (SDR-960-3D.zip).
-- [Official source](https://www.meanwell.com.cn/upload/pdf/SDR-960/SDR-960-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-sdr-960%3Amean-well-sdr-960-3d-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 805e5a7c9e08174295601b3039e0c00e2a9ab3488bc005b49f32bb215ed50d88
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: MEAN WELL
-- [Hosting evidence](https://www.meanwell.com.cn/upload/pdf/SDR-960/SDR-960-3D.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-sdr-960%3Amean-well-sdr-960-3d-zip/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://www.meanwell.com.cn/upload/pdf/SDR-960/SDR-960-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-sdr-960%3Amean-well-sdr-960-3d-zip/download?source=1)
 - Delivery: converted; DXF; 898921 bytes
 - Delivery SHA-256: 20d5bcd720ae0cec70a4d6de73243093e63635bf13ca698ddf9fbbb1f7f827a1
 

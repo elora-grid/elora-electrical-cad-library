@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/drucktaste_flach.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-dr-r-xo%3Anative-d078a31c85acc3506f45f65d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-dr-r-xo/native-d078a31c85acc3506f45f65d-step)
 - Redistribution: unknown
 - Original SHA-256: d078a31c85acc3506f45f65d6bc294ea8e32da96c181108e81a8e52aa88be411
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/nl/nl-nl/skuPage.216628.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/drucktaste_flach.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-dr-r-xo%3Anative-d078a31c85acc3506f45f65d-step/download?source=1)
 - [Rights evidence](https://www.eaton.com/nl/nl-nl/skuPage.216628.html)
 - Delivery: original; STEP; 120020 bytes
 - Delivery SHA-256: d078a31c85acc3506f45f65d6bc294ea8e32da96c181108e81a8e52aa88be411
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216628.edz)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-dr-r-xo%3Anative-07f6363def80619fe0e297ac-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-dr-r-xo/native-07f6363def80619fe0e297ac-edz)
 - Redistribution: unknown
 - Original SHA-256: 07f6363def80619fe0e297acd8dfd9ea3266b76b23754e3a5ae1165d2b36754c
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/nl/nl-nl/skuPage.216628.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216628.edz)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-dr-r-xo%3Anative-07f6363def80619fe0e297ac-edz/download?source=1)
 - [Rights evidence](https://www.eaton.com/nl/nl-nl/skuPage.216628.html)
 - Delivery: original; EDZ; 95819 bytes
 - Delivery SHA-256: 07f6363def80619fe0e297acd8dfd9ea3266b76b23754e3a5ae1165d2b36754c

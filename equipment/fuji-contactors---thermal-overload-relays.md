@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-M01, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-M01.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-f88bad997d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e3c1b7a91df6fc97ddc79342da67573f86b6dfd70ae904852a9b68e8d51efc4c
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-M02, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-M02.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-b65d6b4b6d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 44fb9e55af086f997170eb5dab59a0f98e54f295b5c364e44e5f00c7d4f89269
@@ -162,7 +162,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-M01/G official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-M01G.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-22caaff312/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 09c84e3376270a88c90fb0e08c83226f90f68662fd83a521810e28fd25d313f6
@@ -183,7 +183,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E03, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E03.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-dcf6035a9d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4c552a7bb13560fceb68e07cce9c282e7a3d9b390dd404c87b530fa2a9032e48
@@ -204,7 +204,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E04, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E04.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-8b9302f8e2/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 271d575c58abb176e7ef83d131cd95055d6e8c87203d7cf89096c7b628e09221
@@ -225,7 +225,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E05 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E05.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-78d52004f8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ba81664545946e84b2441a42267c56c0aea1d089d300390305bcb6ee4175fd7d
@@ -246,7 +246,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E1, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E1.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-40cd154f03/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f2aec5c58d038ec89790eed1196e2856024d1e2b48c97e40341d533f1e83c2ef
@@ -267,7 +267,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E2, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E2.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-e03bc969ba/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7c1472b82afee11d9149b9b63d91786d48a1c8cb2e9bb032fe0f3444625c339a
@@ -288,7 +288,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E2S, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E2S.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-4010d9897b/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9e3b3af4d8b2c881b57da4f941d74c5285a933efbc17e13f100b5c2cedd149a6
@@ -309,7 +309,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E3, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E3.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-58227bf64f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 835d7558567a201e4854ff797070e14b110a445056503db4b25171af152fc740
@@ -330,7 +330,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E4, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E4.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-caad60a1f7/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8a07be6992a1f867b0414feaf2bb5606e0961ac0ba69792ac21dc497d642fd0a
@@ -351,7 +351,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E5, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E5.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-325e42356a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 96bba55ab9e45f831a8a1bfe18d01f988febbf63d326d027af6d546df70c75e0
@@ -372,7 +372,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E6, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E6.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-95be99c5a9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9afe1d3ac4d4d4354dd6d5758b4abae6b21ffd4d25fba18ab562f99b0a929784
@@ -393,7 +393,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-7 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E7.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-6c2a529a9a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5099f22cf7ce442666a198fa769c05d95e267c03cb82f0ab87630589f4b2f5a5
@@ -414,7 +414,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E02/G, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E02G.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-7cbf541d42/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 08ccc0821ebccd5f03a5e327d72849e2a056f22dbd4c81f8002a717505201a48
@@ -435,7 +435,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E03/G, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E03G.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-76f649dbcc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9ac5ee066579958a9a2a317055323583351fd61849f1e799011d1aba3d4afd1b
@@ -456,7 +456,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E04/G, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E04G.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-ef5fe032e7/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1149d7751a87ad884cc7f29b68398be6fa5ade5a15c70664454d139692c8d8ed
@@ -477,7 +477,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E05/G official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E05G.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-335a2e2af5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: eff80e14f3063c4b4b924887038d03cbc329e882023a42dbe095aefcd94ef400
@@ -498,7 +498,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E1/G, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E1G.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-3955a7dcdf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 36260243826be3ad1b8f6679b608649b17a2015b2a2663c5e8e55e41029cc653
@@ -519,7 +519,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E2/G, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E2G.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-4f261514e3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f045876ff5ee58a8ad75353af7fc6b6c347d6f348159c8ba93438b65ed4289e1
@@ -540,7 +540,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E2S/G, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E2SG.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-093423cb52/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3c8f540492f98f88ea8b479ab3bb987031ed36ef24548a9b78df3d449f1fed4b
@@ -561,7 +561,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E3/G, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E3G.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-7dd076817e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 6d159491a704c38c6e1d464c4d295f12dcaca9a460ebaf46813b0e1a7ff58c1d
@@ -582,7 +582,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E4/G official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E4G.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-e02d322f7a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d2e655dc44cb0a648ceaff7f6c4b6a29676bc22046331ebbbdf3d02ccefddcd4
@@ -603,7 +603,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TK-E02, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/TK-E02.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-fb410be2dc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 65d222e42b99cb75c054d7bd603bfdc75d38a3445d13f4dce822955cc2052a0c
@@ -624,7 +624,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TK-E2, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/TK-E2.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-5ee65e1cb5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a2a956ed07b7bfb8975361a186c80ad6d15c0eac7435388c8c22f01366e37f4a
@@ -645,7 +645,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TK-E3, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/TK-E3.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-9c88137c9e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1c798153f01f04e60f2c18c7df28dc29468f321e1eb90e16a6bff17cc95d5b6f
@@ -666,7 +666,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TK-E5, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/TK-E5.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-fb033c9baa/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7c7018b68ab1990bc0696f56588b5e4069637cc53e715beff73b30eba0a5969c
@@ -687,7 +687,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TK-E6, official CAD archive
-- [Official source](https://americas.fujielectric.com/files/TK-E6.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-e00263bf2e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 899b4642c1c1714a44ed340096dd0e109ec26925d666c78d724422913b372658
@@ -708,7 +708,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TK-E6H official CAD archive
-- [Official source](https://americas.fujielectric.com/files/TK-E6H.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-e4af607c43/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 16a152f06677e8ed2655e278d1903a95df7dcb7e0b79ea89ca2036b1e5f3697b
@@ -729,7 +729,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E02, SC-E03, SC-E04, SC-E05 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E02.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-2e9ec10114/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2c0950cb3d7ec4ec136237724bcb31b20a2cfa210b5ada285f93f451b104a6d8
@@ -750,7 +750,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E1, SC-E2, SC-E2S official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E1.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-aacc8c170a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e34472b31776995f811f517095c014d172db6f75df2d4ae5a6a834eef6c75120
@@ -771,7 +771,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E3, SC-E4 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E3.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-272d5bf849/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: dd52f94f5136477976787caaaf38f188882d5f2da34403e45d3bd3b18602810a
@@ -792,7 +792,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E02/G, SC-E03/G, SC-E04/G, SC-E05/G official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E02G.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-8581021d72/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e6b2064c8e2afa78e21186453bedd7eb9ed719c293cf790d03d5b0a33c950337
@@ -813,7 +813,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E1/G, SC-E2/G, SC-E2S/G official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E1G.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-e1f35c5b78/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1f363546cfbb297ed5d45970980026dd3e181d41eba4c2e855bb31b16de6d674
@@ -834,7 +834,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E3/G, SC-E4/G official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E3G.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-d3629072f1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 72254a6d2c7802ea21bfb9764741cfe035e300bb9852e9133391997ce7cab4d6
@@ -855,7 +855,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E5 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E5.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-75f906d066/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c668dc213a43676ea43b304896543012218c4b41315c16b59fd3074c7b24da85
@@ -876,7 +876,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E6 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E6.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-45708d265e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 137e879ed99f39e66182f4b8561568595b4b359af6918687411ba15478d2ac8b
@@ -897,7 +897,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC-E7 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E7.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-c2b91b6915/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f5f5b90f36f327498053c3b6e2cd2321d484abaf0b480f75bb376204d0613557
@@ -918,7 +918,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TK-E02 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/TK-E02.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-bf21ca4989/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 189a18bc440600dd8af2023fe37285e4a6c74f13f464054807db31099e51dca5
@@ -939,7 +939,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TK-E2 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/TK-E2.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-863dbb102e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 65f5ba4ed3ed5f47f5d11557ace347d1f54c73e5e72275bc74c4f4d6627026d7
@@ -960,7 +960,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TK-E3 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/TK-E3.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-e58b248de0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a1690a112d9f17ac1939bc8ea56e846927bf37fa9784ea4d04384c7c33cde233
@@ -981,7 +981,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TK-E5 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/TK-E5.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-a139019e61/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 581e5893f799badf3103adf2c71f1260bfe696dfe2cabf586af4a7b340d8bdaa
@@ -1002,7 +1002,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TK-E6 official CAD archive
-- [Official source](https://americas.fujielectric.com/files/TK-E6.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-contactors---thermal-overload-relays%3Afuji-contactors---thermal-overload-relays-d0847e3a74/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: abc7af9f3d4690a2efb61570be732fab0fa4d9ea25fa464af69fcc07cde60974

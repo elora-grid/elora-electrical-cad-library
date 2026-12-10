@@ -36,9 +36,9 @@ Use the manufacturer configuration named Pendant station XAC-A pistol grip - 2 p
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Pendant station XAC-A pistol grip - 2 push buttons ([source](https://www.se.com/us/en/download/document/MCADID0002082_3D-CAD/))
-- Source document: MCADID0002082\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002082_2D-front.dxf&p_Doc_Ref=MCADID0002082_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002082\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002082_3D-simplified.stp&p_Doc_Ref=MCADID0002082_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 71.4 × 261.4 × 52 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002082_3D-simplified.stp&p_Doc_Ref=MCADID0002082_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002082\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-station-xac-a-pistol-grip-2-push-buttons-d8e1b5fc76%3Ase-ae35a0e51d4c4395f747/download?source=1))
+- Source document: MCADID0002082\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-station-xac-a-pistol-grip-2-push-buttons-d8e1b5fc76%3Ase-0df1681eca2cfdb43e93/download?source=1))
+- Source-model envelope: 71.4 × 261.4 × 52 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-station-xac-a-pistol-grip-2-push-buttons-d8e1b5fc76%3Ase-0df1681eca2cfdb43e93/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002082_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002082_2D-front.dxf&p_Doc_Ref=MCADID0002082_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-station-xac-a-pistol-grip-2-push-buttons-d8e1b5fc76%3Ase-ae35a0e51d4c4395f747/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pendant-station-xac-a-pistol-grip-2-push-buttons-d8e1b5fc76/se-ae35a0e51d4c4395f747)
 - Redistribution: unknown
 - Original SHA-256: a73c24c480ced857081e9345488f6727d0cb408a491fb0d1e0ab7eb0f90ba1c7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002082_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002082_2D-front.dxf&p_Doc_Ref=MCADID0002082_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-station-xac-a-pistol-grip-2-push-buttons-d8e1b5fc76%3Ase-ae35a0e51d4c4395f747/download?source=1)
 - Delivery: source-bundle; ZIP; 51627 bytes
 - Delivery SHA-256: d97cedb4e132c0cc5da4e4ad2bbbc16f5299d26d06902349188c64ca8a0806ca
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002082_3D-simplified.stp&p_Doc_Ref=MCADID0002082_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-station-xac-a-pistol-grip-2-push-buttons-d8e1b5fc76%3Ase-0df1681eca2cfdb43e93/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pendant-station-xac-a-pistol-grip-2-push-buttons-d8e1b5fc76/se-0df1681eca2cfdb43e93)
 - Redistribution: unknown
 - Original SHA-256: 14c4557da4e426c1e346d3c876c8b704f120357c04edaef90c3b97790e454e27
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002082_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002082_3D-simplified.stp&p_Doc_Ref=MCADID0002082_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-station-xac-a-pistol-grip-2-push-buttons-d8e1b5fc76%3Ase-0df1681eca2cfdb43e93/download?source=1)
 - Delivery: source-bundle; ZIP; 680821 bytes
 - Delivery SHA-256: e04d620342ebf7794fcf3be7ea74e2bb4e51c2c29609ea833c6a204172e090f6
 

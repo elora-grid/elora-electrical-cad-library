@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerPact H/J/L MN/MX Trip units 3D mod
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerPact H/J/L MN/MX Trip units 3D model ([source](https://www.se.com/us/en/download/document/MCADPD0005421_3D-CAD/))
-- Source document: MCADPD0005421\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005421_2D-front.dxf&p_Doc_Ref=MCADPD0005421_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005421\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005421_3D-simplified.stp&p_Doc_Ref=MCADPD0005421_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 38.5 × 33.8 × 45 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005421_3D-simplified.stp&p_Doc_Ref=MCADPD0005421_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005421\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-j-l-mn-mx-trip-units-3d-model-a46bc6deb4%3Ase-f55365d5a6b1f50f3068/download?source=1))
+- Source document: MCADPD0005421\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-j-l-mn-mx-trip-units-3d-model-a46bc6deb4%3Ase-3cc73f906c0cc107bf93/download?source=1))
+- Source-model envelope: 38.5 × 33.8 × 45 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-j-l-mn-mx-trip-units-3d-model-a46bc6deb4%3Ase-3cc73f906c0cc107bf93/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005421_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005421_2D-front.dxf&p_Doc_Ref=MCADPD0005421_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-j-l-mn-mx-trip-units-3d-model-a46bc6deb4%3Ase-f55365d5a6b1f50f3068/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-h-j-l-mn-mx-trip-units-3d-model-a46bc6deb4/se-f55365d5a6b1f50f3068)
 - Redistribution: unknown
 - Original SHA-256: d12f2bb8b11a1fc8f9c0245dbe62f3cb8c3a77a1efb005b065424a34be4637e5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005421_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005421_2D-front.dxf&p_Doc_Ref=MCADPD0005421_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-j-l-mn-mx-trip-units-3d-model-a46bc6deb4%3Ase-f55365d5a6b1f50f3068/download?source=1)
 - Delivery: original; DXF; 72611 bytes
 - Delivery SHA-256: d12f2bb8b11a1fc8f9c0245dbe62f3cb8c3a77a1efb005b065424a34be4637e5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005421_3D-simplified.stp&p_Doc_Ref=MCADPD0005421_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-j-l-mn-mx-trip-units-3d-model-a46bc6deb4%3Ase-3cc73f906c0cc107bf93/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-h-j-l-mn-mx-trip-units-3d-model-a46bc6deb4/se-3cc73f906c0cc107bf93)
 - Redistribution: unknown
 - Original SHA-256: 402c287ad1defb03aec0fc5ad7fdda5314c0ac2b181935443c46305d215266bf
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005421_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005421_3D-simplified.stp&p_Doc_Ref=MCADPD0005421_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-j-l-mn-mx-trip-units-3d-model-a46bc6deb4%3Ase-3cc73f906c0cc107bf93/download?source=1)
 - Delivery: source-bundle; ZIP; 569301 bytes
 - Delivery SHA-256: d616d2bc1420ea0e2f2873f0d78c6583f2ee51a504c1610fe0092db56fbf65da
 

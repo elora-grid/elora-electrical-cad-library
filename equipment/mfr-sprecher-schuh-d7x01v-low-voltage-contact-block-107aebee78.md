@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7X01V-Low-Voltage-Contact-Block-DXF-3D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7x01v-low-voltage-contact-block-107aebee78%3Anhp-193166/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7x01v-low-voltage-contact-block-107aebee78/nhp-193166)
 - Redistribution: unknown
 - Original SHA-256: 53f51d4571653ca05d96f275e05de62cefe7f6681c1d102adaf1678bb9d97877
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:51:34.097111+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7X01V-Low-Voltage-Contact-Block-DXF-3D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7x01v-low-voltage-contact-block-107aebee78%3Anhp-193166/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7X01V-Low-Voltage-Contact-Block-DXF-3D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7x01v-low-voltage-contact-block-107aebee78%3Anhp-193166/download?source=1)
 - Delivery: source-bundle; ZIP; 58632 bytes
 - Delivery SHA-256: 9142e150accf53e15e6f4fc8d05b257440f8f74963a19e73643646adde457b7c
 

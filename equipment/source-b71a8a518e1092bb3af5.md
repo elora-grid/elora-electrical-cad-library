@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://cdn.brenclosures.com.au/Pmu7nKmchrheETcDM/original.dwg?model=TGXNCT630)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/source-b71a8a518e1092bb3af5%3Anative-70a98469b49a8fc33c6cdcbf-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/source-b71a8a518e1092bb3af5/native-70a98469b49a8fc33c6cdcbf-dwg)
 - Redistribution: unknown
 - Original SHA-256: 70a98469b49a8fc33c6cdcbf2e58c0d5370b70e745fd300a3785fd11eacff100
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: B&R Enclosures
-- [Hosting evidence](https://cdn.brenclosures.com.au/Pmu7nKmchrheETcDM/original.dwg?model=TGXNCT630)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/source-b71a8a518e1092bb3af5%3Anative-70a98469b49a8fc33c6cdcbf-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://cdn.brenclosures.com.au/Pmu7nKmchrheETcDM/original.dwg?model=TGXNCT630)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/source-b71a8a518e1092bb3af5%3Anative-70a98469b49a8fc33c6cdcbf-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 59110 bytes
 - Delivery SHA-256: 4f23b6b14283de91ae396544abf2304edb7ac56d605473f9c854deffbbdf5bd3
 

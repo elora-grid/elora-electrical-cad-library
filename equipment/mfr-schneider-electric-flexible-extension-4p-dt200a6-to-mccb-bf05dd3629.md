@@ -38,9 +38,9 @@ Use the manufacturer configuration named Flexible extension 4P DT200A6 to MCCB.
 
 - Manufacturer drawing identity: Flexible extension 4P DT200A6 to MCCB ([source](https://www.se.com/us/en/download/document/LAD91154111_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/LAD91154111_3D-CAD/))
-- Source document: LAD91154111\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LAD91154111_2D-front.dxf&p_Doc_Ref=LAD91154111_3D-CAD&p_enDocType=CAD))
-- Source document: LAD91154111\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LAD91154111_3D-simplified.stp&p_Doc_Ref=LAD91154111_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 142 × 90 × 76.5 mm ([source](https://download.se.com/files?p_File_Name=LAD91154111_3D-simplified.stp&p_Doc_Ref=LAD91154111_3D-CAD&p_enDocType=CAD))
+- Source document: LAD91154111\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-4p-dt200a6-to-mccb-bf05dd3629%3Ase-d642aa4fb07f268ef7bd/download?source=1))
+- Source document: LAD91154111\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-4p-dt200a6-to-mccb-bf05dd3629%3Ase-110305ef18c28bad48a1/download?source=1))
+- Source-model envelope: 142 × 90 × 76.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-4p-dt200a6-to-mccb-bf05dd3629%3Ase-110305ef18c28bad48a1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LAD91154111_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD91154111_2D-front.dxf&p_Doc_Ref=LAD91154111_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-4p-dt200a6-to-mccb-bf05dd3629%3Ase-d642aa4fb07f268ef7bd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flexible-extension-4p-dt200a6-to-mccb-bf05dd3629/se-d642aa4fb07f268ef7bd)
 - Redistribution: unknown
 - Original SHA-256: 5b98d4413543f43480b345ad16da50d1f8520fd6227f66a03d5bd6e703358007
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD91154111_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD91154111_2D-front.dxf&p_Doc_Ref=LAD91154111_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-4p-dt200a6-to-mccb-bf05dd3629%3Ase-d642aa4fb07f268ef7bd/download?source=1)
 - Delivery: original; DXF; 24749 bytes
 - Delivery SHA-256: 5b98d4413543f43480b345ad16da50d1f8520fd6227f66a03d5bd6e703358007
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD91154111_3D-simplified.stp&p_Doc_Ref=LAD91154111_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-4p-dt200a6-to-mccb-bf05dd3629%3Ase-110305ef18c28bad48a1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flexible-extension-4p-dt200a6-to-mccb-bf05dd3629/se-110305ef18c28bad48a1)
 - Redistribution: unknown
 - Original SHA-256: 200a930cb74d4e513097f1bee2d6adb4d554e7e80a0623c9c0bf43d45aa3a167
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD91154111_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD91154111_3D-simplified.stp&p_Doc_Ref=LAD91154111_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-4p-dt200a6-to-mccb-bf05dd3629%3Ase-110305ef18c28bad48a1/download?source=1)
 - Delivery: source-bundle; ZIP; 44308 bytes
 - Delivery SHA-256: 0455a7645f4e0d0ac7cbf4c62434994c80ff9c48fa8d3445d9de444570c85bc1
 

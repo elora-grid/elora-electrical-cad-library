@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A1578&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irc5p-process-cabinet-paint-rev03-7fe8c8a0b5%3Anative-4940f921a9cf1ecd39645887-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-irc5p-process-cabinet-paint-rev03-7fe8c8a0b5/native-4940f921a9cf1ecd39645887-zip)
 - Redistribution: unknown
 - Original SHA-256: 4940f921a9cf1ecd39645887e9137df2021c686ebd35f598e6f5830655f5c7b0
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A1578&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irc5p-process-cabinet-paint-rev03-7fe8c8a0b5%3Anative-4940f921a9cf1ecd39645887-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A1578&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irc5p-process-cabinet-paint-rev03-7fe8c8a0b5%3Anative-4940f921a9cf1ecd39645887-zip/download?source=1)
 - Delivery: original; ZIP; 10248456 bytes
 - Delivery SHA-256: 4940f921a9cf1ecd39645887e9137df2021c686ebd35f598e6f5830655f5c7b0
 

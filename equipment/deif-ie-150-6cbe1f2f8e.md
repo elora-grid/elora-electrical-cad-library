@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference ie-150-engine-drive-data-sheet-4921240685-it.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/ns2dpjq4/ie-150-engine-drive-data-sheet-4921240685-it.pdf?rnd=134243562846370000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-ie-150-engine-drive-data-sheet-4921240685-it/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ee6c83a5346fe5dbcabab8ca95bca91d9c5d6ddf53590101e69dd5196b886bb7
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:14Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/ns2dpjq4/ie-150-engine-drive-data-sheet-4921240685-it.pdf?rnd=134243562846370000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-ie-150-engine-drive-data-sheet-4921240685-it/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ie-150-generator-mains-btb-data-sheet-4921240687-cn.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference ie-150-generator-mains-btb-data-sheet-4921240687-cn.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/c2dgl3ci/ie-150-generator-mains-btb-data-sheet-4921240687-cn.pdf?rnd=134375682317200000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-ie-150-generator-mains-btb-data-sheet-4921240687-cn/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: bab4e4c41cdf0cefd78bba8f2b9213e5e6cc865fc1ee9ba60187adced15bd460
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:18Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/c2dgl3ci/ie-150-generator-mains-btb-data-sheet-4921240687-cn.pdf?rnd=134375682317200000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-ie-150-generator-mains-btb-data-sheet-4921240687-cn/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ie-150-2d-cad-drawing.dwg
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference ie-150-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/l11hsxc1/ie-150-2d-cad-drawing.dwg?rnd=133987769410870000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-150-6cbe1f2f8e%3Ae7bc7ed008a501c213de/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e7bc7ed008a501c213de561a1702cb2ce8efd81c1c291d62177fcc4028c31d6e
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:40Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/l11hsxc1/ie-150-2d-cad-drawing.dwg?rnd=133987769410870000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-150-6cbe1f2f8e%3Ae7bc7ed008a501c213de/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ie-150-3d-step-file.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference ie-150-3d-step-file.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/ezcjumtt/ie-150-3d-step-file.zip?rnd=133957630881330000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-150-6cbe1f2f8e%3A84ed74ed72247277e06d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 84ed74ed72247277e06dffd265f823a7c9fa02947e3da17f207108685169afbd
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:57Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/ezcjumtt/ie-150-3d-step-file.zip?rnd=133957630881330000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-150-6cbe1f2f8e%3A84ed74ed72247277e06d/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

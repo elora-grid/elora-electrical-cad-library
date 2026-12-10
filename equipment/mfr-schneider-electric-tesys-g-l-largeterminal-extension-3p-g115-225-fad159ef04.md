@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys G - L LargeTerminal Extension 3P 
 
 - Manufacturer drawing identity: TeSys G - L LargeTerminal Extension 3P G115-225 ([source](https://www.se.com/us/en/download/document/MCADPD0004253_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004253_3D-CAD/))
-- Source document: MCADPD0004253\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004253_2D-front.dxf&p_Doc_Ref=MCADPD0004253_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004253\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004253_3D-simplified.stp&p_Doc_Ref=MCADPD0004253_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 110 × 49 × 85 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004253_3D-simplified.stp&p_Doc_Ref=MCADPD0004253_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004253\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-largeterminal-extension-3p-g115-225-fad159ef04%3Ase-27ecefacd17f195ff51e/download?source=1))
+- Source document: MCADPD0004253\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-largeterminal-extension-3p-g115-225-fad159ef04%3Ase-e243d8d9651652114494/download?source=1))
+- Source-model envelope: 110 × 49 × 85 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-largeterminal-extension-3p-g115-225-fad159ef04%3Ase-e243d8d9651652114494/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004253_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004253_2D-front.dxf&p_Doc_Ref=MCADPD0004253_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-largeterminal-extension-3p-g115-225-fad159ef04%3Ase-27ecefacd17f195ff51e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-l-largeterminal-extension-3p-g115-225-fad159ef04/se-27ecefacd17f195ff51e)
 - Redistribution: unknown
 - Original SHA-256: b9f5d5955b6ecefc7e3b148a6c52f072a6cf9eaee8e7c722cbd604f7a4550a1b
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004253_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004253_2D-front.dxf&p_Doc_Ref=MCADPD0004253_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-largeterminal-extension-3p-g115-225-fad159ef04%3Ase-27ecefacd17f195ff51e/download?source=1)
 - Delivery: original; DXF; 16291 bytes
 - Delivery SHA-256: b9f5d5955b6ecefc7e3b148a6c52f072a6cf9eaee8e7c722cbd604f7a4550a1b
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004253_3D-simplified.stp&p_Doc_Ref=MCADPD0004253_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-largeterminal-extension-3p-g115-225-fad159ef04%3Ase-e243d8d9651652114494/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-l-largeterminal-extension-3p-g115-225-fad159ef04/se-e243d8d9651652114494)
 - Redistribution: unknown
 - Original SHA-256: e076ff78495179d2716d34d903bf2df26a945a52e454d345e15e37ceeb18d41b
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004253_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004253_3D-simplified.stp&p_Doc_Ref=MCADPD0004253_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-largeterminal-extension-3p-g115-225-fad159ef04%3Ase-e243d8d9651652114494/download?source=1)
 - Delivery: source-bundle; ZIP; 29800 bytes
 - Delivery SHA-256: 40afebc362de5c4744fdd37848428be5e62fe19d0bd9af336f451f9f0959a258
 

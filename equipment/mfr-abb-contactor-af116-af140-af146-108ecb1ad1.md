@@ -34,7 +34,7 @@ Use the manufacturer configuration named Contactor, AF116, AF140, AF146.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor, AF116, AF140, AF146 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1051.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SFB535001G1121; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SFB535001G1121; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af116-af140-af146-108ecb1ad1%3Aabb-39f415856728fd082470/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af116-af140-af146-108ecb1ad1%3Aabb-39f415856728fd082470/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-af116-af140-af146-108ecb1ad1/abb-39f415856728fd082470)
 - Redistribution: unknown
 - Original SHA-256: 99f36b838a35a1f660b397d255807523f0cd4424e8391bd5aebc57313228ce6a
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1121&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af116-af140-af146-108ecb1ad1%3Aabb-39f415856728fd082470/download?source=1)
 - Delivery: original; PDF; 335588 bytes
 - Delivery SHA-256: 99f36b838a35a1f660b397d255807523f0cd4424e8391bd5aebc57313228ce6a
 

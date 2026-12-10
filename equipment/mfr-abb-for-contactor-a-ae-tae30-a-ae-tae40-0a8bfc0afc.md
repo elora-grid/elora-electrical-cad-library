@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307663.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactor-a-ae-tae30-a-ae-tae40-0a8bfc0afc%3Anative-7ec39e9c1a026756451a95e3-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-contactor-a-ae-tae30-a-ae-tae40-0a8bfc0afc/native-7ec39e9c1a026756451a95e3-dxf)
 - Redistribution: unknown
 - Original SHA-256: 7ec39e9c1a026756451a95e346ddbb84177dac116b0ba12967e62fbde84b7cf3
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307663.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactor-a-ae-tae30-a-ae-tae40-0a8bfc0afc%3Anative-7ec39e9c1a026756451a95e3-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307663.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactor-a-ae-tae30-a-ae-tae40-0a8bfc0afc%3Anative-7ec39e9c1a026756451a95e3-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 158886 bytes
 - Delivery SHA-256: ec4db1db0fb6e55a2158fa212ce10a280d9b9e757da5f9fde897f4a8266b3e79
 

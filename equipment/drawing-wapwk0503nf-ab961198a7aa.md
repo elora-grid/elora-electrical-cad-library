@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains WAPWK0503NF.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-wapwk0503nf-ab961198a7aa%3Acad-wapwk0503nf-dwg-658eef01747f7e/download?source=1)
 - Archive member: Enclosures and Wiring/Enclosure Accessories/WAPWK0503NF.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains WAPWK0503SS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-wapwk0503nf-ab961198a7aa%3Acad-wapwk0503nf-dwg-658eef01747f7e/download?source=1)
 - Archive member: Enclosures and Wiring/Enclosure Accessories/WAPWK0503SS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

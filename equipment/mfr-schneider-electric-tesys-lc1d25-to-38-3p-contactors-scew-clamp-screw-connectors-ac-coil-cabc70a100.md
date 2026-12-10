@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys LC1D25 to 38 - 3P contactors - Sc
 
 - Manufacturer drawing identity: TeSys LC1D25 to 38 - 3P contactors - Scew clamp & screw connectors - AC coil ([source](https://www.se.com/us/en/download/document/MCADPP0003724_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0003724_3D-CAD/))
-- Source document: MCADPP0003724\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003724_2D-front.dxf&p_Doc_Ref=MCADPP0003724_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003724\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003724_3D-simplified.stp&p_Doc_Ref=MCADPP0003724_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 84.8 × 92.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003724_3D-simplified.stp&p_Doc_Ref=MCADPP0003724_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003724\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d25-to-38-3p-contactors-scew-clamp-screw-connectors-ac-coil-cabc70a100%3Ase-f6540fc5d3f87d82b8d9/download?source=1))
+- Source document: MCADPP0003724\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d25-to-38-3p-contactors-scew-clamp-screw-connectors-ac-coil-cabc70a100%3Ase-5fe77bbd03676dc6e1fe/download?source=1))
+- Source-model envelope: 44.8 × 84.8 × 92.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d25-to-38-3p-contactors-scew-clamp-screw-connectors-ac-coil-cabc70a100%3Ase-5fe77bbd03676dc6e1fe/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003724_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003724_2D-front.dxf&p_Doc_Ref=MCADPP0003724_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d25-to-38-3p-contactors-scew-clamp-screw-connectors-ac-coil-cabc70a100%3Ase-f6540fc5d3f87d82b8d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lc1d25-to-38-3p-contactors-scew-clamp-screw-connectors-ac-coil-cabc70a100/se-f6540fc5d3f87d82b8d9)
 - Redistribution: unknown
 - Original SHA-256: 5808e09ec7b0f67342183eed451f51e83676fdf41d783121d6953a760101a4ec
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003724_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003724_2D-front.dxf&p_Doc_Ref=MCADPP0003724_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d25-to-38-3p-contactors-scew-clamp-screw-connectors-ac-coil-cabc70a100%3Ase-f6540fc5d3f87d82b8d9/download?source=1)
 - Delivery: original; DXF; 96761 bytes
 - Delivery SHA-256: 5808e09ec7b0f67342183eed451f51e83676fdf41d783121d6953a760101a4ec
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003724_3D-simplified.stp&p_Doc_Ref=MCADPP0003724_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d25-to-38-3p-contactors-scew-clamp-screw-connectors-ac-coil-cabc70a100%3Ase-5fe77bbd03676dc6e1fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lc1d25-to-38-3p-contactors-scew-clamp-screw-connectors-ac-coil-cabc70a100/se-5fe77bbd03676dc6e1fe)
 - Redistribution: unknown
 - Original SHA-256: fe87ffaf6e9331b329779c540ac686c3f479ae8b24d6edabeff531af99aa9773
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003724_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003724_3D-simplified.stp&p_Doc_Ref=MCADPP0003724_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1d25-to-38-3p-contactors-scew-clamp-screw-connectors-ac-coil-cabc70a100%3Ase-5fe77bbd03676dc6e1fe/download?source=1)
 - Delivery: source-bundle; ZIP; 265151 bytes
 - Delivery SHA-256: 50c9c25c21989320de623a33be10b518c6b324445410810f5cb4e31b09400dad
 

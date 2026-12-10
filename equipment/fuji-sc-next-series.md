@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC09XA, SC12XA, SC18XA official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC09XA.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-818c5395d0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e3a62f93ee0fdbc8a812cf142433a93bad4e571e0ea46ffcc6faa81b3a0f244a
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC09XG, SC12XG, SC18XG official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC09XG.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-d3fd8551a4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1e1bde28517a7ab18311caedc3e5319f577747f709adbb3e4f042f52f51397da
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC20XA, SC26XA, SC32XA, SC38XA official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC20_38XA.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-67f0c63be3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: cfc1d8a8a8b89662efb6e321bf0d4925e521df9b09436dc786a81b9b4e63645c
@@ -157,7 +157,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC20XG, SC26XG, SC32XG, SC38XG official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC20_38XG.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-f114f8275a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 441c2c19b62c4f217336509fe7e3f5b0df2921102f77ca68922b31bf73e7f641
@@ -179,7 +179,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC20DA, SC26DA, SC38DA official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC20_38DA.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-ebce74f322/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8d293daff537f1713f370c548713e1c35087e9cc593f5baecd466ef9cca31c2a
@@ -201,7 +201,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC20DG, SC26DG, SC38DG official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC20_38DG.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-c017c51b08/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: cd81c032c71b200d2794d8d342053b88e7861f906909317bcff5ce9828cad64b
@@ -223,7 +223,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC40XA, SC50XA, SC65XA official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC40_65XA.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-d0ce72ca32/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b0b596bdc4ecc2690148e4b47cf3b4aee9ed95ea6d977557d2c52a77e8111334
@@ -245,7 +245,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC40XG, SC50XG, SC65XG official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC40_65XG.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-f207e79419/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 25f54c89aea656cc68bc858de470467194232a1efc464298871745d439ab9e93
@@ -267,7 +267,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SC40XS, SC50XS, SX65XS official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC40_65XS.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-70a1c43f19/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 48844c55b9299bc4c4b2f784e79009cfbdec5daf235ff8294e43f32d9bbc9039
@@ -289,7 +289,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TR18X official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/TR18X.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-5cae925044/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: dce6f4c8f80759f171506652e344b046c95ad59b5d628404108fb8b5b8ea9e9d
@@ -311,7 +311,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TR38X official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/TR38X.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-227cd1e6d1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7dcd69ff0a8ca3be558fe66451e5a292e607b61c7817ade55de2acddde673b4a
@@ -333,7 +333,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TR65X official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/TR65X.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-608b4fcb63/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d989436e5856f8446bfdcb75c8e182f3e58b5f0cd742178a4a4662b2e2672b92
@@ -355,7 +355,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SCH4XA official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SCH4XA4P.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-d38ad680bf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 674b2eb5b669b99ae32e3789d875ca1ce8274a496cbc42e73ee9e95d13ea1dc2
@@ -377,7 +377,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: SCH4XG official CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SCH4XG4P.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-sc-next-series%3Afuji-sc-next-series-454bc98a72/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4ccaa8e6c5e0d23de29a0b3e543576b164e455f9b6d157a29d3adaeb344ba6ee

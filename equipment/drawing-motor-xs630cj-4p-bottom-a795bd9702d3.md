@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS630CJ-4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs630cj-4p-bottom-a795bd9702d3%3Acad-motor-xs630cj-4p-bottom-dwg-4f613f1161fb68/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS630CJ-4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs630cj-4p-bottom-a795bd9702d3/cad-motor-xs630cj-4p-bottom-dwg-4f613f1161fb68)
 - Redistribution: unknown
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS630CJ-4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs630cj-4p-bottom-a795bd9702d3%3Acad-motor-xs630cj-4p-bottom-dwg-4f613f1161fb68/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS630CJ-4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs630cj-4p-bottom-a795bd9702d3/cad-motor-xs630cj-4p-front-dwg-e3bf7400839c40)
 - Redistribution: unknown

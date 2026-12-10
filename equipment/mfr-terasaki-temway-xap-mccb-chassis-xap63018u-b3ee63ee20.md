@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XAP63018U-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xap-mccb-chassis-xap63018u-b3ee63ee20%3Anhp-182516/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-temway-xap-mccb-chassis-xap63018u-b3ee63ee20/nhp-182516)
 - Redistribution: unknown
 - Original SHA-256: 28bed76e323e6963536ae15ff15fc1d94c9a3fc7ba3853234bb367f5ab05c8b9
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:12.942616+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XAP63018U-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xap-mccb-chassis-xap63018u-b3ee63ee20%3Anhp-182516/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XAP63018U-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xap-mccb-chassis-xap63018u-b3ee63ee20%3Anhp-182516/download?source=1)
 - Delivery: original; DWG; 59300 bytes
 - Delivery SHA-256: 28bed76e323e6963536ae15ff15fc1d94c9a3fc7ba3853234bb367f5ab05c8b9
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Terasaki-XAP63018U-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XAP63018U-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xap-mccb-chassis-xap63018u-b3ee63ee20%3Anhp-182516/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 28bed76e323e6963536ae15ff15fc1d94c9a3fc7ba3853234bb367f5ab05c8b9
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:12.942616+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XAP63018U-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xap-mccb-chassis-xap63018u-b3ee63ee20%3Anhp-182516/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-XAP63018U-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-temway-xap-mccb-chassis-xap63018u-b3ee63ee20%3Anhp-182516/download?source=1)
 - Delivery: converted; DXF; 110532 bytes
 - Delivery SHA-256: 0775d6ee84e0eb1f28364f825ce5d7c104a6578e1577ceb60bd89825396e6115
 

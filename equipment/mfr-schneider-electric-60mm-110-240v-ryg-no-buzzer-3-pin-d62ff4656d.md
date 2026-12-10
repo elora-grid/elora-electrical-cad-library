@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C10_3_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C10_3_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d%3Anative-c1ada7b24237bca75ea29e90-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d/native-c1ada7b24237bca75ea29e90-dxf)
 - Redistribution: unknown
 - Original SHA-256: c1ada7b24237bca75ea29e904f28be88bde897427fe3bfbb68d96a5c82dc8332
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C10_3_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C10_3_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d%3Anative-c1ada7b24237bca75ea29e90-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C10_3_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C10_3_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d%3Anative-c1ada7b24237bca75ea29e90-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 199633 bytes
 - Delivery SHA-256: 51f71513cd3559f42a8b54e863ca28a14b6e66b5e92e20c96b80af670f45cba9
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C10_3_LENS_3DCAD.stp&p_Doc_Ref=XV6_C10_3_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d%3Anative-4a56225135a9ff1d0547989b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d/native-4a56225135a9ff1d0547989b-step)
 - Redistribution: unknown
 - Original SHA-256: 4a56225135a9ff1d0547989b143511f78cf171ff22e4ebdaa53b85d92574f92d
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C10_3_LENS_3DCAD.stp&p_Doc_Ref=XV6_C10_3_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d%3Anative-4a56225135a9ff1d0547989b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C10_3_LENS_3DCAD.stp&p_Doc_Ref=XV6_C10_3_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d%3Anative-4a56225135a9ff1d0547989b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1348962 bytes
 - Delivery SHA-256: 6e590729bc4babdb73907ee883a465ce45f167ac0d0fd7edd2d08d9376ddbbf5
 

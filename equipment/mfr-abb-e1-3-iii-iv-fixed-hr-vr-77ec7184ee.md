@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1107&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-3-iii-iv-fixed-hr-vr-77ec7184ee%3Anative-0cb962e394aaa371906b1ba5-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e1-3-iii-iv-fixed-hr-vr-77ec7184ee/native-0cb962e394aaa371906b1ba5-dxf)
 - Redistribution: unknown
 - Original SHA-256: 0cb962e394aaa371906b1ba545016158dd8e927700dda8f74ce166e3a0f3e85f
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1107&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-3-iii-iv-fixed-hr-vr-77ec7184ee%3Anative-0cb962e394aaa371906b1ba5-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1107&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-3-iii-iv-fixed-hr-vr-77ec7184ee%3Anative-0cb962e394aaa371906b1ba5-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 3073196 bytes
 - Delivery SHA-256: 868c32c41ab0ef80d1ceeb62136f7ffe9ffcdf974f05a9d4fd421ec83ffb3d5c
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1107&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-3-iii-iv-fixed-hr-vr-77ec7184ee%3Anative-d4a08e951a1abac46a50a6bb-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e1-3-iii-iv-fixed-hr-vr-77ec7184ee/native-d4a08e951a1abac46a50a6bb-pdf)
 - Redistribution: unknown
 - Original SHA-256: d4a08e951a1abac46a50a6bbf26aae614c21715438741b7babfd58e5b35476e2
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1107&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-3-iii-iv-fixed-hr-vr-77ec7184ee%3Anative-d4a08e951a1abac46a50a6bb-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1107&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-3-iii-iv-fixed-hr-vr-77ec7184ee%3Anative-d4a08e951a1abac46a50a6bb-pdf/download?source=1)
 - Delivery: original; PDF; 1326144 bytes
 - Delivery SHA-256: d4a08e951a1abac46a50a6bbf26aae614c21715438741b7babfd58e5b35476e2
 

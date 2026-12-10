@@ -36,9 +36,9 @@ Use the manufacturer configuration named REVERSER CONTROL TERMINALS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: REVERSER CONTROL TERMINALS ([source](https://www.se.com/us/en/download/document/SB115111_3D-CAD/))
-- Source document: SB115111\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115111_2D-front.dxf&p_Doc_Ref=SB115111_3D-CAD&p_enDocType=CAD))
-- Source document: SB115111\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115111_3D-simplified.stp&p_Doc_Ref=SB115111_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.7 × 36.3 × 27.5 mm ([source](https://download.se.com/files?p_File_Name=SB115111_3D-simplified.stp&p_Doc_Ref=SB115111_3D-CAD&p_enDocType=CAD))
+- Source document: SB115111\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-control-terminals-48cc2c5e1a%3Ase-5b58f6f08bf4676c4370/download?source=1))
+- Source document: SB115111\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-control-terminals-48cc2c5e1a%3Ase-64ef070a767ef7ab3697/download?source=1))
+- Source-model envelope: 28.7 × 36.3 × 27.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-control-terminals-48cc2c5e1a%3Ase-64ef070a767ef7ab3697/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115111_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115111_2D-front.dxf&p_Doc_Ref=SB115111_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-control-terminals-48cc2c5e1a%3Ase-5b58f6f08bf4676c4370/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reverser-control-terminals-48cc2c5e1a/se-5b58f6f08bf4676c4370)
 - Redistribution: unknown
 - Original SHA-256: 2590f5248629d01c00d10c0f62487e0442409f9d42327236b66d1e056de1c359
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115111_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115111_2D-front.dxf&p_Doc_Ref=SB115111_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-control-terminals-48cc2c5e1a%3Ase-5b58f6f08bf4676c4370/download?source=1)
 - Delivery: original; DXF; 30195 bytes
 - Delivery SHA-256: 2590f5248629d01c00d10c0f62487e0442409f9d42327236b66d1e056de1c359
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115111_3D-simplified.stp&p_Doc_Ref=SB115111_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-control-terminals-48cc2c5e1a%3Ase-64ef070a767ef7ab3697/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reverser-control-terminals-48cc2c5e1a/se-64ef070a767ef7ab3697)
 - Redistribution: unknown
 - Original SHA-256: ad73289ee10fb9849d995be07e29863dd659d2d75e7dddb1cb1af05494fea38b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115111_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115111_3D-simplified.stp&p_Doc_Ref=SB115111_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-control-terminals-48cc2c5e1a%3Ase-64ef070a767ef7ab3697/download?source=1)
 - Delivery: source-bundle; ZIP; 161843 bytes
 - Delivery SHA-256: 87b46be51a432148a42d05f8ad4c48f260bb03fa677393c98326dabef0d71ba0
 

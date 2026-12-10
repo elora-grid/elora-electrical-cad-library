@@ -2,7 +2,7 @@
 
 Eaton +IZMX-CAS403-2500-1 — Cassette 2500A, IZMX403. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183945) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183945.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183945.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183945) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183945.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183945.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183945)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 183945 ([source](https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad_files_001.zip))
-- Manufacturer type: +IZMX-CAS403-2500-1 ([source](https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad_files_001.zip))
+- Manufacturer reference: 183945 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183945))
+- Manufacturer type: +IZMX-CAS403-2500-1 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183945))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183945))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use izmx40\_cas\_plus.stp to place the original solid geometry in your 3D assemb
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183945)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/izmx40_cas_plus.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183945%3Anative-08641c1a9d9f0dd9bd5a6328-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-183945/native-08641c1a9d9f0dd9bd5a6328-step)
 - Redistribution: unknown
 - Original SHA-256: 08641c1a9d9f0dd9bd5a6328b2629b8a2b7fc2481da02e96de1ea7db7630ee13
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/izmx40_cas_plus.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183945%3Anative-08641c1a9d9f0dd9bd5a6328-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/izmx40_cas_plus.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183945%3Anative-08641c1a9d9f0dd9bd5a6328-step/download?source=1)
 - Delivery: source-bundle; ZIP; 478156 bytes
 - Delivery SHA-256: 611db7a3447f536b925d0f2b3b9e24a3737563339e9f584f24f291ddba2d4e35
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-acb-accessories-mcad-drawings-izmx40-cas-plus.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183945%3Anative-53b085212c8c1db8657caa09-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-183945/native-53b085212c8c1db8657caa09-dwg)
 - Redistribution: unknown
 - Original SHA-256: 53b085212c8c1db8657caa09ddab42342f7107335c80cee08e2a995fd9b25d0b
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-acb-accessories-mcad-drawings-izmx40-cas-plus.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183945%3Anative-53b085212c8c1db8657caa09-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-acb-accessories-mcad-drawings-izmx40-cas-plus.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183945%3Anative-53b085212c8c1db8657caa09-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 396900 bytes
 - Delivery SHA-256: 9b85a67f982b2c993a34437f3764b72b78a44cc2a0bb8ef8c6e838133b10e430
 

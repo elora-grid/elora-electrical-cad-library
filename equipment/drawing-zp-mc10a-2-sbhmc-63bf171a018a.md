@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZP-MC10A-2-SBHMC.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/zipportmultiwireconn.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zp-mc10a-2-sbhmc-63bf171a018a%3Acad-zp-mc10a-2-sbhmc-dwg-bb487f231e2e1f/download?source=1)
 - Archive member: Enclosures and Wiring/ZIPport Multi-Wire Connectors/ZP-MC10A-2-SBHMC.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

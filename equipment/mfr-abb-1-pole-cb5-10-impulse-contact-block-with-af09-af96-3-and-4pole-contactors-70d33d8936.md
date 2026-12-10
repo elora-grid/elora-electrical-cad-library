@@ -36,7 +36,7 @@ Dimension Drawing
 
 - Manufacturer configuration: Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505140D4001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: 1-pole CB5-10 impulse contact block with AF09...AF96 3- and 4pole contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505140D4001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505140D4001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505140D4001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB505140D4001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1-pole-cb5-10-impulse-contact-block-with-af09-af96-3-and-4pole-contactors-70d33d8936%3Aabb-83dd62c0a7008470ee7a/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505140D4001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1-pole-cb5-10-impulse-contact-block-with-af09-af96-3-and-4pole-contactors-70d33d8936%3Aabb-83dd62c0a7008470ee7a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1-pole-cb5-10-impulse-contact-block-with-af09-af96-3-and-4pole-contactors-70d33d8936/abb-83dd62c0a7008470ee7a)
 - Redistribution: unknown
 - Original SHA-256: 0820093b02a29e3cc2554dd0783532c314f81cd941313aeb66705059e82b6382
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505140D4001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505140D4001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1-pole-cb5-10-impulse-contact-block-with-af09-af96-3-and-4pole-contactors-70d33d8936%3Aabb-83dd62c0a7008470ee7a/download?source=1)
 - Delivery: original; PDF; 454633 bytes
 - Delivery SHA-256: 0820093b02a29e3cc2554dd0783532c314f81cd941313aeb66705059e82b6382
 

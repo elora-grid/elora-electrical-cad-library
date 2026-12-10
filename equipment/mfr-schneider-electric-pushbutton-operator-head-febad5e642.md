@@ -36,8 +36,8 @@ Use the manufacturer configuration named PUSHBUTTON OPERATOR HEAD.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PUSHBUTTON OPERATOR HEAD ([source](https://www.se.com/us/en/download/document/ZB4BH01_3DCAD/))
-- Source document: ZB4BH01\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=ZB4BH01_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.1 × 28.5 mm ([source](https://download.se.com/files?p_Doc_Ref=ZB4BH01_3DCAD&p_enDocType=CAD))
+- Source document: ZB4BH01\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-operator-head-febad5e642%3Ase-34b5cfab18e35a56aa1b/download?source=1))
+- Source-model envelope: 28.5 × 28.1 × 28.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-operator-head-febad5e642%3Ase-34b5cfab18e35a56aa1b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZB4BH01_3DCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZB4BH01_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-operator-head-febad5e642%3Ase-34b5cfab18e35a56aa1b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pushbutton-operator-head-febad5e642/se-34b5cfab18e35a56aa1b)
 - Redistribution: unknown
 - Original SHA-256: 4c35aa136ad8f3be94d0dc5b78eaa81f94ad8d592ecc03c03ceeeb9c03b2890e
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB4BH01_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZB4BH01_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-operator-head-febad5e642%3Ase-34b5cfab18e35a56aa1b/download?source=1)
 - Delivery: source-bundle; ZIP; 458232 bytes
 - Delivery SHA-256: 5ccebc48b1cd3d8dd85e2dc9d230596fdd37ac520355b36f43f14abd96d14a96
 

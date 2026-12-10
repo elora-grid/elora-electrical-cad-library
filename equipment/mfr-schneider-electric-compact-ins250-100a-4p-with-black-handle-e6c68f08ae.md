@@ -38,9 +38,9 @@ Use the manufacturer configuration named ComPact INS250-100A 4P with black handl
 
 - Manufacturer drawing identity: ComPact INS250-100A 4P with black handle ([source](https://www.se.com/us/en/download/document/SB115147_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/SB115147_3D-CAD/))
-- Source document: SB115147\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115147_2D-front.dxf&p_Doc_Ref=SB115147_3D-CAD&p_enDocType=CAD))
-- Source document: SB115147\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115147_3D-simplified.stp&p_Doc_Ref=SB115147_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 139.7 × 136 × 131.8 mm ([source](https://download.se.com/files?p_File_Name=SB115147_3D-simplified.stp&p_Doc_Ref=SB115147_3D-CAD&p_enDocType=CAD))
+- Source document: SB115147\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins250-100a-4p-with-black-handle-e6c68f08ae%3Ase-0a3e7f316753085047ad/download?source=1))
+- Source document: SB115147\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins250-100a-4p-with-black-handle-e6c68f08ae%3Ase-9efbf0f1d23e364e5a9e/download?source=1))
+- Source-model envelope: 139.7 × 136 × 131.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins250-100a-4p-with-black-handle-e6c68f08ae%3Ase-9efbf0f1d23e364e5a9e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115147_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115147_2D-front.dxf&p_Doc_Ref=SB115147_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins250-100a-4p-with-black-handle-e6c68f08ae%3Ase-0a3e7f316753085047ad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-ins250-100a-4p-with-black-handle-e6c68f08ae/se-0a3e7f316753085047ad)
 - Redistribution: unknown
 - Original SHA-256: 924cbc98621a4f7ca75996771c556463986bc4913b86f25f019274a631183791
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115147_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115147_2D-front.dxf&p_Doc_Ref=SB115147_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins250-100a-4p-with-black-handle-e6c68f08ae%3Ase-0a3e7f316753085047ad/download?source=1)
 - Delivery: original; DXF; 55617 bytes
 - Delivery SHA-256: 924cbc98621a4f7ca75996771c556463986bc4913b86f25f019274a631183791
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115147_3D-simplified.stp&p_Doc_Ref=SB115147_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins250-100a-4p-with-black-handle-e6c68f08ae%3Ase-9efbf0f1d23e364e5a9e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-ins250-100a-4p-with-black-handle-e6c68f08ae/se-9efbf0f1d23e364e5a9e)
 - Redistribution: unknown
 - Original SHA-256: 8acea5fbc98efbca074da7429174709dc8f75e445497350c753acf59b75a1a15
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115147_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115147_3D-simplified.stp&p_Doc_Ref=SB115147_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins250-100a-4p-with-black-handle-e6c68f08ae%3Ase-9efbf0f1d23e364e5a9e/download?source=1)
 - Delivery: source-bundle; ZIP; 164700 bytes
 - Delivery SHA-256: 94ce222f3553562b60caf32b4d5870bbab1d834cdce05eaa072aec1f7264cf3d
 

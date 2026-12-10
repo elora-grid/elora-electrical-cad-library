@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "wiring",
+  "page": 75,
+  "entries": [
+    {
+      "id": "polycab-article-bsit00036",
+      "name": "BSIT00036 — Polycab Instrumentation 500 MC(ST)",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsit00036",
+      "recordPath": "equipment/polycab-article-bsit00036.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsit00036.json"
+    },
+    {
+      "id": "prysmian-article-236180",
+      "name": "236180 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236180",
+      "recordPath": "equipment/prysmian-article-236180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236180.json"
+    },
+    {
+      "id": "southwire-article-604224",
+      "name": "604224 — Substation Control SPEC 85010",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604224",
+      "recordPath": "equipment/southwire-article-604224.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604224.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-4acb-3cg-t5z-z",
+      "name": "Spec G35BEP-4ACB-3CG-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-4acb-3cg-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-4acb-3cg-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-4acb-3cg-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055541",
+      "name": "10055541 — Nexans H07RN-F TITANEX 4G1.5",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055541",
+      "recordPath": "equipment/nexans-article-10055541.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055541.json"
+    },
+    {
+      "id": "polycab-article-bsit00037",
+      "name": "BSIT00037 — Polycab Instrumentation 300 (ST)PiMF",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsit00037",
+      "recordPath": "equipment/polycab-article-bsit00037.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsit00037.json"
+    },
+    {
+      "id": "prysmian-article-236190",
+      "name": "236190 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236190",
+      "recordPath": "equipment/prysmian-article-236190.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236190.json"
+    },
+    {
+      "id": "southwire-article-604282",
+      "name": "604282 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604282",
+      "recordPath": "equipment/southwire-article-604282.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604282.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-4act-1cz-t5z-z-compact",
+      "name": "Spec G35BEP-4ACT-1CZ-T5Z-Z (Compact) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-4act-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-4act-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-4act-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-10055544",
+      "name": "10055544 — Nexans H07RN-F TITANEX 4G2,5 50m",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055544",
+      "recordPath": "equipment/nexans-article-10055544.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055544.json"
+    },
+    {
+      "id": "polycab-article-bsit00038",
+      "name": "BSIT00038 — Polycab Instrumentation 500 P(ST)",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsit00038",
+      "recordPath": "equipment/polycab-article-bsit00038.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsit00038.json"
+    },
+    {
+      "id": "prysmian-article-236210",
+      "name": "236210 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236210",
+      "recordPath": "equipment/prysmian-article-236210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236210.json"
+    },
+    {
+      "id": "southwire-article-604283",
+      "name": "604283 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604283",
+      "recordPath": "equipment/southwire-article-604283.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604283.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-4adb-1cz-t5z-z",
+      "name": "Spec G35BEP-4ADB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-4adb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-4adb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-4adb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055547",
+      "name": "10055547 — Nexans H07RN-F TITANEX 4G2.5",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055547",
+      "recordPath": "equipment/nexans-article-10055547.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055547.json"
+    },
+    {
+      "id": "polycab-article-bsit00042",
+      "name": "BSIT00042 — Polycab Instrumentation 300 T(ST)",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsit00042",
+      "recordPath": "equipment/polycab-article-bsit00042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsit00042.json"
+    },
+    {
+      "id": "prysmian-article-236230",
+      "name": "236230 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236230",
+      "recordPath": "equipment/prysmian-article-236230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236230.json"
+    },
+    {
+      "id": "southwire-article-604284",
+      "name": "604284 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604284",
+      "recordPath": "equipment/southwire-article-604284.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604284.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-4aeb-1cz-t5z-z-8000-series",
+      "name": "Spec G35BEP-4AEB-1CZ-T5Z-Z (8000 Series) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-4aeb-1cz-t5z-z-8000-series",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-4aeb-1cz-t5z-z-8000-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-4aeb-1cz-t5z-z-8000-series.json"
+    },
+    {
+      "id": "nexans-article-10055550",
+      "name": "10055550 — Nexans H07RN-F TITANEX 4G4 C50m",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055550",
+      "recordPath": "equipment/nexans-article-10055550.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055550.json"
+    },
+    {
+      "id": "polycab-article-bsit00043",
+      "name": "BSIT00043 — Polycab Instrumentation 500 (ST)TiMF",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsit00043",
+      "recordPath": "equipment/polycab-article-bsit00043.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsit00043.json"
+    },
+    {
+      "id": "prysmian-article-236260",
+      "name": "236260 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236260",
+      "recordPath": "equipment/prysmian-article-236260.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236260.json"
+    },
+    {
+      "id": "southwire-article-604294",
+      "name": "604294 — Multi-Conductor CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604294",
+      "recordPath": "equipment/southwire-article-604294.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604294.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-50ab-1cz-t5z-z",
+      "name": "Spec G35BEP-50AB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-50ab-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-50ab-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-50ab-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055555",
+      "name": "10055555 — Nexans H07RN-F TITANEX 4G10",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055555",
+      "recordPath": "equipment/nexans-article-10055555.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055555.json"
+    },
+    {
+      "id": "polycab-article-bsit00044",
+      "name": "BSIT00044 — Polycab Instrumentation 500 T(ST)",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsit00044",
+      "recordPath": "equipment/polycab-article-bsit00044.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsit00044.json"
+    },
+    {
+      "id": "prysmian-article-236280",
+      "name": "236280 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236280",
+      "recordPath": "equipment/prysmian-article-236280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236280.json"
+    },
+    {
+      "id": "southwire-article-604296",
+      "name": "604296 — SPEC 85010",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604296",
+      "recordPath": "equipment/southwire-article-604296.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604296.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-50ct-1cz-t5z-z",
+      "name": "Spec G35BEP-50CT-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-50ct-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-50ct-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-50ct-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055558",
+      "name": "10055558 — Nexans H07RN-F TITANEX 4G16",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055558",
+      "recordPath": "equipment/nexans-article-10055558.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055558.json"
+    },
+    {
+      "id": "polycab-article-bsit00106",
+      "name": "BSIT00106 — Polycab Instrumentation 300 P(ST)",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsit00106",
+      "recordPath": "equipment/polycab-article-bsit00106.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsit00106.json"
+    },
+    {
+      "id": "prysmian-article-236290",
+      "name": "236290 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236290",
+      "recordPath": "equipment/prysmian-article-236290.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236290.json"
+    },
+    {
+      "id": "southwire-article-604297",
+      "name": "604297 — SPEC 85010",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604297",
+      "recordPath": "equipment/southwire-article-604297.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604297.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-50dt-1cz-t5z-z-compact",
+      "name": "Spec G35BEP-50DT-1CZ-T5Z-Z (Compact) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-50dt-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-50dt-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-50dt-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-10055560",
+      "name": "10055560 — Nexans H07RN-F TITANEX 4G50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055560",
+      "recordPath": "equipment/nexans-article-10055560.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055560.json"
+    },
+    {
+      "id": "polycab-article-iceh00320",
+      "name": "ICEH00320 — Polycab EHV Cu CS+PAL 66kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00320",
+      "recordPath": "equipment/polycab-article-iceh00320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00320.json"
+    },
+    {
+      "id": "prysmian-article-236300",
+      "name": "236300 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236300",
+      "recordPath": "equipment/prysmian-article-236300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236300.json"
+    },
+    {
+      "id": "southwire-article-604299",
+      "name": "604299 — Multi-Conductor CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604299",
+      "recordPath": "equipment/southwire-article-604299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604299.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-50eb-1cz-t5z-z-8000-series",
+      "name": "Spec G35BEP-50EB-1CZ-T5Z-Z (8000 Series) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-50eb-1cz-t5z-z-8000-series",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-50eb-1cz-t5z-z-8000-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-50eb-1cz-t5z-z-8000-series.json"
+    },
+    {
+      "id": "nexans-article-10055561",
+      "name": "10055561 — Nexans H07RN-F TITANEX 5G1,5 C50m",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055561",
+      "recordPath": "equipment/nexans-article-10055561.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055561.json"
+    },
+    {
+      "id": "polycab-article-iceh00321",
+      "name": "ICEH00321 — Polycab EHV Cu CS+PAL 110kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00321",
+      "recordPath": "equipment/polycab-article-iceh00321.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00321.json"
+    },
+    {
+      "id": "prysmian-article-236310",
+      "name": "236310 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236310",
+      "recordPath": "equipment/prysmian-article-236310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236310.json"
+    },
+    {
+      "id": "southwire-article-604301",
+      "name": "604301 — Multi-Conductor CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604301",
+      "recordPath": "equipment/southwire-article-604301.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604301.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-60cb-1cz-t5z-z",
+      "name": "Spec G35BEP-60CB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-60cb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-60cb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-60cb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055564",
+      "name": "10055564 — Nexans H07RN-F TITANEX 5G1.5",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055564",
+      "recordPath": "equipment/nexans-article-10055564.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055564.json"
+    },
+    {
+      "id": "polycab-article-iceh00324",
+      "name": "ICEH00324 — Polycab EHV Cu CS+PB 66kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00324",
+      "recordPath": "equipment/polycab-article-iceh00324.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00324.json"
+    },
+    {
+      "id": "prysmian-article-236330",
+      "name": "236330 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236330",
+      "recordPath": "equipment/prysmian-article-236330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236330.json"
+    },
+    {
+      "id": "southwire-article-604302",
+      "name": "604302 — SPEC 85010 Multi-Conductor CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604302",
+      "recordPath": "equipment/southwire-article-604302.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604302.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-75ab-1cz-t5z-z",
+      "name": "Spec G35BEP-75AB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-75ab-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-75ab-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-75ab-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055567",
+      "name": "10055567 — Nexans H07RN-F TITANEX 5G2,5 50m",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055567",
+      "recordPath": "equipment/nexans-article-10055567.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055567.json"
+    },
+    {
+      "id": "polycab-article-iceh00325",
+      "name": "ICEH00325 — Polycab EHV Cu CS+PB 110kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00325",
+      "recordPath": "equipment/polycab-article-iceh00325.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00325.json"
+    },
+    {
+      "id": "prysmian-article-236340",
+      "name": "236340 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236340",
+      "recordPath": "equipment/prysmian-article-236340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236340.json"
+    },
+    {
+      "id": "southwire-article-604304",
+      "name": "604304 — SPEC 85010",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604304",
+      "recordPath": "equipment/southwire-article-604304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604304.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-75at-1cz-t5z-z-compact",
+      "name": "Spec G35BEP-75AT-1CZ-T5Z-Z (Compact) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-75at-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-75at-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-75at-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-10055573",
+      "name": "10055573 — Nexans H07RN-F TITANEX 4G35",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055573",
+      "recordPath": "equipment/nexans-article-10055573.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055573.json"
+    },
+    {
+      "id": "polycab-article-iceh00329",
+      "name": "ICEH00329 — Polycab EHV Cu Al COR 110kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00329",
+      "recordPath": "equipment/polycab-article-iceh00329.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00329.json"
+    },
+    {
+      "id": "prysmian-article-236350",
+      "name": "236350 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236350",
+      "recordPath": "equipment/prysmian-article-236350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236350.json"
+    },
+    {
+      "id": "southwire-article-604310",
+      "name": "604310 — SPEC 85010",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604310",
+      "recordPath": "equipment/southwire-article-604310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604310.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-75ct-1cz-t5z-z-compact",
+      "name": "Spec G35BEP-75CT-1CZ-T5Z-Z (Compact) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-75ct-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-75ct-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-75ct-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-10055577",
+      "name": "10055577 — Nexans H07RN-F TITANEX 7G1.5",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055577",
+      "recordPath": "equipment/nexans-article-10055577.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055577.json"
+    },
+    {
+      "id": "polycab-article-iceh00330",
+      "name": "ICEH00330 — Polycab EHV Cu Al COR 132kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00330",
+      "recordPath": "equipment/polycab-article-iceh00330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00330.json"
+    },
+    {
+      "id": "prysmian-article-243560",
+      "name": "243560 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243560",
+      "recordPath": "equipment/prysmian-article-243560.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243560.json"
+    },
+    {
+      "id": "southwire-article-604410",
+      "name": "604410 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604410",
+      "recordPath": "equipment/southwire-article-604410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604410.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-75eb-1cz-t5z-z-8000-series",
+      "name": "Spec G35BEP-75EB-1CZ-T5Z-Z (8000 Series) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-75eb-1cz-t5z-z-8000-series",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-75eb-1cz-t5z-z-8000-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-75eb-1cz-t5z-z-8000-series.json"
+    },
+    {
+      "id": "nexans-article-10055593",
+      "name": "10055593 — Nexans H07RN-F TITANEX 1x150",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055593",
+      "recordPath": "equipment/nexans-article-10055593.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055593.json"
+    },
+    {
+      "id": "polycab-article-iceh00335",
+      "name": "ICEH00335 — Polycab EHV Cu PB 220kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00335",
+      "recordPath": "equipment/polycab-article-iceh00335.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00335.json"
+    },
+    {
+      "id": "prysmian-article-243570",
+      "name": "243570 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243570",
+      "recordPath": "equipment/prysmian-article-243570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243570.json"
+    },
+    {
+      "id": "southwire-article-606604",
+      "name": "Southwire SPEC 85010, stock 606604",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606604",
+      "recordPath": "equipment/southwire-article-606604.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606604.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-a1ab-1cz-t5z-z",
+      "name": "Spec G35BEP-A1AB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-a1ab-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-a1ab-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-a1ab-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055620",
+      "name": "10055620 — Nexans H07RN-F TITANEX 4G95",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055620",
+      "recordPath": "equipment/nexans-article-10055620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055620.json"
+    },
+    {
+      "id": "polycab-article-iceh00338",
+      "name": "ICEH00338 — Polycab EHV AL CS+PAL 220kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00338",
+      "recordPath": "equipment/polycab-article-iceh00338.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00338.json"
+    },
+    {
+      "id": "prysmian-article-243580",
+      "name": "243580 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243580",
+      "recordPath": "equipment/prysmian-article-243580.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243580.json"
+    },
+    {
+      "id": "southwire-article-606611",
+      "name": "Southwire SPEC 85027, stock 606611",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606611",
+      "recordPath": "equipment/southwire-article-606611.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606611.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-a1ct-1cz-t5z-z-compact",
+      "name": "Spec G35BEP-A1CT-1CZ-T5Z-Z (Compact) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-a1ct-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-a1ct-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-a1ct-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-10055623",
+      "name": "10055623 — Nexans H07RN-F TITANEX 3G1 C100m",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055623",
+      "recordPath": "equipment/nexans-article-10055623.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055623.json"
+    },
+    {
+      "id": "prysmian-article-243600",
+      "name": "243600 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243600",
+      "recordPath": "equipment/prysmian-article-243600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243600.json"
+    },
+    {
+      "id": "southwire-article-606671",
+      "name": "606671 — Multi-Conductor CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606671",
+      "recordPath": "equipment/southwire-article-606671.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606671.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-a1db-1cz-t5z-z",
+      "name": "Spec G35BEP-A1DB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-a1db-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-a1db-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-a1db-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055624",
+      "name": "10055624 — Nexans H07RN-F TITANEX 3G1",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055624",
+      "recordPath": "equipment/nexans-article-10055624.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055624.json"
+    },
+    {
+      "id": "polycab-article-iceh00344",
+      "name": "ICEH00344 — Polycab EHV AL Al COR 110kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00344",
+      "recordPath": "equipment/polycab-article-iceh00344.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00344.json"
+    },
+    {
+      "id": "prysmian-article-243610",
+      "name": "243610 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243610",
+      "recordPath": "equipment/prysmian-article-243610.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243610.json"
+    },
+    {
+      "id": "southwire-article-606672",
+      "name": "606672 — Multi-Conductor CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606672",
+      "recordPath": "equipment/southwire-article-606672.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606672.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-a1dt-1cz-t5z-z-compact",
+      "name": "Spec G35BEP-A1DT-1CZ-T5Z-Z (Compact) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-a1dt-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-a1dt-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-a1dt-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-10055627",
+      "name": "10055627 — Nexans H07RN-F TITANEX 5G25",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055627",
+      "recordPath": "equipment/nexans-article-10055627.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055627.json"
+    },
+    {
+      "id": "polycab-article-iceh00348",
+      "name": "ICEH00348 — Polycab EHV AL PB 110kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00348",
+      "recordPath": "equipment/polycab-article-iceh00348.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00348.json"
+    },
+    {
+      "id": "prysmian-article-243620",
+      "name": "243620 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243620",
+      "recordPath": "equipment/prysmian-article-243620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243620.json"
+    },
+    {
+      "id": "southwire-article-606674",
+      "name": "606674 — Substation Control SPEC 85010",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606674",
+      "recordPath": "equipment/southwire-article-606674.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606674.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-a1fb-1cz-t5z-z",
+      "name": "Spec G35BEP-A1FB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-a1fb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-a1fb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-a1fb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055635",
+      "name": "10055635 — Nexans H07RN-F TITANEX 1x185",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055635",
+      "recordPath": "equipment/nexans-article-10055635.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055635.json"
+    },
+    {
+      "id": "polycab-article-iceh00349",
+      "name": "ICEH00349 — Polycab EHV AL PB 132kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00349",
+      "recordPath": "equipment/polycab-article-iceh00349.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00349.json"
+    },
+    {
+      "id": "prysmian-article-243630",
+      "name": "243630 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243630",
+      "recordPath": "equipment/prysmian-article-243630.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243630.json"
+    },
+    {
+      "id": "southwire-article-606676",
+      "name": "606676 — SPEC 85004",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606676",
+      "recordPath": "equipment/southwire-article-606676.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606676.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-a2cb-1cz-t5z-z",
+      "name": "Spec G35BEP-A2CB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-a2cb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-a2cb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-a2cb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055636",
+      "name": "10055636 — Nexans H07RN-F TITANEX 1x240",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055636",
+      "recordPath": "equipment/nexans-article-10055636.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055636.json"
+    },
+    {
+      "id": "prysmian-article-243640",
+      "name": "243640 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243640",
+      "recordPath": "equipment/prysmian-article-243640.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243640.json"
+    },
+    {
+      "id": "southwire-article-606761",
+      "name": "606761 — SPEC 85078",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606761",
+      "recordPath": "equipment/southwire-article-606761.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606761.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-a5cb-1cz-t5z-z",
+      "name": "Spec G35BEP-A5CB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-a5cb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-a5cb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-a5cb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055637",
+      "name": "10055637 — Nexans H07RN-F TITANEX 1x300",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055637",
+      "recordPath": "equipment/nexans-article-10055637.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055637.json"
+    },
+    {
+      "id": "polycab-article-anmv00245",
+      "name": "ANMV00245 — Polycab MV 1T Cu XLPE AS-NZS 6.35/11kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-anmv00245",
+      "recordPath": "equipment/polycab-article-anmv00245.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-anmv00245.json"
+    },
+    {
+      "id": "prysmian-article-243660",
+      "name": "243660 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243660",
+      "recordPath": "equipment/prysmian-article-243660.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243660.json"
+    },
+    {
+      "id": "southwire-article-606762",
+      "name": "606762 — Power & Control SPEC 85078",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606762",
+      "recordPath": "equipment/southwire-article-606762.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606762.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35btp-1acb-1cz-t5z-z",
+      "name": "Spec G35BTP-1ACB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35btp-1acb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35btp-1acb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35btp-1acb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055639",
+      "name": "10055639 — Nexans H07RN-F TITANEX 2x1 C100m",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055639",
+      "recordPath": "equipment/nexans-article-10055639.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055639.json"
+    },
+    {
+      "id": "polycab-article-bsmv00125",
+      "name": "BSMV00125 — Polycab MV AL BS 7835 19/33(36)kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00125",
+      "recordPath": "equipment/polycab-article-bsmv00125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00125.json"
+    },
+    {
+      "id": "prysmian-article-243670",
+      "name": "243670 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243670",
+      "recordPath": "equipment/prysmian-article-243670.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243670.json"
+    },
+    {
+      "id": "southwire-article-606859",
+      "name": "606859 — Southwire SPEC 85025",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606859",
+      "recordPath": "equipment/southwire-article-606859.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606859.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35btp-35cb-1cz-t5z-z",
+      "name": "Spec G35BTP-35CB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35btp-35cb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35btp-35cb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35btp-35cb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055653",
+      "name": "10055653 — Nexans H07RN-F TITANEX 4G70",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055653",
+      "recordPath": "equipment/nexans-article-10055653.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055653.json"
+    },
+    {
+      "id": "prysmian-article-243690",
+      "name": "243690 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243690",
+      "recordPath": "equipment/prysmian-article-243690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243690.json"
+    },
+    {
+      "id": "southwire-article-606895",
+      "name": "606895 — Southwire SPEC 85005",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606895",
+      "recordPath": "equipment/southwire-article-606895.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606895.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35btp-50ab-1cz-t5z-z",
+      "name": "Spec G35BTP-50AB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35btp-50ab-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35btp-50ab-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35btp-50ab-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055676",
+      "name": "10055676 — Nexans H07RN-F TITANEX 4G120",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055676",
+      "recordPath": "equipment/nexans-article-10055676.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055676.json"
+    },
+    {
+      "id": "polycab-article-bspc00352",
+      "name": "BSPC00352 — Polycab MV AL BS 7870-4-20 6.35/11kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bspc00352",
+      "recordPath": "equipment/polycab-article-bspc00352.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bspc00352.json"
+    },
+    {
+      "id": "prysmian-article-243710",
+      "name": "243710 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243710",
+      "recordPath": "equipment/prysmian-article-243710.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243710.json"
+    },
+    {
+      "id": "southwire-article-606981",
+      "name": "606981 — Southwire SPEC 85025",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606981",
+      "recordPath": "equipment/southwire-article-606981.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606981.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35btp-75cb-1cz-t5z-z",
+      "name": "Spec G35BTP-75CB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35btp-75cb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35btp-75cb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35btp-75cb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055791",
+      "name": "10055791 — Nexans H07RN-F TITANEX 4G6 C50m",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055791",
+      "recordPath": "equipment/nexans-article-10055791.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055791.json"
+    },
+    {
+      "id": "polycab-article-bspc00383",
+      "name": "BSPC00383 — Polycab BS 6724 MC SWA LSZH 1.9/3.3kV AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bspc00383",
+      "recordPath": "equipment/polycab-article-bspc00383.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bspc00383.json"
+    },
+    {
+      "id": "prysmian-article-243720",
+      "name": "243720 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243720",
+      "recordPath": "equipment/prysmian-article-243720.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243720.json"
+    },
+    {
+      "id": "southwire-article-607484",
+      "name": "607484 — Southwire SPEC 85009",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607484",
+      "recordPath": "equipment/southwire-article-607484.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607484.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35btp-a1cb-1cz-t5z-z",
+      "name": "Spec G35BTP-A1CB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35btp-a1cb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35btp-a1cb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35btp-a1cb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055799",
+      "name": "10055799 — Nexans H07RN-F TITANEX 5G50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055799",
+      "recordPath": "equipment/nexans-article-10055799.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055799.json"
+    },
+    {
+      "id": "prysmian-article-243740",
+      "name": "243740 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243740",
+      "recordPath": "equipment/prysmian-article-243740.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243740.json"
+    },
+    {
+      "id": "southwire-article-607512",
+      "name": "607512 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607512",
+      "recordPath": "equipment/southwire-article-607512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607512.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g5kbep-35ct-1cz-t5z-z",
+      "name": "Spec G5KBEP-35CT-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g5kbep-35ct-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g5kbep-35ct-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g5kbep-35ct-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055800",
+      "name": "10055800 — Nexans H07RN-F TITANEX 5G70",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055800",
+      "recordPath": "equipment/nexans-article-10055800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055800.json"
+    },
+    {
+      "id": "prysmian-article-243750",
+      "name": "243750 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243750",
+      "recordPath": "equipment/prysmian-article-243750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243750.json"
+    },
+    {
+      "id": "southwire-article-607513",
+      "name": "607513 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607513",
+      "recordPath": "equipment/southwire-article-607513.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607513.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-s6x-01cb-xx",
+      "name": "Spec S6X-01CB-XX — LS Cable & System single-conductor power tray cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-s6x-01cb-xx",
+      "recordPath": "equipment/ls-cable-system-article-spec-s6x-01cb-xx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-s6x-01cb-xx.json"
+    },
+    {
+      "id": "nexans-article-10055801",
+      "name": "10055801 — Nexans H07RN-F TITANEX 5G95",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055801",
+      "recordPath": "equipment/nexans-article-10055801.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055801.json"
+    },
+    {
+      "id": "polycab-article-icpc00361",
+      "name": "ICPC00361 — Polycab MV AL IEC 60502-2 8.7/15kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00361",
+      "recordPath": "equipment/polycab-article-icpc00361.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00361.json"
+    },
+    {
+      "id": "prysmian-article-243770",
+      "name": "243770 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243770",
+      "recordPath": "equipment/prysmian-article-243770.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243770.json"
+    },
+    {
+      "id": "southwire-article-607514",
+      "name": "607514 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607514",
+      "recordPath": "equipment/southwire-article-607514.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607514.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-s6x-1acb-xx",
+      "name": "Spec S6X-1ACB-XX — LS Cable & System single-conductor power tray cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-s6x-1acb-xx",
+      "recordPath": "equipment/ls-cable-system-article-spec-s6x-1acb-xx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-s6x-1acb-xx.json"
+    },
+    {
+      "id": "nexans-article-10055952",
+      "name": "10055952 — Nexans H07RN-F TITANEX 4G185",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055952",
+      "recordPath": "equipment/nexans-article-10055952.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055952.json"
+    },
+    {
+      "id": "polycab-article-ismv00204",
+      "name": "ISMV00204 — Polycab MV IS 7098-II 3C A2XWY/A2XFY 1.9/3.3kV(E)",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ismv00204",
+      "recordPath": "equipment/polycab-article-ismv00204.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ismv00204.json"
+    },
+    {
+      "id": "prysmian-article-243810",
+      "name": "243810 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243810",
+      "recordPath": "equipment/prysmian-article-243810.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243810.json"
+    },
+    {
+      "id": "southwire-article-607516",
+      "name": "607516 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607516",
+      "recordPath": "equipment/southwire-article-607516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607516.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-s6x-30cb-xx",
+      "name": "Spec S6X-30CB-XX — LS Cable & System single-conductor low-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-s6x-30cb-xx",
+      "recordPath": "equipment/ls-cable-system-article-spec-s6x-30cb-xx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-s6x-30cb-xx.json"
+    },
+    {
+      "id": "nexans-article-10055958",
+      "name": "10055958 — Nexans H07RN-F TITANEX 1x400",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055958",
+      "recordPath": "equipment/nexans-article-10055958.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055958.json"
+    },
+    {
+      "id": "polycab-article-ismv00208",
+      "name": "ISMV00208 — Polycab MV IS 7098-II 3C A2XWY/A2XFY 6.35/11kV(E)",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ismv00208",
+      "recordPath": "equipment/polycab-article-ismv00208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ismv00208.json"
+    },
+    {
+      "id": "prysmian-article-243820",
+      "name": "243820 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243820",
+      "recordPath": "equipment/prysmian-article-243820.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243820.json"
+    },
+    {
+      "id": "southwire-article-607518",
+      "name": "607518 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607518",
+      "recordPath": "equipment/southwire-article-607518.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607518.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-s6x-60cb-xx",
+      "name": "Spec S6X-60CB-XX — LS Cable & System low-voltage power tray cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-s6x-60cb-xx",
+      "recordPath": "equipment/ls-cable-system-article-spec-s6x-60cb-xx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-s6x-60cb-xx.json"
+    },
+    {
+      "id": "nexans-article-10055962",
+      "name": "10055962 — Nexans H07RN-F TITANEX 1x500",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055962",
+      "recordPath": "equipment/nexans-article-10055962.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055962.json"
+    },
+    {
+      "id": "polycab-article-ulpc00367",
+      "name": "ULPC00367 — Polycab MV 15kV AL UL 1072 TRXLPE 133%",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ulpc00367",
+      "recordPath": "equipment/polycab-article-ulpc00367.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ulpc00367.json"
+    },
+    {
+      "id": "prysmian-article-243840",
+      "name": "243840 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-243840",
+      "recordPath": "equipment/prysmian-article-243840.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-243840.json"
+    },
+    {
+      "id": "southwire-article-607519",
+      "name": "607519 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607519",
+      "recordPath": "equipment/southwire-article-607519.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607519.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u15ael-a1db-1cz-r3z-z-cn-32w-x-10",
+      "name": "Spec U15AEL-A1DB-1CZ-R3Z-Z (CN 32w x #10) — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u15ael-a1db-1cz-r3z-z-cn-32w-x-10",
+      "recordPath": "equipment/ls-cable-system-article-spec-u15ael-a1db-1cz-r3z-z-cn-32w-x-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u15ael-a1db-1cz-r3z-z-cn-32w-x-10.json"
+    },
+    {
+      "id": "nexans-article-10055983",
+      "name": "10055983 — Nexans H07RN-F TITANEX 4G150",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055983",
+      "recordPath": "equipment/nexans-article-10055983.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055983.json"
+    },
+    {
+      "id": "polycab-article-isfl00057",
+      "name": "ISFL00057 — Polycab 02YY-K 1100V AC IS 694",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isfl00057",
+      "recordPath": "equipment/polycab-article-isfl00057.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isfl00057.json"
+    },
+    {
+      "id": "prysmian-article-244650",
+      "name": "244650 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-244650",
+      "recordPath": "equipment/prysmian-article-244650.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-244650.json"
+    },
+    {
+      "id": "southwire-article-607521",
+      "name": "607521 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607521",
+      "recordPath": "equipment/southwire-article-607521.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607521.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-u25ael-1aas-1cz-r1z-z-cn-16w-x-14",
+      "name": "Spec U25AEL-1AAS-1CZ-R1Z-Z (CN 16w x #14) — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-u25ael-1aas-1cz-r1z-z-cn-16w-x-14",
+      "recordPath": "equipment/ls-cable-system-article-spec-u25ael-1aas-1cz-r1z-z-cn-16w-x-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-u25ael-1aas-1cz-r1z-z-cn-16w-x-14.json"
+    },
+    {
+      "id": "nexans-article-10056547",
+      "name": "10056547 — Nexans H07RN-F TITANEX 4G240",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10056547",
+      "recordPath": "equipment/nexans-article-10056547.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10056547.json"
+    },
+    {
+      "id": "polycab-article-isfl00058",
+      "name": "ISFL00058 — Polycab 02YY-K MC 1100V AC IS 694",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isfl00058",
+      "recordPath": "equipment/polycab-article-isfl00058.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isfl00058.json"
+    },
+    {
+      "id": "prysmian-article-244660",
+      "name": "244660 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-244660",
+      "recordPath": "equipment/prysmian-article-244660.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-244660.json"
+    },
+    {
+      "id": "southwire-article-607526",
+      "name": "607526 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607526",
+      "recordPath": "equipment/southwire-article-607526.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607526.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35aep-1acb-3cg-t5z-z",
+      "name": "Spec G35AEP-1ACB-3CG-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35aep-1acb-3cg-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35aep-1acb-3cg-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35aep-1acb-3cg-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10145220",
+      "name": "10145220 — PUREAX® 3G2.5mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10145220",
+      "recordPath": "equipment/nexans-article-10145220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10145220.json"
+    },
+    {
+      "id": "polycab-article-isfl00060",
+      "name": "ISFL00060 — Polycab HFFR-01ZZ-K/03XZZ-K 1100V AC IS 17048",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isfl00060",
+      "recordPath": "equipment/polycab-article-isfl00060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isfl00060.json"
+    },
+    {
+      "id": "prysmian-article-244670",
+      "name": "244670 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-244670",
+      "recordPath": "equipment/prysmian-article-244670.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-244670.json"
+    },
+    {
+      "id": "southwire-article-607527",
+      "name": "607527 — SPEC 85009 Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607527",
+      "recordPath": "equipment/southwire-article-607527.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607527.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35aep-1act-1cz-t5z-z",
+      "name": "Spec G35AEP-1ACT-1CZ-T5Z-Z (Compact)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35aep-1act-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35aep-1act-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35aep-1act-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10145222",
+      "name": "10145222 — PUREAX® 4G2.5mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10145222",
+      "recordPath": "equipment/nexans-article-10145222.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10145222.json"
+    },
+    {
+      "id": "polycab-article-isfl00061",
+      "name": "ISFL00061 — Polycab HFFR-04XZZ-K/04XZXZ-K 1100V AC IS 17048",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isfl00061",
+      "recordPath": "equipment/polycab-article-isfl00061.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isfl00061.json"
+    },
+    {
+      "id": "prysmian-article-244680",
+      "name": "244680 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-244680",
+      "recordPath": "equipment/prysmian-article-244680.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-244680.json"
+    },
+    {
+      "id": "southwire-article-607528",
+      "name": "607528 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607528",
+      "recordPath": "equipment/southwire-article-607528.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607528.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35aep-2adb-1cz-t5z-z",
+      "name": "Spec G35AEP-2ADB-1CZ-T5Z-Z — EPR/CTS/PVC Power, Type MV-105, 35kV 100%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35aep-2adb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35aep-2adb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35aep-2adb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10145223",
+      "name": "10145223 — PUREAX® 5G2.5mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10145223",
+      "recordPath": "equipment/nexans-article-10145223.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10145223.json"
+    },
+    {
+      "id": "polycab-article-isfl00063",
+      "name": "ISFL00063 — Polycab HFFR-04XZZ-K/04XZXZ-K MC 1100V AC IS 17048",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isfl00063",
+      "recordPath": "equipment/polycab-article-isfl00063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isfl00063.json"
+    },
+    {
+      "id": "prysmian-article-244720",
+      "name": "244720 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-244720",
+      "recordPath": "equipment/prysmian-article-244720.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-244720.json"
+    },
+    {
+      "id": "southwire-article-607529",
+      "name": "607529 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607529",
+      "recordPath": "equipment/southwire-article-607529.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607529.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35aep-3act-1cz-t5z-z",
+      "name": "Spec G35AEP-3ACT-1CZ-T5Z-Z — EPR/CTS/PVC Power, Type MV-105, 35kV 100%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35aep-3act-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35aep-3act-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35aep-3act-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10145234",
+      "name": "10145234 — PUREAX® 4G6mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10145234",
+      "recordPath": "equipment/nexans-article-10145234.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10145234.json"
+    },
+    {
+      "id": "polycab-article-ishw00110",
+      "name": "ISHW00110 — Polycab FR-LSH 1100V AC IS 694",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ishw00110",
+      "recordPath": "equipment/polycab-article-ishw00110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ishw00110.json"
+    },
+    {
+      "id": "prysmian-article-245580",
+      "name": "245580 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-245580",
+      "recordPath": "equipment/prysmian-article-245580.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-245580.json"
+    },
+    {
+      "id": "southwire-article-607613",
+      "name": "607613 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607613",
+      "recordPath": "equipment/southwire-article-607613.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607613.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35aep-50cb-3cg-t5z-z",
+      "name": "Spec G35AEP-50CB-3CG-T5Z-Z — EPR/CTS/PVC Power, Type MV-105, 35kV 100%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35aep-50cb-3cg-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35aep-50cb-3cg-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35aep-50cb-3cg-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10145235",
+      "name": "10145235 — PUREAX® 4G10mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10145235",
+      "recordPath": "equipment/nexans-article-10145235.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10145235.json"
+    },
+    {
+      "id": "polycab-article-ishw00111",
+      "name": "ISHW00111 — Polycab FR-LF 1100V AC IS 694",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ishw00111",
+      "recordPath": "equipment/polycab-article-ishw00111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ishw00111.json"
+    },
+    {
+      "id": "prysmian-article-245590",
+      "name": "245590 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-245590",
+      "recordPath": "equipment/prysmian-article-245590.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-245590.json"
+    },
+    {
+      "id": "southwire-article-607615",
+      "name": "607615 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607615",
+      "recordPath": "equipment/southwire-article-607615.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607615.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35aep-75ct-1cz-t5z-z",
+      "name": "Spec G35AEP-75CT-1CZ-T5Z-Z — EPR/CTS/PVC Power, Type MV-105, 35kV 100%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35aep-75ct-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35aep-75ct-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35aep-75ct-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10145236",
+      "name": "10145236 — PUREAX® 4G16mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10145236",
+      "recordPath": "equipment/nexans-article-10145236.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10145236.json"
+    },
+    {
+      "id": "polycab-article-ishw00112",
+      "name": "ISHW00112 — Polycab HR-FR-LSH-LF Green Wire 1100V AC IS 694",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ishw00112",
+      "recordPath": "equipment/polycab-article-ishw00112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ishw00112.json"
+    },
+    {
+      "id": "prysmian-article-245920",
+      "name": "245920 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-245920",
+      "recordPath": "equipment/prysmian-article-245920.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-245920.json"
+    },
+    {
+      "id": "southwire-article-607647",
+      "name": "607647 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607647",
+      "recordPath": "equipment/southwire-article-607647.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607647.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-1act-1cz-t5z-z",
+      "name": "Spec G35BEP-1ACT-1CZ-T5Z-Z — EPR/CTS/PVC Power, Type MV-105, 35kV 133%",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-1act-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-1act-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-1act-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10177593",
+      "name": "10177593 — PUREAX® 5G6mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10177593",
+      "recordPath": "equipment/nexans-article-10177593.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10177593.json"
+    },
+    {
+      "id": "polycab-article-ishw00113",
+      "name": "ISHW00113 — Polycab HFFR-04XZ-K 1100V AC IS 17048",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ishw00113",
+      "recordPath": "equipment/polycab-article-ishw00113.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ishw00113.json"
+    },
+    {
+      "id": "prysmian-article-247620",
+      "name": "247620 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-247620",
+      "recordPath": "equipment/prysmian-article-247620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-247620.json"
+    },
+    {
+      "id": "southwire-article-607650",
+      "name": "607650 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607650",
+      "recordPath": "equipment/southwire-article-607650.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607650.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-25ct-1cz-t5z-z",
+      "name": "Spec G35BEP-25CT-1CZ-T5Z-Z (Compact)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-25ct-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-25ct-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-25ct-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10185635",
+      "name": "10185635 — ENERGYFLEX® 1x16mm² D500",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10185635",
+      "recordPath": "equipment/nexans-article-10185635.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10185635.json"
+    },
+    {
+      "id": "polycab-article-ishw00114",
+      "name": "ISHW00114 — Polycab HFFR-01Z-K/03XZ-K 1100V AC IS 17048",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ishw00114",
+      "recordPath": "equipment/polycab-article-ishw00114.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ishw00114.json"
+    },
+    {
+      "id": "prysmian-article-255080",
+      "name": "255080 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-255080",
+      "recordPath": "equipment/prysmian-article-255080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-255080.json"
+    },
+    {
+      "id": "southwire-article-607652",
+      "name": "607652 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607652",
+      "recordPath": "equipment/southwire-article-607652.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607652.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-35ct-1cz-t5z-z",
+      "name": "Spec G35BEP-35CT-1CZ-T5Z-Z (Compact)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-35ct-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-35ct-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-35ct-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10186531",
+      "name": "10186531 — PUREAX® 5G4mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10186531",
+      "recordPath": "equipment/nexans-article-10186531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10186531.json"
+    },
+    {
+      "id": "polycab-article-isid00399",
+      "name": "ISID00399 — Polycab Festoon Flat 0.5Sq.mm Multicore Cable",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isid00399",
+      "recordPath": "equipment/polycab-article-isid00399.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isid00399.json"
+    },
+    {
+      "id": "prysmian-article-255090",
+      "name": "255090 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-255090",
+      "recordPath": "equipment/prysmian-article-255090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-255090.json"
+    },
+    {
+      "id": "southwire-article-607960",
+      "name": "607960 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607960",
+      "recordPath": "equipment/southwire-article-607960.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607960.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-35eb-1cz-t5z-z",
+      "name": "Spec G35BEP-35EB-1CZ-T5Z-Z (8000 Series)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-35eb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-35eb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-35eb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10186532",
+      "name": "10186532 — PUREAX® 5G10mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10186532",
+      "recordPath": "equipment/nexans-article-10186532.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10186532.json"
+    },
+    {
+      "id": "polycab-article-isid00401",
+      "name": "ISID00401 — Polycab Festoon Flat 1Sq.mm Multicore Cable",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isid00401",
+      "recordPath": "equipment/polycab-article-isid00401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isid00401.json"
+    },
+    {
+      "id": "prysmian-article-259980",
+      "name": "259980 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-259980",
+      "recordPath": "equipment/prysmian-article-259980.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-259980.json"
+    },
+    {
+      "id": "southwire-article-608026",
+      "name": "608026 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-608026",
+      "recordPath": "equipment/southwire-article-608026.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-608026.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-3adt-1cz-t5z-z",
+      "name": "Spec G35BEP-3ADT-1CZ-T5Z-Z (Compact)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-3adt-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-3adt-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-3adt-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10188556",
+      "name": "10188556 — PUREAX® 5G16mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10188556",
+      "recordPath": "equipment/nexans-article-10188556.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10188556.json"
+    },
+    {
+      "id": "polycab-article-isid00403",
+      "name": "ISID00403 — Polycab Festoon Flat 2.5Sq.mm Multicore Cable",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isid00403",
+      "recordPath": "equipment/polycab-article-isid00403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isid00403.json"
+    },
+    {
+      "id": "prysmian-article-260000",
+      "name": "260000 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-260000",
+      "recordPath": "equipment/prysmian-article-260000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-260000.json"
+    },
+    {
+      "id": "southwire-article-608059",
+      "name": "608059 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-608059",
+      "recordPath": "equipment/southwire-article-608059.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-608059.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-4act-1cz-t5z-z",
+      "name": "Spec G35BEP-4ACT-1CZ-T5Z-Z (Compact)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-4act-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-4act-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-4act-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10189494",
+      "name": "10189494 — Nexans PV H1Z2Z2-K Energyflex 1x4mm² NR",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10189494",
+      "recordPath": "equipment/nexans-article-10189494.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10189494.json"
+    },
+    {
+      "id": "polycab-article-isid00404",
+      "name": "ISID00404 — Polycab Festoon Flat 4Sq.mm Multicore Cable",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isid00404",
+      "recordPath": "equipment/polycab-article-isid00404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isid00404.json"
+    },
+    {
+      "id": "prysmian-article-260150",
+      "name": "260150 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-260150",
+      "recordPath": "equipment/prysmian-article-260150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-260150.json"
+    },
+    {
+      "id": "southwire-article-616767",
+      "name": "616767 — Multi-Conductor CU 600 V FR-XLPE Shielded Drain Wire PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-616767",
+      "recordPath": "equipment/southwire-article-616767.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-616767.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-4aeb-1cz-t5z-z",
+      "name": "Spec G35BEP-4AEB-1CZ-T5Z-Z (8000 Series)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-4aeb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-4aeb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-4aeb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10189495",
+      "name": "10189495 — Nexans PV H1Z2Z2-K Energyflex 1x6mm² NR",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10189495",
+      "recordPath": "equipment/nexans-article-10189495.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10189495.json"
+    },
+    {
+      "id": "polycab-article-isid00470",
+      "name": "ISID00470 — Polycab 02YY-K 1100V (Submersible)",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isid00470",
+      "recordPath": "equipment/polycab-article-isid00470.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isid00470.json"
+    },
+    {
+      "id": "prysmian-article-261130",
+      "name": "261130 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-261130",
+      "recordPath": "equipment/prysmian-article-261130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-261130.json"
+    },
+    {
+      "id": "southwire-article-616890",
+      "name": "616890 — Multi-Conductor CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-616890",
+      "recordPath": "equipment/southwire-article-616890.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-616890.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-50dt-1cz-t5z-z",
+      "name": "Spec G35BEP-50DT-1CZ-T5Z-Z — EPR/CTS/PVC Power, Type MV-105, 35kV 133% — Single Conductor Filled Copper",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-50dt-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-50dt-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-50dt-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10190434",
+      "name": "10190434 — PUREAX® 4G4mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10190434",
+      "recordPath": "equipment/nexans-article-10190434.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10190434.json"
+    },
+    {
+      "id": "polycab-article-isid00473",
+      "name": "ISID00473 — Polycab HFFR-04XZ-R SC 1100V AC IS 17048",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isid00473",
+      "recordPath": "equipment/polycab-article-isid00473.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isid00473.json"
+    },
+    {
+      "id": "prysmian-article-261140",
+      "name": "261140 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-261140",
+      "recordPath": "equipment/prysmian-article-261140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-261140.json"
+    },
+    {
+      "id": "southwire-article-618351",
+      "name": "618351 — Multi-Conductor CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-618351",
+      "recordPath": "equipment/southwire-article-618351.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-618351.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-50eb-1cz-t5z-z",
+      "name": "Spec G35BEP-50EB-1CZ-T5Z-Z — EPR/CTS/PVC Power, Type MV-105, 35kV 133% — Single Conductor Un-Filled Aluminum",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-50eb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-50eb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-50eb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10190435",
+      "name": "10190435 — PUREAX® 3G1.5mm² H07BQ-F",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10190435",
+      "recordPath": "equipment/nexans-article-10190435.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10190435.json"
+    },
+    {
+      "id": "polycab-article-isid00474",
+      "name": "ISID00474 — Polycab HFFR-04XZZ-R/04XZXZ-R 1100V AC IS 17048",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isid00474",
+      "recordPath": "equipment/polycab-article-isid00474.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isid00474.json"
+    },
+    {
+      "id": "prysmian-article-261150",
+      "name": "261150 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-261150",
+      "recordPath": "equipment/prysmian-article-261150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-261150.json"
+    },
+    {
+      "id": "southwire-article-618360",
+      "name": "618360 — Substation Control SPEC 85010",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-618360",
+      "recordPath": "equipment/southwire-article-618360.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-618360.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-75at-1cz-t5z-z",
+      "name": "Spec G35BEP-75AT-1CZ-T5Z-Z — EPR/CTS/PVC Power, Type MV-105, 35kV 133% — Single Conductor Un-Filled Aluminum",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-75at-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-75at-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-75at-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10191000",
+      "name": "10191000 — ENERGYFLEX® 1x10mm² D500",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10191000",
+      "recordPath": "equipment/nexans-article-10191000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10191000.json"
+    },
+    {
+      "id": "polycab-article-isid00475",
+      "name": "ISID00475 — Polycab HFFR-01ZZ-K/03XZZ-K 1100V AC IS 17048 Flat Cable",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isid00475",
+      "recordPath": "equipment/polycab-article-isid00475.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isid00475.json"
+    },
+    {
+      "id": "prysmian-article-261160",
+      "name": "261160 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-261160",
+      "recordPath": "equipment/prysmian-article-261160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-261160.json"
+    },
+    {
+      "id": "southwire-article-618414",
+      "name": "618414 — Substation Control SPEC 85010",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-618414",
+      "recordPath": "equipment/southwire-article-618414.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-618414.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-75ct-1cz-t5z-z",
+      "name": "Spec G35BEP-75CT-1CZ-T5Z-Z (Compact)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-75ct-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-75ct-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-75ct-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10191003",
+      "name": "10191003 — ENERGYFLEX® 1x4mm² D500",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10191003",
+      "recordPath": "equipment/nexans-article-10191003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10191003.json"
+    },
+    {
+      "id": "polycab-article-isid00476",
+      "name": "ISID00476 — Polycab HFFR-4XZZ-K/04XZXZ-K 1100V AC IS 17048 Flat Cable",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isid00476",
+      "recordPath": "equipment/polycab-article-isid00476.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isid00476.json"
+    },
+    {
+      "id": "prysmian-article-264570",
+      "name": "264570 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-264570",
+      "recordPath": "equipment/prysmian-article-264570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-264570.json"
+    },
+    {
+      "id": "southwire-article-618791",
+      "name": "SPEC 85004 — Stock #618791",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-618791",
+      "recordPath": "equipment/southwire-article-618791.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-618791.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-75eb-1cz-t5z-z",
+      "name": "Spec G35BEP-75EB-1CZ-T5Z-Z (8000 Series)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-75eb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-75eb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-75eb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10191044",
+      "name": "10191044 — Nexans PV H1Z2Z2-K Energyflex 1x10mm² NR",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10191044",
+      "recordPath": "equipment/nexans-article-10191044.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10191044.json"
+    },
+    {
+      "id": "polycab-article-isid00477",
+      "name": "ISID00477 — Polycab HFFR-01Z-R/03XZ-R SC 1100V AC IS 17048",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-isid00477",
+      "recordPath": "equipment/polycab-article-isid00477.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-isid00477.json"
+    },
+    {
+      "id": "prysmian-article-266580",
+      "name": "266580 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-266580",
+      "recordPath": "equipment/prysmian-article-266580.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-266580.json"
+    },
+    {
+      "id": "southwire-article-618887",
+      "name": "618887 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-618887",
+      "recordPath": "equipment/southwire-article-618887.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-618887.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-a1ct-1cz-t5z-z",
+      "name": "Spec G35BEP-A1CT-1CZ-T5Z-Z — EPR/CTS/PVC Power, Type MV-105, 35kV 133% — Single Conductor Un-Filled Copper",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-a1ct-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-a1ct-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-a1ct-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10191094",
+      "name": "10191094 — ENERGYFLEX® 1x6mm² D500",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10191094",
+      "recordPath": "equipment/nexans-article-10191094.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10191094.json"
+    }
+  ]
+}

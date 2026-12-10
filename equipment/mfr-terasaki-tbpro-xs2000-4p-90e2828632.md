@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-TBPRO-XS2000-4P-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-tbpro-xs2000-4p-90e2828632%3Anhp-154480/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-tbpro-xs2000-4p-90e2828632/nhp-154480)
 - Redistribution: unknown
 - Original SHA-256: bbb5570ffac3e1ea68bb6b494280ecf704b2e67b607f4792e666eccc203343c8
@@ -102,9 +102,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:54.476704+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-TBPRO-XS2000-4P-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-tbpro-xs2000-4p-90e2828632%3Anhp-154480/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-TBPRO-XS2000-4P-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-tbpro-xs2000-4p-90e2828632%3Anhp-154480/download?source=1)
 - Delivery: original; ZIP; 32842 bytes
 - Delivery SHA-256: bbb5570ffac3e1ea68bb6b494280ecf704b2e67b607f4792e666eccc203343c8
 

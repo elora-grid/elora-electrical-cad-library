@@ -39,8 +39,8 @@ OS32GBS40K, OS63GBS40K, OS50GFS40K, igs-file
 
 - Manufacturer configuration: OS32GBS40K, OS63GBS40K, OS50GFS40K, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GB_F_S40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS32...63GBS40K, OS50GFS40K ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GB_F_S40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS63GB\_F\_S40K.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GB_F_S40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 126 × 120.5 × 196.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GB_F_S40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS63GB\_F\_S40K.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gbs40k-os50gfs40k-acd8f1c15d%3Aabb-bcabf589cce2bf23b512/download?source=1))
+- Source-model envelope: 126 × 120.5 × 196.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gbs40k-os50gfs40k-acd8f1c15d%3Aabb-bcabf589cce2bf23b512/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GB_F_S40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GB_F_S40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gbs40k-os50gfs40k-acd8f1c15d%3Aabb-bcabf589cce2bf23b512/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os32-63gbs40k-os50gfs40k-acd8f1c15d/abb-bcabf589cce2bf23b512)
 - Redistribution: unknown
 - Original SHA-256: 3507941c6b73dc686f365fef75f7cfb5605fca0e2314ed7a1ac6b1683a840d13
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS63GB_F_S40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS63GB_F_S40K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gbs40k-os50gfs40k-acd8f1c15d%3Aabb-bcabf589cce2bf23b512/download?source=1)
 - Delivery: source-bundle; ZIP; 591189 bytes
 - Delivery SHA-256: a796e3d56f4a70a8273d295fabf2e3892c415fc4a18f3778ff87b16167511971
 

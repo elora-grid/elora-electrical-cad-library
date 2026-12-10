@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Hardy-17562WS-Weight-Scale-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-hardy-17562ws-weight-scale-eaf289107f%3Anhp-208357/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-hardy-17562ws-weight-scale-eaf289107f/nhp-208357)
 - Redistribution: unknown
 - Original SHA-256: 1e290c7d088fd37ef23c99e943d81c31c7d75b76a4a2469c77978721d8239451
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T09:06:16.665359+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Hardy-17562WS-Weight-Scale-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-hardy-17562ws-weight-scale-eaf289107f%3Anhp-208357/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Hardy-17562WS-Weight-Scale-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-hardy-17562ws-weight-scale-eaf289107f%3Anhp-208357/download?source=1)
 - Delivery: source-bundle; ZIP; 854398 bytes
 - Delivery SHA-256: f08d103ecd6070c8c03cb0a88c7665b61d851699c2f2465bf29adacb250f4a43
 

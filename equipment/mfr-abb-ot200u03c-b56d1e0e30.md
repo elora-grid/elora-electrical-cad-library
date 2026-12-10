@@ -39,9 +39,9 @@ Manual transfer switch OT200U03C, transfer switch, transfer switches
 
 - Manufacturer configuration: Manual transfer switch OT200U03C, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301355F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT200U03C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301355F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC301355F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301355F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: OT200U03C.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U03C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 170 × 159.5 × 194 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U03C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC301355F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u03c-b56d1e0e30%3Aabb-fd0ae7e44e1ee1335135/download?source=1))
+- Source document: OT200U03C.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u03c-b56d1e0e30%3Aabb-b7b00273c7365c5bbf65/download?source=1))
+- Source-model envelope: 170 × 159.5 × 194 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u03c-b56d1e0e30%3Aabb-b7b00273c7365c5bbf65/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301355F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301355F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u03c-b56d1e0e30%3Aabb-fd0ae7e44e1ee1335135/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot200u03c-b56d1e0e30/abb-fd0ae7e44e1ee1335135)
 - Redistribution: unknown
 - Original SHA-256: ec7e73eabc4405e01b0faa2c3e56e08be17717751405b5e004e1f6029d27a24f
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301355F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301355F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u03c-b56d1e0e30%3Aabb-fd0ae7e44e1ee1335135/download?source=1)
 - Delivery: source-bundle; ZIP; 193477 bytes
 - Delivery SHA-256: 47da11d7ecb3cd39aeaca2911bab2fb1fffc239582d421b7eab6073622f183fa
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U03C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u03c-b56d1e0e30%3Aabb-b7b00273c7365c5bbf65/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot200u03c-b56d1e0e30/abb-b7b00273c7365c5bbf65)
 - Redistribution: unknown
 - Original SHA-256: a89a98f3f7cb5b4d7034f0198f727d2fc1915719cee0515c30d5594800e6692c
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT200U03C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT200U03C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u03c-b56d1e0e30%3Aabb-b7b00273c7365c5bbf65/download?source=1)
 - Delivery: source-bundle; ZIP; 206220 bytes
 - Delivery SHA-256: 97e4d4fa9cd8b5c16e7b2a85998646b57426a0efe2d1ded8b29dfdde3f849438
 

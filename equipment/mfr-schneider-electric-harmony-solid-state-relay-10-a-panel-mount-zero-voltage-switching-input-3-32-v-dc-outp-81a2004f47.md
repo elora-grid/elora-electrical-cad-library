@@ -36,9 +36,9 @@ Use the manufacturer configuration named Harmony, Solid state relay, 10 A, panel
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony, Solid state relay, 10 A, panel mount, zero voltage switching, input 3...32 V DC, output 24…300 V AC ([source](https://www.se.com/us/en/download/document/SSP1A110BD-3dCAD/))
-- Source document: SSP1A110BD-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1a110bd-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A110BD-3dCAD&p_enDocType=CAD))
-- Source document: SSP1A110BD-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1a110bd-3dCAD.stp&p_Doc_Ref=SSP1A110BD-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://download.se.com/files?p_File_Name=ssp1a110bd-3dCAD.stp&p_Doc_Ref=SSP1A110BD-3dCAD&p_enDocType=CAD))
+- Source document: SSP1A110BD-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-10-a-panel-mount-zero-voltage-switching-input-3-32-v-dc-outp-81a2004f47%3Ase-c23b729de293a49584a2/download?source=1))
+- Source document: SSP1A110BD-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-10-a-panel-mount-zero-voltage-switching-input-3-32-v-dc-outp-81a2004f47%3Ase-fce4d96dd6f9fffdcceb/download?source=1))
+- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-10-a-panel-mount-zero-voltage-switching-input-3-32-v-dc-outp-81a2004f47%3Ase-fce4d96dd6f9fffdcceb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SSP1A110BD-3dCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1a110bd-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A110BD-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-10-a-panel-mount-zero-voltage-switching-input-3-32-v-dc-outp-81a2004f47%3Ase-c23b729de293a49584a2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-10-a-panel-mount-zero-voltage-switching-input-3-32-v-dc-outp-81a2004f47/se-c23b729de293a49584a2)
 - Redistribution: unknown
 - Original SHA-256: becc02cf852b514de60855e56ce6f80776369e55c355a6adccbb2c7de1b46e72
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1A110BD-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1a110bd-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A110BD-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-10-a-panel-mount-zero-voltage-switching-input-3-32-v-dc-outp-81a2004f47%3Ase-c23b729de293a49584a2/download?source=1)
 - Delivery: original; DXF; 120526 bytes
 - Delivery SHA-256: becc02cf852b514de60855e56ce6f80776369e55c355a6adccbb2c7de1b46e72
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1a110bd-3dCAD.stp&p_Doc_Ref=SSP1A110BD-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-10-a-panel-mount-zero-voltage-switching-input-3-32-v-dc-outp-81a2004f47%3Ase-fce4d96dd6f9fffdcceb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-10-a-panel-mount-zero-voltage-switching-input-3-32-v-dc-outp-81a2004f47/se-fce4d96dd6f9fffdcceb)
 - Redistribution: unknown
 - Original SHA-256: cf2b292fc9af3f0f21eed846c3162190f6899a47afd043c6f0d394dd625df6dd
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1A110BD-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1a110bd-3dCAD.stp&p_Doc_Ref=SSP1A110BD-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-10-a-panel-mount-zero-voltage-switching-input-3-32-v-dc-outp-81a2004f47%3Ase-fce4d96dd6f9fffdcceb/download?source=1)
 - Delivery: source-bundle; ZIP; 835768 bytes
 - Delivery SHA-256: 1cfd00d212fd7a097921eac0d922f9418eb51cf2b1e5648af1f7a69d3f085b2d
 

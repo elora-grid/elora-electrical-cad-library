@@ -41,23 +41,23 @@ The supplied configuration is “40LYE332\_23.81”. Keep those frame, mounting 
 - Source configurations grouped on this page: 40LYE332\_23.81; 40LYE332\_25.06; 40LYE332: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E))
 - Manufacturer reference: 40LYE332\_23.81; 40LYE332 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E))
-- Drawing views (40LYE332.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 40LYE332\_25.06; 40LYE332 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 40LYE332 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 40LYE332\_23.81; 40LYE332 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 40LYE332\_23.81; 40LYE332 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 40LYE332\_23.81; 40LYE332 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 40LYE332\_25.06; 40LYE332 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 40LYE332\_25.06; 40LYE332 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 40LYE332\_25.06; 40LYE332 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
+- Drawing views (40LYE332.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A1f275dee11f769de291a/download?source=1))
+- Manufacturer reference: 40LYE332\_25.06; 40LYE332 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A11acff43b1261f0e89a1/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A11acff43b1261f0e89a1/download?source=1))
+- Manufacturer reference: 40LYE332 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A1f275dee11f769de291a/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A1f275dee11f769de291a/download?source=1))
+- Manufacturer reference: 40LYE332\_23.81; 40LYE332 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A7bd010ba9cddf20a02fa/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A7bd010ba9cddf20a02fa/download?source=1))
+- Manufacturer reference: 40LYE332\_23.81; 40LYE332 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A75ba73632a9b9d81cac1/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A75ba73632a9b9d81cac1/download?source=1))
+- Manufacturer reference: 40LYE332\_23.81; 40LYE332 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ae4b8dccc3edc06c3a8ec/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ae4b8dccc3edc06c3a8ec/download?source=1))
+- Manufacturer reference: 40LYE332\_25.06; 40LYE332 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ab148707c562a96ec2e0a/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ab148707c562a96ec2e0a/download?source=1))
+- Manufacturer reference: 40LYE332\_25.06; 40LYE332 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A0a25b58432f4da2249af/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A0a25b58432f4da2249af/download?source=1))
+- Manufacturer reference: 40LYE332\_25.06; 40LYE332 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ad23210eb943de17a88da/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ad23210eb943de17a88da/download?source=1))
 
 ## What the equipment does
 
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 40LYE332
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A1f275dee11f769de291a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5/1f275dee11f769de291a)
 - Redistribution: unknown
 - Original SHA-256: 1f275dee11f769de291a01f7e3d7163fcd6206160a380fffc5783467e70c8ef4
@@ -152,9 +152,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:32Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A1f275dee11f769de291a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A1f275dee11f769de291a/download?source=1)
 - Delivery: original; PDF; 141495 bytes
 - Delivery SHA-256: 1f275dee11f769de291a01f7e3d7163fcd6206160a380fffc5783467e70c8ef4
 
@@ -162,7 +162,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 40LYE332\_23.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A56550ee77b43716c2406/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5/56550ee77b43716c2406)
 - Redistribution: unknown
 - Original SHA-256: 56550ee77b43716c2406d5605a517f639be3358fc49f55ee2b37a54a158aa025
@@ -171,9 +171,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A56550ee77b43716c2406/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A56550ee77b43716c2406/download?source=1)
 - Delivery: original; STEP; 4913847 bytes
 - Delivery SHA-256: 56550ee77b43716c2406d5605a517f639be3358fc49f55ee2b37a54a158aa025
 
@@ -181,7 +181,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 40LYE332\_25.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A11acff43b1261f0e89a1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5/11acff43b1261f0e89a1)
 - Redistribution: unknown
 - Original SHA-256: 11acff43b1261f0e89a1bbbe72f62e1f7f1af4a23e1dbeb26d75b19d79943c6f
@@ -190,9 +190,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:59:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A11acff43b1261f0e89a1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A11acff43b1261f0e89a1/download?source=1)
 - Delivery: original; DWG; 722377 bytes
 - Delivery SHA-256: 11acff43b1261f0e89a1bbbe72f62e1f7f1af4a23e1dbeb26d75b19d79943c6f
 
@@ -200,7 +200,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 40LYE332\_25.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A5752ae456d233ede11ba/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5/5752ae456d233ede11ba)
 - Redistribution: unknown
 - Original SHA-256: 5752ae456d233ede11ba350ea42a94c6a6016bb6d25eb43dd2da1f51e56e9dac
@@ -209,9 +209,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:04Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A5752ae456d233ede11ba/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A5752ae456d233ede11ba/download?source=1)
 - Delivery: original; STEP; 5058526 bytes
 - Delivery SHA-256: 5752ae456d233ede11ba350ea42a94c6a6016bb6d25eb43dd2da1f51e56e9dac
 
@@ -219,7 +219,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 40LYE332\_23.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A7bd010ba9cddf20a02fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5/7bd010ba9cddf20a02fa)
 - Redistribution: unknown
 - Original SHA-256: 7bd010ba9cddf20a02faa2a39e3308e232f92651162fc1456cfccbe85a76b2f6
@@ -228,9 +228,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:11:54Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A7bd010ba9cddf20a02fa/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A7bd010ba9cddf20a02fa/download?source=1)
 - Delivery: original; IGS; 10684518 bytes
 - Delivery SHA-256: 7bd010ba9cddf20a02faa2a39e3308e232f92651162fc1456cfccbe85a76b2f6
 
@@ -238,7 +238,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 40LYE332\_23.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A75ba73632a9b9d81cac1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5/75ba73632a9b9d81cac1)
 - Redistribution: unknown
 - Original SHA-256: 75ba73632a9b9d81cac15745595885571d4513375f70f76b0f51fceaa5afd57a
@@ -247,9 +247,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:11Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A75ba73632a9b9d81cac1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A75ba73632a9b9d81cac1/download?source=1)
 - Delivery: original; SAT; 6443152 bytes
 - Delivery SHA-256: 75ba73632a9b9d81cac15745595885571d4513375f70f76b0f51fceaa5afd57a
 
@@ -257,7 +257,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 40LYE332\_23.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ae4b8dccc3edc06c3a8ec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5/e4b8dccc3edc06c3a8ec)
 - Redistribution: unknown
 - Original SHA-256: e4b8dccc3edc06c3a8eca7afe4f8287f19cd24a217486ca42ad14580d2fea967
@@ -266,9 +266,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:13Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ae4b8dccc3edc06c3a8ec/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_23.81&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ae4b8dccc3edc06c3a8ec/download?source=1)
 - Delivery: original; SLDPRT; 2112512 bytes
 - Delivery SHA-256: e4b8dccc3edc06c3a8eca7afe4f8287f19cd24a217486ca42ad14580d2fea967
 
@@ -276,7 +276,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 40LYE332\_25.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ab148707c562a96ec2e0a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5/b148707c562a96ec2e0a)
 - Redistribution: unknown
 - Original SHA-256: b148707c562a96ec2e0a9c3573088bf32c1668df96dd7a86a86561815df55f2e
@@ -285,9 +285,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:12:17Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ab148707c562a96ec2e0a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ab148707c562a96ec2e0a/download?source=1)
 - Delivery: original; IGS; 10924614 bytes
 - Delivery SHA-256: b148707c562a96ec2e0a9c3573088bf32c1668df96dd7a86a86561815df55f2e
 
@@ -295,7 +295,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 40LYE332\_25.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A0a25b58432f4da2249af/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5/0a25b58432f4da2249af)
 - Redistribution: unknown
 - Original SHA-256: 0a25b58432f4da2249af8ffd0d6edd1efad5e536cd81bce86a44b844a2cd426b
@@ -304,9 +304,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:14Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A0a25b58432f4da2249af/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3A0a25b58432f4da2249af/download?source=1)
 - Delivery: original; SAT; 6660434 bytes
 - Delivery SHA-256: 0a25b58432f4da2249af8ffd0d6edd1efad5e536cd81bce86a44b844a2cd426b
 
@@ -314,7 +314,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 40LYE332\_25.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ad23210eb943de17a88da/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5/d23210eb943de17a88da)
 - Redistribution: unknown
 - Original SHA-256: d23210eb943de17a88da2e47b34ea54244ca6fca4fdcafa9c30aa85d5c027665
@@ -323,9 +323,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ad23210eb943de17a88da/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE332_25.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye332-23-81-dxf-2d-autocad-dxf-2000-372be9bec5%3Ad23210eb943de17a88da/download?source=1)
 - Delivery: original; SLDPRT; 2171904 bytes
 - Delivery SHA-256: d23210eb943de17a88da2e47b34ea54244ca6fca4fdcafa9c30aa85d5c027665
 

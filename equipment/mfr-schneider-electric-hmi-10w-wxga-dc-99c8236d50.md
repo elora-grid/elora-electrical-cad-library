@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_10W_WXGA_DC_2D-front.dxf&p_Doc_Ref=HMI_10W_WXGA_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10w-wxga-dc-99c8236d50%3Anative-bc7b75e5e231bfa946bea0da-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-10w-wxga-dc-99c8236d50/native-bc7b75e5e231bfa946bea0da-dxf)
 - Redistribution: unknown
 - Original SHA-256: bc7b75e5e231bfa946bea0daa6d764f8f07cef89df2f5dead38a09cc572991d1
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_10W_WXGA_DC_2D-front.dxf&p_Doc_Ref=HMI_10W_WXGA_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10w-wxga-dc-99c8236d50%3Anative-bc7b75e5e231bfa946bea0da-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_10W_WXGA_DC_2D-front.dxf&p_Doc_Ref=HMI_10W_WXGA_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10w-wxga-dc-99c8236d50%3Anative-bc7b75e5e231bfa946bea0da-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 9135 bytes
 - Delivery SHA-256: 6b6d8bf4aacf12c56da998b5e4faccb167979867c128d46cd1d74cb439ca9b3f
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_10W_WXGA_DC_3D-simpl.STEP&p_Doc_Ref=HMI_10W_WXGA_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10w-wxga-dc-99c8236d50%3Anative-9e35e8ea628c6ecc7d9ac77e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-10w-wxga-dc-99c8236d50/native-9e35e8ea628c6ecc7d9ac77e-step)
 - Redistribution: unknown
 - Original SHA-256: 9e35e8ea628c6ecc7d9ac77e845a415b7928045e06483e4680e592014fbeee5f
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_10W_WXGA_DC_3D-simpl.STEP&p_Doc_Ref=HMI_10W_WXGA_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10w-wxga-dc-99c8236d50%3Anative-9e35e8ea628c6ecc7d9ac77e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_10W_WXGA_DC_3D-simpl.STEP&p_Doc_Ref=HMI_10W_WXGA_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10w-wxga-dc-99c8236d50%3Anative-9e35e8ea628c6ecc7d9ac77e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2055623 bytes
 - Delivery SHA-256: 50b10d7a990bf52602d8761fe35867dbb64da2fc2cd576c82661c31185056c6a
 

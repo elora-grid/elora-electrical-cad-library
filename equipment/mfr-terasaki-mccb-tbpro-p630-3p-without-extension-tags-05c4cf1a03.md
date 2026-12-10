@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P630-3P-Without-Extension-Tags-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p630-3p-without-extension-tags-05c4cf1a03%3Anative-a79794491d482332b2098dee-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-mccb-tbpro-p630-3p-without-extension-tags-05c4cf1a03/native-a79794491d482332b2098dee-dwg)
 - Redistribution: unknown
 - Original SHA-256: a79794491d482332b2098deec9f2297e4135ee66fb4d512b0ea61b5373559efe
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Terasaki
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P630-3P-Without-Extension-Tags-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p630-3p-without-extension-tags-05c4cf1a03%3Anative-a79794491d482332b2098dee-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P630-3P-Without-Extension-Tags-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p630-3p-without-extension-tags-05c4cf1a03%3Anative-a79794491d482332b2098dee-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 129122 bytes
 - Delivery SHA-256: 8a405fac90fc38f593c11badf7342c639ed05a28b3678fc9c1d5371105eb9cd7
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P630-3P-Without-Extention-Tags-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p630-3p-without-extension-tags-05c4cf1a03%3Anative-73326a8313918135a8c6eff1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-mccb-tbpro-p630-3p-without-extension-tags-05c4cf1a03/native-73326a8313918135a8c6eff1-step)
 - Redistribution: unknown
 - Original SHA-256: 73326a8313918135a8c6eff132b41184c38cde9818788dbdc773050b4cc3a8d1
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Terasaki
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P630-3P-Without-Extention-Tags-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p630-3p-without-extension-tags-05c4cf1a03%3Anative-73326a8313918135a8c6eff1-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P630-3P-Without-Extention-Tags-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p630-3p-without-extension-tags-05c4cf1a03%3Anative-73326a8313918135a8c6eff1-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1348538 bytes
 - Delivery SHA-256: 0e7ecc217b953301179d42101814589d95f443c9240c70846d5c9443ef07aef7
 

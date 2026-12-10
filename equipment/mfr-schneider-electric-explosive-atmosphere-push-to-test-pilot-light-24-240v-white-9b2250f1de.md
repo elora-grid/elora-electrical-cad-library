@@ -36,9 +36,9 @@ Use the manufacturer configuration named Explosive atmosphere - Push-to-test pil
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Explosive atmosphere - Push-to-test pilot light 24 240V White ([source](https://www.se.com/us/en/download/document/MCADID0002133_3D-CAD/))
-- Source document: MCADID0002133\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002133_2D-front.dxf&p_Doc_Ref=MCADID0002133_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002133\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002133_3D-simplified.stp&p_Doc_Ref=MCADID0002133_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 3005 × 6678 × 7269.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002133_3D-simplified.stp&p_Doc_Ref=MCADID0002133_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002133\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-push-to-test-pilot-light-24-240v-white-9b2250f1de%3Ase-8640dfc1e06c689e7aaa/download?source=1))
+- Source document: MCADID0002133\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-push-to-test-pilot-light-24-240v-white-9b2250f1de%3Ase-39dca5cbe3fe6449e82f/download?source=1))
+- Source-model envelope: 3005 × 6678 × 7269.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-push-to-test-pilot-light-24-240v-white-9b2250f1de%3Ase-39dca5cbe3fe6449e82f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002133_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002133_2D-front.dxf&p_Doc_Ref=MCADID0002133_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-push-to-test-pilot-light-24-240v-white-9b2250f1de%3Ase-8640dfc1e06c689e7aaa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-push-to-test-pilot-light-24-240v-white-9b2250f1de/se-8640dfc1e06c689e7aaa)
 - Redistribution: unknown
 - Original SHA-256: 01beb491255d0fac21ac0650cd3640215c941c3600b7f089ed67088af6325eeb
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002133_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002133_2D-front.dxf&p_Doc_Ref=MCADID0002133_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-push-to-test-pilot-light-24-240v-white-9b2250f1de%3Ase-8640dfc1e06c689e7aaa/download?source=1)
 - Delivery: original; DXF; 70299 bytes
 - Delivery SHA-256: 01beb491255d0fac21ac0650cd3640215c941c3600b7f089ed67088af6325eeb
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002133_3D-simplified.stp&p_Doc_Ref=MCADID0002133_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-push-to-test-pilot-light-24-240v-white-9b2250f1de%3Ase-39dca5cbe3fe6449e82f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-push-to-test-pilot-light-24-240v-white-9b2250f1de/se-39dca5cbe3fe6449e82f)
 - Redistribution: unknown
 - Original SHA-256: f67fd2cfac16eed236d181fcfe6be92f3af89d26e56f4ba9ee42a8113d4d6bf3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002133_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002133_3D-simplified.stp&p_Doc_Ref=MCADID0002133_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-push-to-test-pilot-light-24-240v-white-9b2250f1de%3Ase-39dca5cbe3fe6449e82f/download?source=1)
 - Delivery: source-bundle; ZIP; 263281 bytes
 - Delivery SHA-256: 2a65b2d16564d08eec1fad14cc6257b6478d673cc324d9b9662ccc0c8f0e1a6a
 

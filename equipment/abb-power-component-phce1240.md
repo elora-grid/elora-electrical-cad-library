@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000005&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-power-component-phce1240%3Anative-aa25e0ee7209685c16635b60-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-power-component-phce1240/native-aa25e0ee7209685c16635b60-step)
 - Redistribution: unknown
 - Original SHA-256: aa25e0ee7209685c16635b60969c64c208f5f6df3139e4470f79a10354073534
@@ -115,9 +115,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000005&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-power-component-phce1240%3Anative-aa25e0ee7209685c16635b60-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000005&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-power-component-phce1240%3Anative-aa25e0ee7209685c16635b60-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1611742 bytes
 - Delivery SHA-256: 0db273d3e52271ba88331f4b70b53a80b935283717f846601135b8f08d26202a
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000203_2D-front.dxf&p_Doc_Ref=MCADDE0000203_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-panel-mount-meter-pm112x-1e3a8f14df%3Anative-4253d45cadd7cc17f76698cc-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easylogic-panel-mount-meter-pm112x-1e3a8f14df/native-4253d45cadd7cc17f76698cc-dxf)
 - Redistribution: unknown
 - Original SHA-256: 4253d45cadd7cc17f76698ccebeaed1594340663730c28657489a513d528d006
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000203_2D-front.dxf&p_Doc_Ref=MCADDE0000203_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-panel-mount-meter-pm112x-1e3a8f14df%3Anative-4253d45cadd7cc17f76698cc-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000203_2D-front.dxf&p_Doc_Ref=MCADDE0000203_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-panel-mount-meter-pm112x-1e3a8f14df%3Anative-4253d45cadd7cc17f76698cc-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 11046 bytes
 - Delivery SHA-256: 6b15701e2dd19ceb2751eddec3c9f1b5df8a74ee7f13009c7e8f5e1ce1c5cf0e
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000203_3D-simplified.stp&p_Doc_Ref=MCADDE0000203_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-panel-mount-meter-pm112x-1e3a8f14df%3Anative-cefa94706bfe3135e3d20204-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easylogic-panel-mount-meter-pm112x-1e3a8f14df/native-cefa94706bfe3135e3d20204-step)
 - Redistribution: unknown
 - Original SHA-256: cefa94706bfe3135e3d20204e1151648f966fcd56577bac5ecdb588644b1705f
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000203_3D-simplified.stp&p_Doc_Ref=MCADDE0000203_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-panel-mount-meter-pm112x-1e3a8f14df%3Anative-cefa94706bfe3135e3d20204-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000203_3D-simplified.stp&p_Doc_Ref=MCADDE0000203_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-panel-mount-meter-pm112x-1e3a8f14df%3Anative-cefa94706bfe3135e3d20204-step/download?source=1)
 - Delivery: source-bundle; ZIP; 5795141 bytes
 - Delivery SHA-256: d9ec75ab723efa5b35d58b1e88b94fb60ff037c81fac651a849a1b596db7b401
 

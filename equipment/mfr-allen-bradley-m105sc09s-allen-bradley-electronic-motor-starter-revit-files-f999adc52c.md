@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/M105SC09S-Allen-Bradley-Electronic-Motor-Starter-Revit-Files-BIM.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m105sc09s-allen-bradley-electronic-motor-starter-revit-files-f999adc52c%3Anative-d2f8f1f6cfacabb84d6e8703-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-m105sc09s-allen-bradley-electronic-motor-starter-revit-files-f999adc52c/native-d2f8f1f6cfacabb84d6e8703-zip)
 - Redistribution: unknown
 - Original SHA-256: d2f8f1f6cfacabb84d6e87036a9a82fff69e1d561c4054e71764f1cf00714564
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/M105SC09S-Allen-Bradley-Electronic-Motor-Starter-Revit-Files-BIM.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m105sc09s-allen-bradley-electronic-motor-starter-revit-files-f999adc52c%3Anative-d2f8f1f6cfacabb84d6e8703-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/M105SC09S-Allen-Bradley-Electronic-Motor-Starter-Revit-Files-BIM.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m105sc09s-allen-bradley-electronic-motor-starter-revit-files-f999adc52c%3Anative-d2f8f1f6cfacabb84d6e8703-zip/download?source=1)
 - Delivery: original; ZIP; 3145481 bytes
 - Delivery SHA-256: d2f8f1f6cfacabb84d6e87036a9a82fff69e1d561c4054e71764f1cf00714564
 

@@ -36,7 +36,7 @@ CAD Drawing for HCJ14734M, HCJ23724M, HCJ41914M, HCJ41914MCU, HC3273DB9, & HC329
 
 - Manufacturer configuration: CAD Drawing for HCJ14734M, HCJ23724M, HCJ41914M, HCJ41914MCU, HC3273DB9, & HC3291DB9 ([source](https://www.se.com/us/en/download/document/PBA471/))
 - Manufacturer drawing identity: I-Line HCJ MB Panelboards 400 Amp 27-81 Max. Mounting Space NEMA Type 1 ([source](https://www.se.com/us/en/download/document/PBA471/))
-- Source document: PBA471; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PBA471_EN.DXF&p_Doc_Ref=PBA471&p_enDocType=CAD))
+- Source document: PBA471; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcj-mb-panelboards-400-amp-27-81-max-mounting-space-nema-type-1-eff12b06f3%3Ase-3fe68c774108c4379dc7/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=PBA471_EN.DXF&p_Doc_Ref=PBA471&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcj-mb-panelboards-400-amp-27-81-max-mounting-space-nema-type-1-eff12b06f3%3Ase-3fe68c774108c4379dc7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-i-line-hcj-mb-panelboards-400-amp-27-81-max-mounting-space-nema-type-1-eff12b06f3/se-3fe68c774108c4379dc7)
 - Redistribution: unknown
 - Original SHA-256: d69cbb58c16247a3bde2eaed1419b1dfd7d237b163a25384c150d69dc31d76a5
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PBA471/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PBA471_EN.DXF&p_Doc_Ref=PBA471&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcj-mb-panelboards-400-amp-27-81-max-mounting-space-nema-type-1-eff12b06f3%3Ase-3fe68c774108c4379dc7/download?source=1)
 - Delivery: source-bundle; ZIP; 553706 bytes
 - Delivery SHA-256: cf410eee05fd2fe33bc09686d5c470d4151f2d869d378be3c6c46b24ed26925b
 

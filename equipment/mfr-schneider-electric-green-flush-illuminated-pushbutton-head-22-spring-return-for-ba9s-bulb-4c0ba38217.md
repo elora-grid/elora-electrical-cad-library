@@ -37,9 +37,9 @@ Use the manufacturer configuration named green flush illuminated pushbutton head
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: green flush illuminated pushbutton head Ø22 spring return for BA9s bulb ([source](https://www.se.com/us/en/download/document/MCADID0002750_3D-CAD/))
-- Source document: MCADID0002429\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002429_2D-front.dxf&p_Doc_Ref=MCADID0002429_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002750\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002750_3D-simplified.stp&p_Doc_Ref=MCADID0002750_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.5 × 28.6 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002750_3D-simplified.stp&p_Doc_Ref=MCADID0002750_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002429\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-illuminated-pushbutton-head-22-spring-return-for-ba9s-bulb-4c0ba38217%3Ase-ea16592931d4f076713e/download?source=1))
+- Source document: MCADID0002750\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-illuminated-pushbutton-head-22-spring-return-for-ba9s-bulb-4c0ba38217%3Ase-098328f4ad30ab4f7985/download?source=1))
+- Source-model envelope: 28.5 × 28.5 × 28.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-illuminated-pushbutton-head-22-spring-return-for-ba9s-bulb-4c0ba38217%3Ase-098328f4ad30ab4f7985/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002750_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002429_2D-front.dxf&p_Doc_Ref=MCADID0002429_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-illuminated-pushbutton-head-22-spring-return-for-ba9s-bulb-4c0ba38217%3Ase-ea16592931d4f076713e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-green-flush-illuminated-pushbutton-head-22-spring-return-for-ba9s-bulb-4c0ba38217/se-ea16592931d4f076713e)
 - Redistribution: unknown
 - Original SHA-256: eaf97e4518bb66a103f87099a2e98a4541c1d547317ed069624e93e1d44ffdb6
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002429_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002429_2D-front.dxf&p_Doc_Ref=MCADID0002429_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-illuminated-pushbutton-head-22-spring-return-for-ba9s-bulb-4c0ba38217%3Ase-ea16592931d4f076713e/download?source=1)
 - Delivery: original; DXF; 13108 bytes
 - Delivery SHA-256: eaf97e4518bb66a103f87099a2e98a4541c1d547317ed069624e93e1d44ffdb6
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002750_3D-simplified.stp&p_Doc_Ref=MCADID0002750_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-illuminated-pushbutton-head-22-spring-return-for-ba9s-bulb-4c0ba38217%3Ase-098328f4ad30ab4f7985/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-green-flush-illuminated-pushbutton-head-22-spring-return-for-ba9s-bulb-4c0ba38217/se-098328f4ad30ab4f7985)
 - Redistribution: unknown
 - Original SHA-256: f2980f3318dffb3430705a4bc6fb322451962865127afe45e956e4ec7e535ddf
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002750_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002750_3D-simplified.stp&p_Doc_Ref=MCADID0002750_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-illuminated-pushbutton-head-22-spring-return-for-ba9s-bulb-4c0ba38217%3Ase-098328f4ad30ab4f7985/download?source=1)
 - Delivery: original; STEP; 53448 bytes
 - Delivery SHA-256: f2980f3318dffb3430705a4bc6fb322451962865127afe45e956e4ec7e535ddf
 

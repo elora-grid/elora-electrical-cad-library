@@ -2,7 +2,7 @@
 
 Eaton M22-XADC — Support brackets, screw fixing, for M22-A(4)DC dust cover. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107918) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-107918.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-107918.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/427d838e-3a72-4571-b836-3839d1adca0b/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107918) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-107918.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-107918.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107918)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 107918 ([source](https://ecat.eaton.com/downloads/427d838e-3a72-4571-b836-3839d1adca0b/cad_files_001.zip))
-- Manufacturer type: M22-XADC ([source](https://ecat.eaton.com/downloads/427d838e-3a72-4571-b836-3839d1adca0b/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/427d838e-3a72-4571-b836-3839d1adca0b/cad_files_001.zip))
+- Manufacturer reference: 107918 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107918))
+- Manufacturer type: M22-XADC ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107918))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107918))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-accessory-mcad-3d-models-m22-xadc.stp to place the original solid geom
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/427d838e-3a72-4571-b836-3839d1adca0b/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/427d838e-3a72-4571-b836-3839d1adca0b/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107918)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-accessory-mcad-3d-models-m22-xadc.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107918%3Anative-7e9342ae5a5e129f316b5f76-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-107918/native-7e9342ae5a5e129f316b5f76-step)
 - Redistribution: unknown
 - Original SHA-256: 7e9342ae5a5e129f316b5f76132d91ff2fa1cb848007c0359fa421dd59a01293
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-accessory-mcad-3d-models-m22-xadc.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107918%3Anative-7e9342ae5a5e129f316b5f76-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-accessory-mcad-3d-models-m22-xadc.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107918%3Anative-7e9342ae5a5e129f316b5f76-step/download?source=1)
 - Delivery: source-bundle; ZIP; 6050 bytes
 - Delivery SHA-256: 059338166b52ae15092897c9c84424cc0babd3757a62a9d797ec76ef02edebbe
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-sicherungsplatte.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107918%3Anative-1a2e5ee3c9a996c1a6b30941-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-107918/native-1a2e5ee3c9a996c1a6b30941-dwg)
 - Redistribution: unknown
 - Original SHA-256: 1a2e5ee3c9a996c1a6b30941e8a4819acbe1ca1a1a04d0d80ff548276635b149
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-sicherungsplatte.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107918%3Anative-1a2e5ee3c9a996c1a6b30941-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-sicherungsplatte.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107918%3Anative-1a2e5ee3c9a996c1a6b30941-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 398291 bytes
 - Delivery SHA-256: fc16b5b7cf5b36ba59a73dfea5254fb978174040ced33b87353fd8373e3ac9a9
 

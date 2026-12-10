@@ -34,7 +34,7 @@ Use the manufacturer configuration named for Enclosed Circuit Breakers.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: for Enclosed Circuit Breakers ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0624&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1TQC163000Z0624; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0624&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1TQC163000Z0624; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-enclosed-circuit-breakers-031502eaf6%3Aabb-d41b5ecf2362f426e753/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0624&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-enclosed-circuit-breakers-031502eaf6%3Aabb-d41b5ecf2362f426e753/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-enclosed-circuit-breakers-031502eaf6/abb-d41b5ecf2362f426e753)
 - Redistribution: unknown
 - Original SHA-256: 4bbbfda57e7dbc28c7006ad802ecc5756d762ae4a856d85a371d7d18b7ee0e96
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0624&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0624&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-enclosed-circuit-breakers-031502eaf6%3Aabb-d41b5ecf2362f426e753/download?source=1)
 - Delivery: original; PDF; 248842 bytes
 - Delivery SHA-256: 4bbbfda57e7dbc28c7006ad802ecc5756d762ae4a856d85a371d7d18b7ee0e96
 

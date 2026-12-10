@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.meanwell.com/upload/pdf/DDR-240/DDR-240-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-ddr-240b-48%3Anative-f91c1c10d121705cf88bb06b-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-article-ddr-240b-48/native-f91c1c10d121705cf88bb06b-zip)
 - Redistribution: unknown
 - Original SHA-256: f91c1c10d121705cf88bb06b18a14710cc077d6d9e0a4d97db4bccbc581bd88c
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MEAN WELL
 - [Hosting evidence](https://www.meanwell.com/webapp/product/search.aspx?prod=DDR-240)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.meanwell.com/upload/pdf/DDR-240/DDR-240-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-ddr-240b-48%3Anative-f91c1c10d121705cf88bb06b-zip/download?source=1)
 - [Rights evidence](https://www.meanwell.com/webapp/product/search.aspx?prod=DDR-240)
 - Delivery: original; ZIP; 545770 bytes
 - Delivery SHA-256: f91c1c10d121705cf88bb06b18a14710cc077d6d9e0a4d97db4bccbc581bd88c

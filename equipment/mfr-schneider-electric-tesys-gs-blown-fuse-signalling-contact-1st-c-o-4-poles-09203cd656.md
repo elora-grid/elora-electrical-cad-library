@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - blown fuse signalling contac
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - blown fuse signalling contact - 1st C/O - 4 poles ([source](https://www.se.com/us/en/download/document/MCADPD0003795_3D-CAD/))
-- Source document: MCADPD0003795\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003795_2D-front.dxf&p_Doc_Ref=MCADPD0003795_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003795\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003795_3D-simplified.stp&p_Doc_Ref=MCADPD0003795_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 39 × 46.5 × 21.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003795_3D-simplified.stp&p_Doc_Ref=MCADPD0003795_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003795\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-blown-fuse-signalling-contact-1st-c-o-4-poles-09203cd656%3Ase-65fee745f7c6ee55ddaf/download?source=1))
+- Source document: MCADPD0003795\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-blown-fuse-signalling-contact-1st-c-o-4-poles-09203cd656%3Ase-83e7a6b3f0c7521778e2/download?source=1))
+- Source-model envelope: 39 × 46.5 × 21.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-blown-fuse-signalling-contact-1st-c-o-4-poles-09203cd656%3Ase-83e7a6b3f0c7521778e2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003795_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003795_2D-front.dxf&p_Doc_Ref=MCADPD0003795_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-blown-fuse-signalling-contact-1st-c-o-4-poles-09203cd656%3Ase-65fee745f7c6ee55ddaf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-blown-fuse-signalling-contact-1st-c-o-4-poles-09203cd656/se-65fee745f7c6ee55ddaf)
 - Redistribution: unknown
 - Original SHA-256: 57ed48da06e0304ae29d1ad29337be366d53be40157371dd0db0d3b17274dfef
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003795_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003795_2D-front.dxf&p_Doc_Ref=MCADPD0003795_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-blown-fuse-signalling-contact-1st-c-o-4-poles-09203cd656%3Ase-65fee745f7c6ee55ddaf/download?source=1)
 - Delivery: original; DXF; 17817 bytes
 - Delivery SHA-256: 57ed48da06e0304ae29d1ad29337be366d53be40157371dd0db0d3b17274dfef
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003795_3D-simplified.stp&p_Doc_Ref=MCADPD0003795_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-blown-fuse-signalling-contact-1st-c-o-4-poles-09203cd656%3Ase-83e7a6b3f0c7521778e2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-blown-fuse-signalling-contact-1st-c-o-4-poles-09203cd656/se-83e7a6b3f0c7521778e2)
 - Redistribution: unknown
 - Original SHA-256: 439be0530349fdd53d82063e66575c9a7074832868314aa00507b740c6a4663e
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003795_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003795_3D-simplified.stp&p_Doc_Ref=MCADPD0003795_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-blown-fuse-signalling-contact-1st-c-o-4-poles-09203cd656%3Ase-83e7a6b3f0c7521778e2/download?source=1)
 - Delivery: source-bundle; ZIP; 28759 bytes
 - Delivery SHA-256: af1f90777f0a395cac65296b00440dda0e5680e48b93d3f30a227fbbb8c08311
 

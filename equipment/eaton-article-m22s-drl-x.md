@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/drucktaste_ohne_tastenplatte.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22s-drl-x%3Anative-4aabacbb7ee0165dc02e3f72-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22s-drl-x/native-4aabacbb7ee0165dc02e3f72-step)
 - Redistribution: unknown
 - Original SHA-256: 4aabacbb7ee0165dc02e3f725a9b1676e5d8c3ce0fbf24f99cf47eb57da8812e
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.rexelusa.com/p/1077874/eaton/buttonless-operator-m22-discontinued-/786685273976/m22s-drl-x)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/drucktaste_ohne_tastenplatte.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22s-drl-x%3Anative-4aabacbb7ee0165dc02e3f72-step/download?source=1)
 - [Rights evidence](https://www.rexelusa.com/p/1077874/eaton/buttonless-operator-m22-discontinued-/786685273976/m22s-drl-x)
 - Delivery: original; STEP; 141687 bytes
 - Delivery SHA-256: 4aabacbb7ee0165dc02e3f725a9b1676e5d8c3ce0fbf24f99cf47eb57da8812e
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/drucktaste_ohne_tastenplatte.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22s-drl-x%3Anative-7857276c7813aef9050f2939-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22s-drl-x/native-7857276c7813aef9050f2939-dwg)
 - Redistribution: unknown
 - Original SHA-256: 7857276c7813aef9050f2939347479dc7adc7c4eebd7472b306a1b0b01a08ebf
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.rexelusa.com/p/1077874/eaton/buttonless-operator-m22-discontinued-/786685273976/m22s-drl-x)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/drucktaste_ohne_tastenplatte.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22s-drl-x%3Anative-7857276c7813aef9050f2939-dwg/download?source=1)
 - [Rights evidence](https://www.rexelusa.com/p/1077874/eaton/buttonless-operator-m22-discontinued-/786685273976/m22s-drl-x)
 - Delivery: original; DWG; 525222 bytes
 - Delivery SHA-256: 7857276c7813aef9050f2939347479dc7adc7c4eebd7472b306a1b0b01a08ebf

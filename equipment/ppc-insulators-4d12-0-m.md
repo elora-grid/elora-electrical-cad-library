@@ -43,15 +43,15 @@ Use the table carrying drawing number 4D12 0 M on PDF page 8. The download is th
 
 ## Source-linked technical facts
 
-- Height: 445 mm ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf#page=8))
-- Top PCD: 76 mm ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf#page=8))
-- Bottom PCD: 76 mm ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf#page=8))
-- Mechanical strength: 6 kN ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf#page=8))
-- BIL: 170 kV ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf#page=8))
-- Minimum CD: 900 mm ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf#page=8))
-- kV Level: 36 kV ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf#page=8))
-- Core Diameter: 95 mm ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf#page=8))
-- Max. Shed/Outer Diameter: 205 mm ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf#page=8))
+- Height: 445 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1))
+- Top PCD: 76 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1))
+- Bottom PCD: 76 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1))
+- Mechanical strength: 6 kN ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1))
+- BIL: 170 kV ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1))
+- Minimum CD: 900 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1))
+- kV Level: 36 kV ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1))
+- Core Diameter: 95 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1))
+- Max. Shed/Outer Diameter: 205 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1))
 
 ## What the equipment does
 
@@ -75,7 +75,7 @@ Use PPC\_MV-insulators-catalog\_A4-LQ-v2.pdf to read the original sheet, includi
 
 PPC Insulators supplied the original files through https://ppcinsulators.com/download-area/. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [PPC Insulators official source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf#page=8)
+- [PPC Insulators official source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1)
 
 ## Choosing a file
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer catalogue with 4D12 0 M data and outline references on PDF page 8
-- [Official source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/ppc-insulators-4d12-0-m/catalogue)
 - Redistribution: unknown
 - Original SHA-256: 074972b7eb7c0ffd1bcd9d36a8559953cebc6eab56bc06cef35499f989550557
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://ppcinsulators.com/download-area/)
 - Rights review: Current manufacturer download listing and the complete catalogue text were inspected. No explicit reproduction prohibition was identified in this catalogue. Copyright remains with the named manufacturer; no redistribution licence is asserted.
 - [Rights evidence](https://ppcinsulators.com/download-area/)
-- [Rights evidence](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-4d12-0-m%3Acatalogue/download?source=1)
 - Delivery: original; PDF; 3081667 bytes
 - Delivery SHA-256: 074972b7eb7c0ffd1bcd9d36a8559953cebc6eab56bc06cef35499f989550557
 

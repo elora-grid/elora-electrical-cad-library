@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT PLM Door w/ locking for 2 lock
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT PLM Door w/ locking for 2 locks PLM3025 ([source](https://www.se.com/us/en/download/document/NSYDPLM3025G_3D-CAD/))
-- Source document: NSYDPLM3025G\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM3025G_2D-front.dxf&p_Doc_Ref=NSYDPLM3025G_3D-CAD&p_enDocType=CAD))
-- Source document: NSYDPLM3025G\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM3025G_3D-simplified.stp&p_Doc_Ref=NSYDPLM3025G_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 255 × 307 × 36.9 mm ([source](https://download.se.com/files?p_File_Name=NSYDPLM3025G_3D-simplified.stp&p_Doc_Ref=NSYDPLM3025G_3D-CAD&p_enDocType=CAD))
+- Source document: NSYDPLM3025G\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-w-locking-for-2-locks-plm3025-abc6cc13bf%3Ase-67c1cf183b7dc6b98af0/download?source=1))
+- Source document: NSYDPLM3025G\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-w-locking-for-2-locks-plm3025-abc6cc13bf%3Ase-a37fa48a854cc135fa4e/download?source=1))
+- Source-model envelope: 255 × 307 × 36.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-w-locking-for-2-locks-plm3025-abc6cc13bf%3Ase-a37fa48a854cc135fa4e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYDPLM3025G_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM3025G_2D-front.dxf&p_Doc_Ref=NSYDPLM3025G_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-w-locking-for-2-locks-plm3025-abc6cc13bf%3Ase-67c1cf183b7dc6b98af0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-door-w-locking-for-2-locks-plm3025-abc6cc13bf/se-67c1cf183b7dc6b98af0)
 - Redistribution: unknown
 - Original SHA-256: f063a32273e8309d0055db87e6a79aa9d8a5000c4eee6ec16d13c7c96dfd8945
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM3025G_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM3025G_2D-front.dxf&p_Doc_Ref=NSYDPLM3025G_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-w-locking-for-2-locks-plm3025-abc6cc13bf%3Ase-67c1cf183b7dc6b98af0/download?source=1)
 - Delivery: original; DXF; 19123 bytes
 - Delivery SHA-256: f063a32273e8309d0055db87e6a79aa9d8a5000c4eee6ec16d13c7c96dfd8945
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM3025G_3D-simplified.stp&p_Doc_Ref=NSYDPLM3025G_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-w-locking-for-2-locks-plm3025-abc6cc13bf%3Ase-a37fa48a854cc135fa4e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-door-w-locking-for-2-locks-plm3025-abc6cc13bf/se-a37fa48a854cc135fa4e)
 - Redistribution: unknown
 - Original SHA-256: 824f1eb1d191a84749bdd5068ce796a43bb30151e54cda755f468caec3d6be9e
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM3025G_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM3025G_3D-simplified.stp&p_Doc_Ref=NSYDPLM3025G_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-w-locking-for-2-locks-plm3025-abc6cc13bf%3Ase-a37fa48a854cc135fa4e/download?source=1)
 - Delivery: source-bundle; ZIP; 97363 bytes
 - Delivery SHA-256: d746d6d5c9265a067291adcc9d06cf03aea4158d9a23774b95b19891eccec5d3
 

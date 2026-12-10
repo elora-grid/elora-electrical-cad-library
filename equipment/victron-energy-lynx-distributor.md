@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/Dimension-Drawing-Distributor-(M10)-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lynx-distributor%3Avictron-energy-dimension-drawing-distributor-m10-3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lynx-distributor/victron-energy-dimension-drawing-distributor-m10-3d-step)
 - Redistribution: unknown
 - Original SHA-256: 40597c9e7da8bad6e51e8608a3dc8b838b637f5046f1bc12fddfe0ba275eef51
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lynx-distributor)
 - Delivery: original; STEP; 12721792 bytes
 - Delivery SHA-256: 40597c9e7da8bad6e51e8608a3dc8b838b637f5046f1bc12fddfe0ba275eef51
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/Lynx-Distributor-(stp).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lynx-distributor%3Avictron-energy-lynx-distributor-stp-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lynx-distributor/victron-energy-lynx-distributor-stp-step)
 - Redistribution: unknown
 - Original SHA-256: e274c49537ac5a8849af6deca2dbdd98421b1fa648975c1b2da5e097a99a6dd3
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lynx-distributor)
 - Delivery: original; STEP; 46527318 bytes
 - Delivery SHA-256: e274c49537ac5a8849af6deca2dbdd98421b1fa648975c1b2da5e097a99a6dd3
 

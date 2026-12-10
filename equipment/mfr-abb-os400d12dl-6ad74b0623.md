@@ -37,7 +37,7 @@ OS400D12DL, OS400D12DLP, dxf-file
 
 - Manufacturer configuration: OS400D12DL, OS400D12DLP, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311844F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS400D12DL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311844F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311844F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311844F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC311844F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d12dl-6ad74b0623%3Aabb-74fe91e0892131b04bb2/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311844F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d12dl-6ad74b0623%3Aabb-74fe91e0892131b04bb2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400d12dl-6ad74b0623/abb-74fe91e0892131b04bb2)
 - Redistribution: unknown
 - Original SHA-256: 974b3e8b53294324ec7a92fdda7a23b35999a14086049beb0c2e697d96ed43cd
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311844F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311844F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d12dl-6ad74b0623%3Aabb-74fe91e0892131b04bb2/download?source=1)
 - Delivery: source-bundle; ZIP; 625825 bytes
 - Delivery SHA-256: fc6fa2f50706f6fc08a88fd1f7db4e64b465031007b953bcae9c6fefc7e5ec7c
 

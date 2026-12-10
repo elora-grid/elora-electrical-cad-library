@@ -37,8 +37,8 @@ Use the manufacturer configuration named PM5320 Meter, ethernet, up to 31st H, 2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM5320 Meter, ethernet, up to 31st H, 256K 2DI/2DO 35 alarms ([source](https://www.se.com/us/en/download/document/METSEPM5320_3D/))
-- Source document: METSEPM5320\_3D; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5320_3D&p_enDocType=CAD))
-- Source-model envelope: 110.2 × 103.4 × 90.1 mm ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5320_3D&p_enDocType=CAD))
+- Source document: METSEPM5320\_3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5320-meter-ethernet-up-to-31st-h-256k-2di-2do-35-alarms-7bd4069d52%3Ase-d12042a2ea8c770068a8/download?source=1))
+- Source-model envelope: 110.2 × 103.4 × 90.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5320-meter-ethernet-up-to-31st-h-256k-2di-2do-35-alarms-7bd4069d52%3Ase-d12042a2ea8c770068a8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEPM5320_3D/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=METSEPM5320_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5320-meter-ethernet-up-to-31st-h-256k-2di-2do-35-alarms-7bd4069d52%3Ase-d12042a2ea8c770068a8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5320-meter-ethernet-up-to-31st-h-256k-2di-2do-35-alarms-7bd4069d52/se-d12042a2ea8c770068a8)
 - Redistribution: unknown
 - Original SHA-256: f920ae793d910477e57f3ec5531d56a6f004ebfdbea4625fc15924b85eed32eb
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEPM5320_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=METSEPM5320_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5320-meter-ethernet-up-to-31st-h-256k-2di-2do-35-alarms-7bd4069d52%3Ase-d12042a2ea8c770068a8/download?source=1)
 - Delivery: source-bundle; ZIP; 521375 bytes
 - Delivery SHA-256: b901cc4975d3673185a91e9b5d1cf8c1e2113b5c14b400d60ff536cfb0225685
 

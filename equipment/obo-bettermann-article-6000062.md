@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.obo.ua/out/pictures/master/product/11/6000062_KSTP1.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6000062%3Anative-e1d30565531c0f30cc582e64-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/obo-bettermann-article-6000062/native-e1d30565531c0f30cc582e64-step)
 - Redistribution: unknown
 - Original SHA-256: e1d30565531c0f30cc582e642b0479017d23619fa5ba468b3b9a6df3a5079684
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: OBO Bettermann
 - [Hosting evidence](https://www.obo-bettermann.com/en-xi/products/mesh-cable-tray-gr-magic-35-g-3000-100-35-no-23-3-9-6000062.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.obo.ua/out/pictures/master/product/11/6000062_KSTP1.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6000062%3Anative-e1d30565531c0f30cc582e64-step/download?source=1)
 - [Rights evidence](https://www.obo-bettermann.com/en-xi/products/mesh-cable-tray-gr-magic-35-g-3000-100-35-no-23-3-9-6000062.html)
 - Delivery: original; STEP; 78910 bytes
 - Delivery SHA-256: e1d30565531c0f30cc582e642b0479017d23619fa5ba468b3b9a6df3a5079684

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Configurable receiver, 2 relays, 2 butt
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Configurable receiver, 2 relays, 2 buttons, 6 indicating LEDs, monostable,bistable, 24..240 V AC/DC ([source](https://www.se.com/us/en/download/document/zbrrd-3d/))
-- Source document: zbrrd-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zbrrd-3d_2D-front.DXF&p_Doc_Ref=zbrrd-3d&p_enDocType=CAD))
-- Source document: zbrrd-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zbrrd-3d.stp&p_Doc_Ref=zbrrd-3d&p_enDocType=CAD))
-- Source-model envelope: 35.9 × 91.5 × 71.1 mm ([source](https://download.se.com/files?p_File_Name=zbrrd-3d.stp&p_Doc_Ref=zbrrd-3d&p_enDocType=CAD))
+- Source document: zbrrd-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-configurable-receiver-2-relays-2-buttons-6-indicating-leds-monostable-bistable-24-240-073b1198d2%3Ase-e02f55ca039b0bdb8fad/download?source=1))
+- Source document: zbrrd-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-configurable-receiver-2-relays-2-buttons-6-indicating-leds-monostable-bistable-24-240-073b1198d2%3Ase-ee38055d0536a0fa593c/download?source=1))
+- Source-model envelope: 35.9 × 91.5 × 71.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-configurable-receiver-2-relays-2-buttons-6-indicating-leds-monostable-bistable-24-240-073b1198d2%3Ase-ee38055d0536a0fa593c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zbrrd-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=zbrrd-3d_2D-front.DXF&p_Doc_Ref=zbrrd-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-configurable-receiver-2-relays-2-buttons-6-indicating-leds-monostable-bistable-24-240-073b1198d2%3Ase-e02f55ca039b0bdb8fad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-configurable-receiver-2-relays-2-buttons-6-indicating-leds-monostable-bistable-24-240-073b1198d2/se-e02f55ca039b0bdb8fad)
 - Redistribution: unknown
 - Original SHA-256: 4d65ad83028263616b132b49918e8e49a6396227395124b899b6e66198757e23
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbrrd-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zbrrd-3d_2D-front.DXF&p_Doc_Ref=zbrrd-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-configurable-receiver-2-relays-2-buttons-6-indicating-leds-monostable-bistable-24-240-073b1198d2%3Ase-e02f55ca039b0bdb8fad/download?source=1)
 - Delivery: source-bundle; ZIP; 21258 bytes
 - Delivery SHA-256: c5f5ea1c732b4b165ccd567dd3876763f1e6c6e3c0b4cc7339583a62a750b41f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=zbrrd-3d.stp&p_Doc_Ref=zbrrd-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-configurable-receiver-2-relays-2-buttons-6-indicating-leds-monostable-bistable-24-240-073b1198d2%3Ase-ee38055d0536a0fa593c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-configurable-receiver-2-relays-2-buttons-6-indicating-leds-monostable-bistable-24-240-073b1198d2/se-ee38055d0536a0fa593c)
 - Redistribution: unknown
 - Original SHA-256: e8906df49954cdc264d711f7c1260a6561a9cc2abe179f4c55cb805fc1af0cf6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbrrd-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zbrrd-3d.stp&p_Doc_Ref=zbrrd-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-configurable-receiver-2-relays-2-buttons-6-indicating-leds-monostable-bistable-24-240-073b1198d2%3Ase-ee38055d0536a0fa593c/download?source=1)
 - Delivery: source-bundle; ZIP; 80059 bytes
 - Delivery SHA-256: 6c3b8dcd7ea4e0ed562d2b9fd4b387c29cec241060092e941a8f3a6cc1859cc2
 

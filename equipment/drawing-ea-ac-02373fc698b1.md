@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA-AC.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore_acc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea-ac-02373fc698b1%3Acad-ea-ac-dwg-25bb41791d1fab/download?source=1)
 - Archive member: Operator Interface/Cmore Accessories/EA-AC.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

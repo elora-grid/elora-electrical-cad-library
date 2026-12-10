@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/NDR-120/NDR-120-SPEC.PDF#page=2))
-- Rated Current: 5A ([source](https://www.meanwell.com/Upload/PDF/NDR-120/NDR-120-SPEC.PDF#page=2))
-- Rated Power: 120W ([source](https://www.meanwell.com/Upload/PDF/NDR-120/NDR-120-SPEC.PDF#page=2))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-ndr-120-datasheet/download))
+- Rated Current: 5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-ndr-120-datasheet/download))
+- Rated Power: 120W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-ndr-120-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ NDR-120-3D.zip is the original MEAN WELL archive. Open NDR-120-3D.stp inside it 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=NDR-120. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/NDR-120/NDR-120-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-ndr-120-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the NDR-120 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/NDR-120/NDR-120-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-ndr-120-24%3Afamily-cad-413bf6e55383dcfe/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 413bf6e55383dcfe70019109e16f3aee8c2125566cec017afc5bb42ce8da7ce5

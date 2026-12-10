@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=ntsemp0220_2D-front.dxf&p_Doc_Ref=NTSEMP0220_CAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pulse-output-generator-module-177f213b32%3Anative-5e3388be98ac5391d9d9b9de-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pulse-output-generator-module-177f213b32/native-5e3388be98ac5391d9d9b9de-dxf)
 - Redistribution: unknown
 - Original SHA-256: 5e3388be98ac5391d9d9b9de85a27b4ca3f14999b3264ff9db5f6055ff1f11cd
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=ntsemp0220_2D-front.dxf&p_Doc_Ref=NTSEMP0220_CAD_2024&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pulse-output-generator-module-177f213b32%3Anative-5e3388be98ac5391d9d9b9de-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ntsemp0220_2D-front.dxf&p_Doc_Ref=NTSEMP0220_CAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pulse-output-generator-module-177f213b32%3Anative-5e3388be98ac5391d9d9b9de-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 17338 bytes
 - Delivery SHA-256: b8c770669a34e99ff246b53be673cb4c2e3b9beed380c2a33de826dd372ac785
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NTSEMP0220_simplified.stp&p_Doc_Ref=NTSEMP0220_CAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pulse-output-generator-module-177f213b32%3Anative-1b2baa4d04ce40ddd8ed2aca-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pulse-output-generator-module-177f213b32/native-1b2baa4d04ce40ddd8ed2aca-step)
 - Redistribution: unknown
 - Original SHA-256: 1b2baa4d04ce40ddd8ed2acaee62bf5e18d073d8f9fe4f1403cfe27eccc0a88a
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NTSEMP0220_simplified.stp&p_Doc_Ref=NTSEMP0220_CAD_2024&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pulse-output-generator-module-177f213b32%3Anative-1b2baa4d04ce40ddd8ed2aca-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NTSEMP0220_simplified.stp&p_Doc_Ref=NTSEMP0220_CAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pulse-output-generator-module-177f213b32%3Anative-1b2baa4d04ce40ddd8ed2aca-step/download?source=1)
 - Delivery: source-bundle; ZIP; 820777 bytes
 - Delivery SHA-256: 1b518ca93538798723d3a6322d09aa37965a7a17a69f4c951610e2a34a17f1da
 

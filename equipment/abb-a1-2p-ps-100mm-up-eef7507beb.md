@@ -42,9 +42,9 @@ The supplied configuration is “A1 2p PS 100mm UP”. Keep those frame, mountin
 - Manufacturer reference: 1SDH001294R0022 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0022&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0022&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001294R0022\_1PA\_001\_00\_A1\_2p\_PS\_100mm\_sup.stp: 9 × 58 × 103.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0022&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001294R0088 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0088&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0088&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001294R0088\_1PA\_001\_00\_A2\_2p\_PS\_100mm\_sup.stp: 9 × 58 × 103.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0088&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001294R0088 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-2p-ps-100mm-up-eef7507beb%3Aeff179fc6a19ff17db86/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-2p-ps-100mm-up-eef7507beb%3Aeff179fc6a19ff17db86/download?source=1))
+- Model envelope: 1SDH001294R0088\_1PA\_001\_00\_A2\_2p\_PS\_100mm\_sup.stp: 9 × 58 × 103.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-2p-ps-100mm-up-eef7507beb%3Aeff179fc6a19ff17db86/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001294R0088
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0088&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-2p-ps-100mm-up-eef7507beb%3Aeff179fc6a19ff17db86/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-a1-2p-ps-100mm-up-eef7507beb/eff179fc6a19ff17db86)
 - Redistribution: unknown
 - Original SHA-256: eff179fc6a19ff17db866f6f039e63ee33a657ee04e6e69c70cda7cfb8b39ae7
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:56:26Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0088&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-2p-ps-100mm-up-eef7507beb%3Aeff179fc6a19ff17db86/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0088&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-2p-ps-100mm-up-eef7507beb%3Aeff179fc6a19ff17db86/download?source=1)
 - Delivery: original; STEP; 26907 bytes
 - Delivery SHA-256: eff179fc6a19ff17db866f6f039e63ee33a657ee04e6e69c70cda7cfb8b39ae7
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001294R0088\_1PA\_001\_00\_A2\_2p\_PS\_100mm\_sup.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0088&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-2p-ps-100mm-up-eef7507beb%3Aeff179fc6a19ff17db86/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: eff179fc6a19ff17db866f6f039e63ee33a657ee04e6e69c70cda7cfb8b39ae7
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:56:26Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0088&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-2p-ps-100mm-up-eef7507beb%3Aeff179fc6a19ff17db86/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0088&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-2p-ps-100mm-up-eef7507beb%3Aeff179fc6a19ff17db86/download?source=1)
 - Delivery: converted; DXF; 33999 bytes
 - Delivery SHA-256: 2bf6e20c49f24b54b27924033510eafa5b449ed19ff3ad801513ea33ac1f9157
 

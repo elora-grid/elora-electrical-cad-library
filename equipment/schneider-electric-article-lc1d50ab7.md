@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://media.distributordatasolutions.com/schneider2/2020q3/documents/a7bd9e8bade35fbce4530cd8f6820f224e901ebd.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50ab7%3Anative-6342ea02d28000e03932b3a0-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d50ab7/native-6342ea02d28000e03932b3a0-pdf)
 - Redistribution: unknown
 - Original SHA-256: 6342ea02d28000e03932b3a07174db57e8c556f669e9a5e516d64cdca9114cad
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LC1D50AB7/iec-contactor-tesys-deca-nonreversing-50a-40hp-at-480vac-up-to-100ka-sccr-3-phase-3-no-24vac-50-60hz-coil-open/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider2/2020q3/documents/a7bd9e8bade35fbce4530cd8f6820f224e901ebd.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50ab7%3Anative-6342ea02d28000e03932b3a0-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LC1D50AB7/iec-contactor-tesys-deca-nonreversing-50a-40hp-at-480vac-up-to-100ka-sccr-3-phase-3-no-24vac-50-60hz-coil-open/)
 - Delivery: original; PDF; 26782 bytes
 - Delivery SHA-256: 6342ea02d28000e03932b3a07174db57e8c556f669e9a5e516d64cdca9114cad

@@ -36,8 +36,8 @@ Use the manufacturer configuration named OEM Switchboard 3000A 1-sided and 2-sid
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OEM Switchboard 3000A 1-sided and 2-sided Tier Cover ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088199D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC088199D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088199D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 215.8 × 599.9 × 178.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088199D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC088199D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-switchboard-3000a-1-sided-and-2-sided-tier-cover-8cbce5f4f4%3Aabb-e9c3b08a4d0502271fff/download?source=1))
+- Source-model envelope: 215.8 × 599.9 × 178.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-switchboard-3000a-1-sided-and-2-sided-tier-cover-8cbce5f4f4%3Aabb-e9c3b08a4d0502271fff/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088199D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088199D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-switchboard-3000a-1-sided-and-2-sided-tier-cover-8cbce5f4f4%3Aabb-e9c3b08a4d0502271fff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oem-switchboard-3000a-1-sided-and-2-sided-tier-cover-8cbce5f4f4/abb-e9c3b08a4d0502271fff)
 - Redistribution: unknown
 - Original SHA-256: 2990f5b72b7127a9f68054b74a2e6a9a69343ef2b2aee5566eb78e7b679f2c3a
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088199D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088199D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-switchboard-3000a-1-sided-and-2-sided-tier-cover-8cbce5f4f4%3Aabb-e9c3b08a4d0502271fff/download?source=1)
 - Delivery: source-bundle; ZIP; 192119 bytes
 - Delivery SHA-256: c8d804ae0fb758bb5ea2a0817fffc25f8971be95116a897d1711379b7c68dd2c
 

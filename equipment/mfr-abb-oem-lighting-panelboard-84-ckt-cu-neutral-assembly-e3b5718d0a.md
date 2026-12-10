@@ -38,8 +38,8 @@ NT68C1NM CAD Model
 
 - Manufacturer configuration: NT68C1NM CAD Model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173172D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEM Lighting Panelboard 84 CKT CU Neutral Assembly ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173172D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC173172D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173172D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 318.8 × 196.9 × 82.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173172D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC173172D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-lighting-panelboard-84-ckt-cu-neutral-assembly-e3b5718d0a%3Aabb-b0bb6cb177ad671387df/download?source=1))
+- Source-model envelope: 318.8 × 196.9 × 82.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-lighting-panelboard-84-ckt-cu-neutral-assembly-e3b5718d0a%3Aabb-b0bb6cb177ad671387df/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173172D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173172D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-lighting-panelboard-84-ckt-cu-neutral-assembly-e3b5718d0a%3Aabb-b0bb6cb177ad671387df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oem-lighting-panelboard-84-ckt-cu-neutral-assembly-e3b5718d0a/abb-b0bb6cb177ad671387df)
 - Redistribution: unknown
 - Original SHA-256: 07c2f37f6629f971954ec25b29db1d98a62570d1229912996765054ef13d1160
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173172D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173172D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-lighting-panelboard-84-ckt-cu-neutral-assembly-e3b5718d0a%3Aabb-b0bb6cb177ad671387df/download?source=1)
 - Delivery: original; ZIP; 676984 bytes
 - Delivery SHA-256: 07c2f37f6629f971954ec25b29db1d98a62570d1229912996765054ef13d1160
 

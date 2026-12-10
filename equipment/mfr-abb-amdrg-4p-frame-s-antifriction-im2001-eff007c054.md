@@ -36,7 +36,7 @@ Use the manufacturer configuration named AMDRg 4p "Frame S" Antifriction IM2001.
 
 - Manufacturer drawing identity: AMDRg 4p "Frame S" Antifriction IM2001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9198216-003&LanguageCode=en&DocumentPartId=003&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9198216-003&LanguageCode=en&DocumentPartId=003&Action=Launch))
-- Source document: 3AFP9198216-003; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9198216-003&LanguageCode=en&DocumentPartId=003&Action=Launch&DocumentRevisionId=A))
+- Source document: 3AFP9198216-003; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amdrg-4p-frame-s-antifriction-im2001-eff007c054%3Aabb-03dede9c1dd237b3a23a/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9198216-003&LanguageCode=en&DocumentPartId=003&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amdrg-4p-frame-s-antifriction-im2001-eff007c054%3Aabb-03dede9c1dd237b3a23a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-amdrg-4p-frame-s-antifriction-im2001-eff007c054/abb-03dede9c1dd237b3a23a)
 - Redistribution: unknown
 - Original SHA-256: fcb3c0455a15752174685d9c63650931e2eba7d7523c3b06e3ef623beb496b5f
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9198216-003&LanguageCode=en&DocumentPartId=003&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AFP9198216-003&LanguageCode=en&DocumentPartId=003&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amdrg-4p-frame-s-antifriction-im2001-eff007c054%3Aabb-03dede9c1dd237b3a23a/download?source=1)
 - Delivery: original; PDF; 331798 bytes
 - Delivery SHA-256: fcb3c0455a15752174685d9c63650931e2eba7d7523c3b06e3ef623beb496b5f
 

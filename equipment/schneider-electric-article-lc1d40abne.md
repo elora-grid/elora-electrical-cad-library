@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004428_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40abne%3Anative-21dcaa4c7cc2ef9044d7ab44-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d40abne/native-21dcaa4c7cc2ef9044d7ab44-zip)
 - Redistribution: unknown
 - Original SHA-256: 21dcaa4c7cc2ef9044d7ab4478305d4129cc27c8bd59f6239c4eb1d68828a8dd
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/il/en/product/LC1D40ABNE/tesys-d-contactor-3p-40a-ac3-up-to-440v-coil-2460v-ac-dc-everlink/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004428_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40abne%3Anative-21dcaa4c7cc2ef9044d7ab44-zip/download?source=1)
 - [Rights evidence](https://www.se.com/il/en/product/LC1D40ABNE/tesys-d-contactor-3p-40a-ac3-up-to-440v-coil-2460v-ac-dc-everlink/)
 - Delivery: original; ZIP; 347031 bytes
 - Delivery SHA-256: 21dcaa4c7cc2ef9044d7ab4478305d4129cc27c8bd59f6239c4eb1d68828a8dd
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D40ABNE_Drawing)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40abne%3Anative-8766a97217ec76163e1451a8-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d40abne/native-8766a97217ec76163e1451a8-pdf)
 - Redistribution: unknown
 - Original SHA-256: 8766a97217ec76163e1451a84898c13790fae87747b42ec93751ea51c305240f
@@ -155,7 +155,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/il/en/product/LC1D40ABNE/tesys-d-contactor-3p-40a-ac3-up-to-440v-coil-2460v-ac-dc-everlink/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D40ABNE_Drawing)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40abne%3Anative-8766a97217ec76163e1451a8-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/il/en/product/LC1D40ABNE/tesys-d-contactor-3p-40a-ac3-up-to-440v-coil-2460v-ac-dc-everlink/)
 - Delivery: original; PDF; 322262 bytes
 - Delivery SHA-256: 8766a97217ec76163e1451a84898c13790fae87747b42ec93751ea51c305240f

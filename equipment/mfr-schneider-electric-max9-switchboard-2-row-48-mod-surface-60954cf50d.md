@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB224S_2D-front.dxf&p_Doc_Ref=MX9SB224S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-48-mod-surface-60954cf50d%3Anative-42453c5c0ae2d94ae932a445-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-2-row-48-mod-surface-60954cf50d/native-42453c5c0ae2d94ae932a445-dxf)
 - Redistribution: unknown
 - Original SHA-256: 42453c5c0ae2d94ae932a445788eb072df502d9adf4421d66f46a07fa17a8ef2
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB224S_2D-front.dxf&p_Doc_Ref=MX9SB224S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-48-mod-surface-60954cf50d%3Anative-42453c5c0ae2d94ae932a445-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB224S_2D-front.dxf&p_Doc_Ref=MX9SB224S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-48-mod-surface-60954cf50d%3Anative-42453c5c0ae2d94ae932a445-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 8861 bytes
 - Delivery SHA-256: 152f7af02d93688aa133c0e055189c8dc488ea05d8b9f1d9ed2e04ae1fb11486
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB224S_3D-simplified.stp&p_Doc_Ref=MX9SB224S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-48-mod-surface-60954cf50d%3Anative-2381820bc44fcebbf023bcf7-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-2-row-48-mod-surface-60954cf50d/native-2381820bc44fcebbf023bcf7-step)
 - Redistribution: unknown
 - Original SHA-256: 2381820bc44fcebbf023bcf719aa4f0b2fb1a7b39697616617baaaf7e23a371c
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB224S_3D-simplified.stp&p_Doc_Ref=MX9SB224S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-48-mod-surface-60954cf50d%3Anative-2381820bc44fcebbf023bcf7-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB224S_3D-simplified.stp&p_Doc_Ref=MX9SB224S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-48-mod-surface-60954cf50d%3Anative-2381820bc44fcebbf023bcf7-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2565682 bytes
 - Delivery SHA-256: 124b194f30ed80ea52976301c5ab1a5a5be4f38e29136d3bed6ae7b70706c0cd
 

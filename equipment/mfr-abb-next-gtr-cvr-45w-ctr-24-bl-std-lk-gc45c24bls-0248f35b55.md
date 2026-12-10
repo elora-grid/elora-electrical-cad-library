@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900405D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT GTR CVR 45W CTR 24 BL STD LK - GC45C24BLS ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900405D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900405D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900405D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 1129.1 × 818.5 × 86.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900405D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900405D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-gtr-cvr-45w-ctr-24-bl-std-lk-gc45c24bls-0248f35b55%3Aabb-ced3cefff78a5b155be2/download?source=1))
+- Source-model envelope: 1129.1 × 818.5 × 86.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-gtr-cvr-45w-ctr-24-bl-std-lk-gc45c24bls-0248f35b55%3Aabb-ced3cefff78a5b155be2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900405D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900405D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-gtr-cvr-45w-ctr-24-bl-std-lk-gc45c24bls-0248f35b55%3Aabb-ced3cefff78a5b155be2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-gtr-cvr-45w-ctr-24-bl-std-lk-gc45c24bls-0248f35b55/abb-ced3cefff78a5b155be2)
 - Redistribution: unknown
 - Original SHA-256: 64f9fcb59decbfb22dd1258a9b0ec9012a6bbdaa467c51598d30c18927f9c0c3
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900405D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900405D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-gtr-cvr-45w-ctr-24-bl-std-lk-gc45c24bls-0248f35b55%3Aabb-ced3cefff78a5b155be2/download?source=1)
 - Delivery: original; ZIP; 2732065 bytes
 - Delivery SHA-256: 64f9fcb59decbfb22dd1258a9b0ec9012a6bbdaa467c51598d30c18927f9c0c3
 

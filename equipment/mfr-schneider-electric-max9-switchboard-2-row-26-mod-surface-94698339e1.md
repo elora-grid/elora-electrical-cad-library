@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB213S_2D-front.dxf&p_Doc_Ref=MX9SB213S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-surface-94698339e1%3Anative-648f3ab7a026d132f5d85e4a-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-2-row-26-mod-surface-94698339e1/native-648f3ab7a026d132f5d85e4a-dxf)
 - Redistribution: unknown
 - Original SHA-256: 648f3ab7a026d132f5d85e4a5ab82faef091e9794276774217ff01f4a1f9d612
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB213S_2D-front.dxf&p_Doc_Ref=MX9SB213S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-surface-94698339e1%3Anative-648f3ab7a026d132f5d85e4a-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB213S_2D-front.dxf&p_Doc_Ref=MX9SB213S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-surface-94698339e1%3Anative-648f3ab7a026d132f5d85e4a-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 7784 bytes
 - Delivery SHA-256: 86804e14aad91a367f2c28d920d101975748e5b10bfee1d40b622ac78793a53d
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB213S_3D-simplified.stp&p_Doc_Ref=MX9SB213S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-surface-94698339e1%3Anative-abc53578b0738c89f3cccb64-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-2-row-26-mod-surface-94698339e1/native-abc53578b0738c89f3cccb64-step)
 - Redistribution: unknown
 - Original SHA-256: abc53578b0738c89f3cccb64b77da0dc1679e11c91833737469222576affbdcb
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB213S_3D-simplified.stp&p_Doc_Ref=MX9SB213S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-surface-94698339e1%3Anative-abc53578b0738c89f3cccb64-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB213S_3D-simplified.stp&p_Doc_Ref=MX9SB213S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-surface-94698339e1%3Anative-abc53578b0738c89f3cccb64-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1202660 bytes
 - Delivery SHA-256: 6f0f002347f67ef67634330bede3b0310da95c84c367da555a5e1b4b8d9690e3
 

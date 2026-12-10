@@ -36,7 +36,7 @@ Use the manufacturer configuration named TQZS701O1SVD Cable Pull Wire Switches.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TQZS701O1SVD Cable Pull Wire Switches ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 63.2 × 174 × 50.3 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-TQZS701O1SVD-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 63.2 × 174 × 50.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-tqzs701o1svd-cable-pull-wire-switches-bc444ac41e%3Anhp-186088/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-TQZS701O1SVD-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-tqzs701o1svd-cable-pull-wire-switches-bc444ac41e%3Anhp-186088/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-tqzs701o1svd-cable-pull-wire-switches-bc444ac41e/nhp-186088)
 - Redistribution: unknown
 - Original SHA-256: 4abea3c549681b14a66fc645ce5d9a4cbcf9b3f6f317e36d476a51faabe65144
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:06.785740+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-TQZS701O1SVD-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-tqzs701o1svd-cable-pull-wire-switches-bc444ac41e%3Anhp-186088/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-TQZS701O1SVD-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-tqzs701o1svd-cable-pull-wire-switches-bc444ac41e%3Anhp-186088/download?source=1)
 - Delivery: original; ZIP; 96314 bytes
 - Delivery SHA-256: 4abea3c549681b14a66fc645ce5d9a4cbcf9b3f6f317e36d476a51faabe65144
 

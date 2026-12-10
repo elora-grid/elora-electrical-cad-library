@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D8620T_2D-front.dxf&p_Doc_Ref=NSYS3D8620T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8620t-s3d-glazed-door-h800xw600xd200-aeac822311%3Anative-98f8d4ccb493a1b11d8f4ba8-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d8620t-s3d-glazed-door-h800xw600xd200-aeac822311/native-98f8d4ccb493a1b11d8f4ba8-dxf)
 - Redistribution: unknown
 - Original SHA-256: 98f8d4ccb493a1b11d8f4ba86429513e23f0246fcf9cd0310e2f39796f632b8f
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D8620T_2D-front.dxf&p_Doc_Ref=NSYS3D8620T_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8620t-s3d-glazed-door-h800xw600xd200-aeac822311%3Anative-98f8d4ccb493a1b11d8f4ba8-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D8620T_2D-front.dxf&p_Doc_Ref=NSYS3D8620T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8620t-s3d-glazed-door-h800xw600xd200-aeac822311%3Anative-98f8d4ccb493a1b11d8f4ba8-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 35036 bytes
 - Delivery SHA-256: 327d3e18d12b33dd6e029231ffe5787dff41be7c6403ea9141c80487b084d401
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D8620T_3D-Simplified.stp&p_Doc_Ref=NSYS3D8620T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8620t-s3d-glazed-door-h800xw600xd200-aeac822311%3Anative-0ebd4e8b115559130346a423-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d8620t-s3d-glazed-door-h800xw600xd200-aeac822311/native-0ebd4e8b115559130346a423-step)
 - Redistribution: unknown
 - Original SHA-256: 0ebd4e8b115559130346a4239f137bd0fe8e974d7a818cdba4f89308ece61506
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D8620T_3D-Simplified.stp&p_Doc_Ref=NSYS3D8620T_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8620t-s3d-glazed-door-h800xw600xd200-aeac822311%3Anative-0ebd4e8b115559130346a423-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D8620T_3D-Simplified.stp&p_Doc_Ref=NSYS3D8620T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8620t-s3d-glazed-door-h800xw600xd200-aeac822311%3Anative-0ebd4e8b115559130346a423-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1035008 bytes
 - Delivery SHA-256: b067684c0f6892f91d2dd4b49d39444ae10559d25bc1b5023bfe1120b0a250fc
 

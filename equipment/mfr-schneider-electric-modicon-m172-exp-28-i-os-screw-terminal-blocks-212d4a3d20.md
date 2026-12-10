@@ -36,9 +36,9 @@ Use the manufacturer configuration named Modicon M172 Exp. 28 I/Os Screw Termina
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modicon M172 Exp. 28 I/Os Screw Terminal Blocks ([source](https://www.se.com/us/en/download/document/MCADID0001955_3D-CAD/))
-- Source document: MCADID0001955\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001955_2D-front.dxf&p_Doc_Ref=MCADID0001955_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001955\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001955_3D-simplified.stp&p_Doc_Ref=MCADID0001955_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 106.5 × 45.5 × 15 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001955_3D-simplified.stp&p_Doc_Ref=MCADID0001955_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001955\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-exp-28-i-os-screw-terminal-blocks-212d4a3d20%3Ase-6a7f0484e2e613ee182d/download?source=1))
+- Source document: MCADID0001955\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-exp-28-i-os-screw-terminal-blocks-212d4a3d20%3Ase-49e58a0f6549954f4cc8/download?source=1))
+- Source-model envelope: 106.5 × 45.5 × 15 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-exp-28-i-os-screw-terminal-blocks-212d4a3d20%3Ase-49e58a0f6549954f4cc8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001955_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001955_2D-front.dxf&p_Doc_Ref=MCADID0001955_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-exp-28-i-os-screw-terminal-blocks-212d4a3d20%3Ase-6a7f0484e2e613ee182d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modicon-m172-exp-28-i-os-screw-terminal-blocks-212d4a3d20/se-6a7f0484e2e613ee182d)
 - Redistribution: unknown
 - Original SHA-256: ab392942367f5a2df4a64986570825571151c62ce85a5f5ace4b5725f8324ee0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001955_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001955_2D-front.dxf&p_Doc_Ref=MCADID0001955_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-exp-28-i-os-screw-terminal-blocks-212d4a3d20%3Ase-6a7f0484e2e613ee182d/download?source=1)
 - Delivery: source-bundle; ZIP; 11045 bytes
 - Delivery SHA-256: 4b4158b94a6626db7badc1949fce9c6759a3e66c0cf844f8ce15701faf303e37
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001955_3D-simplified.stp&p_Doc_Ref=MCADID0001955_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-exp-28-i-os-screw-terminal-blocks-212d4a3d20%3Ase-49e58a0f6549954f4cc8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modicon-m172-exp-28-i-os-screw-terminal-blocks-212d4a3d20/se-49e58a0f6549954f4cc8)
 - Redistribution: unknown
 - Original SHA-256: 48866a038ebd5b34116c49bd59393941376081dd44695bdfdc1a7de349a5e2f2
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001955_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001955_3D-simplified.stp&p_Doc_Ref=MCADID0001955_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-exp-28-i-os-screw-terminal-blocks-212d4a3d20%3Ase-49e58a0f6549954f4cc8/download?source=1)
 - Delivery: source-bundle; ZIP; 615826 bytes
 - Delivery SHA-256: d271faab4ffc8892e5ff71529fa017ed4aaee7142a6ccc4083a43e137e72a8b6
 

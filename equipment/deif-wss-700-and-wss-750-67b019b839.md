@@ -38,7 +38,7 @@ Manufacturer reference dnv-taa00002df-uk.pdf; wss-750-2d-cad-drawing.dwg; wss-75
 
 - Manufacturer reference: dnv-taa00002df-uk.pdf; wss-750-2d-cad-drawing.dwg; wss-750-3d-step-file.stp; wss-750-2d-pdf.pdf ([source](https://www.deif.com/documentation/wss-700-and-wss-750/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
-- Model envelope: wss-750-3d-step-file.stp: 248.9 × 357.4 × 217.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/r4odur1l/wss-750-3d-step-file.stp?rnd=133856557190900000&v=9))
+- Model envelope: wss-750-3d-step-file.stp: 248.9 × 357.4 × 217.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-700-and-wss-750-67b019b839%3Acfca7abd21523df672f4/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference dnv-taa00002df-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/natlx3qx/dnv-taa00002df-uk.pdf?rnd=133646576738170000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-700-and-wss-750-67b019b839%3A3f01bbdb71f14c424769/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3f01bbdb71f14c424769462c76d9669cadf850505aae5aec18d2c937d932714c
@@ -100,14 +100,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:06Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/natlx3qx/dnv-taa00002df-uk.pdf?rnd=133646576738170000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-700-and-wss-750-67b019b839%3A3f01bbdb71f14c424769/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### wss-750-2d-cad-drawing.dwg
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference wss-750-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/djihaaji/wss-750-2d-cad-drawing.dwg?rnd=133856554237870000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-700-and-wss-750-67b019b839%3A2a9a234f1f824dc73185/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2a9a234f1f824dc73185d22869f8a01f0bf9ab6bca61a640d6023830607aacee
@@ -115,14 +115,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:09Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/djihaaji/wss-750-2d-cad-drawing.dwg?rnd=133856554237870000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-700-and-wss-750-67b019b839%3A2a9a234f1f824dc73185/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### wss-750-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference wss-750-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/r4odur1l/wss-750-3d-step-file.stp?rnd=133856557190900000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-700-and-wss-750-67b019b839%3Acfca7abd21523df672f4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: cfca7abd21523df672f4951514ba2c2f816f5a6a99030c5a354e7587d857826e
@@ -130,14 +130,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:27Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/r4odur1l/wss-750-3d-step-file.stp?rnd=133856557190900000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-700-and-wss-750-67b019b839%3Acfca7abd21523df672f4/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### wss-750-2d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference wss-750-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/1wro45ac/wss-750-2d-pdf.pdf?rnd=133856556144770000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-700-and-wss-750-67b019b839%3A78f5fa7a9d2d9e859e07/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 78f5fa7a9d2d9e859e07000df239504a532d72e7f433e3ff7d57b90cd6078af1
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:29Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/1wro45ac/wss-750-2d-pdf.pdf?rnd=133856556144770000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-700-and-wss-750-67b019b839%3A78f5fa7a9d2d9e859e07/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

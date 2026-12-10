@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ES-SS-231004.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/estopstation.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-es-ss-231004-b0a7c34d5e16%3Acad-es-ss-231004-dwg-f539fc8f3dbfe5/download?source=1)
 - Archive member: Pushbuttons Switches Indicators/EStop Station Pushbuttons/ES-SS-231004.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

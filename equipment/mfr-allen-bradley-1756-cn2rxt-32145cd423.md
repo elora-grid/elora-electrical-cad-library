@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-CN2RXT-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-cn2rxt-32145cd423%3Anative-3dcae285ef99047993b18b5f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756-cn2rxt-32145cd423/native-3dcae285ef99047993b18b5f-dxf)
 - Redistribution: unknown
 - Original SHA-256: 3dcae285ef99047993b18b5fdbd1c4446248475d112b52f78400bc86959e0113
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-CN2RXT-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-cn2rxt-32145cd423%3Anative-3dcae285ef99047993b18b5f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-CN2RXT-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-cn2rxt-32145cd423%3Anative-3dcae285ef99047993b18b5f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 658292 bytes
 - Delivery SHA-256: 1a02f6c45ab7e6eec0e41ebdb173ae575500b1682d4b15b939cc237f7f0042c2
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-CN2RXT-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-cn2rxt-32145cd423%3Anative-c226f876cb1e911328daf12f-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756-cn2rxt-32145cd423/native-c226f876cb1e911328daf12f-zip)
 - Redistribution: unknown
 - Original SHA-256: c226f876cb1e911328daf12fec6e8ca92c907bce73df472240dfe28dbe169faa
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-CN2RXT-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-cn2rxt-32145cd423%3Anative-c226f876cb1e911328daf12f-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-CN2RXT-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-cn2rxt-32145cd423%3Anative-c226f876cb1e911328daf12f-zip/download?source=1)
 - Delivery: original; ZIP; 7280420 bytes
 - Delivery SHA-256: c226f876cb1e911328daf12fec6e8ca92c907bce73df472240dfe28dbe169faa
 

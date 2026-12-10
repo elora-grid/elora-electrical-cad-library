@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://files.danfoss.com/download/Drives/MCAD%20FC%20D4h%20177r0340.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-134g6276%3Anative-4dcfb23aa17a651bdacdcde8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/danfoss-article-134g6276/native-4dcfb23aa17a651bdacdcde8-step)
 - Redistribution: unknown
 - Original SHA-256: 4dcfb23aa17a651bdacdcde8dca96277ab1170de784b5f76560bdf5f41b09b9a
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Danfoss
 - [Hosting evidence](https://store.danfoss.com/en/p/134G6276)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://files.danfoss.com/download/Drives/MCAD%20FC%20D4h%20177r0340.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-134g6276%3Anative-4dcfb23aa17a651bdacdcde8-step/download?source=1)
 - [Rights evidence](https://store.danfoss.com/en/p/134G6276)
 - Delivery: original; STEP; 36637609 bytes
 - Delivery SHA-256: 4dcfb23aa17a651bdacdcde8dca96277ab1170de784b5f76560bdf5f41b09b9a
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://files.danfoss.com/download/Drives/MCAD%20FC%20D4h%20177r0340_2.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-134g6276%3Anative-bf3584bd55833ba44e5d2078-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/danfoss-article-134g6276/native-bf3584bd55833ba44e5d2078-dxf)
 - Redistribution: unknown
 - Original SHA-256: bf3584bd55833ba44e5d20786f7882b763f8f321b355e1d4e43f48873bafde1c
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Danfoss
 - [Hosting evidence](https://store.danfoss.com/en/p/134G6276)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://files.danfoss.com/download/Drives/MCAD%20FC%20D4h%20177r0340_2.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-134g6276%3Anative-bf3584bd55833ba44e5d2078-dxf/download?source=1)
 - [Rights evidence](https://store.danfoss.com/en/p/134G6276)
 - Delivery: original; DXF; 2777341 bytes
 - Delivery SHA-256: bf3584bd55833ba44e5d20786f7882b763f8f321b355e1d4e43f48873bafde1c

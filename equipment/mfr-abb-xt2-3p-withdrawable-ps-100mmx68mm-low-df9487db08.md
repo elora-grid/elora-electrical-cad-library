@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT2 3p WITHDRAWABLE PS 100mmx68mm LOW.
 
 - Manufacturer drawing identity: XT2 3p WITHDRAWABLE PS 100mmx68mm LOW ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0259; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 39 × 68 × 103.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0259; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-ps-100mmx68mm-low-df9487db08%3Aabb-5a4910063aa082290036/download?source=1))
+- Source-model envelope: 39 × 68 × 103.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-ps-100mmx68mm-low-df9487db08%3Aabb-5a4910063aa082290036/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-ps-100mmx68mm-low-df9487db08%3Aabb-5a4910063aa082290036/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt2-3p-withdrawable-ps-100mmx68mm-low-df9487db08/abb-5a4910063aa082290036)
 - Redistribution: unknown
 - Original SHA-256: 4f6c3fee9de7efdd8170f588588b36073c6681d000e4d5a01c02508994d9034b
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-ps-100mmx68mm-low-df9487db08%3Aabb-5a4910063aa082290036/download?source=1)
 - Delivery: original; STEP; 50749 bytes
 - Delivery SHA-256: 4f6c3fee9de7efdd8170f588588b36073c6681d000e4d5a01c02508994d9034b
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0259.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-ps-100mmx68mm-low-df9487db08%3Aabb-5a4910063aa082290036/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 4f6c3fee9de7efdd8170f588588b36073c6681d000e4d5a01c02508994d9034b
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-ps-100mmx68mm-low-df9487db08%3Aabb-5a4910063aa082290036/download?source=1)
 - Delivery: converted; DXF; 38083 bytes
 - Delivery SHA-256: 0b71b2a5354bb9e5f214014481d35ee2d38119a1cdaef8f0fc89a3b1fb914f81
 

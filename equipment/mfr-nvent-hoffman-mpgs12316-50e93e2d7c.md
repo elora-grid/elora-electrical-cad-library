@@ -36,7 +36,7 @@ Use the manufacturer configuration named MPGS12316.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MPGS12316 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 1200 × 988.3 × 495.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS12316-3D-CAD-Block.stp))
+- Source-model envelope: 1200 × 988.3 × 495.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12316-50e93e2d7c%3Anhp-204866/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MPGS12316-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12316-50e93e2d7c%3Anhp-179076/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-mpgs12316-50e93e2d7c/nhp-179076)
 - Redistribution: unknown
 - Original SHA-256: e2ecb51dc1bb3dc0421a34f9083d21a5726ec629d7459a1fd3b0ade73a9e5579
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T09:21:58.886114+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MPGS12316-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12316-50e93e2d7c%3Anhp-179076/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MPGS12316-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12316-50e93e2d7c%3Anhp-179076/download?source=1)
 - Delivery: source-bundle; ZIP; 917122 bytes
 - Delivery SHA-256: 4d4a672d526d464eb0d2c2e41dcf763cae3a05bda02b6e2760768a463d001748
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS12316-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12316-50e93e2d7c%3Anhp-204866/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-mpgs12316-50e93e2d7c/nhp-204866)
 - Redistribution: unknown
 - Original SHA-256: e5f130802b827ce95f4486693d9681477b507190c350eb7982421b9c265102b3
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:32:33.207002+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS12316-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12316-50e93e2d7c%3Anhp-204866/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS12316-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12316-50e93e2d7c%3Anhp-204866/download?source=1)
 - Delivery: source-bundle; ZIP; 606887 bytes
 - Delivery SHA-256: d07a629a68bb650145dadc85d1830f19b5a9b5618797e426cc0cc969bb253c6d
 

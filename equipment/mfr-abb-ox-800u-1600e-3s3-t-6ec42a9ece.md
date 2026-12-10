@@ -38,8 +38,8 @@ Automatic Transfer Switches TruONE, OX\_800U-1600E\_3S3\_T\_, stp-file, 3D
 
 - Manufacturer configuration: Automatic Transfer Switches TruONE, OX\_800U-1600E\_3S3\_T\_, stp-file, 3D ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_800U-1600E_3S3_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OX 800U-1600E 3S3 T ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_800U-1600E_3S3_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OX\_800U-1600E\_3S3\_T\_.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_800U-1600E_3S3_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 712 × 358.4 × 210 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_800U-1600E_3S3_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OX\_800U-1600E\_3S3\_T\_.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-800u-1600e-3s3-t-6ec42a9ece%3Aabb-5ed7d0acb096c2cc430a/download?source=1))
+- Source-model envelope: 712 × 358.4 × 210 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-800u-1600e-3s3-t-6ec42a9ece%3Aabb-5ed7d0acb096c2cc430a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_800U-1600E_3S3_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OX_800U-1600E_3S3_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-800u-1600e-3s3-t-6ec42a9ece%3Aabb-5ed7d0acb096c2cc430a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ox-800u-1600e-3s3-t-6ec42a9ece/abb-5ed7d0acb096c2cc430a)
 - Redistribution: unknown
 - Original SHA-256: accb4fc4f6aae1898db03d4caedf93ed39adcfd74304c1e7f5e741a1b581065e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_800U-1600E_3S3_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_800U-1600E_3S3_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-800u-1600e-3s3-t-6ec42a9ece%3Aabb-5ed7d0acb096c2cc430a/download?source=1)
 - Delivery: source-bundle; ZIP; 625592 bytes
 - Delivery SHA-256: 795d7a2277f7c40d413a0bb67aab3a611e8ad80bd67805c366ec65780c7651ee
 

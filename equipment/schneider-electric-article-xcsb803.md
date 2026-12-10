@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003598_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsb803%3Anative-9ed88074735efd78fadb6c64-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsb803/native-9ed88074735efd78fadb6c64-step)
 - Redistribution: unknown
 - Original SHA-256: 9ed88074735efd78fadb6c64b73043f3214309c941a49ab0e721593e0acc7e1e
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSB803)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003598_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsb803%3Anative-9ed88074735efd78fadb6c64-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSB803)
 - Delivery: original; STEP; 1033448 bytes
 - Delivery SHA-256: 9ed88074735efd78fadb6c64b73043f3214309c941a49ab0e721593e0acc7e1e
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCSB_OUTLINE_001?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsb803%3Anative-068e4776608b397a06404c61-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsb803/native-068e4776608b397a06404c61-dwg)
 - Redistribution: unknown
 - Original SHA-256: 068e4776608b397a06404c61fe972c14c9cf3392d053b716f90aee298b9a2d06
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSB803)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCSB_OUTLINE_001?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsb803%3Anative-068e4776608b397a06404c61-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSB803)
 - Delivery: original; DWG; 119331 bytes
 - Delivery SHA-256: 068e4776608b397a06404c61fe972c14c9cf3392d053b716f90aee298b9a2d06

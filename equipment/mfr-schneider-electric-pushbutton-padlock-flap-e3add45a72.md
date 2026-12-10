@@ -36,9 +36,9 @@ Use the manufacturer configuration named PUSHBUTTON PADLOCK FLAP.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PUSHBUTTON PADLOCK FLAP ([source](https://www.se.com/us/en/download/document/ZB4BZ62_3DCAD/))
-- Source document: zb4bz65\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zb4bz65_2D-front.DXF&p_Doc_Ref=zb4bz65_3DCAD&p_enDocType=CAD))
-- Source document: zb4bz65\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zb4bz65_3DCAD.stp&p_Doc_Ref=zb4bz65_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 43.2 × 47 × 47.6 mm ([source](https://download.se.com/files?p_File_Name=zb4bz65_3DCAD.stp&p_Doc_Ref=zb4bz65_3DCAD&p_enDocType=CAD))
+- Source document: zb4bz65\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-padlock-flap-e3add45a72%3Ase-e174f1807f3c8efce3b4/download?source=1))
+- Source document: zb4bz65\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-padlock-flap-e3add45a72%3Ase-39f3806eced970331d44/download?source=1))
+- Source-model envelope: 43.2 × 47 × 47.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-padlock-flap-e3add45a72%3Ase-39f3806eced970331d44/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZB4BZ62_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=zb4bz65_2D-front.DXF&p_Doc_Ref=zb4bz65_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-padlock-flap-e3add45a72%3Ase-e174f1807f3c8efce3b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pushbutton-padlock-flap-e3add45a72/se-e174f1807f3c8efce3b4)
 - Redistribution: unknown
 - Original SHA-256: 452cdb43f0890fe8ed36e7863c6cf5e4cd17c6d030b8399fa0580c5cef789ee0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zb4bz65_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zb4bz65_2D-front.DXF&p_Doc_Ref=zb4bz65_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-padlock-flap-e3add45a72%3Ase-e174f1807f3c8efce3b4/download?source=1)
 - Delivery: original; DXF; 126011 bytes
 - Delivery SHA-256: 452cdb43f0890fe8ed36e7863c6cf5e4cd17c6d030b8399fa0580c5cef789ee0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=zb4bz65_3DCAD.stp&p_Doc_Ref=zb4bz65_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-padlock-flap-e3add45a72%3Ase-39f3806eced970331d44/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pushbutton-padlock-flap-e3add45a72/se-39f3806eced970331d44)
 - Redistribution: unknown
 - Original SHA-256: 03d935ab2cad1a1bc8129ecf51658ee9abab5a6b54d309837a4a452693ab0c37
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zb4bz65_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zb4bz65_3DCAD.stp&p_Doc_Ref=zb4bz65_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-padlock-flap-e3add45a72%3Ase-39f3806eced970331d44/download?source=1)
 - Delivery: source-bundle; ZIP; 43086 bytes
 - Delivery SHA-256: e565ac5231fb8a9022405d56b84cc50f4d1ff10f6b662b78e1c1e865ace5209d
 

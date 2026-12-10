@@ -2,7 +2,7 @@
 
 Eaton NZMS1-4-A100 — Circuit breaker NZMS1, Thermo-magnetic, Four-pole, 100 A, 690 V, Box terminal. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109955) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-109955.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-109955.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109955) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-109955.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-109955.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109955)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 109955 ([source](https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad_files_001.zip))
-- Manufacturer type: NZMS1-4-A100 ([source](https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad_files_001.zip))
+- Manufacturer reference: 109955 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109955))
+- Manufacturer type: NZMS1-4-A100 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109955))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109955))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm1-4p.stp to place the original 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109955)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-molded-case-switches-mcad-3d-models-nzm1-4p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109955%3Anative-2737be92f040bff908ec0146-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-109955/native-2737be92f040bff908ec0146-step)
 - Redistribution: unknown
 - Original SHA-256: 2737be92f040bff908ec01464672ad9e26d50628ec627579195d06c374c2f797
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-molded-case-switches-mcad-3d-models-nzm1-4p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109955%3Anative-2737be92f040bff908ec0146-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-molded-case-switches-mcad-3d-models-nzm1-4p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109955%3Anative-2737be92f040bff908ec0146-step/download?source=1)
 - Delivery: source-bundle; ZIP; 114449 bytes
 - Delivery SHA-256: 7e94562b6663a772906e5b2f16b8071d045ab6884b9044680e7e82d256b97098
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm1-4p.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109955%3Anative-74c3a5e1ff5109412b8ee7de-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-109955/native-74c3a5e1ff5109412b8ee7de-dwg)
 - Redistribution: unknown
 - Original SHA-256: 74c3a5e1ff5109412b8ee7dedfea52deb9e1c7d5e3149b3d75c233575cc27f00
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm1-4p.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109955%3Anative-74c3a5e1ff5109412b8ee7de-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm1-4p.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109955%3Anative-74c3a5e1ff5109412b8ee7de-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 456056 bytes
 - Delivery SHA-256: 25e640367ad3380b536a36bec2b70b0fa9eba5d17234455cc5762ee1ee2f5abb
 

@@ -36,7 +36,7 @@ UTH5330UFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTH5330UFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTH5330UFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTH5330UFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UTH5330UFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth5330uflmep-928123f101%3Aabb-09a61f97336056aa7552/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth5330uflmep-928123f101%3Aabb-09a61f97336056aa7552/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uth5330uflmep-928123f101/abb-09a61f97336056aa7552)
 - Redistribution: unknown
 - Original SHA-256: b36cd4f1d310319629d8a785d8a89f0b8575024fcfe79044f3ab98bbcc037c2f
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH5330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH5330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth5330uflmep-928123f101%3Aabb-09a61f97336056aa7552/download?source=1)
 - Delivery: original; PDF; 143324 bytes
 - Delivery SHA-256: b36cd4f1d310319629d8a785d8a89f0b8575024fcfe79044f3ab98bbcc037c2f
 

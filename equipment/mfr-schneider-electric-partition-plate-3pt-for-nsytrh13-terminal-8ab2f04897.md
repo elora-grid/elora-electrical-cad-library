@@ -36,9 +36,9 @@ Use the manufacturer configuration named Partition Plate 3pt for NSYTRH13 termin
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Partition Plate 3pt for NSYTRH13 terminal ([source](https://www.se.com/us/en/download/document/MCADPE0010440_3D-CAD/))
-- Source document: MCADPE0010440\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010440_2D-front.dxf&p_Doc_Ref=MCADPE0010440_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010440\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010440_3D-simplified.stp&p_Doc_Ref=MCADPE0010440_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2 × 84.4 × 41.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010440_3D-simplified.stp&p_Doc_Ref=MCADPE0010440_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010440\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-3pt-for-nsytrh13-terminal-8ab2f04897%3Ase-6ad1015abdde4316ae92/download?source=1))
+- Source document: MCADPE0010440\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-3pt-for-nsytrh13-terminal-8ab2f04897%3Ase-e915036fcf232ad25f7c/download?source=1))
+- Source-model envelope: 2 × 84.4 × 41.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-3pt-for-nsytrh13-terminal-8ab2f04897%3Ase-e915036fcf232ad25f7c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010440_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010440_2D-front.dxf&p_Doc_Ref=MCADPE0010440_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-3pt-for-nsytrh13-terminal-8ab2f04897%3Ase-6ad1015abdde4316ae92/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-partition-plate-3pt-for-nsytrh13-terminal-8ab2f04897/se-6ad1015abdde4316ae92)
 - Redistribution: unknown
 - Original SHA-256: 03c5d96f741c27f9d8a1c9cc28681fbd7a1688d3593b108ca749727af46e4c02
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010440_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010440_2D-front.dxf&p_Doc_Ref=MCADPE0010440_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-3pt-for-nsytrh13-terminal-8ab2f04897%3Ase-6ad1015abdde4316ae92/download?source=1)
 - Delivery: original; DXF; 13902 bytes
 - Delivery SHA-256: 03c5d96f741c27f9d8a1c9cc28681fbd7a1688d3593b108ca749727af46e4c02
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010440_3D-simplified.stp&p_Doc_Ref=MCADPE0010440_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-3pt-for-nsytrh13-terminal-8ab2f04897%3Ase-e915036fcf232ad25f7c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-partition-plate-3pt-for-nsytrh13-terminal-8ab2f04897/se-e915036fcf232ad25f7c)
 - Redistribution: unknown
 - Original SHA-256: 1ec1d6d4a2a1090f666da121dcb5b0e1a0db496c78e5990a1114f124f7ee77c3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010440_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010440_3D-simplified.stp&p_Doc_Ref=MCADPE0010440_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-3pt-for-nsytrh13-terminal-8ab2f04897%3Ase-e915036fcf232ad25f7c/download?source=1)
 - Delivery: original; STEP; 69925 bytes
 - Delivery SHA-256: 1ec1d6d4a2a1090f666da121dcb5b0e1a0db496c78e5990a1114f124f7ee77c3
 

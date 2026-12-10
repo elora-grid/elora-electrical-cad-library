@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spring terminal, Ground, green-yellow, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spring terminal, Ground, green-yellow, 2pts, 4mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010540_3D-CAD/))
-- Source document: MCADPE0010540\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010540_2D-front.dxf&p_Doc_Ref=MCADPE0010540_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010540\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010540_3D-simplified.stp&p_Doc_Ref=MCADPE0010540_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 6.2 × 55.9 × 35.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010540_3D-simplified.stp&p_Doc_Ref=MCADPE0010540_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010540\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-ground-green-yellow-2pts-4mm-b08f2fba5f%3Ase-0ec76d130a1ab7553323/download?source=1))
+- Source document: MCADPE0010540\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-ground-green-yellow-2pts-4mm-b08f2fba5f%3Ase-097ecf870574adcf86f7/download?source=1))
+- Source-model envelope: 6.2 × 55.9 × 35.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-ground-green-yellow-2pts-4mm-b08f2fba5f%3Ase-097ecf870574adcf86f7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010540_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010540_2D-front.dxf&p_Doc_Ref=MCADPE0010540_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-ground-green-yellow-2pts-4mm-b08f2fba5f%3Ase-0ec76d130a1ab7553323/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-ground-green-yellow-2pts-4mm-b08f2fba5f/se-0ec76d130a1ab7553323)
 - Redistribution: unknown
 - Original SHA-256: 94f89781afba1cb51b883c5bdb39f71f23d786bf27dc676f50ec8b38d3f9976c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010540_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010540_2D-front.dxf&p_Doc_Ref=MCADPE0010540_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-ground-green-yellow-2pts-4mm-b08f2fba5f%3Ase-0ec76d130a1ab7553323/download?source=1)
 - Delivery: original; DXF; 26682 bytes
 - Delivery SHA-256: 94f89781afba1cb51b883c5bdb39f71f23d786bf27dc676f50ec8b38d3f9976c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010540_3D-simplified.stp&p_Doc_Ref=MCADPE0010540_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-ground-green-yellow-2pts-4mm-b08f2fba5f%3Ase-097ecf870574adcf86f7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-ground-green-yellow-2pts-4mm-b08f2fba5f/se-097ecf870574adcf86f7)
 - Redistribution: unknown
 - Original SHA-256: b61a35f86f347d6b62bcba3aae367f42f91b386fdf2042186064859dc4d2838e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010540_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010540_3D-simplified.stp&p_Doc_Ref=MCADPE0010540_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-ground-green-yellow-2pts-4mm-b08f2fba5f%3Ase-097ecf870574adcf86f7/download?source=1)
 - Delivery: source-bundle; ZIP; 74502 bytes
 - Delivery SHA-256: 6a6f59af9ddb3b70045fa9d3f08e8981c8cd79acf5717032a05f71bd67e237e1
 

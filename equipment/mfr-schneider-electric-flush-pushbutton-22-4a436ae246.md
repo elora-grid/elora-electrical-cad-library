@@ -36,9 +36,9 @@ Use the manufacturer configuration named flush pushbutton Ø22.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: flush pushbutton Ø22 ([source](https://www.se.com/us/en/download/document/MCADID0002354_3D-CAD/))
-- Source document: MCADID0002354\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002354_2D-front.dxf&p_Doc_Ref=MCADID0002354_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002354\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002354_3D-simplified.stp&p_Doc_Ref=MCADID0002354_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.4 × 49.4 × 34.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002354_3D-simplified.stp&p_Doc_Ref=MCADID0002354_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002354\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-pushbutton-22-4a436ae246%3Ase-94fd3a6d05c5e77660b7/download?source=1))
+- Source document: MCADID0002354\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-pushbutton-22-4a436ae246%3Ase-ac42fc8170e02a8ccc59/download?source=1))
+- Source-model envelope: 29.4 × 49.4 × 34.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-pushbutton-22-4a436ae246%3Ase-ac42fc8170e02a8ccc59/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002354_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002354_2D-front.dxf&p_Doc_Ref=MCADID0002354_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-pushbutton-22-4a436ae246%3Ase-94fd3a6d05c5e77660b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-pushbutton-22-4a436ae246/se-94fd3a6d05c5e77660b7)
 - Redistribution: unknown
 - Original SHA-256: 2339814c19d84e6fe15836fc15c6e18191cacfc73efaa9c037703940d28a80c2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002354_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002354_2D-front.dxf&p_Doc_Ref=MCADID0002354_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-pushbutton-22-4a436ae246%3Ase-94fd3a6d05c5e77660b7/download?source=1)
 - Delivery: original; DXF; 39679 bytes
 - Delivery SHA-256: 2339814c19d84e6fe15836fc15c6e18191cacfc73efaa9c037703940d28a80c2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002354_3D-simplified.stp&p_Doc_Ref=MCADID0002354_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-pushbutton-22-4a436ae246%3Ase-ac42fc8170e02a8ccc59/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-pushbutton-22-4a436ae246/se-ac42fc8170e02a8ccc59)
 - Redistribution: unknown
 - Original SHA-256: 1f2b89e7bffd57fbf2dde55a258398f8f2186ea1375105919f0f25da69f74c2a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002354_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002354_3D-simplified.stp&p_Doc_Ref=MCADID0002354_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-pushbutton-22-4a436ae246%3Ase-ac42fc8170e02a8ccc59/download?source=1)
 - Delivery: source-bundle; ZIP; 62595 bytes
 - Delivery SHA-256: 4fcec88d942f6ef34d7e3219273c52f1e6073cc60ba8b3f18df5e5621e4b37b4
 

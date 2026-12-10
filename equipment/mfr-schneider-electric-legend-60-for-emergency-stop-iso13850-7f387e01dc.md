@@ -36,9 +36,9 @@ Use the manufacturer configuration named legend Ø60 for emergency stop ISO13850
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: legend Ø60 for emergency stop ISO13850 ([source](https://www.se.com/us/en/download/document/MCADID0002855_3D-CAD/))
-- Source document: MCADID0002855\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002855_2D-front.dxf&p_Doc_Ref=MCADID0002855_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002855\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002855_3D-simplified.stp&p_Doc_Ref=MCADID0002855_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 59.4 × 0.8 × 60 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002855_3D-simplified.stp&p_Doc_Ref=MCADID0002855_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002855\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-60-for-emergency-stop-iso13850-7f387e01dc%3Ase-916d28880dcc5a1f53ef/download?source=1))
+- Source document: MCADID0002855\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-60-for-emergency-stop-iso13850-7f387e01dc%3Ase-ba36dc5ac1fcfd5572d4/download?source=1))
+- Source-model envelope: 59.4 × 0.8 × 60 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-60-for-emergency-stop-iso13850-7f387e01dc%3Ase-ba36dc5ac1fcfd5572d4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002855_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002855_2D-front.dxf&p_Doc_Ref=MCADID0002855_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-60-for-emergency-stop-iso13850-7f387e01dc%3Ase-916d28880dcc5a1f53ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-legend-60-for-emergency-stop-iso13850-7f387e01dc/se-916d28880dcc5a1f53ef)
 - Redistribution: unknown
 - Original SHA-256: fc2e3b2190793df6e7532b22375abc1cdbc5e6c65ea92eeebf9a2af2fb8386c7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002855_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002855_2D-front.dxf&p_Doc_Ref=MCADID0002855_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-60-for-emergency-stop-iso13850-7f387e01dc%3Ase-916d28880dcc5a1f53ef/download?source=1)
 - Delivery: original; DXF; 24475 bytes
 - Delivery SHA-256: fc2e3b2190793df6e7532b22375abc1cdbc5e6c65ea92eeebf9a2af2fb8386c7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002855_3D-simplified.stp&p_Doc_Ref=MCADID0002855_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-60-for-emergency-stop-iso13850-7f387e01dc%3Ase-ba36dc5ac1fcfd5572d4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-legend-60-for-emergency-stop-iso13850-7f387e01dc/se-ba36dc5ac1fcfd5572d4)
 - Redistribution: unknown
 - Original SHA-256: a3b32fea827ac931b3948c2edb2535a569be79e8bc1d0fc2041e583fa4714207
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002855_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002855_3D-simplified.stp&p_Doc_Ref=MCADID0002855_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-60-for-emergency-stop-iso13850-7f387e01dc%3Ase-ba36dc5ac1fcfd5572d4/download?source=1)
 - Delivery: source-bundle; ZIP; 110801 bytes
 - Delivery SHA-256: 6e061c58fd1c70c4afe6f44814e12539d747dd8793e435efd8b02f9db5d49c25
 

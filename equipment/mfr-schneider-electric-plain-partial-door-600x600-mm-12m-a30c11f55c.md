@@ -36,9 +36,9 @@ Use the manufacturer configuration named Plain partial door - 600x600 mm - 12M.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Plain partial door - 600x600 mm - 12M ([source](https://www.se.com/us/en/download/document/NSYMP12M6_3D-CAD/))
-- Source document: NSYMP12M6\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYMP12M6_2D-front.dxf&p_Doc_Ref=NSYMP12M6_3D-CAD&p_enDocType=CAD))
-- Source document: NSYMP12M6\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYMP12M6_3D-simplified.stp&p_Doc_Ref=NSYMP12M6_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 490 × 560 × 2 mm ([source](https://download.se.com/files?p_File_Name=NSYMP12M6_3D-simplified.stp&p_Doc_Ref=NSYMP12M6_3D-CAD&p_enDocType=CAD))
+- Source document: NSYMP12M6\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plain-partial-door-600x600-mm-12m-a30c11f55c%3Ase-957f4a9b82640207b3c8/download?source=1))
+- Source document: NSYMP12M6\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plain-partial-door-600x600-mm-12m-a30c11f55c%3Ase-61876a2fa24410319fbb/download?source=1))
+- Source-model envelope: 490 × 560 × 2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plain-partial-door-600x600-mm-12m-a30c11f55c%3Ase-61876a2fa24410319fbb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYMP12M6_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYMP12M6_2D-front.dxf&p_Doc_Ref=NSYMP12M6_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plain-partial-door-600x600-mm-12m-a30c11f55c%3Ase-957f4a9b82640207b3c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-plain-partial-door-600x600-mm-12m-a30c11f55c/se-957f4a9b82640207b3c8)
 - Redistribution: unknown
 - Original SHA-256: 80c1a6f036da7f8e099508c245e4b73141c32f0ff3e77253e5b1cbb203e7e843
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYMP12M6_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYMP12M6_2D-front.dxf&p_Doc_Ref=NSYMP12M6_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plain-partial-door-600x600-mm-12m-a30c11f55c%3Ase-957f4a9b82640207b3c8/download?source=1)
 - Delivery: original; DXF; 18764 bytes
 - Delivery SHA-256: 80c1a6f036da7f8e099508c245e4b73141c32f0ff3e77253e5b1cbb203e7e843
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYMP12M6_3D-simplified.stp&p_Doc_Ref=NSYMP12M6_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plain-partial-door-600x600-mm-12m-a30c11f55c%3Ase-61876a2fa24410319fbb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-plain-partial-door-600x600-mm-12m-a30c11f55c/se-61876a2fa24410319fbb)
 - Redistribution: unknown
 - Original SHA-256: f3ecb9f8c5b2d6ec1b929b67ee8b7b76a1b89b7fc4d73a170918cc598dfd9c17
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYMP12M6_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYMP12M6_3D-simplified.stp&p_Doc_Ref=NSYMP12M6_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plain-partial-door-600x600-mm-12m-a30c11f55c%3Ase-61876a2fa24410319fbb/download?source=1)
 - Delivery: original; STEP; 96461 bytes
 - Delivery SHA-256: f3ecb9f8c5b2d6ec1b929b67ee8b7b76a1b89b7fc4d73a170918cc598dfd9c17
 

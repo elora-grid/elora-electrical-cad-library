@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/HVG-480/HVG-480-SPEC.PDF#page=2))
-- Rated Current: 20A ([source](https://www.meanwell.com/Upload/PDF/HVG-480/HVG-480-SPEC.PDF#page=2))
-- Rated Power: 480W ([source](https://www.meanwell.com/Upload/PDF/HVG-480/HVG-480-SPEC.PDF#page=2))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hvg-480-datasheet/download))
+- Rated Current: 20A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hvg-480-datasheet/download))
+- Rated Power: 480W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hvg-480-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HVG-480-3D.zip is the original MEAN WELL archive. Its 2 indexed drawing/model me
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HVG-480. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HVG-480/HVG-480-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hvg-480-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HVG-480 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HVG-480/HVG-480-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hvg-480-24%3Afamily-cad-8730ab7cb11f009d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 8730ab7cb11f009d56091ec9040ab98adee533104a852516cb18b09b5ab368d2

@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: \[2D - 3D\] ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0011&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: T4 3 poles Fixed (left connectors) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0011&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001291R0011 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0011&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 8.2 × 95.5 × 32.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0011&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SDH001291R0011 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t4-3-poles-fixed-left-connectors-665972befd%3Aabb-589221ddf8159989ae90/download?source=1))
+- Source-model envelope: 8.2 × 95.5 × 32.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t4-3-poles-fixed-left-connectors-665972befd%3Aabb-589221ddf8159989ae90/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0011&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0011&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t4-3-poles-fixed-left-connectors-665972befd%3Aabb-589221ddf8159989ae90/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t4-3-poles-fixed-left-connectors-665972befd/abb-589221ddf8159989ae90)
 - Redistribution: unknown
 - Original SHA-256: ba11fe929724691a9b828dc83b14a734742f984d9ee172fe9f26e2123b5c5183
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0011&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0011&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t4-3-poles-fixed-left-connectors-665972befd%3Aabb-589221ddf8159989ae90/download?source=1)
 - Delivery: original; ZIP; 7134 bytes
 - Delivery SHA-256: ba11fe929724691a9b828dc83b14a734742f984d9ee172fe9f26e2123b5c5183
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374902&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-05-door-mounting-outdoor-surface-d280e931d6%3Anative-1984fdea932f85cddcbdfbc8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-dpmp-05-door-mounting-outdoor-surface-d280e931d6/native-1984fdea932f85cddcbdfbc8-step)
 - Redistribution: unknown
 - Original SHA-256: 1984fdea932f85cddcbdfbc85dbb2e100c3355e5b124117387c5cabf0045ac15
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374902&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-05-door-mounting-outdoor-surface-d280e931d6%3Anative-1984fdea932f85cddcbdfbc8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374902&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-05-door-mounting-outdoor-surface-d280e931d6%3Anative-1984fdea932f85cddcbdfbc8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 76919 bytes
 - Delivery SHA-256: 63a569a19456e00d446f52fafc8e1a0a90c37025e38874346b99d4b295f55876
 

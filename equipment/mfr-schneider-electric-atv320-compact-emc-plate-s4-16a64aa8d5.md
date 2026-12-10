@@ -37,9 +37,9 @@ Use the manufacturer configuration named ATV320 Compact EMC PLATE S4.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ATV320 Compact EMC PLATE S4 ([source](https://www.se.com/us/en/download/document/MCADID0001633_3D-CAD/))
-- Source document: MCADID0001633\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001633_2D-front.dxf&p_Doc_Ref=MCADID0001633_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001633\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001633_3D-simplified.stp&p_Doc_Ref=MCADID0001633_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 150.1 × 29.7 × 86.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001633_3D-simplified.stp&p_Doc_Ref=MCADID0001633_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001633\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv320-compact-emc-plate-s4-16a64aa8d5%3Ase-fa27914dcb8162ba7990/download?source=1))
+- Source document: MCADID0001633\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv320-compact-emc-plate-s4-16a64aa8d5%3Ase-9c4e6dbfb15e9019adbc/download?source=1))
+- Source-model envelope: 150.1 × 29.7 × 86.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv320-compact-emc-plate-s4-16a64aa8d5%3Ase-9c4e6dbfb15e9019adbc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001633_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001633_2D-front.dxf&p_Doc_Ref=MCADID0001633_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv320-compact-emc-plate-s4-16a64aa8d5%3Ase-fa27914dcb8162ba7990/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-atv320-compact-emc-plate-s4-16a64aa8d5/se-fa27914dcb8162ba7990)
 - Redistribution: unknown
 - Original SHA-256: cb3fafdfcc25f2a62a61d4eecd8e67898a1df75c36deab80cd71ef8440fa9e7f
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001633_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001633_2D-front.dxf&p_Doc_Ref=MCADID0001633_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv320-compact-emc-plate-s4-16a64aa8d5%3Ase-fa27914dcb8162ba7990/download?source=1)
 - Delivery: original; DXF; 119615 bytes
 - Delivery SHA-256: cb3fafdfcc25f2a62a61d4eecd8e67898a1df75c36deab80cd71ef8440fa9e7f
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001633_3D-simplified.stp&p_Doc_Ref=MCADID0001633_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv320-compact-emc-plate-s4-16a64aa8d5%3Ase-9c4e6dbfb15e9019adbc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-atv320-compact-emc-plate-s4-16a64aa8d5/se-9c4e6dbfb15e9019adbc)
 - Redistribution: unknown
 - Original SHA-256: ab7a1ae2dc9fe8ae9d676c3db97e29ed54200b2cedc394796741bd6cb11f6a57
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001633_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001633_3D-simplified.stp&p_Doc_Ref=MCADID0001633_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv320-compact-emc-plate-s4-16a64aa8d5%3Ase-9c4e6dbfb15e9019adbc/download?source=1)
 - Delivery: source-bundle; ZIP; 169282 bytes
 - Delivery SHA-256: 62b1ccfec39f060c4407715c927ee7b4d1de317b9f81b012e9b72b27882e14fc
 

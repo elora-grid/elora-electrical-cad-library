@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys H - TeSys direct slim motor start
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys H - TeSys direct slim motor starter screw connection ([source](https://www.se.com/us/en/download/document/MCADPD0005171_3D-CAD/))
-- Source document: MCADPD0005171\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005171_2D-front.dxf&p_Doc_Ref=MCADPD0005171_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005171\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005171_3D-simplified.stp&p_Doc_Ref=MCADPD0005171_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 107.5 × 113.5 × 22.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005171_3D-simplified.stp&p_Doc_Ref=MCADPD0005171_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005171\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-h-tesys-direct-slim-motor-starter-screw-connection-d2f9dec4b3%3Ase-6b142e66ae0fc0f472bd/download?source=1))
+- Source document: MCADPD0005171\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-h-tesys-direct-slim-motor-starter-screw-connection-d2f9dec4b3%3Ase-a6974ca15e04507d8202/download?source=1))
+- Source-model envelope: 107.5 × 113.5 × 22.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-h-tesys-direct-slim-motor-starter-screw-connection-d2f9dec4b3%3Ase-a6974ca15e04507d8202/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005171_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005171_2D-front.dxf&p_Doc_Ref=MCADPD0005171_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-h-tesys-direct-slim-motor-starter-screw-connection-d2f9dec4b3%3Ase-6b142e66ae0fc0f472bd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-h-tesys-direct-slim-motor-starter-screw-connection-d2f9dec4b3/se-6b142e66ae0fc0f472bd)
 - Redistribution: unknown
 - Original SHA-256: 46ad55e35c009a75b6fd2f306691a2d487865d53540ef93fcbdff31ef7f61c96
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005171_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005171_2D-front.dxf&p_Doc_Ref=MCADPD0005171_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-h-tesys-direct-slim-motor-starter-screw-connection-d2f9dec4b3%3Ase-6b142e66ae0fc0f472bd/download?source=1)
 - Delivery: original; DXF; 30442 bytes
 - Delivery SHA-256: 46ad55e35c009a75b6fd2f306691a2d487865d53540ef93fcbdff31ef7f61c96
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005171_3D-simplified.stp&p_Doc_Ref=MCADPD0005171_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-h-tesys-direct-slim-motor-starter-screw-connection-d2f9dec4b3%3Ase-a6974ca15e04507d8202/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-h-tesys-direct-slim-motor-starter-screw-connection-d2f9dec4b3/se-a6974ca15e04507d8202)
 - Redistribution: unknown
 - Original SHA-256: f16ad17613b406f421392545ab866f4bba754ee38b782ed5160bf8c465a9751e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005171_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005171_3D-simplified.stp&p_Doc_Ref=MCADPD0005171_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-h-tesys-direct-slim-motor-starter-screw-connection-d2f9dec4b3%3Ase-a6974ca15e04507d8202/download?source=1)
 - Delivery: source-bundle; ZIP; 160673 bytes
 - Delivery SHA-256: fd5d3cb24161821db5a9ce6a7c50a591789108e9afd9c39f91838026b0b4ae93
 

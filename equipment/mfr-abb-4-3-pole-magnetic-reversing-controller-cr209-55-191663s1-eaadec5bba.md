@@ -34,7 +34,7 @@ Use the manufacturer configuration named 4-3 POLE MAGNETIC REVERSING CONTROLLER 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 4-3 POLE MAGNETIC REVERSING CONTROLLER CR209(55-191663S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913426D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913426D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913426D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC913426D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-3-pole-magnetic-reversing-controller-cr209-55-191663s1-eaadec5bba%3Aabb-eb18e54d1684cbe9f867/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913426D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-3-pole-magnetic-reversing-controller-cr209-55-191663s1-eaadec5bba%3Aabb-eb18e54d1684cbe9f867/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-4-3-pole-magnetic-reversing-controller-cr209-55-191663s1-eaadec5bba/abb-eb18e54d1684cbe9f867)
 - Redistribution: unknown
 - Original SHA-256: c3e50b86a5765aa887ad8a653bf9f57c1be731c2f0511429a107ac67b65cf619
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913426D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913426D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-3-pole-magnetic-reversing-controller-cr209-55-191663s1-eaadec5bba%3Aabb-eb18e54d1684cbe9f867/download?source=1)
 - Delivery: original; PDF; 621798 bytes
 - Delivery SHA-256: c3e50b86a5765aa887ad8a653bf9f57c1be731c2f0511429a107ac67b65cf619
 

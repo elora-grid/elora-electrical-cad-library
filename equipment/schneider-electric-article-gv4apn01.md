@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPP0000095_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv4apn01%3Anative-5cadb344b1736260e500b497-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-gv4apn01/native-5cadb344b1736260e500b497-zip)
 - Redistribution: unknown
 - Original SHA-256: 5cadb344b1736260e500b497bce8f53fc75f7f13f7fac9ac36fdd7d0a5e94780
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/GV4APN01/tesys-deca-extended-rotary-handle-black-ip54/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPP0000095_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv4apn01%3Anative-5cadb344b1736260e500b497-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/GV4APN01/tesys-deca-extended-rotary-handle-black-ip54/)
 - Delivery: original; ZIP; 282682 bytes
 - Delivery SHA-256: 5cadb344b1736260e500b497bce8f53fc75f7f13f7fac9ac36fdd7d0a5e94780

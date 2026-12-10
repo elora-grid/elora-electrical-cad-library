@@ -36,8 +36,8 @@ Use the manufacturer configuration named 1SEP622671R0001-ZLBM00-100 Cable shroud
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1SEP622671R0001-ZLBM00-100 Cable shroud kit ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7972&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A7972; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7972&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 104.9 × 89.5 × 55.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7972&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A7972; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622671r0001-zlbm00-100-cable-shroud-kit-a8d01701ae%3Aabb-a4c36eee8a65ea4ade5b/download?source=1))
+- Source-model envelope: 104.9 × 89.5 × 55.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622671r0001-zlbm00-100-cable-shroud-kit-a8d01701ae%3Aabb-a4c36eee8a65ea4ade5b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7972&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7972&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622671r0001-zlbm00-100-cable-shroud-kit-a8d01701ae%3Aabb-a4c36eee8a65ea4ade5b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep622671r0001-zlbm00-100-cable-shroud-kit-a8d01701ae/abb-a4c36eee8a65ea4ade5b)
 - Redistribution: unknown
 - Original SHA-256: 3148c3e664466b67538e8a4607ad5588f74c2bb26c30c7f2b4975fea5c09e58e
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7972&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7972&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622671r0001-zlbm00-100-cable-shroud-kit-a8d01701ae%3Aabb-a4c36eee8a65ea4ade5b/download?source=1)
 - Delivery: original; STEP; 2243230 bytes
 - Delivery SHA-256: 3148c3e664466b67538e8a4607ad5588f74c2bb26c30c7f2b4975fea5c09e58e
 

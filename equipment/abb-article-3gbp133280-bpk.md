@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://library.e.abb.com/public/bc8d101dde6e402da23848fcf930efd9/3GZF500013-39_H_en_0.pdf?x-sign=h7CD7P78vSKNHyjJQbe6yk8X8ItIO0uDMCcTWuKe4RUNU%2FrtSlIPzfimKLi%2B%2FMUS)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-3gbp133280-bpk%3Anative-a7257578d57328afbafaea06-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-3gbp133280-bpk/native-a7257578d57328afbafaea06-pdf)
 - Redistribution: unknown
 - Original SHA-256: a7257578d57328afbafaea06066eb9592c9cdfe2929f42d0759774ccc2295de6
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://www.baldor.com/catalog/EMVM13556D-PP)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://library.e.abb.com/public/bc8d101dde6e402da23848fcf930efd9/3GZF500013-39_H_en_0.pdf?x-sign=h7CD7P78vSKNHyjJQbe6yk8X8ItIO0uDMCcTWuKe4RUNU%2FrtSlIPzfimKLi%2B%2FMUS)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-3gbp133280-bpk%3Anative-a7257578d57328afbafaea06-pdf/download?source=1)
 - [Rights evidence](https://www.baldor.com/catalog/EMVM13556D-PP)
 - Delivery: original; PDF; 194631 bytes
 - Delivery SHA-256: a7257578d57328afbafaea06066eb9592c9cdfe2929f42d0759774ccc2295de6

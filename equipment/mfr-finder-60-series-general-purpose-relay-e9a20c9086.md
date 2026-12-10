@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-60-Series-General-Purpose-Relay-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-60-series-general-purpose-relay-e9a20c9086%3Anative-fd92cf59371941ba4c6a0b6f-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-60-series-general-purpose-relay-e9a20c9086/native-fd92cf59371941ba4c6a0b6f-zip)
 - Redistribution: unknown
 - Original SHA-256: fd92cf59371941ba4c6a0b6ffa3898da3057c187d267a8f9ea883a157aeb8284
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-60-Series-General-Purpose-Relay-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-60-series-general-purpose-relay-e9a20c9086%3Anative-fd92cf59371941ba4c6a0b6f-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-60-Series-General-Purpose-Relay-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-60-series-general-purpose-relay-e9a20c9086%3Anative-fd92cf59371941ba4c6a0b6f-zip/download?source=1)
 - Delivery: original; ZIP; 403384 bytes
 - Delivery SHA-256: fd92cf59371941ba4c6a0b6ffa3898da3057c187d267a8f9ea883a157aeb8284
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-60-Series-General-Purpose-Relay-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-60-series-general-purpose-relay-e9a20c9086%3Anative-85170d9739a743c4d1e1afa1-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-60-series-general-purpose-relay-e9a20c9086/native-85170d9739a743c4d1e1afa1-zip)
 - Redistribution: unknown
 - Original SHA-256: 85170d9739a743c4d1e1afa19fbf8bad28e9e9eef85e66a7116618073b6a58fd
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-60-Series-General-Purpose-Relay-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-60-series-general-purpose-relay-e9a20c9086%3Anative-85170d9739a743c4d1e1afa1-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-60-Series-General-Purpose-Relay-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-60-series-general-purpose-relay-e9a20c9086%3Anative-85170d9739a743c4d1e1afa1-zip/download?source=1)
 - Delivery: original; ZIP; 7925240 bytes
 - Delivery SHA-256: 85170d9739a743c4d1e1afa19fbf8bad28e9e9eef85e66a7116618073b6a58fd
 

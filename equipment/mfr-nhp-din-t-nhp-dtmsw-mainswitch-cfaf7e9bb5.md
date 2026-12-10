@@ -36,7 +36,7 @@ Use the manufacturer configuration named NHP DTMSW Mainswitch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NHP DTMSW Mainswitch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 85.5 × 76.3 × 17.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTMSW-Mainswitch-3D-CAD-Block.zip))
+- Source-model envelope: 85.5 × 76.3 × 17.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtmsw-mainswitch-cfaf7e9bb5%3Anhp-169228/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTMSW-Mainswitch-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtmsw-mainswitch-cfaf7e9bb5%3Anhp-167947/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtmsw-mainswitch-cfaf7e9bb5/nhp-167947)
 - Redistribution: unknown
 - Original SHA-256: add4f31cfa54eefa61aeab5abef8ad7470638675fa64dd20d739e6670f302cd0
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:53:20.183526+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTMSW-Mainswitch-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtmsw-mainswitch-cfaf7e9bb5%3Anhp-167947/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTMSW-Mainswitch-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtmsw-mainswitch-cfaf7e9bb5%3Anhp-167947/download?source=1)
 - Delivery: original; ZIP; 437315 bytes
 - Delivery SHA-256: add4f31cfa54eefa61aeab5abef8ad7470638675fa64dd20d739e6670f302cd0
 
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTMSW-Mainswitch-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtmsw-mainswitch-cfaf7e9bb5%3Anhp-169228/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtmsw-mainswitch-cfaf7e9bb5/nhp-169228)
 - Redistribution: unknown
 - Original SHA-256: 2d2ad97efe02913bd4f49e626afd1a398be88410c6d8e118fd34ab5162679247
@@ -136,9 +136,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:27:48.884441+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTMSW-Mainswitch-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtmsw-mainswitch-cfaf7e9bb5%3Anhp-169228/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTMSW-Mainswitch-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtmsw-mainswitch-cfaf7e9bb5%3Anhp-169228/download?source=1)
 - Delivery: original; ZIP; 3260209 bytes
 - Delivery SHA-256: 2d2ad97efe02913bd4f49e626afd1a398be88410c6d8e118fd34ab5162679247
 

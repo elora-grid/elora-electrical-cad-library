@@ -37,7 +37,7 @@ Use the manufacturer configuration named ES51WH1O1S Limit Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ES51WH1O1S Limit Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 35 × 27.4 × 83.8 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES51WH1O1S-Limit-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 35 × 27.4 × 83.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es51wh1o1s-limit-switch-f7301ff2d7%3Anhp-186153/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES51WH1O1S-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es51wh1o1s-limit-switch-f7301ff2d7%3Anhp-186153/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-es51wh1o1s-limit-switch-f7301ff2d7/nhp-186153)
 - Redistribution: unknown
 - Original SHA-256: 14badc08bd15cd46bf14c28a73ba2cfffa65ffb7cd030896ba21e539f2fac1af
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:40:07.442897+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES51WH1O1S-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es51wh1o1s-limit-switch-f7301ff2d7%3Anhp-186153/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES51WH1O1S-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es51wh1o1s-limit-switch-f7301ff2d7%3Anhp-186153/download?source=1)
 - Delivery: original; ZIP; 127079 bytes
 - Delivery SHA-256: 14badc08bd15cd46bf14c28a73ba2cfffa65ffb7cd030896ba21e539f2fac1af
 

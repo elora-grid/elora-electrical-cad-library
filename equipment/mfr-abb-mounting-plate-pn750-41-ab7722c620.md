@@ -34,7 +34,7 @@ Use the manufacturer configuration named Mounting Plate, PN750-41.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mounting Plate, PN750-41 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-98.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-98.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-98.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-98.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate-pn750-41-ab7722c620%3Aabb-0640b61a40adf0a778aa/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-98.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate-pn750-41-ab7722c620%3Aabb-0640b61a40adf0a778aa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mounting-plate-pn750-41-ab7722c620/abb-0640b61a40adf0a778aa)
 - Redistribution: unknown
 - Original SHA-256: 628cd6e4499c37094ba085dfbe6a932e979f145f53914ce6c08401b9d9315238
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-98.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-98.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate-pn750-41-ab7722c620%3Aabb-0640b61a40adf0a778aa/download?source=1)
 - Delivery: original; PDF; 162194 bytes
 - Delivery SHA-256: 628cd6e4499c37094ba085dfbe6a932e979f145f53914ce6c08401b9d9315238
 

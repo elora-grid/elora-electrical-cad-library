@@ -2,7 +2,7 @@
 
 Eaton FRCMM-16/4/03-A-RT — Residual current circuit-breaker FRCmM, 4 Pole, Rated current In: 16 A, Rated short-circuit strength Icn: 10 with back-up fuse kA, Rated fault current IΔN: 0.3 A, Switchgear for industrial and advanced commercial applications. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-305088) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-305088.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-305088.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-305088) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-305088.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-305088.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-305088)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 305088 ([source](https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad_files_001.zip))
-- Manufacturer type: FRCMM-16/4/03-A-RT ([source](https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad_files_001.zip))
+- Manufacturer reference: 305088 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-305088))
+- Manufacturer type: FRCMM-16/4/03-A-RT ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-305088))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-305088))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-frcmm\_rccb\_4p\_rt-3-d-model.stp to place the original solid geometry
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-305088)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-frcmm_rccb_4p_rt-3-d-model.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-305088%3Anative-85c2e6c5cc77af70775ec67e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-305088/native-85c2e6c5cc77af70775ec67e-step)
 - Redistribution: unknown
 - Original SHA-256: 85c2e6c5cc77af70775ec67e8d408427e34ce9486f5b981827e870aaaf927d32
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-frcmm_rccb_4p_rt-3-d-model.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-305088%3Anative-85c2e6c5cc77af70775ec67e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-frcmm_rccb_4p_rt-3-d-model.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-305088%3Anative-85c2e6c5cc77af70775ec67e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 110730 bytes
 - Delivery SHA-256: 2cccc6218908dc17dd3675a3e21e607e642bd3338d701d713b9e572cf6b4f61d
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/eaton-frcmm_rccb_4p_rt-drawing.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-305088%3Anative-6fe963c5570f8e049ceab534-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-305088/native-6fe963c5570f8e049ceab534-dwg)
 - Redistribution: unknown
 - Original SHA-256: 6fe963c5570f8e049ceab53489cc2491284b7c3a34e7cafdf693f74212a0fbba
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/eaton-frcmm_rccb_4p_rt-drawing.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-305088%3Anative-6fe963c5570f8e049ceab534-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/eaton-frcmm_rccb_4p_rt-drawing.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-305088%3Anative-6fe963c5570f8e049ceab534-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 424025 bytes
 - Delivery SHA-256: 91cc9c98064e444ce8ba561b56676704ff0f02497a58909408a05c54f4816f9a
 
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/eaton-305081-drawing.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-305088%3Anative-ca8fe875911092e13a03d625-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-305088/native-ca8fe875911092e13a03d625-dwg)
 - Redistribution: unknown
 - Original SHA-256: ca8fe875911092e13a03d625c44bb6cb8e50701fdaa8f11977fc4bf793bce788
@@ -136,9 +136,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/eaton-305081-drawing.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-305088%3Anative-ca8fe875911092e13a03d625-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/eaton-305081-drawing.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-305088%3Anative-ca8fe875911092e13a03d625-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 438678 bytes
 - Delivery SHA-256: d0a96de1dd2b926f4c096b042fae75f8499d552f8f0982ebb23a682a36fc72cc
 

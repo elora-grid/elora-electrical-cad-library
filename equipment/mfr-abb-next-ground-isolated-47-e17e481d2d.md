@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900669D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NeXT Ground Isolated 47 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900669D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900669D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900669D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 306.8 × 125.5 × 228.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900669D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900669D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-ground-isolated-47-e17e481d2d%3Aabb-16cc083a1011e228d6b6/download?source=1))
+- Source-model envelope: 306.8 × 125.5 × 228.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-ground-isolated-47-e17e481d2d%3Aabb-16cc083a1011e228d6b6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900669D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900669D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-ground-isolated-47-e17e481d2d%3Aabb-16cc083a1011e228d6b6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-ground-isolated-47-e17e481d2d/abb-16cc083a1011e228d6b6)
 - Redistribution: unknown
 - Original SHA-256: 8a63919bfbe6647ae6d28509f0266d5f500c88eea339c4e95b98f21a7ff6723d
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900669D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900669D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-ground-isolated-47-e17e481d2d%3Aabb-16cc083a1011e228d6b6/download?source=1)
 - Delivery: original; ZIP; 1287554 bytes
 - Delivery SHA-256: 8a63919bfbe6647ae6d28509f0266d5f500c88eea339c4e95b98f21a7ff6723d
 

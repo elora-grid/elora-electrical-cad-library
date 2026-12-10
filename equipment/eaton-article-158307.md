@@ -2,7 +2,7 @@
 
 Eaton SPBT12-NPE100 — Lightning current and surge arresters, 100 kA, N-space unit. Retained manufacturer CAD files and drawings for transformers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158307) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158307.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158307.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158307) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158307.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158307.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158307)
 
 - Category: Transformers & earthing
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 158307 ([source](https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad_files_001.zip))
-- Manufacturer type: SPBT12-NPE100 ([source](https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad_files_001.zip))
+- Manufacturer reference: 158307 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158307))
+- Manufacturer type: SPBT12-NPE100 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158307))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158307))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-combined-arrestor-mcad-3d-models-sp-b-npe100.stp to place the original
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158307)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-combined-arrestor-mcad-3d-models-sp-b-npe100.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158307%3Anative-b5d510eb099b262cd0511955-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-158307/native-b5d510eb099b262cd0511955-step)
 - Redistribution: unknown
 - Original SHA-256: b5d510eb099b262cd0511955f3ffb0dea945078f6095e80d01167f2536dc122f
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-combined-arrestor-mcad-3d-models-sp-b-npe100.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158307%3Anative-b5d510eb099b262cd0511955-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-combined-arrestor-mcad-3d-models-sp-b-npe100.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158307%3Anative-b5d510eb099b262cd0511955-step/download?source=1)
 - Delivery: source-bundle; ZIP; 60157 bytes
 - Delivery SHA-256: 644f261899269cd31e3ce29b3ab2680e6a5f14d0d9650cd341af62eda035495f
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-combined-arrestor-mcad-drawings-sp-b-npe100.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158307%3Anative-ee37da30a0afa629816c0ddb-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-158307/native-ee37da30a0afa629816c0ddb-dwg)
 - Redistribution: unknown
 - Original SHA-256: ee37da30a0afa629816c0ddbbfa317b51a0d2713be6658039a6225727e0a225e
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-combined-arrestor-mcad-drawings-sp-b-npe100.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158307%3Anative-ee37da30a0afa629816c0ddb-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-combined-arrestor-mcad-drawings-sp-b-npe100.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158307%3Anative-ee37da30a0afa629816c0ddb-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 369721 bytes
 - Delivery SHA-256: a8eacf42c0f591dfd5d255a4aa8a242c1c3e4919731247dee3eb2e002dc0aa0b
 

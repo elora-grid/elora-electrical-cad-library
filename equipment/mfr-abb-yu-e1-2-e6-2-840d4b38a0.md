@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0314&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: YU E1.2...E6.2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0314&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0314; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0314&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 30.1 × 64.2 × 36.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0314&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0314; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-yu-e1-2-e6-2-840d4b38a0%3Aabb-5eaa393d79e00c62c708/download?source=1))
+- Source-model envelope: 30.1 × 64.2 × 36.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-yu-e1-2-e6-2-840d4b38a0%3Aabb-5eaa393d79e00c62c708/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0314&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0314&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-yu-e1-2-e6-2-840d4b38a0%3Aabb-5eaa393d79e00c62c708/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-yu-e1-2-e6-2-840d4b38a0/abb-5eaa393d79e00c62c708)
 - Redistribution: unknown
 - Original SHA-256: daedb987a3162db6435eaf2a9dae2343a40f37d8a0c79ffcad7e997fc703f7fe
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0314&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0314&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-yu-e1-2-e6-2-840d4b38a0%3Aabb-5eaa393d79e00c62c708/download?source=1)
 - Delivery: source-bundle; ZIP; 28480 bytes
 - Delivery SHA-256: 1789f87db3a3f28549ec135791b5c886abcdd8f569140cc8e8e701a262f8e9d2
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0314.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0314&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-yu-e1-2-e6-2-840d4b38a0%3Aabb-5eaa393d79e00c62c708/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: daedb987a3162db6435eaf2a9dae2343a40f37d8a0c79ffcad7e997fc703f7fe
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0314&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0314&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-yu-e1-2-e6-2-840d4b38a0%3Aabb-5eaa393d79e00c62c708/download?source=1)
 - Delivery: converted; DXF; 73709 bytes
 - Delivery SHA-256: 53320f89df002acb0942ea68acba264fd856f81b8fb40c1d72840619005cf055
 

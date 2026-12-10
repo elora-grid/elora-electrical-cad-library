@@ -37,9 +37,9 @@ Use the manufacturer configuration named MAX9 Busbar 1PN 18 modules.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MAX9 Busbar 1PN 18 modules ([source](https://www.se.com/us/en/download/document/MX9B118_3D-CAD/))
-- Source document: MX9B118\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MX9B118_2D-front.dxf&p_Doc_Ref=MX9B118_3D-CAD&p_enDocType=CAD))
-- Source document: MX9B118\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MX9B118_3D-simplified.stp&p_Doc_Ref=MX9B118_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 328 × 25.2 × 33.3 mm ([source](https://download.se.com/files?p_File_Name=MX9B118_3D-simplified.stp&p_Doc_Ref=MX9B118_3D-CAD&p_enDocType=CAD))
+- Source document: MX9B118\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-18-modules-b9e9da7a78%3Ase-59093092dd607a4bcf99/download?source=1))
+- Source document: MX9B118\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-18-modules-b9e9da7a78%3Ase-ed0de152f873801d5eae/download?source=1))
+- Source-model envelope: 328 × 25.2 × 33.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-18-modules-b9e9da7a78%3Ase-ed0de152f873801d5eae/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MX9B118_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MX9B118_2D-front.dxf&p_Doc_Ref=MX9B118_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-18-modules-b9e9da7a78%3Ase-59093092dd607a4bcf99/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-busbar-1pn-18-modules-b9e9da7a78/se-59093092dd607a4bcf99)
 - Redistribution: unknown
 - Original SHA-256: acd2bd5b7429d0236121fbd0e7c34df7d6ca05c49abb8ae3c732b09afe9d62f7
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MX9B118_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9B118_2D-front.dxf&p_Doc_Ref=MX9B118_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-18-modules-b9e9da7a78%3Ase-59093092dd607a4bcf99/download?source=1)
 - Delivery: original; DXF; 44385 bytes
 - Delivery SHA-256: acd2bd5b7429d0236121fbd0e7c34df7d6ca05c49abb8ae3c732b09afe9d62f7
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MX9B118_3D-simplified.stp&p_Doc_Ref=MX9B118_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-18-modules-b9e9da7a78%3Ase-ed0de152f873801d5eae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-busbar-1pn-18-modules-b9e9da7a78/se-ed0de152f873801d5eae)
 - Redistribution: unknown
 - Original SHA-256: f6366af5d92a26101916fbd701e3a23c9888f735bc4acfee78204e46aa7b61a5
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MX9B118_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9B118_3D-simplified.stp&p_Doc_Ref=MX9B118_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-busbar-1pn-18-modules-b9e9da7a78%3Ase-ed0de152f873801d5eae/download?source=1)
 - Delivery: source-bundle; ZIP; 210405 bytes
 - Delivery SHA-256: 707e52a7e7159cad965b69f3145ee3a84eea3ec2a7d241a83ce8025afcc2bad3
 

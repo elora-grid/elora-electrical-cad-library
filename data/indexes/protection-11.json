@@ -1,0 +1,2782 @@
+{
+  "schemaVersion": 1,
+  "category": "protection",
+  "page": 11,
+  "entries": [
+    {
+      "id": "nexans-article-8548",
+      "name": "8548 — 156SA - Interface A - Surge Arrester",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-8548",
+      "recordPath": "equipment/nexans-article-8548.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-8548.json"
+    },
+    {
+      "id": "nkt-article-spi",
+      "name": "SPI — NKT plug-in medium-voltage surge arrester",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-spi",
+      "recordPath": "equipment/nkt-article-spi.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-spi.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-098",
+      "name": "239 003 098 — Link Box LB.W.X.7.1.S1.E0.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-098",
+      "recordPath": "equipment/pfisterer-article-239-003-098.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-098.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-099",
+      "name": "239 003 099 — Link Box LB.W.X.7.1.S1.E0.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-099",
+      "recordPath": "equipment/pfisterer-article-239-003-099.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-099.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-100",
+      "name": "239 003 100 — Link Box LB.W.X.7.1.S1.E0.105a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-100",
+      "recordPath": "equipment/pfisterer-article-239-003-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-100.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-110",
+      "name": "239 003 110 — Link Box LB.B.X.4.2.S3.E1.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-110",
+      "recordPath": "equipment/pfisterer-article-239-003-110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-110.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-101",
+      "name": "239 003 101 — Link Box LB.W.X.7.1.S1.E0.105a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-101",
+      "recordPath": "equipment/pfisterer-article-239-003-101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-101.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-112",
+      "name": "239 003 112 — Link Box LB.B.X.3.2.S3.E1.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-112",
+      "recordPath": "equipment/pfisterer-article-239-003-112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-112.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-114",
+      "name": "239 003 114 — Link Box LB.B.X.8.1.S6.E0.0000",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-114",
+      "recordPath": "equipment/pfisterer-article-239-003-114.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-114.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-121",
+      "name": "239 003 121 — Link Box LB.B.X.3.1.S6.E0.105a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-121",
+      "recordPath": "equipment/pfisterer-article-239-003-121.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-121.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-118",
+      "name": "239 003 118 — LinkBox W.X.8.1.S1.E1.0000.M63.M63.h",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-118",
+      "recordPath": "equipment/pfisterer-article-239-003-118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-118.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-122",
+      "name": "239 003 122 — Link Box LB.B.X.8.1.S6.E0.0000",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-122",
+      "recordPath": "equipment/pfisterer-article-239-003-122.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-122.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-153",
+      "name": "239 003 153 — Link Box LB.W.X.7.1.S1.E0.070a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-153",
+      "recordPath": "equipment/pfisterer-article-239-003-153.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-153.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-155",
+      "name": "239 003 155 — Link Box LB.W.X.7.1.S1.E0.012a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-155",
+      "recordPath": "equipment/pfisterer-article-239-003-155.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-155.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-154",
+      "name": "239 003 154 — Link Box LB.W.X.7.1.S1.E0.070a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-154",
+      "recordPath": "equipment/pfisterer-article-239-003-154.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-154.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-156",
+      "name": "239 003 156 — Link Box LB W.X.7.1.S1.E0.012a.M50.000.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-156",
+      "recordPath": "equipment/pfisterer-article-239-003-156.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-156.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-157",
+      "name": "239 003 157 — Link Box LB.W.X.7.1.S1.E0.030a.M40.000.c",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-157",
+      "recordPath": "equipment/pfisterer-article-239-003-157.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-157.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-158",
+      "name": "239 003 158 — Link Box LB.W.X.7.1.S1.E0.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-158",
+      "recordPath": "equipment/pfisterer-article-239-003-158.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-158.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-192",
+      "name": "239 003 192 — Link Box LB.B.X.7.2.S3.E1.090a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-192",
+      "recordPath": "equipment/pfisterer-article-239-003-192.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-192.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-193",
+      "name": "239 003 193 — Link Box LB.B.X.7.2.S3.E1.105a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-193",
+      "recordPath": "equipment/pfisterer-article-239-003-193.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-193.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-208",
+      "name": "239 003 208 — Link Box LB.B.X.4.2.S3.E1.012a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-208",
+      "recordPath": "equipment/pfisterer-article-239-003-208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-208.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-210",
+      "name": "239 003 210 — Link Box LB.B.X.4.2.S3.E1.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-210",
+      "recordPath": "equipment/pfisterer-article-239-003-210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-210.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-209",
+      "name": "239 003 209 — Link Box LB.B.X.4.2.S3.E1.012a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-209",
+      "recordPath": "equipment/pfisterer-article-239-003-209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-209.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-211",
+      "name": "239 003 211 — Link Box LB.B.X.4.2.S3.E1.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-211",
+      "recordPath": "equipment/pfisterer-article-239-003-211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-211.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-212",
+      "name": "239 003 212 — Link Box LB.B.X.4.2.S3.E1.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-212",
+      "recordPath": "equipment/pfisterer-article-239-003-212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-212.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-213",
+      "name": "239 003 213 — Link Box LB.B.X.4.2.S3.E1.070a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-213",
+      "recordPath": "equipment/pfisterer-article-239-003-213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-213.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-847",
+      "name": "239 003 847 — Link Box LB.W.Y.7.1.S3.E0.030a.M40.000.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-847",
+      "recordPath": "equipment/pfisterer-article-239-003-847.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-847.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-853",
+      "name": "239 003 853 — Link Box W.X.7.1.S1.E1.030a.M50.M50.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-853",
+      "recordPath": "equipment/pfisterer-article-239-003-853.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-853.json"
+    },
+    {
+      "id": "pfisterer-article-369-201-001-03480",
+      "name": "369 201 001 03480 — Single-Pole CONNEX Earthing and Short-Circuiting Device with a Connection for CONNEX Socket, Size 2",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-369-201-001-03480",
+      "recordPath": "equipment/pfisterer-article-369-201-001-03480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-369-201-001-03480.json"
+    },
+    {
+      "id": "pfisterer-article-369-201-001-03481",
+      "name": "369 201 001 03481 — Single-Pole CONNEX Earthing and Short-Circuiting Device with a Connection for CONNEX Socket, Size 3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-369-201-001-03481",
+      "recordPath": "equipment/pfisterer-article-369-201-001-03481.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-369-201-001-03481.json"
+    },
+    {
+      "id": "pfisterer-article-369-201-001-03483",
+      "name": "369 201 001 03483 — Single-Pole CONNEX Earthing and Short-Circuiting Device with a Connection for CONNEX Connector, Size 2",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-369-201-001-03483",
+      "recordPath": "equipment/pfisterer-article-369-201-001-03483.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-369-201-001-03483.json"
+    },
+    {
+      "id": "pfisterer-article-369-201-001-03484",
+      "name": "369 201 001 03484 — Single-Pole CONNEX Earthing and Short-Circuiting Device with a Connection for CONNEX Connector, Size 3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-369-201-001-03484",
+      "recordPath": "equipment/pfisterer-article-369-201-001-03484.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-369-201-001-03484.json"
+    },
+    {
+      "id": "pfisterer-article-369-203-001-04263",
+      "name": "369 203 001 04263 — Three-Pole CONNEX Earthing and Short-Circuiting Device with a Connection for CONNEX Socket, Size 3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-369-203-001-04263",
+      "recordPath": "equipment/pfisterer-article-369-203-001-04263.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-369-203-001-04263.json"
+    },
+    {
+      "id": "pfisterer-article-369-203-001-04264",
+      "name": "369 203 001 04264 — Three-Pole CONNEX Earthing and Short-Circuiting Device with a Connection for CONNEX Connector, Size 1",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-369-203-001-04264",
+      "recordPath": "equipment/pfisterer-article-369-203-001-04264.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-369-203-001-04264.json"
+    },
+    {
+      "id": "pfisterer-article-369-203-001-04266",
+      "name": "369 203 001 04266 — Three-Pole CONNEX Earthing and Short-Circuiting Device with a Connection for CONNEX Connector, Size 3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-369-203-001-04266",
+      "recordPath": "equipment/pfisterer-article-369-203-001-04266.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-369-203-001-04266.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-869",
+      "name": "239 003 869 — Link Box W.X.8.1.S1.E1.0000.M50.M50.c",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-869",
+      "recordPath": "equipment/pfisterer-article-239-003-869.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-869.json"
+    },
+    {
+      "id": "pfisterer-article-827-137-001",
+      "name": "827 137 001 — Earthing Handle",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-137-001",
+      "recordPath": "equipment/pfisterer-article-827-137-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-137-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-161-005",
+      "name": "827 161 005 — DSA-2 Continuous Voltage Indicator HR-System",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-161-005",
+      "recordPath": "equipment/pfisterer-article-827-161-005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-161-005.json"
+    },
+    {
+      "id": "pfisterer-article-827-216-004-00058",
+      "name": "827 216 004 00058 — Integrated Voltage Detecting System DSA-i3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-216-004-00058",
+      "recordPath": "equipment/pfisterer-article-827-216-004-00058.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-216-004-00058.json"
+    },
+    {
+      "id": "pfisterer-article-827-216-004-00059",
+      "name": "827 216 004 00059 — Integriertes Spannungsprüfsystem DSA-i3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-216-004-00059",
+      "recordPath": "equipment/pfisterer-article-827-216-004-00059.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-216-004-00059.json"
+    },
+    {
+      "id": "pfisterer-article-827-216-004-00060",
+      "name": "827 216 004 00060 — Integrated Voltage Detecting System DSA-i3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-216-004-00060",
+      "recordPath": "equipment/pfisterer-article-827-216-004-00060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-216-004-00060.json"
+    },
+    {
+      "id": "pfisterer-article-827-216-004-00062",
+      "name": "827 216 004 00062 — Integrated Voltage Detecting System DSA-i3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-216-004-00062",
+      "recordPath": "equipment/pfisterer-article-827-216-004-00062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-216-004-00062.json"
+    },
+    {
+      "id": "pfisterer-article-827-216-004-00063",
+      "name": "827 216 004 00063 — Integrated Voltage Detecting System DSA-i3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-216-004-00063",
+      "recordPath": "equipment/pfisterer-article-827-216-004-00063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-216-004-00063.json"
+    },
+    {
+      "id": "pfisterer-article-827-216-004-00067",
+      "name": "827 216 004 00067 — Integrated Voltage Detecting System DSA-i3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-216-004-00067",
+      "recordPath": "equipment/pfisterer-article-827-216-004-00067.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-216-004-00067.json"
+    },
+    {
+      "id": "pfisterer-article-827-217-002",
+      "name": "827 217 002 — Two Pole Adapter LRM - HR-System",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-217-002",
+      "recordPath": "equipment/pfisterer-article-827-217-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-217-002.json"
+    },
+    {
+      "id": "pfisterer-article-827-668-001",
+      "name": "827 668 001 — Test socket for DSA-2",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-668-001",
+      "recordPath": "equipment/pfisterer-article-827-668-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-668-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-217-003",
+      "name": "827 217 003 — Single Pole Adapter LRM - HR-System",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-217-003",
+      "recordPath": "equipment/pfisterer-article-827-217-003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-217-003.json"
+    },
+    {
+      "id": "pfisterer-article-993-008-002",
+      "name": "993 008 002 — Assembly Bracket",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-993-008-002",
+      "recordPath": "equipment/pfisterer-article-993-008-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-993-008-002.json"
+    },
+    {
+      "id": "dehn-article-105525",
+      "name": "105525 — FS 22 16 10 2500 AL DBS R320 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105525",
+      "recordPath": "equipment/dehn-article-105525.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105525.json"
+    },
+    {
+      "id": "obo-bettermann-article-3041409",
+      "name": "3041409 — Driving spike for pipe earth rod LE",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-3041409",
+      "recordPath": "equipment/obo-bettermann-article-3041409.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-3041409.json"
+    },
+    {
+      "id": "schneider-electric-article-a9l16282",
+      "name": "A9L16282 — Modular surge arrester, Acti9 iPRD1 12.5r, 1 P + N, 350 V, with remote transfert",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-a9l16282",
+      "recordPath": "equipment/schneider-electric-article-a9l16282.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-a9l16282.json"
+    },
+    {
+      "id": "dehn-article-105530",
+      "name": "105530 — FS 22 16 10 3000 AL DBS R320 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105530",
+      "recordPath": "equipment/dehn-article-105530.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105530.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1210alat",
+      "name": "1210ALAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1210alat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1210alat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1210alat.json"
+    },
+    {
+      "id": "obo-bettermann-article-3041956",
+      "name": "3041956 — Driving spike for ST and BP earth rod",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-3041956",
+      "recordPath": "equipment/obo-bettermann-article-3041956.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-3041956.json"
+    },
+    {
+      "id": "schneider-electric-article-a9l16382",
+      "name": "A9L16382 — Acti9 iPRD1 12.5r",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-a9l16382",
+      "recordPath": "equipment/schneider-electric-article-a9l16382.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-a9l16382.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1210cuat",
+      "name": "1210CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1210cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1210cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1210cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-3049205",
+      "name": "3049205 — Number plates Cu",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-3049205",
+      "recordPath": "equipment/obo-bettermann-article-3049205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-3049205.json"
+    },
+    {
+      "id": "schneider-electric-article-a9l16482",
+      "name": "A9L16482 — Modular surge arrester, Acti9 iPRD1 12.5, 3 P + N, 350 V, with remote transfert",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-a9l16482",
+      "recordPath": "equipment/schneider-electric-article-a9l16482.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-a9l16482.json"
+    },
+    {
+      "id": "dehn-article-105535",
+      "name": "105535 — FS 22 16 10 3500 AL DBS R320 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105535",
+      "recordPath": "equipment/dehn-article-105535.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105535.json"
+    },
+    {
+      "id": "dehn-article-105531",
+      "name": "105531 — FS D40 16 10 3000 AL DBS KB STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105531",
+      "recordPath": "equipment/dehn-article-105531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105531.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1212astat",
+      "name": "Safety Tipped — 1212ASTAT",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1212astat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1212astat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1212astat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000300",
+      "name": "5000300 — Pipe earth rod LE, FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000300",
+      "recordPath": "equipment/obo-bettermann-article-5000300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000300.json"
+    },
+    {
+      "id": "dehn-article-253115",
+      "name": "253115 — DEHNiso roof conductor holder — DIDLH 8 H295 D300 BS",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-253115",
+      "recordPath": "equipment/dehn-article-253115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-253115.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1212cstat",
+      "name": "Safety Tipped — 1212CSTAT",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1212cstat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1212cstat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1212cstat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000335",
+      "name": "5000335 — Pipe earth rod LE, A4",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000335",
+      "recordPath": "equipment/obo-bettermann-article-5000335.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000335.json"
+    },
+    {
+      "id": "dehn-article-253125",
+      "name": "253125 — DIDLH 8 H435 D300 BS",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-253125",
+      "recordPath": "equipment/dehn-article-253125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-253125.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1212cuat",
+      "name": "1212CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1212cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1212cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1212cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000481",
+      "name": "5000481 — Earth rod BS with copper sheath",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000481",
+      "recordPath": "equipment/obo-bettermann-article-5000481.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000481.json"
+    },
+    {
+      "id": "dehn-article-253302",
+      "name": "253302 — DILH 8 SB10 K GR",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-253302",
+      "recordPath": "equipment/dehn-article-253302.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-253302.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000500",
+      "name": "5000500 — Earth rod with copper sheath",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000500",
+      "recordPath": "equipment/obo-bettermann-article-5000500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000500.json"
+    },
+    {
+      "id": "dehn-article-253310",
+      "name": "253310 — Spacer bar for DEHNiso roof conductor holder",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-253310",
+      "recordPath": "equipment/dehn-article-253310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-253310.json"
+    },
+    {
+      "id": "dehn-article-105536",
+      "name": "105536 — FS D40 16 10 3500 AL DBS KB STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105536",
+      "recordPath": "equipment/dehn-article-105536.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105536.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08910",
+      "name": "LVS08910 — EARTHING BRAID 6MM",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08910",
+      "recordPath": "equipment/schneider-electric-article-lvs08910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08910.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000769",
+      "name": "5000769 — Earth rod for standard applications, hot galvanised, 25 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000769",
+      "recordPath": "equipment/obo-bettermann-article-5000769.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000769.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1216alat",
+      "name": "1216ALAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1216alat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1216alat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1216alat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5001366",
+      "name": "5001366 — Connection clip for earthing rod on flat conductor VA",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5001366",
+      "recordPath": "equipment/obo-bettermann-article-5001366.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5001366.json"
+    },
+    {
+      "id": "dehn-article-253325",
+      "name": "253325 — DILH 8 DS10 L420 K GR GFK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-253325",
+      "recordPath": "equipment/dehn-article-253325.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-253325.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1216astat",
+      "name": "1216ASTAT — Safety Tipped",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1216astat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1216astat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1216astat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5001511",
+      "name": "5001511 — Connection clamp",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5001511",
+      "recordPath": "equipment/obo-bettermann-article-5001511.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5001511.json"
+    },
+    {
+      "id": "dehn-article-301209",
+      "name": "301209 — KS connector, KSV 200 10 FER V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-301209",
+      "recordPath": "equipment/dehn-article-301209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-301209.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1216cstat",
+      "name": "1216CSTAT — Safety Tipped",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1216cstat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1216cstat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1216cstat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5001560",
+      "name": "5001560 — Connection clamp for earth rod or cables",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5001560",
+      "recordPath": "equipment/obo-bettermann-article-5001560.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5001560.json"
+    },
+    {
+      "id": "dehn-article-308019",
+      "name": "308019 — Rod clamps, AK 8.10 16 SKM10x25 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-308019",
+      "recordPath": "equipment/dehn-article-308019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-308019.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1216cuat",
+      "name": "1216CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1216cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1216cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1216cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5009256",
+      "name": "5009256 — Earthing mats",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5009256",
+      "recordPath": "equipment/obo-bettermann-article-5009256.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5009256.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000025",
+      "name": "5000025 — Earth rod OMEX, hot galvanised, 25 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000025",
+      "recordPath": "equipment/obo-bettermann-article-5000025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000025.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1218alat",
+      "name": "1218ALAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1218alat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1218alat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1218alat.json"
+    },
+    {
+      "id": "dehn-article-253315",
+      "name": "253315 — DILH 8 DS10 L280 K GR GFK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-253315",
+      "recordPath": "equipment/dehn-article-253315.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-253315.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1218astat",
+      "name": "1218ASTAT — Safety Tipped",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1218astat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1218astat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1218astat.json"
+    },
+    {
+      "id": "dehn-article-370014",
+      "name": "370014 — AK 7.10 KSV KBF1 12 TGTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-370014",
+      "recordPath": "equipment/dehn-article-370014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-370014.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1218cstat",
+      "name": "1218CSTAT — Safety Tipped",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1218cstat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1218cstat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1218cstat.json"
+    },
+    {
+      "id": "dehn-article-370018",
+      "name": "370018 — AK 7.10 KSV KBF8 18 TGTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-370018",
+      "recordPath": "equipment/dehn-article-370018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-370018.json"
+    },
+    {
+      "id": "dehn-article-371007",
+      "name": "371007 — AK 7.10 FRM10X45 KBF0.4 12 RG",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-371007",
+      "recordPath": "equipment/dehn-article-371007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-371007.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1224alat",
+      "name": "1224ALAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1224alat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1224alat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1224alat.json"
+    },
+    {
+      "id": "dehn-article-371008",
+      "name": "371008 — AK 4.10 FRM10X45 KBF0.4 12 TGTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-371008",
+      "recordPath": "equipment/dehn-article-371008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-371008.json"
+    },
+    {
+      "id": "dehn-article-371009",
+      "name": "371009 — AK 7.10 FRM10X45 KBF0.4 12 TGTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-371009",
+      "recordPath": "equipment/dehn-article-371009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-371009.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1224astat",
+      "name": "1224ASTAT — Safety Tipped",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1224astat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1224astat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1224astat.json"
+    },
+    {
+      "id": "dehn-article-380029",
+      "name": "380029 — FSK 8.10 16 SKM10X25 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-380029",
+      "recordPath": "equipment/dehn-article-380029.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-380029.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1224cstat",
+      "name": "1224CSTAT — Safety Tipped",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1224cstat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1224cstat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1224cstat.json"
+    },
+    {
+      "id": "dehn-article-380209",
+      "name": "380209 — KS 200 B11.11 FL30X4 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-380209",
+      "recordPath": "equipment/dehn-article-380209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-380209.json"
+    },
+    {
+      "id": "dehn-article-380020",
+      "name": "380020 — FSK 8.10 16 SKM10X25 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-380020",
+      "recordPath": "equipment/dehn-article-380020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-380020.json"
+    },
+    {
+      "id": "dehn-article-390050",
+      "name": "390050 — MVK 8.10 SKM10X30 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390050",
+      "recordPath": "equipment/dehn-article-390050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390050.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1224cstat-wsc36",
+      "name": "1224CSTAT-WSC36 — Safety Cable",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1224cstat-wsc36",
+      "recordPath": "equipment/harger-lightning-grounding-article-1224cstat-wsc36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1224cstat-wsc36.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1224cuat",
+      "name": "1224CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1224cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1224cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1224cuat.json"
+    },
+    {
+      "id": "dehn-article-390051",
+      "name": "390051 — MVK 8.10 SKM10X30 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390051",
+      "recordPath": "equipment/dehn-article-390051.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390051.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1224cuat-wsc36",
+      "name": "1224CUAT-WSC36 — Safety Cable",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1224cuat-wsc36",
+      "recordPath": "equipment/harger-lightning-grounding-article-1224cuat-wsc36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1224cuat-wsc36.json"
+    },
+    {
+      "id": "obo-bettermann-article-5043018",
+      "name": "5043018 — Earth connection terminal for round cable and flat conductor FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5043018",
+      "recordPath": "equipment/obo-bettermann-article-5043018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5043018.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1236cuat",
+      "name": "1236CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1236cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1236cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1236cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5043107",
+      "name": "5043107 — Earthing terminal for cables and flat conductors G",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5043107",
+      "recordPath": "equipment/obo-bettermann-article-5043107.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5043107.json"
+    },
+    {
+      "id": "dehn-article-390060",
+      "name": "390060 — MVK 8.10 FRM10X35 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390060",
+      "recordPath": "equipment/dehn-article-390060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390060.json"
+    },
+    {
+      "id": "dehn-article-390057",
+      "name": "390057 — MVK 8 SKM10X30 CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390057",
+      "recordPath": "equipment/dehn-article-390057.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390057.json"
+    },
+    {
+      "id": "obo-bettermann-article-5051509",
+      "name": "5051509 — Earthing terminal type 951",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5051509",
+      "recordPath": "equipment/obo-bettermann-article-5051509.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5051509.json"
+    },
+    {
+      "id": "dehn-article-390061",
+      "name": "390061 — MVK 8.10 FRM10X35 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390061",
+      "recordPath": "equipment/dehn-article-390061.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390061.json"
+    },
+    {
+      "id": "dehn-article-390059",
+      "name": "390059 — MVK 8.10 SKM10X30 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390059",
+      "recordPath": "equipment/dehn-article-390059.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390059.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1248alat",
+      "name": "1248ALAT — Gently Tapered Aluminum Air Terminal",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1248alat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1248alat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1248alat.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-1248cuat",
+      "name": "1248CUAT — Gently Tapered Copper Air Terminal",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-1248cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-1248cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-1248cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5311441",
+      "name": "5311441 — FT Vario quick connector",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5311441",
+      "recordPath": "equipment/obo-bettermann-article-5311441.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5311441.json"
+    },
+    {
+      "id": "obo-bettermann-article-5040507",
+      "name": "5040507 — Earthing terminal for fastening on earthing strap",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5040507",
+      "recordPath": "equipment/obo-bettermann-article-5040507.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5040507.json"
+    },
+    {
+      "id": "obo-bettermann-article-5311573",
+      "name": "5311573 — Quick connector, upper part Rd 16 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5311573",
+      "recordPath": "equipment/obo-bettermann-article-5311573.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5311573.json"
+    },
+    {
+      "id": "dehn-article-390079",
+      "name": "390079 — MVK 8.10 SKM10X35 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390079",
+      "recordPath": "equipment/dehn-article-390079.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390079.json"
+    },
+    {
+      "id": "obo-bettermann-article-5335140",
+      "name": "5335140 — Separating piece, open",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5335140",
+      "recordPath": "equipment/obo-bettermann-article-5335140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5335140.json"
+    },
+    {
+      "id": "dehn-article-390209",
+      "name": "390209 — MVK 200 8.10 SKM10X30 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390209",
+      "recordPath": "equipment/dehn-article-390209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390209.json"
+    },
+    {
+      "id": "obo-bettermann-article-5335167",
+      "name": "5335167 — Separating piece, open, Cu",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5335167",
+      "recordPath": "equipment/obo-bettermann-article-5335167.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5335167.json"
+    },
+    {
+      "id": "dehn-article-390063",
+      "name": "390063 — MVK 8.10 FRM10X35V2A STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390063",
+      "recordPath": "equipment/dehn-article-390063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390063.json"
+    },
+    {
+      "id": "obo-bettermann-article-5335205",
+      "name": "5335205 — Separating piece, closed",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5335205",
+      "recordPath": "equipment/obo-bettermann-article-5335205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5335205.json"
+    },
+    {
+      "id": "dehn-article-390067",
+      "name": "390067 — MVK 8 FRM10X35 CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390067",
+      "recordPath": "equipment/dehn-article-390067.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390067.json"
+    },
+    {
+      "id": "obo-bettermann-article-5335256",
+      "name": "5335256 — Separating piece, closed, Cu",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5335256",
+      "recordPath": "equipment/obo-bettermann-article-5335256.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5335256.json"
+    },
+    {
+      "id": "dehn-article-390553",
+      "name": "390553 — MVK 8.10 SKM10X35 FSC STBL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390553",
+      "recordPath": "equipment/dehn-article-390553.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390553.json"
+    },
+    {
+      "id": "obo-bettermann-article-5051520",
+      "name": "5051520 — Earthing terminal for PV mounting systems",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5051520",
+      "recordPath": "equipment/obo-bettermann-article-5051520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5051520.json"
+    },
+    {
+      "id": "dehn-article-390557",
+      "name": "390557 — MVK 8 SKM10X30 FSC CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390557",
+      "recordPath": "equipment/dehn-article-390557.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390557.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-3810cuat",
+      "name": "3810CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-3810cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-3810cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-3810cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5336023",
+      "name": "5336023 — Universal separating piece Cu",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5336023",
+      "recordPath": "equipment/obo-bettermann-article-5336023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5336023.json"
+    },
+    {
+      "id": "dehn-article-390551",
+      "name": "390551 — MVK 8.10 SKM10X30 FSC AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390551",
+      "recordPath": "equipment/dehn-article-390551.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390551.json"
+    },
+    {
+      "id": "obo-bettermann-article-5336058",
+      "name": "5336058 — Universal separating piece A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5336058",
+      "recordPath": "equipment/obo-bettermann-article-5336058.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5336058.json"
+    },
+    {
+      "id": "dehn-article-390559",
+      "name": "390559 — MVK 8.10 SKM10X30 FSC V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390559",
+      "recordPath": "equipment/dehn-article-390559.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390559.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-3812cuat",
+      "name": "3812CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-3812cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-3812cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-3812cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5336074",
+      "name": "5336074 — Universal bi-metal separating piece, Rd 16 A2, Rd 8-10 copper",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5336074",
+      "recordPath": "equipment/obo-bettermann-article-5336074.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5336074.json"
+    },
+    {
+      "id": "dehn-article-390550",
+      "name": "390550 — MVK 8.10 SKM10X30 FSC STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390550",
+      "recordPath": "equipment/dehn-article-390550.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390550.json"
+    },
+    {
+      "id": "obo-bettermann-article-5336007",
+      "name": "5336007 — Universal separating piece FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5336007",
+      "recordPath": "equipment/obo-bettermann-article-5336007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5336007.json"
+    },
+    {
+      "id": "dehn-article-391058",
+      "name": "391058 — MVK 10 SKM10X35 NIRO A4",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-391058",
+      "recordPath": "equipment/dehn-article-391058.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-391058.json"
+    },
+    {
+      "id": "obo-bettermann-article-5336309",
+      "name": "5336309 — Separating piece for Rd 8−10 and FL 30 mm FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5336309",
+      "recordPath": "equipment/obo-bettermann-article-5336309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5336309.json"
+    },
+    {
+      "id": "dehn-article-391050",
+      "name": "391050 — MVK 10 SKM10X35 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-391050",
+      "recordPath": "equipment/dehn-article-391050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-391050.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-3818cstat",
+      "name": "Safety Tipped — 3818CSTAT",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-3818cstat",
+      "recordPath": "equipment/harger-lightning-grounding-article-3818cstat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-3818cstat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5336341",
+      "name": "5336341 — Separating piece for Rd 8−10 and FL 30 mm A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5336341",
+      "recordPath": "equipment/obo-bettermann-article-5336341.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5336341.json"
+    },
+    {
+      "id": "dehn-article-391060",
+      "name": "391060 — MVK 10 FRM10X35 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-391060",
+      "recordPath": "equipment/dehn-article-391060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-391060.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-3818cuat",
+      "name": "Gently Tapered — 3818CUAT",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-3818cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-3818cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-3818cuat.json"
+    },
+    {
+      "id": "dehn-article-390657",
+      "name": "390657 — ZMMVK 8 8.10 SKM10X30 CU AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390657",
+      "recordPath": "equipment/dehn-article-390657.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390657.json"
+    },
+    {
+      "id": "dehn-article-391066",
+      "name": "391066 — MVK 10 FRM10X35 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-391066",
+      "recordPath": "equipment/dehn-article-391066.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-391066.json"
+    },
+    {
+      "id": "obo-bettermann-article-5336457",
+      "name": "5336457 — Separating piece for Rd 8−10 and FL 30−40 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5336457",
+      "recordPath": "equipment/obo-bettermann-article-5336457.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5336457.json"
+    },
+    {
+      "id": "dehn-article-391068",
+      "name": "391068 — MVK 10 FRM10X45 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-391068",
+      "recordPath": "equipment/dehn-article-391068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-391068.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-3824cstat-wsc36",
+      "name": "3824CSTAT-WSC36 — Safety Cable",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-3824cstat-wsc36",
+      "recordPath": "equipment/harger-lightning-grounding-article-3824cstat-wsc36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-3824cstat-wsc36.json"
+    },
+    {
+      "id": "obo-bettermann-article-5336503",
+      "name": "5336503 — Bi-metal separating piece for Rd 8−10 and FL 30−40 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5336503",
+      "recordPath": "equipment/obo-bettermann-article-5336503.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5336503.json"
+    },
+    {
+      "id": "dehn-article-391069",
+      "name": "391069 — MVK 10 FRM10X35 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-391069",
+      "recordPath": "equipment/dehn-article-391069.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-391069.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-3824cuat",
+      "name": "3824CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-3824cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-3824cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-3824cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5336090",
+      "name": "5336090 — Universal bi-metal separating piece, Rd 16 copper, Rd 8-10 A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5336090",
+      "recordPath": "equipment/obo-bettermann-article-5336090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5336090.json"
+    },
+    {
+      "id": "dehn-article-391550",
+      "name": "391550 — MVK 10 SKM10X35 FSC STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-391550",
+      "recordPath": "equipment/dehn-article-391550.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-391550.json"
+    },
+    {
+      "id": "dehn-article-391059",
+      "name": "391059 — MVK 10 SKM10X35 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-391059",
+      "recordPath": "equipment/dehn-article-391059.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-391059.json"
+    },
+    {
+      "id": "dehn-article-391559",
+      "name": "391559 — MVK 10 SKM10X35 FSC V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-391559",
+      "recordPath": "equipment/dehn-article-391559.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-391559.json"
+    },
+    {
+      "id": "obo-bettermann-article-5336376",
+      "name": "5336376 — Bi-metal separating piece for Rd 8−10 and FL 30 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5336376",
+      "recordPath": "equipment/obo-bettermann-article-5336376.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5336376.json"
+    },
+    {
+      "id": "obo-bettermann-article-5416566",
+      "name": "5416566 — Rod clamp",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5416566",
+      "recordPath": "equipment/obo-bettermann-article-5416566.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5416566.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-3848cuat",
+      "name": "3848CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-3848cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-3848cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-3848cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5450022",
+      "name": "5450022 — Driving spike for the systems ST and BP",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5450022",
+      "recordPath": "equipment/obo-bettermann-article-5450022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5450022.json"
+    },
+    {
+      "id": "dehn-article-392059",
+      "name": "392059 — MVK 8.10 16 SKM10X40 FSC V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-392059",
+      "recordPath": "equipment/dehn-article-392059.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-392059.json"
+    },
+    {
+      "id": "dehn-article-392060",
+      "name": "392060 — MVK 8.10 16 FRM10X40 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-392060",
+      "recordPath": "equipment/dehn-article-392060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-392060.json"
+    },
+    {
+      "id": "dehn-article-392069",
+      "name": "392069 — MVK 8.10 16 FRM10X40 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-392069",
+      "recordPath": "equipment/dehn-article-392069.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-392069.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408008",
+      "name": "5408008 — isCon® conductor, Professional black",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408008",
+      "recordPath": "equipment/obo-bettermann-article-5408008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408008.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5810alat",
+      "name": "5810ALAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5810alat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5810alat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5810alat.json"
+    },
+    {
+      "id": "dehn-article-392050",
+      "name": "392050 — MVK 8.10 16 SKM10X40 FSC STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-392050",
+      "recordPath": "equipment/dehn-article-392050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-392050.json"
+    },
+    {
+      "id": "dehn-article-392209",
+      "name": "392209 — MVK 200 8.10 16 SKM10X40 FSC V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-392209",
+      "recordPath": "equipment/dehn-article-392209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-392209.json"
+    },
+    {
+      "id": "dehn-article-459200",
+      "name": "459200 — UTK 200 2X10 FL30 ZP V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-459200",
+      "recordPath": "equipment/dehn-article-459200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-459200.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5810cuat",
+      "name": "5810CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5810cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5810cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5810cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408014",
+      "name": "5408014 — isCon® conductor, Basic black",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408014",
+      "recordPath": "equipment/obo-bettermann-article-5408014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408014.json"
+    },
+    {
+      "id": "dehn-article-459219",
+      "name": "459219 — UTK 200 8.10 16 ZP V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-459219",
+      "recordPath": "equipment/dehn-article-459219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-459219.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5812alat",
+      "name": "5812ALAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5812alat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5812alat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5812alat.json"
+    },
+    {
+      "id": "a-n-wallis-article-emp-10005005",
+      "name": "EMP 10005005 — Solid Copper Earth Plates",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-emp-10005005",
+      "recordPath": "equipment/a-n-wallis-article-emp-10005005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-emp-10005005.json"
+    },
+    {
+      "id": "a-n-wallis-article-emp-601",
+      "name": "EMP 601 — Solid Copper Earth Plates",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-emp-601",
+      "recordPath": "equipment/a-n-wallis-article-emp-601.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-emp-601.json"
+    },
+    {
+      "id": "dehn-article-540121",
+      "name": "540121 — AK 8.10 AQ4 50 TE20 25 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-540121",
+      "recordPath": "equipment/dehn-article-540121.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-540121.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000017",
+      "name": "5000017 — Dispersore di terra, acciaio zincato",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000017",
+      "recordPath": "equipment/obo-bettermann-article-5000017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000017.json"
+    },
+    {
+      "id": "a-n-wallis-article-emp-603",
+      "name": "EMP 603 — Solid Copper Earth Plates",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-emp-603",
+      "recordPath": "equipment/a-n-wallis-article-emp-603.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-emp-603.json"
+    },
+    {
+      "id": "dehn-article-610020",
+      "name": "610020 — AK TE 20 7.10 FL40 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-610020",
+      "recordPath": "equipment/dehn-article-610020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-610020.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5812cuat",
+      "name": "5812CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5812cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5812cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5812cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000203",
+      "name": "5000203 — Earth rod OMEX, hot galvanised, 20 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000203",
+      "recordPath": "equipment/obo-bettermann-article-5000203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000203.json"
+    },
+    {
+      "id": "a-n-wallis-article-emp-901",
+      "name": "EMP 901 — Solid Copper Earth Plates",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-emp-901",
+      "recordPath": "equipment/a-n-wallis-article-emp-901.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-emp-901.json"
+    },
+    {
+      "id": "dehn-article-620101",
+      "name": "620101 — TE 20 1000 Z STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-620101",
+      "recordPath": "equipment/dehn-article-620101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-620101.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5816alat",
+      "name": "5816ALAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5816alat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5816alat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5816alat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000730",
+      "name": "5000730 — Earth rod for standard applications",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000730",
+      "recordPath": "equipment/obo-bettermann-article-5000730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000730.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5816cuat",
+      "name": "5816CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5816cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5816cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5816cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000866",
+      "name": "5000866 — Earth rod V4A 20 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000866",
+      "recordPath": "equipment/obo-bettermann-article-5000866.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000866.json"
+    },
+    {
+      "id": "dehn-article-620903",
+      "name": "620903 — TE 20 1000 AZ V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-620903",
+      "recordPath": "equipment/dehn-article-620903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-620903.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5818alat",
+      "name": "5818ALAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5818alat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5818alat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5818alat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000947",
+      "name": "5000947 — Earth rod BP, hot galvanised, 20 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000947",
+      "recordPath": "equipment/obo-bettermann-article-5000947.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000947.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000955",
+      "name": "5000955 — Earth rod BP hot galvanised, 25 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000955",
+      "recordPath": "equipment/obo-bettermann-article-5000955.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000955.json"
+    },
+    {
+      "id": "dehn-article-610010",
+      "name": "610010 — AK TE 20.30 8.12 FL40 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-610010",
+      "recordPath": "equipment/dehn-article-610010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-610010.json"
+    },
+    {
+      "id": "obo-bettermann-article-5002974",
+      "name": "5002974 — Profile earthing rod with connecting lug",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5002974",
+      "recordPath": "equipment/obo-bettermann-article-5002974.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5002974.json"
+    },
+    {
+      "id": "dehn-article-625101",
+      "name": "625101 — TE 25 1000 Z STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-625101",
+      "recordPath": "equipment/dehn-article-625101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-625101.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5818cuat",
+      "name": "5818CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5818cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5818cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5818cuat.json"
+    },
+    {
+      "id": "dehn-article-625151",
+      "name": "625151 — TE 25 1500 Z STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-625151",
+      "recordPath": "equipment/dehn-article-625151.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-625151.json"
+    },
+    {
+      "id": "dehn-article-480150",
+      "name": "480150 — Earth Entry Rod Set",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-480150",
+      "recordPath": "equipment/dehn-article-480150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-480150.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5824alat",
+      "name": "5824ALAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5824alat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5824alat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5824alat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5430151",
+      "name": "5430151 — Earth entry rod with separating piece and connector",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5430151",
+      "recordPath": "equipment/obo-bettermann-article-5430151.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5430151.json"
+    },
+    {
+      "id": "a-n-wallis-article-era-1650",
+      "name": "Earth Rod to Tape ‘A’ Clamps — ERA 1650",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-era-1650",
+      "recordPath": "equipment/a-n-wallis-article-era-1650.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-era-1650.json"
+    },
+    {
+      "id": "dehn-article-649150",
+      "name": "649150 — RE 25 1500 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-649150",
+      "recordPath": "equipment/dehn-article-649150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-649150.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5824astat",
+      "name": "Safety Tipped — 5824ASTAT",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5824astat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5824astat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5824astat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5430720",
+      "name": "5430720 — Connection lug/earth entry rod made of stainless steel (V4A)",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5430720",
+      "recordPath": "equipment/obo-bettermann-article-5430720.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5430720.json"
+    },
+    {
+      "id": "a-n-wallis-article-era-2525",
+      "name": "Earth Rod to Tape ‘A’ Clamps — ERA 2525",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-era-2525",
+      "recordPath": "equipment/a-n-wallis-article-era-2525.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-era-2525.json"
+    },
+    {
+      "id": "dehn-article-d18014",
+      "name": "D18014 — DEHN earth rod set D18 014",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-d18014",
+      "recordPath": "equipment/dehn-article-d18014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-d18014.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5824cstat",
+      "name": "Safety Tipped — 5824CSTAT",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5824cstat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5824cstat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5824cstat.json"
+    },
+    {
+      "id": "obo-bettermann-article-2360041",
+      "name": "2360041 — Sealing sleeve for round cables",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-2360041",
+      "recordPath": "equipment/obo-bettermann-article-2360041.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-2360041.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-110",
+      "name": "ERB 110 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-110",
+      "recordPath": "equipment/a-n-wallis-article-erb-110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-110.json"
+    },
+    {
+      "id": "dehn-article-621050",
+      "name": "621050 — TE 20 500 M16 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-621050",
+      "recordPath": "equipment/dehn-article-621050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-621050.json"
+    },
+    {
+      "id": "dehn-article-621090",
+      "name": "621090 — STARTER KIT TE 20 M16 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-621090",
+      "recordPath": "equipment/dehn-article-621090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-621090.json"
+    },
+    {
+      "id": "obo-bettermann-article-2360043",
+      "name": "2360043 — Sealing sleeve for flat conductors",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-2360043",
+      "recordPath": "equipment/obo-bettermann-article-2360043.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-2360043.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-112",
+      "name": "ERB 112 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-112",
+      "recordPath": "equipment/a-n-wallis-article-erb-112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-112.json"
+    },
+    {
+      "id": "dehn-article-621150",
+      "name": "621150 — TE 20 1500 M16 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-621150",
+      "recordPath": "equipment/dehn-article-621150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-621150.json"
+    },
+    {
+      "id": "obo-bettermann-article-5001218",
+      "name": "5001218 — Connection clip for earthing rod to round cables Rd 8−10",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5001218",
+      "recordPath": "equipment/obo-bettermann-article-5001218.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5001218.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-112s",
+      "name": "ERB 112S — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-112s",
+      "recordPath": "equipment/a-n-wallis-article-erb-112s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-112s.json"
+    },
+    {
+      "id": "dehn-article-635100",
+      "name": "635100 — PSE 50X50X3 1000 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-635100",
+      "recordPath": "equipment/dehn-article-635100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-635100.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5824cuat",
+      "name": "5824CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5824cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5824cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5824cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5001412",
+      "name": "5001412 — Connection clamp for earth rod on flat conductor FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5001412",
+      "recordPath": "equipment/obo-bettermann-article-5001412.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5001412.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-115",
+      "name": "ERB 115 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-115",
+      "recordPath": "equipment/a-n-wallis-article-erb-115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-115.json"
+    },
+    {
+      "id": "dehn-article-635150",
+      "name": "635150 — PSE 50X50X3 1500 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-635150",
+      "recordPath": "equipment/dehn-article-635150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-635150.json"
+    },
+    {
+      "id": "obo-bettermann-article-5001592",
+      "name": "5001592 — Connection clamp",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5001592",
+      "recordPath": "equipment/obo-bettermann-article-5001592.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5001592.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-118",
+      "name": "ERB 118 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-118",
+      "recordPath": "equipment/a-n-wallis-article-erb-118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-118.json"
+    },
+    {
+      "id": "dehn-article-621300",
+      "name": "621300 — TE 20 3000 M16 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-621300",
+      "recordPath": "equipment/dehn-article-621300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-621300.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5848cuat",
+      "name": "5848CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5848cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5848cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5848cuat.json"
+    },
+    {
+      "id": "obo-bettermann-article-5001617",
+      "name": "5001617 — Connection clip for earth rod, universal A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5001617",
+      "recordPath": "equipment/obo-bettermann-article-5001617.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5001617.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-124",
+      "name": "ERB 124 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-124",
+      "recordPath": "equipment/a-n-wallis-article-erb-124.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-124.json"
+    },
+    {
+      "id": "obo-bettermann-article-5003081",
+      "name": "5003081 — Profile earth rod with connection strap/hand protection",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5003081",
+      "recordPath": "equipment/obo-bettermann-article-5003081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5003081.json"
+    },
+    {
+      "id": "obo-bettermann-article-5001641",
+      "name": "5001641 — Connection clamp for earth rod, universal FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5001641",
+      "recordPath": "equipment/obo-bettermann-article-5001641.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5001641.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-124s",
+      "name": "ERB 124S — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-124s",
+      "recordPath": "equipment/a-n-wallis-article-erb-124s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-124s.json"
+    },
+    {
+      "id": "dehn-article-646000",
+      "name": "646000 — Earthing pipe with driving spike",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-646000",
+      "recordPath": "equipment/dehn-article-646000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-646000.json"
+    },
+    {
+      "id": "obo-bettermann-article-5012015",
+      "name": "5012015 — Connection terminal for round conductors",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5012015",
+      "recordPath": "equipment/obo-bettermann-article-5012015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5012015.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-130",
+      "name": "ERB 130 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-130",
+      "recordPath": "equipment/a-n-wallis-article-erb-130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-130.json"
+    },
+    {
+      "id": "obo-bettermann-article-5014026",
+      "name": "5014026 — Spacer",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5014026",
+      "recordPath": "equipment/obo-bettermann-article-5014026.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5014026.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-200",
+      "name": "ERB 200 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-200",
+      "recordPath": "equipment/a-n-wallis-article-erb-200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-200.json"
+    },
+    {
+      "id": "obo-bettermann-article-5014212",
+      "name": "5014212 — Wedge connector",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5014212",
+      "recordPath": "equipment/obo-bettermann-article-5014212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5014212.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-212",
+      "name": "ERB 212 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-212",
+      "recordPath": "equipment/a-n-wallis-article-erb-212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-212.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-aubu12i",
+      "name": "AUBU12I — Universal",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-aubu12i",
+      "recordPath": "equipment/harger-lightning-grounding-article-aubu12i.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-aubu12i.json"
+    },
+    {
+      "id": "obo-bettermann-article-5014425",
+      "name": "5014425 — Variable earthing terminal",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5014425",
+      "recordPath": "equipment/obo-bettermann-article-5014425.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5014425.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-5836cuat",
+      "name": "5836CUAT — Gently Tapered",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-5836cuat",
+      "recordPath": "equipment/harger-lightning-grounding-article-5836cuat.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-5836cuat.json"
+    },
+    {
+      "id": "dehn-article-635200",
+      "name": "635200 — PSE 50X50X3 2000 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-635200",
+      "recordPath": "equipment/dehn-article-635200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-635200.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-224",
+      "name": "ERB 224 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-224",
+      "recordPath": "equipment/a-n-wallis-article-erb-224.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-224.json"
+    },
+    {
+      "id": "obo-bettermann-article-5014471",
+      "name": "5014471 — VARIO earthing terminal for reinforced steels",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5014471",
+      "recordPath": "equipment/obo-bettermann-article-5014471.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5014471.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-230",
+      "name": "ERB 230 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-230",
+      "recordPath": "equipment/a-n-wallis-article-erb-230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-230.json"
+    },
+    {
+      "id": "obo-bettermann-article-5016037",
+      "name": "5016037 — Earthing connection block FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5016037",
+      "recordPath": "equipment/obo-bettermann-article-5016037.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5016037.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-324",
+      "name": "ERB 324 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-324",
+      "recordPath": "equipment/a-n-wallis-article-erb-324.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-324.json"
+    },
+    {
+      "id": "obo-bettermann-article-5016096",
+      "name": "5016096 — Earthing connection block A4",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5016096",
+      "recordPath": "equipment/obo-bettermann-article-5016096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5016096.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-330",
+      "name": "ERB 330 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-330",
+      "recordPath": "equipment/a-n-wallis-article-erb-330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-330.json"
+    },
+    {
+      "id": "obo-bettermann-article-5016142",
+      "name": "5016142 — Expansion piece",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5016142",
+      "recordPath": "equipment/obo-bettermann-article-5016142.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5016142.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-412",
+      "name": "ERB 412 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-412",
+      "recordPath": "equipment/a-n-wallis-article-erb-412.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-412.json"
+    }
+  ]
+}

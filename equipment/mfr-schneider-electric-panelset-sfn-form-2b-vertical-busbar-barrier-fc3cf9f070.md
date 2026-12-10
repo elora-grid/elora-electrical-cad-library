@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN Form 2b vertical busbar ba
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN Form 2b vertical busbar barrier ([source](https://www.se.com/us/en/download/document/NSYVPFN2B4_3D-CAD/))
-- Source document: NSYVPFN2B4\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYVPFN2B4_2D-front.dxf&p_Doc_Ref=NSYVPFN2B4_3D-CAD&p_enDocType=CAD))
-- Source document: NSYVPFN2B4\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYVPFN2B4_3D-simplified.stp&p_Doc_Ref=NSYVPFN2B4_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 307 × 948 × 135.3 mm ([source](https://download.se.com/files?p_File_Name=NSYVPFN2B4_3D-simplified.stp&p_Doc_Ref=NSYVPFN2B4_3D-CAD&p_enDocType=CAD))
+- Source document: NSYVPFN2B4\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-form-2b-vertical-busbar-barrier-fc3cf9f070%3Ase-7a02f4e86719f697d377/download?source=1))
+- Source document: NSYVPFN2B4\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-form-2b-vertical-busbar-barrier-fc3cf9f070%3Ase-ba9481b426dc5e307916/download?source=1))
+- Source-model envelope: 307 × 948 × 135.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-form-2b-vertical-busbar-barrier-fc3cf9f070%3Ase-ba9481b426dc5e307916/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYVPFN2B4_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYVPFN2B4_2D-front.dxf&p_Doc_Ref=NSYVPFN2B4_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-form-2b-vertical-busbar-barrier-fc3cf9f070%3Ase-7a02f4e86719f697d377/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-form-2b-vertical-busbar-barrier-fc3cf9f070/se-7a02f4e86719f697d377)
 - Redistribution: unknown
 - Original SHA-256: 3b0ede5f47afbe1b57d546aeaf983344f34b9f0c45f24093bc18b01754733cc6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYVPFN2B4_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYVPFN2B4_2D-front.dxf&p_Doc_Ref=NSYVPFN2B4_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-form-2b-vertical-busbar-barrier-fc3cf9f070%3Ase-7a02f4e86719f697d377/download?source=1)
 - Delivery: original; DXF; 71701 bytes
 - Delivery SHA-256: 3b0ede5f47afbe1b57d546aeaf983344f34b9f0c45f24093bc18b01754733cc6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYVPFN2B4_3D-simplified.stp&p_Doc_Ref=NSYVPFN2B4_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-form-2b-vertical-busbar-barrier-fc3cf9f070%3Ase-ba9481b426dc5e307916/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-form-2b-vertical-busbar-barrier-fc3cf9f070/se-ba9481b426dc5e307916)
 - Redistribution: unknown
 - Original SHA-256: 626fdd28ab137aeeba9687203d3cf57e3aa5a4f31566653af762136661f2b516
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYVPFN2B4_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYVPFN2B4_3D-simplified.stp&p_Doc_Ref=NSYVPFN2B4_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-form-2b-vertical-busbar-barrier-fc3cf9f070%3Ase-ba9481b426dc5e307916/download?source=1)
 - Delivery: source-bundle; ZIP; 119126 bytes
 - Delivery SHA-256: d76e24a88e75bc68153f28007d87c23adbf24fb6bf3008486b2df9ba438bfd37
 

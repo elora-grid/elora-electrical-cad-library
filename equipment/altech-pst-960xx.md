@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer mechanical 3D model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_960xx/PST_960xx.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-960xx%3Aaltech-pst-960xx-stp/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-pst-960xx/altech-pst-960xx-stp)
 - Redistribution: unknown
 - Original SHA-256: 03da50962d7fea44d1bffe46956864b3ca5874e6923d98907b83fe795bfab40a
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_960xx/PST_960xx.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-960xx%3Aaltech-pst-960xx-stp/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_960xx/PST_960xx.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-960xx%3Aaltech-pst-960xx-stp/download?source=1)
 - Delivery: original; STEP; 14728602 bytes
 - Delivery SHA-256: 03da50962d7fea44d1bffe46956864b3ca5874e6923d98907b83fe795bfab40a
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer mechanical 2D dimension drawing
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_960xx/PST_960xx_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-960xx%3Aaltech-pst-960xx-d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9b6dd2b0c16cf228f56aec7035546ff90353591c4893b9c5aba96bc920ad3092
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer mechanical 2D dimension drawing
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_960xx/PST_960xx_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-960xx%3Aaltech-pst-960xx-d-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9b02b0e176439ca47abd42deca305d87df3aca434498b2cc648a8c560b632998

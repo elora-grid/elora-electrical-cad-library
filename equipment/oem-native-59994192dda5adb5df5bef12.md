@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://americas.fujielectric.com/files/BW250EAGU%2C%20BW250JAGU%2C%20BW250RAGU%20%28STEP%29.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-59994192dda5adb5df5bef12%3Anative-a88408195e39702ba4eb394a-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-59994192dda5adb5df5bef12/native-a88408195e39702ba4eb394a-zip)
 - Redistribution: unknown
 - Original SHA-256: a88408195e39702ba4eb394a98a2879343d2a214bcc63b9972952d22190b5cac
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/files/BW250EAGU%2C%20BW250JAGU%2C%20BW250RAGU%20%28STEP%29.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-59994192dda5adb5df5bef12%3Anative-a88408195e39702ba4eb394a-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/files/BW250EAGU%2C%20BW250JAGU%2C%20BW250RAGU%20%28STEP%29.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-59994192dda5adb5df5bef12%3Anative-a88408195e39702ba4eb394a-zip/download?source=1)
 - Delivery: original; ZIP; 236760 bytes
 - Delivery SHA-256: a88408195e39702ba4eb394a98a2879343d2a214bcc63b9972952d22190b5cac
 

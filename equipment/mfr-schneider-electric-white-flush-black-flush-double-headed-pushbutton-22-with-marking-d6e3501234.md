@@ -36,9 +36,9 @@ Use the manufacturer configuration named White flush/Black flush double-headed p
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: White flush/Black flush double-headed pushbutton Ã˜22 with marking ([source](https://www.se.com/us/en/download/document/MCADID0005562_3D-CAD/))
-- Source document: MCADID0005562\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005562_2D-front.dxf&p_Doc_Ref=MCADID0005562_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005562\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005562_3D-simplified.stp&p_Doc_Ref=MCADID0005562_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.5 × 49.4 × 42 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005562_3D-simplified.stp&p_Doc_Ref=MCADID0005562_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005562\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-black-flush-double-headed-pushbutton-22-with-marking-d6e3501234%3Ase-6969870e198cb7eb9f65/download?source=1))
+- Source document: MCADID0005562\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-black-flush-double-headed-pushbutton-22-with-marking-d6e3501234%3Ase-db1b8014997b0801aafd/download?source=1))
+- Source-model envelope: 29.5 × 49.4 × 42 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-black-flush-double-headed-pushbutton-22-with-marking-d6e3501234%3Ase-db1b8014997b0801aafd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005562_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005562_2D-front.dxf&p_Doc_Ref=MCADID0005562_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-black-flush-double-headed-pushbutton-22-with-marking-d6e3501234%3Ase-6969870e198cb7eb9f65/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-white-flush-black-flush-double-headed-pushbutton-22-with-marking-d6e3501234/se-6969870e198cb7eb9f65)
 - Redistribution: unknown
 - Original SHA-256: 794e853b3fc068b8bdff4f96c488a3f6e66f42885c73430b93015fd1190587b3
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005562_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005562_2D-front.dxf&p_Doc_Ref=MCADID0005562_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-black-flush-double-headed-pushbutton-22-with-marking-d6e3501234%3Ase-6969870e198cb7eb9f65/download?source=1)
 - Delivery: original; DXF; 44221 bytes
 - Delivery SHA-256: 794e853b3fc068b8bdff4f96c488a3f6e66f42885c73430b93015fd1190587b3
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005562_3D-simplified.stp&p_Doc_Ref=MCADID0005562_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-black-flush-double-headed-pushbutton-22-with-marking-d6e3501234%3Ase-db1b8014997b0801aafd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-white-flush-black-flush-double-headed-pushbutton-22-with-marking-d6e3501234/se-db1b8014997b0801aafd)
 - Redistribution: unknown
 - Original SHA-256: 2dac40b454edd0f2634382ebaabeab0dd689efa5595b42048676ecf5663e611d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005562_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005562_3D-simplified.stp&p_Doc_Ref=MCADID0005562_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-black-flush-double-headed-pushbutton-22-with-marking-d6e3501234%3Ase-db1b8014997b0801aafd/download?source=1)
 - Delivery: source-bundle; ZIP; 62898 bytes
 - Delivery SHA-256: d52c4f84c0201600f80428561fe5fefd618790eb1de5ec1ae8970f6cdfe5257d
 

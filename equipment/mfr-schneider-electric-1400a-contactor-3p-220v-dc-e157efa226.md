@@ -39,9 +39,9 @@ Use the manufacturer configuration named 1400A CONTACTOR 3P 220V DC.
 
 - Manufacturer drawing identity: 1400A CONTACTOR 3P 220V DC ([source](https://www.se.com/us/en/download/document/LC1F1400MD_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1F1400MD_3D-CAD/))
-- Source document: LC1F1400MD\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1F1400MD_2D-front.dxf&p_Doc_Ref=LC1F1400MD_3D-CAD&p_enDocType=CAD))
-- Source document: LC1F1400MD\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1F1400MD_3D-simplified.stp&p_Doc_Ref=LC1F1400MD_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 448.8 × 332 × 238.4 mm ([source](https://download.se.com/files?p_File_Name=LC1F1400MD_3D-simplified.stp&p_Doc_Ref=LC1F1400MD_3D-CAD&p_enDocType=CAD))
+- Source document: LC1F1400MD\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1400a-contactor-3p-220v-dc-e157efa226%3Ase-b9dd61b602dcc1509099/download?source=1))
+- Source document: LC1F1400MD\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1400a-contactor-3p-220v-dc-e157efa226%3Ase-07dcbf7fd97a0472ef53/download?source=1))
+- Source-model envelope: 448.8 × 332 × 238.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1400a-contactor-3p-220v-dc-e157efa226%3Ase-07dcbf7fd97a0472ef53/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1F1400MD_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1F1400MD_2D-front.dxf&p_Doc_Ref=LC1F1400MD_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1400a-contactor-3p-220v-dc-e157efa226%3Ase-b9dd61b602dcc1509099/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-1400a-contactor-3p-220v-dc-e157efa226/se-b9dd61b602dcc1509099)
 - Redistribution: unknown
 - Original SHA-256: 7ef85ca2cae1e372f5704b86de8066c4ac5168fc2831b1391fefbc24b22807b7
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1F1400MD_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1F1400MD_2D-front.dxf&p_Doc_Ref=LC1F1400MD_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1400a-contactor-3p-220v-dc-e157efa226%3Ase-b9dd61b602dcc1509099/download?source=1)
 - Delivery: original; DXF; 61346 bytes
 - Delivery SHA-256: 7ef85ca2cae1e372f5704b86de8066c4ac5168fc2831b1391fefbc24b22807b7
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1F1400MD_3D-simplified.stp&p_Doc_Ref=LC1F1400MD_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1400a-contactor-3p-220v-dc-e157efa226%3Ase-07dcbf7fd97a0472ef53/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-1400a-contactor-3p-220v-dc-e157efa226/se-07dcbf7fd97a0472ef53)
 - Redistribution: unknown
 - Original SHA-256: 6b7b1caaf845cc62092ee60f32e0ba37d00e8727bdf5c26c66507ef93de77d97
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1F1400MD_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1F1400MD_3D-simplified.stp&p_Doc_Ref=LC1F1400MD_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1400a-contactor-3p-220v-dc-e157efa226%3Ase-07dcbf7fd97a0472ef53/download?source=1)
 - Delivery: source-bundle; ZIP; 474482 bytes
 - Delivery SHA-256: 03c5c72f41877e5674a43f595fad1e0e1e2590daf1c511fca1f7a8b3e5641da1
 

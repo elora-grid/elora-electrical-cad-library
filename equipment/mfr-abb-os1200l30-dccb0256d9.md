@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318440F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l30-dccb0256d9%3Anative-7f34a75e1cc5d7bbe2818f01-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os1200l30-dccb0256d9/native-7f34a75e1cc5d7bbe2818f01-dxf)
 - Redistribution: unknown
 - Original SHA-256: 7f34a75e1cc5d7bbe2818f01a6cb132b91a1dfe4b729900f1f0628b99d436a3d
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318440F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l30-dccb0256d9%3Anative-7f34a75e1cc5d7bbe2818f01-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318440F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l30-dccb0256d9%3Anative-7f34a75e1cc5d7bbe2818f01-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 1475207 bytes
 - Delivery SHA-256: 5dbbe3ea63b7aa18e4ffd8efa546a2b723072e9e68436c11205024a991037e10
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200L30.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l30-dccb0256d9%3Anative-f3b7aa58cc3c7e40abfbc5a2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os1200l30-dccb0256d9/native-f3b7aa58cc3c7e40abfbc5a2-step)
 - Redistribution: unknown
 - Original SHA-256: f3b7aa58cc3c7e40abfbc5a27fc297dacbd84450310e26917fd31d6af5e39a21
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS1200L30.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l30-dccb0256d9%3Anative-f3b7aa58cc3c7e40abfbc5a2-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS1200L30.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l30-dccb0256d9%3Anative-f3b7aa58cc3c7e40abfbc5a2-step/download?source=1)
 - Delivery: source-bundle; ZIP; 12969997 bytes
 - Delivery SHA-256: b805e6be77a19a6d789a3ac6999dda69ad078188e24539f247504a30ce7591d9
 

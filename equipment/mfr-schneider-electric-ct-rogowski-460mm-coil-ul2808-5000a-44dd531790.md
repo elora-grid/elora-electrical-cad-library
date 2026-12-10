@@ -36,9 +36,9 @@ Use the manufacturer configuration named CT Rogowski 460mm coil UL2808 5000A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT Rogowski 460mm coil UL2808 5000A ([source](https://www.se.com/us/en/download/document/METSECTR46500U_3D-CAD/))
-- Source document: METSECTR46500U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTR46500U_2D-front.dxf&p_Doc_Ref=METSECTR46500U_3D-CAD&p_enDocType=CAD))
-- Source document: METSECTR46500U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTR46500U_3D-simplified.stp&p_Doc_Ref=METSECTR46500U_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 210.4 × 143.3 × 26.5 mm ([source](https://download.se.com/files?p_File_Name=METSECTR46500U_3D-simplified.stp&p_Doc_Ref=METSECTR46500U_3D-CAD&p_enDocType=CAD))
+- Source document: METSECTR46500U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-460mm-coil-ul2808-5000a-44dd531790%3Ase-cee53c95f9ae4dc7e36d/download?source=1))
+- Source document: METSECTR46500U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-460mm-coil-ul2808-5000a-44dd531790%3Ase-479180536e556fbca0eb/download?source=1))
+- Source-model envelope: 210.4 × 143.3 × 26.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-460mm-coil-ul2808-5000a-44dd531790%3Ase-479180536e556fbca0eb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSECTR46500U_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTR46500U_2D-front.dxf&p_Doc_Ref=METSECTR46500U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-460mm-coil-ul2808-5000a-44dd531790%3Ase-cee53c95f9ae4dc7e36d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-rogowski-460mm-coil-ul2808-5000a-44dd531790/se-cee53c95f9ae4dc7e36d)
 - Redistribution: unknown
 - Original SHA-256: 4e63206348ff8d39dcc0d6bf84f3c7dfdf20742ec8a8e6b5005676ee35fff4dd
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTR46500U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTR46500U_2D-front.dxf&p_Doc_Ref=METSECTR46500U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-460mm-coil-ul2808-5000a-44dd531790%3Ase-cee53c95f9ae4dc7e36d/download?source=1)
 - Delivery: original; DXF; 33104 bytes
 - Delivery SHA-256: 4e63206348ff8d39dcc0d6bf84f3c7dfdf20742ec8a8e6b5005676ee35fff4dd
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTR46500U_3D-simplified.stp&p_Doc_Ref=METSECTR46500U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-460mm-coil-ul2808-5000a-44dd531790%3Ase-479180536e556fbca0eb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-rogowski-460mm-coil-ul2808-5000a-44dd531790/se-479180536e556fbca0eb)
 - Redistribution: unknown
 - Original SHA-256: 4f1a9a1ae679ac0af75591f9a8ac2a3336bd96b51ff5ea47efc28176df29b3e0
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTR46500U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTR46500U_3D-simplified.stp&p_Doc_Ref=METSECTR46500U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-rogowski-460mm-coil-ul2808-5000a-44dd531790%3Ase-479180536e556fbca0eb/download?source=1)
 - Delivery: source-bundle; ZIP; 43971 bytes
 - Delivery SHA-256: 16e64c00ef699a9f9c482554b21603f13b62b464722e3e5e2706ae301e2422db
 

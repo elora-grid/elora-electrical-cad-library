@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/421033.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-421033%3Anative-88344a3f05a0c5d1de5a516d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-421033/native-88344a3f05a0c5d1de5a516d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 88344a3f05a0c5d1de5a516d41783afaa9de7d23e109145f7c5793b3bf232ac7
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/epanouisseur-amont-pour-barres-ou-cosses-pour-dpx3160-magnetothermique-4p)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/421033.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-421033%3Anative-88344a3f05a0c5d1de5a516d-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/epanouisseur-amont-pour-barres-ou-cosses-pour-dpx3160-magnetothermique-4p)
 - Delivery: original; DWG; 93731 bytes
 - Delivery SHA-256: 88344a3f05a0c5d1de5a516d41783afaa9de7d23e109145f7c5793b3bf232ac7

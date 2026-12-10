@@ -42,9 +42,9 @@ The supplied configuration is “XT2 4p PLUG-IN PS 100mmx68mm UP”. Keep those 
 - Manufacturer reference: 1SDH001295R0347 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0347&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0347&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0347\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_PS\_100mmx68mm\_SUP.stp: 69 × 68 × 103.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0347&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0390 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0390&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0390&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0390\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PS\_100mmx68mm\_.stp: 69 × 68 × 103.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0390&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0390 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-100mmx68mm-up-94479b69a7%3A9f4e9af92b4d8c30f3c3/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-100mmx68mm-up-94479b69a7%3A9f4e9af92b4d8c30f3c3/download?source=1))
+- Model envelope: 1SDH001295R0390\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PS\_100mmx68mm\_.stp: 69 × 68 × 103.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-100mmx68mm-up-94479b69a7%3A9f4e9af92b4d8c30f3c3/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0390
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0390&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-100mmx68mm-up-94479b69a7%3A9f4e9af92b4d8c30f3c3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-4p-plug-in-ps-100mmx68mm-up-94479b69a7/9f4e9af92b4d8c30f3c3)
 - Redistribution: unknown
 - Original SHA-256: 9f4e9af92b4d8c30f3c345ed1734b75674fca5787c36f6ff90dd3f365b17097c
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:45:47.766792Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0390&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-100mmx68mm-up-94479b69a7%3A9f4e9af92b4d8c30f3c3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0390&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-100mmx68mm-up-94479b69a7%3A9f4e9af92b4d8c30f3c3/download?source=1)
 - Delivery: original; STEP; 75015 bytes
 - Delivery SHA-256: 9f4e9af92b4d8c30f3c345ed1734b75674fca5787c36f6ff90dd3f365b17097c
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0390\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PS\_100mmx68mm\_.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0390&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-100mmx68mm-up-94479b69a7%3A9f4e9af92b4d8c30f3c3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 9f4e9af92b4d8c30f3c345ed1734b75674fca5787c36f6ff90dd3f365b17097c
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:45:47.766792Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0390&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-100mmx68mm-up-94479b69a7%3A9f4e9af92b4d8c30f3c3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0390&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-100mmx68mm-up-94479b69a7%3A9f4e9af92b4d8c30f3c3/download?source=1)
 - Delivery: converted; DXF; 48654 bytes
 - Delivery SHA-256: 65880350339749bc25dc03671aea133cad080aca3e57c6ed9ba2ac618969380a
 

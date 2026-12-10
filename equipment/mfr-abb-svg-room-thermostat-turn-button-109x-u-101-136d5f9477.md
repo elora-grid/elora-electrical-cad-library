@@ -34,7 +34,7 @@ Use the manufacturer configuration named (.SVG) Room Thermostat Turn Button 109x
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: (.SVG) Room Thermostat Turn Button 109x U-101 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E3967&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch))
-- Source document: 2CKA000097E3967; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E3967&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CKA000097E3967; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-svg-room-thermostat-turn-button-109x-u-101-136d5f9477%3Aabb-cc2d46c52c90273f84b9/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E3967&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-svg-room-thermostat-turn-button-109x-u-101-136d5f9477%3Aabb-cc2d46c52c90273f84b9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-svg-room-thermostat-turn-button-109x-u-101-136d5f9477/abb-cc2d46c52c90273f84b9)
 - Redistribution: unknown
 - Original SHA-256: efe8c5c430512930738d3b40192222bd3b573c103be044209547a05068259230
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E3967&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E3967&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-svg-room-thermostat-turn-button-109x-u-101-136d5f9477%3Aabb-cc2d46c52c90273f84b9/download?source=1)
 - Delivery: original; SVG; 48027 bytes
 - Delivery SHA-256: efe8c5c430512930738d3b40192222bd3b573c103be044209547a05068259230
 

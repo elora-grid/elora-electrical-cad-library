@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimensional CAD
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/DFD_FD_150_AND_350_MODEL.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-fd-150-dampers%3Agreenheck-dfd-fd-150-and-350-model-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-fd-150-dampers/greenheck-dfd-fd-150-and-350-model-dwg)
 - Redistribution: unknown
 - Original SHA-256: 60af38ba3fdf8f40f8be466b61b2c84d0c0308a99ea9abd416251dfe3a0e4f99
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (DFD\_FD\_150\_AND\_350\_MODEL.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/DFD_FD_150_AND_350_MODEL.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-fd-150-dampers%3Agreenheck-dfd-fd-150-and-350-model-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 60af38ba3fdf8f40f8be466b61b2c84d0c0308a99ea9abd416251dfe3a0e4f99

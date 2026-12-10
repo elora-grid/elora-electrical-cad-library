@@ -36,9 +36,9 @@ Use the manufacturer configuration named Explosive atmosphere - pushbutton black
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Explosive atmosphere - pushbutton black with integrated boot ([source](https://www.se.com/us/en/download/document/MCADID0002124_3D-CAD/))
-- Source document: MCADID0002124\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002124_2D-front.dxf&p_Doc_Ref=MCADID0002124_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002124\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002124_3D-simplified.stp&p_Doc_Ref=MCADID0002124_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 46.3 × 72.1 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002124_3D-simplified.stp&p_Doc_Ref=MCADID0002124_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002124\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-black-with-integrated-boot-84d0e69526%3Ase-87a3e96a997d24b16b6e/download?source=1))
+- Source document: MCADID0002124\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-black-with-integrated-boot-84d0e69526%3Ase-1613fa02ecb1e613fe2a/download?source=1))
+- Source-model envelope: 29.9 × 46.3 × 72.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-black-with-integrated-boot-84d0e69526%3Ase-1613fa02ecb1e613fe2a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002124_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002124_2D-front.dxf&p_Doc_Ref=MCADID0002124_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-black-with-integrated-boot-84d0e69526%3Ase-87a3e96a997d24b16b6e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-pushbutton-black-with-integrated-boot-84d0e69526/se-87a3e96a997d24b16b6e)
 - Redistribution: unknown
 - Original SHA-256: 3a68f251f39d046c17342fec19fd79204350f97d9d931f0b767ea9d2070a5766
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002124_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002124_2D-front.dxf&p_Doc_Ref=MCADID0002124_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-black-with-integrated-boot-84d0e69526%3Ase-87a3e96a997d24b16b6e/download?source=1)
 - Delivery: original; DXF; 37115 bytes
 - Delivery SHA-256: 3a68f251f39d046c17342fec19fd79204350f97d9d931f0b767ea9d2070a5766
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002124_3D-simplified.stp&p_Doc_Ref=MCADID0002124_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-black-with-integrated-boot-84d0e69526%3Ase-1613fa02ecb1e613fe2a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-pushbutton-black-with-integrated-boot-84d0e69526/se-1613fa02ecb1e613fe2a)
 - Redistribution: unknown
 - Original SHA-256: 95e55f04b0c600fecbd8e4983795c13e31e25680cb6191bda6745c203a452648
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002124_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002124_3D-simplified.stp&p_Doc_Ref=MCADID0002124_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-black-with-integrated-boot-84d0e69526%3Ase-1613fa02ecb1e613fe2a/download?source=1)
 - Delivery: source-bundle; ZIP; 179178 bytes
 - Delivery SHA-256: e64d8647c2238c22beae9ef89e12d0226a942a76605b07e27884dea71d0eb21a
 

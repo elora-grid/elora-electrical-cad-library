@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys F contactor - 3P (3 NO) - AC-3 - 
 
 - Manufacturer drawing identity: TeSys F contactor - 3P (3 NO) - AC-3 - \<= 440 V 780 A ([source](https://www.se.com/us/en/download/document/MCADPD0004522_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004522_3D-CAD/))
-- Source document: MCADPD0004522\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004522_2D-front.dxf&p_Doc_Ref=MCADPD0004522_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004522\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004522_3D-simplified.stp&p_Doc_Ref=MCADPD0004522_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 702 × 254 × 434 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004522_3D-simplified.stp&p_Doc_Ref=MCADPD0004522_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004522\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-3p-3-no-ac-3-440-v-780-a-862601760b%3Ase-6418905cc7ec82ba7d36/download?source=1))
+- Source document: MCADPD0004522\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-3p-3-no-ac-3-440-v-780-a-862601760b%3Ase-42134d9fe7db8d243df5/download?source=1))
+- Source-model envelope: 702 × 254 × 434 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-3p-3-no-ac-3-440-v-780-a-862601760b%3Ase-42134d9fe7db8d243df5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004522_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004522_2D-front.dxf&p_Doc_Ref=MCADPD0004522_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-3p-3-no-ac-3-440-v-780-a-862601760b%3Ase-6418905cc7ec82ba7d36/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-contactor-3p-3-no-ac-3-440-v-780-a-862601760b/se-6418905cc7ec82ba7d36)
 - Redistribution: unknown
 - Original SHA-256: 1cc42f699ca64cc3219bb14c4710664a06681a218c10774f94fc09994e8d6e5c
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004522_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004522_2D-front.dxf&p_Doc_Ref=MCADPD0004522_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-3p-3-no-ac-3-440-v-780-a-862601760b%3Ase-6418905cc7ec82ba7d36/download?source=1)
 - Delivery: original; DXF; 70076 bytes
 - Delivery SHA-256: 1cc42f699ca64cc3219bb14c4710664a06681a218c10774f94fc09994e8d6e5c
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004522_3D-simplified.stp&p_Doc_Ref=MCADPD0004522_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-3p-3-no-ac-3-440-v-780-a-862601760b%3Ase-42134d9fe7db8d243df5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-contactor-3p-3-no-ac-3-440-v-780-a-862601760b/se-42134d9fe7db8d243df5)
 - Redistribution: unknown
 - Original SHA-256: 43b1cbe45bfd4bc9be468991308ee7ea67d23419829f12d2dc72f44a964e43ac
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004522_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004522_3D-simplified.stp&p_Doc_Ref=MCADPD0004522_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-3p-3-no-ac-3-440-v-780-a-862601760b%3Ase-42134d9fe7db8d243df5/download?source=1)
 - Delivery: source-bundle; ZIP; 237064 bytes
 - Delivery SHA-256: 69eec14d29c4bc2c3311ce4b4e5729c40859ab88abde370918d4add7412d0ee4
 

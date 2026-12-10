@@ -36,9 +36,9 @@ Use the manufacturer configuration named external lens for multi-functional LED 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: external lens for multi-functional LED beacon ([source](https://www.se.com/us/en/download/document/MCADID0002325_3D-CAD/))
-- Source document: MCADID0002325\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002325_2D-front.dxf&p_Doc_Ref=MCADID0002325_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002325\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002325_3D-simplified.stp&p_Doc_Ref=MCADID0002325_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 100 × 107.3 × 100 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002325_3D-simplified.stp&p_Doc_Ref=MCADID0002325_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002325\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-external-lens-for-multi-functional-led-beacon-b1fbf75dc8%3Ase-ce5fc71e4ea23c3eab2e/download?source=1))
+- Source document: MCADID0002325\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-external-lens-for-multi-functional-led-beacon-b1fbf75dc8%3Ase-7ff4d82e831cba26ee88/download?source=1))
+- Source-model envelope: 100 × 107.3 × 100 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-external-lens-for-multi-functional-led-beacon-b1fbf75dc8%3Ase-7ff4d82e831cba26ee88/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002325_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002325_2D-front.dxf&p_Doc_Ref=MCADID0002325_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-external-lens-for-multi-functional-led-beacon-b1fbf75dc8%3Ase-ce5fc71e4ea23c3eab2e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-external-lens-for-multi-functional-led-beacon-b1fbf75dc8/se-ce5fc71e4ea23c3eab2e)
 - Redistribution: unknown
 - Original SHA-256: cf72bfb5828803ab0b154619a808e083d22eed0025246615cfb2c911ac27f234
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002325_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002325_2D-front.dxf&p_Doc_Ref=MCADID0002325_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-external-lens-for-multi-functional-led-beacon-b1fbf75dc8%3Ase-ce5fc71e4ea23c3eab2e/download?source=1)
 - Delivery: original; DXF; 14095 bytes
 - Delivery SHA-256: cf72bfb5828803ab0b154619a808e083d22eed0025246615cfb2c911ac27f234
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002325_3D-simplified.stp&p_Doc_Ref=MCADID0002325_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-external-lens-for-multi-functional-led-beacon-b1fbf75dc8%3Ase-7ff4d82e831cba26ee88/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-external-lens-for-multi-functional-led-beacon-b1fbf75dc8/se-7ff4d82e831cba26ee88)
 - Redistribution: unknown
 - Original SHA-256: ba832f77b5d1f23707550546b0e2a7da1e4c2b66b8727b2ca69338cd262c1f6c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002325_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002325_3D-simplified.stp&p_Doc_Ref=MCADID0002325_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-external-lens-for-multi-functional-led-beacon-b1fbf75dc8%3Ase-7ff4d82e831cba26ee88/download?source=1)
 - Delivery: source-bundle; ZIP; 56484 bytes
 - Delivery SHA-256: db62693290272cb8e815919dc754b0bd3291ef5814ba9a3a9132fa2077548c6f
 

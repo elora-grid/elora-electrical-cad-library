@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPP0000096_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv4apn02%3Anative-e4479295599ee22970f67c3c-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-gv4apn02/native-e4479295599ee22970f67c3c-zip)
 - Redistribution: unknown
 - Original SHA-256: e4479295599ee22970f67c3cfeb3933a5a7badb34e6d4f841b09a9cdea34ec96
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.clipsal.com/products/industrial/tesys/rotary-handle-kit-tesys-gv4-extended-fixed-red-ip54-gv4apn02?itemno=GV4APN02)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPP0000096_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv4apn02%3Anative-e4479295599ee22970f67c3c-zip/download?source=1)
 - [Rights evidence](https://www.clipsal.com/products/industrial/tesys/rotary-handle-kit-tesys-gv4-extended-fixed-red-ip54-gv4apn02?itemno=GV4APN02)
 - Delivery: original; ZIP; 282692 bytes
 - Delivery SHA-256: e4479295599ee22970f67c3cfeb3933a5a7badb34e6d4f841b09a9cdea34ec96

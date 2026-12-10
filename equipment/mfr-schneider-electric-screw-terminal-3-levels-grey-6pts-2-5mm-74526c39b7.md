@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, 3 Levels, grey, 6pts, 2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, 3 Levels, grey, 6pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010582_3D-CAD/))
-- Source document: MCADPE0010582\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010582_2D-front.dxf&p_Doc_Ref=MCADPE0010582_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010582\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010582_3D-simplified.stp&p_Doc_Ref=MCADPE0010582_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.1 × 90 × 76.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010582_3D-simplified.stp&p_Doc_Ref=MCADPE0010582_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010582\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-3-levels-grey-6pts-2-5mm-74526c39b7%3Ase-e270be909a5ba453f2b4/download?source=1))
+- Source document: MCADPE0010582\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-3-levels-grey-6pts-2-5mm-74526c39b7%3Ase-ad380b5fb90f93f2136d/download?source=1))
+- Source-model envelope: 5.1 × 90 × 76.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-3-levels-grey-6pts-2-5mm-74526c39b7%3Ase-ad380b5fb90f93f2136d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010582_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010582_2D-front.dxf&p_Doc_Ref=MCADPE0010582_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-3-levels-grey-6pts-2-5mm-74526c39b7%3Ase-e270be909a5ba453f2b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-3-levels-grey-6pts-2-5mm-74526c39b7/se-e270be909a5ba453f2b4)
 - Redistribution: unknown
 - Original SHA-256: 0187bf79c144505b59b89691789862f39d4f8d10c581e8954fcd8ed58001d0ba
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010582_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010582_2D-front.dxf&p_Doc_Ref=MCADPE0010582_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-3-levels-grey-6pts-2-5mm-74526c39b7%3Ase-e270be909a5ba453f2b4/download?source=1)
 - Delivery: original; DXF; 62750 bytes
 - Delivery SHA-256: 0187bf79c144505b59b89691789862f39d4f8d10c581e8954fcd8ed58001d0ba
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010582_3D-simplified.stp&p_Doc_Ref=MCADPE0010582_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-3-levels-grey-6pts-2-5mm-74526c39b7%3Ase-ad380b5fb90f93f2136d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-3-levels-grey-6pts-2-5mm-74526c39b7/se-ad380b5fb90f93f2136d)
 - Redistribution: unknown
 - Original SHA-256: aaf7e5e99ea7bc50d84fb23a0ddce2adb638b5d4d7703449065d1b7ec83295dc
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010582_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010582_3D-simplified.stp&p_Doc_Ref=MCADPE0010582_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-3-levels-grey-6pts-2-5mm-74526c39b7%3Ase-ad380b5fb90f93f2136d/download?source=1)
 - Delivery: source-bundle; ZIP; 193613 bytes
 - Delivery SHA-256: 05021663b065d5a60ed4bb8bb9be4937bfdb91513377b92edc2ce9196cae5f46
 

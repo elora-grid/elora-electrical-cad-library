@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXES97D1160C-HAE-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexes97d1160c-hae-limit-switch-ef621e5773%3Anative-9e50d63dc40e1c291b5501f3-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-eexes97d1160c-hae-limit-switch-ef621e5773/native-9e50d63dc40e1c291b5501f3-zip)
 - Redistribution: unknown
 - Original SHA-256: 9e50d63dc40e1c291b5501f3f7e277580c2a4142e0f31df5409993a9590e9891
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Steute
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXES97D1160C-HAE-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexes97d1160c-hae-limit-switch-ef621e5773%3Anative-9e50d63dc40e1c291b5501f3-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXES97D1160C-HAE-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexes97d1160c-hae-limit-switch-ef621e5773%3Anative-9e50d63dc40e1c291b5501f3-zip/download?source=1)
 - Delivery: original; ZIP; 1642415 bytes
 - Delivery SHA-256: 9e50d63dc40e1c291b5501f3f7e277580c2a4142e0f31df5409993a9590e9891
 

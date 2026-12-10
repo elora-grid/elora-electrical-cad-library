@@ -34,7 +34,7 @@ Use the manufacturer configuration named Technical - TwinLine G.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Technical - TwinLine G ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000022D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CPC000022D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000022D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CPC000022D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-g-4a9ce75de9%3Aabb-fceb55122d007d93000f/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000022D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-g-4a9ce75de9%3Aabb-fceb55122d007d93000f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-technical-twinline-g-4a9ce75de9/abb-fceb55122d007d93000f)
 - Redistribution: unknown
 - Original SHA-256: cebe3d8c0a0ba058d69f3ba5637d6bb3fd88685f539a853377190df4df0c5839
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000022D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000022D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-g-4a9ce75de9%3Aabb-fceb55122d007d93000f/download?source=1)
 - Delivery: source-bundle; ZIP; 80346 bytes
 - Delivery SHA-256: 68d898c598a1416bd203a7c15de1c06ad9e74eaf3e0d7b44f73395477cc36a10
 

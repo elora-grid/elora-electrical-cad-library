@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5636&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep101890r0412-xlp00-mns-adapter-efm-3bc-4cf48287b0%3Anative-1a012b7edaf9ba387c7a9f19-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep101890r0412-xlp00-mns-adapter-efm-3bc-4cf48287b0/native-1a012b7edaf9ba387c7a9f19-dxf)
 - Redistribution: unknown
 - Original SHA-256: 1a012b7edaf9ba387c7a9f1966bd024bca468d002fe408912221f1e7af4b061a
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5636&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep101890r0412-xlp00-mns-adapter-efm-3bc-4cf48287b0%3Anative-1a012b7edaf9ba387c7a9f19-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5636&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep101890r0412-xlp00-mns-adapter-efm-3bc-4cf48287b0%3Anative-1a012b7edaf9ba387c7a9f19-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 1799415 bytes
 - Delivery SHA-256: ebd317798ff307674ab60f2b5b53bd9272bdbfaf9fc69860701d2a77e46a814a
 

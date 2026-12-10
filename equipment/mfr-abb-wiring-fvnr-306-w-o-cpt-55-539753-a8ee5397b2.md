@@ -34,8 +34,8 @@ Use the manufacturer configuration named Wiring , FVNR, 306, W/O CPT (55-539753)
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Wiring , FVNR, 306, W/O CPT (55-539753) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC912749D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Source document: 1SQC912749D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC912749D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539753-a8ee5397b2%3Aabb-8b275b7003a4b26c7cb2/download?source=1))
+- Source document: 1SQC912749D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539753-a8ee5397b2%3Aabb-44c53ff0e0d2dc2f13df/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539753-a8ee5397b2%3Aabb-8b275b7003a4b26c7cb2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539753-a8ee5397b2/abb-8b275b7003a4b26c7cb2)
 - Redistribution: unknown
 - Original SHA-256: fe8aa700ae1a0c0d95e9110a5e955ee72300758b964e066351dda7fd0bd1131d
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539753-a8ee5397b2%3Aabb-8b275b7003a4b26c7cb2/download?source=1)
 - Delivery: source-bundle; ZIP; 167698 bytes
 - Delivery SHA-256: 241e3725e70e2aa0592711595f6bfbc02215696b6b5adde3983ca7a8ef5f0f90
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC912749D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539753-a8ee5397b2%3Aabb-8b275b7003a4b26c7cb2/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fe8aa700ae1a0c0d95e9110a5e955ee72300758b964e066351dda7fd0bd1131d
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539753-a8ee5397b2%3Aabb-8b275b7003a4b26c7cb2/download?source=1)
 - Delivery: converted; DXF; 899523 bytes
 - Delivery SHA-256: 934f7d258138a7f57501ff8c2087cfd0851f5f45be149409db9b08183a8986c6
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539753-a8ee5397b2%3Aabb-44c53ff0e0d2dc2f13df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539753-a8ee5397b2/abb-44c53ff0e0d2dc2f13df)
 - Redistribution: unknown
 - Original SHA-256: 52118ae8928a2bddbf951d074369c45b65e231510d5e5f1ec97860888a3c135f
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912749D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539753-a8ee5397b2%3Aabb-44c53ff0e0d2dc2f13df/download?source=1)
 - Delivery: original; PDF; 86727 bytes
 - Delivery SHA-256: 52118ae8928a2bddbf951d074369c45b65e231510d5e5f1ec97860888a3c135f
 

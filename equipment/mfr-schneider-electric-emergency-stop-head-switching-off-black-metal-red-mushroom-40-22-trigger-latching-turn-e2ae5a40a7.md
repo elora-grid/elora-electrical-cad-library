@@ -37,8 +37,8 @@ Use the manufacturer configuration named Emergency stop head switching off, blac
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Emergency stop head switching off, black metal, red mushroom Ø40, Ø22, trigger latching turn to release ([source](https://www.se.com/us/en/download/document/ZB4BS8447-3d/))
-- Source document: ZB4BS8447-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=ZB4BS8447-3d&p_enDocType=CAD))
-- Source-model envelope: 38.2 × 38.8 × 56.4 mm ([source](https://download.se.com/files?p_Doc_Ref=ZB4BS8447-3d&p_enDocType=CAD))
+- Source document: ZB4BS8447-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-head-switching-off-black-metal-red-mushroom-40-22-trigger-latching-turn-e2ae5a40a7%3Ase-0eb56edfe58e608b730b/download?source=1))
+- Source-model envelope: 38.2 × 38.8 × 56.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-head-switching-off-black-metal-red-mushroom-40-22-trigger-latching-turn-e2ae5a40a7%3Ase-0eb56edfe58e608b730b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZB4BS8447-3d/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZB4BS8447-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-head-switching-off-black-metal-red-mushroom-40-22-trigger-latching-turn-e2ae5a40a7%3Ase-0eb56edfe58e608b730b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emergency-stop-head-switching-off-black-metal-red-mushroom-40-22-trigger-latching-turn-e2ae5a40a7/se-0eb56edfe58e608b730b)
 - Redistribution: unknown
 - Original SHA-256: 651b8abf5ff6ddada553ba17c8daef8ea03d010e36dc7424ad3e7fe102110c50
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB4BS8447-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZB4BS8447-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-head-switching-off-black-metal-red-mushroom-40-22-trigger-latching-turn-e2ae5a40a7%3Ase-0eb56edfe58e608b730b/download?source=1)
 - Delivery: source-bundle; ZIP; 23393 bytes
 - Delivery SHA-256: e15f419378c4ac9873ed012884b941caf2be2c7f8781c54468d53ede14417ef2
 

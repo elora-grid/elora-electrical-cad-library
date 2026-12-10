@@ -39,8 +39,8 @@ OS200D22F, OS200DZ22F, OS200D22N1, OS200D22N2, 1SCA022822R7640, 1SCA022729R7720,
 
 - Manufacturer configuration: OS200D22F, OS200DZ22F, OS200D22N1, OS200D22N2, 1SCA022822R7640, 1SCA022729R7720, 1SCA022725R7420, 1SCA022725R7340, stp\_os200dz22f.stp, stp-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=STP_OS200DZ22F.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS200D22F ([source](https://search.abb.com/library/Download.aspx?DocumentID=STP_OS200DZ22F.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: STP\_OS200DZ22F.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=STP_OS200DZ22F.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 198.5 × 149.2 × 219 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=STP_OS200DZ22F.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: STP\_OS200DZ22F.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200d22f-b75ef84e5a%3Aabb-3d91bfc019248c66adee/download?source=1))
+- Source-model envelope: 198.5 × 149.2 × 219 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200d22f-b75ef84e5a%3Aabb-3d91bfc019248c66adee/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=STP_OS200DZ22F.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=STP_OS200DZ22F.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200d22f-b75ef84e5a%3Aabb-3d91bfc019248c66adee/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200d22f-b75ef84e5a/abb-3d91bfc019248c66adee)
 - Redistribution: unknown
 - Original SHA-256: 80c3a94a4ea3622298b9f08993c95c1717d88c0ee1e523b30826a8b5d29f962d
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=STP_OS200DZ22F.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=STP_OS200DZ22F.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200d22f-b75ef84e5a%3Aabb-3d91bfc019248c66adee/download?source=1)
 - Delivery: source-bundle; ZIP; 247566 bytes
 - Delivery SHA-256: 50b05c1471280695abf350c4ea548b292b9dae147da1ce92dd5b9d39f0459882
 

@@ -36,7 +36,7 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307664.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A30, A40 + CA5 4pole ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307664.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307664.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307664.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307664.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-ca5-4pole-9aa45da1b8%3Aabb-15257b0cc1143d156907/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307664.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-ca5-4pole-9aa45da1b8%3Aabb-15257b0cc1143d156907/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a30-a40-ca5-4pole-9aa45da1b8/abb-15257b0cc1143d156907)
 - Redistribution: unknown
 - Original SHA-256: e780cbbbe6b9591df6e1f5590c02e2b3e3b2a95c989cc7f702f16a21a5912354
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307664.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307664.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-ca5-4pole-9aa45da1b8%3Aabb-15257b0cc1143d156907/download?source=1)
 - Delivery: original; PDF; 105676 bytes
 - Delivery SHA-256: e780cbbbe6b9591df6e1f5590c02e2b3e3b2a95c989cc7f702f16a21a5912354
 

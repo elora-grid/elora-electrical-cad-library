@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C2-08D1-6V.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c2-08d1-6v-7f8bc4f1b34c%3Acad-c2-08d1-6v-dwg-dbb3e2e67a1449/download?source=1)
 - Archive member: PLC Families/CLICK/C2-08D1-6V.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

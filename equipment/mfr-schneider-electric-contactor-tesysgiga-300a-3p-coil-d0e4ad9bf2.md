@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LC1G300EHEC_2D-front.dxf&p_Doc_Ref=LC1G300EHEC-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-300a-3p-coil-d0e4ad9bf2%3Anative-b6201ef52b1484a0ecd02718-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-300a-3p-coil-d0e4ad9bf2/native-b6201ef52b1484a0ecd02718-dxf)
 - Redistribution: unknown
 - Original SHA-256: b6201ef52b1484a0ecd027187ca61737f5284ec051a9a566a960198cf9f60e4a
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LC1G300EHEC_2D-front.dxf&p_Doc_Ref=LC1G300EHEC-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-300a-3p-coil-d0e4ad9bf2%3Anative-b6201ef52b1484a0ecd02718-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1G300EHEC_2D-front.dxf&p_Doc_Ref=LC1G300EHEC-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-300a-3p-coil-d0e4ad9bf2%3Anative-b6201ef52b1484a0ecd02718-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 27546 bytes
 - Delivery SHA-256: a78aedf239026ad5301c1e560d4d35a38a9c68135f6406911a51f2fbafc87823
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=fr6_300_3p_China_asm_20211210.stp&p_Doc_Ref=LC1G300EHEC-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-300a-3p-coil-d0e4ad9bf2%3Anative-802ca273ef395c2de0439147-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-300a-3p-coil-d0e4ad9bf2/native-802ca273ef395c2de0439147-step)
 - Redistribution: unknown
 - Original SHA-256: 802ca273ef395c2de0439147682e5dea6872d71a56717e7a5423de30021b03e0
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=fr6_300_3p_China_asm_20211210.stp&p_Doc_Ref=LC1G300EHEC-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-300a-3p-coil-d0e4ad9bf2%3Anative-802ca273ef395c2de0439147-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=fr6_300_3p_China_asm_20211210.stp&p_Doc_Ref=LC1G300EHEC-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-300a-3p-coil-d0e4ad9bf2%3Anative-802ca273ef395c2de0439147-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2212855 bytes
 - Delivery SHA-256: a74107eaefba5e0a79fa60c55f518c681c15a0ae228851001f1be660ff357cd3
 

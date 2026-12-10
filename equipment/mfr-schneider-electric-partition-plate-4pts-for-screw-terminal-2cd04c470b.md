@@ -36,9 +36,9 @@ Use the manufacturer configuration named Partition Plate 4pts, for screw termina
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Partition Plate 4pts, for screw terminal ([source](https://www.se.com/us/en/download/document/MCADPE0010438_3D-CAD/))
-- Source document: MCADPE0010438\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010438_2D-front.dxf&p_Doc_Ref=MCADPE0010438_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010438\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010438_3D-simplified.stp&p_Doc_Ref=MCADPE0010438_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2.2 × 69.8 × 52.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010438_3D-simplified.stp&p_Doc_Ref=MCADPE0010438_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010438\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pts-for-screw-terminal-2cd04c470b%3Ase-5fad472fa4ae0e3e37ec/download?source=1))
+- Source document: MCADPE0010438\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pts-for-screw-terminal-2cd04c470b%3Ase-4065d39bbd92735f8c6b/download?source=1))
+- Source-model envelope: 2.2 × 69.8 × 52.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pts-for-screw-terminal-2cd04c470b%3Ase-4065d39bbd92735f8c6b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010438_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010438_2D-front.dxf&p_Doc_Ref=MCADPE0010438_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pts-for-screw-terminal-2cd04c470b%3Ase-5fad472fa4ae0e3e37ec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-partition-plate-4pts-for-screw-terminal-2cd04c470b/se-5fad472fa4ae0e3e37ec)
 - Redistribution: unknown
 - Original SHA-256: 9447d9ea63e0ee13bbba4d672c8398816ecbf175124d4d852c7a69513cbf656d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010438_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010438_2D-front.dxf&p_Doc_Ref=MCADPE0010438_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pts-for-screw-terminal-2cd04c470b%3Ase-5fad472fa4ae0e3e37ec/download?source=1)
 - Delivery: original; DXF; 14226 bytes
 - Delivery SHA-256: 9447d9ea63e0ee13bbba4d672c8398816ecbf175124d4d852c7a69513cbf656d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010438_3D-simplified.stp&p_Doc_Ref=MCADPE0010438_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pts-for-screw-terminal-2cd04c470b%3Ase-4065d39bbd92735f8c6b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-partition-plate-4pts-for-screw-terminal-2cd04c470b/se-4065d39bbd92735f8c6b)
 - Redistribution: unknown
 - Original SHA-256: 786c1aeb00a21ab4f4da42a9353071a2de70292981cd06a4323673680e587d55
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010438_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010438_3D-simplified.stp&p_Doc_Ref=MCADPE0010438_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pts-for-screw-terminal-2cd04c470b%3Ase-4065d39bbd92735f8c6b/download?source=1)
 - Delivery: original; STEP; 85924 bytes
 - Delivery SHA-256: 786c1aeb00a21ab4f4da42a9353071a2de70292981cd06a4323673680e587d55
 

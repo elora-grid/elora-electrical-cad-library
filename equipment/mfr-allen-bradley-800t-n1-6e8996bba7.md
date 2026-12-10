@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-N1-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-n1-6e8996bba7%3Anhp-192300/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800t-n1-6e8996bba7/nhp-192300)
 - Redistribution: unknown
 - Original SHA-256: 9e2ec6ba47cb03410dcb023b90faf01d63d83051c5cd353e5cb8976f7c336182
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:49:26.112452+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-N1-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-n1-6e8996bba7%3Anhp-192300/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-N1-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-n1-6e8996bba7%3Anhp-192300/download?source=1)
 - Delivery: source-bundle; ZIP; 25416 bytes
 - Delivery SHA-256: 0ad935ce880e7e3a81d3140236ff42be41fc3ddff74fa33e2d7fd3f9c295f23b
 

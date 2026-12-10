@@ -37,7 +37,7 @@ Use the manufacturer configuration named 569170 Distribution Block Lug Adaptor.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 569170 Distribution Block Lug Adaptor ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 30 × 9.2 × 69.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569170-Distribution-Block-Lug-Adaptor-STEP-3D-CAD-Block.step))
+- Source-model envelope: 30 × 9.2 × 69.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe%3Anhp-199223/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569170-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe%3Anhp-198925/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe/nhp-198925)
 - Redistribution: unknown
 - Original SHA-256: 4550b0471397ea04f5f73ccd0924703b23d64d5127f2265e20723eb149b58a2c
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:25.758783+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569170-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe%3Anhp-198925/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569170-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe%3Anhp-198925/download?source=1)
 - Delivery: original; DWG; 51830 bytes
 - Delivery SHA-256: 4550b0471397ea04f5f73ccd0924703b23d64d5127f2265e20723eb149b58a2c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (569170-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569170-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe%3Anhp-198925/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 4550b0471397ea04f5f73ccd0924703b23d64d5127f2265e20723eb149b58a2c
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:25.758783+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569170-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe%3Anhp-198925/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569170-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe%3Anhp-198925/download?source=1)
 - Delivery: converted; DXF; 100818 bytes
 - Delivery SHA-256: c73af05a13671701b919cdcf9fa307bfbf692d39993a14b194ace6130a15d2b8
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569170-Distribution-Block-Lug-Adaptor-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe%3Anhp-199223/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe/nhp-199223)
 - Redistribution: unknown
 - Original SHA-256: 960fce4814e455bf1875a0fa8292a9a4d802fb2e8bd738a23cafcf41bf07171b
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:40:12.139472+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569170-Distribution-Block-Lug-Adaptor-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe%3Anhp-199223/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569170-Distribution-Block-Lug-Adaptor-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569170-distribution-block-lug-adaptor-1a82be08fe%3Anhp-199223/download?source=1)
 - Delivery: original; STEP; 130986 bytes
 - Delivery SHA-256: 960fce4814e455bf1875a0fa8292a9a4d802fb2e8bd738a23cafcf41bf07171b
 

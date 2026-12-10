@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spacial SM - NSYSDCR8 - 2 door cross ra
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spacial SM - NSYSDCR8 - 2 door cross rails for door 800 ([source](https://www.se.com/us/en/download/document/NSYSDCR8_3D-CAD/))
-- Source document: NSYSDCR8\_3D-CAD; revision V1 ([source](https://download.se.com/files?p_File_Name=NSYSDCR8_2D-front.dxf&p_Doc_Ref=NSYSDCR8_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSDCR8\_3D-CAD; revision V1 ([source](https://download.se.com/files?p_File_Name=NSYSDCR8_3D-Simplified.stp&p_Doc_Ref=NSYSDCR8_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 664 × 18 × 25.3 mm ([source](https://download.se.com/files?p_File_Name=NSYSDCR8_3D-Simplified.stp&p_Doc_Ref=NSYSDCR8_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSDCR8\_3D-CAD; revision V1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr8-2-door-cross-rails-for-door-800-e4096f633e%3Ase-00c42bfc382052596cc2/download?source=1))
+- Source document: NSYSDCR8\_3D-CAD; revision V1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr8-2-door-cross-rails-for-door-800-e4096f633e%3Ase-253564bef6b0513d065e/download?source=1))
+- Source-model envelope: 664 × 18 × 25.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr8-2-door-cross-rails-for-door-800-e4096f633e%3Ase-253564bef6b0513d065e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSDCR8_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSDCR8_2D-front.dxf&p_Doc_Ref=NSYSDCR8_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr8-2-door-cross-rails-for-door-800-e4096f633e%3Ase-00c42bfc382052596cc2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacial-sm-nsysdcr8-2-door-cross-rails-for-door-800-e4096f633e/se-00c42bfc382052596cc2)
 - Redistribution: unknown
 - Original SHA-256: 775c8e846dfc142ca56987a844d4d2a33b93a5cda19b392a47f622145e4d9601
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSDCR8_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSDCR8_2D-front.dxf&p_Doc_Ref=NSYSDCR8_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr8-2-door-cross-rails-for-door-800-e4096f633e%3Ase-00c42bfc382052596cc2/download?source=1)
 - Delivery: original; DXF; 30148 bytes
 - Delivery SHA-256: 775c8e846dfc142ca56987a844d4d2a33b93a5cda19b392a47f622145e4d9601
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSDCR8_3D-Simplified.stp&p_Doc_Ref=NSYSDCR8_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr8-2-door-cross-rails-for-door-800-e4096f633e%3Ase-253564bef6b0513d065e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacial-sm-nsysdcr8-2-door-cross-rails-for-door-800-e4096f633e/se-253564bef6b0513d065e)
 - Redistribution: unknown
 - Original SHA-256: 64fd4cd13fdb269d077068bbae52ff83aa5df483e7bd784b1ecdcf572ba51bb7
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSDCR8_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSDCR8_3D-Simplified.stp&p_Doc_Ref=NSYSDCR8_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr8-2-door-cross-rails-for-door-800-e4096f633e%3Ase-253564bef6b0513d065e/download?source=1)
 - Delivery: source-bundle; ZIP; 117501 bytes
 - Delivery SHA-256: 0e94de72b5c3022877a822ca39e1f533a4f9e9c4bec52f6de536c8047170be18
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005071_2D-front.dxf&p_Doc_Ref=MCADPD0005071_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-top-bottom-connection-for-masterpact-mtz1-06-16-3p-cradle-9f1ac4f998%3Anative-84680dab3eec3d7a0204574e-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-front-top-bottom-connection-for-masterpact-mtz1-06-16-3p-cradle-9f1ac4f998/native-84680dab3eec3d7a0204574e-dxf)
 - Redistribution: unknown
 - Original SHA-256: 84680dab3eec3d7a0204574e81d2f383327a997b8f7230937463e9cb81452baf
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005071_2D-front.dxf&p_Doc_Ref=MCADPD0005071_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-top-bottom-connection-for-masterpact-mtz1-06-16-3p-cradle-9f1ac4f998%3Anative-84680dab3eec3d7a0204574e-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005071_2D-front.dxf&p_Doc_Ref=MCADPD0005071_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-top-bottom-connection-for-masterpact-mtz1-06-16-3p-cradle-9f1ac4f998%3Anative-84680dab3eec3d7a0204574e-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 28534 bytes
 - Delivery SHA-256: 73da8d57a124a5f39091233c1584e2cc256ae81cee0cd995669e1b78ccd3f94b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005071_3D-simplified.stp&p_Doc_Ref=MCADPD0005071_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-top-bottom-connection-for-masterpact-mtz1-06-16-3p-cradle-9f1ac4f998%3Anative-f25ec6b923ae6204de9af4fd-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-front-top-bottom-connection-for-masterpact-mtz1-06-16-3p-cradle-9f1ac4f998/native-f25ec6b923ae6204de9af4fd-step)
 - Redistribution: unknown
 - Original SHA-256: f25ec6b923ae6204de9af4fdaafa8a1cf7338038eaaafc67429aa517db1b5d2e
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005071_3D-simplified.stp&p_Doc_Ref=MCADPD0005071_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-top-bottom-connection-for-masterpact-mtz1-06-16-3p-cradle-9f1ac4f998%3Anative-f25ec6b923ae6204de9af4fd-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005071_3D-simplified.stp&p_Doc_Ref=MCADPD0005071_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-top-bottom-connection-for-masterpact-mtz1-06-16-3p-cradle-9f1ac4f998%3Anative-f25ec6b923ae6204de9af4fd-step/download?source=1)
 - Delivery: source-bundle; ZIP; 976761 bytes
 - Delivery SHA-256: 964bb8e39a3ff19648473711605a326a2f096e5ccca026584ec56d4a7806ea63
 

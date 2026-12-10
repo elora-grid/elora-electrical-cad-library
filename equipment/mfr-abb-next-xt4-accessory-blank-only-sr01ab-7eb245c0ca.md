@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900784D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT XT4 Accessory Blank Only - SR01AB ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900784D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900784D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900784D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 249.3 × 166.1 × 34.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900784D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900784D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt4-accessory-blank-only-sr01ab-7eb245c0ca%3Aabb-16e1307cf4f9fa80b298/download?source=1))
+- Source-model envelope: 249.3 × 166.1 × 34.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt4-accessory-blank-only-sr01ab-7eb245c0ca%3Aabb-16e1307cf4f9fa80b298/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900784D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900784D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt4-accessory-blank-only-sr01ab-7eb245c0ca%3Aabb-16e1307cf4f9fa80b298/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-xt4-accessory-blank-only-sr01ab-7eb245c0ca/abb-16e1307cf4f9fa80b298)
 - Redistribution: unknown
 - Original SHA-256: 7f826698ab06236e4b6c8dd95b7ba20e3df0ddbb1f98f83d49986abcb361128f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900784D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900784D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt4-accessory-blank-only-sr01ab-7eb245c0ca%3Aabb-16e1307cf4f9fa80b298/download?source=1)
 - Delivery: original; ZIP; 219627 bytes
 - Delivery SHA-256: 7f826698ab06236e4b6c8dd95b7ba20e3df0ddbb1f98f83d49986abcb361128f
 

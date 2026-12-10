@@ -44,12 +44,12 @@ This reference covers the connection or accessory named in “E1.2/E1.3 III W TE
 - Manufacturer reference: 1SDH001336R0036 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0036&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0036&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001336R0036\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_HR\_UL\_LOWER.stp: 254 × 115.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0036&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001336R0077 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0077&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0077&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001336R0077\_1PA\_001\_00\_E1.2\_W\_IV\_TERMINALS\_HR\_UL\_LOWER.stp: 254 × 115.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0077&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001336R0078 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0078&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0078&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001336R0078\_1PA\_001\_00\_E1.2\_W\_IV\_TERMINALS\_HR\_UL\_UPPER.stp: 254 × 115.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0078&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001336R0077 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Adc7b41f14567668a4e5c/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Adc7b41f14567668a4e5c/download?source=1))
+- Model envelope: 1SDH001336R0077\_1PA\_001\_00\_E1.2\_W\_IV\_TERMINALS\_HR\_UL\_LOWER.stp: 254 × 115.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Adc7b41f14567668a4e5c/download?source=1))
+- Manufacturer reference: 1SDH001336R0078 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Abc8576e3a8981a0ec9c3/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Abc8576e3a8981a0ec9c3/download?source=1))
+- Model envelope: 1SDH001336R0078\_1PA\_001\_00\_E1.2\_W\_IV\_TERMINALS\_HR\_UL\_UPPER.stp: 254 × 115.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Abc8576e3a8981a0ec9c3/download?source=1))
 
 ## What the equipment does
 
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001336R0077
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0077&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Adc7b41f14567668a4e5c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3/dc7b41f14567668a4e5c)
 - Redistribution: unknown
 - Original SHA-256: dc7b41f14567668a4e5cb95e450cfac999a2d9e4cda858da0924e5d6996ca816
@@ -160,9 +160,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:24.422976Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0077&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Adc7b41f14567668a4e5c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0077&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Adc7b41f14567668a4e5c/download?source=1)
 - Delivery: original; STEP; 754042 bytes
 - Delivery SHA-256: dc7b41f14567668a4e5cb95e450cfac999a2d9e4cda858da0924e5d6996ca816
 
@@ -170,7 +170,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0077\_1PA\_001\_00\_E1.2\_W\_IV\_TERMINALS\_HR\_UL\_LOWER.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0077&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Adc7b41f14567668a4e5c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: dc7b41f14567668a4e5cb95e450cfac999a2d9e4cda858da0924e5d6996ca816
@@ -179,9 +179,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:24.422976Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0077&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Adc7b41f14567668a4e5c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0077&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Adc7b41f14567668a4e5c/download?source=1)
 - Delivery: converted; DXF; 243189 bytes
 - Delivery SHA-256: bcb1fe32fad58d93ae29e819893010bf6522c9f1e203e4e5997a93fc1eecca84
 
@@ -189,7 +189,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001336R0078
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0078&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Abc8576e3a8981a0ec9c3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3/bc8576e3a8981a0ec9c3)
 - Redistribution: unknown
 - Original SHA-256: bc8576e3a8981a0ec9c38f45ee392413b5c42701e78ffa78b93abb33bcf88e83
@@ -198,9 +198,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:24.575329Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0078&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Abc8576e3a8981a0ec9c3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0078&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Abc8576e3a8981a0ec9c3/download?source=1)
 - Delivery: original; STEP; 752768 bytes
 - Delivery SHA-256: bc8576e3a8981a0ec9c38f45ee392413b5c42701e78ffa78b93abb33bcf88e83
 
@@ -208,7 +208,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0078\_1PA\_001\_00\_E1.2\_W\_IV\_TERMINALS\_HR\_UL\_UPPER.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0078&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Abc8576e3a8981a0ec9c3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: bc8576e3a8981a0ec9c38f45ee392413b5c42701e78ffa78b93abb33bcf88e83
@@ -217,9 +217,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:24.575329Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0078&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Abc8576e3a8981a0ec9c3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0078&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-hr-lower-ul-42b6ad3cc3%3Abc8576e3a8981a0ec9c3/download?source=1)
 - Delivery: converted; DXF; 242838 bytes
 - Delivery SHA-256: 499f0f8becc8bbec5a4126a57b12404d0769921d5f3900193665d674902db3ae
 

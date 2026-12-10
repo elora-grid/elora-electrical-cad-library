@@ -1,0 +1,95 @@
+# Prysmian — 03704 — Bus Drop Cable (14 to 2 AWG)
+
+Prysmian 03704 — Bus Drop Cable (14 to 2 AWG). Stranded bare copper cable with color-coded PVC insulation and a gray PVC jacket, for busway branches and stationary equipment connections. Manufacturer datasheet for bus drop cable selection and layout, identified by part number 03704.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/prysmian-article-03704) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/prysmian-article-03704.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/prysmian-article-03704.json) · [Official manufacturer source](https://na.prysmian.com/product-center/electrification/bus-drop-cable)
+
+- Category: Wiring & terminals
+- Entry type: product
+- Part number: 03704
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-12-09
+
+Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: 03704 — Bus Drop Cable (14 to 2 AWG)
+- Manufacturer: Prysmian
+- Resource type: Product
+- Part number: 03704
+- Manufacturer reference: 03704
+- Catalog number: 03704
+- Rated voltage: 600 V
+- Conductors: 3 × 4 AWG, 19 strands each
+- Nominal outer diameter: 0.950 in (24.13 mm)
+- Current: 60 A per NEC Table 400.5(A)(1)
+- Temperature range: −20 °C to +60 °C
+- Approvals: UL Listed, RoHS compliant
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 0
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-12-09
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 03704 ([source](https://na.prysmian.com/product-center/electrification/bus-drop-cable))
+- Catalog number: 03704 ([source](https://na.prysmian.com/product-center/electrification/bus-drop-cable))
+- Rated voltage: 600 V ([source](https://na.prysmian.com/product-center/electrification/bus-drop-cable))
+- Conductors: 3 × 4 AWG, 19 strands each ([source](https://na.prysmian.com/product-center/electrification/bus-drop-cable))
+- Nominal outer diameter: 0.950 in (24.13 mm) ([source](https://na.prysmian.com/product-center/electrification/bus-drop-cable))
+- Current: 60 A per NEC Table 400.5(A)(1) ([source](https://na.prysmian.com/product-center/electrification/bus-drop-cable))
+- Temperature range: −20 °C to +60 °C ([source](https://na.prysmian.com/product-center/electrification/bus-drop-cable))
+- Approvals: UL Listed, RoHS compliant ([source](https://na.prysmian.com/product-center/electrification/bus-drop-cable))
+- Available files: PDF ([source](https://na.prysmian.com/product-center/electrification/bus-drop-cable))
+
+## What the equipment does
+
+Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
+
+Prysmian 03704 — Bus Drop Cable (14 to 2 AWG). Stranded bare copper cable with color-coded PVC insulation and a gray PVC jacket, for busway branches and stationary equipment connections. Manufacturer datasheet for bus drop cable selection and layout, identified by part number 03704.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- Match Prysmian 03704 and the exact source filename shown above.
+- The source was checked on 2026-12-09. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 03704 — Bus Drop Cable (14 to 2 AWG)?
+
+0 inspected originals for Prysmian 03704 — Bus Drop Cable (14 to 2 AWG): .
+
+### Where did these Prysmian files come from?
+
+Prysmian supplied the original files through https://na.prysmian.com/product-center/electrification/bus-drop-cable. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [Prysmian official source](https://na.prysmian.com/product-center/electrification/bus-drop-cable)
+
+## Choosing a file
+
+## Equipment references and drawing guides
+
+- [Terminal strip assembly](https://eloragrid.ai/objects/terminal-strip)
+- [Cable gland](https://eloragrid.ai/objects/ga-cable-gland)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/prysmian-article-03704)
+
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+No individual file listed. Browse the official source or Request CAD on the equipment page.
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

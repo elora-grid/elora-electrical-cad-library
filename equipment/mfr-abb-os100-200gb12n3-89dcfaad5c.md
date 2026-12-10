@@ -39,8 +39,8 @@ OS100GB12N3, OS100GB12N3P, OS125GB12N3, OS125GB12N3P, OS160GB12N3, OS160GB12N3P,
 
 - Manufacturer configuration: OS100GB12N3, OS100GB12N3P, OS125GB12N3, OS125GB12N3P, OS160GB12N3, OS160GB12N3P, OS200GB12N3, OS200GB12N3P, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB12N3_IGES.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS100...200GB12N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB12N3_IGES.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS100-200GB12N3\_IGES.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB12N3_IGES.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 172 × 114.5 × 167 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB12N3_IGES.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS100-200GB12N3\_IGES.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100-200gb12n3-89dcfaad5c%3Aabb-a744996ad7195f028823/download?source=1))
+- Source-model envelope: 172 × 114.5 × 167 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100-200gb12n3-89dcfaad5c%3Aabb-a744996ad7195f028823/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB12N3_IGES.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB12N3_IGES.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100-200gb12n3-89dcfaad5c%3Aabb-a744996ad7195f028823/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os100-200gb12n3-89dcfaad5c/abb-a744996ad7195f028823)
 - Redistribution: unknown
 - Original SHA-256: cae8ccc0d2daaec284676592f5bf5b86d051d05bd84af22b7e5a8cc260df19ee
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB12N3_IGES.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB12N3_IGES.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100-200gb12n3-89dcfaad5c%3Aabb-a744996ad7195f028823/download?source=1)
 - Delivery: source-bundle; ZIP; 348043 bytes
 - Delivery SHA-256: 72a91ff8fe8c7dddbb454160aae7beff726df924494712e8dd8d5d50015b8bf4
 

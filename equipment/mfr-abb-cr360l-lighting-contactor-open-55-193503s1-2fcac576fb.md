@@ -34,8 +34,8 @@ Use the manufacturer configuration named CR360L LIGHTING CONTACTOR OPEN(55-19350
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CR360L LIGHTING CONTACTOR OPEN(55-193503S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC911096D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC911096D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC911096D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr360l-lighting-contactor-open-55-193503s1-2fcac576fb%3Aabb-7e05d7e5a8c26aacb366/download?source=1))
+- Source document: 1SQC911096D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr360l-lighting-contactor-open-55-193503s1-2fcac576fb%3Aabb-17b82fa50741ac0ad90e/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr360l-lighting-contactor-open-55-193503s1-2fcac576fb%3Aabb-7e05d7e5a8c26aacb366/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr360l-lighting-contactor-open-55-193503s1-2fcac576fb/abb-7e05d7e5a8c26aacb366)
 - Redistribution: unknown
 - Original SHA-256: 6a9956fbcf64c1ca80ebf86c49d56479af6f5f9dbb222b51622873938e49b120
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr360l-lighting-contactor-open-55-193503s1-2fcac576fb%3Aabb-7e05d7e5a8c26aacb366/download?source=1)
 - Delivery: original; DWG; 217402 bytes
 - Delivery SHA-256: 6a9956fbcf64c1ca80ebf86c49d56479af6f5f9dbb222b51622873938e49b120
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC911096D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr360l-lighting-contactor-open-55-193503s1-2fcac576fb%3Aabb-7e05d7e5a8c26aacb366/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6a9956fbcf64c1ca80ebf86c49d56479af6f5f9dbb222b51622873938e49b120
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr360l-lighting-contactor-open-55-193503s1-2fcac576fb%3Aabb-7e05d7e5a8c26aacb366/download?source=1)
 - Delivery: converted; DXF; 648904 bytes
 - Delivery SHA-256: 6fcf91f17995a544e92f9038e965b59f7e4111994826809648ab6d34bf88bb5e
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr360l-lighting-contactor-open-55-193503s1-2fcac576fb%3Aabb-17b82fa50741ac0ad90e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr360l-lighting-contactor-open-55-193503s1-2fcac576fb/abb-17b82fa50741ac0ad90e)
 - Redistribution: unknown
 - Original SHA-256: d581765a45666e9e74af916d600d6586fd62093013c0e5d68eb514c0bb9e3504
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911096D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr360l-lighting-contactor-open-55-193503s1-2fcac576fb%3Aabb-17b82fa50741ac0ad90e/download?source=1)
 - Delivery: original; PDF; 66418 bytes
 - Delivery SHA-256: d581765a45666e9e74af916d600d6586fd62093013c0e5d68eb514c0bb9e3504
 

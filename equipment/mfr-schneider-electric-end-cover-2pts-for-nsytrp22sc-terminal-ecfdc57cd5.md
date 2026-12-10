@@ -36,9 +36,9 @@ Use the manufacturer configuration named End Cover 2pts for NSYTRP22SC terminal.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: End Cover 2pts for NSYTRP22SC terminal ([source](https://www.se.com/us/en/download/document/MCADPE0010350_3D-CAD/))
-- Source document: MCADPE0010350\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010350_2D-front.dxf&p_Doc_Ref=MCADPE0010350_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010350\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010350_3D-simplified.stp&p_Doc_Ref=MCADPE0010350_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2.1 × 61.9 × 29.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010350_3D-simplified.stp&p_Doc_Ref=MCADPE0010350_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010350\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-nsytrp22sc-terminal-ecfdc57cd5%3Ase-f2c7c0e75c816f74832c/download?source=1))
+- Source document: MCADPE0010350\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-nsytrp22sc-terminal-ecfdc57cd5%3Ase-b094f2e3f746d7cbe298/download?source=1))
+- Source-model envelope: 2.1 × 61.9 × 29.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-nsytrp22sc-terminal-ecfdc57cd5%3Ase-b094f2e3f746d7cbe298/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010350_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010350_2D-front.dxf&p_Doc_Ref=MCADPE0010350_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-nsytrp22sc-terminal-ecfdc57cd5%3Ase-f2c7c0e75c816f74832c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-cover-2pts-for-nsytrp22sc-terminal-ecfdc57cd5/se-f2c7c0e75c816f74832c)
 - Redistribution: unknown
 - Original SHA-256: 2e3539832bf039c4e90be2d1a0ffdc39ff617a978ca07ac849b54243ce67dee0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010350_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010350_2D-front.dxf&p_Doc_Ref=MCADPE0010350_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-nsytrp22sc-terminal-ecfdc57cd5%3Ase-f2c7c0e75c816f74832c/download?source=1)
 - Delivery: original; DXF; 13897 bytes
 - Delivery SHA-256: 2e3539832bf039c4e90be2d1a0ffdc39ff617a978ca07ac849b54243ce67dee0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010350_3D-simplified.stp&p_Doc_Ref=MCADPE0010350_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-nsytrp22sc-terminal-ecfdc57cd5%3Ase-b094f2e3f746d7cbe298/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-cover-2pts-for-nsytrp22sc-terminal-ecfdc57cd5/se-b094f2e3f746d7cbe298)
 - Redistribution: unknown
 - Original SHA-256: c88e69e6aed1a527fbc5f289f17d0691d6768c98a3a5e198100db55e83a94ba5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010350_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010350_3D-simplified.stp&p_Doc_Ref=MCADPE0010350_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-nsytrp22sc-terminal-ecfdc57cd5%3Ase-b094f2e3f746d7cbe298/download?source=1)
 - Delivery: original; STEP; 42277 bytes
 - Delivery SHA-256: c88e69e6aed1a527fbc5f289f17d0691d6768c98a3a5e198100db55e83a94ba5
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SM double plain door H1800 x W
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SM double plain door H1800 x W1600mm ([source](https://www.se.com/us/en/download/document/NSYSMDN18162D_3D-CAD/))
-- Source document: NSYSMDN18162D\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSMDN18162D_2D-front.dxf&p_Doc_Ref=NSYSMDN18162D_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSMDN18162D\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSMDN18162D_3D-simplified.stp&p_Doc_Ref=NSYSMDN18162D_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 1567 × 1766 × 82.7 mm ([source](https://download.se.com/files?p_File_Name=NSYSMDN18162D_3D-simplified.stp&p_Doc_Ref=NSYSMDN18162D_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSMDN18162D\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1800-x-w1600mm-363de82d32%3Ase-4b346b03d93ff85121c5/download?source=1))
+- Source document: NSYSMDN18162D\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1800-x-w1600mm-363de82d32%3Ase-ff688891dce860c5a9f9/download?source=1))
+- Source-model envelope: 1567 × 1766 × 82.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1800-x-w1600mm-363de82d32%3Ase-ff688891dce860c5a9f9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSMDN18162D_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSMDN18162D_2D-front.dxf&p_Doc_Ref=NSYSMDN18162D_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1800-x-w1600mm-363de82d32%3Ase-4b346b03d93ff85121c5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sm-double-plain-door-h1800-x-w1600mm-363de82d32/se-4b346b03d93ff85121c5)
 - Redistribution: unknown
 - Original SHA-256: c43855ec4eeaaad5d162fb9bbe289cd6d3c6b26833f321fe189ec652325aa751
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSMDN18162D_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSMDN18162D_2D-front.dxf&p_Doc_Ref=NSYSMDN18162D_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1800-x-w1600mm-363de82d32%3Ase-4b346b03d93ff85121c5/download?source=1)
 - Delivery: original; DXF; 22606 bytes
 - Delivery SHA-256: c43855ec4eeaaad5d162fb9bbe289cd6d3c6b26833f321fe189ec652325aa751
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSMDN18162D_3D-simplified.stp&p_Doc_Ref=NSYSMDN18162D_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1800-x-w1600mm-363de82d32%3Ase-ff688891dce860c5a9f9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sm-double-plain-door-h1800-x-w1600mm-363de82d32/se-ff688891dce860c5a9f9)
 - Redistribution: unknown
 - Original SHA-256: 883615491c3cd0acdbb0bb3d6abe42ae4c3de6d1432dd955afc3a8637cadf473
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSMDN18162D_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSMDN18162D_3D-simplified.stp&p_Doc_Ref=NSYSMDN18162D_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1800-x-w1600mm-363de82d32%3Ase-ff688891dce860c5a9f9/download?source=1)
 - Delivery: source-bundle; ZIP; 445971 bytes
 - Delivery SHA-256: 94de4b234c1dea787843d8d451267b3135b87de39332b569271b8d34dcd13d9e
 

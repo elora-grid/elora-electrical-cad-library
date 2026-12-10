@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003634_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsmp59l2%3Anative-9e864858e226b13bc95c9c17-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsmp59l2/native-9e864858e226b13bc95c9c17-step)
 - Redistribution: unknown
 - Original SHA-256: 9e864858e226b13bc95c9c178fa30b96e7493303a1e869c5c60c181d7bf29210
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSMP59L2)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003634_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsmp59l2%3Anative-9e864858e226b13bc95c9c17-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSMP59L2)
 - Delivery: original; STEP; 110030 bytes
 - Delivery SHA-256: 9e864858e226b13bc95c9c178fa30b96e7493303a1e869c5c60c181d7bf29210
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003634_3D-CAD_4?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsmp59l2%3Anative-0385c61331bcaba6f9afdf29-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsmp59l2/native-0385c61331bcaba6f9afdf29-dwg)
 - Redistribution: unknown
 - Original SHA-256: 0385c61331bcaba6f9afdf29a9876ec2003325e96378dab9078f56e54026834b
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSMP59L2)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003634_3D-CAD_4?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsmp59l2%3Anative-0385c61331bcaba6f9afdf29-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSMP59L2)
 - Delivery: original; DWG; 19065 bytes
 - Delivery SHA-256: 0385c61331bcaba6f9afdf29a9876ec2003325e96378dab9078f56e54026834b

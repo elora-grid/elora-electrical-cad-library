@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference rmf-112d-data-sheet-4921240223-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/qt4mrsgc/rmf-112d-data-sheet-4921240223-uk.pdf?rnd=133863331260930000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-rmf-112d-data-sheet-4921240223-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1ae6d925e24a63ab24dfc63546fea57f9e293267ee228d5540cb8b8cbef9a7e4
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:43Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/qt4mrsgc/rmf-112d-data-sheet-4921240223-uk.pdf?rnd=133863331260930000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-rmf-112d-data-sheet-4921240223-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### rmf-112d-fiche-technique-4921240223-fr.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference rmf-112d-fiche-technique-4921240223-fr.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/jdiogdeq/rmf-112d-fiche-technique-4921240223-fr.pdf?rnd=133971411072400000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmf-112d-ab6d622a4c%3A1b53cb3bcd7bd5b4ac13/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1b53cb3bcd7bd5b4ac137afb1db3d350cac499dfab594e0eb8b66a01334c55fb
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:47Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/jdiogdeq/rmf-112d-fiche-technique-4921240223-fr.pdf?rnd=133971411072400000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmf-112d-ab6d622a4c%3A1b53cb3bcd7bd5b4ac13/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/vfshtin0/epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip?rnd=133885726686130000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmf-112d-ab6d622a4c%3A8d42188bb857fc8d98ea/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8d42188bb857fc8d98eaa27e4a731d5c8ba8f7853bc963e575dd448c810cfd81
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:59Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/vfshtin0/epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip?rnd=133885726686130000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmf-112d-ab6d622a4c%3A8d42188bb857fc8d98ea/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### rmf-112d-选型手册-4921240223-中文.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference rmf-112d-选型手册-4921240223-中文.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/etenjmy1/rmf-112d-选型手册-4921240223-中文.pdf?rnd=133982493685630000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmf-112d-ab6d622a4c%3A1fcb3112f13a3c71e3e4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1fcb3112f13a3c71e3e4fa14b73d696adbc072c9e4fead7a667a28007590d96d
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:53:25Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/etenjmy1/rmf-112d-选型手册-4921240223-中文.pdf?rnd=133982493685630000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmf-112d-ab6d622a4c%3A1fcb3112f13a3c71e3e4/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

@@ -36,7 +36,7 @@ Use the manufacturer configuration named S6X 4p Withdrawable terminali misti.
 
 - Manufacturer drawing identity: S6X 4p Withdrawable terminali misti ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605031091&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605031091&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-605031091; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605031091&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-605031091; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s6x-4p-withdrawable-terminali-misti-668630c83d%3Aabb-b1f019029b59785a6037/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605031091&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s6x-4p-withdrawable-terminali-misti-668630c83d%3Aabb-b1f019029b59785a6037/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s6x-4p-withdrawable-terminali-misti-668630c83d/abb-b1f019029b59785a6037)
 - Redistribution: unknown
 - Original SHA-256: 76c3138a577bfd370aceb4cd667712de940824d91dfe62b7c901bb30dfad6344
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605031091&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605031091&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s6x-4p-withdrawable-terminali-misti-668630c83d%3Aabb-b1f019029b59785a6037/download?source=1)
 - Delivery: source-bundle; ZIP; 51889 bytes
 - Delivery SHA-256: f8966c34d00910ca2b96080a5b8290fe539955b3c70f0d82f2b7e3973b98fbaa
 

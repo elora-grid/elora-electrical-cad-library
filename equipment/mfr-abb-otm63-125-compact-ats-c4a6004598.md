@@ -38,8 +38,8 @@ OTM63-125\_Compact ATS - 3D drawing, 2&3 poles
 
 - Manufacturer configuration: OTM63-125\_Compact ATS - 3D drawing, 2&3 poles ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM63-125_2P_3P_COMPACTATS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTM63-125 Compact ATS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM63-125_2P_3P_COMPACTATS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTM63-125\_2P\_3P\_COMPACTATS; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM63-125_2P_3P_COMPACTATS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 233.2 × 114.6 × 148.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM63-125_2P_3P_COMPACTATS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: OTM63-125\_2P\_3P\_COMPACTATS; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm63-125-compact-ats-c4a6004598%3Aabb-0e406e79c0c5ddea289b/download?source=1))
+- Source-model envelope: 233.2 × 114.6 × 148.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm63-125-compact-ats-c4a6004598%3Aabb-0e406e79c0c5ddea289b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM63-125_2P_3P_COMPACTATS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTM63-125_2P_3P_COMPACTATS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm63-125-compact-ats-c4a6004598%3Aabb-0e406e79c0c5ddea289b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm63-125-compact-ats-c4a6004598/abb-0e406e79c0c5ddea289b)
 - Redistribution: unknown
 - Original SHA-256: d7216eff55b3f7ebe93a8e532a763944561634a53f0e68dc380083a459f477c9
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM63-125_2P_3P_COMPACTATS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM63-125_2P_3P_COMPACTATS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm63-125-compact-ats-c4a6004598%3Aabb-0e406e79c0c5ddea289b/download?source=1)
 - Delivery: original; STEP; 356758 bytes
 - Delivery SHA-256: d7216eff55b3f7ebe93a8e532a763944561634a53f0e68dc380083a459f477c9
 

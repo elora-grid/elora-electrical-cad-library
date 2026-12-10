@@ -36,9 +36,9 @@ Use the manufacturer configuration named Type LK4 - TERMINAL SHROUD TOP AND BOTT
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Type LK4 - TERMINAL SHROUD TOP AND BOTTOM COMPACT ([source](https://www.se.com/us/en/download/document/MCADPD0004633_3D-CAD/))
-- Source document: MCADPD0004633\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004633_2D-front.dxf&p_Doc_Ref=MCADPD0004633_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004633\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004633_3D-simplified.stp&p_Doc_Ref=MCADPD0004633_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 280 × 153 × 52 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004633_3D-simplified.stp&p_Doc_Ref=MCADPD0004633_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004633\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-terminal-shroud-top-and-bottom-compact-a78d3172ee%3Ase-5837d0f2d5847ff4a0da/download?source=1))
+- Source document: MCADPD0004633\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-terminal-shroud-top-and-bottom-compact-a78d3172ee%3Ase-f466715ae47dc6d70232/download?source=1))
+- Source-model envelope: 280 × 153 × 52 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-terminal-shroud-top-and-bottom-compact-a78d3172ee%3Ase-f466715ae47dc6d70232/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004633_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004633_2D-front.dxf&p_Doc_Ref=MCADPD0004633_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-terminal-shroud-top-and-bottom-compact-a78d3172ee%3Ase-5837d0f2d5847ff4a0da/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-type-lk4-terminal-shroud-top-and-bottom-compact-a78d3172ee/se-5837d0f2d5847ff4a0da)
 - Redistribution: unknown
 - Original SHA-256: 03e9e17db74eb0fe403dabe35eeab2e98413690ebac25eb7ab68b4451bba622c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004633_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004633_2D-front.dxf&p_Doc_Ref=MCADPD0004633_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-terminal-shroud-top-and-bottom-compact-a78d3172ee%3Ase-5837d0f2d5847ff4a0da/download?source=1)
 - Delivery: original; DXF; 14703 bytes
 - Delivery SHA-256: 03e9e17db74eb0fe403dabe35eeab2e98413690ebac25eb7ab68b4451bba622c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004633_3D-simplified.stp&p_Doc_Ref=MCADPD0004633_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-terminal-shroud-top-and-bottom-compact-a78d3172ee%3Ase-f466715ae47dc6d70232/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-type-lk4-terminal-shroud-top-and-bottom-compact-a78d3172ee/se-f466715ae47dc6d70232)
 - Redistribution: unknown
 - Original SHA-256: e49f757b934d010cf78fe46c5f6e214c1389541cb3131a9128a60363dc4e981c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004633_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004633_3D-simplified.stp&p_Doc_Ref=MCADPD0004633_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-terminal-shroud-top-and-bottom-compact-a78d3172ee%3Ase-f466715ae47dc6d70232/download?source=1)
 - Delivery: original; STEP; 33920 bytes
 - Delivery SHA-256: e49f757b934d010cf78fe46c5f6e214c1389541cb3131a9128a60363dc4e981c
 

@@ -37,7 +37,7 @@ OS250D21PR5, OS250D21PR5P, dxf-file
 
 - Manufacturer configuration: OS250D21PR5, OS250D21PR5P, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311980F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS250D21PR5 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311980F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311980F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311980F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC311980F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d21pr5-e7a7e78c3b%3Aabb-f411e64aef6df22a37d9/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311980F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d21pr5-e7a7e78c3b%3Aabb-f411e64aef6df22a37d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os250d21pr5-e7a7e78c3b/abb-f411e64aef6df22a37d9)
 - Redistribution: unknown
 - Original SHA-256: ba8a8d6b447b02ec5d30ae9afa80c32d0511df18a0f617c188ce2647ee799316
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311980F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311980F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d21pr5-e7a7e78c3b%3Aabb-f411e64aef6df22a37d9/download?source=1)
 - Delivery: source-bundle; ZIP; 530168 bytes
 - Delivery SHA-256: f332c9c1dc4a1492d9df1e1156109ed5541e9ef93ee096080436266a8a0acf66
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - external right side rotary h
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - external right side rotary handle - for switch disconnector ([source](https://www.se.com/us/en/download/document/MCADPD0003862_3D-CAD/))
-- Source document: MCADPD0003862\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003862_2D-front.dxf&p_Doc_Ref=MCADPD0003862_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003862\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003862_3D-simplified.stp&p_Doc_Ref=MCADPD0003862_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 77 × 49.6 × 164 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003862_3D-simplified.stp&p_Doc_Ref=MCADPD0003862_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003862\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-right-side-rotary-handle-for-switch-disconnector-caebd18678%3Ase-e4506722b85bc6c047ca/download?source=1))
+- Source document: MCADPD0003862\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-right-side-rotary-handle-for-switch-disconnector-caebd18678%3Ase-13eebef28faea687e2f0/download?source=1))
+- Source-model envelope: 77 × 49.6 × 164 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-right-side-rotary-handle-for-switch-disconnector-caebd18678%3Ase-13eebef28faea687e2f0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003862_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003862_2D-front.dxf&p_Doc_Ref=MCADPD0003862_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-right-side-rotary-handle-for-switch-disconnector-caebd18678%3Ase-e4506722b85bc6c047ca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-external-right-side-rotary-handle-for-switch-disconnector-caebd18678/se-e4506722b85bc6c047ca)
 - Redistribution: unknown
 - Original SHA-256: 1f3c0a2234a2b27ab917e4cca8401cf8bcad77be816ebcdd967c06cf3e412227
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003862_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003862_2D-front.dxf&p_Doc_Ref=MCADPD0003862_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-right-side-rotary-handle-for-switch-disconnector-caebd18678%3Ase-e4506722b85bc6c047ca/download?source=1)
 - Delivery: original; DXF; 17519 bytes
 - Delivery SHA-256: 1f3c0a2234a2b27ab917e4cca8401cf8bcad77be816ebcdd967c06cf3e412227
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003862_3D-simplified.stp&p_Doc_Ref=MCADPD0003862_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-right-side-rotary-handle-for-switch-disconnector-caebd18678%3Ase-13eebef28faea687e2f0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-external-right-side-rotary-handle-for-switch-disconnector-caebd18678/se-13eebef28faea687e2f0)
 - Redistribution: unknown
 - Original SHA-256: f1c1b12279695b6421689cc6a0a9daa512a87a6d5227be9f4b278c5d57eb3a4e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003862_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003862_3D-simplified.stp&p_Doc_Ref=MCADPD0003862_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-right-side-rotary-handle-for-switch-disconnector-caebd18678%3Ase-13eebef28faea687e2f0/download?source=1)
 - Delivery: source-bundle; ZIP; 104054 bytes
 - Delivery SHA-256: a477a07792103c506f507e530450b4320ec1e47e640f5ce65ddcd624d741499e
 

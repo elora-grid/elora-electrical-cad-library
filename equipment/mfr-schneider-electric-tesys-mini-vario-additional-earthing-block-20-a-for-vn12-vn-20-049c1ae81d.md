@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Mini-VARIO - additional earthing 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Mini-VARIO - additional earthing block -20 A - for VN12, VN-20 ([source](https://www.se.com/us/en/download/document/MCADPD0005443_3D-CAD/))
-- Source document: MCADPD0005443\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005443_2D-front.dxf&p_Doc_Ref=MCADPD0005443_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005443\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005443_3D-simplified.stp&p_Doc_Ref=MCADPD0005443_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45.5 × 39 × 13.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005443_3D-simplified.stp&p_Doc_Ref=MCADPD0005443_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005443\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-additional-earthing-block-20-a-for-vn12-vn-20-049c1ae81d%3Ase-5976a05571460800cc14/download?source=1))
+- Source document: MCADPD0005443\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-additional-earthing-block-20-a-for-vn12-vn-20-049c1ae81d%3Ase-f7c5df8421b16717c5c7/download?source=1))
+- Source-model envelope: 45.5 × 39 × 13.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-additional-earthing-block-20-a-for-vn12-vn-20-049c1ae81d%3Ase-f7c5df8421b16717c5c7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005443_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005443_2D-front.dxf&p_Doc_Ref=MCADPD0005443_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-additional-earthing-block-20-a-for-vn12-vn-20-049c1ae81d%3Ase-5976a05571460800cc14/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-additional-earthing-block-20-a-for-vn12-vn-20-049c1ae81d/se-5976a05571460800cc14)
 - Redistribution: unknown
 - Original SHA-256: 45212b00558dab7c6644ee05581a9b11e4e546369d96d1d6121a25b16048bb0b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005443_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005443_2D-front.dxf&p_Doc_Ref=MCADPD0005443_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-additional-earthing-block-20-a-for-vn12-vn-20-049c1ae81d%3Ase-5976a05571460800cc14/download?source=1)
 - Delivery: original; DXF; 20631 bytes
 - Delivery SHA-256: 45212b00558dab7c6644ee05581a9b11e4e546369d96d1d6121a25b16048bb0b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005443_3D-simplified.stp&p_Doc_Ref=MCADPD0005443_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-additional-earthing-block-20-a-for-vn12-vn-20-049c1ae81d%3Ase-f7c5df8421b16717c5c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-additional-earthing-block-20-a-for-vn12-vn-20-049c1ae81d/se-f7c5df8421b16717c5c7)
 - Redistribution: unknown
 - Original SHA-256: 11ebbd624e782c1490b599b048654174590dcad0aec9d85ac63130a11654b58b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005443_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005443_3D-simplified.stp&p_Doc_Ref=MCADPD0005443_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-additional-earthing-block-20-a-for-vn12-vn-20-049c1ae81d%3Ase-f7c5df8421b16717c5c7/download?source=1)
 - Delivery: source-bundle; ZIP; 52459 bytes
 - Delivery SHA-256: 6df50a1ee11139e5bfb01ddce829986c19c9560de83d7fc69414373771d62d75
 

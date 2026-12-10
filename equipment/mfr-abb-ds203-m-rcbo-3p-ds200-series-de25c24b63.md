@@ -36,7 +36,7 @@ Use the manufacturer configuration named DS203 M RCBO 3P (DS200 series).
 
 - Manufacturer drawing identity: DS203 M RCBO 3P (DS200 series) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1440&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1440&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108468A1440; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1440&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108468A1440; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds203-m-rcbo-3p-ds200-series-de25c24b63%3Aabb-046981f1628399c161e8/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1440&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds203-m-rcbo-3p-ds200-series-de25c24b63%3Aabb-046981f1628399c161e8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ds203-m-rcbo-3p-ds200-series-de25c24b63/abb-046981f1628399c161e8)
 - Redistribution: unknown
 - Original SHA-256: 1a000ca971dd1f4820cecb422546ece12a2dfed63d0c98d577b71f78cd0b7c97
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1440&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1440&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds203-m-rcbo-3p-ds200-series-de25c24b63%3Aabb-046981f1628399c161e8/download?source=1)
 - Delivery: original; DXF; 2556662 bytes
 - Delivery SHA-256: 1a000ca971dd1f4820cecb422546ece12a2dfed63d0c98d577b71f78cd0b7c97
 

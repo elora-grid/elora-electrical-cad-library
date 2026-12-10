@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004403_2D-front.dxf&p_Doc_Ref=MCADPD0004403_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-1p-2750a-240v-ac-a900f61e49%3Anative-e10ed690e5c0201d5b970aee-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-b-contactor-1p-2750a-240v-ac-a900f61e49/native-e10ed690e5c0201d5b970aee-dxf)
 - Redistribution: unknown
 - Original SHA-256: e10ed690e5c0201d5b970aeedac75f9aa9a083e24831763e9678f225023bf973
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004403_2D-front.dxf&p_Doc_Ref=MCADPD0004403_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-1p-2750a-240v-ac-a900f61e49%3Anative-e10ed690e5c0201d5b970aee-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004403_2D-front.dxf&p_Doc_Ref=MCADPD0004403_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-1p-2750a-240v-ac-a900f61e49%3Anative-e10ed690e5c0201d5b970aee-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 740573 bytes
 - Delivery SHA-256: a5c23dec87dd9dd8f18874afde10580e6166b289b1a0ca78b41921201ef1dfe4
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004403_3D-simplified.stp&p_Doc_Ref=MCADPD0004403_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-1p-2750a-240v-ac-a900f61e49%3Anative-a34fde4a121b6ec4910671eb-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-b-contactor-1p-2750a-240v-ac-a900f61e49/native-a34fde4a121b6ec4910671eb-step)
 - Redistribution: unknown
 - Original SHA-256: a34fde4a121b6ec4910671eb84a63695485537fb7b88d03305b3b4c562703351
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004403_3D-simplified.stp&p_Doc_Ref=MCADPD0004403_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-1p-2750a-240v-ac-a900f61e49%3Anative-a34fde4a121b6ec4910671eb-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004403_3D-simplified.stp&p_Doc_Ref=MCADPD0004403_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-1p-2750a-240v-ac-a900f61e49%3Anative-a34fde4a121b6ec4910671eb-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3869305 bytes
 - Delivery SHA-256: 820c26e5a9f4788e1d98273e6a403966acffeb9c97ff1dcacf60d1df966c587b
 

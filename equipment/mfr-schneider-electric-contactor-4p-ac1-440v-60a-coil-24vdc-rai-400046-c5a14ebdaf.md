@@ -40,9 +40,9 @@ CONTACTOR 4P AC1 440V 60A COIL 24VDC RAI 400046 EN
 - Manufacturer configuration: CONTACTOR 4P AC1 440V 60A COIL 24VDC RAI 400046 EN ([source](https://www.se.com/us/en/download/document/LC1D400046BWS207-CAD/))
 - Manufacturer drawing identity: CONTACTOR 4P AC1 440V 60A COIL 24VDC RAI 400046 ([source](https://www.se.com/us/en/download/document/LC1D400046BWS207-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/LC1D400046BWS207-CAD/))
-- Source document: LC1D400046BWS207-CAD; revision 00 ([source](https://download.se.com/files?p_File_Name=LC1D400046BWS207_2D-front.dxf&p_Doc_Ref=LC1D400046BWS207-CAD&p_enDocType=CAD))
-- Source document: LC1D400046BWS207-CAD; revision 00 ([source](https://download.se.com/files?p_File_Name=LC1D400046BWS207_3D-simplified.stp&p_Doc_Ref=LC1D400046BWS207-CAD&p_enDocType=CAD))
-- Source-model envelope: 84.5 × 126.5 × 171.1 mm ([source](https://download.se.com/files?p_File_Name=LC1D400046BWS207_3D-simplified.stp&p_Doc_Ref=LC1D400046BWS207-CAD&p_enDocType=CAD))
+- Source document: LC1D400046BWS207-CAD; revision 00 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-60a-coil-24vdc-rai-400046-c5a14ebdaf%3Ase-090309eccf7c21b86c75/download?source=1))
+- Source document: LC1D400046BWS207-CAD; revision 00 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-60a-coil-24vdc-rai-400046-c5a14ebdaf%3Ase-c67cd63a495187d16187/download?source=1))
+- Source-model envelope: 84.5 × 126.5 × 171.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-60a-coil-24vdc-rai-400046-c5a14ebdaf%3Ase-c67cd63a495187d16187/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D400046BWS207-CAD/))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D400046BWS207_2D-front.dxf&p_Doc_Ref=LC1D400046BWS207-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-60a-coil-24vdc-rai-400046-c5a14ebdaf%3Ase-090309eccf7c21b86c75/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-4p-ac1-440v-60a-coil-24vdc-rai-400046-c5a14ebdaf/se-090309eccf7c21b86c75)
 - Redistribution: unknown
 - Original SHA-256: 0b960ef74a963a36c5dad34dc90ecc48f9ea497857c4897e8abe01fa1d1cf30b
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D400046BWS207-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D400046BWS207_2D-front.dxf&p_Doc_Ref=LC1D400046BWS207-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-60a-coil-24vdc-rai-400046-c5a14ebdaf%3Ase-090309eccf7c21b86c75/download?source=1)
 - Delivery: original; DXF; 104978 bytes
 - Delivery SHA-256: 0b960ef74a963a36c5dad34dc90ecc48f9ea497857c4897e8abe01fa1d1cf30b
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D400046BWS207_3D-simplified.stp&p_Doc_Ref=LC1D400046BWS207-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-60a-coil-24vdc-rai-400046-c5a14ebdaf%3Ase-c67cd63a495187d16187/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-4p-ac1-440v-60a-coil-24vdc-rai-400046-c5a14ebdaf/se-c67cd63a495187d16187)
 - Redistribution: unknown
 - Original SHA-256: 1ec01aee2563e11c25f453f5e8c57303a5b9e6a4d6227d9fb02c109785a6dafd
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D400046BWS207-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D400046BWS207_3D-simplified.stp&p_Doc_Ref=LC1D400046BWS207-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-60a-coil-24vdc-rai-400046-c5a14ebdaf%3Ase-c67cd63a495187d16187/download?source=1)
 - Delivery: source-bundle; ZIP; 414801 bytes
 - Delivery SHA-256: 353a98de83cb5b899bf45806d38a7e6bf842130ce500462fcea0c5f38fce255a
 

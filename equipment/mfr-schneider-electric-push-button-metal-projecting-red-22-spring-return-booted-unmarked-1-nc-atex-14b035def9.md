@@ -36,8 +36,8 @@ Use the manufacturer configuration named Push button, metal, projecting, red, Ø
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push button, metal, projecting, red, Ø22, spring return, booted, unmarked, 1 NC, ATEX ([source](https://www.se.com/us/en/download/document/xb4bp42ex-3d/))
-- Source document: xb4bp42ex-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=xb4bp42ex-3d&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 45.5 × 60.5 mm ([source](https://download.se.com/files?p_Doc_Ref=xb4bp42ex-3d&p_enDocType=CAD))
+- Source document: xb4bp42ex-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-projecting-red-22-spring-return-booted-unmarked-1-nc-atex-14b035def9%3Ase-1fa5933cd5b69e525230/download?source=1))
+- Source-model envelope: 29.9 × 45.5 × 60.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-projecting-red-22-spring-return-booted-unmarked-1-nc-atex-14b035def9%3Ase-1fa5933cd5b69e525230/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/xb4bp42ex-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=xb4bp42ex-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-projecting-red-22-spring-return-booted-unmarked-1-nc-atex-14b035def9%3Ase-1fa5933cd5b69e525230/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-metal-projecting-red-22-spring-return-booted-unmarked-1-nc-atex-14b035def9/se-1fa5933cd5b69e525230)
 - Redistribution: unknown
 - Original SHA-256: 409f23d4607df511f79d80db553009fef7864c5c74e4b9eb63681f6c1423f792
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xb4bp42ex-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=xb4bp42ex-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-projecting-red-22-spring-return-booted-unmarked-1-nc-atex-14b035def9%3Ase-1fa5933cd5b69e525230/download?source=1)
 - Delivery: source-bundle; ZIP; 478222 bytes
 - Delivery SHA-256: eb797c3d653a3a329af8396955265e94807f2fe8e29d7b0722a06826140e89bc
 

@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800010F2000.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F2000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-prom-high-profile-3n-77b40f1866%3Ae511a348a223b9745d9a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t1-prom-high-profile-3n-77b40f1866/e511a348a223b9745d9a)
 - Redistribution: unknown
 - Original SHA-256: e511a348a223b9745d9aea3cd6bba5294145155f145950e9446c23413073a8bb
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F2000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-prom-high-profile-3n-77b40f1866%3Ae511a348a223b9745d9a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F2000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-prom-high-profile-3n-77b40f1866%3Ae511a348a223b9745d9a/download?source=1)
 - Delivery: original; PDF; 123066 bytes
 - Delivery SHA-256: e511a348a223b9745d9aea3cd6bba5294145155f145950e9446c23413073a8bb
 

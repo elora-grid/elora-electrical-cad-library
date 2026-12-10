@@ -2,7 +2,7 @@
 
 Eaton T0-9-15294/EZ — Step switch, 20 A, Center mounting, 9 contact unit(s), Contacts: 18, Maintained, 1-9, Design: 15294. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016248) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-016248.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-016248.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016248) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-016248.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-016248.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016248)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 016248 ([source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip))
-- Manufacturer type: T0-9-15294/EZ ([source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip))
+- Manufacturer reference: 016248 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016248))
+- Manufacturer type: T0-9-15294/EZ ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016248))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016248))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t0\_9\_ez.stp to place the original solid geometry in your 3D assembly. The 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016248)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_9_ez.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-016248%3Anative-879faffeab3c4f7e331b2126-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-016248/native-879faffeab3c4f7e331b2126-step)
 - Redistribution: unknown
 - Original SHA-256: 879faffeab3c4f7e331b21262e71674fe92be6f8ef83d11794a9fde4f3a70437
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_9_ez.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-016248%3Anative-879faffeab3c4f7e331b2126-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_9_ez.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-016248%3Anative-879faffeab3c4f7e331b2126-step/download?source=1)
 - Delivery: source-bundle; ZIP; 348687 bytes
 - Delivery SHA-256: 75b24278a4a372872e02812be0b267fe5dd4c81307940a77097733a181d552e6
 

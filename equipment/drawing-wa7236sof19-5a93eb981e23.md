@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains WA7236SOF19.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-wa7236sof19-5a93eb981e23%3Acad-wa7236sof19-dwg-ac297856e04116/download?source=1)
 - Archive member: Enclosures and Wiring/Enclosure Accessories/WA7236SOF19.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

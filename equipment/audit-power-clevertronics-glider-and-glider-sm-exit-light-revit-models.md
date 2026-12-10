@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: RFA
 - Purpose: Australian exit-light BIM family
-- [Official source](https://api.cleverpim.com/documents/pdf/Clevertronics_GLIDER_AUA03510120001.rfa)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-power-clevertronics-glider-and-glider-sm-exit-light-revit-models%3Aaudit-power-clevertronics-glider-and-glider-sm-exit-light-revit-models-clevertronics-glider-aua03510120001-rfa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/audit-power-clevertronics-glider-and-glider-sm-exit-light-revit-models/audit-power-clevertronics-glider-and-glider-sm-exit-light-revit-models-clevertronics-glider-aua03510120001-rfa)
 - Redistribution: unknown
 - Original SHA-256: 5617db47bc8ac295ba1d33f1eda23748df711181926ce770ba501948daa84d0f
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: RFA
 - Purpose: Australian exit-light BIM family
-- [Official source](https://api.cleverpim.com/documents/pdf/Clevertronics_GLIDER-SM_AUA03510130001.rfa)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-power-clevertronics-glider-and-glider-sm-exit-light-revit-models%3Aaudit-power-clevertronics-glider-and-glider-sm-exit-light-revit-models-clevertronics-glider-sm-aua03510130001-rfa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/audit-power-clevertronics-glider-and-glider-sm-exit-light-revit-models/audit-power-clevertronics-glider-and-glider-sm-exit-light-revit-models-clevertronics-glider-sm-aua03510130001-rfa)
 - Redistribution: unknown
 - Original SHA-256: f0134384b405f0a381e4f52a43f43c57c14aca72d82106c567b8c743b50dbf6d

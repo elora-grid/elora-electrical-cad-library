@@ -34,8 +34,8 @@ Use the manufacturer configuration named CR306D STARTER OPEN (55-216101S1).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CR306D STARTER OPEN (55-216101S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC913470D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Source document: 1SQC913470D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D))
+- Source document: 1SQC913470D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr306d-starter-open-55-216101s1-2e10d97106%3Aabb-0d8b311f2fa3e98f883f/download?source=1))
+- Source document: 1SQC913470D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr306d-starter-open-55-216101s1-2e10d97106%3Aabb-dddaf50bf9c5d3fb0488/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr306d-starter-open-55-216101s1-2e10d97106%3Aabb-0d8b311f2fa3e98f883f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr306d-starter-open-55-216101s1-2e10d97106/abb-0d8b311f2fa3e98f883f)
 - Redistribution: unknown
 - Original SHA-256: 65328edf04fd111f7915043c88b271906d33fb8cfd0cb875bbc12ed97c9ab188
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr306d-starter-open-55-216101s1-2e10d97106%3Aabb-0d8b311f2fa3e98f883f/download?source=1)
 - Delivery: original; DWG; 332232 bytes
 - Delivery SHA-256: 65328edf04fd111f7915043c88b271906d33fb8cfd0cb875bbc12ed97c9ab188
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913470D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr306d-starter-open-55-216101s1-2e10d97106%3Aabb-0d8b311f2fa3e98f883f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 65328edf04fd111f7915043c88b271906d33fb8cfd0cb875bbc12ed97c9ab188
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr306d-starter-open-55-216101s1-2e10d97106%3Aabb-0d8b311f2fa3e98f883f/download?source=1)
 - Delivery: converted; DXF; 1114831 bytes
 - Delivery SHA-256: c673d4a645a5553f84bbef61fc864925a4370531b184594b078ba867ca5f069f
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr306d-starter-open-55-216101s1-2e10d97106%3Aabb-dddaf50bf9c5d3fb0488/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr306d-starter-open-55-216101s1-2e10d97106/abb-dddaf50bf9c5d3fb0488)
 - Redistribution: unknown
 - Original SHA-256: 6cc48499ec3f8863822089030cdf75e2cf45a55f4fb78717caffa9956f08ab70
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913470D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr306d-starter-open-55-216101s1-2e10d97106%3Aabb-dddaf50bf9c5d3fb0488/download?source=1)
 - Delivery: original; PDF; 78934 bytes
 - Delivery SHA-256: 6cc48499ec3f8863822089030cdf75e2cf45a55f4fb78717caffa9956f08ab70
 

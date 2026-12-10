@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TPSCON57_3D-simplified.stp&p_Doc_Ref=TPSCON57_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-tpscon57%3Anative-adffa9e149281cfec9f15dbc-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: adffa9e149281cfec9f15dbc2f2d73b952e2f8137d88e53bf9fb095586b579ff
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TPSCON57_3D-simplified.stp&p_Doc_Ref=TPSCON57_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-tpscon57%3Anative-adffa9e149281cfec9f15dbc-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TPSCON57_2D-front.dxf&p_Doc_Ref=TPSCON57_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-tpscon57%3Anative-a9de3e1870d7b3d82edf671a-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a9de3e1870d7b3d82edf671afbfdf3dafe90a676da86dacd8c82cd5a463d6ab1
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TPSCON57_2D-front.dxf&p_Doc_Ref=TPSCON57_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-tpscon57%3Anative-a9de3e1870d7b3d82edf671a-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

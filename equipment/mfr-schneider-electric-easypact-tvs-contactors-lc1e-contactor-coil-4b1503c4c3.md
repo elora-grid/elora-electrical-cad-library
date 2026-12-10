@@ -36,9 +36,9 @@ Use the manufacturer configuration named EasyPact TVS contactors - LC1E contacto
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EasyPact TVS contactors - LC1E contactor coil ([source](https://www.se.com/us/en/download/document/MCADPD0004385_3D-CAD/))
-- Source document: MCADPD0004386\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004386_2D-front.dxf&p_Doc_Ref=MCADPD0004386_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004386\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004386_3D-simplified.stp&p_Doc_Ref=MCADPD0004386_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 101.7 × 39.3 × 56 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004386_3D-simplified.stp&p_Doc_Ref=MCADPD0004386_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004386\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e-contactor-coil-4b1503c4c3%3Ase-c3dcda6796ac881c78fc/download?source=1))
+- Source document: MCADPD0004386\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e-contactor-coil-4b1503c4c3%3Ase-edcca3539a0dfec596d4/download?source=1))
+- Source-model envelope: 101.7 × 39.3 × 56 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e-contactor-coil-4b1503c4c3%3Ase-edcca3539a0dfec596d4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004385_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004386_2D-front.dxf&p_Doc_Ref=MCADPD0004386_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e-contactor-coil-4b1503c4c3%3Ase-c3dcda6796ac881c78fc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-lc1e-contactor-coil-4b1503c4c3/se-c3dcda6796ac881c78fc)
 - Redistribution: unknown
 - Original SHA-256: b9207fbac8080647dc4c0c3473a837605b0d6edf1f533b140c627f059ff0020a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004386_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004386_2D-front.dxf&p_Doc_Ref=MCADPD0004386_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e-contactor-coil-4b1503c4c3%3Ase-c3dcda6796ac881c78fc/download?source=1)
 - Delivery: original; DXF; 47381 bytes
 - Delivery SHA-256: b9207fbac8080647dc4c0c3473a837605b0d6edf1f533b140c627f059ff0020a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004386_3D-simplified.stp&p_Doc_Ref=MCADPD0004386_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e-contactor-coil-4b1503c4c3%3Ase-edcca3539a0dfec596d4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-lc1e-contactor-coil-4b1503c4c3/se-edcca3539a0dfec596d4)
 - Redistribution: unknown
 - Original SHA-256: d37c916c72de4663e34aa503e5ace5efc3ae12134782f9de0d6b1739b50f5723
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004386_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004386_3D-simplified.stp&p_Doc_Ref=MCADPD0004386_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e-contactor-coil-4b1503c4c3%3Ase-edcca3539a0dfec596d4/download?source=1)
 - Delivery: source-bundle; ZIP; 122614 bytes
 - Delivery SHA-256: 5cd2aba70c9cc930ca145d32a0c9eae0fc38d88bb2c5795afafe6174c630392f
 

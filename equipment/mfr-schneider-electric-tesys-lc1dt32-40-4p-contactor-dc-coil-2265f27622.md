@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys LC1DT32-40 4P CONTACTOR DC COIL.
 
 - Manufacturer drawing identity: TeSys LC1DT32-40 4P CONTACTOR DC COIL ([source](https://www.se.com/us/en/download/document/MCADPP0003737_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPP0003737_3D-CAD/))
-- Source document: MCADPP0003737\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003737_2D-front.dxf&p_Doc_Ref=MCADPP0003737_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003737\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003737_3D-simplified.stp&p_Doc_Ref=MCADPP0003737_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 108.6 × 90.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003737_3D-simplified.stp&p_Doc_Ref=MCADPP0003737_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003737\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1dt32-40-4p-contactor-dc-coil-2265f27622%3Ase-673a9910b1ed94b90634/download?source=1))
+- Source document: MCADPP0003737\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1dt32-40-4p-contactor-dc-coil-2265f27622%3Ase-210fae1de7bf4b1b85b9/download?source=1))
+- Source-model envelope: 45 × 108.6 × 90.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1dt32-40-4p-contactor-dc-coil-2265f27622%3Ase-210fae1de7bf4b1b85b9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003737_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003737_2D-front.dxf&p_Doc_Ref=MCADPP0003737_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1dt32-40-4p-contactor-dc-coil-2265f27622%3Ase-673a9910b1ed94b90634/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lc1dt32-40-4p-contactor-dc-coil-2265f27622/se-673a9910b1ed94b90634)
 - Redistribution: unknown
 - Original SHA-256: ff27c1a932654d7cd003ef6b2871534f91d927ba9fb1f5f5b8d3dc58c41c67b9
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003737_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003737_2D-front.dxf&p_Doc_Ref=MCADPP0003737_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1dt32-40-4p-contactor-dc-coil-2265f27622%3Ase-673a9910b1ed94b90634/download?source=1)
 - Delivery: original; DXF; 46281 bytes
 - Delivery SHA-256: ff27c1a932654d7cd003ef6b2871534f91d927ba9fb1f5f5b8d3dc58c41c67b9
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003737_3D-simplified.stp&p_Doc_Ref=MCADPP0003737_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1dt32-40-4p-contactor-dc-coil-2265f27622%3Ase-210fae1de7bf4b1b85b9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lc1dt32-40-4p-contactor-dc-coil-2265f27622/se-210fae1de7bf4b1b85b9)
 - Redistribution: unknown
 - Original SHA-256: bfd8bb193269cab97ca77c37362b1ad802b7a11e5a9d9e9f5177120762498c5b
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003737_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003737_3D-simplified.stp&p_Doc_Ref=MCADPP0003737_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lc1dt32-40-4p-contactor-dc-coil-2265f27622%3Ase-210fae1de7bf4b1b85b9/download?source=1)
 - Delivery: source-bundle; ZIP; 196992 bytes
 - Delivery SHA-256: db9aaf1011fd82e249d431dd61005612ebe089608f216e2694d5519471a4f472
 

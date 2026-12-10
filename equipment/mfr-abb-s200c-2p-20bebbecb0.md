@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0026&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s200c-2p-20bebbecb0%3Anative-b89dea78b4f85821dd28bbb8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s200c-2p-20bebbecb0/native-b89dea78b4f85821dd28bbb8-step)
 - Redistribution: unknown
 - Original SHA-256: b89dea78b4f85821dd28bbb8f25cb56ab589c5931982164163ff439ad58c9294
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0026&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s200c-2p-20bebbecb0%3Anative-b89dea78b4f85821dd28bbb8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0026&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s200c-2p-20bebbecb0%3Anative-b89dea78b4f85821dd28bbb8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1545157 bytes
 - Delivery SHA-256: 9157efa4969d3a3796797d11d7c42f1af140de0d840a52b2d3a924132d017a8e
 

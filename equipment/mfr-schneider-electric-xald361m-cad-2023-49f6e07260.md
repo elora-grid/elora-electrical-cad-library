@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=xald361m_2d-front.dxf&p_Doc_Ref=XALD361M_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald361m-cad-2023-49f6e07260%3Anative-0e583b5c50198484eb61c665-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald361m-cad-2023-49f6e07260/native-0e583b5c50198484eb61c665-dxf)
 - Redistribution: unknown
 - Original SHA-256: 0e583b5c50198484eb61c665edf8d40ef1ec0704be78cfcb92fb8223e62c5132
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=xald361m_2d-front.dxf&p_Doc_Ref=XALD361M_CAD_2023&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald361m-cad-2023-49f6e07260%3Anative-0e583b5c50198484eb61c665-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xald361m_2d-front.dxf&p_Doc_Ref=XALD361M_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald361m-cad-2023-49f6e07260%3Anative-0e583b5c50198484eb61c665-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 15994 bytes
 - Delivery SHA-256: fc21d5de8bde8a9e53a693fea907c93af32f7e989ddc45035382b601f0f8af06
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XALD361M.stp&p_Doc_Ref=XALD361M_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald361m-cad-2023-49f6e07260%3Anative-7681f3dc7670dcfb1ea58d80-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald361m-cad-2023-49f6e07260/native-7681f3dc7670dcfb1ea58d80-step)
 - Redistribution: unknown
 - Original SHA-256: 7681f3dc7670dcfb1ea58d8025a3b0e19307f82f4ee817f0e9f564d6ec59791f
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XALD361M.stp&p_Doc_Ref=XALD361M_CAD_2023&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald361m-cad-2023-49f6e07260%3Anative-7681f3dc7670dcfb1ea58d80-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD361M.stp&p_Doc_Ref=XALD361M_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald361m-cad-2023-49f6e07260%3Anative-7681f3dc7670dcfb1ea58d80-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1073916 bytes
 - Delivery SHA-256: 2a1d69d71fd4dc5abb7c8862a5431235a5e9b8aeaff32078d507e1cc7e4d2b2b
 

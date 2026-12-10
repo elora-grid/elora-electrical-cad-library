@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT4 3p WITHDRAWABLE FCCuAl 2x150mmq UP.
 
 - Manufacturer drawing identity: XT4 3p WITHDRAWABLE FCCuAl 2x150mmq UP ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0633&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0633&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0633; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0633&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 98 × 53 × 71 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0633&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0633; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-fccual-2x150mmq-up-98df73739c%3Aabb-8b3b08ce8b7e2c89009b/download?source=1))
+- Source-model envelope: 98 × 53 × 71 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-fccual-2x150mmq-up-98df73739c%3Aabb-8b3b08ce8b7e2c89009b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0633&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0633&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-fccual-2x150mmq-up-98df73739c%3Aabb-8b3b08ce8b7e2c89009b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt4-3p-withdrawable-fccual-2x150mmq-up-98df73739c/abb-8b3b08ce8b7e2c89009b)
 - Redistribution: unknown
 - Original SHA-256: 69917fc1f49bce30af6b8f5420a873bbb37cb804005e18ca935da6f8479cc20d
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0633&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0633&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-fccual-2x150mmq-up-98df73739c%3Aabb-8b3b08ce8b7e2c89009b/download?source=1)
 - Delivery: original; STEP; 146833 bytes
 - Delivery SHA-256: 69917fc1f49bce30af6b8f5420a873bbb37cb804005e18ca935da6f8479cc20d
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0633.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0633&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-fccual-2x150mmq-up-98df73739c%3Aabb-8b3b08ce8b7e2c89009b/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 69917fc1f49bce30af6b8f5420a873bbb37cb804005e18ca935da6f8479cc20d
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0633&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0633&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-fccual-2x150mmq-up-98df73739c%3Aabb-8b3b08ce8b7e2c89009b/download?source=1)
 - Delivery: converted; DXF; 50475 bytes
 - Delivery SHA-256: e21492a51f69dae361d841522a996804606d32ee30c3fe2a730fb3adcfa87254
 

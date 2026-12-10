@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-A-40-Profibus-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-profibus-28f1a67bab%3Anhp-173043/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-a-40-profibus-28f1a67bab/nhp-173043)
 - Redistribution: unknown
 - Original SHA-256: 5762fbaecebca675295ee0b029d94a9d53546dd1bc5c15937fec72e8479cb497
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:12:20.605487+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-A-40-Profibus-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-profibus-28f1a67bab%3Anhp-173043/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-A-40-Profibus-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-profibus-28f1a67bab%3Anhp-173043/download?source=1)
 - Delivery: original; ZIP; 1359066 bytes
 - Delivery SHA-256: 5762fbaecebca675295ee0b029d94a9d53546dd1bc5c15937fec72e8479cb497
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-A-40-Profibus-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-profibus-28f1a67bab%3Anhp-160183/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-a-40-profibus-28f1a67bab/nhp-160183)
 - Redistribution: unknown
 - Original SHA-256: 27e4c681918a021116e2b104edd37268585a2f24698315e32ad28879b2bc9b6b
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:13:53.585625+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-A-40-Profibus-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-profibus-28f1a67bab%3Anhp-160183/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-A-40-Profibus-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-profibus-28f1a67bab%3Anhp-160183/download?source=1)
 - Delivery: original; ZIP; 1498301 bytes
 - Delivery SHA-256: 27e4c681918a021116e2b104edd37268585a2f24698315e32ad28879b2bc9b6b
 

@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D50AU7_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50au7%3Anative-e6c41af2969e302aa0593df9-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d50au7/native-e6c41af2969e302aa0593df9-zip)
 - Redistribution: unknown
 - Original SHA-256: e6c41af2969e302aa0593df963bf0c37cd520872c1724dfc1e68d9005f0b18b4
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/in/en/product/LC1D50AU7/tesys-d-contactor-3p3-no-ac3-440-v-50-a-240-v-ac-50-60-hz-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D50AU7_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50au7%3Anative-e6c41af2969e302aa0593df9-zip/download?source=1)
 - [Rights evidence](https://www.se.com/in/en/product/LC1D50AU7/tesys-d-contactor-3p3-no-ac3-440-v-50-a-240-v-ac-50-60-hz-coil/)
 - Delivery: original; ZIP; 150294 bytes
 - Delivery SHA-256: e6c41af2969e302aa0593df963bf0c37cd520872c1724dfc1e68d9005f0b18b4
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D50AU7_2DSalesDrawing)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50au7%3Anative-5257e5ebc782b98bdc126dde-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d50au7/native-5257e5ebc782b98bdc126dde-pdf)
 - Redistribution: unknown
 - Original SHA-256: 5257e5ebc782b98bdc126ddea59f9354686975c0b7c3bb6b29076e13fd373b12
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/in/en/product/LC1D50AU7/tesys-d-contactor-3p3-no-ac3-440-v-50-a-240-v-ac-50-60-hz-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D50AU7_2DSalesDrawing)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50au7%3Anative-5257e5ebc782b98bdc126dde-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/in/en/product/LC1D50AU7/tesys-d-contactor-3p3-no-ac3-440-v-50-a-240-v-ac-50-60-hz-coil/)
 - Delivery: original; PDF; 26697 bytes
 - Delivery SHA-256: 5257e5ebc782b98bdc126ddea59f9354686975c0b7c3bb6b29076e13fd373b12

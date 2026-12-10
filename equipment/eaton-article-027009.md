@@ -2,7 +2,7 @@
 
 Eaton P3-100/V/SVB-SW/N — Main switch, P3, 100 A, rear mounting, 3 pole + N, STOP function, With black rotary handle and locking ring, Lockable in the 0 (Off) position. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-027009) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-027009.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-027009.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e5d3a57e-daed-4b9e-b6e5-617155bc9ded/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-027009) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-027009.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-027009.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-027009)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 027009 ([source](https://ecat.eaton.com/downloads/e5d3a57e-daed-4b9e-b6e5-617155bc9ded/cad_files_001.zip))
-- Manufacturer type: P3-100/V/SVB-SW/N ([source](https://ecat.eaton.com/downloads/e5d3a57e-daed-4b9e-b6e5-617155bc9ded/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/e5d3a57e-daed-4b9e-b6e5-617155bc9ded/cad_files_001.zip))
+- Manufacturer reference: 027009 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-027009))
+- Manufacturer type: P3-100/V/SVB-SW/N ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-027009))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-027009))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-erd-mcad-3d-models-p3-v-svb-n.stp to place the original solid geometry
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e5d3a57e-daed-4b9e-b6e5-617155bc9ded/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e5d3a57e-daed-4b9e-b6e5-617155bc9ded/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-027009)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p3-v-svb-n.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-027009%3Anative-2cf6af1d910c88f42da67714-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-027009/native-2cf6af1d910c88f42da67714-step)
 - Redistribution: unknown
 - Original SHA-256: 2cf6af1d910c88f42da67714b768f47cf6ffb9dc5fb11121fb2ca8de48c5bd67
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p3-v-svb-n.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-027009%3Anative-2cf6af1d910c88f42da67714-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p3-v-svb-n.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-027009%3Anative-2cf6af1d910c88f42da67714-step/download?source=1)
 - Delivery: source-bundle; ZIP; 243615 bytes
 - Delivery SHA-256: 6b14af1470855c2c911cb0fed6fb7a7f0fc3754278576828bbb19b88b9367689
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p3-v-svb-n.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-027009%3Anative-d95d7f1510a8e2d020c8e818-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-027009/native-d95d7f1510a8e2d020c8e818-dwg)
 - Redistribution: unknown
 - Original SHA-256: d95d7f1510a8e2d020c8e818d33c7725a24baee92580a660ebbbee24a2d67549
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p3-v-svb-n.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-027009%3Anative-d95d7f1510a8e2d020c8e818-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p3-v-svb-n.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-027009%3Anative-d95d7f1510a8e2d020c8e818-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 461721 bytes
 - Delivery SHA-256: 016a2354360e52a7cf2e9262053a53d7b597e6c92935c2da1609f5860164e95b
 

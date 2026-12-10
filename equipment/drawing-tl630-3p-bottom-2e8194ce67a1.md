@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains TL630-3p-bottom.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-tl630-3p-bottom-2e8194ce67a1%3Acad-tl630-3p-bottom-dwg-dd3827bf08e5a0/download?source=1)
 - Archive member: Tembreak 1/MCCB/TL630-3p-bottom.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-tl630-3p-bottom-2e8194ce67a1/cad-tl630-3p-bottom-dwg-dd3827bf08e5a0)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains TL630-3p-front.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-tl630-3p-bottom-2e8194ce67a1%3Acad-tl630-3p-bottom-dwg-dd3827bf08e5a0/download?source=1)
 - Archive member: Tembreak 1/MCCB/TL630-3p-front.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-tl630-3p-bottom-2e8194ce67a1/cad-tl630-3p-front-dwg-dfe5d42ca86da3)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains TL630-3p-top.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-tl630-3p-bottom-2e8194ce67a1%3Acad-tl630-3p-bottom-dwg-dd3827bf08e5a0/download?source=1)
 - Archive member: Tembreak 1/MCCB/TL630-3p-top.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-tl630-3p-bottom-2e8194ce67a1/cad-tl630-3p-top-dwg-d9f1342769d59e)
 - Redistribution: unknown

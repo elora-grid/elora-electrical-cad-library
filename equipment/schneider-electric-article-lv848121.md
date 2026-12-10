@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/50d1bc1981174fa5b5d14ec0d228587c6299b8d5.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848121%3Anative-ba79651e704c892fac0850d3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv848121/native-ba79651e704c892fac0850d3-step)
 - Redistribution: unknown
 - Original SHA-256: ba79651e704c892fac0850d3a55d7d930f6c5f25d0b977cf95ba368b12811d08
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LV848121/circuit-breaker-frame-masterpact-mtz3-63h1-fixed-for-micrologic-x-6300a-100ka-415vac-icu-4p/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/50d1bc1981174fa5b5d14ec0d228587c6299b8d5.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848121%3Anative-ba79651e704c892fac0850d3-step/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LV848121/circuit-breaker-frame-masterpact-mtz3-63h1-fixed-for-micrologic-x-6300a-100ka-415vac-icu-4p/)
 - Delivery: original; STEP; 4279886 bytes
 - Delivery SHA-256: ba79651e704c892fac0850d3a55d7d930f6c5f25d0b977cf95ba368b12811d08
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/3bfbec25e114808eb35f60874243a604a2f6d455.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848121%3Anative-43c7fec1a97e2bd96c85f125-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv848121/native-43c7fec1a97e2bd96c85f125-dwg)
 - Redistribution: unknown
 - Original SHA-256: 43c7fec1a97e2bd96c85f1252c2980cecc09d2451e856eeda17d4d8d89e9d582
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LV848121/circuit-breaker-frame-masterpact-mtz3-63h1-fixed-for-micrologic-x-6300a-100ka-415vac-icu-4p/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/3bfbec25e114808eb35f60874243a604a2f6d455.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848121%3Anative-43c7fec1a97e2bd96c85f125-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LV848121/circuit-breaker-frame-masterpact-mtz3-63h1-fixed-for-micrologic-x-6300a-100ka-415vac-icu-4p/)
 - Delivery: original; DWG; 67656 bytes
 - Delivery SHA-256: 43c7fec1a97e2bd96c85f1252c2980cecc09d2451e856eeda17d4d8d89e9d582
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/a3d38843d6e36e53c73ac664242cbc76f080b5a3.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848121%3Anative-2346f66c5e83ae94d44b2a8e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv848121/native-2346f66c5e83ae94d44b2a8e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 2346f66c5e83ae94d44b2a8e7e61f06983a8f3871abc05a6f44c236f49ea4cab
@@ -157,7 +157,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LV848121/circuit-breaker-frame-masterpact-mtz3-63h1-fixed-for-micrologic-x-6300a-100ka-415vac-icu-4p/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/a3d38843d6e36e53c73ac664242cbc76f080b5a3.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848121%3Anative-2346f66c5e83ae94d44b2a8e-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LV848121/circuit-breaker-frame-masterpact-mtz3-63h1-fixed-for-micrologic-x-6300a-100ka-415vac-icu-4p/)
 - Delivery: original; DWG; 33274 bytes
 - Delivery SHA-256: 2346f66c5e83ae94d44b2a8e7e61f06983a8f3871abc05a6f44c236f49ea4cab

@@ -40,9 +40,9 @@ CONTACTOR 4P-2F 2O EN
 - Manufacturer configuration: CONTACTOR 4P-2F 2O EN ([source](https://www.se.com/us/en/download/document/LC1D400086BWS207-CAD/))
 - Manufacturer drawing identity: CONTACTOR 4P-2F 2O ([source](https://www.se.com/us/en/download/document/LC1D400086BWS207-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/LC1D400086BWS207-CAD/))
-- Source document: LC1D400086BWS207-CAD; revision 00 ([source](https://download.se.com/files?p_File_Name=LC1D400086BWS207_2D-front.dxf&p_Doc_Ref=LC1D400086BWS207-CAD&p_enDocType=CAD))
-- Source document: LC1D400086BWS207-CAD; revision 00 ([source](https://download.se.com/files?p_File_Name=LC1D400086BWS207_3D-simplified.stp&p_Doc_Ref=LC1D400086BWS207-CAD&p_enDocType=CAD))
-- Source-model envelope: 84.5 × 126.5 × 171.1 mm ([source](https://download.se.com/files?p_File_Name=LC1D400086BWS207_3D-simplified.stp&p_Doc_Ref=LC1D400086BWS207-CAD&p_enDocType=CAD))
+- Source document: LC1D400086BWS207-CAD; revision 00 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-2f-2o-9b5465ef96%3Ase-2638f6f7a13185c573d8/download?source=1))
+- Source document: LC1D400086BWS207-CAD; revision 00 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-2f-2o-9b5465ef96%3Ase-a20075e9d0788cd8487f/download?source=1))
+- Source-model envelope: 84.5 × 126.5 × 171.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-2f-2o-9b5465ef96%3Ase-a20075e9d0788cd8487f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D400086BWS207-CAD/))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D400086BWS207_2D-front.dxf&p_Doc_Ref=LC1D400086BWS207-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-2f-2o-9b5465ef96%3Ase-2638f6f7a13185c573d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-4p-2f-2o-9b5465ef96/se-2638f6f7a13185c573d8)
 - Redistribution: unknown
 - Original SHA-256: d5e22a933eba52360806335196222f25f6595a08a3997271e2abc806eb37dcaa
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D400086BWS207-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D400086BWS207_2D-front.dxf&p_Doc_Ref=LC1D400086BWS207-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-2f-2o-9b5465ef96%3Ase-2638f6f7a13185c573d8/download?source=1)
 - Delivery: original; DXF; 107051 bytes
 - Delivery SHA-256: d5e22a933eba52360806335196222f25f6595a08a3997271e2abc806eb37dcaa
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D400086BWS207_3D-simplified.stp&p_Doc_Ref=LC1D400086BWS207-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-2f-2o-9b5465ef96%3Ase-a20075e9d0788cd8487f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-4p-2f-2o-9b5465ef96/se-a20075e9d0788cd8487f)
 - Redistribution: unknown
 - Original SHA-256: 413ac05c17c7ced03bc335be29e14100b9612de2cb8f8d1508fe894d6d06a6b6
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D400086BWS207-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D400086BWS207_3D-simplified.stp&p_Doc_Ref=LC1D400086BWS207-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-2f-2o-9b5465ef96%3Ase-a20075e9d0788cd8487f/download?source=1)
 - Delivery: source-bundle; ZIP; 416438 bytes
 - Delivery SHA-256: 74263d30b0d46fd921cce5ca167c806a4438d43c1191313941e3f5aedb2e568a
 

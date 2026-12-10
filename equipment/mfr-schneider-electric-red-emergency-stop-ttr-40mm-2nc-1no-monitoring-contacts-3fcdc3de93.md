@@ -36,9 +36,9 @@ Use the manufacturer configuration named Red emergency stop TTR 40mm 2NC 1NO mon
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Red emergency stop TTR 40mm 2NC 1NO monitoring contacts ([source](https://www.se.com/us/en/download/document/MCADID0002169_3D-CAD/))
-- Source document: MCADID0002169\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002169_2D-front.dxf&p_Doc_Ref=MCADID0002169_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002169\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002169_3D-simplified.stp&p_Doc_Ref=MCADID0002169_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 42 × 79.5 × 42 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002169_3D-simplified.stp&p_Doc_Ref=MCADID0002169_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002169\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-emergency-stop-ttr-40mm-2nc-1no-monitoring-contacts-3fcdc3de93%3Ase-d48945fce386f2e7f4e2/download?source=1))
+- Source document: MCADID0002169\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-emergency-stop-ttr-40mm-2nc-1no-monitoring-contacts-3fcdc3de93%3Ase-9fa189a27512f16a3aa0/download?source=1))
+- Source-model envelope: 42 × 79.5 × 42 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-emergency-stop-ttr-40mm-2nc-1no-monitoring-contacts-3fcdc3de93%3Ase-9fa189a27512f16a3aa0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002169_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002169_2D-front.dxf&p_Doc_Ref=MCADID0002169_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-emergency-stop-ttr-40mm-2nc-1no-monitoring-contacts-3fcdc3de93%3Ase-d48945fce386f2e7f4e2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-red-emergency-stop-ttr-40mm-2nc-1no-monitoring-contacts-3fcdc3de93/se-d48945fce386f2e7f4e2)
 - Redistribution: unknown
 - Original SHA-256: 66ba89651e23aa518251d0abbca474c3925e9dec2256b3fbfeb6407a1611c80f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002169_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002169_2D-front.dxf&p_Doc_Ref=MCADID0002169_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-emergency-stop-ttr-40mm-2nc-1no-monitoring-contacts-3fcdc3de93%3Ase-d48945fce386f2e7f4e2/download?source=1)
 - Delivery: source-bundle; ZIP; 44750 bytes
 - Delivery SHA-256: 7fe6386cc7109c9e5267bbb73b1aaca89ff50d7432263c389f58df0df74f6455
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002169_3D-simplified.stp&p_Doc_Ref=MCADID0002169_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-emergency-stop-ttr-40mm-2nc-1no-monitoring-contacts-3fcdc3de93%3Ase-9fa189a27512f16a3aa0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-red-emergency-stop-ttr-40mm-2nc-1no-monitoring-contacts-3fcdc3de93/se-9fa189a27512f16a3aa0)
 - Redistribution: unknown
 - Original SHA-256: bd120444c4880f21a80ee28dc0cf3c14fb2c393b0fec3456469fc4d0af4ee85d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002169_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002169_3D-simplified.stp&p_Doc_Ref=MCADID0002169_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-emergency-stop-ttr-40mm-2nc-1no-monitoring-contacts-3fcdc3de93%3Ase-9fa189a27512f16a3aa0/download?source=1)
 - Delivery: source-bundle; ZIP; 805165 bytes
 - Delivery SHA-256: af60fc6778c453ff5ce85bf8646c40cfbb9a1e159858e2bbb109fbb1e9eb338a
 

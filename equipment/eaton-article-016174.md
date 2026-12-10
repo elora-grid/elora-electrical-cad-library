@@ -2,7 +2,7 @@
 
 Eaton T0-8-8477/IVS — Step switch, 20 A, Service distribution board mounting, 8 contact unit(s), Contacts: 16, Maintained, 1-4, Design: 8477. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016174) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-016174.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-016174.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016174) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-016174.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-016174.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016174)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 016174 ([source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip))
-- Manufacturer type: T0-8-8477/IVS ([source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip))
+- Manufacturer reference: 016174 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016174))
+- Manufacturer type: T0-8-8477/IVS ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016174))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016174))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t0\_8\_ivs.stp to place the original solid geometry in your 3D assembly. The
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-016174)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_8_ivs.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-016174%3Anative-fad161227d7a8e353db87b90-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-016174/native-fad161227d7a8e353db87b90-step)
 - Redistribution: unknown
 - Original SHA-256: fad161227d7a8e353db87b905e1360be2d6274540f7b18c3004d6e527e0810a7
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_8_ivs.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-016174%3Anative-fad161227d7a8e353db87b90-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_8_ivs.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-016174%3Anative-fad161227d7a8e353db87b90-step/download?source=1)
 - Delivery: source-bundle; ZIP; 364992 bytes
 - Delivery SHA-256: f7253822f12bc47e9490cae6e714446043e5083b74dbad17fd6a5bed68ec1633
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t0-8-ivs.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-016174%3Anative-5ba519b0b83912bbc9496f47-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-016174/native-5ba519b0b83912bbc9496f47-dwg)
 - Redistribution: unknown
 - Original SHA-256: 5ba519b0b83912bbc9496f47f1fe73f7c641eca37c872f9a4e27918ca64ea1c4
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t0-8-ivs.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-016174%3Anative-5ba519b0b83912bbc9496f47-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t0-8-ivs.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-016174%3Anative-5ba519b0b83912bbc9496f47-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 397198 bytes
 - Delivery SHA-256: 779c4e27ab9a89129bea4403f75e069e8025605817280495031b243c1823cf07
 

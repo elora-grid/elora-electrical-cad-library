@@ -41,21 +41,21 @@ The supplied configuration is “39LYE366\_21.69”. Keep those frame, mounting 
 - Source configurations grouped on this page: 39LYE366\_21.69; 39LYE366\_23.19; 39LYE366: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
 - Manufacturer reference: 39LYE366\_21.69; 39LYE366 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Model envelope: 39LYE366\_21.69.step: 550.9 × 304.2 × 387.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE366\_23.19; 39LYE366 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE366\_21.69; 39LYE366 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE366 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE366\_21.69; 39LYE366 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE366\_21.69; 39LYE366 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE366\_23.19; 39LYE366 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE366\_23.19; 39LYE366 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
+- Model envelope: 39LYE366\_21.69.step: 550.9 × 304.2 × 387.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Ae1912dae7b68a2fd7698/download?source=1))
+- Manufacturer reference: 39LYE366\_23.19; 39LYE366 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A0d571ac576c1510ca071/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A0d571ac576c1510ca071/download?source=1))
+- Manufacturer reference: 39LYE366\_21.69; 39LYE366 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Ae1912dae7b68a2fd7698/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Ae1912dae7b68a2fd7698/download?source=1))
+- Manufacturer reference: 39LYE366 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Abfe78c216de6cf5cba46/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Abfe78c216de6cf5cba46/download?source=1))
+- Manufacturer reference: 39LYE366\_21.69; 39LYE366 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A1e4102c6286266d93a77/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A1e4102c6286266d93a77/download?source=1))
+- Manufacturer reference: 39LYE366\_21.69; 39LYE366 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Acbc2f2efc866b29885ed/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Acbc2f2efc866b29885ed/download?source=1))
+- Manufacturer reference: 39LYE366\_23.19; 39LYE366 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Af0937a3b0d33edf3f294/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Af0937a3b0d33edf3f294/download?source=1))
+- Manufacturer reference: 39LYE366\_23.19; 39LYE366 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A51fcfad5858b0e669b98/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A51fcfad5858b0e669b98/download?source=1))
 
 ## What the equipment does
 
@@ -162,7 +162,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 39LYE366
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Abfe78c216de6cf5cba46/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b/bfe78c216de6cf5cba46)
 - Redistribution: unknown
 - Original SHA-256: bfe78c216de6cf5cba46bba9f3ea64fdcd90f324f0c32c634100aeac32f085f7
@@ -171,9 +171,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:29Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Abfe78c216de6cf5cba46/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Abfe78c216de6cf5cba46/download?source=1)
 - Delivery: original; PDF; 134453 bytes
 - Delivery SHA-256: bfe78c216de6cf5cba46bba9f3ea64fdcd90f324f0c32c634100aeac32f085f7
 
@@ -181,7 +181,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 39LYE366\_21.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Ae1912dae7b68a2fd7698/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b/e1912dae7b68a2fd7698)
 - Redistribution: unknown
 - Original SHA-256: e1912dae7b68a2fd76988f0176e00c21c9c49b4f97eb409a2b38fe084483c5f7
@@ -190,9 +190,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:07:02Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Ae1912dae7b68a2fd7698/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Ae1912dae7b68a2fd7698/download?source=1)
 - Delivery: original; STEP; 4801309 bytes
 - Delivery SHA-256: e1912dae7b68a2fd76988f0176e00c21c9c49b4f97eb409a2b38fe084483c5f7
 
@@ -200,7 +200,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 39LYE366\_23.19
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A0d571ac576c1510ca071/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b/0d571ac576c1510ca071)
 - Redistribution: unknown
 - Original SHA-256: 0d571ac576c1510ca071bb9874613c81616396a8c9ed3c99b86e92c04ea9e35a
@@ -209,9 +209,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:00:20Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A0d571ac576c1510ca071/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A0d571ac576c1510ca071/download?source=1)
 - Delivery: original; DWG; 854556 bytes
 - Delivery SHA-256: 0d571ac576c1510ca071bb9874613c81616396a8c9ed3c99b86e92c04ea9e35a
 
@@ -219,7 +219,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (39LYE366\_23.19.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A0d571ac576c1510ca071/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0d571ac576c1510ca071bb9874613c81616396a8c9ed3c99b86e92c04ea9e35a
@@ -228,9 +228,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:00:20Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A0d571ac576c1510ca071/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A0d571ac576c1510ca071/download?source=1)
 - Delivery: converted; DXF; 1914282 bytes
 - Delivery SHA-256: caa6781392f174e89d72c10460021c99fad7bfd9f2f60a7790312356d3c97a37
 
@@ -238,7 +238,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 39LYE366\_23.19
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A9c4835538d36609367a2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b/9c4835538d36609367a2)
 - Redistribution: unknown
 - Original SHA-256: 9c4835538d36609367a221a7e989b2b5e14eb72349847ef93c4dd961b2e070a9
@@ -247,9 +247,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A9c4835538d36609367a2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A9c4835538d36609367a2/download?source=1)
 - Delivery: original; STEP; 4801407 bytes
 - Delivery SHA-256: 9c4835538d36609367a221a7e989b2b5e14eb72349847ef93c4dd961b2e070a9
 
@@ -257,7 +257,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 39LYE366\_21.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A1e4102c6286266d93a77/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b/1e4102c6286266d93a77)
 - Redistribution: unknown
 - Original SHA-256: 1e4102c6286266d93a77a31f75ad8b8221f6b8ce89101fc1a67cd15edddbdd22
@@ -266,9 +266,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A1e4102c6286266d93a77/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A1e4102c6286266d93a77/download?source=1)
 - Delivery: original; SAT; 6316136 bytes
 - Delivery SHA-256: 1e4102c6286266d93a77a31f75ad8b8221f6b8ce89101fc1a67cd15edddbdd22
 
@@ -276,7 +276,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 39LYE366\_21.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Acbc2f2efc866b29885ed/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b/cbc2f2efc866b29885ed)
 - Redistribution: unknown
 - Original SHA-256: cbc2f2efc866b29885ed53810dde1620f7cd4d5e7bf74971daaebe3c39f70c8b
@@ -285,9 +285,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:02:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Acbc2f2efc866b29885ed/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Acbc2f2efc866b29885ed/download?source=1)
 - Delivery: original; SLDPRT; 1735173 bytes
 - Delivery SHA-256: cbc2f2efc866b29885ed53810dde1620f7cd4d5e7bf74971daaebe3c39f70c8b
 
@@ -295,7 +295,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 39LYE366\_23.19
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Af0937a3b0d33edf3f294/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b/f0937a3b0d33edf3f294)
 - Redistribution: unknown
 - Original SHA-256: f0937a3b0d33edf3f294f75705874fd97ca8cd9c1b7ed55973b80bee62c16f12
@@ -304,9 +304,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:11:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Af0937a3b0d33edf3f294/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Af0937a3b0d33edf3f294/download?source=1)
 - Delivery: original; IGS; 10145614 bytes
 - Delivery SHA-256: f0937a3b0d33edf3f294f75705874fd97ca8cd9c1b7ed55973b80bee62c16f12
 
@@ -314,7 +314,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 39LYE366\_23.19
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A51fcfad5858b0e669b98/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b/51fcfad5858b0e669b98)
 - Redistribution: unknown
 - Original SHA-256: 51fcfad5858b0e669b981d87a9e19bee531d3ead6a28ede5d5c522f0aeb2e210
@@ -323,9 +323,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:02:31Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A51fcfad5858b0e669b98/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3A51fcfad5858b0e669b98/download?source=1)
 - Delivery: original; SLDPRT; 1727232 bytes
 - Delivery SHA-256: 51fcfad5858b0e669b981d87a9e19bee531d3ead6a28ede5d5c522f0aeb2e210
 
@@ -333,7 +333,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 39LYE366\_21.69, revision E. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_21.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Aofficial-dxf-a25c2504c6cb3b9382c6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired
@@ -345,7 +345,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 39LYE366\_23.19, revision E. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE366_23.19&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye366-21-69-dwg-2d-autocad-dwg-2000-7b5c323e7b%3Aofficial-dxf-1a64d5ddd5d76750dc76/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

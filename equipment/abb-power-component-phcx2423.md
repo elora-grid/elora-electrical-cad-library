@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106354A3207&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-power-component-phcx2423%3Anative-5215689b4c0067007a323b81-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-power-component-phcx2423/native-5215689b4c0067007a323b81-step)
 - Redistribution: unknown
 - Original SHA-256: 5215689b4c0067007a323b81fde640e32f0139c7b995aef70317adc560853fd6
@@ -115,9 +115,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106354A3207&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-power-component-phcx2423%3Anative-5215689b4c0067007a323b81-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106354A3207&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-power-component-phcx2423%3Anative-5215689b4c0067007a323b81-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1014890 bytes
 - Delivery SHA-256: 0e8a68efa19636b897d4e89d71942ca4e8389d44bd5a54a32608ff36197e1925
 

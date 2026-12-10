@@ -42,9 +42,9 @@ The supplied configuration is “XT1 4p FIXED PS 100mm UP”. Keep those frame, 
 - Manufacturer reference: 1SDH001295R0098 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0098&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0098&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0098\_1PA\_001\_00\_XT1\_4P\_FIXED\_PS\_100mm\_SUP.stp: 59 × 68 × 103.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0098&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0141 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0141&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0141&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0141\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_PS\_100mmx68mm\_SUP.stp: 59 × 68 × 103.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0141&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0141 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-fixed-ps-100mm-up-ff3594ca9c%3A959173c132f4b72a8770/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-fixed-ps-100mm-up-ff3594ca9c%3A959173c132f4b72a8770/download?source=1))
+- Model envelope: 1SDH001295R0141\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_PS\_100mmx68mm\_SUP.stp: 59 × 68 × 103.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-fixed-ps-100mm-up-ff3594ca9c%3A959173c132f4b72a8770/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0141
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0141&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-fixed-ps-100mm-up-ff3594ca9c%3A959173c132f4b72a8770/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt1-4p-fixed-ps-100mm-up-ff3594ca9c/959173c132f4b72a8770)
 - Redistribution: unknown
 - Original SHA-256: 959173c132f4b72a87702f4bfce57de200ceb07e7c56dc0be7f06b4ab3ff83cf
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:45:38.632092Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0141&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-fixed-ps-100mm-up-ff3594ca9c%3A959173c132f4b72a8770/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0141&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-fixed-ps-100mm-up-ff3594ca9c%3A959173c132f4b72a8770/download?source=1)
 - Delivery: original; STEP; 74873 bytes
 - Delivery SHA-256: 959173c132f4b72a87702f4bfce57de200ceb07e7c56dc0be7f06b4ab3ff83cf
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0141\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_PS\_100mmx68mm\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0141&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-fixed-ps-100mm-up-ff3594ca9c%3A959173c132f4b72a8770/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 959173c132f4b72a87702f4bfce57de200ceb07e7c56dc0be7f06b4ab3ff83cf
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:45:38.632092Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0141&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-fixed-ps-100mm-up-ff3594ca9c%3A959173c132f4b72a8770/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0141&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-fixed-ps-100mm-up-ff3594ca9c%3A959173c132f4b72a8770/download?source=1)
 - Delivery: converted; DXF; 48751 bytes
 - Delivery SHA-256: e72c1f435f0af356931d69dfba905d192abcc10df5f5a0fa3f51966d61b991b5
 

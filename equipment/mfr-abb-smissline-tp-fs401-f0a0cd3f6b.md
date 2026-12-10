@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE TP FS401.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP FS401 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2495&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108472A2495; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108472A2495; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-fs401-f0a0cd3f6b%3Aabb-97ee5b173a784c39c8f2/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-fs401-f0a0cd3f6b%3Aabb-97ee5b173a784c39c8f2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-fs401-f0a0cd3f6b/abb-97ee5b173a784c39c8f2)
 - Redistribution: unknown
 - Original SHA-256: 81de04557f7bfeb9dcfd2b3a97290c0678d1d9f9edb37d9b4cf5165f3a3cdc95
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2495&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-fs401-f0a0cd3f6b%3Aabb-97ee5b173a784c39c8f2/download?source=1)
 - Delivery: original; DXF; 331016 bytes
 - Delivery SHA-256: 81de04557f7bfeb9dcfd2b3a97290c0678d1d9f9edb37d9b4cf5165f3a3cdc95
 

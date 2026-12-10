@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, Measuring feed through,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, Measuring feed through, 2pts, 6mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010625_3D-CAD/))
-- Source document: MCADPE0010625\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010625_2D-front.dxf&p_Doc_Ref=MCADPE0010625_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010625\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010625_3D-simplified.stp&p_Doc_Ref=MCADPE0010625_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 8.1 × 105 × 52.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010625_3D-simplified.stp&p_Doc_Ref=MCADPE0010625_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010625\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-feed-through-2pts-6mm-9700c7635f%3Ase-9463503b8813eee97df7/download?source=1))
+- Source document: MCADPE0010625\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-feed-through-2pts-6mm-9700c7635f%3Ase-f03fc6d6003aef127783/download?source=1))
+- Source-model envelope: 8.1 × 105 × 52.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-feed-through-2pts-6mm-9700c7635f%3Ase-f03fc6d6003aef127783/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010625_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010625_2D-front.dxf&p_Doc_Ref=MCADPE0010625_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-feed-through-2pts-6mm-9700c7635f%3Ase-9463503b8813eee97df7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-measuring-feed-through-2pts-6mm-9700c7635f/se-9463503b8813eee97df7)
 - Redistribution: unknown
 - Original SHA-256: 0f1c6fa0a581f7aa94d7a0a480d683174c8de1d90fe7783acbe4f51e744d1d29
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010625_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010625_2D-front.dxf&p_Doc_Ref=MCADPE0010625_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-feed-through-2pts-6mm-9700c7635f%3Ase-9463503b8813eee97df7/download?source=1)
 - Delivery: original; DXF; 54571 bytes
 - Delivery SHA-256: 0f1c6fa0a581f7aa94d7a0a480d683174c8de1d90fe7783acbe4f51e744d1d29
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010625_3D-simplified.stp&p_Doc_Ref=MCADPE0010625_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-feed-through-2pts-6mm-9700c7635f%3Ase-f03fc6d6003aef127783/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-measuring-feed-through-2pts-6mm-9700c7635f/se-f03fc6d6003aef127783)
 - Redistribution: unknown
 - Original SHA-256: 785da9d8b8cf8a4e790781664fcf2ca70c7e2adf23efcb3d9cbde9c07d536723
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010625_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010625_3D-simplified.stp&p_Doc_Ref=MCADPE0010625_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-feed-through-2pts-6mm-9700c7635f%3Ase-f03fc6d6003aef127783/download?source=1)
 - Delivery: source-bundle; ZIP; 162565 bytes
 - Delivery SHA-256: 7fff2c39f640df2a73ff7f6ac0e7f112e4d6b51a68622cfe302a91ab4a27874a
 

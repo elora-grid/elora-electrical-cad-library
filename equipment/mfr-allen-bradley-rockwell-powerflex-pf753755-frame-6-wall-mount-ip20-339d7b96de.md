@@ -36,7 +36,7 @@ Use the manufacturer configuration named Rockwell PowerFlex PF753755 Frame 6 Wal
 
 - Manufacturer drawing identity: Rockwell PowerFlex PF753755 Frame 6 Wall Mount IP20 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 - Named ingress-protection rating: IP20 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 309.4 × 665.5 × 346.2 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-6-Wall-Mount-IP20-CAD-Block.stp))
+- Source-model envelope: 309.4 × 665.5 × 346.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-6-wall-mount-ip20-339d7b96de%3Anhp-174121/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-6-Wall-Mount-IP20-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-6-wall-mount-ip20-339d7b96de%3Anhp-174121/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-6-wall-mount-ip20-339d7b96de/nhp-174121)
 - Redistribution: unknown
 - Original SHA-256: 3bee902f12ad74225405e162e87e7e5b3e5efd700f7468b854ff165d31f0c15a
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:33:54.128324+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-6-Wall-Mount-IP20-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-6-wall-mount-ip20-339d7b96de%3Anhp-174121/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-6-Wall-Mount-IP20-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-6-wall-mount-ip20-339d7b96de%3Anhp-174121/download?source=1)
 - Delivery: original; STEP; 4202314 bytes
 - Delivery SHA-256: 3bee902f12ad74225405e162e87e7e5b3e5efd700f7468b854ff165d31f0c15a
 

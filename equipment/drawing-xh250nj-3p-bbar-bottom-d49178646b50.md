@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH250NJ-3P-BBAR-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh250nj-3p-bbar-bottom-d49178646b50%3Acad-xh250nj-3p-bbar-bottom-dwg-391c8d813381ef/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH250NJ-3P-BBAR-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh250nj-3p-bbar-bottom-d49178646b50/cad-xh250nj-3p-bbar-bottom-dwg-391c8d813381ef)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH250NJ-3P-BBAR-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh250nj-3p-bbar-bottom-d49178646b50%3Acad-xh250nj-3p-bbar-bottom-dwg-391c8d813381ef/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH250NJ-3P-BBAR-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh250nj-3p-bbar-bottom-d49178646b50/cad-xh250nj-3p-bbar-front-dwg-e326d5462bd9d5)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH250NJ-3P-BBAR-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh250nj-3p-bbar-bottom-d49178646b50%3Acad-xh250nj-3p-bbar-bottom-dwg-391c8d813381ef/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH250NJ-3P-BBAR-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh250nj-3p-bbar-bottom-d49178646b50/cad-xh250nj-3p-bbar-top-dwg-90b31fdcafaa17)
 - Redistribution: unknown

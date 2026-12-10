@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - switch-disconnector-fuse - 4
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - switch-disconnector-fuse - 4 P - 125A - DIN 00 ([source](https://www.se.com/us/en/download/document/MCADPD0003923_3D-CAD/))
-- Source document: MCADPD0003923\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003923_2D-front.dxf&p_Doc_Ref=MCADPD0003923_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003923\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003923_3D-simplified.stp&p_Doc_Ref=MCADPD0003923_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 162 × 127 × 185 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003923_3D-simplified.stp&p_Doc_Ref=MCADPD0003923_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003923\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-125a-din-00-ee122a8de5%3Ase-7c9624e550993a13d02f/download?source=1))
+- Source document: MCADPD0003923\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-125a-din-00-ee122a8de5%3Ase-07568c4b832c7d77f3c2/download?source=1))
+- Source-model envelope: 162 × 127 × 185 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-125a-din-00-ee122a8de5%3Ase-07568c4b832c7d77f3c2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003923_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003923_2D-front.dxf&p_Doc_Ref=MCADPD0003923_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-125a-din-00-ee122a8de5%3Ase-7c9624e550993a13d02f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-125a-din-00-ee122a8de5/se-7c9624e550993a13d02f)
 - Redistribution: unknown
 - Original SHA-256: d6c4045bfa519819cbd041ff5f066a16c51ed7b3ce66f1429ec6ff422a76a480
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003923_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003923_2D-front.dxf&p_Doc_Ref=MCADPD0003923_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-125a-din-00-ee122a8de5%3Ase-7c9624e550993a13d02f/download?source=1)
 - Delivery: original; DXF; 20053 bytes
 - Delivery SHA-256: d6c4045bfa519819cbd041ff5f066a16c51ed7b3ce66f1429ec6ff422a76a480
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003923_3D-simplified.stp&p_Doc_Ref=MCADPD0003923_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-125a-din-00-ee122a8de5%3Ase-07568c4b832c7d77f3c2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-125a-din-00-ee122a8de5/se-07568c4b832c7d77f3c2)
 - Redistribution: unknown
 - Original SHA-256: 8e25f09e06d2b597e712e3fffc6fe8e5e915f6bed3f1179d26dd85f1a7ed4282
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003923_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003923_3D-simplified.stp&p_Doc_Ref=MCADPD0003923_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-125a-din-00-ee122a8de5%3Ase-07568c4b832c7d77f3c2/download?source=1)
 - Delivery: source-bundle; ZIP; 98292 bytes
 - Delivery SHA-256: 0bc4ea4a1ba785114f236f2ea46abe9d7569c45990d79edfe985ab9a48b7868f
 

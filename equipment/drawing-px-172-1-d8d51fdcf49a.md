@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-172-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-172-1-d8d51fdcf49a%3Acad-px-172-1-dwg-75690f23a87483/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-172-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-172-2.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-172-1-d8d51fdcf49a%3Acad-px-172-1-dwg-75690f23a87483/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-172-2.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-272-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-172-1-d8d51fdcf49a%3Acad-px-172-1-dwg-75690f23a87483/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-272-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

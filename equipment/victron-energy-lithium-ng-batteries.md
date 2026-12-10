@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/Bracket-for-Lithium-NG-Batteries-step.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lithium-ng-batteries%3Avictron-energy-bracket-for-lithium-ng-batteries-step-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lithium-ng-batteries/victron-energy-bracket-for-lithium-ng-batteries-step-step)
 - Redistribution: unknown
 - Original SHA-256: cd99287c4b8e07f5ec28c4d68a74f6094e94dccd0a3944bb2852f3a77e5fe5f7
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lithium-ng-batteries)
 - Delivery: original; STEP; 361703 bytes
 - Delivery SHA-256: cd99287c4b8e07f5ec28c4d68a74f6094e94dccd0a3944bb2852f3a77e5fe5f7
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/LiFePO4-Battery-12,8V-100Ah-NG-(stp).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lithium-ng-batteries%3Avictron-energy-lifepo4-battery-12-8v-100ah-ng-stp-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lithium-ng-batteries/victron-energy-lifepo4-battery-12-8v-100ah-ng-stp-step)
 - Redistribution: unknown
 - Original SHA-256: ace74b0307b730d433aa3e648908b52cc82716bdf9dc8aaa2fe8f6c44ffd812d
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lithium-ng-batteries)
 - Delivery: original; STEP; 7880270 bytes
 - Delivery SHA-256: ace74b0307b730d433aa3e648908b52cc82716bdf9dc8aaa2fe8f6c44ffd812d
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/LiFePO4-Battery-12,8V-150Ah-NG-(stp).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lithium-ng-batteries%3Avictron-energy-lifepo4-battery-12-8v-150ah-ng-stp-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lithium-ng-batteries/victron-energy-lifepo4-battery-12-8v-150ah-ng-stp-step)
 - Redistribution: unknown
 - Original SHA-256: 0aa78ef525614b17b5baf78df914c1e7acccdbccfd5c709908ebb71459572801
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lithium-ng-batteries)
 - Delivery: original; STEP; 7883251 bytes
 - Delivery SHA-256: 0aa78ef525614b17b5baf78df914c1e7acccdbccfd5c709908ebb71459572801
 
@@ -157,7 +157,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/LiFePO4-Battery-12.8V200Ah-NG-(stp-).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lithium-ng-batteries%3Avictron-energy-lifepo4-battery-12-8v200ah-ng-stp-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lithium-ng-batteries/victron-energy-lifepo4-battery-12-8v200ah-ng-stp-step)
 - Redistribution: unknown
 - Original SHA-256: ae0fc44a4acdb6d0369787c3aca0436ff68e880ba4e80f2d8b531a6ca3da7f35
@@ -170,7 +170,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lithium-ng-batteries)
 - Delivery: original; STEP; 10220524 bytes
 - Delivery SHA-256: ae0fc44a4acdb6d0369787c3aca0436ff68e880ba4e80f2d8b531a6ca3da7f35
 
@@ -178,7 +178,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/LiFePO4-Battery-12.8V300Ah-NG-(BAT5121306.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lithium-ng-batteries%3Avictron-energy-lifepo4-battery-12-8v300ah-ng-bat5121306-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lithium-ng-batteries/victron-energy-lifepo4-battery-12-8v300ah-ng-bat5121306-step)
 - Redistribution: unknown
 - Original SHA-256: e47ba8eb1f4a66b2096c9abcd2f1280b4ee37c1e49875cc7e2f5b4ae2175f733
@@ -191,7 +191,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lithium-ng-batteries)
 - Delivery: original; STEP; 10957759 bytes
 - Delivery SHA-256: e47ba8eb1f4a66b2096c9abcd2f1280b4ee37c1e49875cc7e2f5b4ae2175f733
 
@@ -199,7 +199,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/LiFePO4-Battery-25.6V100Ah-NG-(stp-).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lithium-ng-batteries%3Avictron-energy-lifepo4-battery-25-6v100ah-ng-stp-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lithium-ng-batteries/victron-energy-lifepo4-battery-25-6v100ah-ng-stp-step)
 - Redistribution: unknown
 - Original SHA-256: ae0fc44a4acdb6d0369787c3aca0436ff68e880ba4e80f2d8b531a6ca3da7f35
@@ -212,7 +212,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lithium-ng-batteries)
 - Delivery: original; STEP; 10220524 bytes
 - Delivery SHA-256: ae0fc44a4acdb6d0369787c3aca0436ff68e880ba4e80f2d8b531a6ca3da7f35
 
@@ -220,7 +220,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/LiFePO4-Battery-25.6V200Ah-NG-(stp).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lithium-ng-batteries%3Avictron-energy-lifepo4-battery-25-6v200ah-ng-stp-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lithium-ng-batteries/victron-energy-lifepo4-battery-25-6v200ah-ng-stp-step)
 - Redistribution: unknown
 - Original SHA-256: 7fd55ea3187b43c996515487a20f9f4b0b65edb9207ab7c2a944f6340fbef6a6
@@ -233,7 +233,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lithium-ng-batteries)
 - Delivery: original; STEP; 12213190 bytes
 - Delivery SHA-256: 7fd55ea3187b43c996515487a20f9f4b0b65edb9207ab7c2a944f6340fbef6a6
 
@@ -241,7 +241,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/LiFePO4-Battery-25.6V300Ah-NG-(stp).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lithium-ng-batteries%3Avictron-energy-lifepo4-battery-25-6v300ah-ng-stp-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lithium-ng-batteries/victron-energy-lifepo4-battery-25-6v300ah-ng-stp-step)
 - Redistribution: unknown
 - Original SHA-256: e317f7d6c655cd01fceecbf99da0c16f70f69dd6f11878177d059b69399a8677
@@ -254,7 +254,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lithium-ng-batteries)
 - Delivery: original; STEP; 13197116 bytes
 - Delivery SHA-256: e317f7d6c655cd01fceecbf99da0c16f70f69dd6f11878177d059b69399a8677
 
@@ -262,7 +262,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/LiFePO4-Battery-51.2V100Ah-NG-(stp).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lithium-ng-batteries%3Avictron-energy-lifepo4-battery-51-2v100ah-ng-stp-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lithium-ng-batteries/victron-energy-lifepo4-battery-51-2v100ah-ng-stp-step)
 - Redistribution: unknown
 - Original SHA-256: 251121562e282431a0c3c43aa0d1f403af2131ed2b909f1e7ce5306c069edb72
@@ -275,7 +275,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lithium-ng-batteries)
 - Delivery: original; STEP; 12551317 bytes
 - Delivery SHA-256: 251121562e282431a0c3c43aa0d1f403af2131ed2b909f1e7ce5306c069edb72
 

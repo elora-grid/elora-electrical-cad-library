@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference agc-150-engine-drive-data-sheet-4921240617-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/h43dmlbo/agc-150-engine-drive-data-sheet-4921240617-uk.pdf?rnd=134122545921130000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-agc-150-engine-drive-data-sheet-4921240617-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: dfb9b74412a477396c12d3cfd1a6eaa749ae08a210c16769e375e7fe2274b822
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:03Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/h43dmlbo/agc-150-engine-drive-data-sheet-4921240617-uk.pdf?rnd=134122545921130000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-agc-150-engine-drive-data-sheet-4921240617-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ie-150-agc-150-engine-communication-4189341302-uk.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference ie-150-agc-150-engine-communication-4189341302-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/t3ddpscm/ie-150-agc-150-engine-communication-4189341302-uk.pdf?rnd=134285079498100000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-agc-150-engine-drive-c8dace5242%3A9eb558c53be49bcbae90/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9eb558c53be49bcbae90737cad76aeccc18506cf2f4b5cc3beb5f0c0fb688fbd
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:08Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/t3ddpscm/ie-150-agc-150-engine-communication-4189341302-uk.pdf?rnd=134285079498100000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-agc-150-engine-drive-c8dace5242%3A9eb558c53be49bcbae90/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### agc-150-2d-cad-drawing.dwg
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference agc-150-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/qxnf3xvo/agc-150-2d-cad-drawing.dwg?rnd=133987733057570000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-agc-150-engine-drive-c8dace5242%3Ae7bc7ed008a501c213de/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e7bc7ed008a501c213de561a1702cb2ce8efd81c1c291d62177fcc4028c31d6e
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:04Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/qxnf3xvo/agc-150-2d-cad-drawing.dwg?rnd=133987733057570000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-agc-150-engine-drive-c8dace5242%3Ae7bc7ed008a501c213de/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### agc-150-3d-step-file.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference agc-150-3d-step-file.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/t2ajjpbz/agc-150-3d-step-file.zip?rnd=133621447292230000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-agc-150-engine-drive-c8dace5242%3A84ed74ed72247277e06d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 84ed74ed72247277e06dffd265f823a7c9fa02947e3da17f207108685169afbd
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:50:34Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/t2ajjpbz/agc-150-3d-step-file.zip?rnd=133621447292230000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-agc-150-engine-drive-c8dace5242%3A84ed74ed72247277e06d/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

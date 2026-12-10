@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYCCOTHCER20_2D-front.dxf&p_Doc_Ref=NSYCCOTHCER20_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb%3Anative-b85bfa1dd3da9a6bf1759e4e-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb/native-b85bfa1dd3da9a6bf1759e4e-dxf)
 - Redistribution: unknown
 - Original SHA-256: b85bfa1dd3da9a6bf1759e4e2286fab927d8e224daceef2b193a2d268352dbc4
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYCCOTHCER20_2D-front.dxf&p_Doc_Ref=NSYCCOTHCER20_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb%3Anative-b85bfa1dd3da9a6bf1759e4e-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCCOTHCER20_2D-front.dxf&p_Doc_Ref=NSYCCOTHCER20_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb%3Anative-b85bfa1dd3da9a6bf1759e4e-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 93828 bytes
 - Delivery SHA-256: 866f1eb3c6e63ca5153c278bc354977ea5748347d1eafef278da4e426879b5a4
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYCCOTHCER20_3D-simplified.stp&p_Doc_Ref=NSYCCOTHCER20_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb%3Anative-ab1cd448df1d20fbbbac23c8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb/native-ab1cd448df1d20fbbbac23c8-step)
 - Redistribution: unknown
 - Original SHA-256: ab1cd448df1d20fbbbac23c8b93d097a646fde52c0605737bca2afb8b9acb68c
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYCCOTHCER20_3D-simplified.stp&p_Doc_Ref=NSYCCOTHCER20_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb%3Anative-ab1cd448df1d20fbbbac23c8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCCOTHCER20_3D-simplified.stp&p_Doc_Ref=NSYCCOTHCER20_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb%3Anative-ab1cd448df1d20fbbbac23c8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1318252 bytes
 - Delivery SHA-256: 5974e2930e45c911b16777761f6049a8181ea348bedc71c8a292c8a211f810e0
 

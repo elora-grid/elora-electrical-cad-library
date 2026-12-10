@@ -36,9 +36,9 @@ Use the manufacturer configuration named joystick controller Ø22 4-direction sp
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: joystick controller Ø22 4-direction spring return 1NO per direction ([source](https://www.se.com/us/en/download/document/MCADID0002879_3D-CAD/))
-- Source document: MCADID0002879\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002879_2D-front.dxf&p_Doc_Ref=MCADID0002879_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002879\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002879_3D-simplified.stp&p_Doc_Ref=MCADID0002879_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.5 × 29.8 × 84.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002879_3D-simplified.stp&p_Doc_Ref=MCADID0002879_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002879\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-spring-return-1no-per-direction-ec8ea63633%3Ase-bf2aadf266b949071724/download?source=1))
+- Source document: MCADID0002879\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-spring-return-1no-per-direction-ec8ea63633%3Ase-b7a8265a653e1f7989ad/download?source=1))
+- Source-model envelope: 29.5 × 29.8 × 84.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-spring-return-1no-per-direction-ec8ea63633%3Ase-b7a8265a653e1f7989ad/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002879_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002879_2D-front.dxf&p_Doc_Ref=MCADID0002879_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-spring-return-1no-per-direction-ec8ea63633%3Ase-bf2aadf266b949071724/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-joystick-controller-22-4-direction-spring-return-1no-per-direction-ec8ea63633/se-bf2aadf266b949071724)
 - Redistribution: unknown
 - Original SHA-256: 04bf8f6a1ecda5d67cc8a87c18263614a6ad245e1cb49895797036790058644e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002879_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002879_2D-front.dxf&p_Doc_Ref=MCADID0002879_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-spring-return-1no-per-direction-ec8ea63633%3Ase-bf2aadf266b949071724/download?source=1)
 - Delivery: original; DXF; 13674 bytes
 - Delivery SHA-256: 04bf8f6a1ecda5d67cc8a87c18263614a6ad245e1cb49895797036790058644e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002879_3D-simplified.stp&p_Doc_Ref=MCADID0002879_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-spring-return-1no-per-direction-ec8ea63633%3Ase-b7a8265a653e1f7989ad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-joystick-controller-22-4-direction-spring-return-1no-per-direction-ec8ea63633/se-b7a8265a653e1f7989ad)
 - Redistribution: unknown
 - Original SHA-256: a0e9839599586abae5573c58604338c2feeef19671b8f4288e1eea571e6de407
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002879_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002879_3D-simplified.stp&p_Doc_Ref=MCADID0002879_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-spring-return-1no-per-direction-ec8ea63633%3Ase-b7a8265a653e1f7989ad/download?source=1)
 - Delivery: original; STEP; 100967 bytes
 - Delivery SHA-256: a0e9839599586abae5573c58604338c2feeef19671b8f4288e1eea571e6de407
 

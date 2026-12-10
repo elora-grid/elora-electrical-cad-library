@@ -36,7 +36,7 @@ Use the manufacturer configuration named 2080 REMLCD ASSY.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 2080 REMLCD ASSY ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 130 × 108.6 × 36.2 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-REMLCD-ASSY-STP-3D-CAD-Block.zip))
+- Source-model envelope: 130 × 108.6 × 36.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-remlcd-assy-8fecb26781%3Anhp-199566/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-REMLCD-ASSY-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-remlcd-assy-8fecb26781%3Anhp-199566/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2080-remlcd-assy-8fecb26781/nhp-199566)
 - Redistribution: unknown
 - Original SHA-256: d281977901be01f4e8b1b189a7b94a6196d1ba94da07965ac0eb72910e3ac5ca
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:53:45.675375+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-REMLCD-ASSY-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-remlcd-assy-8fecb26781%3Anhp-199566/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-REMLCD-ASSY-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-remlcd-assy-8fecb26781%3Anhp-199566/download?source=1)
 - Delivery: original; ZIP; 447272 bytes
 - Delivery SHA-256: d281977901be01f4e8b1b189a7b94a6196d1ba94da07965ac0eb72910e3ac5ca
 

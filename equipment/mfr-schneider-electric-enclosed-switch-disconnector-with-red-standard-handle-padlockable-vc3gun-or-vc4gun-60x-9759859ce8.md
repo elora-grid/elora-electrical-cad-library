@@ -36,9 +36,9 @@ Use the manufacturer configuration named Enclosed switch-disconnector with red s
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Enclosed switch-disconnector with red standard handle padlockable VC3GUN or VC4GUN, 60x60 ([source](https://www.se.com/us/en/download/document/MCADPD0005315_3D-CAD/))
-- Source document: MCADPD0005315\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005315_2D-front.dxf&p_Doc_Ref=MCADPD0005315_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005315\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005315_3D-simplified.stp&p_Doc_Ref=MCADPD0005315_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 164 × 131.4 × 193 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005315_3D-simplified.stp&p_Doc_Ref=MCADPD0005315_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005315\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-with-red-standard-handle-padlockable-vc3gun-or-vc4gun-60x-9759859ce8%3Ase-fec9f6e1d308bb8c457e/download?source=1))
+- Source document: MCADPD0005315\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-with-red-standard-handle-padlockable-vc3gun-or-vc4gun-60x-9759859ce8%3Ase-07bc45634536468740a4/download?source=1))
+- Source-model envelope: 164 × 131.4 × 193 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-with-red-standard-handle-padlockable-vc3gun-or-vc4gun-60x-9759859ce8%3Ase-07bc45634536468740a4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005315_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005315_2D-front.dxf&p_Doc_Ref=MCADPD0005315_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-with-red-standard-handle-padlockable-vc3gun-or-vc4gun-60x-9759859ce8%3Ase-fec9f6e1d308bb8c457e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-enclosed-switch-disconnector-with-red-standard-handle-padlockable-vc3gun-or-vc4gun-60x-9759859ce8/se-fec9f6e1d308bb8c457e)
 - Redistribution: unknown
 - Original SHA-256: e7315e8e0a5edcf313e3c5f46ffb42fb2f57fd9aa28298a3d3bbffa736c1c348
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005315_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005315_2D-front.dxf&p_Doc_Ref=MCADPD0005315_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-with-red-standard-handle-padlockable-vc3gun-or-vc4gun-60x-9759859ce8%3Ase-fec9f6e1d308bb8c457e/download?source=1)
 - Delivery: original; DXF; 57598 bytes
 - Delivery SHA-256: e7315e8e0a5edcf313e3c5f46ffb42fb2f57fd9aa28298a3d3bbffa736c1c348
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005315_3D-simplified.stp&p_Doc_Ref=MCADPD0005315_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-with-red-standard-handle-padlockable-vc3gun-or-vc4gun-60x-9759859ce8%3Ase-07bc45634536468740a4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-enclosed-switch-disconnector-with-red-standard-handle-padlockable-vc3gun-or-vc4gun-60x-9759859ce8/se-07bc45634536468740a4)
 - Redistribution: unknown
 - Original SHA-256: ea7ce827dfcb5c88305e5abbd42bc12020444169013aa8016b9d7b442cac943e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005315_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005315_3D-simplified.stp&p_Doc_Ref=MCADPD0005315_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-with-red-standard-handle-padlockable-vc3gun-or-vc4gun-60x-9759859ce8%3Ase-07bc45634536468740a4/download?source=1)
 - Delivery: source-bundle; ZIP; 92007 bytes
 - Delivery SHA-256: c1646f5d5d38ef04cef8da9181e0cd9c66da4b1af573c1a9c86dd75d01b86505
 

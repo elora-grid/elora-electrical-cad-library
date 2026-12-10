@@ -36,9 +36,9 @@ Use the manufacturer configuration named Thermostat, Acti9 TH7, 1 zone, temperat
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Thermostat, Acti9 TH7, 1 zone, temperature monitoring from -40 °C to 80 °C, supplied without probe ([source](https://www.se.com/us/en/download/document/CCT15842_3D-CAD/))
-- Source document: CCT15842\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=CCT15842_2D-front.dxf&p_Doc_Ref=CCT15842_3D-CAD&p_enDocType=CAD))
-- Source document: CCT15842\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=CCT15842_3D-simplified.stp&p_Doc_Ref=CCT15842_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35.6 × 88 × 67.2 mm ([source](https://download.se.com/files?p_File_Name=CCT15842_3D-simplified.stp&p_Doc_Ref=CCT15842_3D-CAD&p_enDocType=CAD))
+- Source document: CCT15842\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-acti9-th7-1-zone-temperature-monitoring-from-40-c-to-80-c-supplied-without-1b46d519a1%3Ase-0a55c137c06605a3d9fe/download?source=1))
+- Source document: CCT15842\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-acti9-th7-1-zone-temperature-monitoring-from-40-c-to-80-c-supplied-without-1b46d519a1%3Ase-7dddb0e9ac94eaf1834a/download?source=1))
+- Source-model envelope: 35.6 × 88 × 67.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-acti9-th7-1-zone-temperature-monitoring-from-40-c-to-80-c-supplied-without-1b46d519a1%3Ase-7dddb0e9ac94eaf1834a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/CCT15842_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=CCT15842_2D-front.dxf&p_Doc_Ref=CCT15842_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-acti9-th7-1-zone-temperature-monitoring-from-40-c-to-80-c-supplied-without-1b46d519a1%3Ase-0a55c137c06605a3d9fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-thermostat-acti9-th7-1-zone-temperature-monitoring-from-40-c-to-80-c-supplied-without-1b46d519a1/se-0a55c137c06605a3d9fe)
 - Redistribution: unknown
 - Original SHA-256: 3555009865fc2ddd18c2b15bb8cb727c2271bf4db77dcf8ced7b90535de511eb
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/CCT15842_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=CCT15842_2D-front.dxf&p_Doc_Ref=CCT15842_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-acti9-th7-1-zone-temperature-monitoring-from-40-c-to-80-c-supplied-without-1b46d519a1%3Ase-0a55c137c06605a3d9fe/download?source=1)
 - Delivery: original; DXF; 77797 bytes
 - Delivery SHA-256: 3555009865fc2ddd18c2b15bb8cb727c2271bf4db77dcf8ced7b90535de511eb
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=CCT15842_3D-simplified.stp&p_Doc_Ref=CCT15842_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-acti9-th7-1-zone-temperature-monitoring-from-40-c-to-80-c-supplied-without-1b46d519a1%3Ase-7dddb0e9ac94eaf1834a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-thermostat-acti9-th7-1-zone-temperature-monitoring-from-40-c-to-80-c-supplied-without-1b46d519a1/se-7dddb0e9ac94eaf1834a)
 - Redistribution: unknown
 - Original SHA-256: 7d7b1d0e59373a4a32486e53238876e6f53fa2920a920363bd17961c1a3b4005
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/CCT15842_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=CCT15842_3D-simplified.stp&p_Doc_Ref=CCT15842_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermostat-acti9-th7-1-zone-temperature-monitoring-from-40-c-to-80-c-supplied-without-1b46d519a1%3Ase-7dddb0e9ac94eaf1834a/download?source=1)
 - Delivery: source-bundle; ZIP; 414423 bytes
 - Delivery SHA-256: 919c57ec6ea27381a12aec4aa3a470315ed744653040f143bc51979296e7a188
 

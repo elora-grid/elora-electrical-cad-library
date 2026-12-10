@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XH250NJ-4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xh250nj-4p-front-e7e51d7210bc%3Acad-motor-xh250nj-4p-front-dwg-ffe7586b082e71/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XH250NJ-4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xh250nj-4p-front-e7e51d7210bc/cad-motor-xh250nj-4p-front-dwg-ffe7586b082e71)
 - Redistribution: unknown
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XH250NJ-4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xh250nj-4p-front-e7e51d7210bc%3Acad-motor-xh250nj-4p-front-dwg-ffe7586b082e71/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XH250NJ-4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xh250nj-4p-front-e7e51d7210bc/cad-motor-xh250nj-4p-top-dwg-2ba3c04deadd35)
 - Redistribution: unknown

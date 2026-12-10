@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A6568&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-dn45-dn60-dn100-dx45-dx60-dx100-rcbo-1p-n-dbf3c517a9%3Anative-28eb8f8842e726a815f6a713-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-aeg-dn45-dn60-dn100-dx45-dx60-dx100-rcbo-1p-n-dbf3c517a9/native-28eb8f8842e726a815f6a713-pdf)
 - Redistribution: unknown
 - Original SHA-256: 28eb8f8842e726a815f6a71398975307ace5bc6924e624f05d407dbd40e82419
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A6568&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-dn45-dn60-dn100-dx45-dx60-dx100-rcbo-1p-n-dbf3c517a9%3Anative-28eb8f8842e726a815f6a713-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A6568&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-dn45-dn60-dn100-dx45-dx60-dx100-rcbo-1p-n-dbf3c517a9%3Anative-28eb8f8842e726a815f6a713-pdf/download?source=1)
 - Delivery: original; PDF; 417208 bytes
 - Delivery SHA-256: 28eb8f8842e726a815f6a71398975307ace5bc6924e624f05d407dbd40e82419
 
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A6569&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-dn45-dn60-dn100-dx45-dx60-dx100-rcbo-1p-n-dbf3c517a9%3Anative-c0aa24c2f7b4cc0752426e56-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-aeg-dn45-dn60-dn100-dx45-dx60-dx100-rcbo-1p-n-dbf3c517a9/native-c0aa24c2f7b4cc0752426e56-step)
 - Redistribution: unknown
 - Original SHA-256: c0aa24c2f7b4cc0752426e568de6b43e4fa52ca4749cda6a9526bdfc6c17d616
@@ -111,9 +111,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A6569&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-dn45-dn60-dn100-dx45-dx60-dx100-rcbo-1p-n-dbf3c517a9%3Anative-c0aa24c2f7b4cc0752426e56-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A6569&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-dn45-dn60-dn100-dx45-dx60-dx100-rcbo-1p-n-dbf3c517a9%3Anative-c0aa24c2f7b4cc0752426e56-step/download?source=1)
 - Delivery: source-bundle; ZIP; 4369735 bytes
 - Delivery SHA-256: ba1541035f6594a2424356280d2d9e19f72f660bc14978a10695951b0d9ea0ef
 

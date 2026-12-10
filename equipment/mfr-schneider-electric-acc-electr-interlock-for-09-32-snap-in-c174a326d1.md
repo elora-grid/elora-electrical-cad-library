@@ -36,9 +36,9 @@ Use the manufacturer configuration named ACC electr. interlock for 09-32 snap-in
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ACC electr. interlock for 09-32 snap-in ([source](https://www.se.com/us/en/download/document/LAD9V0A_3D-CAD/))
-- Source document: LAD9V0A\_3D-CAD; revision 1.1 ([source](https://download.se.com/files?p_File_Name=LAD9V0A_2D-front.dxf&p_Doc_Ref=LAD9V0A_3D-CAD&p_enDocType=CAD))
-- Source document: LAD9V0A\_3D-CAD; revision 1.1 ([source](https://download.se.com/files?p_File_Name=LAD9V0A_3D-simplified.stp&p_Doc_Ref=LAD9V0A_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 63 × 48.2 × 29.9 mm ([source](https://download.se.com/files?p_File_Name=LAD9V0A_3D-simplified.stp&p_Doc_Ref=LAD9V0A_3D-CAD&p_enDocType=CAD))
+- Source document: LAD9V0A\_3D-CAD; revision 1.1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acc-electr-interlock-for-09-32-snap-in-c174a326d1%3Ase-9ac80b3284aab49a24b8/download?source=1))
+- Source document: LAD9V0A\_3D-CAD; revision 1.1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acc-electr-interlock-for-09-32-snap-in-c174a326d1%3Ase-9716500dd44df9b2235e/download?source=1))
+- Source-model envelope: 63 × 48.2 × 29.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acc-electr-interlock-for-09-32-snap-in-c174a326d1%3Ase-9716500dd44df9b2235e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LAD9V0A_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD9V0A_2D-front.dxf&p_Doc_Ref=LAD9V0A_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acc-electr-interlock-for-09-32-snap-in-c174a326d1%3Ase-9ac80b3284aab49a24b8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acc-electr-interlock-for-09-32-snap-in-c174a326d1/se-9ac80b3284aab49a24b8)
 - Redistribution: unknown
 - Original SHA-256: 467cad113df228780b30f835df9e2f0e787cf4387b65a271b488ce6418b48390
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD9V0A_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD9V0A_2D-front.dxf&p_Doc_Ref=LAD9V0A_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acc-electr-interlock-for-09-32-snap-in-c174a326d1%3Ase-9ac80b3284aab49a24b8/download?source=1)
 - Delivery: original; DXF; 40232 bytes
 - Delivery SHA-256: 467cad113df228780b30f835df9e2f0e787cf4387b65a271b488ce6418b48390
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD9V0A_3D-simplified.stp&p_Doc_Ref=LAD9V0A_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acc-electr-interlock-for-09-32-snap-in-c174a326d1%3Ase-9716500dd44df9b2235e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acc-electr-interlock-for-09-32-snap-in-c174a326d1/se-9716500dd44df9b2235e)
 - Redistribution: unknown
 - Original SHA-256: d6891a8076e7d6c8160afffbae450fa879190e83ebc678ae04fc59b181051340
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD9V0A_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD9V0A_3D-simplified.stp&p_Doc_Ref=LAD9V0A_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acc-electr-interlock-for-09-32-snap-in-c174a326d1%3Ase-9716500dd44df9b2235e/download?source=1)
 - Delivery: source-bundle; ZIP; 113250 bytes
 - Delivery SHA-256: 126279c9aa622f006a76f5b9623b1bfb896548cec0549306b9d7f117a88e341d
 

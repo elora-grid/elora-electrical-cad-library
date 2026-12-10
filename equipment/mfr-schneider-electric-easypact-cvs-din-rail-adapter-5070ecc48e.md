@@ -36,9 +36,9 @@ Use the manufacturer configuration named EasyPact CVS - DIN RAIL ADAPTER.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EasyPact CVS - DIN RAIL ADAPTER ([source](https://www.se.com/us/en/download/document/MCADPD0004136_3D-CAD/))
-- Source document: MCADPD0004136\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004136_2D-front.dxf&p_Doc_Ref=MCADPD0004136_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004136\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004136_3D-simplified.stp&p_Doc_Ref=MCADPD0004136_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 99.5 × 162.5 × 23 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004136_3D-simplified.stp&p_Doc_Ref=MCADPD0004136_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004136\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-din-rail-adapter-5070ecc48e%3Ase-d15992f888425c25e1df/download?source=1))
+- Source document: MCADPD0004136\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-din-rail-adapter-5070ecc48e%3Ase-6b4bf5f4c441899243d8/download?source=1))
+- Source-model envelope: 99.5 × 162.5 × 23 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-din-rail-adapter-5070ecc48e%3Ase-6b4bf5f4c441899243d8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004136_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004136_2D-front.dxf&p_Doc_Ref=MCADPD0004136_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-din-rail-adapter-5070ecc48e%3Ase-d15992f888425c25e1df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-cvs-din-rail-adapter-5070ecc48e/se-d15992f888425c25e1df)
 - Redistribution: unknown
 - Original SHA-256: 223f85e0d13f480be993d76aef92a85b487920bc6e6bfeac67ccdd4c676676b9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004136_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004136_2D-front.dxf&p_Doc_Ref=MCADPD0004136_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-din-rail-adapter-5070ecc48e%3Ase-d15992f888425c25e1df/download?source=1)
 - Delivery: original; DXF; 30609 bytes
 - Delivery SHA-256: 223f85e0d13f480be993d76aef92a85b487920bc6e6bfeac67ccdd4c676676b9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004136_3D-simplified.stp&p_Doc_Ref=MCADPD0004136_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-din-rail-adapter-5070ecc48e%3Ase-6b4bf5f4c441899243d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-cvs-din-rail-adapter-5070ecc48e/se-6b4bf5f4c441899243d8)
 - Redistribution: unknown
 - Original SHA-256: 315df04796f9f0c0168c17ba09cf4ab68b251d71c121b1e3e1991c9cf2c0dc5b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004136_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004136_3D-simplified.stp&p_Doc_Ref=MCADPD0004136_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-din-rail-adapter-5070ecc48e%3Ase-6b4bf5f4c441899243d8/download?source=1)
 - Delivery: source-bundle; ZIP; 88965 bytes
 - Delivery SHA-256: 661ae9b2d412c640281068e879c7bfb905f67e0bb4ab8c76f6f67ebd78c6f9dc
 

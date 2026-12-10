@@ -33,7 +33,7 @@ Use the manufacturer configuration named ACS380, R2, 1ph 230V.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ACS380, R2, 1ph 230V ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000578043&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A5804; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5804&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A5804; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r2-1ph-230v-2b95ef8360%3Aabb-cb00a06b4987634d58b5/download?source=1))
 
 ## What the equipment does
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5804&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r2-1ph-230v-2b95ef8360%3Aabb-cb00a06b4987634d58b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs380-r2-1ph-230v-2b95ef8360/abb-cb00a06b4987634d58b5)
 - Redistribution: unknown
 - Original SHA-256: 17b8b64128c997f028be1f8869d85467e1c8e595a6f3c78aa965b52f4bf48360
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5804&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5804&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r2-1ph-230v-2b95ef8360%3Aabb-cb00a06b4987634d58b5/download?source=1)
 - Delivery: original; ZIP; 1237151 bytes
 - Delivery SHA-256: 17b8b64128c997f028be1f8869d85467e1c8e595a6f3c78aa965b52f4bf48360
 

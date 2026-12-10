@@ -2,7 +2,7 @@
 
 Eaton T0-1-102/E/SVB — Main switch, T0, 20 A, flush mounting, 1 contact unit(s), 2 pole, Emergency switching off function, With red rotary handle and yellow locking ring. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203483) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-203483.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-203483.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203483) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-203483.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-203483.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203483)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 203483 ([source](https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad_files_001.zip))
-- Manufacturer type: T0-1-102/E/SVB ([source](https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad_files_001.zip))
+- Manufacturer reference: 203483 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203483))
+- Manufacturer type: T0-1-102/E/SVB ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203483))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203483))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t0\_1\_ea\_1.stp to place the original solid geometry in your 3D assembly. T
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203483)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_1_ea_1.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203483%3Anative-0751801bce7086f29ec05f20-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-203483/native-0751801bce7086f29ec05f20-step)
 - Redistribution: unknown
 - Original SHA-256: 0751801bce7086f29ec05f200ddcc5e0bd6e907432be450b120d5c1a5193f0c9
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_1_ea_1.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203483%3Anative-0751801bce7086f29ec05f20-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_1_ea_1.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203483%3Anative-0751801bce7086f29ec05f20-step/download?source=1)
 - Delivery: source-bundle; ZIP; 148829 bytes
 - Delivery SHA-256: 3e463bf21a26287710f40c726f96d87c8a8fc48d5dc1aa5700a7e81655d079f3
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-main-switch-mcad-drawings-t0-1-ea-1.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203483%3Anative-c060f96c83532f046d392a95-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-203483/native-c060f96c83532f046d392a95-dwg)
 - Redistribution: unknown
 - Original SHA-256: c060f96c83532f046d392a958d53956dc577bcf3bcdf1c74893106526fa987f0
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-main-switch-mcad-drawings-t0-1-ea-1.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203483%3Anative-c060f96c83532f046d392a95-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-main-switch-mcad-drawings-t0-1-ea-1.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203483%3Anative-c060f96c83532f046d392a95-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 368820 bytes
 - Delivery SHA-256: 637f804e04243861088dd60340ac74d727567f5a2f72288661ec4d1d2de19cca
 

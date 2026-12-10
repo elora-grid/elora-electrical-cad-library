@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004427_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40abbe%3Anative-5bf2f8c48bb30cc803880f5e-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d40abbe/native-5bf2f8c48bb30cc803880f5e-zip)
 - Redistribution: unknown
 - Original SHA-256: 5bf2f8c48bb30cc803880f5e04ccf4a1d5938b7781334d5451bf2a9ef05d9e6a
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/ca/en/product/LC1D40ABBE/contactor-tesys-deca-3p3no-ac3-ac3e-440v-40a-24vdc-coil-everlink-btr-screws/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004427_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40abbe%3Anative-5bf2f8c48bb30cc803880f5e-zip/download?source=1)
 - [Rights evidence](https://www.se.com/ca/en/product/LC1D40ABBE/contactor-tesys-deca-3p3no-ac3-ac3e-440v-40a-24vdc-coil-everlink-btr-screws/)
 - Delivery: original; ZIP; 347024 bytes
 - Delivery SHA-256: 5bf2f8c48bb30cc803880f5e04ccf4a1d5938b7781334d5451bf2a9ef05d9e6a

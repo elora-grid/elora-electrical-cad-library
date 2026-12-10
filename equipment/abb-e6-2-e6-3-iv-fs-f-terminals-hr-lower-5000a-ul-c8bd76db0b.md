@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “E6.2/E6.3 IV FS F 
 - Manufacturer reference: 1SDH001336R0256 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0256&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0256&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001336R0256\_1PA\_001\_00\_E6.2\_IV\_TERMINALS\_FS\_HR\_UL\_LOWER\_5000A.stp: 962 × 128 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0256&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001336R0258 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0258&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0258&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001336R0258\_1PA\_001\_00\_E6.2\_IV\_TERMINALS\_FS\_HR\_UL\_UPPER\_5000A.stp: 962 × 128 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0258&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001336R0258 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-ul-c8bd76db0b%3A722275059c3348a91e91/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-ul-c8bd76db0b%3A722275059c3348a91e91/download?source=1))
+- Model envelope: 1SDH001336R0258\_1PA\_001\_00\_E6.2\_IV\_TERMINALS\_FS\_HR\_UL\_UPPER\_5000A.stp: 962 × 128 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-ul-c8bd76db0b%3A722275059c3348a91e91/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001336R0258
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0258&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-ul-c8bd76db0b%3A722275059c3348a91e91/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-ul-c8bd76db0b/722275059c3348a91e91)
 - Redistribution: unknown
 - Original SHA-256: 722275059c3348a91e91f4b1878fcbc2956a06750de665024814d4aa824bb4fd
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T02:05:20.416863Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0258&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-ul-c8bd76db0b%3A722275059c3348a91e91/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0258&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-ul-c8bd76db0b%3A722275059c3348a91e91/download?source=1)
 - Delivery: original; STEP; 4006299 bytes
 - Delivery SHA-256: 722275059c3348a91e91f4b1878fcbc2956a06750de665024814d4aa824bb4fd
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0258\_1PA\_001\_00\_E6.2\_IV\_TERMINALS\_FS\_HR\_UL\_UPPER\_5000A.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0258&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-ul-c8bd76db0b%3A722275059c3348a91e91/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 722275059c3348a91e91f4b1878fcbc2956a06750de665024814d4aa824bb4fd
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T02:05:20.416863Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0258&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-ul-c8bd76db0b%3A722275059c3348a91e91/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0258&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-ul-c8bd76db0b%3A722275059c3348a91e91/download?source=1)
 - Delivery: converted; DXF; 455320 bytes
 - Delivery SHA-256: d68e9af88a64f71dd543a7561d60b72d941908d6b2196a4e09066bdc4ae01ff6
 

@@ -37,9 +37,9 @@ Use the manufacturer configuration named PanelSeT S3D - NSYS3D5320T - S3D glazed
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT S3D - NSYS3D5320T - S3D glazed door.H500xW300xD200 ([source](https://www.se.com/us/en/download/document/NSYS3D5320T_3D-CAD/))
-- Source document: NSYS3D5320T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D5320T_2D-front.dxf&p_Doc_Ref=NSYS3D5320T_3D-CAD&p_enDocType=CAD))
-- Source document: NSYS3D5320T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D5320T_3D-Simplified.stp&p_Doc_Ref=NSYS3D5320T_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 300 × 503.8 × 209 mm ([source](https://download.se.com/files?p_File_Name=NSYS3D5320T_3D-Simplified.stp&p_Doc_Ref=NSYS3D5320T_3D-CAD&p_enDocType=CAD))
+- Source document: NSYS3D5320T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5320t-s3d-glazed-door-h500xw300xd200-2b436e985a%3Ase-6f23bcf29c5595ea814c/download?source=1))
+- Source document: NSYS3D5320T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5320t-s3d-glazed-door-h500xw300xd200-2b436e985a%3Ase-c018e7f772cd3bf7b8a3/download?source=1))
+- Source-model envelope: 300 × 503.8 × 209 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5320t-s3d-glazed-door-h500xw300xd200-2b436e985a%3Ase-c018e7f772cd3bf7b8a3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYS3D5320T_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D5320T_2D-front.dxf&p_Doc_Ref=NSYS3D5320T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5320t-s3d-glazed-door-h500xw300xd200-2b436e985a%3Ase-6f23bcf29c5595ea814c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d5320t-s3d-glazed-door-h500xw300xd200-2b436e985a/se-6f23bcf29c5595ea814c)
 - Redistribution: unknown
 - Original SHA-256: fb8f7edb52ec1d1062fd277172f752a3221fe37841077d2e12747e659c025796
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D5320T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D5320T_2D-front.dxf&p_Doc_Ref=NSYS3D5320T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5320t-s3d-glazed-door-h500xw300xd200-2b436e985a%3Ase-6f23bcf29c5595ea814c/download?source=1)
 - Delivery: source-bundle; ZIP; 34996 bytes
 - Delivery SHA-256: 507fd66076d61b5ecf325348ad13dd65326bfc162e7150dd6583ae01126c76c9
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D5320T_3D-Simplified.stp&p_Doc_Ref=NSYS3D5320T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5320t-s3d-glazed-door-h500xw300xd200-2b436e985a%3Ase-c018e7f772cd3bf7b8a3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d5320t-s3d-glazed-door-h500xw300xd200-2b436e985a/se-c018e7f772cd3bf7b8a3)
 - Redistribution: unknown
 - Original SHA-256: a5ed11486c3445c4ba2293cd1c8189806a00332cb1e89c1717d1aa8f8518c356
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D5320T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D5320T_3D-Simplified.stp&p_Doc_Ref=NSYS3D5320T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5320t-s3d-glazed-door-h500xw300xd200-2b436e985a%3Ase-c018e7f772cd3bf7b8a3/download?source=1)
 - Delivery: source-bundle; ZIP; 855298 bytes
 - Delivery SHA-256: fd2c803dec7b11982276d2cd2422da17023212d00cf9e5ea2b1701e82b707803
 

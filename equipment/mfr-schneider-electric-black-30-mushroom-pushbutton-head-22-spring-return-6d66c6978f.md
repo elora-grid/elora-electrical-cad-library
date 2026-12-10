@@ -36,9 +36,9 @@ Use the manufacturer configuration named black Ø30 mushroom pushbutton head Ø2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: black Ø30 mushroom pushbutton head Ø22 spring return ([source](https://www.se.com/us/en/download/document/MCADID0002376_3D-CAD/))
-- Source document: MCADID0002376\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002376_2D-front.dxf&p_Doc_Ref=MCADID0002376_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002376\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002376_3D-simplified.stp&p_Doc_Ref=MCADID0002376_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.5 × 30 × 52 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002376_3D-simplified.stp&p_Doc_Ref=MCADID0002376_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002376\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-30-mushroom-pushbutton-head-22-spring-return-6d66c6978f%3Ase-0ca5ded00b997a6e0656/download?source=1))
+- Source document: MCADID0002376\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-30-mushroom-pushbutton-head-22-spring-return-6d66c6978f%3Ase-4dda049cbb3580585f39/download?source=1))
+- Source-model envelope: 29.5 × 30 × 52 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-30-mushroom-pushbutton-head-22-spring-return-6d66c6978f%3Ase-4dda049cbb3580585f39/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002376_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002376_2D-front.dxf&p_Doc_Ref=MCADID0002376_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-30-mushroom-pushbutton-head-22-spring-return-6d66c6978f%3Ase-0ca5ded00b997a6e0656/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-30-mushroom-pushbutton-head-22-spring-return-6d66c6978f/se-0ca5ded00b997a6e0656)
 - Redistribution: unknown
 - Original SHA-256: 085e041d53c0e23b772250376acfa60a79ea1b4a631c03238a0790fe10b0acfb
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002376_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002376_2D-front.dxf&p_Doc_Ref=MCADID0002376_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-30-mushroom-pushbutton-head-22-spring-return-6d66c6978f%3Ase-0ca5ded00b997a6e0656/download?source=1)
 - Delivery: original; DXF; 12857 bytes
 - Delivery SHA-256: 085e041d53c0e23b772250376acfa60a79ea1b4a631c03238a0790fe10b0acfb
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002376_3D-simplified.stp&p_Doc_Ref=MCADID0002376_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-30-mushroom-pushbutton-head-22-spring-return-6d66c6978f%3Ase-4dda049cbb3580585f39/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-30-mushroom-pushbutton-head-22-spring-return-6d66c6978f/se-4dda049cbb3580585f39)
 - Redistribution: unknown
 - Original SHA-256: a589ac58d029d5cfdab3c9a40020f4687932c3b099df948a6799ebb02b6abe66
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002376_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002376_3D-simplified.stp&p_Doc_Ref=MCADID0002376_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-30-mushroom-pushbutton-head-22-spring-return-6d66c6978f%3Ase-4dda049cbb3580585f39/download?source=1)
 - Delivery: original; STEP; 59958 bytes
 - Delivery SHA-256: a589ac58d029d5cfdab3c9a40020f4687932c3b099df948a6799ebb02b6abe66
 

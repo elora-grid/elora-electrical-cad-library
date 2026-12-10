@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1492-PD4C.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1492-PD4C ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 6.1 × 100 × 53.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD4C-STP-3D-CAD-Block.zip))
+- Source-model envelope: 6.1 × 100 × 53.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd4c-5fecc22611%3Anhp-194205/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD4C-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd4c-5fecc22611%3Anhp-194216/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-pd4c-5fecc22611/nhp-194216)
 - Redistribution: unknown
 - Original SHA-256: e0f8fbeee5e580eec8b630cdd4d5b164c270b184c882d8c1a62477c8c2f1e889
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:27:17.918183+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD4C-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd4c-5fecc22611%3Anhp-194216/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD4C-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd4c-5fecc22611%3Anhp-194216/download?source=1)
 - Delivery: source-bundle; ZIP; 592340 bytes
 - Delivery SHA-256: 36b8ff27d97c071dcf203debc1621267d8ab38d1d744fd0174a156d3f30b8644
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD4C-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd4c-5fecc22611%3Anhp-194205/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-pd4c-5fecc22611/nhp-194205)
 - Redistribution: unknown
 - Original SHA-256: 5ed927c29d72d6ebafb3dc26b80a1afc105e19f5ba830259bac1fa663bf15d84
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:45:55.730658+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD4C-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd4c-5fecc22611%3Anhp-194205/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD4C-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd4c-5fecc22611%3Anhp-194205/download?source=1)
 - Delivery: original; ZIP; 229163 bytes
 - Delivery SHA-256: 5ed927c29d72d6ebafb3dc26b80a1afc105e19f5ba830259bac1fa663bf15d84
 

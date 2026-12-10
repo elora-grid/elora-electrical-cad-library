@@ -36,9 +36,9 @@ Use the manufacturer configuration named flush/flush double-headed pushbutton Ø
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: flush/flush double-headed pushbutton Ø22 without cap ([source](https://www.se.com/us/en/download/document/MCADID0002372_3D-CAD/))
-- Source document: MCADID0002372\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002372_2D-front.dxf&p_Doc_Ref=MCADID0002372_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002372\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002372_3D-simplified.stp&p_Doc_Ref=MCADID0002372_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.4 × 49.4 × 34.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002372_3D-simplified.stp&p_Doc_Ref=MCADID0002372_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002372\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-flush-double-headed-pushbutton-22-without-cap-0f09191607%3Ase-69610d039b5a1cbe2aa2/download?source=1))
+- Source document: MCADID0002372\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-flush-double-headed-pushbutton-22-without-cap-0f09191607%3Ase-f843705609d46aa104f0/download?source=1))
+- Source-model envelope: 29.4 × 49.4 × 34.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-flush-double-headed-pushbutton-22-without-cap-0f09191607%3Ase-f843705609d46aa104f0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002372_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002372_2D-front.dxf&p_Doc_Ref=MCADID0002372_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-flush-double-headed-pushbutton-22-without-cap-0f09191607%3Ase-69610d039b5a1cbe2aa2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-flush-double-headed-pushbutton-22-without-cap-0f09191607/se-69610d039b5a1cbe2aa2)
 - Redistribution: unknown
 - Original SHA-256: a992656157076576729a1f5ed15e53248d63afc4b703bccf5b60bdc5eedcd4ba
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002372_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002372_2D-front.dxf&p_Doc_Ref=MCADID0002372_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-flush-double-headed-pushbutton-22-without-cap-0f09191607%3Ase-69610d039b5a1cbe2aa2/download?source=1)
 - Delivery: original; DXF; 34344 bytes
 - Delivery SHA-256: a992656157076576729a1f5ed15e53248d63afc4b703bccf5b60bdc5eedcd4ba
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002372_3D-simplified.stp&p_Doc_Ref=MCADID0002372_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-flush-double-headed-pushbutton-22-without-cap-0f09191607%3Ase-f843705609d46aa104f0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-flush-double-headed-pushbutton-22-without-cap-0f09191607/se-f843705609d46aa104f0)
 - Redistribution: unknown
 - Original SHA-256: c9b6d435124eae639abf4dddea6d665df66bf75d125ad1e885581871f80b84ff
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002372_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002372_3D-simplified.stp&p_Doc_Ref=MCADID0002372_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-flush-double-headed-pushbutton-22-without-cap-0f09191607%3Ase-f843705609d46aa104f0/download?source=1)
 - Delivery: source-bundle; ZIP; 48985 bytes
 - Delivery SHA-256: dbd373a6b5a0f10bfca71b286da454e9dacd80b95499e9aa6e90fe7cd7f38c42
 

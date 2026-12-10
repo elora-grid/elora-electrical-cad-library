@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OTDC315-630FV02\_STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC315-630FV02_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc315-630f02-otdc315-630fv02-igs-file-bcb68c7a2a%3Ad0935412e0f055e2df11/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-otdc315-630f02-otdc315-630fv02-igs-file-bcb68c7a2a/d0935412e0f055e2df11)
 - Redistribution: unknown
 - Original SHA-256: d0935412e0f055e2df111a5bcfc925582fac1c9702320b1496c61012cd0c5fff
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:26Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDC315-630FV02_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc315-630f02-otdc315-630fv02-igs-file-bcb68c7a2a%3Ad0935412e0f055e2df11/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDC315-630FV02_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc315-630f02-otdc315-630fv02-igs-file-bcb68c7a2a%3Ad0935412e0f055e2df11/download?source=1)
 - Delivery: original; STEP; 11669924 bytes
 - Delivery SHA-256: d0935412e0f055e2df111a5bcfc925582fac1c9702320b1496c61012cd0c5fff
 

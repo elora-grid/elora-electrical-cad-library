@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCSE-5311-TO-8341_CAD2D-MECHANICAL_SIDE?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcse5341%3Anative-aadf474eaea3c01995b39907-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcse5341/native-aadf474eaea3c01995b39907-dwg)
 - Redistribution: unknown
 - Original SHA-256: aadf474eaea3c01995b39907708c168e4236f42997942799b56dbe22b415b6bb
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/ca/en/product/reference/XCSE5341)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCSE-5311-TO-8341_CAD2D-MECHANICAL_SIDE?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcse5341%3Anative-aadf474eaea3c01995b39907-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/ca/en/product/reference/XCSE5341)
 - Delivery: original; DWG; 53661 bytes
 - Delivery SHA-256: aadf474eaea3c01995b39907708c168e4236f42997942799b56dbe22b415b6bb

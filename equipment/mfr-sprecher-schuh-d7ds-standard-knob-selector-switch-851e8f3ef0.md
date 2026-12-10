@@ -37,7 +37,7 @@ Use the manufacturer configuration named D7DS Standard Knob Selector Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: D7DS Standard Knob Selector Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 29.3 × 29.7 × 73.2 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7DS-Standard-Knob-Selector-Switch-STP-3D-CAD-Block.stp))
+- Source-model envelope: 29.3 × 29.7 × 73.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7ds-standard-knob-selector-switch-851e8f3ef0%3Anhp-193108/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7DS-Standard-Knob-Selector-Switch-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7ds-standard-knob-selector-switch-851e8f3ef0%3Anhp-193108/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7ds-standard-knob-selector-switch-851e8f3ef0/nhp-193108)
 - Redistribution: unknown
 - Original SHA-256: 52f32281ca28fe6174bc37bfaf5a3791b5afa733bbacc208fee24f1d90d8544f
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:07:46.715900+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7DS-Standard-Knob-Selector-Switch-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7ds-standard-knob-selector-switch-851e8f3ef0%3Anhp-193108/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7DS-Standard-Knob-Selector-Switch-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7ds-standard-knob-selector-switch-851e8f3ef0%3Anhp-193108/download?source=1)
 - Delivery: source-bundle; ZIP; 350808 bytes
 - Delivery SHA-256: 93956d73a69eb94de21c3d6b83527cd2b9b6c71be19f8a1e1598e8cefb8c1fe9
 

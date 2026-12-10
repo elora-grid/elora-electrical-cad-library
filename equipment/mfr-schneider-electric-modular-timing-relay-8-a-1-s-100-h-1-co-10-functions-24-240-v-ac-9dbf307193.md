@@ -37,9 +37,9 @@ Use the manufacturer configuration named Modular timing relay, 8 A, 1 s..100 h, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular timing relay, 8 A, 1 s..100 h, 1 CO, 10 functions, 24...240 V AC ([source](https://www.se.com/us/en/download/document/RE17RMMU-3d/))
-- Source document: RE17RMMU-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RE17RMMU-3d_2D-front.DXF&p_Doc_Ref=RE17RMMU-3d&p_enDocType=CAD))
-- Source document: RE17RMMU-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RE17RMMU-3d.stp&p_Doc_Ref=RE17RMMU-3d&p_enDocType=CAD))
-- Source-model envelope: 17.9 × 92.8 × 72 mm ([source](https://download.se.com/files?p_File_Name=RE17RMMU-3d.stp&p_Doc_Ref=RE17RMMU-3d&p_enDocType=CAD))
+- Source document: RE17RMMU-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-1-s-100-h-1-co-10-functions-24-240-v-ac-9dbf307193%3Ase-85075439d89f08b9e2b1/download?source=1))
+- Source document: RE17RMMU-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-1-s-100-h-1-co-10-functions-24-240-v-ac-9dbf307193%3Ase-2de116e2aed950d05753/download?source=1))
+- Source-model envelope: 17.9 × 92.8 × 72 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-1-s-100-h-1-co-10-functions-24-240-v-ac-9dbf307193%3Ase-2de116e2aed950d05753/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RE17RMMU-3d/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=RE17RMMU-3d_2D-front.DXF&p_Doc_Ref=RE17RMMU-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-1-s-100-h-1-co-10-functions-24-240-v-ac-9dbf307193%3Ase-85075439d89f08b9e2b1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-8-a-1-s-100-h-1-co-10-functions-24-240-v-ac-9dbf307193/se-85075439d89f08b9e2b1)
 - Redistribution: unknown
 - Original SHA-256: f15fc49551f37b41a06e6ef8335371bac3fc22485ee800ab4a406eeee7692df4
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RE17RMMU-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RE17RMMU-3d_2D-front.DXF&p_Doc_Ref=RE17RMMU-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-1-s-100-h-1-co-10-functions-24-240-v-ac-9dbf307193%3Ase-85075439d89f08b9e2b1/download?source=1)
 - Delivery: source-bundle; ZIP; 24939 bytes
 - Delivery SHA-256: d7ec23f038007617a9e5ec08fec8dfc3bbccdf20e32a4befff40843ba5ee6f56
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=RE17RMMU-3d.stp&p_Doc_Ref=RE17RMMU-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-1-s-100-h-1-co-10-functions-24-240-v-ac-9dbf307193%3Ase-2de116e2aed950d05753/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-8-a-1-s-100-h-1-co-10-functions-24-240-v-ac-9dbf307193/se-2de116e2aed950d05753)
 - Redistribution: unknown
 - Original SHA-256: 9801b6bf789f15a468377c33cb8f15e53c67e623c70a312c212b1598e7728fb4
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RE17RMMU-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RE17RMMU-3d.stp&p_Doc_Ref=RE17RMMU-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-1-s-100-h-1-co-10-functions-24-240-v-ac-9dbf307193%3Ase-2de116e2aed950d05753/download?source=1)
 - Delivery: source-bundle; ZIP; 484604 bytes
 - Delivery SHA-256: 30faefe42146e9be3b25ed256fc53cc692bb0be89aceec41e1366342960044a9
 

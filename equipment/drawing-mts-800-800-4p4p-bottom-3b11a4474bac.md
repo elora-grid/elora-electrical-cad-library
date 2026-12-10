@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-800\_800-4P4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-800-800-4p4p-bottom-3b11a4474bac%3Acad-mts-800-800-4p4p-bottom-dwg-956c773c4a5352/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-800\_800-4P4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-800-800-4p4p-bottom-3b11a4474bac/cad-mts-800-800-4p4p-bottom-dwg-956c773c4a5352)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-800\_800-4P4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-800-800-4p4p-bottom-3b11a4474bac%3Acad-mts-800-800-4p4p-bottom-dwg-956c773c4a5352/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-800\_800-4P4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-800-800-4p4p-bottom-3b11a4474bac/cad-mts-800-800-4p4p-front-dwg-c7cc80871ad244)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-800\_800-4P4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-800-800-4p4p-bottom-3b11a4474bac%3Acad-mts-800-800-4p4p-bottom-dwg-956c773c4a5352/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-800\_800-4P4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-800-800-4p4p-bottom-3b11a4474bac/cad-mts-800-800-4p4p-top-dwg-6d8231a66ec8a0)
 - Redistribution: unknown

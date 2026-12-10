@@ -34,7 +34,7 @@ Use the manufacturer configuration named Mini Contactor B6 K6 BC6 KC6 B7 BC7 (-F
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mini Contactor B6 K6 BC6 KC6 B7 BC7 (-F) +CA6-F ([source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200408F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: GJL1200408F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200408F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: GJL1200408F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-b6-k6-bc6-kc6-b7-bc7-f-ca6-f-b92030157b%3Aabb-a8043510aaaa56a5ca02/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200408F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-b6-k6-bc6-kc6-b7-bc7-f-ca6-f-b92030157b%3Aabb-a8043510aaaa56a5ca02/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mini-contactor-b6-k6-bc6-kc6-b7-bc7-f-ca6-f-b92030157b/abb-a8043510aaaa56a5ca02)
 - Redistribution: unknown
 - Original SHA-256: 9b89dacbe3fee3fc807f354e1edccdd42682d0f8446b83f1758c5007d6e3fa6d
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200408F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200408F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-b6-k6-bc6-kc6-b7-bc7-f-ca6-f-b92030157b%3Aabb-a8043510aaaa56a5ca02/download?source=1)
 - Delivery: source-bundle; ZIP; 27955 bytes
 - Delivery SHA-256: e504db68db351f6f16c52cfbddcabf09f787bd45c899a32713541751d009da64
 

@@ -39,13 +39,13 @@ Use the 318461-70 column on PDF page 2. The download is the complete catalogue, 
 
 ## Source-linked technical facts
 
-- Leakage Distance, Reference Standard, in. \[mm\]: 72 \[1829\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/250-350kV.pdf#page=2))
-- Leakage Distance, High Leak, in. \[mm\]: 102 \[2591\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/250-350kV.pdf#page=2))
-- Cantilever Strength, lbs. \[kN\]: 6000 \[26.7\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/250-350kV.pdf#page=2))
-- Tensile Strength, lbs. \[kN\]: 40000 \[177.9\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/250-350kV.pdf#page=2))
-- Compression Strength, lbs. \[kN\]: 120000 \[533.6\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/250-350kV.pdf#page=2))
-- Impulse Withstand, kV: 350 ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/250-350kV.pdf#page=2))
-- Net Weight, Each, lbs. \[kg\]: 184.5 \[83.7\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/250-350kV.pdf#page=2))
+- Leakage Distance, Reference Standard, in. \[mm\]: 72 \[1829\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318461-70%3Acatalogue/download?source=1))
+- Leakage Distance, High Leak, in. \[mm\]: 102 \[2591\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318461-70%3Acatalogue/download?source=1))
+- Cantilever Strength, lbs. \[kN\]: 6000 \[26.7\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318461-70%3Acatalogue/download?source=1))
+- Tensile Strength, lbs. \[kN\]: 40000 \[177.9\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318461-70%3Acatalogue/download?source=1))
+- Compression Strength, lbs. \[kN\]: 120000 \[533.6\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318461-70%3Acatalogue/download?source=1))
+- Impulse Withstand, kV: 350 ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318461-70%3Acatalogue/download?source=1))
+- Net Weight, Each, lbs. \[kg\]: 184.5 \[83.7\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318461-70%3Acatalogue/download?source=1))
 
 ## What the equipment does
 
@@ -69,7 +69,7 @@ Use 250-350kV.pdf to read the original sheet, including its annotations and any 
 
 LAPP Insulators supplied the original files through https://us.lappinsulators.com/documentation/. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [LAPP Insulators official source](https://us.lappinsulators.com/wp-content/uploads/2026/07/250-350kV.pdf#page=2)
+- [LAPP Insulators official source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318461-70%3Acatalogue/download?source=1)
 
 ## Choosing a file
 
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer catalogue with 318461-70 data and outline references on PDF page 2
-- [Official source](https://us.lappinsulators.com/wp-content/uploads/2026/07/250-350kV.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318461-70%3Acatalogue/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/lapp-insulators-318461-70/catalogue)
 - Redistribution: unknown
 - Original SHA-256: 5a231bb9db44ab35d20fb942e249c9598dc52c313bf3c9c94bf751fdbda694c0
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://us.lappinsulators.com/documentation/)
 - Rights review: Current manufacturer download listing and the complete catalogue text were inspected. No explicit reproduction prohibition was identified in this catalogue. Copyright remains with the named manufacturer; no redistribution licence is asserted.
 - [Rights evidence](https://us.lappinsulators.com/documentation/)
-- [Rights evidence](https://us.lappinsulators.com/wp-content/uploads/2026/07/250-350kV.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318461-70%3Acatalogue/download?source=1)
 - Delivery: original; PDF; 316675 bytes
 - Delivery SHA-256: 5a231bb9db44ab35d20fb942e249c9598dc52c313bf3c9c94bf751fdbda694c0
 

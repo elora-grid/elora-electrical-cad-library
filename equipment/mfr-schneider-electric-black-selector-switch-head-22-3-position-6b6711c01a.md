@@ -36,9 +36,9 @@ Use the manufacturer configuration named Black Selector switch head Ø22 3-posit
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Black Selector switch head Ø22 3-position ([source](https://www.se.com/us/en/download/document/MCADID0005567_3D-CAD/))
-- Source document: MCADID0005567\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005567_2D-front.dxf&p_Doc_Ref=MCADID0005567_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005567\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005567_3D-simplified.stp&p_Doc_Ref=MCADID0005567_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.4 × 29.5 × 46.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005567_3D-simplified.stp&p_Doc_Ref=MCADID0005567_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005567\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-6b6711c01a%3Ase-06f1449313458b8a8096/download?source=1))
+- Source document: MCADID0005567\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-6b6711c01a%3Ase-3e18bf57f99838cf0dcb/download?source=1))
+- Source-model envelope: 29.4 × 29.5 × 46.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-6b6711c01a%3Ase-3e18bf57f99838cf0dcb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005567_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005567_2D-front.dxf&p_Doc_Ref=MCADID0005567_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-6b6711c01a%3Ase-06f1449313458b8a8096/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-selector-switch-head-22-3-position-6b6711c01a/se-06f1449313458b8a8096)
 - Redistribution: unknown
 - Original SHA-256: fd52610fa8e00e70a91ae9d99b6a6cc0a75a1cc11b6d5753b3f8ba453fb33854
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005567_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005567_2D-front.dxf&p_Doc_Ref=MCADID0005567_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-6b6711c01a%3Ase-06f1449313458b8a8096/download?source=1)
 - Delivery: original; DXF; 21999 bytes
 - Delivery SHA-256: fd52610fa8e00e70a91ae9d99b6a6cc0a75a1cc11b6d5753b3f8ba453fb33854
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005567_3D-simplified.stp&p_Doc_Ref=MCADID0005567_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-6b6711c01a%3Ase-3e18bf57f99838cf0dcb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-selector-switch-head-22-3-position-6b6711c01a/se-3e18bf57f99838cf0dcb)
 - Redistribution: unknown
 - Original SHA-256: 35652a8b13177b1ba34507ad03172a5365a2b4703dacb804ac1dabe5f980ea19
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005567_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005567_3D-simplified.stp&p_Doc_Ref=MCADID0005567_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-6b6711c01a%3Ase-3e18bf57f99838cf0dcb/download?source=1)
 - Delivery: source-bundle; ZIP; 276640 bytes
 - Delivery SHA-256: 7f6e241a6141f52e7d7342503329903434b24f02fa6fa83d8f864a1096f80850
 

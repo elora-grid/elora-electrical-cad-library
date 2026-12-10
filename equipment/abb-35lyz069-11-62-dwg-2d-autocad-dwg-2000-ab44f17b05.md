@@ -43,30 +43,30 @@ The supplied configuration is “35LYZ069\_11.62”. Keep those frame, mounting 
 - Source configurations grouped on this page: 35LYZ069\_11.62; 35LYZ069\_12.12; 35LYZ069\_11.12; 35LYZ069: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G))
 - Manufacturer reference: 35LYZ069\_11.62; 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G))
 - Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G))
-- Model envelope: 35LYZ069\_11.62.step: 295.3 × 172.9 × 225.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYZ069\_12.12; 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G))
-- Model envelope: 35LYZ069\_12.12.step: 308 × 172.9 × 225.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYZ069\_11.12; 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYZ069\_11.62; 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYZ069\_12.12; 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYZ069\_11.62; 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYZ069\_11.62; 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYZ069\_12.12; 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYZ069\_12.12; 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYZ069\_11.12; 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYZ069\_11.12; 35LYZ069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
+- Model envelope: 35LYZ069\_11.62.step: 295.3 × 172.9 × 225.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A99f83a1fdf9b23957e33/download?source=1))
+- Manufacturer reference: 35LYZ069\_12.12; 35LYZ069 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A86b896aca46572b6044c/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A86b896aca46572b6044c/download?source=1))
+- Model envelope: 35LYZ069\_12.12.step: 308 × 172.9 × 225.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A8371177c3e736e86656a/download?source=1))
+- Manufacturer reference: 35LYZ069\_11.12; 35LYZ069 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Adaef3a65c99db5e91128/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Adaef3a65c99db5e91128/download?source=1))
+- Manufacturer reference: 35LYZ069\_11.62; 35LYZ069 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A99f83a1fdf9b23957e33/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A99f83a1fdf9b23957e33/download?source=1))
+- Manufacturer reference: 35LYZ069\_12.12; 35LYZ069 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A8371177c3e736e86656a/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A8371177c3e736e86656a/download?source=1))
+- Manufacturer reference: 35LYZ069 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A13b14ada20905d48efef/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A13b14ada20905d48efef/download?source=1))
+- Manufacturer reference: 35LYZ069\_11.62; 35LYZ069 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Ac111ca7fb030958c59d3/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Ac111ca7fb030958c59d3/download?source=1))
+- Manufacturer reference: 35LYZ069\_11.62; 35LYZ069 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Af0c04d6ef376af9eb6b6/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Af0c04d6ef376af9eb6b6/download?source=1))
+- Manufacturer reference: 35LYZ069\_12.12; 35LYZ069 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A732f1797900074f44a5a/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A732f1797900074f44a5a/download?source=1))
+- Manufacturer reference: 35LYZ069\_12.12; 35LYZ069 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A29aa01062ca794193b80/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A29aa01062ca794193b80/download?source=1))
+- Manufacturer reference: 35LYZ069\_11.12; 35LYZ069 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A71be3c995d259bda3433/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A71be3c995d259bda3433/download?source=1))
+- Manufacturer reference: 35LYZ069\_11.12; 35LYZ069 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Aacd854c6f204ac2f8268/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Aacd854c6f204ac2f8268/download?source=1))
 
 ## What the equipment does
 
@@ -153,7 +153,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 35LYZ069
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A13b14ada20905d48efef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05/13b14ada20905d48efef)
 - Redistribution: unknown
 - Original SHA-256: 13b14ada20905d48efefa929cc5f30899462fb5ec62ed91db35b00727ce0b7f8
@@ -162,9 +162,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:31:13Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A13b14ada20905d48efef/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A13b14ada20905d48efef/download?source=1)
 - Delivery: original; PDF; 112395 bytes
 - Delivery SHA-256: 13b14ada20905d48efefa929cc5f30899462fb5ec62ed91db35b00727ce0b7f8
 
@@ -172,7 +172,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 35LYZ069\_11.62
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A99f83a1fdf9b23957e33/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05/99f83a1fdf9b23957e33)
 - Redistribution: unknown
 - Original SHA-256: 99f83a1fdf9b23957e33371c4b781465af53930f725088a998a78ca7b8debaaf
@@ -181,9 +181,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:05:32Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A99f83a1fdf9b23957e33/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A99f83a1fdf9b23957e33/download?source=1)
 - Delivery: original; STEP; 3698970 bytes
 - Delivery SHA-256: 99f83a1fdf9b23957e33371c4b781465af53930f725088a998a78ca7b8debaaf
 
@@ -191,7 +191,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 35LYZ069\_12.12
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A86b896aca46572b6044c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05/86b896aca46572b6044c)
 - Redistribution: unknown
 - Original SHA-256: 86b896aca46572b6044c8b6ae716b750e3d25f6d6989adf9eec94f375e665d08
@@ -200,9 +200,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:01:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A86b896aca46572b6044c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A86b896aca46572b6044c/download?source=1)
 - Delivery: original; DXF; 1439771 bytes
 - Delivery SHA-256: 86b896aca46572b6044c8b6ae716b750e3d25f6d6989adf9eec94f375e665d08
 
@@ -210,7 +210,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 35LYZ069\_12.12
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A8371177c3e736e86656a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05/8371177c3e736e86656a)
 - Redistribution: unknown
 - Original SHA-256: 8371177c3e736e86656a7bfc70302f34aa2f45ce17543915fe5111a1859433ca
@@ -219,9 +219,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:05:33Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A8371177c3e736e86656a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A8371177c3e736e86656a/download?source=1)
 - Delivery: original; STEP; 3698848 bytes
 - Delivery SHA-256: 8371177c3e736e86656a7bfc70302f34aa2f45ce17543915fe5111a1859433ca
 
@@ -229,7 +229,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 35LYZ069\_11.12
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Adaef3a65c99db5e91128/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05/daef3a65c99db5e91128)
 - Redistribution: unknown
 - Original SHA-256: daef3a65c99db5e91128faeccfd8aed517bda654633c0d51dc6be2898b992924
@@ -238,9 +238,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:59:43Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Adaef3a65c99db5e91128/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Adaef3a65c99db5e91128/download?source=1)
 - Delivery: original; DWG; 638289 bytes
 - Delivery SHA-256: daef3a65c99db5e91128faeccfd8aed517bda654633c0d51dc6be2898b992924
 
@@ -248,7 +248,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 35LYZ069\_11.62
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Ac111ca7fb030958c59d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05/c111ca7fb030958c59d3)
 - Redistribution: unknown
 - Original SHA-256: c111ca7fb030958c59d3a80a71b252781e2c9b9e4195827f477fcbe0a5f363ef
@@ -257,9 +257,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:59Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Ac111ca7fb030958c59d3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Ac111ca7fb030958c59d3/download?source=1)
 - Delivery: original; SAT; 4792300 bytes
 - Delivery SHA-256: c111ca7fb030958c59d3a80a71b252781e2c9b9e4195827f477fcbe0a5f363ef
 
@@ -267,7 +267,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LYZ069\_11.62
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Af0c04d6ef376af9eb6b6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05/f0c04d6ef376af9eb6b6)
 - Redistribution: unknown
 - Original SHA-256: f0c04d6ef376af9eb6b69bb1899bdb529636169656a7aa346daeacd83a478b29
@@ -276,9 +276,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Af0c04d6ef376af9eb6b6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Af0c04d6ef376af9eb6b6/download?source=1)
 - Delivery: original; SLDPRT; 2990080 bytes
 - Delivery SHA-256: f0c04d6ef376af9eb6b69bb1899bdb529636169656a7aa346daeacd83a478b29
 
@@ -286,7 +286,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 35LYZ069\_12.12
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A732f1797900074f44a5a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05/732f1797900074f44a5a)
 - Redistribution: unknown
 - Original SHA-256: 732f1797900074f44a5a67e5671d3c864b0069ec5e8daaa72268357af79adbab
@@ -295,9 +295,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A732f1797900074f44a5a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A732f1797900074f44a5a/download?source=1)
 - Delivery: original; SAT; 4770372 bytes
 - Delivery SHA-256: 732f1797900074f44a5a67e5671d3c864b0069ec5e8daaa72268357af79adbab
 
@@ -305,7 +305,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LYZ069\_12.12
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A29aa01062ca794193b80/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05/29aa01062ca794193b80)
 - Redistribution: unknown
 - Original SHA-256: 29aa01062ca794193b8047dbaf84aa0c83035bf67319ad4a3d757cd3fa2ce597
@@ -314,9 +314,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:37Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A29aa01062ca794193b80/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_12.12&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A29aa01062ca794193b80/download?source=1)
 - Delivery: original; SLDPRT; 2982912 bytes
 - Delivery SHA-256: 29aa01062ca794193b8047dbaf84aa0c83035bf67319ad4a3d757cd3fa2ce597
 
@@ -324,7 +324,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 35LYZ069\_11.12
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A71be3c995d259bda3433/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05/71be3c995d259bda3433)
 - Redistribution: unknown
 - Original SHA-256: 71be3c995d259bda343358ea8fadf1ddac5c6c811d48daee5ae1326826d8eb20
@@ -333,9 +333,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:46Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A71be3c995d259bda3433/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3A71be3c995d259bda3433/download?source=1)
 - Delivery: original; IGS; 7757118 bytes
 - Delivery SHA-256: 71be3c995d259bda343358ea8fadf1ddac5c6c811d48daee5ae1326826d8eb20
 
@@ -343,7 +343,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 35LYZ069\_11.12
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Aacd854c6f204ac2f8268/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05/acd854c6f204ac2f8268)
 - Redistribution: unknown
 - Original SHA-256: acd854c6f204ac2f826881b5c8c7c44f986e874b2ef39f791b9c5f8117809df7
@@ -352,9 +352,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:07:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Aacd854c6f204ac2f8268/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ069_11.12&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz069-11-62-dwg-2d-autocad-dwg-2000-ab44f17b05%3Aacd854c6f204ac2f8268/download?source=1)
 - Delivery: original; SAT; 4783947 bytes
 - Delivery SHA-256: acd854c6f204ac2f826881b5c8c7c44f986e874b2ef39f791b9c5f8117809df7
 

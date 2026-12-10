@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted selector switch head.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted selector switch head ([source](https://www.se.com/us/en/download/document/MCADID0002782_3D-CAD/))
-- Source document: MCADID0002783\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002783_2D-front.dxf&p_Doc_Ref=MCADID0002783_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002783\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002783_3D-simplified.stp&p_Doc_Ref=MCADID0002783_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.4 × 46.1 × 36 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002783_3D-simplified.stp&p_Doc_Ref=MCADID0002783_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002783\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-head-d7b5539a37%3Ase-9925604a9678928b0dc0/download?source=1))
+- Source document: MCADID0002783\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-head-d7b5539a37%3Ase-2aa4e0dd9ba1b65703c9/download?source=1))
+- Source-model envelope: 36.4 × 46.1 × 36 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-head-d7b5539a37%3Ase-2aa4e0dd9ba1b65703c9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002782_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002783_2D-front.dxf&p_Doc_Ref=MCADID0002783_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-head-d7b5539a37%3Ase-9925604a9678928b0dc0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-head-d7b5539a37/se-9925604a9678928b0dc0)
 - Redistribution: unknown
 - Original SHA-256: 0216462a4574c22142384e5369eed3300cd8f500d5b0a7ae21f7f7484a958384
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002783_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002783_2D-front.dxf&p_Doc_Ref=MCADID0002783_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-head-d7b5539a37%3Ase-9925604a9678928b0dc0/download?source=1)
 - Delivery: original; DXF; 22124 bytes
 - Delivery SHA-256: 0216462a4574c22142384e5369eed3300cd8f500d5b0a7ae21f7f7484a958384
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002783_3D-simplified.stp&p_Doc_Ref=MCADID0002783_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-head-d7b5539a37%3Ase-2aa4e0dd9ba1b65703c9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-head-d7b5539a37/se-2aa4e0dd9ba1b65703c9)
 - Redistribution: unknown
 - Original SHA-256: 272953671342cb0f09c0d26fd23893acf33b28d422cc42f88748da4811ee9717
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002783_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002783_3D-simplified.stp&p_Doc_Ref=MCADID0002783_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-head-d7b5539a37%3Ase-2aa4e0dd9ba1b65703c9/download?source=1)
 - Delivery: source-bundle; ZIP; 60319 bytes
 - Delivery SHA-256: fa38268a91d13bce0d8ceccc1057a06403fe1b72a09b449c3f44ad1d86b2b632
 

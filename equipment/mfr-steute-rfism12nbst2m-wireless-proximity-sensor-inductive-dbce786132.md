@@ -37,7 +37,7 @@ Use the manufacturer configuration named RFISM12NBST2M Wireless Proximity Sensor
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RFISM12NBST2M Wireless Proximity Sensor Inductive ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 17 × 19.6 × 162 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFISM12NBST2M-Wireless-Proximity-Sensor-Inductive-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 17 × 19.6 × 162 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfism12nbst2m-wireless-proximity-sensor-inductive-dbce786132%3Anhp-186070/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFISM12NBST2M-Wireless-Proximity-Sensor-Inductive-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfism12nbst2m-wireless-proximity-sensor-inductive-dbce786132%3Anhp-186070/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rfism12nbst2m-wireless-proximity-sensor-inductive-dbce786132/nhp-186070)
 - Redistribution: unknown
 - Original SHA-256: ef395d2d55c970e1a2d8fce8c280ab6d048c7e2d52542e8f1cc68981c0b1e3ea
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:08.829712+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFISM12NBST2M-Wireless-Proximity-Sensor-Inductive-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfism12nbst2m-wireless-proximity-sensor-inductive-dbce786132%3Anhp-186070/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFISM12NBST2M-Wireless-Proximity-Sensor-Inductive-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfism12nbst2m-wireless-proximity-sensor-inductive-dbce786132%3Anhp-186070/download?source=1)
 - Delivery: original; ZIP; 56589 bytes
 - Delivery SHA-256: ef395d2d55c970e1a2d8fce8c280ab6d048c7e2d52542e8f1cc68981c0b1e3ea
 

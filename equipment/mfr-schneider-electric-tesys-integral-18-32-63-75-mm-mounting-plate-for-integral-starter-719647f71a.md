@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Integral 18, 32, 63 - 75 mm mount
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Integral 18, 32, 63 - 75 mm mounting plate for Integral starter ([source](https://www.se.com/us/en/download/document/MCADPD0004329_3D-CAD/))
-- Source document: MCADPD0004329\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004329_2D-front.dxf&p_Doc_Ref=MCADPD0004329_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004329\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004329_3D-simplified.stp&p_Doc_Ref=MCADPD0004329_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 75 × 16 × 265.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004329_3D-simplified.stp&p_Doc_Ref=MCADPD0004329_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004329\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-75-mm-mounting-plate-for-integral-starter-719647f71a%3Ase-667209a858e46a0be64b/download?source=1))
+- Source document: MCADPD0004329\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-75-mm-mounting-plate-for-integral-starter-719647f71a%3Ase-5ccceae0b4590e624563/download?source=1))
+- Source-model envelope: 75 × 16 × 265.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-75-mm-mounting-plate-for-integral-starter-719647f71a%3Ase-5ccceae0b4590e624563/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004329_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004329_2D-front.dxf&p_Doc_Ref=MCADPD0004329_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-75-mm-mounting-plate-for-integral-starter-719647f71a%3Ase-667209a858e46a0be64b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-integral-18-32-63-75-mm-mounting-plate-for-integral-starter-719647f71a/se-667209a858e46a0be64b)
 - Redistribution: unknown
 - Original SHA-256: 0ce56df589bc961c74615347e39c5106d24305fb0cad339dc3390f2174a98c0e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004329_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004329_2D-front.dxf&p_Doc_Ref=MCADPD0004329_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-75-mm-mounting-plate-for-integral-starter-719647f71a%3Ase-667209a858e46a0be64b/download?source=1)
 - Delivery: original; DXF; 21049 bytes
 - Delivery SHA-256: 0ce56df589bc961c74615347e39c5106d24305fb0cad339dc3390f2174a98c0e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004329_3D-simplified.stp&p_Doc_Ref=MCADPD0004329_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-75-mm-mounting-plate-for-integral-starter-719647f71a%3Ase-5ccceae0b4590e624563/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-integral-18-32-63-75-mm-mounting-plate-for-integral-starter-719647f71a/se-5ccceae0b4590e624563)
 - Redistribution: unknown
 - Original SHA-256: 5b599258636a99c8b0e35c6c64c9c1d142f4c926b938b0fadef4e4c99adc0857
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004329_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004329_3D-simplified.stp&p_Doc_Ref=MCADPD0004329_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-75-mm-mounting-plate-for-integral-starter-719647f71a%3Ase-5ccceae0b4590e624563/download?source=1)
 - Delivery: source-bundle; ZIP; 78347 bytes
 - Delivery SHA-256: 50251d72a3a5ca5390922360bf63c82d374a70b8afec41f56b22d855270fa4dd
 

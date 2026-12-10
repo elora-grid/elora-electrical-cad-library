@@ -2,7 +2,7 @@
 
 Eaton FAZ-Z13/3 — Miniature circuit breaker (MCB), 13 A, 3p, characteristic: Z. Manufacturer CAD files for breakers equipment selection and layout, identified by article 106022.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-106022) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-106022.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-106022.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-106022) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-106022.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-106022.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-106022%3Anative-150acac83204091323a6c43b-step/download?source=1)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 106022 ([source](https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad_files_001.zip))
-- Manufacturer type: FAZ-Z13/3 ([source](https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad_files_001.zip))
+- Manufacturer reference: 106022 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-106022%3Anative-150acac83204091323a6c43b-step/download?source=1))
+- Manufacturer type: FAZ-Z13/3 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-106022%3Anative-150acac83204091323a6c43b-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-106022%3Anative-150acac83204091323a6c43b-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-non-selective-universal-mcb-mcad-3d-models-faz-xxx-3p.stp to place the
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-106022%3Anative-150acac83204091323a6c43b-step/download?source=1)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-106022%3Anative-150acac83204091323a6c43b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-106022/native-150acac83204091323a6c43b-step)
 - Redistribution: unknown
 - Original SHA-256: 150acac83204091323a6c43b1122d508187c0fd03fc7413a7984320442706eb1
@@ -96,10 +96,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-106022)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-106022%3Anative-150acac83204091323a6c43b-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-106022)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 78025 bytes
 - Delivery SHA-256: f3ae367551ce5866adf1ab192b83cb63b64a6b878a696760c02c7e3e9009e061

@@ -38,9 +38,9 @@ Use the manufacturer configuration named Masterpact MTZ - 3 interphase barriers 
 
 - Manufacturer drawing identity: Masterpact MTZ - 3 interphase barriers - for MTZ2/3 rear connection - 3P/4P fixed - spare part ([source](https://www.se.com/us/en/download/document/MCADPD0005148_3D-CAD/))
 - Named pole configuration: 3P / 4P ([source](https://www.se.com/us/en/download/document/MCADPD0005148_3D-CAD/))
-- Source document: MCADPD0005148\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005148_2D-front.dxf&p_Doc_Ref=MCADPD0005148_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005148\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005148_3D-simplified.stp&p_Doc_Ref=MCADPD0005148_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 253.8 × 374.6 × 36.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005148_3D-simplified.stp&p_Doc_Ref=MCADPD0005148_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005148\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-3-interphase-barriers-for-mtz2-3-rear-connection-3p-4p-fixed-spare-part-d046ffe765%3Ase-863713b944320445caac/download?source=1))
+- Source document: MCADPD0005148\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-3-interphase-barriers-for-mtz2-3-rear-connection-3p-4p-fixed-spare-part-d046ffe765%3Ase-c39b95f61b57bcb3e6c5/download?source=1))
+- Source-model envelope: 253.8 × 374.6 × 36.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-3-interphase-barriers-for-mtz2-3-rear-connection-3p-4p-fixed-spare-part-d046ffe765%3Ase-c39b95f61b57bcb3e6c5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005148_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005148_2D-front.dxf&p_Doc_Ref=MCADPD0005148_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-3-interphase-barriers-for-mtz2-3-rear-connection-3p-4p-fixed-spare-part-d046ffe765%3Ase-863713b944320445caac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-3-interphase-barriers-for-mtz2-3-rear-connection-3p-4p-fixed-spare-part-d046ffe765/se-863713b944320445caac)
 - Redistribution: unknown
 - Original SHA-256: 9eb86ec2b447a153cc7957bb455b9e8fae234daf9ad060527334350fe4a676ae
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005148_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005148_2D-front.dxf&p_Doc_Ref=MCADPD0005148_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-3-interphase-barriers-for-mtz2-3-rear-connection-3p-4p-fixed-spare-part-d046ffe765%3Ase-863713b944320445caac/download?source=1)
 - Delivery: original; DXF; 30305 bytes
 - Delivery SHA-256: 9eb86ec2b447a153cc7957bb455b9e8fae234daf9ad060527334350fe4a676ae
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005148_3D-simplified.stp&p_Doc_Ref=MCADPD0005148_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-3-interphase-barriers-for-mtz2-3-rear-connection-3p-4p-fixed-spare-part-d046ffe765%3Ase-c39b95f61b57bcb3e6c5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-3-interphase-barriers-for-mtz2-3-rear-connection-3p-4p-fixed-spare-part-d046ffe765/se-c39b95f61b57bcb3e6c5)
 - Redistribution: unknown
 - Original SHA-256: 262829b72fd05819897cf7e5aaa91ea59a073b180d9382647bff2caa01c4481e
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005148_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005148_3D-simplified.stp&p_Doc_Ref=MCADPD0005148_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-3-interphase-barriers-for-mtz2-3-rear-connection-3p-4p-fixed-spare-part-d046ffe765%3Ase-c39b95f61b57bcb3e6c5/download?source=1)
 - Delivery: source-bundle; ZIP; 142717 bytes
 - Delivery SHA-256: 40ea6f54790d1da8c5b831fa8bfd5ba3650c67f0ae9711d236bf31df0a5aba0f
 

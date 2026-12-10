@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20CLASSIC%20RCBO%20FS463&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-classic-rcbo-fs463-a7974cfdc9%3Anative-d207fdba9a1c1327d7a3228b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-classic-rcbo-fs463-a7974cfdc9/native-d207fdba9a1c1327d7a3228b-step)
 - Redistribution: unknown
 - Original SHA-256: d207fdba9a1c1327d7a3228b7c4b809d7e40a6467e59d46c17c6b0849bfb1a5a
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20CLASSIC%20RCBO%20FS463&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-classic-rcbo-fs463-a7974cfdc9%3Anative-d207fdba9a1c1327d7a3228b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20CLASSIC%20RCBO%20FS463&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-classic-rcbo-fs463-a7974cfdc9%3Anative-d207fdba9a1c1327d7a3228b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 66882657 bytes
 - Delivery SHA-256: 47b4cbfa663b4ba7d67487c5b5d034b7f8a3b8c03bd3d77d27cbc68134800ca2
 

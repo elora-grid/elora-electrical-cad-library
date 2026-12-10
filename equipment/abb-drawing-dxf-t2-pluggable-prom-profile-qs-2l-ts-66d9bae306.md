@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800021F1600.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1600.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-ts-66d9bae306%3A99460d565188fb9a9753/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-ts-66d9bae306/99460d565188fb9a9753)
 - Redistribution: unknown
 - Original SHA-256: 99460d565188fb9a975393ab1f5f8e3f770afbfe529ab22cbdc06ab73ed72596
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:28:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1600.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-ts-66d9bae306%3A99460d565188fb9a9753/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1600.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-ts-66d9bae306%3A99460d565188fb9a9753/download?source=1)
 - Delivery: original; PDF; 106297 bytes
 - Delivery SHA-256: 99460d565188fb9a975393ab1f5f8e3f770afbfe529ab22cbdc06ab73ed72596
 

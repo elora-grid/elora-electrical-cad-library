@@ -39,9 +39,9 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC303754F0001, OSM32GB3, OSM63GB3, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303754F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSM32-63GB3M ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303754F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC303754F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303754F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OSM32-63GB3.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSM32-63GB3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 138 × 181.8 × 228.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSM32-63GB3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC303754F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm32-63gb3m-40bf216ebf%3Aabb-215e4a48777ac680aed2/download?source=1))
+- Source document: OSM32-63GB3.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm32-63gb3m-40bf216ebf%3Aabb-f34cd08880e1f818764f/download?source=1))
+- Source-model envelope: 138 × 181.8 × 228.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm32-63gb3m-40bf216ebf%3Aabb-f34cd08880e1f818764f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303754F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303754F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm32-63gb3m-40bf216ebf%3Aabb-215e4a48777ac680aed2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osm32-63gb3m-40bf216ebf/abb-215e4a48777ac680aed2)
 - Redistribution: unknown
 - Original SHA-256: aa3ba5ced766ef0373f26e7b181098d151d6de24bfc400ce04231013594b623b
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303754F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303754F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm32-63gb3m-40bf216ebf%3Aabb-215e4a48777ac680aed2/download?source=1)
 - Delivery: source-bundle; ZIP; 576972 bytes
 - Delivery SHA-256: e0ba9c47cf38ca50e6f2ab055b252a4718a84e924df68ff2c1bc8d79bfbea4bb
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSM32-63GB3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm32-63gb3m-40bf216ebf%3Aabb-f34cd08880e1f818764f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osm32-63gb3m-40bf216ebf/abb-f34cd08880e1f818764f)
 - Redistribution: unknown
 - Original SHA-256: 0a68f1633ef2b1442155cd076365c08202f6405f1338405fad5414ba382ac5c6
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSM32-63GB3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSM32-63GB3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm32-63gb3m-40bf216ebf%3Aabb-f34cd08880e1f818764f/download?source=1)
 - Delivery: source-bundle; ZIP; 238929 bytes
 - Delivery SHA-256: 5283c8055e631fd28b01947aa3f67569f218c7406442a7bd7dc26d535c3e6769
 

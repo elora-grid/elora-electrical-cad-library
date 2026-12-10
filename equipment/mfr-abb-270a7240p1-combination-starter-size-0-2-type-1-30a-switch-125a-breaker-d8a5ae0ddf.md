@@ -34,8 +34,8 @@ Use the manufacturer configuration named 270A7240P1 - COMBINATION STARTER SIZE 0
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 270A7240P1 - COMBINATION STARTER SIZE 0-2 TYPE 1, 30A SWITCH & 125A BREAKER ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC912022D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC912022D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC912022D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7240p1-combination-starter-size-0-2-type-1-30a-switch-125a-breaker-d8a5ae0ddf%3Aabb-88b42b937a2e7a2e1d45/download?source=1))
+- Source document: 1SQC912022D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7240p1-combination-starter-size-0-2-type-1-30a-switch-125a-breaker-d8a5ae0ddf%3Aabb-4a5947a9a57f37841048/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7240p1-combination-starter-size-0-2-type-1-30a-switch-125a-breaker-d8a5ae0ddf%3Aabb-88b42b937a2e7a2e1d45/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-270a7240p1-combination-starter-size-0-2-type-1-30a-switch-125a-breaker-d8a5ae0ddf/abb-88b42b937a2e7a2e1d45)
 - Redistribution: unknown
 - Original SHA-256: 8a5b07a0c4f8be2f631609614909e03607f4b024b971445eaad3b36322c8233e
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7240p1-combination-starter-size-0-2-type-1-30a-switch-125a-breaker-d8a5ae0ddf%3Aabb-88b42b937a2e7a2e1d45/download?source=1)
 - Delivery: source-bundle; ZIP; 146723 bytes
 - Delivery SHA-256: 65f4011279b8772df2b115a8216cd64bff7102cf0f68ca8f565d8baf8a50b53d
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC912022D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7240p1-combination-starter-size-0-2-type-1-30a-switch-125a-breaker-d8a5ae0ddf%3Aabb-88b42b937a2e7a2e1d45/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 8a5b07a0c4f8be2f631609614909e03607f4b024b971445eaad3b36322c8233e
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7240p1-combination-starter-size-0-2-type-1-30a-switch-125a-breaker-d8a5ae0ddf%3Aabb-88b42b937a2e7a2e1d45/download?source=1)
 - Delivery: converted; DXF; 790595 bytes
 - Delivery SHA-256: 50bfd63f2a043858fe3e7279739b73ae195dd7e804cf977c0629f1ca3dc01352
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7240p1-combination-starter-size-0-2-type-1-30a-switch-125a-breaker-d8a5ae0ddf%3Aabb-4a5947a9a57f37841048/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-270a7240p1-combination-starter-size-0-2-type-1-30a-switch-125a-breaker-d8a5ae0ddf/abb-4a5947a9a57f37841048)
 - Redistribution: unknown
 - Original SHA-256: f76ac6504316a4b2c17f17a32de97b886cf6a0772264bd656f4ac2023e889ad0
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912022D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7240p1-combination-starter-size-0-2-type-1-30a-switch-125a-breaker-d8a5ae0ddf%3Aabb-4a5947a9a57f37841048/download?source=1)
 - Delivery: original; PDF; 797966 bytes
 - Delivery SHA-256: f76ac6504316a4b2c17f17a32de97b886cf6a0772264bd656f4ac2023e889ad0
 

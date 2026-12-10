@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTRB24-Channel-Module-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtrb24-channel-module-ef8fa3fcf8%3Anhp-185095/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-rapid-test-nhp-rapid-test-nrtrb24-channel-module-ef8fa3fcf8/nhp-185095)
 - Redistribution: unknown
 - Original SHA-256: 6a44d8c02b2ca90f06c0e180b26b9dfa764a5192afa5da80899e9eb168dac31c
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:42:32.599706+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTRB24-Channel-Module-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtrb24-channel-module-ef8fa3fcf8%3Anhp-185095/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTRB24-Channel-Module-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtrb24-channel-module-ef8fa3fcf8%3Anhp-185095/download?source=1)
 - Delivery: original; DWG; 161247 bytes
 - Delivery SHA-256: 6a44d8c02b2ca90f06c0e180b26b9dfa764a5192afa5da80899e9eb168dac31c
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-Rapid-Test-NRTRB24-Channel-Module-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTRB24-Channel-Module-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtrb24-channel-module-ef8fa3fcf8%3Anhp-185095/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6a44d8c02b2ca90f06c0e180b26b9dfa764a5192afa5da80899e9eb168dac31c
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:42:32.599706+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTRB24-Channel-Module-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtrb24-channel-module-ef8fa3fcf8%3Anhp-185095/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTRB24-Channel-Module-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtrb24-channel-module-ef8fa3fcf8%3Anhp-185095/download?source=1)
 - Delivery: converted; DXF; 419730 bytes
 - Delivery SHA-256: 86a8d68add345f9ddc05eec3ccff6f3609a2223b656288fd2eab18d6f90eff96
 

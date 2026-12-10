@@ -40,9 +40,9 @@ EasyPact DC Switch Disconnector 250 2P UL EN
 - Manufacturer configuration: EasyPact DC Switch Disconnector 250 2P UL EN ([source](https://www.se.com/us/en/download/document/EDS25B1N_3D-CAD/))
 - Manufacturer drawing identity: EasyPact DC Switch Disconnector 250 2P UL ([source](https://www.se.com/us/en/download/document/EDS25B1N_3D-CAD/))
 - Named pole configuration: 2P ([source](https://www.se.com/us/en/download/document/EDS25B1N_3D-CAD/))
-- Source document: EDS25B1N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EDS25B1N_2D-front.dxf&p_Doc_Ref=EDS25B1N_3D-CAD&p_enDocType=CAD))
-- Source document: EDS25B1N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=eds25b1n_3d-simplified_asm.stp&p_Doc_Ref=EDS25B1N_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 230.6 × 114.2 × 143.7 mm ([source](https://download.se.com/files?p_File_Name=eds25b1n_3d-simplified_asm.stp&p_Doc_Ref=EDS25B1N_3D-CAD&p_enDocType=CAD))
+- Source document: EDS25B1N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-250-2p-ul-aea0fdc386%3Ase-6fd507c8e791fe251535/download?source=1))
+- Source document: EDS25B1N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-250-2p-ul-aea0fdc386%3Ase-c1462be08393cf557dee/download?source=1))
+- Source-model envelope: 230.6 × 114.2 × 143.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-250-2p-ul-aea0fdc386%3Ase-c1462be08393cf557dee/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EDS25B1N_3D-CAD/))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EDS25B1N_2D-front.dxf&p_Doc_Ref=EDS25B1N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-250-2p-ul-aea0fdc386%3Ase-6fd507c8e791fe251535/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-dc-switch-disconnector-250-2p-ul-aea0fdc386/se-6fd507c8e791fe251535)
 - Redistribution: unknown
 - Original SHA-256: ea8ddfddc088ad701c58a6bf4240c97af6b6d75a42048dd93144675dd7b370d3
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EDS25B1N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EDS25B1N_2D-front.dxf&p_Doc_Ref=EDS25B1N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-250-2p-ul-aea0fdc386%3Ase-6fd507c8e791fe251535/download?source=1)
 - Delivery: original; DXF; 39241 bytes
 - Delivery SHA-256: ea8ddfddc088ad701c58a6bf4240c97af6b6d75a42048dd93144675dd7b370d3
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=eds25b1n_3d-simplified_asm.stp&p_Doc_Ref=EDS25B1N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-250-2p-ul-aea0fdc386%3Ase-c1462be08393cf557dee/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-dc-switch-disconnector-250-2p-ul-aea0fdc386/se-c1462be08393cf557dee)
 - Redistribution: unknown
 - Original SHA-256: c0ca86a4feeca9ca38a2f5219d169327c396eef2288ee6276f17aa7ed21a3a00
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EDS25B1N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=eds25b1n_3d-simplified_asm.stp&p_Doc_Ref=EDS25B1N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-250-2p-ul-aea0fdc386%3Ase-c1462be08393cf557dee/download?source=1)
 - Delivery: source-bundle; ZIP; 182789 bytes
 - Delivery SHA-256: c9f50f6d58367da5e8f177133edbded44b86fd85272f89061e32695cfd5166ba
 

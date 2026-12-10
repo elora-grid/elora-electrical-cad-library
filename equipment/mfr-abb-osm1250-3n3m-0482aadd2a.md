@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303458F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm1250-3n3m-0482aadd2a%3Anative-7f9c24e3d3fbe58ec6e05f1e-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osm1250-3n3m-0482aadd2a/native-7f9c24e3d3fbe58ec6e05f1e-dxf)
 - Redistribution: unknown
 - Original SHA-256: 7f9c24e3d3fbe58ec6e05f1e423356368c77ca795d0b8759225e187a5a9ec953
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303458F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm1250-3n3m-0482aadd2a%3Anative-7f9c24e3d3fbe58ec6e05f1e-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303458F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm1250-3n3m-0482aadd2a%3Anative-7f9c24e3d3fbe58ec6e05f1e-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 1899695 bytes
 - Delivery SHA-256: f3ead8176b80aa898053d56599c168093d2b7586c2f3eb8153ccb7858a7afeab
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Manufacturer IGES CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS1250_3N3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm1250-3n3m-0482aadd2a%3Anative-05c9f14cb1c837d463ab3145-iges/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osm1250-3n3m-0482aadd2a/native-05c9f14cb1c837d463ab3145-iges)
 - Redistribution: unknown
 - Original SHA-256: 05c9f14cb1c837d463ab31457d0bd991920458a904da33f5d22f187952ab4b6e
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS1250_3N3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm1250-3n3m-0482aadd2a%3Anative-05c9f14cb1c837d463ab3145-iges/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS1250_3N3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm1250-3n3m-0482aadd2a%3Anative-05c9f14cb1c837d463ab3145-iges/download?source=1)
 - Delivery: source-bundle; ZIP; 225352 bytes
 - Delivery SHA-256: 89ecfd07f4c97636d68eeb89757e45081d526f6849a50b97a18c41e0278a7c46
 

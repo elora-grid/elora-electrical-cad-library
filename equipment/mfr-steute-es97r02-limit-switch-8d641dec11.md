@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES97R02-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es97r02-limit-switch-8d641dec11%3Anative-82391baef5397c6057eeb0d7-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-es97r02-limit-switch-8d641dec11/native-82391baef5397c6057eeb0d7-zip)
 - Redistribution: unknown
 - Original SHA-256: 82391baef5397c6057eeb0d71b59c1041152a1d24fe008ac27331c64f72cdf7b
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Steute
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES97R02-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es97r02-limit-switch-8d641dec11%3Anative-82391baef5397c6057eeb0d7-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES97R02-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es97r02-limit-switch-8d641dec11%3Anative-82391baef5397c6057eeb0d7-zip/download?source=1)
 - Delivery: original; ZIP; 3393929 bytes
 - Delivery SHA-256: 82391baef5397c6057eeb0d71b59c1041152a1d24fe008ac27331c64f72cdf7b
 

@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTRCD-RCCB-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrcd-rccb-2c29a8d82a%3Anative-1ce50b42ff3b7fb88629d343-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtrcd-rccb-2c29a8d82a/native-1ce50b42ff3b7fb88629d343-zip)
 - Redistribution: unknown
 - Original SHA-256: 1ce50b42ff3b7fb88629d343dccdfd18ff9db50ff004ab9299b5059904b366bf
@@ -93,9 +93,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTRCD-RCCB-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrcd-rccb-2c29a8d82a%3Anative-1ce50b42ff3b7fb88629d343-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTRCD-RCCB-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrcd-rccb-2c29a8d82a%3Anative-1ce50b42ff3b7fb88629d343-zip/download?source=1)
 - Delivery: original; ZIP; 648184 bytes
 - Delivery SHA-256: 1ce50b42ff3b7fb88629d343dccdfd18ff9db50ff004ab9299b5059904b366bf
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRCD-RCCB-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrcd-rccb-2c29a8d82a%3Anative-f34f90383eade902591bbb73-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtrcd-rccb-2c29a8d82a/native-f34f90383eade902591bbb73-zip)
 - Redistribution: unknown
 - Original SHA-256: f34f90383eade902591bbb73bced325efbb645e03509211a7d6b791b678013e5
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRCD-RCCB-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrcd-rccb-2c29a8d82a%3Anative-f34f90383eade902591bbb73-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRCD-RCCB-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrcd-rccb-2c29a8d82a%3Anative-f34f90383eade902591bbb73-zip/download?source=1)
 - Delivery: original; ZIP; 686943 bytes
 - Delivery SHA-256: f34f90383eade902591bbb73bced325efbb645e03509211a7d6b791b678013e5
 

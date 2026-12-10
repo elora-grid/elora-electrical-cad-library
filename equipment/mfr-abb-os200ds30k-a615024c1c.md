@@ -40,9 +40,9 @@ ISCC311716F0001, OS200DS30K, dxf-file
 
 - Manufacturer configuration: ISCC311716F0001, OS200DS30K, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311716F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS200DS30K ([source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311716F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: ISCC311716F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311716F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OS200DS30K.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS200DS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 198.5 × 163 × 219.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS200DS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: ISCC311716F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200ds30k-a615024c1c%3Aabb-6067bbdd9c435aac3f87/download?source=1))
+- Source document: OS200DS30K.IGS ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200ds30k-a615024c1c%3Aabb-1ab6f60ae094e423a813/download?source=1))
+- Source-model envelope: 198.5 × 163 × 219.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200ds30k-a615024c1c%3Aabb-1ab6f60ae094e423a813/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311716F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311716F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200ds30k-a615024c1c%3Aabb-6067bbdd9c435aac3f87/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200ds30k-a615024c1c/abb-6067bbdd9c435aac3f87)
 - Redistribution: unknown
 - Original SHA-256: b88df7ce9052e3750f162d5ca2f3b1df0f4d4b238c798707f375672221081c16
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311716F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311716F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200ds30k-a615024c1c%3Aabb-6067bbdd9c435aac3f87/download?source=1)
 - Delivery: original; DXF; 3763437 bytes
 - Delivery SHA-256: b88df7ce9052e3750f162d5ca2f3b1df0f4d4b238c798707f375672221081c16
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS200DS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200ds30k-a615024c1c%3Aabb-1ab6f60ae094e423a813/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200ds30k-a615024c1c/abb-1ab6f60ae094e423a813)
 - Redistribution: unknown
 - Original SHA-256: 7fb63f7bb6c6ddbd2c8711ad3b0d188f3e61c2bc42650b0116eb73d9b99079a1
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS200DS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS200DS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200ds30k-a615024c1c%3Aabb-1ab6f60ae094e423a813/download?source=1)
 - Delivery: source-bundle; ZIP; 274593 bytes
 - Delivery SHA-256: 1555b30406e7cbc530ecb8b482e3cd1ca2f6e926e12acb859cce151e144958a8
 

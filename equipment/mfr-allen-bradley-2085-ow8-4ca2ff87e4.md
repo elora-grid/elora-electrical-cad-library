@@ -36,7 +36,7 @@ Use the manufacturer configuration named 2085 OW8.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 2085 OW8 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 39.9 × 339.9 × 340 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-OW8-STP-3D-CAD-Block.zip))
+- Source-model envelope: 39.9 × 339.9 × 340 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ow8-4ca2ff87e4%3Anhp-199573/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-OW8-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ow8-4ca2ff87e4%3Anhp-199582/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2085-ow8-4ca2ff87e4/nhp-199582)
 - Redistribution: unknown
 - Original SHA-256: 61cf9ffc617bf16dc3db329ed6989a9c56bb527931f4f4fb232d48a83229a259
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:56:03.928571+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-OW8-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ow8-4ca2ff87e4%3Anhp-199582/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-OW8-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ow8-4ca2ff87e4%3Anhp-199582/download?source=1)
 - Delivery: original; DXF; 532284 bytes
 - Delivery SHA-256: 61cf9ffc617bf16dc3db329ed6989a9c56bb527931f4f4fb232d48a83229a259
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-OW8-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ow8-4ca2ff87e4%3Anhp-199573/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2085-ow8-4ca2ff87e4/nhp-199573)
 - Redistribution: unknown
 - Original SHA-256: c2455a2331793e640304644edd2feb4b58e2e2dfa9af2ffeedd40718fa8d903e
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:25:44.261860+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-OW8-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ow8-4ca2ff87e4%3Anhp-199573/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-OW8-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ow8-4ca2ff87e4%3Anhp-199573/download?source=1)
 - Delivery: original; ZIP; 2889779 bytes
 - Delivery SHA-256: c2455a2331793e640304644edd2feb4b58e2e2dfa9af2ffeedd40718fa8d903e
 

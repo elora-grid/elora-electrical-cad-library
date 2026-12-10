@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311547F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b02-8afe3a6b83%3Anative-30e462b09f85c8292fdb59c0-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200b02-8afe3a6b83/native-30e462b09f85c8292fdb59c0-dxf)
 - Redistribution: unknown
 - Original SHA-256: 30e462b09f85c8292fdb59c013c662a32bc626004639253dfa6e763f41dd6fb3
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311547F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b02-8afe3a6b83%3Anative-30e462b09f85c8292fdb59c0-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311547F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b02-8afe3a6b83%3Anative-30e462b09f85c8292fdb59c0-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 153778 bytes
 - Delivery SHA-256: 530e79ed389632522e7d73ffb1ac85947a048a0e9b1a916bb726d0fede178f39
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS200B02.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b02-8afe3a6b83%3Anative-df318021f68e229d3f8d09da-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200b02-8afe3a6b83/native-df318021f68e229d3f8d09da-step)
 - Redistribution: unknown
 - Original SHA-256: df318021f68e229d3f8d09da862a2b7a3757d65566c1ff42e797efb0740eb0ba
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS200B02.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b02-8afe3a6b83%3Anative-df318021f68e229d3f8d09da-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS200B02.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b02-8afe3a6b83%3Anative-df318021f68e229d3f8d09da-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2799321 bytes
 - Delivery SHA-256: 76cd995dacfd3fc9c15383a6a2a901f9372524dd13784951c915e6eedbcd6413
 

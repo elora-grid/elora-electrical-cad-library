@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XFG-XS400CJ-4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xfg-xs400cj-4p-bottom-eeecdbda27c9%3Acad-xfg-xs400cj-4p-bottom-dwg-5d220c165ee264/download?source=1)
 - Archive member: Tembreak 1/XFG Handle/XFG-XS400CJ-4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xfg-xs400cj-4p-bottom-eeecdbda27c9/cad-xfg-xs400cj-4p-bottom-dwg-5d220c165ee264)
 - Redistribution: unknown
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XFG-XS400CJ-4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xfg-xs400cj-4p-bottom-eeecdbda27c9%3Acad-xfg-xs400cj-4p-bottom-dwg-5d220c165ee264/download?source=1)
 - Archive member: Tembreak 1/XFG Handle/XFG-XS400CJ-4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xfg-xs400cj-4p-bottom-eeecdbda27c9/cad-xfg-xs400cj-4p-front-dwg-af23edb7825a1a)
 - Redistribution: unknown

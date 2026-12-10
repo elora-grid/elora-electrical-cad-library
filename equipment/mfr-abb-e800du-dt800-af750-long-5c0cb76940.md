@@ -34,7 +34,7 @@ Use the manufacturer configuration named E800DU DT800 AF750 long.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: E800DU DT800 AF750 long ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX807004P0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SAX807004P0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX807004P0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SAX807004P0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e800du-dt800-af750-long-5c0cb76940%3Aabb-ed88d5805e09a3b3fd74/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX807004P0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e800du-dt800-af750-long-5c0cb76940%3Aabb-ed88d5805e09a3b3fd74/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e800du-dt800-af750-long-5c0cb76940/abb-ed88d5805e09a3b3fd74)
 - Redistribution: unknown
 - Original SHA-256: 4522cc7741a7fafedf7b8b96373726df2170a47505375e72247ce7be02474477
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAX807004P0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAX807004P0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e800du-dt800-af750-long-5c0cb76940%3Aabb-ed88d5805e09a3b3fd74/download?source=1)
 - Delivery: source-bundle; ZIP; 796236 bytes
 - Delivery SHA-256: 0c2f6d93951f279dd86d2f858c8396d75e42276dee697e9f7f27cda6cfcc15e7
 

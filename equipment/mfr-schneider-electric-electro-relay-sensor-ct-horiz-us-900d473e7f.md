@@ -36,9 +36,9 @@ Use the manufacturer configuration named Electro relay sensor CT Horiz US.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Electro relay sensor CT Horiz US ([source](https://www.se.com/us/en/download/document/SB115308_3D-CAD/))
-- Source document: SB115308\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115308_2D-front.dxf&p_Doc_Ref=SB115308_3D-CAD&p_enDocType=CAD))
-- Source document: SB115308\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115308_3D-simplified.stp&p_Doc_Ref=SB115308_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 120 × 63.7 × 60.5 mm ([source](https://download.se.com/files?p_File_Name=SB115308_3D-simplified.stp&p_Doc_Ref=SB115308_3D-CAD&p_enDocType=CAD))
+- Source document: SB115308\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-horiz-us-900d473e7f%3Ase-74ef8628349d819a7af3/download?source=1))
+- Source document: SB115308\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-horiz-us-900d473e7f%3Ase-ceae04a9a6250b78638e/download?source=1))
+- Source-model envelope: 120 × 63.7 × 60.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-horiz-us-900d473e7f%3Ase-ceae04a9a6250b78638e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115308_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115308_2D-front.dxf&p_Doc_Ref=SB115308_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-horiz-us-900d473e7f%3Ase-74ef8628349d819a7af3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ct-horiz-us-900d473e7f/se-74ef8628349d819a7af3)
 - Redistribution: unknown
 - Original SHA-256: ec8ec54a61e00892711e7e2e0a6290b3b57a35d6f6e68fd5580894513f4629cf
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115308_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115308_2D-front.dxf&p_Doc_Ref=SB115308_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-horiz-us-900d473e7f%3Ase-74ef8628349d819a7af3/download?source=1)
 - Delivery: original; DXF; 25673 bytes
 - Delivery SHA-256: ec8ec54a61e00892711e7e2e0a6290b3b57a35d6f6e68fd5580894513f4629cf
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115308_3D-simplified.stp&p_Doc_Ref=SB115308_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-horiz-us-900d473e7f%3Ase-ceae04a9a6250b78638e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ct-horiz-us-900d473e7f/se-ceae04a9a6250b78638e)
 - Redistribution: unknown
 - Original SHA-256: 6449872e65b980debec6cb3ae7e6448055d6363b5a533353dd279f50273190ab
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115308_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115308_3D-simplified.stp&p_Doc_Ref=SB115308_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-horiz-us-900d473e7f%3Ase-ceae04a9a6250b78638e/download?source=1)
 - Delivery: source-bundle; ZIP; 154295 bytes
 - Delivery SHA-256: f85552c26fa732bd513161c34e3707e1a6d86c5712d6d744773b13a83b47eddb
 

@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307791.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a50-a63-a75-ca5-4pole-b71a12fb4f%3Anative-8c61179d2c6e1651b2dc9e53-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-contactors-a50-a63-a75-ca5-4pole-b71a12fb4f/native-8c61179d2c6e1651b2dc9e53-dxf)
 - Redistribution: unknown
 - Original SHA-256: 8c61179d2c6e1651b2dc9e53def739e6dbeff372faef98dfd8a54ecd774a20b8
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307791.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a50-a63-a75-ca5-4pole-b71a12fb4f%3Anative-8c61179d2c6e1651b2dc9e53-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307791.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a50-a63-a75-ca5-4pole-b71a12fb4f%3Anative-8c61179d2c6e1651b2dc9e53-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 144115 bytes
 - Delivery SHA-256: 4bc5c866506417baee204a1c7c4cd5444a604f26717239cc3d3a97aa83e62d18
 

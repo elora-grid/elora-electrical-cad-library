@@ -36,7 +36,7 @@ Use the manufacturer configuration named 100-C FS0 AC DCE Contactor.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 100-C FS0 AC DCE Contactor ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 44.8 × 81.2 × 86.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS0-AC-DCE-Contactor-STP-3D-CAD-Block.zip))
+- Source-model envelope: 44.8 × 81.2 × 86.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs0-ac-dce-contactor-eb387d62f2%3Anhp-197783/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS0-AC-DCE-Contactor-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs0-ac-dce-contactor-eb387d62f2%3Anhp-197782/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-c-fs0-ac-dce-contactor-eb387d62f2/nhp-197782)
 - Redistribution: unknown
 - Original SHA-256: 428116cf7f8b278fca64da90818014db387d1478bac07c23496d9aec01e850a2
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:46:39.304707+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS0-AC-DCE-Contactor-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs0-ac-dce-contactor-eb387d62f2%3Anhp-197782/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS0-AC-DCE-Contactor-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs0-ac-dce-contactor-eb387d62f2%3Anhp-197782/download?source=1)
 - Delivery: source-bundle; ZIP; 28047 bytes
 - Delivery SHA-256: 34b0a9d6e12ca6ab52ed35daed2556fcd8b40a3b6541b6dd9d2ed27d6014a150
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS0-AC-DCE-Contactor-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs0-ac-dce-contactor-eb387d62f2%3Anhp-197783/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-c-fs0-ac-dce-contactor-eb387d62f2/nhp-197783)
 - Redistribution: unknown
 - Original SHA-256: b22948ace71527ae545102808b05b652bc340f7a02295ae77d8e891758ae40de
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:45:57.932435+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS0-AC-DCE-Contactor-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs0-ac-dce-contactor-eb387d62f2%3Anhp-197783/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS0-AC-DCE-Contactor-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs0-ac-dce-contactor-eb387d62f2%3Anhp-197783/download?source=1)
 - Delivery: original; ZIP; 135367 bytes
 - Delivery SHA-256: b22948ace71527ae545102808b05b652bc340f7a02295ae77d8e891758ae40de
 

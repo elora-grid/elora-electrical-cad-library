@@ -41,14 +41,14 @@ The supplied configuration is “06LYF551\_17.21”. Keep those frame, mounting 
 - Source configurations grouped on this page: 06LYF551\_17.21; 06LYF551: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
 - Manufacturer reference: 06LYF551\_17.21; 06LYF551 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
-- Model envelope: 06LYF551\_17.21.step: 437.4 × 284.2 × 300.3 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Motor drawing designation (06LYF551): STD HORZ 182-4TC TENV INVERTER (THRU-SHAFT ENCODER) ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 06LYF551\_17.21; 06LYF551 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 06LYF551 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 06LYF551\_17.21; 06LYF551 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
+- Model envelope: 06LYF551\_17.21.step: 437.4 × 284.2 × 300.3 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A2e1c8307616ea9e101bc/download?source=1))
+- Motor drawing designation (06LYF551): STD HORZ 182-4TC TENV INVERTER (THRU-SHAFT ENCODER) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A018fd9a86e3a2e4f66ff/download?source=1))
+- Manufacturer reference: 06LYF551\_17.21; 06LYF551 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A2e1c8307616ea9e101bc/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A2e1c8307616ea9e101bc/download?source=1))
+- Manufacturer reference: 06LYF551 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A018fd9a86e3a2e4f66ff/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A018fd9a86e3a2e4f66ff/download?source=1))
+- Manufacturer reference: 06LYF551\_17.21; 06LYF551 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3Aafe960267ddb81316f49/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3Aafe960267ddb81316f49/download?source=1))
 
 ## What the equipment does
 
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 06LYF551
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A018fd9a86e3a2e4f66ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df/018fd9a86e3a2e4f66ff)
 - Redistribution: unknown
 - Original SHA-256: 018fd9a86e3a2e4f66ff8af78a5c4673dd4c25a69d7f35a0e10aa1b340b46876
@@ -157,9 +157,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:31Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A018fd9a86e3a2e4f66ff/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A018fd9a86e3a2e4f66ff/download?source=1)
 - Delivery: original; PDF; 127668 bytes
 - Delivery SHA-256: 018fd9a86e3a2e4f66ff8af78a5c4673dd4c25a69d7f35a0e10aa1b340b46876
 
@@ -167,7 +167,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 06LYF551\_17.21
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A2e1c8307616ea9e101bc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df/2e1c8307616ea9e101bc)
 - Redistribution: unknown
 - Original SHA-256: 2e1c8307616ea9e101bc6ed53b65d424e4e1e6b46eeb476a238e268dab3b581c
@@ -176,9 +176,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:15Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A2e1c8307616ea9e101bc/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3A2e1c8307616ea9e101bc/download?source=1)
 - Delivery: original; STEP; 4588100 bytes
 - Delivery SHA-256: 2e1c8307616ea9e101bc6ed53b65d424e4e1e6b46eeb476a238e268dab3b581c
 
@@ -186,7 +186,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 06LYF551\_17.21
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3Aafe960267ddb81316f49/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df/afe960267ddb81316f49)
 - Redistribution: unknown
 - Original SHA-256: afe960267ddb81316f49d0c943832663a8328324fbd301bdf975ebf7018daa92
@@ -195,9 +195,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:16Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3Aafe960267ddb81316f49/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3Aafe960267ddb81316f49/download?source=1)
 - Delivery: original; SLDPRT; 2326528 bytes
 - Delivery SHA-256: afe960267ddb81316f49d0c943832663a8328324fbd301bdf975ebf7018daa92
 
@@ -205,7 +205,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 06LYF551\_17.21, revision F. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF551_17.21&LanguageCode=en&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf551-17-21-dwg-2d-autocad-dwg-5332ae45df%3Aofficial-dxf-2387241549aecefbc74e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

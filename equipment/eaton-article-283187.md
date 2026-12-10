@@ -2,7 +2,7 @@
 
 Eaton MSC-R-25-M25(230V50HZ) — Reversing starter, 380 V 400 V 415 V: 11 kW, Ir= 20 - 25 A, 230 V 50 Hz, 240 V 60 Hz, AC voltage. Retained manufacturer CAD files and drawings for automation design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283187) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-283187.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-283187.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283187) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-283187.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-283187.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283187)
 
 - Category: Automation & controls
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 283187 ([source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip))
-- Manufacturer type: MSC-R-25-M25(230V50HZ) ([source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip))
+- Manufacturer reference: 283187 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283187))
+- Manufacturer type: MSC-R-25-M25(230V50HZ) ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283187))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283187))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use msc\_r\_bg2.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283187)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_r_bg2.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283187%3Anative-cff88c36328da82adc75f0ac-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-283187/native-cff88c36328da82adc75f0ac-step)
 - Redistribution: unknown
 - Original SHA-256: cff88c36328da82adc75f0ac68e1eb832aec22ec157aa728b514232bad7163bb
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_r_bg2.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283187%3Anative-cff88c36328da82adc75f0ac-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_r_bg2.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283187%3Anative-cff88c36328da82adc75f0ac-step/download?source=1)
 - Delivery: source-bundle; ZIP; 577221 bytes
 - Delivery SHA-256: 27721704ea5ba31760cfe2da1325f9c11dd8111363ea3ef51be2f6eeaf8c72cc
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-r-bg2.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283187%3Anative-3e72cadcf39d32e3116203b7-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-283187/native-3e72cadcf39d32e3116203b7-dwg)
 - Redistribution: unknown
 - Original SHA-256: 3e72cadcf39d32e3116203b799bb55a6f94145bddfdc4d7894eabe6d0c09052e
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-r-bg2.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283187%3Anative-3e72cadcf39d32e3116203b7-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-r-bg2.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283187%3Anative-3e72cadcf39d32e3116203b7-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 614580 bytes
 - Delivery SHA-256: a7b2500e0f6a338571d3c001ad55c1c87fa04f9722f6fc9c1aa53c281a5dcc23
 

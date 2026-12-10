@@ -36,7 +36,7 @@ Use the manufacturer configuration named 140G-H TLC13.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 140G-H TLC13 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 90 × 180.8 × 116.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-H-TLC13-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 90 × 180.8 × 116.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-h-tlc13-6014fd181b%3Anhp-194732/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-H-TLC13-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-h-tlc13-6014fd181b%3Anhp-194732/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-140g-h-tlc13-6014fd181b/nhp-194732)
 - Redistribution: unknown
 - Original SHA-256: a7f9f71db4ac02ea8e4d431dea5a4bb2e8b68e6994020e02cb805c85c6d7068a
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:22:44.448279+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-H-TLC13-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-h-tlc13-6014fd181b%3Anhp-194732/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-H-TLC13-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-h-tlc13-6014fd181b%3Anhp-194732/download?source=1)
 - Delivery: original; ZIP; 2477203 bytes
 - Delivery SHA-256: a7f9f71db4ac02ea8e4d431dea5a4bb2e8b68e6994020e02cb805c85c6d7068a
 

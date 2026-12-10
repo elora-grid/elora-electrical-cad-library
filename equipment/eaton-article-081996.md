@@ -2,7 +2,7 @@
 
 Eaton TM-1-8220/E — Changeoverswitches, TM, 10 A, flush mounting, 1 contact unit(s), Contacts: 2, 60 °, maintained, Without 0 (Off) position, 1-2, Design number 8220. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-081996) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-081996.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-081996.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/ef1e5431-da2e-4a78-a9ed-db0658d26ba1/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-081996) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-081996.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-081996.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-081996)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 081996 ([source](https://ecat.eaton.com/downloads/ef1e5431-da2e-4a78-a9ed-db0658d26ba1/cad_files_001.zip))
-- Manufacturer type: TM-1-8220/E ([source](https://ecat.eaton.com/downloads/ef1e5431-da2e-4a78-a9ed-db0658d26ba1/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/ef1e5431-da2e-4a78-a9ed-db0658d26ba1/cad_files_001.zip))
+- Manufacturer reference: 081996 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-081996))
+- Manufacturer type: TM-1-8220/E ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-081996))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-081996))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use tm1\_e.stp to place the original solid geometry in your 3D assembly. The ZIP
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/ef1e5431-da2e-4a78-a9ed-db0658d26ba1/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/ef1e5431-da2e-4a78-a9ed-db0658d26ba1/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-081996)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm1_e.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-081996%3Anative-57bc55a84a0f4b25770c2dcb-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-081996/native-57bc55a84a0f4b25770c2dcb-step)
 - Redistribution: unknown
 - Original SHA-256: 57bc55a84a0f4b25770c2dcbb85d07e943ee0b21dbb1de8b1d0e4ff64dbbe07f
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm1_e.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-081996%3Anative-57bc55a84a0f4b25770c2dcb-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm1_e.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-081996%3Anative-57bc55a84a0f4b25770c2dcb-step/download?source=1)
 - Delivery: source-bundle; ZIP; 317182 bytes
 - Delivery SHA-256: 12fe63ba57ab026162a4dec372b98bb7841bf8d139089302f541a33a87333160
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm1-e.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-081996%3Anative-10cfbe5077f5c2e6b1a8a33d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-081996/native-10cfbe5077f5c2e6b1a8a33d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 10cfbe5077f5c2e6b1a8a33d8cc50e574fde49804cc91fd46437f760c997b49c
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm1-e.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-081996%3Anative-10cfbe5077f5c2e6b1a8a33d-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm1-e.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-081996%3Anative-10cfbe5077f5c2e6b1a8a33d-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1312129 bytes
 - Delivery SHA-256: cebcc6c53070534153a501925ee833b9865b47dea8bb5d6320aed00d99adbf1c
 

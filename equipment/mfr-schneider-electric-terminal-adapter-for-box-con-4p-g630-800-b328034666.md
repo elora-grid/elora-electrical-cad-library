@@ -38,9 +38,9 @@ Use the manufacturer configuration named Terminal adapter for Box con 4P G630-80
 
 - Manufacturer drawing identity: Terminal adapter for Box con 4P G630-800 ([source](https://www.se.com/us/en/download/document/LA9G4714-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/LA9G4714-CAD/))
-- Source document: LA9G4714-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=LA9G4714_2D-front.dxf&p_Doc_Ref=LA9G4714-CAD&p_enDocType=CAD))
-- Source document: LA9G4714-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=FR7_4P_BCR_simplified_00.stp&p_Doc_Ref=LA9G4714-CAD&p_enDocType=CAD))
-- Source-model envelope: 314 × 135 × 10.4 mm ([source](https://download.se.com/files?p_File_Name=FR7_4P_BCR_simplified_00.stp&p_Doc_Ref=LA9G4714-CAD&p_enDocType=CAD))
+- Source document: LA9G4714-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-4p-g630-800-b328034666%3Ase-68e052d2767fb943bab0/download?source=1))
+- Source document: LA9G4714-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-4p-g630-800-b328034666%3Ase-518ae5c9297c09c30aa0/download?source=1))
+- Source-model envelope: 314 × 135 × 10.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-4p-g630-800-b328034666%3Ase-518ae5c9297c09c30aa0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LA9G4714-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9G4714_2D-front.dxf&p_Doc_Ref=LA9G4714-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-4p-g630-800-b328034666%3Ase-68e052d2767fb943bab0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-adapter-for-box-con-4p-g630-800-b328034666/se-68e052d2767fb943bab0)
 - Redistribution: unknown
 - Original SHA-256: f30acea284cbbdd6de6c98bf60ef8fcc2e95e27a8dc206d0d6e567c8a3483538
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G4714-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9G4714_2D-front.dxf&p_Doc_Ref=LA9G4714-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-4p-g630-800-b328034666%3Ase-68e052d2767fb943bab0/download?source=1)
 - Delivery: original; DXF; 35537 bytes
 - Delivery SHA-256: f30acea284cbbdd6de6c98bf60ef8fcc2e95e27a8dc206d0d6e567c8a3483538
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=FR7_4P_BCR_simplified_00.stp&p_Doc_Ref=LA9G4714-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-4p-g630-800-b328034666%3Ase-518ae5c9297c09c30aa0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-adapter-for-box-con-4p-g630-800-b328034666/se-518ae5c9297c09c30aa0)
 - Redistribution: unknown
 - Original SHA-256: db228b8da18e7bca72f1bd84a4cb738ad652f886537bf1c8d3c089a3f1486005
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G4714-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=FR7_4P_BCR_simplified_00.stp&p_Doc_Ref=LA9G4714-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-4p-g630-800-b328034666%3Ase-518ae5c9297c09c30aa0/download?source=1)
 - Delivery: source-bundle; ZIP; 84712 bytes
 - Delivery SHA-256: 2ed7efe5aa1a14c23512476f79287890b6db74d3ec3d65f8ae75281b491413bb
 

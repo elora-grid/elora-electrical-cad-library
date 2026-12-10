@@ -37,8 +37,8 @@ Use the manufacturer configuration named Monolithic push button, plastic,red, Ø
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Monolithic push button, plastic,red, Ø22, spring return, unmarked, 1 NC ([source](https://www.se.com/us/en/download/document/XB7NA42-3d/))
-- Source document: XB7NA42-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XB7NA42-3d&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 51.3 × 28.1 mm ([source](https://download.se.com/files?p_Doc_Ref=XB7NA42-3d&p_enDocType=CAD))
+- Source document: XB7NA42-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-push-button-plastic-red-22-spring-return-unmarked-1-nc-7072d65804%3Ase-6a47880d3b7d0ed9cd7e/download?source=1))
+- Source-model envelope: 28.5 × 51.3 × 28.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-push-button-plastic-red-22-spring-return-unmarked-1-nc-7072d65804%3Ase-6a47880d3b7d0ed9cd7e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB7NA42-3d/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB7NA42-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-push-button-plastic-red-22-spring-return-unmarked-1-nc-7072d65804%3Ase-6a47880d3b7d0ed9cd7e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-monolithic-push-button-plastic-red-22-spring-return-unmarked-1-nc-7072d65804/se-6a47880d3b7d0ed9cd7e)
 - Redistribution: unknown
 - Original SHA-256: a8ebfb75545291c9482ce1ab7b534bd0268e6ccade3d0f76486429fe578ee41f
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB7NA42-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB7NA42-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-push-button-plastic-red-22-spring-return-unmarked-1-nc-7072d65804%3Ase-6a47880d3b7d0ed9cd7e/download?source=1)
 - Delivery: source-bundle; ZIP; 32715 bytes
 - Delivery SHA-256: 68e6252621f19b81a8061f2d5951eba5dbd53746f3869158a7cb95d45e40f0c4
 

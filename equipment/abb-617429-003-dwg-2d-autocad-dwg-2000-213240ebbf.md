@@ -42,14 +42,14 @@ The supplied configuration is “617429-003”. Keep those frame, mounting and a
 - Source configurations grouped on this page: 617429-003; 617429-003: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 617429-003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- ENCLOSURE (617429-003): TOTALLY ENCLOSED FRAME G405TC ABOVE NEMA RATINGS COOLING: FAN COOLED ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- MOUNTING (617429-003): FOOT INCLUDES 404TC FRAME MOUNTING HOLES STANDARD INDUSTRIAL ENCLOSURE ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Drawing units (617429-003.pdf, page 1): inches / millimetres ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Drawing units (617429-003.pdf, page 2): inches / millimetres ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 617429-003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 617429-003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
+- ENCLOSURE (617429-003): TOTALLY ENCLOSED FRAME G405TC ABOVE NEMA RATINGS COOLING: FAN COOLED ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A7c8b21f29e678627a01d/download?source=1))
+- MOUNTING (617429-003): FOOT INCLUDES 404TC FRAME MOUNTING HOLES STANDARD INDUSTRIAL ENCLOSURE ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A7c8b21f29e678627a01d/download?source=1))
+- Drawing units (617429-003.pdf, page 1): inches / millimetres ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A7c8b21f29e678627a01d/download?source=1))
+- Drawing units (617429-003.pdf, page 2): inches / millimetres ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A7c8b21f29e678627a01d/download?source=1))
+- Manufacturer reference: 617429-003 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A7c8b21f29e678627a01d/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A7c8b21f29e678627a01d/download?source=1))
+- Manufacturer reference: 617429-003 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A2f88b5647f34701ffc2c/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A2f88b5647f34701ffc2c/download?source=1))
 
 ## What the equipment does
 
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 617429-003
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A7c8b21f29e678627a01d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf/7c8b21f29e678627a01d)
 - Redistribution: unknown
 - Original SHA-256: 7c8b21f29e678627a01d742b52f6e2f066923afde9b98a915c0d624f596c12e1
@@ -159,9 +159,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:45:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A7c8b21f29e678627a01d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A7c8b21f29e678627a01d/download?source=1)
 - Delivery: original; PDF; 532113 bytes
 - Delivery SHA-256: 7c8b21f29e678627a01d742b52f6e2f066923afde9b98a915c0d624f596c12e1
 
@@ -169,7 +169,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 617429-003
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3Aa83f163a1dbe72444b0f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf/a83f163a1dbe72444b0f)
 - Redistribution: unknown
 - Original SHA-256: a83f163a1dbe72444b0f167c28ee12f3445b530669316785182bbf8a9f64d0c0
@@ -178,9 +178,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3Aa83f163a1dbe72444b0f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3Aa83f163a1dbe72444b0f/download?source=1)
 - Delivery: original; STEP; 7820227 bytes
 - Delivery SHA-256: a83f163a1dbe72444b0f167c28ee12f3445b530669316785182bbf8a9f64d0c0
 
@@ -188,7 +188,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 617429-003
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A2f88b5647f34701ffc2c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf/2f88b5647f34701ffc2c)
 - Redistribution: unknown
 - Original SHA-256: 2f88b5647f34701ffc2c2445e759bd2c3d4228411a88cae927d8795b3c571d10
@@ -197,9 +197,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:19:31Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A2f88b5647f34701ffc2c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3A2f88b5647f34701ffc2c/download?source=1)
 - Delivery: original; IGS; 17653452 bytes
 - Delivery SHA-256: 2f88b5647f34701ffc2c2445e759bd2c3d4228411a88cae927d8795b3c571d10
 
@@ -207,7 +207,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 617429-003, revision B. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf%3Aofficial-dxf-6dd58eb29dbf782039b1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

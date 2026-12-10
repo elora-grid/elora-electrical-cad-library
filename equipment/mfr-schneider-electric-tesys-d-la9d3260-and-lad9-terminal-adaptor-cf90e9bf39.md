@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - LA9D3260 and LAD9….. Termin
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - LA9D3260 and LAD9….. Terminal adaptor ([source](https://www.se.com/us/en/download/document/LA9D3260_3D-CAD/))
-- Source document: LA9D3260\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LA9D3260_2D-front.dxf&p_Doc_Ref=LA9D3260_3D-CAD&p_enDocType=CAD))
-- Source document: LA9D3260\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LA9D3260_3D-simplified.stp&p_Doc_Ref=LA9D3260_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 46 × 40.2 × 36 mm ([source](https://download.se.com/files?p_File_Name=LA9D3260_3D-simplified.stp&p_Doc_Ref=LA9D3260_3D-CAD&p_enDocType=CAD))
+- Source document: LA9D3260\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d3260-and-lad9-terminal-adaptor-cf90e9bf39%3Ase-a5476d2bbc4161dff0c0/download?source=1))
+- Source document: LA9D3260\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d3260-and-lad9-terminal-adaptor-cf90e9bf39%3Ase-ed3d09199c539cdfe7c1/download?source=1))
+- Source-model envelope: 46 × 40.2 × 36 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d3260-and-lad9-terminal-adaptor-cf90e9bf39%3Ase-ed3d09199c539cdfe7c1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LA9D3260_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9D3260_2D-front.dxf&p_Doc_Ref=LA9D3260_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d3260-and-lad9-terminal-adaptor-cf90e9bf39%3Ase-a5476d2bbc4161dff0c0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-la9d3260-and-lad9-terminal-adaptor-cf90e9bf39/se-a5476d2bbc4161dff0c0)
 - Redistribution: unknown
 - Original SHA-256: 5ad6366d2a5bb57ef7719f483f0db14402bac84732854d4fb288e8b4a047e646
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9D3260_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9D3260_2D-front.dxf&p_Doc_Ref=LA9D3260_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d3260-and-lad9-terminal-adaptor-cf90e9bf39%3Ase-a5476d2bbc4161dff0c0/download?source=1)
 - Delivery: original; DXF; 38274 bytes
 - Delivery SHA-256: 5ad6366d2a5bb57ef7719f483f0db14402bac84732854d4fb288e8b4a047e646
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9D3260_3D-simplified.stp&p_Doc_Ref=LA9D3260_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d3260-and-lad9-terminal-adaptor-cf90e9bf39%3Ase-ed3d09199c539cdfe7c1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-la9d3260-and-lad9-terminal-adaptor-cf90e9bf39/se-ed3d09199c539cdfe7c1)
 - Redistribution: unknown
 - Original SHA-256: 219a549257efcdc1ceff1a1bef341719cfdb40b00b3dba64e070568996785087
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9D3260_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9D3260_3D-simplified.stp&p_Doc_Ref=LA9D3260_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d3260-and-lad9-terminal-adaptor-cf90e9bf39%3Ase-ed3d09199c539cdfe7c1/download?source=1)
 - Delivery: source-bundle; ZIP; 99313 bytes
 - Delivery SHA-256: f8e7b3d560b68a3828b21da359df8d3fdd0175b7126d317ef90ffa98bf6aea76
 

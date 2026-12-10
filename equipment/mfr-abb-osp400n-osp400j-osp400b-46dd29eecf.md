@@ -38,8 +38,8 @@ stp-file, OSP400, OSP400N, OSP400J, OSP400B, 1SCA151737R1001, 1SCA022770R3140, 1
 
 - Manufacturer configuration: stp-file, OSP400, OSP400N, OSP400J, OSP400B, 1SCA151737R1001, 1SCA022770R3140, 1SCA022770R3490, NEUTRAL POLE, FOURTH POLE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSP400_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSP400N, OSP400J, OSP400B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSP400_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSP400\_.STP; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSP400_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Source-model envelope: 229.6 × 176.1 × 73.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSP400_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
+- Source document: OSP400\_.STP; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp400n-osp400j-osp400b-46dd29eecf%3Aabb-c6e2449fcdbd4cfc71bd/download?source=1))
+- Source-model envelope: 229.6 × 176.1 × 73.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp400n-osp400j-osp400b-46dd29eecf%3Aabb-c6e2449fcdbd4cfc71bd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSP400_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSP400_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp400n-osp400j-osp400b-46dd29eecf%3Aabb-c6e2449fcdbd4cfc71bd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osp400n-osp400j-osp400b-46dd29eecf/abb-c6e2449fcdbd4cfc71bd)
 - Redistribution: unknown
 - Original SHA-256: a63b62c538a8c559aa6b92240ba07aa31632d9d247c23f896d2b33b7a43f6130
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSP400_.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSP400_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp400n-osp400j-osp400b-46dd29eecf%3Aabb-c6e2449fcdbd4cfc71bd/download?source=1)
 - Delivery: original; STEP; 3354206 bytes
 - Delivery SHA-256: a63b62c538a8c559aa6b92240ba07aa31632d9d247c23f896d2b33b7a43f6130
 

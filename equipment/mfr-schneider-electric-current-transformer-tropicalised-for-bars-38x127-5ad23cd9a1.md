@@ -36,9 +36,9 @@ Use the manufacturer configuration named Current transformer tropicalised for ba
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Current transformer tropicalised for bars 38x127 ([source](https://www.se.com/us/en/download/document/MCADDE0000182_3D-CAD/))
-- Source document: MCADDE0000182\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000182_2D-front.dxf&p_Doc_Ref=MCADDE0000182_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000182\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000182_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000182_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 109.7 × 169.6 × 100.3 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000182_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000182_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000182\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-38x127-5ad23cd9a1%3Ase-3a4326d2e24eb666ff1c/download?source=1))
+- Source document: MCADDE0000182\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-38x127-5ad23cd9a1%3Ase-c536b8bb69924156e086/download?source=1))
+- Source-model envelope: 109.7 × 169.6 × 100.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-38x127-5ad23cd9a1%3Ase-c536b8bb69924156e086/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000182_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000182_2D-front.dxf&p_Doc_Ref=MCADDE0000182_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-38x127-5ad23cd9a1%3Ase-3a4326d2e24eb666ff1c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-tropicalised-for-bars-38x127-5ad23cd9a1/se-3a4326d2e24eb666ff1c)
 - Redistribution: unknown
 - Original SHA-256: afc28536621d91033386b031848bcc794fedebc489a67ef76e08f922fb92ed53
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000182_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000182_2D-front.dxf&p_Doc_Ref=MCADDE0000182_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-38x127-5ad23cd9a1%3Ase-3a4326d2e24eb666ff1c/download?source=1)
 - Delivery: original; DXF; 54126 bytes
 - Delivery SHA-256: afc28536621d91033386b031848bcc794fedebc489a67ef76e08f922fb92ed53
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000182_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000182_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-38x127-5ad23cd9a1%3Ase-c536b8bb69924156e086/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-tropicalised-for-bars-38x127-5ad23cd9a1/se-c536b8bb69924156e086)
 - Redistribution: unknown
 - Original SHA-256: 551df5cc5fe3e7258270d09396c526a4adea1d572754ba21f416571f3a2c409d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000182_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000182_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000182_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-38x127-5ad23cd9a1%3Ase-c536b8bb69924156e086/download?source=1)
 - Delivery: source-bundle; ZIP; 119712 bytes
 - Delivery SHA-256: 503e3bf56de5d427c3eecd0b5849b8447556a854230bff1deed3a5af9299e5ae
 

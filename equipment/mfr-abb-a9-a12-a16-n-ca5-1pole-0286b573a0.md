@@ -37,8 +37,8 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307658.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A9, A12, A16, N + CA5 1pole ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307658.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307658.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307658.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307658.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307658.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307658.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-n-ca5-1pole-0286b573a0%3Aabb-1cfc05f0cd888d2564e7/download?source=1))
+- Source document: FPTE307658.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-n-ca5-1pole-0286b573a0%3Aabb-201b5bc43de44580ee0f/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307658.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-n-ca5-1pole-0286b573a0%3Aabb-1cfc05f0cd888d2564e7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a9-a12-a16-n-ca5-1pole-0286b573a0/abb-1cfc05f0cd888d2564e7)
 - Redistribution: unknown
 - Original SHA-256: 16fd628d394c698a7255546fe1ba38a0144dfc556077e95ed674ac03c4f0faad
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307658.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307658.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-n-ca5-1pole-0286b573a0%3Aabb-1cfc05f0cd888d2564e7/download?source=1)
 - Delivery: source-bundle; ZIP; 29202 bytes
 - Delivery SHA-256: ff43c24ebd129131b1e016c2891665baeacceb4a0f8d2ec08089fb7cebaead0e
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307658.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-n-ca5-1pole-0286b573a0%3Aabb-201b5bc43de44580ee0f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a9-a12-a16-n-ca5-1pole-0286b573a0/abb-201b5bc43de44580ee0f)
 - Redistribution: unknown
 - Original SHA-256: cae00f1bf8f0681a69f4ef3e78310f465e120d5392797c044126650005dd61bf
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307658.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307658.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a12-a16-n-ca5-1pole-0286b573a0%3Aabb-201b5bc43de44580ee0f/download?source=1)
 - Delivery: original; PDF; 87282 bytes
 - Delivery SHA-256: cae00f1bf8f0681a69f4ef3e78310f465e120d5392797c044126650005dd61bf
 

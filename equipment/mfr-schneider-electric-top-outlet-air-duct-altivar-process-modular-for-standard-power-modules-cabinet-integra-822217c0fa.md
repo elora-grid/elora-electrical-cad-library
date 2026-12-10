@@ -36,9 +36,9 @@ Use the manufacturer configuration named top outlet air duct, Altivar process Mo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: top outlet air duct, Altivar process Modular, for standard power modules, cabinet integration ([source](https://www.se.com/us/en/download/document/MCADID0005945_3D-CAD/))
-- Source document: MCADID0005945\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005945_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005945_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005945\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005945_3D-simplified.stp&p_Doc_Ref=MCADID0005945_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 229 × 167.1 × 290.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005945_3D-simplified.stp&p_Doc_Ref=MCADID0005945_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005945\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-top-outlet-air-duct-altivar-process-modular-for-standard-power-modules-cabinet-integra-822217c0fa%3Ase-39d0a3872b7ddfbf526b/download?source=1))
+- Source document: MCADID0005945\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-top-outlet-air-duct-altivar-process-modular-for-standard-power-modules-cabinet-integra-822217c0fa%3Ase-ad983e50c2faa19677f3/download?source=1))
+- Source-model envelope: 229 × 167.1 × 290.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-top-outlet-air-duct-altivar-process-modular-for-standard-power-modules-cabinet-integra-822217c0fa%3Ase-ad983e50c2faa19677f3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005945_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005945_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005945_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-top-outlet-air-duct-altivar-process-modular-for-standard-power-modules-cabinet-integra-822217c0fa%3Ase-39d0a3872b7ddfbf526b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-top-outlet-air-duct-altivar-process-modular-for-standard-power-modules-cabinet-integra-822217c0fa/se-39d0a3872b7ddfbf526b)
 - Redistribution: unknown
 - Original SHA-256: b2f57edb9637660c795eb661e6ccead0c3bc5f1f94538eb1624414eb4f605085
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005945_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005945_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005945_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-top-outlet-air-duct-altivar-process-modular-for-standard-power-modules-cabinet-integra-822217c0fa%3Ase-39d0a3872b7ddfbf526b/download?source=1)
 - Delivery: original; DXF; 23989 bytes
 - Delivery SHA-256: b2f57edb9637660c795eb661e6ccead0c3bc5f1f94538eb1624414eb4f605085
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005945_3D-simplified.stp&p_Doc_Ref=MCADID0005945_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-top-outlet-air-duct-altivar-process-modular-for-standard-power-modules-cabinet-integra-822217c0fa%3Ase-ad983e50c2faa19677f3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-top-outlet-air-duct-altivar-process-modular-for-standard-power-modules-cabinet-integra-822217c0fa/se-ad983e50c2faa19677f3)
 - Redistribution: unknown
 - Original SHA-256: fa0f4f8e43df9f08b05441c9fcd925d35ef04fb1cea00f726695ad2f368e6591
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005945_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005945_3D-simplified.stp&p_Doc_Ref=MCADID0005945_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-top-outlet-air-duct-altivar-process-modular-for-standard-power-modules-cabinet-integra-822217c0fa%3Ase-ad983e50c2faa19677f3/download?source=1)
 - Delivery: source-bundle; ZIP; 88074 bytes
 - Delivery SHA-256: 94016ca80014a475300378c22138b360e010fa223f4b7ccc1bdf72756b49fbca
 

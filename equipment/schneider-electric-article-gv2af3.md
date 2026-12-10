@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0003962_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv2af3%3Anative-c9399a1d477f9fa88581792f-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-gv2af3/native-c9399a1d477f9fa88581792f-zip)
 - Redistribution: unknown
 - Original SHA-256: c9399a1d477f9fa88581792f5bdf80ad12b591628bc0a5cecd5f3013ef945e9a
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/GV2AF3/tesys-gv2-interconnection-block-to-connect-gv2-and-lc1d09-to-d38-contactor/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0003962_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv2af3%3Anative-c9399a1d477f9fa88581792f-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/GV2AF3/tesys-gv2-interconnection-block-to-connect-gv2-and-lc1d09-to-d38-contactor/)
 - Delivery: original; ZIP; 141597 bytes
 - Delivery SHA-256: c9399a1d477f9fa88581792f5bdf80ad12b591628bc0a5cecd5f3013ef945e9a

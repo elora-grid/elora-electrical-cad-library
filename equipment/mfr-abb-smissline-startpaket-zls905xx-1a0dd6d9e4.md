@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20STARTPAKET%20ZLS905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-startpaket-zls905xx-1a0dd6d9e4%3Anative-226273586443da673758725b-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-startpaket-zls905xx-1a0dd6d9e4/native-226273586443da673758725b-zip)
 - Redistribution: unknown
 - Original SHA-256: 226273586443da673758725bb67666048df73a28bcd6022e9fb10f63ea883560
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20STARTPAKET%20ZLS905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-startpaket-zls905xx-1a0dd6d9e4%3Anative-226273586443da673758725b-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20STARTPAKET%20ZLS905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-startpaket-zls905xx-1a0dd6d9e4%3Anative-226273586443da673758725b-zip/download?source=1)
 - Delivery: original; ZIP; 8306733 bytes
 - Delivery SHA-256: 226273586443da673758725bb67666048df73a28bcd6022e9fb10f63ea883560
 

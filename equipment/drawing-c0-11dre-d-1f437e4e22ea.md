@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-11DRE-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-11dre-d-1f437e4e22ea%3Acad-c0-11dre-d-dwg-86d4e96696553f/download?source=1)
 - Archive member: PLC Families/CLICK/C0-11DRE-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

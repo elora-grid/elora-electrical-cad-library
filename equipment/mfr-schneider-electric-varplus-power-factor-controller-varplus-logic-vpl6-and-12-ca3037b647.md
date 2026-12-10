@@ -36,9 +36,9 @@ Use the manufacturer configuration named VarPlus - Power Factor controller VarPl
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: VarPlus - Power Factor controller VarPlus Logic VPL6 and 12 ([source](https://www.se.com/us/en/download/document/VPL12N_3D-CAD/))
-- Source document: VPL12N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=VPL12N_2D-front.dxf&p_Doc_Ref=VPL12N_3D-CAD&p_enDocType=CAD))
-- Source document: VPL06N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=VPL06N_3D-simplified.stp&p_Doc_Ref=VPL06N_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 144 × 154.7 × 60 mm ([source](https://download.se.com/files?p_File_Name=VPL06N_3D-simplified.stp&p_Doc_Ref=VPL06N_3D-CAD&p_enDocType=CAD))
+- Source document: VPL12N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-varplus-power-factor-controller-varplus-logic-vpl6-and-12-ca3037b647%3Ase-e1f2a1e946faba7fdd1b/download?source=1))
+- Source document: VPL06N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-varplus-power-factor-controller-varplus-logic-vpl6-and-12-ca3037b647%3Ase-809748bb1e10c2b37a1e/download?source=1))
+- Source-model envelope: 144 × 154.7 × 60 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-varplus-power-factor-controller-varplus-logic-vpl6-and-12-ca3037b647%3Ase-809748bb1e10c2b37a1e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/VPL12N_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=VPL12N_2D-front.dxf&p_Doc_Ref=VPL12N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-varplus-power-factor-controller-varplus-logic-vpl6-and-12-ca3037b647%3Ase-e1f2a1e946faba7fdd1b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-varplus-power-factor-controller-varplus-logic-vpl6-and-12-ca3037b647/se-e1f2a1e946faba7fdd1b)
 - Redistribution: unknown
 - Original SHA-256: 43fb5607c197a9fee1879c8a3db5e8288513519fbb23f93aaf16220969ba7d93
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/VPL12N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=VPL12N_2D-front.dxf&p_Doc_Ref=VPL12N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-varplus-power-factor-controller-varplus-logic-vpl6-and-12-ca3037b647%3Ase-e1f2a1e946faba7fdd1b/download?source=1)
 - Delivery: original; DXF; 28213 bytes
 - Delivery SHA-256: 43fb5607c197a9fee1879c8a3db5e8288513519fbb23f93aaf16220969ba7d93
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=VPL06N_3D-simplified.stp&p_Doc_Ref=VPL06N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-varplus-power-factor-controller-varplus-logic-vpl6-and-12-ca3037b647%3Ase-809748bb1e10c2b37a1e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-varplus-power-factor-controller-varplus-logic-vpl6-and-12-ca3037b647/se-809748bb1e10c2b37a1e)
 - Redistribution: unknown
 - Original SHA-256: dc1cf43641bd9c0dfc5b859ba146b471cdb1fb452c5187067f6821de5f0ce9d6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/VPL06N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=VPL06N_3D-simplified.stp&p_Doc_Ref=VPL06N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-varplus-power-factor-controller-varplus-logic-vpl6-and-12-ca3037b647%3Ase-809748bb1e10c2b37a1e/download?source=1)
 - Delivery: source-bundle; ZIP; 242168 bytes
 - Delivery SHA-256: e64b79c46e81af8945dbdb8e01ca5608befdc9bd9ec382cbd7614a8f24589665
 

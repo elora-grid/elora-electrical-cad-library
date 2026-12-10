@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3RSB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3RSB.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-cfd9790822/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2aed79ac36ba2eda6591db558f0a83c8d08a044a0ac9a935dd61dfd074c4f352
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3RHB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3RHB.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-0169aa0c05/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c15232046d10b4d5ce81aa20fd596ad17c28d0ad99a4f6edcdb2b5e2fdb4dd14
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3VSB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3VSB.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-a568b74c47/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1b79ed988ea3d7e27eced7ceafc346e03fd60a7fff1cc425d097468f48007f07
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3VHB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3VHB.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-fbada6b4ae/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7f8bde5d1521175a6bd7613e4b8f00f3c9a3aba7c9eb00f54213c2e56e02ddee
@@ -173,7 +173,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3RSB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3RSBE.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-e268c5d548/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: aec84526c7227c0019238f3dc09abec857aaa1429c7dee79e7bd880da791992c
@@ -194,7 +194,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3RHB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3RHBE.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-621d840fb5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b5728f2a791938497fabf2dd288390aae92f84823a5603d5f8ccf81beb86b593
@@ -215,7 +215,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3VSB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3VSBE.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-333c549af9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c0c00863b272b474584ed439ed19765064525529d61f5b7ddb28932431847439
@@ -236,7 +236,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3VHB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3VHBE.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-66eab7619e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9dd099056afce880f011e541526a66e99c8e35f2190de51a898b755c74a352a8
@@ -257,7 +257,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3RSB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3RSB.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-7226156dff/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9e19289a4d61eb3fb3630626a09f2c73a41b42279e69dc879780c645c712586d
@@ -278,7 +278,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3RHB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3RHB.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-ffc92d84bd/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 872426eccc3cbe566148d7e233ee2ca2c9f4629afdba8b3a99ddc2bb9f6e6a45
@@ -299,7 +299,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3VSB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3VSB.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-e293a18641/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 81e7a8b534657e1aefb150cdb02939e6a781dc5161c2c3fac2a76f475877f7c5
@@ -320,7 +320,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BM3VHB official CAD archive
-- [Official source](https://americas.fujielectric.com/files/BM3VHB.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/fuji-manual-motor-sarters%3Afuji-manual-motor-sarters-5a3a20b04c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 81e7a8b534657e1aefb150cdb02939e6a781dc5161c2c3fac2a76f475877f7c5

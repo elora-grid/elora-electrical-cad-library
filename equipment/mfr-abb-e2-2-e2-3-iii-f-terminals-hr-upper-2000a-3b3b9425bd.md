@@ -38,8 +38,8 @@ E2.2 3D Drawing Emax 2
 
 - Manufacturer configuration: E2.2 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0090&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E2.2/E2.3 III F TERMINALS HR UPPER 2000A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0090&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0090; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0090&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 240 × 56.4 × 50 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0090&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0090; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-hr-upper-2000a-3b3b9425bd%3Aabb-7be9f3b68c75bc3a8af5/download?source=1))
+- Source-model envelope: 240 × 56.4 × 50 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-hr-upper-2000a-3b3b9425bd%3Aabb-7be9f3b68c75bc3a8af5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0090&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0090&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-hr-upper-2000a-3b3b9425bd%3Aabb-7be9f3b68c75bc3a8af5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e2-2-e2-3-iii-f-terminals-hr-upper-2000a-3b3b9425bd/abb-7be9f3b68c75bc3a8af5)
 - Redistribution: unknown
 - Original SHA-256: 3402d7127c71a696c5a8c11ee4c08d6cafcee6c6c3ddb46ad233c3fe19846e01
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0090&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0090&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-hr-upper-2000a-3b3b9425bd%3Aabb-7be9f3b68c75bc3a8af5/download?source=1)
 - Delivery: source-bundle; ZIP; 77837 bytes
 - Delivery SHA-256: 5269f9807f9c62c6c7b05c0b26436e8304f4ce5c05b45ef4f362c0bb91dedd21
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0090.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0090&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-hr-upper-2000a-3b3b9425bd%3Aabb-7be9f3b68c75bc3a8af5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3402d7127c71a696c5a8c11ee4c08d6cafcee6c6c3ddb46ad233c3fe19846e01
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0090&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0090&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-hr-upper-2000a-3b3b9425bd%3Aabb-7be9f3b68c75bc3a8af5/download?source=1)
 - Delivery: converted; DXF; 148092 bytes
 - Delivery SHA-256: 357fdd2b00fcd88eaa9b8b38e8d779c1e07c1bc031f9431b8cec8adc4e3c073b
 

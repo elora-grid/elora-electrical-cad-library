@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Abdeckung / Cover ENYSTAR\_Abdeckung\_geschlossen.zip 108,28 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Abdeckung_geschlossen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-77f0fd13aa17/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f1d7a47ea1a2a7ee852795738d442e1e4391369545490d82bad2d4a0c3c13876
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Connection Box ENYSTAR\_ConnectionBox.zip 827,42 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_ConnectionBox.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-2461cc663e02/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: af6623edb9d27fbdde871b566654307aaf3350fef47aa17d8e94749e3300b2cf
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Anbauflansche / Flanges ENYSTAR\_Flansche.zip 642,00 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Flansche.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-3b4fc18dca6e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 503eb7e99051062bd5ae24b6005833f3c6eb6f60a2f6457f0728c9162646a1b4
@@ -164,7 +164,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Gesamt / Total ENYSTAR\_gesamt.ZIP 13,88 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-abf4e8a1d054/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 121a049909039cf740e36fdefaffeeb50804718738ebbdc8430e7a9e42b2a836
@@ -258,7 +258,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Leergehäuse / Empty enclosures ENYSTAR\_Leergehaeuse.zip 12,38 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Leergehaeuse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-129ac884c648/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: dd553b8440da84d07a5afe25e6cf87cc8a923987ea5298e1b84888ca618c94df
@@ -298,7 +298,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Montageplatten / Mounting plates ENYSTAR\_Montageplatten.zip 22,87 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Montageplatten.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-7dc60f0cefd3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a808cc9f25598d591c5e352cd07c5aaa109cdc8f43a56036d9c18d6d16b38c07
@@ -322,7 +322,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Tragschienen / DIN rails ENYSTAR\_Tragschienen.zip 148,36 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Tragschienen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-2e4582a4d5bb/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3c77f7eed435247c11ca3671b6563072623060e33745f4ae0423591c8d3ac8f0
@@ -345,7 +345,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Türen / Doors ENYSTAR\_Tueren.zip 600,65 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Tueren.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-443afefa51ce/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c6085e609c4e2f193c2ad6fbfe7d3df3ed0102c41951479454904c2c062b8431
@@ -375,7 +375,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Unterteile / Bottom parts ENYSTAR\_Unterteile.zip 1,08 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Unterteile.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-8636a54e1efc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 484923165c96c4a607b93965ee77719a70eaf38515dd3f70b9cba04fac1b9b69
@@ -399,7 +399,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Verschlussplatten / Closing plates ENYSTAR\_Verschlussplatten.zip 134,33 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Verschlussplatten.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-d807486b0c1f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 886154247a716257d4b2ca28d03257a7b6c88bc3e8fcd2051a5f61092627075a
@@ -422,7 +422,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Zubehör / Accessories ENYSTAR\_Zubehoer.zip 82,82 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Zubehoer.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-a1ce9434a5e1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 635a33375dd042228298e6db76fd903a12d31e78fe01daabb3b56d5bb4d387e2
@@ -444,7 +444,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Zwischenrahmen / Extension frame ENYSTAR\_Zwischenrahmen.zip 161,61 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Zwischenrahmen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enystar%3Aeurope-hensel-enystar-6c58c0e367ca/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ee0e3885599de7be0096c72fc28984d2fa8f3766ddaed10abda9b784d1183d01

@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer mechanical 3D model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C120xx/PS_C120xx.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c120xx%3Aaltech-ps-c120xx-stp/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-ps-c120xx/altech-ps-c120xx-stp)
 - Redistribution: unknown
 - Original SHA-256: 0a213488b4942aa7b223425382971f19d845ea81a7646197dca2ec10c97c7bfa
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C120xx/PS_C120xx.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c120xx%3Aaltech-ps-c120xx-stp/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C120xx/PS_C120xx.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c120xx%3Aaltech-ps-c120xx-stp/download?source=1)
 - Delivery: original; STEP; 2525576 bytes
 - Delivery SHA-256: 0a213488b4942aa7b223425382971f19d845ea81a7646197dca2ec10c97c7bfa
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer mechanical 2D dimension drawing
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C120xx/PS_C120xx_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c120xx%3Aaltech-ps-c120xx-d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: af2ecc2ec721bb5b6ccb053880455e62a1364f3d43fb9a1106b86729c11c3002
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer mechanical 2D dimension drawing
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C120xx/PS_C120xx_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c120xx%3Aaltech-ps-c120xx-d-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 082d65d0a4189744da1683f4b6cbcf31473ae30f68a8edec5d74ccd95d23a2e9

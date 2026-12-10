@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=ABLS1A24400E_2D-front.dxf&p_Doc_Ref=ABL_singlep_960W_DIN_3D-simpl&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-abl-single-phase-power-supply-960w-din-rail-3d-simplified-690b1346f7%3Anative-da6d36a883361e3e435e7d68-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-abl-single-phase-power-supply-960w-din-rail-3d-simplified-690b1346f7/native-da6d36a883361e3e435e7d68-dxf)
 - Redistribution: unknown
 - Original SHA-256: da6d36a883361e3e435e7d68fb207b31fe5ccaadc875e5ea88d32b83a1882d02
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=ABLS1A24400E_2D-front.dxf&p_Doc_Ref=ABL_singlep_960W_DIN_3D-simpl&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-abl-single-phase-power-supply-960w-din-rail-3d-simplified-690b1346f7%3Anative-da6d36a883361e3e435e7d68-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ABLS1A24400E_2D-front.dxf&p_Doc_Ref=ABL_singlep_960W_DIN_3D-simpl&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-abl-single-phase-power-supply-960w-din-rail-3d-simplified-690b1346f7%3Anative-da6d36a883361e3e435e7d68-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 165549 bytes
 - Delivery SHA-256: 63677356c6e59640d60ce5be8309cc4fef893f413e9b37d6eaff5ea152bd2db8
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=ABLS1A24400E_3D-simpl.STEP&p_Doc_Ref=ABL_singlep_960W_DIN_3D-simpl&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-abl-single-phase-power-supply-960w-din-rail-3d-simplified-690b1346f7%3Anative-ec222e4bc927b3e210b6bc62-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-abl-single-phase-power-supply-960w-din-rail-3d-simplified-690b1346f7/native-ec222e4bc927b3e210b6bc62-step)
 - Redistribution: unknown
 - Original SHA-256: ec222e4bc927b3e210b6bc6218f37be949090376303f77184df0e437fa611b7b
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=ABLS1A24400E_3D-simpl.STEP&p_Doc_Ref=ABL_singlep_960W_DIN_3D-simpl&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-abl-single-phase-power-supply-960w-din-rail-3d-simplified-690b1346f7%3Anative-ec222e4bc927b3e210b6bc62-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ABLS1A24400E_3D-simpl.STEP&p_Doc_Ref=ABL_singlep_960W_DIN_3D-simpl&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-abl-single-phase-power-supply-960w-din-rail-3d-simplified-690b1346f7%3Anative-ec222e4bc927b3e210b6bc62-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2095530 bytes
 - Delivery SHA-256: 9260a336bc769dc8e5bddb09c6d33bda31c9a6818eb135964ae26dd8d7a01756
 

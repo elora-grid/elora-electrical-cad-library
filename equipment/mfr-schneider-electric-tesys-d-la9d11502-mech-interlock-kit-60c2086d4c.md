@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - LA9D11502 mech interlock kit.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - LA9D11502 mech interlock kit ([source](https://www.se.com/us/en/download/document/MCADPD0004119_3D-CAD/))
-- Source document: MCADPD0004119\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004119_2D-front.dxf&p_Doc_Ref=MCADPD0004119_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004119\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004119_3D-simplified.stp&p_Doc_Ref=MCADPD0004119_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 61.6 × 72.7 × 71.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004119_3D-simplified.stp&p_Doc_Ref=MCADPD0004119_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004119\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d11502-mech-interlock-kit-60c2086d4c%3Ase-abcd24712b179b913d50/download?source=1))
+- Source document: MCADPD0004119\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d11502-mech-interlock-kit-60c2086d4c%3Ase-6b694696b5d7c71d5663/download?source=1))
+- Source-model envelope: 61.6 × 72.7 × 71.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d11502-mech-interlock-kit-60c2086d4c%3Ase-6b694696b5d7c71d5663/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004119_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004119_2D-front.dxf&p_Doc_Ref=MCADPD0004119_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d11502-mech-interlock-kit-60c2086d4c%3Ase-abcd24712b179b913d50/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-la9d11502-mech-interlock-kit-60c2086d4c/se-abcd24712b179b913d50)
 - Redistribution: unknown
 - Original SHA-256: 4cb53a42ad12d42dc4bc69046fd28dc29bd4782904f3b2d88107c8f7fd723e64
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004119_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004119_2D-front.dxf&p_Doc_Ref=MCADPD0004119_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d11502-mech-interlock-kit-60c2086d4c%3Ase-abcd24712b179b913d50/download?source=1)
 - Delivery: original; DXF; 16931 bytes
 - Delivery SHA-256: 4cb53a42ad12d42dc4bc69046fd28dc29bd4782904f3b2d88107c8f7fd723e64
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004119_3D-simplified.stp&p_Doc_Ref=MCADPD0004119_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d11502-mech-interlock-kit-60c2086d4c%3Ase-6b694696b5d7c71d5663/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-la9d11502-mech-interlock-kit-60c2086d4c/se-6b694696b5d7c71d5663)
 - Redistribution: unknown
 - Original SHA-256: 75862c5fbcca0853c2203a6b9d3039ae8c1b7713a5525b40549ab48465d9afbd
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004119_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004119_3D-simplified.stp&p_Doc_Ref=MCADPD0004119_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-la9d11502-mech-interlock-kit-60c2086d4c%3Ase-6b694696b5d7c71d5663/download?source=1)
 - Delivery: source-bundle; ZIP; 75008 bytes
 - Delivery SHA-256: 7c2c84dad8b93690cb8a0c44917e2a54f2a460b0ffeb5992bb1d46fb1c381fec
 

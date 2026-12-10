@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-TBPRO-ZS-125-3P-2D-DWG-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-tbpro-zs-125-3p-a7dbfeac94%3Anhp-154625/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-tbpro-zs-125-3p-a7dbfeac94/nhp-154625)
 - Redistribution: unknown
 - Original SHA-256: 42752dcb672d84f18ad3562cbde00477bd7b35d1f8002d725a6b51d2948adeb4
@@ -102,9 +102,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:11.653996+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-TBPRO-ZS-125-3P-2D-DWG-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-tbpro-zs-125-3p-a7dbfeac94%3Anhp-154625/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-TBPRO-ZS-125-3P-2D-DWG-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-tbpro-zs-125-3p-a7dbfeac94%3Anhp-154625/download?source=1)
 - Delivery: original; ZIP; 44865 bytes
 - Delivery SHA-256: 42752dcb672d84f18ad3562cbde00477bd7b35d1f8002d725a6b51d2948adeb4
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spring terminal, Mini, Feed through blu
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spring terminal, Mini, Feed through blue, 4pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010526_3D-CAD/))
-- Source document: MCADPE0010526\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010526_2D-front.dxf&p_Doc_Ref=MCADPE0010526_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010526\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010526_3D-simplified.stp&p_Doc_Ref=MCADPE0010526_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 15.8 × 32 × 29.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010526_3D-simplified.stp&p_Doc_Ref=MCADPE0010526_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010526\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-feed-through-blue-4pts-2-5mm-c4b397b1ff%3Ase-62b774201f4ea9b2f43b/download?source=1))
+- Source document: MCADPE0010526\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-feed-through-blue-4pts-2-5mm-c4b397b1ff%3Ase-32e34c2ea2a83aaa402f/download?source=1))
+- Source-model envelope: 15.8 × 32 × 29.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-feed-through-blue-4pts-2-5mm-c4b397b1ff%3Ase-32e34c2ea2a83aaa402f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010526_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010526_2D-front.dxf&p_Doc_Ref=MCADPE0010526_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-feed-through-blue-4pts-2-5mm-c4b397b1ff%3Ase-62b774201f4ea9b2f43b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-mini-feed-through-blue-4pts-2-5mm-c4b397b1ff/se-62b774201f4ea9b2f43b)
 - Redistribution: unknown
 - Original SHA-256: b3693bd29f3cf6c06ec27b41d425b543b3fcfd0f81621e9f98f9d5b36574b91d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010526_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010526_2D-front.dxf&p_Doc_Ref=MCADPE0010526_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-feed-through-blue-4pts-2-5mm-c4b397b1ff%3Ase-62b774201f4ea9b2f43b/download?source=1)
 - Delivery: original; DXF; 70359 bytes
 - Delivery SHA-256: b3693bd29f3cf6c06ec27b41d425b543b3fcfd0f81621e9f98f9d5b36574b91d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010526_3D-simplified.stp&p_Doc_Ref=MCADPE0010526_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-feed-through-blue-4pts-2-5mm-c4b397b1ff%3Ase-32e34c2ea2a83aaa402f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-mini-feed-through-blue-4pts-2-5mm-c4b397b1ff/se-32e34c2ea2a83aaa402f)
 - Redistribution: unknown
 - Original SHA-256: fc1aa22eed4b2f69e5b93dab5d192f9dc0855b2b06b576dd3a4655213e9b3252
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010526_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010526_3D-simplified.stp&p_Doc_Ref=MCADPE0010526_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-feed-through-blue-4pts-2-5mm-c4b397b1ff%3Ase-32e34c2ea2a83aaa402f/download?source=1)
 - Delivery: source-bundle; ZIP; 182053 bytes
 - Delivery SHA-256: aa7e810d91cb7d4b1f6e56ed0c1c93431b74cf1f232e6d0ace822a82cf86332e
 

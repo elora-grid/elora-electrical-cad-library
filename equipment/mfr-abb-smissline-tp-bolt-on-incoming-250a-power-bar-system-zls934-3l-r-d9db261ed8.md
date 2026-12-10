@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE TP Bolt on Incoming 250A Powe
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP Bolt on Incoming 250A Power Bar System ZLS934-3L-R ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP934-3L-R-1_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLSP934-3L-R-1\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP934-3L-R-1_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZLSP934-3L-R-1\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-bolt-on-incoming-250a-power-bar-system-zls934-3l-r-d9db261ed8%3Aabb-89a5e7a2155a342caa4c/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP934-3L-R-1_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-bolt-on-incoming-250a-power-bar-system-zls934-3l-r-d9db261ed8%3Aabb-89a5e7a2155a342caa4c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-bolt-on-incoming-250a-power-bar-system-zls934-3l-r-d9db261ed8/abb-89a5e7a2155a342caa4c)
 - Redistribution: unknown
 - Original SHA-256: 0f71660133832419fd3fff124f22f5b5729fa9c70b6be001ebf9b9641bdc9578
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP934-3L-R-1_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP934-3L-R-1_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-bolt-on-incoming-250a-power-bar-system-zls934-3l-r-d9db261ed8%3Aabb-89a5e7a2155a342caa4c/download?source=1)
 - Delivery: original; DXF; 1493804 bytes
 - Delivery SHA-256: 0f71660133832419fd3fff124f22f5b5729fa9c70b6be001ebf9b9641bdc9578
 

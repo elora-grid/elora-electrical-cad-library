@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900710D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt7-2p-ab-fullrow-phase-breaker-1f793dab44%3Anative-5ca1ad3668744a6208720265-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-xt7-2p-ab-fullrow-phase-breaker-1f793dab44/native-5ca1ad3668744a6208720265-step)
 - Redistribution: unknown
 - Original SHA-256: 5ca1ad3668744a62087202655fa4e1b7f59fe90e28d945be3a6ff6b32bf23a3b
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900710D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt7-2p-ab-fullrow-phase-breaker-1f793dab44%3Anative-5ca1ad3668744a6208720265-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900710D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt7-2p-ab-fullrow-phase-breaker-1f793dab44%3Anative-5ca1ad3668744a6208720265-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1947689 bytes
 - Delivery SHA-256: e6e559a1b7e6ecd25416f2192e372df13e1315d412608f8dade6a672070f1c9d
 

@@ -40,9 +40,9 @@ CONTACTOR 4P AC1 440V 125A COIL 24VDC RA 800046 EN
 - Manufacturer configuration: CONTACTOR 4P AC1 440V 125A COIL 24VDC RA 800046 EN ([source](https://www.se.com/us/en/download/document/LC1D800046BWS207-CAD/))
 - Manufacturer drawing identity: CONTACTOR 4P AC1 440V 125A COIL 24VDC RA 800046 ([source](https://www.se.com/us/en/download/document/LC1D800046BWS207-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/LC1D800046BWS207-CAD/))
-- Source document: LC1D800046BWS207-CAD; revision 00 ([source](https://download.se.com/files?p_File_Name=LC1D800046BWS207_2D-front.dxf&p_Doc_Ref=LC1D800046BWS207-CAD&p_enDocType=CAD))
-- Source document: LC1D800046BWS207-CAD; revision 00 ([source](https://download.se.com/files?p_File_Name=LC1D800046BWS207_3D-simplified.stp&p_Doc_Ref=LC1D800046BWS207-CAD&p_enDocType=CAD))
-- Source-model envelope: 95.6 × 126.5 × 178.8 mm ([source](https://download.se.com/files?p_File_Name=LC1D800046BWS207_3D-simplified.stp&p_Doc_Ref=LC1D800046BWS207-CAD&p_enDocType=CAD))
+- Source document: LC1D800046BWS207-CAD; revision 00 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-125a-coil-24vdc-ra-800046-d0f36549ef%3Ase-344065b2f4135724235f/download?source=1))
+- Source document: LC1D800046BWS207-CAD; revision 00 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-125a-coil-24vdc-ra-800046-d0f36549ef%3Ase-a740d9858b78d245fcc4/download?source=1))
+- Source-model envelope: 95.6 × 126.5 × 178.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-125a-coil-24vdc-ra-800046-d0f36549ef%3Ase-a740d9858b78d245fcc4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D800046BWS207-CAD/))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D800046BWS207_2D-front.dxf&p_Doc_Ref=LC1D800046BWS207-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-125a-coil-24vdc-ra-800046-d0f36549ef%3Ase-344065b2f4135724235f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-4p-ac1-440v-125a-coil-24vdc-ra-800046-d0f36549ef/se-344065b2f4135724235f)
 - Redistribution: unknown
 - Original SHA-256: 972d961ac59471687f13f4fa80053d5a3603b84be22e25378aab6dfe26673524
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D800046BWS207-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D800046BWS207_2D-front.dxf&p_Doc_Ref=LC1D800046BWS207-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-125a-coil-24vdc-ra-800046-d0f36549ef%3Ase-344065b2f4135724235f/download?source=1)
 - Delivery: original; DXF; 98738 bytes
 - Delivery SHA-256: 972d961ac59471687f13f4fa80053d5a3603b84be22e25378aab6dfe26673524
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D800046BWS207_3D-simplified.stp&p_Doc_Ref=LC1D800046BWS207-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-125a-coil-24vdc-ra-800046-d0f36549ef%3Ase-a740d9858b78d245fcc4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-4p-ac1-440v-125a-coil-24vdc-ra-800046-d0f36549ef/se-a740d9858b78d245fcc4)
 - Redistribution: unknown
 - Original SHA-256: 894b9fe246d83707504e24884dd73cfe3aeed01b7759ce5a1256725ff918b64f
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D800046BWS207-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D800046BWS207_3D-simplified.stp&p_Doc_Ref=LC1D800046BWS207-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-4p-ac1-440v-125a-coil-24vdc-ra-800046-d0f36549ef%3Ase-a740d9858b78d245fcc4/download?source=1)
 - Delivery: source-bundle; ZIP; 384729 bytes
 - Delivery SHA-256: 918cc94a004c7bf02b465c30fa933172cd1c9f37b5e76d90e976105c76171334
 

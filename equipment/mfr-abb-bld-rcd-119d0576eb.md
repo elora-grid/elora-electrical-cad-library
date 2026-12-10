@@ -34,7 +34,7 @@ Use the manufacturer configuration named BLD RCD.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BLD RCD ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001239A1001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2TFH001239A1001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001239A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2TFH001239A1001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld-rcd-119d0576eb%3Aabb-958c0b300ba5e54455de/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001239A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld-rcd-119d0576eb%3Aabb-958c0b300ba5e54455de/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bld-rcd-119d0576eb/abb-958c0b300ba5e54455de)
 - Redistribution: unknown
 - Original SHA-256: 108bec11ecd8c1e0f7ed3e1390f86f570b5678bb0dbb3f2e40cbc5da382321f4
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001239A1001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001239A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld-rcd-119d0576eb%3Aabb-958c0b300ba5e54455de/download?source=1)
 - Delivery: original; PDF; 457804 bytes
 - Delivery SHA-256: 108bec11ecd8c1e0f7ed3e1390f86f570b5678bb0dbb3f2e40cbc5da382321f4
 

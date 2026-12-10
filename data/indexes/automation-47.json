@@ -1,0 +1,2760 @@
+{
+  "schemaVersion": 1,
+  "category": "automation",
+  "page": 47,
+  "entries": [
+    {
+      "id": "norgren-article-km-8016-m-80",
+      "name": "KM/8016/M/80 — Norgren pneumatic roundline cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8016-m-80",
+      "recordPath": "equipment/norgren-article-km-8016-m-80.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8016-m-80.json"
+    },
+    {
+      "id": "smc-article-cl1",
+      "name": "CL1 — C(D)L1, Lock-up Cylinder, Double Acting, Single Rod",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-cl1",
+      "recordPath": "equipment/smc-article-cl1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-cl1.json"
+    },
+    {
+      "id": "ckd-article-stk-m",
+      "name": "Stopper Cylinder STK-M",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-stk-m",
+      "recordPath": "equipment/ckd-article-stk-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-stk-m.json"
+    },
+    {
+      "id": "emerson-article-r480141461",
+      "name": "AVENTICS™ Rodless cylinders, Series RTC-BV R480141461",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480141461",
+      "recordPath": "equipment/emerson-article-r480141461.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480141461.json"
+    },
+    {
+      "id": "norgren-article-km-8025-m-10",
+      "name": "KM/8025/M/10 — Norgren double-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8025-m-10",
+      "recordPath": "equipment/norgren-article-km-8025-m-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8025-m-10.json"
+    },
+    {
+      "id": "smc-article-cla2",
+      "name": "CLA2, Fine Lock Cylinder",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-cla2",
+      "recordPath": "equipment/smc-article-cla2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-cla2.json"
+    },
+    {
+      "id": "airtac-article-ph-universal-male-elbow",
+      "name": "PH-Universal male elbow — Airtac push-in pneumatic elbow fitting",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-ph-universal-male-elbow",
+      "recordPath": "equipment/airtac-article-ph-universal-male-elbow.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-ph-universal-male-elbow.json"
+    },
+    {
+      "id": "ckd-article-stk-my",
+      "name": "STK-MY Stopper Cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-stk-my",
+      "recordPath": "equipment/ckd-article-stk-my.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-stk-my.json"
+    },
+    {
+      "id": "emerson-article-r480141462",
+      "name": "AVENTICS™ Cilindros sin vástago, Serie RTC-BV R480141462",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480141462",
+      "recordPath": "equipment/emerson-article-r480141462.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480141462.json"
+    },
+    {
+      "id": "norgren-article-km-8025-m-100",
+      "name": "KM/8025/M/100 — Norgren double-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8025-m-100",
+      "recordPath": "equipment/norgren-article-km-8025-m-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8025-m-100.json"
+    },
+    {
+      "id": "smc-article-clg1",
+      "name": "CLG1 — C(D)LG1*N/A, Air Cylinder, Double Acting, Single Rod, Fine Lock",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-clg1",
+      "recordPath": "equipment/smc-article-clg1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-clg1.json"
+    },
+    {
+      "id": "ckd-article-stk-my1",
+      "name": "STK-MY1 Stopper Cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-stk-my1",
+      "recordPath": "equipment/ckd-article-stk-my1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-stk-my1.json"
+    },
+    {
+      "id": "emerson-article-r480141463",
+      "name": "AVENTICS™ Rodless cylinders, Series RTC-BV R480141463",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480141463",
+      "recordPath": "equipment/emerson-article-r480141463.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480141463.json"
+    },
+    {
+      "id": "smc-article-clj2",
+      "name": "CLJ2 — C(D)LJ2, Air Cylinder, Double Acting, Single Rod, Fine Lock",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-clj2",
+      "recordPath": "equipment/smc-article-clj2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-clj2.json"
+    },
+    {
+      "id": "ckd-article-stk-y",
+      "name": "STK-Y Stopper Cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-stk-y",
+      "recordPath": "equipment/ckd-article-stk-y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-stk-y.json"
+    },
+    {
+      "id": "emerson-article-r480143255",
+      "name": "AVENTICS™ Rodless cylinders, Series RTC-BV R480143255",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480143255",
+      "recordPath": "equipment/emerson-article-r480143255.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480143255.json"
+    },
+    {
+      "id": "norgren-article-km-8025-m-125",
+      "name": "KM/8025/M/125 — Norgren double-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8025-m-125",
+      "recordPath": "equipment/norgren-article-km-8025-m-125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8025-m-125.json"
+    },
+    {
+      "id": "smc-article-clk2",
+      "name": "CLK2, Clamp Cylinder with Lock",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-clk2",
+      "recordPath": "equipment/smc-article-clk2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-clk2.json"
+    },
+    {
+      "id": "camozzi-article-w7550-ox1",
+      "name": "W7550 OX1 Equal Union Elbow",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-w7550-ox1",
+      "recordPath": "equipment/camozzi-article-w7550-ox1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-w7550-ox1.json"
+    },
+    {
+      "id": "ckd-article-stk-y1",
+      "name": "STK-Y1 Stopper Cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-stk-y1",
+      "recordPath": "equipment/ckd-article-stk-y1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-stk-y1.json"
+    },
+    {
+      "id": "ckd-article-stm-b-p7",
+      "name": "STM-B-P7 guided cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-stm-b-p7",
+      "recordPath": "equipment/ckd-article-stm-b-p7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-stm-b-p7.json"
+    },
+    {
+      "id": "norgren-article-km-8025-m-200",
+      "name": "KM/8025/M/200 — ISO roundline double acting stainless steel cylinder, side port, threaded end, 25mm diameter, 200mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8025-m-200",
+      "recordPath": "equipment/norgren-article-km-8025-m-200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8025-m-200.json"
+    },
+    {
+      "id": "smc-article-c-l-kq32-x3445",
+      "name": "C(L)KQ32-X3445, Pin Clamp Cylinder Lateral Compact Type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-c-l-kq32-x3445",
+      "recordPath": "equipment/smc-article-c-l-kq32-x3445.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-c-l-kq32-x3445.json"
+    },
+    {
+      "id": "ckd-article-stm-m",
+      "name": "Guided cylinder STM-M",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-stm-m",
+      "recordPath": "equipment/ckd-article-stm-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-stm-m.json"
+    },
+    {
+      "id": "norgren-article-km-8025-m-25",
+      "name": "KM/8025/M/25 — Norgren roundline pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8025-m-25",
+      "recordPath": "equipment/norgren-article-km-8025-m-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8025-m-25.json"
+    },
+    {
+      "id": "smc-article-c-l-kqg-p",
+      "name": "C(L)KQG/P — SMC pneumatic pin clamp cylinder",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-c-l-kqg-p",
+      "recordPath": "equipment/smc-article-c-l-kqg-p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-c-l-kqg-p.json"
+    },
+    {
+      "id": "airtac-article-plf-female-elbow",
+      "name": "PLF-Female elbow — Airtac pneumatic push-in female elbow fitting",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-plf-female-elbow",
+      "recordPath": "equipment/airtac-article-plf-female-elbow.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-plf-female-elbow.json"
+    },
+    {
+      "id": "camozzi-article-w7560-ox1",
+      "name": "W7560 OX1 Equal Union Y",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-w7560-ox1",
+      "recordPath": "equipment/camozzi-article-w7560-ox1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-w7560-ox1.json"
+    },
+    {
+      "id": "ckd-article-str2-b",
+      "name": "Twin rod cylinder STR2-B",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-str2-b",
+      "recordPath": "equipment/ckd-article-str2-b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-str2-b.json"
+    },
+    {
+      "id": "smc-article-clm2",
+      "name": "CLM2 — C(D)LM2, Air Cylinder, Double Acting, Single Rod, Fine Lock",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-clm2",
+      "recordPath": "equipment/smc-article-clm2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-clm2.json"
+    },
+    {
+      "id": "airtac-article-pll-extended-male-elbow",
+      "name": "PLL- Extended male elbow — Airtac pneumatic push-in extended male elbow",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-pll-extended-male-elbow",
+      "recordPath": "equipment/airtac-article-pll-extended-male-elbow.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-pll-extended-male-elbow.json"
+    },
+    {
+      "id": "ckd-article-str2-m",
+      "name": "Twin rod cylinder STR2-M",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-str2-m",
+      "recordPath": "equipment/ckd-article-str2-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-str2-m.json"
+    },
+    {
+      "id": "norgren-article-km-8025-m-30",
+      "name": "KM/8025/M/30 — ISO roundline double acting stainless steel cylinder, side port, threaded end, 25mm diameter, 30mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8025-m-30",
+      "recordPath": "equipment/norgren-article-km-8025-m-30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8025-m-30.json"
+    },
+    {
+      "id": "smc-article-clq",
+      "name": "CLQ — C(D)LQ, Compact Cylinder, Double Acting, Single Rod, With Lock",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-clq",
+      "recordPath": "equipment/smc-article-clq.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-clq.json"
+    },
+    {
+      "id": "ckd-article-mw4gb4-r1",
+      "name": "MW4GB4-R1 — Individual wiring manifold",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-mw4gb4-r1",
+      "recordPath": "equipment/ckd-article-mw4gb4-r1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-mw4gb4-r1.json"
+    },
+    {
+      "id": "norgren-article-km-8025-m-5",
+      "name": "KM/8025/M/5 — ISO roundline double acting stainless steel cylinder, side port, threaded end",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8025-m-5",
+      "recordPath": "equipment/norgren-article-km-8025-m-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8025-m-5.json"
+    },
+    {
+      "id": "smc-article-cna2",
+      "name": "CNA2 — SMC locking pneumatic cylinder",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-cna2",
+      "recordPath": "equipment/smc-article-cna2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-cna2.json"
+    },
+    {
+      "id": "airtac-article-plm-bulkhead-male-elbow",
+      "name": "PLM-Bulkhead male elbow — Airtac pneumatic push-in bulkhead elbow fitting",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-plm-bulkhead-male-elbow",
+      "recordPath": "equipment/airtac-article-plm-bulkhead-male-elbow.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-plm-bulkhead-male-elbow.json"
+    },
+    {
+      "id": "ckd-article-mw4gz4-r1",
+      "name": "MW4GZ4-R1 — Individual wiring manifold",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-mw4gz4-r1",
+      "recordPath": "equipment/ckd-article-mw4gz4-r1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-mw4gz4-r1.json"
+    },
+    {
+      "id": "norgren-article-km-8025-m-50",
+      "name": "KM/8025/M/50 — Norgren double-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8025-m-50",
+      "recordPath": "equipment/norgren-article-km-8025-m-50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8025-m-50.json"
+    },
+    {
+      "id": "smc-article-cng",
+      "name": "CNG — C(D)NG, Cylinder with Lock, Double Acting, Single Rod",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-cng",
+      "recordPath": "equipment/smc-article-cng.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-cng.json"
+    },
+    {
+      "id": "smc-article-cns",
+      "name": "CNS — C(D)NS, Locking Cylinder, Double Acting, Single Rod",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-cns",
+      "recordPath": "equipment/smc-article-cns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-cns.json"
+    },
+    {
+      "id": "emerson-article-0822206401",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series TRB 0822206401",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-0822206401",
+      "recordPath": "equipment/emerson-article-0822206401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-0822206401.json"
+    },
+    {
+      "id": "emerson-article-0822206402",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series TRB 0822206402",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-0822206402",
+      "recordPath": "equipment/emerson-article-0822206402.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-0822206402.json"
+    },
+    {
+      "id": "norgren-article-km-8025-m-80",
+      "name": "KM/8025/M/80 — ISO roundline double acting stainless steel cylinder, side port, threaded end, 25mm diameter, 80mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8025-m-80",
+      "recordPath": "equipment/norgren-article-km-8025-m-80.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8025-m-80.json"
+    },
+    {
+      "id": "smc-article-hy",
+      "name": "HY — SMC hygienic-design pneumatic cylinder series",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-hy",
+      "recordPath": "equipment/smc-article-hy.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-hy.json"
+    },
+    {
+      "id": "airtac-article-pmf-bulkhead-female-connector",
+      "name": "PMF-Bulkhead female connector — Airtac pneumatic push-in bulkhead female connector",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-pmf-bulkhead-female-connector",
+      "recordPath": "equipment/airtac-article-pmf-bulkhead-female-connector.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-pmf-bulkhead-female-connector.json"
+    },
+    {
+      "id": "ckd-article-bnp-g",
+      "name": "BNP-G — パルスブローガン",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-bnp-g",
+      "recordPath": "equipment/ckd-article-bnp-g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-bnp-g.json"
+    },
+    {
+      "id": "emerson-article-0822206403",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series TRB 0822206403",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-0822206403",
+      "recordPath": "equipment/emerson-article-0822206403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-0822206403.json"
+    },
+    {
+      "id": "norgren-article-km-8026-m-10",
+      "name": "KM/8026/M/10 — Norgren double-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8026-m-10",
+      "recordPath": "equipment/norgren-article-km-8026-m-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8026-m-10.json"
+    },
+    {
+      "id": "smc-article-hyb-z1",
+      "name": "HYB-Z1, Hygienic Design Cylinder Round Type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-hyb-z1",
+      "recordPath": "equipment/smc-article-hyb-z1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-hyb-z1.json"
+    },
+    {
+      "id": "airtac-article-poc-male-connector",
+      "name": "POC-Male connector — Airtac pneumatic push-in male connector",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-poc-male-connector",
+      "recordPath": "equipment/airtac-article-poc-male-connector.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-poc-male-connector.json"
+    },
+    {
+      "id": "ckd-article-bnp-u",
+      "name": "BNP-U — CKD pneumatic pulsed blow valve",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-bnp-u",
+      "recordPath": "equipment/ckd-article-bnp-u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-bnp-u.json"
+    },
+    {
+      "id": "emerson-article-0822206404",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series TRB 0822206404",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-0822206404",
+      "recordPath": "equipment/emerson-article-0822206404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-0822206404.json"
+    },
+    {
+      "id": "norgren-article-km-8026-m-100",
+      "name": "KM/8026/M/100 — Norgren double-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8026-m-100",
+      "recordPath": "equipment/norgren-article-km-8026-m-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8026-m-100.json"
+    },
+    {
+      "id": "smc-article-hy-d-c",
+      "name": "HY(D)C, Hygienic Design Cylinder, ISO Type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-hy-d-c",
+      "recordPath": "equipment/smc-article-hy-d-c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-hy-d-c.json"
+    },
+    {
+      "id": "emerson-article-0822206405",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series TRB 0822206405",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-0822206405",
+      "recordPath": "equipment/emerson-article-0822206405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-0822206405.json"
+    },
+    {
+      "id": "smc-article-hy-d-g",
+      "name": "HY(D)G, Hygienic Cylinder with Guide Rods",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-hy-d-g",
+      "recordPath": "equipment/smc-article-hy-d-g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-hy-d-g.json"
+    },
+    {
+      "id": "airtac-article-ppa-series-plug-in-silencer",
+      "name": "PPA Series Plug-in Silencer — Airtac pneumatic exhaust silencer",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-ppa-series-plug-in-silencer",
+      "recordPath": "equipment/airtac-article-ppa-series-plug-in-silencer.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-ppa-series-plug-in-silencer.json"
+    },
+    {
+      "id": "emerson-article-0822206406",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series TRB 0822206406",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-0822206406",
+      "recordPath": "equipment/emerson-article-0822206406.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-0822206406.json"
+    },
+    {
+      "id": "smc-article-hy-d-q",
+      "name": "HY(D)Q, Hygienic Design Cylinder, Basic Type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-hy-d-q",
+      "recordPath": "equipment/smc-article-hy-d-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-hy-d-q.json"
+    },
+    {
+      "id": "emerson-article-0822206407",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series TRB 0822206407",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-0822206407",
+      "recordPath": "equipment/emerson-article-0822206407.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-0822206407.json"
+    },
+    {
+      "id": "norgren-article-km-8026-m-180",
+      "name": "KM/8026/M/180 — Norgren double-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8026-m-180",
+      "recordPath": "equipment/norgren-article-km-8026-m-180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8026-m-180.json"
+    },
+    {
+      "id": "smc-article-in-777",
+      "name": "IN-777, Air Servo Cylinder",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-in-777",
+      "recordPath": "equipment/smc-article-in-777.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-in-777.json"
+    },
+    {
+      "id": "airtac-article-psa-s",
+      "name": "PSA-S Straight Speed Controller",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-psa-s",
+      "recordPath": "equipment/airtac-article-psa-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-psa-s.json"
+    },
+    {
+      "id": "camozzi-article-1050",
+      "name": "1050 Male Stud Taper | Series 1000",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-1050",
+      "recordPath": "equipment/camozzi-article-1050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-1050.json"
+    },
+    {
+      "id": "emerson-article-0822206408",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series TRB 0822206408",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-0822206408",
+      "recordPath": "equipment/emerson-article-0822206408.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-0822206408.json"
+    },
+    {
+      "id": "norgren-article-km-8026-m-200",
+      "name": "KM/8026/M/200 — Norgren double-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8026-m-200",
+      "recordPath": "equipment/norgren-article-km-8026-m-200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8026-m-200.json"
+    },
+    {
+      "id": "smc-article-macm",
+      "name": "Centering Unit MACM",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-macm",
+      "recordPath": "equipment/smc-article-macm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-macm.json"
+    },
+    {
+      "id": "ckd-article-dsc-s",
+      "name": "DSC-S — Speed controller with dial, inline type",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-dsc-s",
+      "recordPath": "equipment/ckd-article-dsc-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-dsc-s.json"
+    },
+    {
+      "id": "emerson-article-0822206409",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series TRB 0822206409",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-0822206409",
+      "recordPath": "equipment/emerson-article-0822206409.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-0822206409.json"
+    },
+    {
+      "id": "smc-article-mk2t",
+      "name": "MK2T, Rotary Clamp Cylinder, Double Guide Type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mk2t",
+      "recordPath": "equipment/smc-article-mk2t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mk2t.json"
+    },
+    {
+      "id": "ckd-article-sc",
+      "name": "SC — Speed controller Large bore size",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-sc",
+      "recordPath": "equipment/ckd-article-sc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-sc.json"
+    },
+    {
+      "id": "emerson-article-0822206410",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series TRB 0822206410",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-0822206410",
+      "recordPath": "equipment/emerson-article-0822206410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-0822206410.json"
+    },
+    {
+      "id": "norgren-article-km-8026-m-25",
+      "name": "KM/8026/M/25 — ISO roundline double acting stainless steel cylinder, side port, threaded end, 25mm diameter, 25mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8026-m-25",
+      "recordPath": "equipment/norgren-article-km-8026-m-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8026-m-25.json"
+    },
+    {
+      "id": "smc-article-mk-z",
+      "name": "MK-Z — SMC pneumatic rotary clamp cylinder",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mk-z",
+      "recordPath": "equipment/smc-article-mk-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mk-z.json"
+    },
+    {
+      "id": "airtac-article-psl-speed-controller",
+      "name": "PSL-Speed Controller — Airtac pneumatic one-touch speed controller",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-psl-speed-controller",
+      "recordPath": "equipment/airtac-article-psl-speed-controller.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-psl-speed-controller.json"
+    },
+    {
+      "id": "ckd-article-sc1",
+      "name": "SC1 — Speed controller Medium bore size",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-sc1",
+      "recordPath": "equipment/ckd-article-sc1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-sc1.json"
+    },
+    {
+      "id": "emerson-article-1670202000",
+      "name": "AVENTICS™ Tie rod cylinder ISO 6431, Series 167 1670202000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-1670202000",
+      "recordPath": "equipment/emerson-article-1670202000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-1670202000.json"
+    },
+    {
+      "id": "norgren-article-km-8026-m-250",
+      "name": "KM/8026/M/250 — Norgren double-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8026-m-250",
+      "recordPath": "equipment/norgren-article-km-8026-m-250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8026-m-250.json"
+    },
+    {
+      "id": "smc-article-mlgc",
+      "name": "MLGC, Fine Lock Cylinder with Guide",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mlgc",
+      "recordPath": "equipment/smc-article-mlgc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mlgc.json"
+    },
+    {
+      "id": "ckd-article-sc1-10",
+      "name": "SC1-10 Speed controller Medium bore size",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-sc1-10",
+      "recordPath": "equipment/ckd-article-sc1-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-sc1-10.json"
+    },
+    {
+      "id": "emerson-article-1670205000",
+      "name": "AVENTICS™ Tie rod cylinder ISO 6431, Series 167 1670205000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-1670205000",
+      "recordPath": "equipment/emerson-article-1670205000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-1670205000.json"
+    },
+    {
+      "id": "smc-article-mlgp",
+      "name": "MLGP — SMC compact guided pneumatic cylinder with lock",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mlgp",
+      "recordPath": "equipment/smc-article-mlgp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mlgp.json"
+    },
+    {
+      "id": "ckd-article-sc1-15",
+      "name": "SC1-15 Speed controller Medium bore size",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-sc1-15",
+      "recordPath": "equipment/ckd-article-sc1-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-sc1-15.json"
+    },
+    {
+      "id": "emerson-article-1670208000",
+      "name": "AVENTICS™ Tie rod cylinder ISO 6431, Series 167 1670208000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-1670208000",
+      "recordPath": "equipment/emerson-article-1670208000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-1670208000.json"
+    },
+    {
+      "id": "smc-article-mwb",
+      "name": "Cylinder with Lock - MWB",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mwb",
+      "recordPath": "equipment/smc-article-mwb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mwb.json"
+    },
+    {
+      "id": "ckd-article-sc1-8",
+      "name": "SC1-8 — Speed controller Medium bore size",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-sc1-8",
+      "recordPath": "equipment/ckd-article-sc1-8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-sc1-8.json"
+    },
+    {
+      "id": "emerson-article-1670210000",
+      "name": "AVENTICS™ Tie rod cylinder ISO 6431, Series 167 1670210000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-1670210000",
+      "recordPath": "equipment/emerson-article-1670210000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-1670210000.json"
+    },
+    {
+      "id": "norgren-article-km-8026-m-50",
+      "name": "KM/8026/M/50 — Norgren double-acting pneumatic roundline cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8026-m-50",
+      "recordPath": "equipment/norgren-article-km-8026-m-50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8026-m-50.json"
+    },
+    {
+      "id": "smc-article-mwb-ut",
+      "name": "Lock Unit - MWB-UT",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mwb-ut",
+      "recordPath": "equipment/smc-article-mwb-ut.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mwb-ut.json"
+    },
+    {
+      "id": "airtac-article-ptl-ms",
+      "name": "PTL-MS Speed Controller(Push lock)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-ptl-ms",
+      "recordPath": "equipment/airtac-article-ptl-ms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-ptl-ms.json"
+    },
+    {
+      "id": "ckd-article-sc1-w",
+      "name": "SC1-W — Speed Controller Medium Bore Type for Outdoor use",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-sc1-w",
+      "recordPath": "equipment/ckd-article-sc1-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-sc1-w.json"
+    },
+    {
+      "id": "emerson-article-1670212000",
+      "name": "AVENTICS™ Tie rod cylinder ISO 6431, Series 167 1670212000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-1670212000",
+      "recordPath": "equipment/emerson-article-1670212000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-1670212000.json"
+    },
+    {
+      "id": "norgren-article-km-8026-m-60",
+      "name": "KM/8026/M/60 — Norgren double-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8026-m-60",
+      "recordPath": "equipment/norgren-article-km-8026-m-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8026-m-60.json"
+    },
+    {
+      "id": "smc-article-rea",
+      "name": "Sine Rodless Cylinder REA",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rea",
+      "recordPath": "equipment/smc-article-rea.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rea.json"
+    },
+    {
+      "id": "airtac-article-ptl-m-speed-controller-push-lock",
+      "name": "PTL-M Speed Controller(Push lock) — Airtac pneumatic flow control valve",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-ptl-m-speed-controller-push-lock",
+      "recordPath": "equipment/airtac-article-ptl-m-speed-controller-push-lock.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-ptl-m-speed-controller-push-lock.json"
+    },
+    {
+      "id": "ckd-article-sc3r",
+      "name": "SC3R — Speed controller Port direct connection/ elbow type",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-sc3r",
+      "recordPath": "equipment/ckd-article-sc3r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-sc3r.json"
+    },
+    {
+      "id": "norgren-article-km-8026-m-70",
+      "name": "KM/8026/M/70 — Norgren double-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8026-m-70",
+      "recordPath": "equipment/norgren-article-km-8026-m-70.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8026-m-70.json"
+    },
+    {
+      "id": "smc-article-reb",
+      "name": "REB — SMC sine rodless pneumatic cylinder",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-reb",
+      "recordPath": "equipment/smc-article-reb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-reb.json"
+    },
+    {
+      "id": "airtac-article-ptl-s",
+      "name": "PTL-S Speed Controller(Push lock)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-ptl-s",
+      "recordPath": "equipment/airtac-article-ptl-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-ptl-s.json"
+    },
+    {
+      "id": "ckd-article-sc3u",
+      "name": "SC3U — Speed controller universal type with push-in fitting",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-sc3u",
+      "recordPath": "equipment/ckd-article-sc3u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-sc3u.json"
+    },
+    {
+      "id": "emerson-article-1670220000",
+      "name": "AVENTICS™ Tie rod cylinder ISO 6431, Series 167 1670220000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-1670220000",
+      "recordPath": "equipment/emerson-article-1670220000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-1670220000.json"
+    },
+    {
+      "id": "smc-article-rec",
+      "name": "REC — SMC pneumatic sine cylinder",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rec",
+      "recordPath": "equipment/smc-article-rec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rec.json"
+    },
+    {
+      "id": "airtac-article-ptl-speed-controller-push-lock",
+      "name": "PTL-Speed Controller(Push lock) — Airtac pneumatic speed controller",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-ptl-speed-controller-push-lock",
+      "recordPath": "equipment/airtac-article-ptl-speed-controller-push-lock.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-ptl-speed-controller-push-lock.json"
+    },
+    {
+      "id": "ckd-article-sc3w",
+      "name": "SC3W — Speed controller elbow with push-in fitting",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-sc3w",
+      "recordPath": "equipment/ckd-article-sc3w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-sc3w.json"
+    },
+    {
+      "id": "emerson-article-1670225000",
+      "name": "AVENTICS™ Tie rod cylinder ISO 6431, Series 167 1670225000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-1670225000",
+      "recordPath": "equipment/emerson-article-1670225000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-1670225000.json"
+    },
+    {
+      "id": "norgren-article-km-8026-m-80",
+      "name": "KM/8026/M/80 — ISO roundline double acting stainless steel cylinder, side port, threaded end, 25mm diameter, 80mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8026-m-80",
+      "recordPath": "equipment/norgren-article-km-8026-m-80.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8026-m-80.json"
+    },
+    {
+      "id": "smc-article-rhc",
+      "name": "RHC, High Power Cylinder, Double Acting, Single Rod",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rhc",
+      "recordPath": "equipment/smc-article-rhc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rhc.json"
+    },
+    {
+      "id": "airtac-article-pts-series-speed-controllers-push-lock",
+      "name": "PTS series Speed controllers(Push lock) — Airtac pneumatic speed control valve",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-pts-series-speed-controllers-push-lock",
+      "recordPath": "equipment/airtac-article-pts-series-speed-controllers-push-lock.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-pts-series-speed-controllers-push-lock.json"
+    },
+    {
+      "id": "ckd-article-scd",
+      "name": "SCD — Ultra compact in-out speed controller",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scd",
+      "recordPath": "equipment/ckd-article-scd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scd.json"
+    },
+    {
+      "id": "emerson-article-1670302000",
+      "name": "AVENTICS™ Tie rod cylinder ISO 6431, Series 167 1670302000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-1670302000",
+      "recordPath": "equipment/emerson-article-1670302000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-1670302000.json"
+    },
+    {
+      "id": "norgren-article-v60a413a-a2000",
+      "name": "V60A413A-A2000 — V60 series inline solenoid valve, G1/8, 3/2, NC, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a413a-a2000",
+      "recordPath": "equipment/norgren-article-v60a413a-a2000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a413a-a2000.json"
+    },
+    {
+      "id": "smc-article-rhc-xc93",
+      "name": "RHC + XC93 — High Power Cylinder RHC",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rhc-xc93",
+      "recordPath": "equipment/smc-article-rhc-xc93.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rhc-xc93.json"
+    },
+    {
+      "id": "ckd-article-sw-t0y",
+      "name": "Cylinder switch SW-T0Y",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-sw-t0y",
+      "recordPath": "equipment/ckd-article-sw-t0y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-sw-t0y.json"
+    },
+    {
+      "id": "norgren-article-v60a413a-a213j",
+      "name": "V60A413A-A213J — V60 series inline solenoid valve, G1/8, 3/2, NC, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a413a-a213j",
+      "recordPath": "equipment/norgren-article-v60a413a-a213j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a413a-a213j.json"
+    },
+    {
+      "id": "smc-article-rlq",
+      "name": "RLQ — R(D)LQ Compact Cylinder with Air Cushion and Lock",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rlq",
+      "recordPath": "equipment/smc-article-rlq.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rlq.json"
+    },
+    {
+      "id": "ckd-article-sw-t2yd",
+      "name": "Cylinder switch SW-T2YD",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-sw-t2yd",
+      "recordPath": "equipment/ckd-article-sw-t2yd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-sw-t2yd.json"
+    },
+    {
+      "id": "emerson-article-r480627283",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series ITS R480627283",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480627283",
+      "recordPath": "equipment/emerson-article-r480627283.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480627283.json"
+    },
+    {
+      "id": "norgren-article-v60a413a-a313j",
+      "name": "V60A413A-A313J — Norgren pneumatic inline solenoid valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a413a-a313j",
+      "recordPath": "equipment/norgren-article-v60a413a-a313j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a413a-a313j.json"
+    },
+    {
+      "id": "smc-article-rs2h",
+      "name": "RS2H, Heavy Duty Stopper Cylinder",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rs2h",
+      "recordPath": "equipment/smc-article-rs2h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rs2h.json"
+    },
+    {
+      "id": "airtac-article-pyb-branch-y",
+      "name": "PYB-Branch Y — Airtac pneumatic push-in branch Y fitting",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-pyb-branch-y",
+      "recordPath": "equipment/airtac-article-pyb-branch-y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-pyb-branch-y.json"
+    },
+    {
+      "id": "emerson-article-r480627284",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series ITS R480627284",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480627284",
+      "recordPath": "equipment/emerson-article-r480627284.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480627284.json"
+    },
+    {
+      "id": "norgren-article-v60a4d7a-xa090",
+      "name": "V60A4D7A-XA090 — V60 series inline air pilot valve, 1/8\" ISO G, 3/2, NC, air pilot / spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a4d7a-xa090",
+      "recordPath": "equipment/norgren-article-v60a4d7a-xa090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a4d7a-xa090.json"
+    },
+    {
+      "id": "smc-article-rs-d-g",
+      "name": "RS(D)G, Stopper Cylinder, Adjustable Mounting Height",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rs-d-g",
+      "recordPath": "equipment/smc-article-rs-d-g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rs-d-g.json"
+    },
+    {
+      "id": "camozzi-article-1463",
+      "name": "1463 Female Stud | Series 1000",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-1463",
+      "recordPath": "equipment/camozzi-article-1463.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-1463.json"
+    },
+    {
+      "id": "emerson-article-r480627285",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series ITS R480627285",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480627285",
+      "recordPath": "equipment/emerson-article-r480627285.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480627285.json"
+    },
+    {
+      "id": "norgren-article-v60a4dda-xa020",
+      "name": "V60A4DDA-XA020 — V60 series inline air pilot valve, 1/8\" ISO G, 3/2, NC, air pilot / air pilot",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a4dda-xa020",
+      "recordPath": "equipment/norgren-article-v60a4dda-xa020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a4dda-xa020.json"
+    },
+    {
+      "id": "smc-article-rs-d-q",
+      "name": "RS(D)Q, Stopper Cylinder, Fixed Mounting Height",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rs-d-q",
+      "recordPath": "equipment/smc-article-rs-d-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rs-d-q.json"
+    },
+    {
+      "id": "airtac-article-py-union-y",
+      "name": "PY-Union Y — Airtac pneumatic push-in union Y fitting",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-py-union-y",
+      "recordPath": "equipment/airtac-article-py-union-y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-py-union-y.json"
+    },
+    {
+      "id": "ckd-article-bhg-ln",
+      "name": "BHG-LN — Cross roller parallel hand / with rubber cover",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-bhg-ln",
+      "recordPath": "equipment/ckd-article-bhg-ln.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-bhg-ln.json"
+    },
+    {
+      "id": "emerson-article-r480627286",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series ITS R480627286",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480627286",
+      "recordPath": "equipment/emerson-article-r480627286.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480627286.json"
+    },
+    {
+      "id": "norgren-article-v60a511a-a313j",
+      "name": "V60A511A-A313J — V60 series inline solenoid valve, G1/8, 5/2, solenoid pilot / solenoid pilot",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a511a-a313j",
+      "recordPath": "equipment/norgren-article-v60a511a-a313j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a511a-a313j.json"
+    },
+    {
+      "id": "smc-article-rs-d-q-z",
+      "name": "RS(D)Q-Z, Stopper Cylinder, Fixed Mounting Height",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rs-d-q-z",
+      "recordPath": "equipment/smc-article-rs-d-q-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rs-d-q-z.json"
+    },
+    {
+      "id": "airtac-article-pyw-different-diameter-union-y",
+      "name": "PYW-Different diameter union Y — Airtac pneumatic reducing Y fitting",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-pyw-different-diameter-union-y",
+      "recordPath": "equipment/airtac-article-pyw-different-diameter-union-y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-pyw-different-diameter-union-y.json"
+    },
+    {
+      "id": "ckd-article-hla",
+      "name": "Thin parallel hand, HLA",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-hla",
+      "recordPath": "equipment/ckd-article-hla.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-hla.json"
+    },
+    {
+      "id": "emerson-article-r480627287",
+      "name": "AVENTICS Tie rod cylinder ISO 15552, Series ITS R480627287",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480627287",
+      "recordPath": "equipment/emerson-article-r480627287.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480627287.json"
+    },
+    {
+      "id": "norgren-article-v60a513a-a213j",
+      "name": "V60A513A-A213J — V60 series inline solenoid valve, 1/8\" ISO G, 5/2, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a513a-a213j",
+      "recordPath": "equipment/norgren-article-v60a513a-a213j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a513a-a213j.json"
+    },
+    {
+      "id": "smc-article-rzq",
+      "name": "RZQ, 3 Position Cylinder (Standard Strokes Only)",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rzq",
+      "recordPath": "equipment/smc-article-rzq.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rzq.json"
+    },
+    {
+      "id": "airtac-article-pzb-s",
+      "name": "PZB-S Threaded cross",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-pzb-s",
+      "recordPath": "equipment/airtac-article-pzb-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-pzb-s.json"
+    },
+    {
+      "id": "ckd-article-hlag",
+      "name": "HLAG — Thin parallel hand",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-hlag",
+      "recordPath": "equipment/ckd-article-hlag.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-hlag.json"
+    },
+    {
+      "id": "emerson-article-r480627288",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series ITS R480627288",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480627288",
+      "recordPath": "equipment/emerson-article-r480627288.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480627288.json"
+    },
+    {
+      "id": "norgren-article-v60a513a-a3000",
+      "name": "V60A513A-A3000 — V60 series inline solenoid valve, G1/8, 5/2, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a513a-a3000",
+      "recordPath": "equipment/norgren-article-v60a513a-a3000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a513a-a3000.json"
+    },
+    {
+      "id": "smc-article-xt316",
+      "name": "XT316, Air Shocker",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-xt316",
+      "recordPath": "equipment/smc-article-xt316.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-xt316.json"
+    },
+    {
+      "id": "airtac-article-pzb-threaded-cross",
+      "name": "PZB-Threaded cross — Airtac pneumatic push-in threaded cross fitting",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-pzb-threaded-cross",
+      "recordPath": "equipment/airtac-article-pzb-threaded-cross.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-pzb-threaded-cross.json"
+    },
+    {
+      "id": "ckd-article-hlb",
+      "name": "HLB — Thin parallel hand",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-hlb",
+      "recordPath": "equipment/ckd-article-hlb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-hlb.json"
+    },
+    {
+      "id": "emerson-article-r480627289",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series ITS R480627289",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480627289",
+      "recordPath": "equipment/emerson-article-r480627289.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480627289.json"
+    },
+    {
+      "id": "norgren-article-v60a513a-a313j",
+      "name": "V60A513A-A313J — V60 series inline solenoid valve, G1/8, 5/2, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a513a-a313j",
+      "recordPath": "equipment/norgren-article-v60a513a-a313j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a513a-a313j.json"
+    },
+    {
+      "id": "smc-article-jmhz2-x7400b",
+      "name": "JMHZ2-X7400B Air Gripper Unit for Collaborative Robots",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-jmhz2-x7400b",
+      "recordPath": "equipment/smc-article-jmhz2-x7400b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-jmhz2-x7400b.json"
+    },
+    {
+      "id": "ckd-article-hlbg",
+      "name": "Thin parallel hand HLBG",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-hlbg",
+      "recordPath": "equipment/ckd-article-hlbg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-hlbg.json"
+    },
+    {
+      "id": "emerson-article-r480627290",
+      "name": "AVENTICS Tie rod cylinder ISO 15552, Series ITS R480627290",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480627290",
+      "recordPath": "equipment/emerson-article-r480627290.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480627290.json"
+    },
+    {
+      "id": "norgren-article-v60a517a-a2000",
+      "name": "V60A517A-A2000 — V60 series inline solenoid valve, G1/8, 5/2, solenoid pilot / spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a517a-a2000",
+      "recordPath": "equipment/norgren-article-v60a517a-a2000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a517a-a2000.json"
+    },
+    {
+      "id": "smc-article-jmhz2-x7400b-assista",
+      "name": "Air Gripper Unit for Collaborative Robots JMHZ2-X7400B-ASSISTA",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-jmhz2-x7400b-assista",
+      "recordPath": "equipment/smc-article-jmhz2-x7400b-assista.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-jmhz2-x7400b-assista.json"
+    },
+    {
+      "id": "ckd-article-hld",
+      "name": "HLD — Ultra-thin parallel hand",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-hld",
+      "recordPath": "equipment/ckd-article-hld.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-hld.json"
+    },
+    {
+      "id": "emerson-article-r480627292",
+      "name": "AVENTICS™ Tie rod cylinder ISO 15552, Series ITS R480627292",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r480627292",
+      "recordPath": "equipment/emerson-article-r480627292.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r480627292.json"
+    },
+    {
+      "id": "norgren-article-v60p511a-a2000a",
+      "name": "V60P511A-A2000A — V60 Series 5/2 locking solenoid actuated/solenoid actuated 1/8\" NPT ported valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60p511a-a2000a",
+      "recordPath": "equipment/norgren-article-v60p511a-a2000a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60p511a-a2000a.json"
+    },
+    {
+      "id": "smc-article-jmhz2-x7400b-tm",
+      "name": "Air Gripper Unit for Collaborative Robots JMHZ2-X7400B-TM",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-jmhz2-x7400b-tm",
+      "recordPath": "equipment/smc-article-jmhz2-x7400b-tm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-jmhz2-x7400b-tm.json"
+    },
+    {
+      "id": "ckd-article-hmf",
+      "name": "HMF — Compact Wide Parallel Hand",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-hmf",
+      "recordPath": "equipment/ckd-article-hmf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-hmf.json"
+    },
+    {
+      "id": "norgren-article-v60p511a-a213jb",
+      "name": "V60P511A-A213JB — Norgren pneumatic directional control valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60p511a-a213jb",
+      "recordPath": "equipment/norgren-article-v60p511a-a213jb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60p511a-a213jb.json"
+    },
+    {
+      "id": "smc-article-jmhz2-x7500-ka",
+      "name": "JMHZ2-X7500-KA, Air Gripper Unit for Kawasaki Heavy Industries",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-jmhz2-x7500-ka",
+      "recordPath": "equipment/smc-article-jmhz2-x7500-ka.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-jmhz2-x7500-ka.json"
+    },
+    {
+      "id": "ckd-article-hmf-g",
+      "name": "Compact Wide Parallel Hand HMF-G",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-hmf-g",
+      "recordPath": "equipment/ckd-article-hmf-g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-hmf-g.json"
+    },
+    {
+      "id": "norgren-article-v60p611a-a3000a",
+      "name": "V60P611A-A3000A — Norgren pneumatic directional control valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60p611a-a3000a",
+      "recordPath": "equipment/norgren-article-v60p611a-a3000a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60p611a-a3000a.json"
+    },
+    {
+      "id": "smc-article-jmhz2-x7500-kr",
+      "name": "Gripper for Collaborative Robots JMHZ2-X7500-KR",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-jmhz2-x7500-kr",
+      "recordPath": "equipment/smc-article-jmhz2-x7500-kr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-jmhz2-x7500-kr.json"
+    },
+    {
+      "id": "ckd-article-lsh",
+      "name": "LSH — Linear Slide Hand",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lsh",
+      "recordPath": "equipment/ckd-article-lsh.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lsh.json"
+    },
+    {
+      "id": "emerson-article-7471323026",
+      "name": "AVENTICS 7471323026",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7471323026",
+      "recordPath": "equipment/emerson-article-7471323026.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7471323026.json"
+    },
+    {
+      "id": "norgren-article-v60p611a-a313ja",
+      "name": "V60P611A-A313JA — Norgren pneumatic directional solenoid valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60p611a-a313ja",
+      "recordPath": "equipment/norgren-article-v60p611a-a313ja.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60p611a-a313ja.json"
+    },
+    {
+      "id": "smc-article-mhm-x7400a",
+      "name": "Magnetic Gripper for Collaborative Robots – MHM-X7400A",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mhm-x7400a",
+      "recordPath": "equipment/smc-article-mhm-x7400a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mhm-x7400a.json"
+    },
+    {
+      "id": "ckd-article-lsh-a-hp1",
+      "name": "LSH-A-HP1 — High Durability Components HP Series Linear Slide Hand",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lsh-a-hp1",
+      "recordPath": "equipment/ckd-article-lsh-a-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lsh-a-hp1.json"
+    },
+    {
+      "id": "norgren-article-v63d411a-a3000",
+      "name": "V63D411A-A3000 — V63 series inline solenoid valve, G1/2, 3/2, NC, solenoid pilot / solenoid pilot",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v63d411a-a3000",
+      "recordPath": "equipment/norgren-article-v63d411a-a3000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v63d411a-a3000.json"
+    },
+    {
+      "id": "smc-article-mhm-x7400a-assista",
+      "name": "MHM-X7400A-ASSISTA, Air Gripper Unit for Collaborative Robots",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mhm-x7400a-assista",
+      "recordPath": "equipment/smc-article-mhm-x7400a-assista.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mhm-x7400a-assista.json"
+    },
+    {
+      "id": "ckd-article-lsh-f-hp1",
+      "name": "LSH-F-HP1 — High Durability Components HP Series Linear Slide Hand",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lsh-f-hp1",
+      "recordPath": "equipment/ckd-article-lsh-f-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lsh-f-hp1.json"
+    },
+    {
+      "id": "norgren-article-v63d417a-a2000",
+      "name": "V63D417A-A2000 — V63 series inline solenoid valve, 1/2\" ISO G, 3/2, NC, solenoid pilot / spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v63d417a-a2000",
+      "recordPath": "equipment/norgren-article-v63d417a-a2000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v63d417a-a2000.json"
+    },
+    {
+      "id": "smc-article-mhm-x7400a-crx",
+      "name": "MHM-X7400A-CRX, Air Gripper Unit for Collaborative Robots",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mhm-x7400a-crx",
+      "recordPath": "equipment/smc-article-mhm-x7400a-crx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mhm-x7400a-crx.json"
+    },
+    {
+      "id": "ckd-article-lsh-g-hp1",
+      "name": "LSH-G-HP1 — High Durability Components HP Series Linear Slide Hand",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lsh-g-hp1",
+      "recordPath": "equipment/ckd-article-lsh-g-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lsh-g-hp1.json"
+    },
+    {
+      "id": "norgren-article-v63d511a-a213j",
+      "name": "V63D511A-A213J — V63 series inline solenoid valve, G1/2, 5/2, solenoid pilot / solenoid pilot",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v63d511a-a213j",
+      "recordPath": "equipment/norgren-article-v63d511a-a213j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v63d511a-a213j.json"
+    },
+    {
+      "id": "smc-article-mhm-x7400a-dtp-hc10dt-hc10",
+      "name": "Magnet gripper for collaborative robots MHM-X7400A-DTP/HC10DT/HC10",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mhm-x7400a-dtp-hc10dt-hc10",
+      "recordPath": "equipment/smc-article-mhm-x7400a-dtp-hc10dt-hc10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mhm-x7400a-dtp-hc10dt-hc10.json"
+    },
+    {
+      "id": "ckd-article-lshl-a-hp1",
+      "name": "LSHL-A-HP1 — High Durability Components HP Series Linear Slide Hand",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lshl-a-hp1",
+      "recordPath": "equipment/ckd-article-lshl-a-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lshl-a-hp1.json"
+    },
+    {
+      "id": "norgren-article-v63d513a-a213j",
+      "name": "V63D513A-A213J — V63 series inline solenoid valve, G1/2, 5/2, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v63d513a-a213j",
+      "recordPath": "equipment/norgren-article-v63d513a-a213j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v63d513a-a213j.json"
+    },
+    {
+      "id": "smc-article-mhm-x7400a-tm",
+      "name": "Magnet Gripper for Collaborative Robots MHM-X7400A-TM",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mhm-x7400a-tm",
+      "recordPath": "equipment/smc-article-mhm-x7400a-tm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mhm-x7400a-tm.json"
+    },
+    {
+      "id": "ckd-article-lshl-f-hp1",
+      "name": "High Durability Components HP Series Linear Slide Hand LSHL-F-HP1",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lshl-f-hp1",
+      "recordPath": "equipment/ckd-article-lshl-f-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lshl-f-hp1.json"
+    },
+    {
+      "id": "norgren-article-v63d611a-a2000",
+      "name": "V63D611A-A2000 — Norgren pneumatic solenoid spool valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v63d611a-a2000",
+      "recordPath": "equipment/norgren-article-v63d611a-a2000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v63d611a-a2000.json"
+    },
+    {
+      "id": "smc-article-mh-x7654",
+      "name": "Elastic finger for grippers – MH-X7654",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-mh-x7654",
+      "recordPath": "equipment/smc-article-mh-x7654.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-mh-x7654.json"
+    },
+    {
+      "id": "ckd-article-lshl-g-hp1",
+      "name": "High Durability Components HP Series Linear Slide Hand LSHL-G-HP1",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lshl-g-hp1",
+      "recordPath": "equipment/ckd-article-lshl-g-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lshl-g-hp1.json"
+    },
+    {
+      "id": "norgren-article-v63d611a-a213j",
+      "name": "V63D611A-A213J — Norgren pneumatic directional control solenoid valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v63d611a-a213j",
+      "recordPath": "equipment/norgren-article-v63d611a-a213j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v63d611a-a213j.json"
+    },
+    {
+      "id": "smc-article-rmma",
+      "name": "Multi Hand Adapter − RMMA",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rmma",
+      "recordPath": "equipment/smc-article-rmma.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rmma.json"
+    },
+    {
+      "id": "camozzi-article-1631",
+      "name": "1631 Single Banjo Bolt | Series 1000",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-1631",
+      "recordPath": "equipment/camozzi-article-1631.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-1631.json"
+    },
+    {
+      "id": "ckd-article-lshm-a-hp2",
+      "name": "LSHM-A-HP2 High Durability Linear Slide Hand with Length Measuring Function",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lshm-a-hp2",
+      "recordPath": "equipment/ckd-article-lshm-a-hp2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lshm-a-hp2.json"
+    },
+    {
+      "id": "emerson-article-r412007447",
+      "name": "AVENTICS™ Ejector, Series EBS R412007447",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007447",
+      "recordPath": "equipment/emerson-article-r412007447.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007447.json"
+    },
+    {
+      "id": "norgren-article-v63d611a-a218j",
+      "name": "V63D611A-A218J — Norgren pneumatic directional control solenoid valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v63d611a-a218j",
+      "recordPath": "equipment/norgren-article-v63d611a-a218j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v63d611a-a218j.json"
+    },
+    {
+      "id": "smc-article-rmta",
+      "name": "Tool Changer/Auto Type − RMTA",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-rmta",
+      "recordPath": "equipment/smc-article-rmta.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-rmta.json"
+    },
+    {
+      "id": "camozzi-article-1631-02",
+      "name": "1631-02 — 1631 Double Banjo Bolt",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-1631-02",
+      "recordPath": "equipment/camozzi-article-1631-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-1631-02.json"
+    },
+    {
+      "id": "ckd-article-lshm-f-hp2",
+      "name": "LSHM-F-HP2 — High Durability Components HP Series Linear slide hand with Length measuring function",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lshm-f-hp2",
+      "recordPath": "equipment/ckd-article-lshm-f-hp2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lshm-f-hp2.json"
+    },
+    {
+      "id": "emerson-article-r412007448",
+      "name": "AVENTICS™ Ejector, Series EBS R412007448",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007448",
+      "recordPath": "equipment/emerson-article-r412007448.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007448.json"
+    },
+    {
+      "id": "norgren-article-2622001305002400",
+      "name": "2622001305002400 — 26220 series Inline solenoid valve, G1/8, 4/2, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-2622001305002400",
+      "recordPath": "equipment/norgren-article-2622001305002400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-2622001305002400.json"
+    },
+    {
+      "id": "ckd-article-lshm-g-hp2",
+      "name": "LSHM-G-HP2 — High Durability Components HP Series Linear slide hand with Length measuring function",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lshm-g-hp2",
+      "recordPath": "equipment/ckd-article-lshm-g-hp2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lshm-g-hp2.json"
+    },
+    {
+      "id": "emerson-article-r412007449",
+      "name": "AVENTICS™ Ejector, Series EBS R412007449",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007449",
+      "recordPath": "equipment/emerson-article-r412007449.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007449.json"
+    },
+    {
+      "id": "norgren-article-v61b413a-a213j",
+      "name": "V61B413A-A213J — V61 series inline solenoid valve, G1/4, 3/2, NC, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b413a-a213j",
+      "recordPath": "equipment/norgren-article-v61b413a-a213j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b413a-a213j.json"
+    },
+    {
+      "id": "emerson-article-r412007451",
+      "name": "AVENTICS™ Ejector, Series EBS R412007451",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007451",
+      "recordPath": "equipment/emerson-article-r412007451.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007451.json"
+    },
+    {
+      "id": "norgren-article-v61b417a-a313j",
+      "name": "V61B417A-A313J — V61 series inline solenoid valve, 1/4\" ISO G, 3/2, NC, solenoid pilot / spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b417a-a313j",
+      "recordPath": "equipment/norgren-article-v61b417a-a313j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b417a-a313j.json"
+    },
+    {
+      "id": "smc-article-vqz2-1",
+      "name": "VQZ2-1 — VQZ1000/2000/3000 Series 5 Port Solenoid Valve, Body Ported, Plug Lead, Single Unit",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vqz2-1",
+      "recordPath": "equipment/smc-article-vqz2-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vqz2-1.json"
+    },
+    {
+      "id": "ckd-article-2100",
+      "name": "2100 — Precision Regulator",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-2100",
+      "recordPath": "equipment/ckd-article-2100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-2100.json"
+    },
+    {
+      "id": "emerson-article-r412007452",
+      "name": "AVENTICS™ Ejector, Series EBS R412007452",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007452",
+      "recordPath": "equipment/emerson-article-r412007452.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007452.json"
+    },
+    {
+      "id": "norgren-article-v61b511a-a213j",
+      "name": "V61B511A-A213J — V61 series inline solenoid valve, G1/4, 5/2, solenoid pilot / solenoid pilot",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b511a-a213j",
+      "recordPath": "equipment/norgren-article-v61b511a-a213j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b511a-a213j.json"
+    },
+    {
+      "id": "smc-article-vqz2-1-c",
+      "name": "VQZ2-1-C — VQZ2000 Series 5 Port Solenoid Valve Base Mounted Compact Body Type With Restrictor Valve Part No",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vqz2-1-c",
+      "recordPath": "equipment/smc-article-vqz2-1-c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vqz2-1-c.json"
+    },
+    {
+      "id": "emerson-article-r412007453",
+      "name": "AVENTICS™ Eyector, Serie EBS R412007453",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007453",
+      "recordPath": "equipment/emerson-article-r412007453.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007453.json"
+    },
+    {
+      "id": "norgren-article-v61b511a-a313j",
+      "name": "V61B511A-A313J — V61 series inline solenoid valve, 1/4\" ISO G, 5/2, solenoid pilot / solenoid pilot",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b511a-a313j",
+      "recordPath": "equipment/norgren-article-v61b511a-a313j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b511a-a313j.json"
+    },
+    {
+      "id": "smc-article-vqz5-1",
+      "name": "VQZ5-1 — VQZ1000·2000·3000 Series 5 Port Solenoid Valve Base Mounted Plug Lead Unit Single Unit",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vqz5-1",
+      "recordPath": "equipment/smc-article-vqz5-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vqz5-1.json"
+    },
+    {
+      "id": "emerson-article-r412007454",
+      "name": "AVENTICS™ Ejektor, Serie EBS R412007454",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007454",
+      "recordPath": "equipment/emerson-article-r412007454.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007454.json"
+    },
+    {
+      "id": "norgren-article-v61b511a-a318j",
+      "name": "V61B511A-A318J — V61 series inline solenoid valve, G1/4, 5/2, solenoid pilot / solenoid pilot",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b511a-a318j",
+      "recordPath": "equipment/norgren-article-v61b511a-a318j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b511a-a318j.json"
+    },
+    {
+      "id": "smc-article-vqz-s",
+      "name": "VQZ-S — Replacement Parts Sub-plate For VQZ Series",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vqz-s",
+      "recordPath": "equipment/smc-article-vqz-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vqz-s.json"
+    },
+    {
+      "id": "ckd-article-5002-2c",
+      "name": "5002-2C — Tank drain",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-5002-2c",
+      "recordPath": "equipment/ckd-article-5002-2c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-5002-2c.json"
+    },
+    {
+      "id": "emerson-article-r412007461",
+      "name": "R412007461 — AVENTICS Ejector, Series EBS",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007461",
+      "recordPath": "equipment/emerson-article-r412007461.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007461.json"
+    },
+    {
+      "id": "norgren-article-v61b513a-a213j",
+      "name": "V61B513A-A213J — V61 series inline solenoid valve, 1/4\" ISO G, 5/2, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b513a-a213j",
+      "recordPath": "equipment/norgren-article-v61b513a-a213j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b513a-a213j.json"
+    },
+    {
+      "id": "smc-article-vv5qz25-c",
+      "name": "VV5QZ25-C — VQZ2000 Series 5 Port Solenoid Valve Base Mounted Compact Body Type With Restrictor",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vv5qz25-c",
+      "recordPath": "equipment/smc-article-vv5qz25-c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vv5qz25-c.json"
+    },
+    {
+      "id": "emerson-article-r412007462",
+      "name": "AVENTICS™ Ejector, Series EBS R412007462",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007462",
+      "recordPath": "equipment/emerson-article-r412007462.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007462.json"
+    },
+    {
+      "id": "norgren-article-v61b513a-a218j",
+      "name": "V61B513A-A218J — V61 series inline solenoid valve, G1/4, 5/2, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b513a-a218j",
+      "recordPath": "equipment/norgren-article-v61b513a-a218j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b513a-a218j.json"
+    },
+    {
+      "id": "smc-article-vv5qz5-c",
+      "name": "VV5QZ5-C — VQZ1000·2000·3000 Series 5 Port Solenoid Valve Base Mounted Plug Lead Unit Manifold Connector Kit",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vv5qz5-c",
+      "recordPath": "equipment/smc-article-vv5qz5-c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vv5qz5-c.json"
+    },
+    {
+      "id": "norgren-article-v61b513a-a313j",
+      "name": "V61B513A-A313J — V61 series inline solenoid valve, G1/4, 5/2, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b513a-a313j",
+      "recordPath": "equipment/norgren-article-v61b513a-a313j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b513a-a313j.json"
+    },
+    {
+      "id": "ckd-article-af1000",
+      "name": "AF1000 — Main line filter",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-af1000",
+      "recordPath": "equipment/ckd-article-af1000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-af1000.json"
+    },
+    {
+      "id": "norgren-article-v61b513a-a318j",
+      "name": "V61B513A-A318J — V61 series inline solenoid valve, G1/4, 5/2, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b513a-a318j",
+      "recordPath": "equipment/norgren-article-v61b513a-a318j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b513a-a318j.json"
+    },
+    {
+      "id": "smc-article-vv5qz-c",
+      "name": "VV5QZ-C — VQZ1000·2000·3000 Series 5 Port Solenoid Valve Body Ported Plug Lead Unit Manifold Connector Kit",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vv5qz-c",
+      "recordPath": "equipment/smc-article-vv5qz-c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vv5qz-c.json"
+    },
+    {
+      "id": "emerson-article-r412026099",
+      "name": "AVENTICS™ Multistage ejector, Series EMS R412026099",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412026099",
+      "recordPath": "equipment/emerson-article-r412026099.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412026099.json"
+    },
+    {
+      "id": "norgren-article-v61b513a-a319j",
+      "name": "V61B513A-A319J — V61 series inline solenoid valve, 1/4\" ISO G, 5/2, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b513a-a319j",
+      "recordPath": "equipment/norgren-article-v61b513a-a319j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b513a-a319j.json"
+    },
+    {
+      "id": "smc-article-vv5qz-sa",
+      "name": "VV5QZ-SA — VQZ1000·2000·3000 Series EX510 Gateway System Serial Transmission System Body Ported Manifold",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vv5qz-sa",
+      "recordPath": "equipment/smc-article-vv5qz-sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vv5qz-sa.json"
+    },
+    {
+      "id": "ckd-article-af2000-p4",
+      "name": "AF2000-P4 — P4* Series for Rechargeable battery manufacturing processes Medium main line filter",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-af2000-p4",
+      "recordPath": "equipment/ckd-article-af2000-p4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-af2000-p4.json"
+    },
+    {
+      "id": "emerson-article-r412026100",
+      "name": "AVENTICS™ Multistage ejector, Series EMS R412026100",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412026100",
+      "recordPath": "equipment/emerson-article-r412026100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412026100.json"
+    },
+    {
+      "id": "norgren-article-v61b517a-a218j",
+      "name": "V61B517A-A218J — V61 series inline solenoid valve, 1/4\" ISO G, 5/2, solenoid pilot / spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b517a-a218j",
+      "recordPath": "equipment/norgren-article-v61b517a-a218j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b517a-a218j.json"
+    },
+    {
+      "id": "emerson-article-r412026101",
+      "name": "AVENTICS™ Multistage ejector, Series EMS R412026101",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412026101",
+      "recordPath": "equipment/emerson-article-r412026101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412026101.json"
+    },
+    {
+      "id": "norgren-article-v61b517a-a313j",
+      "name": "V61B517A-A313J — V61 series inline solenoid valve, G1/4, 5/2, solenoid pilot / spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b517a-a313j",
+      "recordPath": "equipment/norgren-article-v61b517a-a313j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b517a-a313j.json"
+    },
+    {
+      "id": "smc-article-25a-vt317",
+      "name": "25A-VT317, 3 Port Direct Operated Poppet, All Types",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-25a-vt317",
+      "recordPath": "equipment/smc-article-25a-vt317.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-25a-vt317.json"
+    },
+    {
+      "id": "emerson-article-r412026102",
+      "name": "AVENTICS™ Multistage ejector, Series EMS R412026102",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412026102",
+      "recordPath": "equipment/emerson-article-r412026102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412026102.json"
+    },
+    {
+      "id": "norgren-article-v61b527a-a213j",
+      "name": "V61B527A-A213J — Norgren pneumatic directional control solenoid valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b527a-a213j",
+      "recordPath": "equipment/norgren-article-v61b527a-a213j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b527a-a213j.json"
+    },
+    {
+      "id": "smc-article-ss070a-10a",
+      "name": "SS070A-10A, Blanking plate for SS073A",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ss070a-10a",
+      "recordPath": "equipment/smc-article-ss070a-10a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ss070a-10a.json"
+    },
+    {
+      "id": "ckd-article-avp",
+      "name": "AVP — Air operated valve for high vacuum",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-avp",
+      "recordPath": "equipment/ckd-article-avp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-avp.json"
+    },
+    {
+      "id": "emerson-article-r412007880",
+      "name": "AVENTICS™ Pressure sensor, Series PE6 R412007880",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007880",
+      "recordPath": "equipment/emerson-article-r412007880.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007880.json"
+    },
+    {
+      "id": "norgren-article-v61b527a-a218j",
+      "name": "V61B527A-A218J — Norgren pneumatic directional control solenoid valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b527a-a218j",
+      "recordPath": "equipment/norgren-article-v61b527a-a218j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b527a-a218j.json"
+    },
+    {
+      "id": "smc-article-ss070a-b",
+      "name": "SS070A-B, Intermediate Block Assembly for SS073A",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ss070a-b",
+      "recordPath": "equipment/smc-article-ss070a-b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ss070a-b.json"
+    },
+    {
+      "id": "ckd-article-b5102",
+      "name": "B5102 — Automatic drain with manual cock",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-b5102",
+      "recordPath": "equipment/ckd-article-b5102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-b5102.json"
+    },
+    {
+      "id": "ckd-article-stg-s027",
+      "name": "STG-S027 — Guided cylinder with special option — Option S027",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-stg-s027",
+      "recordPath": "equipment/ckd-article-stg-s027.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-stg-s027.json"
+    },
+    {
+      "id": "norgren-article-v61b5dda-xa020",
+      "name": "V61B5DDA-XA020 — V61 series inline air pilot valve, 1/4\" ISO G, 5/2, air pilot / air pilot",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b5dda-xa020",
+      "recordPath": "equipment/norgren-article-v61b5dda-xa020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b5dda-xa020.json"
+    },
+    {
+      "id": "emerson-article-r412007882",
+      "name": "AVENTICS™ Pressure sensor, Series PE6 R412007882",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007882",
+      "recordPath": "equipment/emerson-article-r412007882.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007882.json"
+    },
+    {
+      "id": "norgren-article-v61b611a-a2000",
+      "name": "V61B611A-A2000 — V61 series inline solenoid valve, G1/4, 5/3, APB, solenoid pilot / solenoid pilot",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b611a-a2000",
+      "recordPath": "equipment/norgren-article-v61b611a-a2000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b611a-a2000.json"
+    },
+    {
+      "id": "smc-article-ss070m-b",
+      "name": "SS070M-B, Intermediate Block Assembly for SS073M",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ss070m-b",
+      "recordPath": "equipment/smc-article-ss070m-b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ss070m-b.json"
+    },
+    {
+      "id": "ckd-article-stg-s184",
+      "name": "STG-S184 — Guided cylinder with special option — Option S184",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-stg-s184",
+      "recordPath": "equipment/ckd-article-stg-s184.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-stg-s184.json"
+    },
+    {
+      "id": "emerson-article-r412007884",
+      "name": "AVENTICS™ Pressure sensor, Series PE6 R412007884",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007884",
+      "recordPath": "equipment/emerson-article-r412007884.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007884.json"
+    },
+    {
+      "id": "norgren-article-v61b611a-a213j",
+      "name": "V61B611A-A213J — V61 series inline solenoid valve, G1/4, 5/3, APB, solenoid pilot / solenoid pilot",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v61b611a-a213j",
+      "recordPath": "equipment/norgren-article-v61b611a-a213j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v61b611a-a213j.json"
+    },
+    {
+      "id": "smc-article-ss3y1",
+      "name": "SS3Y1, 100 Series Manifold, Base Mounted",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ss3y1",
+      "recordPath": "equipment/smc-article-ss3y1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ss3y1.json"
+    },
+    {
+      "id": "ckd-article-stg-s185",
+      "name": "Guided cylinder with special option STG-S185",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-stg-s185",
+      "recordPath": "equipment/ckd-article-stg-s185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-stg-s185.json"
+    },
+    {
+      "id": "ckd-article-chv",
+      "name": "CHV — Check valve",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-chv",
+      "recordPath": "equipment/ckd-article-chv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-chv.json"
+    },
+    {
+      "id": "emerson-article-r412007885",
+      "name": "AVENTICS™ Sensor de medición de presión, Serie PE6 R412007885",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r412007885",
+      "recordPath": "equipment/emerson-article-r412007885.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r412007885.json"
+    }
+  ]
+}

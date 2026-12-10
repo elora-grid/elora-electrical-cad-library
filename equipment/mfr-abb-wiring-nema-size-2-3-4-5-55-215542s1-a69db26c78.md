@@ -34,8 +34,8 @@ Use the manufacturer configuration named WIRING NEMA SIZE 2, 3, 4 & 5 (55-215542
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING NEMA SIZE 2, 3, 4 & 5 (55-215542S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913595D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC913595D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC913595D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-3-4-5-55-215542s1-a69db26c78%3Aabb-757c2941bcede834e94a/download?source=1))
+- Source document: 1SQC913595D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-3-4-5-55-215542s1-a69db26c78%3Aabb-7c4bef6f87847e8f4612/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-3-4-5-55-215542s1-a69db26c78%3Aabb-757c2941bcede834e94a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-2-3-4-5-55-215542s1-a69db26c78/abb-757c2941bcede834e94a)
 - Redistribution: unknown
 - Original SHA-256: 645b091a47fcc1372beea83985c515a8d08b35f2abc3fee0c0490d8b88dccdf3
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-3-4-5-55-215542s1-a69db26c78%3Aabb-757c2941bcede834e94a/download?source=1)
 - Delivery: original; DWG; 168337 bytes
 - Delivery SHA-256: 645b091a47fcc1372beea83985c515a8d08b35f2abc3fee0c0490d8b88dccdf3
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913595D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-3-4-5-55-215542s1-a69db26c78%3Aabb-757c2941bcede834e94a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 645b091a47fcc1372beea83985c515a8d08b35f2abc3fee0c0490d8b88dccdf3
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-3-4-5-55-215542s1-a69db26c78%3Aabb-757c2941bcede834e94a/download?source=1)
 - Delivery: converted; DXF; 490373 bytes
 - Delivery SHA-256: a254c9b438799fe199554d2f9fc807d998b784456c821fa585a8b6b30a0e1d36
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-3-4-5-55-215542s1-a69db26c78%3Aabb-7c4bef6f87847e8f4612/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-2-3-4-5-55-215542s1-a69db26c78/abb-7c4bef6f87847e8f4612)
 - Redistribution: unknown
 - Original SHA-256: 8829b8cd2e4c6cdb0a79e7a82e9ee2e9a784bea27d84b6b8ad055f30c2ecd55d
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913595D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-3-4-5-55-215542s1-a69db26c78%3Aabb-7c4bef6f87847e8f4612/download?source=1)
 - Delivery: original; PDF; 60059 bytes
 - Delivery SHA-256: 8829b8cd2e4c6cdb0a79e7a82e9ee2e9a784bea27d84b6b8ad055f30c2ecd55d
 

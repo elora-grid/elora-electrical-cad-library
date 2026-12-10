@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001300&LanguageCode=en&DocumentPartId=1STQ005525B0000&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-pmcc8060-408d8798e9%3Anative-d544d7b438446d18f16fc456-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-system-pro-e-power-tbbs-pmcc8060-408d8798e9/native-d544d7b438446d18f16fc456-step)
 - Redistribution: unknown
 - Original SHA-256: d544d7b438446d18f16fc45636dd0419ee823ff0bfe0e5c16d2c00c75da93bed
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001300&LanguageCode=en&DocumentPartId=1STQ005525B0000&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-pmcc8060-408d8798e9%3Anative-d544d7b438446d18f16fc456-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001300&LanguageCode=en&DocumentPartId=1STQ005525B0000&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-pmcc8060-408d8798e9%3Anative-d544d7b438446d18f16fc456-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1331476 bytes
 - Delivery SHA-256: fda552ebd5bdd509cc4f4a24a8624b3cff33b0eddeede7138de9a3ef61415d42
 

@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “E2.2/E2.3 IV W TER
 - Manufacturer reference: 1SDH001336R0159 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0159&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0159&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001336R0159\_1PA\_001\_00\_E2.2\_W\_IV\_TERMINALS\_VR\_UL\_LOWER\_1600\_2000A.stp: 330 × 117.4 × 60 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0159&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001336R0161 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0161&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0161&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001336R0161\_1PA\_001\_00\_E2.2\_W\_IV\_TERMINALS\_VR\_UL\_UPPER\_1600\_2000A.stp: 330 × 117.4 × 60 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0161&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001336R0161 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-terminals-vr-lower-2000a-ul-0bede260b3%3A7a815af2cfc032936d15/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-terminals-vr-lower-2000a-ul-0bede260b3%3A7a815af2cfc032936d15/download?source=1))
+- Model envelope: 1SDH001336R0161\_1PA\_001\_00\_E2.2\_W\_IV\_TERMINALS\_VR\_UL\_UPPER\_1600\_2000A.stp: 330 × 117.4 × 60 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-terminals-vr-lower-2000a-ul-0bede260b3%3A7a815af2cfc032936d15/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001336R0161
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0161&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-terminals-vr-lower-2000a-ul-0bede260b3%3A7a815af2cfc032936d15/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e2-2-e2-3-iv-w-terminals-vr-lower-2000a-ul-0bede260b3/7a815af2cfc032936d15)
 - Redistribution: unknown
 - Original SHA-256: 7a815af2cfc032936d154124b950a9311357fe6ac5872d9835bd9f1be4950753
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:56:06.948593Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0161&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-terminals-vr-lower-2000a-ul-0bede260b3%3A7a815af2cfc032936d15/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0161&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-terminals-vr-lower-2000a-ul-0bede260b3%3A7a815af2cfc032936d15/download?source=1)
 - Delivery: original; STEP; 1553412 bytes
 - Delivery SHA-256: 7a815af2cfc032936d154124b950a9311357fe6ac5872d9835bd9f1be4950753
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0161\_1PA\_001\_00\_E2.2\_W\_IV\_TERMINALS\_VR\_UL\_UPPER\_1600\_2000A.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0161&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-terminals-vr-lower-2000a-ul-0bede260b3%3A7a815af2cfc032936d15/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 7a815af2cfc032936d154124b950a9311357fe6ac5872d9835bd9f1be4950753
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:56:06.948593Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0161&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-terminals-vr-lower-2000a-ul-0bede260b3%3A7a815af2cfc032936d15/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0161&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-terminals-vr-lower-2000a-ul-0bede260b3%3A7a815af2cfc032936d15/download?source=1)
 - Delivery: converted; DXF; 285483 bytes
 - Delivery SHA-256: abb694dfdc282a2ac354dd3194b4503a303c28a042cb545fb0f1b60a58dab2e6
 

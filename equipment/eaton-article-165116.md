@@ -2,7 +2,7 @@
 
 Eaton PL7-B2/3 — Miniature circuit breaker (MCB), 2 A, 3p, characteristic: B. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-165116) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-165116.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-165116.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a6687758-bd85-4356-9277-67f8e72d502f/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-165116) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-165116.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-165116.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-165116)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 165116 ([source](https://ecat.eaton.com/downloads/a6687758-bd85-4356-9277-67f8e72d502f/cad_files_001.zip))
-- Manufacturer type: PL7-B2/3 ([source](https://ecat.eaton.com/downloads/a6687758-bd85-4356-9277-67f8e72d502f/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/a6687758-bd85-4356-9277-67f8e72d502f/cad_files_001.zip))
+- Manufacturer reference: 165116 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-165116))
+- Manufacturer type: PL7-B2/3 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-165116))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-165116))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-non-selective-universal-mcb-mcad-3d-models-faz-xxx-3p.stp to place the
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a6687758-bd85-4356-9277-67f8e72d502f/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a6687758-bd85-4356-9277-67f8e72d502f/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-165116)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-non-selective-universal-mcb-mcad-3d-models-faz-xxx-3p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-165116%3Anative-150acac83204091323a6c43b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-165116/native-150acac83204091323a6c43b-step)
 - Redistribution: unknown
 - Original SHA-256: 150acac83204091323a6c43b1122d508187c0fd03fc7413a7984320442706eb1
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-non-selective-universal-mcb-mcad-3d-models-faz-xxx-3p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-165116%3Anative-150acac83204091323a6c43b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-non-selective-universal-mcb-mcad-3d-models-faz-xxx-3p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-165116%3Anative-150acac83204091323a6c43b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 78025 bytes
 - Delivery SHA-256: f3ae367551ce5866adf1ab192b83cb63b64a6b878a696760c02c7e3e9009e061
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pls_3p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-165116%3Anative-bcf6f5e838f695500d7214a4-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-165116/native-bcf6f5e838f695500d7214a4-step)
 - Redistribution: unknown
 - Original SHA-256: bcf6f5e838f695500d7214a4e6b1ba8d1f27e90a79750206d4bbdd654f8f5d1f
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pls_3p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-165116%3Anative-bcf6f5e838f695500d7214a4-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pls_3p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-165116%3Anative-bcf6f5e838f695500d7214a4-step/download?source=1)
 - Delivery: source-bundle; ZIP; 77931 bytes
 - Delivery SHA-256: c634d7f5575f24da3bb01a755d7012f06f9b87c656931cc87686629eb943142b
 

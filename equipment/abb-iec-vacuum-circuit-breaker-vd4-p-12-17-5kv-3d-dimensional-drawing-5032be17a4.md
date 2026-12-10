@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2RDA045283\_2D
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RDA045283_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-iec-vacuum-circuit-breaker-vd4-p-12-17-5kv-3d-dimensional-drawing-5032be17a4%3A87de8ac1d94e53d45337/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 87de8ac1d94e53d453374e721a9687c0f9a188fe4bfaa0281113bc2aff1a06df
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: A
 - Retrieved: 2026-11-04T00:43:43Z
 - Rights review: Copying or disclosure expressly prohibited. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RDA045283_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-iec-vacuum-circuit-breaker-vd4-p-12-17-5kv-3d-dimensional-drawing-5032be17a4%3A87de8ac1d94e53d45337/download?source=1)
 
 ### TN7412.R0004.step
 

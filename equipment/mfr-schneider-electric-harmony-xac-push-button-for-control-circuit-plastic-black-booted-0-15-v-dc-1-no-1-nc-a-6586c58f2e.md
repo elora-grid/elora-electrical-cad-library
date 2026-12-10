@@ -36,8 +36,8 @@ Use the manufacturer configuration named Harmony XAC, Push button for control ci
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony XAC, Push button for control circuit, plastic, black, booted, 0…15 V DC, 1 NO + 1 NC at start of travel, 1 NO at end of travel ([source](https://www.se.com/us/en/download/document/XEAB25361-3dCAD/))
-- Source document: XEAB25361-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XEAB25361-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 30 × 55 × 63 mm ([source](https://download.se.com/files?p_Doc_Ref=XEAB25361-3dCAD&p_enDocType=CAD))
+- Source document: XEAB25361-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-for-control-circuit-plastic-black-booted-0-15-v-dc-1-no-1-nc-a-6586c58f2e%3Ase-4e913ae52e12e4f08a8e/download?source=1))
+- Source-model envelope: 30 × 55 × 63 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-for-control-circuit-plastic-black-booted-0-15-v-dc-1-no-1-nc-a-6586c58f2e%3Ase-4e913ae52e12e4f08a8e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XEAB25361-3dCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XEAB25361-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-for-control-circuit-plastic-black-booted-0-15-v-dc-1-no-1-nc-a-6586c58f2e%3Ase-4e913ae52e12e4f08a8e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-push-button-for-control-circuit-plastic-black-booted-0-15-v-dc-1-no-1-nc-a-6586c58f2e/se-4e913ae52e12e4f08a8e)
 - Redistribution: unknown
 - Original SHA-256: 4da44c7df6b6ba52cf7383917dc7577e8b4fa297d67455796b4ea5b02ffc22be
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XEAB25361-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XEAB25361-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-for-control-circuit-plastic-black-booted-0-15-v-dc-1-no-1-nc-a-6586c58f2e%3Ase-4e913ae52e12e4f08a8e/download?source=1)
 - Delivery: original; STEP; 59075 bytes
 - Delivery SHA-256: 4da44c7df6b6ba52cf7383917dc7577e8b4fa297d67455796b4ea5b02ffc22be
 

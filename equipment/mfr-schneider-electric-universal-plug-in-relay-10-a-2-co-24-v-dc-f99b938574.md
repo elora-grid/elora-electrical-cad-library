@@ -36,8 +36,8 @@ Use the manufacturer configuration named Universal plug-in relay, 10 A, 2 CO, 24
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Universal plug-in relay, 10 A, 2 CO, 24 V DC ([source](https://www.se.com/us/en/download/document/rumc21bd-3d/))
-- Source document: rumc21bd-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=rumc21bd-3d&p_enDocType=CAD))
-- Source-model envelope: 35.5 × 35 × 70.1 mm ([source](https://download.se.com/files?p_Doc_Ref=rumc21bd-3d&p_enDocType=CAD))
+- Source document: rumc21bd-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-universal-plug-in-relay-10-a-2-co-24-v-dc-f99b938574%3Ase-d467977a7ba934469e5e/download?source=1))
+- Source-model envelope: 35.5 × 35 × 70.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-universal-plug-in-relay-10-a-2-co-24-v-dc-f99b938574%3Ase-d467977a7ba934469e5e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/rumc21bd-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=rumc21bd-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-universal-plug-in-relay-10-a-2-co-24-v-dc-f99b938574%3Ase-d467977a7ba934469e5e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-universal-plug-in-relay-10-a-2-co-24-v-dc-f99b938574/se-d467977a7ba934469e5e)
 - Redistribution: unknown
 - Original SHA-256: 8307af3fed4da0aad4214ec2265a96faa60d0875dfd43702f4f32302bc9f8685
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rumc21bd-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=rumc21bd-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-universal-plug-in-relay-10-a-2-co-24-v-dc-f99b938574%3Ase-d467977a7ba934469e5e/download?source=1)
 - Delivery: source-bundle; ZIP; 43530 bytes
 - Delivery SHA-256: 5ab34d0a4d6fb8f635a471169c2092f52da0f4145cae97b7523e24a8a90727af
 

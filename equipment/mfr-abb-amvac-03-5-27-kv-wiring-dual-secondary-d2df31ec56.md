@@ -36,7 +36,7 @@ AMVAC (5-27 kV) Wiring Diagrams Dual Secondary
 
 - Manufacturer configuration: AMVAC (5-27 kV) Wiring Diagrams Dual Secondary ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK104295D4697&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: AMVAC 03 (5-27 kV) Wiring Dual Secondary ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK104295D4697&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK104295D4697 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK104295D4697&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK104295D4697 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amvac-03-5-27-kv-wiring-dual-secondary-d2df31ec56%3Aabb-6b0ef679d7137fdbfd03/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK104295D4697&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amvac-03-5-27-kv-wiring-dual-secondary-d2df31ec56%3Aabb-6b0ef679d7137fdbfd03/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-amvac-03-5-27-kv-wiring-dual-secondary-d2df31ec56/abb-6b0ef679d7137fdbfd03)
 - Redistribution: unknown
 - Original SHA-256: 06e53a31647246238475f59fcbd414ef6a110f3ab27bc0525700b817c3e94589
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK104295D4697&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK104295D4697&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amvac-03-5-27-kv-wiring-dual-secondary-d2df31ec56%3Aabb-6b0ef679d7137fdbfd03/download?source=1)
 - Delivery: original; PDF; 369705 bytes
 - Delivery SHA-256: 06e53a31647246238475f59fcbd414ef6a110f3ab27bc0525700b817c3e94589
 

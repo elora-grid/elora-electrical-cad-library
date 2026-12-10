@@ -36,9 +36,9 @@ Use the manufacturer configuration named Climasys CU Fan for connected CU.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Climasys CU Fan for connected CU ([source](https://www.se.com/us/en/download/document/NSYCUSP006DG_3D-CAD/))
-- Source document: NSYCUSP004DG\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYCUSP004DG_2D-front.dxf&p_Doc_Ref=NSYCUSP004DG_3D-CAD&p_enDocType=CAD))
-- Source document: NSYCUSP004DG\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYCUSP004DG_3D-simplified.stp&p_Doc_Ref=NSYCUSP004DG_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 245.1 × 189.4 × 70.5 mm ([source](https://download.se.com/files?p_File_Name=NSYCUSP004DG_3D-simplified.stp&p_Doc_Ref=NSYCUSP004DG_3D-CAD&p_enDocType=CAD))
+- Source document: NSYCUSP004DG\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-fan-for-connected-cu-e2041c418d%3Ase-c8a31623566e2c8dbe4c/download?source=1))
+- Source document: NSYCUSP004DG\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-fan-for-connected-cu-e2041c418d%3Ase-be7d5a4b9f45f4f25714/download?source=1))
+- Source-model envelope: 245.1 × 189.4 × 70.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-fan-for-connected-cu-e2041c418d%3Ase-be7d5a4b9f45f4f25714/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYCUSP006DG_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYCUSP004DG_2D-front.dxf&p_Doc_Ref=NSYCUSP004DG_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-fan-for-connected-cu-e2041c418d%3Ase-c8a31623566e2c8dbe4c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-climasys-cu-fan-for-connected-cu-e2041c418d/se-c8a31623566e2c8dbe4c)
 - Redistribution: unknown
 - Original SHA-256: 7235c8d58b01a5acbe1e97c409c897de8aeca3046255005ad954bbd4fe125298
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYCUSP004DG_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCUSP004DG_2D-front.dxf&p_Doc_Ref=NSYCUSP004DG_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-fan-for-connected-cu-e2041c418d%3Ase-c8a31623566e2c8dbe4c/download?source=1)
 - Delivery: original; DXF; 14542 bytes
 - Delivery SHA-256: 7235c8d58b01a5acbe1e97c409c897de8aeca3046255005ad954bbd4fe125298
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYCUSP004DG_3D-simplified.stp&p_Doc_Ref=NSYCUSP004DG_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-fan-for-connected-cu-e2041c418d%3Ase-be7d5a4b9f45f4f25714/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-climasys-cu-fan-for-connected-cu-e2041c418d/se-be7d5a4b9f45f4f25714)
 - Redistribution: unknown
 - Original SHA-256: d341b70ac1d0fb56122bd2629fe2071a83f68b0af897c98a61ac548513bd5ee4
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYCUSP004DG_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCUSP004DG_3D-simplified.stp&p_Doc_Ref=NSYCUSP004DG_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-fan-for-connected-cu-e2041c418d%3Ase-be7d5a4b9f45f4f25714/download?source=1)
 - Delivery: original; STEP; 114390 bytes
 - Delivery SHA-256: d341b70ac1d0fb56122bd2629fe2071a83f68b0af897c98a61ac548513bd5ee4
 

@@ -39,8 +39,8 @@ igs-file, OS400JS30, 1SCA022871R4980, FUSIBLE DISCONNECT SWITCH
 
 - Manufacturer configuration: igs-file, OS400JS30, 1SCA022871R4980, FUSIBLE DISCONNECT SWITCH ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS400JS30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS400JS30.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 231.2 × 192.5 × 285.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS400JS30.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400js30-9e83dfbcf9%3Aabb-4322e4f8bc7c04cdf49e/download?source=1))
+- Source-model envelope: 231.2 × 192.5 × 285.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400js30-9e83dfbcf9%3Aabb-4322e4f8bc7c04cdf49e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS400JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400js30-9e83dfbcf9%3Aabb-4322e4f8bc7c04cdf49e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400js30-9e83dfbcf9/abb-4322e4f8bc7c04cdf49e)
 - Redistribution: unknown
 - Original SHA-256: 90d09544e5fb497249f35658d797fa0f8c778b1733aac3fedb9fdd1e531e65b0
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400js30-9e83dfbcf9%3Aabb-4322e4f8bc7c04cdf49e/download?source=1)
 - Delivery: source-bundle; ZIP; 118939 bytes
 - Delivery SHA-256: 2bfdd6b605f261293c9de40cede3c23cb8939ee8fb1df045e97d71f2afab4f78
 

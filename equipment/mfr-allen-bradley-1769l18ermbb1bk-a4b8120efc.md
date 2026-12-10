@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1769L18ERMBB1BK.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1769L18ERMBB1BK ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 100.1 × 144 × 104.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L18ERMBB1BK-3D-CAD-Block.stp))
+- Source-model envelope: 100.1 × 144 × 104.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc%3Anhp-178125/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L18ERMBB1BK-Top-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc%3Anhp-178296/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc/nhp-178296)
 - Redistribution: unknown
 - Original SHA-256: 332dce20581ea7f305a929c4a317cc5c377dfbd69405a1c5feee900eb5c2b286
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:29:35.906827+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L18ERMBB1BK-Top-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc%3Anhp-178296/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L18ERMBB1BK-Top-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc%3Anhp-178296/download?source=1)
 - Delivery: original; DWG; 16451 bytes
 - Delivery SHA-256: 332dce20581ea7f305a929c4a317cc5c377dfbd69405a1c5feee900eb5c2b286
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1769L18ERMBB1BK-Top-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L18ERMBB1BK-Top-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc%3Anhp-178296/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 332dce20581ea7f305a929c4a317cc5c377dfbd69405a1c5feee900eb5c2b286
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:29:35.906827+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L18ERMBB1BK-Top-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc%3Anhp-178296/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L18ERMBB1BK-Top-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc%3Anhp-178296/download?source=1)
 - Delivery: converted; DXF; 62680 bytes
 - Delivery SHA-256: 6386b7d97aafb3aba2f1d0330a6e43b756bacdb19e91ca1fe65f4c0f5712e3a9
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L18ERMBB1BK-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc%3Anhp-178125/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc/nhp-178125)
 - Redistribution: unknown
 - Original SHA-256: 728dda45a80b90c0d8817519a12b218a67c4c9bceb11f7d8e02975064ab5ae41
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:53:18.108014+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L18ERMBB1BK-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc%3Anhp-178125/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L18ERMBB1BK-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l18ermbb1bk-a4b8120efc%3Anhp-178125/download?source=1)
 - Delivery: original; STEP; 434867 bytes
 - Delivery SHA-256: 728dda45a80b90c0d8817519a12b218a67c4c9bceb11f7d8e02975064ab5ae41
 

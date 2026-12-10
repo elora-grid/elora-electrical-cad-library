@@ -37,9 +37,9 @@ Use the manufacturer configuration named EM3500 series Split core CT, Medium, 5A
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EM3500 series Split core CT, Medium, 5A, 800A UL2808 ([source](https://www.se.com/us/en/download/document/METSECTSP5A3080U_3D-CAD/))
-- Source document: METSECTSP5A3080U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTSP5A3080U_2D-front.dxf&p_Doc_Ref=METSECTSP5A3080U_3D-CAD&p_enDocType=CAD))
-- Source document: METSECTSP5A3080U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTSP5A3080U_3D-simplified.stp&p_Doc_Ref=METSECTSP5A3080U_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 148.6 × 194.3 × 30.6 mm ([source](https://download.se.com/files?p_File_Name=METSECTSP5A3080U_3D-simplified.stp&p_Doc_Ref=METSECTSP5A3080U_3D-CAD&p_enDocType=CAD))
+- Source document: METSECTSP5A3080U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-5a-800a-ul2808-4921f41e7e%3Ase-c85681d604f52c635233/download?source=1))
+- Source document: METSECTSP5A3080U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-5a-800a-ul2808-4921f41e7e%3Ase-fb9de4a023772980b821/download?source=1))
+- Source-model envelope: 148.6 × 194.3 × 30.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-5a-800a-ul2808-4921f41e7e%3Ase-fb9de4a023772980b821/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSECTSP5A3080U_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTSP5A3080U_2D-front.dxf&p_Doc_Ref=METSECTSP5A3080U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-5a-800a-ul2808-4921f41e7e%3Ase-c85681d604f52c635233/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3500-series-split-core-ct-medium-5a-800a-ul2808-4921f41e7e/se-c85681d604f52c635233)
 - Redistribution: unknown
 - Original SHA-256: d126123194efc488214f741bdfd16d6ef7fe51a97b999dcaf6d18bce79ee6bbd
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTSP5A3080U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTSP5A3080U_2D-front.dxf&p_Doc_Ref=METSECTSP5A3080U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-5a-800a-ul2808-4921f41e7e%3Ase-c85681d604f52c635233/download?source=1)
 - Delivery: original; DXF; 32832 bytes
 - Delivery SHA-256: d126123194efc488214f741bdfd16d6ef7fe51a97b999dcaf6d18bce79ee6bbd
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTSP5A3080U_3D-simplified.stp&p_Doc_Ref=METSECTSP5A3080U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-5a-800a-ul2808-4921f41e7e%3Ase-fb9de4a023772980b821/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3500-series-split-core-ct-medium-5a-800a-ul2808-4921f41e7e/se-fb9de4a023772980b821)
 - Redistribution: unknown
 - Original SHA-256: 7ff9186f7a6e9915cb68f43fecec849bb3f4cb3de26f4e364a1d6dd24f22feaf
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTSP5A3080U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTSP5A3080U_3D-simplified.stp&p_Doc_Ref=METSECTSP5A3080U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-5a-800a-ul2808-4921f41e7e%3Ase-fb9de4a023772980b821/download?source=1)
 - Delivery: source-bundle; ZIP; 87748 bytes
 - Delivery SHA-256: 17c1ed4feb3a9922d4796cf22d24ed14b65484773ebb994d45af6ff7a1db7039
 

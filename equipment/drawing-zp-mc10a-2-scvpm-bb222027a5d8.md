@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZP-MC10A-2-SCVPM.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/zipportmultiwireconn.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zp-mc10a-2-scvpm-bb222027a5d8%3Acad-zp-mc10a-2-scvpm-dwg-a50cbbceea1df9/download?source=1)
 - Archive member: Enclosures and Wiring/ZIPport Multi-Wire Connectors/ZP-MC10A-2-SCVPM.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

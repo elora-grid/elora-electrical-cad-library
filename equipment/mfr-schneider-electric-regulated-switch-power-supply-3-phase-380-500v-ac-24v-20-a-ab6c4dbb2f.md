@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://download.se.com/files?p_File_Name=PHASEO_WPS3P_2D-front.DXF&p_Doc_Ref=PHASEO_WPS3P_3D-simpl&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-regulated-switch-power-supply-3-phase-380-500v-ac-24v-20-a-ab6c4dbb2f%3Anative-ed18e03f1df6bafdcd0ff6aa-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-regulated-switch-power-supply-3-phase-380-500v-ac-24v-20-a-ab6c4dbb2f/native-ed18e03f1df6bafdcd0ff6aa-dwg)
 - Redistribution: unknown
 - Original SHA-256: ed18e03f1df6bafdcd0ff6aa9651373e533f8145ec8bf5831631f5cbfb831875
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=PHASEO_WPS3P_2D-front.DXF&p_Doc_Ref=PHASEO_WPS3P_3D-simpl&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-regulated-switch-power-supply-3-phase-380-500v-ac-24v-20-a-ab6c4dbb2f%3Anative-ed18e03f1df6bafdcd0ff6aa-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PHASEO_WPS3P_2D-front.DXF&p_Doc_Ref=PHASEO_WPS3P_3D-simpl&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-regulated-switch-power-supply-3-phase-380-500v-ac-24v-20-a-ab6c4dbb2f%3Anative-ed18e03f1df6bafdcd0ff6aa-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 84563 bytes
 - Delivery SHA-256: ec5dffa36884588dc49bb6154f1eb8e54c3083e187fafea5a32549d5cb9e7d02
 

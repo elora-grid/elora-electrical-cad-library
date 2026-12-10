@@ -34,8 +34,8 @@ Use the manufacturer configuration named COMBINATION STARTERS SIZE 5, TYPE 4X (2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: COMBINATION STARTERS SIZE 5, TYPE 4X (270A7249P1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912031D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC912031D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912031D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
-- Source document: 1SQC912031D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912031D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC912031D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starters-size-5-type-4x-270a7249p1-ec9dac9927%3Aabb-a45e2180af225715196b/download?source=1))
+- Source document: 1SQC912031D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starters-size-5-type-4x-270a7249p1-ec9dac9927%3Aabb-44be810a348d3ea9256d/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912031D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starters-size-5-type-4x-270a7249p1-ec9dac9927%3Aabb-a45e2180af225715196b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-combination-starters-size-5-type-4x-270a7249p1-ec9dac9927/abb-a45e2180af225715196b)
 - Redistribution: unknown
 - Original SHA-256: 0c7ddc9995c53ae065f0d56e74352685659a5ec131d4769d27d11d2208a9895c
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912031D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912031D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starters-size-5-type-4x-270a7249p1-ec9dac9927%3Aabb-a45e2180af225715196b/download?source=1)
 - Delivery: source-bundle; ZIP; 59244 bytes
 - Delivery SHA-256: fd6a07683cb765ca14a0058e9cc2178d80eeba51b0fc06dd7a75c07f153bdf50
 
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912031D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starters-size-5-type-4x-270a7249p1-ec9dac9927%3Aabb-44be810a348d3ea9256d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-combination-starters-size-5-type-4x-270a7249p1-ec9dac9927/abb-44be810a348d3ea9256d)
 - Redistribution: unknown
 - Original SHA-256: dc5a80205ff3a9dee6a6d4eaeed10449cf458c27ebecd84a86f4d6c2c8fb791d
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912031D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912031D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starters-size-5-type-4x-270a7249p1-ec9dac9927%3Aabb-44be810a348d3ea9256d/download?source=1)
 - Delivery: original; PDF; 104804 bytes
 - Delivery SHA-256: dc5a80205ff3a9dee6a6d4eaeed10449cf458c27ebecd84a86f4d6c2c8fb791d
 

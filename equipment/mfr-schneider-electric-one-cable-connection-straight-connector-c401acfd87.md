@@ -37,9 +37,9 @@ Use the manufacturer configuration named One-cable connection, straight connecto
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: One-cable connection, straight connector ([source](https://www.se.com/us/en/download/document/MCADID0001501_3D-CAD/))
-- Source document: MCADID0001391\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001391_2D-front.dxf&p_Doc_Ref=MCADID0001391_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001501\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001501_3D-simplified.stp&p_Doc_Ref=MCADID0001501_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 100.2 × 132.8 × 244.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001501_3D-simplified.stp&p_Doc_Ref=MCADID0001501_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001391\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-one-cable-connection-straight-connector-c401acfd87%3Ase-bd7f3342e31e96f83a43/download?source=1))
+- Source document: MCADID0001501\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-one-cable-connection-straight-connector-c401acfd87%3Ase-b2268fa276fe624d4a41/download?source=1))
+- Source-model envelope: 100.2 × 132.8 × 244.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-one-cable-connection-straight-connector-c401acfd87%3Ase-b2268fa276fe624d4a41/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001501_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001391_2D-front.dxf&p_Doc_Ref=MCADID0001391_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-one-cable-connection-straight-connector-c401acfd87%3Ase-bd7f3342e31e96f83a43/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-one-cable-connection-straight-connector-c401acfd87/se-bd7f3342e31e96f83a43)
 - Redistribution: unknown
 - Original SHA-256: 4b0a36f2c8fbb4f9eefa0d112f6fb4fda7a1c984c2c65f3f93a4743b8467fe8d
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001391_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001391_2D-front.dxf&p_Doc_Ref=MCADID0001391_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-one-cable-connection-straight-connector-c401acfd87%3Ase-bd7f3342e31e96f83a43/download?source=1)
 - Delivery: original; DXF; 49155 bytes
 - Delivery SHA-256: 4b0a36f2c8fbb4f9eefa0d112f6fb4fda7a1c984c2c65f3f93a4743b8467fe8d
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001501_3D-simplified.stp&p_Doc_Ref=MCADID0001501_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-one-cable-connection-straight-connector-c401acfd87%3Ase-b2268fa276fe624d4a41/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-one-cable-connection-straight-connector-c401acfd87/se-b2268fa276fe624d4a41)
 - Redistribution: unknown
 - Original SHA-256: dfbf89e98a6190f4ba167f6ba99075ec20606d683dace7f8ed0c0115a82f45de
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001501_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001501_3D-simplified.stp&p_Doc_Ref=MCADID0001501_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-one-cable-connection-straight-connector-c401acfd87%3Ase-b2268fa276fe624d4a41/download?source=1)
 - Delivery: source-bundle; ZIP; 472942 bytes
 - Delivery SHA-256: b7040d3459dedaa61cbe02eeeb650388b7dc3947a851781b31561551e56c38f4
 

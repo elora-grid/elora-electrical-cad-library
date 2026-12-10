@@ -2,7 +2,7 @@
 
 Eaton NZM3-4-XKR — Connection, on rear, 4p, 1 page, size 3. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266795) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266795.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266795.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/d4e4e4a6-2f70-492d-abdf-df1a8cdd232b/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266795) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266795.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266795.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266795)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 266795 ([source](https://ecat.eaton.com/downloads/d4e4e4a6-2f70-492d-abdf-df1a8cdd232b/cad_files_001.zip))
-- Manufacturer type: NZM3-4-XKR ([source](https://ecat.eaton.com/downloads/d4e4e4a6-2f70-492d-abdf-df1a8cdd232b/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/d4e4e4a6-2f70-492d-abdf-df1a8cdd232b/cad_files_001.zip))
+- Manufacturer reference: 266795 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266795))
+- Manufacturer type: NZM3-4-XKR ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266795))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266795))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use nzm3\_4p\_xkr\_o\_u.stp to place the original solid geometry in your 3D asse
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/d4e4e4a6-2f70-492d-abdf-df1a8cdd232b/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/d4e4e4a6-2f70-492d-abdf-df1a8cdd232b/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266795)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm3_4p_xkr_o_u.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266795%3Anative-eeff761ddb9bce65894b413a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-266795/native-eeff761ddb9bce65894b413a-step)
 - Redistribution: unknown
 - Original SHA-256: eeff761ddb9bce65894b413a6af5210be34347d96334aff6ab5d0cc17d34c235
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm3_4p_xkr_o_u.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266795%3Anative-eeff761ddb9bce65894b413a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm3_4p_xkr_o_u.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266795%3Anative-eeff761ddb9bce65894b413a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 132821 bytes
 - Delivery SHA-256: e7fdde81128c1a29dd08303da0789a34b1db80b5dc06938e31f014ccf7f6a5de
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-mccb-terminals-mcad-drawings-nzm3-4p-xkr-o-u.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266795%3Anative-44b4c104aaec936126bbd7af-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-266795/native-44b4c104aaec936126bbd7af-dwg)
 - Redistribution: unknown
 - Original SHA-256: 44b4c104aaec936126bbd7af9e227a344a4ffb26b4aeaef5b9fa921a41e930c8
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-mccb-terminals-mcad-drawings-nzm3-4p-xkr-o-u.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266795%3Anative-44b4c104aaec936126bbd7af-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-mccb-terminals-mcad-drawings-nzm3-4p-xkr-o-u.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266795%3Anative-44b4c104aaec936126bbd7af-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 373725 bytes
 - Delivery SHA-256: e2a88bde96a58ce6274db707ac527606900a8dbff6ef8c4899490b238567ed84
 

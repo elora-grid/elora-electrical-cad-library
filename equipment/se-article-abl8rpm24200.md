@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ABL8RPM24200_3D-Simpl.stp&p_Doc_Ref=ABL8RPM24200_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-abl8rpm24200%3Anative-f85171f6851e66aa3f10e33e-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f85171f6851e66aa3f10e33ea63d320e31c8c29c00687e2103bd0e07a6ed6fd2
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ABL8RPM24200_3D-Simpl.stp&p_Doc_Ref=ABL8RPM24200_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-abl8rpm24200%3Anative-f85171f6851e66aa3f10e33e-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=abl8rpm24200_2d-front.dxf&p_Doc_Ref=ABL8RPM24200_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-abl8rpm24200%3Anative-fa36eb45b6a5f22c234b7052-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: fa36eb45b6a5f22c234b705256f3770b492cf85af43e7347dd182475170b0a8c
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=abl8rpm24200_2d-front.dxf&p_Doc_Ref=ABL8RPM24200_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-abl8rpm24200%3Anative-fa36eb45b6a5f22c234b7052-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

@@ -36,9 +36,9 @@ Use the manufacturer configuration named yellow flush complete pushbutton Ã˜22
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: yellow flush complete pushbutton Ã˜22Spring return 1NO+1NC 600VAC ([source](https://www.se.com/us/en/download/document/MCADID0005470_3D-CAD/))
-- Source document: MCADID0005470\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005470_2D-front.dxf&p_Doc_Ref=MCADID0005470_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005470\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005470_3D-simplified.stp&p_Doc_Ref=MCADID0005470_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 41.2 × 52 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005470_3D-simplified.stp&p_Doc_Ref=MCADID0005470_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005470\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-flush-complete-pushbutton-22spring-return-1no-1nc-600vac-972a8511a2%3Ase-a06ef7ddfc1649cec01c/download?source=1))
+- Source document: MCADID0005470\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-flush-complete-pushbutton-22spring-return-1no-1nc-600vac-972a8511a2%3Ase-0db681a2a7242ae2ffa0/download?source=1))
+- Source-model envelope: 29.9 × 41.2 × 52 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-flush-complete-pushbutton-22spring-return-1no-1nc-600vac-972a8511a2%3Ase-0db681a2a7242ae2ffa0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005470_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005470_2D-front.dxf&p_Doc_Ref=MCADID0005470_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-flush-complete-pushbutton-22spring-return-1no-1nc-600vac-972a8511a2%3Ase-a06ef7ddfc1649cec01c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-yellow-flush-complete-pushbutton-22spring-return-1no-1nc-600vac-972a8511a2/se-a06ef7ddfc1649cec01c)
 - Redistribution: unknown
 - Original SHA-256: 8a6a27a010b95d677df7484b7517d9b66e92c588ab5bb51e50348e1b2afd26ca
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005470_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005470_2D-front.dxf&p_Doc_Ref=MCADID0005470_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-flush-complete-pushbutton-22spring-return-1no-1nc-600vac-972a8511a2%3Ase-a06ef7ddfc1649cec01c/download?source=1)
 - Delivery: original; DXF; 28297 bytes
 - Delivery SHA-256: 8a6a27a010b95d677df7484b7517d9b66e92c588ab5bb51e50348e1b2afd26ca
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005470_3D-simplified.stp&p_Doc_Ref=MCADID0005470_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-flush-complete-pushbutton-22spring-return-1no-1nc-600vac-972a8511a2%3Ase-0db681a2a7242ae2ffa0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-yellow-flush-complete-pushbutton-22spring-return-1no-1nc-600vac-972a8511a2/se-0db681a2a7242ae2ffa0)
 - Redistribution: unknown
 - Original SHA-256: dcf527d21166995a4748c83d153ff0e8775738e2c0beb445b7d6de7e2c690822
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005470_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005470_3D-simplified.stp&p_Doc_Ref=MCADID0005470_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-flush-complete-pushbutton-22spring-return-1no-1nc-600vac-972a8511a2%3Ase-0db681a2a7242ae2ffa0/download?source=1)
 - Delivery: source-bundle; ZIP; 103926 bytes
 - Delivery SHA-256: 98b12afd80b9b84cab778fa34a36a88b18a13a0a7964d8eccfa3eb13197cbe03
 

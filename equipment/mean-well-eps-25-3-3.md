@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 3.3V ([source](https://www.meanwell.com/Upload/PDF/EPS-25/EPS-25-SPEC.PDF#page=1))
-- Rated Current: 5A ([source](https://www.meanwell.com/Upload/PDF/EPS-25/EPS-25-SPEC.PDF#page=1))
-- Rated Power: 16.5W ([source](https://www.meanwell.com/Upload/PDF/EPS-25/EPS-25-SPEC.PDF#page=1))
+- Dc Voltage: 3.3V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-25-datasheet/download))
+- Rated Current: 5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-25-datasheet/download))
+- Rated Power: 16.5W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-25-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ EPS-25-3D.zip is the original MEAN WELL archive. Open EPS-25.stp inside it to pl
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=EPS-25. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/EPS-25/EPS-25-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-25-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the EPS-25 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/EPS-25/EPS-25-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-eps-25-3-3%3Afamily-cad-9e13a99819b001ab/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 9e13a99819b001ab371022a33866bb4f51328eaa54dae8f6554ba398907cf34b

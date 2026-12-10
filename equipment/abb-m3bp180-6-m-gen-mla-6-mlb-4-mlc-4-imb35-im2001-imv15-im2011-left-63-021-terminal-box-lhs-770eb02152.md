@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 3GZF500018-651
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-651&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bp180-6-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-left-63-021-terminal-box-lhs-770eb02152%3Ae50177d05ebd88584a51/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-m3bp180-6-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-left-63-021-terminal-box-lhs-770eb02152/e50177d05ebd88584a51)
 - Redistribution: unknown
 - Original SHA-256: e50177d05ebd88584a513d43f8b98955598ab0def8859cd3d2d58fe240aeda14
@@ -101,9 +101,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:46:06Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-651&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bp180-6-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-left-63-021-terminal-box-lhs-770eb02152%3Ae50177d05ebd88584a51/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-651&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bp180-6-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-left-63-021-terminal-box-lhs-770eb02152%3Ae50177d05ebd88584a51/download?source=1)
 - Delivery: original; PDF; 763168 bytes
 - Delivery SHA-256: e50177d05ebd88584a513d43f8b98955598ab0def8859cd3d2d58fe240aeda14
 

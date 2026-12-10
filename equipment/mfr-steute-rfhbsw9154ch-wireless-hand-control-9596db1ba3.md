@@ -37,7 +37,7 @@ Use the manufacturer configuration named RFHBSW9154CH Wireless Hand Control.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RFHBSW9154CH Wireless Hand Control ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 48.2 × 87.9 × 36.7 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFHBSW9154CH-Wireless-Hand-Control-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 48.2 × 87.9 × 36.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfhbsw9154ch-wireless-hand-control-9596db1ba3%3Anhp-186064/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFHBSW9154CH-Wireless-Hand-Control-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfhbsw9154ch-wireless-hand-control-9596db1ba3%3Anhp-186064/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rfhbsw9154ch-wireless-hand-control-9596db1ba3/nhp-186064)
 - Redistribution: unknown
 - Original SHA-256: d29c576395b646f4a61b45f3d7533ba6e49cd3ffcb45d0409772dd81f9592f58
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:55:00.147765+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFHBSW9154CH-Wireless-Hand-Control-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfhbsw9154ch-wireless-hand-control-9596db1ba3%3Anhp-186064/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFHBSW9154CH-Wireless-Hand-Control-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfhbsw9154ch-wireless-hand-control-9596db1ba3%3Anhp-186064/download?source=1)
 - Delivery: original; ZIP; 486682 bytes
 - Delivery SHA-256: d29c576395b646f4a61b45f3d7533ba6e49cd3ffcb45d0409772dd81f9592f58
 

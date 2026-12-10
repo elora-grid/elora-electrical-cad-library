@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D terminals protective cover.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D terminals protective cover ([source](https://www.se.com/us/en/download/document/MCADPD0004330_3D-CAD/))
-- Source document: MCADPD0004330\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004330_2D-front.dxf&p_Doc_Ref=MCADPD0004330_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004330\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004330_3D-simplified.stp&p_Doc_Ref=MCADPD0004330_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 84.7 × 26.2 × 54.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004330_3D-simplified.stp&p_Doc_Ref=MCADPD0004330_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004330\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-terminals-protective-cover-b7c3e3f2c7%3Ase-46c074184794f196eea7/download?source=1))
+- Source document: MCADPD0004330\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-terminals-protective-cover-b7c3e3f2c7%3Ase-1778fe7baf09b73077a2/download?source=1))
+- Source-model envelope: 84.7 × 26.2 × 54.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-terminals-protective-cover-b7c3e3f2c7%3Ase-1778fe7baf09b73077a2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004330_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004330_2D-front.dxf&p_Doc_Ref=MCADPD0004330_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-terminals-protective-cover-b7c3e3f2c7%3Ase-46c074184794f196eea7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-terminals-protective-cover-b7c3e3f2c7/se-46c074184794f196eea7)
 - Redistribution: unknown
 - Original SHA-256: 5f116e8ad5ddca323c7a948e3ad99e33a9a851bf90dbd23930acc5a28eae6cf4
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004330_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004330_2D-front.dxf&p_Doc_Ref=MCADPD0004330_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-terminals-protective-cover-b7c3e3f2c7%3Ase-46c074184794f196eea7/download?source=1)
 - Delivery: original; DXF; 26269 bytes
 - Delivery SHA-256: 5f116e8ad5ddca323c7a948e3ad99e33a9a851bf90dbd23930acc5a28eae6cf4
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004330_3D-simplified.stp&p_Doc_Ref=MCADPD0004330_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-terminals-protective-cover-b7c3e3f2c7%3Ase-1778fe7baf09b73077a2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-terminals-protective-cover-b7c3e3f2c7/se-1778fe7baf09b73077a2)
 - Redistribution: unknown
 - Original SHA-256: f87cd382256c3e94b2429073f8b19aac3a5618fbd760f1975843b993c344f41d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004330_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004330_3D-simplified.stp&p_Doc_Ref=MCADPD0004330_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-terminals-protective-cover-b7c3e3f2c7%3Ase-1778fe7baf09b73077a2/download?source=1)
 - Delivery: source-bundle; ZIP; 39799 bytes
 - Delivery SHA-256: e086071205414f2ddceaf5592414d89c6b0ecc6e3c38408bdef6d27a9428d8e6
 

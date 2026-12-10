@@ -37,9 +37,9 @@ Use the manufacturer configuration named Solid state relay-panel mount-thermal p
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Solid state relay-panel mount-thermal pad, 10..125A ([source](https://www.se.com/us/en/download/document/MCADID0002070_3D-CAD/))
-- Source document: MCADID0002070\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002070_2D-front.dxf&p_Doc_Ref=MCADID0002070_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002068\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002068_3D-simplified.stp&p_Doc_Ref=MCADID0002068_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 33.8 × 59 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002068_3D-simplified.stp&p_Doc_Ref=MCADID0002068_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002070\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-panel-mount-thermal-pad-10-125a-fbb02266cc%3Ase-674075f70feff7b80fe4/download?source=1))
+- Source document: MCADID0002068\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-panel-mount-thermal-pad-10-125a-fbb02266cc%3Ase-6066e69619df4531b9e4/download?source=1))
+- Source-model envelope: 44.5 × 33.8 × 59 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-panel-mount-thermal-pad-10-125a-fbb02266cc%3Ase-6066e69619df4531b9e4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002070_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002070_2D-front.dxf&p_Doc_Ref=MCADID0002070_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-panel-mount-thermal-pad-10-125a-fbb02266cc%3Ase-674075f70feff7b80fe4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-panel-mount-thermal-pad-10-125a-fbb02266cc/se-674075f70feff7b80fe4)
 - Redistribution: unknown
 - Original SHA-256: 23e23023cbe9c03f030b3645aebcba1642fc98fcf4f0ff91b4c1caee72fd3f7e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002070_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002070_2D-front.dxf&p_Doc_Ref=MCADID0002070_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-panel-mount-thermal-pad-10-125a-fbb02266cc%3Ase-674075f70feff7b80fe4/download?source=1)
 - Delivery: original; DXF; 16105 bytes
 - Delivery SHA-256: 23e23023cbe9c03f030b3645aebcba1642fc98fcf4f0ff91b4c1caee72fd3f7e
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002068_3D-simplified.stp&p_Doc_Ref=MCADID0002068_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-panel-mount-thermal-pad-10-125a-fbb02266cc%3Ase-6066e69619df4531b9e4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-panel-mount-thermal-pad-10-125a-fbb02266cc/se-6066e69619df4531b9e4)
 - Redistribution: unknown
 - Original SHA-256: 148e220af83446256f9c4de0912c9f6dd0eab9debc9548a691523f77e0f1d5f0
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002068_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002068_3D-simplified.stp&p_Doc_Ref=MCADID0002068_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-panel-mount-thermal-pad-10-125a-fbb02266cc%3Ase-6066e69619df4531b9e4/download?source=1)
 - Delivery: source-bundle; ZIP; 47139 bytes
 - Delivery SHA-256: ed45335d56dae70e9c2f58244553a0ac4a39756eae9a3c4dbc9b634df9fe52f3
 

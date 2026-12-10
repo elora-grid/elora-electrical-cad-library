@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D09FD_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d09fd%3Anative-8f95093624031ebbffbbdcfb-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d09fd/native-8f95093624031ebbffbbdcfb-zip)
 - Redistribution: unknown
 - Original SHA-256: 8f95093624031ebbffbbdcfb5e09f0233598c7bb328a61149d5a313635beddc9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/il/en/product/LC1D09FD/tesys-d-contactor-3p3-no-ac3-440-v-9-a-110-v-dc-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D09FD_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d09fd%3Anative-8f95093624031ebbffbbdcfb-zip/download?source=1)
 - [Rights evidence](https://www.se.com/il/en/product/LC1D09FD/tesys-d-contactor-3p3-no-ac3-440-v-9-a-110-v-dc-coil/)
 - Delivery: original; ZIP; 123987 bytes
 - Delivery SHA-256: 8f95093624031ebbffbbdcfb5e09f0233598c7bb328a61149d5a313635beddc9
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D09FD_2DSalesDrawing)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d09fd%3Anative-98d99546268642f8c62a7faa-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d09fd/native-98d99546268642f8c62a7faa-pdf)
 - Redistribution: unknown
 - Original SHA-256: 98d99546268642f8c62a7faa16c91218591b11da496eba6ea1a28a9fb148f603
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/il/en/product/LC1D09FD/tesys-d-contactor-3p3-no-ac3-440-v-9-a-110-v-dc-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D09FD_2DSalesDrawing)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d09fd%3Anative-98d99546268642f8c62a7faa-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/il/en/product/LC1D09FD/tesys-d-contactor-3p3-no-ac3-440-v-9-a-110-v-dc-coil/)
 - Delivery: original; PDF; 27232 bytes
 - Delivery SHA-256: 98d99546268642f8c62a7faa16c91218591b11da496eba6ea1a28a9fb148f603

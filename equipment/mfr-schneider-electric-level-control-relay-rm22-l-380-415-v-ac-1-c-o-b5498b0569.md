@@ -36,9 +36,9 @@ Use the manufacturer configuration named Level control relay RM22-L - 380..415 V
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Level control relay RM22-L - 380..415 V AC - 1 C/O ([source](https://www.se.com/us/en/download/document/MCADID0001772_3D-CAD/))
-- Source document: MCADID0001772\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001772_2D-front.dxf&p_Doc_Ref=MCADID0001772_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001772\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001772_3D-simplified.stp&p_Doc_Ref=MCADID0001772_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 80 × 92.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001772_3D-simplified.stp&p_Doc_Ref=MCADID0001772_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001772\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-level-control-relay-rm22-l-380-415-v-ac-1-c-o-b5498b0569%3Ase-e2468c6c17e37852091c/download?source=1))
+- Source document: MCADID0001772\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-level-control-relay-rm22-l-380-415-v-ac-1-c-o-b5498b0569%3Ase-3671ea9d002dd6f91e1d/download?source=1))
+- Source-model envelope: 22.9 × 80 × 92.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-level-control-relay-rm22-l-380-415-v-ac-1-c-o-b5498b0569%3Ase-3671ea9d002dd6f91e1d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001772_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001772_2D-front.dxf&p_Doc_Ref=MCADID0001772_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-level-control-relay-rm22-l-380-415-v-ac-1-c-o-b5498b0569%3Ase-e2468c6c17e37852091c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-level-control-relay-rm22-l-380-415-v-ac-1-c-o-b5498b0569/se-e2468c6c17e37852091c)
 - Redistribution: unknown
 - Original SHA-256: bbb04de83f312556c881ec35edea25ecca3aa035705f2ab141cb59fbe8d8e2b9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001772_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001772_2D-front.dxf&p_Doc_Ref=MCADID0001772_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-level-control-relay-rm22-l-380-415-v-ac-1-c-o-b5498b0569%3Ase-e2468c6c17e37852091c/download?source=1)
 - Delivery: original; DXF; 57727 bytes
 - Delivery SHA-256: bbb04de83f312556c881ec35edea25ecca3aa035705f2ab141cb59fbe8d8e2b9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001772_3D-simplified.stp&p_Doc_Ref=MCADID0001772_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-level-control-relay-rm22-l-380-415-v-ac-1-c-o-b5498b0569%3Ase-3671ea9d002dd6f91e1d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-level-control-relay-rm22-l-380-415-v-ac-1-c-o-b5498b0569/se-3671ea9d002dd6f91e1d)
 - Redistribution: unknown
 - Original SHA-256: 16175d8c13fa2c8aef63136d0632c86c60102013a6a6bd5a8b11615632a4e9c8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001772_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001772_3D-simplified.stp&p_Doc_Ref=MCADID0001772_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-level-control-relay-rm22-l-380-415-v-ac-1-c-o-b5498b0569%3Ase-3671ea9d002dd6f91e1d/download?source=1)
 - Delivery: source-bundle; ZIP; 92361 bytes
 - Delivery SHA-256: 0b1819f64847d6bf7e0f220768969decf79c9683572ec7306e4264ae68f0e83a
 

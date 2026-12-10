@@ -34,7 +34,7 @@ Use the manufacturer configuration named EVlink Pro AC T2 attached cable RDC-DD 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EVlink Pro AC T2 attached cable RDC-DD 6mA Eichrecht Energy Meter - 2DD ([source](https://www.se.com/us/en/download/document/EVB3I22NC0M_2D-Views/))
-- Source document: EVB3I22NC0M\_2D-Views; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EVB3I22NC0M_2d-front.dxf&p_Doc_Ref=EVB3I22NC0M_2D-Views&p_enDocType=CAD))
+- Source document: EVB3I22NC0M\_2D-Views; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2-attached-cable-rdc-dd-6ma-eichrecht-energy-meter-2dd-a2fa4a6914%3Ase-a76d7ab910807c1062e9/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EVB3I22NC0M_2d-front.dxf&p_Doc_Ref=EVB3I22NC0M_2D-Views&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2-attached-cable-rdc-dd-6ma-eichrecht-energy-meter-2dd-a2fa4a6914%3Ase-a76d7ab910807c1062e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-evlink-pro-ac-t2-attached-cable-rdc-dd-6ma-eichrecht-energy-meter-2dd-a2fa4a6914/se-a76d7ab910807c1062e9)
 - Redistribution: unknown
 - Original SHA-256: 8ff6b2125069c8aa5cc83d8302700f75217acd14376b6413e18fbb8243344ef8
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EVB3I22NC0M_2D-Views/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EVB3I22NC0M_2d-front.dxf&p_Doc_Ref=EVB3I22NC0M_2D-Views&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2-attached-cable-rdc-dd-6ma-eichrecht-energy-meter-2dd-a2fa4a6914%3Ase-a76d7ab910807c1062e9/download?source=1)
 - Delivery: source-bundle; ZIP; 280115 bytes
 - Delivery SHA-256: ca2d6edb10566dc9859645a12a706ec05f5744c9b53276392822e968ce5827a1
 

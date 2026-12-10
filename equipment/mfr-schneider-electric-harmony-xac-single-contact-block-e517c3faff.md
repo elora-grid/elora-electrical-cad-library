@@ -37,9 +37,9 @@ Use the manufacturer configuration named Harmony XAC, Single contact block.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony XAC, Single contact block ([source](https://www.se.com/us/en/download/document/XENG1191-3dCAD/))
-- Source document: XESB2011-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xesb2011-3dCAD_2D-front.DXF&p_Doc_Ref=XESB2011-3dCAD&p_enDocType=CAD))
-- Source document: XENB1181-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XENB1181-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 30 × 61 × 49.9 mm ([source](https://download.se.com/files?p_Doc_Ref=XENB1181-3dCAD&p_enDocType=CAD))
+- Source document: XESB2011-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-single-contact-block-e517c3faff%3Ase-4530be0674f480e6508a/download?source=1))
+- Source document: XENB1181-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-single-contact-block-e517c3faff%3Ase-ba9a1443bd7562853300/download?source=1))
+- Source-model envelope: 30 × 61 × 49.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-single-contact-block-e517c3faff%3Ase-ba9a1443bd7562853300/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XENG1191-3dCAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xesb2011-3dCAD_2D-front.DXF&p_Doc_Ref=XESB2011-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-single-contact-block-e517c3faff%3Ase-4530be0674f480e6508a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-single-contact-block-e517c3faff/se-4530be0674f480e6508a)
 - Redistribution: unknown
 - Original SHA-256: 55ac4c2fbeab9283b456bc24b1a2a470f8d50c530cbf557fff20580ebb54df74
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XESB2011-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xesb2011-3dCAD_2D-front.DXF&p_Doc_Ref=XESB2011-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-single-contact-block-e517c3faff%3Ase-4530be0674f480e6508a/download?source=1)
 - Delivery: original; DXF; 112771 bytes
 - Delivery SHA-256: 55ac4c2fbeab9283b456bc24b1a2a470f8d50c530cbf557fff20580ebb54df74
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XENB1181-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-single-contact-block-e517c3faff%3Ase-ba9a1443bd7562853300/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-single-contact-block-e517c3faff/se-ba9a1443bd7562853300)
 - Redistribution: unknown
 - Original SHA-256: bf24a7138ba1579930a673ac2c5960cb531049b8ca4bcb54e4c1aa3ab359de63
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XENB1181-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XENB1181-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-single-contact-block-e517c3faff%3Ase-ba9a1443bd7562853300/download?source=1)
 - Delivery: source-bundle; ZIP; 435161 bytes
 - Delivery SHA-256: 47fc24d59d893871a4d857420c5e6b6cc943073da51295a7c1ccec00be3c9995
 

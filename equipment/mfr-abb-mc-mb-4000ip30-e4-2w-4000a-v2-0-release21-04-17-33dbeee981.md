@@ -34,7 +34,7 @@ Use the manufacturer configuration named MC MB 4000IP30 E4.2W 4000A V2.0 Release
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MC MB 4000IP30 E4.2W 4000A V2.0 Release21 04 17 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STS100174R0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1STS100174R0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STS100174R0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1STS100174R0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mc-mb-4000ip30-e4-2w-4000a-v2-0-release21-04-17-33dbeee981%3Aabb-fae456e8e3bbeebd2127/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STS100174R0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mc-mb-4000ip30-e4-2w-4000a-v2-0-release21-04-17-33dbeee981%3Aabb-fae456e8e3bbeebd2127/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mc-mb-4000ip30-e4-2w-4000a-v2-0-release21-04-17-33dbeee981/abb-fae456e8e3bbeebd2127)
 - Redistribution: unknown
 - Original SHA-256: ca65edd3cf7849754a82920cd95936fd0a5e149b4a8719e2b56f6d79aa38c6c4
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STS100174R0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STS100174R0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mc-mb-4000ip30-e4-2w-4000a-v2-0-release21-04-17-33dbeee981%3Aabb-fae456e8e3bbeebd2127/download?source=1)
 - Delivery: original; PDF; 2669822 bytes
 - Delivery SHA-256: ca65edd3cf7849754a82920cd95936fd0a5e149b4a8719e2b56f6d79aa38c6c4
 

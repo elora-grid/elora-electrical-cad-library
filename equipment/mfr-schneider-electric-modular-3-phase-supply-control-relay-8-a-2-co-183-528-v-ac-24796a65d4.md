@@ -36,9 +36,9 @@ Use the manufacturer configuration named Modular 3-phase supply control relay, 8
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular 3-phase supply control relay, 8 A, 2 CO, 183…528 V AC ([source](https://www.se.com/us/en/download/document/rm22tg20-3d/))
-- Source document: rm22tg20-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RM22TG20_2D-front.dxf&p_Doc_Ref=rm22tg20-3d&p_enDocType=CAD))
-- Source document: rm22tg20-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RM22TG20n_3D-Simpl.stp&p_Doc_Ref=rm22tg20-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 95.4 × 79.5 mm ([source](https://download.se.com/files?p_File_Name=RM22TG20n_3D-Simpl.stp&p_Doc_Ref=rm22tg20-3d&p_enDocType=CAD))
+- Source document: rm22tg20-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-supply-control-relay-8-a-2-co-183-528-v-ac-24796a65d4%3Ase-9fe5082efeacda474365/download?source=1))
+- Source document: rm22tg20-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-supply-control-relay-8-a-2-co-183-528-v-ac-24796a65d4%3Ase-ef6e2ac01c42cebc8c54/download?source=1))
+- Source-model envelope: 22.9 × 95.4 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-supply-control-relay-8-a-2-co-183-528-v-ac-24796a65d4%3Ase-ef6e2ac01c42cebc8c54/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/rm22tg20-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=RM22TG20_2D-front.dxf&p_Doc_Ref=rm22tg20-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-supply-control-relay-8-a-2-co-183-528-v-ac-24796a65d4%3Ase-9fe5082efeacda474365/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-3-phase-supply-control-relay-8-a-2-co-183-528-v-ac-24796a65d4/se-9fe5082efeacda474365)
 - Redistribution: unknown
 - Original SHA-256: 7728f355cd0bfa0b5a77a54a83eca13399b1de26359186d7080716a94380e092
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rm22tg20-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RM22TG20_2D-front.dxf&p_Doc_Ref=rm22tg20-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-supply-control-relay-8-a-2-co-183-528-v-ac-24796a65d4%3Ase-9fe5082efeacda474365/download?source=1)
 - Delivery: source-bundle; ZIP; 100719 bytes
 - Delivery SHA-256: b5a8d13e6c38385b4f9db1b337d27da5e586b4468164062e97912d9ce0383ea1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=RM22TG20n_3D-Simpl.stp&p_Doc_Ref=rm22tg20-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-supply-control-relay-8-a-2-co-183-528-v-ac-24796a65d4%3Ase-ef6e2ac01c42cebc8c54/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-3-phase-supply-control-relay-8-a-2-co-183-528-v-ac-24796a65d4/se-ef6e2ac01c42cebc8c54)
 - Redistribution: unknown
 - Original SHA-256: 1b63904e46adffa83537b2cffaa87c3dd9db7e904d309119c46f576a6452f7cb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rm22tg20-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RM22TG20n_3D-Simpl.stp&p_Doc_Ref=rm22tg20-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-supply-control-relay-8-a-2-co-183-528-v-ac-24796a65d4%3Ase-ef6e2ac01c42cebc8c54/download?source=1)
 - Delivery: source-bundle; ZIP; 108882 bytes
 - Delivery SHA-256: 067fae347f54edd9e4f6afbbc18fa7d8aa157e201fea993d57eaeb831373304f
 

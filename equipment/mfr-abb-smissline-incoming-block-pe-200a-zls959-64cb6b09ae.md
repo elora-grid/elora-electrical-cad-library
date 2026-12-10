@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20INCOMING%20BLOCK%20PE%20200A%20ZLS_955&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-incoming-block-pe-200a-zls959-64cb6b09ae%3Anative-b9ba51f3fab89d27a158c5a7-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-incoming-block-pe-200a-zls959-64cb6b09ae/native-b9ba51f3fab89d27a158c5a7-step)
 - Redistribution: unknown
 - Original SHA-256: b9ba51f3fab89d27a158c5a7342258dee3c7d74f5742182f4ed5c96774cd9881
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20INCOMING%20BLOCK%20PE%20200A%20ZLS_955&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-incoming-block-pe-200a-zls959-64cb6b09ae%3Anative-b9ba51f3fab89d27a158c5a7-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20INCOMING%20BLOCK%20PE%20200A%20ZLS_955&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-incoming-block-pe-200a-zls959-64cb6b09ae%3Anative-b9ba51f3fab89d27a158c5a7-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1347917 bytes
 - Delivery SHA-256: b3bd8fb77906f29311d0a90a52b0cf5f26b208aa40949991f2cc471103626bfb
 

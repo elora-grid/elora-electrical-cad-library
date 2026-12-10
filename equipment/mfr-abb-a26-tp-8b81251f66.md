@@ -37,8 +37,8 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307676.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: A26 + TP ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307676.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307676.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307676.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307676.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307676.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307676.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-tp-8b81251f66%3Aabb-ff41900af977b451762e/download?source=1))
+- Source document: FPTE307676.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-tp-8b81251f66%3Aabb-8bb8d0c0fcacb992d2d9/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307676.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-tp-8b81251f66%3Aabb-ff41900af977b451762e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a26-tp-8b81251f66/abb-ff41900af977b451762e)
 - Redistribution: unknown
 - Original SHA-256: 13c45473abe6e562d7683ff0dfddafac1784fcf939d4ee7ab658a3df35c4fed6
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307676.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307676.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-tp-8b81251f66%3Aabb-ff41900af977b451762e/download?source=1)
 - Delivery: original; DXF; 471458 bytes
 - Delivery SHA-256: 13c45473abe6e562d7683ff0dfddafac1784fcf939d4ee7ab658a3df35c4fed6
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307676.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-tp-8b81251f66%3Aabb-8bb8d0c0fcacb992d2d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a26-tp-8b81251f66/abb-8bb8d0c0fcacb992d2d9)
 - Redistribution: unknown
 - Original SHA-256: ca4a8c8f4e3321e3c1e13c5fbdb784e80adcaea6d654743ca3357cde51832f9a
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307676.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307676.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-tp-8b81251f66%3Aabb-8bb8d0c0fcacb992d2d9/download?source=1)
 - Delivery: original; PDF; 104458 bytes
 - Delivery SHA-256: ca4a8c8f4e3321e3c1e13c5fbdb784e80adcaea6d654743ca3357cde51832f9a
 

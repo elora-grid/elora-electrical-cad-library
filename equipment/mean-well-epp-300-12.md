@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 12V ([source](https://www.meanwell.com/Upload/PDF/EPP-300/EPP-300-SPEC.PDF#page=1))
-- Rated Current: 25A ([source](https://www.meanwell.com/Upload/PDF/EPP-300/EPP-300-SPEC.PDF#page=1))
-- Rated Power: 200W ([source](https://www.meanwell.com/Upload/PDF/EPP-300/EPP-300-SPEC.PDF#page=1))
+- Dc Voltage: 12V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-epp-300-datasheet/download))
+- Rated Current: 25A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-epp-300-datasheet/download))
+- Rated Power: 200W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-epp-300-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ EPP-300-3D.zip is the original MEAN WELL archive. Open EPP-300.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=EPP-300. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/EPP-300/EPP-300-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-epp-300-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the EPP-300 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/EPP-300/EPP-300-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-epp-300-12%3Afamily-cad-7a30b50f306baeeb/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 7a30b50f306baeeb5a643cc733b6c6528766568348243892b5117c91231f0677

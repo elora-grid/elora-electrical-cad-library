@@ -36,7 +36,7 @@ Dimension Drawing BEY38-4
 
 - Manufacturer configuration: Dimension Drawing BEY38-4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505071D3501&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: BEY38-4 connection set for AF26...AF38 star-delta contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505071D3501&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505071D3501; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505071D3501&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SBB505071D3501; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bey38-4-connection-set-for-af26-af38-star-delta-contactors-f4021f5889%3Aabb-62c0d581eddf60c63521/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505071D3501&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bey38-4-connection-set-for-af26-af38-star-delta-contactors-f4021f5889%3Aabb-62c0d581eddf60c63521/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bey38-4-connection-set-for-af26-af38-star-delta-contactors-f4021f5889/abb-62c0d581eddf60c63521)
 - Redistribution: unknown
 - Original SHA-256: 37d6752f4b87bcf9ce7e305e8dc533fcd7fab1e3a03816ff7b6d52f2d33bd78e
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505071D3501&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505071D3501&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bey38-4-connection-set-for-af26-af38-star-delta-contactors-f4021f5889%3Aabb-62c0d581eddf60c63521/download?source=1)
 - Delivery: original; PDF; 237754 bytes
 - Delivery SHA-256: 37d6752f4b87bcf9ce7e305e8dc533fcd7fab1e3a03816ff7b6d52f2d33bd78e
 

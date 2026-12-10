@@ -38,8 +38,8 @@ OEZXPE34R\_new.stp, OEZXP34R, 1SCA022277R3750, Cable entry plate OEZXPE34R, 1SCA
 
 - Manufacturer configuration: OEZXPE34R\_new.stp, OEZXP34R, 1SCA022277R3750, Cable entry plate OEZXPE34R, 1SCA022766R7590, Cable entry plate ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE34R_NEW.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXPE34R new ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE34R_NEW.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXPE34R\_NEW.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE34R_NEW.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 403.5 × 331.1 × 61.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE34R_NEW.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXPE34R\_NEW.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe34r-new-050dff4aad%3Aabb-32045df9815196538632/download?source=1))
+- Source-model envelope: 403.5 × 331.1 × 61.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe34r-new-050dff4aad%3Aabb-32045df9815196538632/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE34R_NEW.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE34R_NEW.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe34r-new-050dff4aad%3Aabb-32045df9815196538632/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxpe34r-new-050dff4aad/abb-32045df9815196538632)
 - Redistribution: unknown
 - Original SHA-256: 827d4ba643346774df9a52fa40f1253d0b6e0cc022bb6d7f6015eaea0291bf47
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE34R_NEW.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE34R_NEW.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe34r-new-050dff4aad%3Aabb-32045df9815196538632/download?source=1)
 - Delivery: source-bundle; ZIP; 222610 bytes
 - Delivery SHA-256: 6bb9a865b5d73ac4ff18504d832e0bf41a3d98bf405b5b0ce2877e79f6626125
 

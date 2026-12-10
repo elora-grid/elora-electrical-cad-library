@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-pushbu-switch-renewal-parts-accessory-mcad-3d-models-m22-a.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-a%3Anative-0b7a702ae65e612054660667-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-a/native-0b7a702ae65e612054660667-step)
 - Redistribution: unknown
 - Original SHA-256: 0b7a702ae65e61205466066773badf72a89996435decc76bb35060690de2ae19
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/gb/en-gb/skuPage.216374.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-pushbu-switch-renewal-parts-accessory-mcad-3d-models-m22-a.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-a%3Anative-0b7a702ae65e612054660667-step/download?source=1)
 - [Rights evidence](https://www.eaton.com/gb/en-gb/skuPage.216374.html)
 - Delivery: original; STEP; 186748 bytes
 - Delivery SHA-256: 0b7a702ae65e61205466066773badf72a89996435decc76bb35060690de2ae19
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-adapter.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-a%3Anative-87e628f0abddc1e9cbd0016c-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-a/native-87e628f0abddc1e9cbd0016c-dwg)
 - Redistribution: unknown
 - Original SHA-256: 87e628f0abddc1e9cbd0016c901c4342b4b4b4a471d494759d6194ec83569742
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/gb/en-gb/skuPage.216374.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-adapter.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-a%3Anative-87e628f0abddc1e9cbd0016c-dwg/download?source=1)
 - [Rights evidence](https://www.eaton.com/gb/en-gb/skuPage.216374.html)
 - Delivery: original; DWG; 482208 bytes
 - Delivery SHA-256: 87e628f0abddc1e9cbd0016c901c4342b4b4b4a471d494759d6194ec83569742
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216374.edz)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-a%3Anative-ad6b1f5808101596f2d7d35f-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-a/native-ad6b1f5808101596f2d7d35f-edz)
 - Redistribution: unknown
 - Original SHA-256: ad6b1f5808101596f2d7d35f04c4d2775a1d2028e96694b1ea7a192b21abdcf2
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/gb/en-gb/skuPage.216374.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216374.edz)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-a%3Anative-ad6b1f5808101596f2d7d35f-edz/download?source=1)
 - [Rights evidence](https://www.eaton.com/gb/en-gb/skuPage.216374.html)
 - Delivery: original; EDZ; 87720 bytes
 - Delivery SHA-256: ad6b1f5808101596f2d7d35f04c4d2775a1d2028e96694b1ea7a192b21abdcf2

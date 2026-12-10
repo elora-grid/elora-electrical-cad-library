@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-7S-Series-Safety-Modular-Relay-Forcibly-Guided-Contact-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-7s-series-safety-modular-relay-forcibly-guided-contact-23340921ea%3Anative-bf81a64ab3b9061e821ec70c-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-7s-series-safety-modular-relay-forcibly-guided-contact-23340921ea/native-bf81a64ab3b9061e821ec70c-zip)
 - Redistribution: unknown
 - Original SHA-256: bf81a64ab3b9061e821ec70c9967bf9349297d6755f7dd01991c30d0ee73d8a9
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-7S-Series-Safety-Modular-Relay-Forcibly-Guided-Contact-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-7s-series-safety-modular-relay-forcibly-guided-contact-23340921ea%3Anative-bf81a64ab3b9061e821ec70c-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-7S-Series-Safety-Modular-Relay-Forcibly-Guided-Contact-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-7s-series-safety-modular-relay-forcibly-guided-contact-23340921ea%3Anative-bf81a64ab3b9061e821ec70c-zip/download?source=1)
 - Delivery: original; ZIP; 2365712 bytes
 - Delivery SHA-256: bf81a64ab3b9061e821ec70c9967bf9349297d6755f7dd01991c30d0ee73d8a9
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-7S-Series-Safety-Modular-Relay-Forcibly-Guided-Contact-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-7s-series-safety-modular-relay-forcibly-guided-contact-23340921ea%3Anative-2edf78a621da562551754d1a-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-7s-series-safety-modular-relay-forcibly-guided-contact-23340921ea/native-2edf78a621da562551754d1a-zip)
 - Redistribution: unknown
 - Original SHA-256: 2edf78a621da562551754d1a5d6da3bfd7e97cad981d9f0843959a2942887ec4
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-7S-Series-Safety-Modular-Relay-Forcibly-Guided-Contact-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-7s-series-safety-modular-relay-forcibly-guided-contact-23340921ea%3Anative-2edf78a621da562551754d1a-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-7S-Series-Safety-Modular-Relay-Forcibly-Guided-Contact-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-7s-series-safety-modular-relay-forcibly-guided-contact-23340921ea%3Anative-2edf78a621da562551754d1a-zip/download?source=1)
 - Delivery: original; ZIP; 47327923 bytes
 - Delivery SHA-256: 2edf78a621da562551754d1a5d6da3bfd7e97cad981d9f0843959a2942887ec4
 

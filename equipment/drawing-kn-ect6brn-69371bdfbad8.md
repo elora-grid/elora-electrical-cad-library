@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-ECT6BRN.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-ect6brn-69371bdfbad8%3Acad-kn-ect6brn-dwg-1cb206c4b0d0de/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-ECT6BRN.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-ECT6GRY.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-ect6brn-69371bdfbad8%3Acad-kn-ect6brn-dwg-1cb206c4b0d0de/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-ECT6GRY.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-ECT6BLK.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-ect6brn-69371bdfbad8%3Acad-kn-ect6brn-dwg-1cb206c4b0d0de/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-ECT6BLK.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -166,7 +166,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-ECT6BLU.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-ect6brn-69371bdfbad8%3Acad-kn-ect6brn-dwg-1cb206c4b0d0de/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-ECT6BLU.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -188,7 +188,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-ECT6GRN.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-ect6brn-69371bdfbad8%3Acad-kn-ect6brn-dwg-1cb206c4b0d0de/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-ECT6GRN.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -210,7 +210,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-ECT6ORG.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-ect6brn-69371bdfbad8%3Acad-kn-ect6brn-dwg-1cb206c4b0d0de/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-ECT6ORG.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -232,7 +232,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-ECT6RED.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-ect6brn-69371bdfbad8%3Acad-kn-ect6brn-dwg-1cb206c4b0d0de/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-ECT6RED.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -254,7 +254,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-ECT6WHT.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-ect6brn-69371bdfbad8%3Acad-kn-ect6brn-dwg-1cb206c4b0d0de/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-ECT6WHT.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -276,7 +276,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-ECT6YEL.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-ect6brn-69371bdfbad8%3Acad-kn-ect6brn-dwg-1cb206c4b0d0de/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-ECT6YEL.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

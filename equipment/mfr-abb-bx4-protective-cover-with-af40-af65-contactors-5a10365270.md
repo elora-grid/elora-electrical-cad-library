@@ -36,7 +36,7 @@ Dimension Drawing
 
 - Manufacturer configuration: Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505126D3501.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: BX4 protective cover with AF40...AF65 contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505126D3501.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505126D3501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505126D3501.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB505126D3501.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bx4-protective-cover-with-af40-af65-contactors-5a10365270%3Aabb-8a286c03789805ef90e9/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505126D3501.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bx4-protective-cover-with-af40-af65-contactors-5a10365270%3Aabb-8a286c03789805ef90e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bx4-protective-cover-with-af40-af65-contactors-5a10365270/abb-8a286c03789805ef90e9)
 - Redistribution: unknown
 - Original SHA-256: 81b7e64fe71498aa7e9c3d473f66528ae543ae55d0a88d95519b977e83662bcb
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505126D3501.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505126D3501.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bx4-protective-cover-with-af40-af65-contactors-5a10365270%3Aabb-8a286c03789805ef90e9/download?source=1)
 - Delivery: original; PDF; 333151 bytes
 - Delivery SHA-256: 81b7e64fe71498aa7e9c3d473f66528ae543ae55d0a88d95519b977e83662bcb
 

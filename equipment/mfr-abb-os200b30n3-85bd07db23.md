@@ -37,7 +37,7 @@ Switch-fuse OS200B30N3
 
 - Manufacturer configuration: Switch-fuse OS200B30N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311630F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS200B30N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311630F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311630F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311630F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC311630F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b30n3-85bd07db23%3Aabb-b6a71c310e5368962761/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311630F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b30n3-85bd07db23%3Aabb-b6a71c310e5368962761/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200b30n3-85bd07db23/abb-b6a71c310e5368962761)
 - Redistribution: unknown
 - Original SHA-256: e6c9a7697de89daa082bd7ff37344787940ed94209ce4e0cb7f44de1c28b595b
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311630F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311630F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b30n3-85bd07db23%3Aabb-b6a71c310e5368962761/download?source=1)
 - Delivery: source-bundle; ZIP; 260372 bytes
 - Delivery SHA-256: 7a54c672812b8da5757e1e2888c5feefeb1ea8a4dd8582d93dcb995f4e99d5cc
 

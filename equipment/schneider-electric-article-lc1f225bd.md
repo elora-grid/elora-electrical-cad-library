@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004417_3D-CAD&p_File_Name=MCADPD0004417_3D-simplified.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1f225bd%3Anative-d3eb4c991522c190f9b1c793-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1f225bd/native-d3eb4c991522c190f9b1c793-step)
 - Redistribution: unknown
 - Original SHA-256: d3eb4c991522c190f9b1c79350138b517de44a5b901596bb34d02bb4c93042df
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LC1F225BD/tesys-f-contactor-3p-3-no-ac3-440-v-225-a-coil-24-v-dc/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004417_3D-CAD&p_File_Name=MCADPD0004417_3D-simplified.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1f225bd%3Anative-d3eb4c991522c190f9b1c793-step/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LC1F225BD/tesys-f-contactor-3p-3-no-ac3-440-v-225-a-coil-24-v-dc/)
 - Delivery: original; STEP; 1308369 bytes
 - Delivery SHA-256: d3eb4c991522c190f9b1c79350138b517de44a5b901596bb34d02bb4c93042df
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004417_3D-CAD&p_File_Name=MCADPD0004417_2D-back.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1f225bd%3Anative-cd18def7187ea89e8894b970-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1f225bd/native-cd18def7187ea89e8894b970-dwg)
 - Redistribution: unknown
 - Original SHA-256: cd18def7187ea89e8894b970976eda9399cbed2da67a5186f140b59e1bae9db1
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LC1F225BD/tesys-f-contactor-3p-3-no-ac3-440-v-225-a-coil-24-v-dc/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004417_3D-CAD&p_File_Name=MCADPD0004417_2D-back.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1f225bd%3Anative-cd18def7187ea89e8894b970-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LC1F225BD/tesys-f-contactor-3p-3-no-ac3-440-v-225-a-coil-24-v-dc/)
 - Delivery: original; DWG; 26360 bytes
 - Delivery SHA-256: cd18def7187ea89e8894b970976eda9399cbed2da67a5186f140b59e1bae9db1

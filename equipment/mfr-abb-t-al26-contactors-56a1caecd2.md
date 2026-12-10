@@ -37,8 +37,8 @@ Dimensions, Drilling plan
 
 - Manufacturer configuration: Dimensions, Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307866&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: (T)AL26 contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307866&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307866.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307866.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307866; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307866&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: FPTE307866.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactors-56a1caecd2%3Aabb-625989bf29c5e4e4a873/download?source=1))
+- Source document: FPTE307866; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactors-56a1caecd2%3Aabb-21218e88e69e15bdaa3a/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307866.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactors-56a1caecd2%3Aabb-625989bf29c5e4e4a873/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-al26-contactors-56a1caecd2/abb-625989bf29c5e4e4a873)
 - Redistribution: unknown
 - Original SHA-256: 227d0540e142f6a3fd43432d1912372e74b178669088d79b74f3ff9cd265bdd6
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307866.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307866.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactors-56a1caecd2%3Aabb-625989bf29c5e4e4a873/download?source=1)
 - Delivery: source-bundle; ZIP; 296640 bytes
 - Delivery SHA-256: 4e9780994a0161aea2b95fc76627f5f662605343fae5aad7dc9474e4a0348761
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307866&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactors-56a1caecd2%3Aabb-21218e88e69e15bdaa3a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-al26-contactors-56a1caecd2/abb-21218e88e69e15bdaa3a)
 - Redistribution: unknown
 - Original SHA-256: 435f73c55a55910809c423ea36d5a06ac4f8745d4e210e9a1c5955f7457ac1be
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307866&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307866&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactors-56a1caecd2%3Aabb-21218e88e69e15bdaa3a/download?source=1)
 - Delivery: original; PDF; 117235 bytes
 - Delivery SHA-256: 435f73c55a55910809c423ea36d5a06ac4f8745d4e210e9a1c5955f7457ac1be
 

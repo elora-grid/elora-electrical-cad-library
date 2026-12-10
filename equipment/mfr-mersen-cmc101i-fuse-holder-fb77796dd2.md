@@ -36,7 +36,7 @@ Use the manufacturer configuration named CMC101I Fuse Holder.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CMC101I Fuse Holder ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 79.3 × 61.1 × 17.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC101I-STP-3D-CAD-Block.stp))
+- Source-model envelope: 79.3 × 61.1 × 17.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc101i-fuse-holder-fb77796dd2%3Anhp-196032/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC101I-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc101i-fuse-holder-fb77796dd2%3Anhp-196030/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-mersen-cmc101i-fuse-holder-fb77796dd2/nhp-196030)
 - Redistribution: unknown
 - Original SHA-256: 864ab7ef555ff19a3fba603c1f692d8ae12a776cf805a4dd747728f5201883fc
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:52:05.060431+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC101I-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc101i-fuse-holder-fb77796dd2%3Anhp-196030/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC101I-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc101i-fuse-holder-fb77796dd2%3Anhp-196030/download?source=1)
 - Delivery: source-bundle; ZIP; 158481 bytes
 - Delivery SHA-256: 395ab68ff91fed81d9becb29f285625dee66fd9da31c24cfee471f1580c41d77
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Mersen-CMC101I-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC101I-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc101i-fuse-holder-fb77796dd2%3Anhp-196030/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 864ab7ef555ff19a3fba603c1f692d8ae12a776cf805a4dd747728f5201883fc
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:52:05.060431+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC101I-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc101i-fuse-holder-fb77796dd2%3Anhp-196030/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC101I-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc101i-fuse-holder-fb77796dd2%3Anhp-196030/download?source=1)
 - Delivery: converted; DXF; 1080358 bytes
 - Delivery SHA-256: 15964c8cccb5b2020b0300b32539d3315ee06981fdd1e7f753eac112dd5d399e
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC101I-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc101i-fuse-holder-fb77796dd2%3Anhp-196032/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-mersen-cmc101i-fuse-holder-fb77796dd2/nhp-196032)
 - Redistribution: unknown
 - Original SHA-256: daa15dda8bc50442197a588f2cda9e36b7c8640545f75f3d1746752cc8dc188d
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:28:03.348992+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC101I-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc101i-fuse-holder-fb77796dd2%3Anhp-196032/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC101I-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc101i-fuse-holder-fb77796dd2%3Anhp-196032/download?source=1)
 - Delivery: original; STEP; 3303659 bytes
 - Delivery SHA-256: daa15dda8bc50442197a588f2cda9e36b7c8640545f75f3d1746752cc8dc188d
 

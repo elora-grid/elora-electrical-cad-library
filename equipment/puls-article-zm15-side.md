@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/fr/mwdownloads/download/link/id/1169/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm15-side%3Anative-a07fecc59fa5ba068ae3f747-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-zm15-side/native-a07fecc59fa5ba068ae3f747-zip)
 - Redistribution: unknown
 - Original SHA-256: a07fecc59fa5ba068ae3f74747e7ed2c9a8fa63a7f9cd3817613daf4aadc1f4e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/fr/zm15-side.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/fr/mwdownloads/download/link/id/1169/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm15-side%3Anative-a07fecc59fa5ba068ae3f747-zip/download?source=1)
 - [Rights evidence](https://products.pulspower.com/fr/zm15-side.html)
 - Delivery: original; ZIP; 40369 bytes
 - Delivery SHA-256: a07fecc59fa5ba068ae3f74747e7ed2c9a8fa63a7f9cd3817613daf4aadc1f4e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/fr/mwdownloads/download/link/id/678/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm15-side%3Anative-f6c993e9efae197a02d65128-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-zm15-side/native-f6c993e9efae197a02d65128-dxf)
 - Redistribution: unknown
 - Original SHA-256: f6c993e9efae197a02d6512884ebeabcfc2180888521f1a835e1ea82b41565b0
@@ -140,7 +140,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/fr/zm15-side.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/fr/mwdownloads/download/link/id/678/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm15-side%3Anative-f6c993e9efae197a02d65128-dxf/download?source=1)
 - [Rights evidence](https://products.pulspower.com/fr/zm15-side.html)
 - Delivery: original; DXF; 300503 bytes
 - Delivery SHA-256: f6c993e9efae197a02d6512884ebeabcfc2180888521f1a835e1ea82b41565b0
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/fr/mwdownloads/download/link/id/937/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm15-side%3Anative-934f729772399457b92bcc2e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-zm15-side/native-934f729772399457b92bcc2e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 934f729772399457b92bcc2efa82d5cbde45a8aaf2358f6f1b1101fd3ddcdcef
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/fr/zm15-side.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/fr/mwdownloads/download/link/id/937/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm15-side%3Anative-934f729772399457b92bcc2e-dwg/download?source=1)
 - [Rights evidence](https://products.pulspower.com/fr/zm15-side.html)
 - Delivery: original; DWG; 260224 bytes
 - Delivery SHA-256: 934f729772399457b92bcc2efa82d5cbde45a8aaf2358f6f1b1101fd3ddcdcef

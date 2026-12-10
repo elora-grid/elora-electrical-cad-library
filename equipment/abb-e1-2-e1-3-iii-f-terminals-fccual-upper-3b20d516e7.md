@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “E1.2/E1.3 III F TE
 - Manufacturer reference: 1SDH001252R0010 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0010\_1PA\_001\_00\_E1.2\_III\_F\_TERMINALS\_FcCuAl\_UPPER.stp: 210 × 101 × 113 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001336R0010 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001336R0010\_1PA\_001\_00\_E1.2\_III\_F\_TERMINALS\_FcCuAl\_UPPER\_UL.stp: 210 × 101 × 113 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001336R0010 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-f-terminals-fccual-upper-3b20d516e7%3Aa09fdec07750ce661863/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-f-terminals-fccual-upper-3b20d516e7%3Aa09fdec07750ce661863/download?source=1))
+- Model envelope: 1SDH001336R0010\_1PA\_001\_00\_E1.2\_III\_F\_TERMINALS\_FcCuAl\_UPPER\_UL.stp: 210 × 101 × 113 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-f-terminals-fccual-upper-3b20d516e7%3Aa09fdec07750ce661863/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001336R0010
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-f-terminals-fccual-upper-3b20d516e7%3Aa09fdec07750ce661863/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e1-2-e1-3-iii-f-terminals-fccual-upper-3b20d516e7/a09fdec07750ce661863)
 - Redistribution: unknown
 - Original SHA-256: a09fdec07750ce661863ea995a2ebdf1b972ff4c1b5616202281f2cd4b1293cc
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:55:10.064972Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-f-terminals-fccual-upper-3b20d516e7%3Aa09fdec07750ce661863/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-f-terminals-fccual-upper-3b20d516e7%3Aa09fdec07750ce661863/download?source=1)
 - Delivery: original; STEP; 1253785 bytes
 - Delivery SHA-256: a09fdec07750ce661863ea995a2ebdf1b972ff4c1b5616202281f2cd4b1293cc
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0010\_1PA\_001\_00\_E1.2\_III\_F\_TERMINALS\_FcCuAl\_UPPER\_UL.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-f-terminals-fccual-upper-3b20d516e7%3Aa09fdec07750ce661863/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a09fdec07750ce661863ea995a2ebdf1b972ff4c1b5616202281f2cd4b1293cc
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:55:10.064972Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-f-terminals-fccual-upper-3b20d516e7%3Aa09fdec07750ce661863/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-f-terminals-fccual-upper-3b20d516e7%3Aa09fdec07750ce661863/download?source=1)
 - Delivery: converted; DXF; 145010 bytes
 - Delivery SHA-256: c29645c607698c4b7110e4df28eb3a3fc16545eceee53f783b138dacbb06fb51
 

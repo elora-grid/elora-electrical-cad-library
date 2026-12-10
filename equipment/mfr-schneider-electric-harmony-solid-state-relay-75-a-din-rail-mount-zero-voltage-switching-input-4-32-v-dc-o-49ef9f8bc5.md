@@ -36,8 +36,8 @@ Use the manufacturer configuration named Harmony, Solid state relay, 75 A, DIN r
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony, Solid state relay, 75 A, DIN rail mount, zero voltage switching, input 4…32 V DC, output 48…660 V AC ([source](https://www.se.com/us/en/download/document/SSP1A475BD-3dCAD/))
-- Source document: SSP1A475BD-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=SSP1A475BD-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://download.se.com/files?p_Doc_Ref=SSP1A475BD-3dCAD&p_enDocType=CAD))
+- Source document: SSP1A475BD-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-75-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-49ef9f8bc5%3Ase-55a497db69eb8871f53d/download?source=1))
+- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-75-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-49ef9f8bc5%3Ase-55a497db69eb8871f53d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SSP1A475BD-3dCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=SSP1A475BD-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-75-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-49ef9f8bc5%3Ase-55a497db69eb8871f53d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-75-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-49ef9f8bc5/se-55a497db69eb8871f53d)
 - Redistribution: unknown
 - Original SHA-256: cc260933637778da02edae8dedfb2d2b5491530587a0347f0a1f016a0eeb5240
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1A475BD-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SSP1A475BD-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-75-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-49ef9f8bc5%3Ase-55a497db69eb8871f53d/download?source=1)
 - Delivery: source-bundle; ZIP; 835705 bytes
 - Delivery SHA-256: 57fd4747b1b9f6e309bddc09f71c711ef78b47e92b52575261919f6bad9d8a9c
 

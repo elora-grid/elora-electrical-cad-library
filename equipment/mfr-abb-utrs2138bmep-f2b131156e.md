@@ -36,7 +36,7 @@ UTRS2138BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTRS2138BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS2138BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTRS2138BMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS2138BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTRS2138BMEP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS2138BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: UTRS2138BMEP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs2138bmep-f2b131156e%3Aabb-65d61284bb30d2c91ed8/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS2138BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs2138bmep-f2b131156e%3Aabb-65d61284bb30d2c91ed8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-utrs2138bmep-f2b131156e/abb-65d61284bb30d2c91ed8)
 - Redistribution: unknown
 - Original SHA-256: b560578755fb0dcd778c28452c040e5381edd74b326109163826c32053a4b389
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS2138BMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS2138BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs2138bmep-f2b131156e%3Aabb-65d61284bb30d2c91ed8/download?source=1)
 - Delivery: original; PDF; 134935 bytes
 - Delivery SHA-256: b560578755fb0dcd778c28452c040e5381edd74b326109163826c32053a4b389
 

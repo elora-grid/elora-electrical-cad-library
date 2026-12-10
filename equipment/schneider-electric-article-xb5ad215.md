@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB5ADx15_2024&p_File_Name=XB5ADx15.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5ad215%3Anative-22c7c7bfcf2409dfc1ccc21e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb5ad215/native-22c7c7bfcf2409dfc1ccc21e-step)
 - Redistribution: unknown
 - Original SHA-256: 22c7c7bfcf2409dfc1ccc21e33663419ae062c83fe52a118c6d41b106612ea15
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/in/en/product/XB5AD215/selector-switch-harmony-xb5-grey-plastic-black-22mm-2-positions-stay-put-1-no-compact-push-in-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB5ADx15_2024&p_File_Name=XB5ADx15.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5ad215%3Anative-22c7c7bfcf2409dfc1ccc21e-step/download?source=1)
 - [Rights evidence](https://www.se.com/in/en/product/XB5AD215/selector-switch-harmony-xb5-grey-plastic-black-22mm-2-positions-stay-put-1-no-compact-push-in-terminals/)
 - Delivery: original; STEP; 2842588 bytes
 - Delivery SHA-256: 22c7c7bfcf2409dfc1ccc21e33663419ae062c83fe52a118c6d41b106612ea15
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB5ADx15_2024&p_File_Name=XB5ADx15_2D-back.DWG&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5ad215%3Anative-be2182462d46decb916c94c0-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb5ad215/native-be2182462d46decb916c94c0-dwg)
 - Redistribution: unknown
 - Original SHA-256: be2182462d46decb916c94c09a5f1eb4e2540ac96d19f3853b0ecec0953ad82a
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/in/en/product/XB5AD215/selector-switch-harmony-xb5-grey-plastic-black-22mm-2-positions-stay-put-1-no-compact-push-in-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB5ADx15_2024&p_File_Name=XB5ADx15_2D-back.DWG&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5ad215%3Anative-be2182462d46decb916c94c0-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/in/en/product/XB5AD215/selector-switch-harmony-xb5-grey-plastic-black-22mm-2-positions-stay-put-1-no-compact-push-in-terminals/)
 - Delivery: original; DWG; 79606 bytes
 - Delivery SHA-256: be2182462d46decb916c94c09a5f1eb4e2540ac96d19f3853b0ecec0953ad82a

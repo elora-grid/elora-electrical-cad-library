@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OTDC315-630FV22\_STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC315-630FV22_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc315-630f22-otdc315-630fv22-igs-file-6bc3507ff6%3Afb43970a8da55bec3d77/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-otdc315-630f22-otdc315-630fv22-igs-file-6bc3507ff6/fb43970a8da55bec3d77)
 - Redistribution: unknown
 - Original SHA-256: fb43970a8da55bec3d77487d1a1755ff4fcbb942d7ffedc2b297ce94afda2f9d
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDC315-630FV22_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc315-630f22-otdc315-630fv22-igs-file-6bc3507ff6%3Afb43970a8da55bec3d77/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDC315-630FV22_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc315-630f22-otdc315-630fv22-igs-file-6bc3507ff6%3Afb43970a8da55bec3d77/download?source=1)
 - Delivery: original; STEP; 19226108 bytes
 - Delivery SHA-256: fb43970a8da55bec3d77487d1a1755ff4fcbb942d7ffedc2b297ce94afda2f9d
 

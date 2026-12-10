@@ -2,7 +2,7 @@
 
 Eaton MSC-D-10-M9(230V50/60HZ) — DOL starter, 380 V 400 V 415 V: 4 kW, Ir= 6.3 - 10 A, 230 V 50Hz/60Hz, AC. Retained manufacturer CAD files and drawings for automation design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115913) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115913.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115913.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115913) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115913.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115913.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115913)
 
 - Category: Automation & controls
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 115913 ([source](https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad_files_001.zip))
-- Manufacturer type: MSC-D-10-M9(230V50/60HZ) ([source](https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad_files_001.zip))
+- Manufacturer reference: 115913 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115913))
+- Manufacturer type: MSC-D-10-M9(230V50/60HZ) ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115913))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115913))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use msc\_d\_bg1.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115913)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_d_bg1.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115913%3Anative-9c4306a29094281f91f39a0f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-115913/native-9c4306a29094281f91f39a0f-step)
 - Redistribution: unknown
 - Original SHA-256: 9c4306a29094281f91f39a0fae42770e960b67563e5cf54ba160ebe227d9e054
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_d_bg1.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115913%3Anative-9c4306a29094281f91f39a0f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_d_bg1.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115913%3Anative-9c4306a29094281f91f39a0f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 460814 bytes
 - Delivery SHA-256: b445bdaa2cbf6b54410d5639c19169d970e96228f6bd46672a8fa168e8732d0d
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-d-bg1.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115913%3Anative-9b8e0d45d72c2a463edf0b6a-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-115913/native-9b8e0d45d72c2a463edf0b6a-dwg)
 - Redistribution: unknown
 - Original SHA-256: 9b8e0d45d72c2a463edf0b6a02bfcfbcdddc618e4eedbc4ecaec366effddc3d7
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-d-bg1.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115913%3Anative-9b8e0d45d72c2a463edf0b6a-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-d-bg1.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115913%3Anative-9b8e0d45d72c2a463edf0b6a-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 475596 bytes
 - Delivery SHA-256: 2f27c3cca9aeb34bdd6ef4763c09f05cdc084e89c15a42c9469ad8aa6109192b
 

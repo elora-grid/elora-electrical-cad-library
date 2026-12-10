@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys G - Edgwise Terminal Extension 4P
 
 - Manufacturer drawing identity: TeSys G - Edgwise Terminal Extension 4P G115-225 ([source](https://www.se.com/us/en/download/document/MCADPD0004293_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0004293_3D-CAD/))
-- Source document: MCADPD0004293\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004293_2D-front.dxf&p_Doc_Ref=MCADPD0004293_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004293\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004293_3D-simplified.stp&p_Doc_Ref=MCADPD0004293_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 62 × 24.4 × 129.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004293_3D-simplified.stp&p_Doc_Ref=MCADPD0004293_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004293\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-edgwise-terminal-extension-4p-g115-225-2c34a88040%3Ase-825113fb2bd7e6e977dc/download?source=1))
+- Source document: MCADPD0004293\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-edgwise-terminal-extension-4p-g115-225-2c34a88040%3Ase-bb65f6460e8363602338/download?source=1))
+- Source-model envelope: 62 × 24.4 × 129.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-edgwise-terminal-extension-4p-g115-225-2c34a88040%3Ase-bb65f6460e8363602338/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004293_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004293_2D-front.dxf&p_Doc_Ref=MCADPD0004293_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-edgwise-terminal-extension-4p-g115-225-2c34a88040%3Ase-825113fb2bd7e6e977dc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-edgwise-terminal-extension-4p-g115-225-2c34a88040/se-825113fb2bd7e6e977dc)
 - Redistribution: unknown
 - Original SHA-256: c028015df22edb5768230fb7e38db48664ee1d393403566a21dbff53cf15deba
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004293_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004293_2D-front.dxf&p_Doc_Ref=MCADPD0004293_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-edgwise-terminal-extension-4p-g115-225-2c34a88040%3Ase-825113fb2bd7e6e977dc/download?source=1)
 - Delivery: original; DXF; 27659 bytes
 - Delivery SHA-256: c028015df22edb5768230fb7e38db48664ee1d393403566a21dbff53cf15deba
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004293_3D-simplified.stp&p_Doc_Ref=MCADPD0004293_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-edgwise-terminal-extension-4p-g115-225-2c34a88040%3Ase-bb65f6460e8363602338/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-edgwise-terminal-extension-4p-g115-225-2c34a88040/se-bb65f6460e8363602338)
 - Redistribution: unknown
 - Original SHA-256: db0da60811f234c35308123a8c9a068ffbdee1d20bd54dbcb12f9ddbc083fab9
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004293_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004293_3D-simplified.stp&p_Doc_Ref=MCADPD0004293_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-edgwise-terminal-extension-4p-g115-225-2c34a88040%3Ase-bb65f6460e8363602338/download?source=1)
 - Delivery: source-bundle; ZIP; 124546 bytes
 - Delivery SHA-256: 592e04f5279d9c80795f58633c5e454eafa9c48866d5915853cfda315dee8809
 

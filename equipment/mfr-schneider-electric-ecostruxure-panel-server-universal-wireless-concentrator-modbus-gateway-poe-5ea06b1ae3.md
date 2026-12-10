@@ -36,9 +36,9 @@ Use the manufacturer configuration named EcoStruxure Panel Server - universal wi
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EcoStruxure Panel Server - universal wireless, concentrator modbus gateway POE ([source](https://www.se.com/us/en/download/document/PAS600P_3D-CAD/))
-- Source document: PAS600P\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PAS600P_2D-front.dxf&p_Doc_Ref=PAS600P_3D-CAD&p_enDocType=CAD))
-- Source document: PAS600P\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PAS600P_3D-simplified.stp&p_Doc_Ref=PAS600P_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 72 × 99.1 × 71.4 mm ([source](https://download.se.com/files?p_File_Name=PAS600P_3D-simplified.stp&p_Doc_Ref=PAS600P_3D-CAD&p_enDocType=CAD))
+- Source document: PAS600P\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-wireless-concentrator-modbus-gateway-poe-5ea06b1ae3%3Ase-c5a371ccf1918dfa39bf/download?source=1))
+- Source document: PAS600P\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-wireless-concentrator-modbus-gateway-poe-5ea06b1ae3%3Ase-36041332e88f4029dff2/download?source=1))
+- Source-model envelope: 72 × 99.1 × 71.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-wireless-concentrator-modbus-gateway-poe-5ea06b1ae3%3Ase-36041332e88f4029dff2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/PAS600P_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=PAS600P_2D-front.dxf&p_Doc_Ref=PAS600P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-wireless-concentrator-modbus-gateway-poe-5ea06b1ae3%3Ase-c5a371ccf1918dfa39bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ecostruxure-panel-server-universal-wireless-concentrator-modbus-gateway-poe-5ea06b1ae3/se-c5a371ccf1918dfa39bf)
 - Redistribution: unknown
 - Original SHA-256: 07a7bb4a5cec0f28bded3622d76a57db291debc0bab702bed05274162cdaa2c8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PAS600P_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PAS600P_2D-front.dxf&p_Doc_Ref=PAS600P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-wireless-concentrator-modbus-gateway-poe-5ea06b1ae3%3Ase-c5a371ccf1918dfa39bf/download?source=1)
 - Delivery: original; DXF; 84158 bytes
 - Delivery SHA-256: 07a7bb4a5cec0f28bded3622d76a57db291debc0bab702bed05274162cdaa2c8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=PAS600P_3D-simplified.stp&p_Doc_Ref=PAS600P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-wireless-concentrator-modbus-gateway-poe-5ea06b1ae3%3Ase-36041332e88f4029dff2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ecostruxure-panel-server-universal-wireless-concentrator-modbus-gateway-poe-5ea06b1ae3/se-36041332e88f4029dff2)
 - Redistribution: unknown
 - Original SHA-256: fc111a9d96d4976a5d74d95461547bc97cf053864ea0f58cf2dbd5acfeb3466b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PAS600P_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PAS600P_3D-simplified.stp&p_Doc_Ref=PAS600P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-universal-wireless-concentrator-modbus-gateway-poe-5ea06b1ae3%3Ase-36041332e88f4029dff2/download?source=1)
 - Delivery: source-bundle; ZIP; 453858 bytes
 - Delivery SHA-256: a6d8612582871a31c01a0dd3ed88ca1071f1371a1abb39e9457334a9f0160c73
 

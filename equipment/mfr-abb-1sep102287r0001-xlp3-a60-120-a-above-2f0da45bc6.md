@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5642&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep102287r0001-xlp3-a60-120-a-above-2f0da45bc6%3Anative-ad74ade1b803f35350df6c36-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep102287r0001-xlp3-a60-120-a-above-2f0da45bc6/native-ad74ade1b803f35350df6c36-dxf)
 - Redistribution: unknown
 - Original SHA-256: ad74ade1b803f35350df6c362a8bd2f982a264282b0cd439e562791d53b281a2
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5642&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep102287r0001-xlp3-a60-120-a-above-2f0da45bc6%3Anative-ad74ade1b803f35350df6c36-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5642&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep102287r0001-xlp3-a60-120-a-above-2f0da45bc6%3Anative-ad74ade1b803f35350df6c36-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 1626546 bytes
 - Delivery SHA-256: 633a2e97fe8b07c773d4cecbfa876b7a491bbc24257d23fcad111312aed134af
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A0358&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep102287r0001-xlp3-a60-120-a-above-2f0da45bc6%3Anative-91211926d5f80da3cc79da2e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep102287r0001-xlp3-a60-120-a-above-2f0da45bc6/native-91211926d5f80da3cc79da2e-step)
 - Redistribution: unknown
 - Original SHA-256: 91211926d5f80da3cc79da2ecac79c1929cad654514e2ffa5895f89964d94326
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A0358&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep102287r0001-xlp3-a60-120-a-above-2f0da45bc6%3Anative-91211926d5f80da3cc79da2e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A0358&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep102287r0001-xlp3-a60-120-a-above-2f0da45bc6%3Anative-91211926d5f80da3cc79da2e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 734458 bytes
 - Delivery SHA-256: cfb3dc00684c58062a70a8e502b661104c52c0e7f225fac2929d5539ee5488ab
 

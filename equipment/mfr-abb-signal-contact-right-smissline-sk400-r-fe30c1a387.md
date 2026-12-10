@@ -36,8 +36,8 @@ Use the manufacturer configuration named signal contact right SMISSLINE SK400 R.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: signal contact right SMISSLINE SK400 R ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SIGNAL%20CONTACT%20RIGHT%20SK400R&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE SIGNAL CONTACT RIGHT SK400R ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SIGNAL%20CONTACT%20RIGHT%20SK400R&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 91.3 × 75.3 × 13.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SIGNAL%20CONTACT%20RIGHT%20SK400R&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE SIGNAL CONTACT RIGHT SK400R ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-signal-contact-right-smissline-sk400-r-fe30c1a387%3Aabb-724677f43bb0b5f124c1/download?source=1))
+- Source-model envelope: 91.3 × 75.3 × 13.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-signal-contact-right-smissline-sk400-r-fe30c1a387%3Aabb-724677f43bb0b5f124c1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SIGNAL%20CONTACT%20RIGHT%20SK400R&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SIGNAL%20CONTACT%20RIGHT%20SK400R&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-signal-contact-right-smissline-sk400-r-fe30c1a387%3Aabb-724677f43bb0b5f124c1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-signal-contact-right-smissline-sk400-r-fe30c1a387/abb-724677f43bb0b5f124c1)
 - Redistribution: unknown
 - Original SHA-256: e3a6238ed2b2c765957c317555ebda05fcb9f9436d52cfebd03602c36432aaf3
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SIGNAL%20CONTACT%20RIGHT%20SK400R&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SIGNAL%20CONTACT%20RIGHT%20SK400R&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-signal-contact-right-smissline-sk400-r-fe30c1a387%3Aabb-724677f43bb0b5f124c1/download?source=1)
 - Delivery: original; STEP; 237884 bytes
 - Delivery SHA-256: e3a6238ed2b2c765957c317555ebda05fcb9f9436d52cfebd03602c36432aaf3
 

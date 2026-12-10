@@ -36,7 +36,7 @@ UTRS213CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTRS213CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTRS213CMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTRS213CMEP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: UTRS213CMEP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs213cmep-7165fe8431%3Aabb-e02c53f8ca42a82d1987/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs213cmep-7165fe8431%3Aabb-e02c53f8ca42a82d1987/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-utrs213cmep-7165fe8431/abb-e02c53f8ca42a82d1987)
 - Redistribution: unknown
 - Original SHA-256: 793abfca725b9d51496d7c045cb03bbd60fc0d42d8dd3ddde61618b0a9fe53c6
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs213cmep-7165fe8431%3Aabb-e02c53f8ca42a82d1987/download?source=1)
 - Delivery: original; PDF; 168377 bytes
 - Delivery SHA-256: 793abfca725b9d51496d7c045cb03bbd60fc0d42d8dd3ddde61618b0a9fe53c6
 

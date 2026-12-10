@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys F magnetic latching contactor - 4
 
 - Manufacturer drawing identity: TeSys F magnetic latching contactor - 4P (3NO) - 275 A - AC-1 ([source](https://www.se.com/us/en/download/document/MCADPP0003379_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPP0003379_3D-CAD/))
-- Source document: MCADPP0003379\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003379_2D-front.dxf&p_Doc_Ref=MCADPP0003379_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003379\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003379_3D-simplified.stp&p_Doc_Ref=MCADPP0003379_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 212.3 × 181.5 × 174 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003379_3D-simplified.stp&p_Doc_Ref=MCADPP0003379_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003379\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-magnetic-latching-contactor-4p-3no-275-a-ac-1-122d1deedc%3Ase-0b1f12c07adfc103c17d/download?source=1))
+- Source document: MCADPP0003379\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-magnetic-latching-contactor-4p-3no-275-a-ac-1-122d1deedc%3Ase-bfcae42585760b82d084/download?source=1))
+- Source-model envelope: 212.3 × 181.5 × 174 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-magnetic-latching-contactor-4p-3no-275-a-ac-1-122d1deedc%3Ase-bfcae42585760b82d084/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003379_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003379_2D-front.dxf&p_Doc_Ref=MCADPP0003379_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-magnetic-latching-contactor-4p-3no-275-a-ac-1-122d1deedc%3Ase-0b1f12c07adfc103c17d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-magnetic-latching-contactor-4p-3no-275-a-ac-1-122d1deedc/se-0b1f12c07adfc103c17d)
 - Redistribution: unknown
 - Original SHA-256: 32c2bbb65cd0ff58665f4eb4ab40ebfa6140e34da95b6b8857f1c2e6f3e9e767
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003379_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003379_2D-front.dxf&p_Doc_Ref=MCADPP0003379_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-magnetic-latching-contactor-4p-3no-275-a-ac-1-122d1deedc%3Ase-0b1f12c07adfc103c17d/download?source=1)
 - Delivery: original; DXF; 25678 bytes
 - Delivery SHA-256: 32c2bbb65cd0ff58665f4eb4ab40ebfa6140e34da95b6b8857f1c2e6f3e9e767
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003379_3D-simplified.stp&p_Doc_Ref=MCADPP0003379_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-magnetic-latching-contactor-4p-3no-275-a-ac-1-122d1deedc%3Ase-bfcae42585760b82d084/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-magnetic-latching-contactor-4p-3no-275-a-ac-1-122d1deedc/se-bfcae42585760b82d084)
 - Redistribution: unknown
 - Original SHA-256: 64063a6c18fb2f3afee11a533826b343a81021ee162a5825d2531bf7b44c5c4a
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003379_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003379_3D-simplified.stp&p_Doc_Ref=MCADPP0003379_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-magnetic-latching-contactor-4p-3no-275-a-ac-1-122d1deedc%3Ase-bfcae42585760b82d084/download?source=1)
 - Delivery: source-bundle; ZIP; 85235 bytes
 - Delivery SHA-256: 643820a72aa5b48651699031bcb09348846fb20fe142cab0014b87df4d0f08d8
 

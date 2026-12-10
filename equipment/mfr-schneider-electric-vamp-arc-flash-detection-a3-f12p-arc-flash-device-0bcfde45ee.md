@@ -36,9 +36,9 @@ Use the manufacturer configuration named Vamp Arc Flash Detection A3 F12P Arc fl
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Vamp Arc Flash Detection A3 F12P Arc flash device ([source](https://www.se.com/us/en/download/document/REL52921_3D-CAD/))
-- Source document: REL52921\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL52921_2D-front.dxf&p_Doc_Ref=REL52921_3D-CAD&p_enDocType=CAD))
-- Source document: REL52921\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL52921_3D-simplified.stp&p_Doc_Ref=REL52921_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 81.8 × 159.5 × 126.2 mm ([source](https://download.se.com/files?p_File_Name=REL52921_3D-simplified.stp&p_Doc_Ref=REL52921_3D-CAD&p_enDocType=CAD))
+- Source document: REL52921\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3-f12p-arc-flash-device-0bcfde45ee%3Ase-5efca8409ea540aa2772/download?source=1))
+- Source document: REL52921\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3-f12p-arc-flash-device-0bcfde45ee%3Ase-cbbd64191ca714cc2105/download?source=1))
+- Source-model envelope: 81.8 × 159.5 × 126.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3-f12p-arc-flash-device-0bcfde45ee%3Ase-cbbd64191ca714cc2105/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/REL52921_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL52921_2D-front.dxf&p_Doc_Ref=REL52921_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3-f12p-arc-flash-device-0bcfde45ee%3Ase-5efca8409ea540aa2772/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vamp-arc-flash-detection-a3-f12p-arc-flash-device-0bcfde45ee/se-5efca8409ea540aa2772)
 - Redistribution: unknown
 - Original SHA-256: 73f1c1c27adfb16021bfcc020c5395bc7fae43fba7f971cd078790e3fec51cf4
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL52921_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL52921_2D-front.dxf&p_Doc_Ref=REL52921_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3-f12p-arc-flash-device-0bcfde45ee%3Ase-5efca8409ea540aa2772/download?source=1)
 - Delivery: original; DXF; 49809 bytes
 - Delivery SHA-256: 73f1c1c27adfb16021bfcc020c5395bc7fae43fba7f971cd078790e3fec51cf4
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL52921_3D-simplified.stp&p_Doc_Ref=REL52921_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3-f12p-arc-flash-device-0bcfde45ee%3Ase-cbbd64191ca714cc2105/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vamp-arc-flash-detection-a3-f12p-arc-flash-device-0bcfde45ee/se-cbbd64191ca714cc2105)
 - Redistribution: unknown
 - Original SHA-256: 2a431a9685de200db28e04fe6a160ddb223f0f5eadf3c88236b72b40a757438e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL52921_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL52921_3D-simplified.stp&p_Doc_Ref=REL52921_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3-f12p-arc-flash-device-0bcfde45ee%3Ase-cbbd64191ca714cc2105/download?source=1)
 - Delivery: source-bundle; ZIP; 470864 bytes
 - Delivery SHA-256: 85c8a696cfcec17fac1f290dbe17ad323a99afe476afdca4e2d8d219071a92b8
 

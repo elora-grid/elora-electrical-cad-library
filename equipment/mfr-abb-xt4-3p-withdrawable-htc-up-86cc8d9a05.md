@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT4 3p WITHDRAWABLE HTC UP.
 
 - Manufacturer drawing identity: XT4 3p WITHDRAWABLE HTC UP ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0644&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0644&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0644; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0644&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 105 × 82.5 × 76.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0644&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0644; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-htc-up-86cc8d9a05%3Aabb-42e2808a6a96763d4830/download?source=1))
+- Source-model envelope: 105 × 82.5 × 76.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-htc-up-86cc8d9a05%3Aabb-42e2808a6a96763d4830/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0644&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0644&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-htc-up-86cc8d9a05%3Aabb-42e2808a6a96763d4830/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt4-3p-withdrawable-htc-up-86cc8d9a05/abb-42e2808a6a96763d4830)
 - Redistribution: unknown
 - Original SHA-256: 90d2cdc2a0e2ec71de6005021362410eecf70d5521519c8f984005552221b4f8
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0644&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0644&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-htc-up-86cc8d9a05%3Aabb-42e2808a6a96763d4830/download?source=1)
 - Delivery: source-bundle; ZIP; 25160 bytes
 - Delivery SHA-256: 9cf05119b1b60582cf0231c3d564187f4dfe3139447665394dd7c0963c750129
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0644.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0644&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-htc-up-86cc8d9a05%3Aabb-42e2808a6a96763d4830/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 90d2cdc2a0e2ec71de6005021362410eecf70d5521519c8f984005552221b4f8
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0644&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0644&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-htc-up-86cc8d9a05%3Aabb-42e2808a6a96763d4830/download?source=1)
 - Delivery: converted; DXF; 47044 bytes
 - Delivery SHA-256: 6b14668df37b28cd984f27aada17e1cadeb6b3c6cdadf5451d438a2b74fe1894
 

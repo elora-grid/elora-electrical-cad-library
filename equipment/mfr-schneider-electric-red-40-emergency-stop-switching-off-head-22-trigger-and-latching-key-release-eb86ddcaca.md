@@ -36,9 +36,9 @@ Use the manufacturer configuration named red Ø40 Emergency stop, switching off 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: red Ø40 Emergency stop, switching off head Ø22 trigger and latching key release ([source](https://www.se.com/us/en/download/document/MCADID0005547_3D-CAD/))
-- Source document: MCADID0005547\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005547_2D-front.dxf&p_Doc_Ref=MCADID0005547_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005547\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005547_3D-simplified.stp&p_Doc_Ref=MCADID0005547_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 40 × 39.8 × 74.8 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005547_3D-simplified.stp&p_Doc_Ref=MCADID0005547_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005547\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-head-22-trigger-and-latching-key-release-eb86ddcaca%3Ase-91c87ec84ac2fb2cd13f/download?source=1))
+- Source document: MCADID0005547\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-head-22-trigger-and-latching-key-release-eb86ddcaca%3Ase-2792d7bc9eb114b388cc/download?source=1))
+- Source-model envelope: 40 × 39.8 × 74.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-head-22-trigger-and-latching-key-release-eb86ddcaca%3Ase-2792d7bc9eb114b388cc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005547_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005547_2D-front.dxf&p_Doc_Ref=MCADID0005547_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-head-22-trigger-and-latching-key-release-eb86ddcaca%3Ase-91c87ec84ac2fb2cd13f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-red-40-emergency-stop-switching-off-head-22-trigger-and-latching-key-release-eb86ddcaca/se-91c87ec84ac2fb2cd13f)
 - Redistribution: unknown
 - Original SHA-256: a1c9d990f248352fb55f84c21f652a76cca5771cb34f136c1193375b66dc32ff
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005547_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005547_2D-front.dxf&p_Doc_Ref=MCADID0005547_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-head-22-trigger-and-latching-key-release-eb86ddcaca%3Ase-91c87ec84ac2fb2cd13f/download?source=1)
 - Delivery: original; DXF; 13808 bytes
 - Delivery SHA-256: a1c9d990f248352fb55f84c21f652a76cca5771cb34f136c1193375b66dc32ff
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005547_3D-simplified.stp&p_Doc_Ref=MCADID0005547_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-head-22-trigger-and-latching-key-release-eb86ddcaca%3Ase-2792d7bc9eb114b388cc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-red-40-emergency-stop-switching-off-head-22-trigger-and-latching-key-release-eb86ddcaca/se-2792d7bc9eb114b388cc)
 - Redistribution: unknown
 - Original SHA-256: 2105473f54f741c4ca65c9b48077bb2a2bdd43203a1495b445e995b23173d5be
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005547_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005547_3D-simplified.stp&p_Doc_Ref=MCADID0005547_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-head-22-trigger-and-latching-key-release-eb86ddcaca%3Ase-2792d7bc9eb114b388cc/download?source=1)
 - Delivery: source-bundle; ZIP; 85245 bytes
 - Delivery SHA-256: 99a98bcc9c5b587a070b7d2bf3a2126b6434bc650806d2824201fa7ce813a564
 

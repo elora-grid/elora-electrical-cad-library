@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys GS - switch-disconnector fuse - 4
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - switch-disconnector fuse - 4 P - 50 A - NFC 14 x 51 mm ([source](https://www.se.com/us/en/download/document/MCADPD0003829_3D-CAD/))
-- Source document: MCADPD0003905\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003905_2D-front.dxf&p_Doc_Ref=MCADPD0003905_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003829\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003829_3D-simplified.stp&p_Doc_Ref=MCADPD0003829_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 121 × 87 × 132 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003829_3D-simplified.stp&p_Doc_Ref=MCADPD0003829_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003905\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-50-a-nfc-14-x-51-mm-7afc2edbbe%3Ase-089a582596d80fa66a81/download?source=1))
+- Source document: MCADPD0003829\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-50-a-nfc-14-x-51-mm-7afc2edbbe%3Ase-1427916ee306662fbc74/download?source=1))
+- Source-model envelope: 121 × 87 × 132 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-50-a-nfc-14-x-51-mm-7afc2edbbe%3Ase-1427916ee306662fbc74/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003829_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003905_2D-front.dxf&p_Doc_Ref=MCADPD0003905_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-50-a-nfc-14-x-51-mm-7afc2edbbe%3Ase-089a582596d80fa66a81/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-50-a-nfc-14-x-51-mm-7afc2edbbe/se-089a582596d80fa66a81)
 - Redistribution: unknown
 - Original SHA-256: 309bf75ea737c58cdc7a7fe65f65963059abf8c722145724fbe5190543f0ae6a
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003905_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003905_2D-front.dxf&p_Doc_Ref=MCADPD0003905_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-50-a-nfc-14-x-51-mm-7afc2edbbe%3Ase-089a582596d80fa66a81/download?source=1)
 - Delivery: original; DXF; 22107 bytes
 - Delivery SHA-256: 309bf75ea737c58cdc7a7fe65f65963059abf8c722145724fbe5190543f0ae6a
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003829_3D-simplified.stp&p_Doc_Ref=MCADPD0003829_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-50-a-nfc-14-x-51-mm-7afc2edbbe%3Ase-1427916ee306662fbc74/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-50-a-nfc-14-x-51-mm-7afc2edbbe/se-1427916ee306662fbc74)
 - Redistribution: unknown
 - Original SHA-256: c784019ccae1447ef642580ffd2c3afd32c848d87a087fca1260f12235398d5b
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003829_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003829_3D-simplified.stp&p_Doc_Ref=MCADPD0003829_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-4-p-50-a-nfc-14-x-51-mm-7afc2edbbe%3Ase-1427916ee306662fbc74/download?source=1)
 - Delivery: source-bundle; ZIP; 122589 bytes
 - Delivery SHA-256: e9010e0313e36b6d752777ae7e9686bcecb5a2912bc57cfe915f972ac361ae90
 

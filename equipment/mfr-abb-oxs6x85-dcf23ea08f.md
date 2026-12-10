@@ -38,8 +38,8 @@ stp-file, OXS6X85, 1SCA101647R1001, SHAFT for selector handle, OXS6X85.stp
 
 - Manufacturer configuration: stp-file, OXS6X85, 1SCA101647R1001, SHAFT for selector handle, OXS6X85.stp ([source](https://search.abb.com/library/Download.aspx?DocumentID=OXS6X85.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OXS6X85 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OXS6X85.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OXS6X85.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OXS6X85.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 8.5 × 85 × 6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OXS6X85.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OXS6X85.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oxs6x85-dcf23ea08f%3Aabb-130a99167fe42335a69a/download?source=1))
+- Source-model envelope: 8.5 × 85 × 6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oxs6x85-dcf23ea08f%3Aabb-130a99167fe42335a69a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OXS6X85.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OXS6X85.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oxs6x85-dcf23ea08f%3Aabb-130a99167fe42335a69a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oxs6x85-dcf23ea08f/abb-130a99167fe42335a69a)
 - Redistribution: unknown
 - Original SHA-256: 6af713e3d0ae3b64fa2c519e7c3aaddf8ad33aa0b37baeceaad7eacfe0c94598
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OXS6X85.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OXS6X85.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oxs6x85-dcf23ea08f%3Aabb-130a99167fe42335a69a/download?source=1)
 - Delivery: original; STEP; 93758 bytes
 - Delivery SHA-256: 6af713e3d0ae3b64fa2c519e7c3aaddf8ad33aa0b37baeceaad7eacfe0c94598
 

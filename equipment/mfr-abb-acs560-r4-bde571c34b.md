@@ -33,7 +33,7 @@ Use the manufacturer configuration named ACS560, R4.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ACS560, R4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107046A5498&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107046A5498; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107046A5498&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107046A5498; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs560-r4-bde571c34b%3Aabb-513db03ad46f6257123f/download?source=1))
 
 ## What the equipment does
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107046A5498&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs560-r4-bde571c34b%3Aabb-513db03ad46f6257123f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs560-r4-bde571c34b/abb-513db03ad46f6257123f)
 - Redistribution: unknown
 - Original SHA-256: 4f24b512a695985e58d424eecbd1a9f51266b5cd1a1953da09b9200a98985dbb
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107046A5498&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107046A5498&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs560-r4-bde571c34b%3Aabb-513db03ad46f6257123f/download?source=1)
 - Delivery: original; ZIP; 694770 bytes
 - Delivery SHA-256: 4f24b512a695985e58d424eecbd1a9f51266b5cd1a1953da09b9200a98985dbb
 

@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D mechanical model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Low_Profile/PS_15xx/PS_15xx.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-15xx%3Aaltech-ps-15xx-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-ps-15xx/altech-ps-15xx-step)
 - Redistribution: unknown
 - Original SHA-256: 42018d17e93c5ca44b945644ae840dc7b35ae6d51fa1e4b83338c4e027bbe099
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech Corporation
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Low_Profile/PS_15xx/PS_15xx.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-15xx%3Aaltech-ps-15xx-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Low_Profile/PS_15xx/PS_15xx.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-15xx%3Aaltech-ps-15xx-step/download?source=1)
 - Delivery: original; STEP; 1922561 bytes
 - Delivery SHA-256: 42018d17e93c5ca44b945644ae840dc7b35ae6d51fa1e4b83338c4e027bbe099
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Low_Profile/PS_15xx/PS_15xx_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-15xx%3Aaltech-ps-15xx-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: fc8d25af5038c0c27eb7022e90ff9d384280c636aec5415726bf0d71fa9cb842
@@ -115,13 +115,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PS\_15xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Low_Profile/PS_15xx/PS_15xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-15xx%3Aaltech-ps-15xx-dxf/download?source=1)
 
 ### PS\_15xx\_D.dxf
 
 - Format: DXF
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Low_Profile/PS_15xx/PS_15xx_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-15xx%3Aaltech-ps-15xx-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7a4a2725c9d15e189b75da210e4ab1bae4b7648ca414194ec2908df67e17fb7b
@@ -130,6 +130,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PS\_15xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Low_Profile/PS_15xx/PS_15xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-15xx%3Aaltech-ps-15xx-dxf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

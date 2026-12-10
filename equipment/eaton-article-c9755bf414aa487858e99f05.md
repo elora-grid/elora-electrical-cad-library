@@ -2,7 +2,7 @@
 
 Eaton 170M7160 — High speed square body fuse, 3000 A, AC 690 V, 300 kA, 2 x size 4, 105 x 230 x 60 mm, aR, IEC, type K indicator. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c9755bf414aa487858e99f05) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-c9755bf414aa487858e99f05.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-c9755bf414aa487858e99f05.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/2e2cd6d7-cc36-4496-9852-c5faaa79c356/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c9755bf414aa487858e99f05) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-c9755bf414aa487858e99f05.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-c9755bf414aa487858e99f05.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c9755bf414aa487858e99f05)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -33,8 +33,8 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170M7160 ([source](https://ecat.eaton.com/downloads/2e2cd6d7-cc36-4496-9852-c5faaa79c356/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/2e2cd6d7-cc36-4496-9852-c5faaa79c356/cad_files_001.zip))
+- Manufacturer reference: 170M7160 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c9755bf414aa487858e99f05))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c9755bf414aa487858e99f05))
 
 ## What the equipment does
 
@@ -58,7 +58,7 @@ Use eaton-hs-square-body-fuses-mcad-3d-models-170m7160.stp to place the original
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/2e2cd6d7-cc36-4496-9852-c5faaa79c356/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/2e2cd6d7-cc36-4496-9852-c5faaa79c356/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c9755bf414aa487858e99f05)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-170m7160.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-c9755bf414aa487858e99f05%3Anative-b487f9e364f643ebe9bb7a6f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-c9755bf414aa487858e99f05/native-b487f9e364f643ebe9bb7a6f-step)
 - Redistribution: unknown
 - Original SHA-256: b487f9e364f643ebe9bb7a6fc03d5cfa2d20c85838205435e23c6834717d8d62
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-170m7160.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-c9755bf414aa487858e99f05%3Anative-b487f9e364f643ebe9bb7a6f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-170m7160.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-c9755bf414aa487858e99f05%3Anative-b487f9e364f643ebe9bb7a6f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 624934 bytes
 - Delivery SHA-256: 8ef15a1a747ce22d1c0c896fd5468cc1cb01c8e131995cc71c6abd54401bf546
 

@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-400\_400-4P4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-400-400-4p4p-bottom-73787e3ba480%3Acad-mts-400-400-4p4p-bottom-dwg-ff6b510282d9e0/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-400\_400-4P4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-400-400-4p4p-bottom-73787e3ba480/cad-mts-400-400-4p4p-bottom-dwg-ff6b510282d9e0)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-400\_400-4P4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-400-400-4p4p-bottom-73787e3ba480%3Acad-mts-400-400-4p4p-bottom-dwg-ff6b510282d9e0/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-400\_400-4P4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-400-400-4p4p-bottom-73787e3ba480/cad-mts-400-400-4p4p-front-dwg-ddbd982922d531)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-400\_400-4P4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-400-400-4p4p-bottom-73787e3ba480%3Acad-mts-400-400-4p4p-bottom-dwg-ff6b510282d9e0/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-400\_400-4P4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-400-400-4p4p-bottom-73787e3ba480/cad-mts-400-400-4p4p-top-dwg-c447e47d422edc)
 - Redistribution: unknown

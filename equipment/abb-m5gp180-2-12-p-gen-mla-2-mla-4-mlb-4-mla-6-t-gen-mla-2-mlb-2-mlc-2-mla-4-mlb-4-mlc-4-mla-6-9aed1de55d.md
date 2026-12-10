@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 3GZF500018-1355
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1355&LanguageCode=en&DocumentPartId=M5GP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m5gp180-2-12-p-gen-mla-2-mla-4-mlb-4-mla-6-t-gen-mla-2-mlb-2-mlc-2-mla-4-mlb-4-mlc-4-mla-6-9aed1de55d%3A8cd7c33a50ba208fed50/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-m5gp180-2-12-p-gen-mla-2-mla-4-mlb-4-mla-6-t-gen-mla-2-mlb-2-mlc-2-mla-4-mlb-4-mlc-4-mla-6-9aed1de55d/8cd7c33a50ba208fed50)
 - Redistribution: unknown
 - Original SHA-256: 8cd7c33a50ba208fed50e56b6baf2c58aa1da0294df8274dd0ced454ada54180
@@ -101,9 +101,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:45:13Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1355&LanguageCode=en&DocumentPartId=M5GP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m5gp180-2-12-p-gen-mla-2-mla-4-mlb-4-mla-6-t-gen-mla-2-mlb-2-mlc-2-mla-4-mlb-4-mlc-4-mla-6-9aed1de55d%3A8cd7c33a50ba208fed50/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1355&LanguageCode=en&DocumentPartId=M5GP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m5gp180-2-12-p-gen-mla-2-mla-4-mlb-4-mla-6-t-gen-mla-2-mlb-2-mlc-2-mla-4-mlb-4-mlc-4-mla-6-9aed1de55d%3A8cd7c33a50ba208fed50/download?source=1)
 - Delivery: original; PDF; 557922 bytes
 - Delivery SHA-256: 8cd7c33a50ba208fed50e56b6baf2c58aa1da0294df8274dd0ced454ada54180
 

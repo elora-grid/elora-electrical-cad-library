@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 32V ([source](https://www.meanwell.com/Upload/PDF/DDRH-240/DDRH-240-SPEC.PDF#page=2))
-- Rated Current: 7.5A ([source](https://www.meanwell.com/Upload/PDF/DDRH-240/DDRH-240-SPEC.PDF#page=2))
-- Rated Power: 240W ([source](https://www.meanwell.com/Upload/PDF/DDRH-240/DDRH-240-SPEC.PDF#page=2))
+- Dc Voltage: 32V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-ddrh-240-datasheet/download))
+- Rated Current: 7.5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-ddrh-240-datasheet/download))
+- Rated Power: 240W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-ddrh-240-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ DDRH-240-3D.zip is the original MEAN WELL archive. Open DDRH-240.stp inside it t
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=DDRH-240. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/DDRH-240/DDRH-240-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-ddrh-240-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the DDRH-240 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/DDRH-240/DDRH-240-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-ddrh-240-32%3Afamily-cad-0bb614c2e7207018/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0bb614c2e7207018e90c0791c416bbec2b124e0423d9a19be14d3abe1d18448f

@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004440_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50akue%3Anative-9b978fea0d085774f02e3b31-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d50akue/native-9b978fea0d085774f02e3b31-zip)
 - Redistribution: unknown
 - Original SHA-256: 9b978fea0d085774f02e3b314ddf42ed9c6c3337b10b387bac608af920172ec5
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/au/en/product/LC1D50AKUE/contactor-tesys-d-tesys-deca-3p3-no-ac3-ac3e-0-to-440v-50a-100-to-250vac-dc-coil-everlink/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004440_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50akue%3Anative-9b978fea0d085774f02e3b31-zip/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/product/LC1D50AKUE/contactor-tesys-d-tesys-deca-3p3-no-ac3-ac3e-0-to-440v-50a-100-to-250vac-dc-coil-everlink/)
 - Delivery: original; ZIP; 347054 bytes
 - Delivery SHA-256: 9b978fea0d085774f02e3b314ddf42ed9c6c3337b10b387bac608af920172ec5

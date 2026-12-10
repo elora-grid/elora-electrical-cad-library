@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303600F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm1000-1250e4c8d-a6e0048aff%3Anative-d38e969be0672ea242df7723-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm1000-1250e4c8d-a6e0048aff/native-d38e969be0672ea242df7723-dxf)
 - Redistribution: unknown
 - Original SHA-256: d38e969be0672ea242df772311a314c8a7deaff0802ecab3568f5256a2452930
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303600F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm1000-1250e4c8d-a6e0048aff%3Anative-d38e969be0672ea242df7723-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303600F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm1000-1250e4c8d-a6e0048aff%3Anative-d38e969be0672ea242df7723-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 1730585 bytes
 - Delivery SHA-256: 9ddfc934d3fdc2c6362a9ad69bed7a28c96155fa813c58082013393301088342
 

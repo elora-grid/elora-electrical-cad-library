@@ -39,9 +39,9 @@ Use the manufacturer configuration named TeSys D - Contactor - LC1D4000/LC1D6500
 
 - Manufacturer drawing identity: TeSys D - Contactor - LC1D4000/LC1D6500 - 4P-AC coil ([source](https://www.se.com/us/en/download/document/MCADPD0004122_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0004122_3D-CAD/))
-- Source document: MCADPD0004122\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004122_2D-front.dxf&p_Doc_Ref=MCADPD0004122_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004122\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004122_3D-simplified.stp&p_Doc_Ref=MCADPD0004122_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 85 × 112.5 × 126.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004122_3D-simplified.stp&p_Doc_Ref=MCADPD0004122_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004122\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-lc1d4000-lc1d6500-4p-ac-coil-56c8d3bf79%3Ase-73db7f571f93701781d3/download?source=1))
+- Source document: MCADPD0004122\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-lc1d4000-lc1d6500-4p-ac-coil-56c8d3bf79%3Ase-d84a0ac025c57e51f062/download?source=1))
+- Source-model envelope: 85 × 112.5 × 126.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-lc1d4000-lc1d6500-4p-ac-coil-56c8d3bf79%3Ase-d84a0ac025c57e51f062/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004122_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004122_2D-front.dxf&p_Doc_Ref=MCADPD0004122_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-lc1d4000-lc1d6500-4p-ac-coil-56c8d3bf79%3Ase-73db7f571f93701781d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-lc1d4000-lc1d6500-4p-ac-coil-56c8d3bf79/se-73db7f571f93701781d3)
 - Redistribution: unknown
 - Original SHA-256: c91aa721babf7b3cf55276042b86f617dd927f78c4678ef3fa0d8d710ca929a4
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004122_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004122_2D-front.dxf&p_Doc_Ref=MCADPD0004122_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-lc1d4000-lc1d6500-4p-ac-coil-56c8d3bf79%3Ase-73db7f571f93701781d3/download?source=1)
 - Delivery: original; DXF; 36503 bytes
 - Delivery SHA-256: c91aa721babf7b3cf55276042b86f617dd927f78c4678ef3fa0d8d710ca929a4
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004122_3D-simplified.stp&p_Doc_Ref=MCADPD0004122_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-lc1d4000-lc1d6500-4p-ac-coil-56c8d3bf79%3Ase-d84a0ac025c57e51f062/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-lc1d4000-lc1d6500-4p-ac-coil-56c8d3bf79/se-d84a0ac025c57e51f062)
 - Redistribution: unknown
 - Original SHA-256: 04b3512f937def453dd40ba451d0670a96099e4b5d97d585b5bbc69f8f821e26
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004122_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004122_3D-simplified.stp&p_Doc_Ref=MCADPD0004122_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-lc1d4000-lc1d6500-4p-ac-coil-56c8d3bf79%3Ase-d84a0ac025c57e51f062/download?source=1)
 - Delivery: source-bundle; ZIP; 136731 bytes
 - Delivery SHA-256: 6c30475e2e2468103f410ee3463172b4c0171801522957b24aedc50e482d7773
 

@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900379D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-gtr-cvr-40w-off-24-bf-std-lk-gc40f24bfs-2e82db9d09%3Anative-1f26bbe7553b96877229cc11-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-gtr-cvr-40w-off-24-bf-std-lk-gc40f24bfs-2e82db9d09/native-1f26bbe7553b96877229cc11-zip)
 - Redistribution: unknown
 - Original SHA-256: 1f26bbe7553b96877229cc11983c5b72c3e45e7df12065b8c9dc70b6a5c7c07d
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900379D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-gtr-cvr-40w-off-24-bf-std-lk-gc40f24bfs-2e82db9d09%3Anative-1f26bbe7553b96877229cc11-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900379D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-gtr-cvr-40w-off-24-bf-std-lk-gc40f24bfs-2e82db9d09%3Anative-1f26bbe7553b96877229cc11-zip/download?source=1)
 - Delivery: original; ZIP; 4501601 bytes
 - Delivery SHA-256: 1f26bbe7553b96877229cc11983c5b72c3e45e7df12065b8c9dc70b6a5c7c07d
 

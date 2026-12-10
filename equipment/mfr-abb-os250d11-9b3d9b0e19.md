@@ -40,9 +40,9 @@ OS250D11, OS250D11P, dxf-file
 
 - Manufacturer configuration: OS250D11, OS250D11P, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311572F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS250D11 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311572F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311572F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311572F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: OS250D11.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250D11.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 193.3 × 154.2 × 154.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250D11.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC311572F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d11-9b3d9b0e19%3Aabb-aa537e565adb4b41ab41/download?source=1))
+- Source document: OS250D11.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d11-9b3d9b0e19%3Aabb-edfbe234a280920d2fcf/download?source=1))
+- Source-model envelope: 193.3 × 154.2 × 154.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d11-9b3d9b0e19%3Aabb-edfbe234a280920d2fcf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311572F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311572F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d11-9b3d9b0e19%3Aabb-aa537e565adb4b41ab41/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os250d11-9b3d9b0e19/abb-aa537e565adb4b41ab41)
 - Redistribution: unknown
 - Original SHA-256: 196c952622bc92f363ae56f1d2a6bb49a2531d200d85ffc4ec7ea58a18b514d5
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311572F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311572F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d11-9b3d9b0e19%3Aabb-aa537e565adb4b41ab41/download?source=1)
 - Delivery: source-bundle; ZIP; 177577 bytes
 - Delivery SHA-256: 8acb0d4f81b77caaffe0b74a9f89fe26f33722a14108240e3f42609c3b723ce4
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS250D11.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d11-9b3d9b0e19%3Aabb-edfbe234a280920d2fcf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os250d11-9b3d9b0e19/abb-edfbe234a280920d2fcf)
 - Redistribution: unknown
 - Original SHA-256: cb0dded4aa311f5a83e94ebd0e499f2b3f1f740331e622fcee10273d39cf3e3d
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS250D11.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS250D11.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d11-9b3d9b0e19%3Aabb-edfbe234a280920d2fcf/download?source=1)
 - Delivery: source-bundle; ZIP; 255178 bytes
 - Delivery SHA-256: 2c110013e8a5696543cb8b473f01ccc40c1b53ae12366ec6b5b588eb3a76d911
 

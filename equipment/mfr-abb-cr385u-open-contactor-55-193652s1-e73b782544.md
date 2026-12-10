@@ -34,8 +34,8 @@ Use the manufacturer configuration named CR385U OPEN CONTACTOR (55-193652S1).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CR385U OPEN CONTACTOR (55-193652S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC912406D0201; revision H ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H))
-- Source document: 1SQC912406D0201; revision H ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H))
+- Source document: 1SQC912406D0201; revision H ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr385u-open-contactor-55-193652s1-e73b782544%3Aabb-de57aa93f9f15bc8d918/download?source=1))
+- Source document: 1SQC912406D0201; revision H ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr385u-open-contactor-55-193652s1-e73b782544%3Aabb-4902b0d53a5440885cd2/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr385u-open-contactor-55-193652s1-e73b782544%3Aabb-de57aa93f9f15bc8d918/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr385u-open-contactor-55-193652s1-e73b782544/abb-de57aa93f9f15bc8d918)
 - Redistribution: unknown
 - Original SHA-256: 8f6b8151bc3bc5dde878ce9ef397094f55530e3649638ee74c411bdc057c80b0
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr385u-open-contactor-55-193652s1-e73b782544%3Aabb-de57aa93f9f15bc8d918/download?source=1)
 - Delivery: original; DWG; 246854 bytes
 - Delivery SHA-256: 8f6b8151bc3bc5dde878ce9ef397094f55530e3649638ee74c411bdc057c80b0
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC912406D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr385u-open-contactor-55-193652s1-e73b782544%3Aabb-de57aa93f9f15bc8d918/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 8f6b8151bc3bc5dde878ce9ef397094f55530e3649638ee74c411bdc057c80b0
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr385u-open-contactor-55-193652s1-e73b782544%3Aabb-de57aa93f9f15bc8d918/download?source=1)
 - Delivery: converted; DXF; 794893 bytes
 - Delivery SHA-256: d9b1be68960f4a14e7194cf6d6463b4c17912efe99b477d1cd4c89bdadda04ae
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr385u-open-contactor-55-193652s1-e73b782544%3Aabb-4902b0d53a5440885cd2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr385u-open-contactor-55-193652s1-e73b782544/abb-4902b0d53a5440885cd2)
 - Redistribution: unknown
 - Original SHA-256: 8ada10e682a48fae2a83196d2dbd256f58d0be9a7cf7a579ca789b9f1a7d6af1
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912406D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr385u-open-contactor-55-193652s1-e73b782544%3Aabb-4902b0d53a5440885cd2/download?source=1)
 - Delivery: original; PDF; 66963 bytes
 - Delivery SHA-256: 8ada10e682a48fae2a83196d2dbd256f58d0be9a7cf7a579ca789b9f1a7d6af1
 

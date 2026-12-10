@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic Series P5 Ethernet HSR/PRP F
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic Series P5 Ethernet HSR/PRP FO module - slots MN ([source](https://www.se.com/us/en/download/document/REL51033_3D-CAD/))
-- Source document: REL51033\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL51033_2D-front.dxf&p_Doc_Ref=REL51033_3D-CAD&p_enDocType=CAD))
-- Source document: REL51033\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL51033_3D-CAD.stp&p_Doc_Ref=REL51033_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 70.6 × 28.6 × 175.4 mm ([source](https://download.se.com/files?p_File_Name=REL51033_3D-CAD.stp&p_Doc_Ref=REL51033_3D-CAD&p_enDocType=CAD))
+- Source document: REL51033\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-fo-module-slots-mn-fc213b7465%3Ase-8057bd9f17f85c59f574/download?source=1))
+- Source document: REL51033\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-fo-module-slots-mn-fc213b7465%3Ase-2a824e26335153ae7f52/download?source=1))
+- Source-model envelope: 70.6 × 28.6 × 175.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-fo-module-slots-mn-fc213b7465%3Ase-2a824e26335153ae7f52/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/REL51033_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL51033_2D-front.dxf&p_Doc_Ref=REL51033_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-fo-module-slots-mn-fc213b7465%3Ase-8057bd9f17f85c59f574/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-fo-module-slots-mn-fc213b7465/se-8057bd9f17f85c59f574)
 - Redistribution: unknown
 - Original SHA-256: 23009479d3a9d003375f0fc20941d5658e259b026bc2ef02a8b9474013f65ba0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL51033_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL51033_2D-front.dxf&p_Doc_Ref=REL51033_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-fo-module-slots-mn-fc213b7465%3Ase-8057bd9f17f85c59f574/download?source=1)
 - Delivery: source-bundle; ZIP; 31950 bytes
 - Delivery SHA-256: 9a453bac5d0a58a021d7fe16c3a68d37019f6d35c65730cb3a064b8a0ea8f06d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL51033_3D-CAD.stp&p_Doc_Ref=REL51033_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-fo-module-slots-mn-fc213b7465%3Ase-2a824e26335153ae7f52/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-fo-module-slots-mn-fc213b7465/se-2a824e26335153ae7f52)
 - Redistribution: unknown
 - Original SHA-256: c0c68468d9c38d3f421d56fbe71ce0f7a6bfe9a848e09cc8b40e856d7ef3c9fb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL51033_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL51033_3D-CAD.stp&p_Doc_Ref=REL51033_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-fo-module-slots-mn-fc213b7465%3Ase-2a824e26335153ae7f52/download?source=1)
 - Delivery: source-bundle; ZIP; 702828 bytes
 - Delivery SHA-256: f9f2a0a4c66546539c9983ef5efd2f186079863dd6d13c85838173360be7c715
 

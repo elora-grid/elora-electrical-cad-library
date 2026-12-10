@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - TeSys LC1D40 AC coil contacto
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - TeSys LC1D40 AC coil contactor without front cover ([source](https://www.se.com/us/en/download/document/MCADPD0004431_3D-CAD/))
-- Source document: MCADPD0004431\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004431_2D-front.dxf&p_Doc_Ref=MCADPD0004431_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004431\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004431_3D-simplified.stp&p_Doc_Ref=MCADPD0004431_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 74.9 × 115.3 × 127 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004431_3D-simplified.stp&p_Doc_Ref=MCADPD0004431_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004431\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-lc1d40-ac-coil-contactor-without-front-cover-4ef0067da2%3Ase-175d04222914f4b1449e/download?source=1))
+- Source document: MCADPD0004431\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-lc1d40-ac-coil-contactor-without-front-cover-4ef0067da2%3Ase-8feab2c9333b3f850fca/download?source=1))
+- Source-model envelope: 74.9 × 115.3 × 127 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-lc1d40-ac-coil-contactor-without-front-cover-4ef0067da2%3Ase-8feab2c9333b3f850fca/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004431_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004431_2D-front.dxf&p_Doc_Ref=MCADPD0004431_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-lc1d40-ac-coil-contactor-without-front-cover-4ef0067da2%3Ase-175d04222914f4b1449e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-tesys-lc1d40-ac-coil-contactor-without-front-cover-4ef0067da2/se-175d04222914f4b1449e)
 - Redistribution: unknown
 - Original SHA-256: 0aad04f668fae58366239bc7c7557805d54075584e251bab5fd6fc6cc17a5f00
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004431_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004431_2D-front.dxf&p_Doc_Ref=MCADPD0004431_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-lc1d40-ac-coil-contactor-without-front-cover-4ef0067da2%3Ase-175d04222914f4b1449e/download?source=1)
 - Delivery: original; DXF; 20305 bytes
 - Delivery SHA-256: 0aad04f668fae58366239bc7c7557805d54075584e251bab5fd6fc6cc17a5f00
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004431_3D-simplified.stp&p_Doc_Ref=MCADPD0004431_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-lc1d40-ac-coil-contactor-without-front-cover-4ef0067da2%3Ase-8feab2c9333b3f850fca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-tesys-lc1d40-ac-coil-contactor-without-front-cover-4ef0067da2/se-8feab2c9333b3f850fca)
 - Redistribution: unknown
 - Original SHA-256: 163f0c1af05a4d586469a1ea7e003618f7fabf3cfda97115350bd82ea2c3f96b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004431_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004431_3D-simplified.stp&p_Doc_Ref=MCADPD0004431_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-lc1d40-ac-coil-contactor-without-front-cover-4ef0067da2%3Ase-8feab2c9333b3f850fca/download?source=1)
 - Delivery: source-bundle; ZIP; 62480 bytes
 - Delivery SHA-256: aceffc2d316304db58b6191d70e725de6fe124978ad0cafea1387bb910c6e101
 

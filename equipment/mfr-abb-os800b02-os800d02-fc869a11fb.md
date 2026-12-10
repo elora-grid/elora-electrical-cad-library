@@ -37,7 +37,7 @@ OS800B02, OS800B02P, OS800D02, OS800D02P, dxf-file
 
 - Manufacturer configuration: OS800B02, OS800B02P, OS800D02, OS800D02P, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318055F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS800B02 OS800D02 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318055F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318055F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318055F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC318055F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os800b02-os800d02-fc869a11fb%3Aabb-b6b20651c00adbf0ff60/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318055F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os800b02-os800d02-fc869a11fb%3Aabb-b6b20651c00adbf0ff60/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os800b02-os800d02-fc869a11fb/abb-b6b20651c00adbf0ff60)
 - Redistribution: unknown
 - Original SHA-256: f01b492e022d80c20078d717d62e650fc17a3fc03422171e20720b5d2e9e3510
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318055F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318055F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os800b02-os800d02-fc869a11fb%3Aabb-b6b20651c00adbf0ff60/download?source=1)
 - Delivery: original; DXF; 3227995 bytes
 - Delivery SHA-256: f01b492e022d80c20078d717d62e650fc17a3fc03422171e20720b5d2e9e3510
 

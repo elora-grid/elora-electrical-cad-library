@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT PLM Door for PLM54 w/ locking.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT PLM Door for PLM54 w/ locking ([source](https://www.se.com/us/en/download/document/NSYDPLM54G_3D-CAD/))
-- Source document: NSYDPLM54G\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM54G_2D-front.dxf&p_Doc_Ref=NSYDPLM54G_3D-CAD&p_enDocType=CAD))
-- Source document: NSYDPLM54G\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM54G_3D-simplified.stp&p_Doc_Ref=NSYDPLM54G_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 428 × 515 × 47.7 mm ([source](https://download.se.com/files?p_File_Name=NSYDPLM54G_3D-simplified.stp&p_Doc_Ref=NSYDPLM54G_3D-CAD&p_enDocType=CAD))
+- Source document: NSYDPLM54G\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm54-w-locking-c8307acd4f%3Ase-cde02420002f4a7a3c05/download?source=1))
+- Source document: NSYDPLM54G\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm54-w-locking-c8307acd4f%3Ase-c9660bd7c6ec2eec595d/download?source=1))
+- Source-model envelope: 428 × 515 × 47.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm54-w-locking-c8307acd4f%3Ase-c9660bd7c6ec2eec595d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYDPLM54G_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM54G_2D-front.dxf&p_Doc_Ref=NSYDPLM54G_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm54-w-locking-c8307acd4f%3Ase-cde02420002f4a7a3c05/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-door-for-plm54-w-locking-c8307acd4f/se-cde02420002f4a7a3c05)
 - Redistribution: unknown
 - Original SHA-256: da71acd3c60f63e594c441090b17f3ff4f18ff44c1b5899ba58001e8238935e0
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM54G_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM54G_2D-front.dxf&p_Doc_Ref=NSYDPLM54G_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm54-w-locking-c8307acd4f%3Ase-cde02420002f4a7a3c05/download?source=1)
 - Delivery: original; DXF; 23734 bytes
 - Delivery SHA-256: da71acd3c60f63e594c441090b17f3ff4f18ff44c1b5899ba58001e8238935e0
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM54G_3D-simplified.stp&p_Doc_Ref=NSYDPLM54G_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm54-w-locking-c8307acd4f%3Ase-c9660bd7c6ec2eec595d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-door-for-plm54-w-locking-c8307acd4f/se-c9660bd7c6ec2eec595d)
 - Redistribution: unknown
 - Original SHA-256: 18fdc869d3d2a2042e7a24bc0650f1f95d4a1d004446b100bd2a3d575899ea3b
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM54G_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM54G_3D-simplified.stp&p_Doc_Ref=NSYDPLM54G_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm54-w-locking-c8307acd4f%3Ase-c9660bd7c6ec2eec595d/download?source=1)
 - Delivery: source-bundle; ZIP; 103097 bytes
 - Delivery SHA-256: f396063c26bc03b67fc48e7f5212aa39a5b64819cb0a54b4b2b6d3ccb8e32302
 

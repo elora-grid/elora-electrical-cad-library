@@ -36,9 +36,9 @@ Use the manufacturer configuration named Differential thermal overload relays Cl
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Differential thermal overload relays Class 20 A (1) for connection by EverLink®, BTR screw connectors ([source](https://www.se.com/us/en/download/document/MCADPP0003745_3D-CAD/))
-- Source document: MCADPP0003745\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003745_2D-front.dxf&p_Doc_Ref=MCADPP0003745_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003745\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003745_3D-simplified.stp&p_Doc_Ref=MCADPP0003745_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54.8 × 76.6 × 111.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003745_3D-simplified.stp&p_Doc_Ref=MCADPP0003745_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003745\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-differential-thermal-overload-relays-class-20-a-1-for-connection-by-everlink-btr-screw-b8f92832e6%3Ase-16300f7497197ebf5a7b/download?source=1))
+- Source document: MCADPP0003745\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-differential-thermal-overload-relays-class-20-a-1-for-connection-by-everlink-btr-screw-b8f92832e6%3Ase-7430547e22e33da2b263/download?source=1))
+- Source-model envelope: 54.8 × 76.6 × 111.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-differential-thermal-overload-relays-class-20-a-1-for-connection-by-everlink-btr-screw-b8f92832e6%3Ase-7430547e22e33da2b263/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003745_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003745_2D-front.dxf&p_Doc_Ref=MCADPP0003745_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-differential-thermal-overload-relays-class-20-a-1-for-connection-by-everlink-btr-screw-b8f92832e6%3Ase-16300f7497197ebf5a7b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-differential-thermal-overload-relays-class-20-a-1-for-connection-by-everlink-btr-screw-b8f92832e6/se-16300f7497197ebf5a7b)
 - Redistribution: unknown
 - Original SHA-256: cbfb574007abb631580fb8f79c798367b62e219f7cfd6b9f9038c71224a30bd9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003745_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003745_2D-front.dxf&p_Doc_Ref=MCADPP0003745_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-differential-thermal-overload-relays-class-20-a-1-for-connection-by-everlink-btr-screw-b8f92832e6%3Ase-16300f7497197ebf5a7b/download?source=1)
 - Delivery: original; DXF; 25380 bytes
 - Delivery SHA-256: cbfb574007abb631580fb8f79c798367b62e219f7cfd6b9f9038c71224a30bd9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003745_3D-simplified.stp&p_Doc_Ref=MCADPP0003745_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-differential-thermal-overload-relays-class-20-a-1-for-connection-by-everlink-btr-screw-b8f92832e6%3Ase-7430547e22e33da2b263/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-differential-thermal-overload-relays-class-20-a-1-for-connection-by-everlink-btr-screw-b8f92832e6/se-7430547e22e33da2b263)
 - Redistribution: unknown
 - Original SHA-256: cff9917b9838dfc036bc22c69388b373178ed2b56ba28630eecb1edacae89f71
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003745_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003745_3D-simplified.stp&p_Doc_Ref=MCADPP0003745_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-differential-thermal-overload-relays-class-20-a-1-for-connection-by-everlink-btr-screw-b8f92832e6%3Ase-7430547e22e33da2b263/download?source=1)
 - Delivery: source-bundle; ZIP; 47005 bytes
 - Delivery SHA-256: f583bd7f732eccdcd1f9d1ffd4151ffa520b45b0382304610f43a291cd2e9cc4
 

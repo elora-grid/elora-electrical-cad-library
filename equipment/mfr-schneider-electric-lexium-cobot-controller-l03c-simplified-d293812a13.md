@@ -36,8 +36,8 @@ Use the manufacturer configuration named Lexium Cobot Controller L03C simplified
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Lexium Cobot Controller L03C simplified ([source](https://www.se.com/us/en/download/document/LXMRL03C1000_3D-Simpl/))
-- Source document: LXMRL03C1000\_3D-Simpl; revision 1.0 ([source](https://download.se.com/files?p_File_Name=Lexium_Controller_L03C_3D-simpl.STEP&p_Doc_Ref=LXMRL03C1000_3D-Simpl&p_enDocType=CAD))
-- Source-model envelope: 410 × 309.7 × 235 mm ([source](https://download.se.com/files?p_File_Name=Lexium_Controller_L03C_3D-simpl.STEP&p_Doc_Ref=LXMRL03C1000_3D-Simpl&p_enDocType=CAD))
+- Source document: LXMRL03C1000\_3D-Simpl; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-cobot-controller-l03c-simplified-d293812a13%3Ase-bb73c47e79cd04c80d4d/download?source=1))
+- Source-model envelope: 410 × 309.7 × 235 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-cobot-controller-l03c-simplified-d293812a13%3Ase-bb73c47e79cd04c80d4d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LXMRL03C1000_3D-Simpl/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=Lexium_Controller_L03C_3D-simpl.STEP&p_Doc_Ref=LXMRL03C1000_3D-Simpl&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-cobot-controller-l03c-simplified-d293812a13%3Ase-bb73c47e79cd04c80d4d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lexium-cobot-controller-l03c-simplified-d293812a13/se-bb73c47e79cd04c80d4d)
 - Redistribution: unknown
 - Original SHA-256: ebbc2aff8f1575756b9370b4ec07d8046c07df64b556ad8386782cc4e8e1ea05
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LXMRL03C1000_3D-Simpl/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=Lexium_Controller_L03C_3D-simpl.STEP&p_Doc_Ref=LXMRL03C1000_3D-Simpl&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-cobot-controller-l03c-simplified-d293812a13%3Ase-bb73c47e79cd04c80d4d/download?source=1)
 - Delivery: source-bundle; ZIP; 583573 bytes
 - Delivery SHA-256: e047fa180f29f0567151162a8b59a91d64d34dbb06c8189b56f06235630392a1
 

@@ -2,7 +2,7 @@
 
 Eaton Z-MS-16/2 — Motor-Protective Circuit-Breakers, 10-16A, 2p. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248399) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248399.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248399.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248399) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248399.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248399.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248399)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 248399 ([source](https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad_files_001.zip))
-- Manufacturer type: Z-MS-16/2 ([source](https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad_files_001.zip))
+- Manufacturer reference: 248399 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248399))
+- Manufacturer type: Z-MS-16/2 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248399))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248399))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-adjustable-non-selective-universal-mcb-mcad-3d-models-z-ms-2p.stp to p
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248399)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-adjustable-non-selective-universal-mcb-mcad-3d-models-z-ms-2p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248399%3Anative-f817b19cf751ddb41e62a360-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-248399/native-f817b19cf751ddb41e62a360-step)
 - Redistribution: unknown
 - Original SHA-256: f817b19cf751ddb41e62a360ad796a3fe02f7467c4e6905bf8b5926fb9ac458b
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-adjustable-non-selective-universal-mcb-mcad-3d-models-z-ms-2p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248399%3Anative-f817b19cf751ddb41e62a360-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-adjustable-non-selective-universal-mcb-mcad-3d-models-z-ms-2p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248399%3Anative-f817b19cf751ddb41e62a360-step/download?source=1)
 - Delivery: source-bundle; ZIP; 72070 bytes
 - Delivery SHA-256: af8b71942b0e8bbb8a2423c49b1614d241c68298f7bf825a065f6e307f6fa172
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-adjustable-non-selective-universal-mcb-mcad-drawings-z-ms-2p.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248399%3Anative-505b448b66fccb70a76e312b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-248399/native-505b448b66fccb70a76e312b-dwg)
 - Redistribution: unknown
 - Original SHA-256: 505b448b66fccb70a76e312be99cb8e31910832c95724e5cf11b38013fdf085d
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-adjustable-non-selective-universal-mcb-mcad-drawings-z-ms-2p.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248399%3Anative-505b448b66fccb70a76e312b-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-adjustable-non-selective-universal-mcb-mcad-drawings-z-ms-2p.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248399%3Anative-505b448b66fccb70a76e312b-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 425468 bytes
 - Delivery SHA-256: 7855e8ce8091f98c11bf130250895e38bd45ed5acbcdd41ad542a9db6863e563
 

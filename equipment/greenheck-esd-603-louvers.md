@@ -80,7 +80,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimension drawing
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/ESD-603_DETAILS.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-esd-603-louvers%3Agreenheck-esd-603-details-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0bc53a179542976b8e0b253c90e35dc9f9fee3bb9142af4264dfb5fa2bfb7c4f
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10012/ESD-603_LOD200.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-esd-603-louvers%3Agreenheck-esd-603-lod200-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-esd-603-louvers/greenheck-esd-603-lod200-zip)
 - Redistribution: unknown
 - Original SHA-256: 763c46e486ae06f4683db568d384770518d4c707fdf433f010459b8aa1784689
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10012/ESD-603_LOD200.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-esd-603-louvers%3Agreenheck-esd-603-lod200-zip/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10012/ESD-603_LOD200.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-esd-603-louvers%3Agreenheck-esd-603-lod200-zip/download?source=1)
 - Delivery: original; ZIP; 1132346 bytes
 - Delivery SHA-256: 763c46e486ae06f4683db568d384770518d4c707fdf433f010459b8aa1784689
 

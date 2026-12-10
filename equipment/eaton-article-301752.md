@@ -2,7 +2,7 @@
 
 Eaton PFIM-40/2/003-XG/B — Residual current circuit-breaker, all-current sensitive, 40 A, 2p, 30 mA, type XG/B. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-301752) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-301752.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-301752.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-301752) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-301752.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-301752.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-301752)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 301752 ([source](https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad_files_001.zip))
-- Manufacturer type: PFIM-40/2/003-XG/B ([source](https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad_files_001.zip))
+- Manufacturer reference: 301752 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-301752))
+- Manufacturer type: PFIM-40/2/003-XG/B ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-301752))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-301752))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-pfim-b-2p-3-d-model.stp to place the original solid geometry in your 3
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/48fa9399-5f41-483e-967c-ec0125380fa5/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-301752)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-pfim-b-2p-3-d-model.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-301752%3Anative-90b157af1901d6388da3bc65-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-301752/native-90b157af1901d6388da3bc65-step)
 - Redistribution: unknown
 - Original SHA-256: 90b157af1901d6388da3bc65a85e90abbdf5558039a0d495f9f22752b315e5e8
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-pfim-b-2p-3-d-model.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-301752%3Anative-90b157af1901d6388da3bc65-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-pfim-b-2p-3-d-model.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-301752%3Anative-90b157af1901d6388da3bc65-step/download?source=1)
 - Delivery: source-bundle; ZIP; 90672 bytes
 - Delivery SHA-256: a3873404a47014c86e4c8ae0b3b86c2448a1c9956105c7f809c3d140401f258f
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/eaton-pfim-b-2p-drawing.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-301752%3Anative-79695b9135c77fd7b04cad13-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-301752/native-79695b9135c77fd7b04cad13-dwg)
 - Redistribution: unknown
 - Original SHA-256: 79695b9135c77fd7b04cad1305195129c25c29e6dd9000624b920b05d573fcd7
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/eaton-pfim-b-2p-drawing.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-301752%3Anative-79695b9135c77fd7b04cad13-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/eaton-pfim-b-2p-drawing.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-301752%3Anative-79695b9135c77fd7b04cad13-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 418255 bytes
 - Delivery SHA-256: 9e6f9b4211e83aa9ca48f75d3ace0f920bbb56004d2440a9ff6d0c88dec11ef7
 

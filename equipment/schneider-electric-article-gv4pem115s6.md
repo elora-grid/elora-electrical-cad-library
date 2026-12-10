@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004063_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv4pem115s6%3Anative-abf7c8e1443579ca34c03f20-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-gv4pem115s6/native-abf7c8e1443579ca34c03f20-zip)
 - Redistribution: unknown
 - Original SHA-256: abf7c8e1443579ca34c03f20004911a7cbe396cc712e3b3762c0e97e35e736db
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/GV4PEM115S6/motor-circuit-breaker-tesys-gv4-3p-115a-icu-100ka-thermal-magnetic-multifunction-lugs-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004063_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv4pem115s6%3Anative-abf7c8e1443579ca34c03f20-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/GV4PEM115S6/motor-circuit-breaker-tesys-gv4-3p-115a-icu-100ka-thermal-magnetic-multifunction-lugs-terminals/)
 - Delivery: original; ZIP; 470917 bytes
 - Delivery SHA-256: abf7c8e1443579ca34c03f20004911a7cbe396cc712e3b3762c0e97e35e736db

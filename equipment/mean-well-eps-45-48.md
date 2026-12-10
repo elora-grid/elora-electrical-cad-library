@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/EPS-45/EPS-45-SPEC.PDF#page=1))
-- Rated Current: 1A ([source](https://www.meanwell.com/Upload/PDF/EPS-45/EPS-45-SPEC.PDF#page=1))
-- Rated Power: 48W ([source](https://www.meanwell.com/Upload/PDF/EPS-45/EPS-45-SPEC.PDF#page=1))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-45-datasheet/download))
+- Rated Current: 1A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-45-datasheet/download))
+- Rated Power: 48W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-45-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ EPS-45-3D.zip is the original MEAN WELL archive. Its 2 indexed drawing/model mem
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=EPS-45. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/EPS-45/EPS-45-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-45-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the EPS-45 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/EPS-45/EPS-45-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-eps-45-48%3Afamily-cad-735b9d789149e540/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 735b9d789149e5403f2b7eedd5b8c9727121488bcb29ea2812a91cdb50ecec0b

@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://professionisti.bticino.it/sites/default/files/2025-05/File%20.STP_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-zu-67390989p%3Anative-50b0da7c53810f3f8841edc9-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-zu-67390989p/native-50b0da7c53810f3f8841edc9-zip)
 - Redistribution: unknown
 - Original SHA-256: 50b0da7c53810f3f8841edc9f89f77ea293417d4515b8430bcbe722c78f50f7f
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://catalogo.bticino.it/prodotto/condotti-sbarre-zucchini/condotti-sbarre-alta-potenza/xcp-s---condotti-sbarre-xtra-compact/elementi-rettilinei-di-distribuzione/ZUC-67390989P-IT)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://professionisti.bticino.it/sites/default/files/2025-05/File%20.STP_.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-zu-67390989p%3Anative-50b0da7c53810f3f8841edc9-zip/download?source=1)
 - [Rights evidence](https://catalogo.bticino.it/prodotto/condotti-sbarre-zucchini/condotti-sbarre-alta-potenza/xcp-s---condotti-sbarre-xtra-compact/elementi-rettilinei-di-distribuzione/ZUC-67390989P-IT)
 - Delivery: original; ZIP; 22189180 bytes
 - Delivery SHA-256: 50b0da7c53810f3f8841edc9f89f77ea293417d4515b8430bcbe722c78f50f7f

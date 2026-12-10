@@ -41,28 +41,28 @@ The supplied configuration is “36LYQ133\_14.99”. Keep those frame, mounting 
 - Source configurations grouped on this page: 36LYQ133\_14.99; 36LYQ133\_16.49; 36LYQ133\_13.61; 36LYQ133: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G))
 - Manufacturer reference: 36LYQ133\_14.99; 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G))
 - Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 36LYQ133\_16.49; 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 36LYQ133\_13.61; 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 36LYQ133\_14.99; 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 36LYQ133\_14.99; 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 36LYQ133\_14.99; 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 36LYQ133\_16.49; 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 36LYQ133\_16.49; 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 36LYQ133\_16.49; 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 36LYQ133\_13.61; 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 36LYQ133\_13.61; 36LYQ133 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G))
+- Manufacturer reference: 36LYQ133\_16.49; 36LYQ133 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A29971e48b88dfa942a3b/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A29971e48b88dfa942a3b/download?source=1))
+- Manufacturer reference: 36LYQ133\_13.61; 36LYQ133 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A4a1c08898e1779a945d1/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A4a1c08898e1779a945d1/download?source=1))
+- Manufacturer reference: 36LYQ133 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A69d015cb186a707219d6/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A69d015cb186a707219d6/download?source=1))
+- Manufacturer reference: 36LYQ133\_14.99; 36LYQ133 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Ab734318703a874803346/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Ab734318703a874803346/download?source=1))
+- Manufacturer reference: 36LYQ133\_14.99; 36LYQ133 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A66ec8dc6b87b525617ca/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A66ec8dc6b87b525617ca/download?source=1))
+- Manufacturer reference: 36LYQ133\_14.99; 36LYQ133 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A63dacaf829b3b93faf8a/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A63dacaf829b3b93faf8a/download?source=1))
+- Manufacturer reference: 36LYQ133\_16.49; 36LYQ133 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A7741675a088e3e1914b0/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A7741675a088e3e1914b0/download?source=1))
+- Manufacturer reference: 36LYQ133\_16.49; 36LYQ133 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Aba634f150853ece3961c/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Aba634f150853ece3961c/download?source=1))
+- Manufacturer reference: 36LYQ133\_16.49; 36LYQ133 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A2c9820a8267d2e722e3a/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A2c9820a8267d2e722e3a/download?source=1))
+- Manufacturer reference: 36LYQ133\_13.61; 36LYQ133 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A3be2964dba5930069adb/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A3be2964dba5930069adb/download?source=1))
+- Manufacturer reference: 36LYQ133\_13.61; 36LYQ133 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Aa25e2ac10a560bad5959/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Aa25e2ac10a560bad5959/download?source=1))
 
 ## What the equipment does
 
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 36LYQ133
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A69d015cb186a707219d6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/69d015cb186a707219d6)
 - Redistribution: unknown
 - Original SHA-256: 69d015cb186a707219d6c50dc28d1af7cd6457eae74363d93bc1bf78e3ceda93
@@ -160,9 +160,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A69d015cb186a707219d6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A69d015cb186a707219d6/download?source=1)
 - Delivery: original; PDF; 124286 bytes
 - Delivery SHA-256: 69d015cb186a707219d6c50dc28d1af7cd6457eae74363d93bc1bf78e3ceda93
 
@@ -170,7 +170,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYQ133\_14.99
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A5877c9ec496b7c2962a6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/5877c9ec496b7c2962a6)
 - Redistribution: unknown
 - Original SHA-256: 5877c9ec496b7c2962a6ab5eea1fb3eef5a85a3c60eaf0b5a0ed08d12058cccd
@@ -179,9 +179,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A5877c9ec496b7c2962a6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A5877c9ec496b7c2962a6/download?source=1)
 - Delivery: original; STEP; 10865577 bytes
 - Delivery SHA-256: 5877c9ec496b7c2962a6ab5eea1fb3eef5a85a3c60eaf0b5a0ed08d12058cccd
 
@@ -189,7 +189,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 36LYQ133\_16.49
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A29971e48b88dfa942a3b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/29971e48b88dfa942a3b)
 - Redistribution: unknown
 - Original SHA-256: 29971e48b88dfa942a3bc76bca1792703faeeb2a67d54e4449ad30d5e43de9bd
@@ -198,9 +198,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:51Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A29971e48b88dfa942a3b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A29971e48b88dfa942a3b/download?source=1)
 - Delivery: original; DXF; 2433913 bytes
 - Delivery SHA-256: 29971e48b88dfa942a3bc76bca1792703faeeb2a67d54e4449ad30d5e43de9bd
 
@@ -208,7 +208,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYQ133\_16.49
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A85eb2b1f30d1be8be3a5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/85eb2b1f30d1be8be3a5)
 - Redistribution: unknown
 - Original SHA-256: 85eb2b1f30d1be8be3a51cad97134273bda9a12028c7a9328e103984aabe774c
@@ -217,9 +217,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A85eb2b1f30d1be8be3a5/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A85eb2b1f30d1be8be3a5/download?source=1)
 - Delivery: original; STEP; 10866798 bytes
 - Delivery SHA-256: 85eb2b1f30d1be8be3a51cad97134273bda9a12028c7a9328e103984aabe774c
 
@@ -227,7 +227,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 36LYQ133\_13.61
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A4a1c08898e1779a945d1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/4a1c08898e1779a945d1)
 - Redistribution: unknown
 - Original SHA-256: 4a1c08898e1779a945d11fef3385d36d2125156c44e0e3de411ba124a05bbe9b
@@ -236,9 +236,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:59:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A4a1c08898e1779a945d1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A4a1c08898e1779a945d1/download?source=1)
 - Delivery: original; DWG; 613867 bytes
 - Delivery SHA-256: 4a1c08898e1779a945d11fef3385d36d2125156c44e0e3de411ba124a05bbe9b
 
@@ -246,7 +246,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 36LYQ133\_14.99
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Ab734318703a874803346/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/b734318703a874803346)
 - Redistribution: unknown
 - Original SHA-256: b734318703a874803346528e74f183b4233c0c3e904975d9a2694db54c1f57e5
@@ -255,9 +255,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:22:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Ab734318703a874803346/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Ab734318703a874803346/download?source=1)
 - Delivery: original; IGS; 20331818 bytes
 - Delivery SHA-256: b734318703a874803346528e74f183b4233c0c3e904975d9a2694db54c1f57e5
 
@@ -265,7 +265,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYQ133\_14.99
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A66ec8dc6b87b525617ca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/66ec8dc6b87b525617ca)
 - Redistribution: unknown
 - Original SHA-256: 66ec8dc6b87b525617ca6e334eef8760791b16d0d77e281fbc93d698c2e18a0d
@@ -274,9 +274,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:11:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A66ec8dc6b87b525617ca/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A66ec8dc6b87b525617ca/download?source=1)
 - Delivery: original; SAT; 10431516 bytes
 - Delivery SHA-256: 66ec8dc6b87b525617ca6e334eef8760791b16d0d77e281fbc93d698c2e18a0d
 
@@ -284,7 +284,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYQ133\_14.99
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A63dacaf829b3b93faf8a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/63dacaf829b3b93faf8a)
 - Redistribution: unknown
 - Original SHA-256: 63dacaf829b3b93faf8a3dad3a403d8d3ecc195c0630f2a094f50c5b0e6763dc
@@ -293,9 +293,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:51Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A63dacaf829b3b93faf8a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_14.99&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A63dacaf829b3b93faf8a/download?source=1)
 - Delivery: original; SLDPRT; 4739584 bytes
 - Delivery SHA-256: 63dacaf829b3b93faf8a3dad3a403d8d3ecc195c0630f2a094f50c5b0e6763dc
 
@@ -303,7 +303,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 36LYQ133\_16.49
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A7741675a088e3e1914b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/7741675a088e3e1914b0)
 - Redistribution: unknown
 - Original SHA-256: 7741675a088e3e1914b071f7d81ad30a8eee3440f1fca01e7e4633ad690553fb
@@ -312,9 +312,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:22:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A7741675a088e3e1914b0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A7741675a088e3e1914b0/download?source=1)
 - Delivery: original; IGS; 20333786 bytes
 - Delivery SHA-256: 7741675a088e3e1914b071f7d81ad30a8eee3440f1fca01e7e4633ad690553fb
 
@@ -322,7 +322,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYQ133\_16.49
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Aba634f150853ece3961c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/ba634f150853ece3961c)
 - Redistribution: unknown
 - Original SHA-256: ba634f150853ece3961ca098e70c5e4c5927db33a7caec51ffde5863f17ab7b1
@@ -331,9 +331,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:11:43Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Aba634f150853ece3961c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Aba634f150853ece3961c/download?source=1)
 - Delivery: original; SAT; 10494184 bytes
 - Delivery SHA-256: ba634f150853ece3961ca098e70c5e4c5927db33a7caec51ffde5863f17ab7b1
 
@@ -341,7 +341,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYQ133\_16.49
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A2c9820a8267d2e722e3a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/2c9820a8267d2e722e3a)
 - Redistribution: unknown
 - Original SHA-256: 2c9820a8267d2e722e3a4a01875ea0dd84c252772bd16fd677f230fd15987660
@@ -350,9 +350,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:54Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A2c9820a8267d2e722e3a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_16.49&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A2c9820a8267d2e722e3a/download?source=1)
 - Delivery: original; SLDPRT; 4747776 bytes
 - Delivery SHA-256: 2c9820a8267d2e722e3a4a01875ea0dd84c252772bd16fd677f230fd15987660
 
@@ -360,7 +360,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 36LYQ133\_13.61
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A3be2964dba5930069adb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/3be2964dba5930069adb)
 - Redistribution: unknown
 - Original SHA-256: 3be2964dba5930069adbcb8307f55ea30ecefdeae3e137cfc4c647eca8a1bfb8
@@ -369,9 +369,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:22:17Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A3be2964dba5930069adb/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3A3be2964dba5930069adb/download?source=1)
 - Delivery: original; IGS; 20148794 bytes
 - Delivery SHA-256: 3be2964dba5930069adbcb8307f55ea30ecefdeae3e137cfc4c647eca8a1bfb8
 
@@ -379,7 +379,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYQ133\_13.61
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Aa25e2ac10a560bad5959/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f/a25e2ac10a560bad5959)
 - Redistribution: unknown
 - Original SHA-256: a25e2ac10a560bad59599ece3ae6c2cd6d422bdd7406b3d7ebc32234e37d74df
@@ -388,9 +388,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:11:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Aa25e2ac10a560bad5959/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ133_13.61&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyq133-14-99-dwg-2d-autocad-dwg-2000-0f85109e7f%3Aa25e2ac10a560bad5959/download?source=1)
 - Delivery: original; SAT; 10487642 bytes
 - Delivery SHA-256: a25e2ac10a560bad59599ece3ae6c2cd6d422bdd7406b3d7ebc32234e37d74df
 

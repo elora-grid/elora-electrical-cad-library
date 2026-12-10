@@ -36,7 +36,7 @@ Use the manufacturer configuration named 4C Series Relay Interface Module.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 4C Series Relay Interface Module ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 86.8 × 68.3 × 15.8 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-4C-Series-Relay-Interface-Module-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 86.8 × 68.3 × 15.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-4c-series-relay-interface-module-057422b51b%3Anhp-188145/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-4C-Series-Relay-Interface-Module-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-4c-series-relay-interface-module-057422b51b%3Anhp-188144/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-4c-series-relay-interface-module-057422b51b/nhp-188144)
 - Redistribution: unknown
 - Original SHA-256: ea304be9275e29b09b00d6aa3fa3351615808f59437680498a331165d8e69ae4
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:28:37.033082+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-4C-Series-Relay-Interface-Module-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-4c-series-relay-interface-module-057422b51b%3Anhp-188144/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-4C-Series-Relay-Interface-Module-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-4c-series-relay-interface-module-057422b51b%3Anhp-188144/download?source=1)
 - Delivery: original; ZIP; 3433557 bytes
 - Delivery SHA-256: ea304be9275e29b09b00d6aa3fa3351615808f59437680498a331165d8e69ae4
 
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-4C-Series-Relay-Interface-Module-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-4c-series-relay-interface-module-057422b51b%3Anhp-188145/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-4c-series-relay-interface-module-057422b51b/nhp-188145)
 - Redistribution: unknown
 - Original SHA-256: 37753fecdc781d3026b9adbe40a8473e24d856ad5e0fe2bced4aa302f66c2772
@@ -139,9 +139,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:25:54.189847+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-4C-Series-Relay-Interface-Module-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-4c-series-relay-interface-module-057422b51b%3Anhp-188145/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-4C-Series-Relay-Interface-Module-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-4c-series-relay-interface-module-057422b51b%3Anhp-188145/download?source=1)
 - Delivery: original; ZIP; 2928119 bytes
 - Delivery SHA-256: 37753fecdc781d3026b9adbe40a8473e24d856ad5e0fe2bced4aa302f66c2772
 

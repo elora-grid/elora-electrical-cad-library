@@ -36,9 +36,9 @@ Use the manufacturer configuration named Solid state relay, 50 A, panel mounting
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Solid state relay, 50 A, panel mounting, input 90…280 V AC, output 48…660 V AC, 1 NO ([source](https://www.se.com/us/en/download/document/ssp1a450m7-3d/))
-- Source document: ssp1a450m7-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1a450m7-3d_2D-front.DXF&p_Doc_Ref=ssp1a450m7-3d&p_enDocType=CAD))
-- Source document: ssp1a450m7-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1a450m7-3d.stp&p_Doc_Ref=ssp1a450m7-3d&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 59 × 40.9 mm ([source](https://download.se.com/files?p_File_Name=ssp1a450m7-3d.stp&p_Doc_Ref=ssp1a450m7-3d&p_enDocType=CAD))
+- Source document: ssp1a450m7-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-90-280-v-ac-output-48-660-v-ac-1-no-59c86698b3%3Ase-7a40b432b2f0a4f901b1/download?source=1))
+- Source document: ssp1a450m7-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-90-280-v-ac-output-48-660-v-ac-1-no-59c86698b3%3Ase-8320081ccf1561f1a846/download?source=1))
+- Source-model envelope: 44.5 × 59 × 40.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-90-280-v-ac-output-48-660-v-ac-1-no-59c86698b3%3Ase-8320081ccf1561f1a846/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ssp1a450m7-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1a450m7-3d_2D-front.DXF&p_Doc_Ref=ssp1a450m7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-90-280-v-ac-output-48-660-v-ac-1-no-59c86698b3%3Ase-7a40b432b2f0a4f901b1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-90-280-v-ac-output-48-660-v-ac-1-no-59c86698b3/se-7a40b432b2f0a4f901b1)
 - Redistribution: unknown
 - Original SHA-256: 8ed05454b750833c0549d3f7f7e980ae8e363ddb767da0d72164993009ab5c82
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ssp1a450m7-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1a450m7-3d_2D-front.DXF&p_Doc_Ref=ssp1a450m7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-90-280-v-ac-output-48-660-v-ac-1-no-59c86698b3%3Ase-7a40b432b2f0a4f901b1/download?source=1)
 - Delivery: source-bundle; ZIP; 15646 bytes
 - Delivery SHA-256: 5a641b6a79788cec6cd5ac509c436303a7f71919eff963504aa7898fb07aebe0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1a450m7-3d.stp&p_Doc_Ref=ssp1a450m7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-90-280-v-ac-output-48-660-v-ac-1-no-59c86698b3%3Ase-8320081ccf1561f1a846/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-90-280-v-ac-output-48-660-v-ac-1-no-59c86698b3/se-8320081ccf1561f1a846)
 - Redistribution: unknown
 - Original SHA-256: a50b9ced9da887a34fc9749751e5e7684c1df751992a8e70d5f4a54021d011b1
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ssp1a450m7-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1a450m7-3d.stp&p_Doc_Ref=ssp1a450m7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-50-a-panel-mounting-input-90-280-v-ac-output-48-660-v-ac-1-no-59c86698b3%3Ase-8320081ccf1561f1a846/download?source=1)
 - Delivery: source-bundle; ZIP; 451386 bytes
 - Delivery SHA-256: 8514358929eb4177df17467cc91743ed82cd963c40117ae16bb944a33f785c10
 

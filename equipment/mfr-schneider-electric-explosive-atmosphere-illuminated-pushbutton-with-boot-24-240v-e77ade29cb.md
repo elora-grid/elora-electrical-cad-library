@@ -36,9 +36,9 @@ Use the manufacturer configuration named Explosive atmosphere - illuminated push
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Explosive atmosphere - illuminated pushbutton with boot 24 240V ([source](https://www.se.com/us/en/download/document/MCADID0002120_3D-CAD/))
-- Source document: MCADID0002120\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002120_2D-front.dxf&p_Doc_Ref=MCADID0002120_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002120\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002120_3D-simplified.stp&p_Doc_Ref=MCADID0002120_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 46.3 × 67.6 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002120_3D-simplified.stp&p_Doc_Ref=MCADID0002120_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002120\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-illuminated-pushbutton-with-boot-24-240v-e77ade29cb%3Ase-378e3e563069f0d82e3e/download?source=1))
+- Source document: MCADID0002120\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-illuminated-pushbutton-with-boot-24-240v-e77ade29cb%3Ase-49dce2171a77a3861498/download?source=1))
+- Source-model envelope: 29.9 × 46.3 × 67.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-illuminated-pushbutton-with-boot-24-240v-e77ade29cb%3Ase-49dce2171a77a3861498/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002120_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002120_2D-front.dxf&p_Doc_Ref=MCADID0002120_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-illuminated-pushbutton-with-boot-24-240v-e77ade29cb%3Ase-378e3e563069f0d82e3e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-illuminated-pushbutton-with-boot-24-240v-e77ade29cb/se-378e3e563069f0d82e3e)
 - Redistribution: unknown
 - Original SHA-256: c6d327fc6896670b9126167ae8d12d7ac99ee7fe8e657679446a9868cd49c217
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002120_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002120_2D-front.dxf&p_Doc_Ref=MCADID0002120_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-illuminated-pushbutton-with-boot-24-240v-e77ade29cb%3Ase-378e3e563069f0d82e3e/download?source=1)
 - Delivery: original; DXF; 42209 bytes
 - Delivery SHA-256: c6d327fc6896670b9126167ae8d12d7ac99ee7fe8e657679446a9868cd49c217
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002120_3D-simplified.stp&p_Doc_Ref=MCADID0002120_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-illuminated-pushbutton-with-boot-24-240v-e77ade29cb%3Ase-49dce2171a77a3861498/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-illuminated-pushbutton-with-boot-24-240v-e77ade29cb/se-49dce2171a77a3861498)
 - Redistribution: unknown
 - Original SHA-256: f0f6a43e5e1172a087eb9c6e94971403e9378c97fb9f9fe39d14e2cac1004bd2
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002120_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002120_3D-simplified.stp&p_Doc_Ref=MCADID0002120_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-illuminated-pushbutton-with-boot-24-240v-e77ade29cb%3Ase-49dce2171a77a3861498/download?source=1)
 - Delivery: source-bundle; ZIP; 251157 bytes
 - Delivery SHA-256: dab05df85267fbb6c6fe119ab19f752c986044a9c379e36ad46288a83314d252
 

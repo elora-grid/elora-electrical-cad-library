@@ -36,7 +36,7 @@ Dimension Drawing
 
 - Manufacturer configuration: Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900536D3501&LanguageCode=en&LanguageCode=zh&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: TEF4 electronic timer with AF26, AF38 4-pole contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900536D3501&LanguageCode=en&LanguageCode=zh&DocumentPartId=&Action=Launch))
-- Source document: 1SBB900536D3501 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900536D3501&LanguageCode=en&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB900536D3501 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-tef4-electronic-timer-with-af26-af38-4-pole-contactors-8e3eefc564%3Aabb-499ac3730417c01bee8b/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900536D3501&LanguageCode=en&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-tef4-electronic-timer-with-af26-af38-4-pole-contactors-8e3eefc564%3Aabb-499ac3730417c01bee8b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-tef4-electronic-timer-with-af26-af38-4-pole-contactors-8e3eefc564/abb-499ac3730417c01bee8b)
 - Redistribution: unknown
 - Original SHA-256: 284317eee13657f40e6baada819a8da4e3adf08a8f6b33265eb4ea2a8add335f
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900536D3501&LanguageCode=en&LanguageCode=zh&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900536D3501&LanguageCode=en&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-tef4-electronic-timer-with-af26-af38-4-pole-contactors-8e3eefc564%3Aabb-499ac3730417c01bee8b/download?source=1)
 - Delivery: original; PDF; 173827 bytes
 - Delivery SHA-256: 284317eee13657f40e6baada819a8da4e3adf08a8f6b33265eb4ea2a8add335f
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912247D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212363-ce94b6dab3%3Anative-c7db4eae8d638d9e0976f59c-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212363-ce94b6dab3/native-c7db4eae8d638d9e0976f59c-pdf)
 - Redistribution: unknown
 - Original SHA-256: c7db4eae8d638d9e0976f59caece32ccec1f0da8f45e5acb702d7c8e630a8cce
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912247D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212363-ce94b6dab3%3Anative-c7db4eae8d638d9e0976f59c-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912247D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212363-ce94b6dab3%3Anative-c7db4eae8d638d9e0976f59c-pdf/download?source=1)
 - Delivery: original; PDF; 1246547 bytes
 - Delivery SHA-256: c7db4eae8d638d9e0976f59caece32ccec1f0da8f45e5acb702d7c8e630a8cce
 

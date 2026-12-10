@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference rmc-142d-data-sheet-4921240148-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/hz3ga0um/rmc-142d-data-sheet-4921240148-uk.pdf?rnd=133863327265830000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-rmc-142d-data-sheet-4921240148-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c5f00e411073735ddd8bf3d994db6fd864e2f8fb2a8369b3c13b42a30e46c29b
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:40Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/hz3ga0um/rmc-142d-data-sheet-4921240148-uk.pdf?rnd=133863327265830000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-rmc-142d-data-sheet-4921240148-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### rmc-142d-fiche-technique-4921240148-fr.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference rmc-142d-fiche-technique-4921240148-fr.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/jwaft0vy/rmc-142d-fiche-technique-4921240148-fr.pdf?rnd=133971387997630000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmc-142d-f1f7846b6a%3A800be5f637d4dc005972/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 800be5f637d4dc0059721148f833ad5d50e9eca1267824368ffa549bda61d926
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:43Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/jwaft0vy/rmc-142d-fiche-technique-4921240148-fr.pdf?rnd=133971387997630000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmc-142d-f1f7846b6a%3A800be5f637d4dc005972/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/vfshtin0/epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip?rnd=133885726686130000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmc-142d-f1f7846b6a%3A8d42188bb857fc8d98ea/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8d42188bb857fc8d98eaa27e4a731d5c8ba8f7853bc963e575dd448c810cfd81
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:59Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/vfshtin0/epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip?rnd=133885726686130000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmc-142d-f1f7846b6a%3A8d42188bb857fc8d98ea/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### rmc-142d-选型手册-4921240494-中文.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference rmc-142d-选型手册-4921240494-中文.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/dbiixwdn/rmc-142d-选型手册-4921240494-中文.pdf?rnd=133981813779000000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmc-142d-f1f7846b6a%3Ad0528117c24b82149c05/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d0528117c24b82149c05790eeb19938bf062de5c306a4d37ae183eb81f8d8ab6
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:53:25Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/dbiixwdn/rmc-142d-选型手册-4921240494-中文.pdf?rnd=133981813779000000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-rmc-142d-f1f7846b6a%3Ad0528117c24b82149c05/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

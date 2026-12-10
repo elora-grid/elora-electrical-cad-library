@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KS63B_3D.stp&p_Doc_Ref=9001KS63B_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001ks63b%3Anative-11f055e68ee753eb88832899-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 11f055e68ee753eb888328990194d4a5e059da17cfd0294d87e5a77bc2e75280
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KS63B_3D.stp&p_Doc_Ref=9001KS63B_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001ks63b%3Anative-11f055e68ee753eb88832899-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001SKS42B_2D+Front+View.dxf&p_Doc_Ref=9001SKS42B_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001ks63b%3Anative-c99e2d22c230d4659da6bfbf-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c99e2d22c230d4659da6bfbfde6da8b4c44daf7a56a163004d2f77706cf2a927
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001SKS42B_2D+Front+View.dxf&p_Doc_Ref=9001SKS42B_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001ks63b%3Anative-c99e2d22c230d4659da6bfbf-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

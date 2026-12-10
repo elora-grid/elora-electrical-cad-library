@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=xb5as8446-3dCAD_2D-front.DXF&p_Doc_Ref=XB5AS8446-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb5-emergency-stop-plastic-red-mushroom-40-22-trigger-latching-turn-to-release-b41fd350cd%3Anative-bee0023feda892740a96fbc9-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb5-emergency-stop-plastic-red-mushroom-40-22-trigger-latching-turn-to-release-b41fd350cd/native-bee0023feda892740a96fbc9-dxf)
 - Redistribution: unknown
 - Original SHA-256: bee0023feda892740a96fbc9b6a393ad8ce9ca0d72f311f76bdf6700b2c0458a
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=xb5as8446-3dCAD_2D-front.DXF&p_Doc_Ref=XB5AS8446-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb5-emergency-stop-plastic-red-mushroom-40-22-trigger-latching-turn-to-release-b41fd350cd%3Anative-bee0023feda892740a96fbc9-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xb5as8446-3dCAD_2D-front.DXF&p_Doc_Ref=XB5AS8446-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb5-emergency-stop-plastic-red-mushroom-40-22-trigger-latching-turn-to-release-b41fd350cd%3Anative-bee0023feda892740a96fbc9-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 11534 bytes
 - Delivery SHA-256: 62d0a5a721fb0b7030afa65616da6e5b2bb332617577244345b04dc44b3041b3
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=xb5as8446-3dCAD.stp&p_Doc_Ref=XB5AS8446-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb5-emergency-stop-plastic-red-mushroom-40-22-trigger-latching-turn-to-release-b41fd350cd%3Anative-71ddd9d23bb426041bac877b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb5-emergency-stop-plastic-red-mushroom-40-22-trigger-latching-turn-to-release-b41fd350cd/native-71ddd9d23bb426041bac877b-step)
 - Redistribution: unknown
 - Original SHA-256: 71ddd9d23bb426041bac877b8a29707f3642b8dca2f3c3dc5d1f80bd083187ca
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=xb5as8446-3dCAD.stp&p_Doc_Ref=XB5AS8446-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb5-emergency-stop-plastic-red-mushroom-40-22-trigger-latching-turn-to-release-b41fd350cd%3Anative-71ddd9d23bb426041bac877b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xb5as8446-3dCAD.stp&p_Doc_Ref=XB5AS8446-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb5-emergency-stop-plastic-red-mushroom-40-22-trigger-latching-turn-to-release-b41fd350cd%3Anative-71ddd9d23bb426041bac877b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2135327 bytes
 - Delivery SHA-256: 8038558f3737c33b565867587c17ff8eae11dbffa2f9151a9044e6ae9dde2d45
 

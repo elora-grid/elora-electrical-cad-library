@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TR25D3R2504TPE_3D-simplified.stp&p_Doc_Ref=TR25D3R2504TPE_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-tr25d3r2502tpe%3Anative-d3ad88c15481b82569b2c79b-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d3ad88c15481b82569b2c79b8d2a0034898ae06dc3956922677c6e8fa169af1b
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TR25D3R2504TPE_3D-simplified.stp&p_Doc_Ref=TR25D3R2504TPE_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-tr25d3r2502tpe%3Anative-d3ad88c15481b82569b2c79b-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TR25D3R2504TPE_2D-front.dxf&p_Doc_Ref=TR25D3R2504TPE_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-tr25d3r2502tpe%3Anative-f029e9b80edb9acce22edb9a-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f029e9b80edb9acce22edb9a67b3ec3b1957020fb77b8df02b602aee8d0d2a00
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=TR25D3R2504TPE_2D-front.dxf&p_Doc_Ref=TR25D3R2504TPE_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-tr25d3r2502tpe%3Anative-f029e9b80edb9acce22edb9a-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_BOX_2D-front.dxf&p_Doc_Ref=HMI_BOX_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-box-dc-401c19ae54%3Anative-7209ca0d6af23c4f5f556727-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-box-dc-401c19ae54/native-7209ca0d6af23c4f5f556727-dxf)
 - Redistribution: unknown
 - Original SHA-256: 7209ca0d6af23c4f5f556727cf96d43e8e822157d5279ddc2f394e41dcf4c6a2
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_BOX_2D-front.dxf&p_Doc_Ref=HMI_BOX_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-box-dc-401c19ae54%3Anative-7209ca0d6af23c4f5f556727-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_BOX_2D-front.dxf&p_Doc_Ref=HMI_BOX_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-box-dc-401c19ae54%3Anative-7209ca0d6af23c4f5f556727-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 90834 bytes
 - Delivery SHA-256: dd593dff823cf8fdaf1a5f0cbf742459d2453950435c946650d6f0c0e84a87f5
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_BOX_DC_3D-simpl.STEP&p_Doc_Ref=HMI_BOX_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-box-dc-401c19ae54%3Anative-fa9ef5e4c54308b838b5eafa-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-box-dc-401c19ae54/native-fa9ef5e4c54308b838b5eafa-step)
 - Redistribution: unknown
 - Original SHA-256: fa9ef5e4c54308b838b5eafaa4e5bd19c5f5e723e77ebcd48ef89028d1b98b61
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_BOX_DC_3D-simpl.STEP&p_Doc_Ref=HMI_BOX_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-box-dc-401c19ae54%3Anative-fa9ef5e4c54308b838b5eafa-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_BOX_DC_3D-simpl.STEP&p_Doc_Ref=HMI_BOX_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-box-dc-401c19ae54%3Anative-fa9ef5e4c54308b838b5eafa-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2478435 bytes
 - Delivery SHA-256: 3135de5367005ed9b542ecc619979ac5f56271b58264e5a9695392a042bc066b
 

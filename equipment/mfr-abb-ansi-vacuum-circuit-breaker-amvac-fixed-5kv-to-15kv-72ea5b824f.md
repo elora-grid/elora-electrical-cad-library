@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RDA040125_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ansi-vacuum-circuit-breaker-amvac-fixed-5kv-to-15kv-72ea5b824f%3Anative-cf6def7c5193ea1633ed2ce1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ansi-vacuum-circuit-breaker-amvac-fixed-5kv-to-15kv-72ea5b824f/native-cf6def7c5193ea1633ed2ce1-step)
 - Redistribution: unknown
 - Original SHA-256: cf6def7c5193ea1633ed2ce191c541bdab52536bdbb87bef597f009765ad0da3
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RDA040125_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ansi-vacuum-circuit-breaker-amvac-fixed-5kv-to-15kv-72ea5b824f%3Anative-cf6def7c5193ea1633ed2ce1-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RDA040125_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ansi-vacuum-circuit-breaker-amvac-fixed-5kv-to-15kv-72ea5b824f%3Anative-cf6def7c5193ea1633ed2ce1-step/download?source=1)
 - Delivery: source-bundle; ZIP; 6942854 bytes
 - Delivery SHA-256: f6beace238421e0c659a1381d77134d69dd1a50c72b9c3095669f01364cb4790
 

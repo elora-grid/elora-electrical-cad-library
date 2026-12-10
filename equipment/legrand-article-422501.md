@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/422498.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-422501%3Anative-01067187f9f6ef73b1aa9755-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-422501/native-01067187f9f6ef73b1aa9755-dwg)
 - Redistribution: unknown
 - Original SHA-256: 01067187f9f6ef73b1aa9755712e203a113f64f95fa25136c0453b01f5ac7539
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-electronique-s1-dpx3630-pouvoir-de-coupure-36ka-400v-3p-500a)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/422498.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-422501%3Anative-01067187f9f6ef73b1aa9755-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-electronique-s1-dpx3630-pouvoir-de-coupure-36ka-400v-3p-500a)
 - Delivery: original; DWG; 171692 bytes
 - Delivery SHA-256: 01067187f9f6ef73b1aa9755712e203a113f64f95fa25136c0453b01f5ac7539

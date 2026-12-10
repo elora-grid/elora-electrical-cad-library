@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-MOD6Plus-Lightning-Recessed-Loadcentre-TwoRows-Revit2022-2026-BIM.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-mod6-lightning-recessed-loadcentre-tworows-revit-2022-to-2026-b3700506cd%3Anative-a01de249e7bd7783a052f268-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-mod6-lightning-recessed-loadcentre-tworows-revit-2022-to-2026-b3700506cd/native-a01de249e7bd7783a052f268-zip)
 - Redistribution: unknown
 - Original SHA-256: a01de249e7bd7783a052f268aaef4598a4ee376a57ca2d81b025553859923286
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-MOD6Plus-Lightning-Recessed-Loadcentre-TwoRows-Revit2022-2026-BIM.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-mod6-lightning-recessed-loadcentre-tworows-revit-2022-to-2026-b3700506cd%3Anative-a01de249e7bd7783a052f268-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-MOD6Plus-Lightning-Recessed-Loadcentre-TwoRows-Revit2022-2026-BIM.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-mod6-lightning-recessed-loadcentre-tworows-revit-2022-to-2026-b3700506cd%3Anative-a01de249e7bd7783a052f268-zip/download?source=1)
 - Delivery: original; ZIP; 4239596 bytes
 - Delivery SHA-256: a01de249e7bd7783a052f268aaef4598a4ee376a57ca2d81b025553859923286
 

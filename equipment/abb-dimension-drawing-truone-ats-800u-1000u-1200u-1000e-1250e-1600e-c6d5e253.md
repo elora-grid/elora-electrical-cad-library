@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D drawing (DWG)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308181F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-82e213b91efcff599fb2f5d0-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253/native-82e213b91efcff599fb2f5d0-dwg)
 - Redistribution: unknown
 - Original SHA-256: 82e213b91efcff599fb2f5d0952807e4de2271dcc13f21361c213b1274a66bda
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308181F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-82e213b91efcff599fb2f5d0-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: original; DWG; 6779262 bytes
 - Delivery SHA-256: 82e213b91efcff599fb2f5d0952807e4de2271dcc13f21361c213b1274a66bda
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D drawing (DWG)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308269F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-ed3a939bbc899c966b9e13c2-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253/native-ed3a939bbc899c966b9e13c2-dwg)
 - Redistribution: unknown
 - Original SHA-256: ed3a939bbc899c966b9e13c22a979768ec69f6e3eb999671641460119081d07c
@@ -155,7 +155,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308269F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-ed3a939bbc899c966b9e13c2-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: original; DWG; 6830433 bytes
 - Delivery SHA-256: ed3a939bbc899c966b9e13c22a979768ec69f6e3eb999671641460119081d07c
@@ -164,7 +164,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D drawing (DWG)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308271F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-38d7e4ee86994b6a529de08e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253/native-38d7e4ee86994b6a529de08e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 38d7e4ee86994b6a529de08e84fdde938be48683119a7f0dbf7ee61f86a3e1e1
@@ -175,7 +175,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308271F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-38d7e4ee86994b6a529de08e-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: original; DWG; 6792172 bytes
 - Delivery SHA-256: 38d7e4ee86994b6a529de08e84fdde938be48683119a7f0dbf7ee61f86a3e1e1
@@ -184,7 +184,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D drawing (DWG)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308273F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-b81b2f2324f1c11d93973fb4-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253/native-b81b2f2324f1c11d93973fb4-dwg)
 - Redistribution: unknown
 - Original SHA-256: b81b2f2324f1c11d93973fb43624b8a0afcf9ed53e5ac7ca2fb39ec5009a6332
@@ -195,7 +195,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308273F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-b81b2f2324f1c11d93973fb4-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: original; DWG; 6842439 bytes
 - Delivery SHA-256: b81b2f2324f1c11d93973fb43624b8a0afcf9ed53e5ac7ca2fb39ec5009a6332
@@ -204,7 +204,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D drawing (DWG)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308183F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-36549daedc98613926c42cb5-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253/native-36549daedc98613926c42cb5-dwg)
 - Redistribution: unknown
 - Original SHA-256: 36549daedc98613926c42cb5a07cf3db305fdd223db0004434c99dbc60fe9aca
@@ -215,7 +215,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308183F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-36549daedc98613926c42cb5-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: original; DWG; 6951033 bytes
 - Delivery SHA-256: 36549daedc98613926c42cb5a07cf3db305fdd223db0004434c99dbc60fe9aca
@@ -224,7 +224,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D drawing (DWG)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308275F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-666de6b46d9412f939cbe3a7-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253/native-666de6b46d9412f939cbe3a7-dwg)
 - Redistribution: unknown
 - Original SHA-256: 666de6b46d9412f939cbe3a7e32c20163c4a01bf1fe4c420d828604ecfd1ce30
@@ -235,7 +235,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308275F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-666de6b46d9412f939cbe3a7-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: original; DWG; 6995016 bytes
 - Delivery SHA-256: 666de6b46d9412f939cbe3a7e32c20163c4a01bf1fe4c420d828604ecfd1ce30
@@ -244,7 +244,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D drawing (DWG)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308277F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-d2b207f0cc3c1ce08f68baa8-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253/native-d2b207f0cc3c1ce08f68baa8-dwg)
 - Redistribution: unknown
 - Original SHA-256: d2b207f0cc3c1ce08f68baa869d212b07aca21148b15e5b0a7a45cc30068bd72
@@ -255,7 +255,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308277F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-d2b207f0cc3c1ce08f68baa8-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: original; DWG; 7137257 bytes
 - Delivery SHA-256: d2b207f0cc3c1ce08f68baa869d212b07aca21148b15e5b0a7a45cc30068bd72
@@ -264,7 +264,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D drawing (DWG)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308279F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-e32aa29d5c9f864685e27c2c-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253/native-e32aa29d5c9f864685e27c2c-dwg)
 - Redistribution: unknown
 - Original SHA-256: e32aa29d5c9f864685e27c2cbe82ff50e437d138c2a8a21a9beb8c1c46ed92b1
@@ -275,7 +275,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308279F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-e32aa29d5c9f864685e27c2c-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: original; DWG; 7015671 bytes
 - Delivery SHA-256: e32aa29d5c9f864685e27c2cbe82ff50e437d138c2a8a21a9beb8c1c46ed92b1
@@ -284,7 +284,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (OX\_800U-1600E\_3B 1SCC308181F0001.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308181F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-82e213b91efcff599fb2f5d0-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 82e213b91efcff599fb2f5d0952807e4de2271dcc13f21361c213b1274a66bda
@@ -295,7 +295,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308181F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-82e213b91efcff599fb2f5d0-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: converted; DXF; 17692952 bytes
 - Delivery SHA-256: 7ca553127d79272715d1c003fa8f4ff4440bfd6a55769ad4b78bcad901cdac29
@@ -304,7 +304,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (OX\_800U-1600E\_3B\_HMI 1SCC308269F0001.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308269F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-ed3a939bbc899c966b9e13c2-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ed3a939bbc899c966b9e13c22a979768ec69f6e3eb999671641460119081d07c
@@ -315,7 +315,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308269F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-ed3a939bbc899c966b9e13c2-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: converted; DXF; 17832670 bytes
 - Delivery SHA-256: 9476130ee6b60d0664c3eaebe0371f3a6af28bec6d23661469592177260c9f65
@@ -324,7 +324,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (OX\_800U-1600E\_3T 1SCC308271F0001.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308271F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-38d7e4ee86994b6a529de08e-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 38d7e4ee86994b6a529de08e84fdde938be48683119a7f0dbf7ee61f86a3e1e1
@@ -335,7 +335,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308271F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-38d7e4ee86994b6a529de08e-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: converted; DXF; 17715685 bytes
 - Delivery SHA-256: 6335abc9ac586f0c05dc77fc1f2495689df1e6a52339b439181011d19d44289f
@@ -344,7 +344,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (OX\_800U-1600E\_3T\_HMI 1SCC308273F0001.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308273F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-b81b2f2324f1c11d93973fb4-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b81b2f2324f1c11d93973fb43624b8a0afcf9ed53e5ac7ca2fb39ec5009a6332
@@ -355,7 +355,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308273F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-b81b2f2324f1c11d93973fb4-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: converted; DXF; 17842389 bytes
 - Delivery SHA-256: 69b75a0e6dc3d7170c73d0385f75e7676942a654497119ab06943c21943ef02e
@@ -364,7 +364,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (OX\_800U-1600E\_4B 1SCC308183F0001.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308183F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-36549daedc98613926c42cb5-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 36549daedc98613926c42cb5a07cf3db305fdd223db0004434c99dbc60fe9aca
@@ -375,7 +375,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308183F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-36549daedc98613926c42cb5-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: converted; DXF; 18173921 bytes
 - Delivery SHA-256: 0546a2805e96b4b67bd0cec16e81c56e8edfb927ebf9fe9d4208cd7301a44386
@@ -384,7 +384,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (OX\_800U-1600E\_4B\_HMI 1SCC308275F0001.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308275F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-666de6b46d9412f939cbe3a7-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 666de6b46d9412f939cbe3a7e32c20163c4a01bf1fe4c420d828604ecfd1ce30
@@ -395,7 +395,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308275F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-666de6b46d9412f939cbe3a7-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: converted; DXF; 18293324 bytes
 - Delivery SHA-256: 8407f318f67a5e65e556ee8e9b5822d3081388c5811240876095f55a99c0c044
@@ -404,7 +404,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (OX\_800U-1600E\_4T 1SCC308277F0001.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308277F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-d2b207f0cc3c1ce08f68baa8-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d2b207f0cc3c1ce08f68baa869d212b07aca21148b15e5b0a7a45cc30068bd72
@@ -415,7 +415,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308277F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-d2b207f0cc3c1ce08f68baa8-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: converted; DXF; 18632865 bytes
 - Delivery SHA-256: 12aa208587bf7457338dc0db1cfe199c1d05e47c3e423f513182359e49fb00c8
@@ -424,7 +424,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (OX\_800U-1600E\_4T\_HMI 1SCC308279F0001.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308279F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-e32aa29d5c9f864685e27c2c-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: e32aa29d5c9f864685e27c2cbe82ff50e437d138c2a8a21a9beb8c1c46ed92b1
@@ -435,7 +435,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308279F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253%3Anative-e32aa29d5c9f864685e27c2c-dwg/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Delivery: converted; DXF; 18321989 bytes
 - Delivery SHA-256: 62de0095e44d30e4765b1e0827dcab1299ed77f7c5940db45ad53d436c6ff378

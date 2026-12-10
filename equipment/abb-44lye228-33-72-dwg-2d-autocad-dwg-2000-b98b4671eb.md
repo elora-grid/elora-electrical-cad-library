@@ -40,15 +40,15 @@ The supplied configuration is “44LYE228\_33.72”. Keep those frame, mounting 
 - Source configurations grouped on this page: 44LYE228\_33.72; 44LYE228: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 44LYE228\_33.72; 44LYE228 ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Drawing views (44LYE228.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 44LYE228 ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 44LYE228\_33.72; 44LYE228 ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 44LYE228\_33.72; 44LYE228 ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 44LYE228\_33.72; 44LYE228 ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
+- Drawing views (44LYE228.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A154181b6878180207756/download?source=1))
+- Manufacturer reference: 44LYE228 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A154181b6878180207756/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A154181b6878180207756/download?source=1))
+- Manufacturer reference: 44LYE228\_33.72; 44LYE228 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A8f103ae8bad54d5f59bf/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A8f103ae8bad54d5f59bf/download?source=1))
+- Manufacturer reference: 44LYE228\_33.72; 44LYE228 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3Adfa90038c1f760c7edd0/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3Adfa90038c1f760c7edd0/download?source=1))
+- Manufacturer reference: 44LYE228\_33.72; 44LYE228 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A4b23cd01c20b4bc577cf/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A4b23cd01c20b4bc577cf/download?source=1))
 
 ## What the equipment does
 
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 44LYE228
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A154181b6878180207756/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb/154181b6878180207756)
 - Redistribution: unknown
 - Original SHA-256: 154181b6878180207756a0b7e8e4c1f0de04ccfbe7789d2859c3a11e36f8229b
@@ -158,9 +158,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:35:35Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A154181b6878180207756/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A154181b6878180207756/download?source=1)
 - Delivery: original; PDF; 142053 bytes
 - Delivery SHA-256: 154181b6878180207756a0b7e8e4c1f0de04ccfbe7789d2859c3a11e36f8229b
 
@@ -168,7 +168,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 44LYE228\_33.72
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A4b23cd01c20b4bc577cf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb/4b23cd01c20b4bc577cf)
 - Redistribution: unknown
 - Original SHA-256: 4b23cd01c20b4bc577cf06b59cae529f97d06a363c2e4b385500d6430a9407ae
@@ -177,9 +177,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:11:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A4b23cd01c20b4bc577cf/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A4b23cd01c20b4bc577cf/download?source=1)
 - Delivery: original; STEP; 10721287 bytes
 - Delivery SHA-256: 4b23cd01c20b4bc577cf06b59cae529f97d06a363c2e4b385500d6430a9407ae
 
@@ -187,7 +187,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 44LYE228\_33.72
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A8f103ae8bad54d5f59bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb/8f103ae8bad54d5f59bf)
 - Redistribution: unknown
 - Original SHA-256: 8f103ae8bad54d5f59bf14506a053dd59c10feb6cdf28624a329af8d6dc1a515
@@ -196,9 +196,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:12:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A8f103ae8bad54d5f59bf/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3A8f103ae8bad54d5f59bf/download?source=1)
 - Delivery: original; SAT; 10918975 bytes
 - Delivery SHA-256: 8f103ae8bad54d5f59bf14506a053dd59c10feb6cdf28624a329af8d6dc1a515
 
@@ -206,7 +206,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 44LYE228\_33.72
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3Adfa90038c1f760c7edd0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb/dfa90038c1f760c7edd0)
 - Redistribution: unknown
 - Original SHA-256: dfa90038c1f760c7edd02fd9ee7d242ffdeb7b35ab5f0ef5fd55d8cbf96b5fb4
@@ -215,9 +215,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:31Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3Adfa90038c1f760c7edd0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3Adfa90038c1f760c7edd0/download?source=1)
 - Delivery: original; SLDPRT; 4520960 bytes
 - Delivery SHA-256: dfa90038c1f760c7edd02fd9ee7d242ffdeb7b35ab5f0ef5fd55d8cbf96b5fb4
 
@@ -225,7 +225,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 44LYE228\_33.72, revision C. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE228_33.72&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-44lye228-33-72-dwg-2d-autocad-dwg-2000-b98b4671eb%3Aofficial-dxf-12b4ff20f3e80a572ef3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

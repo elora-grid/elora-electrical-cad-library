@@ -36,8 +36,8 @@ Use the manufacturer configuration named InLine00 labelholder.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: InLine00 labelholder ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2373&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK105152A2373 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2373&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 48 × 54 × 71 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2373&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK105152A2373 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-labelholder-c09d0d47c8%3Aabb-35a81a7fde974d61e296/download?source=1))
+- Source-model envelope: 48 × 54 × 71 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-labelholder-c09d0d47c8%3Aabb-35a81a7fde974d61e296/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2373&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2373&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-labelholder-c09d0d47c8%3Aabb-35a81a7fde974d61e296/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline00-labelholder-c09d0d47c8/abb-35a81a7fde974d61e296)
 - Redistribution: unknown
 - Original SHA-256: 8d89642cefcb9747ffb8ea572365e2a540e8cbec2f325a3b9fd4af1af0a02d83
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2373&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2373&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-labelholder-c09d0d47c8%3Aabb-35a81a7fde974d61e296/download?source=1)
 - Delivery: original; IGES; 251986 bytes
 - Delivery SHA-256: 8d89642cefcb9747ffb8ea572365e2a540e8cbec2f325a3b9fd4af1af0a02d83
 

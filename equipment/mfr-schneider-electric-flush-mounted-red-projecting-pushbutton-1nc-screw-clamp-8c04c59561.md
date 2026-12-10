@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002194_2D-front.dxf&p_Doc_Ref=MCADID0002194_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-1nc-screw-clamp-8c04c59561%3Anative-27a1f2babaf008717d760d60-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-1nc-screw-clamp-8c04c59561/native-27a1f2babaf008717d760d60-dxf)
 - Redistribution: unknown
 - Original SHA-256: 27a1f2babaf008717d760d60433f7d00ab8ac68c12395730dec108341f26eb60
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002194_2D-front.dxf&p_Doc_Ref=MCADID0002194_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-1nc-screw-clamp-8c04c59561%3Anative-27a1f2babaf008717d760d60-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002194_2D-front.dxf&p_Doc_Ref=MCADID0002194_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-1nc-screw-clamp-8c04c59561%3Anative-27a1f2babaf008717d760d60-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 43247 bytes
 - Delivery SHA-256: 6bb75ed72a4a8c2c6cf7eb4d2e2b6764260f6a7348e74f502495ea101d4f6058
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002194_3D-simplified.stp&p_Doc_Ref=MCADID0002194_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-1nc-screw-clamp-8c04c59561%3Anative-65b4f4a2d60f7887018e4a85-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-1nc-screw-clamp-8c04c59561/native-65b4f4a2d60f7887018e4a85-step)
 - Redistribution: unknown
 - Original SHA-256: 65b4f4a2d60f7887018e4a858e80f4c7173d2b45bb8b5ea18bdfe3e72d32ecd3
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002194_3D-simplified.stp&p_Doc_Ref=MCADID0002194_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-1nc-screw-clamp-8c04c59561%3Anative-65b4f4a2d60f7887018e4a85-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002194_3D-simplified.stp&p_Doc_Ref=MCADID0002194_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-1nc-screw-clamp-8c04c59561%3Anative-65b4f4a2d60f7887018e4a85-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1104093 bytes
 - Delivery SHA-256: f72859260d4f44df86c55d2102b34e85bc663078e99e9af931b38db4bf8c029c
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010645_2D-front.dxf&p_Doc_Ref=MCADPE0010645_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-bw-4p-ipxxb-insulated-busbar-630a-w1400-ca919d425a%3Anative-37bbc25b999be4762668d0b6-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-bw-4p-ipxxb-insulated-busbar-630a-w1400-ca919d425a/native-37bbc25b999be4762668d0b6-dxf)
 - Redistribution: unknown
 - Original SHA-256: 37bbc25b999be4762668d0b6f1ee623972c4dd49e704a1d13e6cfb22781262ae
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPE0010645_2D-front.dxf&p_Doc_Ref=MCADPE0010645_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-bw-4p-ipxxb-insulated-busbar-630a-w1400-ca919d425a%3Anative-37bbc25b999be4762668d0b6-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010645_2D-front.dxf&p_Doc_Ref=MCADPE0010645_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-bw-4p-ipxxb-insulated-busbar-630a-w1400-ca919d425a%3Anative-37bbc25b999be4762668d0b6-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 84275 bytes
 - Delivery SHA-256: 24f4e7ab8c17979eed8b67cfc9fdf8bd8c322b9a9bce72e136036c5f4539a931
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010645_3D-simplified.stp&p_Doc_Ref=MCADPE0010645_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-bw-4p-ipxxb-insulated-busbar-630a-w1400-ca919d425a%3Anative-ff229269fe3c0ad88459e3c9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-bw-4p-ipxxb-insulated-busbar-630a-w1400-ca919d425a/native-ff229269fe3c0ad88459e3c9-step)
 - Redistribution: unknown
 - Original SHA-256: ff229269fe3c0ad88459e3c95bb465310397af1dd005bedaa8d04c53b2db9afc
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPE0010645_3D-simplified.stp&p_Doc_Ref=MCADPE0010645_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-bw-4p-ipxxb-insulated-busbar-630a-w1400-ca919d425a%3Anative-ff229269fe3c0ad88459e3c9-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010645_3D-simplified.stp&p_Doc_Ref=MCADPE0010645_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-bw-4p-ipxxb-insulated-busbar-630a-w1400-ca919d425a%3Anative-ff229269fe3c0ad88459e3c9-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1406169 bytes
 - Delivery SHA-256: c20772ca673e655e6391c392dc0fcd1e2a06208d6e6730828d080bd528969cdd
 

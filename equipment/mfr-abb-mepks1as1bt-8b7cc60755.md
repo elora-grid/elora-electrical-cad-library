@@ -36,7 +36,7 @@ MEPKS1AS1BT Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: MEPKS1AS1BT Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1AS1BT&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: MEPKS1AS1BT ([source](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1AS1BT&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: MEPKS1AS1BT; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1AS1BT&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: MEPKS1AS1BT; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mepks1as1bt-8b7cc60755%3Aabb-a20a710b238df7cd2fe0/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1AS1BT&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mepks1as1bt-8b7cc60755%3Aabb-a20a710b238df7cd2fe0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mepks1as1bt-8b7cc60755/abb-a20a710b238df7cd2fe0)
 - Redistribution: unknown
 - Original SHA-256: f73d0fde934a2cb0b9ea73277d124d62f365b945bcbec6d8bd1cadd14d0a3a46
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1AS1BT&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1AS1BT&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mepks1as1bt-8b7cc60755%3Aabb-a20a710b238df7cd2fe0/download?source=1)
 - Delivery: original; PDF; 150642 bytes
 - Delivery SHA-256: f73d0fde934a2cb0b9ea73277d124d62f365b945bcbec6d8bd1cadd14d0a3a46
 

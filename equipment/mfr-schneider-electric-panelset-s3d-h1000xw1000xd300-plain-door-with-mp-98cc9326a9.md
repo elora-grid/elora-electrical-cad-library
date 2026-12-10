@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D101030P_2D-front.dxf&p_Doc_Ref=NSYS3D101030P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-with-mp-98cc9326a9%3Anative-1620fd83a210f868080b248a-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-with-mp-98cc9326a9/native-1620fd83a210f868080b248a-dxf)
 - Redistribution: unknown
 - Original SHA-256: 1620fd83a210f868080b248a3ef3e514530b710acec3d89c7e6d1403825a3014
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D101030P_2D-front.dxf&p_Doc_Ref=NSYS3D101030P_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-with-mp-98cc9326a9%3Anative-1620fd83a210f868080b248a-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D101030P_2D-front.dxf&p_Doc_Ref=NSYS3D101030P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-with-mp-98cc9326a9%3Anative-1620fd83a210f868080b248a-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 32455 bytes
 - Delivery SHA-256: d5ca7794ca28b333155df1025b2ea4087210680faf3307f0d357ee10800a60b7
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D101030P_3D-Simplified.stp&p_Doc_Ref=NSYS3D101030P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-with-mp-98cc9326a9%3Anative-0bf2dd2cc148cbeb47c61ca3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-with-mp-98cc9326a9/native-0bf2dd2cc148cbeb47c61ca3-step)
 - Redistribution: unknown
 - Original SHA-256: 0bf2dd2cc148cbeb47c61ca3c6ef0b21a8ac3df7ba1ba3f6e94597dc92d5e113
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D101030P_3D-Simplified.stp&p_Doc_Ref=NSYS3D101030P_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-with-mp-98cc9326a9%3Anative-0bf2dd2cc148cbeb47c61ca3-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D101030P_3D-Simplified.stp&p_Doc_Ref=NSYS3D101030P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-with-mp-98cc9326a9%3Anative-0bf2dd2cc148cbeb47c61ca3-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1156716 bytes
 - Delivery SHA-256: 1eaa51a93edbb9a4472a44910c4edf41052c0807bfb50351529515726ce446d2
 

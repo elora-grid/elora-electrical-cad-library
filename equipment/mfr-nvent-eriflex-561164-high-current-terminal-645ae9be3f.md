@@ -37,7 +37,7 @@ Use the manufacturer configuration named 561164 High Current Terminal.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 561164 High Current Terminal ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 43.1 × 81.7 × 146.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561164-High-Current-Terminal-STEP-3D-CAD-Block.step))
+- Source-model envelope: 43.1 × 81.7 × 146.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f%3Anhp-199200/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561164-High-Current-Terminal-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f%3Anhp-198889/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f/nhp-198889)
 - Redistribution: unknown
 - Original SHA-256: 8b6b97ea25e25e95ff68bdef967735c203ff6735e23b939ecb3c2dbe97b4bd24
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:36:33.701085+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561164-High-Current-Terminal-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f%3Anhp-198889/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561164-High-Current-Terminal-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f%3Anhp-198889/download?source=1)
 - Delivery: original; DWG; 92936 bytes
 - Delivery SHA-256: 8b6b97ea25e25e95ff68bdef967735c203ff6735e23b939ecb3c2dbe97b4bd24
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (561164-High-Current-Terminal-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561164-High-Current-Terminal-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f%3Anhp-198889/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 8b6b97ea25e25e95ff68bdef967735c203ff6735e23b939ecb3c2dbe97b4bd24
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:36:33.701085+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561164-High-Current-Terminal-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f%3Anhp-198889/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561164-High-Current-Terminal-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f%3Anhp-198889/download?source=1)
 - Delivery: converted; DXF; 242617 bytes
 - Delivery SHA-256: 1db381cb9b35f00ecba224b33d32a229e43eb61b497ebb8c31d086ec58517d06
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561164-High-Current-Terminal-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f%3Anhp-199200/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f/nhp-199200)
 - Redistribution: unknown
 - Original SHA-256: b7262a84d4b6f497f5c1057bed7d7230387ab40aaf49b6b6e0bf4b0e688c7387
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:11:20.824866+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561164-High-Current-Terminal-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f%3Anhp-199200/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561164-High-Current-Terminal-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561164-high-current-terminal-645ae9be3f%3Anhp-199200/download?source=1)
 - Delivery: source-bundle; ZIP; 276273 bytes
 - Delivery SHA-256: bacae6f3dcc4fa641fa6f11e60eddcf9b1e65fe5d5de5b410d3445d7da5d1126
 

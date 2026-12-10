@@ -2,7 +2,7 @@
 
 Eaton PKZM0-XMR72 — Mounting rail with support bracket, B=72mm. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113912) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-113912.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-113912.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113912) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-113912.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-113912.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113912)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 113912 ([source](https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad_files_001.zip))
-- Manufacturer type: PKZM0-XMR72 ([source](https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad_files_001.zip))
+- Manufacturer reference: 113912 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113912))
+- Manufacturer type: PKZM0-XMR72 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113912))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113912))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pkzm0\_xmr72.stp to place the original solid geometry in your 3D assembly. T
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/91ff069a-a2ca-4006-9941-b868b73ecce4/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113912)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_xmr72.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113912%3Anative-78727f2800370625c4fc0703-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-113912/native-78727f2800370625c4fc0703-step)
 - Redistribution: unknown
 - Original SHA-256: 78727f2800370625c4fc07038f7d390da178a4ebfa11f2fe386ee2e0615188a6
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_xmr72.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113912%3Anative-78727f2800370625c4fc0703-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_xmr72.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113912%3Anative-78727f2800370625c4fc0703-step/download?source=1)
 - Delivery: source-bundle; ZIP; 45842 bytes
 - Delivery SHA-256: 6aa9c175ee143141d5231eace7bc11825fc3d9ebafa7977dd19c51cc93cf2bc3
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pkzm0-xmr72.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113912%3Anative-712ab4638c17c487417f6e7a-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-113912/native-712ab4638c17c487417f6e7a-dwg)
 - Redistribution: unknown
 - Original SHA-256: 712ab4638c17c487417f6e7a1ed69135ad434e52a65fe79263e4779895652df1
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pkzm0-xmr72.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113912%3Anative-712ab4638c17c487417f6e7a-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pkzm0-xmr72.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113912%3Anative-712ab4638c17c487417f6e7a-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 353653 bytes
 - Delivery SHA-256: 9b4058093714167d89d8187aa55894da0e391ef3ec01affa95e27760a3e688fd
 

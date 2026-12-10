@@ -36,9 +36,9 @@ Use the manufacturer configuration named Pk 22mm XB4R programmable rec AC/DC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Pk 22mm XB4R programmable rec AC/DC ([source](https://www.se.com/us/en/download/document/MCADID0002158_3D-CAD/))
-- Source document: MCADID0002158\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002158_2D-front.dxf&p_Doc_Ref=MCADID0002158_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002158\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002158_3D-simplified.stp&p_Doc_Ref=MCADID0002158_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35.9 × 91.5 × 71.2 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002158_3D-simplified.stp&p_Doc_Ref=MCADID0002158_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002158\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pk-22mm-xb4r-programmable-rec-ac-dc-3e99944b63%3Ase-bd5653e415d538d8fc58/download?source=1))
+- Source document: MCADID0002158\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pk-22mm-xb4r-programmable-rec-ac-dc-3e99944b63%3Ase-a0b1b5eca2b039f8a126/download?source=1))
+- Source-model envelope: 35.9 × 91.5 × 71.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pk-22mm-xb4r-programmable-rec-ac-dc-3e99944b63%3Ase-a0b1b5eca2b039f8a126/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002158_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002158_2D-front.dxf&p_Doc_Ref=MCADID0002158_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pk-22mm-xb4r-programmable-rec-ac-dc-3e99944b63%3Ase-bd5653e415d538d8fc58/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pk-22mm-xb4r-programmable-rec-ac-dc-3e99944b63/se-bd5653e415d538d8fc58)
 - Redistribution: unknown
 - Original SHA-256: e0a5d0b74ca6ba47ce4266a49fec9f806eba7e781af056ab486bf1b82704c32c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002158_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002158_2D-front.dxf&p_Doc_Ref=MCADID0002158_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pk-22mm-xb4r-programmable-rec-ac-dc-3e99944b63%3Ase-bd5653e415d538d8fc58/download?source=1)
 - Delivery: original; DXF; 24566 bytes
 - Delivery SHA-256: e0a5d0b74ca6ba47ce4266a49fec9f806eba7e781af056ab486bf1b82704c32c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002158_3D-simplified.stp&p_Doc_Ref=MCADID0002158_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pk-22mm-xb4r-programmable-rec-ac-dc-3e99944b63%3Ase-a0b1b5eca2b039f8a126/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pk-22mm-xb4r-programmable-rec-ac-dc-3e99944b63/se-a0b1b5eca2b039f8a126)
 - Redistribution: unknown
 - Original SHA-256: 08e7fbd95e418e51e3cccfbd157be3831d322af6b3d8df87b17a4f6b5875674f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002158_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002158_3D-simplified.stp&p_Doc_Ref=MCADID0002158_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pk-22mm-xb4r-programmable-rec-ac-dc-3e99944b63%3Ase-a0b1b5eca2b039f8a126/download?source=1)
 - Delivery: source-bundle; ZIP; 53733 bytes
 - Delivery SHA-256: 0c8f9a59f976556baa91ed7e41a2d701372156022f8c1bd9e222e448cdf8d364
 

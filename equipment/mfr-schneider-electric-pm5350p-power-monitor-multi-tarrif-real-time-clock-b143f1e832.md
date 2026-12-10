@@ -37,8 +37,8 @@ Use the manufacturer configuration named PM5350P power monitor - Multi Tarrif - 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM5350P power monitor - Multi Tarrif - real time clock ([source](https://www.se.com/us/en/download/document/METSEPM5350P_3D/))
-- Source document: METSEPM5350P\_3D; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5350P_3D&p_enDocType=CAD))
-- Source-model envelope: 103 × 96 × 52.7 mm ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5350P_3D&p_enDocType=CAD))
+- Source document: METSEPM5350P\_3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5350p-power-monitor-multi-tarrif-real-time-clock-b143f1e832%3Ase-ad10a3b5a2f52e6719d8/download?source=1))
+- Source-model envelope: 103 × 96 × 52.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5350p-power-monitor-multi-tarrif-real-time-clock-b143f1e832%3Ase-ad10a3b5a2f52e6719d8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEPM5350P_3D/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=METSEPM5350P_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5350p-power-monitor-multi-tarrif-real-time-clock-b143f1e832%3Ase-ad10a3b5a2f52e6719d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5350p-power-monitor-multi-tarrif-real-time-clock-b143f1e832/se-ad10a3b5a2f52e6719d8)
 - Redistribution: unknown
 - Original SHA-256: 052773170cb562980d3d2964ea142cddc33ebe1c6d20c2d2277d53535a7638c9
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEPM5350P_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=METSEPM5350P_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5350p-power-monitor-multi-tarrif-real-time-clock-b143f1e832%3Ase-ad10a3b5a2f52e6719d8/download?source=1)
 - Delivery: source-bundle; ZIP; 678865 bytes
 - Delivery SHA-256: cfe38befafe95db32ae73fa0525e7297214c9c8b5817701bac7507bf027b0770
 

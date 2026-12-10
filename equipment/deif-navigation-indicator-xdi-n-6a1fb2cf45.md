@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference dnv-rai-b-medb00003an-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/0g5bo3dk/dnv-rai-b-medb00003an-uk.pdf?rnd=134328995209600000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-navigation-indicator-xdi-n-6a1fb2cf45%3A3727824c7e7252be3e61/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3727824c7e7252be3e6197192f3baedfdd16e75d0ad467c35a80f816a53f2bc5
@@ -102,14 +102,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:37Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/0g5bo3dk/dnv-rai-b-medb00003an-uk.pdf?rnd=134328995209600000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-navigation-indicator-xdi-n-6a1fb2cf45%3A3727824c7e7252be3e61/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### xdi-144-2d-cad-drawings.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference xdi-144-2d-cad-drawings.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/inndqnf2/xdi-144-2d-cad-drawings.zip?rnd=133628350362230000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-navigation-indicator-xdi-n-6a1fb2cf45%3Af720f60ec8e11539ca94/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f720f60ec8e11539ca948868f78b2f30d8279d0bbb3477e0997376dffb0ea26d
@@ -117,14 +117,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:31Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/inndqnf2/xdi-144-2d-cad-drawings.zip?rnd=133628350362230000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-navigation-indicator-xdi-n-6a1fb2cf45%3Af720f60ec8e11539ca94/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### xdi-192-2d-cad-drawing.dwg
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference xdi-192-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/c00jrd2x/xdi-192-2d-cad-drawing.dwg?rnd=133674083250030000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-navigation-indicator-xdi-n-6a1fb2cf45%3A54be794ed625f6ccd560/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 54be794ed625f6ccd560a5eb01ba046a12646d033c3a26a5f2776e5b1d19f4e3
@@ -132,14 +132,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:53:16Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/c00jrd2x/xdi-192-2d-cad-drawing.dwg?rnd=133674083250030000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-navigation-indicator-xdi-n-6a1fb2cf45%3A54be794ed625f6ccd560/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### xdi-144-2d-pdfs.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference xdi-144-2d-pdfs.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/vubbupwq/xdi-144-2d-pdfs.zip?rnd=133674075080500000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-navigation-indicator-xdi-n-6a1fb2cf45%3A739f0e050ef3cde8d5a9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 739f0e050ef3cde8d5a98453ec03ce2909d336c4736361b875222333e1419faf
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:53:19Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/vubbupwq/xdi-144-2d-pdfs.zip?rnd=133674075080500000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-navigation-indicator-xdi-n-6a1fb2cf45%3A739f0e050ef3cde8d5a9/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

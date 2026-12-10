@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - switch-disconnector-fuse - 3
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - switch-disconnector-fuse - 3 P + N - BS - 32 A ([source](https://www.se.com/us/en/download/document/MCADPD0003824_3D-CAD/))
-- Source document: MCADPD0003824\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003824_2D-front.dxf&p_Doc_Ref=MCADPD0003824_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003824\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003824_3D-simplified.stp&p_Doc_Ref=MCADPD0003824_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 99.8 × 83.5 × 97 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003824_3D-simplified.stp&p_Doc_Ref=MCADPD0003824_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003824\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-n-bs-32-a-7dbe529852%3Ase-292400f3d5706c46f694/download?source=1))
+- Source document: MCADPD0003824\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-n-bs-32-a-7dbe529852%3Ase-a97d075a305867de0640/download?source=1))
+- Source-model envelope: 99.8 × 83.5 × 97 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-n-bs-32-a-7dbe529852%3Ase-a97d075a305867de0640/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003824_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003824_2D-front.dxf&p_Doc_Ref=MCADPD0003824_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-n-bs-32-a-7dbe529852%3Ase-292400f3d5706c46f694/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-n-bs-32-a-7dbe529852/se-292400f3d5706c46f694)
 - Redistribution: unknown
 - Original SHA-256: 65178c324bce3626ba35415a5f8ae7251718238a803019690129036913fd58c6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003824_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003824_2D-front.dxf&p_Doc_Ref=MCADPD0003824_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-n-bs-32-a-7dbe529852%3Ase-292400f3d5706c46f694/download?source=1)
 - Delivery: original; DXF; 15817 bytes
 - Delivery SHA-256: 65178c324bce3626ba35415a5f8ae7251718238a803019690129036913fd58c6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003824_3D-simplified.stp&p_Doc_Ref=MCADPD0003824_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-n-bs-32-a-7dbe529852%3Ase-a97d075a305867de0640/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-n-bs-32-a-7dbe529852/se-a97d075a305867de0640)
 - Redistribution: unknown
 - Original SHA-256: 4405a98a89183f32fe49469c9b0f439bab8cc9dee0fb9c18b068cdea41a25c70
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003824_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003824_3D-simplified.stp&p_Doc_Ref=MCADPD0003824_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-n-bs-32-a-7dbe529852%3Ase-a97d075a305867de0640/download?source=1)
 - Delivery: source-bundle; ZIP; 43306 bytes
 - Delivery SHA-256: 4ddba9151834496682d8ac385e38644a065c87072216ad1e95446232ccb75b6f
 

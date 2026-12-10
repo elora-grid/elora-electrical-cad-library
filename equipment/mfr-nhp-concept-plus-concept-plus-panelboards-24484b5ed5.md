@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Concept-Plus-Panelboards-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-concept-plus-concept-plus-panelboards-24484b5ed5%3Anative-5f7b50fc5f5bde0e3fe60e23-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-concept-plus-concept-plus-panelboards-24484b5ed5/native-5f7b50fc5f5bde0e3fe60e23-zip)
 - Redistribution: unknown
 - Original SHA-256: 5f7b50fc5f5bde0e3fe60e2360be9f0bcf8687ee4bdee7cff9ccd412f4e2af62
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Concept-Plus-Panelboards-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-concept-plus-concept-plus-panelboards-24484b5ed5%3Anative-5f7b50fc5f5bde0e3fe60e23-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Concept-Plus-Panelboards-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-concept-plus-concept-plus-panelboards-24484b5ed5%3Anative-5f7b50fc5f5bde0e3fe60e23-zip/download?source=1)
 - Delivery: original; ZIP; 21746070 bytes
 - Delivery SHA-256: 5f7b50fc5f5bde0e3fe60e2360be9f0bcf8687ee4bdee7cff9ccd412f4e2af62
 

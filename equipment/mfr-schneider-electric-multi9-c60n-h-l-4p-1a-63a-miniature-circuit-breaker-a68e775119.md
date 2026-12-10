@@ -38,9 +38,9 @@ Use the manufacturer configuration named Multi9 C60N/H/L 4P 1A-63A Miniature Cir
 
 - Manufacturer drawing identity: Multi9 C60N/H/L 4P 1A-63A Miniature Circuit Breaker ([source](https://www.se.com/us/en/download/document/MCADFD0002479_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADFD0002479_3D-CAD/))
-- Source document: MCADFD0002479\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002479_2D-front.dxf&p_Doc_Ref=MCADFD0002479_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002479\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002479_3D-simplified.stp&p_Doc_Ref=MCADFD0002479_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 72.4 × 85.9 × 74.2 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002479_3D-simplified.stp&p_Doc_Ref=MCADFD0002479_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002479\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-c60n-h-l-4p-1a-63a-miniature-circuit-breaker-a68e775119%3Ase-4e8d54d016a1d8a6b252/download?source=1))
+- Source document: MCADFD0002479\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-c60n-h-l-4p-1a-63a-miniature-circuit-breaker-a68e775119%3Ase-66a3ae93eaa142eb7dd2/download?source=1))
+- Source-model envelope: 72.4 × 85.9 × 74.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-c60n-h-l-4p-1a-63a-miniature-circuit-breaker-a68e775119%3Ase-66a3ae93eaa142eb7dd2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002479_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002479_2D-front.dxf&p_Doc_Ref=MCADFD0002479_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-c60n-h-l-4p-1a-63a-miniature-circuit-breaker-a68e775119%3Ase-4e8d54d016a1d8a6b252/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi9-c60n-h-l-4p-1a-63a-miniature-circuit-breaker-a68e775119/se-4e8d54d016a1d8a6b252)
 - Redistribution: unknown
 - Original SHA-256: c2e230d4fa61a601735b52cbc71e1e0d002cf910370be0cb5741dbbf6edbd649
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002479_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002479_2D-front.dxf&p_Doc_Ref=MCADFD0002479_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-c60n-h-l-4p-1a-63a-miniature-circuit-breaker-a68e775119%3Ase-4e8d54d016a1d8a6b252/download?source=1)
 - Delivery: original; DXF; 54424 bytes
 - Delivery SHA-256: c2e230d4fa61a601735b52cbc71e1e0d002cf910370be0cb5741dbbf6edbd649
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002479_3D-simplified.stp&p_Doc_Ref=MCADFD0002479_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-c60n-h-l-4p-1a-63a-miniature-circuit-breaker-a68e775119%3Ase-66a3ae93eaa142eb7dd2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi9-c60n-h-l-4p-1a-63a-miniature-circuit-breaker-a68e775119/se-66a3ae93eaa142eb7dd2)
 - Redistribution: unknown
 - Original SHA-256: 4acaae7199db3f0b381d1c9224b8774aecaeabd3b73d5bd569f9bc2d02545ab8
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002479_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002479_3D-simplified.stp&p_Doc_Ref=MCADFD0002479_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-c60n-h-l-4p-1a-63a-miniature-circuit-breaker-a68e775119%3Ase-66a3ae93eaa142eb7dd2/download?source=1)
 - Delivery: source-bundle; ZIP; 321414 bytes
 - Delivery SHA-256: 7096d24763138b505e15e9faf2e12569d3e2edcf6071c3fa549a221279067c1a
 

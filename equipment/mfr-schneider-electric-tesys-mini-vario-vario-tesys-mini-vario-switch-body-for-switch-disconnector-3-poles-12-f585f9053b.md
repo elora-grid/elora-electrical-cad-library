@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Mini-Vario, VARIO - TeSys Mini-VA
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Mini-Vario, VARIO - TeSys Mini-VARIO - Switch body for switch-disconnector - 3 poles - 12 A ([source](https://www.se.com/us/en/download/document/MCADPD0005341_3D-CAD/))
-- Source document: MCADPD0005341\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005341_2D-front.dxf&p_Doc_Ref=MCADPD0005341_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005341\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005341_3D-simplified.stp&p_Doc_Ref=MCADPD0005341_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 56 × 55.9 × 62 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005341_3D-simplified.stp&p_Doc_Ref=MCADPD0005341_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005341\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-vario-tesys-mini-vario-switch-body-for-switch-disconnector-3-poles-12-f585f9053b%3Ase-333d5875d72465291a01/download?source=1))
+- Source document: MCADPD0005341\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-vario-tesys-mini-vario-switch-body-for-switch-disconnector-3-poles-12-f585f9053b%3Ase-869b282f223db18a4cb9/download?source=1))
+- Source-model envelope: 56 × 55.9 × 62 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-vario-tesys-mini-vario-switch-body-for-switch-disconnector-3-poles-12-f585f9053b%3Ase-869b282f223db18a4cb9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005341_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005341_2D-front.dxf&p_Doc_Ref=MCADPD0005341_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-vario-tesys-mini-vario-switch-body-for-switch-disconnector-3-poles-12-f585f9053b%3Ase-333d5875d72465291a01/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-vario-tesys-mini-vario-switch-body-for-switch-disconnector-3-poles-12-f585f9053b/se-333d5875d72465291a01)
 - Redistribution: unknown
 - Original SHA-256: 7bad17b59a6b661b7a9c8ab4575f663de431ec531aa67d7d099a34b76a207526
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005341_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005341_2D-front.dxf&p_Doc_Ref=MCADPD0005341_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-vario-tesys-mini-vario-switch-body-for-switch-disconnector-3-poles-12-f585f9053b%3Ase-333d5875d72465291a01/download?source=1)
 - Delivery: original; DXF; 33924 bytes
 - Delivery SHA-256: 7bad17b59a6b661b7a9c8ab4575f663de431ec531aa67d7d099a34b76a207526
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005341_3D-simplified.stp&p_Doc_Ref=MCADPD0005341_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-vario-tesys-mini-vario-switch-body-for-switch-disconnector-3-poles-12-f585f9053b%3Ase-869b282f223db18a4cb9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-vario-tesys-mini-vario-switch-body-for-switch-disconnector-3-poles-12-f585f9053b/se-869b282f223db18a4cb9)
 - Redistribution: unknown
 - Original SHA-256: a8e3cf4afe0e4ac41afa77d09baac975f1cab6773962bdda3ed76e449bf802f3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005341_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005341_3D-simplified.stp&p_Doc_Ref=MCADPD0005341_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-vario-tesys-mini-vario-switch-body-for-switch-disconnector-3-poles-12-f585f9053b%3Ase-869b282f223db18a4cb9/download?source=1)
 - Delivery: source-bundle; ZIP; 90284 bytes
 - Delivery SHA-256: 9d66e2e122b48d43aee3e5f75c18ea20a584bf9e0e2e531f585480705e121e07
 

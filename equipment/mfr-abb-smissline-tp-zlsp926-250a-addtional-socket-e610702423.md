@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE TP ZLSP926 250A addtional soc
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP ZLSP926 250A addtional socket ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP926_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLSP926\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP926_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZLSP926\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp926-250a-addtional-socket-e610702423%3Aabb-671a3e6b1004f091a1b7/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP926_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp926-250a-addtional-socket-e610702423%3Aabb-671a3e6b1004f091a1b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-zlsp926-250a-addtional-socket-e610702423/abb-671a3e6b1004f091a1b7)
 - Redistribution: unknown
 - Original SHA-256: a91cf1c3effafd565b3225fcac94d7a3cfaffd4a2b2600e637e92cefbdeb9515
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP926_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP926_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp926-250a-addtional-socket-e610702423%3Aabb-671a3e6b1004f091a1b7/download?source=1)
 - Delivery: source-bundle; ZIP; 163259 bytes
 - Delivery SHA-256: 7bc80284cc32ddf0d80a1ca91d9245b2751bbc81245514d5d7b409e6fde6ce4c
 

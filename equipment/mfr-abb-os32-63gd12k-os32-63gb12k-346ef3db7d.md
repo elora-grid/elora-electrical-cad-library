@@ -39,8 +39,8 @@ stp-file, OS32GD12K, OS63GD12K, OS32GB12K, OS63GB12K, 1SCA128544R1001
 
 - Manufacturer configuration: stp-file, OS32GD12K, OS63GD12K, OS32GB12K, OS63GB12K, 1SCA128544R1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63G_D_B_12K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS32-63GD12K, OS32-63GB12K ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63G_D_B_12K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS32-63G\_D\_B\_12K.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63G_D_B_12K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 126.1 × 163 × 135.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63G_D_B_12K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS32-63G\_D\_B\_12K.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gd12k-os32-63gb12k-346ef3db7d%3Aabb-6ca2f18e970cb125ad33/download?source=1))
+- Source-model envelope: 126.1 × 163 × 135.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gd12k-os32-63gb12k-346ef3db7d%3Aabb-6ca2f18e970cb125ad33/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63G_D_B_12K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63G_D_B_12K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gd12k-os32-63gb12k-346ef3db7d%3Aabb-6ca2f18e970cb125ad33/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os32-63gd12k-os32-63gb12k-346ef3db7d/abb-6ca2f18e970cb125ad33)
 - Redistribution: unknown
 - Original SHA-256: 4592be9934c7469d419947fb49e116c71944db0c3686a34e2e33f4eaa9e98bc9
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63G_D_B_12K.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63G_D_B_12K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gd12k-os32-63gb12k-346ef3db7d%3Aabb-6ca2f18e970cb125ad33/download?source=1)
 - Delivery: source-bundle; ZIP; 650186 bytes
 - Delivery SHA-256: 8fadd73a508ea635b374eaef81c81bc1c02925e36672a9cf0b5a5860440ce87e
 

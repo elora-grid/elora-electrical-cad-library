@@ -38,8 +38,8 @@ stp-file, OFD110EA, OFD500EA, 1SCA121775R1001, 1SCA121776R1001, ELECTRONIC FUSE 
 
 - Manufacturer configuration: stp-file, OFD110EA, OFD500EA, 1SCA121775R1001, 1SCA121776R1001, ELECTRONIC FUSE MONITOR, DC FUSE MONITOR ([source](https://search.abb.com/library/Download.aspx?DocumentID=OFD500EA.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OFD110-500EA ([source](https://search.abb.com/library/Download.aspx?DocumentID=OFD500EA.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OFD500EA.STP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OFD500EA.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 128 × 67.8 × 44.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OFD500EA.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: OFD500EA.STP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofd110-500ea-dd8fd74335%3Aabb-026e566af64662692f01/download?source=1))
+- Source-model envelope: 128 × 67.8 × 44.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofd110-500ea-dd8fd74335%3Aabb-026e566af64662692f01/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OFD500EA.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OFD500EA.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofd110-500ea-dd8fd74335%3Aabb-026e566af64662692f01/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ofd110-500ea-dd8fd74335/abb-026e566af64662692f01)
 - Redistribution: unknown
 - Original SHA-256: fa50a55a79e58856a06dac3be83b96f9b7a11eeebfed96421260e1490f4bb6d4
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OFD500EA.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OFD500EA.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofd110-500ea-dd8fd74335%3Aabb-026e566af64662692f01/download?source=1)
 - Delivery: original; STEP; 2814023 bytes
 - Delivery SHA-256: fa50a55a79e58856a06dac3be83b96f9b7a11eeebfed96421260e1490f4bb6d4
 

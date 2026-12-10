@@ -36,7 +36,7 @@ Use the manufacturer configuration named 800T FX A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 800T FX A ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 54 × 88.1 × 46 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-FX-A-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 54 × 88.1 × 46 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fx-a-9fa9bab3b8%3Anhp-192238/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-FX-A-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fx-a-9fa9bab3b8%3Anhp-192302/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800t-fx-a-9fa9bab3b8/nhp-192302)
 - Redistribution: unknown
 - Original SHA-256: 924d70e885bedf43887d59b8d20a3c2c7a9a6fea712a0c83c6d62e1fa16b7a30
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:05.980790+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-FX-A-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fx-a-9fa9bab3b8%3Anhp-192302/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-FX-A-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fx-a-9fa9bab3b8%3Anhp-192302/download?source=1)
 - Delivery: original; DWG; 140434 bytes
 - Delivery SHA-256: 924d70e885bedf43887d59b8d20a3c2c7a9a6fea712a0c83c6d62e1fa16b7a30
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-800T-FX-A-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-FX-A-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fx-a-9fa9bab3b8%3Anhp-192302/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 924d70e885bedf43887d59b8d20a3c2c7a9a6fea712a0c83c6d62e1fa16b7a30
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:05.980790+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-FX-A-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fx-a-9fa9bab3b8%3Anhp-192302/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-FX-A-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fx-a-9fa9bab3b8%3Anhp-192302/download?source=1)
 - Delivery: converted; DXF; 482841 bytes
 - Delivery SHA-256: 208dde22cb6a9a08f8d9bc49197b7f69d74ba8e204a0ad8da754137329247276
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-FX-A-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fx-a-9fa9bab3b8%3Anhp-192238/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800t-fx-a-9fa9bab3b8/nhp-192238)
 - Redistribution: unknown
 - Original SHA-256: 4266d88ee193025bf018001fe6d5f9541fd60b58def4352aee5ad205340ce9ae
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:46:47.986154+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-FX-A-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fx-a-9fa9bab3b8%3Anhp-192238/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-FX-A-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fx-a-9fa9bab3b8%3Anhp-192238/download?source=1)
 - Delivery: original; ZIP; 246377 bytes
 - Delivery SHA-256: 4266d88ee193025bf018001fe6d5f9541fd60b58def4352aee5ad205340ce9ae
 

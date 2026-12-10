@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ECX1054-120.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/22mm_metal_pilot.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ecx1054-120-9fa1faebd34f%3Acad-ecx1054-120-dwg-6be3ac7af71eea/download?source=1)
 - Archive member: ECX1054-120.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ECX1054-24.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/22mm_metal_pilot.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ecx1054-120-9fa1faebd34f%3Acad-ecx1054-120-dwg-6be3ac7af71eea/download?source=1)
 - Archive member: ECX1054-24.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

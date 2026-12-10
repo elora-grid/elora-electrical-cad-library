@@ -36,7 +36,7 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307673.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A26 + CAL5 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307673.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307673.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307673.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307673.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-cal5-c0d40658a1%3Aabb-a0d0b68681aaa3eb3000/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307673.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-cal5-c0d40658a1%3Aabb-a0d0b68681aaa3eb3000/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a26-cal5-c0d40658a1/abb-a0d0b68681aaa3eb3000)
 - Redistribution: unknown
 - Original SHA-256: de6b5dfa7ae1f3aa8dc881eeb84d86fd966319ea29696ad8ac3d6df12f9ec223
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307673.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307673.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-cal5-c0d40658a1%3Aabb-a0d0b68681aaa3eb3000/download?source=1)
 - Delivery: original; PDF; 118472 bytes
 - Delivery SHA-256: de6b5dfa7ae1f3aa8dc881eeb84d86fd966319ea29696ad8ac3d6df12f9ec223
 

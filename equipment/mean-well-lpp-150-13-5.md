@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 13.5V ([source](https://www.meanwell.com/Upload/PDF/LPP-150/LPP-150-SPEC.PDF#page=1))
-- Rated Current: 11.2A ([source](https://www.meanwell.com/Upload/PDF/LPP-150/LPP-150-SPEC.PDF#page=1))
-- Rated Power: 151.2W ([source](https://www.meanwell.com/Upload/PDF/LPP-150/LPP-150-SPEC.PDF#page=1))
+- Dc Voltage: 13.5V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpp-150-datasheet/download))
+- Rated Current: 11.2A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpp-150-datasheet/download))
+- Rated Power: 151.2W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpp-150-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ LPP-150-3D.zip is the original MEAN WELL archive. Open LPP-150.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=LPP-150. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/LPP-150/LPP-150-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpp-150-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the LPP-150 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/LPP-150/LPP-150-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-lpp-150-13-5%3Afamily-cad-ba705f465fdb3399/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ba705f465fdb33995e05bebc5c0f9c2a020576a6146307daff68856363878a1e

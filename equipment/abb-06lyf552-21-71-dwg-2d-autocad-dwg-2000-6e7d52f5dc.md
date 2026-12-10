@@ -40,15 +40,15 @@ The supplied configuration is “06LYF552\_21.71”. Keep those frame, mounting 
 - Source configurations grouped on this page: 06LYF552\_21.71; 06LYF552: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Manufacturer reference: 06LYF552\_21.71; 06LYF552 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Motor drawing designation (06LYF552): STD HORZ 182-4TC TEBC INVERTER/VECTOR (THRU-SHAFT ENCODER) ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 06LYF552 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 06LYF552\_21.71; 06LYF552 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 06LYF552\_21.71; 06LYF552 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 06LYF552\_21.71; 06LYF552 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
+- Motor drawing designation (06LYF552): STD HORZ 182-4TC TEBC INVERTER/VECTOR (THRU-SHAFT ENCODER) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A74eb566ff556202e6817/download?source=1))
+- Manufacturer reference: 06LYF552 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A74eb566ff556202e6817/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A74eb566ff556202e6817/download?source=1))
+- Manufacturer reference: 06LYF552\_21.71; 06LYF552 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A561a219c6f9c026c376e/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A561a219c6f9c026c376e/download?source=1))
+- Manufacturer reference: 06LYF552\_21.71; 06LYF552 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3Afae536b3c122b9a2653f/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3Afae536b3c122b9a2653f/download?source=1))
+- Manufacturer reference: 06LYF552\_21.71; 06LYF552 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A2b21b2b7970abd1fcfc2/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A2b21b2b7970abd1fcfc2/download?source=1))
 
 ## What the equipment does
 
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 06LYF552
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A74eb566ff556202e6817/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc/74eb566ff556202e6817)
 - Redistribution: unknown
 - Original SHA-256: 74eb566ff556202e6817d6fb2aa9fc2868d731a2cc55ba2f15469a3c90c29e4f
@@ -159,9 +159,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:05Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A74eb566ff556202e6817/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A74eb566ff556202e6817/download?source=1)
 - Delivery: original; PDF; 139823 bytes
 - Delivery SHA-256: 74eb566ff556202e6817d6fb2aa9fc2868d731a2cc55ba2f15469a3c90c29e4f
 
@@ -169,7 +169,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 06LYF552\_21.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A54797d84618ca44710af/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc/54797d84618ca44710af)
 - Redistribution: unknown
 - Original SHA-256: 54797d84618ca44710af8539cbcac7da4813b0b4d6315254540b334b68e6cd84
@@ -178,9 +178,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A54797d84618ca44710af/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A54797d84618ca44710af/download?source=1)
 - Delivery: original; STEP; 6694273 bytes
 - Delivery SHA-256: 54797d84618ca44710af8539cbcac7da4813b0b4d6315254540b334b68e6cd84
 
@@ -188,7 +188,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 06LYF552\_21.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A561a219c6f9c026c376e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc/561a219c6f9c026c376e)
 - Redistribution: unknown
 - Original SHA-256: 561a219c6f9c026c376eaf5d129b5aeba4f124d07f980e9cb14326e561b08ee3
@@ -197,9 +197,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A561a219c6f9c026c376e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A561a219c6f9c026c376e/download?source=1)
 - Delivery: original; IGS; 16440344 bytes
 - Delivery SHA-256: 561a219c6f9c026c376eaf5d129b5aeba4f124d07f980e9cb14326e561b08ee3
 
@@ -207,7 +207,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 06LYF552\_21.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3Afae536b3c122b9a2653f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc/fae536b3c122b9a2653f)
 - Redistribution: unknown
 - Original SHA-256: fae536b3c122b9a2653f24788ed286f6133a1a751185e577fcd6c6e5cfd1805a
@@ -216,9 +216,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3Afae536b3c122b9a2653f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3Afae536b3c122b9a2653f/download?source=1)
 - Delivery: original; SAT; 7549415 bytes
 - Delivery SHA-256: fae536b3c122b9a2653f24788ed286f6133a1a751185e577fcd6c6e5cfd1805a
 
@@ -226,7 +226,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 06LYF552\_21.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A2b21b2b7970abd1fcfc2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc/2b21b2b7970abd1fcfc2)
 - Redistribution: unknown
 - Original SHA-256: 2b21b2b7970abd1fcfc21d704c7830e8cd651ec400f433b8709c0260205333b7
@@ -235,9 +235,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A2b21b2b7970abd1fcfc2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3A2b21b2b7970abd1fcfc2/download?source=1)
 - Delivery: original; SLDPRT; 3490816 bytes
 - Delivery SHA-256: 2b21b2b7970abd1fcfc21d704c7830e8cd651ec400f433b8709c0260205333b7
 
@@ -245,7 +245,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 06LYF552\_21.71, revision D. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF552_21.71&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyf552-21-71-dwg-2d-autocad-dwg-2000-6e7d52f5dc%3Aofficial-dxf-ed2984541db6d5ffa590/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

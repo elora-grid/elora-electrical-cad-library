@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800012F0400.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800012F0400.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-prom-high-profile-3l-33287ddc4a%3A9ad7a76fe393a7f8cefc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9ad7a76fe393a7f8cefc9e90ed0479b873270aa19bf9b884fe831244c71b5dde
@@ -120,6 +120,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: A
 - Retrieved: 2026-11-04T00:30:18Z
 - Rights review: Unauthorised reproduction expressly forbidden. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800012F0400.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-prom-high-profile-3l-33287ddc4a%3A9ad7a76fe393a7f8cefc/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

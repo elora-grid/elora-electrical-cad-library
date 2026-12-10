@@ -1,0 +1,89 @@
+# Polycab — BSMV00151 — Polycab MV AL BS 7835 12.7/22(24)kV
+
+Polycab BSMV00151 — Polycab MV AL BS 7835 12.7/22(24)kV. Screened, XLPE-insulated cable with stranded aluminium conductors, LSZH inner and outer sheaths, and aluminium or galvanised iron wire armour. Manufacturer datasheet for medium-voltage armoured power cable selection and layout, identified by part number BSMV00151.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00151) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00151.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00151.json) · [Official manufacturer source](https://polycab.com/polycab-mv-al-bs-7835-12722-24-kv/a-3908/p-54999)
+
+- Category: Wiring & terminals
+- Entry type: product
+- Part number: BSMV00151
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-12-09
+
+Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: BSMV00151 — Polycab MV AL BS 7835 12.7/22(24)kV
+- Manufacturer: Polycab
+- Resource type: Product
+- Part number: BSMV00151
+- Manufacturer reference: BSMV00151
+- Voltage: 12.7/22 (24) kV
+- Core configurations: Single-core and multicore
+- Insulation: XLPE
+- Standard: BS 7835
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 0
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-12-09
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: BSMV00151 ([source](https://polycab.com/polycab-mv-al-bs-7835-12722-24-kv/a-3908/p-54999))
+- Voltage: 12.7/22 (24) kV ([source](https://polycab.com/polycab-mv-al-bs-7835-12722-24-kv/a-3908/p-54999))
+- Core configurations: Single-core and multicore ([source](https://polycab.com/polycab-mv-al-bs-7835-12722-24-kv/a-3908/p-54999))
+- Insulation: XLPE ([source](https://polycab.com/polycab-mv-al-bs-7835-12722-24-kv/a-3908/p-54999))
+- Standard: BS 7835 ([source](https://polycab.com/polycab-mv-al-bs-7835-12722-24-kv/a-3908/p-54999))
+- Available files: PDF ([source](https://polycab.com/polycab-mv-al-bs-7835-12722-24-kv/a-3908/p-54999))
+
+## What the equipment does
+
+Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
+
+Polycab BSMV00151 — Polycab MV AL BS 7835 12.7/22(24)kV. Screened, XLPE-insulated cable with stranded aluminium conductors, LSZH inner and outer sheaths, and aluminium or galvanised iron wire armour. Manufacturer datasheet for medium-voltage armoured power cable selection and layout, identified by part number BSMV00151.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- Match Polycab BSMV00151 and the exact source filename shown above.
+- The source was checked on 2026-12-09. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BSMV00151 — Polycab MV AL BS 7835 12.7/22(24)kV?
+
+0 inspected originals for Polycab BSMV00151 — Polycab MV AL BS 7835 12.7/22(24)kV: .
+
+### Where did these Polycab files come from?
+
+Polycab supplied the original files through https://polycab.com/polycab-mv-al-bs-7835-12722-24-kv/a-3908/p-54999. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [Polycab official source](https://polycab.com/polycab-mv-al-bs-7835-12722-24-kv/a-3908/p-54999)
+
+## Choosing a file
+
+## Equipment references and drawing guides
+
+- [Terminal strip assembly](https://eloragrid.ai/objects/terminal-strip)
+- [Cable gland](https://eloragrid.ai/objects/ga-cable-gland)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/polycab-article-bsmv00151)
+
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+No individual file listed. Browse the official source or Request CAD on the equipment page.
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

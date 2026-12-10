@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "wiring",
+  "page": 70,
+  "entries": [
+    {
+      "id": "southwire-article-560180",
+      "name": "560180 — SPEC 46110 AL Compact 5/8kV NLEPR Insulation 133/100% IL SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-560180",
+      "recordPath": "equipment/southwire-article-560180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-560180.json"
+    },
+    {
+      "id": "te-connectivity-article-ehvs-170tws",
+      "name": "EHVS-170TWS — High-Voltage Three-Piece Joint Heat Shrink",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-ehvs-170tws",
+      "recordPath": "equipment/te-connectivity-article-ehvs-170tws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-ehvs-170tws.json"
+    },
+    {
+      "id": "nexans-article-52ttge1",
+      "name": "MV Outdoor terminations 52TTGE1",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-52ttge1",
+      "recordPath": "equipment/nexans-article-52ttge1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-52ttge1.json"
+    },
+    {
+      "id": "nkt-article-jpi3-4w",
+      "name": "JPI3-4W — NKT medium-voltage branch cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-jpi3-4w",
+      "recordPath": "equipment/nkt-article-jpi3-4w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-jpi3-4w.json"
+    },
+    {
+      "id": "pfisterer-article-850-310-150",
+      "name": "850 310 150 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-310-150",
+      "recordPath": "equipment/pfisterer-article-850-310-150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-310-150.json"
+    },
+    {
+      "id": "southwire-article-560182",
+      "name": "560182 — SPEC 46110 AL Compact 5/8kV NLEPR Insulation 133/100% IL SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-560182",
+      "recordPath": "equipment/southwire-article-560182.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-560182.json"
+    },
+    {
+      "id": "te-connectivity-article-ehvs-245swi",
+      "name": "EHVS-245SWI — High-Voltage One-Piece Heat Shrink Joint",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-ehvs-245swi",
+      "recordPath": "equipment/te-connectivity-article-ehvs-245swi.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-ehvs-245swi.json"
+    },
+    {
+      "id": "nexans-article-52ttgi1",
+      "name": "Heat shrink indoor termination 52TTGI1",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-52ttgi1",
+      "recordPath": "equipment/nexans-article-52ttgi1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-52ttgi1.json"
+    },
+    {
+      "id": "nkt-article-js-24-e",
+      "name": "JS 24-E — NKT push-on straight cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-js-24-e",
+      "recordPath": "equipment/nkt-article-js-24-e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-js-24-e.json"
+    },
+    {
+      "id": "pfisterer-article-850-310-185",
+      "name": "850 310 185 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-310-185",
+      "recordPath": "equipment/pfisterer-article-850-310-185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-310-185.json"
+    },
+    {
+      "id": "southwire-article-560449",
+      "name": "560449 — SPEC 46203",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-560449",
+      "recordPath": "equipment/southwire-article-560449.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-560449.json"
+    },
+    {
+      "id": "te-connectivity-article-ehvs-245sws",
+      "name": "EHVS-245SWS — High-Voltage One-Piece Heat Shrink Joint",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-ehvs-245sws",
+      "recordPath": "equipment/te-connectivity-article-ehvs-245sws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-ehvs-245sws.json"
+    },
+    {
+      "id": "nexans-article-54",
+      "name": "54 — 400AR-5 - Interface C - Equipment bushing",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-54",
+      "recordPath": "equipment/nexans-article-54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-54.json"
+    },
+    {
+      "id": "nkt-article-js-36-e",
+      "name": "JS 36-E — NKT push-on straight cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-js-36-e",
+      "recordPath": "equipment/nkt-article-js-36-e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-js-36-e.json"
+    },
+    {
+      "id": "pfisterer-article-850-310-240",
+      "name": "850 310 240 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-310-240",
+      "recordPath": "equipment/pfisterer-article-850-310-240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-310-240.json"
+    },
+    {
+      "id": "southwire-article-560450",
+      "name": "SPEC 46203, Stock No. 560450",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-560450",
+      "recordPath": "equipment/southwire-article-560450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-560450.json"
+    },
+    {
+      "id": "te-connectivity-article-hvlb-coax-cro",
+      "name": "HVLB-COAX-CRO — TE Connectivity high-voltage cable sheath cross-bonding link box",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-hvlb-coax-cro",
+      "recordPath": "equipment/te-connectivity-article-hvlb-coax-cro.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-hvlb-coax-cro.json"
+    },
+    {
+      "id": "nexans-article-5451458",
+      "name": "5451458 — 400TR - Interface C - Test rods",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-5451458",
+      "recordPath": "equipment/nexans-article-5451458.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-5451458.json"
+    },
+    {
+      "id": "nkt-article-js-jx-52-123-kv",
+      "name": "JS_JX 52-123 kV — NKT high-voltage cable transition joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-js-jx-52-123-kv",
+      "recordPath": "equipment/nkt-article-js-jx-52-123-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-js-jx-52-123-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-310-300",
+      "name": "850 310 300 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-310-300",
+      "recordPath": "equipment/pfisterer-article-850-310-300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-310-300.json"
+    },
+    {
+      "id": "southwire-article-561038",
+      "name": "SPEC 46203, Stock No. 561038",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-561038",
+      "recordPath": "equipment/southwire-article-561038.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-561038.json"
+    },
+    {
+      "id": "te-connectivity-article-hvlb-coax-gnd",
+      "name": "HVLB-COAX-GND — TE Connectivity high-voltage cable sheath earthing link box",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-hvlb-coax-gnd",
+      "recordPath": "equipment/te-connectivity-article-hvlb-coax-gnd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-hvlb-coax-gnd.json"
+    },
+    {
+      "id": "nexans-article-5485",
+      "name": "5485 — 400AR-4 - Interface C - Equipment bushing",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-5485",
+      "recordPath": "equipment/nexans-article-5485.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-5485.json"
+    },
+    {
+      "id": "nkt-article-kfev-123-170-kv",
+      "name": "KFEV 123-170 kV — NKT high-voltage outdoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-kfev-123-170-kv",
+      "recordPath": "equipment/nkt-article-kfev-123-170-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-kfev-123-170-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-310-400",
+      "name": "850 310 400 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-310-400",
+      "recordPath": "equipment/pfisterer-article-850-310-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-310-400.json"
+    },
+    {
+      "id": "southwire-article-561230",
+      "name": "561230 — SPEC 46203",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-561230",
+      "recordPath": "equipment/southwire-article-561230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-561230.json"
+    },
+    {
+      "id": "te-connectivity-article-hvlb-coax-slv",
+      "name": "HVLB-COAX-SLV — High Voltage Link Box for Coaxial Cables",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-hvlb-coax-slv",
+      "recordPath": "equipment/te-connectivity-article-hvlb-coax-slv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-hvlb-coax-slv.json"
+    },
+    {
+      "id": "pfisterer-article-850-310-500",
+      "name": "850 310 500 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-310-500",
+      "recordPath": "equipment/pfisterer-article-850-310-500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-310-500.json"
+    },
+    {
+      "id": "nkt-article-kfev-245-kv",
+      "name": "KFEV 245 kV — NKT high-voltage outdoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-kfev-245-kv",
+      "recordPath": "equipment/nkt-article-kfev-245-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-kfev-245-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-310-630",
+      "name": "850 310 630 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-310-630",
+      "recordPath": "equipment/pfisterer-article-850-310-630.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-310-630.json"
+    },
+    {
+      "id": "southwire-article-568171",
+      "name": "568171 — SPEC 46104",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-568171",
+      "recordPath": "equipment/southwire-article-568171.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-568171.json"
+    },
+    {
+      "id": "te-connectivity-article-hvlb-sico-cro",
+      "name": "HVLB-SICO-CRO — TE Connectivity high-voltage cable sheath link box",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-hvlb-sico-cro",
+      "recordPath": "equipment/te-connectivity-article-hvlb-sico-cro.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-hvlb-sico-cro.json"
+    },
+    {
+      "id": "nexans-article-60530n",
+      "name": "60530N — MV branch joints",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-60530n",
+      "recordPath": "equipment/nexans-article-60530n.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-60530n.json"
+    },
+    {
+      "id": "nkt-article-ksev-72-5-550-kv",
+      "name": "KSEV 72.5-550 kV — NKT high-voltage GIS and transformer cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-ksev-72-5-550-kv",
+      "recordPath": "equipment/nkt-article-ksev-72-5-550-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-ksev-72-5-550-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-310-800",
+      "name": "850 310 800 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-310-800",
+      "recordPath": "equipment/pfisterer-article-850-310-800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-310-800.json"
+    },
+    {
+      "id": "southwire-article-571004",
+      "name": "571004 — SPEC 46120 CU Compact 5/8kV NLEPR Insulation 133/100% IL SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-571004",
+      "recordPath": "equipment/southwire-article-571004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-571004.json"
+    },
+    {
+      "id": "te-connectivity-article-hvlb-sico-gnd",
+      "name": "HVLB-SICO-GND — TE Connectivity high-voltage cable sheath earthing link box",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-hvlb-sico-gnd",
+      "recordPath": "equipment/te-connectivity-article-hvlb-sico-gnd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-hvlb-sico-gnd.json"
+    },
+    {
+      "id": "nexans-article-51",
+      "name": "51 — 440PB - Interface C - Coupling connector",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-51",
+      "recordPath": "equipment/nexans-article-51.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-51.json"
+    },
+    {
+      "id": "nkt-article-ksev-ktev-145-kv-s5",
+      "name": "KSEV / KTEV 145 kV S5 — NKT high-voltage GIS and transformer cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-ksev-ktev-145-kv-s5",
+      "recordPath": "equipment/nkt-article-ksev-ktev-145-kv-s5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-ksev-ktev-145-kv-s5.json"
+    },
+    {
+      "id": "pfisterer-article-850-320-050",
+      "name": "850 320 050 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-320-050",
+      "recordPath": "equipment/pfisterer-article-850-320-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-320-050.json"
+    },
+    {
+      "id": "southwire-article-574675",
+      "name": "574675 — SPEC 46204 — CU Compressed 5/8kV NLEPR Insulation 133/100% IL LSZH-TP Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-574675",
+      "recordPath": "equipment/southwire-article-574675.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-574675.json"
+    },
+    {
+      "id": "te-connectivity-article-hvlb-sico-svl",
+      "name": "High Voltage Link Box for 1/C Cables — HVLB-SICO-SVL",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-hvlb-sico-svl",
+      "recordPath": "equipment/te-connectivity-article-hvlb-sico-svl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-hvlb-sico-svl.json"
+    },
+    {
+      "id": "te-connectivity-article-ehvs-170twi",
+      "name": "RAYCHEM EHVS-170TWI — High-Voltage Three-Piece Joint Heat Shrink",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-ehvs-170twi",
+      "recordPath": "equipment/te-connectivity-article-ehvs-170twi.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-ehvs-170twi.json"
+    },
+    {
+      "id": "nkt-article-ksm-145-300-kv",
+      "name": "KSM 145-300 kV — NKT high-voltage cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-ksm-145-300-kv",
+      "recordPath": "equipment/nkt-article-ksm-145-300-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-ksm-145-300-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-320-070",
+      "name": "850 320 070 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-320-070",
+      "recordPath": "equipment/pfisterer-article-850-320-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-320-070.json"
+    },
+    {
+      "id": "southwire-article-577321",
+      "name": "577321 — SPEC 46110 — AL Compact 5/8kV NLEPR Insulation 133/100% IL SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-577321",
+      "recordPath": "equipment/southwire-article-577321.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-577321.json"
+    },
+    {
+      "id": "nexans-article-672t1",
+      "name": "672T1 - Interface D - Equipment bushing",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-672t1",
+      "recordPath": "equipment/nexans-article-672t1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-672t1.json"
+    },
+    {
+      "id": "nkt-article-ksme-72-5-245-kv",
+      "name": "KSME 72.5-245 kV — NKT high-voltage cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-ksme-72-5-245-kv",
+      "recordPath": "equipment/nkt-article-ksme-72-5-245-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-ksme-72-5-245-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-320-095",
+      "name": "850 320 095 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-320-095",
+      "recordPath": "equipment/pfisterer-article-850-320-095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-320-095.json"
+    },
+    {
+      "id": "southwire-article-578099",
+      "name": "578099 — CU Compressed 5kV XLPE Insulation Airport Lighting",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-578099",
+      "recordPath": "equipment/southwire-article-578099.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-578099.json"
+    },
+    {
+      "id": "nkt-article-meyosl-145-kv",
+      "name": "MEYOSL 145 kV — NKT high-voltage low-pressure oil-filled cable stop joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-meyosl-145-kv",
+      "recordPath": "equipment/nkt-article-meyosl-145-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-meyosl-145-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-320-120",
+      "name": "850 320 120 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-320-120",
+      "recordPath": "equipment/pfisterer-article-850-320-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-320-120.json"
+    },
+    {
+      "id": "southwire-article-580932",
+      "name": "580932 — AL Compact 5/8kV NLEPR Insulation 133/100% IL PVC Jacket. MV 105 - UL Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-580932",
+      "recordPath": "equipment/southwire-article-580932.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-580932.json"
+    },
+    {
+      "id": "nexans-article-670ar-2",
+      "name": "670AR-2 - Interface D - Equipment bushing",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-670ar-2",
+      "recordPath": "equipment/nexans-article-670ar-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-670ar-2.json"
+    },
+    {
+      "id": "nkt-article-mudc-36-52-kv",
+      "name": "MUDC 36-52 kV — NKT high-voltage cable transition joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-mudc-36-52-kv",
+      "recordPath": "equipment/nkt-article-mudc-36-52-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-mudc-36-52-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-320-150",
+      "name": "850 320 150 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-320-150",
+      "recordPath": "equipment/pfisterer-article-850-320-150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-320-150.json"
+    },
+    {
+      "id": "southwire-article-581876",
+      "name": "581876 — SPEC 46205, 4/0",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-581876",
+      "recordPath": "equipment/southwire-article-581876.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-581876.json"
+    },
+    {
+      "id": "nkt-article-mvdo-72-145-kv",
+      "name": "MVDO 72-145 kV — NKT high-voltage LPOF straight-through cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-mvdo-72-145-kv",
+      "recordPath": "equipment/nkt-article-mvdo-72-145-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-mvdo-72-145-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-320-185",
+      "name": "850 320 185 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-320-185",
+      "recordPath": "equipment/pfisterer-article-850-320-185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-320-185.json"
+    },
+    {
+      "id": "southwire-article-584046",
+      "name": "584046 — SPEC 46103, 3/0",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-584046",
+      "recordPath": "equipment/southwire-article-584046.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-584046.json"
+    },
+    {
+      "id": "nkt-article-mveo-i-72-170-kv",
+      "name": "MVEO/i 72-170 kV — NKT High-voltage straight-through cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-mveo-i-72-170-kv",
+      "recordPath": "equipment/nkt-article-mveo-i-72-170-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-mveo-i-72-170-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-320-240",
+      "name": "850 320 240 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-320-240",
+      "recordPath": "equipment/pfisterer-article-850-320-240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-320-240.json"
+    },
+    {
+      "id": "southwire-article-584689",
+      "name": "584689 — CU Compressed 2.4kV XLPE Insulation.",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-584689",
+      "recordPath": "equipment/southwire-article-584689.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-584689.json"
+    },
+    {
+      "id": "nexans-article-65181",
+      "name": "65181 — 180A-24P-O - Interface A - In-air bushing",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-65181",
+      "recordPath": "equipment/nexans-article-65181.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-65181.json"
+    },
+    {
+      "id": "nkt-article-oil-tank",
+      "name": "OIL TANK — NKT Oil tank for low-pressure oil-filled cables",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-oil-tank",
+      "recordPath": "equipment/nkt-article-oil-tank.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-oil-tank.json"
+    },
+    {
+      "id": "pfisterer-article-850-320-300",
+      "name": "850 320 300 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-320-300",
+      "recordPath": "equipment/pfisterer-article-850-320-300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-320-300.json"
+    },
+    {
+      "id": "southwire-article-584690",
+      "name": "584690 — CU Compressed 2.4kV XLPE Insulation.",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-584690",
+      "recordPath": "equipment/southwire-article-584690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-584690.json"
+    },
+    {
+      "id": "nexans-article-672tbc",
+      "name": "672TBC - Interface D - Equipment bushing",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-672tbc",
+      "recordPath": "equipment/nexans-article-672tbc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-672tbc.json"
+    },
+    {
+      "id": "nkt-article-otia-12-kv",
+      "name": "OTIA 12 kV — NKT indoor PILC cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-otia-12-kv",
+      "recordPath": "equipment/nkt-article-otia-12-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-otia-12-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-320-400",
+      "name": "850 320 400 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-320-400",
+      "recordPath": "equipment/pfisterer-article-850-320-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-320-400.json"
+    },
+    {
+      "id": "southwire-article-584691",
+      "name": "584691 — CU Compressed 2.4kV XLPE Insulation",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-584691",
+      "recordPath": "equipment/southwire-article-584691.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-584691.json"
+    },
+    {
+      "id": "nexans-article-750s1",
+      "name": "750S1 - Interface E - Equipment bushing",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-750s1",
+      "recordPath": "equipment/nexans-article-750s1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-750s1.json"
+    },
+    {
+      "id": "nkt-article-pre-assembled-connection-cables-up-to-36-kv",
+      "name": "Pre-assembled connection cables up to 36 kV — NKT pre-assembled medium-voltage connection cable",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-pre-assembled-connection-cables-up-to-36-kv",
+      "recordPath": "equipment/nkt-article-pre-assembled-connection-cables-up-to-36-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-pre-assembled-connection-cables-up-to-36-kv.json"
+    },
+    {
+      "id": "nexans-article-775s1",
+      "name": "775S1 — 750S1 - Interface E - Equipment bushing",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-775s1",
+      "recordPath": "equipment/nexans-article-775s1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-775s1.json"
+    },
+    {
+      "id": "southwire-article-587172",
+      "name": "587172 — CU Compressed 5kV XLPE Insulation Airport Lighting",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-587172",
+      "recordPath": "equipment/southwire-article-587172.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-587172.json"
+    },
+    {
+      "id": "nexans-article-775t1",
+      "name": "775T1 — 750S1 - Interface E - Equipment bushing",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-775t1",
+      "recordPath": "equipment/nexans-article-775t1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-775t1.json"
+    },
+    {
+      "id": "nkt-article-pre-assembled-connection-cables-up-to-72-kv",
+      "name": "Pre-assembled connection cables up to 72 kV — NKT pre-assembled medium-voltage cable assembly",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-pre-assembled-connection-cables-up-to-72-kv",
+      "recordPath": "equipment/nkt-article-pre-assembled-connection-cables-up-to-72-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-pre-assembled-connection-cables-up-to-72-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-320-500",
+      "name": "850 320 500 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-320-500",
+      "recordPath": "equipment/pfisterer-article-850-320-500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-320-500.json"
+    },
+    {
+      "id": "southwire-article-599065",
+      "name": "599065 — SPEC 46205 — AL Compact 5/8 kV NLEPR, 2 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-599065",
+      "recordPath": "equipment/southwire-article-599065.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-599065.json"
+    },
+    {
+      "id": "nexans-article-800pb",
+      "name": "800PB - Interface C - Coupling connector",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-800pb",
+      "recordPath": "equipment/nexans-article-800pb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-800pb.json"
+    },
+    {
+      "id": "nkt-article-sev-123-420-kv",
+      "name": "SEV 123-420 kV — NKT high-voltage GIS and transformer cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-sev-123-420-kv",
+      "recordPath": "equipment/nkt-article-sev-123-420-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-sev-123-420-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-320-630",
+      "name": "850 320 630 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-320-630",
+      "recordPath": "equipment/pfisterer-article-850-320-630.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-320-630.json"
+    },
+    {
+      "id": "southwire-article-599070",
+      "name": "599070 — SPEC 46205 — AL Compact 5/8 kV NLEPR, 3/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-599070",
+      "recordPath": "equipment/southwire-article-599070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-599070.json"
+    },
+    {
+      "id": "nkt-article-skkb",
+      "name": "SKKB — NKT high-voltage cable screen separation kit",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-skkb",
+      "recordPath": "equipment/nkt-article-skkb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-skkb.json"
+    },
+    {
+      "id": "pfisterer-article-850-330-050",
+      "name": "850 330 050 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-330-050",
+      "recordPath": "equipment/pfisterer-article-850-330-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-330-050.json"
+    },
+    {
+      "id": "southwire-article-600387",
+      "name": "600387 — SPEC 46006",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-600387",
+      "recordPath": "equipment/southwire-article-600387.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-600387.json"
+    },
+    {
+      "id": "nexans-article-804pb",
+      "name": "804PB - Interface C - Coupling connector",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-804pb",
+      "recordPath": "equipment/nexans-article-804pb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-804pb.json"
+    },
+    {
+      "id": "nkt-article-sm-145-550-kv",
+      "name": "SM 145-550 kV — NKT high-voltage straight cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-sm-145-550-kv",
+      "recordPath": "equipment/nkt-article-sm-145-550-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-sm-145-550-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-330-070",
+      "name": "850 330 070 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-330-070",
+      "recordPath": "equipment/pfisterer-article-850-330-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-330-070.json"
+    },
+    {
+      "id": "southwire-article-600395",
+      "name": "600395 — SPEC 46006",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-600395",
+      "recordPath": "equipment/southwire-article-600395.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-600395.json"
+    },
+    {
+      "id": "nexans-article-809pb",
+      "name": "809PB - Interface C - Coupling connector",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-809pb",
+      "recordPath": "equipment/nexans-article-809pb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-809pb.json"
+    },
+    {
+      "id": "nkt-article-sme-72-5-245-kv",
+      "name": "SME 72.5-245 kV — NKT high-voltage cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-sme-72-5-245-kv",
+      "recordPath": "equipment/nkt-article-sme-72-5-245-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-sme-72-5-245-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-330-095",
+      "name": "850 330 095 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-330-095",
+      "recordPath": "equipment/pfisterer-article-850-330-095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-330-095.json"
+    },
+    {
+      "id": "southwire-article-600411",
+      "name": "600411 — SPEC 46006",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-600411",
+      "recordPath": "equipment/southwire-article-600411.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-600411.json"
+    },
+    {
+      "id": "pfisterer-article-850-330-120",
+      "name": "850 330 120 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-330-120",
+      "recordPath": "equipment/pfisterer-article-850-330-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-330-120.json"
+    },
+    {
+      "id": "nkt-article-smpgb-c-123-170-kv",
+      "name": "SMPGB /-C 123-170 kV — NKT high-voltage cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-smpgb-c-123-170-kv",
+      "recordPath": "equipment/nkt-article-smpgb-c-123-170-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-smpgb-c-123-170-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-330-150",
+      "name": "850 330 150 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-330-150",
+      "recordPath": "equipment/pfisterer-article-850-330-150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-330-150.json"
+    },
+    {
+      "id": "southwire-article-600429",
+      "name": "600429 — SPEC 46006",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-600429",
+      "recordPath": "equipment/southwire-article-600429.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-600429.json"
+    },
+    {
+      "id": "nexans-article-676lra",
+      "name": "676LRA - Interface D - Tee connector",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-676lra",
+      "recordPath": "equipment/nexans-article-676lra.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-676lra.json"
+    },
+    {
+      "id": "nkt-article-smpgb-c-420-kv",
+      "name": "SMPGB /-C 420 kV — NKT high-voltage cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-smpgb-c-420-kv",
+      "recordPath": "equipment/nkt-article-smpgb-c-420-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-smpgb-c-420-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-330-185",
+      "name": "850 330 185 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-330-185",
+      "recordPath": "equipment/pfisterer-article-850-330-185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-330-185.json"
+    },
+    {
+      "id": "southwire-article-600445",
+      "name": "600445 — SPEC 46006 — CU Compressed 2.4kV NLEPR Insulation 100% IL PVC Jacket. MV 105",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-600445",
+      "recordPath": "equipment/southwire-article-600445.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-600445.json"
+    },
+    {
+      "id": "nexans-article-8485",
+      "name": "8485 — 400AR-6 - Interface C - Equipment bushing",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-8485",
+      "recordPath": "equipment/nexans-article-8485.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-8485.json"
+    },
+    {
+      "id": "nkt-article-smta-24-36-kv",
+      "name": "SMTA 24-36 kV — NKT medium-voltage PILC cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-smta-24-36-kv",
+      "recordPath": "equipment/nkt-article-smta-24-36-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-smta-24-36-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-330-240",
+      "name": "850 330 240 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-330-240",
+      "recordPath": "equipment/pfisterer-article-850-330-240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-330-240.json"
+    },
+    {
+      "id": "southwire-article-607119",
+      "name": "607119 — SPEC 46002 — CU Compressed 2.4kV NLEPR Insulation PVC Jacket. MV 90.",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607119",
+      "recordPath": "equipment/southwire-article-607119.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607119.json"
+    },
+    {
+      "id": "nkt-article-smta-24-52-kv",
+      "name": "SMTA 24-52 kV — NKT medium-voltage PILC cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-smta-24-52-kv",
+      "recordPath": "equipment/nkt-article-smta-24-52-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-smta-24-52-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-330-300",
+      "name": "850 330 300 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-330-300",
+      "recordPath": "equipment/pfisterer-article-850-330-300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-330-300.json"
+    },
+    {
+      "id": "southwire-article-607226",
+      "name": "607226 — CU Compressed 2.4kV NLEPR Insulation PVC Jacket. MV 90.",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607226",
+      "recordPath": "equipment/southwire-article-607226.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607226.json"
+    },
+    {
+      "id": "nexans-article-900ar-1-900ar-2-900ar-3-900ar-4",
+      "name": "MV Bushings 900AR-1 / 900AR-2 / 900AR-3 / 900AR-4",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-900ar-1-900ar-2-900ar-3-900ar-4",
+      "recordPath": "equipment/nexans-article-900ar-1-900ar-2-900ar-3-900ar-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-900ar-1-900ar-2-900ar-3-900ar-4.json"
+    },
+    {
+      "id": "nkt-article-smtd-12-kv",
+      "name": "SMTD 12 kV — NKT medium-voltage PILC cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-smtd-12-kv",
+      "recordPath": "equipment/nkt-article-smtd-12-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-smtd-12-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-330-400",
+      "name": "850 330 400 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-330-400",
+      "recordPath": "equipment/pfisterer-article-850-330-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-330-400.json"
+    },
+    {
+      "id": "southwire-article-607234",
+      "name": "607234 — CU Compressed 2.4kV NLEPR Insulation PVC Jacket. MV 90.",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607234",
+      "recordPath": "equipment/southwire-article-607234.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607234.json"
+    },
+    {
+      "id": "nkt-article-smtxb-12-kv",
+      "name": "SMTXB 12 kV — NKT medium-voltage transition cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-smtxb-12-kv",
+      "recordPath": "equipment/nkt-article-smtxb-12-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-smtxb-12-kv.json"
+    },
+    {
+      "id": "pfisterer-article-850-330-500",
+      "name": "850 330 500 — CONNEX Separable Connector, Size 3, with Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-850-330-500",
+      "recordPath": "equipment/pfisterer-article-850-330-500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-850-330-500.json"
+    },
+    {
+      "id": "southwire-article-607242",
+      "name": "607242 — SPEC 46002 — CU Compressed 2.4kV NLEPR Insulation PVC Jacket. MV 90.",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607242",
+      "recordPath": "equipment/southwire-article-607242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607242.json"
+    },
+    {
+      "id": "nexans-article-909pb",
+      "name": "909PB - Interface F - Coupling connector",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-909pb",
+      "recordPath": "equipment/nexans-article-909pb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-909pb.json"
+    },
+    {
+      "id": "nkt-article-smtxd-24-36-kv",
+      "name": "SMTXD 24-36 kV — NKT medium-voltage transition cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-smtxd-24-36-kv",
+      "recordPath": "equipment/nkt-article-smtxd-24-36-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-smtxd-24-36-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-010-025",
+      "name": "870 010 025 — CONNEX Separable Connector, Size 0, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-010-025",
+      "recordPath": "equipment/pfisterer-article-870-010-025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-010-025.json"
+    },
+    {
+      "id": "southwire-article-607259",
+      "name": "607259 — SPEC 46002 — CU Compressed 2.4kV NLEPR Insulation PVC Jacket. MV 90.",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607259",
+      "recordPath": "equipment/southwire-article-607259.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607259.json"
+    },
+    {
+      "id": "nexans-article-909tb",
+      "name": "909TB - Interface F - Symmetrical tee connector",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-909tb",
+      "recordPath": "equipment/nexans-article-909tb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-909tb.json"
+    },
+    {
+      "id": "nkt-article-soj-12-24-kv",
+      "name": "SOJ 12 - 24 kV — NKT medium-voltage straight cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-soj-12-24-kv",
+      "recordPath": "equipment/nkt-article-soj-12-24-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-soj-12-24-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-010-035",
+      "name": "870 010 035 — CONNEX Separable Connector, Size 0, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-010-035",
+      "recordPath": "equipment/pfisterer-article-870-010-035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-010-035.json"
+    },
+    {
+      "id": "southwire-article-607267",
+      "name": "607267 — CU Compressed 2.4kV NLEPR Insulation PVC Jacket. MV 90.",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607267",
+      "recordPath": "equipment/southwire-article-607267.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607267.json"
+    },
+    {
+      "id": "nexans-article-944tb",
+      "name": "944TB - Interface F - Asymmetrical tee connector",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-944tb",
+      "recordPath": "equipment/nexans-article-944tb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-944tb.json"
+    },
+    {
+      "id": "nkt-article-soj-ea-12-24-kv",
+      "name": "SOJ EA 12-24 kV — NKT medium-voltage straight cable joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-soj-ea-12-24-kv",
+      "recordPath": "equipment/nkt-article-soj-ea-12-24-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-soj-ea-12-24-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-010-050",
+      "name": "870 010 050 — CONNEX Separable Connector, Size 0, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-010-050",
+      "recordPath": "equipment/pfisterer-article-870-010-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-010-050.json"
+    },
+    {
+      "id": "southwire-article-607283",
+      "name": "607283 — CU Compressed 2.4kV NLEPR Insulation PVC Jacket. MV 90.",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607283",
+      "recordPath": "equipment/southwire-article-607283.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607283.json"
+    },
+    {
+      "id": "nkt-article-sot-12-36-kv",
+      "name": "SOT 12-36 kV — NKT medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-sot-12-36-kv",
+      "recordPath": "equipment/nkt-article-sot-12-36-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-sot-12-36-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-010-070",
+      "name": "870 010 070 — CONNEX Separable Connector, Size 0, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-010-070",
+      "recordPath": "equipment/pfisterer-article-870-010-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-010-070.json"
+    },
+    {
+      "id": "southwire-article-607309",
+      "name": "607309 — CU Compressed 2.4kV NLEPR Insulation PVC Jacket. MV 90.",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607309",
+      "recordPath": "equipment/southwire-article-607309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607309.json"
+    },
+    {
+      "id": "nkt-article-sot-7-2-36-kv",
+      "name": "SOT 7.2-36 kV — NKT medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-sot-7-2-36-kv",
+      "recordPath": "equipment/nkt-article-sot-7-2-36-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-sot-7-2-36-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-020-025",
+      "name": "870 020 025 — CONNEX Separable Connector, Size 0, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-020-025",
+      "recordPath": "equipment/pfisterer-article-870-020-025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-020-025.json"
+    },
+    {
+      "id": "southwire-article-607325",
+      "name": "607325 — CU Compressed 2.4kV NLEPR Insulation PVC Jacket. MV 90.",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-607325",
+      "recordPath": "equipment/southwire-article-607325.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-607325.json"
+    },
+    {
+      "id": "nkt-article-sot-7-2-kv",
+      "name": "SOT 7.2 kV — NKT medium-voltage indoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-sot-7-2-kv",
+      "recordPath": "equipment/nkt-article-sot-7-2-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-sot-7-2-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-020-035",
+      "name": "870 020 035 — CONNEX Separable Connector, Size 0, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-020-035",
+      "recordPath": "equipment/pfisterer-article-870-020-035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-020-035.json"
+    },
+    {
+      "id": "southwire-article-611178",
+      "name": "611178 — CU Compressed 2.4kV EPR Insulation LSZH-TS Jacket. MV 90",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-611178",
+      "recordPath": "equipment/southwire-article-611178.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-611178.json"
+    },
+    {
+      "id": "nkt-article-sot-scl-12-36-kv",
+      "name": "SOT SCL 12-36 kV — NKT medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-sot-scl-12-36-kv",
+      "recordPath": "equipment/nkt-article-sot-scl-12-36-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-sot-scl-12-36-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-020-050",
+      "name": "870 020 050 — CONNEX Separable Connector, Size 0, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-020-050",
+      "recordPath": "equipment/pfisterer-article-870-020-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-020-050.json"
+    },
+    {
+      "id": "southwire-article-641156",
+      "name": "641156 — CU Compressed 5kV XLPE Insulation Airport Lighting",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-641156",
+      "recordPath": "equipment/southwire-article-641156.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-641156.json"
+    },
+    {
+      "id": "nexans-article-q900ar-1",
+      "name": "MV Bushings Q900AR-1",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-q900ar-1",
+      "recordPath": "equipment/nexans-article-q900ar-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-q900ar-1.json"
+    },
+    {
+      "id": "nkt-article-sot-scl-12-36-kv-241-242",
+      "name": "SOT SCL 12-36 kV 241-242 — NKT medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-sot-scl-12-36-kv-241-242",
+      "recordPath": "equipment/nkt-article-sot-scl-12-36-kv-241-242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-sot-scl-12-36-kv-241-242.json"
+    },
+    {
+      "id": "pfisterer-article-870-020-070",
+      "name": "870 020 070 — CONNEX Separable Connector, Size 0, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-020-070",
+      "recordPath": "equipment/pfisterer-article-870-020-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-020-070.json"
+    },
+    {
+      "id": "southwire-article-643912",
+      "name": "643912 — CU Compressed 5kV XLPE Insulation Airport Lighting",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-643912",
+      "recordPath": "equipment/southwire-article-643912.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-643912.json"
+    },
+    {
+      "id": "nexans-article-q900ar-2",
+      "name": "MV Bushings Q900AR-2",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-q900ar-2",
+      "recordPath": "equipment/nexans-article-q900ar-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-q900ar-2.json"
+    },
+    {
+      "id": "nkt-article-sot-scl-12-36-kv-243-246",
+      "name": "SOT SCL 12-36 kV 243-246 — NKT medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-sot-scl-12-36-kv-243-246",
+      "recordPath": "equipment/nkt-article-sot-scl-12-36-kv-243-246.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-sot-scl-12-36-kv-243-246.json"
+    },
+    {
+      "id": "pfisterer-article-870-110-035",
+      "name": "870 110 035 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-110-035",
+      "recordPath": "equipment/pfisterer-article-870-110-035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-110-035.json"
+    },
+    {
+      "id": "southwire-article-653141",
+      "name": "653141 — AL Compact 5/8kV NLEPR Insulation 133/100% IL PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-653141",
+      "recordPath": "equipment/southwire-article-653141.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-653141.json"
+    },
+    {
+      "id": "nkt-article-sot-scl-12-36-kv-361-362",
+      "name": "SOT SCL 12-36 kV 361-362 — NKT medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-sot-scl-12-36-kv-361-362",
+      "recordPath": "equipment/nkt-article-sot-scl-12-36-kv-361-362.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-sot-scl-12-36-kv-361-362.json"
+    },
+    {
+      "id": "pfisterer-article-870-110-050",
+      "name": "870 110 050 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-110-050",
+      "recordPath": "equipment/pfisterer-article-870-110-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-110-050.json"
+    },
+    {
+      "id": "southwire-article-665627",
+      "name": "665627 — CU Compressed 2.4kV XLPE Insulation",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-665627",
+      "recordPath": "equipment/southwire-article-665627.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-665627.json"
+    },
+    {
+      "id": "pfisterer-article-870-110-070",
+      "name": "870 110 070 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-110-070",
+      "recordPath": "equipment/pfisterer-article-870-110-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-110-070.json"
+    },
+    {
+      "id": "southwire-article-669598",
+      "name": "669598 — CU Compressed 5kV XLPE Insulation Airport Lighting",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-669598",
+      "recordPath": "equipment/southwire-article-669598.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-669598.json"
+    },
+    {
+      "id": "nkt-article-tc",
+      "name": "TC — NKT medium-voltage cold-shrink cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-tc",
+      "recordPath": "equipment/nkt-article-tc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-tc.json"
+    },
+    {
+      "id": "pfisterer-article-870-110-095",
+      "name": "870 110 095 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-110-095",
+      "recordPath": "equipment/pfisterer-article-870-110-095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-110-095.json"
+    },
+    {
+      "id": "southwire-article-673339",
+      "name": "673339 — SPEC 46106",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673339",
+      "recordPath": "equipment/southwire-article-673339.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673339.json"
+    },
+    {
+      "id": "nkt-article-td-123-145-kv",
+      "name": "TD 123-145 kV — NKT high-voltage dry outdoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-td-123-145-kv",
+      "recordPath": "equipment/nkt-article-td-123-145-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-td-123-145-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-110-120",
+      "name": "870 110 120 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-110-120",
+      "recordPath": "equipment/pfisterer-article-870-110-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-110-120.json"
+    },
+    {
+      "id": "southwire-article-673342",
+      "name": "673342 — SPEC 46106",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673342",
+      "recordPath": "equipment/southwire-article-673342.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673342.json"
+    },
+    {
+      "id": "nkt-article-tev-72-5-420-kv",
+      "name": "TEV 72.5-420 kV — NKT high-voltage transformer cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-tev-72-5-420-kv",
+      "recordPath": "equipment/nkt-article-tev-72-5-420-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-tev-72-5-420-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-110-150",
+      "name": "870 110 150 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-110-150",
+      "recordPath": "equipment/pfisterer-article-870-110-150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-110-150.json"
+    },
+    {
+      "id": "southwire-article-673346",
+      "name": "673346 — SPEC 46106, 4/0",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673346",
+      "recordPath": "equipment/southwire-article-673346.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673346.json"
+    },
+    {
+      "id": "nkt-article-thv-72-5-245-kv",
+      "name": "THV 72.5-245 kV — NKT high-voltage outdoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-thv-72-5-245-kv",
+      "recordPath": "equipment/nkt-article-thv-72-5-245-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-thv-72-5-245-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-110-185",
+      "name": "870 110 185 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-110-185",
+      "recordPath": "equipment/pfisterer-article-870-110-185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-110-185.json"
+    },
+    {
+      "id": "southwire-article-673353",
+      "name": "673353 — SPEC 46106, 2/0",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673353",
+      "recordPath": "equipment/southwire-article-673353.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673353.json"
+    },
+    {
+      "id": "nkt-article-ti-12",
+      "name": "TI 12 — NKT indoor medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-ti-12",
+      "recordPath": "equipment/nkt-article-ti-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-ti-12.json"
+    },
+    {
+      "id": "pfisterer-article-870-110-240",
+      "name": "870 110 240 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-110-240",
+      "recordPath": "equipment/pfisterer-article-870-110-240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-110-240.json"
+    },
+    {
+      "id": "southwire-article-673356",
+      "name": "673356 — SPEC 46106",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673356",
+      "recordPath": "equipment/southwire-article-673356.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673356.json"
+    },
+    {
+      "id": "nkt-article-ti-12-ca",
+      "name": "TI 12 CA — NKT indoor medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-ti-12-ca",
+      "recordPath": "equipment/nkt-article-ti-12-ca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-ti-12-ca.json"
+    },
+    {
+      "id": "pfisterer-article-870-120-035",
+      "name": "870 120 035 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-120-035",
+      "recordPath": "equipment/pfisterer-article-870-120-035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-120-035.json"
+    },
+    {
+      "id": "southwire-article-673359",
+      "name": "673359 — SPEC 46106",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673359",
+      "recordPath": "equipment/southwire-article-673359.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673359.json"
+    },
+    {
+      "id": "nkt-article-ti-24",
+      "name": "TI 24 — NKT indoor medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-ti-24",
+      "recordPath": "equipment/nkt-article-ti-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-ti-24.json"
+    },
+    {
+      "id": "pfisterer-article-870-120-050",
+      "name": "870 120 050 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-120-050",
+      "recordPath": "equipment/pfisterer-article-870-120-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-120-050.json"
+    },
+    {
+      "id": "southwire-article-673364",
+      "name": "673364 — SPEC 46206, 500 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673364",
+      "recordPath": "equipment/southwire-article-673364.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673364.json"
+    },
+    {
+      "id": "nkt-article-ti-24-ca",
+      "name": "TI 24 CA — NKT medium-voltage indoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-ti-24-ca",
+      "recordPath": "equipment/nkt-article-ti-24-ca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-ti-24-ca.json"
+    },
+    {
+      "id": "pfisterer-article-870-120-070",
+      "name": "870 120 070 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-120-070",
+      "recordPath": "equipment/pfisterer-article-870-120-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-120-070.json"
+    },
+    {
+      "id": "southwire-article-673407",
+      "name": "673407 — SPEC 46206, 350 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673407",
+      "recordPath": "equipment/southwire-article-673407.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673407.json"
+    },
+    {
+      "id": "nkt-article-ti-36",
+      "name": "TI 36 — NKT medium-voltage indoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-ti-36",
+      "recordPath": "equipment/nkt-article-ti-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-ti-36.json"
+    },
+    {
+      "id": "pfisterer-article-870-120-095",
+      "name": "870 120 095 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-120-095",
+      "recordPath": "equipment/pfisterer-article-870-120-095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-120-095.json"
+    },
+    {
+      "id": "southwire-article-673408",
+      "name": "673408 — SPEC 46206, 250 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673408",
+      "recordPath": "equipment/southwire-article-673408.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673408.json"
+    },
+    {
+      "id": "nkt-article-ti-36-ca",
+      "name": "TI 36 CA — NKT medium-voltage indoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-ti-36-ca",
+      "recordPath": "equipment/nkt-article-ti-36-ca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-ti-36-ca.json"
+    },
+    {
+      "id": "pfisterer-article-870-120-120",
+      "name": "870 120 120 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-120-120",
+      "recordPath": "equipment/pfisterer-article-870-120-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-120-120.json"
+    },
+    {
+      "id": "southwire-article-673409",
+      "name": "673409 — SPEC 46206",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673409",
+      "recordPath": "equipment/southwire-article-673409.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673409.json"
+    },
+    {
+      "id": "nkt-article-tj-84-170-kv",
+      "name": "TJ 84-170 kV — NKT high-voltage cable transition joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-tj-84-170-kv",
+      "recordPath": "equipment/nkt-article-tj-84-170-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-tj-84-170-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-120-150",
+      "name": "870 120 150 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-120-150",
+      "recordPath": "equipment/pfisterer-article-870-120-150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-120-150.json"
+    },
+    {
+      "id": "southwire-article-673410",
+      "name": "673410 — SPEC 46206",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673410",
+      "recordPath": "equipment/southwire-article-673410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673410.json"
+    },
+    {
+      "id": "nkt-article-to-12",
+      "name": "TO 12 — NKT medium-voltage outdoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-to-12",
+      "recordPath": "equipment/nkt-article-to-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-to-12.json"
+    },
+    {
+      "id": "pfisterer-article-870-120-185",
+      "name": "870 120 185 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-120-185",
+      "recordPath": "equipment/pfisterer-article-870-120-185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-120-185.json"
+    },
+    {
+      "id": "southwire-article-673411",
+      "name": "673411 — SPEC 46206",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673411",
+      "recordPath": "equipment/southwire-article-673411.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673411.json"
+    },
+    {
+      "id": "nkt-article-to-12-ca",
+      "name": "TO 12 CA — NKT outdoor medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-to-12-ca",
+      "recordPath": "equipment/nkt-article-to-12-ca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-to-12-ca.json"
+    },
+    {
+      "id": "pfisterer-article-870-120-240",
+      "name": "870 120 240 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-120-240",
+      "recordPath": "equipment/pfisterer-article-870-120-240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-120-240.json"
+    },
+    {
+      "id": "southwire-article-673412",
+      "name": "673412 — SPEC 46206",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673412",
+      "recordPath": "equipment/southwire-article-673412.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673412.json"
+    },
+    {
+      "id": "nkt-article-to-24",
+      "name": "TO 24 — NKT outdoor medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-to-24",
+      "recordPath": "equipment/nkt-article-to-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-to-24.json"
+    },
+    {
+      "id": "pfisterer-article-870-130-050",
+      "name": "870 130 050 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-130-050",
+      "recordPath": "equipment/pfisterer-article-870-130-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-130-050.json"
+    },
+    {
+      "id": "southwire-article-673413",
+      "name": "673413 — SPEC 46206",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673413",
+      "recordPath": "equipment/southwire-article-673413.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673413.json"
+    },
+    {
+      "id": "nkt-article-to-24-ca",
+      "name": "TO 24 CA — NKT outdoor medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-to-24-ca",
+      "recordPath": "equipment/nkt-article-to-24-ca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-to-24-ca.json"
+    },
+    {
+      "id": "pfisterer-article-870-130-070",
+      "name": "870 130 070 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-130-070",
+      "recordPath": "equipment/pfisterer-article-870-130-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-130-070.json"
+    },
+    {
+      "id": "southwire-article-673414",
+      "name": "673414 — SPEC 46206 — CU Compressed 5/8kV TRXLPE Insulation 133/100% IL PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673414",
+      "recordPath": "equipment/southwire-article-673414.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673414.json"
+    },
+    {
+      "id": "nkt-article-to-36",
+      "name": "TO 36 — NKT outdoor medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-to-36",
+      "recordPath": "equipment/nkt-article-to-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-to-36.json"
+    },
+    {
+      "id": "pfisterer-article-870-130-095",
+      "name": "870 130 095 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-130-095",
+      "recordPath": "equipment/pfisterer-article-870-130-095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-130-095.json"
+    },
+    {
+      "id": "southwire-article-673734",
+      "name": "673734 — SPEC 46106 — CU Compressed 5/8kV TRXLPE Insulation 133/100% IL SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673734",
+      "recordPath": "equipment/southwire-article-673734.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673734.json"
+    },
+    {
+      "id": "nkt-article-to-36-ca",
+      "name": "TO 36 CA — NKT outdoor medium-voltage cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-to-36-ca",
+      "recordPath": "equipment/nkt-article-to-36-ca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-to-36-ca.json"
+    },
+    {
+      "id": "pfisterer-article-870-130-120",
+      "name": "870 130 120 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-130-120",
+      "recordPath": "equipment/pfisterer-article-870-130-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-130-120.json"
+    },
+    {
+      "id": "southwire-article-674703",
+      "name": "674703 — SPEC 46106 — CU Compressed 5/8kV TRXLPE Insulation 133/100% IL SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-674703",
+      "recordPath": "equipment/southwire-article-674703.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-674703.json"
+    },
+    {
+      "id": "nkt-article-tsd-170-kv",
+      "name": "TSD 170 kV — NKT high-voltage outdoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-tsd-170-kv",
+      "recordPath": "equipment/nkt-article-tsd-170-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-tsd-170-kv.json"
+    },
+    {
+      "id": "pfisterer-article-870-130-150",
+      "name": "870 130 150 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-130-150",
+      "recordPath": "equipment/pfisterer-article-870-130-150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-130-150.json"
+    },
+    {
+      "id": "southwire-article-679271",
+      "name": "679271 — SPEC 46006",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-679271",
+      "recordPath": "equipment/southwire-article-679271.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-679271.json"
+    },
+    {
+      "id": "nkt-article-usm-170-ox",
+      "name": "USM 170-OX — NKT high-voltage cable transition joint",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-usm-170-ox",
+      "recordPath": "equipment/nkt-article-usm-170-ox.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-usm-170-ox.json"
+    },
+    {
+      "id": "pfisterer-article-870-130-185",
+      "name": "870 130 185 — CONNEX Separable Connector, Size 1, without Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-130-185",
+      "recordPath": "equipment/pfisterer-article-870-130-185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-130-185.json"
+    },
+    {
+      "id": "southwire-article-679638",
+      "name": "679638 — SPEC 46102",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-679638",
+      "recordPath": "equipment/southwire-article-679638.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-679638.json"
+    },
+    {
+      "id": "pfisterer-article-870-210-050",
+      "name": "870 210 050 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-210-050",
+      "recordPath": "equipment/pfisterer-article-870-210-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-210-050.json"
+    },
+    {
+      "id": "southwire-article-679723",
+      "name": "679723 — SPEC 46120",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-679723",
+      "recordPath": "equipment/southwire-article-679723.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-679723.json"
+    },
+    {
+      "id": "pfisterer-article-870-210-070",
+      "name": "870 210 070 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-210-070",
+      "recordPath": "equipment/pfisterer-article-870-210-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-210-070.json"
+    },
+    {
+      "id": "southwire-article-890653",
+      "name": "890653 — SPEC 46104 CU Compressed 5/8 kV NLEPR LSZH-TP Jacket, MV-105",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890653",
+      "recordPath": "equipment/southwire-article-890653.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890653.json"
+    },
+    {
+      "id": "pfisterer-article-870-210-095",
+      "name": "870 210 095 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-210-095",
+      "recordPath": "equipment/pfisterer-article-870-210-095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-210-095.json"
+    },
+    {
+      "id": "southwire-article-890654",
+      "name": "890654 — SPEC 46104 CU Compressed 5/8 kV NLEPR LSZH-TP Jacket, MV-105",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890654",
+      "recordPath": "equipment/southwire-article-890654.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890654.json"
+    },
+    {
+      "id": "pfisterer-article-870-210-120",
+      "name": "870 210 120 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-210-120",
+      "recordPath": "equipment/pfisterer-article-870-210-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-210-120.json"
+    },
+    {
+      "id": "southwire-article-953570",
+      "name": "953570 — SPEC 46003 CU Compressed 2.4 kV EPR Insulation LSZH-TS Jacket, MV-90",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-953570",
+      "recordPath": "equipment/southwire-article-953570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-953570.json"
+    },
+    {
+      "id": "pfisterer-article-870-210-150",
+      "name": "870 210 150 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-210-150",
+      "recordPath": "equipment/pfisterer-article-870-210-150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-210-150.json"
+    },
+    {
+      "id": "southwire-article-954636",
+      "name": "954636 — SPEC 46102 CU Compressed 5/8 kV NLEPR SIM-PVC Jacket, MV-105",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-954636",
+      "recordPath": "equipment/southwire-article-954636.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-954636.json"
+    },
+    {
+      "id": "pfisterer-article-870-210-185",
+      "name": "870 210 185 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-210-185",
+      "recordPath": "equipment/pfisterer-article-870-210-185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-210-185.json"
+    },
+    {
+      "id": "southwire-article-954644",
+      "name": "954644 — SPEC 46102, 1 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-954644",
+      "recordPath": "equipment/southwire-article-954644.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-954644.json"
+    },
+    {
+      "id": "pfisterer-article-870-210-240",
+      "name": "870 210 240 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-210-240",
+      "recordPath": "equipment/pfisterer-article-870-210-240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-210-240.json"
+    },
+    {
+      "id": "southwire-article-955005",
+      "name": "955005 — SPEC 46102, 1/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-955005",
+      "recordPath": "equipment/southwire-article-955005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-955005.json"
+    },
+    {
+      "id": "pfisterer-article-870-210-300",
+      "name": "870 210 300 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 12 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-210-300",
+      "recordPath": "equipment/pfisterer-article-870-210-300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-210-300.json"
+    },
+    {
+      "id": "southwire-article-955013",
+      "name": "955013 — SPEC 46102, 2/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-955013",
+      "recordPath": "equipment/southwire-article-955013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-955013.json"
+    },
+    {
+      "id": "pfisterer-article-870-220-050",
+      "name": "870 220 050 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-220-050",
+      "recordPath": "equipment/pfisterer-article-870-220-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-220-050.json"
+    },
+    {
+      "id": "southwire-article-955021",
+      "name": "955021 — SPEC 46102, 3/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-955021",
+      "recordPath": "equipment/southwire-article-955021.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-955021.json"
+    },
+    {
+      "id": "pfisterer-article-870-220-070",
+      "name": "870 220 070 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-220-070",
+      "recordPath": "equipment/pfisterer-article-870-220-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-220-070.json"
+    },
+    {
+      "id": "southwire-article-955039",
+      "name": "955039 — SPEC 46102 — 250 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-955039",
+      "recordPath": "equipment/southwire-article-955039.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-955039.json"
+    },
+    {
+      "id": "pfisterer-article-870-220-095",
+      "name": "870 220 095 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-220-095",
+      "recordPath": "equipment/pfisterer-article-870-220-095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-220-095.json"
+    },
+    {
+      "id": "southwire-article-955047",
+      "name": "955047 — SPEC 46102 — 350 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-955047",
+      "recordPath": "equipment/southwire-article-955047.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-955047.json"
+    },
+    {
+      "id": "pfisterer-article-870-220-120",
+      "name": "870 220 120 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-220-120",
+      "recordPath": "equipment/pfisterer-article-870-220-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-220-120.json"
+    },
+    {
+      "id": "southwire-article-955054",
+      "name": "955054 — SPEC 46102 — 500 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-955054",
+      "recordPath": "equipment/southwire-article-955054.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-955054.json"
+    },
+    {
+      "id": "pfisterer-article-870-220-150",
+      "name": "870 220 150 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-220-150",
+      "recordPath": "equipment/pfisterer-article-870-220-150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-220-150.json"
+    },
+    {
+      "id": "southwire-article-955070",
+      "name": "955070 — SPEC 46102 — 1000 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-955070",
+      "recordPath": "equipment/southwire-article-955070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-955070.json"
+    },
+    {
+      "id": "pfisterer-article-870-220-185",
+      "name": "870 220 185 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-220-185",
+      "recordPath": "equipment/pfisterer-article-870-220-185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-220-185.json"
+    },
+    {
+      "id": "southwire-article-955088",
+      "name": "955088 — SPEC 46102",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-955088",
+      "recordPath": "equipment/southwire-article-955088.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-955088.json"
+    },
+    {
+      "id": "pfisterer-article-870-220-240",
+      "name": "870 220 240 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-220-240",
+      "recordPath": "equipment/pfisterer-article-870-220-240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-220-240.json"
+    },
+    {
+      "id": "southwire-article-955096",
+      "name": "955096 — SPEC 46102",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-955096",
+      "recordPath": "equipment/southwire-article-955096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-955096.json"
+    },
+    {
+      "id": "pfisterer-article-870-220-300",
+      "name": "870 220 300 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-220-300",
+      "recordPath": "equipment/pfisterer-article-870-220-300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-220-300.json"
+    },
+    {
+      "id": "southwire-article-955179",
+      "name": "955179 — SPEC 46202",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-955179",
+      "recordPath": "equipment/southwire-article-955179.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-955179.json"
+    },
+    {
+      "id": "pfisterer-article-870-220-400",
+      "name": "870 220 400 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 24 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-220-400",
+      "recordPath": "equipment/pfisterer-article-870-220-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-220-400.json"
+    },
+    {
+      "id": "southwire-article-956292",
+      "name": "956292 — SPEC 46202",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-956292",
+      "recordPath": "equipment/southwire-article-956292.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-956292.json"
+    },
+    {
+      "id": "pfisterer-article-870-230-035",
+      "name": "870 230 035 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-230-035",
+      "recordPath": "equipment/pfisterer-article-870-230-035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-230-035.json"
+    },
+    {
+      "id": "southwire-article-956300",
+      "name": "956300 — SPEC 46202, 1/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-956300",
+      "recordPath": "equipment/southwire-article-956300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-956300.json"
+    },
+    {
+      "id": "pfisterer-article-870-230-050",
+      "name": "870 230 050 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-230-050",
+      "recordPath": "equipment/pfisterer-article-870-230-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-230-050.json"
+    },
+    {
+      "id": "southwire-article-957456",
+      "name": "957456 — SPEC 46202, 4/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-957456",
+      "recordPath": "equipment/southwire-article-957456.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-957456.json"
+    },
+    {
+      "id": "pfisterer-article-870-230-070",
+      "name": "870 230 070 — CONNEX Separable Connector, Size 2, without Voltage Tap, up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-870-230-070",
+      "recordPath": "equipment/pfisterer-article-870-230-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-870-230-070.json"
+    },
+    {
+      "id": "southwire-article-958371",
+      "name": "958371 — SPEC 46202, 2/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-958371",
+      "recordPath": "equipment/southwire-article-958371.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-958371.json"
+    }
+  ]
+}

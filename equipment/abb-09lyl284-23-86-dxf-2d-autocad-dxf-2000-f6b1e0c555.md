@@ -42,14 +42,14 @@ The supplied configuration is “09LYL284\_23.86”. Keep those frame, mounting 
 - Source configurations grouped on this page: 09LYL284\_23.86; 09LYL284: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
 - Manufacturer reference: 09LYL284\_23.86; 09LYL284 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
-- Motor drawing designation (09LYL284): HORZ TEFC 254-6TC W/INT. AEGIS SH GND ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
-- Drawing views (09LYL284.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 09LYL284 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 09LYL284\_23.86; 09LYL284 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 09LYL284\_23.86; 09LYL284 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
+- Motor drawing designation (09LYL284): HORZ TEFC 254-6TC W/INT. AEGIS SH GND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3Afd665fca1bbe4c0b59ca/download?source=1))
+- Drawing views (09LYL284.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3Afd665fca1bbe4c0b59ca/download?source=1))
+- Manufacturer reference: 09LYL284 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3Afd665fca1bbe4c0b59ca/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3Afd665fca1bbe4c0b59ca/download?source=1))
+- Manufacturer reference: 09LYL284\_23.86; 09LYL284 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3A6530d7a4877db07cd37b/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3A6530d7a4877db07cd37b/download?source=1))
+- Manufacturer reference: 09LYL284\_23.86; 09LYL284 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3A17a8e03223e420c625d6/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3A17a8e03223e420c625d6/download?source=1))
 
 ## What the equipment does
 
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 09LYL284
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3Afd665fca1bbe4c0b59ca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555/fd665fca1bbe4c0b59ca)
 - Redistribution: unknown
 - Original SHA-256: fd665fca1bbe4c0b59caf2304069c5f194197bd5f137f9365f84d0cb4c096e6c
@@ -137,9 +137,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:39:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3Afd665fca1bbe4c0b59ca/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3Afd665fca1bbe4c0b59ca/download?source=1)
 - Delivery: original; PDF; 194900 bytes
 - Delivery SHA-256: fd665fca1bbe4c0b59caf2304069c5f194197bd5f137f9365f84d0cb4c096e6c
 
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 09LYL284\_23.86
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3A17a8e03223e420c625d6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555/17a8e03223e420c625d6)
 - Redistribution: unknown
 - Original SHA-256: 17a8e03223e420c625d6327be5a058b5e287078c5dc8b0e5608ada58ab341fb0
@@ -156,9 +156,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:00Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3A17a8e03223e420c625d6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3A17a8e03223e420c625d6/download?source=1)
 - Delivery: original; STEP; 23368520 bytes
 - Delivery SHA-256: 17a8e03223e420c625d6327be5a058b5e287078c5dc8b0e5608ada58ab341fb0
 
@@ -166,7 +166,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 09LYL284\_23.86
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3A6530d7a4877db07cd37b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555/6530d7a4877db07cd37b)
 - Redistribution: unknown
 - Original SHA-256: 6530d7a4877db07cd37b73ae7eda9804b9f3dbd837945ca07f2480f105b1e14a
@@ -175,9 +175,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:59Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3A6530d7a4877db07cd37b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYL284_23.86&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyl284-23-86-dxf-2d-autocad-dxf-2000-f6b1e0c555%3A6530d7a4877db07cd37b/download?source=1)
 - Delivery: original; SLDPRT; 8045252 bytes
 - Delivery SHA-256: 6530d7a4877db07cd37b73ae7eda9804b9f3dbd837945ca07f2480f105b1e14a
 

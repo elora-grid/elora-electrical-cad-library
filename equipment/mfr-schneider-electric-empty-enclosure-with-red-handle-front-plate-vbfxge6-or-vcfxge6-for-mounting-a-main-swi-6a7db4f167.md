@@ -36,9 +36,9 @@ Use the manufacturer configuration named Empty enclosure with red handle & front
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Empty enclosure with red handle & front plate VBFXGE6 or VCFXGE6 for mounting a main switch disconnector, 60x60, 100A to 140A, red or black handle ([source](https://www.se.com/us/en/download/document/MCADPD0005313_3D-CAD/))
-- Source document: MCADPD0005313\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005313_2D-front.dxf&p_Doc_Ref=MCADPD0005313_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005313\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005313_3D-simplified.stp&p_Doc_Ref=MCADPD0005313_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 291 × 189.3 × 241 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005313_3D-simplified.stp&p_Doc_Ref=MCADPD0005313_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005313\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-with-red-handle-front-plate-vbfxge6-or-vcfxge6-for-mounting-a-main-swi-6a7db4f167%3Ase-bf2595ad39e1a2932319/download?source=1))
+- Source document: MCADPD0005313\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-with-red-handle-front-plate-vbfxge6-or-vcfxge6-for-mounting-a-main-swi-6a7db4f167%3Ase-39acba23fe9967a21f19/download?source=1))
+- Source-model envelope: 291 × 189.3 × 241 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-with-red-handle-front-plate-vbfxge6-or-vcfxge6-for-mounting-a-main-swi-6a7db4f167%3Ase-39acba23fe9967a21f19/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005313_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005313_2D-front.dxf&p_Doc_Ref=MCADPD0005313_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-with-red-handle-front-plate-vbfxge6-or-vcfxge6-for-mounting-a-main-swi-6a7db4f167%3Ase-bf2595ad39e1a2932319/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-empty-enclosure-with-red-handle-front-plate-vbfxge6-or-vcfxge6-for-mounting-a-main-swi-6a7db4f167/se-bf2595ad39e1a2932319)
 - Redistribution: unknown
 - Original SHA-256: 0af9a413a842a80bd4bfe390e306ebb955015be5b77e40726255f64eb1f270f8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005313_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005313_2D-front.dxf&p_Doc_Ref=MCADPD0005313_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-with-red-handle-front-plate-vbfxge6-or-vcfxge6-for-mounting-a-main-swi-6a7db4f167%3Ase-bf2595ad39e1a2932319/download?source=1)
 - Delivery: original; DXF; 48931 bytes
 - Delivery SHA-256: 0af9a413a842a80bd4bfe390e306ebb955015be5b77e40726255f64eb1f270f8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005313_3D-simplified.stp&p_Doc_Ref=MCADPD0005313_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-with-red-handle-front-plate-vbfxge6-or-vcfxge6-for-mounting-a-main-swi-6a7db4f167%3Ase-39acba23fe9967a21f19/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-empty-enclosure-with-red-handle-front-plate-vbfxge6-or-vcfxge6-for-mounting-a-main-swi-6a7db4f167/se-39acba23fe9967a21f19)
 - Redistribution: unknown
 - Original SHA-256: 8caa3ce37f7ec135c87aa6238df73fc67d2911b1df4e978eeb6d40f8a86c566c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005313_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005313_3D-simplified.stp&p_Doc_Ref=MCADPD0005313_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-with-red-handle-front-plate-vbfxge6-or-vcfxge6-for-mounting-a-main-swi-6a7db4f167%3Ase-39acba23fe9967a21f19/download?source=1)
 - Delivery: source-bundle; ZIP; 107115 bytes
 - Delivery SHA-256: 1f970b9fd2826aaa1bfba07ce3a5525e1e67ea8424bff80e6ff7312154115838
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named S3-S4-S5 Rotary handle application for 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: S3-S4-S5 Rotary handle application for Fixed version Circuit Breaker ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-601812461; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-601812461; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3-s4-s5-rotary-handle-application-for-fixed-version-circuit-breaker-150018b333%3Aabb-cd04ac5db88a600b9b7a/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3-s4-s5-rotary-handle-application-for-fixed-version-circuit-breaker-150018b333%3Aabb-cd04ac5db88a600b9b7a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s3-s4-s5-rotary-handle-application-for-fixed-version-circuit-breaker-150018b333/abb-cd04ac5db88a600b9b7a)
 - Redistribution: unknown
 - Original SHA-256: 0e1eb600bf73858bc0c92a8a6dcc71763fa489cc15a6884757170573b8de4181
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3-s4-s5-rotary-handle-application-for-fixed-version-circuit-breaker-150018b333%3Aabb-cd04ac5db88a600b9b7a/download?source=1)
 - Delivery: source-bundle; ZIP; 31792 bytes
 - Delivery SHA-256: b184d0b8a3978843172aec42ced69d30b9fa6559fd79fcd65ace99a1d2ba23d5
 

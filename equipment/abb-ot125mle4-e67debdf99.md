@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT125MLE4.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT125MLE4.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot125mle4-e67debdf99%3A07e8ce40f52a94af72d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot125mle4-e67debdf99/07e8ce40f52a94af72d8)
 - Redistribution: unknown
 - Original SHA-256: 07e8ce40f52a94af72d809f7f15b5edce4766033e62ee5824cf810691eee6543
@@ -143,9 +143,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT125MLE4.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot125mle4-e67debdf99%3A07e8ce40f52a94af72d8/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT125MLE4.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot125mle4-e67debdf99%3A07e8ce40f52a94af72d8/download?source=1)
 - Delivery: original; STEP; 4141321 bytes
 - Delivery SHA-256: 07e8ce40f52a94af72d809f7f15b5edce4766033e62ee5824cf810691eee6543
 

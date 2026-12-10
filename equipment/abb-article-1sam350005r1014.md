@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://library.e.abb.com/public/4e40f36d523e403e9a5eebebad1d88d6/ABB_9AAC157708.edz?x-sign=MhdEGuOxejPdFVUYERJH3GstgtQM6Lxze0eqkanLGQRJdREx0V30xpPAXJWHIWOP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam350005r1014%3Anative-ed3d9dc48c23ca45fe9264b5-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-1sam350005r1014/native-ed3d9dc48c23ca45fe9264b5-edz)
 - Redistribution: unknown
 - Original SHA-256: ed3d9dc48c23ca45fe9264b5a4aa1ade488b93404fd3e342b3cd58d0f4bbb7b7
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://www.abbconnect.nl/details/index.aspx?id=1597392)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://library.e.abb.com/public/4e40f36d523e403e9a5eebebad1d88d6/ABB_9AAC157708.edz?x-sign=MhdEGuOxejPdFVUYERJH3GstgtQM6Lxze0eqkanLGQRJdREx0V30xpPAXJWHIWOP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam350005r1014%3Anative-ed3d9dc48c23ca45fe9264b5-edz/download?source=1)
 - [Rights evidence](https://www.abbconnect.nl/details/index.aspx?id=1597392)
 - Delivery: original; EDZ; 9919207 bytes
 - Delivery SHA-256: ed3d9dc48c23ca45fe9264b5a4aa1ade488b93404fd3e342b3cd58d0f4bbb7b7

@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic PM8000 LV DC - Panel mount m
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic PM8000 LV DC - Panel mount meter - intermediate metering ([source](https://www.se.com/us/en/download/document/MCADDE0000236_3D-CAD/))
-- Source document: MCADDE0000236\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000236_2D-front.dxf&p_Doc_Ref=MCADDE0000236_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000236\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000236_3D-simplified.stp&p_Doc_Ref=MCADDE0000236_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 95.9 × 107.6 × 103.3 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000236_3D-simplified.stp&p_Doc_Ref=MCADDE0000236_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000236\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pm8000-lv-dc-panel-mount-meter-intermediate-metering-0205397b20%3Ase-f9b3317c8b2fda638849/download?source=1))
+- Source document: MCADDE0000236\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pm8000-lv-dc-panel-mount-meter-intermediate-metering-0205397b20%3Ase-cbee69ba06aaa85000d3/download?source=1))
+- Source-model envelope: 95.9 × 107.6 × 103.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pm8000-lv-dc-panel-mount-meter-intermediate-metering-0205397b20%3Ase-cbee69ba06aaa85000d3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000236_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000236_2D-front.dxf&p_Doc_Ref=MCADDE0000236_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pm8000-lv-dc-panel-mount-meter-intermediate-metering-0205397b20%3Ase-f9b3317c8b2fda638849/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-pm8000-lv-dc-panel-mount-meter-intermediate-metering-0205397b20/se-f9b3317c8b2fda638849)
 - Redistribution: unknown
 - Original SHA-256: 7c8e1f1544898eabf7eef2049ee1d05848ddd98ae545784482a64162761f30ef
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000236_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000236_2D-front.dxf&p_Doc_Ref=MCADDE0000236_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pm8000-lv-dc-panel-mount-meter-intermediate-metering-0205397b20%3Ase-f9b3317c8b2fda638849/download?source=1)
 - Delivery: original; DXF; 50110 bytes
 - Delivery SHA-256: 7c8e1f1544898eabf7eef2049ee1d05848ddd98ae545784482a64162761f30ef
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000236_3D-simplified.stp&p_Doc_Ref=MCADDE0000236_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pm8000-lv-dc-panel-mount-meter-intermediate-metering-0205397b20%3Ase-cbee69ba06aaa85000d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-pm8000-lv-dc-panel-mount-meter-intermediate-metering-0205397b20/se-cbee69ba06aaa85000d3)
 - Redistribution: unknown
 - Original SHA-256: 64bad6ffeef2be57ed93a9bf53eec22f728fe3d48b8e1e5576b61f56d5d22b6b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000236_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000236_3D-simplified.stp&p_Doc_Ref=MCADDE0000236_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pm8000-lv-dc-panel-mount-meter-intermediate-metering-0205397b20%3Ase-cbee69ba06aaa85000d3/download?source=1)
 - Delivery: source-bundle; ZIP; 330065 bytes
 - Delivery SHA-256: 8f40c6c3257789c609a6b6765b600906f6ed00dd7fac6a59f3a8c5f76543f7d6
 

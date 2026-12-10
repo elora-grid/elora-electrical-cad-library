@@ -38,8 +38,8 @@ OEZXC11L.stp, OEZXC11L, 1SCA022560R5570, Plastic B-flange
 
 - Manufacturer configuration: OEZXC11L.stp, OEZXC11L, 1SCA022560R5570, Plastic B-flange ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXC11L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXC11L ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXC11L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXC11L.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXC11L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 216 × 110 × 85 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXC11L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXC11L.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxc11l-0e9cd3d3d0%3Aabb-c4c9c1dcb719f96f31b2/download?source=1))
+- Source-model envelope: 216 × 110 × 85 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxc11l-0e9cd3d3d0%3Aabb-c4c9c1dcb719f96f31b2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXC11L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXC11L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxc11l-0e9cd3d3d0%3Aabb-c4c9c1dcb719f96f31b2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxc11l-0e9cd3d3d0/abb-c4c9c1dcb719f96f31b2)
 - Redistribution: unknown
 - Original SHA-256: a320af59c715ff3363967a0549c17b863e9672f8de6cdcc69034ea928947d5ae
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXC11L.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXC11L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxc11l-0e9cd3d3d0%3Aabb-c4c9c1dcb719f96f31b2/download?source=1)
 - Delivery: source-bundle; ZIP; 144302 bytes
 - Delivery SHA-256: 03e1df7b57ac114bedb037fbd801fbe6311c42a33850e087eccec344dc48bc8d
 

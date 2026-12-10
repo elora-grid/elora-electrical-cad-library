@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT3 3p PLUG-IN HTC LOW.
 
 - Manufacturer drawing identity: XT3 3p PLUG-IN HTC LOW ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0460&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0460&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0460; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0460&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 105 × 70 × 83 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0460&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0460; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-htc-low-d3d656cf50%3Aabb-021e4bbe9e1868435800/download?source=1))
+- Source-model envelope: 105 × 70 × 83 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-htc-low-d3d656cf50%3Aabb-021e4bbe9e1868435800/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0460&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0460&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-htc-low-d3d656cf50%3Aabb-021e4bbe9e1868435800/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt3-3p-plug-in-htc-low-d3d656cf50/abb-021e4bbe9e1868435800)
 - Redistribution: unknown
 - Original SHA-256: ccdc2e894d0c8bb791fb0930414050b67d76104d1550fa78e08ea74949057310
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0460&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0460&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-htc-low-d3d656cf50%3Aabb-021e4bbe9e1868435800/download?source=1)
 - Delivery: source-bundle; ZIP; 29728 bytes
 - Delivery SHA-256: d7fc7577cab329c6eeb0e3268dd324774768e3cd831a20302a36eabbe5cdffba
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0460.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0460&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-htc-low-d3d656cf50%3Aabb-021e4bbe9e1868435800/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ccdc2e894d0c8bb791fb0930414050b67d76104d1550fa78e08ea74949057310
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0460&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0460&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-plug-in-htc-low-d3d656cf50%3Aabb-021e4bbe9e1868435800/download?source=1)
 - Delivery: converted; DXF; 52404 bytes
 - Delivery SHA-256: 27c2a2b3dcbfa72cace70e6ba94db39d2f184c2b6e475177b933ecdc224a9ebd
 

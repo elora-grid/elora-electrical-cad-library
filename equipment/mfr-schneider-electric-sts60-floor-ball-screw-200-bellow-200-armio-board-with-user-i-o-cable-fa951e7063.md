@@ -37,9 +37,9 @@ Use the manufacturer configuration named STS60 - Floor - Ball screw 200 - Bellow
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: STS60 - Floor - Ball screw 200 - Bellow 200 - ARMIO Board with user I/O cable ([source](https://www.se.com/us/en/download/document/MCADID0001278_3D-CAD/))
-- Source document: MCADID0001278\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001278_2D-front.dxf&p_Doc_Ref=MCADID0001278_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001278\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001278_3D-simplified.stp&p_Doc_Ref=MCADID0001278_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 1132.6 × 1199.4 × 954.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001278_3D-simplified.stp&p_Doc_Ref=MCADID0001278_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001278\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-200-bellow-200-armio-board-with-user-i-o-cable-fa951e7063%3Ase-73fd5d4df9beb7baaa35/download?source=1))
+- Source document: MCADID0001278\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-200-bellow-200-armio-board-with-user-i-o-cable-fa951e7063%3Ase-69148005048207174517/download?source=1))
+- Source-model envelope: 1132.6 × 1199.4 × 954.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-200-bellow-200-armio-board-with-user-i-o-cable-fa951e7063%3Ase-69148005048207174517/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001278_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001278_2D-front.dxf&p_Doc_Ref=MCADID0001278_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-200-bellow-200-armio-board-with-user-i-o-cable-fa951e7063%3Ase-73fd5d4df9beb7baaa35/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sts60-floor-ball-screw-200-bellow-200-armio-board-with-user-i-o-cable-fa951e7063/se-73fd5d4df9beb7baaa35)
 - Redistribution: unknown
 - Original SHA-256: 22f895f94d5aecc301b0452fd7a21a959e3a9f5727daba8b36b6012e6fb4eb0e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001278_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001278_2D-front.dxf&p_Doc_Ref=MCADID0001278_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-200-bellow-200-armio-board-with-user-i-o-cable-fa951e7063%3Ase-73fd5d4df9beb7baaa35/download?source=1)
 - Delivery: original; DXF; 98496 bytes
 - Delivery SHA-256: 22f895f94d5aecc301b0452fd7a21a959e3a9f5727daba8b36b6012e6fb4eb0e
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001278_3D-simplified.stp&p_Doc_Ref=MCADID0001278_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-200-bellow-200-armio-board-with-user-i-o-cable-fa951e7063%3Ase-69148005048207174517/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sts60-floor-ball-screw-200-bellow-200-armio-board-with-user-i-o-cable-fa951e7063/se-69148005048207174517)
 - Redistribution: unknown
 - Original SHA-256: 3b5f37fe54d47344ef38a29b5dcbf3be04cb19942fd880e49b7d787aa1914085
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001278_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001278_3D-simplified.stp&p_Doc_Ref=MCADID0001278_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-200-bellow-200-armio-board-with-user-i-o-cable-fa951e7063%3Ase-69148005048207174517/download?source=1)
 - Delivery: source-bundle; ZIP; 293914 bytes
 - Delivery SHA-256: 180de4cbbc17f0861a0b67bf846fc2104b9e0d3e1446444528f96cb553e27ee3
 

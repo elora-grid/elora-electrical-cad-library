@@ -38,8 +38,8 @@ E2.2 3D Drawing Emax 2
 
 - Manufacturer configuration: E2.2 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E2.2/E2.3 III F TERMINALS VR UPPER 2000A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0102; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 230 × 56.4 × 60 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0102; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-vr-upper-2000a-3d84249d90%3Aabb-2c9523a3d417f9427dc3/download?source=1))
+- Source-model envelope: 230 × 56.4 × 60 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-vr-upper-2000a-3d84249d90%3Aabb-2c9523a3d417f9427dc3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-vr-upper-2000a-3d84249d90%3Aabb-2c9523a3d417f9427dc3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e2-2-e2-3-iii-f-terminals-vr-upper-2000a-3d84249d90/abb-2c9523a3d417f9427dc3)
 - Redistribution: unknown
 - Original SHA-256: 186ec8760a6bac8f84ac7843211f2f00e8cd2319cbc906eb27592884931d12ac
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-vr-upper-2000a-3d84249d90%3Aabb-2c9523a3d417f9427dc3/download?source=1)
 - Delivery: source-bundle; ZIP; 77875 bytes
 - Delivery SHA-256: 46711432309dedcaf304ef0ae6bf570e5819725984e4a112e2b120aaefd9fc08
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0102.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-vr-upper-2000a-3d84249d90%3Aabb-2c9523a3d417f9427dc3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 186ec8760a6bac8f84ac7843211f2f00e8cd2319cbc906eb27592884931d12ac
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-e2-3-iii-f-terminals-vr-upper-2000a-3d84249d90%3Aabb-2c9523a3d417f9427dc3/download?source=1)
 - Delivery: converted; DXF; 135631 bytes
 - Delivery SHA-256: c6a0c1b3de8d1929077a21c5f8efcbc62608dec92a95398120ebe68238b49575
 

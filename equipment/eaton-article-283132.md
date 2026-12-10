@@ -2,7 +2,7 @@
 
 Eaton PKZM0-XC45 — Top-hat rail adapter, B=45mm. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283132) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-283132.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-283132.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283132) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-283132.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-283132.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283132)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 283132 ([source](https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad_files_001.zip))
-- Manufacturer type: PKZM0-XC45 ([source](https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad_files_001.zip))
+- Manufacturer reference: 283132 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283132))
+- Manufacturer type: PKZM0-XC45 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283132))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283132))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pkzm0\_xc45.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-283132)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_xc45.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283132%3Anative-a24a8c772b17d5ca9b6f7494-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-283132/native-a24a8c772b17d5ca9b6f7494-step)
 - Redistribution: unknown
 - Original SHA-256: a24a8c772b17d5ca9b6f7494fa070cfb740d03ef4c7d5f6adb3e076b431a7dea
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_xc45.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283132%3Anative-a24a8c772b17d5ca9b6f7494-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_xc45.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283132%3Anative-a24a8c772b17d5ca9b6f7494-step/download?source=1)
 - Delivery: source-bundle; ZIP; 183032 bytes
 - Delivery SHA-256: bd856fc0364f1e8154edc0b9e810bf8541c184f53cdc362c6811dfb7e61fcc8f
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pkzm0-xc45.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283132%3Anative-8ff6c0c31d1ef247c6f3d6fd-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-283132/native-8ff6c0c31d1ef247c6f3d6fd-dwg)
 - Redistribution: unknown
 - Original SHA-256: 8ff6c0c31d1ef247c6f3d6fd73d8804cbc9406abb8a805b697d0aa708ad0fa1f
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pkzm0-xc45.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283132%3Anative-8ff6c0c31d1ef247c6f3d6fd-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pkzm0-xc45.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-283132%3Anative-8ff6c0c31d1ef247c6f3d6fd-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 438901 bytes
 - Delivery SHA-256: 47e17d3d2eef660d39761517ee0ad5e96a0d762182c6f0ac106d838961686cbb
 

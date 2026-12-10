@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C8_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C8_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-body-extender-3-pin-blink-e8dded2598%3Anative-d37fecf3cdab4dfd01bb4001-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-r-buzzer-body-extender-3-pin-blink-e8dded2598/native-d37fecf3cdab4dfd01bb4001-dxf)
 - Redistribution: unknown
 - Original SHA-256: d37fecf3cdab4dfd01bb4001325eb4342f8d18fa5820c5134608c2b8f8a75bbb
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C8_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C8_1_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-body-extender-3-pin-blink-e8dded2598%3Anative-d37fecf3cdab4dfd01bb4001-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C8_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C8_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-body-extender-3-pin-blink-e8dded2598%3Anative-d37fecf3cdab4dfd01bb4001-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 156309 bytes
 - Delivery SHA-256: 81b80fccf1843f8705eb486658442bae6011a93ad343cb766b0cd54eb93c2d95
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C8_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C8_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-body-extender-3-pin-blink-e8dded2598%3Anative-14d89d30239972256d591112-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-r-buzzer-body-extender-3-pin-blink-e8dded2598/native-14d89d30239972256d591112-step)
 - Redistribution: unknown
 - Original SHA-256: 14d89d30239972256d59111208ac9b0fffc8511c8e5d05f4d79a92f99208a4b6
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C8_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C8_1_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-body-extender-3-pin-blink-e8dded2598%3Anative-14d89d30239972256d591112-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C8_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C8_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-body-extender-3-pin-blink-e8dded2598%3Anative-14d89d30239972256d591112-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1169046 bytes
 - Delivery SHA-256: 410b9807527edecdc14b39a08b5c29aaa32b1f842494b287d0f877a9fc138785
 

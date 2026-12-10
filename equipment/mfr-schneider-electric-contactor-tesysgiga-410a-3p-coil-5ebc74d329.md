@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LC1G410KUES410C_2D-front.dxf&p_Doc_Ref=LC1G410EHEC-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-410a-3p-coil-5ebc74d329%3Anative-16b97eb0b1ce8a8df3c41672-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-410a-3p-coil-5ebc74d329/native-16b97eb0b1ce8a8df3c41672-dxf)
 - Redistribution: unknown
 - Original SHA-256: 16b97eb0b1ce8a8df3c41672cf801b80a4dec90e71c2945dd3b35cf50fd14bbd
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LC1G410KUES410C_2D-front.dxf&p_Doc_Ref=LC1G410EHEC-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-410a-3p-coil-5ebc74d329%3Anative-16b97eb0b1ce8a8df3c41672-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1G410KUES410C_2D-front.dxf&p_Doc_Ref=LC1G410EHEC-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-410a-3p-coil-5ebc74d329%3Anative-16b97eb0b1ce8a8df3c41672-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 30304 bytes
 - Delivery SHA-256: 8b63bb32fc24dc6f44206084d6aeaa747abe96e8e6f9fcf9eb0c410d62330b0a
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=fr6_410_3p_China_asm_20211210.stp&p_Doc_Ref=LC1G410EHEC-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-410a-3p-coil-5ebc74d329%3Anative-2367d0bd7a9baa72fe801378-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-410a-3p-coil-5ebc74d329/native-2367d0bd7a9baa72fe801378-step)
 - Redistribution: unknown
 - Original SHA-256: 2367d0bd7a9baa72fe8013786e2b26eab67929710567d7fa04ebf4f7500fa13f
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=fr6_410_3p_China_asm_20211210.stp&p_Doc_Ref=LC1G410EHEC-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-410a-3p-coil-5ebc74d329%3Anative-2367d0bd7a9baa72fe801378-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=fr6_410_3p_China_asm_20211210.stp&p_Doc_Ref=LC1G410EHEC-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-410a-3p-coil-5ebc74d329%3Anative-2367d0bd7a9baa72fe801378-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2214241 bytes
 - Delivery SHA-256: 868fc3e3d6fe2ba1e9c3b1fc6ab5f990c3620462e21ebc9bdbbf8e30e46cb6de
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-Flange-Mount-Frame-4-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-flange-mount-frame-4-eaf8848795%3Anative-10263450994798b81c8dc0cf-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-rockwell-powerflex-pf755ts-flange-mount-frame-4-eaf8848795/native-10263450994798b81c8dc0cf-step)
 - Redistribution: unknown
 - Original SHA-256: 10263450994798b81c8dc0cf9c836d1278ed3a3ab6b50e029ba01709676224ee
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-Flange-Mount-Frame-4-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-flange-mount-frame-4-eaf8848795%3Anative-10263450994798b81c8dc0cf-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-Flange-Mount-Frame-4-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-flange-mount-frame-4-eaf8848795%3Anative-10263450994798b81c8dc0cf-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2479571 bytes
 - Delivery SHA-256: 7627f993790598542e1d4c2fc7d8e245d9f9d9019c2d1db5fd81ae0b7ad73bb5
 

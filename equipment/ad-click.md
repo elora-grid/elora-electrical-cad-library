@@ -78,7 +78,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-click%3Aad-click-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1

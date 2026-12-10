@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - MOUNTING PLATE.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - MOUNTING PLATE ([source](https://www.se.com/us/en/download/document/MCADPD0004210_3D-CAD/))
-- Source document: MCADPD0004210\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004210_2D-front.dxf&p_Doc_Ref=MCADPD0004210_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004210\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004210_3D-simplified.stp&p_Doc_Ref=MCADPD0004210_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 75 × 126.4 × 12.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004210_3D-simplified.stp&p_Doc_Ref=MCADPD0004210_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004210\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mounting-plate-ff3c02a961%3Ase-195985a9c21cb7bce62c/download?source=1))
+- Source document: MCADPD0004210\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mounting-plate-ff3c02a961%3Ase-06399ab181090fdcd5fa/download?source=1))
+- Source-model envelope: 75 × 126.4 × 12.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mounting-plate-ff3c02a961%3Ase-06399ab181090fdcd5fa/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004210_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004210_2D-front.dxf&p_Doc_Ref=MCADPD0004210_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mounting-plate-ff3c02a961%3Ase-195985a9c21cb7bce62c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-mounting-plate-ff3c02a961/se-195985a9c21cb7bce62c)
 - Redistribution: unknown
 - Original SHA-256: bd0d1847663b2e9259cf3c786c1c75af0e6f83f6489dcf65b8ffc7a7e6367568
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004210_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004210_2D-front.dxf&p_Doc_Ref=MCADPD0004210_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mounting-plate-ff3c02a961%3Ase-195985a9c21cb7bce62c/download?source=1)
 - Delivery: original; DXF; 37903 bytes
 - Delivery SHA-256: bd0d1847663b2e9259cf3c786c1c75af0e6f83f6489dcf65b8ffc7a7e6367568
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004210_3D-simplified.stp&p_Doc_Ref=MCADPD0004210_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mounting-plate-ff3c02a961%3Ase-06399ab181090fdcd5fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-mounting-plate-ff3c02a961/se-06399ab181090fdcd5fa)
 - Redistribution: unknown
 - Original SHA-256: ab95ab22970259549df39f7ebd8b11ad3543f08ce8eb79dfb2aa44c9bd9e2915
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004210_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004210_3D-simplified.stp&p_Doc_Ref=MCADPD0004210_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-mounting-plate-ff3c02a961%3Ase-06399ab181090fdcd5fa/download?source=1)
 - Delivery: source-bundle; ZIP; 71316 bytes
 - Delivery SHA-256: 82d4457fa69ff568c820c2b8caa8371c90603bb54416edf5117b00b283a53de9
 

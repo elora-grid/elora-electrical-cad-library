@@ -40,7 +40,7 @@ Use the manufacturer configuration named NL320L Surface Switch IP66 3P 20A.
 - Manufacturer drawing identity: NL320L Surface Switch IP66 3P 20A ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 - Named pole configuration: 3P ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 - Named ingress-protection rating: IP66 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 94.5 × 172 × 92 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/NL320L-Surface-Switch-IP66-3P-20A-CAD-PDF-DWG-2D-CAD-Block.zip))
+- Source-model envelope: 94.5 × 172 × 92 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-nl320l-surface-switch-ip66-3p-20a-ebf4bbe0ca%3Anhp-46794/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/NL320L-Surface-Switch-IP66-3P-20A-CAD-PDF-DWG-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-nl320l-surface-switch-ip66-3p-20a-ebf4bbe0ca%3Anhp-46794/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-nline-nl320l-surface-switch-ip66-3p-20a-ebf4bbe0ca/nhp-46794)
 - Redistribution: unknown
 - Original SHA-256: 8285303dfd33c45cc8b5246d87416d41053fedf4ca590fa9f05c75be2569fd6c
@@ -111,9 +111,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:15:38.026025+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/NL320L-Surface-Switch-IP66-3P-20A-CAD-PDF-DWG-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-nl320l-surface-switch-ip66-3p-20a-ebf4bbe0ca%3Anhp-46794/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/NL320L-Surface-Switch-IP66-3P-20A-CAD-PDF-DWG-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-nl320l-surface-switch-ip66-3p-20a-ebf4bbe0ca%3Anhp-46794/download?source=1)
 - Delivery: original; ZIP; 1661075 bytes
 - Delivery SHA-256: 8285303dfd33c45cc8b5246d87416d41053fedf4ca590fa9f05c75be2569fd6c
 

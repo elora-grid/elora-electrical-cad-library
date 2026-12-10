@@ -36,9 +36,9 @@ Use the manufacturer configuration named FLUSH MOUNTED RED FLUSH CAPS PUSHBUTTON
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: FLUSH MOUNTED RED FLUSH CAPS PUSHBUTTON HEAD WHITE MARKED OFF ([source](https://www.se.com/us/en/download/document/MCADID0002777_3D-CAD/))
-- Source document: MCADID0002777\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002777_2D-front.dxf&p_Doc_Ref=MCADID0002777_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002777\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002777_3D-simplified.stp&p_Doc_Ref=MCADID0002777_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.4 × 30.4 × 35.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002777_3D-simplified.stp&p_Doc_Ref=MCADID0002777_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002777\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-flush-caps-pushbutton-head-white-marked-off-b31d23c8af%3Ase-52717c39f0216fc4f75b/download?source=1))
+- Source document: MCADID0002777\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-flush-caps-pushbutton-head-white-marked-off-b31d23c8af%3Ase-06a5b74a9b5cc6fa30b5/download?source=1))
+- Source-model envelope: 36.4 × 30.4 × 35.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-flush-caps-pushbutton-head-white-marked-off-b31d23c8af%3Ase-06a5b74a9b5cc6fa30b5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002777_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002777_2D-front.dxf&p_Doc_Ref=MCADID0002777_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-flush-caps-pushbutton-head-white-marked-off-b31d23c8af%3Ase-52717c39f0216fc4f75b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-red-flush-caps-pushbutton-head-white-marked-off-b31d23c8af/se-52717c39f0216fc4f75b)
 - Redistribution: unknown
 - Original SHA-256: ff2c7a1644fd76786efa7bf62ef803cb9794a66bc4a4b2999f6451e85af96064
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002777_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002777_2D-front.dxf&p_Doc_Ref=MCADID0002777_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-flush-caps-pushbutton-head-white-marked-off-b31d23c8af%3Ase-52717c39f0216fc4f75b/download?source=1)
 - Delivery: original; DXF; 27877 bytes
 - Delivery SHA-256: ff2c7a1644fd76786efa7bf62ef803cb9794a66bc4a4b2999f6451e85af96064
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002777_3D-simplified.stp&p_Doc_Ref=MCADID0002777_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-flush-caps-pushbutton-head-white-marked-off-b31d23c8af%3Ase-06a5b74a9b5cc6fa30b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-red-flush-caps-pushbutton-head-white-marked-off-b31d23c8af/se-06a5b74a9b5cc6fa30b5)
 - Redistribution: unknown
 - Original SHA-256: d7de7794c6e892ba6e0cad26585e7667f39d9e6abec0af75cdaa44c23750a547
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002777_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002777_3D-simplified.stp&p_Doc_Ref=MCADID0002777_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-flush-caps-pushbutton-head-white-marked-off-b31d23c8af%3Ase-06a5b74a9b5cc6fa30b5/download?source=1)
 - Delivery: source-bundle; ZIP; 52404 bytes
 - Delivery SHA-256: b02eb6ddd0b22386be4e2d6698a80b48c9cf6d05ab97b02d3f995af546605bbb
 

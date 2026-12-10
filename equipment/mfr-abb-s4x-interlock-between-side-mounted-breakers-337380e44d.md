@@ -34,7 +34,7 @@ Use the manufacturer configuration named S4X interlock between side-mounted brea
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: S4X interlock between side-mounted breakers ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-605032461; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-605032461; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s4x-interlock-between-side-mounted-breakers-337380e44d%3Aabb-4f45c068bd185dbefa92/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s4x-interlock-between-side-mounted-breakers-337380e44d%3Aabb-4f45c068bd185dbefa92/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s4x-interlock-between-side-mounted-breakers-337380e44d/abb-4f45c068bd185dbefa92)
 - Redistribution: unknown
 - Original SHA-256: 176e0352882b9a6dee67d11a5384cfdc0ab237dd18d27d2dd08b90a375a07778
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s4x-interlock-between-side-mounted-breakers-337380e44d%3Aabb-4f45c068bd185dbefa92/download?source=1)
 - Delivery: source-bundle; ZIP; 72997 bytes
 - Delivery SHA-256: 0757c4f5292c96fb96b60bb1f69a5a7b8f18ebba6d01e813cd84f6919b19fd93
 

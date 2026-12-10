@@ -36,9 +36,9 @@ Use the manufacturer configuration named REVERSER COIL TERMINALS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: REVERSER COIL TERMINALS ([source](https://www.se.com/us/en/download/document/SB115110_3D-CAD/))
-- Source document: SB115110\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115110_2D-front.dxf&p_Doc_Ref=SB115110_3D-CAD&p_enDocType=CAD))
-- Source document: SB115110\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115110_3D-simplified.stp&p_Doc_Ref=SB115110_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 20.5 × 29.6 mm ([source](https://download.se.com/files?p_File_Name=SB115110_3D-simplified.stp&p_Doc_Ref=SB115110_3D-CAD&p_enDocType=CAD))
+- Source document: SB115110\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-coil-terminals-a98303230b%3Ase-ac8afbb98f20eb79a834/download?source=1))
+- Source document: SB115110\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-coil-terminals-a98303230b%3Ase-4d399f828a399df0377e/download?source=1))
+- Source-model envelope: 44.8 × 20.5 × 29.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-coil-terminals-a98303230b%3Ase-4d399f828a399df0377e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115110_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115110_2D-front.dxf&p_Doc_Ref=SB115110_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-coil-terminals-a98303230b%3Ase-ac8afbb98f20eb79a834/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reverser-coil-terminals-a98303230b/se-ac8afbb98f20eb79a834)
 - Redistribution: unknown
 - Original SHA-256: 4e209ae76785f2a59cef14e0076f150250ed5d8294bf64fe468511fe47dc8133
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115110_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115110_2D-front.dxf&p_Doc_Ref=SB115110_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-coil-terminals-a98303230b%3Ase-ac8afbb98f20eb79a834/download?source=1)
 - Delivery: original; DXF; 30857 bytes
 - Delivery SHA-256: 4e209ae76785f2a59cef14e0076f150250ed5d8294bf64fe468511fe47dc8133
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115110_3D-simplified.stp&p_Doc_Ref=SB115110_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-coil-terminals-a98303230b%3Ase-4d399f828a399df0377e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reverser-coil-terminals-a98303230b/se-4d399f828a399df0377e)
 - Redistribution: unknown
 - Original SHA-256: ddc2a1850af2515db2219d690ea240c1e635e31565f3321509c7929fd3a532bb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115110_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115110_3D-simplified.stp&p_Doc_Ref=SB115110_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reverser-coil-terminals-a98303230b%3Ase-4d399f828a399df0377e/download?source=1)
 - Delivery: source-bundle; ZIP; 150367 bytes
 - Delivery SHA-256: 4c33921c73c3bb31be58c15413b4d7983138ce14bf1cfb7349299b26807079d8
 

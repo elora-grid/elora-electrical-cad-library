@@ -36,7 +36,7 @@ Use the manufacturer configuration named 2085 IF4.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 2085 IF4 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 39.9 × 339.9 × 340 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IF4-STP-3D-CAD-Block.zip))
+- Source-model envelope: 39.9 × 339.9 × 340 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-if4-be6b799b88%3Anhp-199567/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IF4-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-if4-be6b799b88%3Anhp-199591/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2085-if4-be6b799b88/nhp-199591)
 - Redistribution: unknown
 - Original SHA-256: 8c0be37f07fe18dfd2ad08234f394dd9aaed8287166d5586aeace8e599a4ec0c
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:55:43.236632+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IF4-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-if4-be6b799b88%3Anhp-199591/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IF4-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-if4-be6b799b88%3Anhp-199591/download?source=1)
 - Delivery: original; DXF; 517057 bytes
 - Delivery SHA-256: 8c0be37f07fe18dfd2ad08234f394dd9aaed8287166d5586aeace8e599a4ec0c
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IF4-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-if4-be6b799b88%3Anhp-199567/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2085-if4-be6b799b88/nhp-199567)
 - Redistribution: unknown
 - Original SHA-256: 4615b800d0ac6c1a999f4e42f67d1da3d63d279e47bb9694ab784b956c491326
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:27:20.031541+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IF4-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-if4-be6b799b88%3Anhp-199567/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-IF4-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-if4-be6b799b88%3Anhp-199567/download?source=1)
 - Delivery: original; ZIP; 3161231 bytes
 - Delivery SHA-256: 4615b800d0ac6c1a999f4e42f67d1da3d63d279e47bb9694ab784b956c491326
 

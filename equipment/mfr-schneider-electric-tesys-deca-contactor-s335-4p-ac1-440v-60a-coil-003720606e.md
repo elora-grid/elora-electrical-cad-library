@@ -41,8 +41,8 @@ TeSys Deca contactor S335 4P AC1 440V 60A COIL EN
 - Manufacturer configuration: TeSys Deca contactor S335 4P AC1 440V 60A COIL EN ([source](https://www.se.com/us/en/download/document/LC1D40004M7S335-CAD/))
 - Manufacturer drawing identity: TeSys Deca contactor S335 4P AC1 440V 60A COIL ([source](https://www.se.com/us/en/download/document/LC1D40004M7S335-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/LC1D40004M7S335-CAD/))
-- Source document: LC1D40004M7S335-CAD; revision 10 ([source](https://download.se.com/files?p_Doc_Ref=LC1D40004M7S335-CAD&p_enDocType=CAD))
-- Source-model envelope: 85.3 × 127 × 121.7 mm ([source](https://download.se.com/files?p_Doc_Ref=LC1D40004M7S335-CAD&p_enDocType=CAD))
+- Source document: LC1D40004M7S335-CAD; revision 10 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-s335-4p-ac1-440v-60a-coil-003720606e%3Ase-709d0b4016b6e9ba2391/download?source=1))
+- Source-model envelope: 85.3 × 127 × 121.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-s335-4p-ac1-440v-60a-coil-003720606e%3Ase-709d0b4016b6e9ba2391/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D40004M7S335-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D40004M7S335-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-s335-4p-ac1-440v-60a-coil-003720606e%3Ase-709d0b4016b6e9ba2391/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-contactor-s335-4p-ac1-440v-60a-coil-003720606e/se-709d0b4016b6e9ba2391)
 - Redistribution: unknown
 - Original SHA-256: e196ab014902dc4144912e49d630ed6574fc8347b052d7e722d968d70c8cd831
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D40004M7S335-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D40004M7S335-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-s335-4p-ac1-440v-60a-coil-003720606e%3Ase-709d0b4016b6e9ba2391/download?source=1)
 - Delivery: source-bundle; ZIP; 642798 bytes
 - Delivery SHA-256: 0bff20beff21264cbe3c4a204b2218a1de9b7048d555bac863b83bb07a177b46
 

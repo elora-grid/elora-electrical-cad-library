@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-P250-Terminal-Cover-Long-3P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-p250-terminal-cover-long-3p-faad36542f%3Anhp-183204/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-a250-p250-terminal-cover-long-3p-faad36542f/nhp-183204)
 - Redistribution: unknown
 - Original SHA-256: 17e454a73649a35c8f321b117cc9255fc98d3ab32f47930fc28c06ff7384194d
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:42:04.129126+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-P250-Terminal-Cover-Long-3P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-p250-terminal-cover-long-3p-faad36542f%3Anhp-183204/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-P250-Terminal-Cover-Long-3P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-p250-terminal-cover-long-3p-faad36542f%3Anhp-183204/download?source=1)
 - Delivery: original; DWG; 154720 bytes
 - Delivery SHA-256: 17e454a73649a35c8f321b117cc9255fc98d3ab32f47930fc28c06ff7384194d
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Terasaki-A250-P250-Terminal-Cover-Long-3P-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-P250-Terminal-Cover-Long-3P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-p250-terminal-cover-long-3p-faad36542f%3Anhp-183204/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 17e454a73649a35c8f321b117cc9255fc98d3ab32f47930fc28c06ff7384194d
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:42:04.129126+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-P250-Terminal-Cover-Long-3P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-p250-terminal-cover-long-3p-faad36542f%3Anhp-183204/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-P250-Terminal-Cover-Long-3P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-p250-terminal-cover-long-3p-faad36542f%3Anhp-183204/download?source=1)
 - Delivery: converted; DXF; 780936 bytes
 - Delivery SHA-256: a1a172fee8617ff875b74d42d8d62815e2e27255fbabd8afe9cd49dbb4782c38
 

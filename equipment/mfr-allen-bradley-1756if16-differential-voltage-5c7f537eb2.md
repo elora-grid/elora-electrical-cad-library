@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF16-DIFFERENTIAL-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if16-differential-voltage-5c7f537eb2%3Anhp-198575/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756if16-differential-voltage-5c7f537eb2/nhp-198575)
 - Redistribution: unknown
 - Original SHA-256: a3b5d0c182cbdfa9530c286827a0eaceb72870b13bd71d26064507c9e8c0177d
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:12.486404+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF16-DIFFERENTIAL-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if16-differential-voltage-5c7f537eb2%3Anhp-198575/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF16-DIFFERENTIAL-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if16-differential-voltage-5c7f537eb2%3Anhp-198575/download?source=1)
 - Delivery: original; DWG; 45726 bytes
 - Delivery SHA-256: a3b5d0c182cbdfa9530c286827a0eaceb72870b13bd71d26064507c9e8c0177d
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1756IF16-DIFFERENTIAL-VOLTAGE-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF16-DIFFERENTIAL-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if16-differential-voltage-5c7f537eb2%3Anhp-198575/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a3b5d0c182cbdfa9530c286827a0eaceb72870b13bd71d26064507c9e8c0177d
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:12.486404+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF16-DIFFERENTIAL-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if16-differential-voltage-5c7f537eb2%3Anhp-198575/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF16-DIFFERENTIAL-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if16-differential-voltage-5c7f537eb2%3Anhp-198575/download?source=1)
 - Delivery: converted; DXF; 198203 bytes
 - Delivery SHA-256: 04eb95cc7f5fd965ea75f054701050b9b249ee622c5da5953e5b22c669a79768
 

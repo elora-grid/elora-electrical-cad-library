@@ -40,15 +40,15 @@ The supplied configuration is “10LYJ470\_27.81”. Keep those frame, mounting 
 - Source configurations grouped on this page: 10LYJ470\_27.81; 10LYJ470: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Manufacturer reference: 10LYJ470\_27.81; 10LYJ470 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Motor drawing designation (10LYJ470): HORZ TEFC 284-6T W/ABB INT SH GND ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 10LYJ470 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 10LYJ470\_27.81; 10LYJ470 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 10LYJ470\_27.81; 10LYJ470 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 10LYJ470\_27.81; 10LYJ470 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
+- Motor drawing designation (10LYJ470): HORZ TEFC 284-6T W/ABB INT SH GND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A71eb826f53c83a57b6ea/download?source=1))
+- Manufacturer reference: 10LYJ470 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A71eb826f53c83a57b6ea/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A71eb826f53c83a57b6ea/download?source=1))
+- Manufacturer reference: 10LYJ470\_27.81; 10LYJ470 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A230271a6eff287dbe8b6/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A230271a6eff287dbe8b6/download?source=1))
+- Manufacturer reference: 10LYJ470\_27.81; 10LYJ470 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3Afe50c7482d91638c3fc6/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3Afe50c7482d91638c3fc6/download?source=1))
+- Manufacturer reference: 10LYJ470\_27.81; 10LYJ470 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A128aef43ab960398f218/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A128aef43ab960398f218/download?source=1))
 
 ## What the equipment does
 
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 10LYJ470
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A71eb826f53c83a57b6ea/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c/71eb826f53c83a57b6ea)
 - Redistribution: unknown
 - Original SHA-256: 71eb826f53c83a57b6ea96ecb33c5163547d8f314a36167b47aad5ab73edb514
@@ -158,9 +158,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:39:21Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A71eb826f53c83a57b6ea/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A71eb826f53c83a57b6ea/download?source=1)
 - Delivery: original; PDF; 194809 bytes
 - Delivery SHA-256: 71eb826f53c83a57b6ea96ecb33c5163547d8f314a36167b47aad5ab73edb514
 
@@ -168,7 +168,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 10LYJ470\_27.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A230271a6eff287dbe8b6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c/230271a6eff287dbe8b6)
 - Redistribution: unknown
 - Original SHA-256: 230271a6eff287dbe8b656b33bd8d9aeba04e2e0229e85fe33394619f9ea2a42
@@ -177,9 +177,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:16:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A230271a6eff287dbe8b6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A230271a6eff287dbe8b6/download?source=1)
 - Delivery: original; IGS; 14902106 bytes
 - Delivery SHA-256: 230271a6eff287dbe8b656b33bd8d9aeba04e2e0229e85fe33394619f9ea2a42
 
@@ -187,7 +187,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 10LYJ470\_27.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3Afe50c7482d91638c3fc6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c/fe50c7482d91638c3fc6)
 - Redistribution: unknown
 - Original SHA-256: fe50c7482d91638c3fc6d16b62e8a8c8c433cc4a001e1162d4f9b745e796bfd5
@@ -196,9 +196,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:21Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3Afe50c7482d91638c3fc6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3Afe50c7482d91638c3fc6/download?source=1)
 - Delivery: original; SAT; 6757181 bytes
 - Delivery SHA-256: fe50c7482d91638c3fc6d16b62e8a8c8c433cc4a001e1162d4f9b745e796bfd5
 
@@ -206,7 +206,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 10LYJ470\_27.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A128aef43ab960398f218/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c/128aef43ab960398f218)
 - Redistribution: unknown
 - Original SHA-256: 128aef43ab960398f2189797f78cb14751e18d686088ab31b5b60d8829285bce
@@ -215,9 +215,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:20Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A128aef43ab960398f218/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3A128aef43ab960398f218/download?source=1)
 - Delivery: original; SLDPRT; 2146192 bytes
 - Delivery SHA-256: 128aef43ab960398f2189797f78cb14751e18d686088ab31b5b60d8829285bce
 
@@ -225,7 +225,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 10LYJ470\_27.81, revision D. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c%3Aofficial-dxf-3dc3f209a6d2172cd272/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

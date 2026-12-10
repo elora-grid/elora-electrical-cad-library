@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV2 - TeSys\_Auxiliary contact bl
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2 - TeSys\_Auxiliary contact block ([source](https://www.se.com/us/en/download/document/MCADPD0004085_3D-CAD/))
-- Source document: MCADPD0004085\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004085_2D-front.dxf&p_Doc_Ref=MCADPD0004085_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004085\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004085_3D-simplified.stp&p_Doc_Ref=MCADPD0004085_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 27.8 × 10.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004085_3D-simplified.stp&p_Doc_Ref=MCADPD0004085_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004085\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-auxiliary-contact-block-39b6dc5d4f%3Ase-bcbbf21623504e540985/download?source=1))
+- Source document: MCADPD0004085\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-auxiliary-contact-block-39b6dc5d4f%3Ase-4b082796aaa9f83991f2/download?source=1))
+- Source-model envelope: 44.5 × 27.8 × 10.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-auxiliary-contact-block-39b6dc5d4f%3Ase-4b082796aaa9f83991f2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004085_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004085_2D-front.dxf&p_Doc_Ref=MCADPD0004085_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-auxiliary-contact-block-39b6dc5d4f%3Ase-bcbbf21623504e540985/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-tesys-auxiliary-contact-block-39b6dc5d4f/se-bcbbf21623504e540985)
 - Redistribution: unknown
 - Original SHA-256: ceef90a147548869d4a87118483fc3c1200fcbc1436c816c8bc4b98b8f1b1802
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004085_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004085_2D-front.dxf&p_Doc_Ref=MCADPD0004085_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-auxiliary-contact-block-39b6dc5d4f%3Ase-bcbbf21623504e540985/download?source=1)
 - Delivery: original; DXF; 30374 bytes
 - Delivery SHA-256: ceef90a147548869d4a87118483fc3c1200fcbc1436c816c8bc4b98b8f1b1802
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004085_3D-simplified.stp&p_Doc_Ref=MCADPD0004085_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-auxiliary-contact-block-39b6dc5d4f%3Ase-4b082796aaa9f83991f2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-tesys-auxiliary-contact-block-39b6dc5d4f/se-4b082796aaa9f83991f2)
 - Redistribution: unknown
 - Original SHA-256: 79bc79b15182655f7b9085d59602cc56e2162edf59803aa95dc26e86bb019d55
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004085_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004085_3D-simplified.stp&p_Doc_Ref=MCADPD0004085_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-auxiliary-contact-block-39b6dc5d4f%3Ase-4b082796aaa9f83991f2/download?source=1)
 - Delivery: source-bundle; ZIP; 500962 bytes
 - Delivery SHA-256: ac91bb6966d170a39e902e77e3347a1318bb2666e1701e83b4487eba72f99b5b
 

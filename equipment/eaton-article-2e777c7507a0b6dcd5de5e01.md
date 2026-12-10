@@ -2,7 +2,7 @@
 
 Eaton CODMV630N/1000N — Change-Over Mechanism, for DMV630N/1000N. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2e777c7507a0b6dcd5de5e01) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-2e777c7507a0b6dcd5de5e01.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-2e777c7507a0b6dcd5de5e01.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2e777c7507a0b6dcd5de5e01) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-2e777c7507a0b6dcd5de5e01.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-2e777c7507a0b6dcd5de5e01.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2e777c7507a0b6dcd5de5e01)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 1314682 ([source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip))
-- Manufacturer type: CODMV630N/1000N ([source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip))
+- Manufacturer reference: 1314682 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2e777c7507a0b6dcd5de5e01))
+- Manufacturer type: CODMV630N/1000N ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2e777c7507a0b6dcd5de5e01))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2e777c7507a0b6dcd5de5e01))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dmv\_630\_1000\_co.stp to place the original solid geometry in your 3D assem
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2e777c7507a0b6dcd5de5e01)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dmv_630_1000_co.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-2e777c7507a0b6dcd5de5e01%3Anative-987faf2614c447aea9a71acf-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-2e777c7507a0b6dcd5de5e01/native-987faf2614c447aea9a71acf-step)
 - Redistribution: unknown
 - Original SHA-256: 987faf2614c447aea9a71acf7345fcd8ed47cd4aa0e6122db89f4fc540479e2b
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dmv_630_1000_co.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-2e777c7507a0b6dcd5de5e01%3Anative-987faf2614c447aea9a71acf-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dmv_630_1000_co.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-2e777c7507a0b6dcd5de5e01%3Anative-987faf2614c447aea9a71acf-step/download?source=1)
 - Delivery: source-bundle; ZIP; 15792 bytes
 - Delivery SHA-256: d0427d22a1d9976e8de6c3c60da49fd3d7d7c6ca894d5aa4da46ad968f193f0c
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-dmv-630-1000-co.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-2e777c7507a0b6dcd5de5e01%3Anative-ce965478c21ba36062a71115-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-2e777c7507a0b6dcd5de5e01/native-ce965478c21ba36062a71115-dwg)
 - Redistribution: unknown
 - Original SHA-256: ce965478c21ba36062a71115c6320d597a79d2aa28803edd12f9a0a2236658a4
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-dmv-630-1000-co.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-2e777c7507a0b6dcd5de5e01%3Anative-ce965478c21ba36062a71115-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-dmv-630-1000-co.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-2e777c7507a0b6dcd5de5e01%3Anative-ce965478c21ba36062a71115-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 439257 bytes
 - Delivery SHA-256: 59dac969beff0662727d0f03370394b72b971269366a5aa96cdd8b7c89e6e44c
 

@@ -40,13 +40,13 @@ The supplied configuration is “09LYK342\_28.14”. Keep those frame, mounting 
 - Source configurations grouped on this page: 09LYK342\_28.14; 09LYK342: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D))
 - Manufacturer reference: 09LYK342\_28.14; 09LYK342 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D))
-- Motor drawing designation (09LYK342): HORZ TEFC 254-6TC CP W/309 BRGS, PLS, THRU SH ENC & COVER ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 09LYK342 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 09LYK342\_28.14; 09LYK342 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 09LYK342\_28.14; 09LYK342 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D))
+- Motor drawing designation (09LYK342): HORZ TEFC 254-6TC CP W/309 BRGS, PLS, THRU SH ENC & COVER ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A8c82f2917562d155b40f/download?source=1))
+- Manufacturer reference: 09LYK342 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A8c82f2917562d155b40f/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A8c82f2917562d155b40f/download?source=1))
+- Manufacturer reference: 09LYK342\_28.14; 09LYK342 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A525390945541ccba836b/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A525390945541ccba836b/download?source=1))
+- Manufacturer reference: 09LYK342\_28.14; 09LYK342 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A44627f3699bb4ae0b15a/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A44627f3699bb4ae0b15a/download?source=1))
 
 ## What the equipment does
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 09LYK342
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A8c82f2917562d155b40f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4/8c82f2917562d155b40f)
 - Redistribution: unknown
 - Original SHA-256: 8c82f2917562d155b40f177405db3e20a06ff3db2839050be950f88dee77b119
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:38:02Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A8c82f2917562d155b40f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A8c82f2917562d155b40f/download?source=1)
 - Delivery: original; PDF; 177360 bytes
 - Delivery SHA-256: 8c82f2917562d155b40f177405db3e20a06ff3db2839050be950f88dee77b119
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 09LYK342\_28.14
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A44627f3699bb4ae0b15a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4/44627f3699bb4ae0b15a)
 - Redistribution: unknown
 - Original SHA-256: 44627f3699bb4ae0b15a0114e649ba15539b6cc600dcae63d83801038f7f2fa4
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:44Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A44627f3699bb4ae0b15a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A44627f3699bb4ae0b15a/download?source=1)
 - Delivery: original; STEP; 26202633 bytes
 - Delivery SHA-256: 44627f3699bb4ae0b15a0114e649ba15539b6cc600dcae63d83801038f7f2fa4
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 09LYK342\_28.14
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A525390945541ccba836b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4/525390945541ccba836b)
 - Redistribution: unknown
 - Original SHA-256: 525390945541ccba836b55e4bb65a6f2e31cd1d9537ee12605c5c9d99943bcff
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:46Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A525390945541ccba836b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK342_28.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk342-28-14-dxf-2d-autocad-dxf-2000-cb5adb00d4%3A525390945541ccba836b/download?source=1)
 - Delivery: original; SLDPRT; 9636864 bytes
 - Delivery SHA-256: 525390945541ccba836b55e4bb65a6f2e31cd1d9537ee12605c5c9d99943bcff
 

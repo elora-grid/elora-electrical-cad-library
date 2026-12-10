@@ -42,9 +42,9 @@ The supplied configuration is “XT2 4p FIXED FLANGE”. Keep those frame, mount
 - Manufacturer reference: 1SDH001295R0297 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0297&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0297&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0297\_1PA\_001\_00\_XT2\_4P\_FIXED\_MOSTRINA.stp: 130 × 4.5 × 109.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0297&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0337 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0337&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0337&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0337\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_MOSTRINA.stp: 130 × 4.5 × 109.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0337&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0337 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-flange-2f3a102c01%3A3f8ee8d25d06f6bcaa47/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-flange-2f3a102c01%3A3f8ee8d25d06f6bcaa47/download?source=1))
+- Model envelope: 1SDH001295R0337\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_MOSTRINA.stp: 130 × 4.5 × 109.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-flange-2f3a102c01%3A3f8ee8d25d06f6bcaa47/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0337
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0337&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-flange-2f3a102c01%3A3f8ee8d25d06f6bcaa47/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-4p-fixed-flange-2f3a102c01/3f8ee8d25d06f6bcaa47)
 - Redistribution: unknown
 - Original SHA-256: 3f8ee8d25d06f6bcaa4700f55ebaf1b196c03a1300e6b96dcd7416e4cc7cb375
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:34:15.564657Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0337&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-flange-2f3a102c01%3A3f8ee8d25d06f6bcaa47/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0337&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-flange-2f3a102c01%3A3f8ee8d25d06f6bcaa47/download?source=1)
 - Delivery: original; STEP; 24558 bytes
 - Delivery SHA-256: 3f8ee8d25d06f6bcaa4700f55ebaf1b196c03a1300e6b96dcd7416e4cc7cb375
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0337\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_MOSTRINA.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0337&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-flange-2f3a102c01%3A3f8ee8d25d06f6bcaa47/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3f8ee8d25d06f6bcaa4700f55ebaf1b196c03a1300e6b96dcd7416e4cc7cb375
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:34:15.564657Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0337&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-flange-2f3a102c01%3A3f8ee8d25d06f6bcaa47/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0337&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-flange-2f3a102c01%3A3f8ee8d25d06f6bcaa47/download?source=1)
 - Delivery: converted; DXF; 31180 bytes
 - Delivery SHA-256: c62452a88ef3a0111770b00ba15ff0d8f00c959f72b645f652b66b510d39c370
 

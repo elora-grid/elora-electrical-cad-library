@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F0300.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0300.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-pluggable-prom-profile-double-3p-ts-631a160461%3A7faaff1c7e7b48faec41/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t1-pluggable-prom-profile-double-3p-ts-631a160461/7faaff1c7e7b48faec41)
 - Redistribution: unknown
 - Original SHA-256: 7faaff1c7e7b48faec412b46fd52ae242016b1b7f5d56644a3b9c03db651655b
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0300.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-pluggable-prom-profile-double-3p-ts-631a160461%3A7faaff1c7e7b48faec41/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0300.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-pluggable-prom-profile-double-3p-ts-631a160461%3A7faaff1c7e7b48faec41/download?source=1)
 - Delivery: original; PDF; 122269 bytes
 - Delivery SHA-256: 7faaff1c7e7b48faec412b46fd52ae242016b1b7f5d56644a3b9c03db651655b
 

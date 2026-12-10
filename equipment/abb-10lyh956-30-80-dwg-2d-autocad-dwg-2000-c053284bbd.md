@@ -40,13 +40,13 @@ The supplied configuration is “10LYH956\_30.80”. Keep those frame, mounting 
 - Source configurations grouped on this page: 10LYH956\_30.80; 10LYH956: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Manufacturer reference: 10LYH956\_30.80; 10LYH956 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Motor drawing designation (10LYH956): HORZ TEFC 284-6TC CP VECTOR W/HSD38 ENC & COVER ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 10LYH956 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 10LYH956\_30.80; 10LYH956 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 10LYH956\_30.80; 10LYH956 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
+- Motor drawing designation (10LYH956): HORZ TEFC 284-6TC CP VECTOR W/HSD38 ENC & COVER ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Acd654146fa23372d8a1e/download?source=1))
+- Manufacturer reference: 10LYH956 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Acd654146fa23372d8a1e/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Acd654146fa23372d8a1e/download?source=1))
+- Manufacturer reference: 10LYH956\_30.80; 10LYH956 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Ac7d24529d81888032697/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Ac7d24529d81888032697/download?source=1))
+- Manufacturer reference: 10LYH956\_30.80; 10LYH956 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3A0ae0c05aae97cb3b44a2/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3A0ae0c05aae97cb3b44a2/download?source=1))
 
 ## What the equipment does
 
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 10LYH956
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Acd654146fa23372d8a1e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd/cd654146fa23372d8a1e)
 - Redistribution: unknown
 - Original SHA-256: cd654146fa23372d8a1ebaa2b2a545e782bd9c309d918f4718e644080f73f87b
@@ -156,9 +156,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:38:07Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Acd654146fa23372d8a1e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Acd654146fa23372d8a1e/download?source=1)
 - Delivery: original; PDF; 182047 bytes
 - Delivery SHA-256: cd654146fa23372d8a1ebaa2b2a545e782bd9c309d918f4718e644080f73f87b
 
@@ -166,7 +166,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 10LYH956\_30.80
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Adf3624687033408a863e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd/df3624687033408a863e)
 - Redistribution: unknown
 - Original SHA-256: df3624687033408a863ed7f22489d969c3b165dbb1da0b8384e099667a609039
@@ -175,9 +175,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:15Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Adf3624687033408a863e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Adf3624687033408a863e/download?source=1)
 - Delivery: original; STEP; 10854828 bytes
 - Delivery SHA-256: df3624687033408a863ed7f22489d969c3b165dbb1da0b8384e099667a609039
 
@@ -185,7 +185,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 10LYH956\_30.80
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Ac7d24529d81888032697/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd/c7d24529d81888032697)
 - Redistribution: unknown
 - Original SHA-256: c7d24529d81888032697ee0cfa1ed94449b891eb63eb7373269bbf8f6c796a84
@@ -194,9 +194,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:14Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Ac7d24529d81888032697/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Ac7d24529d81888032697/download?source=1)
 - Delivery: original; IGS; 23107518 bytes
 - Delivery SHA-256: c7d24529d81888032697ee0cfa1ed94449b891eb63eb7373269bbf8f6c796a84
 
@@ -204,7 +204,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 10LYH956\_30.80
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3A0ae0c05aae97cb3b44a2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd/0ae0c05aae97cb3b44a2)
 - Redistribution: unknown
 - Original SHA-256: 0ae0c05aae97cb3b44a213756c28d764d698dd870646695f774eea0e144acdd8
@@ -213,9 +213,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:12Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3A0ae0c05aae97cb3b44a2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3A0ae0c05aae97cb3b44a2/download?source=1)
 - Delivery: original; SLDPRT; 3344384 bytes
 - Delivery SHA-256: 0ae0c05aae97cb3b44a213756c28d764d698dd870646695f774eea0e144acdd8
 
@@ -223,7 +223,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 10LYH956\_30.80, revision D. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH956_30.80&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh956-30-80-dwg-2d-autocad-dwg-2000-c053284bbd%3Aofficial-dxf-8d594e8fac93484bb0d8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

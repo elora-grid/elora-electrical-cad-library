@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OTDC250-400UFSV11K.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-400UFSV11K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc250-400ufs11k-otdc250-400ufsv11k-igs-file-58b2fa1857%3A04a474dbc1655782848c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-otdc250-400ufs11k-otdc250-400ufsv11k-igs-file-58b2fa1857/04a474dbc1655782848c)
 - Redistribution: unknown
 - Original SHA-256: 04a474dbc1655782848c9b8dcf5ce8be7dd363dd3395cb9a82f666bc862bec88
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:21Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-400UFSV11K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc250-400ufs11k-otdc250-400ufsv11k-igs-file-58b2fa1857%3A04a474dbc1655782848c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-400UFSV11K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc250-400ufs11k-otdc250-400ufsv11k-igs-file-58b2fa1857%3A04a474dbc1655782848c/download?source=1)
 - Delivery: original; STEP; 13908735 bytes
 - Delivery SHA-256: 04a474dbc1655782848c9b8dcf5ce8be7dd363dd3395cb9a82f666bc862bec88
 

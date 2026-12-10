@@ -37,9 +37,9 @@ Use the manufacturer configuration named PUSH BUTTON 600VAC 10A 30MM T-KX.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PUSH BUTTON 600VAC 10A 30MM T-KX ([source](https://www.se.com/us/en/download/document/9001KXRC111_3DCAD/))
-- Source document: 9001KXRC111\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001KXRC111_2D-front.dwg.DXF&p_Doc_Ref=9001KXRC111_3DCAD&p_enDocType=CAD))
-- Source document: 9001kxrb31lh2\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001kxrb31lh2_3DCAD.stp&p_Doc_Ref=9001kxrb31lh2_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 54.1 × 99 × 41.1 mm ([source](https://download.se.com/files?p_File_Name=9001kxrb31lh2_3DCAD.stp&p_Doc_Ref=9001kxrb31lh2_3DCAD&p_enDocType=CAD))
+- Source document: 9001KXRC111\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-600vac-10a-30mm-t-kx-cd53e075f3%3Ase-06b5c2149f4c467543a1/download?source=1))
+- Source document: 9001kxrb31lh2\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-600vac-10a-30mm-t-kx-cd53e075f3%3Ase-279abfe6585be73731f3/download?source=1))
+- Source-model envelope: 54.1 × 99 × 41.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-600vac-10a-30mm-t-kx-cd53e075f3%3Ase-279abfe6585be73731f3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001KXRC111_3DCAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001KXRC111_2D-front.dwg.DXF&p_Doc_Ref=9001KXRC111_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-600vac-10a-30mm-t-kx-cd53e075f3%3Ase-06b5c2149f4c467543a1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-600vac-10a-30mm-t-kx-cd53e075f3/se-06b5c2149f4c467543a1)
 - Redistribution: unknown
 - Original SHA-256: 8211e25e6b6c7f5e600683a03cee3c264961d4202e52fc3bb1a9c2b29adf6753
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001KXRC111_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KXRC111_2D-front.dwg.DXF&p_Doc_Ref=9001KXRC111_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-600vac-10a-30mm-t-kx-cd53e075f3%3Ase-06b5c2149f4c467543a1/download?source=1)
 - Delivery: original; DXF; 99866 bytes
 - Delivery SHA-256: 8211e25e6b6c7f5e600683a03cee3c264961d4202e52fc3bb1a9c2b29adf6753
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001kxrb31lh2_3DCAD.stp&p_Doc_Ref=9001kxrb31lh2_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-600vac-10a-30mm-t-kx-cd53e075f3%3Ase-279abfe6585be73731f3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-600vac-10a-30mm-t-kx-cd53e075f3/se-279abfe6585be73731f3)
 - Redistribution: unknown
 - Original SHA-256: fcda48b28d874a5b78f972a5897ce2d9c332d587b33492ec4b64931b1309a9df
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001kxrb31lh2_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001kxrb31lh2_3DCAD.stp&p_Doc_Ref=9001kxrb31lh2_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-600vac-10a-30mm-t-kx-cd53e075f3%3Ase-279abfe6585be73731f3/download?source=1)
 - Delivery: source-bundle; ZIP; 128146 bytes
 - Delivery SHA-256: 270195070a06fcb0141bd1c149bd2e152d5b4bd2b759fa28ea2ffa4895d8a4d3
 

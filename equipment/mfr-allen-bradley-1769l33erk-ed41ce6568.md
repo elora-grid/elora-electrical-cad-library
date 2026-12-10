@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1769L33ERK.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1769L33ERK ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 56.4 × 132.2 × 103.8 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L33ERK-3D-CAD-Block.stp))
+- Source-model envelope: 56.4 × 132.2 × 103.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l33erk-ed41ce6568%3Anhp-178137/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L33ERK-Right-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l33erk-ed41ce6568%3Anhp-178334/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1769l33erk-ed41ce6568/nhp-178334)
 - Redistribution: unknown
 - Original SHA-256: 5284f282a158f20a5c75c69bb961a75dfd5126807c36d64574588291ab3ffb75
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:03.962202+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L33ERK-Right-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l33erk-ed41ce6568%3Anhp-178334/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L33ERK-Right-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l33erk-ed41ce6568%3Anhp-178334/download?source=1)
 - Delivery: original; DWG; 37070 bytes
 - Delivery SHA-256: 5284f282a158f20a5c75c69bb961a75dfd5126807c36d64574588291ab3ffb75
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1769L33ERK-Right-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L33ERK-Right-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l33erk-ed41ce6568%3Anhp-178334/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 5284f282a158f20a5c75c69bb961a75dfd5126807c36d64574588291ab3ffb75
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:03.962202+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L33ERK-Right-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l33erk-ed41ce6568%3Anhp-178334/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L33ERK-Right-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l33erk-ed41ce6568%3Anhp-178334/download?source=1)
 - Delivery: converted; DXF; 172696 bytes
 - Delivery SHA-256: dc44381e5ca1cecfb6da89a9f5a193415207c1503ab00f5dfe6b418e67ba57eb
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L33ERK-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l33erk-ed41ce6568%3Anhp-178137/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1769l33erk-ed41ce6568/nhp-178137)
 - Redistribution: unknown
 - Original SHA-256: c36e5014fa045c137b8abd7d29a51d06c5cfe9e7d8820406b926ad7a513cd2cc
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:23:00.890366+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L33ERK-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l33erk-ed41ce6568%3Anhp-178137/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L33ERK-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l33erk-ed41ce6568%3Anhp-178137/download?source=1)
 - Delivery: source-bundle; ZIP; 397064 bytes
 - Delivery SHA-256: b15c9ab902acaf34c4c962a8c82da2cf2bb8116e7071acb4ed8635b2bec63658
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Compact NSX DC / DC PV - 3 STRAIGHT TER
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Compact NSX DC / DC PV - 3 STRAIGHT TERMINAL EXT PH BARRIERS INV ([source](https://www.se.com/us/en/download/document/MCADPD0004750_3D-CAD/))
-- Source document: MCADPD0004750\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004750_2D-front.dxf&p_Doc_Ref=MCADPD0004750_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004750\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004750_3D-simplified.stp&p_Doc_Ref=MCADPD0004750_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 94 × 50 × 4.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004750_3D-simplified.stp&p_Doc_Ref=MCADPD0004750_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004750\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-3-straight-terminal-ext-ph-barriers-inv-9225aafcd5%3Ase-e9c1fcfca44369a3e0a8/download?source=1))
+- Source document: MCADPD0004750\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-3-straight-terminal-ext-ph-barriers-inv-9225aafcd5%3Ase-0c173d756ee186dd2d9d/download?source=1))
+- Source-model envelope: 94 × 50 × 4.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-3-straight-terminal-ext-ph-barriers-inv-9225aafcd5%3Ase-0c173d756ee186dd2d9d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004750_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004750_2D-front.dxf&p_Doc_Ref=MCADPD0004750_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-3-straight-terminal-ext-ph-barriers-inv-9225aafcd5%3Ase-e9c1fcfca44369a3e0a8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-dc-dc-pv-3-straight-terminal-ext-ph-barriers-inv-9225aafcd5/se-e9c1fcfca44369a3e0a8)
 - Redistribution: unknown
 - Original SHA-256: 79fc53f7b60205d27b19c13e4198f3de4046b817663310e27473b102b84b9890
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004750_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004750_2D-front.dxf&p_Doc_Ref=MCADPD0004750_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-3-straight-terminal-ext-ph-barriers-inv-9225aafcd5%3Ase-e9c1fcfca44369a3e0a8/download?source=1)
 - Delivery: original; DXF; 17089 bytes
 - Delivery SHA-256: 79fc53f7b60205d27b19c13e4198f3de4046b817663310e27473b102b84b9890
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004750_3D-simplified.stp&p_Doc_Ref=MCADPD0004750_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-3-straight-terminal-ext-ph-barriers-inv-9225aafcd5%3Ase-0c173d756ee186dd2d9d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-dc-dc-pv-3-straight-terminal-ext-ph-barriers-inv-9225aafcd5/se-0c173d756ee186dd2d9d)
 - Redistribution: unknown
 - Original SHA-256: 63a3b45ce28d69446cbc547c0e94f7c2b11896ef83003faddb82300a14b66d52
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004750_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004750_3D-simplified.stp&p_Doc_Ref=MCADPD0004750_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-3-straight-terminal-ext-ph-barriers-inv-9225aafcd5%3Ase-0c173d756ee186dd2d9d/download?source=1)
 - Delivery: original; STEP; 54868 bytes
 - Delivery SHA-256: 63a3b45ce28d69446cbc547c0e94f7c2b11896ef83003faddb82300a14b66d52
 

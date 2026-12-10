@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA3-S3ML-R.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore_micro.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea3-s3ml-r-28bf1d47ea83%3Acad-ea3-s3ml-r-dwg-104923cfc3043c/download?source=1)
 - Archive member: Operator Interface/Cmore Micro Graphic/EA3-S3ML-R.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA3-S3ML-RN.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore_micro.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea3-s3ml-r-28bf1d47ea83%3Acad-ea3-s3ml-r-dwg-104923cfc3043c/download?source=1)
 - Archive member: Operator Interface/Cmore Micro Graphic/EA3-S3ML-RN.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -39,8 +39,8 @@ OS250DS40, OS250DS40F, OS250DS40N1, OS250DS40N2, OS250BS40, OS250BS40F, OS250BS4
 
 - Manufacturer configuration: OS250DS40, OS250DS40F, OS250DS40N1, OS250DS40N2, OS250BS40, OS250BS40F, OS250BS40N1, OS250BS40N2, 1SCA022871R2340, 1SCA022871R2510, 1SCA022870R8910, stp-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS40F&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS250DS40F ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS40F&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS250DS40F; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS40F&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 193.3 × 167.2 × 301.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS40F&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS250DS40F; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds40f-bf7964f847%3Aabb-08e5633b6aae51ec60a3/download?source=1))
+- Source-model envelope: 193.3 × 167.2 × 301.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds40f-bf7964f847%3Aabb-08e5633b6aae51ec60a3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS40F&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS40F&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds40f-bf7964f847%3Aabb-08e5633b6aae51ec60a3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os250ds40f-bf7964f847/abb-08e5633b6aae51ec60a3)
 - Redistribution: unknown
 - Original SHA-256: 789e23c1a2553439fd6ca94b2861b67299914aeff2471ff2b47169a9f21e55bf
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS40F&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS40F&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds40f-bf7964f847%3Aabb-08e5633b6aae51ec60a3/download?source=1)
 - Delivery: source-bundle; ZIP; 321162 bytes
 - Delivery SHA-256: b77f38efbff07d4541439dba829a81ee30eb1de55ce10626a365a5bdff6a0620
 

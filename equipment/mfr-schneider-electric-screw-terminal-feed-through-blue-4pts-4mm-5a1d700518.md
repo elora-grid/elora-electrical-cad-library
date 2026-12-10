@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, Feed through, blue, 4pt
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, Feed through, blue, 4pts, 4mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010616_3D-CAD/))
-- Source document: MCADPE0010616\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010616_2D-front.dxf&p_Doc_Ref=MCADPE0010616_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010616\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010616_3D-simplified.stp&p_Doc_Ref=MCADPE0010616_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 8.7 × 69.9 × 64.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010616_3D-simplified.stp&p_Doc_Ref=MCADPE0010616_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010616\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-blue-4pts-4mm-5a1d700518%3Ase-046e371330e7ecbaffe5/download?source=1))
+- Source document: MCADPE0010616\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-blue-4pts-4mm-5a1d700518%3Ase-c9917a8ec23dccb4489a/download?source=1))
+- Source-model envelope: 8.7 × 69.9 × 64.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-blue-4pts-4mm-5a1d700518%3Ase-c9917a8ec23dccb4489a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010616_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010616_2D-front.dxf&p_Doc_Ref=MCADPE0010616_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-blue-4pts-4mm-5a1d700518%3Ase-046e371330e7ecbaffe5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-feed-through-blue-4pts-4mm-5a1d700518/se-046e371330e7ecbaffe5)
 - Redistribution: unknown
 - Original SHA-256: 4f20258eb0128ae3a439c5d32fbb0aa9ebccbf161a9d6e194cd0907fe7cb9c49
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010616_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010616_2D-front.dxf&p_Doc_Ref=MCADPE0010616_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-blue-4pts-4mm-5a1d700518%3Ase-046e371330e7ecbaffe5/download?source=1)
 - Delivery: original; DXF; 42201 bytes
 - Delivery SHA-256: 4f20258eb0128ae3a439c5d32fbb0aa9ebccbf161a9d6e194cd0907fe7cb9c49
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010616_3D-simplified.stp&p_Doc_Ref=MCADPE0010616_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-blue-4pts-4mm-5a1d700518%3Ase-c9917a8ec23dccb4489a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-feed-through-blue-4pts-4mm-5a1d700518/se-c9917a8ec23dccb4489a)
 - Redistribution: unknown
 - Original SHA-256: 09234b8c389d33b3a74ea4644f4ec56f4fbac4f1527e52ca066bc1444b1e4442
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010616_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010616_3D-simplified.stp&p_Doc_Ref=MCADPE0010616_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-blue-4pts-4mm-5a1d700518%3Ase-c9917a8ec23dccb4489a/download?source=1)
 - Delivery: source-bundle; ZIP; 109312 bytes
 - Delivery SHA-256: 87772a39d45b5005aa9a8dd8938d509ba48608dda99a5562d487b8b3fd1df72b
 

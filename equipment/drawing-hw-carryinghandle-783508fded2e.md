@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains HW-CARRYINGHANDLE.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-hw-carryinghandle-783508fded2e%3Acad-hw-carryinghandle-dwg-fffa2cab6c6a08/download?source=1)
 - Archive member: Enclosures and Wiring/Enclosure Accessories/HW-CARRYINGHANDLE.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

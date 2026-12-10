@@ -40,15 +40,15 @@ The supplied configuration is “09LYK343\_26.91”. Keep those frame, mounting 
 - Source configurations grouped on this page: 09LYK343\_26.91; 09LYK343: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=D))
 - Manufacturer reference: 09LYK343\_26.91; 09LYK343 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=D))
-- Motor drawing designation (09LYK343): HOR TEFC 254-6TC VECTOR W/HS35 ENC & COVER ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 09LYK343 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 09LYK343\_26.91; 09LYK343 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 09LYK343\_26.91; 09LYK343 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 09LYK343\_26.91; 09LYK343 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
+- Motor drawing designation (09LYK343): HOR TEFC 254-6TC VECTOR W/HS35 ENC & COVER ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Aa7eb023d675b7ba46db1/download?source=1))
+- Manufacturer reference: 09LYK343 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Aa7eb023d675b7ba46db1/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Aa7eb023d675b7ba46db1/download?source=1))
+- Manufacturer reference: 09LYK343\_26.91; 09LYK343 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3A789d635191307a97706d/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3A789d635191307a97706d/download?source=1))
+- Manufacturer reference: 09LYK343\_26.91; 09LYK343 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3A7c4fa3f4a7fb4756a101/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3A7c4fa3f4a7fb4756a101/download?source=1))
+- Manufacturer reference: 09LYK343\_26.91; 09LYK343 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Ac309f40e4429bc0c984d/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Ac309f40e4429bc0c984d/download?source=1))
 
 ## What the equipment does
 
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 09LYK343
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Aa7eb023d675b7ba46db1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e/a7eb023d675b7ba46db1)
 - Redistribution: unknown
 - Original SHA-256: a7eb023d675b7ba46db1cbd9d4c009e6ce10a09e2ad6d8214193aaf83ef224db
@@ -138,9 +138,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:38:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Aa7eb023d675b7ba46db1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Aa7eb023d675b7ba46db1/download?source=1)
 - Delivery: original; PDF; 181221 bytes
 - Delivery SHA-256: a7eb023d675b7ba46db1cbd9d4c009e6ce10a09e2ad6d8214193aaf83ef224db
 
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 09LYK343\_26.91
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Ab84d1864b7a8f52b01e0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e/b84d1864b7a8f52b01e0)
 - Redistribution: unknown
 - Original SHA-256: b84d1864b7a8f52b01e0e26780278a9b55bb50e4573acbefe2aa67ce83eed009
@@ -157,9 +157,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Ab84d1864b7a8f52b01e0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Ab84d1864b7a8f52b01e0/download?source=1)
 - Delivery: original; STEP; 11094217 bytes
 - Delivery SHA-256: b84d1864b7a8f52b01e0e26780278a9b55bb50e4573acbefe2aa67ce83eed009
 
@@ -167,7 +167,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 09LYK343\_26.91
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3A789d635191307a97706d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e/789d635191307a97706d)
 - Redistribution: unknown
 - Original SHA-256: 789d635191307a97706ddf67a4b02f0c4ab4405da590f98502b0444e455f1a48
@@ -176,9 +176,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:51Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3A789d635191307a97706d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3A789d635191307a97706d/download?source=1)
 - Delivery: original; IGS; 21370840 bytes
 - Delivery SHA-256: 789d635191307a97706ddf67a4b02f0c4ab4405da590f98502b0444e455f1a48
 
@@ -186,7 +186,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 09LYK343\_26.91
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3A7c4fa3f4a7fb4756a101/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e/7c4fa3f4a7fb4756a101)
 - Redistribution: unknown
 - Original SHA-256: 7c4fa3f4a7fb4756a10162f8908854f45b7a2d2dd0dacbfc4582392d81669493
@@ -195,9 +195,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:53Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3A7c4fa3f4a7fb4756a101/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3A7c4fa3f4a7fb4756a101/download?source=1)
 - Delivery: original; SAT; 12078332 bytes
 - Delivery SHA-256: 7c4fa3f4a7fb4756a10162f8908854f45b7a2d2dd0dacbfc4582392d81669493
 
@@ -205,7 +205,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 09LYK343\_26.91
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Ac309f40e4429bc0c984d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e/c309f40e4429bc0c984d)
 - Redistribution: unknown
 - Original SHA-256: c309f40e4429bc0c984dec02ec02a2347fc7d4dd1c4d5a221b422e055c4d9466
@@ -214,9 +214,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Ac309f40e4429bc0c984d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYK343_26.91&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyk343-26-91-dxf-2d-autocad-dxf-2000-351fec796e%3Ac309f40e4429bc0c984d/download?source=1)
 - Delivery: original; SLDPRT; 3723182 bytes
 - Delivery SHA-256: c309f40e4429bc0c984dec02ec02a2347fc7d4dd1c4d5a221b422e055c4d9466
 

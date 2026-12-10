@@ -38,9 +38,9 @@ Use the manufacturer configuration named Circuit breaker Masterpact MTZ1 06...16
 
 - Manufacturer drawing identity: Circuit breaker Masterpact MTZ1 06...16 - 3P drawout - w/o Micrologic ([source](https://www.se.com/us/en/download/document/MCADPD0005079_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0005079_3D-CAD/))
-- Source document: MCADPD0005079\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005079_2D-front.dxf&p_Doc_Ref=MCADPD0005079_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005079\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005079_3D-simplified.stp&p_Doc_Ref=MCADPD0005079_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 236.4 × 259.4 × 223 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005079_3D-simplified.stp&p_Doc_Ref=MCADPD0005079_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005079\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-masterpact-mtz1-06-16-3p-drawout-w-o-micrologic-4c9defd0b0%3Ase-b3b4eeed2f04a0f35b3e/download?source=1))
+- Source document: MCADPD0005079\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-masterpact-mtz1-06-16-3p-drawout-w-o-micrologic-4c9defd0b0%3Ase-6c2075ca611064e618d7/download?source=1))
+- Source-model envelope: 236.4 × 259.4 × 223 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-masterpact-mtz1-06-16-3p-drawout-w-o-micrologic-4c9defd0b0%3Ase-6c2075ca611064e618d7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005079_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005079_2D-front.dxf&p_Doc_Ref=MCADPD0005079_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-masterpact-mtz1-06-16-3p-drawout-w-o-micrologic-4c9defd0b0%3Ase-b3b4eeed2f04a0f35b3e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-masterpact-mtz1-06-16-3p-drawout-w-o-micrologic-4c9defd0b0/se-b3b4eeed2f04a0f35b3e)
 - Redistribution: unknown
 - Original SHA-256: 6549de915ff5d4f018197eba6acdc7cb11dda71891967b4244b0e48e55a54333
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005079_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005079_2D-front.dxf&p_Doc_Ref=MCADPD0005079_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-masterpact-mtz1-06-16-3p-drawout-w-o-micrologic-4c9defd0b0%3Ase-b3b4eeed2f04a0f35b3e/download?source=1)
 - Delivery: original; DXF; 81081 bytes
 - Delivery SHA-256: 6549de915ff5d4f018197eba6acdc7cb11dda71891967b4244b0e48e55a54333
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005079_3D-simplified.stp&p_Doc_Ref=MCADPD0005079_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-masterpact-mtz1-06-16-3p-drawout-w-o-micrologic-4c9defd0b0%3Ase-6c2075ca611064e618d7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-masterpact-mtz1-06-16-3p-drawout-w-o-micrologic-4c9defd0b0/se-6c2075ca611064e618d7)
 - Redistribution: unknown
 - Original SHA-256: 8f8ec267ba1632ea87aacc494db356a2b281a79a3db955393d68a9a19da0711d
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005079_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005079_3D-simplified.stp&p_Doc_Ref=MCADPD0005079_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-masterpact-mtz1-06-16-3p-drawout-w-o-micrologic-4c9defd0b0%3Ase-6c2075ca611064e618d7/download?source=1)
 - Delivery: source-bundle; ZIP; 567995 bytes
 - Delivery SHA-256: 7b43a50b3bc4436ba9bcc1691323299fd0d7c461ee3d84704f3a985b23875f35
 

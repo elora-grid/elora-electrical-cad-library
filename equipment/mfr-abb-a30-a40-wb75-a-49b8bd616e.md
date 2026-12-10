@@ -36,7 +36,7 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307706.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A30, A40 + WB75-A ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307706.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307706.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307706.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307706.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-wb75-a-49b8bd616e%3Aabb-577afcb6fc997f0271ba/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307706.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-wb75-a-49b8bd616e%3Aabb-577afcb6fc997f0271ba/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a30-a40-wb75-a-49b8bd616e/abb-577afcb6fc997f0271ba)
 - Redistribution: unknown
 - Original SHA-256: b8516cd12ca62385d54a0bb00cd57d7c91ffef72e4374efd2fb3058190108224
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307706.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307706.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-wb75-a-49b8bd616e%3Aabb-577afcb6fc997f0271ba/download?source=1)
 - Delivery: original; PDF; 108109 bytes
 - Delivery SHA-256: b8516cd12ca62385d54a0bb00cd57d7c91ffef72e4374efd2fb3058190108224
 

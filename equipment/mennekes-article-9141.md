@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.mennekes.de/fileadmin/products_media/downloads/cad-daten/stp/9141_stp.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-9141%3Anative-d10cf1f04378109ff264b359-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-9141/native-d10cf1f04378109ff264b359-zip)
 - Redistribution: unknown
 - Original SHA-256: d10cf1f04378109ff264b359da446cc6d30888519130ec07c6a4b5fdda7a1211
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MENNEKES
 - [Hosting evidence](https://www.mennekes.de/industry/produkt-details/9141/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.mennekes.de/fileadmin/products_media/downloads/cad-daten/stp/9141_stp.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-9141%3Anative-d10cf1f04378109ff264b359-zip/download?source=1)
 - [Rights evidence](https://www.mennekes.de/industry/produkt-details/9141/)
 - Delivery: original; ZIP; 987999 bytes
 - Delivery SHA-256: d10cf1f04378109ff264b359da446cc6d30888519130ec07c6a4b5fdda7a1211

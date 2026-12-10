@@ -38,8 +38,8 @@ CAD Data MCB Acc. S2C-H11L IGES
 
 - Manufacturer configuration: CAD Data MCB Acc. S2C-H11L IGES ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0041&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: S2C-HxxL left side ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0041&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CDX405000C0041 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0041&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 85 × 17.3 × 64.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0041&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 2CDX405000C0041 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s2c-hxxl-left-side-d6c77bb8d7%3Aabb-dcbb5e4d36794b26473b/download?source=1))
+- Source-model envelope: 85 × 17.3 × 64.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s2c-hxxl-left-side-d6c77bb8d7%3Aabb-dcbb5e4d36794b26473b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0041&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0041&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s2c-hxxl-left-side-d6c77bb8d7%3Aabb-dcbb5e4d36794b26473b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s2c-hxxl-left-side-d6c77bb8d7/abb-dcbb5e4d36794b26473b)
 - Redistribution: unknown
 - Original SHA-256: 552031b7b12398d4192181577b8332348dc320e4ee83b7cc7e0d6644647f9222
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0041&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0041&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s2c-hxxl-left-side-d6c77bb8d7%3Aabb-dcbb5e4d36794b26473b/download?source=1)
 - Delivery: original; STEP; 832625 bytes
 - Delivery SHA-256: 552031b7b12398d4192181577b8332348dc320e4ee83b7cc7e0d6644647f9222
 

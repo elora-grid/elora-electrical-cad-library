@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e217-pushbutton-with-led-69fa4b748a%3Anative-c04db378b3a2fc661a9c960a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e217-pushbutton-with-led-69fa4b748a/native-c04db378b3a2fc661a9c960a-step)
 - Redistribution: unknown
 - Original SHA-256: c04db378b3a2fc661a9c960a263073f4ca795b007e03547e30e4297d11402cde
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e217-pushbutton-with-led-69fa4b748a%3Anative-c04db378b3a2fc661a9c960a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e217-pushbutton-with-led-69fa4b748a%3Anative-c04db378b3a2fc661a9c960a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3338055 bytes
 - Delivery SHA-256: 476505c2172a77bbf024ff0e81507263cff2d219a065b79809c41d5725112b6e
 

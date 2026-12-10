@@ -37,9 +37,9 @@ Use the manufacturer configuration named RCCB SMISSLINE F404.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RCCB SMISSLINE F404 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20RCCB%20F404&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_F404\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_F404_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: SMISSLINE RCCB F404 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20RCCB%20F404&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 82 × 96.5 × 71.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20RCCB%20F404&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE TP\_F404\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rccb-smissline-f404-30eecfbc8f%3Aabb-59552d0fb9d34a8095b0/download?source=1))
+- Source document: SMISSLINE RCCB F404 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rccb-smissline-f404-30eecfbc8f%3Aabb-c4ce8b0327029e64e304/download?source=1))
+- Source-model envelope: 82 × 96.5 × 71.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rccb-smissline-f404-30eecfbc8f%3Aabb-c4ce8b0327029e64e304/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20RCCB%20F404&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_F404_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rccb-smissline-f404-30eecfbc8f%3Aabb-59552d0fb9d34a8095b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rccb-smissline-f404-30eecfbc8f/abb-59552d0fb9d34a8095b0)
 - Redistribution: unknown
 - Original SHA-256: 22313401250c732965abc4d51e940b530051964de2d55e17d91bfa1c9a9e5cc5
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_F404_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_F404_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rccb-smissline-f404-30eecfbc8f%3Aabb-59552d0fb9d34a8095b0/download?source=1)
 - Delivery: source-bundle; ZIP; 59725 bytes
 - Delivery SHA-256: ab5d76166677e1bb9a2955c2464e0a0d61a73e48845e64e39562eace943cfb14
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20RCCB%20F404&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rccb-smissline-f404-30eecfbc8f%3Aabb-c4ce8b0327029e64e304/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rccb-smissline-f404-30eecfbc8f/abb-c4ce8b0327029e64e304)
 - Redistribution: unknown
 - Original SHA-256: b30c37e4f9ca9f152c7a4b84eefd68dbc3131b01bb3f7f5e79243716e75829ec
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20RCCB%20F404&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20RCCB%20F404&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rccb-smissline-f404-30eecfbc8f%3Aabb-c4ce8b0327029e64e304/download?source=1)
 - Delivery: source-bundle; ZIP; 146771 bytes
 - Delivery SHA-256: d8963548ee7bb66676ce81dd3632b0b9513fdda076a5739d9533d4a577fd36a7
 

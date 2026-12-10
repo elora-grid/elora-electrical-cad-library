@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://cdn.automationdirect.com/static/drawings/3d/step/DM014JJ.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-dm014jj%3Anative-ce7f1843c8a992da98309dd3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-dm014jj/native-ce7f1843c8a992da98309dd3-step)
 - Redistribution: unknown
 - Original SHA-256: ce7f1843c8a992da98309dd36fc32cb2cbf496668248778de0fbc75c9cb97416
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://cdn.automationdirect.com/static/drawings/3d/step/DM014JJ.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-dm014jj%3Anative-ce7f1843c8a992da98309dd3-step/download?source=1)
 - [Rights evidence](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
 - Delivery: original; STEP; 513844 bytes
 - Delivery SHA-256: ce7f1843c8a992da98309dd36fc32cb2cbf496668248778de0fbc75c9cb97416
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://cdn.automationdirect.com/static/drawings/2d/DM014JJ.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-dm014jj%3Anative-c00bc7eb6f5791f0926b2d24-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-dm014jj/native-c00bc7eb6f5791f0926b2d24-zip)
 - Redistribution: unknown
 - Original SHA-256: c00bc7eb6f5791f0926b2d242b91d4978df25019a7eaf92b4a86f77c1262cddd
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://cdn.automationdirect.com/static/drawings/2d/DM014JJ.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-dm014jj%3Anative-c00bc7eb6f5791f0926b2d24-zip/download?source=1)
 - [Rights evidence](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
 - Delivery: original; ZIP; 80989 bytes
 - Delivery SHA-256: c00bc7eb6f5791f0926b2d242b91d4978df25019a7eaf92b4a86f77c1262cddd

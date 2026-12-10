@@ -36,7 +36,7 @@ Use the manufacturer configuration named LLHS501N.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: LLHS501N ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 35 × 289.6 × 58.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-LLHS501N-3D-CAD-Block.stp))
+- Source-model envelope: 35 × 289.6 × 58.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-llhs501n-1ffa64e559%3Anhp-204850/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-LLHS501N-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-llhs501n-1ffa64e559%3Anhp-204849/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-llhs501n-1ffa64e559/nhp-204849)
 - Redistribution: unknown
 - Original SHA-256: 863aa98265255db03f53fa1b0fcaec5b9fa4f93f51c6a695322ccf205a61e02a
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:56:02.793868+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-LLHS501N-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-llhs501n-1ffa64e559%3Anhp-204849/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-LLHS501N-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-llhs501n-1ffa64e559%3Anhp-204849/download?source=1)
 - Delivery: source-bundle; ZIP; 97058 bytes
 - Delivery SHA-256: 1942dfe8a61e24150f382e1fe5af7a418ba5abdb0b63bc08949e03b705880f59
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-LLHS501N-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-llhs501n-1ffa64e559%3Anhp-204850/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-llhs501n-1ffa64e559/nhp-204850)
 - Redistribution: unknown
 - Original SHA-256: b1b973359abf97bddaafb44500ab3704cc390c20216d9a9c521e75a759edbbf7
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:49:09.974362+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-LLHS501N-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-llhs501n-1ffa64e559%3Anhp-204850/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-LLHS501N-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-llhs501n-1ffa64e559%3Anhp-204850/download?source=1)
 - Delivery: original; STEP; 314058 bytes
 - Delivery SHA-256: b1b973359abf97bddaafb44500ab3704cc390c20216d9a9c521e75a759edbbf7
 

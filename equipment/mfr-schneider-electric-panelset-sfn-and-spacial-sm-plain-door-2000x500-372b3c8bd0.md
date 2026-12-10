@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN and Spacial SM Plain door 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN and Spacial SM Plain door 2000x500 ([source](https://www.se.com/us/en/download/document/NSYSFND205_3D-CAD/))
-- Source document: NSYSFND205\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND205_2D-front.dxf&p_Doc_Ref=NSYSFND205_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFND205\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND205_3D-simplified.stp&p_Doc_Ref=NSYSFND205_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 472 × 1982 × 82.7 mm ([source](https://download.se.com/files?p_File_Name=NSYSFND205_3D-simplified.stp&p_Doc_Ref=NSYSFND205_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSFND205\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x500-372b3c8bd0%3Ase-94f8395adcbe55b14e53/download?source=1))
+- Source document: NSYSFND205\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x500-372b3c8bd0%3Ase-1efc67fcc930dc3f2278/download?source=1))
+- Source-model envelope: 472 × 1982 × 82.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x500-372b3c8bd0%3Ase-1efc67fcc930dc3f2278/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFND205_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND205_2D-front.dxf&p_Doc_Ref=NSYSFND205_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x500-372b3c8bd0%3Ase-94f8395adcbe55b14e53/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x500-372b3c8bd0/se-94f8395adcbe55b14e53)
 - Redistribution: unknown
 - Original SHA-256: fc10bc02454a20d8575f0cb9feabc40aa73b9bb7b57006bed8d6b729c194eb87
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND205_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND205_2D-front.dxf&p_Doc_Ref=NSYSFND205_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x500-372b3c8bd0%3Ase-94f8395adcbe55b14e53/download?source=1)
 - Delivery: original; DXF; 30571 bytes
 - Delivery SHA-256: fc10bc02454a20d8575f0cb9feabc40aa73b9bb7b57006bed8d6b729c194eb87
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND205_3D-simplified.stp&p_Doc_Ref=NSYSFND205_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x500-372b3c8bd0%3Ase-1efc67fcc930dc3f2278/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x500-372b3c8bd0/se-1efc67fcc930dc3f2278)
 - Redistribution: unknown
 - Original SHA-256: 8a6b666d5cded0d2f61b5d5f750282b28fd9e9b9d8dfc8ed66618fa99ad2c403
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND205_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND205_3D-simplified.stp&p_Doc_Ref=NSYSFND205_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x500-372b3c8bd0%3Ase-1efc67fcc930dc3f2278/download?source=1)
 - Delivery: source-bundle; ZIP; 689431 bytes
 - Delivery SHA-256: b853140f46a31149e29cfeaa7ceed9d12c1e74e5cc611d0471d3dd9b6a4e9b91
 

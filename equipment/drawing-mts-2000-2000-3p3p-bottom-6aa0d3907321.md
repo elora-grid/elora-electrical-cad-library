@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-2000\_2000-3P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-2000-2000-3p3p-bottom-6aa0d3907321%3Acad-mts-2000-2000-3p3p-bottom-dwg-a2eaba26faf0e0/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-2000\_2000-3P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-2000-2000-3p3p-bottom-6aa0d3907321/cad-mts-2000-2000-3p3p-bottom-dwg-a2eaba26faf0e0)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-2000\_2000-3P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-2000-2000-3p3p-bottom-6aa0d3907321%3Acad-mts-2000-2000-3p3p-bottom-dwg-a2eaba26faf0e0/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-2000\_2000-3P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-2000-2000-3p3p-bottom-6aa0d3907321/cad-mts-2000-2000-3p3p-front-dwg-2e915fa2fae59c)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-2000\_2000-3P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-2000-2000-3p3p-bottom-6aa0d3907321%3Acad-mts-2000-2000-3p3p-bottom-dwg-a2eaba26faf0e0/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-2000\_2000-3P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-2000-2000-3p3p-bottom-6aa0d3907321/cad-mts-2000-2000-3p3p-top-dwg-985befe774feab)
 - Redistribution: unknown

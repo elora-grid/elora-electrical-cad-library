@@ -36,7 +36,7 @@ EOCR PFZ 시리즈의 bottom, M terminal 2D CAD
 
 - Manufacturer configuration: EOCR PFZ 시리즈의 bottom, M terminal 2D CAD ([source](https://www.se.com/us/en/download/document/EOCR-PFZ_2D_CAD/))
 - Manufacturer drawing identity: EOCR-PFZ ([source](https://www.se.com/us/en/download/document/EOCR-PFZ_2D_CAD/))
-- Source document: EOCR-PFZ\_2D\_CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EOCR-PFZ%28Bottom%29.dwg&p_Doc_Ref=EOCR-PFZ_2D_CAD&p_enDocType=CAD))
+- Source document: EOCR-PFZ\_2D\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-eocr-pfz-430b4e1d95%3Ase-b6caf6e85d612a6eaddb/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://download.se.com/files?p_File_Name=EOCR-PFZ%28Bottom%29.dwg&p_Doc_Ref=EOCR-PFZ_2D_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-eocr-pfz-430b4e1d95%3Ase-b6caf6e85d612a6eaddb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-eocr-pfz-430b4e1d95/se-b6caf6e85d612a6eaddb)
 - Redistribution: unknown
 - Original SHA-256: a76e807017b5c76ac4d95612b904467f38e4fd70d24278429444829b8c3175b0
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EOCR-PFZ_2D_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EOCR-PFZ%28Bottom%29.dwg&p_Doc_Ref=EOCR-PFZ_2D_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-eocr-pfz-430b4e1d95%3Ase-b6caf6e85d612a6eaddb/download?source=1)
 - Delivery: source-bundle; ZIP; 234654 bytes
 - Delivery SHA-256: 13d012d8cac55c36387e7f184b4f9e0e95de227d3211dee9a7942f598e8b16e8
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (EOCR-PFZ(Bottom).dwg).
-- [Official source](https://download.se.com/files?p_File_Name=EOCR-PFZ%28Bottom%29.dwg&p_Doc_Ref=EOCR-PFZ_2D_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-eocr-pfz-430b4e1d95%3Ase-b6caf6e85d612a6eaddb/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a76e807017b5c76ac4d95612b904467f38e4fd70d24278429444829b8c3175b0
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EOCR-PFZ_2D_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EOCR-PFZ%28Bottom%29.dwg&p_Doc_Ref=EOCR-PFZ_2D_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-eocr-pfz-430b4e1d95%3Ase-b6caf6e85d612a6eaddb/download?source=1)
 - Delivery: converted; DXF; 1270725 bytes
 - Delivery SHA-256: c9149a505bca9d158705920a4da29cb0a1792604ac5f842223838ac8f49f639f
 

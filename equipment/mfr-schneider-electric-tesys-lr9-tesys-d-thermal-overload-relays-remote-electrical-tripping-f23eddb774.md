@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LR9 - TeSys D thermal overload re
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LR9 - TeSys D thermal overload relays - remote electrical tripping ([source](https://www.se.com/us/en/download/document/MCADPD0004206_3D-CAD/))
-- Source document: MCADPD0004206\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004206_2D-front.dxf&p_Doc_Ref=MCADPD0004206_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004206\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004206_3D-simplified.stp&p_Doc_Ref=MCADPD0004206_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45.7 × 43.3 × 41.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004206_3D-simplified.stp&p_Doc_Ref=MCADPD0004206_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004206\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-remote-electrical-tripping-f23eddb774%3Ase-f1ce9bb8c0a05294ab4a/download?source=1))
+- Source document: MCADPD0004206\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-remote-electrical-tripping-f23eddb774%3Ase-ece8eca797000624ae58/download?source=1))
+- Source-model envelope: 45.7 × 43.3 × 41.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-remote-electrical-tripping-f23eddb774%3Ase-ece8eca797000624ae58/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004206_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004206_2D-front.dxf&p_Doc_Ref=MCADPD0004206_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-remote-electrical-tripping-f23eddb774%3Ase-f1ce9bb8c0a05294ab4a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-remote-electrical-tripping-f23eddb774/se-f1ce9bb8c0a05294ab4a)
 - Redistribution: unknown
 - Original SHA-256: b754bbd6fc82d18e9747c00a268caf46ff8df49dac0d6f22ab052c6572d99bad
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004206_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004206_2D-front.dxf&p_Doc_Ref=MCADPD0004206_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-remote-electrical-tripping-f23eddb774%3Ase-f1ce9bb8c0a05294ab4a/download?source=1)
 - Delivery: original; DXF; 19969 bytes
 - Delivery SHA-256: b754bbd6fc82d18e9747c00a268caf46ff8df49dac0d6f22ab052c6572d99bad
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004206_3D-simplified.stp&p_Doc_Ref=MCADPD0004206_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-remote-electrical-tripping-f23eddb774%3Ase-ece8eca797000624ae58/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-remote-electrical-tripping-f23eddb774/se-ece8eca797000624ae58)
 - Redistribution: unknown
 - Original SHA-256: 8a0ba2ac209d4ce893a0897da07742377e259e703495b0de187ebf122e1bbf7d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004206_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004206_3D-simplified.stp&p_Doc_Ref=MCADPD0004206_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-remote-electrical-tripping-f23eddb774%3Ase-ece8eca797000624ae58/download?source=1)
 - Delivery: source-bundle; ZIP; 28120 bytes
 - Delivery SHA-256: 397b8244e75029e5c53bd48acc09c3e53903f1565ecceafc958ba1cb19731305
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named 3/4Pole low voltage MCCB series Isomax 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 3/4Pole low voltage MCCB series Isomax - Withdrawable version with stored energy operating mechanism S7 ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840371&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-601840371; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840371&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-601840371; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-withdrawable-version-with-stored-energy-operating-mechanism-s7-8c6e7ab367%3Aabb-77e958c10ac1f5fb8481/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840371&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-withdrawable-version-with-stored-energy-operating-mechanism-s7-8c6e7ab367%3Aabb-77e958c10ac1f5fb8481/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-withdrawable-version-with-stored-energy-operating-mechanism-s7-8c6e7ab367/abb-77e958c10ac1f5fb8481)
 - Redistribution: unknown
 - Original SHA-256: 518bce194c7c4ba92e5b8fb3f10f2850a427f28d1329dcedcacb25788cd7cec7
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840371&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840371&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-withdrawable-version-with-stored-energy-operating-mechanism-s7-8c6e7ab367%3Aabb-77e958c10ac1f5fb8481/download?source=1)
 - Delivery: original; DXF; 203694 bytes
 - Delivery SHA-256: 518bce194c7c4ba92e5b8fb3f10f2850a427f28d1329dcedcacb25788cd7cec7
 

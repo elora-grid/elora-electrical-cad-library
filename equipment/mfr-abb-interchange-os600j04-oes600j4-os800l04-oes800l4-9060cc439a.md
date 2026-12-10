@@ -36,7 +36,7 @@ Interchange drawing, S04012.pdf, S04012, OS600J04, OES600J4, OS800L04, OES800L4
 
 - Manufacturer configuration: Interchange drawing, S04012.pdf, S04012, OS600J04, OES600J4, OS800L04, OES800L4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=S04012.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: Interchange , OS600J04 / OES600J4; OS800L04 / OES800L4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=S04012.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: S04012.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=S04012.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: S04012.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interchange-os600j04-oes600j4-os800l04-oes800l4-9060cc439a%3Aabb-bd1527de9e9414fc00d6/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=S04012.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interchange-os600j04-oes600j4-os800l04-oes800l4-9060cc439a%3Aabb-bd1527de9e9414fc00d6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-interchange-os600j04-oes600j4-os800l04-oes800l4-9060cc439a/abb-bd1527de9e9414fc00d6)
 - Redistribution: unknown
 - Original SHA-256: a1352331b98d4c8fc7326e2aac465e173a2e97c312c52a94e9f3a9ea23af08a3
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=S04012.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=S04012.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interchange-os600j04-oes600j4-os800l04-oes800l4-9060cc439a%3Aabb-bd1527de9e9414fc00d6/download?source=1)
 - Delivery: original; PDF; 1080020 bytes
 - Delivery SHA-256: a1352331b98d4c8fc7326e2aac465e173a2e97c312c52a94e9f3a9ea23af08a3
 

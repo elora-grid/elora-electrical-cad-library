@@ -2,7 +2,7 @@
 
 Eaton FAZ-C25/2-DC — Miniature circuit breaker (MCB), 25 A, 2p, characteristic: C, DC. Manufacturer CAD files for breakers equipment selection and layout, identified by article 279142.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279142) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-279142.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-279142.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/1c24d41e-0890-4342-9e52-fe86188a25be/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279142) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-279142.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-279142.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279142%3Anative-23609e46db0cc3a9c281b0f4-dwg/download?source=1)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 279142 ([source](https://ecat.eaton.com/downloads/1c24d41e-0890-4342-9e52-fe86188a25be/cad_files_001.zip))
-- Manufacturer type: FAZ-C25/2-DC ([source](https://ecat.eaton.com/downloads/1c24d41e-0890-4342-9e52-fe86188a25be/cad_files_001.zip))
-- Available native formats: DWG ([source](https://ecat.eaton.com/downloads/1c24d41e-0890-4342-9e52-fe86188a25be/cad_files_001.zip))
+- Manufacturer reference: 279142 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279142%3Anative-23609e46db0cc3a9c281b0f4-dwg/download?source=1))
+- Manufacturer type: FAZ-C25/2-DC ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279142%3Anative-23609e46db0cc3a9c281b0f4-dwg/download?source=1))
+- Available native formats: DWG ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279142%3Anative-23609e46db0cc3a9c281b0f4-dwg/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-non-selective-universal-mcb-mcad-drawings-faz-1pn-2p.dwg to insert the
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/1c24d41e-0890-4342-9e52-fe86188a25be/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/1c24d41e-0890-4342-9e52-fe86188a25be/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279142%3Anative-23609e46db0cc3a9c281b0f4-dwg/download?source=1)
 
 ## Choosing a file
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://ecat.eaton.com/downloads/1c24d41e-0890-4342-9e52-fe86188a25be/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279142%3Anative-23609e46db0cc3a9c281b0f4-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-279142/native-23609e46db0cc3a9c281b0f4-dwg)
 - Redistribution: unknown
 - Original SHA-256: 23609e46db0cc3a9c281b0f4742c60c2a069b9af09d1b647e0f98c2af4dba472
@@ -102,10 +102,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279142)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/1c24d41e-0890-4342-9e52-fe86188a25be/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279142%3Anative-23609e46db0cc3a9c281b0f4-dwg/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279142)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 447776 bytes
 - Delivery SHA-256: f70035a3a29749e2f48e85e72a82f9a1792dd4bed9d8ef4b2a66b9a1f5281ead

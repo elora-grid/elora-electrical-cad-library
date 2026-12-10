@@ -39,9 +39,9 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC303662F0001, OTM630, OTM800, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303662F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTM630-800E3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303662F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC303662F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303662F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OTM630-800E3.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 250 × 294.5 × 415 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC303662F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e3-bf1de2c6c5%3Aabb-da3a91b6a19622a4b19d/download?source=1))
+- Source document: OTM630-800E3.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e3-bf1de2c6c5%3Aabb-5d8acaebac5c77258dca/download?source=1))
+- Source-model envelope: 250 × 294.5 × 415 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e3-bf1de2c6c5%3Aabb-5d8acaebac5c77258dca/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303662F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303662F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e3-bf1de2c6c5%3Aabb-da3a91b6a19622a4b19d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm630-800e3-bf1de2c6c5/abb-da3a91b6a19622a4b19d)
 - Redistribution: unknown
 - Original SHA-256: d7f8c7d2c147b8846a03e6287750d4b8f7464bac8f75bb3b7dbf77f69a228c6e
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303662F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303662F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e3-bf1de2c6c5%3Aabb-da3a91b6a19622a4b19d/download?source=1)
 - Delivery: source-bundle; ZIP; 637045 bytes
 - Delivery SHA-256: 293129c07a7d717547002753c751c6662412fcf077e458aed5d7d82c5d31a92e
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e3-bf1de2c6c5%3Aabb-5d8acaebac5c77258dca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm630-800e3-bf1de2c6c5/abb-5d8acaebac5c77258dca)
 - Redistribution: unknown
 - Original SHA-256: 151f54f010ed2e50846c3d6e7d3fdb36a654a84a7e0e166723d6619ecba213f1
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e3-bf1de2c6c5%3Aabb-5d8acaebac5c77258dca/download?source=1)
 - Delivery: source-bundle; ZIP; 181146 bytes
 - Delivery SHA-256: 13c071706f84fc318fcdef4b0682a22f1ac618addab43ab1c25d65dfb5778051
 

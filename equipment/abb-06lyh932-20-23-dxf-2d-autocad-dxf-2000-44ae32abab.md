@@ -40,13 +40,13 @@ The supplied configuration is “06LYH932\_20.23”. Keep those frame, mounting 
 - Source configurations grouped on this page: 06LYH932\_20.23; 06LYH932: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 06LYH932\_20.23; 06LYH932 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Motor drawing designation (06LYH932): STD HORZ 182-4TC TEFC V\*S MASTER CP VECTOR W/ DYNAPAR HSD38 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 06LYH932 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 06LYH932\_20.23; 06LYH932 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 06LYH932\_20.23; 06LYH932 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
+- Motor drawing designation (06LYH932): STD HORZ 182-4TC TEFC V\*S MASTER CP VECTOR W/ DYNAPAR HSD38 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A26c4bc909d2eddef9b2f/download?source=1))
+- Manufacturer reference: 06LYH932 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A26c4bc909d2eddef9b2f/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A26c4bc909d2eddef9b2f/download?source=1))
+- Manufacturer reference: 06LYH932\_20.23; 06LYH932 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3Afa10c64aa4a9ac547542/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3Afa10c64aa4a9ac547542/download?source=1))
+- Manufacturer reference: 06LYH932\_20.23; 06LYH932 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A5b46a4fa8c1840acd3d7/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A5b46a4fa8c1840acd3d7/download?source=1))
 
 ## What the equipment does
 
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 06LYH932
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A26c4bc909d2eddef9b2f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab/26c4bc909d2eddef9b2f)
 - Redistribution: unknown
 - Original SHA-256: 26c4bc909d2eddef9b2f1af5281afce41a7eb6583561b46a44833ee5342ae1ae
@@ -135,9 +135,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:36:09Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A26c4bc909d2eddef9b2f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A26c4bc909d2eddef9b2f/download?source=1)
 - Delivery: original; PDF; 162265 bytes
 - Delivery SHA-256: 26c4bc909d2eddef9b2f1af5281afce41a7eb6583561b46a44833ee5342ae1ae
 
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 06LYH932\_20.23
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A51284f5eb12c3d25b3b3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab/51284f5eb12c3d25b3b3)
 - Redistribution: unknown
 - Original SHA-256: 51284f5eb12c3d25b3b3b7e2a621531492cfe225213207d83bc58af8dd94815b
@@ -154,9 +154,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:22Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A51284f5eb12c3d25b3b3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A51284f5eb12c3d25b3b3/download?source=1)
 - Delivery: original; STEP; 19480250 bytes
 - Delivery SHA-256: 51284f5eb12c3d25b3b3b7e2a621531492cfe225213207d83bc58af8dd94815b
 
@@ -164,7 +164,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 06LYH932\_20.23
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3Afa10c64aa4a9ac547542/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab/fa10c64aa4a9ac547542)
 - Redistribution: unknown
 - Original SHA-256: fa10c64aa4a9ac547542e23d3209d690db7ca53ed1aca7a8fae2238d51ab1be3
@@ -173,9 +173,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:11:28Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3Afa10c64aa4a9ac547542/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3Afa10c64aa4a9ac547542/download?source=1)
 - Delivery: original; IGS; 36089266 bytes
 - Delivery SHA-256: fa10c64aa4a9ac547542e23d3209d690db7ca53ed1aca7a8fae2238d51ab1be3
 
@@ -183,7 +183,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 06LYH932\_20.23
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A5b46a4fa8c1840acd3d7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab/5b46a4fa8c1840acd3d7)
 - Redistribution: unknown
 - Original SHA-256: 5b46a4fa8c1840acd3d784534cdeb69a852b7d49b5f6b3f9ee9e4d8cbde64a76
@@ -192,9 +192,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:38Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A5b46a4fa8c1840acd3d7/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab%3A5b46a4fa8c1840acd3d7/download?source=1)
 - Delivery: original; SLDPRT; 6718632 bytes
 - Delivery SHA-256: 5b46a4fa8c1840acd3d784534cdeb69a852b7d49b5f6b3f9ee9e4d8cbde64a76
 

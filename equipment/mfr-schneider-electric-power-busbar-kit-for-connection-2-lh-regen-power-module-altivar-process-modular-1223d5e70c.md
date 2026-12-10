@@ -36,9 +36,9 @@ Use the manufacturer configuration named power busbar kit for connection 2 LH/re
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: power busbar kit for connection 2 LH/regen power module -Altivar Process Modular ([source](https://www.se.com/us/en/download/document/MCADID0005902_3D-CAD/))
-- Source document: MCADID0005902\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005902_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005902_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005902\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005902_3D-simplified.stp&p_Doc_Ref=MCADID0005902_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 340.5 × 268.5 × 68.6 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005902_3D-simplified.stp&p_Doc_Ref=MCADID0005902_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005902\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-2-lh-regen-power-module-altivar-process-modular-1223d5e70c%3Ase-5c3bf4455eb1815a31c3/download?source=1))
+- Source document: MCADID0005902\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-2-lh-regen-power-module-altivar-process-modular-1223d5e70c%3Ase-8d9ca73a559590979cff/download?source=1))
+- Source-model envelope: 340.5 × 268.5 × 68.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-2-lh-regen-power-module-altivar-process-modular-1223d5e70c%3Ase-8d9ca73a559590979cff/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005902_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005902_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005902_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-2-lh-regen-power-module-altivar-process-modular-1223d5e70c%3Ase-5c3bf4455eb1815a31c3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-busbar-kit-for-connection-2-lh-regen-power-module-altivar-process-modular-1223d5e70c/se-5c3bf4455eb1815a31c3)
 - Redistribution: unknown
 - Original SHA-256: 39c7b481a120447d9724cc910485c6ab9ead08f171ce7bacb545a21d1a4f87dd
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005902_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005902_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005902_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-2-lh-regen-power-module-altivar-process-modular-1223d5e70c%3Ase-5c3bf4455eb1815a31c3/download?source=1)
 - Delivery: original; DXF; 36834 bytes
 - Delivery SHA-256: 39c7b481a120447d9724cc910485c6ab9ead08f171ce7bacb545a21d1a4f87dd
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005902_3D-simplified.stp&p_Doc_Ref=MCADID0005902_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-2-lh-regen-power-module-altivar-process-modular-1223d5e70c%3Ase-8d9ca73a559590979cff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-busbar-kit-for-connection-2-lh-regen-power-module-altivar-process-modular-1223d5e70c/se-8d9ca73a559590979cff)
 - Redistribution: unknown
 - Original SHA-256: aac1a0a38c7bd410b9c6e2cec28893ef97e54a9cafb5bc73f84b0e76a22bfd32
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005902_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005902_3D-simplified.stp&p_Doc_Ref=MCADID0005902_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-2-lh-regen-power-module-altivar-process-modular-1223d5e70c%3Ase-8d9ca73a559590979cff/download?source=1)
 - Delivery: source-bundle; ZIP; 48499 bytes
 - Delivery SHA-256: f0adf605e61c34753a2bca0cf525dabc8875aa8ba606bde2e37d5f92630c2a40
 

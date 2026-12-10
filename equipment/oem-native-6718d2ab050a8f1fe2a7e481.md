@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://americas.fujielectric.com/files/4GC0G0.DXF)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-6718d2ab050a8f1fe2a7e481%3Anative-9a1a11f421e6a7d73b0ff0ee-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-6718d2ab050a8f1fe2a7e481/native-9a1a11f421e6a7d73b0ff0ee-dxf)
 - Redistribution: unknown
 - Original SHA-256: 9a1a11f421e6a7d73b0ff0eef433971842691dbbb60a8a7fc2240f7d41727348
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/files/4GC0G0.DXF)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-6718d2ab050a8f1fe2a7e481%3Anative-9a1a11f421e6a7d73b0ff0ee-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/files/4GC0G0.DXF)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-6718d2ab050a8f1fe2a7e481%3Anative-9a1a11f421e6a7d73b0ff0ee-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 11291 bytes
 - Delivery SHA-256: 41c883c5aa683ab9c3afa80a1122fdc8c3a66a71a34cb968781e5cf52cc614e6
 

@@ -35,7 +35,7 @@ Use the manufacturer configuration named BB4VHxx.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BB4VHxx ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 101 × 63 × 397.1 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB4VHxx-3D-CAD-Block.step))
+- Source-model envelope: 101 × 63 × 397.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb4vhxx-db3946de50%3Anhp-201838/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB4VHxx-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb4vhxx-db3946de50%3Anhp-201795/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-bb4vhxx-db3946de50/nhp-201795)
 - Redistribution: unknown
 - Original SHA-256: b0d87025ecb23fddc27bb83957a1890e70dd495f56d8b16bf89eaef7fb1a4c6b
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:56:40.262605+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB4VHxx-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb4vhxx-db3946de50%3Anhp-201795/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB4VHxx-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb4vhxx-db3946de50%3Anhp-201795/download?source=1)
 - Delivery: original; DWG; 546125 bytes
 - Delivery SHA-256: b0d87025ecb23fddc27bb83957a1890e70dd495f56d8b16bf89eaef7fb1a4c6b
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-BB4VHxx-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB4VHxx-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb4vhxx-db3946de50%3Anhp-201795/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b0d87025ecb23fddc27bb83957a1890e70dd495f56d8b16bf89eaef7fb1a4c6b
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:56:40.262605+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB4VHxx-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb4vhxx-db3946de50%3Anhp-201795/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB4VHxx-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb4vhxx-db3946de50%3Anhp-201795/download?source=1)
 - Delivery: converted; DXF; 2889151 bytes
 - Delivery SHA-256: 99ad27a333ab7f5e9dbdfc46ff1395776da8ecfd60b08c6958332bfb99e4d7af
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB4VHxx-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb4vhxx-db3946de50%3Anhp-201838/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-bb4vhxx-db3946de50/nhp-201838)
 - Redistribution: unknown
 - Original SHA-256: cb738894e6b5edcb41846ec7f2759265ad6a7a44d298ece66b3f6a82f3326981
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:34:54.268185+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB4VHxx-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb4vhxx-db3946de50%3Anhp-201838/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB4VHxx-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb4vhxx-db3946de50%3Anhp-201838/download?source=1)
 - Delivery: original; STEP; 4377341 bytes
 - Delivery SHA-256: cb738894e6b5edcb41846ec7f2759265ad6a7a44d298ece66b3f6a82f3326981
 

@@ -38,8 +38,8 @@ Use the manufacturer configuration named SMISSLINE Classic MCB S451 1P.
 
 - Manufacturer drawing identity: SMISSLINE Classic MCB S451 1P ([source](https://search.abb.com/library/Download.aspx?DocumentID=MCB_S451_1P&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 1P ([source](https://search.abb.com/library/Download.aspx?DocumentID=MCB_S451_1P&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: MCB\_S451\_1P ([source](https://search.abb.com/library/Download.aspx?DocumentID=MCB_S451_1P&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 92.4 × 72.7 × 17.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=MCB_S451_1P&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: MCB\_S451\_1P ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-classic-mcb-s451-1p-0e8d50e237%3Aabb-c774d4bc78d9c504526d/download?source=1))
+- Source-model envelope: 92.4 × 72.7 × 17.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-classic-mcb-s451-1p-0e8d50e237%3Aabb-c774d4bc78d9c504526d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=MCB_S451_1P&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=MCB_S451_1P&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-classic-mcb-s451-1p-0e8d50e237%3Aabb-c774d4bc78d9c504526d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-classic-mcb-s451-1p-0e8d50e237/abb-c774d4bc78d9c504526d)
 - Redistribution: unknown
 - Original SHA-256: 19a92e0af3d9f779b2e1a12f44db856df92173a153d0b8e3cc41746ee5666cfa
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=MCB_S451_1P&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=MCB_S451_1P&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-classic-mcb-s451-1p-0e8d50e237%3Aabb-c774d4bc78d9c504526d/download?source=1)
 - Delivery: original; STEP; 381982 bytes
 - Delivery SHA-256: 19a92e0af3d9f779b2e1a12f44db856df92173a153d0b8e3cc41746ee5666cfa
 

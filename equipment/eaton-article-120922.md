@@ -2,7 +2,7 @@
 
 Eaton SOL30/2MC4 — Switch-disconnector, DC current, 30A, 2 strings MC4. Manufacturer CAD files for wiring equipment selection and layout, identified by article 120922.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-120922) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-120922.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-120922.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/0734a1b4-1428-4c3e-93d4-3948f5e015ed/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-120922) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-120922.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-120922.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-120922%3Anative-4bdbc544ea4d8ce18ddd338b-step/download?source=1)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 120922 ([source](https://ecat.eaton.com/downloads/0734a1b4-1428-4c3e-93d4-3948f5e015ed/cad_files_001.zip))
-- Manufacturer type: SOL30/2MC4 ([source](https://ecat.eaton.com/downloads/0734a1b4-1428-4c3e-93d4-3948f5e015ed/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/0734a1b4-1428-4c3e-93d4-3948f5e015ed/cad_files_001.zip))
+- Manufacturer reference: 120922 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-120922%3Anative-4bdbc544ea4d8ce18ddd338b-step/download?source=1))
+- Manufacturer type: SOL30/2MC4 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-120922%3Anative-4bdbc544ea4d8ce18ddd338b-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-120922%3Anative-4bdbc544ea4d8ce18ddd338b-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use sol20\_2mc4.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/0734a1b4-1428-4c3e-93d4-3948f5e015ed/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/0734a1b4-1428-4c3e-93d4-3948f5e015ed/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-120922%3Anative-4bdbc544ea4d8ce18ddd338b-step/download?source=1)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/0734a1b4-1428-4c3e-93d4-3948f5e015ed/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-120922%3Anative-4bdbc544ea4d8ce18ddd338b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-120922/native-4bdbc544ea4d8ce18ddd338b-step)
 - Redistribution: unknown
 - Original SHA-256: 4bdbc544ea4d8ce18ddd338b963b24e54d8c6c91f4e3a4d09b432368c41df002
@@ -96,10 +96,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-120922)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/0734a1b4-1428-4c3e-93d4-3948f5e015ed/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-120922%3Anative-4bdbc544ea4d8ce18ddd338b-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-120922)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 167519 bytes
 - Delivery SHA-256: e56f1dd01b2d4e982338c8a85ba9b0afcc521f129b203f7099f339b098221bf1

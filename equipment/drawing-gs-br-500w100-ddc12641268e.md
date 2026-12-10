@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains GS-BR-500W100.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/gs_durapulse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-gs-br-500w100-ddc12641268e%3Acad-gs-br-500w100-dwg-bef93aa1d11d3e/download?source=1)
 - Archive member: GS-BR-500W100.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

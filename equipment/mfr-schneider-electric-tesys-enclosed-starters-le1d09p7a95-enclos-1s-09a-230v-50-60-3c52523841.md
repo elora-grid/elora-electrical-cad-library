@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Enclosed starters - LE1D09P7A95 E
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Enclosed starters - LE1D09P7A95 ENCLOS 1S 09A 230V 50/60 ([source](https://www.se.com/us/en/download/document/LE1D09P7A95_3D-CAD/))
-- Source document: LE1D09P7A95\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LE1D09P7A95_2D-front.dxf&p_Doc_Ref=LE1D09P7A95_3D-CAD&p_enDocType=CAD))
-- Source document: LE1D09P7A95\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LE1D09P7A95_3D-simplified.stp&p_Doc_Ref=LE1D09P7A95_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 88.1 × 166 × 161.6 mm ([source](https://download.se.com/files?p_File_Name=LE1D09P7A95_3D-simplified.stp&p_Doc_Ref=LE1D09P7A95_3D-CAD&p_enDocType=CAD))
+- Source document: LE1D09P7A95\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le1d09p7a95-enclos-1s-09a-230v-50-60-3c52523841%3Ase-f786551f7b695aa60dc8/download?source=1))
+- Source document: LE1D09P7A95\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le1d09p7a95-enclos-1s-09a-230v-50-60-3c52523841%3Ase-76ac2f90676a8656d3b5/download?source=1))
+- Source-model envelope: 88.1 × 166 × 161.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le1d09p7a95-enclos-1s-09a-230v-50-60-3c52523841%3Ase-76ac2f90676a8656d3b5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LE1D09P7A95_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LE1D09P7A95_2D-front.dxf&p_Doc_Ref=LE1D09P7A95_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le1d09p7a95-enclos-1s-09a-230v-50-60-3c52523841%3Ase-f786551f7b695aa60dc8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-enclosed-starters-le1d09p7a95-enclos-1s-09a-230v-50-60-3c52523841/se-f786551f7b695aa60dc8)
 - Redistribution: unknown
 - Original SHA-256: 65a557bfbdfb43950d834393630153a62e56297b870a5d18d60d39ff2e5b7719
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LE1D09P7A95_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LE1D09P7A95_2D-front.dxf&p_Doc_Ref=LE1D09P7A95_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le1d09p7a95-enclos-1s-09a-230v-50-60-3c52523841%3Ase-f786551f7b695aa60dc8/download?source=1)
 - Delivery: original; DXF; 24421 bytes
 - Delivery SHA-256: 65a557bfbdfb43950d834393630153a62e56297b870a5d18d60d39ff2e5b7719
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LE1D09P7A95_3D-simplified.stp&p_Doc_Ref=LE1D09P7A95_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le1d09p7a95-enclos-1s-09a-230v-50-60-3c52523841%3Ase-76ac2f90676a8656d3b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-enclosed-starters-le1d09p7a95-enclos-1s-09a-230v-50-60-3c52523841/se-76ac2f90676a8656d3b5)
 - Redistribution: unknown
 - Original SHA-256: f1ad1d53de8f7d4286b452c8b4318cb2c7052885fcf9a1f1667cb39f3358a6d4
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LE1D09P7A95_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LE1D09P7A95_3D-simplified.stp&p_Doc_Ref=LE1D09P7A95_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le1d09p7a95-enclos-1s-09a-230v-50-60-3c52523841%3Ase-76ac2f90676a8656d3b5/download?source=1)
 - Delivery: source-bundle; ZIP; 69204 bytes
 - Delivery SHA-256: 0055917d4caae744b565c5b70d3abc09ac58024514934b85142bfa5550b8e675
 

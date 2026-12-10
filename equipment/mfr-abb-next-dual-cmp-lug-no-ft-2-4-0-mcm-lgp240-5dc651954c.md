@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900538D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT DUAL CMP LUG NO FT 2 - 4/0 mcm - LGP240 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900538D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900538D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900538D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 361.9 × 70.3 × 294.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900538D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900538D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-dual-cmp-lug-no-ft-2-4-0-mcm-lgp240-5dc651954c%3Aabb-6495df8055251b0e0e6b/download?source=1))
+- Source-model envelope: 361.9 × 70.3 × 294.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-dual-cmp-lug-no-ft-2-4-0-mcm-lgp240-5dc651954c%3Aabb-6495df8055251b0e0e6b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900538D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900538D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-dual-cmp-lug-no-ft-2-4-0-mcm-lgp240-5dc651954c%3Aabb-6495df8055251b0e0e6b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-dual-cmp-lug-no-ft-2-4-0-mcm-lgp240-5dc651954c/abb-6495df8055251b0e0e6b)
 - Redistribution: unknown
 - Original SHA-256: 72a7c19f57d63a81447e93cf8d4567d14afa01a36af97286cca5307f26948399
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900538D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900538D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-dual-cmp-lug-no-ft-2-4-0-mcm-lgp240-5dc651954c%3Aabb-6495df8055251b0e0e6b/download?source=1)
 - Delivery: original; ZIP; 201612 bytes
 - Delivery SHA-256: 72a7c19f57d63a81447e93cf8d4567d14afa01a36af97286cca5307f26948399
 

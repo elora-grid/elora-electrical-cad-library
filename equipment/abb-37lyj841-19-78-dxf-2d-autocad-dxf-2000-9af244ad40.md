@@ -45,30 +45,30 @@ The supplied configuration is “37LYJ841\_19.78”. Keep those frame, mounting 
 - Source configurations grouped on this page: 37LYJ841\_19.78; 37LYJ841\_21.26; 37LYJ841\_18.63; 37LYJ841: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 37LYJ841\_19.78; 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Motor drawing designation (37LYJ841): HORZ 213-5TC TEFC M AEGIS INTERNAL SHAFT GROUND ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Drawing views (37LYJ841.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ841\_21.26; 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Model envelope: 37LYJ841\_21.26.step: 538.8 × 315.2 × 330.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ841\_18.63; 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_18.63&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_18.63&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Model envelope: 37LYJ841\_18.63.step: 472.1 × 315.2 × 330.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_18.63&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ841\_21.26; 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ841\_18.63; 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_18.63&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_18.63&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ841\_19.78; 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ841\_19.78; 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ841\_19.78; 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ841\_21.26; 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ841\_21.26; 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
+- Motor drawing designation (37LYJ841): HORZ 213-5TC TEFC M AEGIS INTERNAL SHAFT GROUND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A7fe885f128f7d738bd89/download?source=1))
+- Drawing views (37LYJ841.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A7fe885f128f7d738bd89/download?source=1))
+- Manufacturer reference: 37LYJ841\_21.26; 37LYJ841 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A03595ed919c531770880/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A03595ed919c531770880/download?source=1))
+- Model envelope: 37LYJ841\_21.26.step: 538.8 × 315.2 × 330.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A87dd6da78b00cee6fee1/download?source=1))
+- Manufacturer reference: 37LYJ841\_18.63; 37LYJ841 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A95da7b3fd69d58271a49/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A95da7b3fd69d58271a49/download?source=1))
+- Model envelope: 37LYJ841\_18.63.step: 472.1 × 315.2 × 330.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A95da7b3fd69d58271a49/download?source=1))
+- Manufacturer reference: 37LYJ841\_21.26; 37LYJ841 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A87dd6da78b00cee6fee1/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A87dd6da78b00cee6fee1/download?source=1))
+- Manufacturer reference: 37LYJ841 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A7fe885f128f7d738bd89/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A7fe885f128f7d738bd89/download?source=1))
+- Manufacturer reference: 37LYJ841\_18.63; 37LYJ841 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Afe679d83dfd79f0094d1/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Afe679d83dfd79f0094d1/download?source=1))
+- Manufacturer reference: 37LYJ841\_19.78; 37LYJ841 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A28c061518150a38d1c68/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A28c061518150a38d1c68/download?source=1))
+- Manufacturer reference: 37LYJ841\_19.78; 37LYJ841 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Afb15431b98ab44e1e787/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Afb15431b98ab44e1e787/download?source=1))
+- Manufacturer reference: 37LYJ841\_19.78; 37LYJ841 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A00949b04cc11c502cfc0/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A00949b04cc11c502cfc0/download?source=1))
+- Manufacturer reference: 37LYJ841\_21.26; 37LYJ841 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A9243656577aa04ab6f9b/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A9243656577aa04ab6f9b/download?source=1))
+- Manufacturer reference: 37LYJ841\_21.26; 37LYJ841 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Aea242a367e28e208e86e/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Aea242a367e28e208e86e/download?source=1))
 
 ## What the equipment does
 
@@ -155,7 +155,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 37LYJ841
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A7fe885f128f7d738bd89/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/7fe885f128f7d738bd89)
 - Redistribution: unknown
 - Original SHA-256: 7fe885f128f7d738bd8912394478d2741fc3b4bb69de32ad092e7ca2b30ee0a8
@@ -164,9 +164,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:31:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A7fe885f128f7d738bd89/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A7fe885f128f7d738bd89/download?source=1)
 - Delivery: original; PDF; 111917 bytes
 - Delivery SHA-256: 7fe885f128f7d738bd8912394478d2741fc3b4bb69de32ad092e7ca2b30ee0a8
 
@@ -174,7 +174,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYJ841\_19.78
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A7550d57061c156ecb91e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/7550d57061c156ecb91e)
 - Redistribution: unknown
 - Original SHA-256: 7550d57061c156ecb91ef6f7a83356d84bc7f0ba6ad276c2545459333ffe3a75
@@ -183,9 +183,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:14Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A7550d57061c156ecb91e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A7550d57061c156ecb91e/download?source=1)
 - Delivery: original; STEP; 7471849 bytes
 - Delivery SHA-256: 7550d57061c156ecb91ef6f7a83356d84bc7f0ba6ad276c2545459333ffe3a75
 
@@ -193,7 +193,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 37LYJ841\_21.26
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A03595ed919c531770880/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/03595ed919c531770880)
 - Redistribution: unknown
 - Original SHA-256: 03595ed919c531770880add0c67768f6373bf644f03dce87fe83b7e17dd30c00
@@ -202,9 +202,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:02:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A03595ed919c531770880/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A03595ed919c531770880/download?source=1)
 - Delivery: original; DXF; 1866601 bytes
 - Delivery SHA-256: 03595ed919c531770880add0c67768f6373bf644f03dce87fe83b7e17dd30c00
 
@@ -212,7 +212,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYJ841\_21.26
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A87dd6da78b00cee6fee1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/87dd6da78b00cee6fee1)
 - Redistribution: unknown
 - Original SHA-256: 87dd6da78b00cee6fee1e7a2bfc9aaaf7b9000a5f0aec59fe7aeff1842a21ab7
@@ -221,9 +221,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:35Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A87dd6da78b00cee6fee1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A87dd6da78b00cee6fee1/download?source=1)
 - Delivery: original; STEP; 7512307 bytes
 - Delivery SHA-256: 87dd6da78b00cee6fee1e7a2bfc9aaaf7b9000a5f0aec59fe7aeff1842a21ab7
 
@@ -231,7 +231,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYJ841\_18.63
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_18.63&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A95da7b3fd69d58271a49/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/95da7b3fd69d58271a49)
 - Redistribution: unknown
 - Original SHA-256: 95da7b3fd69d58271a49faab916f0875ced7be8b38a9b4c1ee5b23806b28182d
@@ -240,9 +240,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:51Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_18.63&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A95da7b3fd69d58271a49/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_18.63&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A95da7b3fd69d58271a49/download?source=1)
 - Delivery: original; STEP; 8201432 bytes
 - Delivery SHA-256: 95da7b3fd69d58271a49faab916f0875ced7be8b38a9b4c1ee5b23806b28182d
 
@@ -250,7 +250,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYJ841\_18.63
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_18.63&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Afe679d83dfd79f0094d1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/fe679d83dfd79f0094d1)
 - Redistribution: unknown
 - Original SHA-256: fe679d83dfd79f0094d1a14c11658383c433cc074d92739e86a205b3e3eb115e
@@ -259,9 +259,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_18.63&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Afe679d83dfd79f0094d1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_18.63&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Afe679d83dfd79f0094d1/download?source=1)
 - Delivery: original; SLDPRT; 2484197 bytes
 - Delivery SHA-256: fe679d83dfd79f0094d1a14c11658383c433cc074d92739e86a205b3e3eb115e
 
@@ -269,7 +269,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 37LYJ841\_19.78
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A28c061518150a38d1c68/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/28c061518150a38d1c68)
 - Redistribution: unknown
 - Original SHA-256: 28c061518150a38d1c68c27ca8a4470c1e687501606f9300d3df0d97b127d0ed
@@ -278,9 +278,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:19:54Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A28c061518150a38d1c68/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A28c061518150a38d1c68/download?source=1)
 - Delivery: original; IGS; 17815484 bytes
 - Delivery SHA-256: 28c061518150a38d1c68c27ca8a4470c1e687501606f9300d3df0d97b127d0ed
 
@@ -288,7 +288,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 37LYJ841\_19.78
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Afb15431b98ab44e1e787/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/fb15431b98ab44e1e787)
 - Redistribution: unknown
 - Original SHA-256: fb15431b98ab44e1e787cbe28f929cfc7fc620e791e2bf95ce541e020fd36894
@@ -297,9 +297,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:26Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Afb15431b98ab44e1e787/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Afb15431b98ab44e1e787/download?source=1)
 - Delivery: original; SAT; 7120094 bytes
 - Delivery SHA-256: fb15431b98ab44e1e787cbe28f929cfc7fc620e791e2bf95ce541e020fd36894
 
@@ -307,7 +307,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYJ841\_19.78
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A00949b04cc11c502cfc0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/00949b04cc11c502cfc0)
 - Redistribution: unknown
 - Original SHA-256: 00949b04cc11c502cfc0a7c2cfe8a41a5078ad9b498f473be5e85fb0a8c24a3b
@@ -316,9 +316,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A00949b04cc11c502cfc0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A00949b04cc11c502cfc0/download?source=1)
 - Delivery: original; SLDPRT; 2246612 bytes
 - Delivery SHA-256: 00949b04cc11c502cfc0a7c2cfe8a41a5078ad9b498f473be5e85fb0a8c24a3b
 
@@ -326,7 +326,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 37LYJ841\_21.26
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A9243656577aa04ab6f9b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/9243656577aa04ab6f9b)
 - Redistribution: unknown
 - Original SHA-256: 9243656577aa04ab6f9ba15e4f9f46289b5c11fe701a4835a8e8c5925a7e03a5
@@ -335,9 +335,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A9243656577aa04ab6f9b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3A9243656577aa04ab6f9b/download?source=1)
 - Delivery: original; SAT; 7169448 bytes
 - Delivery SHA-256: 9243656577aa04ab6f9ba15e4f9f46289b5c11fe701a4835a8e8c5925a7e03a5
 
@@ -345,7 +345,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYJ841\_21.26
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Aea242a367e28e208e86e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/ea242a367e28e208e86e)
 - Redistribution: unknown
 - Original SHA-256: ea242a367e28e208e86e48c47bcfbb82243f4e65ab05d0f5d3397bdeb805254c
@@ -354,9 +354,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:31Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Aea242a367e28e208e86e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40%3Aea242a367e28e208e86e/download?source=1)
 - Delivery: original; SLDPRT; 2282581 bytes
 - Delivery SHA-256: ea242a367e28e208e86e48c47bcfbb82243f4e65ab05d0f5d3397bdeb805254c
 

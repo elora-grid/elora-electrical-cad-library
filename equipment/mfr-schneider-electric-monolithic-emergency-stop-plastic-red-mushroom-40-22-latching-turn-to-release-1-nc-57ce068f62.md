@@ -37,8 +37,8 @@ Use the manufacturer configuration named Monolithic emergency stop, plastic, red
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Monolithic emergency stop, plastic, red mushroom Ø40, Ø22, latching turn to release, 1 NC ([source](https://www.se.com/us/en/download/document/XB7NS8442-3d/))
-- Source document: XB7NS8442-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XB7NS8442-3d&p_enDocType=CAD))
-- Source-model envelope: 40 × 77.4 × 40 mm ([source](https://download.se.com/files?p_Doc_Ref=XB7NS8442-3d&p_enDocType=CAD))
+- Source document: XB7NS8442-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-emergency-stop-plastic-red-mushroom-40-22-latching-turn-to-release-1-nc-57ce068f62%3Ase-45d30e213e7406ebc9de/download?source=1))
+- Source-model envelope: 40 × 77.4 × 40 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-emergency-stop-plastic-red-mushroom-40-22-latching-turn-to-release-1-nc-57ce068f62%3Ase-45d30e213e7406ebc9de/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB7NS8442-3d/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB7NS8442-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-emergency-stop-plastic-red-mushroom-40-22-latching-turn-to-release-1-nc-57ce068f62%3Ase-45d30e213e7406ebc9de/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-monolithic-emergency-stop-plastic-red-mushroom-40-22-latching-turn-to-release-1-nc-57ce068f62/se-45d30e213e7406ebc9de)
 - Redistribution: unknown
 - Original SHA-256: 3f696fca2184f6fa6c327c2f76d9a042ec4153f731c3c3bd907ecde6002859aa
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB7NS8442-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB7NS8442-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-emergency-stop-plastic-red-mushroom-40-22-latching-turn-to-release-1-nc-57ce068f62%3Ase-45d30e213e7406ebc9de/download?source=1)
 - Delivery: source-bundle; ZIP; 78309 bytes
 - Delivery SHA-256: ee2362c466c56c3978fba4d34a4833ca42bc9a9205826b7ccc7623496ff8c378
 

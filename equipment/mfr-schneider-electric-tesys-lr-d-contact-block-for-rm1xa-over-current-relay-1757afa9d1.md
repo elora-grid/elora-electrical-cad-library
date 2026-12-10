@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LR.D - Contact block for RM1XA ov
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LR.D - Contact block for RM1XA over-current relay ([source](https://www.se.com/us/en/download/document/MCADPD0005200_3D-CAD/))
-- Source document: MCADPD0005200\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005200_2D-front.dxf&p_Doc_Ref=MCADPD0005200_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005200\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005200_3D-simplified.stp&p_Doc_Ref=MCADPD0005200_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 63.3 × 44.3 × 23 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005200_3D-simplified.stp&p_Doc_Ref=MCADPD0005200_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005200\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-contact-block-for-rm1xa-over-current-relay-1757afa9d1%3Ase-14807f1b18fd5ffa1cb4/download?source=1))
+- Source document: MCADPD0005200\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-contact-block-for-rm1xa-over-current-relay-1757afa9d1%3Ase-19bdd365fc001ac1c7a6/download?source=1))
+- Source-model envelope: 63.3 × 44.3 × 23 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-contact-block-for-rm1xa-over-current-relay-1757afa9d1%3Ase-19bdd365fc001ac1c7a6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005200_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005200_2D-front.dxf&p_Doc_Ref=MCADPD0005200_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-contact-block-for-rm1xa-over-current-relay-1757afa9d1%3Ase-14807f1b18fd5ffa1cb4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr-d-contact-block-for-rm1xa-over-current-relay-1757afa9d1/se-14807f1b18fd5ffa1cb4)
 - Redistribution: unknown
 - Original SHA-256: 1e18d2d308c8e73ea3414304ac317f1b4269090b739c5b2b3024cfe523442f44
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005200_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005200_2D-front.dxf&p_Doc_Ref=MCADPD0005200_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-contact-block-for-rm1xa-over-current-relay-1757afa9d1%3Ase-14807f1b18fd5ffa1cb4/download?source=1)
 - Delivery: original; DXF; 18205 bytes
 - Delivery SHA-256: 1e18d2d308c8e73ea3414304ac317f1b4269090b739c5b2b3024cfe523442f44
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005200_3D-simplified.stp&p_Doc_Ref=MCADPD0005200_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-contact-block-for-rm1xa-over-current-relay-1757afa9d1%3Ase-19bdd365fc001ac1c7a6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr-d-contact-block-for-rm1xa-over-current-relay-1757afa9d1/se-19bdd365fc001ac1c7a6)
 - Redistribution: unknown
 - Original SHA-256: df9b538d9327c67145b574ed4147b4a9ae7d22f7ae078fc7a60204763e55641e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005200_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005200_3D-simplified.stp&p_Doc_Ref=MCADPD0005200_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-contact-block-for-rm1xa-over-current-relay-1757afa9d1%3Ase-19bdd365fc001ac1c7a6/download?source=1)
 - Delivery: source-bundle; ZIP; 26835 bytes
 - Delivery SHA-256: 93731fba5bdad5f82f23e9fae6628e40cf3e5d65d11d9e740e67d97e98f3272f
 

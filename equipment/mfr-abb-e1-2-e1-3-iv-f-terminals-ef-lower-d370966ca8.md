@@ -38,8 +38,8 @@ E1.2 3D Drawing Emax 2
 
 - Manufacturer configuration: E1.2 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0046&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E1.2/E1.3 IV F TERMINALS EF LOWER ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0046&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0046; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0046&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 268.5 × 100 × 145 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0046&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0046; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-e1-3-iv-f-terminals-ef-lower-d370966ca8%3Aabb-f0f12fb1b4bb82f95778/download?source=1))
+- Source-model envelope: 268.5 × 100 × 145 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-e1-3-iv-f-terminals-ef-lower-d370966ca8%3Aabb-f0f12fb1b4bb82f95778/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0046&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0046&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-e1-3-iv-f-terminals-ef-lower-d370966ca8%3Aabb-f0f12fb1b4bb82f95778/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e1-2-e1-3-iv-f-terminals-ef-lower-d370966ca8/abb-f0f12fb1b4bb82f95778)
 - Redistribution: unknown
 - Original SHA-256: 4ab4e448936de8d196f0dc308d2d3633756c6e42ec7af924df7aba3972c23a38
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0046&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0046&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-e1-3-iv-f-terminals-ef-lower-d370966ca8%3Aabb-f0f12fb1b4bb82f95778/download?source=1)
 - Delivery: source-bundle; ZIP; 130354 bytes
 - Delivery SHA-256: d9164391e5122b82c5cf96726d5a71f44568ddb836f09c44b93f228587e25d19
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0046.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0046&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-e1-3-iv-f-terminals-ef-lower-d370966ca8%3Aabb-f0f12fb1b4bb82f95778/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 4ab4e448936de8d196f0dc308d2d3633756c6e42ec7af924df7aba3972c23a38
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0046&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0046&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-e1-3-iv-f-terminals-ef-lower-d370966ca8%3Aabb-f0f12fb1b4bb82f95778/download?source=1)
 - Delivery: converted; DXF; 187050 bytes
 - Delivery SHA-256: ff22718da8cd3043a751bd64ed4b77e1ba73f48ab97b5d5e033276d6fabc5d6b
 

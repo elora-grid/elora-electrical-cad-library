@@ -37,8 +37,8 @@ Dimension Drawing
 
 - Manufacturer configuration: Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505022D3501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: VEM4 mechanical interlock set with AF09...AF38 contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505022D3501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505022D3501.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505022D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: 1SBB505022D3501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505022D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB505022D3501.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-vem4-mechanical-interlock-set-with-af09-af38-contactors-110a0bc6a1%3Aabb-289b84448dfae0c1280c/download?source=1))
+- Source document: 1SBB505022D3501.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-vem4-mechanical-interlock-set-with-af09-af38-contactors-110a0bc6a1%3Aabb-7f699c510dfbcb34fee1/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505022D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-vem4-mechanical-interlock-set-with-af09-af38-contactors-110a0bc6a1%3Aabb-289b84448dfae0c1280c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-vem4-mechanical-interlock-set-with-af09-af38-contactors-110a0bc6a1/abb-289b84448dfae0c1280c)
 - Redistribution: unknown
 - Original SHA-256: 1d2b973ae991e159b855ead843f4f44c0c8be28c0ff104f7651e6784826718df
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505022D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505022D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-vem4-mechanical-interlock-set-with-af09-af38-contactors-110a0bc6a1%3Aabb-289b84448dfae0c1280c/download?source=1)
 - Delivery: source-bundle; ZIP; 274997 bytes
 - Delivery SHA-256: 84bd7b63dfe7e6008e2b48326290aa9d7efa697f1640fb81ab52ee81703eb80e
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505022D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-vem4-mechanical-interlock-set-with-af09-af38-contactors-110a0bc6a1%3Aabb-7f699c510dfbcb34fee1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-vem4-mechanical-interlock-set-with-af09-af38-contactors-110a0bc6a1/abb-7f699c510dfbcb34fee1)
 - Redistribution: unknown
 - Original SHA-256: d504c1f7640c19fb2f858852241f34ace609fff398d4b906ae7f8d492b88b8bc
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505022D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505022D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-vem4-mechanical-interlock-set-with-af09-af38-contactors-110a0bc6a1%3Aabb-7f699c510dfbcb34fee1/download?source=1)
 - Delivery: original; PDF; 103598 bytes
 - Delivery SHA-256: d504c1f7640c19fb2f858852241f34ace609fff398d4b906ae7f8d492b88b8bc
 

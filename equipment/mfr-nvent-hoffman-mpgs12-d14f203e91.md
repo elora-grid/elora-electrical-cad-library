@@ -36,7 +36,7 @@ Use the manufacturer configuration named MPGS12.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MPGS12 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 1200 × 988.3 × 495.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS12-3D-CAD-Block.stp))
+- Source-model envelope: 1200 × 988.3 × 495.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12-d14f203e91%3Anhp-204856/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MPGS12-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12-d14f203e91%3Anhp-179075/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-mpgs12-d14f203e91/nhp-179075)
 - Redistribution: unknown
 - Original SHA-256: bb98d2f00aa101491b3885d5ac6ece4b78fd3abcbf42f0f71e163abe0e74286b
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T09:22:39.367798+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MPGS12-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12-d14f203e91%3Anhp-179075/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MPGS12-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12-d14f203e91%3Anhp-179075/download?source=1)
 - Delivery: source-bundle; ZIP; 916493 bytes
 - Delivery SHA-256: e528e10325f6c4d20a1455c9685d6db26210bb77332c5386370d528dbbac7c56
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS12-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12-d14f203e91%3Anhp-204856/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-mpgs12-d14f203e91/nhp-204856)
 - Redistribution: unknown
 - Original SHA-256: 134b5f3edfbbe80a79a0f35549bec2073ea43bbbd57cb1f2a5684f875fb0ec5d
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:32:34.091205+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS12-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12-d14f203e91%3Anhp-204856/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS12-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs12-d14f203e91%3Anhp-204856/download?source=1)
 - Delivery: source-bundle; ZIP; 606799 bytes
 - Delivery SHA-256: 0957c01653bdee37f21ef3fa00476ede6f22af481c449f32470fbc027380fa3e
 

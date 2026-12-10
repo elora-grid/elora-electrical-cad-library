@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://lovatoelectric.hr/wp-content/uploads/2025/01/CAD_Grebenaste_sklopke_Velicina_A0.dwg_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/lovato-native-e087ecec50fa3a46a142%3Anative-e045d68725cb1ee27ef1d228-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/lovato-native-e087ecec50fa3a46a142/native-e045d68725cb1ee27ef1d228-zip)
 - Redistribution: unknown
 - Original SHA-256: e045d68725cb1ee27ef1d2281cfcf4d87385b82c79e5fffb424f2b2eaa3fcafe
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: LOVATO Electric
-- [Hosting evidence](https://lovatoelectric.hr/wp-content/uploads/2025/01/CAD_Grebenaste_sklopke_Velicina_A0.dwg_.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/lovato-native-e087ecec50fa3a46a142%3Anative-e045d68725cb1ee27ef1d228-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://lovatoelectric.hr/wp-content/uploads/2025/01/CAD_Grebenaste_sklopke_Velicina_A0.dwg_.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/lovato-native-e087ecec50fa3a46a142%3Anative-e045d68725cb1ee27ef1d228-zip/download?source=1)
 - Delivery: original; ZIP; 224417 bytes
 - Delivery SHA-256: e045d68725cb1ee27ef1d2281cfcf4d87385b82c79e5fffb424f2b2eaa3fcafe
 

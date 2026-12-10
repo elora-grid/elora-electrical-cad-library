@@ -37,7 +37,7 @@ OT1000E12C, OT1000E12CP, OT1250E12C, OT1250E12CP, dxf-file, transfer switch, tra
 
 - Manufacturer configuration: OT1000E12C, OT1000E12CP, OT1250E12C, OT1250E12CP, dxf-file, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303110F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT1000 1250E12C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303110F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC303110F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303110F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC303110F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot1000-1250e12c-c1c1dc9f0d%3Aabb-550979a26998dfa7e3b5/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303110F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot1000-1250e12c-c1c1dc9f0d%3Aabb-550979a26998dfa7e3b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot1000-1250e12c-c1c1dc9f0d/abb-550979a26998dfa7e3b5)
 - Redistribution: unknown
 - Original SHA-256: 2a60ae5ba22dce8cebc8deb653ebe68db301fcecaecc5f02ae7138cabbf1cf67
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303110F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303110F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot1000-1250e12c-c1c1dc9f0d%3Aabb-550979a26998dfa7e3b5/download?source=1)
 - Delivery: original; DXF; 3211397 bytes
 - Delivery SHA-256: 2a60ae5ba22dce8cebc8deb653ebe68db301fcecaecc5f02ae7138cabbf1cf67
 

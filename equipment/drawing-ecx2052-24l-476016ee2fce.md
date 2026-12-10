@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ECX2052-24L.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/22mm_metal_pilot.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ecx2052-24l-476016ee2fce%3Acad-ecx2052-24l-dwg-67eab8046c7021/download?source=1)
 - Archive member: ECX2052-24L.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

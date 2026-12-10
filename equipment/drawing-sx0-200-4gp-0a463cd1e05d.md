@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SX0\_200 4GP.STEP; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/217/SX0_4GP.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sx0-200-4gp-0a463cd1e05d%3Areviewed-aca44c0a07d8c4e85233/download?source=1)
 - Archive member: SX0\_200 4GP.STEP
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-sx0-200-4gp-0a463cd1e05d/reviewed-aca44c0a07d8c4e85233)
 - Redistribution: unknown
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains s0-200.dwg; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/128/sx_2d.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sx0-200-4gp-0a463cd1e05d%3Areviewed-155784f69bde87822c27/download?source=1)
 - Archive member: s0-200.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-sx0-200-4gp-0a463cd1e05d/reviewed-155784f69bde87822c27)
 - Redistribution: unknown

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10006/VAB_LOD200_AllSizes.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-vab-fans%3Agreenheck-vab-lod200-allsizes-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-vab-fans/greenheck-vab-lod200-allsizes-zip)
 - Redistribution: unknown
 - Original SHA-256: e2a9a8a285de50d748a0a64d82cddd6ade4daf499214ce4cb84795b3da1f11ea
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 3D CAD geometry
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/VAB-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-vab-fans%3Agreenheck-vab-3d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-vab-fans/greenheck-vab-3d-dwg)
 - Redistribution: unknown
 - Original SHA-256: c51ded55edc00eb48e24eebb0e91ab51cdb0d6d8a81eac47ff4448eb02276b89
@@ -140,7 +140,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (VAB-3D.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/VAB-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-vab-fans%3Agreenheck-vab-3d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c51ded55edc00eb48e24eebb0e91ab51cdb0d6d8a81eac47ff4448eb02276b89
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimensional CAD
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/VAB-18.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-vab-fans%3Agreenheck-vab-18-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-vab-fans/greenheck-vab-18-dwg)
 - Redistribution: unknown
 - Original SHA-256: f367ae19830b713f8b36d20bd4ab44fd019acd3868d138c476562a6f2ca6eb6d
@@ -180,7 +180,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (VAB-18.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/VAB-18.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-vab-fans%3Agreenheck-vab-18-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f367ae19830b713f8b36d20bd4ab44fd019acd3868d138c476562a6f2ca6eb6d

@@ -38,7 +38,7 @@ Manufacturer reference eq48-2d-cad-drawing.dwg; eq48-2d-pdf.pdf; eq48-3d-step-fi
 
 - Manufacturer reference: eq48-2d-cad-drawing.dwg; eq48-2d-pdf.pdf; eq48-3d-step-file.stp; eq48-3d-pdf.pdf ([source](https://www.deif.com/documentation/eq/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
-- Model envelope: eq48-3d-step-file.stp: 53 × 61.4 × 48 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/u0hnuz0n/eq48-3d-step-file.stp?rnd=134115524434370000&v=9))
+- Model envelope: eq48-3d-step-file.stp: 53 × 61.4 × 48 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-eq-3349b48df6%3A244dad399bf9d0f86eb4/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference eq48-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/hxenudc4/eq48-2d-cad-drawing.dwg?rnd=134115520969570000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-eq-3349b48df6%3A2f69d2ebd3e07057f00d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2f69d2ebd3e07057f00d106213f5756b74c8a8f7d0fda2c61678d8e5461aefb8
@@ -100,14 +100,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:06Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/hxenudc4/eq48-2d-cad-drawing.dwg?rnd=134115520969570000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-eq-3349b48df6%3A2f69d2ebd3e07057f00d/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### eq48-2d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference eq48-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/tcpafxkh/eq48-2d-pdf.pdf?rnd=134115522369530000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-eq-3349b48df6%3Aefb1953b7b4c923fab40/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: efb1953b7b4c923fab40505e42339f6c0d27e77919a9979a7642f8c87db0d0e3
@@ -115,14 +115,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:08Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/tcpafxkh/eq48-2d-pdf.pdf?rnd=134115522369530000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-eq-3349b48df6%3Aefb1953b7b4c923fab40/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### eq48-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference eq48-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/u0hnuz0n/eq48-3d-step-file.stp?rnd=134115524434370000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-eq-3349b48df6%3A244dad399bf9d0f86eb4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 244dad399bf9d0f86eb4ddbee6db34e4825393c16676b166ac62bab116a55d4e
@@ -130,14 +130,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:45Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/u0hnuz0n/eq48-3d-step-file.stp?rnd=134115524434370000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-eq-3349b48df6%3A244dad399bf9d0f86eb4/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### eq48-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference eq48-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/iw4oeaj1/eq48-3d-pdf.pdf?rnd=134115523399530000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-eq-3349b48df6%3A22cddb521d4493fc95a0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 22cddb521d4493fc95a00ee98a124a8999fa09bc0cf1f4b2ebb9205662614802
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:47Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/iw4oeaj1/eq48-3d-pdf.pdf?rnd=134115523399530000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-eq-3349b48df6%3A22cddb521d4493fc95a0/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

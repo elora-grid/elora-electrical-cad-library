@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic SC150 CT-LPVT/VT: Switch con
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic SC150 CT-LPVT/VT: Switch controller - 1/5 A - LPVT/VT sensors ([source](https://www.se.com/us/en/download/document/EMS59201_3D-CAD/))
-- Source document: EMS59201\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59201_2D-front.dxf&p_Doc_Ref=EMS59201_3D-CAD&p_enDocType=CAD))
-- Source document: EMS59201\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59201_3D-simplified.stp&p_Doc_Ref=EMS59201_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 145.9 × 141.8 mm ([source](https://download.se.com/files?p_File_Name=EMS59201_3D-simplified.stp&p_Doc_Ref=EMS59201_3D-CAD&p_enDocType=CAD))
+- Source document: EMS59201\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150-ct-lpvt-vt-switch-controller-1-5-a-lpvt-vt-sensors-93f86c64bc%3Ase-049aa8deaa25eec49efd/download?source=1))
+- Source document: EMS59201\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150-ct-lpvt-vt-switch-controller-1-5-a-lpvt-vt-sensors-93f86c64bc%3Ase-9d7f8801341c3b7c368f/download?source=1))
+- Source-model envelope: 45 × 145.9 × 141.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150-ct-lpvt-vt-switch-controller-1-5-a-lpvt-vt-sensors-93f86c64bc%3Ase-9d7f8801341c3b7c368f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EMS59201_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59201_2D-front.dxf&p_Doc_Ref=EMS59201_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150-ct-lpvt-vt-switch-controller-1-5-a-lpvt-vt-sensors-93f86c64bc%3Ase-049aa8deaa25eec49efd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-sc150-ct-lpvt-vt-switch-controller-1-5-a-lpvt-vt-sensors-93f86c64bc/se-049aa8deaa25eec49efd)
 - Redistribution: unknown
 - Original SHA-256: bf080fd9caab29857f44ae7c89e0dc6bd5f3e60a046364d3bf11b1a7e8784f84
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59201_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59201_2D-front.dxf&p_Doc_Ref=EMS59201_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150-ct-lpvt-vt-switch-controller-1-5-a-lpvt-vt-sensors-93f86c64bc%3Ase-049aa8deaa25eec49efd/download?source=1)
 - Delivery: original; DXF; 119145 bytes
 - Delivery SHA-256: bf080fd9caab29857f44ae7c89e0dc6bd5f3e60a046364d3bf11b1a7e8784f84
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59201_3D-simplified.stp&p_Doc_Ref=EMS59201_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150-ct-lpvt-vt-switch-controller-1-5-a-lpvt-vt-sensors-93f86c64bc%3Ase-9d7f8801341c3b7c368f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-sc150-ct-lpvt-vt-switch-controller-1-5-a-lpvt-vt-sensors-93f86c64bc/se-9d7f8801341c3b7c368f)
 - Redistribution: unknown
 - Original SHA-256: cb60ec7372e4c7c1fa75a47a77e461339f8d7400424067e72ec0f6fd1bfd90ae
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59201_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59201_3D-simplified.stp&p_Doc_Ref=EMS59201_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150-ct-lpvt-vt-switch-controller-1-5-a-lpvt-vt-sensors-93f86c64bc%3Ase-9d7f8801341c3b7c368f/download?source=1)
 - Delivery: source-bundle; ZIP; 309084 bytes
 - Delivery SHA-256: 9fc90cf18d9a621396cffcdbbf05016690d2be6e8909b1c3585b0b0719bfa165
 

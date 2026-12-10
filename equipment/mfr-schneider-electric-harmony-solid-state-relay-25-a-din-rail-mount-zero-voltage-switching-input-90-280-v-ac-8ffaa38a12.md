@@ -36,9 +36,9 @@ Use the manufacturer configuration named Harmony, Solid state relay, 25 A, DIN r
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony, Solid state relay, 25 A, DIN rail mount, zero voltage switching, input 90…280 V AC, output 24…300 V AC ([source](https://www.se.com/us/en/download/document/SSP1A125M7-3dCAD/))
-- Source document: SSP1A125M7-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1a125m7-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A125M7-3dCAD&p_enDocType=CAD))
-- Source document: SSP1A125M7-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1a125m7-3dCAD.stp&p_Doc_Ref=SSP1A125M7-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://download.se.com/files?p_File_Name=ssp1a125m7-3dCAD.stp&p_Doc_Ref=SSP1A125M7-3dCAD&p_enDocType=CAD))
+- Source document: SSP1A125M7-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-din-rail-mount-zero-voltage-switching-input-90-280-v-ac-8ffaa38a12%3Ase-18def6ac076ab568d278/download?source=1))
+- Source document: SSP1A125M7-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-din-rail-mount-zero-voltage-switching-input-90-280-v-ac-8ffaa38a12%3Ase-616bd68d5955cc83f7ec/download?source=1))
+- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-din-rail-mount-zero-voltage-switching-input-90-280-v-ac-8ffaa38a12%3Ase-616bd68d5955cc83f7ec/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SSP1A125M7-3dCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1a125m7-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A125M7-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-din-rail-mount-zero-voltage-switching-input-90-280-v-ac-8ffaa38a12%3Ase-18def6ac076ab568d278/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-25-a-din-rail-mount-zero-voltage-switching-input-90-280-v-ac-8ffaa38a12/se-18def6ac076ab568d278)
 - Redistribution: unknown
 - Original SHA-256: 3d2302e1dab9f993b384e17958439dd1ea400f1fadc841c32debea89ee4e858e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1A125M7-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1a125m7-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A125M7-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-din-rail-mount-zero-voltage-switching-input-90-280-v-ac-8ffaa38a12%3Ase-18def6ac076ab568d278/download?source=1)
 - Delivery: original; DXF; 120526 bytes
 - Delivery SHA-256: 3d2302e1dab9f993b384e17958439dd1ea400f1fadc841c32debea89ee4e858e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1a125m7-3dCAD.stp&p_Doc_Ref=SSP1A125M7-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-din-rail-mount-zero-voltage-switching-input-90-280-v-ac-8ffaa38a12%3Ase-616bd68d5955cc83f7ec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-25-a-din-rail-mount-zero-voltage-switching-input-90-280-v-ac-8ffaa38a12/se-616bd68d5955cc83f7ec)
 - Redistribution: unknown
 - Original SHA-256: c67241f08a519cce61aecf6f1284b38767e1be8499b79207722e1e5946b5916d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1A125M7-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1a125m7-3dCAD.stp&p_Doc_Ref=SSP1A125M7-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-din-rail-mount-zero-voltage-switching-input-90-280-v-ac-8ffaa38a12%3Ase-616bd68d5955cc83f7ec/download?source=1)
 - Delivery: source-bundle; ZIP; 835766 bytes
 - Delivery SHA-256: fa47f726f5f093d8cb08748406a55ef99ac02a43a44401d831018fb5a6b8d553
 

@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003217_2D-front.dxf&p_Doc_Ref=MCADPP0003217_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-surface-mount-cover-nema-1-68dfe206ff%3Anative-661f7f61602752fed14eaca8-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-surface-mount-cover-nema-1-68dfe206ff/native-661f7f61602752fed14eaca8-dxf)
 - Redistribution: unknown
 - Original SHA-256: 661f7f61602752fed14eaca8e5c6edae85bd38266c189db4154df8ba980c4b0b
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPP0003217_2D-front.dxf&p_Doc_Ref=MCADPP0003217_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-surface-mount-cover-nema-1-68dfe206ff%3Anative-661f7f61602752fed14eaca8-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003217_2D-front.dxf&p_Doc_Ref=MCADPP0003217_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-surface-mount-cover-nema-1-68dfe206ff%3Anative-661f7f61602752fed14eaca8-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 183460 bytes
 - Delivery SHA-256: 5666f51175ad2bc39ab5c0d67473600a94c976c6cba199ef1556a2f486c42647
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003217_3D-simplified.stp&p_Doc_Ref=MCADPP0003217_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-surface-mount-cover-nema-1-68dfe206ff%3Anative-d674cb83d536eb62a8c63f61-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-surface-mount-cover-nema-1-68dfe206ff/native-d674cb83d536eb62a8c63f61-step)
 - Redistribution: unknown
 - Original SHA-256: d674cb83d536eb62a8c63f61aebcd742a1148e72c1a6d670c29d99977bc7a8ad
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPP0003217_3D-simplified.stp&p_Doc_Ref=MCADPP0003217_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-surface-mount-cover-nema-1-68dfe206ff%3Anative-d674cb83d536eb62a8c63f61-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003217_3D-simplified.stp&p_Doc_Ref=MCADPP0003217_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-b-circuit-breaker-enclosure-surface-mount-cover-nema-1-68dfe206ff%3Anative-d674cb83d536eb62a8c63f61-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1350296 bytes
 - Delivery SHA-256: 50e01ea37d5d4c69c6d2b5a0c42c6e8b8f6f9727939a39f94d93dbc42c622b82
 

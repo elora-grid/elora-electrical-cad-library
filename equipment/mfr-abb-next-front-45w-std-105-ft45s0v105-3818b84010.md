@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900141D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT Front 45W STD 105 - FT45S0V105 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900141D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900141D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900141D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 1127.9 × 262.6 × 48.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900141D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900141D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-std-105-ft45s0v105-3818b84010%3Aabb-5105a8b0490e2580295d/download?source=1))
+- Source-model envelope: 1127.9 × 262.6 × 48.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-std-105-ft45s0v105-3818b84010%3Aabb-5105a8b0490e2580295d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900141D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900141D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-std-105-ft45s0v105-3818b84010%3Aabb-5105a8b0490e2580295d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-front-45w-std-105-ft45s0v105-3818b84010/abb-5105a8b0490e2580295d)
 - Redistribution: unknown
 - Original SHA-256: 9ebf23db0dc4c47fd9ca2e18ccf75138c37d795d310a6d47b09af2e6aad571de
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900141D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900141D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-std-105-ft45s0v105-3818b84010%3Aabb-5105a8b0490e2580295d/download?source=1)
 - Delivery: original; ZIP; 155250 bytes
 - Delivery SHA-256: 9ebf23db0dc4c47fd9ca2e18ccf75138c37d795d310a6d47b09af2e6aad571de
 

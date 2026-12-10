@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 36V ([source](https://www.meanwell.com/Upload/PDF/SE-600/SE-600-SPEC.PDF#page=1))
-- Rated Current: 16.6A ([source](https://www.meanwell.com/Upload/PDF/SE-600/SE-600-SPEC.PDF#page=1))
-- Rated Power: 597.6W ([source](https://www.meanwell.com/Upload/PDF/SE-600/SE-600-SPEC.PDF#page=1))
+- Dc Voltage: 36V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-se-600-datasheet/download))
+- Rated Current: 16.6A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-se-600-datasheet/download))
+- Rated Power: 597.6W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-se-600-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ SE-600-3D.zip is the original MEAN WELL archive. Open SE-600.stp inside it to pl
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=SE-600. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/SE-600/SE-600-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-se-600-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the SE-600 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/SE-600/SE-600-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-se-600-36%3Afamily-cad-d2be334e976bef95/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d2be334e976bef950e3d4d7e7fa15ce0610d42168c6bbd656ae6d109406a45ad

@@ -40,7 +40,7 @@ Manufacturer reference csq-3-rsq-3-2d-cad-drawing.dwg; csq-3-rsq-3-2d-pdf.pdf; c
 - Source configurations grouped on this page: CSQ-3; RSQ-3 ([source](https://www.deif.com/documentation/csq-3/))
 - Manufacturer reference: csq-3-rsq-3-2d-cad-drawing.dwg; csq-3-rsq-3-2d-pdf.pdf; csq-3-rsq-3-3d-step-file.stp; csq-3-rsq-3-3d-pdf.pdf ([source](https://www.deif.com/documentation/csq-3/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
-- Model envelope: csq-3-rsq-3-3d-step-file.stp: 96 × 96 × 82.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/uffafpeh/csq-3-rsq-3-3d-step-file.stp?rnd=133626783584470000&v=9))
+- Model envelope: csq-3-rsq-3-3d-step-file.stp: 96 × 96 × 82.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-csq-3-948fbec228%3Abbc2ef4b769997e70a42/download?source=1))
 - Manufacturer reference: csq-3-rsq-3-2d-cad-drawing.dwg; csq-3-rsq-3-2d-pdf.pdf; csq-3-rsq-3-3d-step-file.stp; csq-3-rsq-3-3d-pdf.pdf ([source](https://www.deif.com/documentation/rsq-3/))
 
 ## What the equipment does
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference csq-3-rsq-3-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/z2olvizy/csq-3-rsq-3-2d-cad-drawing.dwg?rnd=133929001971570000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-csq-3-948fbec228%3A4ee4ec6386d16473e371/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4ee4ec6386d16473e371700bf445b25653b196041136ab8a4f7e79368aaacdfe
@@ -103,14 +103,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:43Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/z2olvizy/csq-3-rsq-3-2d-cad-drawing.dwg?rnd=133929001971570000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-csq-3-948fbec228%3A4ee4ec6386d16473e371/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### csq-3-rsq-3-2d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference csq-3-rsq-3-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/pizdkk4e/csq-3-rsq-3-2d-pdf.pdf?rnd=133929003259200000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-csq-3-948fbec228%3Ac5434c5586d802a0c32e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c5434c5586d802a0c32ee6f24cbc1452c6a331a225f525646b5b3b846263a62d
@@ -118,14 +118,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:45Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/pizdkk4e/csq-3-rsq-3-2d-pdf.pdf?rnd=133929003259200000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-csq-3-948fbec228%3Ac5434c5586d802a0c32e/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### csq-3-rsq-3-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference csq-3-rsq-3-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/uffafpeh/csq-3-rsq-3-3d-step-file.stp?rnd=133626783584470000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-csq-3-948fbec228%3Abbc2ef4b769997e70a42/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: bbc2ef4b769997e70a428835e01bda126075d46c033ad3090086a7451cca18fd
@@ -133,14 +133,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:30Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/uffafpeh/csq-3-rsq-3-3d-step-file.stp?rnd=133626783584470000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-csq-3-948fbec228%3Abbc2ef4b769997e70a42/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### csq-3-rsq-3-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference csq-3-rsq-3-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/p3kjp2yw/csq-3-rsq-3-3d-pdf.pdf?rnd=133626782539570000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-csq-3-948fbec228%3A7ef891b8c1ae12241546/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7ef891b8c1ae1224154654f2be766a39ab9e759361ccf11f055117f289fce167
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:32Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/p3kjp2yw/csq-3-rsq-3-3d-pdf.pdf?rnd=133626782539570000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-csq-3-948fbec228%3A7ef891b8c1ae12241546/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

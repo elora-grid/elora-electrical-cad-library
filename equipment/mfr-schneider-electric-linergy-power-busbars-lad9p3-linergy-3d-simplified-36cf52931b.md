@@ -36,9 +36,9 @@ Use the manufacturer configuration named Linergy power busbars - LAD9P3 Linergy 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Linergy power busbars - LAD9P3 Linergy 3D-Simplified ([source](https://www.se.com/us/en/download/document/MCADPD0004363_3D-CAD/))
-- Source document: MCADPD0004363\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004363_2D-front.dxf&p_Doc_Ref=MCADPD0004363_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004363\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004363_3D-simplified.stp&p_Doc_Ref=MCADPD0004363_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.9 × 16.9 × 10.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004363_3D-simplified.stp&p_Doc_Ref=MCADPD0004363_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004363\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-power-busbars-lad9p3-linergy-3d-simplified-36cf52931b%3Ase-e894ec67b0ceb48fcc69/download?source=1))
+- Source document: MCADPD0004363\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-power-busbars-lad9p3-linergy-3d-simplified-36cf52931b%3Ase-d7283da629706d9e553a/download?source=1))
+- Source-model envelope: 44.9 × 16.9 × 10.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-power-busbars-lad9p3-linergy-3d-simplified-36cf52931b%3Ase-d7283da629706d9e553a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004363_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004363_2D-front.dxf&p_Doc_Ref=MCADPD0004363_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-power-busbars-lad9p3-linergy-3d-simplified-36cf52931b%3Ase-e894ec67b0ceb48fcc69/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-power-busbars-lad9p3-linergy-3d-simplified-36cf52931b/se-e894ec67b0ceb48fcc69)
 - Redistribution: unknown
 - Original SHA-256: 5f821335bbc6804923981ac0fdff6280e738c4e3ab3a3c74259f4a586b68dc49
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004363_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004363_2D-front.dxf&p_Doc_Ref=MCADPD0004363_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-power-busbars-lad9p3-linergy-3d-simplified-36cf52931b%3Ase-e894ec67b0ceb48fcc69/download?source=1)
 - Delivery: original; DXF; 29567 bytes
 - Delivery SHA-256: 5f821335bbc6804923981ac0fdff6280e738c4e3ab3a3c74259f4a586b68dc49
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004363_3D-simplified.stp&p_Doc_Ref=MCADPD0004363_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-power-busbars-lad9p3-linergy-3d-simplified-36cf52931b%3Ase-d7283da629706d9e553a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-power-busbars-lad9p3-linergy-3d-simplified-36cf52931b/se-d7283da629706d9e553a)
 - Redistribution: unknown
 - Original SHA-256: a3c379e5c34ed1bfa4e1a2d4083c25f4bc2eb55a9331175311312b7b31e88a63
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004363_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004363_3D-simplified.stp&p_Doc_Ref=MCADPD0004363_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-power-busbars-lad9p3-linergy-3d-simplified-36cf52931b%3Ase-d7283da629706d9e553a/download?source=1)
 - Delivery: source-bundle; ZIP; 92146 bytes
 - Delivery SHA-256: caab6216a5ab078b53913f94e19c810bee0c7c17d85c63a0cd07d336cc75d954
 

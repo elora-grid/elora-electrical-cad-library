@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301463F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot63-80f4c-2578fa804e%3Anative-35eeee3b96adc19e858655e7-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot63-80f4c-2578fa804e/native-35eeee3b96adc19e858655e7-dxf)
 - Redistribution: unknown
 - Original SHA-256: 35eeee3b96adc19e858655e7860d100f4a5df41016ddf5bd0dfeb0d5235bcd8a
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301463F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot63-80f4c-2578fa804e%3Anative-35eeee3b96adc19e858655e7-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301463F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot63-80f4c-2578fa804e%3Anative-35eeee3b96adc19e858655e7-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 157871 bytes
 - Delivery SHA-256: 4b66b6663c623c9b7f9ce08b32d807b95ff968458d61548c047be995b60ffadd
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Manufacturer IGES CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT63-80F4C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot63-80f4c-2578fa804e%3Anative-8b6534fe49001f05ba51f3f8-iges/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot63-80f4c-2578fa804e/native-8b6534fe49001f05ba51f3f8-iges)
 - Redistribution: unknown
 - Original SHA-256: 8b6534fe49001f05ba51f3f8819f7c726f22ad5d11ab3f144d86ca3255c3b8bd
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT63-80F4C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot63-80f4c-2578fa804e%3Anative-8b6534fe49001f05ba51f3f8-iges/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT63-80F4C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot63-80f4c-2578fa804e%3Anative-8b6534fe49001f05ba51f3f8-iges/download?source=1)
 - Delivery: source-bundle; ZIP; 751887 bytes
 - Delivery SHA-256: 0da547ce71d7ccee5aab403f2e9d35a51d00092bf3b3c594cf0186edbb1a5052
 

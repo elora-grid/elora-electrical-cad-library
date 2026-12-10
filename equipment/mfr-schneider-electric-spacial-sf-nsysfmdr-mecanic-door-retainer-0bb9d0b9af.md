@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spacial SF - NSYSFMDR - Mecanic door re
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spacial SF - NSYSFMDR - Mecanic door retainer ([source](https://www.se.com/us/en/download/document/NSYSFMDR_3D-CAD/))
-- Source document: NSYSFMDR\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYSFMDR_2D-front.dxf&p_Doc_Ref=NSYSFMDR_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFMDR\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYSFMDR_3D-Simplified.stp&p_Doc_Ref=NSYSFMDR_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 253.3 × 53 × 41.5 mm ([source](https://download.se.com/files?p_File_Name=NSYSFMDR_3D-Simplified.stp&p_Doc_Ref=NSYSFMDR_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSFMDR\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sf-nsysfmdr-mecanic-door-retainer-0bb9d0b9af%3Ase-45b9b7da739302b964f5/download?source=1))
+- Source document: NSYSFMDR\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sf-nsysfmdr-mecanic-door-retainer-0bb9d0b9af%3Ase-3f4c28da5000be843cf2/download?source=1))
+- Source-model envelope: 253.3 × 53 × 41.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sf-nsysfmdr-mecanic-door-retainer-0bb9d0b9af%3Ase-3f4c28da5000be843cf2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFMDR_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFMDR_2D-front.dxf&p_Doc_Ref=NSYSFMDR_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sf-nsysfmdr-mecanic-door-retainer-0bb9d0b9af%3Ase-45b9b7da739302b964f5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacial-sf-nsysfmdr-mecanic-door-retainer-0bb9d0b9af/se-45b9b7da739302b964f5)
 - Redistribution: unknown
 - Original SHA-256: 5bb9c268ee5802b684dfff628aa348b3f189f9d66d8beb1b5768f8d1516e4614
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFMDR_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFMDR_2D-front.dxf&p_Doc_Ref=NSYSFMDR_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sf-nsysfmdr-mecanic-door-retainer-0bb9d0b9af%3Ase-45b9b7da739302b964f5/download?source=1)
 - Delivery: original; DXF; 40297 bytes
 - Delivery SHA-256: 5bb9c268ee5802b684dfff628aa348b3f189f9d66d8beb1b5768f8d1516e4614
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFMDR_3D-Simplified.stp&p_Doc_Ref=NSYSFMDR_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sf-nsysfmdr-mecanic-door-retainer-0bb9d0b9af%3Ase-3f4c28da5000be843cf2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacial-sf-nsysfmdr-mecanic-door-retainer-0bb9d0b9af/se-3f4c28da5000be843cf2)
 - Redistribution: unknown
 - Original SHA-256: 38e6f193f4c07044faee76fc362e9470f71801e9a45cbdeae21e4fa1d5f99186
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFMDR_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFMDR_3D-Simplified.stp&p_Doc_Ref=NSYSFMDR_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sf-nsysfmdr-mecanic-door-retainer-0bb9d0b9af%3Ase-3f4c28da5000be843cf2/download?source=1)
 - Delivery: source-bundle; ZIP; 76182 bytes
 - Delivery SHA-256: e4384ba523a32e6986e1de39c7d682ef6e9338b7acadc5c2d0b4b843b600662a
 

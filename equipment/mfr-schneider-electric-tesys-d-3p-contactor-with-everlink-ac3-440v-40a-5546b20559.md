@@ -39,9 +39,9 @@ Use the manufacturer configuration named TeSys D - 3P CONTACTOR WITH EVERLINK AC
 
 - Manufacturer drawing identity: TeSys D - 3P CONTACTOR WITH EVERLINK AC3 440V 40A ([source](https://www.se.com/us/en/download/document/MCADPD0004422_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004422_3D-CAD/))
-- Source document: MCADPD0004422\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004422_2D-front.dxf&p_Doc_Ref=MCADPD0004422_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004422\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004422_3D-simplified.stp&p_Doc_Ref=MCADPD0004422_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54.8 × 120.7 × 116.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004422_3D-simplified.stp&p_Doc_Ref=MCADPD0004422_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004422\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-3p-contactor-with-everlink-ac3-440v-40a-5546b20559%3Ase-5e9876aace52fb525944/download?source=1))
+- Source document: MCADPD0004422\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-3p-contactor-with-everlink-ac3-440v-40a-5546b20559%3Ase-a4e9abef786573b92c84/download?source=1))
+- Source-model envelope: 54.8 × 120.7 × 116.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-3p-contactor-with-everlink-ac3-440v-40a-5546b20559%3Ase-a4e9abef786573b92c84/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004422_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004422_2D-front.dxf&p_Doc_Ref=MCADPD0004422_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-3p-contactor-with-everlink-ac3-440v-40a-5546b20559%3Ase-5e9876aace52fb525944/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-3p-contactor-with-everlink-ac3-440v-40a-5546b20559/se-5e9876aace52fb525944)
 - Redistribution: unknown
 - Original SHA-256: d033caead4dd780a3fd51494d5ec497e9a6a70aa2273799264f3dd80d357bd85
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004422_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004422_2D-front.dxf&p_Doc_Ref=MCADPD0004422_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-3p-contactor-with-everlink-ac3-440v-40a-5546b20559%3Ase-5e9876aace52fb525944/download?source=1)
 - Delivery: original; DXF; 42836 bytes
 - Delivery SHA-256: d033caead4dd780a3fd51494d5ec497e9a6a70aa2273799264f3dd80d357bd85
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004422_3D-simplified.stp&p_Doc_Ref=MCADPD0004422_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-3p-contactor-with-everlink-ac3-440v-40a-5546b20559%3Ase-a4e9abef786573b92c84/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-3p-contactor-with-everlink-ac3-440v-40a-5546b20559/se-a4e9abef786573b92c84)
 - Redistribution: unknown
 - Original SHA-256: f0dec647068969d05ddcd18e3b7c2130a57bea534ebd6132e6d79f6b6999d035
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004422_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004422_3D-simplified.stp&p_Doc_Ref=MCADPD0004422_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-3p-contactor-with-everlink-ac3-440v-40a-5546b20559%3Ase-a4e9abef786573b92c84/download?source=1)
 - Delivery: source-bundle; ZIP; 173566 bytes
 - Delivery SHA-256: ce7ec661254655dcc613a9dec0d75f3cc02dfb5325c5efade8035bf119cdf5ca
 

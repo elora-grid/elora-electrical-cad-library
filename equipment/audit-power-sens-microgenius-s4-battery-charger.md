@@ -80,7 +80,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Battery charger 3D geometry
-- [Official source](https://www.sens-usa.com/hubfs/Controlled%20Files/Drawings%20(STD)/3DCAD-S4-STD-STEP.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-power-sens-microgenius-s4-battery-charger%3Aaudit-power-sens-microgenius-s4-battery-charger-3dcad-s4-std-step-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: Not acquired
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.sens-usa.com/hubfs/Controlled%20Files/Drawings%20(STD)/3DCAD-S4-STD-STEP.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-power-sens-microgenius-s4-battery-charger%3Aaudit-power-sens-microgenius-s4-battery-charger-3dcad-s4-std-step-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/audit-power-sens-microgenius-s4-battery-charger/native-515aa93d99f7113f90c7ae73-step)
 - Redistribution: unknown
 - Original SHA-256: 515aa93d99f7113f90c7ae73682eb31c7799d78f0321f82365a0eceb7cc2edf2
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: SENS
-- [Hosting evidence](https://www.sens-usa.com/hubfs/Controlled%20Files/Drawings%20(STD)/3DCAD-S4-STD-STEP.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/audit-power-sens-microgenius-s4-battery-charger%3Aaudit-power-sens-microgenius-s4-battery-charger-3dcad-s4-std-step-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.sens-usa.com/hubfs/Controlled%20Files/Drawings%20(STD)/3DCAD-S4-STD-STEP.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/audit-power-sens-microgenius-s4-battery-charger%3Aaudit-power-sens-microgenius-s4-battery-charger-3dcad-s4-std-step-step/download?source=1)
 - Delivery: source-bundle; ZIP; 16426997 bytes
 - Delivery SHA-256: c96f719d862187ab20ea2341904a5954dd595571a23a2b6fe48b169d42466dc3
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named EasyPact TVS contactors of LC1E32-38 4P
 
 - Manufacturer drawing identity: EasyPact TVS contactors of LC1E32-38 4P ([source](https://www.se.com/us/en/download/document/MCADPD0004494_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0004494_3D-CAD/))
-- Source document: MCADPD0004494\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004494_2D-front.dxf&p_Doc_Ref=MCADPD0004494_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004494\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004494_3D-simplified.stp&p_Doc_Ref=MCADPD0004494_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 93.2 × 84 × 56.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004494_3D-simplified.stp&p_Doc_Ref=MCADPD0004494_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004494\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e32-38-4p-0f45c4cfbe%3Ase-b7fb726a5201218848b9/download?source=1))
+- Source document: MCADPD0004494\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e32-38-4p-0f45c4cfbe%3Ase-8cd31187c49b2c66ac17/download?source=1))
+- Source-model envelope: 93.2 × 84 × 56.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e32-38-4p-0f45c4cfbe%3Ase-8cd31187c49b2c66ac17/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004494_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004494_2D-front.dxf&p_Doc_Ref=MCADPD0004494_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e32-38-4p-0f45c4cfbe%3Ase-b7fb726a5201218848b9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e32-38-4p-0f45c4cfbe/se-b7fb726a5201218848b9)
 - Redistribution: unknown
 - Original SHA-256: cad17e0104828e9d89bfb280666af47f4b91ea4547032fc813434c9ab179cba9
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004494_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004494_2D-front.dxf&p_Doc_Ref=MCADPD0004494_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e32-38-4p-0f45c4cfbe%3Ase-b7fb726a5201218848b9/download?source=1)
 - Delivery: original; DXF; 36596 bytes
 - Delivery SHA-256: cad17e0104828e9d89bfb280666af47f4b91ea4547032fc813434c9ab179cba9
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004494_3D-simplified.stp&p_Doc_Ref=MCADPD0004494_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e32-38-4p-0f45c4cfbe%3Ase-8cd31187c49b2c66ac17/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e32-38-4p-0f45c4cfbe/se-8cd31187c49b2c66ac17)
 - Redistribution: unknown
 - Original SHA-256: 4b205c38ad15750353729ff9990f413b4849b163f27a6169b8cfe76e2231fa8d
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004494_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004494_3D-simplified.stp&p_Doc_Ref=MCADPD0004494_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e32-38-4p-0f45c4cfbe%3Ase-8cd31187c49b2c66ac17/download?source=1)
 - Delivery: source-bundle; ZIP; 836557 bytes
 - Delivery SHA-256: c74cd2138f3de0aedf698a4e93888541185c4012988a41ecdfe302440e640e2b
 

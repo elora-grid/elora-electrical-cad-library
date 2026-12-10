@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://cdn.automationdirect.com/static/drawings/3d/step/2787-2347.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/wago-article-2787-2347%3Anative-ee67158d0eb5c63a8edc0e65-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/wago-article-2787-2347/native-ee67158d0eb5c63a8edc0e65-step)
 - Redistribution: unknown
 - Original SHA-256: ee67158d0eb5c63a8edc0e6560936877230a44fc93df875185b38fed9e3a18ae
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: WAGO
 - [Hosting evidence](https://www.wago.com/us/power-supplies-ups-and-electronic-circuit-breakers/power-supply/p/2787-2347)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://cdn.automationdirect.com/static/drawings/3d/step/2787-2347.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/wago-article-2787-2347%3Anative-ee67158d0eb5c63a8edc0e65-step/download?source=1)
 - [Rights evidence](https://www.wago.com/us/power-supplies-ups-and-electronic-circuit-breakers/power-supply/p/2787-2347)
 - Delivery: original; STEP; 1144129 bytes
 - Delivery SHA-256: ee67158d0eb5c63a8edc0e6560936877230a44fc93df875185b38fed9e3a18ae

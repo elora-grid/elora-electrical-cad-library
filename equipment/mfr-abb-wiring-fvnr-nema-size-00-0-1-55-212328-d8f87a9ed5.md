@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912234D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212328-d8f87a9ed5%3Anative-e95de123ed3765d6d41f6469-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212328-d8f87a9ed5/native-e95de123ed3765d6d41f6469-pdf)
 - Redistribution: unknown
 - Original SHA-256: e95de123ed3765d6d41f6469d0add4ce0e12dec8d330446b150bff1a4312ddfc
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912234D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212328-d8f87a9ed5%3Anative-e95de123ed3765d6d41f6469-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912234D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212328-d8f87a9ed5%3Anative-e95de123ed3765d6d41f6469-pdf/download?source=1)
 - Delivery: original; PDF; 490613 bytes
 - Delivery SHA-256: e95de123ed3765d6d41f6469d0add4ce0e12dec8d330446b150bff1a4312ddfc
 

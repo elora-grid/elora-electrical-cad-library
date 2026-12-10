@@ -36,7 +36,7 @@ MicroFLO w/ Communication Terminal Board Generic RS-485 Wiring Guide
 
 - Manufacturer configuration: MicroFLO w/ Communication Terminal Board Generic RS-485 Wiring Guide ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101658&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: User - 2101658 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101658&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UD/2101658; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101658&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UD/2101658; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2101658-0bb2b93a4d%3Aabb-655ef5c07953ac9bdb78/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101658&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2101658-0bb2b93a4d%3Aabb-655ef5c07953ac9bdb78/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-user-2101658-0bb2b93a4d/abb-655ef5c07953ac9bdb78)
 - Redistribution: unknown
 - Original SHA-256: ecb96c7c16c4b33a47245126f9e861c22e437d588f633113435d78be55789be5
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101658&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101658&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2101658-0bb2b93a4d%3Aabb-655ef5c07953ac9bdb78/download?source=1)
 - Delivery: original; PDF; 133985 bytes
 - Delivery SHA-256: ecb96c7c16c4b33a47245126f9e861c22e437d588f633113435d78be55789be5
 

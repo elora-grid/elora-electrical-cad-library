@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PB1013.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/edisonpdb.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-pb1013-39cfeea3b8dc%3Acad-pb1013-dwg-eb4c03215ac5d9/download?source=1)
 - Archive member: Power Products/Edison Power Distribution Blocks/PB1013.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

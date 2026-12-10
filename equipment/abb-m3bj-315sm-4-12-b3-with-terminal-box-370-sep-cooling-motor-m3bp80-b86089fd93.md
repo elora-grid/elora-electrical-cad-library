@@ -36,8 +36,8 @@ Keep the terminal-box side, mounting code and accessories stated in “M3BJ 315S
 
 - Manufacturer reference: 3GZF500731-568 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-568&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-568&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 3GZF500731-568 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-568&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-568&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 3GZF500731-568 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-315sm-4-12-b3-with-terminal-box-370-sep-cooling-motor-m3bp80-b86089fd93%3A138b653e7a048a02cfd9/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-315sm-4-12-b3-with-terminal-box-370-sep-cooling-motor-m3bp80-b86089fd93%3A138b653e7a048a02cfd9/download?source=1))
 
 ## What the equipment does
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference 3GZF500731-568
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-568&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-315sm-4-12-b3-with-terminal-box-370-sep-cooling-motor-m3bp80-b86089fd93%3A138b653e7a048a02cfd9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-m3bj-315sm-4-12-b3-with-terminal-box-370-sep-cooling-motor-m3bp80-b86089fd93/138b653e7a048a02cfd9)
 - Redistribution: unknown
 - Original SHA-256: 138b653e7a048a02cfd9cf2720470433ded15e68d08571664fcb62df877fa752
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:05:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-568&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-315sm-4-12-b3-with-terminal-box-370-sep-cooling-motor-m3bp80-b86089fd93%3A138b653e7a048a02cfd9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-568&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-315sm-4-12-b3-with-terminal-box-370-sep-cooling-motor-m3bp80-b86089fd93%3A138b653e7a048a02cfd9/download?source=1)
 - Delivery: original; ZIP; 3280619 bytes
 - Delivery SHA-256: 138b653e7a048a02cfd9cf2720470433ded15e68d08571664fcb62df877fa752
 

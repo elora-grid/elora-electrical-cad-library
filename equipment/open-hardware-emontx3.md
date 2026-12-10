@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: enclosure/fascia/fascia.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/enclosure/fascia/fascia.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-de06c17d044d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-de06c17d044d)
 - Redistribution: permitted
 - Original SHA-256: f081d088c426e9ff957fafbcd7f24ef8e9d0378b73494d6cad4c62fc06969546
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/V3.2.x/emonTx V3.2.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.2.x/emonTx%20V3.2.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-40e077174c9d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-40e077174c9d)
 - Redistribution: permitted
 - Original SHA-256: bb9ac2cccb2e49cd44e78d41eaff2fb0125453f331824998c5351150dbdf797b
@@ -138,7 +138,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: hardware/V3.2.x/emonTx V3.2.sch
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.2.x/emonTx%20V3.2.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-63f3fddb6f36/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-63f3fddb6f36)
 - Redistribution: permitted
 - Original SHA-256: c58bec79426a1ca47172cf1385b6c4cd618b861e6c93326c41837b54cd5ded55
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/V3.4.0/emonTx V3.4.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.0/emonTx%20V3.4.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-06e417271fa8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-06e417271fa8)
 - Redistribution: permitted
 - Original SHA-256: 37f916e4f539fca2a58aae1da14b4993edce05784ac24d3c2fc36cae539f9f64
@@ -178,7 +178,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: hardware/V3.4.0/emonTx V3.4.sch
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.0/emonTx%20V3.4.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-d2bc1290e36c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-d2bc1290e36c)
 - Redistribution: permitted
 - Original SHA-256: da4e9d155286c1e158782b3255a911380f18c65a63463a1269bfeaf42a8162b6
@@ -198,7 +198,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/V3.4.1/emonTx V3.4.1.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.1/emonTx%20V3.4.1.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-9a9c80955f99/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-9a9c80955f99)
 - Redistribution: permitted
 - Original SHA-256: d33be007454a717246a781104b7ccaee7fb3c4b13c10c0192b8615b8f146a874
@@ -218,7 +218,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: hardware/V3.4.1/emonTx V3.4.1.sch
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.1/emonTx%20V3.4.1.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-2f2f786ce825/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-2f2f786ce825)
 - Redistribution: permitted
 - Original SHA-256: ae5688138591693e742cc20d40029db04a529ed6d86508e0f9b6b83b0b910367
@@ -238,7 +238,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/V3.4.2/emonTx V3.4.2.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.2/emonTx%20V3.4.2.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-9012c6aaf7af/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-9012c6aaf7af)
 - Redistribution: permitted
 - Original SHA-256: 133dab486eb535c0b3de561a6d1b097612b140dfb96540272af988978f90a4c0
@@ -258,7 +258,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: hardware/V3.4.2/emonTx V3.4.2.sch
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.2/emonTx%20V3.4.2.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-45be218be70d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-45be218be70d)
 - Redistribution: permitted
 - Original SHA-256: 6c0cef12a012a4f7b20eaddc1ce36f2a765368d25e9a3c1dfba5bd2f459bb1a6
@@ -278,7 +278,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/V3.4.3/emonTx V3.4.3.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.3/emonTx%20V3.4.3.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-1d9d44dccf1c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-1d9d44dccf1c)
 - Redistribution: permitted
 - Original SHA-256: d295f1c7f8038456fdf668d49b858727a9f39a5868767916489b3c4515a86b86
@@ -298,7 +298,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: hardware/V3.4.3/emonTx V3.4.3.sch
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.3/emonTx%20V3.4.3.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-de3947dc6aa0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-de3947dc6aa0)
 - Redistribution: permitted
 - Original SHA-256: d3f66ac6623a56621b189337d1ebfd309edbb2431e209f234dea547867d37152
@@ -318,7 +318,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/V3.4.4/emonTx V3.4.4.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.4/emonTx%20V3.4.4.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-811e0f97fa99/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-811e0f97fa99)
 - Redistribution: permitted
 - Original SHA-256: 3c8a124aa45454469422d9e290de3a93068c1b6075afec3013e43d87d1ff844a
@@ -338,7 +338,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: hardware/V3.4.4/emonTx V3.4.4.sch
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.4/emonTx%20V3.4.4.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-ce999c9dbef7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-ce999c9dbef7)
 - Redistribution: permitted
 - Original SHA-256: ac8b09b7024eb73609e2e8533f439ca6e4bfd2a84d01fe06c699aefe12da03d1
@@ -358,7 +358,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/V3.4.5/emonTx V3.4.5.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.5/emonTx%20V3.4.5.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-37597cfc986e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-37597cfc986e)
 - Redistribution: permitted
 - Original SHA-256: 6d0fd50c6fd08347f2c55e25868914b7e3aa3dffa09e062469b33932972fb025
@@ -378,7 +378,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: hardware/V3.4.5/emonTx V3.4.5.sch
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emontx3/411de96187900f694f9e8fefd7ba9a6e30ad99aa/hardware/V3.4.5/emonTx%20V3.4.5.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emontx3%3Aopen-hardware-emontx3-d840b8b53909/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emontx3/open-hardware-emontx3-d840b8b53909)
 - Redistribution: permitted
 - Original SHA-256: fde029ef39764892b3bc10129aa5e2f7df56e72c5bccf4ca75ca1c8bc1077fe1

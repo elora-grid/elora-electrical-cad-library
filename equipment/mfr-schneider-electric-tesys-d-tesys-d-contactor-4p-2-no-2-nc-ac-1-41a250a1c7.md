@@ -39,9 +39,9 @@ Use the manufacturer configuration named TeSys D - TeSys D contactor - 4P(2 NO +
 
 - Manufacturer drawing identity: TeSys D - TeSys D contactor - 4P(2 NO + 2 NC) - AC-1 ([source](https://www.se.com/us/en/download/document/MCADPD0004648_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0004648_3D-CAD/))
-- Source document: MCADPD0004648\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004648_2D-front.dxf&p_Doc_Ref=MCADPD0004648_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004648\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004648_3D-simplified.stp&p_Doc_Ref=MCADPD0004648_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 126.6 × 189.1 × 96 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004648_3D-simplified.stp&p_Doc_Ref=MCADPD0004648_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004648\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-d-contactor-4p-2-no-2-nc-ac-1-41a250a1c7%3Ase-76cb937df43a76bda0e3/download?source=1))
+- Source document: MCADPD0004648\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-d-contactor-4p-2-no-2-nc-ac-1-41a250a1c7%3Ase-90548c2e75119f880964/download?source=1))
+- Source-model envelope: 126.6 × 189.1 × 96 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-d-contactor-4p-2-no-2-nc-ac-1-41a250a1c7%3Ase-90548c2e75119f880964/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004648_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004648_2D-front.dxf&p_Doc_Ref=MCADPD0004648_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-d-contactor-4p-2-no-2-nc-ac-1-41a250a1c7%3Ase-76cb937df43a76bda0e3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-tesys-d-contactor-4p-2-no-2-nc-ac-1-41a250a1c7/se-76cb937df43a76bda0e3)
 - Redistribution: unknown
 - Original SHA-256: 056e3704d83079f49b48054f073698ddbf3535542cb9d11f28cabdfc78f9f01b
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004648_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004648_2D-front.dxf&p_Doc_Ref=MCADPD0004648_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-d-contactor-4p-2-no-2-nc-ac-1-41a250a1c7%3Ase-76cb937df43a76bda0e3/download?source=1)
 - Delivery: original; DXF; 40784 bytes
 - Delivery SHA-256: 056e3704d83079f49b48054f073698ddbf3535542cb9d11f28cabdfc78f9f01b
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004648_3D-simplified.stp&p_Doc_Ref=MCADPD0004648_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-d-contactor-4p-2-no-2-nc-ac-1-41a250a1c7%3Ase-90548c2e75119f880964/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-tesys-d-contactor-4p-2-no-2-nc-ac-1-41a250a1c7/se-90548c2e75119f880964)
 - Redistribution: unknown
 - Original SHA-256: 190646a7a4edf39d250949c5969ffedf12a748ed748efcf3cbbb86b8b184dcf7
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004648_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004648_3D-simplified.stp&p_Doc_Ref=MCADPD0004648_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-tesys-d-contactor-4p-2-no-2-nc-ac-1-41a250a1c7%3Ase-90548c2e75119f880964/download?source=1)
 - Delivery: source-bundle; ZIP; 437815 bytes
 - Delivery SHA-256: 0e584d0f4663efa4127d2b4dfb348c95984d064cf72fbd0c37a00fbcfde35020
 

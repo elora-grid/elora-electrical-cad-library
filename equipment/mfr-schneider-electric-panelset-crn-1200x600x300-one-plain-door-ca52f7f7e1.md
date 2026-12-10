@@ -37,9 +37,9 @@ Use the manufacturer configuration named PanelSeT CRN - 1200x600x300 one plain d
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT CRN - 1200x600x300 one plain door ([source](https://www.se.com/us/en/download/document/NSYCRN126300_3D-CAD/))
-- Source document: NSYCRN126300\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYCRN126300_2D-front.dxf&p_Doc_Ref=NSYCRN126300_3D-CAD&p_enDocType=CAD))
-- Source document: NSYCRN126300\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYCRN126300_3D-Simplified.stp&p_Doc_Ref=NSYCRN126300_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 600 × 1204.6 × 312.1 mm ([source](https://download.se.com/files?p_File_Name=NSYCRN126300_3D-Simplified.stp&p_Doc_Ref=NSYCRN126300_3D-CAD&p_enDocType=CAD))
+- Source document: NSYCRN126300\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x300-one-plain-door-ca52f7f7e1%3Ase-9c313c0d0c4917c80fb9/download?source=1))
+- Source document: NSYCRN126300\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x300-one-plain-door-ca52f7f7e1%3Ase-d18bbd4197801326cd31/download?source=1))
+- Source-model envelope: 600 × 1204.6 × 312.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x300-one-plain-door-ca52f7f7e1%3Ase-d18bbd4197801326cd31/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYCRN126300_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN126300_2D-front.dxf&p_Doc_Ref=NSYCRN126300_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x300-one-plain-door-ca52f7f7e1%3Ase-9c313c0d0c4917c80fb9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-1200x600x300-one-plain-door-ca52f7f7e1/se-9c313c0d0c4917c80fb9)
 - Redistribution: unknown
 - Original SHA-256: 18a1e873f51a3a132b8144aa19a564ae6334f0c1362cd624c9d2ecede22afe36
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYCRN126300_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN126300_2D-front.dxf&p_Doc_Ref=NSYCRN126300_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x300-one-plain-door-ca52f7f7e1%3Ase-9c313c0d0c4917c80fb9/download?source=1)
 - Delivery: original; DXF; 47018 bytes
 - Delivery SHA-256: 18a1e873f51a3a132b8144aa19a564ae6334f0c1362cd624c9d2ecede22afe36
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN126300_3D-Simplified.stp&p_Doc_Ref=NSYCRN126300_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x300-one-plain-door-ca52f7f7e1%3Ase-d18bbd4197801326cd31/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-1200x600x300-one-plain-door-ca52f7f7e1/se-d18bbd4197801326cd31)
 - Redistribution: unknown
 - Original SHA-256: e6aaff9b9f2c2df063ea16959824dec8811d71183b4dd0374395b4ba3f5c5dd7
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYCRN126300_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN126300_3D-Simplified.stp&p_Doc_Ref=NSYCRN126300_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1200x600x300-one-plain-door-ca52f7f7e1%3Ase-d18bbd4197801326cd31/download?source=1)
 - Delivery: source-bundle; ZIP; 701833 bytes
 - Delivery SHA-256: cdf2d4d7d62578132915a741ef53ed2228f0db5a4079859ee5622bba8168c6b5
 

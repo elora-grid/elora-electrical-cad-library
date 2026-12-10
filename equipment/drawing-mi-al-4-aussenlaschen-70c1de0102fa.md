@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_AL\_4\_Aussenlaschen.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-al-4-aussenlaschen-70c1de0102fa%3Areviewed-e1de3a4c8e682c38630f/download?source=1)
 - Archive member: Mi\_Zubehoer.zip!/Mi\_Zubehoer/Mi\_AL\_4\_Aussenlaschen.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_AL\_4\_Aussenlaschen.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Zubehoer.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-al-4-aussenlaschen-70c1de0102fa%3Areviewed-d721e5d9e6d9a13dc39f/download?source=1)
 - Archive member: Mi\_Zubehoer/Mi\_AL\_4\_Aussenlaschen.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZP-PDA-32-300.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pic.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zp-pda-32-300-410be32bffaf%3Acad-zp-pda-32-300-dwg-93e20acc394a0f/download?source=1)
 - Archive member: Enclosures and Wiring/ZIPport PIC/ZP-PDA-32-300.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

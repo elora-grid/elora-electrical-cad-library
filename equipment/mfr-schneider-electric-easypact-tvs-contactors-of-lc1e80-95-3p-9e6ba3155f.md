@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004502-3D_CAD_2D-front.dxf&p_Doc_Ref=MCADPD0004502_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e80-95-3p-9e6ba3155f%3Anative-775f86fc20b1fc058cf68d92-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e80-95-3p-9e6ba3155f/native-775f86fc20b1fc058cf68d92-dxf)
 - Redistribution: unknown
 - Original SHA-256: 775f86fc20b1fc058cf68d9211ea81b40154d1a5b97859b775cddcd8e15b2597
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004502-3D_CAD_2D-front.dxf&p_Doc_Ref=MCADPD0004502_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e80-95-3p-9e6ba3155f%3Anative-775f86fc20b1fc058cf68d92-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004502-3D_CAD_2D-front.dxf&p_Doc_Ref=MCADPD0004502_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e80-95-3p-9e6ba3155f%3Anative-775f86fc20b1fc058cf68d92-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 18922 bytes
 - Delivery SHA-256: 5547b701eba490e67522629aa133186f17835adc72f40cc2b43530080573843c
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004502-3D_simplified.stp&p_Doc_Ref=MCADPD0004502_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e80-95-3p-9e6ba3155f%3Anative-1f3e149c72207dfcdad7de94-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e80-95-3p-9e6ba3155f/native-1f3e149c72207dfcdad7de94-step)
 - Redistribution: unknown
 - Original SHA-256: 1f3e149c72207dfcdad7de940a25794d29f852e6df59a7bfc3116038e223a35b
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004502-3D_simplified.stp&p_Doc_Ref=MCADPD0004502_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e80-95-3p-9e6ba3155f%3Anative-1f3e149c72207dfcdad7de94-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004502-3D_simplified.stp&p_Doc_Ref=MCADPD0004502_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e80-95-3p-9e6ba3155f%3Anative-1f3e149c72207dfcdad7de94-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1038716 bytes
 - Delivery SHA-256: 52d3b97519b16442fe18bb5216964cbb54417ea4b618cf355fa70aee68ca36d8
 

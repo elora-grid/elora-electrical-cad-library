@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D mechanical model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C240xx/PS_C240xx.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c240xx%3Aaltech-ps-c240xx-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-ps-c240xx/altech-ps-c240xx-step)
 - Redistribution: unknown
 - Original SHA-256: 48379d4592fe898cd89dd47a0a1901a88364fdef5bdf6763751558e73969af49
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech Corporation
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C240xx/PS_C240xx.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c240xx%3Aaltech-ps-c240xx-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C240xx/PS_C240xx.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c240xx%3Aaltech-ps-c240xx-step/download?source=1)
 - Delivery: original; STEP; 4047407 bytes
 - Delivery SHA-256: 48379d4592fe898cd89dd47a0a1901a88364fdef5bdf6763751558e73969af49
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C240xx/PS_C240xx_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c240xx%3Aaltech-ps-c240xx-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 6db3c38fe97352d00bb9e69bdc20d3e7b3bea2e7190e3d04110a590cee73fc3a
@@ -115,13 +115,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PS\_C240xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C240xx/PS_C240xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c240xx%3Aaltech-ps-c240xx-dxf/download?source=1)
 
 ### PS\_C240xx\_D.dxf
 
 - Format: DXF
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C240xx/PS_C240xx_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c240xx%3Aaltech-ps-c240xx-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 458af51abfe8ff265232fcdc4794fbbe354c138d5ee607f76b43760c6549a396
@@ -130,6 +130,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PS\_C240xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PS_C240xx/PS_C240xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-c240xx%3Aaltech-ps-c240xx-dxf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

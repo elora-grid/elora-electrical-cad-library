@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT PLM Door for PLM75 w/ locking.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT PLM Door for PLM75 w/ locking ([source](https://www.se.com/us/en/download/document/NSYDPLM75G_3D-CAD/))
-- Source document: NSYDPLM75G\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM75G_2D-front.dxf&p_Doc_Ref=NSYDPLM75G_3D-CAD&p_enDocType=CAD))
-- Source document: NSYDPLM75G\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM75G_3D-simplified.stp&p_Doc_Ref=NSYDPLM75G_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 534 × 728 × 47.7 mm ([source](https://download.se.com/files?p_File_Name=NSYDPLM75G_3D-simplified.stp&p_Doc_Ref=NSYDPLM75G_3D-CAD&p_enDocType=CAD))
+- Source document: NSYDPLM75G\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm75-w-locking-d1d66a056d%3Ase-823285b9c841953cba97/download?source=1))
+- Source document: NSYDPLM75G\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm75-w-locking-d1d66a056d%3Ase-979914a4fc8fa2988312/download?source=1))
+- Source-model envelope: 534 × 728 × 47.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm75-w-locking-d1d66a056d%3Ase-979914a4fc8fa2988312/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYDPLM75G_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM75G_2D-front.dxf&p_Doc_Ref=NSYDPLM75G_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm75-w-locking-d1d66a056d%3Ase-823285b9c841953cba97/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-door-for-plm75-w-locking-d1d66a056d/se-823285b9c841953cba97)
 - Redistribution: unknown
 - Original SHA-256: dca6992d55da39108693945806476987980f15abc271980169624180e127074c
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM75G_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM75G_2D-front.dxf&p_Doc_Ref=NSYDPLM75G_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm75-w-locking-d1d66a056d%3Ase-823285b9c841953cba97/download?source=1)
 - Delivery: original; DXF; 23814 bytes
 - Delivery SHA-256: dca6992d55da39108693945806476987980f15abc271980169624180e127074c
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM75G_3D-simplified.stp&p_Doc_Ref=NSYDPLM75G_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm75-w-locking-d1d66a056d%3Ase-979914a4fc8fa2988312/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-door-for-plm75-w-locking-d1d66a056d/se-979914a4fc8fa2988312)
 - Redistribution: unknown
 - Original SHA-256: 4e12a7f15bd13ae86201f30daef9624c06f4780d608db81015a606874a78e197
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM75G_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM75G_3D-simplified.stp&p_Doc_Ref=NSYDPLM75G_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm75-w-locking-d1d66a056d%3Ase-979914a4fc8fa2988312/download?source=1)
 - Delivery: source-bundle; ZIP; 113592 bytes
 - Delivery SHA-256: bbc26a5e29b4ec7d93b0e57fe53390dfcf3741d5fdb0a2f72d27d24500096c89
 

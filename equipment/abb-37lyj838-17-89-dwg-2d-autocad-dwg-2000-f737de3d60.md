@@ -45,23 +45,23 @@ The supplied configuration is “37LYJ838\_17.89”. Keep those frame, mounting 
 - Source configurations grouped on this page: 37LYJ838\_17.89; 37LYJ838\_20.51; 37LYJ838\_20.52; 37LYJ838: Dimension Sheet; 37LYJ838\_19.01 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 37LYJ838\_17.89; 37LYJ838 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Model envelope: 37LYJ838\_17.89.step: 454.4 × 309.1 × 331.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Motor drawing designation (37LYJ838): HOR 213-5T TEFC M, AEGIS INT SHAFT GND ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ838\_17.89; 37LYJ838 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ838\_20.51; 37LYJ838 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_20.51&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_20.51&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ838\_20.52; 37LYJ838 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_20.52&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_20.52&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Model envelope: 37LYJ838\_20.52.step: 521.4 × 311.8 × 332.3 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_20.52&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ838 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ838\_17.89; 37LYJ838 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ838\_19.01; 37LYJ838 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYJ838\_19.01; 37LYJ838 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
+- Model envelope: 37LYJ838\_17.89.step: 454.4 × 309.1 × 331.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3Ae853928bc6d04489c77f/download?source=1))
+- Motor drawing designation (37LYJ838): HOR 213-5T TEFC M, AEGIS INT SHAFT GND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A20a8495e1992e45fdf68/download?source=1))
+- Manufacturer reference: 37LYJ838\_17.89; 37LYJ838 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3Ae853928bc6d04489c77f/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3Ae853928bc6d04489c77f/download?source=1))
+- Manufacturer reference: 37LYJ838\_20.51; 37LYJ838 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A868b48f3396c058b7a46/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A868b48f3396c058b7a46/download?source=1))
+- Manufacturer reference: 37LYJ838\_20.52; 37LYJ838 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A8b3b63dbd5b8b6174a1a/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A8b3b63dbd5b8b6174a1a/download?source=1))
+- Model envelope: 37LYJ838\_20.52.step: 521.4 × 311.8 × 332.3 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A8b3b63dbd5b8b6174a1a/download?source=1))
+- Manufacturer reference: 37LYJ838 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A20a8495e1992e45fdf68/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A20a8495e1992e45fdf68/download?source=1))
+- Manufacturer reference: 37LYJ838\_17.89; 37LYJ838 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A00fec548141113e6ab47/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A00fec548141113e6ab47/download?source=1))
+- Manufacturer reference: 37LYJ838\_19.01; 37LYJ838 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A9e886dd61dc251cd0ab1/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A9e886dd61dc251cd0ab1/download?source=1))
+- Manufacturer reference: 37LYJ838\_19.01; 37LYJ838 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A2b4f1b224694fbe83b26/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A2b4f1b224694fbe83b26/download?source=1))
 
 ## What the equipment does
 
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 37LYJ838
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A20a8495e1992e45fdf68/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60/20a8495e1992e45fdf68)
 - Redistribution: unknown
 - Original SHA-256: 20a8495e1992e45fdf68131dbd9b09347929dfbe3dada18d6998e5453f26fe77
@@ -154,9 +154,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:31:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A20a8495e1992e45fdf68/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A20a8495e1992e45fdf68/download?source=1)
 - Delivery: original; PDF; 114191 bytes
 - Delivery SHA-256: 20a8495e1992e45fdf68131dbd9b09347929dfbe3dada18d6998e5453f26fe77
 
@@ -164,7 +164,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYJ838\_17.89
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3Ae853928bc6d04489c77f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60/e853928bc6d04489c77f)
 - Redistribution: unknown
 - Original SHA-256: e853928bc6d04489c77f4a8db6ad8171fce33e88169f6deb7f47586e41887492
@@ -173,9 +173,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:46Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3Ae853928bc6d04489c77f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3Ae853928bc6d04489c77f/download?source=1)
 - Delivery: original; STEP; 3052606 bytes
 - Delivery SHA-256: e853928bc6d04489c77f4a8db6ad8171fce33e88169f6deb7f47586e41887492
 
@@ -183,7 +183,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 37LYJ838\_20.51
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_20.51&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A868b48f3396c058b7a46/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60/868b48f3396c058b7a46)
 - Redistribution: unknown
 - Original SHA-256: 868b48f3396c058b7a46bc26e92cb241e4f5db19865822c4ed0b97f673d0cd1b
@@ -192,9 +192,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:02:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_20.51&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A868b48f3396c058b7a46/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_20.51&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A868b48f3396c058b7a46/download?source=1)
 - Delivery: original; DXF; 1857264 bytes
 - Delivery SHA-256: 868b48f3396c058b7a46bc26e92cb241e4f5db19865822c4ed0b97f673d0cd1b
 
@@ -202,7 +202,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYJ838\_20.52
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_20.52&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A8b3b63dbd5b8b6174a1a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60/8b3b63dbd5b8b6174a1a)
 - Redistribution: unknown
 - Original SHA-256: 8b3b63dbd5b8b6174a1aaf74a26d5e6c235acb3b8ddd7e11864278ba673b82aa
@@ -211,9 +211,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:22Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_20.52&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A8b3b63dbd5b8b6174a1a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_20.52&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A8b3b63dbd5b8b6174a1a/download?source=1)
 - Delivery: original; STEP; 4383188 bytes
 - Delivery SHA-256: 8b3b63dbd5b8b6174a1aaf74a26d5e6c235acb3b8ddd7e11864278ba673b82aa
 
@@ -221,7 +221,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYJ838\_17.89
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A00fec548141113e6ab47/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60/00fec548141113e6ab47)
 - Redistribution: unknown
 - Original SHA-256: 00fec548141113e6ab4715e103b9bf1b915aafa1543c9f1f2b3a3eb28a70a686
@@ -230,9 +230,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:02:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A00fec548141113e6ab47/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A00fec548141113e6ab47/download?source=1)
 - Delivery: original; SLDPRT; 1661952 bytes
 - Delivery SHA-256: 00fec548141113e6ab4715e103b9bf1b915aafa1543c9f1f2b3a3eb28a70a686
 
@@ -240,7 +240,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 37LYJ838\_19.01
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A9e886dd61dc251cd0ab1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60/9e886dd61dc251cd0ab1)
 - Redistribution: unknown
 - Original SHA-256: 9e886dd61dc251cd0ab14149cb4b134265a05156cab34989586a07795d40314b
@@ -249,9 +249,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:21Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A9e886dd61dc251cd0ab1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A9e886dd61dc251cd0ab1/download?source=1)
 - Delivery: original; IGS; 7038880 bytes
 - Delivery SHA-256: 9e886dd61dc251cd0ab14149cb4b134265a05156cab34989586a07795d40314b
 
@@ -259,7 +259,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYJ838\_19.01
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A6218b0572c6319824977/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60/6218b0572c6319824977)
 - Redistribution: unknown
 - Original SHA-256: 6218b0572c6319824977fc89cd1fe5eaceeb434edcaec9fb61e2888d4ca34720
@@ -268,9 +268,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:06Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A6218b0572c6319824977/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A6218b0572c6319824977/download?source=1)
 - Delivery: original; STEP; 3052036 bytes
 - Delivery SHA-256: 6218b0572c6319824977fc89cd1fe5eaceeb434edcaec9fb61e2888d4ca34720
 
@@ -278,7 +278,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYJ838\_19.01
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A2b4f1b224694fbe83b26/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60/2b4f1b224694fbe83b26)
 - Redistribution: unknown
 - Original SHA-256: 2b4f1b224694fbe83b26c4f36361b91280c3394c18d00cbd52c4d0f3b3ad8164
@@ -287,9 +287,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:02:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A2b4f1b224694fbe83b26/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60%3A2b4f1b224694fbe83b26/download?source=1)
 - Delivery: original; SLDPRT; 1655808 bytes
 - Delivery SHA-256: 2b4f1b224694fbe83b26c4f36361b91280c3394c18d00cbd52c4d0f3b3ad8164
 

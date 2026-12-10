@@ -40,9 +40,9 @@ TeSys Deca independent mounting IP 20 cover for lug type terminals EN
 - Manufacturer configuration: TeSys Deca independent mounting IP 20 cover for lug type terminals EN ([source](https://www.se.com/us/en/download/document/LAD96570_CAD/))
 - Manufacturer drawing identity: TeSys Deca independent mounting IP 20 cover for lug type terminals ([source](https://www.se.com/us/en/download/document/LAD96570_CAD/))
 - Named ingress-protection rating: IP 20 ([source](https://www.se.com/us/en/download/document/LAD96570_CAD/))
-- Source document: LAD96570\_CAD; revision 1 ([source](https://download.se.com/files?p_File_Name=LAD96570_2D-front.dxf&p_Doc_Ref=LAD96570_CAD&p_enDocType=CAD))
-- Source document: LAD96570\_CAD; revision 1 ([source](https://download.se.com/files?p_File_Name=LAD96570_3D-simplified_asm.stp&p_Doc_Ref=LAD96570_CAD&p_enDocType=CAD))
-- Source-model envelope: 56 × 46.6 × 62 mm ([source](https://download.se.com/files?p_File_Name=LAD96570_3D-simplified_asm.stp&p_Doc_Ref=LAD96570_CAD&p_enDocType=CAD))
+- Source document: LAD96570\_CAD; revision 1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-independent-mounting-ip-20-cover-for-lug-type-terminals-27252783e3%3Ase-d4a5078d969ec253590a/download?source=1))
+- Source document: LAD96570\_CAD; revision 1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-independent-mounting-ip-20-cover-for-lug-type-terminals-27252783e3%3Ase-6a170fa47d715cc183d1/download?source=1))
+- Source-model envelope: 56 × 46.6 × 62 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-independent-mounting-ip-20-cover-for-lug-type-terminals-27252783e3%3Ase-6a170fa47d715cc183d1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LAD96570_CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD96570_2D-front.dxf&p_Doc_Ref=LAD96570_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-independent-mounting-ip-20-cover-for-lug-type-terminals-27252783e3%3Ase-d4a5078d969ec253590a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-independent-mounting-ip-20-cover-for-lug-type-terminals-27252783e3/se-d4a5078d969ec253590a)
 - Redistribution: unknown
 - Original SHA-256: 930358397a67b6ba522a2792ce0e6cae4bc884e62eb400bee80e6d2db4165d61
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD96570_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD96570_2D-front.dxf&p_Doc_Ref=LAD96570_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-independent-mounting-ip-20-cover-for-lug-type-terminals-27252783e3%3Ase-d4a5078d969ec253590a/download?source=1)
 - Delivery: original; DXF; 34127 bytes
 - Delivery SHA-256: 930358397a67b6ba522a2792ce0e6cae4bc884e62eb400bee80e6d2db4165d61
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD96570_3D-simplified_asm.stp&p_Doc_Ref=LAD96570_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-independent-mounting-ip-20-cover-for-lug-type-terminals-27252783e3%3Ase-6a170fa47d715cc183d1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-independent-mounting-ip-20-cover-for-lug-type-terminals-27252783e3/se-6a170fa47d715cc183d1)
 - Redistribution: unknown
 - Original SHA-256: 9ff13445d81f27cb93f901bfc2c8dbb5b49e55edf236726ea281568e64118678
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD96570_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD96570_3D-simplified_asm.stp&p_Doc_Ref=LAD96570_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-independent-mounting-ip-20-cover-for-lug-type-terminals-27252783e3%3Ase-6a170fa47d715cc183d1/download?source=1)
 - Delivery: source-bundle; ZIP; 77528 bytes
 - Delivery SHA-256: 4204a73cffe92bab1bfc467f110bc5a2c7401093af567a11bad282a2ae5e4be1
 

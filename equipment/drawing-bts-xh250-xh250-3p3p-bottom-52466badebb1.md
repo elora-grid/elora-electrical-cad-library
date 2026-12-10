@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-XH250\_XH250-3P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-xh250-xh250-3p3p-bottom-52466badebb1%3Acad-bts-xh250-xh250-3p3p-bottom-dwg-55fde676066b5e/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-XH250\_XH250-3P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-xh250-xh250-3p3p-bottom-52466badebb1/cad-bts-xh250-xh250-3p3p-bottom-dwg-55fde676066b5e)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-XH250\_XH250-3P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-xh250-xh250-3p3p-bottom-52466badebb1%3Acad-bts-xh250-xh250-3p3p-bottom-dwg-55fde676066b5e/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-XH250\_XH250-3P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-xh250-xh250-3p3p-bottom-52466badebb1/cad-bts-xh250-xh250-3p3p-front-dwg-e5b77451fed15f)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-XH250\_XH250-3P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-xh250-xh250-3p3p-bottom-52466badebb1%3Acad-bts-xh250-xh250-3p3p-bottom-dwg-55fde676066b5e/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-XH250\_XH250-3P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-xh250-xh250-3p3p-bottom-52466badebb1/cad-bts-xh250-xh250-3p3p-top-dwg-41d96ab4de6b73)
 - Redistribution: unknown

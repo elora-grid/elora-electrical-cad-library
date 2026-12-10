@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=EVA1RFKS1_3D-Simplified)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-eva1rfks1%3Anative-32b6133a84406cc01a71ee04-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-eva1rfks1/native-32b6133a84406cc01a71ee04-step)
 - Redistribution: unknown
 - Original SHA-256: 32b6133a84406cc01a71ee04b69767c94117fb93222f478a1f06286be6ba6df6
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/kit-enclosure-for-1-floor-standing-charging-station-steel-eva1rfks1?itemno=EVA1RFKS1)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVA1RFKS1_3D-Simplified)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-eva1rfks1%3Anative-32b6133a84406cc01a71ee04-step/download?source=1)
 - [Rights evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/kit-enclosure-for-1-floor-standing-charging-station-steel-eva1rfks1?itemno=EVA1RFKS1)
 - Delivery: original; STEP; 127478 bytes
 - Delivery SHA-256: 32b6133a84406cc01a71ee04b69767c94117fb93222f478a1f06286be6ba6df6

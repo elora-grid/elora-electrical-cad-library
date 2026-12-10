@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "wiring",
+  "page": 73,
+  "entries": [
+    {
+      "id": "pfisterer-article-msa145-xkms",
+      "name": "One-piece slip-on joint, MSA145-XKMS, 145 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-xkms",
+      "recordPath": "equipment/pfisterer-article-msa145-xkms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-xkms.json"
+    },
+    {
+      "id": "southwire-article-95726699",
+      "name": "95726699 — 4/0-19 CU 260 MILS NL-EPR 25KV 100% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-95726699",
+      "recordPath": "equipment/southwire-article-95726699.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-95726699.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-des",
+      "name": "One-piece slip-on joint, MSA145-DES, 145 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-des",
+      "recordPath": "equipment/pfisterer-article-msa145-des.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-des.json"
+    },
+    {
+      "id": "southwire-article-55520499",
+      "name": "55520499 — 500-37 CU 140 MILS NL-EPR 8KV 133% T/S BLACK CPE-TP UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55520499",
+      "recordPath": "equipment/southwire-article-55520499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55520499.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-xlms",
+      "name": "One-piece slip-on joint, MSA145-XLMS, 145 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-xlms",
+      "recordPath": "equipment/pfisterer-article-msa145-xlms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-xlms.json"
+    },
+    {
+      "id": "southwire-article-56821199",
+      "name": "56821199 — 750-61 CU 140 MILS NL-EPR 8KV 133% T/S BLACK CPE-TP UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-56821199",
+      "recordPath": "equipment/southwire-article-56821199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-56821199.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-doms",
+      "name": "One-piece slip-on joint, MSA145-DOMS, 145 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-doms",
+      "recordPath": "equipment/pfisterer-article-msa145-doms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-doms.json"
+    },
+    {
+      "id": "southwire-article-58428599",
+      "name": "58428599 — 4/0-19 CU 140 MILS NL-EPR 8KV 133% T/S BLACK CPE-TP UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-58428599",
+      "recordPath": "equipment/southwire-article-58428599.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-58428599.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-dos",
+      "name": "One-piece slip-on joint, MSA145-DOS, 145 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-dos",
+      "recordPath": "equipment/pfisterer-article-msa145-dos.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-dos.json"
+    },
+    {
+      "id": "southwire-article-64657399",
+      "name": "64657399 — 4/0-19 CU 140 MILS NL-EPR 8KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64657399",
+      "recordPath": "equipment/southwire-article-64657399.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64657399.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-xks",
+      "name": "One-piece slip-on joint, MSA145-XKS, 145 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-xks",
+      "recordPath": "equipment/pfisterer-article-msa145-xks.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-xks.json"
+    },
+    {
+      "id": "southwire-article-64657699",
+      "name": "64657699 — 250-37 CU 140 MILS NL-EPR 8KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64657699",
+      "recordPath": "equipment/southwire-article-64657699.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64657699.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-xls",
+      "name": "One-piece slip-on joint, MSA145-XLS, 145 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-xls",
+      "recordPath": "equipment/pfisterer-article-msa145-xls.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-xls.json"
+    },
+    {
+      "id": "southwire-article-64657999",
+      "name": "64657999 — 500-37 CU 140 MILS NL-EPR 8KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64657999",
+      "recordPath": "equipment/southwire-article-64657999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64657999.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-dems",
+      "name": "One-piece slip-on joint, MSA170-DEMS, 170 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-dems",
+      "recordPath": "equipment/pfisterer-article-msa170-dems.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-dems.json"
+    },
+    {
+      "id": "southwire-article-64658099",
+      "name": "64658099 — 750-61 CU 140 MILS NL-EPR 8KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64658099",
+      "recordPath": "equipment/southwire-article-64658099.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64658099.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-des",
+      "name": "One-piece slip-on joint, MSA170-DES, 170 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-des",
+      "recordPath": "equipment/pfisterer-article-msa170-des.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-des.json"
+    },
+    {
+      "id": "southwire-article-64691599",
+      "name": "64691599 — 350-37 CU 140 MILS NL-EPR 8KV 133% T/S BLACK CPE-TP UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64691599",
+      "recordPath": "equipment/southwire-article-64691599.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64691599.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-doms",
+      "name": "One-piece slip-on joint, MSA170-DOMS, 170 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-doms",
+      "recordPath": "equipment/pfisterer-article-msa170-doms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-doms.json"
+    },
+    {
+      "id": "southwire-article-64691799",
+      "name": "64691799 — 2/0-19 CU 140 MILS NL-EPR 8KV 133% T/S BLACK CPE-TP UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64691799",
+      "recordPath": "equipment/southwire-article-64691799.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64691799.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-dos",
+      "name": "One-piece slip-on joint, MSA170-DOS, 170 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-dos",
+      "recordPath": "equipment/pfisterer-article-msa170-dos.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-dos.json"
+    },
+    {
+      "id": "southwire-article-66442999",
+      "name": "66442999 — 350-37 CU 140 MILS NL-EPR 8KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-66442999",
+      "recordPath": "equipment/southwire-article-66442999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-66442999.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xkms",
+      "name": "One-piece slip-on joint, MSA170-XKMS, 170 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xkms",
+      "recordPath": "equipment/pfisterer-article-msa170-xkms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xkms.json"
+    },
+    {
+      "id": "southwire-article-66849799",
+      "name": "66849799 — 250-37 CU 140 MILS NL-EPR 8KV 133% T/S BLACK CPE-TP UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-66849799",
+      "recordPath": "equipment/southwire-article-66849799.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-66849799.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xks",
+      "name": "One-piece slip-on joint, MSA170-XKS, 170 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xks",
+      "recordPath": "equipment/pfisterer-article-msa170-xks.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xks.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xlms",
+      "name": "One-piece slip-on joint, MSA170-XLMS, 170 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xlms",
+      "recordPath": "equipment/pfisterer-article-msa170-xlms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xlms.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xls",
+      "name": "One-piece slip-on joint, MSA170-XLS, 170 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xls",
+      "recordPath": "equipment/pfisterer-article-msa170-xls.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xls.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-dems",
+      "name": "One-piece slip-on joint, MSA245-DEMS, 245 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-dems",
+      "recordPath": "equipment/pfisterer-article-msa245-dems.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-dems.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-des",
+      "name": "One-piece slip-on joint, MSA245-DES, 245 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-des",
+      "recordPath": "equipment/pfisterer-article-msa245-des.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-des.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-doms",
+      "name": "One-piece slip-on joint, MSA245-DOMS, 245 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-doms",
+      "recordPath": "equipment/pfisterer-article-msa245-doms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-doms.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-dos",
+      "name": "One-piece slip-on joint, MSA245-DOS, 245 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-dos",
+      "recordPath": "equipment/pfisterer-article-msa245-dos.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-dos.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xkms",
+      "name": "One-piece slip-on joint, MSA245-XKMS, 245 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xkms",
+      "recordPath": "equipment/pfisterer-article-msa245-xkms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xkms.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xks",
+      "name": "One-piece slip-on joint, MSA245-XKS, 245 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xks",
+      "recordPath": "equipment/pfisterer-article-msa245-xks.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xks.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-des",
+      "name": "Einteilige Aufziehmuffe, MSA300-DES, 300 kV, mit Schirmüberführung mit Erdungsabgriff",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-des",
+      "recordPath": "equipment/pfisterer-article-msa300-des.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-des.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-doms",
+      "name": "One-piece slip-on joint, MSA300-DOMS, 300 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-doms",
+      "recordPath": "equipment/pfisterer-article-msa300-doms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-doms.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xlms",
+      "name": "one-piece slip-on joint, MSA245-XLMS, 245 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xlms",
+      "recordPath": "equipment/pfisterer-article-msa245-xlms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xlms.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xls",
+      "name": "One-piece slip-on joint, MSA245-XLS, 245 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xls",
+      "recordPath": "equipment/pfisterer-article-msa245-xls.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xls.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-dems",
+      "name": "One-piece slip-on joint, MSA300-DEMS, 300 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-dems",
+      "recordPath": "equipment/pfisterer-article-msa300-dems.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-dems.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-dos",
+      "name": "Einteilige Aufziehmuffe, MSA300-DOS, 3000 kV, mit Schirmüberführung",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-dos",
+      "recordPath": "equipment/pfisterer-article-msa300-dos.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-dos.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-dems",
+      "name": "One-piece slip-on joint, MSA72-DEMS, 72.5 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-dems",
+      "recordPath": "equipment/pfisterer-article-msa72-dems.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-dems.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-xks",
+      "name": "One-piece slip-on joint, MSA300-XKS, 300 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-xks",
+      "recordPath": "equipment/pfisterer-article-msa300-xks.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-xks.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-xkms",
+      "name": "One-piece slip-on joint, MSA300-XKMS, 300 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-xkms",
+      "recordPath": "equipment/pfisterer-article-msa300-xkms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-xkms.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-xls",
+      "name": "One-piece slip-on joint, MSA300-XLS, 300 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-xls",
+      "recordPath": "equipment/pfisterer-article-msa300-xls.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-xls.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-des",
+      "name": "One-piece slip-on joint, MSA72-DES, 72.5 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-des",
+      "recordPath": "equipment/pfisterer-article-msa72-des.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-des.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-doms",
+      "name": "One-piece slip-on joint, MSA72-DOMS, 72.5 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-doms",
+      "recordPath": "equipment/pfisterer-article-msa72-doms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-doms.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-dos",
+      "name": "One-piece slip-on joint, MSA72-DOS, 72.5 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-dos",
+      "recordPath": "equipment/pfisterer-article-msa72-dos.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-dos.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xkms",
+      "name": "One-piece slip-on joint, MSA72-XKMS, 72.5 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xkms",
+      "recordPath": "equipment/pfisterer-article-msa72-xkms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xkms.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xlms",
+      "name": "One-piece slip-on joint, MSA72-XLMS, 72.5 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xlms",
+      "recordPath": "equipment/pfisterer-article-msa72-xlms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xlms.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xks",
+      "name": "One-piece slip-on joint, MSA72-XKS, 72.5 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xks",
+      "recordPath": "equipment/pfisterer-article-msa72-xks.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xks.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xls",
+      "name": "One-piece slip-on joint, MSA72-XLS, 72.5 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xls",
+      "recordPath": "equipment/pfisterer-article-msa72-xls.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xls.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-024",
+      "name": "239 003 024 — Link Box LB.W.X.7.1.S3.E0.012a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-024",
+      "recordPath": "equipment/pfisterer-article-239-003-024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-024.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-023",
+      "name": "239 003 023 — Link Box LB.W.X.8.1.S3.E1.0000",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-023",
+      "recordPath": "equipment/pfisterer-article-239-003-023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-023.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-081",
+      "name": "239 003 081 — Link Box LB.W.X.8.1.S1.E1.0000",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-081",
+      "recordPath": "equipment/pfisterer-article-239-003-081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-081.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-082",
+      "name": "239 003 082 — Link Box LB.B.X.3.2.S3.E1.105a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-082",
+      "recordPath": "equipment/pfisterer-article-239-003-082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-082.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-097",
+      "name": "239 003 097 — Link Box LB.W.X.8.1.S1.E1.0000",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-097",
+      "recordPath": "equipment/pfisterer-article-239-003-097.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-097.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-160",
+      "name": "239 003 160 — Link Box LB.W.X.7.1.S1.E0.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-160",
+      "recordPath": "equipment/pfisterer-article-239-003-160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-160.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-159",
+      "name": "239 003 159 — Link Box LB.W.X.7.1.S1.E0.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-159",
+      "recordPath": "equipment/pfisterer-article-239-003-159.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-159.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-162",
+      "name": "239 003 162 — Link Box LB.W.X.7.1.S3.E0.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-162",
+      "recordPath": "equipment/pfisterer-article-239-003-162.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-162.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-161",
+      "name": "239 003 161 — Link Box LB.W.X.7.1.S3.E0.012a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-161",
+      "recordPath": "equipment/pfisterer-article-239-003-161.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-161.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-163",
+      "name": "239 003 163 — Link Box LB.W.X.7.1.S3.E0.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-163",
+      "recordPath": "equipment/pfisterer-article-239-003-163.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-163.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-164",
+      "name": "239 003 164 — Link Box LB.W.X.7.1.S3.E0.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-164",
+      "recordPath": "equipment/pfisterer-article-239-003-164.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-164.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-166",
+      "name": "239 003 166 — Link Box LB.W.X.7.1.S1.E0.090a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-166",
+      "recordPath": "equipment/pfisterer-article-239-003-166.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-166.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-165",
+      "name": "239 003 165 — Link Box LB.B.X.4.2.S3.E1.012a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-165",
+      "recordPath": "equipment/pfisterer-article-239-003-165.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-165.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-176",
+      "name": "239 003 176 — Link Box LB.B.X.7.2.S3.E1.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-176",
+      "recordPath": "equipment/pfisterer-article-239-003-176.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-176.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-177",
+      "name": "239 003 177 — Link Box LB.B.X.7.2.S3.E1.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-177",
+      "recordPath": "equipment/pfisterer-article-239-003-177.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-177.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-178",
+      "name": "239 003 178 — Link Box LB.B.X.7.2.S3.E1.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-178",
+      "recordPath": "equipment/pfisterer-article-239-003-178.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-178.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-180",
+      "name": "239 003 180 — Link Box LB.B.X.7.2.S3.E1.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-180",
+      "recordPath": "equipment/pfisterer-article-239-003-180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-180.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-179",
+      "name": "239 003 179 — Link Box LB.B.X.7.2.S3.E1.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-179",
+      "recordPath": "equipment/pfisterer-article-239-003-179.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-179.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-181",
+      "name": "239 003 181 — Link Box LB.B.X.7.2.S3.E1.070a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-181",
+      "recordPath": "equipment/pfisterer-article-239-003-181.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-181.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-182",
+      "name": "239 003 182 — Link Box LB.B.X.7.2.S3.E1.070a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-182",
+      "recordPath": "equipment/pfisterer-article-239-003-182.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-182.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-183",
+      "name": "239 003 183 — Link Box LB.B.X.7.2.S3.E1.090a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-183",
+      "recordPath": "equipment/pfisterer-article-239-003-183.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-183.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-227",
+      "name": "239 003 227 — Link Box LB.B.X.3.2.S3.E1.012a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-227",
+      "recordPath": "equipment/pfisterer-article-239-003-227.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-227.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-228",
+      "name": "239 003 228 — Link Box LB.B.X.3.2.S3.E1.012a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-228",
+      "recordPath": "equipment/pfisterer-article-239-003-228.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-228.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-229",
+      "name": "239 003 229 — Link Box LB.B.X.3.2.S3.E1.012a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-229",
+      "recordPath": "equipment/pfisterer-article-239-003-229.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-229.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-230",
+      "name": "239 003 230 — Link Box LB.B.X.3.2.S3.E1.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-230",
+      "recordPath": "equipment/pfisterer-article-239-003-230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-230.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-231",
+      "name": "239 003 231 — Link Box LB.B.X.3.2.S3.E1.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-231",
+      "recordPath": "equipment/pfisterer-article-239-003-231.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-231.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-232",
+      "name": "239 003 232 — Link Box LB.B.X.3.2.S3.E1.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-232",
+      "recordPath": "equipment/pfisterer-article-239-003-232.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-232.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-233",
+      "name": "239 003 233 — Link Box LB.B.X.3.2.S3.E1.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-233",
+      "recordPath": "equipment/pfisterer-article-239-003-233.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-233.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-234",
+      "name": "239 003 234 — Link Box LB.B.X.3.2.S3.E1.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-234",
+      "recordPath": "equipment/pfisterer-article-239-003-234.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-234.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-243",
+      "name": "239 003 243 — Link Box LB.B.X.3.2.S3.E1.105a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-243",
+      "recordPath": "equipment/pfisterer-article-239-003-243.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-243.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-248",
+      "name": "239 003 248 — Link Box LB.B.X.3.1.S6.E0.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-248",
+      "recordPath": "equipment/pfisterer-article-239-003-248.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-248.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-247",
+      "name": "239 003 247 — Link Box LB.B.X.3.1.S6.E0.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-247",
+      "recordPath": "equipment/pfisterer-article-239-003-247.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-247.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-249",
+      "name": "239 003 249 — Link Box LB.B.X.3.1.S6.E0.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-249",
+      "recordPath": "equipment/pfisterer-article-239-003-249.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-249.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-244",
+      "name": "239 003 244 — Link Box LB.B.X.3.2.S3.E1.105a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-244",
+      "recordPath": "equipment/pfisterer-article-239-003-244.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-244.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-254",
+      "name": "239 003 254 — Link Box LB.B.X.3.1.S6.E0.090a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-254",
+      "recordPath": "equipment/pfisterer-article-239-003-254.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-254.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-252",
+      "name": "239 003 252 — Link Box LB.B.X.3.1.S6.E0.070a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-252",
+      "recordPath": "equipment/pfisterer-article-239-003-252.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-252.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-250",
+      "name": "239 003 250 — Link Box LB.B.X.3.1.S6.E0.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-250",
+      "recordPath": "equipment/pfisterer-article-239-003-250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-250.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-251",
+      "name": "239 003 251 — Link Box LB.B.X.3.1.S6.E0.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-251",
+      "recordPath": "equipment/pfisterer-article-239-003-251.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-251.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-568",
+      "name": "239 003 568 — Link Box B.X.3.1.S6.E0.050a.M40.000.b",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-568",
+      "recordPath": "equipment/pfisterer-article-239-003-568.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-568.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-594",
+      "name": "239 003 594 — Link Box W.Y.8.1.S3.E1.0000.M63.M63.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-594",
+      "recordPath": "equipment/pfisterer-article-239-003-594.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-594.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-614",
+      "name": "239 003 614 — Link Box B.X.8.1.S3.E1.0000.M40.M40.b",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-614",
+      "recordPath": "equipment/pfisterer-article-239-003-614.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-614.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-797",
+      "name": "239 003 797 — LinkBox W.X.7.1.S1.E1.030a.M63.M63.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-797",
+      "recordPath": "equipment/pfisterer-article-239-003-797.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-797.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-822",
+      "name": "239 003 822 — Link Box W.X.8.1.S3.E1.0000.M40.M40.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-822",
+      "recordPath": "equipment/pfisterer-article-239-003-822.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-822.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-819",
+      "name": "239 003 819 — LinkBox W.X.8.1.S1.E1.0000.M63.M63.d",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-819",
+      "recordPath": "equipment/pfisterer-article-239-003-819.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-819.json"
+    },
+    {
+      "id": "pfisterer-article-021-937-087",
+      "name": "021 937 087 — O-Ring Sealing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-021-937-087",
+      "recordPath": "equipment/pfisterer-article-021-937-087.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-021-937-087.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-845",
+      "name": "239 003 845 — Link Box B.X.3.1.S6.E1.060a.M40.M40.b",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-845",
+      "recordPath": "equipment/pfisterer-article-239-003-845.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-845.json"
+    },
+    {
+      "id": "pfisterer-article-305-675-013",
+      "name": "305 675 013 — Compression Head Size 3, including pull-off die",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-675-013",
+      "recordPath": "equipment/pfisterer-article-305-675-013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-675-013.json"
+    },
+    {
+      "id": "pfisterer-article-305-768-003",
+      "name": "305 768 003 — Assembly Tools Size 3/3-S with Carrying Case",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-768-003",
+      "recordPath": "equipment/pfisterer-article-305-768-003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-768-003.json"
+    },
+    {
+      "id": "pfisterer-article-305-768-004",
+      "name": "305 768 004 — Assembly Tools Size 1 - 3/3-S with Carrying Case",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-768-004",
+      "recordPath": "equipment/pfisterer-article-305-768-004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-768-004.json"
+    },
+    {
+      "id": "pfisterer-article-305-768-005",
+      "name": "305 768 005 — Assembly Tools Size 2 with Carrying Case",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-768-005",
+      "recordPath": "equipment/pfisterer-article-305-768-005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-768-005.json"
+    },
+    {
+      "id": "pfisterer-article-305-768-006",
+      "name": "305 768 006 — Assembly Tools Size 2 and 3/3-S with Carrying Case",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-768-006",
+      "recordPath": "equipment/pfisterer-article-305-768-006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-768-006.json"
+    },
+    {
+      "id": "pfisterer-article-305-768-007",
+      "name": "305 768 007 — Assembly Tools Size 1 with Carrying Case",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-768-007",
+      "recordPath": "equipment/pfisterer-article-305-768-007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-768-007.json"
+    },
+    {
+      "id": "pfisterer-article-558-228-007",
+      "name": "558 228 007 — Special grease, screw-top can with 500g, up to -25°C",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-558-228-007",
+      "recordPath": "equipment/pfisterer-article-558-228-007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-558-228-007.json"
+    },
+    {
+      "id": "pfisterer-article-558-228-008",
+      "name": "558 228 008 — Special Grease, bag with 10 g, up to -25°C",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-558-228-008",
+      "recordPath": "equipment/pfisterer-article-558-228-008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-558-228-008.json"
+    },
+    {
+      "id": "pfisterer-article-305-051-051",
+      "name": "305 051 051 — Cable Stripper 50-400 mm², 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-051-051",
+      "recordPath": "equipment/pfisterer-article-305-051-051.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-051-051.json"
+    },
+    {
+      "id": "pfisterer-article-305-768-001",
+      "name": "305 768 001 — Transport case with insert for cable connection for assembly tools, empty",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-768-001",
+      "recordPath": "equipment/pfisterer-article-305-768-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-768-001.json"
+    },
+    {
+      "id": "pfisterer-article-564-430-010-00162",
+      "name": "564 430 010 00162 — Coaxial cable RG58 connection set",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-564-430-010-00162",
+      "recordPath": "equipment/pfisterer-article-564-430-010-00162.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-564-430-010-00162.json"
+    },
+    {
+      "id": "pfisterer-article-566-708-001",
+      "name": "566 708 001 — Protective Cap for CONNEX Separable Connectors Size 0 and 1, not voltage proof, IPX7",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-566-708-001",
+      "recordPath": "equipment/pfisterer-article-566-708-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-566-708-001.json"
+    },
+    {
+      "id": "pfisterer-article-559-214-001",
+      "name": "559 214 001 — Impact Device for the pre-assembly of the separable connector contact, Size 1",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-559-214-001",
+      "recordPath": "equipment/pfisterer-article-559-214-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-559-214-001.json"
+    },
+    {
+      "id": "pfisterer-article-559-214-002",
+      "name": "559 214 002 — Impact Device for the pre-assembly of the separable connector contact, size 2",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-559-214-002",
+      "recordPath": "equipment/pfisterer-article-559-214-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-559-214-002.json"
+    },
+    {
+      "id": "pfisterer-article-559-214-003",
+      "name": "559 214 003 — Impact Device for the pre-assembly of the separable connector contact, size 3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-559-214-003",
+      "recordPath": "equipment/pfisterer-article-559-214-003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-559-214-003.json"
+    },
+    {
+      "id": "pfisterer-article-566-708-009",
+      "name": "566 708 009 — Protective Cap for CONNEX Separable Connectors Size 2, not voltage proof, IPX7",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-566-708-009",
+      "recordPath": "equipment/pfisterer-article-566-708-009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-566-708-009.json"
+    },
+    {
+      "id": "pfisterer-article-566-708-010",
+      "name": "566 708 010 — Protective Cap for CONNEX Separable Connectors Size 3 / 3-S / 3A, not voltage proof, IPX7",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-566-708-010",
+      "recordPath": "equipment/pfisterer-article-566-708-010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-566-708-010.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-113",
+      "name": "810 105 113 — Test lead size 1, 36 kV, 95 mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-113",
+      "recordPath": "equipment/pfisterer-article-810-105-113.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-113.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-210",
+      "name": "810 105 210 — Test lead size 2, 42 kV, 95mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-210",
+      "recordPath": "equipment/pfisterer-article-810-105-210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-210.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-110",
+      "name": "810 105 110 — Test lead size 1, 36 kV, 95 mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-110",
+      "recordPath": "equipment/pfisterer-article-810-105-110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-110.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-212",
+      "name": "810 105 212 — Test lead size 2, 42 kV, 95 mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-212",
+      "recordPath": "equipment/pfisterer-article-810-105-212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-212.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-213",
+      "name": "810 105 213 — Test lead size 2, 42 kV, 95 mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-213",
+      "recordPath": "equipment/pfisterer-article-810-105-213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-213.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-310",
+      "name": "810 105 310 — Test lead size 3, 42 kV, 95 mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-310",
+      "recordPath": "equipment/pfisterer-article-810-105-310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-310.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-222",
+      "name": "810 105 222 — Test lead size 2, 42 kV, 95 mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-222",
+      "recordPath": "equipment/pfisterer-article-810-105-222.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-222.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-319",
+      "name": "810 105 319 — Test lead size 3, 42 kV, 95 mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-319",
+      "recordPath": "equipment/pfisterer-article-810-105-319.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-319.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-352",
+      "name": "810 105 352 — Test lead size 3-S, 52 kV, 95 mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-352",
+      "recordPath": "equipment/pfisterer-article-810-105-352.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-352.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-323",
+      "name": "810 105 323 — Test lead size 3, 42 kV, 95 mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-323",
+      "recordPath": "equipment/pfisterer-article-810-105-323.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-323.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-329",
+      "name": "810 105 329 — Test lead size 3, 42 kV, 95 mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-329",
+      "recordPath": "equipment/pfisterer-article-810-105-329.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-329.json"
+    },
+    {
+      "id": "pfisterer-article-810-105-391",
+      "name": "810 105 391 — Test lead size 3-S, 52 kV, 400 mm²",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-810-105-391",
+      "recordPath": "equipment/pfisterer-article-810-105-391.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-810-105-391.json"
+    },
+    {
+      "id": "pfisterer-article-827-125-002",
+      "name": "827 125 002 — Cable Testing Socket, Size 2, not Scoop-Proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-125-002",
+      "recordPath": "equipment/pfisterer-article-827-125-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-125-002.json"
+    },
+    {
+      "id": "pfisterer-article-827-125-003",
+      "name": "827 125 003 — Cable Testing Socket, Size 3, not Scoop-Proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-125-003",
+      "recordPath": "equipment/pfisterer-article-827-125-003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-125-003.json"
+    },
+    {
+      "id": "pfisterer-article-827-125-001",
+      "name": "827 125 001 — Cable Testing Socket, Size 1, not Scoop-Proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-125-001",
+      "recordPath": "equipment/pfisterer-article-827-125-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-125-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-128-710",
+      "name": "827 128 710 — Plug-in type connecting part",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-128-710",
+      "recordPath": "equipment/pfisterer-article-827-128-710.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-128-710.json"
+    },
+    {
+      "id": "pfisterer-article-827-128-730",
+      "name": "827 128 730 — Plug-in type connecting part",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-128-730",
+      "recordPath": "equipment/pfisterer-article-827-128-730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-128-730.json"
+    },
+    {
+      "id": "pfisterer-article-827-130-001",
+      "name": "827 130 001 — CONNEX Blind Cap, Size 0, Uₘ = 24 kV, scoop-proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-130-001",
+      "recordPath": "equipment/pfisterer-article-827-130-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-130-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-131-001",
+      "name": "827 131 001 — CONNEX Blind Cap, Size 1, Uₘ = 36 kV, scoop-proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-131-001",
+      "recordPath": "equipment/pfisterer-article-827-131-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-131-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-132-001",
+      "name": "827 132 001 — CONNEX Blind Cap, Size 2, Uₘ = 36 kV, scoop-proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-132-001",
+      "recordPath": "equipment/pfisterer-article-827-132-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-132-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-133-001",
+      "name": "827 133 001 — CONNEX Blind Cap, Size 3, Uₘ = 52 kV, scoop-proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-133-001",
+      "recordPath": "equipment/pfisterer-article-827-133-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-133-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-134-001",
+      "name": "827 134 001 — Protective Cap for CONNEX Separable Connectors Size 1, metal, not voltage proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-134-001",
+      "recordPath": "equipment/pfisterer-article-827-134-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-134-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-134-002",
+      "name": "827 134 002 — Protective Cap for CONNEX Separable Connectors Size 2, metal, not voltage proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-134-002",
+      "recordPath": "equipment/pfisterer-article-827-134-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-134-002.json"
+    },
+    {
+      "id": "pfisterer-article-827-134-003",
+      "name": "827 134 003 — Protective Cap for CONNEX Separable Connectors Size 3, metal, not voltage proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-134-003",
+      "recordPath": "equipment/pfisterer-article-827-134-003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-134-003.json"
+    },
+    {
+      "id": "pfisterer-article-827-134-004",
+      "name": "827 134 004 — Protective Cap for CONNEX Separable Connectors Size 0, metal, not voltage proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-134-004",
+      "recordPath": "equipment/pfisterer-article-827-134-004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-134-004.json"
+    },
+    {
+      "id": "pfisterer-article-827-150-002",
+      "name": "827 150 002 — Dummy Plug, Size 1, outdoor use",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-150-002",
+      "recordPath": "equipment/pfisterer-article-827-150-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-150-002.json"
+    },
+    {
+      "id": "pfisterer-article-827-150-003",
+      "name": "827 150 003 — Dummy Plug, Size 2, outdoor use",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-150-003",
+      "recordPath": "equipment/pfisterer-article-827-150-003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-150-003.json"
+    },
+    {
+      "id": "pfisterer-article-827-150-004",
+      "name": "827 150 004 — Dummy Plug, Size 3/3-S, outdoor use",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-150-004",
+      "recordPath": "equipment/pfisterer-article-827-150-004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-150-004.json"
+    },
+    {
+      "id": "pfisterer-article-827-150-005",
+      "name": "827 150 005 — Dummy Plug, Size 0, outdoor use",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-150-005",
+      "recordPath": "equipment/pfisterer-article-827-150-005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-150-005.json"
+    },
+    {
+      "id": "pfisterer-article-827-150-121",
+      "name": "827 150 121 — Dummy Plug, Size 3, with voltage tap, outdoor use",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-150-121",
+      "recordPath": "equipment/pfisterer-article-827-150-121.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-150-121.json"
+    },
+    {
+      "id": "pfisterer-article-827-174-003",
+      "name": "827 174 003 — Plug-In Type Assembly Socket, Size 0",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-174-003",
+      "recordPath": "equipment/pfisterer-article-827-174-003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-174-003.json"
+    },
+    {
+      "id": "pfisterer-article-827-174-004",
+      "name": "827 174 004 — Plug-In Type Assembly Socket, Size 3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-174-004",
+      "recordPath": "equipment/pfisterer-article-827-174-004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-174-004.json"
+    },
+    {
+      "id": "pfisterer-article-827-150-305",
+      "name": "827 150 305 — Dummy Plug, Size 3/3-S, offshore-proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-150-305",
+      "recordPath": "equipment/pfisterer-article-827-150-305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-150-305.json"
+    },
+    {
+      "id": "pfisterer-article-827-150-205",
+      "name": "827 150 205 — Dummy Plug, Size 2, offshore-proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-150-205",
+      "recordPath": "equipment/pfisterer-article-827-150-205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-150-205.json"
+    },
+    {
+      "id": "pfisterer-article-827-181-010",
+      "name": "827 181 010 — CONNEX Grounding and Current Testing Connector, Size 0, 250 A, 2 kV, outdoor-resistant",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-181-010",
+      "recordPath": "equipment/pfisterer-article-827-181-010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-181-010.json"
+    },
+    {
+      "id": "pfisterer-article-827-181-011",
+      "name": "827 181 011 — CONNEX Grounding and Current Testing Connector, Size 1, 630 A, 2 kV, outdoor-resistant",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-181-011",
+      "recordPath": "equipment/pfisterer-article-827-181-011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-181-011.json"
+    },
+    {
+      "id": "pfisterer-article-827-181-012",
+      "name": "827 181 012 — CONNEX Grounding and Current Testing Connector, Size 2, 800 A, 2 kV, outdoor-resistant",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-181-012",
+      "recordPath": "equipment/pfisterer-article-827-181-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-181-012.json"
+    },
+    {
+      "id": "pfisterer-article-827-181-013",
+      "name": "827 181 013 — CONNEX Grounding and Current Testing Connector, Size 3, 1250 A, 2 kV, outdoor-resistant",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-181-013",
+      "recordPath": "equipment/pfisterer-article-827-181-013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-181-013.json"
+    },
+    {
+      "id": "pfisterer-article-827-186-210",
+      "name": "827 186 210 — CONNEX Test and Transition Connector, Size 0, 24 kV, 250 A, turnable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-186-210",
+      "recordPath": "equipment/pfisterer-article-827-186-210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-186-210.json"
+    },
+    {
+      "id": "pfisterer-article-827-190-015",
+      "name": "827 190 015 — Fixing and sealing set outdoor / indoor up to -25 °C",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-190-015",
+      "recordPath": "equipment/pfisterer-article-827-190-015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-190-015.json"
+    },
+    {
+      "id": "pfisterer-article-827-190-016",
+      "name": "827 190 016 — Fixing and sealing set outdoor / indoor up to -25 °C",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-190-016",
+      "recordPath": "equipment/pfisterer-article-827-190-016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-190-016.json"
+    },
+    {
+      "id": "pfisterer-article-827-190-017",
+      "name": "827 190 017 — Fixing and sealing set outdoor / indoor up to -25 °C",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-190-017",
+      "recordPath": "equipment/pfisterer-article-827-190-017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-190-017.json"
+    },
+    {
+      "id": "pfisterer-article-827-190-115",
+      "name": "827 190 115 — Fixing and sealing set offshore up to -25 °C",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-190-115",
+      "recordPath": "equipment/pfisterer-article-827-190-115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-190-115.json"
+    },
+    {
+      "id": "pfisterer-article-827-190-116",
+      "name": "827 190 116 — Fixing and sealing set offshore up to -25 °C",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-190-116",
+      "recordPath": "equipment/pfisterer-article-827-190-116.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-190-116.json"
+    },
+    {
+      "id": "pfisterer-article-827-190-117",
+      "name": "827 190 117 — Sealing set outdoor / indoor up to -25 °C",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-190-117",
+      "recordPath": "equipment/pfisterer-article-827-190-117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-190-117.json"
+    },
+    {
+      "id": "pfisterer-article-827-186-212",
+      "name": "827 186 212 — CONNEX Test and Transition Connector, Size 2, Uₘ = 42 kV, Iₙ = 800 A, U(AC - 5 min) = 95 kV, U(LI) = 200 kV, turnable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-186-212",
+      "recordPath": "equipment/pfisterer-article-827-186-212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-186-212.json"
+    },
+    {
+      "id": "pfisterer-article-827-186-211",
+      "name": "827 186 211 — CONNEX Test and Transition Connector, Size 1, 36 kV, 630 A, turnable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-186-211",
+      "recordPath": "equipment/pfisterer-article-827-186-211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-186-211.json"
+    },
+    {
+      "id": "pfisterer-article-827-186-213",
+      "name": "827 186 213 — CONNEX Test and Transition Connector, Size 3, Uₘ = 42 kV, Iₙ = 800 A, U(AC - 5 min) = 95 kV, U(LI) = 200 kV, turnable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-186-213",
+      "recordPath": "equipment/pfisterer-article-827-186-213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-186-213.json"
+    },
+    {
+      "id": "pfisterer-article-827-229-001",
+      "name": "827 229 001 — Unplug Rod for Assembly Lever for MV-CONNEX separable connectors, size 1, 2, 3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-229-001",
+      "recordPath": "equipment/pfisterer-article-827-229-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-229-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-220-211",
+      "name": "827 220 211 — Protective cover for bushing, size 1 and 2, not voltage-proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-220-211",
+      "recordPath": "equipment/pfisterer-article-827-220-211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-220-211.json"
+    },
+    {
+      "id": "pfisterer-article-827-699-001",
+      "name": "827 699 001 — Earthing Socket for CONNEX Separable Connector Size 1",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-699-001",
+      "recordPath": "equipment/pfisterer-article-827-699-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-699-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-951-001",
+      "name": "827 951 001 — MV - Cable Peeling Tool, diameter 15 - 55 mm",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-951-001",
+      "recordPath": "equipment/pfisterer-article-827-951-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-951-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-699-002",
+      "name": "827 699 002 — Earthing Socket for CONNEX Separable Connector Size 2",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-699-002",
+      "recordPath": "equipment/pfisterer-article-827-699-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-699-002.json"
+    },
+    {
+      "id": "pfisterer-article-827-699-003",
+      "name": "827 699 003 — Earthing Socket for CONNEX Separable Connector Size 3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-699-003",
+      "recordPath": "equipment/pfisterer-article-827-699-003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-699-003.json"
+    },
+    {
+      "id": "pfisterer-article-827-220-213",
+      "name": "827 220 213 — Protective cover for bushing, size 3 and 3-S, not voltage-proof",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-220-213",
+      "recordPath": "equipment/pfisterer-article-827-220-213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-220-213.json"
+    },
+    {
+      "id": "pfisterer-article-827-976-001",
+      "name": "827 976 001 — HV-Kabelschälgerät",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-976-001",
+      "recordPath": "equipment/pfisterer-article-827-976-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-976-001.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-039",
+      "name": "239 004 039 — Link Box W.Y.7.1.S3.E0.030a.M40.000.c",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-039",
+      "recordPath": "equipment/pfisterer-article-239-004-039.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-039.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-073",
+      "name": "239 004 073 — Link Box LB.W.Y.8.1.S3.E1.0000.M40.M40.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-073",
+      "recordPath": "equipment/pfisterer-article-239-004-073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-073.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-060",
+      "name": "239 004 060 — Link Box W.X.7.1.S3.E1.050a.M25.M25.c",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-060",
+      "recordPath": "equipment/pfisterer-article-239-004-060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-060.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-117",
+      "name": "239 004 117 — Link Box LB.W.Y.7.1.S1.E0.030a.M40.000.g.s05",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-117",
+      "recordPath": "equipment/pfisterer-article-239-004-117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-117.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-127",
+      "name": "239 004 127 — Link Box W.X.7.1.S1.E1.060a.M50.M50.c",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-127",
+      "recordPath": "equipment/pfisterer-article-239-004-127.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-127.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-128",
+      "name": "239 004 128 — Link Box B.X.8.1.S3.E1.0000.M25.M25.b",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-128",
+      "recordPath": "equipment/pfisterer-article-239-004-128.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-128.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-130",
+      "name": "239 004 130 — Link Box W.X.7.1.S3.E0.060a.M50.000.c",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-130",
+      "recordPath": "equipment/pfisterer-article-239-004-130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-130.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-134",
+      "name": "239 004 134 — Link Box B.X.8.1.S6.E0.0000.M50.000.d",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-134",
+      "recordPath": "equipment/pfisterer-article-239-004-134.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-134.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-133",
+      "name": "239 004 133 — Link Box B.X.3.1.S6.E0.030a.M50.000.d",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-133",
+      "recordPath": "equipment/pfisterer-article-239-004-133.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-133.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-135",
+      "name": "239 004 135 — Link Box B.X.8.1.S3.E1.0000.M50.M50.d",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-135",
+      "recordPath": "equipment/pfisterer-article-239-004-135.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-135.json"
+    },
+    {
+      "id": "pfisterer-article-305-301-001",
+      "name": "305 301 001 — Compression Connectors High Voltage similar to DIN 46267-1, 25 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-301-001",
+      "recordPath": "equipment/pfisterer-article-305-301-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-301-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-304-001",
+      "name": "305 304 001 — Compression Connectors High Voltage similar to DIN 46267-1, 70 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-304-001",
+      "recordPath": "equipment/pfisterer-article-305-304-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-304-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-305-001",
+      "name": "305 305 001 — Compression Connectors High Voltage similar to DIN 46267-1, 95 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-305-001",
+      "recordPath": "equipment/pfisterer-article-305-305-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-305-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-308-001",
+      "name": "305 308 001 — Pressverbinder Hochspannung ähnlich DIN 46267-1, 185 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-308-001",
+      "recordPath": "equipment/pfisterer-article-305-308-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-308-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-309-001",
+      "name": "305 309 001 — Pressverbinder Hochspannung ähnlich DIN 46267-1, 240 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-309-001",
+      "recordPath": "equipment/pfisterer-article-305-309-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-309-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-332-001",
+      "name": "305 332 001 — Pressverbinder Hochspannung ähnlich DIN 46267-2, 50 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-332-001",
+      "recordPath": "equipment/pfisterer-article-305-332-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-332-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-335-001",
+      "name": "305 335 001 — Compression Connector High Voltage similar to DIN 46267-2, 95 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-335-001",
+      "recordPath": "equipment/pfisterer-article-305-335-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-335-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-336-001",
+      "name": "305 336 001 — Compression Connector High Voltage similar to DIN 46267-2, 120 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-336-001",
+      "recordPath": "equipment/pfisterer-article-305-336-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-336-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-338-001",
+      "name": "305 338 001 — Compression Connector High Voltage similar to DIN 46267-2, 185 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-338-001",
+      "recordPath": "equipment/pfisterer-article-305-338-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-338-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-339-001",
+      "name": "305 339 001 — Compression Connector High Voltage similar to DIN 46267-2, 240 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-339-001",
+      "recordPath": "equipment/pfisterer-article-305-339-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-339-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-345-003",
+      "name": "305 345 003 — Compression Connector High Voltage similar to DIN 46267-2, 50 mm² RM/SM, with Blind Hole",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-345-003",
+      "recordPath": "equipment/pfisterer-article-305-345-003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-345-003.json"
+    },
+    {
+      "id": "pfisterer-article-305-348-005",
+      "name": "305 348 005 — Compression Connector High Voltage similar to DIN 46267-2, 95 mm² RM/SM, with Blind Hole",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-348-005",
+      "recordPath": "equipment/pfisterer-article-305-348-005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-348-005.json"
+    },
+    {
+      "id": "pfisterer-article-305-449-001",
+      "name": "305 449 001 — Pressverbinder Hochspannung ähnlich DIN 46267-1, 35 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-449-001",
+      "recordPath": "equipment/pfisterer-article-305-449-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-449-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-450-001",
+      "name": "305 450 001 — Compression Connector High Voltage similar to DIN 46267-1, 50 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-450-001",
+      "recordPath": "equipment/pfisterer-article-305-450-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-450-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-451-001",
+      "name": "305 451 001 — Compression Connector High Voltage similar to DIN 46267-1, 70 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-451-001",
+      "recordPath": "equipment/pfisterer-article-305-451-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-451-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-669-001",
+      "name": "305 669 001 — Compression Connector High Voltage similar to DIN 46267-1, 240 mm² RM/SM, with Blind Hole",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-669-001",
+      "recordPath": "equipment/pfisterer-article-305-669-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-669-001.json"
+    },
+    {
+      "id": "pfisterer-article-305-337-001",
+      "name": "305 337 001 — Compression Connector High Voltage similar to DIN 46267-2, 150 mm² RM/SM",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-305-337-001",
+      "recordPath": "equipment/pfisterer-article-305-337-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-305-337-001.json"
+    },
+    {
+      "id": "pfisterer-article-332-447-012",
+      "name": "332 447 012 — SICON Branch Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-447-012",
+      "recordPath": "equipment/pfisterer-article-332-447-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-447-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-593-012",
+      "name": "332 593 012 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-593-012",
+      "recordPath": "equipment/pfisterer-article-332-593-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-593-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-592-012",
+      "name": "332 592 012 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-592-012",
+      "recordPath": "equipment/pfisterer-article-332-592-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-592-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-595-012",
+      "name": "332 595 012 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-595-012",
+      "recordPath": "equipment/pfisterer-article-332-595-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-595-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-595-052",
+      "name": "332 595 052 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-595-052",
+      "recordPath": "equipment/pfisterer-article-332-595-052.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-595-052.json"
+    },
+    {
+      "id": "pfisterer-article-332-597-075",
+      "name": "332 597 075 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-597-075",
+      "recordPath": "equipment/pfisterer-article-332-597-075.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-597-075.json"
+    },
+    {
+      "id": "pfisterer-article-332-599-012",
+      "name": "332 599 012 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-599-012",
+      "recordPath": "equipment/pfisterer-article-332-599-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-599-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-595-022",
+      "name": "332 595 022 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-595-022",
+      "recordPath": "equipment/pfisterer-article-332-595-022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-595-022.json"
+    },
+    {
+      "id": "pfisterer-article-332-599-022",
+      "name": "332 599 022 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-599-022",
+      "recordPath": "equipment/pfisterer-article-332-599-022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-599-022.json"
+    },
+    {
+      "id": "pfisterer-article-332-601-012",
+      "name": "332 601 012 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-601-012",
+      "recordPath": "equipment/pfisterer-article-332-601-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-601-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-601-122",
+      "name": "332 601 122 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-601-122",
+      "recordPath": "equipment/pfisterer-article-332-601-122.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-601-122.json"
+    },
+    {
+      "id": "pfisterer-article-332-602-012",
+      "name": "332 602 012 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-602-012",
+      "recordPath": "equipment/pfisterer-article-332-602-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-602-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-603-012",
+      "name": "332 603 012 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-603-012",
+      "recordPath": "equipment/pfisterer-article-332-603-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-603-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-604-012",
+      "name": "332 604 012 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-604-012",
+      "recordPath": "equipment/pfisterer-article-332-604-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-604-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-604-022",
+      "name": "332 604 022 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-604-022",
+      "recordPath": "equipment/pfisterer-article-332-604-022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-604-022.json"
+    },
+    {
+      "id": "pfisterer-article-332-605-012",
+      "name": "332 605 012 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-605-012",
+      "recordPath": "equipment/pfisterer-article-332-605-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-605-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-605-052",
+      "name": "332 605 052 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-605-052",
+      "recordPath": "equipment/pfisterer-article-332-605-052.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-605-052.json"
+    },
+    {
+      "id": "pfisterer-article-332-605-022",
+      "name": "332 605 022 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-605-022",
+      "recordPath": "equipment/pfisterer-article-332-605-022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-605-022.json"
+    },
+    {
+      "id": "pfisterer-article-332-606-012",
+      "name": "332 606 012 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-606-012",
+      "recordPath": "equipment/pfisterer-article-332-606-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-606-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-606-022",
+      "name": "332 606 022 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-606-022",
+      "recordPath": "equipment/pfisterer-article-332-606-022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-606-022.json"
+    },
+    {
+      "id": "pfisterer-article-332-606-052",
+      "name": "332 606 052 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-606-052",
+      "recordPath": "equipment/pfisterer-article-332-606-052.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-606-052.json"
+    },
+    {
+      "id": "pfisterer-article-332-608-012",
+      "name": "332 608 012 — SICON STEM Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-608-012",
+      "recordPath": "equipment/pfisterer-article-332-608-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-608-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-608-032",
+      "name": "332 608 032 — SICON STEM Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-608-032",
+      "recordPath": "equipment/pfisterer-article-332-608-032.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-608-032.json"
+    },
+    {
+      "id": "pfisterer-article-332-608-042",
+      "name": "332 608 042 — SICON STEM Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-608-042",
+      "recordPath": "equipment/pfisterer-article-332-608-042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-608-042.json"
+    },
+    {
+      "id": "pfisterer-article-332-614-012",
+      "name": "332 614 012 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-614-012",
+      "recordPath": "equipment/pfisterer-article-332-614-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-614-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-615-057",
+      "name": "332 615 057 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-615-057",
+      "recordPath": "equipment/pfisterer-article-332-615-057.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-615-057.json"
+    },
+    {
+      "id": "pfisterer-article-332-608-052",
+      "name": "332 608 052 — SICON STEM Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-608-052",
+      "recordPath": "equipment/pfisterer-article-332-608-052.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-608-052.json"
+    },
+    {
+      "id": "pfisterer-article-332-617-012",
+      "name": "332 617 012 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-617-012",
+      "recordPath": "equipment/pfisterer-article-332-617-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-617-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-620-117",
+      "name": "332 620 117 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-620-117",
+      "recordPath": "equipment/pfisterer-article-332-620-117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-620-117.json"
+    },
+    {
+      "id": "pfisterer-article-332-617-062",
+      "name": "332 617 062 — SICON Repair Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-617-062",
+      "recordPath": "equipment/pfisterer-article-332-617-062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-617-062.json"
+    },
+    {
+      "id": "pfisterer-article-332-625-012",
+      "name": "332 625 012 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-625-012",
+      "recordPath": "equipment/pfisterer-article-332-625-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-625-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-624-012",
+      "name": "332 624 012 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-624-012",
+      "recordPath": "equipment/pfisterer-article-332-624-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-624-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-625-022",
+      "name": "332 625 022 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-625-022",
+      "recordPath": "equipment/pfisterer-article-332-625-022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-625-022.json"
+    },
+    {
+      "id": "pfisterer-article-332-625-052",
+      "name": "332 625 052 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-625-052",
+      "recordPath": "equipment/pfisterer-article-332-625-052.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-625-052.json"
+    },
+    {
+      "id": "pfisterer-article-332-632-012",
+      "name": "332 632 012 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-632-012",
+      "recordPath": "equipment/pfisterer-article-332-632-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-632-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-644-013",
+      "name": "332 644 013 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-644-013",
+      "recordPath": "equipment/pfisterer-article-332-644-013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-644-013.json"
+    },
+    {
+      "id": "pfisterer-article-332-645-012",
+      "name": "332 645 012 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-645-012",
+      "recordPath": "equipment/pfisterer-article-332-645-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-645-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-640-012",
+      "name": "332 640 012 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-640-012",
+      "recordPath": "equipment/pfisterer-article-332-640-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-640-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-646-012",
+      "name": "332 646 012 — SICON Transition Mechanical Connector (TMC)",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-646-012",
+      "recordPath": "equipment/pfisterer-article-332-646-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-646-012.json"
+    },
+    {
+      "id": "pfisterer-article-332-907-063",
+      "name": "332 907 063 — SICON Copper Top Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-907-063",
+      "recordPath": "equipment/pfisterer-article-332-907-063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-907-063.json"
+    },
+    {
+      "id": "pfisterer-article-332-645-022",
+      "name": "332 645 022 — SICON Bolted Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-645-022",
+      "recordPath": "equipment/pfisterer-article-332-645-022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-645-022.json"
+    },
+    {
+      "id": "pfisterer-article-332-646-022",
+      "name": "332 646 022 — SICON Transition Mechanical Connector (TMC)",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-646-022",
+      "recordPath": "equipment/pfisterer-article-332-646-022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-646-022.json"
+    },
+    {
+      "id": "pfisterer-article-332-907-082",
+      "name": "332 907 082 — SICON Copper Top Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-907-082",
+      "recordPath": "equipment/pfisterer-article-332-907-082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-907-082.json"
+    },
+    {
+      "id": "pfisterer-article-332-646-032",
+      "name": "332 646 032 — SICON Transition Mechanical Connector (TMC)",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-646-032",
+      "recordPath": "equipment/pfisterer-article-332-646-032.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-646-032.json"
+    },
+    {
+      "id": "pfisterer-article-332-974-012",
+      "name": "332 974 012 — SICON Split Connector",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-974-012",
+      "recordPath": "equipment/pfisterer-article-332-974-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-974-012.json"
+    },
+    {
+      "id": "pfisterer-article-827-104-218",
+      "name": "827 104 218 — RAILNEX Socket, Size 2, for Transformers in Railway Applications, up to 25 KV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-104-218",
+      "recordPath": "equipment/pfisterer-article-827-104-218.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-104-218.json"
+    },
+    {
+      "id": "pfisterer-article-332-920-052",
+      "name": "332 920 052 — SICON Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-920-052",
+      "recordPath": "equipment/pfisterer-article-332-920-052.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-920-052.json"
+    },
+    {
+      "id": "pfisterer-article-821-999-001",
+      "name": "821 999 001 — RAILNEX Cable Connector, Size 2, for Railway Application, up to 25 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-821-999-001",
+      "recordPath": "equipment/pfisterer-article-821-999-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-821-999-001.json"
+    },
+    {
+      "id": "pfisterer-article-332-907-092",
+      "name": "332 907 092 — SICON Copper Top Bolted Cable Lug",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-332-907-092",
+      "recordPath": "equipment/pfisterer-article-332-907-092.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-332-907-092.json"
+    },
+    {
+      "id": "pfisterer-article-827-671-002",
+      "name": "827 671 002 — CMS CONNEX Star Point Connector, size 1, 13.8 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-671-002",
+      "recordPath": "equipment/pfisterer-article-827-671-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-671-002.json"
+    },
+    {
+      "id": "pfisterer-article-827-186-214",
+      "name": "827 186 214 — RAILNEX Transition Connector, Size 2, for Transformers in Railway Applications, Uₙ=25 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-186-214",
+      "recordPath": "equipment/pfisterer-article-827-186-214.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-186-214.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04215",
+      "name": "LVS04215 — 4 EARTH BLK 3X16² TERM.CLAMP LINERGY TB",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04215",
+      "recordPath": "equipment/schneider-electric-article-lvs04215.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04215.json"
+    },
+    {
+      "id": "pfisterer-article-827-670-002",
+      "name": "827 670 002 — CMA CONNEX Motor Connector, size 1, 13.8 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-670-002",
+      "recordPath": "equipment/pfisterer-article-827-670-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-670-002.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-2-0-19",
+      "name": "2/0-19 — Stranded",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-2-0-19",
+      "recordPath": "equipment/harger-lightning-grounding-article-2-0-19.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-2-0-19.json"
+    }
+  ]
+}

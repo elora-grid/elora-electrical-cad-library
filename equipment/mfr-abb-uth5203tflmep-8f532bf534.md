@@ -36,7 +36,7 @@ UTH5203TFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTH5203TFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTH5203TFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTH5203TFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UTH5203TFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth5203tflmep-8f532bf534%3Aabb-50a0fdb132a2a545199f/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth5203tflmep-8f532bf534%3Aabb-50a0fdb132a2a545199f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uth5203tflmep-8f532bf534/abb-50a0fdb132a2a545199f)
 - Redistribution: unknown
 - Original SHA-256: 62b5d7a331c1bbdf84c693716ad1018e9ff39e583a14164d80da0c0e986570cf
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH5203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH5203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth5203tflmep-8f532bf534%3Aabb-50a0fdb132a2a545199f/download?source=1)
 - Delivery: original; PDF; 144534 bytes
 - Delivery SHA-256: 62b5d7a331c1bbdf84c693716ad1018e9ff39e583a14164d80da0c0e986570cf
 

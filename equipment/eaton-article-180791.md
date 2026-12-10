@@ -2,7 +2,7 @@
 
 Eaton M22-FK01 — Contact element, Cage Clamp, Push-in, Front fixing, 1 NC, 24 V 1.5 A, 230 V 1.5 A. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180791) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180791.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180791.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180791) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180791.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180791.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180791)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 180791 ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
-- Manufacturer type: M22-FK01 ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
+- Manufacturer reference: 180791 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180791))
+- Manufacturer type: M22-FK01 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180791))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180791))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-contact-blocks-mcad-3d-models-m22-fk01.stp to place the original solid
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180791)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-fk01.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180791%3Anative-07c2e156166dfde37829680e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-180791/native-07c2e156166dfde37829680e-step)
 - Redistribution: unknown
 - Original SHA-256: 07c2e156166dfde37829680eb4e0b33e2c7f017d70577e0ce059592ecef4aa0f
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-fk01.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180791%3Anative-07c2e156166dfde37829680e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-fk01.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180791%3Anative-07c2e156166dfde37829680e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 75776 bytes
 - Delivery SHA-256: d2f6b1687b632f08a29630ae8abaaea6d84e55eb56f61ab427998ead4c67e69b
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-m22-fk01.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180791%3Anative-0647dd8d46a72f2f3a0ca344-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-180791/native-0647dd8d46a72f2f3a0ca344-dwg)
 - Redistribution: unknown
 - Original SHA-256: 0647dd8d46a72f2f3a0ca3449b16bfb3cc95cb404fb4182fa1f9c432511352f9
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-m22-fk01.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180791%3Anative-0647dd8d46a72f2f3a0ca344-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-m22-fk01.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180791%3Anative-0647dd8d46a72f2f3a0ca344-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 401371 bytes
 - Delivery SHA-256: 843e7bcb75d341e8dad340fdb38c4a5891f06db18d55a69b9005847706b3a53e
 

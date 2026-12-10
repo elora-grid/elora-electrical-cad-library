@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys k, d, SK (auxiliary contactors) -
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys k, d, SK (auxiliary contactors) - AUX CONTACT BLOCK ([source](https://www.se.com/us/en/download/document/MCADPD0004172_3D-CAD/))
-- Source document: MCADPD0004174\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004174_2D-front.dxf&p_Doc_Ref=MCADPD0004174_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004174\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004174_3D-simplified.stp&p_Doc_Ref=MCADPD0004174_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 38.8 × 37.3 × 39.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004174_3D-simplified.stp&p_Doc_Ref=MCADPD0004174_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004174\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-aux-contact-block-2c9ad63293%3Ase-3a14020ff8ee1bfae208/download?source=1))
+- Source document: MCADPD0004174\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-aux-contact-block-2c9ad63293%3Ase-a060aaefa85059fde96f/download?source=1))
+- Source-model envelope: 38.8 × 37.3 × 39.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-aux-contact-block-2c9ad63293%3Ase-a060aaefa85059fde96f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004172_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004174_2D-front.dxf&p_Doc_Ref=MCADPD0004174_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-aux-contact-block-2c9ad63293%3Ase-3a14020ff8ee1bfae208/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-aux-contact-block-2c9ad63293/se-3a14020ff8ee1bfae208)
 - Redistribution: unknown
 - Original SHA-256: fdf1c71c671fe3cfeef236f9fd5b8756dfe07df03c3d575db2cca2cc62a810a2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004174_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004174_2D-front.dxf&p_Doc_Ref=MCADPD0004174_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-aux-contact-block-2c9ad63293%3Ase-3a14020ff8ee1bfae208/download?source=1)
 - Delivery: original; DXF; 38544 bytes
 - Delivery SHA-256: fdf1c71c671fe3cfeef236f9fd5b8756dfe07df03c3d575db2cca2cc62a810a2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004174_3D-simplified.stp&p_Doc_Ref=MCADPD0004174_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-aux-contact-block-2c9ad63293%3Ase-a060aaefa85059fde96f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-aux-contact-block-2c9ad63293/se-a060aaefa85059fde96f)
 - Redistribution: unknown
 - Original SHA-256: b6545c77950f8acb6270fbaec14565678648ee6e45f683a77c08bf4039ee9b75
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004174_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004174_3D-simplified.stp&p_Doc_Ref=MCADPD0004174_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-aux-contact-block-2c9ad63293%3Ase-a060aaefa85059fde96f/download?source=1)
 - Delivery: source-bundle; ZIP; 135750 bytes
 - Delivery SHA-256: 9121d8c30a448a26df6b38bb3688e2e4b9fcf80daea3229e1f38e064fdd85b0b
 

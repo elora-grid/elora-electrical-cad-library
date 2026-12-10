@@ -36,9 +36,9 @@ Use the manufacturer configuration named Key switch selector head, metal, black,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Key switch selector head, metal, black, Ø22, key n°455, 3 positions, stay put, special key ([source](https://www.se.com/us/en/download/document/ZB4BG0F046-3d/))
-- Source document: ZB4BG0F046-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ZB4BG0F046_2D-front.dxf&p_Doc_Ref=ZB4BG0F046-3d&p_enDocType=CAD))
-- Source document: ZB4BG0F046-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ZB4BG0F046.stp&p_Doc_Ref=ZB4BG0F046-3d&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.5 × 72.6 mm ([source](https://download.se.com/files?p_File_Name=ZB4BG0F046.stp&p_Doc_Ref=ZB4BG0F046-3d&p_enDocType=CAD))
+- Source document: ZB4BG0F046-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-head-metal-black-22-key-n-455-3-positions-stay-put-special-key-d4e9574625%3Ase-27a4c1e9617ed8d1fa82/download?source=1))
+- Source document: ZB4BG0F046-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-head-metal-black-22-key-n-455-3-positions-stay-put-special-key-d4e9574625%3Ase-88a5a5ed2c57a7dc6b55/download?source=1))
+- Source-model envelope: 28.5 × 28.5 × 72.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-head-metal-black-22-key-n-455-3-positions-stay-put-special-key-d4e9574625%3Ase-88a5a5ed2c57a7dc6b55/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZB4BG0F046-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ZB4BG0F046_2D-front.dxf&p_Doc_Ref=ZB4BG0F046-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-head-metal-black-22-key-n-455-3-positions-stay-put-special-key-d4e9574625%3Ase-27a4c1e9617ed8d1fa82/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-key-switch-selector-head-metal-black-22-key-n-455-3-positions-stay-put-special-key-d4e9574625/se-27a4c1e9617ed8d1fa82)
 - Redistribution: unknown
 - Original SHA-256: 2308fa08bb04b73c0669da02b9e8c2bcd38a2c323f629e46269eae161bd6ff1e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB4BG0F046-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ZB4BG0F046_2D-front.dxf&p_Doc_Ref=ZB4BG0F046-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-head-metal-black-22-key-n-455-3-positions-stay-put-special-key-d4e9574625%3Ase-27a4c1e9617ed8d1fa82/download?source=1)
 - Delivery: original; DXF; 41486 bytes
 - Delivery SHA-256: 2308fa08bb04b73c0669da02b9e8c2bcd38a2c323f629e46269eae161bd6ff1e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=ZB4BG0F046.stp&p_Doc_Ref=ZB4BG0F046-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-head-metal-black-22-key-n-455-3-positions-stay-put-special-key-d4e9574625%3Ase-88a5a5ed2c57a7dc6b55/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-key-switch-selector-head-metal-black-22-key-n-455-3-positions-stay-put-special-key-d4e9574625/se-88a5a5ed2c57a7dc6b55)
 - Redistribution: unknown
 - Original SHA-256: a7018682a5d7384700f709de07620347e94026ad853f75a5936c6c55573c4076
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB4BG0F046-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ZB4BG0F046.stp&p_Doc_Ref=ZB4BG0F046-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-key-switch-selector-head-metal-black-22-key-n-455-3-positions-stay-put-special-key-d4e9574625%3Ase-88a5a5ed2c57a7dc6b55/download?source=1)
 - Delivery: source-bundle; ZIP; 232059 bytes
 - Delivery SHA-256: f04d30fd82015ff22f3b68c2b85a51053a46ba8c8496e92f226c6b25989b99df
 

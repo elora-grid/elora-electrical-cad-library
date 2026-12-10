@@ -33,7 +33,7 @@ Use the manufacturer configuration named Ring-geared mill drive high speed singl
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Ring-geared mill drive high speed single pinion ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK1074920691&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK1074920691; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK1074920691&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK1074920691; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ring-geared-mill-drive-high-speed-single-pinion-2d18566ac8%3Aabb-4d708033dd52a790e6f0/download?source=1))
 
 ## What the equipment does
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK1074920691&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ring-geared-mill-drive-high-speed-single-pinion-2d18566ac8%3Aabb-4d708033dd52a790e6f0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ring-geared-mill-drive-high-speed-single-pinion-2d18566ac8/abb-4d708033dd52a790e6f0)
 - Redistribution: unknown
 - Original SHA-256: 772a3c08af36de7857fe811a6e5de35623536d7b9a54f1b1fbce4f5be24903a2
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK1074920691&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK1074920691&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ring-geared-mill-drive-high-speed-single-pinion-2d18566ac8%3Aabb-4d708033dd52a790e6f0/download?source=1)
 - Delivery: original; PDF; 936540 bytes
 - Delivery SHA-256: 772a3c08af36de7857fe811a6e5de35623536d7b9a54f1b1fbce4f5be24903a2
 

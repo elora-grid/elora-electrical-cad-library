@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 15V ([source](https://www.meanwell.com/Upload/PDF/LPF-90/LPF-90-SPEC.PDF#page=2))
-- Rated Current: 5A ([source](https://www.meanwell.com/Upload/PDF/LPF-90/LPF-90-SPEC.PDF#page=2))
-- Rated Power: 75W ([source](https://www.meanwell.com/Upload/PDF/LPF-90/LPF-90-SPEC.PDF#page=2))
+- Dc Voltage: 15V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpf-90-datasheet/download))
+- Rated Current: 5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpf-90-datasheet/download))
+- Rated Power: 75W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpf-90-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ LPF-90-3D.zip is the original MEAN WELL archive. Open LPF-90.stp inside it to pl
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=LPF-90. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/LPF-90/LPF-90-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpf-90-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the LPF-90 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/LPF-90/LPF-90-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-lpf-90-15%3Afamily-cad-dc21263180967047/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: dc212631809670478203ebf1548e5c2eec751929e513327adcad8e40971bacc0

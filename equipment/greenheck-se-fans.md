@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10009/SE_LOD200_AllSizes.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-se-fans%3Agreenheck-se-lod200-allsizes-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-se-fans/greenheck-se-lod200-allsizes-zip)
 - Redistribution: unknown
 - Original SHA-256: 5867069afec22f4424fdd5d635daec034c3598ceef2d7c138c8887f0157fa5b9
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 3D CAD geometry
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10010/SE-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-se-fans%3Agreenheck-se-3d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-se-fans/greenheck-se-3d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 223295799c8f8fc40613b937ed4fb453db204660fd7cc21b5e78a0e781554314
@@ -138,7 +138,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SE-3D.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10010/SE-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-se-fans%3Agreenheck-se-3d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 223295799c8f8fc40613b937ed4fb453db204660fd7cc21b5e78a0e781554314
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimensional CAD
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10003/SE-1-10.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-se-fans%3Agreenheck-se-1-10-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-se-fans/greenheck-se-1-10-dwg)
 - Redistribution: unknown
 - Original SHA-256: f52117632eea725127161edafd7aeb425406f80cc920af74275400ce34f9b58a
@@ -178,7 +178,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SE-1-10.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10003/SE-1-10.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-se-fans%3Agreenheck-se-1-10-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f52117632eea725127161edafd7aeb425406f80cc920af74275400ce34f9b58a

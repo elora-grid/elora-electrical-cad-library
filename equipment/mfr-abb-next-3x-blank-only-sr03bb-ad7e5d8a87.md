@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900582D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT 3X BLANK ONLY - SR03BB ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900582D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900582D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900582D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 233 × 176.7 × 105 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900582D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900582D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-3x-blank-only-sr03bb-ad7e5d8a87%3Aabb-4928dcbe90f5a60cdde2/download?source=1))
+- Source-model envelope: 233 × 176.7 × 105 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-3x-blank-only-sr03bb-ad7e5d8a87%3Aabb-4928dcbe90f5a60cdde2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900582D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900582D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-3x-blank-only-sr03bb-ad7e5d8a87%3Aabb-4928dcbe90f5a60cdde2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-3x-blank-only-sr03bb-ad7e5d8a87/abb-4928dcbe90f5a60cdde2)
 - Redistribution: unknown
 - Original SHA-256: 2356a217ca3431c05b34c5f84e9570c8fba58921221f8776795835e7d29c7db5
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900582D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900582D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-3x-blank-only-sr03bb-ad7e5d8a87%3Aabb-4928dcbe90f5a60cdde2/download?source=1)
 - Delivery: original; ZIP; 213226 bytes
 - Delivery SHA-256: 2356a217ca3431c05b34c5f84e9570c8fba58921221f8776795835e7d29c7db5
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original DXF mechanical drawing
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/559/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-qs20-241%3Apuls-qs20-241-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1af67fe05ca69e857e1d05f20022673aa020ae1bbc7257d2545148f0a7b5ea0f
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original DWG mechanical drawing
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/819/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-qs20-241%3Apuls-qs20-241-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c09c9c7e70875be247327d7178d1e3701f2bd1e7034ccfcb6ff532e0f7977bd8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: STEP model archive
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/1078/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-qs20-241%3Apuls-qs20-241-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1cee48e17ed258722579dbeaf11aeb1c282e8426e4fddc566352832fc1550024
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EPLAN
 - Purpose: Original EPLAN EDZ engineering data
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/332/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-qs20-241%3Apuls-qs20-241-eplan/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ef020af3a7baf4af0249e8ef04ba65c937c7dae9dbfd4be6fc1c38721426157c

@@ -35,8 +35,8 @@ Use the manufacturer configuration named Contactor and MCCB, BEA 400/S5.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor and MCCB, BEA 400/S5 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-67.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-67.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-67.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: 53540919-67.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-67.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-67.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-400-s5-b488d93571%3Aabb-02f8960e0be298f95f8b/download?source=1))
+- Source document: 53540919-67.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-400-s5-b488d93571%3Aabb-ee01c9a62ef0c215fa4f/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-67.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-400-s5-b488d93571%3Aabb-02f8960e0be298f95f8b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-mccb-bea-400-s5-b488d93571/abb-02f8960e0be298f95f8b)
 - Redistribution: unknown
 - Original SHA-256: 0c5d74f88eb9827447906c6b791279f7f4f709cdd88548ffeceb5598e8fa76da
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-67.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-67.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-400-s5-b488d93571%3Aabb-02f8960e0be298f95f8b/download?source=1)
 - Delivery: source-bundle; ZIP; 150392 bytes
 - Delivery SHA-256: fd3bf07d50facc6f6c878275e55161a2bd94fc497671b19d2b2f3498b70ce79d
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-67.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-400-s5-b488d93571%3Aabb-ee01c9a62ef0c215fa4f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-mccb-bea-400-s5-b488d93571/abb-ee01c9a62ef0c215fa4f)
 - Redistribution: unknown
 - Original SHA-256: 57223a9385d810c0333544117c8e673cc631f45c0da68a0c752aa632cebb6098
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-67.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-67.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-400-s5-b488d93571%3Aabb-ee01c9a62ef0c215fa4f/download?source=1)
 - Delivery: original; PDF; 95346 bytes
 - Delivery SHA-256: 57223a9385d810c0333544117c8e673cc631f45c0da68a0c752aa632cebb6098
 

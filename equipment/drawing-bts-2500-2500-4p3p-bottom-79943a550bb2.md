@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-2500\_2500-4P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-2500-2500-4p3p-bottom-79943a550bb2%3Acad-bts-2500-2500-4p3p-bottom-dwg-b609abb7246a50/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-2500\_2500-4P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-2500-2500-4p3p-bottom-79943a550bb2/cad-bts-2500-2500-4p3p-bottom-dwg-b609abb7246a50)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-2500\_2500-4P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-2500-2500-4p3p-bottom-79943a550bb2%3Acad-bts-2500-2500-4p3p-bottom-dwg-b609abb7246a50/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-2500\_2500-4P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-2500-2500-4p3p-bottom-79943a550bb2/cad-bts-2500-2500-4p3p-front-dwg-4191cc288fe520)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-2500\_2500-4P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-2500-2500-4p3p-bottom-79943a550bb2%3Acad-bts-2500-2500-4p3p-bottom-dwg-b609abb7246a50/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-2500\_2500-4P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-2500-2500-4p3p-bottom-79943a550bb2/cad-bts-2500-2500-4p3p-top-dwg-49eba27598b7a2)
 - Redistribution: unknown

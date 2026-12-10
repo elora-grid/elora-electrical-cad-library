@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - INTERFACE MODULE RELAY 24VDC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - INTERFACE MODULE RELAY 24VDC ([source](https://www.se.com/us/en/download/document/MCADPD0004194_3D-CAD/))
-- Source document: MCADPD0004194\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004194_2D-front.dxf&p_Doc_Ref=MCADPD0004194_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004194\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004194_3D-simplified.stp&p_Doc_Ref=MCADPD0004194_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 40.1 × 47.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004194_3D-simplified.stp&p_Doc_Ref=MCADPD0004194_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004194\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interface-module-relay-24vdc-6e81c78745%3Ase-b236f268cdc5df92b3df/download?source=1))
+- Source document: MCADPD0004194\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interface-module-relay-24vdc-6e81c78745%3Ase-37b33c8d6adfe06008b5/download?source=1))
+- Source-model envelope: 45 × 40.1 × 47.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interface-module-relay-24vdc-6e81c78745%3Ase-37b33c8d6adfe06008b5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004194_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004194_2D-front.dxf&p_Doc_Ref=MCADPD0004194_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interface-module-relay-24vdc-6e81c78745%3Ase-b236f268cdc5df92b3df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-interface-module-relay-24vdc-6e81c78745/se-b236f268cdc5df92b3df)
 - Redistribution: unknown
 - Original SHA-256: e29a7fcbcf8b265cd02f922d5377767cdd2b6952e9845da4aecee3dca4beb39d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004194_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004194_2D-front.dxf&p_Doc_Ref=MCADPD0004194_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interface-module-relay-24vdc-6e81c78745%3Ase-b236f268cdc5df92b3df/download?source=1)
 - Delivery: original; DXF; 114342 bytes
 - Delivery SHA-256: e29a7fcbcf8b265cd02f922d5377767cdd2b6952e9845da4aecee3dca4beb39d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004194_3D-simplified.stp&p_Doc_Ref=MCADPD0004194_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interface-module-relay-24vdc-6e81c78745%3Ase-37b33c8d6adfe06008b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-interface-module-relay-24vdc-6e81c78745/se-37b33c8d6adfe06008b5)
 - Redistribution: unknown
 - Original SHA-256: 35dfe83e0832ee4751c391185deed226725e5225523caa0ea3df2a743282e246
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004194_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004194_3D-simplified.stp&p_Doc_Ref=MCADPD0004194_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interface-module-relay-24vdc-6e81c78745%3Ase-37b33c8d6adfe06008b5/download?source=1)
 - Delivery: source-bundle; ZIP; 105684 bytes
 - Delivery SHA-256: d9b4414ba2943674f5061f1122437268457a8e531793b257943d97dc3f8b8951
 

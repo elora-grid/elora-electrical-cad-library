@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/NHP-ATL610-ATL610CIP-Transfer-Switch-Controller-Dimensions-and-Wiring-2D-DWG-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-nhp-atl610-atl610cip-transfer-switch-controller-dimensions-and-wiring-aef961e4b7%3Anhp-37608/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-nhp-atl610-atl610cip-transfer-switch-controller-dimensions-and-wiring-aef961e4b7/nhp-37608)
 - Redistribution: unknown
 - Original SHA-256: 82489f61842647feafa2a610c1645d9332010c59c00a01dceec007676a840ff7
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:00:29.153664+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/NHP-ATL610-ATL610CIP-Transfer-Switch-Controller-Dimensions-and-Wiring-2D-DWG-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-nhp-atl610-atl610cip-transfer-switch-controller-dimensions-and-wiring-aef961e4b7%3Anhp-37608/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/NHP-ATL610-ATL610CIP-Transfer-Switch-Controller-Dimensions-and-Wiring-2D-DWG-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-nhp-atl610-atl610cip-transfer-switch-controller-dimensions-and-wiring-aef961e4b7%3Anhp-37608/download?source=1)
 - Delivery: original; ZIP; 708957 bytes
 - Delivery SHA-256: 82489f61842647feafa2a610c1645d9332010c59c00a01dceec007676a840ff7
 

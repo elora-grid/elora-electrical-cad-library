@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: FCSTD
 - Purpose: housing/bms-8s50-ic.FCStd
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-8s50-ic/3904858673206ee54baeda014a3e92408ab6a3ef/housing/bms-8s50-ic.FCStd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-8s50-ic%3Aopen-hardware-bms-8s50-ic-eac423a57ba6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-8s50-ic/open-hardware-bms-8s50-ic-eac423a57ba6)
 - Redistribution: permitted
 - Original SHA-256: fb2549b1de8a34e452f9b2213f4e6efd6b1117ba3e9c0c8957661e7997afa2c2
@@ -336,7 +336,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: KICAD_PCB
 - Purpose: kicad/bms-8s50-ic.kicad\_pcb
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-8s50-ic/3904858673206ee54baeda014a3e92408ab6a3ef/kicad/bms-8s50-ic.kicad_pcb)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-8s50-ic%3Aopen-hardware-bms-8s50-ic-d7d1207c6487/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-8s50-ic/open-hardware-bms-8s50-ic-d7d1207c6487)
 - Redistribution: permitted
 - Original SHA-256: 6df22cef834e7e34a055ad06c4967208e9c63f0e0696ff4070fc83f21eb69d90
@@ -356,7 +356,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/bms-8s50-ic.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-8s50-ic/3904858673206ee54baeda014a3e92408ab6a3ef/kicad/bms-8s50-ic.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-8s50-ic%3Aopen-hardware-bms-8s50-ic-12c3c42781f7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-8s50-ic/open-hardware-bms-8s50-ic-12c3c42781f7)
 - Redistribution: permitted
 - Original SHA-256: f70292930866f3b4a9b76fdd08366b71b91469e5673ee3e216b61c9b7af9034c
@@ -376,7 +376,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/isl94202.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-8s50-ic/3904858673206ee54baeda014a3e92408ab6a3ef/kicad/isl94202.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-8s50-ic%3Aopen-hardware-bms-8s50-ic-207f6ee7e234/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-8s50-ic/open-hardware-bms-8s50-ic-207f6ee7e234)
 - Redistribution: permitted
 - Original SHA-256: 1fd6c4239cc9b81cdfb5fb154e5ca13ce96050ebbf529dff582fceac13a9a34a
@@ -396,7 +396,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/mcu.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-8s50-ic/3904858673206ee54baeda014a3e92408ab6a3ef/kicad/mcu.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-8s50-ic%3Aopen-hardware-bms-8s50-ic-817f2131f93d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-8s50-ic/open-hardware-bms-8s50-ic-817f2131f93d)
 - Redistribution: permitted
 - Original SHA-256: 00a12493c7d96d6b42d2ab6ee4631fb98cbb3d7482de801f23377aab5c3e1023
@@ -416,7 +416,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/power\_part.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-8s50-ic/3904858673206ee54baeda014a3e92408ab6a3ef/kicad/power_part.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-8s50-ic%3Aopen-hardware-bms-8s50-ic-4e4fcef71d99/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-8s50-ic/open-hardware-bms-8s50-ic-4e4fcef71d99)
 - Redistribution: permitted
 - Original SHA-256: 644b72dd4e0730488ce7bbfa02e23c6c136834194b403975caebcaf462283103
@@ -436,7 +436,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/power\_supply.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-8s50-ic/3904858673206ee54baeda014a3e92408ab6a3ef/kicad/power_supply.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-8s50-ic%3Aopen-hardware-bms-8s50-ic-e9493baac0ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-8s50-ic/open-hardware-bms-8s50-ic-e9493baac0ff)
 - Redistribution: permitted
 - Original SHA-256: a6f4ba5abe91a986fcf8e909dbbdbc1196846ce42e92c86532db744dcdf6515d

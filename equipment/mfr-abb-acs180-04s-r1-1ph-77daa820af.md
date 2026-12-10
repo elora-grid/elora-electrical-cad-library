@@ -35,8 +35,8 @@ Use the manufacturer configuration named ACS180 04S R1 1ph.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ACS180 04S R1 1ph ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001320933&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AXD10001320933; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001320933&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 70 × 220 × 143.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001320933&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 3AXD10001320933; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs180-04s-r1-1ph-77daa820af%3Aabb-ef1daee5d40a8d8d2402/download?source=1))
+- Source-model envelope: 70 × 220 × 143.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs180-04s-r1-1ph-77daa820af%3Aabb-ef1daee5d40a8d8d2402/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001320933&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001320933&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs180-04s-r1-1ph-77daa820af%3Aabb-ef1daee5d40a8d8d2402/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs180-04s-r1-1ph-77daa820af/abb-ef1daee5d40a8d8d2402)
 - Redistribution: unknown
 - Original SHA-256: 64cb516ace2e0ccba9b18c7f48d048072da7f8a7b2e53aaa7e87a05a7871a7ff
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001320933&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10001320933&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs180-04s-r1-1ph-77daa820af%3Aabb-ef1daee5d40a8d8d2402/download?source=1)
 - Delivery: original; ZIP; 2231763 bytes
 - Delivery SHA-256: 64cb516ace2e0ccba9b18c7f48d048072da7f8a7b2e53aaa7e87a05a7871a7ff
 

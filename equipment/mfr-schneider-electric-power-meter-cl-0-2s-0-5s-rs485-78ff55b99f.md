@@ -36,9 +36,9 @@ Use the manufacturer configuration named Power Meter Cl 0.2s-0.5s RS485.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Power Meter Cl 0.2s-0.5s RS485 ([source](https://www.se.com/us/en/download/document/SB115216_3D-CAD/))
-- Source document: SB115216\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115216_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115216_3D-CAD&p_enDocType=CAD))
-- Source document: SB115216\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115216_3D-simplified.stp&p_Doc_Ref=SB115216_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 110 × 107.6 × 93 mm ([source](https://download.se.com/files?p_File_Name=SB115216_3D-simplified.stp&p_Doc_Ref=SB115216_3D-CAD&p_enDocType=CAD))
+- Source document: SB115216\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-cl-0-2s-0-5s-rs485-78ff55b99f%3Ase-eea658018ca3f4ad6740/download?source=1))
+- Source document: SB115216\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-cl-0-2s-0-5s-rs485-78ff55b99f%3Ase-0929476a329c2f773b9b/download?source=1))
+- Source-model envelope: 110 × 107.6 × 93 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-cl-0-2s-0-5s-rs485-78ff55b99f%3Ase-0929476a329c2f773b9b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115216_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115216_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115216_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-cl-0-2s-0-5s-rs485-78ff55b99f%3Ase-eea658018ca3f4ad6740/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-meter-cl-0-2s-0-5s-rs485-78ff55b99f/se-eea658018ca3f4ad6740)
 - Redistribution: unknown
 - Original SHA-256: 427fa3da9189d8d851f17570f3d1baef43d587c186756e913ba1bef1257e4e4b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115216_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115216_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115216_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-cl-0-2s-0-5s-rs485-78ff55b99f%3Ase-eea658018ca3f4ad6740/download?source=1)
 - Delivery: original; DXF; 80940 bytes
 - Delivery SHA-256: 427fa3da9189d8d851f17570f3d1baef43d587c186756e913ba1bef1257e4e4b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115216_3D-simplified.stp&p_Doc_Ref=SB115216_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-cl-0-2s-0-5s-rs485-78ff55b99f%3Ase-0929476a329c2f773b9b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-meter-cl-0-2s-0-5s-rs485-78ff55b99f/se-0929476a329c2f773b9b)
 - Redistribution: unknown
 - Original SHA-256: 6f90b612d18eb431cf0ff317af2ff321cb607368eaee70edc07861d74da02e6b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115216_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115216_3D-simplified.stp&p_Doc_Ref=SB115216_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-cl-0-2s-0-5s-rs485-78ff55b99f%3Ase-0929476a329c2f773b9b/download?source=1)
 - Delivery: source-bundle; ZIP; 701684 bytes
 - Delivery SHA-256: 6b21fef9cb75560487f3f50e04f95532a74786e2ddf5e11fc833cc493a10e38f
 

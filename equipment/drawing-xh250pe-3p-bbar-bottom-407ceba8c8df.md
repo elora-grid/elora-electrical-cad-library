@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH250PE-3P-BBAR-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh250pe-3p-bbar-bottom-407ceba8c8df%3Acad-xh250pe-3p-bbar-bottom-dwg-578add8f11f5c5/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH250PE-3P-BBAR-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh250pe-3p-bbar-bottom-407ceba8c8df/cad-xh250pe-3p-bbar-bottom-dwg-578add8f11f5c5)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH250PE-3P-BBAR-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh250pe-3p-bbar-bottom-407ceba8c8df%3Acad-xh250pe-3p-bbar-bottom-dwg-578add8f11f5c5/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH250PE-3P-BBAR-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh250pe-3p-bbar-bottom-407ceba8c8df/cad-xh250pe-3p-bbar-front-dwg-a3f4134d27e469)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH250PE-3P-BBAR-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh250pe-3p-bbar-bottom-407ceba8c8df%3Acad-xh250pe-3p-bbar-bottom-dwg-578add8f11f5c5/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH250PE-3P-BBAR-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh250pe-3p-bbar-bottom-407ceba8c8df/cad-xh250pe-3p-bbar-top-dwg-3fe09d1f227356)
 - Redistribution: unknown

@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-A-40-RS485-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-rs485-3bc50d9233%3Anhp-173044/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-a-40-rs485-3bc50d9233/nhp-173044)
 - Redistribution: unknown
 - Original SHA-256: cb55243b62154771f287d06827e5101000c3cc77da21ae317f4c05eb889a0a47
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:12:03.147394+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-A-40-RS485-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-rs485-3bc50d9233%3Anhp-173044/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-A-40-RS485-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-rs485-3bc50d9233%3Anhp-173044/download?source=1)
 - Delivery: original; ZIP; 1328701 bytes
 - Delivery SHA-256: cb55243b62154771f287d06827e5101000c3cc77da21ae317f4c05eb889a0a47
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-A-40-RS485-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-rs485-3bc50d9233%3Anhp-160184/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-a-40-rs485-3bc50d9233/nhp-160184)
 - Redistribution: unknown
 - Original SHA-256: 6ef03edb02625bfa1d10db1d14410bf7cd3f59bdf11c6adace8d8c9357a18bec
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:13:36.949148+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-A-40-RS485-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-rs485-3bc50d9233%3Anhp-160184/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-A-40-RS485-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-a-40-rs485-3bc50d9233%3Anhp-160184/download?source=1)
 - Delivery: original; ZIP; 1468293 bytes
 - Delivery SHA-256: 6ef03edb02625bfa1d10db1d14410bf7cd3f59bdf11c6adace8d8c9357a18bec
 

@@ -38,8 +38,8 @@ Use the manufacturer configuration named A1 2p DIN Rail.
 
 - Manufacturer drawing identity: A1 2p DIN Rail ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0011&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 2p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0011&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001294R0011; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0011&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 48 × 9 × 151.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0011&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001294R0011; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-2p-din-rail-1eb22e3ba6%3Aabb-7750d85ff7db64dd279f/download?source=1))
+- Source-model envelope: 48 × 9 × 151.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-2p-din-rail-1eb22e3ba6%3Aabb-7750d85ff7db64dd279f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0011&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0011&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-2p-din-rail-1eb22e3ba6%3Aabb-7750d85ff7db64dd279f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a1-2p-din-rail-1eb22e3ba6/abb-7750d85ff7db64dd279f)
 - Redistribution: unknown
 - Original SHA-256: 8699746175198449d476963b346bf46fd63e26d165720049311cb7dbba3ecdcb
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0011&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0011&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-2p-din-rail-1eb22e3ba6%3Aabb-7750d85ff7db64dd279f/download?source=1)
 - Delivery: original; STEP; 170073 bytes
 - Delivery SHA-256: 8699746175198449d476963b346bf46fd63e26d165720049311cb7dbba3ecdcb
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001294R0011.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0011&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-2p-din-rail-1eb22e3ba6%3Aabb-7750d85ff7db64dd279f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 8699746175198449d476963b346bf46fd63e26d165720049311cb7dbba3ecdcb
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0011&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0011&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-2p-din-rail-1eb22e3ba6%3Aabb-7750d85ff7db64dd279f/download?source=1)
 - Delivery: converted; DXF; 78590 bytes
 - Delivery SHA-256: ff7727fdd7f4945a931c2d8e2122c9629062402993e75b5199b0954e409a84b5
 

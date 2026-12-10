@@ -36,9 +36,9 @@ Use the manufacturer configuration named Switch disconnector VBD or VCD for door
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Switch disconnector VBD or VCD for door mounting,12A to 40A, 60x60, red or black handle ([source](https://www.se.com/us/en/download/document/MCADPD0005304_3D-CAD/))
-- Source document: MCADPD0005304\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005304_2D-front.dxf&p_Doc_Ref=MCADPD0005304_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005304\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005304_3D-simplified.stp&p_Doc_Ref=MCADPD0005304_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 60 × 124.5 × 74.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005304_3D-simplified.stp&p_Doc_Ref=MCADPD0005304_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005304\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-switch-disconnector-vbd-or-vcd-for-door-mounting-12a-to-40a-60x60-red-or-black-handle-04a70ed258%3Ase-e9d576e46dde142a8629/download?source=1))
+- Source document: MCADPD0005304\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-switch-disconnector-vbd-or-vcd-for-door-mounting-12a-to-40a-60x60-red-or-black-handle-04a70ed258%3Ase-b99b9445baa50c4ca645/download?source=1))
+- Source-model envelope: 60 × 124.5 × 74.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-switch-disconnector-vbd-or-vcd-for-door-mounting-12a-to-40a-60x60-red-or-black-handle-04a70ed258%3Ase-b99b9445baa50c4ca645/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005304_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005304_2D-front.dxf&p_Doc_Ref=MCADPD0005304_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-switch-disconnector-vbd-or-vcd-for-door-mounting-12a-to-40a-60x60-red-or-black-handle-04a70ed258%3Ase-e9d576e46dde142a8629/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-switch-disconnector-vbd-or-vcd-for-door-mounting-12a-to-40a-60x60-red-or-black-handle-04a70ed258/se-e9d576e46dde142a8629)
 - Redistribution: unknown
 - Original SHA-256: 9a8c93097016591d336d2521603e5b057610ed9e25a606a4d6e6601f57c2b5ee
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005304_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005304_2D-front.dxf&p_Doc_Ref=MCADPD0005304_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-switch-disconnector-vbd-or-vcd-for-door-mounting-12a-to-40a-60x60-red-or-black-handle-04a70ed258%3Ase-e9d576e46dde142a8629/download?source=1)
 - Delivery: original; DXF; 39614 bytes
 - Delivery SHA-256: 9a8c93097016591d336d2521603e5b057610ed9e25a606a4d6e6601f57c2b5ee
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005304_3D-simplified.stp&p_Doc_Ref=MCADPD0005304_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-switch-disconnector-vbd-or-vcd-for-door-mounting-12a-to-40a-60x60-red-or-black-handle-04a70ed258%3Ase-b99b9445baa50c4ca645/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-switch-disconnector-vbd-or-vcd-for-door-mounting-12a-to-40a-60x60-red-or-black-handle-04a70ed258/se-b99b9445baa50c4ca645)
 - Redistribution: unknown
 - Original SHA-256: d6270204f6d85d4fb96162358273c6f9874faaa700102f08ddfd54d97184ed4d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005304_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005304_3D-simplified.stp&p_Doc_Ref=MCADPD0005304_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-switch-disconnector-vbd-or-vcd-for-door-mounting-12a-to-40a-60x60-red-or-black-handle-04a70ed258%3Ase-b99b9445baa50c4ca645/download?source=1)
 - Delivery: source-bundle; ZIP; 113161 bytes
 - Delivery SHA-256: 81e8037e3285d68ffbcba706689fab4f3263a42bac7deb7bcc227a4bfe1e82a7
 

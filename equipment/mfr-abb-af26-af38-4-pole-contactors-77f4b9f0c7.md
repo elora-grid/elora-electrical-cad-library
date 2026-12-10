@@ -37,8 +37,8 @@ Dimension Drawing
 
 - Manufacturer configuration: Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505011D3501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: AF26, AF38 4-pole Contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505011D3501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505011D3501.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505011D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: 1SBB505011D3501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505011D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB505011D3501.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-4-pole-contactors-77f4b9f0c7%3Aabb-d914e9161110bb6a1cb4/download?source=1))
+- Source document: 1SBB505011D3501.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-4-pole-contactors-77f4b9f0c7%3Aabb-a63de58e808ccd5a9c75/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505011D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-4-pole-contactors-77f4b9f0c7%3Aabb-d914e9161110bb6a1cb4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-af26-af38-4-pole-contactors-77f4b9f0c7/abb-d914e9161110bb6a1cb4)
 - Redistribution: unknown
 - Original SHA-256: 59759c8c31fd2af810f706e9f3d41b8dee385cd00c3bca0b35dcdc4efc17a384
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505011D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505011D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-4-pole-contactors-77f4b9f0c7%3Aabb-d914e9161110bb6a1cb4/download?source=1)
 - Delivery: source-bundle; ZIP; 981765 bytes
 - Delivery SHA-256: ae965bba1d6140b6ad134a1fa26d87220c0bc4aa781fb26507d3292b45ab3b07
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505011D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-4-pole-contactors-77f4b9f0c7%3Aabb-a63de58e808ccd5a9c75/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-af26-af38-4-pole-contactors-77f4b9f0c7/abb-a63de58e808ccd5a9c75)
 - Redistribution: unknown
 - Original SHA-256: de567855467c9a56da676ccce26e6ad6c0a33b197ff35e8c0ded53b9763766dd
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505011D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505011D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-4-pole-contactors-77f4b9f0c7%3Aabb-a63de58e808ccd5a9c75/download?source=1)
 - Delivery: original; PDF; 144360 bytes
 - Delivery SHA-256: de567855467c9a56da676ccce26e6ad6c0a33b197ff35e8c0ded53b9763766dd
 

@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 12V ([source](https://www.meanwell.com/Upload/PDF/LPV-35/LPV-35-SPEC.PDF#page=1))
-- Rated Current: 3A ([source](https://www.meanwell.com/Upload/PDF/LPV-35/LPV-35-SPEC.PDF#page=1))
-- Rated Power: 36W ([source](https://www.meanwell.com/Upload/PDF/LPV-35/LPV-35-SPEC.PDF#page=1))
+- Dc Voltage: 12V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpv-35-datasheet/download))
+- Rated Current: 3A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpv-35-datasheet/download))
+- Rated Power: 36W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpv-35-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ LPV-35-3D.zip is the original MEAN WELL archive. Open 975.stp inside it to place
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-35. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/LPV-35/LPV-35-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpv-35-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the LPV-35 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/LPV-35/LPV-35-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-lpv-35-12%3Afamily-cad-2d20f56c6529c826/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2d20f56c6529c82669d0ab7a1299b61c3d0d7f830e70f1fa9a63c0269e211bf9

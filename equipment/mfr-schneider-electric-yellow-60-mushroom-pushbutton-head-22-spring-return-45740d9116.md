@@ -36,9 +36,9 @@ Use the manufacturer configuration named yellow Ø60 mushroom pushbutton head Ø
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: yellow Ø60 mushroom pushbutton head Ø22 spring return ([source](https://www.se.com/us/en/download/document/MCADID0002413_3D-CAD/))
-- Source document: MCADID0002413\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002413_2D-front.dxf&p_Doc_Ref=MCADID0002413_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002413\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002413_3D-simplified.stp&p_Doc_Ref=MCADID0002413_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 60 × 59.4 × 52.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002413_3D-simplified.stp&p_Doc_Ref=MCADID0002413_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002413\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-60-mushroom-pushbutton-head-22-spring-return-45740d9116%3Ase-48e4964fa9d10086973a/download?source=1))
+- Source document: MCADID0002413\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-60-mushroom-pushbutton-head-22-spring-return-45740d9116%3Ase-7ce7d2c031881899b6f8/download?source=1))
+- Source-model envelope: 60 × 59.4 × 52.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-60-mushroom-pushbutton-head-22-spring-return-45740d9116%3Ase-7ce7d2c031881899b6f8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002413_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002413_2D-front.dxf&p_Doc_Ref=MCADID0002413_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-60-mushroom-pushbutton-head-22-spring-return-45740d9116%3Ase-48e4964fa9d10086973a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-yellow-60-mushroom-pushbutton-head-22-spring-return-45740d9116/se-48e4964fa9d10086973a)
 - Redistribution: unknown
 - Original SHA-256: c5dcaa3a0c34f8ae26eaf22db2460ba6bd750079bd8abac7104c041af4d05177
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002413_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002413_2D-front.dxf&p_Doc_Ref=MCADID0002413_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-60-mushroom-pushbutton-head-22-spring-return-45740d9116%3Ase-48e4964fa9d10086973a/download?source=1)
 - Delivery: original; DXF; 12709 bytes
 - Delivery SHA-256: c5dcaa3a0c34f8ae26eaf22db2460ba6bd750079bd8abac7104c041af4d05177
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002413_3D-simplified.stp&p_Doc_Ref=MCADID0002413_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-60-mushroom-pushbutton-head-22-spring-return-45740d9116%3Ase-7ce7d2c031881899b6f8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-yellow-60-mushroom-pushbutton-head-22-spring-return-45740d9116/se-7ce7d2c031881899b6f8)
 - Redistribution: unknown
 - Original SHA-256: b37a66a3db195e3a555861b234fd0dc3e5a6c4463ac81dca4b7a8587c49cdb85
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002413_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002413_3D-simplified.stp&p_Doc_Ref=MCADID0002413_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-60-mushroom-pushbutton-head-22-spring-return-45740d9116%3Ase-7ce7d2c031881899b6f8/download?source=1)
 - Delivery: original; STEP; 66641 bytes
 - Delivery SHA-256: b37a66a3db195e3a555861b234fd0dc3e5a6c4463ac81dca4b7a8587c49cdb85
 

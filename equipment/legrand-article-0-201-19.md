@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://assets.legrand.com/pim/DOCUMENT/cm222600_0351.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-0-201-19%3Anative-0f885df823710564998bf81f-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-0-201-19/native-0f885df823710564998bf81f-pdf)
 - Redistribution: unknown
 - Original SHA-256: 0f885df823710564998bf81ff029f76a89714bc97b94c1494fe7431cdd23e331
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/armoire-de-distribution-metal-a-equiper-xl3400-1900x575x175mm)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/DOCUMENT/cm222600_0351.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-0-201-19%3Anative-0f885df823710564998bf81f-pdf/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/armoire-de-distribution-metal-a-equiper-xl3400-1900x575x175mm)
 - Delivery: original; PDF; 807851 bytes
 - Delivery SHA-256: 0f885df823710564998bf81ff029f76a89714bc97b94c1494fe7431cdd23e331

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Red Ø40 Emergency stop, switching off 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Red Ø40 Emergency stop, switching off Ø22 latching push-pull 1NC ([source](https://www.se.com/us/en/download/document/MCADID0002172_3D-CAD/))
-- Source document: MCADID0002172\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002172_2D-front.dxf&p_Doc_Ref=MCADID0002172_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002172\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002172_3D-simplified.stp&p_Doc_Ref=MCADID0002172_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 39.4 × 42.8 × 81.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002172_3D-simplified.stp&p_Doc_Ref=MCADID0002172_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002172\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-22-latching-push-pull-1nc-c0309e0ae2%3Ase-4b461632dec9a2d6a008/download?source=1))
+- Source document: MCADID0002172\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-22-latching-push-pull-1nc-c0309e0ae2%3Ase-0f316d5e1a8dcc26ee4b/download?source=1))
+- Source-model envelope: 39.4 × 42.8 × 81.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-22-latching-push-pull-1nc-c0309e0ae2%3Ase-0f316d5e1a8dcc26ee4b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002172_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002172_2D-front.dxf&p_Doc_Ref=MCADID0002172_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-22-latching-push-pull-1nc-c0309e0ae2%3Ase-4b461632dec9a2d6a008/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-red-40-emergency-stop-switching-off-22-latching-push-pull-1nc-c0309e0ae2/se-4b461632dec9a2d6a008)
 - Redistribution: unknown
 - Original SHA-256: dd9aac3a0ee36a4f81054dec0462d5c03de84bb0548ebadaf21f40f2c046a999
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002172_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002172_2D-front.dxf&p_Doc_Ref=MCADID0002172_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-22-latching-push-pull-1nc-c0309e0ae2%3Ase-4b461632dec9a2d6a008/download?source=1)
 - Delivery: original; DXF; 17105 bytes
 - Delivery SHA-256: dd9aac3a0ee36a4f81054dec0462d5c03de84bb0548ebadaf21f40f2c046a999
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002172_3D-simplified.stp&p_Doc_Ref=MCADID0002172_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-22-latching-push-pull-1nc-c0309e0ae2%3Ase-0f316d5e1a8dcc26ee4b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-red-40-emergency-stop-switching-off-22-latching-push-pull-1nc-c0309e0ae2/se-0f316d5e1a8dcc26ee4b)
 - Redistribution: unknown
 - Original SHA-256: f082efb7a2d3370738466748d46da19af56c78151af3bb1605c7b8f577d149ff
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002172_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002172_3D-simplified.stp&p_Doc_Ref=MCADID0002172_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-22-latching-push-pull-1nc-c0309e0ae2%3Ase-0f316d5e1a8dcc26ee4b/download?source=1)
 - Delivery: source-bundle; ZIP; 67167 bytes
 - Delivery SHA-256: 07a4d2c3d80139789742bab3b652563bf530763bdcfe6a7bda86db6a884f0c7e
 

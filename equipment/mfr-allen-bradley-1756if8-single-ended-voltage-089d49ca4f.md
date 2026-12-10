@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF8-SINGLE-ENDED-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if8-single-ended-voltage-089d49ca4f%3Anhp-198582/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756if8-single-ended-voltage-089d49ca4f/nhp-198582)
 - Redistribution: unknown
 - Original SHA-256: 4a89304344b3d2e562752b3b0f73479577df98a9d130c6e5e628a64db0949cdb
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:05.094102+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF8-SINGLE-ENDED-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if8-single-ended-voltage-089d49ca4f%3Anhp-198582/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF8-SINGLE-ENDED-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if8-single-ended-voltage-089d49ca4f%3Anhp-198582/download?source=1)
 - Delivery: original; DWG; 37687 bytes
 - Delivery SHA-256: 4a89304344b3d2e562752b3b0f73479577df98a9d130c6e5e628a64db0949cdb
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1756IF8-SINGLE-ENDED-VOLTAGE-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF8-SINGLE-ENDED-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if8-single-ended-voltage-089d49ca4f%3Anhp-198582/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 4a89304344b3d2e562752b3b0f73479577df98a9d130c6e5e628a64db0949cdb
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:05.094102+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF8-SINGLE-ENDED-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if8-single-ended-voltage-089d49ca4f%3Anhp-198582/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756IF8-SINGLE-ENDED-VOLTAGE-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756if8-single-ended-voltage-089d49ca4f%3Anhp-198582/download?source=1)
 - Delivery: converted; DXF; 162578 bytes
 - Delivery SHA-256: f3b728adc5b762edb6720bcf37ad91dceaee6583d97a34c2e8f8330021841366
 

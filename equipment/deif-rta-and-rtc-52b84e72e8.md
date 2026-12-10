@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference dnv-rai-b-medb00003an-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/0g5bo3dk/dnv-rai-b-medb00003an-uk.pdf?rnd=134328995209600000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-rta-and-rtc-52b84e72e8%3A3727824c7e7252be3e61/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3727824c7e7252be3e6197192f3baedfdd16e75d0ad467c35a80f816a53f2bc5
@@ -97,14 +97,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:37Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/0g5bo3dk/dnv-rai-b-medb00003an-uk.pdf?rnd=134328995209600000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-rta-and-rtc-52b84e72e8%3A3727824c7e7252be3e61/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### rta-602-and-rtc-600-2d-cad-drawings.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference rta-602-and-rtc-600-2d-cad-drawings.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/4nmhp0oi/rta-602-and-rtc-600-2d-cad-drawings.zip?rnd=134164888333730000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-rta-and-rtc-52b84e72e8%3A9e26a4602aed396c0b13/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9e26a4602aed396c0b13887469db1a7fae26c511fb41ed9d84a2b97c02463a22
@@ -112,14 +112,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:00Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/4nmhp0oi/rta-602-and-rtc-600-2d-cad-drawings.zip?rnd=134164888333730000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-rta-and-rtc-52b84e72e8%3A9e26a4602aed396c0b13/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### rta-602-and-rtc-600-2d-pdfs.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference rta-602-and-rtc-600-2d-pdfs.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/aqafb5ty/rta-602-and-rtc-600-2d-pdfs.zip?rnd=134164888913630000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-rta-and-rtc-52b84e72e8%3A2b26fed13422b0e362cc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2b26fed13422b0e362cceaefd194ca5f849f1f3beedba8eb512a772b297758e3
@@ -127,14 +127,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:53:40Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/aqafb5ty/rta-602-and-rtc-600-2d-pdfs.zip?rnd=134164888913630000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-rta-and-rtc-52b84e72e8%3A2b26fed13422b0e362cc/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### rta-602-and-rtc-600-3d-pdfs.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference rta-602-and-rtc-600-3d-pdfs.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/k2ypfif0/rta-602-and-rtc-600-3d-pdfs.zip?rnd=134164889525630000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-rta-and-rtc-52b84e72e8%3A2b96ac3754d60b014768/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2b96ac3754d60b014768d3828849e64c3215692fd7309bde0443bee8dee0abcf
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:53:44Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/k2ypfif0/rta-602-and-rtc-600-3d-pdfs.zip?rnd=134164889525630000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-rta-and-rtc-52b84e72e8%3A2b96ac3754d60b014768/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

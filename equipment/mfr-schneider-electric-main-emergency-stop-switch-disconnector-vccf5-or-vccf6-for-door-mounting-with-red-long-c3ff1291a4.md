@@ -36,9 +36,9 @@ Use the manufacturer configuration named Main & Emergency stop switch disconnect
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Main & Emergency stop switch disconnector VCCF5 or VCCF6 for door mounting with red long handle, 125A to 175A, 90x90 ([source](https://www.se.com/us/en/download/document/MCADPD0005320_3D-CAD/))
-- Source document: MCADPD0005320\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005320_2D-front.dxf&p_Doc_Ref=MCADPD0005320_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005320\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005320_3D-simplified.stp&p_Doc_Ref=MCADPD0005320_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 143.5 × 140.9 × 396.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005320_3D-simplified.stp&p_Doc_Ref=MCADPD0005320_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005320\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf5-or-vccf6-for-door-mounting-with-red-long-c3ff1291a4%3Ase-05e42442e1710db49fe2/download?source=1))
+- Source document: MCADPD0005320\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf5-or-vccf6-for-door-mounting-with-red-long-c3ff1291a4%3Ase-d435bb68da87046592a7/download?source=1))
+- Source-model envelope: 143.5 × 140.9 × 396.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf5-or-vccf6-for-door-mounting-with-red-long-c3ff1291a4%3Ase-d435bb68da87046592a7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005320_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005320_2D-front.dxf&p_Doc_Ref=MCADPD0005320_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf5-or-vccf6-for-door-mounting-with-red-long-c3ff1291a4%3Ase-05e42442e1710db49fe2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf5-or-vccf6-for-door-mounting-with-red-long-c3ff1291a4/se-05e42442e1710db49fe2)
 - Redistribution: unknown
 - Original SHA-256: 10d2029b1795dc6c7e04e6fa8f09b77e72c9acc0bf104092139192a96da764f0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005320_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005320_2D-front.dxf&p_Doc_Ref=MCADPD0005320_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf5-or-vccf6-for-door-mounting-with-red-long-c3ff1291a4%3Ase-05e42442e1710db49fe2/download?source=1)
 - Delivery: original; DXF; 43512 bytes
 - Delivery SHA-256: 10d2029b1795dc6c7e04e6fa8f09b77e72c9acc0bf104092139192a96da764f0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005320_3D-simplified.stp&p_Doc_Ref=MCADPD0005320_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf5-or-vccf6-for-door-mounting-with-red-long-c3ff1291a4%3Ase-d435bb68da87046592a7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf5-or-vccf6-for-door-mounting-with-red-long-c3ff1291a4/se-d435bb68da87046592a7)
 - Redistribution: unknown
 - Original SHA-256: 7dbe9b2bf50c5d6cd2188ea8550ad8b92ed06c6914948c5197bd57d9338e5c0e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005320_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005320_3D-simplified.stp&p_Doc_Ref=MCADPD0005320_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-switch-disconnector-vccf5-or-vccf6-for-door-mounting-with-red-long-c3ff1291a4%3Ase-d435bb68da87046592a7/download?source=1)
 - Delivery: source-bundle; ZIP; 113232 bytes
 - Delivery SHA-256: 15d3f3e18ba60373d250a21234c2ff1ddfeb59b59ccb5c3e9233462d1efa7567
 

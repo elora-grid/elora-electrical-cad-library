@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900594D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT 5 XT1 MTG KT BLANK FILLER - SR5XBF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900594D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900594D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900594D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 215.9 × 175.9 × 386.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900594D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900594D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-5-xt1-mtg-kt-blank-filler-sr5xbf-6ab11444ab%3Aabb-61e6da53838b34c1b5cf/download?source=1))
+- Source-model envelope: 215.9 × 175.9 × 386.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-5-xt1-mtg-kt-blank-filler-sr5xbf-6ab11444ab%3Aabb-61e6da53838b34c1b5cf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900594D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900594D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-5-xt1-mtg-kt-blank-filler-sr5xbf-6ab11444ab%3Aabb-61e6da53838b34c1b5cf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-5-xt1-mtg-kt-blank-filler-sr5xbf-6ab11444ab/abb-61e6da53838b34c1b5cf)
 - Redistribution: unknown
 - Original SHA-256: 867a521408395cb9ffa2f9d6cebb63b4f6fd9926485bb16951c3e6d5f8b7b16c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900594D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900594D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-5-xt1-mtg-kt-blank-filler-sr5xbf-6ab11444ab%3Aabb-61e6da53838b34c1b5cf/download?source=1)
 - Delivery: original; ZIP; 460526 bytes
 - Delivery SHA-256: 867a521408395cb9ffa2f9d6cebb63b4f6fd9926485bb16951c3e6d5f8b7b16c
 

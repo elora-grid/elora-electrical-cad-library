@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Official DWG drawing: westermo\_cad\_ps-260.DWG
-- [Official source](https://www.westermo.com/-/media/Files/Dimension-CAD/westermo_cad_ps-260.DWG?hash=670DC83F24AA201EE142A15A96BB07F6&rev=0af38667811d4f06b9d8f6c3aa047c9f)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-westermo-cad-ps-260-e4d3c5ec4075%3Acad-westermo-cad-ps-260-dwg-ff56901bea08df/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 53137f13919c58ded84137eb2b28dbc09b17d567d4c560f4a41c4aa2afa7a41d

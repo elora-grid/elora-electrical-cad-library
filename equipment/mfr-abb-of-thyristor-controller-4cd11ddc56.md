@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0978&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-of-thyristor-controller-4cd11ddc56%3Anative-60d783f1285a61098d90d701-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-of-thyristor-controller-4cd11ddc56/native-60d783f1285a61098d90d701-pdf)
 - Redistribution: unknown
 - Original SHA-256: 60d783f1285a61098d90d701701523314952bc35bb3f81ba6290af0f74191274
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0978&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-of-thyristor-controller-4cd11ddc56%3Anative-60d783f1285a61098d90d701-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0978&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-of-thyristor-controller-4cd11ddc56%3Anative-60d783f1285a61098d90d701-pdf/download?source=1)
 - Delivery: original; PDF; 24793 bytes
 - Delivery SHA-256: 60d783f1285a61098d90d701701523314952bc35bb3f81ba6290af0f74191274
 

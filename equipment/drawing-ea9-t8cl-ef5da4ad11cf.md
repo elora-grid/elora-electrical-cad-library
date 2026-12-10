@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA9-T8CL.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea9-t8cl-ef5da4ad11cf%3Acad-ea9-t8cl-dwg-e67db6562d3823/download?source=1)
 - Archive member: Operator Interface/Cmore/EA9-T8CL.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA9-T8CL\_CUTOUT.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea9-t8cl-ef5da4ad11cf%3Acad-ea9-t8cl-dwg-e67db6562d3823/download?source=1)
 - Archive member: Operator Interface/Cmore/EA9-T8CL\_CUTOUT.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

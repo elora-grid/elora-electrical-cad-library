@@ -78,7 +78,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: CAD
 - Purpose: y Typical Wiring Diagram (CAD)
-- [Official source](https://www.deepseaelectronics.com/genset/expansion-modules/dse2133/downloads/technical-drawing-cad/704)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-dse-dse2133%3Auk-dse-dse2133-fa52d61c6c8c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

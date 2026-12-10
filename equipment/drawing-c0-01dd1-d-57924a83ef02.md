@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-01DD1-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-01dd1-d-57924a83ef02%3Acad-c0-01dd1-d-dwg-0f1f806f3477d6/download?source=1)
 - Archive member: PLC Families/CLICK/C0-01DD1-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-01DD2-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-01dd1-d-57924a83ef02%3Acad-c0-01dd1-d-dwg-0f1f806f3477d6/download?source=1)
 - Archive member: PLC Families/CLICK/C0-01DD2-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-02DD1-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-01dd1-d-57924a83ef02%3Acad-c0-01dd1-d-dwg-0f1f806f3477d6/download?source=1)
 - Archive member: PLC Families/CLICK/C0-02DD1-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -159,7 +159,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-02DD2-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-01dd1-d-57924a83ef02%3Acad-c0-01dd1-d-dwg-0f1f806f3477d6/download?source=1)
 - Archive member: PLC Families/CLICK/C0-02DD2-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -181,7 +181,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C0-02DR-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c0-01dd1-d-57924a83ef02%3Acad-c0-01dd1-d-dwg-0f1f806f3477d6/download?source=1)
 - Archive member: PLC Families/CLICK/C0-02DR-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

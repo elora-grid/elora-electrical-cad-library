@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://assets.legrand.com/pim/DOCUMENT/cm222600_0354-0357a.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-028299%3Anative-220dbf9b6f48f4fb3520ee99-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-028299/native-220dbf9b6f48f4fb3520ee99-pdf)
 - Redistribution: unknown
 - Original SHA-256: 220dbf9b6f48f4fb3520ee99908996d7c5ada023dff636d932272d0ffa8ad1c6
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/interrupteur-ouvert-version-debrochable-dmx3-i6300-4p-6300a-taille-3)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/DOCUMENT/cm222600_0354-0357a.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-028299%3Anative-220dbf9b6f48f4fb3520ee99-pdf/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/interrupteur-ouvert-version-debrochable-dmx3-i6300-4p-6300a-taille-3)
 - Delivery: original; PDF; 141565 bytes
 - Delivery SHA-256: 220dbf9b6f48f4fb3520ee99908996d7c5ada023dff636d932272d0ffa8ad1c6

@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA1-T4CL.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore_micro.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea1-t4cl-b8a6e2abf339%3Acad-ea1-t4cl-dwg-b31e16895a0c0e/download?source=1)
 - Archive member: Operator Interface/Cmore Micro Graphic/EA1-T4CL.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

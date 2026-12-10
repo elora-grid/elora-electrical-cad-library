@@ -39,9 +39,9 @@ Use the manufacturer configuration named NSX100/160/250 3P- Compact circuit brea
 
 - Manufacturer drawing identity: NSX100/160/250 3P- Compact circuit breaker ([source](https://www.se.com/us/en/download/document/MCADPP0000104_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0000104_3D-CAD/))
-- Source document: MCADPP0000104\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000104_2D-front.dxf&p_Doc_Ref=MCADPP0000104_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0000104\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000104_3D-simplified.stp&p_Doc_Ref=MCADPP0000104_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 104.7 × 160.9 × 120.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0000104_3D-simplified.stp&p_Doc_Ref=MCADPP0000104_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0000104\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nsx100-160-250-3p-compact-circuit-breaker-db536eaa71%3Ase-b6e3f026849b6f240e82/download?source=1))
+- Source document: MCADPP0000104\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nsx100-160-250-3p-compact-circuit-breaker-db536eaa71%3Ase-3881d4f83540027574ef/download?source=1))
+- Source-model envelope: 104.7 × 160.9 × 120.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nsx100-160-250-3p-compact-circuit-breaker-db536eaa71%3Ase-3881d4f83540027574ef/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0000104_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000104_2D-front.dxf&p_Doc_Ref=MCADPP0000104_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nsx100-160-250-3p-compact-circuit-breaker-db536eaa71%3Ase-b6e3f026849b6f240e82/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nsx100-160-250-3p-compact-circuit-breaker-db536eaa71/se-b6e3f026849b6f240e82)
 - Redistribution: unknown
 - Original SHA-256: 80dde175df84981f58f87bc3214ae338c9a51d34f207ae0e6ae62d79eaa01f37
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000104_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000104_2D-front.dxf&p_Doc_Ref=MCADPP0000104_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nsx100-160-250-3p-compact-circuit-breaker-db536eaa71%3Ase-b6e3f026849b6f240e82/download?source=1)
 - Delivery: original; DXF; 52768 bytes
 - Delivery SHA-256: 80dde175df84981f58f87bc3214ae338c9a51d34f207ae0e6ae62d79eaa01f37
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000104_3D-simplified.stp&p_Doc_Ref=MCADPP0000104_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nsx100-160-250-3p-compact-circuit-breaker-db536eaa71%3Ase-3881d4f83540027574ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nsx100-160-250-3p-compact-circuit-breaker-db536eaa71/se-3881d4f83540027574ef)
 - Redistribution: unknown
 - Original SHA-256: ab65b4db05d88c0ba644acd8e130eeee0663081ed40976a32460261c5ba5ea9d
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000104_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000104_3D-simplified.stp&p_Doc_Ref=MCADPP0000104_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nsx100-160-250-3p-compact-circuit-breaker-db536eaa71%3Ase-3881d4f83540027574ef/download?source=1)
 - Delivery: source-bundle; ZIP; 143978 bytes
 - Delivery SHA-256: 4f6f74a2b126e8fc9d4df5f103700786e889fa72c8d1fe4d40e8c2aba4966726
 

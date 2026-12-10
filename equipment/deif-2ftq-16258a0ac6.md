@@ -42,8 +42,8 @@ Manufacturer reference 2ftq-x-2evq96-x-3d-pdf.pdf; 2ftq-x-2evq96-x-3d-step-file.
 - Source configurations grouped on this page: 2FTQ; 2EVQ ([source](https://www.deif.com/documentation/2ftq/))
 - Manufacturer reference: 2ftq-x-2evq96-x-3d-pdf.pdf; 2ftq-x-2evq96-x-3d-step-file.stp; 2ftq96-x-3d-pdf.pdf; 2ftq96-x-3d-step-file.stp ([source](https://www.deif.com/documentation/2ftq/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
-- Model envelope: 2ftq-x-2evq96-x-3d-step-file.stp: 96 × 68.5 × 96 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/21tewfnv/2ftq-x-2evq96-x-3d-step-file.stp?rnd=133626730478670000&v=9))
-- Model envelope: 2ftq96-x-3d-step-file.stp: 95.8 × 95.8 × 68 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/nj5m4xx1/2ftq96-x-3d-step-file.stp?rnd=133723469753130000&v=9))
+- Model envelope: 2ftq-x-2evq96-x-3d-step-file.stp: 96 × 68.5 × 96 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-2ftq-16258a0ac6%3A07e1219c541703fe1339/download?source=1))
+- Model envelope: 2ftq96-x-3d-step-file.stp: 95.8 × 95.8 × 68 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-2ftq-16258a0ac6%3A7799c0782ec47f7e993a/download?source=1))
 - Manufacturer reference: 2ftq-x-2evq96-x-3d-pdf.pdf; 2ftq-x-2evq96-x-3d-step-file.stp ([source](https://www.deif.com/documentation/2evq/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2ftq-x-2evq96-x-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/ecndp2k3/2ftq-x-2evq96-x-3d-pdf.pdf?rnd=133626729833100000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-2ftq-16258a0ac6%3A82776c4ccd6cb01ba0c6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 82776c4ccd6cb01ba0c6222171159acae5797ed0f1fac8dd4b4518ad9d57ddd9
@@ -106,14 +106,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:40:56Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/ecndp2k3/2ftq-x-2evq96-x-3d-pdf.pdf?rnd=133626729833100000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-2ftq-16258a0ac6%3A82776c4ccd6cb01ba0c6/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### 2ftq-x-2evq96-x-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 2ftq-x-2evq96-x-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/21tewfnv/2ftq-x-2evq96-x-3d-step-file.stp?rnd=133626730478670000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-2ftq-16258a0ac6%3A07e1219c541703fe1339/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 07e1219c541703fe1339df39a1592c6f6dc72c9568b52516e4bd57c85fc9a74a
@@ -121,14 +121,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:40:57Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/21tewfnv/2ftq-x-2evq96-x-3d-step-file.stp?rnd=133626730478670000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-2ftq-16258a0ac6%3A07e1219c541703fe1339/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### 2ftq96-x-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2ftq96-x-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/o0wjdi2n/2ftq96-x-3d-pdf.pdf?rnd=133723438418700000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-2ftq-16258a0ac6%3Ad3230a10e20c3f3fca95/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d3230a10e20c3f3fca95c6f223f2d657a14854bb201f347f90b70de1b413f7c3
@@ -136,14 +136,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:50:22Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/o0wjdi2n/2ftq96-x-3d-pdf.pdf?rnd=133723438418700000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-2ftq-16258a0ac6%3Ad3230a10e20c3f3fca95/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### 2ftq96-x-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 2ftq96-x-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/nj5m4xx1/2ftq96-x-3d-step-file.stp?rnd=133723469753130000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-2ftq-16258a0ac6%3A7799c0782ec47f7e993a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7799c0782ec47f7e993ad3c9ee9387d1696b338681f76fb3ef692d24b18f05fe
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:50:29Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/nj5m4xx1/2ftq96-x-3d-step-file.stp?rnd=133723469753130000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-2ftq-16258a0ac6%3A7799c0782ec47f7e993a/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

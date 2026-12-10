@@ -38,9 +38,9 @@ Use the manufacturer configuration named Contactor TeSysGiga - 500 3P Std.
 
 - Manufacturer drawing identity: Contactor TeSysGiga - 500 3P Std ([source](https://www.se.com/us/en/download/document/LC1G500EHEN-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1G500EHEN-CAD/))
-- Source document: LC1G500EHEN-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=LC1G500EHES207N_2D-front.dxf&p_Doc_Ref=LC1G500EHEN-CAD&p_enDocType=CAD))
-- Source document: LC1G500EHEN-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=FR5_3P_KCM_simplified_00.stp&p_Doc_Ref=LC1G500EHEN-CAD&p_enDocType=CAD))
-- Source-model envelope: 105.7 × 59.5 × 90.4 mm ([source](https://download.se.com/files?p_File_Name=FR5_3P_KCM_simplified_00.stp&p_Doc_Ref=LC1G500EHEN-CAD&p_enDocType=CAD))
+- Source document: LC1G500EHEN-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-3p-std-75bf86b071%3Ase-2b76aecf18324654a2e8/download?source=1))
+- Source document: LC1G500EHEN-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-3p-std-75bf86b071%3Ase-214657f502247428aa06/download?source=1))
+- Source-model envelope: 105.7 × 59.5 × 90.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-3p-std-75bf86b071%3Ase-214657f502247428aa06/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1G500EHEN-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1G500EHES207N_2D-front.dxf&p_Doc_Ref=LC1G500EHEN-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-3p-std-75bf86b071%3Ase-2b76aecf18324654a2e8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-500-3p-std-75bf86b071/se-2b76aecf18324654a2e8)
 - Redistribution: unknown
 - Original SHA-256: 66857c54129e42b98fd626b2ab4378eda123e33c1048fc302b9a52577a4380a2
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1G500EHEN-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1G500EHES207N_2D-front.dxf&p_Doc_Ref=LC1G500EHEN-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-3p-std-75bf86b071%3Ase-2b76aecf18324654a2e8/download?source=1)
 - Delivery: source-bundle; ZIP; 30092 bytes
 - Delivery SHA-256: 5e1751ba641db5508601d038c21275a45551c9e99289626d7fc5211c9c54bd1e
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=FR5_3P_KCM_simplified_00.stp&p_Doc_Ref=LC1G500EHEN-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-3p-std-75bf86b071%3Ase-214657f502247428aa06/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-500-3p-std-75bf86b071/se-214657f502247428aa06)
 - Redistribution: unknown
 - Original SHA-256: bdd7c3592553b062d87e51ae7436d32ff16b8765222e202770b65d310794873e
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1G500EHEN-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=FR5_3P_KCM_simplified_00.stp&p_Doc_Ref=LC1G500EHEN-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-500-3p-std-75bf86b071%3Ase-214657f502247428aa06/download?source=1)
 - Delivery: source-bundle; ZIP; 277595 bytes
 - Delivery SHA-256: 260978419972c61d68ef676a47bb254448a31f5a0cda8fe03567fe193f76f511
 

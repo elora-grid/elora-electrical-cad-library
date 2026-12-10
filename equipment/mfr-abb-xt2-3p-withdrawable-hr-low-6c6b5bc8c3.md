@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT2 3p WITHDRAWABLE HR LOW.
 
 - Manufacturer drawing identity: XT2 3p WITHDRAWABLE HR LOW ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0243; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 75 × 96 × 16.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0243; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-hr-low-6c6b5bc8c3%3Aabb-178d1d82b0ca9baf6f46/download?source=1))
+- Source-model envelope: 75 × 96 × 16.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-hr-low-6c6b5bc8c3%3Aabb-178d1d82b0ca9baf6f46/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-hr-low-6c6b5bc8c3%3Aabb-178d1d82b0ca9baf6f46/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt2-3p-withdrawable-hr-low-6c6b5bc8c3/abb-178d1d82b0ca9baf6f46)
 - Redistribution: unknown
 - Original SHA-256: 622620ff206e9f17f2cf193bf0608b9b227d0a5c59fe62c2c5857711e34c4c74
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-hr-low-6c6b5bc8c3%3Aabb-178d1d82b0ca9baf6f46/download?source=1)
 - Delivery: original; STEP; 65928 bytes
 - Delivery SHA-256: 622620ff206e9f17f2cf193bf0608b9b227d0a5c59fe62c2c5857711e34c4c74
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0243.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-hr-low-6c6b5bc8c3%3Aabb-178d1d82b0ca9baf6f46/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 622620ff206e9f17f2cf193bf0608b9b227d0a5c59fe62c2c5857711e34c4c74
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0243&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-hr-low-6c6b5bc8c3%3Aabb-178d1d82b0ca9baf6f46/download?source=1)
 - Delivery: converted; DXF; 40606 bytes
 - Delivery SHA-256: ec12ab3eb3eae3b28e6e1ffea3801d1b72c6bddb67e431e0482b4fc1a9edb1a6
 

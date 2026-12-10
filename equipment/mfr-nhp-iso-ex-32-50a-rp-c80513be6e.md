@@ -36,7 +36,7 @@ Use the manufacturer configuration named EX 32 50A RP.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EX 32 50A RP ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 80.2 × 196.1 × 94 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-32-50A-RP-3D-CAD-Block.step))
+- Source-model envelope: 80.2 × 196.1 × 94 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-32-50a-rp-c80513be6e%3Anhp-201552/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-32-50a-rp-c80513be6e%3Anhp-201606/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ex-32-50a-rp-c80513be6e/nhp-201606)
 - Redistribution: unknown
 - Original SHA-256: 2b2f6f050467463ad1bd6e98ce91db7669ff98482a3928a1a547e1ba1c224689
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:02:05.290530+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-32-50a-rp-c80513be6e%3Anhp-201606/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-32-50a-rp-c80513be6e%3Anhp-201606/download?source=1)
 - Delivery: original; DWG; 786991 bytes
 - Delivery SHA-256: 2b2f6f050467463ad1bd6e98ce91db7669ff98482a3928a1a547e1ba1c224689
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-32-50a-rp-c80513be6e%3Anhp-201606/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2b2f6f050467463ad1bd6e98ce91db7669ff98482a3928a1a547e1ba1c224689
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:02:05.290530+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-32-50a-rp-c80513be6e%3Anhp-201606/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-32-50a-rp-c80513be6e%3Anhp-201606/download?source=1)
 - Delivery: converted; DXF; 3260022 bytes
 - Delivery SHA-256: 667b76cdeba4208ee2627fa8d404955eb2d93cc305306cab97dfc7a9d1b733cd
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-32-50A-RP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-32-50a-rp-c80513be6e%3Anhp-201552/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ex-32-50a-rp-c80513be6e/nhp-201552)
 - Redistribution: unknown
 - Original SHA-256: 787c692cc49834580b5f148efbc9296f6f339ad58532c3c3478a3023d540184f
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:35:32.112669+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-32-50A-RP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-32-50a-rp-c80513be6e%3Anhp-201552/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-32-50A-RP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-32-50a-rp-c80513be6e%3Anhp-201552/download?source=1)
 - Delivery: original; STEP; 4479867 bytes
 - Delivery SHA-256: 787c692cc49834580b5f148efbc9296f6f339ad58532c3c3478a3023d540184f
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A6417&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622034r0001-bzh2000a-1p-bc-right-sts-c014083c44%3Anative-70e536c0deaae2eb626bf513-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep622034r0001-bzh2000a-1p-bc-right-sts-c014083c44/native-70e536c0deaae2eb626bf513-step)
 - Redistribution: unknown
 - Original SHA-256: 70e536c0deaae2eb626bf513766d1c56d3f1811779104025ed1004c1ee1d9026
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A6417&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622034r0001-bzh2000a-1p-bc-right-sts-c014083c44%3Anative-70e536c0deaae2eb626bf513-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A6417&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622034r0001-bzh2000a-1p-bc-right-sts-c014083c44%3Anative-70e536c0deaae2eb626bf513-step/download?source=1)
 - Delivery: source-bundle; ZIP; 42251395 bytes
 - Delivery SHA-256: 53cfe4fbc97804013eab2180d656b194afeb577a0031d228990f0cfd651ffb84
 

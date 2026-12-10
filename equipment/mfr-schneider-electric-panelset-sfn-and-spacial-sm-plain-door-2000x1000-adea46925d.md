@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND2010_2D-front.dxf&p_Doc_Ref=NSYSFND2010_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x1000-adea46925d%3Anative-30076d59d96dbdbf1f9a5c9c-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x1000-adea46925d/native-30076d59d96dbdbf1f9a5c9c-dxf)
 - Redistribution: unknown
 - Original SHA-256: 30076d59d96dbdbf1f9a5c9c5d595748bc1ce43daf7507c7475c749d924e4dae
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYSFND2010_2D-front.dxf&p_Doc_Ref=NSYSFND2010_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x1000-adea46925d%3Anative-30076d59d96dbdbf1f9a5c9c-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND2010_2D-front.dxf&p_Doc_Ref=NSYSFND2010_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x1000-adea46925d%3Anative-30076d59d96dbdbf1f9a5c9c-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 5409 bytes
 - Delivery SHA-256: 487328b5583f701ac513cad65136898a5205fcb08a315768196873e8b9e38db4
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND2010_3D-simplified.stp&p_Doc_Ref=NSYSFND2010_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x1000-adea46925d%3Anative-055276414ef7b14db674121b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x1000-adea46925d/native-055276414ef7b14db674121b-step)
 - Redistribution: unknown
 - Original SHA-256: 055276414ef7b14db674121ba9f851d279740f860c9a8dc092acc8422911e49d
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYSFND2010_3D-simplified.stp&p_Doc_Ref=NSYSFND2010_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x1000-adea46925d%3Anative-055276414ef7b14db674121b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND2010_3D-simplified.stp&p_Doc_Ref=NSYSFND2010_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-2000x1000-adea46925d%3Anative-055276414ef7b14db674121b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 789030 bytes
 - Delivery SHA-256: b48bf9dde477f33978d12163237df33eb50feccf25a2bc70f06001e634710086
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Enclosed starters - LE4K065V7 STA
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Enclosed starters - LE4K065V7 STARTER + FUSE ([source](https://www.se.com/us/en/download/document/LE4K065V7_3D-CAD/))
-- Source document: LE4K065V7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LE4K065V7_2D-front.dxf&p_Doc_Ref=LE4K065V7_3D-CAD&p_enDocType=CAD))
-- Source document: LE4K065V7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LE4K065V7_3D-simplified.stp&p_Doc_Ref=LE4K065V7_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 207.3 × 170.5 × 139.6 mm ([source](https://download.se.com/files?p_File_Name=LE4K065V7_3D-simplified.stp&p_Doc_Ref=LE4K065V7_3D-CAD&p_enDocType=CAD))
+- Source document: LE4K065V7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le4k065v7-starter-fuse-c74bca203d%3Ase-554a78e28f96104ecdb3/download?source=1))
+- Source document: LE4K065V7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le4k065v7-starter-fuse-c74bca203d%3Ase-e4f1d9abaa4858057990/download?source=1))
+- Source-model envelope: 207.3 × 170.5 × 139.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le4k065v7-starter-fuse-c74bca203d%3Ase-e4f1d9abaa4858057990/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LE4K065V7_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LE4K065V7_2D-front.dxf&p_Doc_Ref=LE4K065V7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le4k065v7-starter-fuse-c74bca203d%3Ase-554a78e28f96104ecdb3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-enclosed-starters-le4k065v7-starter-fuse-c74bca203d/se-554a78e28f96104ecdb3)
 - Redistribution: unknown
 - Original SHA-256: b9c0d745ef1a0284342b57a02631422d77f53c540053a9fee87105d89c4f4aa0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LE4K065V7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LE4K065V7_2D-front.dxf&p_Doc_Ref=LE4K065V7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le4k065v7-starter-fuse-c74bca203d%3Ase-554a78e28f96104ecdb3/download?source=1)
 - Delivery: original; DXF; 35984 bytes
 - Delivery SHA-256: b9c0d745ef1a0284342b57a02631422d77f53c540053a9fee87105d89c4f4aa0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LE4K065V7_3D-simplified.stp&p_Doc_Ref=LE4K065V7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le4k065v7-starter-fuse-c74bca203d%3Ase-e4f1d9abaa4858057990/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-enclosed-starters-le4k065v7-starter-fuse-c74bca203d/se-e4f1d9abaa4858057990)
 - Redistribution: unknown
 - Original SHA-256: 0d9bef894502ced11a5b0cbacc643745563bbe6c148656dc528711cb4c27cedc
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LE4K065V7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LE4K065V7_3D-simplified.stp&p_Doc_Ref=LE4K065V7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le4k065v7-starter-fuse-c74bca203d%3Ase-e4f1d9abaa4858057990/download?source=1)
 - Delivery: source-bundle; ZIP; 139735 bytes
 - Delivery SHA-256: bce20502e8aff7eca0718f7a678933192c975d7316a09073858f67198d092ea3
 

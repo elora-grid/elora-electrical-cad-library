@@ -36,9 +36,9 @@ Use the manufacturer configuration named Variable speed drive - 11kW- 400V 3 pha
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Variable speed drive - 11kW- 400V 3 phases - ATV340 Ethernet ([source](https://www.se.com/us/en/download/document/MCADID0005958_3D-CAD/))
-- Source document: MCADID0005958\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005958_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005958_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005958\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005958_3D-simplified.stp&p_Doc_Ref=MCADID0005958_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 180 × 385 × 249 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005958_3D-simplified.stp&p_Doc_Ref=MCADID0005958_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005958\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8%3Ase-f194d5b1087f748fbd6f/download?source=1))
+- Source document: MCADID0005958\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8%3Ase-6e316da6f4125958d204/download?source=1))
+- Source-model envelope: 180 × 385 × 249 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8%3Ase-6e316da6f4125958d204/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005958_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005958_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005958_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8%3Ase-f194d5b1087f748fbd6f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8/se-f194d5b1087f748fbd6f)
 - Redistribution: unknown
 - Original SHA-256: 1e6b16d60f40be6fef28973cf7ced28a3a3372386f1ea06d4f3cb9e32eedc7f9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005958_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005958_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005958_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8%3Ase-f194d5b1087f748fbd6f/download?source=1)
 - Delivery: original; DXF; 39344 bytes
 - Delivery SHA-256: 1e6b16d60f40be6fef28973cf7ced28a3a3372386f1ea06d4f3cb9e32eedc7f9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005958_3D-simplified.stp&p_Doc_Ref=MCADID0005958_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8%3Ase-6e316da6f4125958d204/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8/se-6e316da6f4125958d204)
 - Redistribution: unknown
 - Original SHA-256: 89e78016acf9ee2fd0f9bd27941222e7520858f57d01ecfc82b36281f761dcde
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005958_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005958_3D-simplified.stp&p_Doc_Ref=MCADID0005958_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8%3Ase-6e316da6f4125958d204/download?source=1)
 - Delivery: source-bundle; ZIP; 117511 bytes
 - Delivery SHA-256: dcdc5bfde41f3a93ede94e361cefcb429074c0179ef639f45c704425301d3081
 

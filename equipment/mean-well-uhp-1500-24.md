@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/UHP-1500/UHP-1500-SPEC.PDF#page=2))
-- Rated Current: 62.5A ([source](https://www.meanwell.com/Upload/PDF/UHP-1500/UHP-1500-SPEC.PDF#page=2))
-- Rated Power: 1500W ([source](https://www.meanwell.com/Upload/PDF/UHP-1500/UHP-1500-SPEC.PDF#page=2))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-uhp-1500-datasheet/download))
+- Rated Current: 62.5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-uhp-1500-datasheet/download))
+- Rated Power: 1500W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-uhp-1500-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ UHP-1500-3D.zip is the original MEAN WELL archive. Open UHP-1500.stp inside it t
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=UHP-1500. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/UHP-1500/UHP-1500-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-uhp-1500-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the UHP-1500 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/UHP-1500/UHP-1500-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-uhp-1500-24%3Afamily-cad-318f03581ea7251d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 318f03581ea7251d0ce73c78a5b3c24d411aec32d22bbb3585317f9b08bc5b08

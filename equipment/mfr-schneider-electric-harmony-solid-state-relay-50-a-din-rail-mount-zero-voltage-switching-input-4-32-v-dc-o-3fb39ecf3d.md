@@ -36,9 +36,9 @@ Use the manufacturer configuration named Harmony, Solid state relay, 50 A, DIN r
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony, Solid state relay, 50 A, DIN rail mount, zero voltage switching, input 4…32 V DC, output 48…660 V AC ([source](https://www.se.com/us/en/download/document/SSP1A450BD-3dCAD/))
-- Source document: SSP1A450BD-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1a450bd-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A450BD-3dCAD&p_enDocType=CAD))
-- Source document: SSP1A450BD-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1a450bd-3dCAD.stp&p_Doc_Ref=SSP1A450BD-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://download.se.com/files?p_File_Name=ssp1a450bd-3dCAD.stp&p_Doc_Ref=SSP1A450BD-3dCAD&p_enDocType=CAD))
+- Source document: SSP1A450BD-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-3fb39ecf3d%3Ase-40d92239fef5d9623a7c/download?source=1))
+- Source document: SSP1A450BD-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-3fb39ecf3d%3Ase-57348334c0cb2356491f/download?source=1))
+- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-3fb39ecf3d%3Ase-57348334c0cb2356491f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SSP1A450BD-3dCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1a450bd-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A450BD-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-3fb39ecf3d%3Ase-40d92239fef5d9623a7c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-50-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-3fb39ecf3d/se-40d92239fef5d9623a7c)
 - Redistribution: unknown
 - Original SHA-256: 8eca7d4873cf4bebf8981e56350a07f6d6d90c6ec6aa0e86e4e4bfb59bffbcc3
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1A450BD-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1a450bd-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A450BD-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-3fb39ecf3d%3Ase-40d92239fef5d9623a7c/download?source=1)
 - Delivery: original; DXF; 120506 bytes
 - Delivery SHA-256: 8eca7d4873cf4bebf8981e56350a07f6d6d90c6ec6aa0e86e4e4bfb59bffbcc3
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1a450bd-3dCAD.stp&p_Doc_Ref=SSP1A450BD-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-3fb39ecf3d%3Ase-57348334c0cb2356491f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-50-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-3fb39ecf3d/se-57348334c0cb2356491f)
 - Redistribution: unknown
 - Original SHA-256: 5fb3ebded7fb2113bf98c620a9ad3f74a89c4943df27f58212c0dab59bad11c8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1A450BD-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1a450bd-3dCAD.stp&p_Doc_Ref=SSP1A450BD-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-din-rail-mount-zero-voltage-switching-input-4-32-v-dc-o-3fb39ecf3d%3Ase-57348334c0cb2356491f/download?source=1)
 - Delivery: source-bundle; ZIP; 837515 bytes
 - Delivery SHA-256: b3115640ce7a3a977d4eec1b615657e07eae6abf82c768a23e34894897bca796
 

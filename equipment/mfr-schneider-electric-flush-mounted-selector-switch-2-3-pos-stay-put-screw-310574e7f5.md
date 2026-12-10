@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted selector switch 2/3 pos s
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted selector switch 2/3 pos stay put screw ([source](https://www.se.com/us/en/download/document/MCADID0002142_3D-CAD/))
-- Source document: MCADID0002142\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002142_2D-front.dxf&p_Doc_Ref=MCADID0002142_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002142\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002142_3D-simplified.stp&p_Doc_Ref=MCADID0002142_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35.9 × 92.3 × 53.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002142_3D-simplified.stp&p_Doc_Ref=MCADID0002142_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002142\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-2-3-pos-stay-put-screw-310574e7f5%3Ase-bbdd8f6669ec60cb5521/download?source=1))
+- Source document: MCADID0002142\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-2-3-pos-stay-put-screw-310574e7f5%3Ase-a1ba577a1cdf2291d6dd/download?source=1))
+- Source-model envelope: 35.9 × 92.3 × 53.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-2-3-pos-stay-put-screw-310574e7f5%3Ase-a1ba577a1cdf2291d6dd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002142_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002142_2D-front.dxf&p_Doc_Ref=MCADID0002142_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-2-3-pos-stay-put-screw-310574e7f5%3Ase-bbdd8f6669ec60cb5521/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-2-3-pos-stay-put-screw-310574e7f5/se-bbdd8f6669ec60cb5521)
 - Redistribution: unknown
 - Original SHA-256: 4b9781739d631f38c2cd17419d503f6747b739c2a3ef13f99e2368feb284d718
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002142_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002142_2D-front.dxf&p_Doc_Ref=MCADID0002142_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-2-3-pos-stay-put-screw-310574e7f5%3Ase-bbdd8f6669ec60cb5521/download?source=1)
 - Delivery: source-bundle; ZIP; 25536 bytes
 - Delivery SHA-256: b464ec6a500bf7fe623934939928a78899780d557872649063b5535f3937f108
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002142_3D-simplified.stp&p_Doc_Ref=MCADID0002142_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-2-3-pos-stay-put-screw-310574e7f5%3Ase-a1ba577a1cdf2291d6dd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-2-3-pos-stay-put-screw-310574e7f5/se-a1ba577a1cdf2291d6dd)
 - Redistribution: unknown
 - Original SHA-256: 394faabffc41edc940a295f24722ed393f17e3c5d3efb2e7eb19f15efebd2eb8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002142_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002142_3D-simplified.stp&p_Doc_Ref=MCADID0002142_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-2-3-pos-stay-put-screw-310574e7f5%3Ase-a1ba577a1cdf2291d6dd/download?source=1)
 - Delivery: source-bundle; ZIP; 516600 bytes
 - Delivery SHA-256: 800c2698caed5f338e046fc5272d11b15a79060736442289c4b8ff68a6fd773c
 

@@ -36,7 +36,7 @@ UTH5213CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTH5213CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTH5213CMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTH5213CMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UTH5213CMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth5213cmep-237d55206c%3Aabb-07883863ce8e70822a0c/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTH5213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth5213cmep-237d55206c%3Aabb-07883863ce8e70822a0c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uth5213cmep-237d55206c/abb-07883863ce8e70822a0c)
 - Redistribution: unknown
 - Original SHA-256: 67a7ed4f7b193a9b5ce0c1a15db4b8ff3ea180f653745b1ef38887d786c67c7c
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH5213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH5213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth5213cmep-237d55206c%3Aabb-07883863ce8e70822a0c/download?source=1)
 - Delivery: original; PDF; 168436 bytes
 - Delivery SHA-256: 67a7ed4f7b193a9b5ce0c1a15db4b8ff3ea180f653745b1ef38887d786c67c7c
 

@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-lamp-holder-blocks-mcad-3d-models-m22-cled.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-cled-w%3Anative-f94caee42a283d7c8bdeae1c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-cled-w/native-f94caee42a283d7c8bdeae1c-step)
 - Redistribution: unknown
 - Original SHA-256: f94caee42a283d7c8bdeae1c4f63806714c8b2bb9b91d6f38146d572f891c3e4
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.216569.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-lamp-holder-blocks-mcad-3d-models-m22-cled.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-cled-w%3Anative-f94caee42a283d7c8bdeae1c-step/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.216569.html)
 - Delivery: original; STEP; 313172 bytes
 - Delivery SHA-256: f94caee42a283d7c8bdeae1c4f63806714c8b2bb9b91d6f38146d572f891c3e4
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-lampblock-mcad-drawings-led-element-cage-front.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-cled-w%3Anative-a9528fa640f6c72810b1ed91-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-cled-w/native-a9528fa640f6c72810b1ed91-dwg)
 - Redistribution: unknown
 - Original SHA-256: a9528fa640f6c72810b1ed91917f7c6903c3dd75aa48bff7f36e5025c42b359c
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.216569.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-lampblock-mcad-drawings-led-element-cage-front.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-cled-w%3Anative-a9528fa640f6c72810b1ed91-dwg/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.216569.html)
 - Delivery: original; DWG; 497248 bytes
 - Delivery SHA-256: a9528fa640f6c72810b1ed91917f7c6903c3dd75aa48bff7f36e5025c42b359c
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216569.edz)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-cled-w%3Anative-e3fa18240dbeed3cc998de99-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-cled-w/native-e3fa18240dbeed3cc998de99-edz)
 - Redistribution: unknown
 - Original SHA-256: e3fa18240dbeed3cc998de99afe3dddcbfa0c4075c90e77d9c98623b92ea8b18
@@ -156,7 +156,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.216569.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216569.edz)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-cled-w%3Anative-e3fa18240dbeed3cc998de99-edz/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.216569.html)
 - Delivery: original; EDZ; 157590 bytes
 - Delivery SHA-256: e3fa18240dbeed3cc998de99afe3dddcbfa0c4075c90e77d9c98623b92ea8b18

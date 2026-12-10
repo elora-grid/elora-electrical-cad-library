@@ -37,9 +37,9 @@ Use the manufacturer configuration named Control and signaling units diameter 22
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control and signaling units diameter 22 - Harmony XB5 metal, multiple-headed pushbuttons, spring return Double-headed ([source](https://www.se.com/us/en/download/document/MCADID0005563_3D-CAD/))
-- Source document: MCADID0005563\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005563_2D-front.dxf&p_Doc_Ref=MCADID0005563_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005563\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005563_3D-simplified.stp&p_Doc_Ref=MCADID0005563_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.5 × 49.4 × 42 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005563_3D-simplified.stp&p_Doc_Ref=MCADID0005563_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005563\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signaling-units-diameter-22-harmony-xb5-metal-multiple-headed-pushbuttons-00fcb29718%3Ase-6c1c9abe5e08d961c120/download?source=1))
+- Source document: MCADID0005563\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signaling-units-diameter-22-harmony-xb5-metal-multiple-headed-pushbuttons-00fcb29718%3Ase-0b622011fe803917c73b/download?source=1))
+- Source-model envelope: 29.5 × 49.4 × 42 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signaling-units-diameter-22-harmony-xb5-metal-multiple-headed-pushbuttons-00fcb29718%3Ase-0b622011fe803917c73b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005563_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005563_2D-front.dxf&p_Doc_Ref=MCADID0005563_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signaling-units-diameter-22-harmony-xb5-metal-multiple-headed-pushbuttons-00fcb29718%3Ase-6c1c9abe5e08d961c120/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-and-signaling-units-diameter-22-harmony-xb5-metal-multiple-headed-pushbuttons-00fcb29718/se-6c1c9abe5e08d961c120)
 - Redistribution: unknown
 - Original SHA-256: 70c4814163a95419eac1996082813525294de36280642f85d2ae8fc297b841ea
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005563_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005563_2D-front.dxf&p_Doc_Ref=MCADID0005563_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signaling-units-diameter-22-harmony-xb5-metal-multiple-headed-pushbuttons-00fcb29718%3Ase-6c1c9abe5e08d961c120/download?source=1)
 - Delivery: original; DXF; 43855 bytes
 - Delivery SHA-256: 70c4814163a95419eac1996082813525294de36280642f85d2ae8fc297b841ea
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005563_3D-simplified.stp&p_Doc_Ref=MCADID0005563_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signaling-units-diameter-22-harmony-xb5-metal-multiple-headed-pushbuttons-00fcb29718%3Ase-0b622011fe803917c73b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-and-signaling-units-diameter-22-harmony-xb5-metal-multiple-headed-pushbuttons-00fcb29718/se-0b622011fe803917c73b)
 - Redistribution: unknown
 - Original SHA-256: 8ec2d9fbb5abdc48b8a9302c91acf0bc71092ee133d8e31f85256b2559ea8cdf
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005563_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005563_3D-simplified.stp&p_Doc_Ref=MCADID0005563_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signaling-units-diameter-22-harmony-xb5-metal-multiple-headed-pushbuttons-00fcb29718%3Ase-0b622011fe803917c73b/download?source=1)
 - Delivery: source-bundle; ZIP; 68971 bytes
 - Delivery SHA-256: 3c227748ab4074dc7ac615c2a9d81b49c17f7b32cdc59ff896f52d2a7a436c4a
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named Easy9 Plug-In 1P C curve 15A to 20A RCB
 
 - Manufacturer drawing identity: Easy9 Plug-In 1P C curve 15A to 20A RCBO IEC ([source](https://www.se.com/us/en/download/document/SB115968_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/SB115968_3D-CAD/))
-- Source document: SB115968\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115968_2D-front.dxf&p_Doc_Ref=SB115968_3D-CAD&p_enDocType=CAD))
-- Source document: SB115968\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115968_3D-simplified.stp&p_Doc_Ref=SB115968_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 24.6 × 122 × 71.8 mm ([source](https://download.se.com/files?p_File_Name=SB115968_3D-simplified.stp&p_Doc_Ref=SB115968_3D-CAD&p_enDocType=CAD))
+- Source document: SB115968\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy9-plug-in-1p-c-curve-15a-to-20a-rcbo-iec-821c88d712%3Ase-d3536de5645c019d29e6/download?source=1))
+- Source document: SB115968\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy9-plug-in-1p-c-curve-15a-to-20a-rcbo-iec-821c88d712%3Ase-e652a0b7871a44854eaa/download?source=1))
+- Source-model envelope: 24.6 × 122 × 71.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy9-plug-in-1p-c-curve-15a-to-20a-rcbo-iec-821c88d712%3Ase-e652a0b7871a44854eaa/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115968_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115968_2D-front.dxf&p_Doc_Ref=SB115968_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy9-plug-in-1p-c-curve-15a-to-20a-rcbo-iec-821c88d712%3Ase-d3536de5645c019d29e6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easy9-plug-in-1p-c-curve-15a-to-20a-rcbo-iec-821c88d712/se-d3536de5645c019d29e6)
 - Redistribution: unknown
 - Original SHA-256: bdff1eec4c02475d82f795434abba3cd87c2915e3c98630efd591edb81542877
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115968_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115968_2D-front.dxf&p_Doc_Ref=SB115968_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy9-plug-in-1p-c-curve-15a-to-20a-rcbo-iec-821c88d712%3Ase-d3536de5645c019d29e6/download?source=1)
 - Delivery: original; DXF; 32120 bytes
 - Delivery SHA-256: bdff1eec4c02475d82f795434abba3cd87c2915e3c98630efd591edb81542877
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115968_3D-simplified.stp&p_Doc_Ref=SB115968_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy9-plug-in-1p-c-curve-15a-to-20a-rcbo-iec-821c88d712%3Ase-e652a0b7871a44854eaa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easy9-plug-in-1p-c-curve-15a-to-20a-rcbo-iec-821c88d712/se-e652a0b7871a44854eaa)
 - Redistribution: unknown
 - Original SHA-256: f6ea46a4af76540f61db3e76e0be40fca5aa17314d0bcf65d265b63c3afd636a
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115968_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115968_3D-simplified.stp&p_Doc_Ref=SB115968_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy9-plug-in-1p-c-curve-15a-to-20a-rcbo-iec-821c88d712%3Ase-e652a0b7871a44854eaa/download?source=1)
 - Delivery: source-bundle; ZIP; 164783 bytes
 - Delivery SHA-256: b861aa2a8c0b122eab1841e2b0120a0f7e39e7a581e982eb40a9ba9f73630dac
 

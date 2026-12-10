@@ -36,9 +36,9 @@ Use the manufacturer configuration named Linergy passthrough terminal block - 4m
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Linergy passthrough terminal block - 4mm² 32A single-level 1x1 screw - grey ([source](https://www.se.com/us/en/download/document/MCADPE0010587_3D-CAD/))
-- Source document: MCADPE0010587\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010587_2D-front.dxf&p_Doc_Ref=MCADPE0010587_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010587\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010587_3D-simplified.stp&p_Doc_Ref=MCADPE0010587_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 6 × 47 × 47.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010587_3D-simplified.stp&p_Doc_Ref=MCADPE0010587_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010587\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-4mm-32a-single-level-1x1-screw-grey-0bb54ce955%3Ase-9fb7ff66fd226d7cea7f/download?source=1))
+- Source document: MCADPE0010587\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-4mm-32a-single-level-1x1-screw-grey-0bb54ce955%3Ase-b68acbf01026b03e887a/download?source=1))
+- Source-model envelope: 6 × 47 × 47.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-4mm-32a-single-level-1x1-screw-grey-0bb54ce955%3Ase-b68acbf01026b03e887a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010587_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010587_2D-front.dxf&p_Doc_Ref=MCADPE0010587_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-4mm-32a-single-level-1x1-screw-grey-0bb54ce955%3Ase-9fb7ff66fd226d7cea7f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-passthrough-terminal-block-4mm-32a-single-level-1x1-screw-grey-0bb54ce955/se-9fb7ff66fd226d7cea7f)
 - Redistribution: unknown
 - Original SHA-256: b1a409132a53f980bb2cc87ccaddf6c70eaae5a365dd3ac8c914343f45f24e05
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010587_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010587_2D-front.dxf&p_Doc_Ref=MCADPE0010587_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-4mm-32a-single-level-1x1-screw-grey-0bb54ce955%3Ase-9fb7ff66fd226d7cea7f/download?source=1)
 - Delivery: original; DXF; 15864 bytes
 - Delivery SHA-256: b1a409132a53f980bb2cc87ccaddf6c70eaae5a365dd3ac8c914343f45f24e05
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010587_3D-simplified.stp&p_Doc_Ref=MCADPE0010587_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-4mm-32a-single-level-1x1-screw-grey-0bb54ce955%3Ase-b68acbf01026b03e887a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-passthrough-terminal-block-4mm-32a-single-level-1x1-screw-grey-0bb54ce955/se-b68acbf01026b03e887a)
 - Redistribution: unknown
 - Original SHA-256: d50a9198fc2ccc125fa8526301d5f20117feac74fc796b46fc0a9a37f632e136
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010587_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010587_3D-simplified.stp&p_Doc_Ref=MCADPE0010587_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-4mm-32a-single-level-1x1-screw-grey-0bb54ce955%3Ase-b68acbf01026b03e887a/download?source=1)
 - Delivery: source-bundle; ZIP; 39321 bytes
 - Delivery SHA-256: 5f3252ab8106bc77dde23e1ed06c9a1cbba131d920e18886e5be5fe5d81f142a
 

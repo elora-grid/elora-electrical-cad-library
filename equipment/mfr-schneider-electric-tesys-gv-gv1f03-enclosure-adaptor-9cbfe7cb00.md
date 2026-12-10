@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV - GV1F03 ENCLOSURE ADAPTOR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV - GV1F03 ENCLOSURE ADAPTOR ([source](https://www.se.com/us/en/download/document/GV1F03_3D-CAD/))
-- Source document: GV1F03\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV1F03_2D-front.dxf&p_Doc_Ref=GV1F03_3D-CAD&p_enDocType=CAD))
-- Source document: GV1F03\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV1F03_3D-simplified.stp&p_Doc_Ref=GV1F03_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 38.9 × 36 × 13 mm ([source](https://download.se.com/files?p_File_Name=GV1F03_3D-simplified.stp&p_Doc_Ref=GV1F03_3D-CAD&p_enDocType=CAD))
+- Source document: GV1F03\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1f03-enclosure-adaptor-9cbfe7cb00%3Ase-1607dfd37a94e0aa27cd/download?source=1))
+- Source document: GV1F03\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1f03-enclosure-adaptor-9cbfe7cb00%3Ase-dfb450cb318ef09dbe9d/download?source=1))
+- Source-model envelope: 38.9 × 36 × 13 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1f03-enclosure-adaptor-9cbfe7cb00%3Ase-dfb450cb318ef09dbe9d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GV1F03_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV1F03_2D-front.dxf&p_Doc_Ref=GV1F03_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1f03-enclosure-adaptor-9cbfe7cb00%3Ase-1607dfd37a94e0aa27cd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv-gv1f03-enclosure-adaptor-9cbfe7cb00/se-1607dfd37a94e0aa27cd)
 - Redistribution: unknown
 - Original SHA-256: 321c879aa3dd741c7dea897b330922ca72f47596e176aa169c09f7a611738e85
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV1F03_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV1F03_2D-front.dxf&p_Doc_Ref=GV1F03_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1f03-enclosure-adaptor-9cbfe7cb00%3Ase-1607dfd37a94e0aa27cd/download?source=1)
 - Delivery: original; DXF; 16731 bytes
 - Delivery SHA-256: 321c879aa3dd741c7dea897b330922ca72f47596e176aa169c09f7a611738e85
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV1F03_3D-simplified.stp&p_Doc_Ref=GV1F03_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1f03-enclosure-adaptor-9cbfe7cb00%3Ase-dfb450cb318ef09dbe9d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv-gv1f03-enclosure-adaptor-9cbfe7cb00/se-dfb450cb318ef09dbe9d)
 - Redistribution: unknown
 - Original SHA-256: fd025398901f4f307f85ff016acc89782441e804d9709445c4ca4a6ea13fb88f
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV1F03_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV1F03_3D-simplified.stp&p_Doc_Ref=GV1F03_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1f03-enclosure-adaptor-9cbfe7cb00%3Ase-dfb450cb318ef09dbe9d/download?source=1)
 - Delivery: original; STEP; 83716 bytes
 - Delivery SHA-256: fd025398901f4f307f85ff016acc89782441e804d9709445c4ca4a6ea13fb88f
 

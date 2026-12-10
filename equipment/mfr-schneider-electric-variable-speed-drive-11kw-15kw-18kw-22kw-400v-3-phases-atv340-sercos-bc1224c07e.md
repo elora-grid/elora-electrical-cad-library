@@ -35,9 +35,9 @@ Use the manufacturer configuration named Variable speed drive - 11kW- 15kW- 18kW
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Variable speed drive - 11kW- 15kW- 18kW- 22kW- 400V 3 phases ATV340 Sercos ([source](https://www.se.com/us/en/download/document/MCADID0001247_3D-CAD/))
-- Source document: MCADID0001247\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001247_2D-front.dxf&p_Doc_Ref=MCADID0001247_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001247\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001247_3D-simplified.stp&p_Doc_Ref=MCADID0001247_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 180 × 385 × 249 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001247_3D-simplified.stp&p_Doc_Ref=MCADID0001247_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001247\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-15kw-18kw-22kw-400v-3-phases-atv340-sercos-bc1224c07e%3Ase-408023702e95e108f890/download?source=1))
+- Source document: MCADID0001247\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-15kw-18kw-22kw-400v-3-phases-atv340-sercos-bc1224c07e%3Ase-7260fc30a6d90974a8b0/download?source=1))
+- Source-model envelope: 180 × 385 × 249 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-15kw-18kw-22kw-400v-3-phases-atv340-sercos-bc1224c07e%3Ase-7260fc30a6d90974a8b0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001247_3D-CAD/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001247_2D-front.dxf&p_Doc_Ref=MCADID0001247_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-15kw-18kw-22kw-400v-3-phases-atv340-sercos-bc1224c07e%3Ase-408023702e95e108f890/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-11kw-15kw-18kw-22kw-400v-3-phases-atv340-sercos-bc1224c07e/se-408023702e95e108f890)
 - Redistribution: unknown
 - Original SHA-256: 65d83064d700c57f25fe91ecbf7fd302eb66eea33872a4c4a0f45c21d98ce8c5
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001247_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001247_2D-front.dxf&p_Doc_Ref=MCADID0001247_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-15kw-18kw-22kw-400v-3-phases-atv340-sercos-bc1224c07e%3Ase-408023702e95e108f890/download?source=1)
 - Delivery: original; DXF; 39120 bytes
 - Delivery SHA-256: 65d83064d700c57f25fe91ecbf7fd302eb66eea33872a4c4a0f45c21d98ce8c5
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001247_3D-simplified.stp&p_Doc_Ref=MCADID0001247_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-15kw-18kw-22kw-400v-3-phases-atv340-sercos-bc1224c07e%3Ase-7260fc30a6d90974a8b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-11kw-15kw-18kw-22kw-400v-3-phases-atv340-sercos-bc1224c07e/se-7260fc30a6d90974a8b0)
 - Redistribution: unknown
 - Original SHA-256: 3b8cd249673ce1659f76bfb85edbadc527d72498f4a65b921403c9575d7611c3
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001247_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001247_3D-simplified.stp&p_Doc_Ref=MCADID0001247_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-11kw-15kw-18kw-22kw-400v-3-phases-atv340-sercos-bc1224c07e%3Ase-7260fc30a6d90974a8b0/download?source=1)
 - Delivery: source-bundle; ZIP; 116662 bytes
 - Delivery SHA-256: a67a436f2cd98c5ad8d03afc079bb8849171308dd869884471fd2a20ed7b432d
 

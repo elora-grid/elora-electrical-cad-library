@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-II-48V-5000VA-230V-PMP482505012-%28stp%29.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482505012%3Anative-95d98ec3bbb537f84810a92f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-pmp482505012/native-95d98ec3bbb537f84810a92f-step)
 - Redistribution: unknown
 - Original SHA-256: 95d98ec3bbb537f84810a92ff9585c4fa7e1c691de049d26180fcaf96d9e1623
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/MultiPlus-II-48V-5000VA-230V-PMP482505012-%28stp%29.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482505012%3Anative-95d98ec3bbb537f84810a92f-step/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 - Delivery: original; STEP; 9767813 bytes
 - Delivery SHA-256: 95d98ec3bbb537f84810a92ff9585c4fa7e1c691de049d26180fcaf96d9e1623
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-II-48V-5000VA-230V-PMP482505012.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482505012%3Anative-b6b6b8cca62f76efc770259c-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-pmp482505012/native-b6b6b8cca62f76efc770259c-pdf)
 - Redistribution: unknown
 - Original SHA-256: b6b6b8cca62f76efc770259c6e04fb912b8339c10571182aa8c34b7a902ee42e
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/MultiPlus-II-48V-5000VA-230V-PMP482505012.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482505012%3Anative-b6b6b8cca62f76efc770259c-pdf/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 - Delivery: original; PDF; 648914 bytes
 - Delivery SHA-256: b6b6b8cca62f76efc770259c6e04fb912b8339c10571182aa8c34b7a902ee42e

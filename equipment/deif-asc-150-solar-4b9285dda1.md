@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference agc-150-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/qxnf3xvo/agc-150-2d-cad-drawing.dwg?rnd=133987733057570000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-150-solar-4b9285dda1%3Ae7bc7ed008a501c213de/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e7bc7ed008a501c213de561a1702cb2ce8efd81c1c291d62177fcc4028c31d6e
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:04Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/qxnf3xvo/agc-150-2d-cad-drawing.dwg?rnd=133987733057570000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-150-solar-4b9285dda1%3Ae7bc7ed008a501c213de/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### agc-150-2d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference agc-150-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/ukulz4yr/agc-150-2d-pdf.pdf?rnd=133987733967370000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-150-solar-4b9285dda1%3Acd371280d3a574ca45f9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: cd371280d3a574ca45f9f3ca04a2500da51e19b08e5c26d358ebe643880af0f0
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:06Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/ukulz4yr/agc-150-2d-pdf.pdf?rnd=133987733967370000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-150-solar-4b9285dda1%3Acd371280d3a574ca45f9/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### agc-150-3d-step-file.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference agc-150-3d-step-file.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/t2ajjpbz/agc-150-3d-step-file.zip?rnd=133621447292230000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-150-solar-4b9285dda1%3A84ed74ed72247277e06d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 84ed74ed72247277e06dffd265f823a7c9fa02947e3da17f207108685169afbd
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:50:34Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/t2ajjpbz/agc-150-3d-step-file.zip?rnd=133621447292230000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-150-solar-4b9285dda1%3A84ed74ed72247277e06d/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### agc-150-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference agc-150-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/cvvpvesq/agc-150-3d-pdf.pdf?rnd=133621448837770000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-150-solar-4b9285dda1%3Ad94c432846ded3d3ad2a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d94c432846ded3d3ad2a2e82c57393cb6184a59ad4247f0527f027c8c0bc890d
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:50:44Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/cvvpvesq/agc-150-3d-pdf.pdf?rnd=133621448837770000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-150-solar-4b9285dda1%3Ad94c432846ded3d3ad2a/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

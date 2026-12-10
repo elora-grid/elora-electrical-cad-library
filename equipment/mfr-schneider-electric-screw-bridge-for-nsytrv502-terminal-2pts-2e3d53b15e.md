@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw bridge, for NSYTRV502 terminal, 2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw bridge, for NSYTRV502 terminal, 2pts ([source](https://www.se.com/us/en/download/document/MCADPE0010409_3D-CAD/))
-- Source document: MCADPE0010409\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010409_2D-front.dxf&p_Doc_Ref=MCADPE0010409_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010409\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010409_3D-simplified.stp&p_Doc_Ref=MCADPE0010409_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 13.9 × 25 × 35 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010409_3D-simplified.stp&p_Doc_Ref=MCADPE0010409_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010409\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-bridge-for-nsytrv502-terminal-2pts-2e3d53b15e%3Ase-9162979960f0b4cf4674/download?source=1))
+- Source document: MCADPE0010409\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-bridge-for-nsytrv502-terminal-2pts-2e3d53b15e%3Ase-dfe4350f7b59eed2e5e8/download?source=1))
+- Source-model envelope: 13.9 × 25 × 35 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-bridge-for-nsytrv502-terminal-2pts-2e3d53b15e%3Ase-dfe4350f7b59eed2e5e8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010409_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010409_2D-front.dxf&p_Doc_Ref=MCADPE0010409_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-bridge-for-nsytrv502-terminal-2pts-2e3d53b15e%3Ase-9162979960f0b4cf4674/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-bridge-for-nsytrv502-terminal-2pts-2e3d53b15e/se-9162979960f0b4cf4674)
 - Redistribution: unknown
 - Original SHA-256: f3b98998d3082bd9dddcd1a9ed4a62c034773d9feaf10f1b582ab6065c710966
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010409_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010409_2D-front.dxf&p_Doc_Ref=MCADPE0010409_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-bridge-for-nsytrv502-terminal-2pts-2e3d53b15e%3Ase-9162979960f0b4cf4674/download?source=1)
 - Delivery: original; DXF; 15701 bytes
 - Delivery SHA-256: f3b98998d3082bd9dddcd1a9ed4a62c034773d9feaf10f1b582ab6065c710966
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010409_3D-simplified.stp&p_Doc_Ref=MCADPE0010409_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-bridge-for-nsytrv502-terminal-2pts-2e3d53b15e%3Ase-dfe4350f7b59eed2e5e8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-bridge-for-nsytrv502-terminal-2pts-2e3d53b15e/se-dfe4350f7b59eed2e5e8)
 - Redistribution: unknown
 - Original SHA-256: bdcae1139cbac9208d89b614eb34cded1037bd581ef0dc1af9fe5ca35e09e853
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010409_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010409_3D-simplified.stp&p_Doc_Ref=MCADPE0010409_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-bridge-for-nsytrv502-terminal-2pts-2e3d53b15e%3Ase-dfe4350f7b59eed2e5e8/download?source=1)
 - Delivery: original; STEP; 38706 bytes
 - Delivery SHA-256: bdcae1139cbac9208d89b614eb34cded1037bd581ef0dc1af9fe5ca35e09e853
 

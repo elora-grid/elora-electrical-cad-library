@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZP 14 asm.STEP; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/460/ZP%2014.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zp-14-asm-d117eb7f4471%3Areviewed-df32e72ccaf017e174ed/download?source=1)
 - Archive member: ZP 14 asm.STEP
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-zp-14-asm-d117eb7f4471/reviewed-df32e72ccaf017e174ed)
 - Redistribution: unknown
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZP14.dwg; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/130/zp_2d.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zp-14-asm-d117eb7f4471%3Areviewed-0529a715439de2519ffd/download?source=1)
 - Archive member: ZP14.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-zp-14-asm-d117eb7f4471/reviewed-0529a715439de2519ffd)
 - Redistribution: unknown

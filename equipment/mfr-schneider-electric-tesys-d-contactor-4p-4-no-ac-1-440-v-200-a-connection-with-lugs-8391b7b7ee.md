@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys D contactor - 4P(4 NO) - AC-1 - \
 
 - Manufacturer drawing identity: TeSys D contactor - 4P(4 NO) - AC-1 - \<= 440 V 200 A - connection with lugs ([source](https://www.se.com/us/en/download/document/MCADPD0004408_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0004408_3D-CAD/))
-- Source document: MCADPD0004408\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004408_2D-front.dxf&p_Doc_Ref=MCADPD0004408_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004408\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004408_3D-simplified.stp&p_Doc_Ref=MCADPD0004408_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 155 × 123.5 × 155 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004408_3D-simplified.stp&p_Doc_Ref=MCADPD0004408_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004408\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-200-a-connection-with-lugs-8391b7b7ee%3Ase-2669f7a3a4b13c3b8e9d/download?source=1))
+- Source document: MCADPD0004408\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-200-a-connection-with-lugs-8391b7b7ee%3Ase-da1e2e194f67418078b6/download?source=1))
+- Source-model envelope: 155 × 123.5 × 155 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-200-a-connection-with-lugs-8391b7b7ee%3Ase-da1e2e194f67418078b6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004408_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004408_2D-front.dxf&p_Doc_Ref=MCADPD0004408_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-200-a-connection-with-lugs-8391b7b7ee%3Ase-2669f7a3a4b13c3b8e9d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-200-a-connection-with-lugs-8391b7b7ee/se-2669f7a3a4b13c3b8e9d)
 - Redistribution: unknown
 - Original SHA-256: aadef7f64917a86f083318749f376a46997bcadaa81011f44377a3d0edaff927
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004408_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004408_2D-front.dxf&p_Doc_Ref=MCADPD0004408_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-200-a-connection-with-lugs-8391b7b7ee%3Ase-2669f7a3a4b13c3b8e9d/download?source=1)
 - Delivery: original; DXF; 18275 bytes
 - Delivery SHA-256: aadef7f64917a86f083318749f376a46997bcadaa81011f44377a3d0edaff927
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004408_3D-simplified.stp&p_Doc_Ref=MCADPD0004408_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-200-a-connection-with-lugs-8391b7b7ee%3Ase-da1e2e194f67418078b6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-200-a-connection-with-lugs-8391b7b7ee/se-da1e2e194f67418078b6)
 - Redistribution: unknown
 - Original SHA-256: 1551bc8d6bd98d03fced9eed93cbf2ed876615e1d1f8e6f48330304482a5293a
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004408_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004408_3D-simplified.stp&p_Doc_Ref=MCADPD0004408_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-200-a-connection-with-lugs-8391b7b7ee%3Ase-da1e2e194f67418078b6/download?source=1)
 - Delivery: source-bundle; ZIP; 55538 bytes
 - Delivery SHA-256: d86bf0878780c0394fd79cf8c61f2518b5a810c50a1cbb2fff08ef38a9745ed7
 

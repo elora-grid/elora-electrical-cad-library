@@ -36,9 +36,9 @@ Use the manufacturer configuration named Enclosed switch disconnector VBF5GEN, V
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Enclosed switch disconnector VBF5GEN, VBF6GEN, VCF5GEN, VCF6GEN, 90x90, 3 poles, 100A to 140A, red or black handle, 90x90 ([source](https://www.se.com/us/en/download/document/MCADPD0005310_3D-CAD/))
-- Source document: MCADPD0005310\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005310_2D-front.dxf&p_Doc_Ref=MCADPD0005310_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005310\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005310_3D-simplified.stp&p_Doc_Ref=MCADPD0005310_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 291 × 189.3 × 241 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005310_3D-simplified.stp&p_Doc_Ref=MCADPD0005310_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005310\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf5gen-vbf6gen-vcf5gen-vcf6gen-90x90-3-poles-100a-to-140-f819fa7780%3Ase-35738f3ea34f1493421c/download?source=1))
+- Source document: MCADPD0005310\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf5gen-vbf6gen-vcf5gen-vcf6gen-90x90-3-poles-100a-to-140-f819fa7780%3Ase-cc2a9ce391a3ce25ddd4/download?source=1))
+- Source-model envelope: 291 × 189.3 × 241 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf5gen-vbf6gen-vcf5gen-vcf6gen-90x90-3-poles-100a-to-140-f819fa7780%3Ase-cc2a9ce391a3ce25ddd4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005310_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005310_2D-front.dxf&p_Doc_Ref=MCADPD0005310_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf5gen-vbf6gen-vcf5gen-vcf6gen-90x90-3-poles-100a-to-140-f819fa7780%3Ase-35738f3ea34f1493421c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-enclosed-switch-disconnector-vbf5gen-vbf6gen-vcf5gen-vcf6gen-90x90-3-poles-100a-to-140-f819fa7780/se-35738f3ea34f1493421c)
 - Redistribution: unknown
 - Original SHA-256: 419e9cde1e1a82b0ff26139b227c3abc21e91b7f9e91219c2921e8461a3a3b10
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005310_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005310_2D-front.dxf&p_Doc_Ref=MCADPD0005310_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf5gen-vbf6gen-vcf5gen-vcf6gen-90x90-3-poles-100a-to-140-f819fa7780%3Ase-35738f3ea34f1493421c/download?source=1)
 - Delivery: original; DXF; 49945 bytes
 - Delivery SHA-256: 419e9cde1e1a82b0ff26139b227c3abc21e91b7f9e91219c2921e8461a3a3b10
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005310_3D-simplified.stp&p_Doc_Ref=MCADPD0005310_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf5gen-vbf6gen-vcf5gen-vcf6gen-90x90-3-poles-100a-to-140-f819fa7780%3Ase-cc2a9ce391a3ce25ddd4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-enclosed-switch-disconnector-vbf5gen-vbf6gen-vcf5gen-vcf6gen-90x90-3-poles-100a-to-140-f819fa7780/se-cc2a9ce391a3ce25ddd4)
 - Redistribution: unknown
 - Original SHA-256: ddecdcee1474b38c69c289749ff6af071a4c0934b4d051861e377d837ae8ae1c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005310_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005310_3D-simplified.stp&p_Doc_Ref=MCADPD0005310_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf5gen-vbf6gen-vcf5gen-vcf6gen-90x90-3-poles-100a-to-140-f819fa7780%3Ase-cc2a9ce391a3ce25ddd4/download?source=1)
 - Delivery: source-bundle; ZIP; 93258 bytes
 - Delivery SHA-256: 9d9d47f2ca8f5c97218457dcb73987d8f39ffb06f7668c45df29851915188594
 

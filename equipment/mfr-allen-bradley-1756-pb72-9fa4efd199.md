@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1756 PB72.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1756 PB72 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 110.6 × 140 × 145 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-PB72-STP-3D-CAD-Block.zip))
+- Source-model envelope: 110.6 × 140 × 145 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-pb72-9fa4efd199%3Anhp-198671/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-PB72-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-pb72-9fa4efd199%3Anhp-198667/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756-pb72-9fa4efd199/nhp-198667)
 - Redistribution: unknown
 - Original SHA-256: b1fa12ba55f226b555405fbfac7e8a2e3f8672779b9d2862529f474a130ddcd2
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:16:14.580289+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-PB72-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-pb72-9fa4efd199%3Anhp-198667/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-PB72-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-pb72-9fa4efd199%3Anhp-198667/download?source=1)
 - Delivery: source-bundle; ZIP; 260523 bytes
 - Delivery SHA-256: 175187c5a7c8bd00fed0997bd83ab67062eb8a52b440825c1aa257764f560b96
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-PB72-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-pb72-9fa4efd199%3Anhp-198671/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756-pb72-9fa4efd199/nhp-198671)
 - Redistribution: unknown
 - Original SHA-256: 1f06ba5da6712405654e0ac2e3a505cab62aa048daea4801e030d6302db8b5f8
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:00:21.945533+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-PB72-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-pb72-9fa4efd199%3Anhp-198671/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-PB72-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-pb72-9fa4efd199%3Anhp-198671/download?source=1)
 - Delivery: original; ZIP; 701714 bytes
 - Delivery SHA-256: 1f06ba5da6712405654e0ac2e3a505cab62aa048daea4801e030d6302db8b5f8
 

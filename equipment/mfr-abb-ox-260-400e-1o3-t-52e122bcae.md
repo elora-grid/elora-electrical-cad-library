@@ -38,8 +38,8 @@ Automatic Transfer Switches TruONE, OX\_260-400E\_1O3\_T\_, stp-file, 3D
 
 - Manufacturer configuration: Automatic Transfer Switches TruONE, OX\_260-400E\_1O3\_T\_, stp-file, 3D ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_260-400E_1O3_T_&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OX 260-400E 1O3 T ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_260-400E_1O3_T_&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OX\_260-400E\_1O3\_T\_; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_260-400E_1O3_T_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 324.7 × 304.5 × 181 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_260-400E_1O3_T_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OX\_260-400E\_1O3\_T\_; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-260-400e-1o3-t-52e122bcae%3Aabb-78a343a040e0992f37fa/download?source=1))
+- Source-model envelope: 324.7 × 304.5 × 181 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-260-400e-1o3-t-52e122bcae%3Aabb-78a343a040e0992f37fa/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_260-400E_1O3_T_&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OX_260-400E_1O3_T_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-260-400e-1o3-t-52e122bcae%3Aabb-78a343a040e0992f37fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ox-260-400e-1o3-t-52e122bcae/abb-78a343a040e0992f37fa)
 - Redistribution: unknown
 - Original SHA-256: 49a3cd1ef3b52cc299be089f1c1cc5cbdc73e8f49fbd526832ccca491b54bce3
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_260-400E_1O3_T_&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_260-400E_1O3_T_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-260-400e-1o3-t-52e122bcae%3Aabb-78a343a040e0992f37fa/download?source=1)
 - Delivery: source-bundle; ZIP; 578062 bytes
 - Delivery SHA-256: 924ff8093c0a4c69cbbc3a7c2ff5ab1a417efe1d88fac0fde43050f78d6365b4
 

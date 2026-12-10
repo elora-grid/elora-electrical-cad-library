@@ -2,7 +2,7 @@
 
 Eaton T0-1-8220/IVS — Changeover switch, 20 A, service distr. board mounting, 1 contact unit, Contacts: 2, 90 °, maintained, 1-2, Design no. 8220. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-055459) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-055459.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-055459.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-055459) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-055459.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-055459.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-055459)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 055459 ([source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip))
-- Manufacturer type: T0-1-8220/IVS ([source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip))
+- Manufacturer reference: 055459 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-055459))
+- Manufacturer type: T0-1-8220/IVS ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-055459))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-055459))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t0\_1\_ivs.stp to place the original solid geometry in your 3D assembly. The
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-055459)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_1_ivs.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-055459%3Anative-3bc0a00b966d9998a57f8e0d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-055459/native-3bc0a00b966d9998a57f8e0d-step)
 - Redistribution: unknown
 - Original SHA-256: 3bc0a00b966d9998a57f8e0de25e363c7ef32e55bac75baaf8d651d9f46a9618
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_1_ivs.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-055459%3Anative-3bc0a00b966d9998a57f8e0d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_1_ivs.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-055459%3Anative-3bc0a00b966d9998a57f8e0d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 340418 bytes
 - Delivery SHA-256: 13b722af1e2b1cf5f7b52856a3d299aa47800cce82a9a6f9fd3a3981cbdb890d
 

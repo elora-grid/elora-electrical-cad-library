@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-MMS10EAR-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-mms10ear-679f042cd9%3Anative-9c26f92ce97c131aaec597d2-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1783-mms10ear-679f042cd9/native-9c26f92ce97c131aaec597d2-dxf)
 - Redistribution: unknown
 - Original SHA-256: 9c26f92ce97c131aaec597d2081916bb1d5ea62950f1538479f5e4a5ee7ddf5a
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-MMS10EAR-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-mms10ear-679f042cd9%3Anative-9c26f92ce97c131aaec597d2-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-MMS10EAR-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-mms10ear-679f042cd9%3Anative-9c26f92ce97c131aaec597d2-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 2879897 bytes
 - Delivery SHA-256: 4503c8cd88ae1e26225ba63374b39a4b70294cd081f02fcfb31f645129dc72a0
 

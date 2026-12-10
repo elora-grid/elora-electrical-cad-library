@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Australian fan Revit model library
-- [Official source](https://www.fantech.com.au/revit/download/26.04.20%20Fantech%20Revit%20Models.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-power-fantech-australian-ventilation-revit-model-library%3Aaudit-power-fantech-australian-ventilation-revit-model-library-26-04-20-fantech-revit-models-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 11a19fec90475dcd4aee72a9030d3414afc2d342a3055bae90df3b792b347ab4

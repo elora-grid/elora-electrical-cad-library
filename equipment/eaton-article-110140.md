@@ -2,7 +2,7 @@
 
 Eaton DILA-XHIR11 — Auxiliary contact module, 2 pole, Ith= 16 A, 1 N/O, 1 NC, Front fixing, Screw terminals, DILA, DILM7 - DILM38, XHIR. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110140) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-110140.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-110140.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110140) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-110140.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-110140.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110140)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 110140 ([source](https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad_files_001.zip))
-- Manufacturer type: DILA-XHIR11 ([source](https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad_files_001.zip))
+- Manufacturer reference: 110140 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110140))
+- Manufacturer type: DILA-XHIR11 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110140))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110140))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dil\_a\_xhir11.stp to place the original solid geometry in your 3D assembly.
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/b4cdaee4-d756-4ddc-89f3-7316b5c2b0ae/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110140)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_a_xhir11.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-110140%3Anative-38d38aae7ac495a50dde4f94-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-110140/native-38d38aae7ac495a50dde4f94-step)
 - Redistribution: unknown
 - Original SHA-256: 38d38aae7ac495a50dde4f94f0cdec1acdd7cc1a7b665c52bb1e3aed15c22bc5
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_a_xhir11.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-110140%3Anative-38d38aae7ac495a50dde4f94-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_a_xhir11.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-110140%3Anative-38d38aae7ac495a50dde4f94-step/download?source=1)
 - Delivery: source-bundle; ZIP; 87175 bytes
 - Delivery SHA-256: ad49b77898cdfce6c4d0e962b933b4673eb92b6ad8f257f4a6896a4a32516408
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhir11.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-110140%3Anative-7611d4466304e3449b8022b8-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-110140/native-7611d4466304e3449b8022b8-dwg)
 - Redistribution: unknown
 - Original SHA-256: 7611d4466304e3449b8022b88c04ea1049fbe81b5b55030503152e6d2752ac3d
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhir11.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-110140%3Anative-7611d4466304e3449b8022b8-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhir11.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-110140%3Anative-7611d4466304e3449b8022b8-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 438699 bytes
 - Delivery SHA-256: 52258e2d5c3324bb563d5ca3923cacbdda83b410b71c5dfc80bf445325c366cd
 

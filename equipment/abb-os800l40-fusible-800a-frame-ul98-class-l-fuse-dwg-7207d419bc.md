@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference D 2501 8014-023\_PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208014-023_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-os800l40-fusible-800a-frame-ul98-class-l-fuse-dwg-7207d419bc%3Adf9a2790a5844f11c41b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-os800l40-fusible-800a-frame-ul98-class-l-fuse-dwg-7207d419bc/df9a2790a5844f11c41b)
 - Redistribution: unknown
 - Original SHA-256: df9a2790a5844f11c41b918cc5c048613d015008eaf7af84ae7fd500e7f7a8c4
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:28:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208014-023_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os800l40-fusible-800a-frame-ul98-class-l-fuse-dwg-7207d419bc%3Adf9a2790a5844f11c41b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208014-023_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os800l40-fusible-800a-frame-ul98-class-l-fuse-dwg-7207d419bc%3Adf9a2790a5844f11c41b/download?source=1)
 - Delivery: original; PDF; 99208 bytes
 - Delivery SHA-256: df9a2790a5844f11c41b918cc5c048613d015008eaf7af84ae7fd500e7f7a8c4
 

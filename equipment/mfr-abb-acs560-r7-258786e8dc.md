@@ -33,7 +33,7 @@ Use the manufacturer configuration named ACS560, R7.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ACS560, R7 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107046A5501&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107046A5501; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107046A5501&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107046A5501; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs560-r7-258786e8dc%3Aabb-02ec321d92e74bc35878/download?source=1))
 
 ## What the equipment does
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107046A5501&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs560-r7-258786e8dc%3Aabb-02ec321d92e74bc35878/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs560-r7-258786e8dc/abb-02ec321d92e74bc35878)
 - Redistribution: unknown
 - Original SHA-256: 3ed1fc10824e7c20226a8d93b74852602f87b63eb2dfa1d0e08566a136dca093
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107046A5501&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107046A5501&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs560-r7-258786e8dc%3Aabb-02ec321d92e74bc35878/download?source=1)
 - Delivery: original; ZIP; 1247405 bytes
 - Delivery SHA-256: 3ed1fc10824e7c20226a8d93b74852602f87b63eb2dfa1d0e08566a136dca093
 

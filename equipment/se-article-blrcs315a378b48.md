@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BLRCS277A332B40_3D-simplified.stp&p_Doc_Ref=BLRCS277A332B40_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-blrcs315a378b48%3Anative-5983dc25eebb7ff0640a6c9a-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5983dc25eebb7ff0640a6c9a6f29bd106dd0dea595b3fe43a1ab12039c439e14
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BLRCS277A332B40_3D-simplified.stp&p_Doc_Ref=BLRCS277A332B40_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-blrcs315a378b48%3Anative-5983dc25eebb7ff0640a6c9a-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BLRCS277A332B40_2D-front.dxf&p_Doc_Ref=BLRCS277A332B40_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-blrcs315a378b48%3Anative-1e36b24cf12ba44cb4b94cd9-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1e36b24cf12ba44cb4b94cd94c437c6da8a1211b2e3e8203df816b1d065789a1
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BLRCS277A332B40_2D-front.dxf&p_Doc_Ref=BLRCS277A332B40_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-blrcs315a378b48%3Anative-1e36b24cf12ba44cb4b94cd9-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

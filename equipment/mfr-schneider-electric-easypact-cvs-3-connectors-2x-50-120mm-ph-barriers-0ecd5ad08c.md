@@ -36,9 +36,9 @@ Use the manufacturer configuration named EasyPact CVS - 3 CONNECTORS (2X 50-120M
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EasyPact CVS - 3 CONNECTORS (2X 50-120MM²) PH BARRIERS ([source](https://www.se.com/us/en/download/document/MCADPD0004741_3D-CAD/))
-- Source document: MCADPD0004741\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004741_2D-front.dxf&p_Doc_Ref=MCADPD0004741_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004741\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004741_3D-simplified.stp&p_Doc_Ref=MCADPD0004741_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 95.8 × 71.8 × 50.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004741_3D-simplified.stp&p_Doc_Ref=MCADPD0004741_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004741\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-3-connectors-2x-50-120mm-ph-barriers-0ecd5ad08c%3Ase-d4bd0dca18bebf695766/download?source=1))
+- Source document: MCADPD0004741\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-3-connectors-2x-50-120mm-ph-barriers-0ecd5ad08c%3Ase-811e90fdb82bc099740e/download?source=1))
+- Source-model envelope: 95.8 × 71.8 × 50.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-3-connectors-2x-50-120mm-ph-barriers-0ecd5ad08c%3Ase-811e90fdb82bc099740e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004741_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004741_2D-front.dxf&p_Doc_Ref=MCADPD0004741_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-3-connectors-2x-50-120mm-ph-barriers-0ecd5ad08c%3Ase-d4bd0dca18bebf695766/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-cvs-3-connectors-2x-50-120mm-ph-barriers-0ecd5ad08c/se-d4bd0dca18bebf695766)
 - Redistribution: unknown
 - Original SHA-256: 686f503ad4c6d2fa10c1e7bebf25ebccbf1100308d882bda505794c6ea5cd399
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004741_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004741_2D-front.dxf&p_Doc_Ref=MCADPD0004741_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-3-connectors-2x-50-120mm-ph-barriers-0ecd5ad08c%3Ase-d4bd0dca18bebf695766/download?source=1)
 - Delivery: original; DXF; 93940 bytes
 - Delivery SHA-256: 686f503ad4c6d2fa10c1e7bebf25ebccbf1100308d882bda505794c6ea5cd399
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004741_3D-simplified.stp&p_Doc_Ref=MCADPD0004741_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-3-connectors-2x-50-120mm-ph-barriers-0ecd5ad08c%3Ase-811e90fdb82bc099740e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-cvs-3-connectors-2x-50-120mm-ph-barriers-0ecd5ad08c/se-811e90fdb82bc099740e)
 - Redistribution: unknown
 - Original SHA-256: ec3746649ae379d5787dac7725a911b993beb4363f294cb5b8da87c28a88a839
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004741_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004741_3D-simplified.stp&p_Doc_Ref=MCADPD0004741_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-3-connectors-2x-50-120mm-ph-barriers-0ecd5ad08c%3Ase-811e90fdb82bc099740e/download?source=1)
 - Delivery: source-bundle; ZIP; 166429 bytes
 - Delivery SHA-256: b4f3871aafd508e195e745690b287368392ced7a407fcf068dfc8a93b03be3fe
 

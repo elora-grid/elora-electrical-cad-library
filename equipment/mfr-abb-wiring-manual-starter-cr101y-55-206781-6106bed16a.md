@@ -34,8 +34,8 @@ Use the manufacturer configuration named WIRING MANUAL STARTER CR101Y (55-206781
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING MANUAL STARTER CR101Y (55-206781) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC913238D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Source document: 1SQC913238D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
+- Source document: 1SQC913238D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-manual-starter-cr101y-55-206781-6106bed16a%3Aabb-3dc04cb6ab35b2f3b917/download?source=1))
+- Source document: 1SQC913238D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-manual-starter-cr101y-55-206781-6106bed16a%3Aabb-f545c5c94fc1a1fb9e82/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-manual-starter-cr101y-55-206781-6106bed16a%3Aabb-3dc04cb6ab35b2f3b917/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-manual-starter-cr101y-55-206781-6106bed16a/abb-3dc04cb6ab35b2f3b917)
 - Redistribution: unknown
 - Original SHA-256: 544c86e74c5f4e4b47e057fc202394695a015408df7fbba1e41e0e34ba14c1f3
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-manual-starter-cr101y-55-206781-6106bed16a%3Aabb-3dc04cb6ab35b2f3b917/download?source=1)
 - Delivery: original; DWG; 270712 bytes
 - Delivery SHA-256: 544c86e74c5f4e4b47e057fc202394695a015408df7fbba1e41e0e34ba14c1f3
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913238D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-manual-starter-cr101y-55-206781-6106bed16a%3Aabb-3dc04cb6ab35b2f3b917/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 544c86e74c5f4e4b47e057fc202394695a015408df7fbba1e41e0e34ba14c1f3
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-manual-starter-cr101y-55-206781-6106bed16a%3Aabb-3dc04cb6ab35b2f3b917/download?source=1)
 - Delivery: converted; DXF; 800567 bytes
 - Delivery SHA-256: 8542280b3f4591b913853239dbf3d1587e06d6372ad19d76c4c569512a8175ab
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-manual-starter-cr101y-55-206781-6106bed16a%3Aabb-f545c5c94fc1a1fb9e82/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-manual-starter-cr101y-55-206781-6106bed16a/abb-f545c5c94fc1a1fb9e82)
 - Redistribution: unknown
 - Original SHA-256: 08f6f198ebba32d43982c5642708e0262bba079c2c91a4b2497fabc4670b2d09
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913238D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-manual-starter-cr101y-55-206781-6106bed16a%3Aabb-f545c5c94fc1a1fb9e82/download?source=1)
 - Delivery: original; PDF; 44941 bytes
 - Delivery SHA-256: 08f6f198ebba32d43982c5642708e0262bba079c2c91a4b2497fabc4670b2d09
 

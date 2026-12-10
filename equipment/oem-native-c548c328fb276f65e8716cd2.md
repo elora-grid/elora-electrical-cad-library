@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.noark.au/shop/attachment/154)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-c548c328fb276f65e8716cd2%3Anative-d85d7857cf43238481e74d76-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-c548c328fb276f65e8716cd2/native-d85d7857cf43238481e74d76-step)
 - Redistribution: unknown
 - Original SHA-256: d85d7857cf43238481e74d761336cfda2bdfc4a8f9ebc41e7239a31b6bf21fbe
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NOARK
-- [Hosting evidence](https://www.noark.au/shop/attachment/154)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-c548c328fb276f65e8716cd2%3Anative-d85d7857cf43238481e74d76-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.noark.au/shop/attachment/154)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-c548c328fb276f65e8716cd2%3Anative-d85d7857cf43238481e74d76-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2638027 bytes
 - Delivery SHA-256: 3d712f31ef385a47cb66999d16e7cd457b5d7e59b9cb619e1e68a28fcbffbe97
 

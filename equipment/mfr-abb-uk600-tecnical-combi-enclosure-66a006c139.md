@@ -34,7 +34,7 @@ Use the manufacturer configuration named UK600 - Tecnical Combi Enclosure.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: UK600 - Tecnical Combi Enclosure ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000005D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CPC000005D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000005D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CPC000005D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uk600-tecnical-combi-enclosure-66a006c139%3Aabb-5e95d9f9e5d24f538843/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000005D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uk600-tecnical-combi-enclosure-66a006c139%3Aabb-5e95d9f9e5d24f538843/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uk600-tecnical-combi-enclosure-66a006c139/abb-5e95d9f9e5d24f538843)
 - Redistribution: unknown
 - Original SHA-256: 03074f40388e066fb92f1b4ea8b16d56aa10c626a61c17e9789da501e929c77c
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000005D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000005D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uk600-tecnical-combi-enclosure-66a006c139%3Aabb-5e95d9f9e5d24f538843/download?source=1)
 - Delivery: source-bundle; ZIP; 216265 bytes
 - Delivery SHA-256: dc8807301efe4fb7e792198de56e72369da36b8baaaa3cd64717979c4c7a9a72
 

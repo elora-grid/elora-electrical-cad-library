@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ESL-SS-232004.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/estopstation.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-esl-ss-232004-304667dacaf3%3Acad-esl-ss-232004-dwg-a248d329397855/download?source=1)
 - Archive member: Pushbuttons Switches Indicators/EStop Station Pushbuttons/ESL-SS-232004.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ESL-SS-232006.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/estopstation.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-esl-ss-232004-304667dacaf3%3Acad-esl-ss-232004-dwg-a248d329397855/download?source=1)
 - Archive member: Pushbuttons Switches Indicators/EStop Station Pushbuttons/ESL-SS-232006.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

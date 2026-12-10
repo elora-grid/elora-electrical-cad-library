@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://americas.fujielectric.com/files/BVHSCEXGF.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-0c11ec98cc294020a8b1246a%3Anative-e01d6ae43a4b4c12b2176926-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-0c11ec98cc294020a8b1246a/native-e01d6ae43a4b4c12b2176926-zip)
 - Redistribution: unknown
 - Original SHA-256: e01d6ae43a4b4c12b217692603a2592b2bb0bab410d7acd75e49a20967449676
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/files/BVHSCEXGF.DXF.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-0c11ec98cc294020a8b1246a%3Anative-e01d6ae43a4b4c12b2176926-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/files/BVHSCEXGF.DXF.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-0c11ec98cc294020a8b1246a%3Anative-e01d6ae43a4b4c12b2176926-zip/download?source=1)
 - Delivery: original; ZIP; 96921 bytes
 - Delivery SHA-256: e01d6ae43a4b4c12b217692603a2592b2bb0bab410d7acd75e49a20967449676
 

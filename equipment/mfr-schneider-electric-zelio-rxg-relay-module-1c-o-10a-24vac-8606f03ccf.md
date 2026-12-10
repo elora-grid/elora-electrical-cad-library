@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001885_2D-front.dxf&p_Doc_Ref=MCADID0001885_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxg-relay-module-1c-o-10a-24vac-8606f03ccf%3Anative-ac8ba2275080727b5bcac17d-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-rxg-relay-module-1c-o-10a-24vac-8606f03ccf/native-ac8ba2275080727b5bcac17d-dxf)
 - Redistribution: unknown
 - Original SHA-256: ac8ba2275080727b5bcac17db512458b5a266da8894e6e3fc4076268204c0585
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001885_2D-front.dxf&p_Doc_Ref=MCADID0001885_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxg-relay-module-1c-o-10a-24vac-8606f03ccf%3Anative-ac8ba2275080727b5bcac17d-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001885_2D-front.dxf&p_Doc_Ref=MCADID0001885_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxg-relay-module-1c-o-10a-24vac-8606f03ccf%3Anative-ac8ba2275080727b5bcac17d-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 10916 bytes
 - Delivery SHA-256: a4342a8187180c4b2c8ba6d9be7b815bb672e8be498af6155d1fe1db47a3c9f9
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001885_3D-simplified.stp&p_Doc_Ref=MCADID0001885_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxg-relay-module-1c-o-10a-24vac-8606f03ccf%3Anative-ae78f48375806a388af7a5a8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-rxg-relay-module-1c-o-10a-24vac-8606f03ccf/native-ae78f48375806a388af7a5a8-step)
 - Redistribution: unknown
 - Original SHA-256: ae78f48375806a388af7a5a8540fd60acd53723da738d9c7def09c925cfb4106
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001885_3D-simplified.stp&p_Doc_Ref=MCADID0001885_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxg-relay-module-1c-o-10a-24vac-8606f03ccf%3Anative-ae78f48375806a388af7a5a8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001885_3D-simplified.stp&p_Doc_Ref=MCADID0001885_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rxg-relay-module-1c-o-10a-24vac-8606f03ccf%3Anative-ae78f48375806a388af7a5a8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2015624 bytes
 - Delivery SHA-256: 6bac1fc1f793eec8f90bd1176eefdfa5191d2a8e9a1cc2e019f91ea0ae565d28
 

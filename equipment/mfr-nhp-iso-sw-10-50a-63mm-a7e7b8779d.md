@@ -36,7 +36,7 @@ Use the manufacturer configuration named SW 10 50A 63mm.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SW 10 50A 63mm ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 101.4 × 117.1 × 106.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-50A-63mm-3D-CAD-Block.step))
+- Source-model envelope: 101.4 × 117.1 × 106.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d%3Anhp-201572/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-50A-63mm-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d%3Anhp-201656/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d/nhp-201656)
 - Redistribution: unknown
 - Original SHA-256: 47503c03d62187c91cbd2328ee75d1102cbff1e6087f7ac6a30584c3b62f1112
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:50:31.026673+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-50A-63mm-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d%3Anhp-201656/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-50A-63mm-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d%3Anhp-201656/download?source=1)
 - Delivery: original; DWG; 342543 bytes
 - Delivery SHA-256: 47503c03d62187c91cbd2328ee75d1102cbff1e6087f7ac6a30584c3b62f1112
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-SW-10-50A-63mm-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-50A-63mm-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d%3Anhp-201656/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 47503c03d62187c91cbd2328ee75d1102cbff1e6087f7ac6a30584c3b62f1112
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:50:31.026673+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-50A-63mm-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d%3Anhp-201656/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-50A-63mm-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d%3Anhp-201656/download?source=1)
 - Delivery: converted; DXF; 1487804 bytes
 - Delivery SHA-256: 1a712dd8f8214e4dbe7931fc1eb970f6657ef8c2a01b2de6a7da24e6989afad7
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-50A-63mm-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d%3Anhp-201572/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d/nhp-201572)
 - Redistribution: unknown
 - Original SHA-256: 2a0a98cf0e9afaa91ae256473d4e10a8eafdb4b567238896ca6cc3d3ca0dfe92
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:21:32.784856+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-50A-63mm-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d%3Anhp-201572/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-50A-63mm-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-50a-63mm-a7e7b8779d%3Anhp-201572/download?source=1)
 - Delivery: original; STEP; 2337973 bytes
 - Delivery SHA-256: 2a0a98cf0e9afaa91ae256473d4e10a8eafdb4b567238896ca6cc3d3ca0dfe92
 

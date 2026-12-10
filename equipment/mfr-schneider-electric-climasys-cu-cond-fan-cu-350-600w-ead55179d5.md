@@ -36,9 +36,9 @@ Use the manufacturer configuration named Climasys CU Cond. fan CU 350-600W.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Climasys CU Cond. fan CU 350-600W ([source](https://www.se.com/us/en/download/document/NSYCUSP001DG_3D-CAD/))
-- Source document: NSYCUSP001DG\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYCUSP001DG_2D-front.dxf&p_Doc_Ref=NSYCUSP001DG_3D-CAD&p_enDocType=CAD))
-- Source document: NSYCUSP001DG\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYCUSP001DG_3D-simplified.stp&p_Doc_Ref=NSYCUSP001DG_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 326 × 119.5 × 25.5 mm ([source](https://download.se.com/files?p_File_Name=NSYCUSP001DG_3D-simplified.stp&p_Doc_Ref=NSYCUSP001DG_3D-CAD&p_enDocType=CAD))
+- Source document: NSYCUSP001DG\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-cond-fan-cu-350-600w-ead55179d5%3Ase-a85c7231578bbb5c40fc/download?source=1))
+- Source document: NSYCUSP001DG\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-cond-fan-cu-350-600w-ead55179d5%3Ase-c002e67380aa972e7869/download?source=1))
+- Source-model envelope: 326 × 119.5 × 25.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-cond-fan-cu-350-600w-ead55179d5%3Ase-c002e67380aa972e7869/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYCUSP001DG_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYCUSP001DG_2D-front.dxf&p_Doc_Ref=NSYCUSP001DG_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-cond-fan-cu-350-600w-ead55179d5%3Ase-a85c7231578bbb5c40fc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-climasys-cu-cond-fan-cu-350-600w-ead55179d5/se-a85c7231578bbb5c40fc)
 - Redistribution: unknown
 - Original SHA-256: ca63c9a90197df9e191d15be10593820e4377eda2bd446346a5a1f75db6af129
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYCUSP001DG_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCUSP001DG_2D-front.dxf&p_Doc_Ref=NSYCUSP001DG_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-cond-fan-cu-350-600w-ead55179d5%3Ase-a85c7231578bbb5c40fc/download?source=1)
 - Delivery: original; DXF; 60435 bytes
 - Delivery SHA-256: ca63c9a90197df9e191d15be10593820e4377eda2bd446346a5a1f75db6af129
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYCUSP001DG_3D-simplified.stp&p_Doc_Ref=NSYCUSP001DG_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-cond-fan-cu-350-600w-ead55179d5%3Ase-c002e67380aa972e7869/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-climasys-cu-cond-fan-cu-350-600w-ead55179d5/se-c002e67380aa972e7869)
 - Redistribution: unknown
 - Original SHA-256: 6616b0a42a8516844c9cf23414a594f8f020ea800474a9ea4ecfe4a8a2dcd7d9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYCUSP001DG_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCUSP001DG_3D-simplified.stp&p_Doc_Ref=NSYCUSP001DG_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-climasys-cu-cond-fan-cu-350-600w-ead55179d5%3Ase-c002e67380aa972e7869/download?source=1)
 - Delivery: source-bundle; ZIP; 73972 bytes
 - Delivery SHA-256: 807bb867fe2c1905fbd7a9dba3ae89b02d9265e2c875712f77819be38f99de6a
 

@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-800\_800-4P4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-800-800-4p4p-bottom-c1ced1737982%3Acad-bts-800-800-4p4p-bottom-dwg-5d20a497441985/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-800\_800-4P4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-800-800-4p4p-bottom-c1ced1737982/cad-bts-800-800-4p4p-bottom-dwg-5d20a497441985)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-800\_800-4P4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-800-800-4p4p-bottom-c1ced1737982%3Acad-bts-800-800-4p4p-bottom-dwg-5d20a497441985/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-800\_800-4P4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-800-800-4p4p-bottom-c1ced1737982/cad-bts-800-800-4p4p-front-dwg-1ef219c1994a01)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-800\_800-4P4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-800-800-4p4p-bottom-c1ced1737982%3Acad-bts-800-800-4p4p-bottom-dwg-5d20a497441985/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-800\_800-4P4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-800-800-4p4p-bottom-c1ced1737982/cad-bts-800-800-4p4p-top-dwg-1cc256b91b9ca1)
 - Redistribution: unknown

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS8-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms8-0aa1ed9e89%3Anative-d2898dd5b8b5b36ed84a4885-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1783-lms8-0aa1ed9e89/native-d2898dd5b8b5b36ed84a4885-dwg)
 - Redistribution: unknown
 - Original SHA-256: d2898dd5b8b5b36ed84a48855cd465c78b2e0d075c5e77bc67e11b196b11ada1
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS8-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms8-0aa1ed9e89%3Anative-d2898dd5b8b5b36ed84a4885-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS8-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms8-0aa1ed9e89%3Anative-d2898dd5b8b5b36ed84a4885-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 201161 bytes
 - Delivery SHA-256: 60322a65ef4fdbf3eaf1cd14ebf60f98479b46f659315a85925adcd03d98abe9
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS8-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms8-0aa1ed9e89%3Anative-bf472fc644d4a0810a399750-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1783-lms8-0aa1ed9e89/native-bf472fc644d4a0810a399750-zip)
 - Redistribution: unknown
 - Original SHA-256: bf472fc644d4a0810a3997509b8de2228a710f348518dd6e07652972a418edbb
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS8-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms8-0aa1ed9e89%3Anative-bf472fc644d4a0810a399750-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-LMS8-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-lms8-0aa1ed9e89%3Anative-bf472fc644d4a0810a399750-zip/download?source=1)
 - Delivery: original; ZIP; 3803662 bytes
 - Delivery SHA-256: bf472fc644d4a0810a3997509b8de2228a710f348518dd6e07652972a418edbb
 

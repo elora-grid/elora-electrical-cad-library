@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-switches-mcad-3d-models-m22-wlk-w.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-wrlk-w%3Anative-09f6bab6f3d266fac09ecd35-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-wrlk-w/native-09f6bab6f3d266fac09ecd35-step)
 - Redistribution: unknown
 - Original SHA-256: 09f6bab6f3d266fac09ecd35abe015e7889f5d92c19962449d28d3e7dd6cb2a2
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.216823.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-switches-mcad-3d-models-m22-wlk-w.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-wrlk-w%3Anative-09f6bab6f3d266fac09ecd35-step/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.216823.html)
 - Delivery: original; STEP; 93683 bytes
 - Delivery SHA-256: 09f6bab6f3d266fac09ecd35abe015e7889f5d92c19962449d28d3e7dd6cb2a2
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216823.edz)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-wrlk-w%3Anative-fc24ab2b1635efe551ce3bd7-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-wrlk-w/native-fc24ab2b1635efe551ce3bd7-edz)
 - Redistribution: unknown
 - Original SHA-256: fc24ab2b1635efe551ce3bd7c0dc887b4105f4fab5d7d6641137bc1834a43818
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.216823.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216823.edz)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-wrlk-w%3Anative-fc24ab2b1635efe551ce3bd7-edz/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.216823.html)
 - Delivery: original; EDZ; 82395 bytes
 - Delivery SHA-256: fc24ab2b1635efe551ce3bd7c0dc887b4105f4fab5d7d6641137bc1834a43818

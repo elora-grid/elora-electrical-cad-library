@@ -34,7 +34,7 @@ Use the manufacturer configuration named 1SEB000460 ZHBM00-ITS2.1.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1SEB000460 ZHBM00-ITS2.1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A8062&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107680A8062; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A8062&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107680A8062; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1seb000460-zhbm00-its2-1-6ee359f048%3Aabb-2869b09ef0b51eb05975/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A8062&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1seb000460-zhbm00-its2-1-6ee359f048%3Aabb-2869b09ef0b51eb05975/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1seb000460-zhbm00-its2-1-6ee359f048/abb-2869b09ef0b51eb05975)
 - Redistribution: unknown
 - Original SHA-256: 672201f085b014e984135cd68d843f1087bd660267e14031c4808643e563c6a9
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A8062&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A8062&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1seb000460-zhbm00-its2-1-6ee359f048%3Aabb-2869b09ef0b51eb05975/download?source=1)
 - Delivery: original; PDF; 744814 bytes
 - Delivery SHA-256: 672201f085b014e984135cd68d843f1087bd660267e14031c4808643e563c6a9
 

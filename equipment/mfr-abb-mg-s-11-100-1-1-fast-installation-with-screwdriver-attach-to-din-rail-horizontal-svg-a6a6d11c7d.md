@@ -36,7 +36,7 @@ MG/S 11.100.1.1, Schnelle Installation (mit Schraubendreher), Befestigung auf DI
 
 - Manufacturer configuration: MG/S 11.100.1.1, Schnelle Installation (mit Schraubendreher), Befestigung auf DIN-Schiene horizontal - Adobe Illustrator ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0443&LanguageCode=de&DocumentPartId=.svg&Action=Launch))
 - Manufacturer drawing identity: MG/S 11.100.1.1, Fast Installation (with Screwdriver), Attach to DIN rail horizontal - .svg ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0443&LanguageCode=de&DocumentPartId=.svg&Action=Launch))
-- Source document: 9AKK108464A0443; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0443&LanguageCode=de&DocumentPartId=.svg&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108464A0443; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-attach-to-din-rail-horizontal-svg-a6a6d11c7d%3Aabb-894576287420e7edc762/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0443&LanguageCode=de&DocumentPartId=.svg&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-attach-to-din-rail-horizontal-svg-a6a6d11c7d%3Aabb-894576287420e7edc762/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-attach-to-din-rail-horizontal-svg-a6a6d11c7d/abb-894576287420e7edc762)
 - Redistribution: unknown
 - Original SHA-256: 0652ba86e748ae0e17b756e1ebd28b16ca3fe5170c127ef6b7742b4816764077
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0443&LanguageCode=de&DocumentPartId=.svg&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0443&LanguageCode=de&DocumentPartId=.svg&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-attach-to-din-rail-horizontal-svg-a6a6d11c7d%3Aabb-894576287420e7edc762/download?source=1)
 - Delivery: original; SVG; 16143 bytes
 - Delivery SHA-256: 0652ba86e748ae0e17b756e1ebd28b16ca3fe5170c127ef6b7742b4816764077
 

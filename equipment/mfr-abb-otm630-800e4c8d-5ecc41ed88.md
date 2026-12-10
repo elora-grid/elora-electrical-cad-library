@@ -36,7 +36,7 @@ OTM630E4C8D\_, OTM630E4C8D230C, OTM800E4C8D\_, OTM800E4C8D230C, dxf-file, transf
 
 - Manufacturer configuration: OTM630E4C8D\_, OTM630E4C8D230C, OTM800E4C8D\_, OTM800E4C8D230C, dxf-file, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303126F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTM630-800E4C8D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303126F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC303126F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303126F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC303126F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e4c8d-5ecc41ed88%3Aabb-7d8e92bd011ae73dc4ae/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303126F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e4c8d-5ecc41ed88%3Aabb-7d8e92bd011ae73dc4ae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm630-800e4c8d-5ecc41ed88/abb-7d8e92bd011ae73dc4ae)
 - Redistribution: unknown
 - Original SHA-256: 715da4ea6e3d7e7b51334bf809646d654c9969d7315543605660d598d4c6be92
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303126F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303126F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e4c8d-5ecc41ed88%3Aabb-7d8e92bd011ae73dc4ae/download?source=1)
 - Delivery: source-bundle; ZIP; 903963 bytes
 - Delivery SHA-256: 4062861782a80520057ba7670ab12a23546d30dc21b88218d705ed77ecab4970
 

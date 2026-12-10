@@ -37,9 +37,9 @@ Use the manufacturer configuration named PM870 WITH DSPLY & SAG/SWELL DETECTION.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM870 WITH DSPLY & SAG/SWELL DETECTION ([source](https://www.se.com/us/en/download/document/MCADDE0000278_3D-CAD/))
-- Source document: MCADDE0000278\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000278_2D-front.dxf&p_Doc_Ref=MCADDE0000278_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000278\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000278_3D-simplified.stp&p_Doc_Ref=MCADDE0000278_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 95.9 × 110 × 91.1 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000278_3D-simplified.stp&p_Doc_Ref=MCADDE0000278_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000278\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm870-with-dsply-sag-swell-detection-3f58fc48f4%3Ase-f7b3dccb112c303516be/download?source=1))
+- Source document: MCADDE0000278\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm870-with-dsply-sag-swell-detection-3f58fc48f4%3Ase-72f06447199cea2d2b67/download?source=1))
+- Source-model envelope: 95.9 × 110 × 91.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm870-with-dsply-sag-swell-detection-3f58fc48f4%3Ase-72f06447199cea2d2b67/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000278_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000278_2D-front.dxf&p_Doc_Ref=MCADDE0000278_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm870-with-dsply-sag-swell-detection-3f58fc48f4%3Ase-f7b3dccb112c303516be/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm870-with-dsply-sag-swell-detection-3f58fc48f4/se-f7b3dccb112c303516be)
 - Redistribution: unknown
 - Original SHA-256: 87a134a6596e657ca05e2a2525dffc508f29fbca42ddd1dedf3a33765b6f0316
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000278_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000278_2D-front.dxf&p_Doc_Ref=MCADDE0000278_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm870-with-dsply-sag-swell-detection-3f58fc48f4%3Ase-f7b3dccb112c303516be/download?source=1)
 - Delivery: original; DXF; 15853 bytes
 - Delivery SHA-256: 87a134a6596e657ca05e2a2525dffc508f29fbca42ddd1dedf3a33765b6f0316
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000278_3D-simplified.stp&p_Doc_Ref=MCADDE0000278_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm870-with-dsply-sag-swell-detection-3f58fc48f4%3Ase-72f06447199cea2d2b67/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm870-with-dsply-sag-swell-detection-3f58fc48f4/se-72f06447199cea2d2b67)
 - Redistribution: unknown
 - Original SHA-256: b08ca15ffa86ac1ec26becd8d69467d7ab1a5ac20513aaee4b51e77d3beeb352
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000278_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000278_3D-simplified.stp&p_Doc_Ref=MCADDE0000278_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm870-with-dsply-sag-swell-detection-3f58fc48f4%3Ase-72f06447199cea2d2b67/download?source=1)
 - Delivery: source-bundle; ZIP; 159383 bytes
 - Delivery SHA-256: 1774e4d71b43785fcfb15abf85a3477b631b50b6a4402dcd7741102eb062b007
 

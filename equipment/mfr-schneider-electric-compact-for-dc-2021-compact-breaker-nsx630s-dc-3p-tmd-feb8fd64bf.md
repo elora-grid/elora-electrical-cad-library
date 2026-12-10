@@ -39,9 +39,9 @@ Use the manufacturer configuration named ComPacT for DC (2021) - ComPacT BREAKER
 
 - Manufacturer drawing identity: ComPacT for DC (2021) - ComPacT BREAKER NSX630S DC 3P TMD ([source](https://www.se.com/us/en/download/document/MCADPP0003351_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0003351_3D-CAD/))
-- Source document: MCADPP0003351\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003351_2D-front.dxf&p_Doc_Ref=MCADPP0003351_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003351\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003351_3D-simplified.stp&p_Doc_Ref=MCADPP0003351_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 139.7 × 255 × 160.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003351_3D-simplified.stp&p_Doc_Ref=MCADPP0003351_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003351\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-for-dc-2021-compact-breaker-nsx630s-dc-3p-tmd-feb8fd64bf%3Ase-0c845dd860e941ba2e48/download?source=1))
+- Source document: MCADPP0003351\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-for-dc-2021-compact-breaker-nsx630s-dc-3p-tmd-feb8fd64bf%3Ase-4383dcf7662de0815da6/download?source=1))
+- Source-model envelope: 139.7 × 255 × 160.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-for-dc-2021-compact-breaker-nsx630s-dc-3p-tmd-feb8fd64bf%3Ase-4383dcf7662de0815da6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003351_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003351_2D-front.dxf&p_Doc_Ref=MCADPP0003351_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-for-dc-2021-compact-breaker-nsx630s-dc-3p-tmd-feb8fd64bf%3Ase-0c845dd860e941ba2e48/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-for-dc-2021-compact-breaker-nsx630s-dc-3p-tmd-feb8fd64bf/se-0c845dd860e941ba2e48)
 - Redistribution: unknown
 - Original SHA-256: a098b998baa17dfa31d786f733f265cadbeb5b5e8ffcac85d35b9bcea4df4c5b
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003351_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003351_2D-front.dxf&p_Doc_Ref=MCADPP0003351_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-for-dc-2021-compact-breaker-nsx630s-dc-3p-tmd-feb8fd64bf%3Ase-0c845dd860e941ba2e48/download?source=1)
 - Delivery: source-bundle; ZIP; 24770 bytes
 - Delivery SHA-256: 44556159346136c66987a4dfad7cb24c7938802bdae1ca1b7d32781935912d94
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003351_3D-simplified.stp&p_Doc_Ref=MCADPP0003351_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-for-dc-2021-compact-breaker-nsx630s-dc-3p-tmd-feb8fd64bf%3Ase-4383dcf7662de0815da6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-for-dc-2021-compact-breaker-nsx630s-dc-3p-tmd-feb8fd64bf/se-4383dcf7662de0815da6)
 - Redistribution: unknown
 - Original SHA-256: 4a448ad8b36d62ab01e565bedc81e69c8bde2f9df13a91280f073df207e8fc9a
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003351_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003351_3D-simplified.stp&p_Doc_Ref=MCADPP0003351_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-for-dc-2021-compact-breaker-nsx630s-dc-3p-tmd-feb8fd64bf%3Ase-4383dcf7662de0815da6/download?source=1)
 - Delivery: source-bundle; ZIP; 657232 bytes
 - Delivery SHA-256: b3d60f740b37af6ea354159b317d0aa36dc72c8178cc3a438299d33403e04fd1
 

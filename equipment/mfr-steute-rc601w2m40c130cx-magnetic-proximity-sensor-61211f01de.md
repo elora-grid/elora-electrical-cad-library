@@ -37,7 +37,7 @@ Use the manufacturer configuration named RC601W2M40C130CX Magnetic Proximity Sen
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RC601W2M40C130CX Magnetic Proximity Sensor ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 22 × 141.5 × 24 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RC601W2M40C130CX-Magnetic-Proximity-Sensor-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 22 × 141.5 × 24 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rc601w2m40c130cx-magnetic-proximity-sensor-61211f01de%3Anhp-186034/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RC601W2M40C130CX-Magnetic-Proximity-Sensor-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rc601w2m40c130cx-magnetic-proximity-sensor-61211f01de%3Anhp-186034/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rc601w2m40c130cx-magnetic-proximity-sensor-61211f01de/nhp-186034)
 - Redistribution: unknown
 - Original SHA-256: e39f6dfae9061dda414974f0bc763f700d77cf249929fc96a2abd5ec63053135
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:35:56.671606+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RC601W2M40C130CX-Magnetic-Proximity-Sensor-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rc601w2m40c130cx-magnetic-proximity-sensor-61211f01de%3Anhp-186034/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RC601W2M40C130CX-Magnetic-Proximity-Sensor-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rc601w2m40c130cx-magnetic-proximity-sensor-61211f01de%3Anhp-186034/download?source=1)
 - Delivery: original; ZIP; 83451 bytes
 - Delivery SHA-256: e39f6dfae9061dda414974f0bc763f700d77cf249929fc96a2abd5ec63053135
 

@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains N1P1620.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/encsubpanels.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-n1p1620-6b667ac0ffb1%3Acad-n1p1620-dwg-839e659e544131/download?source=1)
 - Archive member: N1P1620.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains N1P1620PP.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/encsubpanels.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-n1p1620-6b667ac0ffb1%3Acad-n1p1620-dwg-839e659e544131/download?source=1)
 - Archive member: N1P1620PP.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

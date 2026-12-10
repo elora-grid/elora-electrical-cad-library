@@ -36,7 +36,7 @@ Use the manufacturer configuration named 800T H3103A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 800T H3103A ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 47 × 46 × 114.1 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-H3103A-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 47 × 46 × 114.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-h3103a-762e93c90a%3Anhp-192241/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-H3103A-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-h3103a-762e93c90a%3Anhp-192311/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800t-h3103a-762e93c90a/nhp-192311)
 - Redistribution: unknown
 - Original SHA-256: f69c0f9072332dff5296378c1f649f447700c3a1e8e4e7383fef6352d0325a90
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:15:12.259286+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-H3103A-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-h3103a-762e93c90a%3Anhp-192311/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-H3103A-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-h3103a-762e93c90a%3Anhp-192311/download?source=1)
 - Delivery: source-bundle; ZIP; 308113 bytes
 - Delivery SHA-256: 641e70d145dba291d13f0a0944a5c020391a2926301d4b0297a0e9e7bc8296ca
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-H3103A-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-h3103a-762e93c90a%3Anhp-192241/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800t-h3103a-762e93c90a/nhp-192241)
 - Redistribution: unknown
 - Original SHA-256: 1dadd0fd387f96abb477c046e17990a750efc170d828115a9bfc529ee1e0a81c
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:19:07.241809+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-H3103A-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-h3103a-762e93c90a%3Anhp-192241/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800T-H3103A-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-h3103a-762e93c90a%3Anhp-192241/download?source=1)
 - Delivery: original; ZIP; 2021843 bytes
 - Delivery SHA-256: 1dadd0fd387f96abb477c046e17990a750efc170d828115a9bfc529ee1e0a81c
 

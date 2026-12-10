@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-400\_400-3P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-400-400-3p3p-bottom-bdc533d574e5%3Acad-bts-400-400-3p3p-bottom-dwg-ff2ad8f7498528/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-400\_400-3P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-400-400-3p3p-bottom-bdc533d574e5/cad-bts-400-400-3p3p-bottom-dwg-ff2ad8f7498528)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-400\_400-3P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-400-400-3p3p-bottom-bdc533d574e5%3Acad-bts-400-400-3p3p-bottom-dwg-ff2ad8f7498528/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-400\_400-3P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-400-400-3p3p-bottom-bdc533d574e5/cad-bts-400-400-3p3p-front-dwg-a5fed7b39d047d)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-400\_400-3P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-400-400-3p3p-bottom-bdc533d574e5%3Acad-bts-400-400-3p3p-bottom-dwg-ff2ad8f7498528/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-400\_400-3P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-400-400-3p3p-bottom-bdc533d574e5/cad-bts-400-400-3p3p-top-dwg-f00e4b56f1d98b)
 - Redistribution: unknown

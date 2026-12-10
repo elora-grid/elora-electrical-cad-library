@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002701_2D-front.dxf&p_Doc_Ref=MCADID0002701_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-flush-caps-pushbutton-bezel-marked-start-6cc7b81d06%3Anative-cf8fd45e5f8b2b5cca4fc1fd-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-green-flush-caps-pushbutton-bezel-marked-start-6cc7b81d06/native-cf8fd45e5f8b2b5cca4fc1fd-dxf)
 - Redistribution: unknown
 - Original SHA-256: cf8fd45e5f8b2b5cca4fc1fda6ce77419ce5b48018f03097f47bd97711ebc005
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002701_2D-front.dxf&p_Doc_Ref=MCADID0002701_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-flush-caps-pushbutton-bezel-marked-start-6cc7b81d06%3Anative-cf8fd45e5f8b2b5cca4fc1fd-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002701_2D-front.dxf&p_Doc_Ref=MCADID0002701_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-flush-caps-pushbutton-bezel-marked-start-6cc7b81d06%3Anative-cf8fd45e5f8b2b5cca4fc1fd-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 5774 bytes
 - Delivery SHA-256: f07bfa13c2f226e92b6831782571da3f6f403833d42686976373e1fe7f6f2b82
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002701_3D-simplified.stp&p_Doc_Ref=MCADID0002701_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-flush-caps-pushbutton-bezel-marked-start-6cc7b81d06%3Anative-e1a29f58200a8e862ce4da38-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-green-flush-caps-pushbutton-bezel-marked-start-6cc7b81d06/native-e1a29f58200a8e862ce4da38-step)
 - Redistribution: unknown
 - Original SHA-256: e1a29f58200a8e862ce4da38d042228079e9b6f65147592ed5f632e941a1ffc9
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002701_3D-simplified.stp&p_Doc_Ref=MCADID0002701_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-flush-caps-pushbutton-bezel-marked-start-6cc7b81d06%3Anative-e1a29f58200a8e862ce4da38-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002701_3D-simplified.stp&p_Doc_Ref=MCADID0002701_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-flush-caps-pushbutton-bezel-marked-start-6cc7b81d06%3Anative-e1a29f58200a8e862ce4da38-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1266044 bytes
 - Delivery SHA-256: e175e5f8b16593d5a4d66dec6858756263670864f53505ca96004a5dfffbca0d
 

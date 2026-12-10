@@ -36,9 +36,9 @@ Use the manufacturer configuration named 4 TAP OFFS BUSBAR GV2 63A 54MM Snap-in.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 4 TAP OFFS BUSBAR GV2 63A 54MM Snap-in ([source](https://www.se.com/us/en/download/document/GV2G454A_3D-CAD/))
-- Source document: GV2G454A\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2G454A_2D-front.dxf&p_Doc_Ref=GV2G454A_3D-CAD&p_enDocType=CAD))
-- Source document: GV2G454A\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2G454A_3D-simplified.stp&p_Doc_Ref=GV2G454A_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 207 × 39.7 × 81.5 mm ([source](https://download.se.com/files?p_File_Name=GV2G454A_3D-simplified.stp&p_Doc_Ref=GV2G454A_3D-CAD&p_enDocType=CAD))
+- Source document: GV2G454A\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4-tap-offs-busbar-gv2-63a-54mm-snap-in-359893a70f%3Ase-cc7901874379ee329a9d/download?source=1))
+- Source document: GV2G454A\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4-tap-offs-busbar-gv2-63a-54mm-snap-in-359893a70f%3Ase-ea0b21d494cbcccc5806/download?source=1))
+- Source-model envelope: 207 × 39.7 × 81.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4-tap-offs-busbar-gv2-63a-54mm-snap-in-359893a70f%3Ase-ea0b21d494cbcccc5806/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GV2G454A_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2G454A_2D-front.dxf&p_Doc_Ref=GV2G454A_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4-tap-offs-busbar-gv2-63a-54mm-snap-in-359893a70f%3Ase-cc7901874379ee329a9d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-4-tap-offs-busbar-gv2-63a-54mm-snap-in-359893a70f/se-cc7901874379ee329a9d)
 - Redistribution: unknown
 - Original SHA-256: 2e6ad58a6c00a35380c4a48e96fa00d6e7c90d754eeb6c406b729bb1d5048c8c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2G454A_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2G454A_2D-front.dxf&p_Doc_Ref=GV2G454A_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4-tap-offs-busbar-gv2-63a-54mm-snap-in-359893a70f%3Ase-cc7901874379ee329a9d/download?source=1)
 - Delivery: original; DXF; 62453 bytes
 - Delivery SHA-256: 2e6ad58a6c00a35380c4a48e96fa00d6e7c90d754eeb6c406b729bb1d5048c8c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2G454A_3D-simplified.stp&p_Doc_Ref=GV2G454A_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4-tap-offs-busbar-gv2-63a-54mm-snap-in-359893a70f%3Ase-ea0b21d494cbcccc5806/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-4-tap-offs-busbar-gv2-63a-54mm-snap-in-359893a70f/se-ea0b21d494cbcccc5806)
 - Redistribution: unknown
 - Original SHA-256: 07d672504532854d0c9fe7bbdeae484dbfabed2f854a212a19b4dac241e3e00d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2G454A_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2G454A_3D-simplified.stp&p_Doc_Ref=GV2G454A_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4-tap-offs-busbar-gv2-63a-54mm-snap-in-359893a70f%3Ase-ea0b21d494cbcccc5806/download?source=1)
 - Delivery: source-bundle; ZIP; 327808 bytes
 - Delivery SHA-256: 7036d62683413fb14cb1a0e6d89b2413e40834256d82ea5446ea31295468f642
 

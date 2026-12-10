@@ -40,15 +40,15 @@ The supplied configuration is “07LYD515\_25.58”. Keep those frame, mounting 
 - Source configurations grouped on this page: 07LYD515\_25.58; 07LYD515: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 07LYD515\_25.58; 07LYD515 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Motor drawing designation (07LYD515): STD HORZ 213-5TC TEBC 307M INVERTER/VECTOR (THRU-SHAFT ENC) ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 07LYD515 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 07LYD515\_25.58; 07LYD515 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 07LYD515\_25.58; 07LYD515 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 07LYD515\_25.58; 07LYD515 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
+- Motor drawing designation (07LYD515): STD HORZ 213-5TC TEBC 307M INVERTER/VECTOR (THRU-SHAFT ENC) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3A9fe2f8aa4b9907ecb028/download?source=1))
+- Manufacturer reference: 07LYD515 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3A9fe2f8aa4b9907ecb028/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3A9fe2f8aa4b9907ecb028/download?source=1))
+- Manufacturer reference: 07LYD515\_25.58; 07LYD515 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3Ad50181e4fe26c9790a9a/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3Ad50181e4fe26c9790a9a/download?source=1))
+- Manufacturer reference: 07LYD515\_25.58; 07LYD515 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3Ae14db47687400cc36469/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3Ae14db47687400cc36469/download?source=1))
+- Manufacturer reference: 07LYD515\_25.58; 07LYD515 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3A300aaed5c3c90dca5b2c/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3A300aaed5c3c90dca5b2c/download?source=1))
 
 ## What the equipment does
 
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 07LYD515
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3A9fe2f8aa4b9907ecb028/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb/9fe2f8aa4b9907ecb028)
 - Redistribution: unknown
 - Original SHA-256: 9fe2f8aa4b9907ecb028c3f64093a1f896c1a949c800a04f77f39d4dd53eca03
@@ -158,9 +158,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:36:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3A9fe2f8aa4b9907ecb028/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3A9fe2f8aa4b9907ecb028/download?source=1)
 - Delivery: original; PDF; 155156 bytes
 - Delivery SHA-256: 9fe2f8aa4b9907ecb028c3f64093a1f896c1a949c800a04f77f39d4dd53eca03
 
@@ -168,7 +168,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 07LYD515\_25.58
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3A300aaed5c3c90dca5b2c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb/300aaed5c3c90dca5b2c)
 - Redistribution: unknown
 - Original SHA-256: 300aaed5c3c90dca5b2c4b828749d357f712389e4279bcd704462d82976b91f7
@@ -177,9 +177,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:12Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3A300aaed5c3c90dca5b2c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3A300aaed5c3c90dca5b2c/download?source=1)
 - Delivery: original; STEP; 22974010 bytes
 - Delivery SHA-256: 300aaed5c3c90dca5b2c4b828749d357f712389e4279bcd704462d82976b91f7
 
@@ -187,7 +187,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 07LYD515\_25.58
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3Ad50181e4fe26c9790a9a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb/d50181e4fe26c9790a9a)
 - Redistribution: unknown
 - Original SHA-256: d50181e4fe26c9790a9a4daf37d7d094cc2a35d32360c681506a19a56c384356
@@ -196,9 +196,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:13Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3Ad50181e4fe26c9790a9a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3Ad50181e4fe26c9790a9a/download?source=1)
 - Delivery: original; SAT; 28657039 bytes
 - Delivery SHA-256: d50181e4fe26c9790a9a4daf37d7d094cc2a35d32360c681506a19a56c384356
 
@@ -206,7 +206,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 07LYD515\_25.58
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3Ae14db47687400cc36469/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb/e14db47687400cc36469)
 - Redistribution: unknown
 - Original SHA-256: e14db47687400cc36469b5b01b08010617b413f7d0a3f2f3bfa2c94d14005124
@@ -215,9 +215,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:54Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3Ae14db47687400cc36469/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3Ae14db47687400cc36469/download?source=1)
 - Delivery: original; SLDPRT; 7756244 bytes
 - Delivery SHA-256: e14db47687400cc36469b5b01b08010617b413f7d0a3f2f3bfa2c94d14005124
 
@@ -225,7 +225,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 07LYD515\_25.58, revision B. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYD515_25.58&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyd515-25-58-dwg-2d-autocad-dwg-2000-52cbd08fdb%3Aofficial-dxf-9fb54dec8ec4024e861b/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

@@ -36,9 +36,9 @@ Use the manufacturer configuration named SCREW TERMINAL, INSTALATION, 2 LEVELS, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SCREW TERMINAL, INSTALATION, 2 LEVELS, 4 ([source](https://www.se.com/us/en/download/document/MCADPE0010581_3D-CAD/))
-- Source document: MCADPE0010581\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010581_2D-front.dxf&p_Doc_Ref=MCADPE0010581_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010581\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010581_3D-simplified.stp&p_Doc_Ref=MCADPE0010581_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 92.2 × 48.1 × 5.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010581_3D-simplified.stp&p_Doc_Ref=MCADPE0010581_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010581\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-instalation-2-levels-4-b520d0b8be%3Ase-81bed19f836e339bf78f/download?source=1))
+- Source document: MCADPE0010581\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-instalation-2-levels-4-b520d0b8be%3Ase-a66acf4ab3d875282dbf/download?source=1))
+- Source-model envelope: 92.2 × 48.1 × 5.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-instalation-2-levels-4-b520d0b8be%3Ase-a66acf4ab3d875282dbf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010581_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010581_2D-front.dxf&p_Doc_Ref=MCADPE0010581_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-instalation-2-levels-4-b520d0b8be%3Ase-81bed19f836e339bf78f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-instalation-2-levels-4-b520d0b8be/se-81bed19f836e339bf78f)
 - Redistribution: unknown
 - Original SHA-256: aa3b1f29d549cd491252074c475d50942e269bbf7eedd2c581b11e8ce687182e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010581_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010581_2D-front.dxf&p_Doc_Ref=MCADPE0010581_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-instalation-2-levels-4-b520d0b8be%3Ase-81bed19f836e339bf78f/download?source=1)
 - Delivery: original; DXF; 27948 bytes
 - Delivery SHA-256: aa3b1f29d549cd491252074c475d50942e269bbf7eedd2c581b11e8ce687182e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010581_3D-simplified.stp&p_Doc_Ref=MCADPE0010581_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-instalation-2-levels-4-b520d0b8be%3Ase-a66acf4ab3d875282dbf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-instalation-2-levels-4-b520d0b8be/se-a66acf4ab3d875282dbf)
 - Redistribution: unknown
 - Original SHA-256: f6de31d4c4456c91b6fa9cb32c66131da594c43a7a001a26d2a2e964d46be41a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010581_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010581_3D-simplified.stp&p_Doc_Ref=MCADPE0010581_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-instalation-2-levels-4-b520d0b8be%3Ase-a66acf4ab3d875282dbf/download?source=1)
 - Delivery: source-bundle; ZIP; 112473 bytes
 - Delivery SHA-256: 006570ff75b474c6ab1f01c242c1649a05683500a0cf66c90448146cf9cda9dd
 

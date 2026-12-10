@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT100UDS33.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT100UDS33.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot100uds33-575236cccf%3A5db930b8b8a63bed39c0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot100uds33-575236cccf/5db930b8b8a63bed39c0)
 - Redistribution: unknown
 - Original SHA-256: 5db930b8b8a63bed39c0d1ad3aa22b23641f6e9d314b5c7a69f89f02d661c91c
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT100UDS33.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot100uds33-575236cccf%3A5db930b8b8a63bed39c0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT100UDS33.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot100uds33-575236cccf%3A5db930b8b8a63bed39c0/download?source=1)
 - Delivery: original; STEP; 10564736 bytes
 - Delivery SHA-256: 5db930b8b8a63bed39c0d1ad3aa22b23641f6e9d314b5c7a69f89f02d661c91c
 

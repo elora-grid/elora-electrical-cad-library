@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT600U21.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U21.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot600u21-igs-file-d89d04a153%3A12046696879110409bf0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot600u21-igs-file-d89d04a153/12046696879110409bf0)
 - Redistribution: unknown
 - Original SHA-256: 12046696879110409bf0c813692f4bdb7ebaa8291b97aab21214a8ae62fa74ff
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT600U21.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot600u21-igs-file-d89d04a153%3A12046696879110409bf0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT600U21.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot600u21-igs-file-d89d04a153%3A12046696879110409bf0/download?source=1)
 - Delivery: original; STEP; 8515985 bytes
 - Delivery SHA-256: 12046696879110409bf0c813692f4bdb7ebaa8291b97aab21214a8ae62fa74ff
 

@@ -36,7 +36,7 @@ Circuit Diagram for Reversing Contactors
 
 - Manufacturer configuration: Circuit Diagram for Reversing Contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307765&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A9 ... A40 + VE5-1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307765&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTS307765 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307765&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTS307765 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a40-ve5-1-68a86c0db4%3Aabb-d47633a7f069ff7a4beb/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307765&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a40-ve5-1-68a86c0db4%3Aabb-d47633a7f069ff7a4beb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a9-a40-ve5-1-68a86c0db4/abb-d47633a7f069ff7a4beb)
 - Redistribution: unknown
 - Original SHA-256: 26e760b6f64aaeb27ba91da94b582e68e5a98aeeac5c54233c2f5a7a33f72eb8
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307765&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307765&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a9-a40-ve5-1-68a86c0db4%3Aabb-d47633a7f069ff7a4beb/download?source=1)
 - Delivery: original; PDF; 75108 bytes
 - Delivery SHA-256: 26e760b6f64aaeb27ba91da94b582e68e5a98aeeac5c54233c2f5a7a33f72eb8
 

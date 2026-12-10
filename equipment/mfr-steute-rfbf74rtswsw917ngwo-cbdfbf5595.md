@@ -36,7 +36,7 @@ Use the manufacturer configuration named RFBF74RTSWSW917NGWO.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RFBF74RTSWSW917NGWO ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 70 × 70 × 68.2 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Steute-RFBF74RTSWSW917NGWO-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 70 × 70 × 68.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfbf74rtswsw917ngwo-cbdfbf5595%3Anhp-206651/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Steute-RFBF74RTSWSW917NGWO-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfbf74rtswsw917ngwo-cbdfbf5595%3Anhp-206651/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rfbf74rtswsw917ngwo-cbdfbf5595/nhp-206651)
 - Redistribution: unknown
 - Original SHA-256: a4e00cf61d52f4166eed53c0d702a810463f72c357aac48da74a94e61b06918d
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:51.686420+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Steute-RFBF74RTSWSW917NGWO-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfbf74rtswsw917ngwo-cbdfbf5595%3Anhp-206651/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Steute-RFBF74RTSWSW917NGWO-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfbf74rtswsw917ngwo-cbdfbf5595%3Anhp-206651/download?source=1)
 - Delivery: original; ZIP; 114764 bytes
 - Delivery SHA-256: a4e00cf61d52f4166eed53c0d702a810463f72c357aac48da74a94e61b06918d
 

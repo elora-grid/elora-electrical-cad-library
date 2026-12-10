@@ -37,9 +37,9 @@ Use the manufacturer configuration named Infraplus Small Office - NSYS3DB3515 - 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Infraplus Small Office - NSYS3DB3515 - S3DB terminal enc. H300XW500XD150 ([source](https://www.se.com/us/en/download/document/NSYS3DB3515_3D-CAD/))
-- Source document: NSYS3DB3515\_3D-CAD; revision V1 ([source](https://download.se.com/files?p_File_Name=NSYS3DB3515_2D-front.dxf&p_Doc_Ref=NSYS3DB3515_3D-CAD&p_enDocType=CAD))
-- Source document: NSYS3DB3515\_3D-CAD; revision V1 ([source](https://download.se.com/files?p_File_Name=NSYS3DB3515_3D-Simplified.stp&p_Doc_Ref=NSYS3DB3515_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 500 × 305 × 159.2 mm ([source](https://download.se.com/files?p_File_Name=NSYS3DB3515_3D-Simplified.stp&p_Doc_Ref=NSYS3DB3515_3D-CAD&p_enDocType=CAD))
+- Source document: NSYS3DB3515\_3D-CAD; revision V1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-infraplus-small-office-nsys3db3515-s3db-terminal-enc-h300xw500xd150-fb28ebafaa%3Ase-1b4e73184ef82b0f2ee9/download?source=1))
+- Source document: NSYS3DB3515\_3D-CAD; revision V1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-infraplus-small-office-nsys3db3515-s3db-terminal-enc-h300xw500xd150-fb28ebafaa%3Ase-219c8b80c0b05dea4ace/download?source=1))
+- Source-model envelope: 500 × 305 × 159.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-infraplus-small-office-nsys3db3515-s3db-terminal-enc-h300xw500xd150-fb28ebafaa%3Ase-219c8b80c0b05dea4ace/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYS3DB3515_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3DB3515_2D-front.dxf&p_Doc_Ref=NSYS3DB3515_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-infraplus-small-office-nsys3db3515-s3db-terminal-enc-h300xw500xd150-fb28ebafaa%3Ase-1b4e73184ef82b0f2ee9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-infraplus-small-office-nsys3db3515-s3db-terminal-enc-h300xw500xd150-fb28ebafaa/se-1b4e73184ef82b0f2ee9)
 - Redistribution: unknown
 - Original SHA-256: 32f0dc4f64eeb139f878a5563cd629a5ffaa7b4501334360bdb9ae0cc5698987
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3DB3515_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3DB3515_2D-front.dxf&p_Doc_Ref=NSYS3DB3515_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-infraplus-small-office-nsys3db3515-s3db-terminal-enc-h300xw500xd150-fb28ebafaa%3Ase-1b4e73184ef82b0f2ee9/download?source=1)
 - Delivery: source-bundle; ZIP; 32981 bytes
 - Delivery SHA-256: 9f75437711510a25550ee2a73ea41afd053398449b1ed0d19cd32eef9947e973
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3DB3515_3D-Simplified.stp&p_Doc_Ref=NSYS3DB3515_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-infraplus-small-office-nsys3db3515-s3db-terminal-enc-h300xw500xd150-fb28ebafaa%3Ase-219c8b80c0b05dea4ace/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-infraplus-small-office-nsys3db3515-s3db-terminal-enc-h300xw500xd150-fb28ebafaa/se-219c8b80c0b05dea4ace)
 - Redistribution: unknown
 - Original SHA-256: 284cfe6b306cbbdf2626826c6bdfc1fc1ce1e3732386e2434643613df6584168
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3DB3515_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3DB3515_3D-Simplified.stp&p_Doc_Ref=NSYS3DB3515_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-infraplus-small-office-nsys3db3515-s3db-terminal-enc-h300xw500xd150-fb28ebafaa%3Ase-219c8b80c0b05dea4ace/download?source=1)
 - Delivery: source-bundle; ZIP; 671249 bytes
 - Delivery SHA-256: 254133351fddda8a73b0f61e8aab2ac51ce6d075889ec1d8acd3a23413e56b41
 

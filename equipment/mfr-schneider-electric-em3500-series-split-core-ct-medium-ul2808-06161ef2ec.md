@@ -37,9 +37,9 @@ Use the manufacturer configuration named EM3500 series Split core CT, Medium UL2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EM3500 series Split core CT, Medium UL2808 ([source](https://www.se.com/us/en/download/document/SB115429_3D-CAD/))
-- Source document: SB115429\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115429_2D-front.dxf&p_Doc_Ref=SB115429_3D-CAD&p_enDocType=CAD))
-- Source document: SB115429\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115429_3D-simplified.stp&p_Doc_Ref=SB115429_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 148.6 × 194.3 × 30.6 mm ([source](https://download.se.com/files?p_File_Name=SB115429_3D-simplified.stp&p_Doc_Ref=SB115429_3D-CAD&p_enDocType=CAD))
+- Source document: SB115429\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-ul2808-06161ef2ec%3Ase-6b48d5b8decddd59a9ab/download?source=1))
+- Source document: SB115429\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-ul2808-06161ef2ec%3Ase-b1e8299c84fd9ec02a48/download?source=1))
+- Source-model envelope: 148.6 × 194.3 × 30.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-ul2808-06161ef2ec%3Ase-b1e8299c84fd9ec02a48/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115429_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115429_2D-front.dxf&p_Doc_Ref=SB115429_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-ul2808-06161ef2ec%3Ase-6b48d5b8decddd59a9ab/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3500-series-split-core-ct-medium-ul2808-06161ef2ec/se-6b48d5b8decddd59a9ab)
 - Redistribution: unknown
 - Original SHA-256: f306cb43b857d0534aa57b7683b2c6a7edafc6b70879ac37eaf740747365ed55
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115429_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115429_2D-front.dxf&p_Doc_Ref=SB115429_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-ul2808-06161ef2ec%3Ase-6b48d5b8decddd59a9ab/download?source=1)
 - Delivery: original; DXF; 32861 bytes
 - Delivery SHA-256: f306cb43b857d0534aa57b7683b2c6a7edafc6b70879ac37eaf740747365ed55
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115429_3D-simplified.stp&p_Doc_Ref=SB115429_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-ul2808-06161ef2ec%3Ase-b1e8299c84fd9ec02a48/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3500-series-split-core-ct-medium-ul2808-06161ef2ec/se-b1e8299c84fd9ec02a48)
 - Redistribution: unknown
 - Original SHA-256: 886b131f883d77d117d87a4e17bf37185ee7f0c698f6b9b02fbb6b07fc72d3d0
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115429_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115429_3D-simplified.stp&p_Doc_Ref=SB115429_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-medium-ul2808-06161ef2ec%3Ase-b1e8299c84fd9ec02a48/download?source=1)
 - Delivery: source-bundle; ZIP; 87787 bytes
 - Delivery SHA-256: 98817ef832a7fcc0b23590e875fbe43b3e82f1a5289b5f8504e257be0fea4fb1
 

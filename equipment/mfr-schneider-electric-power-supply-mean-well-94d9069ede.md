@@ -36,9 +36,9 @@ Use the manufacturer configuration named Power Supply Mean Well.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Power Supply Mean Well ([source](https://www.se.com/us/en/download/document/RS-25-12_3D-CAD/))
-- Source document: RS-25-12\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RS-25-12_2D-front.dxf&p_Doc_Ref=RS-25-12_3D-CAD&p_enDocType=CAD))
-- Source document: RS-25-12\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RS-25-12_3d-simplified.stp&p_Doc_Ref=RS-25-12_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90 × 51.1 × 28 mm ([source](https://download.se.com/files?p_File_Name=RS-25-12_3d-simplified.stp&p_Doc_Ref=RS-25-12_3D-CAD&p_enDocType=CAD))
+- Source document: RS-25-12\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-mean-well-94d9069ede%3Ase-69be36edbaed369897c8/download?source=1))
+- Source document: RS-25-12\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-mean-well-94d9069ede%3Ase-6af374b6ed9c466b27bf/download?source=1))
+- Source-model envelope: 90 × 51.1 × 28 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-mean-well-94d9069ede%3Ase-6af374b6ed9c466b27bf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RS-25-12_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=RS-25-12_2D-front.dxf&p_Doc_Ref=RS-25-12_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-mean-well-94d9069ede%3Ase-69be36edbaed369897c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-supply-mean-well-94d9069ede/se-69be36edbaed369897c8)
 - Redistribution: unknown
 - Original SHA-256: 91d7e0d6c1b061079cca3de50017fd47a0894ac8447d1b610133f95f01fa6f08
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RS-25-12_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RS-25-12_2D-front.dxf&p_Doc_Ref=RS-25-12_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-mean-well-94d9069ede%3Ase-69be36edbaed369897c8/download?source=1)
 - Delivery: original; DXF; 49501 bytes
 - Delivery SHA-256: 91d7e0d6c1b061079cca3de50017fd47a0894ac8447d1b610133f95f01fa6f08
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=RS-25-12_3d-simplified.stp&p_Doc_Ref=RS-25-12_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-mean-well-94d9069ede%3Ase-6af374b6ed9c466b27bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-supply-mean-well-94d9069ede/se-6af374b6ed9c466b27bf)
 - Redistribution: unknown
 - Original SHA-256: 42dbee10b55c2494d7cbcd80beebe45a62887fb2417174cbae6b9e954a12adb0
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RS-25-12_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RS-25-12_3d-simplified.stp&p_Doc_Ref=RS-25-12_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-mean-well-94d9069ede%3Ase-6af374b6ed9c466b27bf/download?source=1)
 - Delivery: source-bundle; ZIP; 187592 bytes
 - Delivery SHA-256: f59b058d65665658cfb7089a50dff9a8231d50172b320940aa810eea87023918
 

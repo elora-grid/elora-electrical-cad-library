@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C4_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C4_4_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-3-pin-69bb7087e8%3Anative-b7cf598d5c10a2741e612a64-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-rygb-buzzer-3-pin-69bb7087e8/native-b7cf598d5c10a2741e612a64-dxf)
 - Redistribution: unknown
 - Original SHA-256: b7cf598d5c10a2741e612a6411f4b21fa7adb9b8441ee92d1da571f411cf4aaf
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C4_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C4_4_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-3-pin-69bb7087e8%3Anative-b7cf598d5c10a2741e612a64-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C4_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C4_4_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-3-pin-69bb7087e8%3Anative-b7cf598d5c10a2741e612a64-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 339552 bytes
 - Delivery SHA-256: 2070ba4f87b96554405cfba53437da5c8bfc8dfb41c7bd370ce42c417a5f3c5d
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C4_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C4_4_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-3-pin-69bb7087e8%3Anative-b8bf088893481c863e3751d6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-rygb-buzzer-3-pin-69bb7087e8/native-b8bf088893481c863e3751d6-step)
 - Redistribution: unknown
 - Original SHA-256: b8bf088893481c863e3751d6ed0171306a19cd4a1a34b55359bea97004141203
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C4_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C4_4_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-3-pin-69bb7087e8%3Anative-b8bf088893481c863e3751d6-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C4_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C4_4_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-3-pin-69bb7087e8%3Anative-b8bf088893481c863e3751d6-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1627413 bytes
 - Delivery SHA-256: 3eff3bc1a3df2d5f5f3b3382f807464c45688296b837931747484573349f4513
 

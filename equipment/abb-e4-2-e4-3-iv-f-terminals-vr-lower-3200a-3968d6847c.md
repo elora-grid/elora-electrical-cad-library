@@ -46,15 +46,15 @@ This reference covers the connection or accessory named in “E4.2/E4.3 IV F TER
 - Manufacturer reference: 1SDH001252R0207 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0207&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0207&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0207\_1PA\_001\_01\_E4.2\_IV\_F\_TERMINALS\_VR\_LOWER\_3200A.stp: 448 × 57 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0207&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001252R0209 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0209&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0209&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001252R0209\_1PA\_001\_01\_E4.2\_IV\_F\_TERMINALS\_VR\_UPPER\_3200A.stp: 448 × 57 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0209&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001252R0219 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0219&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0219&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001252R0219\_1PA\_001\_00\_E4.2\_IV\_W\_TERMINALS\_VR\_LOWER\_3200A.stp: 448 × 57 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0219&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001252R0221 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0221&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0221&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001252R0221\_1PA\_001\_00\_E4.2\_IV\_W\_TERMINALS\_VR\_UPPER\_3200A.stp: 448 × 57 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0221&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001252R0209 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Ac94765c89945d71dd4a6/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Ac94765c89945d71dd4a6/download?source=1))
+- Model envelope: 1SDH001252R0209\_1PA\_001\_01\_E4.2\_IV\_F\_TERMINALS\_VR\_UPPER\_3200A.stp: 448 × 57 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Ac94765c89945d71dd4a6/download?source=1))
+- Manufacturer reference: 1SDH001252R0219 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aef1eb4ba156a010d71d0/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aef1eb4ba156a010d71d0/download?source=1))
+- Model envelope: 1SDH001252R0219\_1PA\_001\_00\_E4.2\_IV\_W\_TERMINALS\_VR\_LOWER\_3200A.stp: 448 × 57 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aef1eb4ba156a010d71d0/download?source=1))
+- Manufacturer reference: 1SDH001252R0221 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aafc255c7acca7796afb0/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aafc255c7acca7796afb0/download?source=1))
+- Model envelope: 1SDH001252R0221\_1PA\_001\_00\_E4.2\_IV\_W\_TERMINALS\_VR\_UPPER\_3200A.stp: 448 × 57 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aafc255c7acca7796afb0/download?source=1))
 
 ## What the equipment does
 
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001252R0209
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0209&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Ac94765c89945d71dd4a6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c/c94765c89945d71dd4a6)
 - Redistribution: unknown
 - Original SHA-256: c94765c89945d71dd4a64ebfa76fb7af94f7c197faf106a7c18b5cfb81f339d6
@@ -167,9 +167,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:19.201827Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0209&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Ac94765c89945d71dd4a6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0209&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Ac94765c89945d71dd4a6/download?source=1)
 - Delivery: original; STEP; 732601 bytes
 - Delivery SHA-256: c94765c89945d71dd4a64ebfa76fb7af94f7c197faf106a7c18b5cfb81f339d6
 
@@ -177,7 +177,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0209\_1PA\_001\_01\_E4.2\_IV\_F\_TERMINALS\_VR\_UPPER\_3200A.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0209&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Ac94765c89945d71dd4a6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c94765c89945d71dd4a64ebfa76fb7af94f7c197faf106a7c18b5cfb81f339d6
@@ -186,9 +186,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:19.201827Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0209&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Ac94765c89945d71dd4a6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0209&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Ac94765c89945d71dd4a6/download?source=1)
 - Delivery: converted; DXF; 202762 bytes
 - Delivery SHA-256: cc6e4ec63dabf8c2a07b4d8b7dd22289a8a11505b42d151c6d1560a46ec8ed2a
 
@@ -196,7 +196,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001252R0219
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0219&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aef1eb4ba156a010d71d0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c/ef1eb4ba156a010d71d0)
 - Redistribution: unknown
 - Original SHA-256: ef1eb4ba156a010d71d058707c2aaa1d87c581f41a6599a827cb8459efa68060
@@ -205,9 +205,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:21.586809Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0219&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aef1eb4ba156a010d71d0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0219&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aef1eb4ba156a010d71d0/download?source=1)
 - Delivery: original; STEP; 731490 bytes
 - Delivery SHA-256: ef1eb4ba156a010d71d058707c2aaa1d87c581f41a6599a827cb8459efa68060
 
@@ -215,7 +215,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0219\_1PA\_001\_00\_E4.2\_IV\_W\_TERMINALS\_VR\_LOWER\_3200A.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0219&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aef1eb4ba156a010d71d0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ef1eb4ba156a010d71d058707c2aaa1d87c581f41a6599a827cb8459efa68060
@@ -224,9 +224,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:21.586809Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0219&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aef1eb4ba156a010d71d0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0219&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aef1eb4ba156a010d71d0/download?source=1)
 - Delivery: converted; DXF; 197581 bytes
 - Delivery SHA-256: 2c380401af43e268314a1affc687589eeddf0cfa8fb5f5377bed5268ae5641f7
 
@@ -234,7 +234,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001252R0221
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0221&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aafc255c7acca7796afb0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c/afc255c7acca7796afb0)
 - Redistribution: unknown
 - Original SHA-256: afc255c7acca7796afb09b77de038d0782c12251e628dda10ca2577d7f4fecef
@@ -243,9 +243,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:22.335257Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0221&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aafc255c7acca7796afb0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0221&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aafc255c7acca7796afb0/download?source=1)
 - Delivery: original; STEP; 732601 bytes
 - Delivery SHA-256: afc255c7acca7796afb09b77de038d0782c12251e628dda10ca2577d7f4fecef
 
@@ -253,7 +253,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0221\_1PA\_001\_00\_E4.2\_IV\_W\_TERMINALS\_VR\_UPPER\_3200A.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0221&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aafc255c7acca7796afb0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: afc255c7acca7796afb09b77de038d0782c12251e628dda10ca2577d7f4fecef
@@ -262,9 +262,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:22.335257Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0221&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aafc255c7acca7796afb0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0221&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-f-terminals-vr-lower-3200a-3968d6847c%3Aafc255c7acca7796afb0/download?source=1)
 - Delivery: converted; DXF; 201147 bytes
 - Delivery SHA-256: 2aa2cd1133b5bed460f0e080a9151937c3cefa4c40dae5e91d674dacae959ca0
 

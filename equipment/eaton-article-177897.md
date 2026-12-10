@@ -2,7 +2,7 @@
 
 Eaton FRBM6-B13/2/003-A — RCD/MCB combination, 13 A, 30 mA, MCB trip characteristic: B, 2p, RCD trip characteristic: A. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177897) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-177897.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-177897.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/c04c5d1b-f902-40b8-9e33-0fd481c3aa6a/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177897) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-177897.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-177897.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177897)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 177897 ([source](https://ecat.eaton.com/downloads/c04c5d1b-f902-40b8-9e33-0fd481c3aa6a/cad_files_001.zip))
-- Manufacturer type: FRBM6-B13/2/003-A ([source](https://ecat.eaton.com/downloads/c04c5d1b-f902-40b8-9e33-0fd481c3aa6a/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/c04c5d1b-f902-40b8-9e33-0fd481c3aa6a/cad_files_001.zip))
+- Manufacturer reference: 177897 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177897))
+- Manufacturer type: FRBM6-B13/2/003-A ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177897))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177897))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-rcd-with-overcurrent-protection-mcad-3d-models-frb-2p-rcbo.stp to plac
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/c04c5d1b-f902-40b8-9e33-0fd481c3aa6a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/c04c5d1b-f902-40b8-9e33-0fd481c3aa6a/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177897)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-rcd-with-overcurrent-protection-mcad-3d-models-frb-2p-rcbo.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-177897%3Anative-e196cb5f39081f2528f4a0bd-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-177897/native-e196cb5f39081f2528f4a0bd-step)
 - Redistribution: unknown
 - Original SHA-256: e196cb5f39081f2528f4a0bd4080aaf0bb8efc8ad6d1fad88196732e4218de8c
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-rcd-with-overcurrent-protection-mcad-3d-models-frb-2p-rcbo.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-177897%3Anative-e196cb5f39081f2528f4a0bd-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-rcd-with-overcurrent-protection-mcad-3d-models-frb-2p-rcbo.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-177897%3Anative-e196cb5f39081f2528f4a0bd-step/download?source=1)
 - Delivery: source-bundle; ZIP; 59353 bytes
 - Delivery SHA-256: 1974d1d697f83dde2f543190673c18a3020b7bce14f165ce868a6a74c02b5c7d
 

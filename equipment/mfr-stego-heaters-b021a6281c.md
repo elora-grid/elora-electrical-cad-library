@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Stego-Heaters-2D-CAD-Blocks-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-stego-heaters-b021a6281c%3Anative-a1f9b2f9cc7f38310a1c1afb-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-stego-heaters-b021a6281c/native-a1f9b2f9cc7f38310a1c1afb-zip)
 - Redistribution: unknown
 - Original SHA-256: a1f9b2f9cc7f38310a1c1afb1d161338e683158466779b822b11a66a8fdf1fbe
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: STEGO
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Stego-Heaters-2D-CAD-Blocks-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-stego-heaters-b021a6281c%3Anative-a1f9b2f9cc7f38310a1c1afb-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Stego-Heaters-2D-CAD-Blocks-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-stego-heaters-b021a6281c%3Anative-a1f9b2f9cc7f38310a1c1afb-zip/download?source=1)
 - Delivery: original; ZIP; 426381 bytes
 - Delivery SHA-256: a1f9b2f9cc7f38310a1c1afb1d161338e683158466779b822b11a66a8fdf1fbe
 
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Stego-Heaters-3D-STP-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-stego-heaters-b021a6281c%3Anative-beac24730b7fc9ecc43ce5ad-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-stego-heaters-b021a6281c/native-beac24730b7fc9ecc43ce5ad-zip)
 - Redistribution: unknown
 - Original SHA-256: beac24730b7fc9ecc43ce5ade5a797f6d0fa5f54735f5b21b14e446c6f6e348c
@@ -157,9 +157,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: STEGO
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Stego-Heaters-3D-STP-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-stego-heaters-b021a6281c%3Anative-beac24730b7fc9ecc43ce5ad-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Stego-Heaters-3D-STP-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-stego-heaters-b021a6281c%3Anative-beac24730b7fc9ecc43ce5ad-zip/download?source=1)
 - Delivery: original; ZIP; 44303724 bytes
 - Delivery SHA-256: beac24730b7fc9ecc43ce5ade5a797f6d0fa5f54735f5b21b14e446c6f6e348c
 

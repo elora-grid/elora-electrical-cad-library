@@ -36,7 +36,7 @@ Use the manufacturer configuration named 800H 1HZ4.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 800H 1HZ4 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 88 × 149.9 × 98.1 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-1HZ4-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 88 × 149.9 × 98.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-1hz4-4a695611b8%3Anhp-192209/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-1HZ4-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-1hz4-4a695611b8%3Anhp-192287/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800h-1hz4-4a695611b8/nhp-192287)
 - Redistribution: unknown
 - Original SHA-256: af5a9f4178164fab21ce92a64cfdd616e52bdc7f1591e248b3a0350faa266648
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:52:46.119287+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-1HZ4-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-1hz4-4a695611b8%3Anhp-192287/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-1HZ4-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-1hz4-4a695611b8%3Anhp-192287/download?source=1)
 - Delivery: source-bundle; ZIP; 34797 bytes
 - Delivery SHA-256: 2ff6f5fc03bf70566a40e8c2eec0bc4795acd388297351badc39e4208d18d882
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-1HZ4-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-1hz4-4a695611b8%3Anhp-192209/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800h-1hz4-4a695611b8/nhp-192209)
 - Redistribution: unknown
 - Original SHA-256: 06f9863b321546fcdde7e34be210b33b4da81540281de7068838d53a1e124b88
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:05.819073+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-1HZ4-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-1hz4-4a695611b8%3Anhp-192209/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800H-1HZ4-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800h-1hz4-4a695611b8%3Anhp-192209/download?source=1)
 - Delivery: original; ZIP; 38035 bytes
 - Delivery SHA-256: 06f9863b321546fcdde7e34be210b33b4da81540281de7068838d53a1e124b88
 

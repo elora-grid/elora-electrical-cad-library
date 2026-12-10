@@ -2,7 +2,7 @@
 
 Eaton 170M7140 — High speed square body fuse, 3000 A, AC 690 V, 300 kA, 2 x size 4, 105 x 230 x 60 mm, aR, IEC, no indicator. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3e624dd12b5f1ab1cb93320d) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3e624dd12b5f1ab1cb93320d.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3e624dd12b5f1ab1cb93320d.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/2e2cd6d7-cc36-4496-9852-c5faaa79c356/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3e624dd12b5f1ab1cb93320d) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3e624dd12b5f1ab1cb93320d.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3e624dd12b5f1ab1cb93320d.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3e624dd12b5f1ab1cb93320d)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -33,8 +33,8 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170M7140 ([source](https://ecat.eaton.com/downloads/2e2cd6d7-cc36-4496-9852-c5faaa79c356/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/2e2cd6d7-cc36-4496-9852-c5faaa79c356/cad_files_001.zip))
+- Manufacturer reference: 170M7140 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3e624dd12b5f1ab1cb93320d))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3e624dd12b5f1ab1cb93320d))
 
 ## What the equipment does
 
@@ -58,7 +58,7 @@ Use eaton-hs-sq-body-fuses-mcad-3d-models-660v-690v-24-60.stp to place the origi
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/2e2cd6d7-cc36-4496-9852-c5faaa79c356/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/2e2cd6d7-cc36-4496-9852-c5faaa79c356/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3e624dd12b5f1ab1cb93320d)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-hs-sq-body-fuses-mcad-3d-models-660v-690v-24-60.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3e624dd12b5f1ab1cb93320d%3Anative-d5f20e2049d47c275b05f4d0-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-3e624dd12b5f1ab1cb93320d/native-d5f20e2049d47c275b05f4d0-step)
 - Redistribution: unknown
 - Original SHA-256: d5f20e2049d47c275b05f4d0a427ed50fd4cf4940aeda6bb628aea38bcd67a91
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-hs-sq-body-fuses-mcad-3d-models-660v-690v-24-60.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3e624dd12b5f1ab1cb93320d%3Anative-d5f20e2049d47c275b05f4d0-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-hs-sq-body-fuses-mcad-3d-models-660v-690v-24-60.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3e624dd12b5f1ab1cb93320d%3Anative-d5f20e2049d47c275b05f4d0-step/download?source=1)
 - Delivery: source-bundle; ZIP; 97044 bytes
 - Delivery SHA-256: dea3c0327cb1eda0f76c7e128c40e5074e30e2b1946c23f3b449ac82b92fb94c
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-hs-sq-body-fuses-mcad-drawings-660v-690v-24-60.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3e624dd12b5f1ab1cb93320d%3Anative-1f367b198282000f3a51ea94-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-3e624dd12b5f1ab1cb93320d/native-1f367b198282000f3a51ea94-dwg)
 - Redistribution: unknown
 - Original SHA-256: 1f367b198282000f3a51ea943a16dcb03e7e22e04e36ca58e39a2e5b87811d51
@@ -115,9 +115,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-hs-sq-body-fuses-mcad-drawings-660v-690v-24-60.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3e624dd12b5f1ab1cb93320d%3Anative-1f367b198282000f3a51ea94-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-hs-sq-body-fuses-mcad-drawings-660v-690v-24-60.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3e624dd12b5f1ab1cb93320d%3Anative-1f367b198282000f3a51ea94-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 462661 bytes
 - Delivery SHA-256: 8598910359d0f89951ec673ee5ce0c8864abbceba3a44b46aeacd952795c92f9
 

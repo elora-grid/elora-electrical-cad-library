@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088124D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-55-offset-if4055f2l-88bc9e9c72%3Anative-0104771877783c87a2db94c9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-40x-55-offset-if4055f2l-88bc9e9c72/native-0104771877783c87a2db94c9-step)
 - Redistribution: unknown
 - Original SHA-256: 0104771877783c87a2db94c9bffc3d58659f3bc9ce10661869422c7eb11c5b6d
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088124D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-55-offset-if4055f2l-88bc9e9c72%3Anative-0104771877783c87a2db94c9-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088124D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-55-offset-if4055f2l-88bc9e9c72%3Anative-0104771877783c87a2db94c9-step/download?source=1)
 - Delivery: source-bundle; ZIP; 938216 bytes
 - Delivery SHA-256: 6d04fac198e151b8e29df4f87a04ec0898e69f253b480b4f3ebb11ad7c0e5d63
 

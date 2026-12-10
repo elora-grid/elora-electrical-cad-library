@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE ZLS726.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE ZLS726 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS726&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE ZLS726 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS726&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 87 × 64.9 × 9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS726&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE ZLS726 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls726-e35c3bb2c0%3Aabb-1cb2f2040c93f24728d5/download?source=1))
+- Source-model envelope: 87 × 64.9 × 9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls726-e35c3bb2c0%3Aabb-1cb2f2040c93f24728d5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS726&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS726&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls726-e35c3bb2c0%3Aabb-1cb2f2040c93f24728d5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-zls726-e35c3bb2c0/abb-1cb2f2040c93f24728d5)
 - Redistribution: unknown
 - Original SHA-256: 7e62bb6177f4af1621b9139cc17d2210df59b2a838a73374b43f048f163b238c
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS726&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS726&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls726-e35c3bb2c0%3Aabb-1cb2f2040c93f24728d5/download?source=1)
 - Delivery: original; STEP; 2355292 bytes
 - Delivery SHA-256: 7e62bb6177f4af1621b9139cc17d2210df59b2a838a73374b43f048f163b238c
 

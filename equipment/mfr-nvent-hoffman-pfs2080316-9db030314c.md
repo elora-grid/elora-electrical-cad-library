@@ -36,7 +36,7 @@ Use the manufacturer configuration named PFS2080316.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PFS2080316 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 795.8 × 200 × 363.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-PFS2080316-3D-CAD-Block.stp))
+- Source-model envelope: 795.8 × 200 × 363.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-pfs2080316-9db030314c%3Anhp-204894/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-PFS2080316-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-pfs2080316-9db030314c%3Anhp-179108/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-pfs2080316-9db030314c/nhp-179108)
 - Redistribution: unknown
 - Original SHA-256: 11a144b171a44a8df98195d07273f1633e6ec44eaffeb164678b0f0959d15ada
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:03:11.735981+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-PFS2080316-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-pfs2080316-9db030314c%3Anhp-179108/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-PFS2080316-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-pfs2080316-9db030314c%3Anhp-179108/download?source=1)
 - Delivery: source-bundle; ZIP; 77747 bytes
 - Delivery SHA-256: 3e516c247ec2ea071560e0235433a25fc7450a0098501d8c9ca38fc60daf108d
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-PFS2080316-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-pfs2080316-9db030314c%3Anhp-204894/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-pfs2080316-9db030314c/nhp-204894)
 - Redistribution: unknown
 - Original SHA-256: 4ef208b2f1bea4af374c05beb8a0b259e21bb91fee79f3b9ad8572ad393c2982
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:48:07.192630+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-PFS2080316-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-pfs2080316-9db030314c%3Anhp-204894/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-PFS2080316-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-pfs2080316-9db030314c%3Anhp-204894/download?source=1)
 - Delivery: source-bundle; ZIP; 48949 bytes
 - Delivery SHA-256: ee9a862313a15b9b1e3eff7a09e9c1e3a6d4254648cf3ef6d258943469d5ce4c
 

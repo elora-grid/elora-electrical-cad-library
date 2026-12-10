@@ -39,8 +39,8 @@ stp-file, OS315B03K, OS400B03K, 1SCA022763R6520, 1SCA022763R6790, SWITCH FUSE
 
 - Manufacturer configuration: stp-file, OS315B03K, OS400B03K, 1SCA022763R6520, 1SCA022763R6790, SWITCH FUSE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400B03K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS315-400B03K ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400B03K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS315-400B03K.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400B03K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 229.6 × 274.5 × 219 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400B03K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS315-400B03K.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400b03k-41cd0adca0%3Aabb-e8b9e52a49c34eafe03e/download?source=1))
+- Source-model envelope: 229.6 × 274.5 × 219 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400b03k-41cd0adca0%3Aabb-e8b9e52a49c34eafe03e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400B03K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400B03K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400b03k-41cd0adca0%3Aabb-e8b9e52a49c34eafe03e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os315-400b03k-41cd0adca0/abb-e8b9e52a49c34eafe03e)
 - Redistribution: unknown
 - Original SHA-256: 27fd0d815ac9232c76cf51ce531458f8ebeb6ccc588066f5caaa385e92a518cd
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400B03K.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400B03K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400b03k-41cd0adca0%3Aabb-e8b9e52a49c34eafe03e/download?source=1)
 - Delivery: original; STEP; 4387536 bytes
 - Delivery SHA-256: 27fd0d815ac9232c76cf51ce531458f8ebeb6ccc588066f5caaa385e92a518cd
 

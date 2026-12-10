@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1121
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1121&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-e4-3-e6-3-f-internal-mounting-f20da3a18e%3A9583e1f333e1a2040960/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e2-3-e4-3-e6-3-f-internal-mounting-f20da3a18e/9583e1f333e1a2040960)
 - Redistribution: unknown
 - Original SHA-256: 9583e1f333e1a204096094806901565a35a47cad4ed30dd7b535bdae7b7d155e
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:49:24Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1121&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-e4-3-e6-3-f-internal-mounting-f20da3a18e%3A9583e1f333e1a2040960/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1121&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-e4-3-e6-3-f-internal-mounting-f20da3a18e%3A9583e1f333e1a2040960/download?source=1)
 - Delivery: original; PDF; 1812278 bytes
 - Delivery SHA-256: 9583e1f333e1a204096094806901565a35a47cad4ed30dd7b535bdae7b7d155e
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named SSP1D4nnBDT Harmony Solid State Relays 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SSP1D4nnBDT Harmony Solid State Relays single phase Simplified ([source](https://www.se.com/us/en/download/document/SSP1D4nn2BDT_3D-CAD/))
-- Source document: SSP1D4nn2BDT\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SSP1D4nn2BDT_2D-front.dxf&p_Doc_Ref=SSP1D4nn2BDT_3D-CAD&p_enDocType=CAD))
+- Source document: SSP1D4nn2BDT\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ssp1d4nnbdt-harmony-solid-state-relays-single-phase-simplified-6500bd399d%3Ase-7a97086bbbc393948383/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SSP1D4nn2BDT_2D-front.dxf&p_Doc_Ref=SSP1D4nn2BDT_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ssp1d4nnbdt-harmony-solid-state-relays-single-phase-simplified-6500bd399d%3Ase-7a97086bbbc393948383/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ssp1d4nnbdt-harmony-solid-state-relays-single-phase-simplified-6500bd399d/se-7a97086bbbc393948383)
 - Redistribution: unknown
 - Original SHA-256: 19fdf76ff901c4ee35e1f9e61a801a0048f7017928c90ca902344573b1d5e874
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1D4nn2BDT_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SSP1D4nn2BDT_2D-front.dxf&p_Doc_Ref=SSP1D4nn2BDT_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ssp1d4nnbdt-harmony-solid-state-relays-single-phase-simplified-6500bd399d%3Ase-7a97086bbbc393948383/download?source=1)
 - Delivery: source-bundle; ZIP; 222777 bytes
 - Delivery SHA-256: 35a111ba6e78dce5e9986e2b888cca15a823dab54edb7a1dc9761db616f4673e
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004398_2D-front.dxf&p_Doc_Ref=MCADPD0004398_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-4p-1250a-240v-ac-0189cdceb6%3Anative-70f8a56f678a17d5a5caa4b4-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-b-contactor-4p-1250a-240v-ac-0189cdceb6/native-70f8a56f678a17d5a5caa4b4-dxf)
 - Redistribution: unknown
 - Original SHA-256: 70f8a56f678a17d5a5caa4b43d803159fbfdbdc18509c71aea0f2fea3cce62f0
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004398_2D-front.dxf&p_Doc_Ref=MCADPD0004398_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-4p-1250a-240v-ac-0189cdceb6%3Anative-70f8a56f678a17d5a5caa4b4-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004398_2D-front.dxf&p_Doc_Ref=MCADPD0004398_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-4p-1250a-240v-ac-0189cdceb6%3Anative-70f8a56f678a17d5a5caa4b4-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 264544 bytes
 - Delivery SHA-256: 8f29316a13b0ecbdc091cdb07e0a45a285f84626055f3d73de98b29a35fe123e
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004398_3D-simplified.stp&p_Doc_Ref=MCADPD0004398_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-4p-1250a-240v-ac-0189cdceb6%3Anative-0f1aca7c52255c26701063b6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-b-contactor-4p-1250a-240v-ac-0189cdceb6/native-0f1aca7c52255c26701063b6-step)
 - Redistribution: unknown
 - Original SHA-256: 0f1aca7c52255c26701063b6fbdac4f15e7cdd068d2fb1de7449a9eb3eb93f4d
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004398_3D-simplified.stp&p_Doc_Ref=MCADPD0004398_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-4p-1250a-240v-ac-0189cdceb6%3Anative-0f1aca7c52255c26701063b6-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004398_3D-simplified.stp&p_Doc_Ref=MCADPD0004398_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-4p-1250a-240v-ac-0189cdceb6%3Anative-0f1aca7c52255c26701063b6-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3580414 bytes
 - Delivery SHA-256: c37ee48c8f4ee4ee2fd8bf5fb70068039a74321ebab22d5655fe8723b4140e25
 

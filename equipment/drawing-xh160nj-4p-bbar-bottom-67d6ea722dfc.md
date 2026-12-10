@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH160NJ-4P-BBAR-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh160nj-4p-bbar-bottom-67d6ea722dfc%3Acad-xh160nj-4p-bbar-bottom-dwg-95cc4e177044ec/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH160NJ-4P-BBAR-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh160nj-4p-bbar-bottom-67d6ea722dfc/cad-xh160nj-4p-bbar-bottom-dwg-95cc4e177044ec)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH160NJ-4P-BBAR-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh160nj-4p-bbar-bottom-67d6ea722dfc%3Acad-xh160nj-4p-bbar-bottom-dwg-95cc4e177044ec/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH160NJ-4P-BBAR-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh160nj-4p-bbar-bottom-67d6ea722dfc/cad-xh160nj-4p-bbar-front-dwg-49f60f2c018bdc)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH160NJ-4P-BBAR-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh160nj-4p-bbar-bottom-67d6ea722dfc%3Acad-xh160nj-4p-bbar-bottom-dwg-95cc4e177044ec/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH160NJ-4P-BBAR-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh160nj-4p-bbar-bottom-67d6ea722dfc/cad-xh160nj-4p-bbar-top-dwg-20db0c39d97495)
 - Redistribution: unknown

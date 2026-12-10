@@ -36,8 +36,8 @@ Use the manufacturer configuration named A43.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: A43 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4810&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK106930A4810; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4810&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 93.9 × 65 × 122.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4810&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK106930A4810; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a43-56178c29cc%3Aabb-fd7d64574f947342cd66/download?source=1))
+- Source-model envelope: 93.9 × 65 × 122.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a43-56178c29cc%3Aabb-fd7d64574f947342cd66/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4810&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4810&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a43-56178c29cc%3Aabb-fd7d64574f947342cd66/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a43-56178c29cc/abb-fd7d64574f947342cd66)
 - Redistribution: unknown
 - Original SHA-256: a6dd0eb0fd5104eb3508c84853d05d58246250d40377cf04a7c3965537f90c13
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4810&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4810&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a43-56178c29cc%3Aabb-fd7d64574f947342cd66/download?source=1)
 - Delivery: original; ZIP; 2816166 bytes
 - Delivery SHA-256: a6dd0eb0fd5104eb3508c84853d05d58246250d40377cf04a7c3965537f90c13
 

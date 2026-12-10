@@ -36,7 +36,7 @@ UFGTH4300UMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UFGTH4300UMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UFGTH4300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UFGTH4300UMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UFGTH4300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UFGTH4300UMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UFGTH4300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UFGTH4300UMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ufgth4300umep-a5be29a748%3Aabb-e6ec048f534a1ce13d9b/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UFGTH4300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ufgth4300umep-a5be29a748%3Aabb-e6ec048f534a1ce13d9b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ufgth4300umep-a5be29a748/abb-e6ec048f534a1ce13d9b)
 - Redistribution: unknown
 - Original SHA-256: 30ba3ce90a53c6affa08bc4c22b15d3a30cbc0ae4e676514517604d374bbd95c
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UFGTH4300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UFGTH4300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ufgth4300umep-a5be29a748%3Aabb-e6ec048f534a1ce13d9b/download?source=1)
 - Delivery: original; PDF; 59639 bytes
 - Delivery SHA-256: 30ba3ce90a53c6affa08bc4c22b15d3a30cbc0ae4e676514517604d374bbd95c
 

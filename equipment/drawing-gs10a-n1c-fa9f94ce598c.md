@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains GS10A-N1C.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/gs_durapulse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-gs10a-n1c-fa9f94ce598c%3Acad-gs10a-n1c-dwg-18eb0d5b817e0b/download?source=1)
 - Archive member: GS10A-N1C.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

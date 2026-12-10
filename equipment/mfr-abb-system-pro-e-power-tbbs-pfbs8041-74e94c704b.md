@@ -38,8 +38,8 @@ SEG.INT.UPR.LEV.INTER.CA.C.H=1800W=400MM - 3D DRAWING
 
 - Manufacturer configuration: SEG.INT.UPR.LEV.INTER.CA.C.H=1800W=400MM - 3D DRAWING ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001655&LanguageCode=en&DocumentPartId=1STQ002070B0000&Action=Launch))
 - Manufacturer drawing identity: System pro E power TBBS - PFBS8041 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001655&LanguageCode=en&DocumentPartId=1STQ002070B0000&Action=Launch))
-- Source document: 1STD001655; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001655&LanguageCode=en&DocumentPartId=1STQ002070B0000&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 418 × 1889 × 13.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001655&LanguageCode=en&DocumentPartId=1STQ002070B0000&Action=Launch&DocumentRevisionId=A))
+- Source document: 1STD001655; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-pfbs8041-74e94c704b%3Aabb-f884fbbcbc685ac8393f/download?source=1))
+- Source-model envelope: 418 × 1889 × 13.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-pfbs8041-74e94c704b%3Aabb-f884fbbcbc685ac8393f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001655&LanguageCode=en&DocumentPartId=1STQ002070B0000&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001655&LanguageCode=en&DocumentPartId=1STQ002070B0000&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-pfbs8041-74e94c704b%3Aabb-f884fbbcbc685ac8393f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-system-pro-e-power-tbbs-pfbs8041-74e94c704b/abb-f884fbbcbc685ac8393f)
 - Redistribution: unknown
 - Original SHA-256: ec6cf8e1f9b005474841eadd4230f599ac8561228c8ec118ede0af6789393b9e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001655&LanguageCode=en&DocumentPartId=1STQ002070B0000&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001655&LanguageCode=en&DocumentPartId=1STQ002070B0000&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-pfbs8041-74e94c704b%3Aabb-f884fbbcbc685ac8393f/download?source=1)
 - Delivery: source-bundle; ZIP; 180782 bytes
 - Delivery SHA-256: 0c12b65f5c1bc9ed5fd42b3eafae2299393b4facf581b47a471fe1159e898d32
 

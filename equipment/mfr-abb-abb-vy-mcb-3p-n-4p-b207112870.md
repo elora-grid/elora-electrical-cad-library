@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A4398&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-vy-mcb-3p-n-4p-b207112870%3Anative-81594324864d19289bbcee58-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-abb-vy-mcb-3p-n-4p-b207112870/native-81594324864d19289bbcee58-dwg)
 - Redistribution: unknown
 - Original SHA-256: 81594324864d19289bbcee589acb0561af5691a02e3121411c3243fd32faa027
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A4398&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-vy-mcb-3p-n-4p-b207112870%3Anative-81594324864d19289bbcee58-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A4398&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-vy-mcb-3p-n-4p-b207112870%3Anative-81594324864d19289bbcee58-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 328573 bytes
 - Delivery SHA-256: 035704916e78c25a48b66b4cde0e3755e8cc61e09ad9759cdc61dde7bf6ffa65
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A4345&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-vy-mcb-3p-n-4p-b207112870%3Anative-ee2e81ab545832c565484eb5-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-abb-vy-mcb-3p-n-4p-b207112870/native-ee2e81ab545832c565484eb5-step)
 - Redistribution: unknown
 - Original SHA-256: ee2e81ab545832c565484eb5f1da769ef426fa29af1e0dfd1041aae8898d2563
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A4345&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-vy-mcb-3p-n-4p-b207112870%3Anative-ee2e81ab545832c565484eb5-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A4345&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-vy-mcb-3p-n-4p-b207112870%3Anative-ee2e81ab545832c565484eb5-step/download?source=1)
 - Delivery: source-bundle; ZIP; 9024458 bytes
 - Delivery SHA-256: ad4f8ed6a574db3ae8335f93f40057157fb1bfd8807a76fb3830e76a21bcdecb
 

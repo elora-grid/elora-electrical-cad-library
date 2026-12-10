@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002001_2D-front.dxf&p_Doc_Ref=MCADID0002001_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-extension-telescopic-rotational-axis-eae10503dc%3Anative-b23c65ed524b0fc71338e454-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-extension-telescopic-rotational-axis-eae10503dc/native-b23c65ed524b0fc71338e454-dxf)
 - Redistribution: unknown
 - Original SHA-256: b23c65ed524b0fc71338e454e1b3b9775193e9ac6eaa676ce1e99a44fcee4b2b
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002001_2D-front.dxf&p_Doc_Ref=MCADID0002001_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-extension-telescopic-rotational-axis-eae10503dc%3Anative-b23c65ed524b0fc71338e454-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002001_2D-front.dxf&p_Doc_Ref=MCADID0002001_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-extension-telescopic-rotational-axis-eae10503dc%3Anative-b23c65ed524b0fc71338e454-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 104325 bytes
 - Delivery SHA-256: 7639c09ccd0f7d740a2c0a0ff918e6b2098baca1356792b9726e922ced1aeb5b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002001_3D-simplified.stp&p_Doc_Ref=MCADID0002001_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-extension-telescopic-rotational-axis-eae10503dc%3Anative-221abe83850661c8e405fec7-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-extension-telescopic-rotational-axis-eae10503dc/native-221abe83850661c8e405fec7-step)
 - Redistribution: unknown
 - Original SHA-256: 221abe83850661c8e405fec736b6d3e26e87541fb19c38eb5dc5f486b1dbe557
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002001_3D-simplified.stp&p_Doc_Ref=MCADID0002001_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-extension-telescopic-rotational-axis-eae10503dc%3Anative-221abe83850661c8e405fec7-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002001_3D-simplified.stp&p_Doc_Ref=MCADID0002001_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-extension-telescopic-rotational-axis-eae10503dc%3Anative-221abe83850661c8e405fec7-step/download?source=1)
 - Delivery: source-bundle; ZIP; 5049345 bytes
 - Delivery SHA-256: 7b02340d95807694ba7eb97260302a25948cd120dda2eb02b6c35a522456ed99
 

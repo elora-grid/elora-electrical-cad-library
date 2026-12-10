@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A0839&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs800-04-product-data-frame-size-r6-6c4cd8129a%3Anative-ceaad05fd7faae0c93f86cf4-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs800-04-product-data-frame-size-r6-6c4cd8129a/native-ceaad05fd7faae0c93f86cf4-zip)
 - Redistribution: unknown
 - Original SHA-256: ceaad05fd7faae0c93f86cf48c75a8d8446788b5a9795dc60a5ca30b80a79bd1
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A0839&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs800-04-product-data-frame-size-r6-6c4cd8129a%3Anative-ceaad05fd7faae0c93f86cf4-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A0839&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs800-04-product-data-frame-size-r6-6c4cd8129a%3Anative-ceaad05fd7faae0c93f86cf4-zip/download?source=1)
 - Delivery: original; ZIP; 18278063 bytes
 - Delivery SHA-256: ceaad05fd7faae0c93f86cf48c75a8d8446788b5a9795dc60a5ca30b80a79bd1
 

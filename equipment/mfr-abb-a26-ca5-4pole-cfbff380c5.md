@@ -36,7 +36,7 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307671.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A26 + CA5 4pole ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307671.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307671.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307671.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307671.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ca5-4pole-cfbff380c5%3Aabb-4bda79be61e7fec5d3ff/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307671.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ca5-4pole-cfbff380c5%3Aabb-4bda79be61e7fec5d3ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a26-ca5-4pole-cfbff380c5/abb-4bda79be61e7fec5d3ff)
 - Redistribution: unknown
 - Original SHA-256: 6817b7feff20721b09bc066efe67dbcff4a91afcd84ceca98ab68d317a46e438
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307671.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307671.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ca5-4pole-cfbff380c5%3Aabb-4bda79be61e7fec5d3ff/download?source=1)
 - Delivery: original; PDF; 98650 bytes
 - Delivery SHA-256: 6817b7feff20721b09bc066efe67dbcff4a91afcd84ceca98ab68d317a46e438
 

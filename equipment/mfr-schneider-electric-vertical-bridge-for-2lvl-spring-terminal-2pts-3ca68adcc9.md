@@ -36,9 +36,9 @@ Use the manufacturer configuration named Vertical bridge for 2Lvl spring termina
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Vertical bridge for 2Lvl spring terminal, 2pts ([source](https://www.se.com/us/en/download/document/MCADPE0010427_3D-CAD/))
-- Source document: MCADPE0010427\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010427_2D-front.dxf&p_Doc_Ref=MCADPE0010427_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010427\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010427_3D-simplified.stp&p_Doc_Ref=MCADPE0010427_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.2 × 33.7 × 3 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010427_3D-simplified.stp&p_Doc_Ref=MCADPE0010427_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010427\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vertical-bridge-for-2lvl-spring-terminal-2pts-3ca68adcc9%3Ase-c3fc6263d8c23a856c91/download?source=1))
+- Source document: MCADPE0010427\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vertical-bridge-for-2lvl-spring-terminal-2pts-3ca68adcc9%3Ase-0cebc8797492311fde10/download?source=1))
+- Source-model envelope: 5.2 × 33.7 × 3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vertical-bridge-for-2lvl-spring-terminal-2pts-3ca68adcc9%3Ase-0cebc8797492311fde10/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010427_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010427_2D-front.dxf&p_Doc_Ref=MCADPE0010427_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vertical-bridge-for-2lvl-spring-terminal-2pts-3ca68adcc9%3Ase-c3fc6263d8c23a856c91/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vertical-bridge-for-2lvl-spring-terminal-2pts-3ca68adcc9/se-c3fc6263d8c23a856c91)
 - Redistribution: unknown
 - Original SHA-256: 8e942a512bad00ae80055a3e426653b221e98eafb85d8e3ded217e6d399d17b2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010427_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010427_2D-front.dxf&p_Doc_Ref=MCADPE0010427_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vertical-bridge-for-2lvl-spring-terminal-2pts-3ca68adcc9%3Ase-c3fc6263d8c23a856c91/download?source=1)
 - Delivery: original; DXF; 42074 bytes
 - Delivery SHA-256: 8e942a512bad00ae80055a3e426653b221e98eafb85d8e3ded217e6d399d17b2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010427_3D-simplified.stp&p_Doc_Ref=MCADPE0010427_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vertical-bridge-for-2lvl-spring-terminal-2pts-3ca68adcc9%3Ase-0cebc8797492311fde10/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vertical-bridge-for-2lvl-spring-terminal-2pts-3ca68adcc9/se-0cebc8797492311fde10)
 - Redistribution: unknown
 - Original SHA-256: 112f7d7739a5702c29c3599a2e3238f0c16132ed937bd2dbfaec4ff610b9f35f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010427_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010427_3D-simplified.stp&p_Doc_Ref=MCADPE0010427_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vertical-bridge-for-2lvl-spring-terminal-2pts-3ca68adcc9%3Ase-0cebc8797492311fde10/download?source=1)
 - Delivery: source-bundle; ZIP; 67649 bytes
 - Delivery SHA-256: 8ef816883241d79f452272164a654db741c2aab7360eaf884c557653e96417ee
 

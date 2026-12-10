@@ -37,9 +37,9 @@ Use the manufacturer configuration named STS80 - Wall - Ball screw 400 - User I/
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: STS80 - Wall - Ball screw 400 - User I/O cable ([source](https://www.se.com/us/en/download/document/MCADID0001294_3D-CAD/))
-- Source document: MCADID0001294\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001294_2D-front.dxf&p_Doc_Ref=MCADID0001294_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001294\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001294_3D-simplified.stp&p_Doc_Ref=MCADID0001294_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 1565.1 × 1599.7 × 1182 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001294_3D-simplified.stp&p_Doc_Ref=MCADID0001294_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001294\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-wall-ball-screw-400-user-i-o-cable-5e65680554%3Ase-1f403417c4e543226371/download?source=1))
+- Source document: MCADID0001294\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-wall-ball-screw-400-user-i-o-cable-5e65680554%3Ase-c2203872888fd8c1fb7c/download?source=1))
+- Source-model envelope: 1565.1 × 1599.7 × 1182 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-wall-ball-screw-400-user-i-o-cable-5e65680554%3Ase-c2203872888fd8c1fb7c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001294_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001294_2D-front.dxf&p_Doc_Ref=MCADID0001294_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-wall-ball-screw-400-user-i-o-cable-5e65680554%3Ase-1f403417c4e543226371/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sts80-wall-ball-screw-400-user-i-o-cable-5e65680554/se-1f403417c4e543226371)
 - Redistribution: unknown
 - Original SHA-256: f9656930a51986625f3baeacd8f25d73abe4beccecc0d26fc34f3234b73c5cfc
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001294_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001294_2D-front.dxf&p_Doc_Ref=MCADID0001294_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-wall-ball-screw-400-user-i-o-cable-5e65680554%3Ase-1f403417c4e543226371/download?source=1)
 - Delivery: original; DXF; 60464 bytes
 - Delivery SHA-256: f9656930a51986625f3baeacd8f25d73abe4beccecc0d26fc34f3234b73c5cfc
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001294_3D-simplified.stp&p_Doc_Ref=MCADID0001294_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-wall-ball-screw-400-user-i-o-cable-5e65680554%3Ase-c2203872888fd8c1fb7c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sts80-wall-ball-screw-400-user-i-o-cable-5e65680554/se-c2203872888fd8c1fb7c)
 - Redistribution: unknown
 - Original SHA-256: aabeb5432d0537f65014634f8c121a9319ccfa11422c5a040a27f2e3a8b7c035
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001294_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001294_3D-simplified.stp&p_Doc_Ref=MCADID0001294_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-wall-ball-screw-400-user-i-o-cable-5e65680554%3Ase-c2203872888fd8c1fb7c/download?source=1)
 - Delivery: source-bundle; ZIP; 678226 bytes
 - Delivery SHA-256: f2ac25d53d8cbb5697db2a62e6f1879f87b6424bc0ca5799ab068f47aa5f12f3
 

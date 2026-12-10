@@ -39,7 +39,7 @@ TeSys Deca reversing contactor - 3P EN
 - Manufacturer configuration: TeSys Deca reversing contactor - 3P EN ([source](https://www.se.com/us/en/download/document/LC2D80M7-CAD/))
 - Manufacturer drawing identity: TeSys Deca reversing contactor - 3P ([source](https://www.se.com/us/en/download/document/LC2D80M7-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC2D80M7-CAD/))
-- Source document: LC2D80M7-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC2D80_3P.dxf&p_Doc_Ref=LC2D80M7-CAD&p_enDocType=CAD))
+- Source document: LC2D80M7-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-reversing-contactor-3p-de99e4117a%3Ase-f979dfdd87a00ddec4bf/download?source=1))
 
 ## What the equipment does
 
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC2D80_3P.dxf&p_Doc_Ref=LC2D80M7-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-reversing-contactor-3p-de99e4117a%3Ase-f979dfdd87a00ddec4bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-reversing-contactor-3p-de99e4117a/se-f979dfdd87a00ddec4bf)
 - Redistribution: unknown
 - Original SHA-256: 486601e24742eb8d87d592ccd870ac80a85c343795709da19edebd8433cc4057
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC2D80M7-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC2D80_3P.dxf&p_Doc_Ref=LC2D80M7-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-reversing-contactor-3p-de99e4117a%3Ase-f979dfdd87a00ddec4bf/download?source=1)
 - Delivery: source-bundle; ZIP; 64084 bytes
 - Delivery SHA-256: d8dea2f0b02be1ba722e85befe8271be150d64124c6d02dad6fb0e4e2c93a113
 

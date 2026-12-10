@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=ABL8MEM12020_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8mem12020%3Anative-7d0fca9d7a69339227f07350-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl8mem12020/native-7d0fca9d7a69339227f07350-zip)
 - Redistribution: unknown
 - Original SHA-256: 7d0fca9d7a69339227f07350a6d18888d149f2887347826e30816809caf12509
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/au/en/product/ABL8MEM12020/regulated-switch-power-supply-phaseo-abl7-abl8-1-or-2-phase-100-240v-ac-12v-2a/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ABL8MEM12020_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8mem12020%3Anative-7d0fca9d7a69339227f07350-zip/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/product/ABL8MEM12020/regulated-switch-power-supply-phaseo-abl7-abl8-1-or-2-phase-100-240v-ac-12v-2a/)
 - Delivery: original; ZIP; 42943 bytes
 - Delivery SHA-256: 7d0fca9d7a69339227f07350a6d18888d149f2887347826e30816809caf12509
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=ABL8MEM12020_2D_Drwng)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8mem12020%3Anative-67e7b94ec98dd219b0f19fdc-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl8mem12020/native-67e7b94ec98dd219b0f19fdc-pdf)
 - Redistribution: unknown
 - Original SHA-256: 67e7b94ec98dd219b0f19fdca9c28648b36b4680fa84d3ac3898bf0060d64a9f
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/au/en/product/ABL8MEM12020/regulated-switch-power-supply-phaseo-abl7-abl8-1-or-2-phase-100-240v-ac-12v-2a/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ABL8MEM12020_2D_Drwng)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8mem12020%3Anative-67e7b94ec98dd219b0f19fdc-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/product/ABL8MEM12020/regulated-switch-power-supply-phaseo-abl7-abl8-1-or-2-phase-100-240v-ac-12v-2a/)
 - Delivery: original; PDF; 13377 bytes
 - Delivery SHA-256: 67e7b94ec98dd219b0f19fdca9c28648b36b4680fa84d3ac3898bf0060d64a9f

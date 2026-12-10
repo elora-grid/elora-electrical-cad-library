@@ -36,7 +36,7 @@ UFTH4330TMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UFTH4330TMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UFTH4330TMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UFTH4330TMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UFTH4330TMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UFTH4330TMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UFTH4330TMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UFTH4330TMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ufth4330tmep-74d4eb279b%3Aabb-518154fa57be63ba8dd4/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UFTH4330TMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ufth4330tmep-74d4eb279b%3Aabb-518154fa57be63ba8dd4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ufth4330tmep-74d4eb279b/abb-518154fa57be63ba8dd4)
 - Redistribution: unknown
 - Original SHA-256: 7a67e94c68eec0bf1f184a3b026607d89720aa01b3a261b63512f3bc99328b74
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UFTH4330TMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UFTH4330TMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ufth4330tmep-74d4eb279b%3Aabb-518154fa57be63ba8dd4/download?source=1)
 - Delivery: original; PDF; 153600 bytes
 - Delivery SHA-256: 7a67e94c68eec0bf1f184a3b026607d89720aa01b3a261b63512f3bc99328b74
 

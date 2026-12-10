@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "power-supplies",
+  "page": 9,
+  "entries": [
+    {
+      "id": "cyberpower-article-pdu13402",
+      "name": "PDU13402 — CyberPower basic rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu13402",
+      "recordPath": "equipment/cyberpower-article-pdu13402.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu13402.json"
+    },
+    {
+      "id": "delta-electronics-article-ad-240-32j",
+      "name": "ViFlow Series Metered Rack PDU AD-240/32J",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-ad-240-32j",
+      "recordPath": "equipment/delta-electronics-article-ad-240-32j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-ad-240-32j.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-113",
+      "name": "DK 7979.113 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-113",
+      "recordPath": "equipment/rittal-article-dk-7979-113.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-113.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8641us",
+      "name": "AP8641US — APC NetShelter Rack PDU, Metered-by-Outlet W/ Switching, 0U, 5.0kW 200V and 208V 30A, (21) C13 and (3) C19 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8641us",
+      "recordPath": "equipment/schneider-electric-article-ap8641us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8641us.json"
+    },
+    {
+      "id": "cyberpower-article-pdu20bhviec12r",
+      "name": "PDU20BHVIEC12R — CyberPower basic rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu20bhviec12r",
+      "recordPath": "equipment/cyberpower-article-pdu20bhviec12r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu20bhviec12r.json"
+    },
+    {
+      "id": "delta-electronics-article-pd1015-rm",
+      "name": "PD1015-RM — Delta Electronics basic rack power distribution unit",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pd1015-rm",
+      "recordPath": "equipment/delta-electronics-article-pd1015-rm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pd1015-rm.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-117",
+      "name": "DK 7979.117 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-117",
+      "recordPath": "equipment/rittal-article-dk-7979-117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-117.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8659",
+      "name": "AP8659 — APC NetShelter Metered-by-Outlet with Switching Rack PDU, 2G, 0U, 20A/208V, 16A/230V, 21 C13 and 3 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8659",
+      "recordPath": "equipment/schneider-electric-article-ap8659.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8659.json"
+    },
+    {
+      "id": "cyberpower-article-pdu20bhviec8r",
+      "name": "PDU20BHVIEC8R — CyberPower basic rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu20bhviec8r",
+      "recordPath": "equipment/cyberpower-article-pdu20bhviec8r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu20bhviec8r.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-118",
+      "name": "DK 7979.118 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-118",
+      "recordPath": "equipment/rittal-article-dk-7979-118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-118.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8841",
+      "name": "AP8841 — APC NetShelter Metered Rack PDU, 0U, 5.0kW, 200V and 208V, 30A, 36 C13 and 6 C19 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8841",
+      "recordPath": "equipment/schneider-electric-article-ap8841.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8841.json"
+    },
+    {
+      "id": "cyberpower-article-pdu20mvhviec20f",
+      "name": "PDU20MVHVIEC20F — CyberPower metered rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu20mvhviec20f",
+      "recordPath": "equipment/cyberpower-article-pdu20mvhviec20f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu20mvhviec20f.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-137",
+      "name": "DK 7979.137 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-137",
+      "recordPath": "equipment/rittal-article-dk-7979-137.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-137.json"
+    },
+    {
+      "id": "cyberpower-article-pdu20mvhviec30f",
+      "name": "PDU20MVHVIEC30F — CyberPower metered rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu20mvhviec30f",
+      "recordPath": "equipment/cyberpower-article-pdu20mvhviec30f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu20mvhviec30f.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu1015-vm",
+      "name": "PDU1015-VM — Delta Electronics metered rack power distribution unit",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu1015-vm",
+      "recordPath": "equipment/delta-electronics-article-pdu1015-vm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu1015-vm.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-141",
+      "name": "DK 7979.141 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-141",
+      "recordPath": "equipment/rittal-article-dk-7979-141.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-141.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8858na3",
+      "name": "AP8858NA3 — APC NetShelter Metered Rack PDU, 2G, 0U, 20A, 208V, 18 C13 and 2 C19 outlets, L6-20 inlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8858na3",
+      "recordPath": "equipment/schneider-electric-article-ap8858na3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8858na3.json"
+    },
+    {
+      "id": "cyberpower-article-pdu20mvhviec38f",
+      "name": "PDU20MVHVIEC38F — CyberPower metered rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu20mvhviec38f",
+      "recordPath": "equipment/cyberpower-article-pdu20mvhviec38f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu20mvhviec38f.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu1113",
+      "name": "PDU1113 — ViFlow Series, Basic / Metered rack PDU",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu1113",
+      "recordPath": "equipment/delta-electronics-article-pdu1113.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu1113.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-175",
+      "name": "DK 7979.175 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-175",
+      "recordPath": "equipment/rittal-article-dk-7979-175.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-175.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8865",
+      "name": "AP8865 — APC NetShelter Metered Rack PDU, 0U, 8.6kW, 208V, 3 phase, 30A, 36 C13, 6 C19 and 2 NEMA 5-20R outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8865",
+      "recordPath": "equipment/schneider-electric-article-ap8865.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8865.json"
+    },
+    {
+      "id": "cyberpower-article-pdu31004",
+      "name": "PDU31004 — CyberPower monitored rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu31004",
+      "recordPath": "equipment/cyberpower-article-pdu31004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu31004.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu1211",
+      "name": "PDU1211 — ViFlow Series, Basic / Metered rack PDU",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu1211",
+      "recordPath": "equipment/delta-electronics-article-pdu1211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu1211.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-203",
+      "name": "DK 7979.203 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-203",
+      "recordPath": "equipment/rittal-article-dk-7979-203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-203.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8866us",
+      "name": "AP8866US — APC NetShelter Rack PDU, Metered, 0U, 17.3kW 208V 3-phase 60A, (6) C13 and (12) C19 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8866us",
+      "recordPath": "equipment/schneider-electric-article-ap8866us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8866us.json"
+    },
+    {
+      "id": "cyberpower-article-pdu31005",
+      "name": "PDU31005 — CyberPower monitored rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu31005",
+      "recordPath": "equipment/cyberpower-article-pdu31005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu31005.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu1211b",
+      "name": "ViFlow Series Metered Rack PDU — PDU1211B",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu1211b",
+      "recordPath": "equipment/delta-electronics-article-pdu1211b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu1211b.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-214",
+      "name": "DK 7979.214 — PDU metered — DK 7979214",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-214",
+      "recordPath": "equipment/rittal-article-dk-7979-214.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-214.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8867",
+      "name": "AP8867 — APC NetShelter Metered Rack PDU, 0U, 17.3kW, 208V, 3 phase, 60A, 30 C13 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8867",
+      "recordPath": "equipment/schneider-electric-article-ap8867.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8867.json"
+    },
+    {
+      "id": "cyberpower-article-pdu31406",
+      "name": "PDU31406 — CyberPower monitored rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu31406",
+      "recordPath": "equipment/cyberpower-article-pdu31406.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu31406.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu1213",
+      "name": "ViFlow Series Metered Rack PDU — PDU1213",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu1213",
+      "recordPath": "equipment/delta-electronics-article-pdu1213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu1213.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-217",
+      "name": "DK 7979.217 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-217",
+      "recordPath": "equipment/rittal-article-dk-7979-217.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-217.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8868us",
+      "name": "AP8868US — APC NetShelter Rack PDU, Metered, 0U, 10kW 208V 3-phase 50A, (36) C13 and (6) C19 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8868us",
+      "recordPath": "equipment/schneider-electric-article-ap8868us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8868us.json"
+    },
+    {
+      "id": "aten-article-pe0116s",
+      "name": "PE0116S — 0U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0116s",
+      "recordPath": "equipment/aten-article-pe0116s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0116s.json"
+    },
+    {
+      "id": "cyberpower-article-pdu31414",
+      "name": "PDU31414 — CyberPower monitored rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu31414",
+      "recordPath": "equipment/cyberpower-article-pdu31414.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu31414.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu1311",
+      "name": "ViFlow Series Metered Rack PDU PDU1311",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu1311",
+      "recordPath": "equipment/delta-electronics-article-pdu1311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu1311.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-218",
+      "name": "DK 7979.218 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-218",
+      "recordPath": "equipment/rittal-article-dk-7979-218.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-218.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8881",
+      "name": "AP8881 — APC NetShelter Metered Rack PDU, 0U, 3PH, 11kW 230V 16A or 11kW 230V 16A, 36 C13 and 6 C19 outlets, IEC 309 3P+N+PE cord",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8881",
+      "recordPath": "equipment/schneider-electric-article-ap8881.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8881.json"
+    },
+    {
+      "id": "cyberpower-article-pdu41004",
+      "name": "PDU41004 — CyberPower switched rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu41004",
+      "recordPath": "equipment/cyberpower-article-pdu41004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu41004.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-256",
+      "name": "DK 7979.256 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-256",
+      "recordPath": "equipment/rittal-article-dk-7979-256.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-256.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8888",
+      "name": "AP8888 — APC NetShelter Metered Rack PDU, 2G, 0U, 23.0kW, 240V, 30 C13 and 12 C19 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8888",
+      "recordPath": "equipment/schneider-electric-article-ap8888.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8888.json"
+    },
+    {
+      "id": "cyberpower-article-pdu41005",
+      "name": "PDU41005 — CyberPower switched rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu41005",
+      "recordPath": "equipment/cyberpower-article-pdu41005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu41005.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu1313b",
+      "name": "ViFlow Series Metered Rack PDU, PDU1313B",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu1313b",
+      "recordPath": "equipment/delta-electronics-article-pdu1313b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu1313b.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-276",
+      "name": "DK 7979.276 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-276",
+      "recordPath": "equipment/rittal-article-dk-7979-276.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-276.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8931",
+      "name": "AP8931 — APC NetShelter Switched Rack PDU, 0U, 15A, 100-120V, 8 NEMA 5-15 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8931",
+      "recordPath": "equipment/schneider-electric-article-ap8931.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8931.json"
+    },
+    {
+      "id": "cyberpower-article-pdu41404",
+      "name": "PDU41404 — CyberPower switched rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu41404",
+      "recordPath": "equipment/cyberpower-article-pdu41404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu41404.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu1315",
+      "name": "PDU1315 — ViFlow Series, Basic / Metered rack PDU",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu1315",
+      "recordPath": "equipment/delta-electronics-article-pdu1315.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu1315.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-304",
+      "name": "DK 7979.304 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-304",
+      "recordPath": "equipment/rittal-article-dk-7979-304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-304.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8958",
+      "name": "AP8958 — APC NetShelter Switched Rack PDU, 0U, 20A/208V, 16A/230V, 7 C13 and 1 C19 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8958",
+      "recordPath": "equipment/schneider-electric-article-ap8958.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8958.json"
+    },
+    {
+      "id": "cyberpower-article-pdu41405",
+      "name": "PDU41405 — CyberPower switched rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu41405",
+      "recordPath": "equipment/cyberpower-article-pdu41405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu41405.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-317",
+      "name": "DK 7979.317 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-317",
+      "recordPath": "equipment/rittal-article-dk-7979-317.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-317.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9559",
+      "name": "APC NetShelter Basic Rack PDU AP9559",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9559",
+      "recordPath": "equipment/schneider-electric-article-ap9559.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9559.json"
+    },
+    {
+      "id": "cyberpower-article-pdu71004",
+      "name": "PDU71004 — CyberPower metered-by-outlet rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu71004",
+      "recordPath": "equipment/cyberpower-article-pdu71004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu71004.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-318",
+      "name": "DK 7979.318 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-318",
+      "recordPath": "equipment/rittal-article-dk-7979-318.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-318.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9566",
+      "name": "APC NetShelter Basic Rack PDU AP9566",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9566",
+      "recordPath": "equipment/schneider-electric-article-ap9566.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9566.json"
+    },
+    {
+      "id": "cyberpower-article-pdu71005",
+      "name": "PDU71005 — CyberPower metered-by-outlet rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu71005",
+      "recordPath": "equipment/cyberpower-article-pdu71005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu71005.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu1425",
+      "name": "ViFlow Series Metered rack PDU — PDU1425",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu1425",
+      "recordPath": "equipment/delta-electronics-article-pdu1425.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu1425.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-336",
+      "name": "DK 7979.336 — PDU switched — DK 7979336",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-336",
+      "recordPath": "equipment/rittal-article-dk-7979-336.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-336.json"
+    },
+    {
+      "id": "cyberpower-article-pdu81004",
+      "name": "PDU81004 — CyberPower switched metered-by-outlet rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu81004",
+      "recordPath": "equipment/cyberpower-article-pdu81004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu81004.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu1425-t",
+      "name": "ViFlow Series Metered rack PDU — PDU1425-T",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu1425-t",
+      "recordPath": "equipment/delta-electronics-article-pdu1425-t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu1425-t.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-404",
+      "name": "DK 7979.404 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-404",
+      "recordPath": "equipment/rittal-article-dk-7979-404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-404.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9572",
+      "name": "AP9572 — APC NetShelter Basic Rack PDU, 0U, 16A, 208/230V, 15 C13 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9572",
+      "recordPath": "equipment/schneider-electric-article-ap9572.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9572.json"
+    },
+    {
+      "id": "cyberpower-article-pdu81005",
+      "name": "PDU81005 — CyberPower switched outlet-metered rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu81005",
+      "recordPath": "equipment/cyberpower-article-pdu81005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu81005.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu1615-vm",
+      "name": "PDU1615-VM — Delta Electronics vertical rack power distribution unit",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu1615-vm",
+      "recordPath": "equipment/delta-electronics-article-pdu1615-vm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu1615-vm.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-417",
+      "name": "DK 7979.417 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-417",
+      "recordPath": "equipment/rittal-article-dk-7979-417.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-417.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9941",
+      "name": "APDU9941 — APC NetShelter Switched Rack PDU, 0U, 5.0kW, 200V and 208V, 30A, 21 C13/C15 and 3 C19/C21 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9941",
+      "recordPath": "equipment/schneider-electric-article-apdu9941.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9941.json"
+    },
+    {
+      "id": "cyberpower-article-pdu81404",
+      "name": "PDU81404 — CyberPower switched metered-by-outlet rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu81404",
+      "recordPath": "equipment/cyberpower-article-pdu81404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu81404.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-434",
+      "name": "DK 7979.434 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-434",
+      "recordPath": "equipment/rittal-article-dk-7979-434.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-434.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9959na3",
+      "name": "APDU9959NA3 — APC NetShelter Switched Rack PDU, 9K series, 0U, 20A, 208V, 21 C13/C15 and 3 C19/C21, L620 Cord",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9959na3",
+      "recordPath": "equipment/schneider-electric-article-apdu9959na3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9959na3.json"
+    },
+    {
+      "id": "cyberpower-article-pdu81405",
+      "name": "PDU81405 — CyberPower switched metered-by-outlet rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu81405",
+      "recordPath": "equipment/cyberpower-article-pdu81405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu81405.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu2421",
+      "name": "PDU2421 — Delta Electronics metered rack power distribution unit",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu2421",
+      "recordPath": "equipment/delta-electronics-article-pdu2421.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu2421.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-502",
+      "name": "DK 7979.502 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-502",
+      "recordPath": "equipment/rittal-article-dk-7979-502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-502.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9965",
+      "name": "APDU9965 — APC NetShelter Switched Rack PDU, 9K series, 0U, 8.6kW, 208V, 21 C13 and C15, 3 C19 and C21 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9965",
+      "recordPath": "equipment/schneider-electric-article-apdu9965.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9965.json"
+    },
+    {
+      "id": "cyberpower-article-pdu83401",
+      "name": "PDU83401 — CyberPower switched rack power distribution unit with per-outlet metering",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu83401",
+      "recordPath": "equipment/cyberpower-article-pdu83401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu83401.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu2525",
+      "name": "ViFlow Series Metered Rack PDU PDU2525",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu2525",
+      "recordPath": "equipment/delta-electronics-article-pdu2525.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu2525.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-515",
+      "name": "DK 7979.515 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-515",
+      "recordPath": "equipment/rittal-article-dk-7979-515.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-515.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9966",
+      "name": "APDU9966 — APC NetShelter Switched Rack PDU, 9K series, 0U, 17.3kW, 208V, 20 C13/C15, 12 C19/C21 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9966",
+      "recordPath": "equipment/schneider-electric-article-apdu9966.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9966.json"
+    },
+    {
+      "id": "cyberpower-article-pdu83402",
+      "name": "PDU83402 — CyberPower switched rack power distribution unit with per-outlet metering",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu83402",
+      "recordPath": "equipment/cyberpower-article-pdu83402.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu83402.json"
+    },
+    {
+      "id": "rittal-article-dk-7979102",
+      "name": "DK 7979102 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979102",
+      "recordPath": "equipment/rittal-article-dk-7979102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979102.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9967",
+      "name": "APDU9967 — APC NetShelter Switched Rack PDU, 9K series, 0U, 17.3kW, 208V, 42 C13 and C15, 6 C19 and C21 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9967",
+      "recordPath": "equipment/schneider-electric-article-apdu9967.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9967.json"
+    },
+    {
+      "id": "aten-article-pe0216sb",
+      "name": "PE0216S 0U Basic PDU with Surge Protection — PE0216SB",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0216sb",
+      "recordPath": "equipment/aten-article-pe0216sb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0216sb.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu4425",
+      "name": "ViFlow Series Metered Rack PDU — PDU4425",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu4425",
+      "recordPath": "equipment/delta-electronics-article-pdu4425.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu4425.json"
+    },
+    {
+      "id": "rittal-article-dk-7979103",
+      "name": "DK 7979103 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979103",
+      "recordPath": "equipment/rittal-article-dk-7979103.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979103.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9981eu3",
+      "name": "APDU9981EU3 — APC NetShelter Switched Rack PDU, 9K series, 0U, 11.0kW, 230V, 21 C13 and 3 C19 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9981eu3",
+      "recordPath": "equipment/schneider-electric-article-apdu9981eu3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9981eu3.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu4425-m",
+      "name": "PDU4425-M — ViFlow Series, Basic / Metered rack PDU",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu4425-m",
+      "recordPath": "equipment/delta-electronics-article-pdu4425-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu4425-m.json"
+    },
+    {
+      "id": "rittal-article-dk-7979104",
+      "name": "DK 7979104 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979104",
+      "recordPath": "equipment/rittal-article-dk-7979104.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979104.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9551",
+      "name": "AP9551 — APC NetShelter Basic Rack PDU, Zero U, 20A, 120V, 14 NEMA 5-15 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9551",
+      "recordPath": "equipment/schneider-electric-article-ap9551.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9551.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu5113",
+      "name": "PDU5113 — ViFlow Series, Basic / Metered rack PDU",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu5113",
+      "recordPath": "equipment/delta-electronics-article-pdu5113.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu5113.json"
+    },
+    {
+      "id": "rittal-article-dk-7979111",
+      "name": "DK 7979111 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979111",
+      "recordPath": "equipment/rittal-article-dk-7979111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979111.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9560",
+      "name": "AP9560 — APC NetShelter Basic Rack PDU, 1U, 30A, 120V, 10 NEMA 5-20 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9560",
+      "recordPath": "equipment/schneider-electric-article-ap9560.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9560.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu5213",
+      "name": "ViFlow Series Basic Rack PDU — PDU5213",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu5213",
+      "recordPath": "equipment/delta-electronics-article-pdu5213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu5213.json"
+    },
+    {
+      "id": "rittal-article-dk-7979113",
+      "name": "PDU basic — DK 7979113",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979113",
+      "recordPath": "equipment/rittal-article-dk-7979113.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979113.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9562",
+      "name": "AP9562 — APC NetShelter Basic Rack PDU, 1U, 15A, 120V, 10 NEMA 5-15 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9562",
+      "recordPath": "equipment/schneider-electric-article-ap9562.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9562.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu5315",
+      "name": "ViFlow Series Basic Rack PDU — PDU5315",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu5315",
+      "recordPath": "equipment/delta-electronics-article-pdu5315.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu5315.json"
+    },
+    {
+      "id": "rittal-article-dk-7979114",
+      "name": "PDU basic — DK 7979114",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979114",
+      "recordPath": "equipment/rittal-article-dk-7979114.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979114.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9563",
+      "name": "AP9563 — APC NetShelter Basic Rack PDU, 1U, 20A, 120V, 10 NEMA 5-20 outlets, 5-20P inlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9563",
+      "recordPath": "equipment/schneider-electric-article-ap9563.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9563.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu7111",
+      "name": "ViFlow Series Basic Rack PDU PDU7111",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu7111",
+      "recordPath": "equipment/delta-electronics-article-pdu7111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu7111.json"
+    },
+    {
+      "id": "rittal-article-dk-7979117",
+      "name": "DK 7979117 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979117",
+      "recordPath": "equipment/rittal-article-dk-7979117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979117.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8858",
+      "name": "AP8858 — APC NetShelter Metered Rack PDU, 0U, 1 phase, 3.3kW 208V 16A or 3.7kW 230V 16A, 18 C13 and 2 C19 outlets, C20 inlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8858",
+      "recordPath": "equipment/schneider-electric-article-ap8858.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8858.json"
+    },
+    {
+      "id": "aten-article-pe0118sa",
+      "name": "PE0118SA — 1U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0118sa",
+      "recordPath": "equipment/aten-article-pe0118sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0118sa.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu7211",
+      "name": "ViFlow Series Basic Rack PDU PDU7211",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu7211",
+      "recordPath": "equipment/delta-electronics-article-pdu7211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu7211.json"
+    },
+    {
+      "id": "rittal-article-dk-7979118",
+      "name": "DK 7979118 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979118",
+      "recordPath": "equipment/rittal-article-dk-7979118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979118.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9567",
+      "name": "AP9567 — APC NetShelter Basic Rack PDU, 0U, 15A, 100/120V, 14 NEMA 5-15 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9567",
+      "recordPath": "equipment/schneider-electric-article-ap9567.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9567.json"
+    },
+    {
+      "id": "aten-article-pe0224sa",
+      "name": "PE0224SA — 0U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0224sa",
+      "recordPath": "equipment/aten-article-pe0224sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0224sa.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu7311",
+      "name": "ViFlow Series Basic Rack PDU PDU7311",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu7311",
+      "recordPath": "equipment/delta-electronics-article-pdu7311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu7311.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9564",
+      "name": "AP9564 — APC NetShelter Basic Rack PDU, 1U, 20A, 120V, 10 NEMA 5-20 outlets, L5-20P inlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9564",
+      "recordPath": "equipment/schneider-electric-article-ap9564.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9564.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9570",
+      "name": "AP9570 — APC NetShelter Basic Rack PDU, 1U, 30A, 208V, 4 C19 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9570",
+      "recordPath": "equipment/schneider-electric-article-ap9570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9570.json"
+    },
+    {
+      "id": "aten-article-pe0224sb",
+      "name": "PE0224SB — 0U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0224sb",
+      "recordPath": "equipment/aten-article-pe0224sb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0224sb.json"
+    },
+    {
+      "id": "delta-electronics-article-pdu7425",
+      "name": "ViFlow Series Basic Rack PDU PDU7425",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdu7425",
+      "recordPath": "equipment/delta-electronics-article-pdu7425.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdu7425.json"
+    },
+    {
+      "id": "aten-article-pe0224s",
+      "name": "PE0224S — 0U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0224s",
+      "recordPath": "equipment/aten-article-pe0224s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0224s.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9571a",
+      "name": "AP9571A — APC NetShelter Basic Rack PDU, 1U, 30A, 208V, 10 C13 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9571a",
+      "recordPath": "equipment/schneider-electric-article-ap9571a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9571a.json"
+    },
+    {
+      "id": "aten-article-pe0224sg",
+      "name": "PE0224SG — 0U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0224sg",
+      "recordPath": "equipment/aten-article-pe0224sg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0224sg.json"
+    },
+    {
+      "id": "delta-electronics-article-pdud526",
+      "name": "ViFlow Series Basic Rack PDU PDUD526",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdud526",
+      "recordPath": "equipment/delta-electronics-article-pdud526.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdud526.json"
+    },
+    {
+      "id": "rittal-article-dk-7979141",
+      "name": "DK 7979141 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979141",
+      "recordPath": "equipment/rittal-article-dk-7979141.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979141.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8865us",
+      "name": "APC NetShelter Metered Rack PDU AP8865US",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8865us",
+      "recordPath": "equipment/schneider-electric-article-ap8865us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8865us.json"
+    },
+    {
+      "id": "aten-article-pe0316b",
+      "name": "PE0316B — 0U Basic PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0316b",
+      "recordPath": "equipment/aten-article-pe0316b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0316b.json"
+    },
+    {
+      "id": "rittal-article-dk-7979175",
+      "name": "DK 7979175 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979175",
+      "recordPath": "equipment/rittal-article-dk-7979175.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979175.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8867us",
+      "name": "APC NetShelter Metered Rack PDU AP8867US",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8867us",
+      "recordPath": "equipment/schneider-electric-article-ap8867us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8867us.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9565",
+      "name": "AP9565 — APC NetShelter Basic Rack PDU, 1U, 1 phase, 3.7kW 230V 16A or 3.3kW 208V 16A, 12 C13 outlets, C20 cord",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9565",
+      "recordPath": "equipment/schneider-electric-article-ap9565.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9565.json"
+    },
+    {
+      "id": "rittal-article-dk-7979801",
+      "name": "DK 7979801 — PDU UK basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979801",
+      "recordPath": "equipment/rittal-article-dk-7979801.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979801.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8641",
+      "name": "AP8641 — APC NetShelter Metered-by-Outlet with Switching Rack PDU, 2G, 0U, 30A, 200V and 208V, 21 C13 and 3 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8641",
+      "recordPath": "equipment/schneider-electric-article-ap8641.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8641.json"
+    },
+    {
+      "id": "aten-article-pe0316sa",
+      "name": "PE0316SA — 0U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0316sa",
+      "recordPath": "equipment/aten-article-pe0316sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0316sa.json"
+    },
+    {
+      "id": "delta-electronics-article-pdue428",
+      "name": "PDUE428 — ViFlow Series, Basic / Metered rack PDU",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdue428",
+      "recordPath": "equipment/delta-electronics-article-pdue428.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdue428.json"
+    },
+    {
+      "id": "rittal-article-dk-7979813",
+      "name": "DK 7979813 — PDU UK basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979813",
+      "recordPath": "equipment/rittal-article-dk-7979813.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979813.json"
+    },
+    {
+      "id": "aten-article-pe0316s",
+      "name": "PE0316S — 0U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0316s",
+      "recordPath": "equipment/aten-article-pe0316s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0316s.json"
+    },
+    {
+      "id": "aten-article-pe0316sg",
+      "name": "PE0316SG — 0U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0316sg",
+      "recordPath": "equipment/aten-article-pe0316sg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0316sg.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8653",
+      "name": "AP8653 — APC NetShelter Metered-by-Outlet with Switching Rack PDU, 2G, 0U, 32A, 230V, 21 C13 and 3 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8653",
+      "recordPath": "equipment/schneider-electric-article-ap8653.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8653.json"
+    },
+    {
+      "id": "rittal-article-dk-7979137",
+      "name": "PDU basic DK 7979137",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979137",
+      "recordPath": "equipment/rittal-article-dk-7979137.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979137.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-531",
+      "name": "DK 7979.531 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-531",
+      "recordPath": "equipment/rittal-article-dk-7979-531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-531.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8661",
+      "name": "AP8661 — APC NetShelter Metered-by-Outlet with Switching Rack PDU, 2G, 0U, 5.7kW, 208V, 21 C13 and 3 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8661",
+      "recordPath": "equipment/schneider-electric-article-ap8661.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8661.json"
+    },
+    {
+      "id": "aten-article-pe0324sa",
+      "name": "PE0324SA — 0U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0324sa",
+      "recordPath": "equipment/aten-article-pe0324sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0324sa.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-534",
+      "name": "DK 7979.534 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-534",
+      "recordPath": "equipment/rittal-article-dk-7979-534.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-534.json"
+    },
+    {
+      "id": "rittal-article-dk-7979139",
+      "name": "PDU basic DK 7979139",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979139",
+      "recordPath": "equipment/rittal-article-dk-7979139.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979139.json"
+    },
+    {
+      "id": "aten-article-pe0324sg",
+      "name": "PE0324SG — 0U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0324sg",
+      "recordPath": "equipment/aten-article-pe0324sg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0324sg.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-539",
+      "name": "DK 7979.539 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-539",
+      "recordPath": "equipment/rittal-article-dk-7979-539.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-539.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8959",
+      "name": "AP8959 — Rack PDU 2G, Switched, 20A/208V, 16A/230V, (21) C13 & (3) C19",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8959",
+      "recordPath": "equipment/schneider-electric-article-ap8959.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8959.json"
+    },
+    {
+      "id": "aten-article-pe1109",
+      "name": "PE1109 — Basic Metered 1U PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1109",
+      "recordPath": "equipment/aten-article-pe1109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1109.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-542",
+      "name": "DK 7979.542 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-542",
+      "recordPath": "equipment/rittal-article-dk-7979-542.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-542.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10452me",
+      "name": "APDU10452ME — APC NetShelter Rack PDU Advanced, Metered, 3Phase, 17.3kW, 208V 60A, 460P9, 42 Outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10452me",
+      "recordPath": "equipment/schneider-electric-article-apdu10452me.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10452me.json"
+    },
+    {
+      "id": "aten-article-pe1109a",
+      "name": "ラックPDU（1U/100V/15A/NEMAタイプ 9ポート/計測機能対応） PE1109A",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1109a",
+      "recordPath": "equipment/aten-article-pe1109a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1109a.json"
+    },
+    {
+      "id": "rittal-article-dk-7979202",
+      "name": "DK 7979202 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979202",
+      "recordPath": "equipment/rittal-article-dk-7979202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979202.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9941us",
+      "name": "APDU9941US — APC NetShelter Rack PDU, Switched, 0U, 5.0kW 200V and 208V 30A, (21) C13/C15 and (3) C19/C21 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9941us",
+      "recordPath": "equipment/schneider-electric-article-apdu9941us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9941us.json"
+    },
+    {
+      "id": "aten-article-pe1109g",
+      "name": "PE1109G — Basic Metered 1U PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1109g",
+      "recordPath": "equipment/aten-article-pe1109g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1109g.json"
+    },
+    {
+      "id": "rittal-article-dk-7979203",
+      "name": "DK 7979203 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979203",
+      "recordPath": "equipment/rittal-article-dk-7979203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979203.json"
+    },
+    {
+      "id": "aten-article-pe1116s",
+      "name": "PE1116S — Basic Metered 0U PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1116s",
+      "recordPath": "equipment/aten-article-pe1116s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1116s.json"
+    },
+    {
+      "id": "aten-article-pe1116sa",
+      "name": "PE1116SA — Basic Metered 0U PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1116sa",
+      "recordPath": "equipment/aten-article-pe1116sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1116sa.json"
+    },
+    {
+      "id": "aten-article-pe1116sg",
+      "name": "PE1116SG — Basic Metered 0U PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1116sg",
+      "recordPath": "equipment/aten-article-pe1116sg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1116sg.json"
+    },
+    {
+      "id": "aten-article-pe1118s",
+      "name": "PE1118S — Basic Metered 1U PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1118s",
+      "recordPath": "equipment/aten-article-pe1118s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1118s.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8932",
+      "name": "AP8932 — APC NetShelter Switched Rack PDU, 2G, 0U, 30A, 100V to 120V, 24 NEMA 5-20R outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8932",
+      "recordPath": "equipment/schneider-electric-article-ap8932.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8932.json"
+    },
+    {
+      "id": "aten-article-pe1118sg",
+      "name": "PE1118SG — Basic Metered 1U PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1118sg",
+      "recordPath": "equipment/aten-article-pe1118sg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1118sg.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9981na3",
+      "name": "APDU9981NA3 — APC NetShelter Switched Rack PDU, 9K series, 0U, 11.5kW, 200-240V, 21 C13/C15 and 3 C19/C21 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9981na3",
+      "recordPath": "equipment/schneider-electric-article-apdu9981na3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9981na3.json"
+    },
+    {
+      "id": "aten-article-pe1209",
+      "name": "PE1209 — Basic Metered 1U PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1209",
+      "recordPath": "equipment/aten-article-pe1209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1209.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9553",
+      "name": "AP9553 — Rack PDU, Basic, 1U, 16A, 208&230V, (12)C13",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9553",
+      "recordPath": "equipment/schneider-electric-article-ap9553.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9553.json"
+    },
+    {
+      "id": "aten-article-pe1209a",
+      "name": "PE1209A — Basic Metered 1U PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1209a",
+      "recordPath": "equipment/aten-article-pe1209a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1209a.json"
+    },
+    {
+      "id": "schneider-electric-article-ap6002a",
+      "name": "AP6002A — APC NetShelter Basic Rack PDU, Half Height, 200-208V, 30A, 14 C13 and 2 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap6002a",
+      "recordPath": "equipment/schneider-electric-article-ap6002a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap6002a.json"
+    },
+    {
+      "id": "rittal-article-dk-7979542",
+      "name": "DK 7979542 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979542",
+      "recordPath": "equipment/rittal-article-dk-7979542.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979542.json"
+    },
+    {
+      "id": "schneider-electric-article-ap6009a",
+      "name": "AP6009A — APC NetShelter Basic Rack PDU, Vertical, 220-240V, 32A, 20 C13 and 6 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap6009a",
+      "recordPath": "equipment/schneider-electric-article-ap6009a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap6009a.json"
+    },
+    {
+      "id": "rittal-article-dk-7979402",
+      "name": "DK 7979402 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979402",
+      "recordPath": "equipment/rittal-article-dk-7979402.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979402.json"
+    },
+    {
+      "id": "schneider-electric-article-ap6031a",
+      "name": "AP6031A — APC NetShelter Basic Rack PDU, 0U/1U, 208V, 30A, 4 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap6031a",
+      "recordPath": "equipment/schneider-electric-article-ap6031a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap6031a.json"
+    },
+    {
+      "id": "aten-article-pe1216s",
+      "name": "PE1216S — Basic Metered 0U PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1216s",
+      "recordPath": "equipment/aten-article-pe1216s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1216s.json"
+    },
+    {
+      "id": "rittal-article-dk-7979403",
+      "name": "DK 7979403 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979403",
+      "recordPath": "equipment/rittal-article-dk-7979403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979403.json"
+    },
+    {
+      "id": "schneider-electric-article-ap6032a",
+      "name": "AP6032A — APC NetShelter Basic Rack PDU, 0U/1U, 220-240V, 32A, 4 C19 outlet, EMEA/ASIA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap6032a",
+      "recordPath": "equipment/schneider-electric-article-ap6032a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap6032a.json"
+    },
+    {
+      "id": "rittal-article-dk-7979404",
+      "name": "DK 7979404 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979404",
+      "recordPath": "equipment/rittal-article-dk-7979404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979404.json"
+    },
+    {
+      "id": "schneider-electric-article-ap6037a",
+      "name": "AP6037A — APC NetShelter Basic Rack PDU, 0U/1U, 208V, 8.6kW, 3 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap6037a",
+      "recordPath": "equipment/schneider-electric-article-ap6037a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap6037a.json"
+    },
+    {
+      "id": "rittal-article-dk-7979412",
+      "name": "DK 7979412 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979412",
+      "recordPath": "equipment/rittal-article-dk-7979412.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979412.json"
+    },
+    {
+      "id": "schneider-electric-article-ap6120a",
+      "name": "AP6120A — APC NetShelter Basic Rack PDU, 0U/1U, 100-240V/20A, 220-240V/16A, 7 C13 and 2 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap6120a",
+      "recordPath": "equipment/schneider-electric-article-ap6120a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap6120a.json"
+    },
+    {
+      "id": "rittal-article-dk-7979413",
+      "name": "DK 7979413 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979413",
+      "recordPath": "equipment/rittal-article-dk-7979413.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979413.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9554",
+      "name": "AP9554 — Rack PDU, Basic, Zero U, 16A, 208&230V, (14)C13",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9554",
+      "recordPath": "equipment/schneider-electric-article-ap9554.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9554.json"
+    },
+    {
+      "id": "aten-article-pe1218s",
+      "name": "PE1218S — Basic Metered 1U PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1218s",
+      "recordPath": "equipment/aten-article-pe1218s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1218s.json"
+    },
+    {
+      "id": "rittal-article-dk-7979416",
+      "name": "DK 7979416 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979416",
+      "recordPath": "equipment/rittal-article-dk-7979416.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979416.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9568",
+      "name": "AP9568 — APC NetShelter Basic Rack PDU, 0U, 10A, 230V, 15 C13 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9568",
+      "recordPath": "equipment/schneider-electric-article-ap9568.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9568.json"
+    },
+    {
+      "id": "aten-article-pe1218sa",
+      "name": "PE1218SA — Basic Metered 1U PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1218sa",
+      "recordPath": "equipment/aten-article-pe1218sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1218sa.json"
+    },
+    {
+      "id": "rittal-article-dk-7979417",
+      "name": "DK 7979417 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979417",
+      "recordPath": "equipment/rittal-article-dk-7979417.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979417.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8866",
+      "name": "AP8866 — APC NetShelter Metered Rack PDU, 2G, 0U, 17.2kW, 208V, 6 C13 and 12 C19 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8866",
+      "recordPath": "equipment/schneider-electric-article-ap8866.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8866.json"
+    },
+    {
+      "id": "rittal-article-dk-7979431",
+      "name": "DK 7979431 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979431",
+      "recordPath": "equipment/rittal-article-dk-7979431.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979431.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8868",
+      "name": "AP8868 — APC Rack PDU, 2G, metered, 0U, 10.0kW, 208V, 36 C13 and 6 C19 sockets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8868",
+      "recordPath": "equipment/schneider-electric-article-ap8868.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8868.json"
+    },
+    {
+      "id": "rittal-article-dk-7979434",
+      "name": "DK 7979434 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979434",
+      "recordPath": "equipment/rittal-article-dk-7979434.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979434.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8841us",
+      "name": "AP8841US — APC NetShelter Rack PDU, Metered, 0U, 5.0kW 200V and 208V 30A, (36) C13 and (6) C19 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8841us",
+      "recordPath": "equipment/schneider-electric-article-ap8841us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8841us.json"
+    },
+    {
+      "id": "rittal-article-dk-7979437",
+      "name": "DK 7979437 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979437",
+      "recordPath": "equipment/rittal-article-dk-7979437.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979437.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8858eu3",
+      "name": "AP8858EU3 — APC NetShelter Metered Rack PDU, 0U, 1 phase, 3.7kW 230V 16A, 18 C13 and 2 C19 outlets, IEC 309 cord",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8858eu3",
+      "recordPath": "equipment/schneider-electric-article-ap8858eu3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8858eu3.json"
+    },
+    {
+      "id": "aten-article-pe1224sa",
+      "name": "PE1224SA — Basic Metered 0U PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1224sa",
+      "recordPath": "equipment/aten-article-pe1224sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1224sa.json"
+    },
+    {
+      "id": "rittal-article-dk-7979442",
+      "name": "DK 7979442 — PDU managed",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979442",
+      "recordPath": "equipment/rittal-article-dk-7979442.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979442.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10151me",
+      "name": "APDU10151ME — APC NetShelter Rack PDU Advanced, Metered, 5.0kW, 1Phase, 208V, 30A, L6-30P, 40 Outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10151me",
+      "recordPath": "equipment/schneider-electric-article-apdu10151me.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10151me.json"
+    },
+    {
+      "id": "aten-article-pe1224sb",
+      "name": "PE1224SB — Basic Metered 0U PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1224sb",
+      "recordPath": "equipment/aten-article-pe1224sb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1224sb.json"
+    },
+    {
+      "id": "rittal-article-dk-7979216",
+      "name": "DK 7979216 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979216",
+      "recordPath": "equipment/rittal-article-dk-7979216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979216.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10151sm",
+      "name": "APDU10151SM — APC NetShelter Rack PDU Advanced, Switched Metered Outlet, 1Phase, 5.0kW, 208V 30A, 40 Outlets, L6-30P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10151sm",
+      "recordPath": "equipment/schneider-electric-article-apdu10151sm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10151sm.json"
+    },
+    {
+      "id": "rittal-article-dk-7979812",
+      "name": "DK 7979812 — PDU UK basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979812",
+      "recordPath": "equipment/rittal-article-dk-7979812.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979812.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10151sw",
+      "name": "APDU10151SW — APC NetShelter Rack PDU Advanced, Switched, 5.0kW, 1Phase, 208V, 30A, L6-30P, 40 Outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10151sw",
+      "recordPath": "equipment/schneider-electric-article-apdu10151sw.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10151sw.json"
+    },
+    {
+      "id": "rittal-article-dk-7979815",
+      "name": "DK 7979815 — PDU UK basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979815",
+      "recordPath": "equipment/rittal-article-dk-7979815.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979815.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10250me",
+      "name": "APDU10250ME — APC NetShelter Rack PDU Advanced, Metered, 3Phase, 11kW 400V 16A or 11.5kW 415V 20A, 42 Outlets, IEC309",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10250me",
+      "recordPath": "equipment/schneider-electric-article-apdu10250me.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10250me.json"
+    },
+    {
+      "id": "rittal-article-dk-7979821",
+      "name": "DK 7979821 — PDU UK, metered version",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979821",
+      "recordPath": "equipment/rittal-article-dk-7979821.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979821.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10250sw",
+      "name": "APDU10250SW — APC NetShelter Rack PDU Advanced, Switched, 3Phase, 11kW 400V 16A or 11.5kW 415V 20A, 42 Outlets, IEC309",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10250sw",
+      "recordPath": "equipment/schneider-electric-article-apdu10250sw.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10250sw.json"
+    },
+    {
+      "id": "aten-article-pe1316sa",
+      "name": "ラックPDU（0U/100V/30A/NEMAタイプ 16ポート/サージ保護回路/計測機能対応） PE1316SA",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1316sa",
+      "recordPath": "equipment/aten-article-pe1316sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1316sa.json"
+    },
+    {
+      "id": "rittal-article-dk-7979822",
+      "name": "DK 7979822 — PDU UK, metered version",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979822",
+      "recordPath": "equipment/rittal-article-dk-7979822.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979822.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10350me",
+      "name": "APDU10350ME — APC NetShelter Rack PDU Advanced, Metered, 3Phase, 22.1kW 400V 32A or 17.3kW 415V 30A, 48 Outlets, IEC309",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10350me",
+      "recordPath": "equipment/schneider-electric-article-apdu10350me.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10350me.json"
+    },
+    {
+      "id": "rittal-article-dk-7979823",
+      "name": "DK 7979823 — PDU UK, metered version",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979823",
+      "recordPath": "equipment/rittal-article-dk-7979823.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979823.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10350sm",
+      "name": "APDU10350SM — APC NetShelter Rack PDU Advanced, Switched Metered Outlet, 3Phase, 22.1kW 400V 32A or 17.3kW 415V 30A, 48 Outlets, IEC309",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10350sm",
+      "recordPath": "equipment/schneider-electric-article-apdu10350sm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10350sm.json"
+    },
+    {
+      "id": "aten-article-pe1324b",
+      "name": "PE1324B — Basic Metered 0U PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1324b",
+      "recordPath": "equipment/aten-article-pe1324b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1324b.json"
+    },
+    {
+      "id": "rittal-article-dk-7979210",
+      "name": "DK 7979210 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979210",
+      "recordPath": "equipment/rittal-article-dk-7979210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979210.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10350sw",
+      "name": "APDU10350SW — APC NetShelter Rack PDU Advanced, Switched, 3Phase, 22.1kW 400V 32A or 17.3kW 415V 30A, 48 Outlets, IEC309",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10350sw",
+      "recordPath": "equipment/schneider-electric-article-apdu10350sw.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10350sw.json"
+    },
+    {
+      "id": "rittal-article-dk-7979211",
+      "name": "DK 7979211 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979211",
+      "recordPath": "equipment/rittal-article-dk-7979211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979211.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10450sw",
+      "name": "APDU10450SW — APC NetShelter Rack PDU Advanced, Switched, 3Phase, 43.5kW 400V 63A or 34.6kW 415V 60A, 42 Outlets, IEC309",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10450sw",
+      "recordPath": "equipment/schneider-electric-article-apdu10450sw.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10450sw.json"
+    },
+    {
+      "id": "aten-article-pe1324sa",
+      "name": "PE1324SA — ATEN metered rack power distribution unit",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1324sa",
+      "recordPath": "equipment/aten-article-pe1324sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1324sa.json"
+    },
+    {
+      "id": "rittal-article-dk-7979212",
+      "name": "DK 7979212 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979212",
+      "recordPath": "equipment/rittal-article-dk-7979212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979212.json"
+    },
+    {
+      "id": "rittal-article-dk-7979533",
+      "name": "DK 7979533 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979533",
+      "recordPath": "equipment/rittal-article-dk-7979533.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979533.json"
+    },
+    {
+      "id": "rittal-article-dk-7979215",
+      "name": "DK 7979215 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979215",
+      "recordPath": "equipment/rittal-article-dk-7979215.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979215.json"
+    },
+    {
+      "id": "schneider-electric-article-epdu1216m",
+      "name": "EPDU1216M — APC Easy Rack PDU, Metered, Null HE, 3-phasig",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-epdu1216m",
+      "recordPath": "equipment/schneider-electric-article-epdu1216m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-epdu1216m.json"
+    },
+    {
+      "id": "rittal-article-dk-7979217",
+      "name": "DK 7979217 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979217",
+      "recordPath": "equipment/rittal-article-dk-7979217.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979217.json"
+    },
+    {
+      "id": "schneider-electric-article-epdu1216mbo",
+      "name": "EPDU1216MBO — Easy Rack PDU, Metered Outlet, 0U, 3 Phase",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-epdu1216mbo",
+      "recordPath": "equipment/schneider-electric-article-epdu1216mbo.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-epdu1216mbo.json"
+    },
+    {
+      "id": "rittal-article-dk-7979218",
+      "name": "DK 7979218 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979218",
+      "recordPath": "equipment/rittal-article-dk-7979218.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979218.json"
+    },
+    {
+      "id": "schneider-electric-article-epdu1216s",
+      "name": "EPDU1216S — Easy Rack PDU, Switched",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-epdu1216s",
+      "recordPath": "equipment/schneider-electric-article-epdu1216s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-epdu1216s.json"
+    },
+    {
+      "id": "rittal-article-dk-7979230",
+      "name": "DK 7979230 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979230",
+      "recordPath": "equipment/rittal-article-dk-7979230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979230.json"
+    },
+    {
+      "id": "schneider-electric-article-epdu1216smbo",
+      "name": "EPDU1216SMBO — Easy Rack PDU, Metered Outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-epdu1216smbo",
+      "recordPath": "equipment/schneider-electric-article-epdu1216smbo.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-epdu1216smbo.json"
+    },
+    {
+      "id": "rittal-article-dk-7979232",
+      "name": "DK 7979232 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979232",
+      "recordPath": "equipment/rittal-article-dk-7979232.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979232.json"
+    },
+    {
+      "id": "schneider-electric-article-epdu2216m",
+      "name": "EPDU2216M — Easy PDU Metered Zero U 11 kW 230V (21) C13 (3) C19 IEC309",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-epdu2216m",
+      "recordPath": "equipment/schneider-electric-article-epdu2216m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-epdu2216m.json"
+    },
+    {
+      "id": "rittal-article-dk-7979233",
+      "name": "DK 7979233 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979233",
+      "recordPath": "equipment/rittal-article-dk-7979233.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979233.json"
+    },
+    {
+      "id": "schneider-electric-article-epdu2216mbo",
+      "name": "EPDU2216MBO — APC Easy Metered Outlet Rack PDU, 0U, 3 Phase, 11kW, 230V, 16A, 18 C13 and 6 C19 outlets, IEC60309 3P+N+PE inlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-epdu2216mbo",
+      "recordPath": "equipment/schneider-electric-article-epdu2216mbo.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-epdu2216mbo.json"
+    },
+    {
+      "id": "rittal-article-dk-7979234",
+      "name": "DK 7979234 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979234",
+      "recordPath": "equipment/rittal-article-dk-7979234.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979234.json"
+    },
+    {
+      "id": "schneider-electric-article-epdu2216s",
+      "name": "EPDU2216S — APC Easy Switched Rack PDU, Zero U, 11 kW, 230V, 21 C13 and 6 C19 outlets, IEC309",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-epdu2216s",
+      "recordPath": "equipment/schneider-electric-article-epdu2216s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-epdu2216s.json"
+    },
+    {
+      "id": "rittal-article-dk-7979235",
+      "name": "DK 7979235 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979235",
+      "recordPath": "equipment/rittal-article-dk-7979235.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979235.json"
+    },
+    {
+      "id": "schneider-electric-article-epdu2216smbo",
+      "name": "EPDU2216SMBO — Easy Rack PDU, Monitorata per uscita con commutazione, 0U, Trifase, 11kW, 230V, 16A, (18) C13 e (6) C19 - uscita, IEC60309 3P+N+PE - ingresso",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-epdu2216smbo",
+      "recordPath": "equipment/schneider-electric-article-epdu2216smbo.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-epdu2216smbo.json"
+    },
+    {
+      "id": "rittal-article-dk-7979236",
+      "name": "DK 7979236 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979236",
+      "recordPath": "equipment/rittal-article-dk-7979236.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979236.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10452mo",
+      "name": "APDU10452MO — APC NetShelter Rack PDU Advanced, Metered Outlet, 3Phase, 17.3kW, 208V 60A, 42 Outlets, 460P9",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10452mo",
+      "recordPath": "equipment/schneider-electric-article-apdu10452mo.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10452mo.json"
+    },
+    {
+      "id": "rittal-article-dk-7979237",
+      "name": "DK 7979237 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979237",
+      "recordPath": "equipment/rittal-article-dk-7979237.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979237.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10452sw",
+      "name": "APDU10452SW — APC NetShelter Rack PDU Advanced, Switched, 3Phase, 17.3kW, 208V 60A, 42 Outlets, 460P9",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10452sw",
+      "recordPath": "equipment/schneider-electric-article-apdu10452sw.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10452sw.json"
+    },
+    {
+      "id": "rittal-article-dk-7979238",
+      "name": "DK 7979238 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979238",
+      "recordPath": "equipment/rittal-article-dk-7979238.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979238.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10150sm",
+      "name": "APDU10150SM — APC NetShelter Rack PDU Advanced, Switched Metered Outlet, 7.4kW, 1Phase, 230V, 32A, 332P6, 40 Outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10150sm",
+      "recordPath": "equipment/schneider-electric-article-apdu10150sm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10150sm.json"
+    },
+    {
+      "id": "aten-article-pe5208b",
+      "name": "PE5208B — 20A/16A 8-Outlet 1U Metered eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe5208b",
+      "recordPath": "equipment/aten-article-pe5208b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe5208b.json"
+    },
+    {
+      "id": "rittal-article-dk-7979239",
+      "name": "DK 7979239 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979239",
+      "recordPath": "equipment/rittal-article-dk-7979239.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979239.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10250sm",
+      "name": "APDU10250SM — APC NetShelter Rack PDU Advanced, Switched Metered Outlet, 3Phase, 11kW 400V 16A or 11.5kW 415V 20A, 48 Outlets, IEC309",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10250sm",
+      "recordPath": "equipment/schneider-electric-article-apdu10250sm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10250sm.json"
+    },
+    {
+      "id": "rittal-article-dk-7979534",
+      "name": "DK 7979534 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979534",
+      "recordPath": "equipment/rittal-article-dk-7979534.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979534.json"
+    },
+    {
+      "id": "rittal-article-dk-7979240",
+      "name": "DK 7979240 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979240",
+      "recordPath": "equipment/rittal-article-dk-7979240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979240.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10351sm",
+      "name": "APDU10351SM — APC NetShelter Rack PDU Advanced, Switched Metered Outlet, 3Phase, 8.6kW, 208V 30A, 48 Outlets, L21-30P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10351sm",
+      "recordPath": "equipment/schneider-electric-article-apdu10351sm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10351sm.json"
+    },
+    {
+      "id": "rittal-article-dk-7979539",
+      "name": "DK 7979539 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979539",
+      "recordPath": "equipment/rittal-article-dk-7979539.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979539.json"
+    },
+    {
+      "id": "rittal-article-dk-7979242",
+      "name": "DK 7979242 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979242",
+      "recordPath": "equipment/rittal-article-dk-7979242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979242.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10450sm",
+      "name": "APDU10450SM — APC NetShelter Rack PDU Advanced, Switched Metered Outlet, 3Phase, 43.5kW 400V 63A or 34.6kW 415V 60A, 42 Outlets, IEC309",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10450sm",
+      "recordPath": "equipment/schneider-electric-article-apdu10450sm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10450sm.json"
+    },
+    {
+      "id": "schneider-electric-article-epdu1216b",
+      "name": "EPDU1216B — APC Easy Rack PDU, Basic, 0U, 3 Phase, 11kW, 230V, 16A, 36 x C13 and 6 x C19 outlets, IEC60309 3P+N+PE inlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-epdu1216b",
+      "recordPath": "equipment/schneider-electric-article-epdu1216b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-epdu1216b.json"
+    },
+    {
+      "id": "rittal-article-dk-7979245",
+      "name": "DK 7979245 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979245",
+      "recordPath": "equipment/rittal-article-dk-7979245.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979245.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10451sm",
+      "name": "APDU10451SM — APC NetShelter Rack PDU Advanced, Switched Metered Outlet, 3Phase, 14.4kW, 208V 50A, 42 Outlets, CS8365C",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10451sm",
+      "recordPath": "equipment/schneider-electric-article-apdu10451sm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10451sm.json"
+    },
+    {
+      "id": "aten-article-pe5221t",
+      "name": "PE5221T — 16A 21-Outlet Metered Thin Form Factor eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe5221t",
+      "recordPath": "equipment/aten-article-pe5221t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe5221t.json"
+    },
+    {
+      "id": "rittal-article-dk-7979246",
+      "name": "DK 7979246 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979246",
+      "recordPath": "equipment/rittal-article-dk-7979246.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979246.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10452sm",
+      "name": "APDU10452SM — APC NetShelter Rack PDU Advanced, Switched Metered Outlet, 3Phase, 17.3kW, 208V 60A, 42 Outlets, 460P9",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10452sm",
+      "recordPath": "equipment/schneider-electric-article-apdu10452sm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10452sm.json"
+    },
+    {
+      "id": "aten-article-pe5208g",
+      "name": "PE5208G — 20A/16A 8-Outlet 1U Metered eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe5208g",
+      "recordPath": "equipment/aten-article-pe5208g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe5208g.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8441",
+      "name": "AP8441 — Rack PDU 2G, Metered-by-Outlet, ZeroU, 30A, 200/208V, (21) C13 & (3) C19",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8441",
+      "recordPath": "equipment/schneider-electric-article-ap8441.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8441.json"
+    },
+    {
+      "id": "aten-article-pe5324ta",
+      "name": "PE5324TA — 30A 24-Outlet Metered Thin Form Factor eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe5324ta",
+      "recordPath": "equipment/aten-article-pe5324ta.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe5324ta.json"
+    },
+    {
+      "id": "rittal-article-dk-7979504",
+      "name": "DK 7979504 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979504",
+      "recordPath": "equipment/rittal-article-dk-7979504.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979504.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8459ww",
+      "name": "AP8459WW — APC NetShelter Metered-by-Outlet Rack PDU, 2G, 0U, 16A, 100-240V, 21 C13 and 3 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8459ww",
+      "recordPath": "equipment/schneider-electric-article-ap8459ww.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8459ww.json"
+    },
+    {
+      "id": "aten-article-pe5342tb",
+      "name": "PE5342TB — 30A 42-Outlet Metered Thin Form Factor eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe5342tb",
+      "recordPath": "equipment/aten-article-pe5342tb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe5342tb.json"
+    },
+    {
+      "id": "rittal-article-dk-7979512",
+      "name": "DK 7979512 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979512",
+      "recordPath": "equipment/rittal-article-dk-7979512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979512.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8481",
+      "name": "AP8481 — APC NetShelter Metered-by-Outlet Rack PDU, 2G, 0U, 11.0kW, 230V, 21 C13 and 3 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8481",
+      "recordPath": "equipment/schneider-electric-article-ap8481.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8481.json"
+    }
+  ]
+}

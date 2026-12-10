@@ -39,8 +39,8 @@ stp-file, OS32GB04N1P, OS63GB04N1P, 1SCA114610R1001, 1SCA115238R1001, SWITCH FUS
 
 - Manufacturer configuration: stp-file, OS32GB04N1P, OS63GB04N1P, 1SCA114610R1001, 1SCA115238R1001, SWITCH FUSE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GB04N1P.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS32-63GB04N1P ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GB04N1P.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS32-63GB04N1P.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GB04N1P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 126 × 182.7 × 159.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GB04N1P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS32-63GB04N1P.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gb04n1p-dd7778db55%3Aabb-5da6b2224d16cdfc8395/download?source=1))
+- Source-model envelope: 126 × 182.7 × 159.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gb04n1p-dd7778db55%3Aabb-5da6b2224d16cdfc8395/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GB04N1P.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GB04N1P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gb04n1p-dd7778db55%3Aabb-5da6b2224d16cdfc8395/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os32-63gb04n1p-dd7778db55/abb-5da6b2224d16cdfc8395)
 - Redistribution: unknown
 - Original SHA-256: 8e73d248bbdb1b93c24ca667bfbf0ef89f8315a1475c10a3acef5e66536924e4
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GB04N1P.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GB04N1P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gb04n1p-dd7778db55%3Aabb-5da6b2224d16cdfc8395/download?source=1)
 - Delivery: source-bundle; ZIP; 188766 bytes
 - Delivery SHA-256: a968e160e523c3015d542ab2d4f49cca91cc8456cd61695bd2101fdcce269d2d
 

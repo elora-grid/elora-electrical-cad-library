@@ -40,11 +40,11 @@ The supplied configuration is “36LYT346\_21.87”. Keep those frame, mounting 
 - Source configurations grouped on this page: 36LYT346\_21.87; 36LYT346: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 36LYT346\_21.87; 36LYT346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Motor drawing designation (36LYT346): HOR D112S-M TEFC B ODE MOUNT DRV INT SH GND ECS ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 36LYT346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 36LYT346\_21.87; 36LYT346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
+- Motor drawing designation (36LYT346): HOR D112S-M TEFC B ODE MOUNT DRV INT SH GND ECS ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4%3A74f11af30c0d04974dac/download?source=1))
+- Manufacturer reference: 36LYT346 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4%3A74f11af30c0d04974dac/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4%3A74f11af30c0d04974dac/download?source=1))
+- Manufacturer reference: 36LYT346\_21.87; 36LYT346 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4%3A443e76be4433c981e391/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4%3A443e76be4433c981e391/download?source=1))
 
 ## What the equipment does
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 36LYT346
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4%3A74f11af30c0d04974dac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4/74f11af30c0d04974dac)
 - Redistribution: unknown
 - Original SHA-256: 74f11af30c0d04974dacc97fb3a8359978486efde0d28d24347ba7b2727fa899
@@ -131,9 +131,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:31:35Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4%3A74f11af30c0d04974dac/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4%3A74f11af30c0d04974dac/download?source=1)
 - Delivery: original; PDF; 116265 bytes
 - Delivery SHA-256: 74f11af30c0d04974dacc97fb3a8359978486efde0d28d24347ba7b2727fa899
 
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYT346\_21.87
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4%3A443e76be4433c981e391/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4/443e76be4433c981e391)
 - Redistribution: unknown
 - Original SHA-256: 443e76be4433c981e3915f06aaad7dde0dc81cf8d45cc78fb72092c6d35533bc
@@ -150,9 +150,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:14Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4%3A443e76be4433c981e391/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4%3A443e76be4433c981e391/download?source=1)
 - Delivery: original; SLDPRT; 2121881 bytes
 - Delivery SHA-256: 443e76be4433c981e3915f06aaad7dde0dc81cf8d45cc78fb72092c6d35533bc
 

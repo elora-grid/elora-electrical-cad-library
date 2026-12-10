@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-L72EROMS-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-l72eroms-5acb763725%3Anative-b0cacdd67bd268881dfe065d-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756-l72eroms-5acb763725/native-b0cacdd67bd268881dfe065d-dxf)
 - Redistribution: unknown
 - Original SHA-256: b0cacdd67bd268881dfe065d433f28a95028823b7fef70496f6aa63cfeddbb53
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-L72EROMS-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-l72eroms-5acb763725%3Anative-b0cacdd67bd268881dfe065d-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-L72EROMS-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-l72eroms-5acb763725%3Anative-b0cacdd67bd268881dfe065d-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 149190 bytes
 - Delivery SHA-256: a7d1839f8a326a6bfc81321dbfe508d2a5c430880b39daa8bb92485eeb23f484
 

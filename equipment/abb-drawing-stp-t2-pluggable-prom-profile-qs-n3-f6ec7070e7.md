@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800021F0500.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F0500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-qs-n3-f6ec7070e7%3A645379c69ae7a51b0a7b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-stp-t2-pluggable-prom-profile-qs-n3-f6ec7070e7/645379c69ae7a51b0a7b)
 - Redistribution: unknown
 - Original SHA-256: 645379c69ae7a51b0a7b73e466dbba361831f59fc305c1e2549c220d94f133ff
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:30:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F0500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-qs-n3-f6ec7070e7%3A645379c69ae7a51b0a7b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F0500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-qs-n3-f6ec7070e7%3A645379c69ae7a51b0a7b/download?source=1)
 - Delivery: original; PDF; 114723 bytes
 - Delivery SHA-256: 645379c69ae7a51b0a7b73e466dbba361831f59fc305c1e2549c220d94f133ff
 

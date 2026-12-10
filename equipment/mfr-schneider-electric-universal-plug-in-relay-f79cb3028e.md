@@ -36,9 +36,9 @@ Use the manufacturer configuration named Universal plug-in relay.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Universal plug-in relay ([source](https://www.se.com/us/en/download/document/rumc31bd-3d/))
-- Source document: rumf33f7-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=rumf33f7-3d_2D-front.DXF&p_Doc_Ref=rumf33f7-3d&p_enDocType=CAD))
-- Source document: rumf33f7-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=rumf33f7-3d.stp&p_Doc_Ref=rumf33f7-3d&p_enDocType=CAD))
-- Source-model envelope: 35.5 × 35 × 69 mm ([source](https://download.se.com/files?p_File_Name=rumf33f7-3d.stp&p_Doc_Ref=rumf33f7-3d&p_enDocType=CAD))
+- Source document: rumf33f7-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-universal-plug-in-relay-f79cb3028e%3Ase-1f14dc59a49dd00f8827/download?source=1))
+- Source document: rumf33f7-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-universal-plug-in-relay-f79cb3028e%3Ase-958c873a51f89895be3a/download?source=1))
+- Source-model envelope: 35.5 × 35 × 69 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-universal-plug-in-relay-f79cb3028e%3Ase-958c873a51f89895be3a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/rumc31bd-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=rumf33f7-3d_2D-front.DXF&p_Doc_Ref=rumf33f7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-universal-plug-in-relay-f79cb3028e%3Ase-1f14dc59a49dd00f8827/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-universal-plug-in-relay-f79cb3028e/se-1f14dc59a49dd00f8827)
 - Redistribution: unknown
 - Original SHA-256: 1444ccefbec693a46c97ef52aa06dc99d0306aa7c02aafce50df0e09f8313a1a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rumf33f7-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=rumf33f7-3d_2D-front.DXF&p_Doc_Ref=rumf33f7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-universal-plug-in-relay-f79cb3028e%3Ase-1f14dc59a49dd00f8827/download?source=1)
 - Delivery: original; DXF; 118566 bytes
 - Delivery SHA-256: 1444ccefbec693a46c97ef52aa06dc99d0306aa7c02aafce50df0e09f8313a1a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=rumf33f7-3d.stp&p_Doc_Ref=rumf33f7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-universal-plug-in-relay-f79cb3028e%3Ase-958c873a51f89895be3a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-universal-plug-in-relay-f79cb3028e/se-958c873a51f89895be3a)
 - Redistribution: unknown
 - Original SHA-256: da9c6db44580e73ec47ba7c4f0779d0f1531f598eab362a9449b3dca32133ee9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rumf33f7-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=rumf33f7-3d.stp&p_Doc_Ref=rumf33f7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-universal-plug-in-relay-f79cb3028e%3Ase-958c873a51f89895be3a/download?source=1)
 - Delivery: source-bundle; ZIP; 37527 bytes
 - Delivery SHA-256: 008e9d344d4bee740f2236fad964021a9d0ea9e1e18516cc4b23a4382366e412
 

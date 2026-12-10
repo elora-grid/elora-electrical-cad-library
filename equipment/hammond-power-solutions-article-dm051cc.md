@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://documents.hammondpowersolutions.com/documents/Literature/Catalog_and_HPS_Info/HPS-Standard-Product-Catalog-General-Information-%28HTP-16%29.pdf#page=1)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-dm051cc%3Anative-11f06d17ab77ea6fe6261dba-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-dm051cc/native-11f06d17ab77ea6fe6261dba-pdf)
 - Redistribution: unknown
 - Original SHA-256: 11f06d17ab77ea6fe6261dbab1638833cad90d32775bbdc320facb9344169812
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://documents.hammondpowersolutions.com/documents/Literature/Catalog_and_HPS_Info/HPS-Standard-Product-Catalog-General-Information-%28HTP-16%29.pdf#page=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-dm051cc%3Anative-11f06d17ab77ea6fe6261dba-pdf/download?source=1)
 - [Rights evidence](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
 - Delivery: original; PDF; 1817463 bytes
 - Delivery SHA-256: 11f06d17ab77ea6fe6261dbab1638833cad90d32775bbdc320facb9344169812

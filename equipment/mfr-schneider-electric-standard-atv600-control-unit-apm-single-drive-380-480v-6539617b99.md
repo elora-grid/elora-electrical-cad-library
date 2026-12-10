@@ -35,9 +35,9 @@ Use the manufacturer configuration named standard ATV600 control unit, APM, sing
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: standard ATV600 control unit, APM, single drive, 380…480V ([source](https://www.se.com/us/en/download/document/MCADID0005907_3D-CAD/))
-- Source document: MCADID0005907\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005907_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005907_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005907\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005907_3D-simplified.stp&p_Doc_Ref=MCADID0005907_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 678.3 × 110.3 × 230 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005907_3D-simplified.stp&p_Doc_Ref=MCADID0005907_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005907\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-standard-atv600-control-unit-apm-single-drive-380-480v-6539617b99%3Ase-db68d2bdc62c5bb9cc9d/download?source=1))
+- Source document: MCADID0005907\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-standard-atv600-control-unit-apm-single-drive-380-480v-6539617b99%3Ase-dd6f3b7d2951c8870ed3/download?source=1))
+- Source-model envelope: 678.3 × 110.3 × 230 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-standard-atv600-control-unit-apm-single-drive-380-480v-6539617b99%3Ase-dd6f3b7d2951c8870ed3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005907_3D-CAD/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005907_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005907_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-standard-atv600-control-unit-apm-single-drive-380-480v-6539617b99%3Ase-db68d2bdc62c5bb9cc9d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-standard-atv600-control-unit-apm-single-drive-380-480v-6539617b99/se-db68d2bdc62c5bb9cc9d)
 - Redistribution: unknown
 - Original SHA-256: e6faea934d3c9a780ac6d30ab50d91e31ab0efe2411f1f6a9ce503221c95d6ad
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005907_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005907_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005907_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-standard-atv600-control-unit-apm-single-drive-380-480v-6539617b99%3Ase-db68d2bdc62c5bb9cc9d/download?source=1)
 - Delivery: original; DXF; 29850 bytes
 - Delivery SHA-256: e6faea934d3c9a780ac6d30ab50d91e31ab0efe2411f1f6a9ce503221c95d6ad
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005907_3D-simplified.stp&p_Doc_Ref=MCADID0005907_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-standard-atv600-control-unit-apm-single-drive-380-480v-6539617b99%3Ase-dd6f3b7d2951c8870ed3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-standard-atv600-control-unit-apm-single-drive-380-480v-6539617b99/se-dd6f3b7d2951c8870ed3)
 - Redistribution: unknown
 - Original SHA-256: 76e1779ee0a5fc82e3f4b792e64bd47455c5edec59b0d94fa7d91566a9d0744b
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005907_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005907_3D-simplified.stp&p_Doc_Ref=MCADID0005907_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-standard-atv600-control-unit-apm-single-drive-380-480v-6539617b99%3Ase-dd6f3b7d2951c8870ed3/download?source=1)
 - Delivery: source-bundle; ZIP; 224568 bytes
 - Delivery SHA-256: 173c36d942b4157d8ca0ebcd963498e2b386750b04a038e39574b0f73cf0f3c3
 

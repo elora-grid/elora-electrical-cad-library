@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys - LUCA control unit.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys - LUCA control unit ([source](https://www.se.com/us/en/download/document/MCADPD0004721_3D-CAD/))
-- Source document: MCADPD0004721\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004721_2D-front.dxf&p_Doc_Ref=MCADPD0004721_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004721\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004721_3D-simplified.stp&p_Doc_Ref=MCADPD0004721_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45.3 × 66.1 × 59.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004721_3D-simplified.stp&p_Doc_Ref=MCADPD0004721_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004721\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-luca-control-unit-3844acac48%3Ase-491216117e8c167d5687/download?source=1))
+- Source document: MCADPD0004721\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-luca-control-unit-3844acac48%3Ase-fcb48ea9934121c2c2b6/download?source=1))
+- Source-model envelope: 45.3 × 66.1 × 59.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-luca-control-unit-3844acac48%3Ase-fcb48ea9934121c2c2b6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004721_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004721_2D-front.dxf&p_Doc_Ref=MCADPD0004721_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-luca-control-unit-3844acac48%3Ase-491216117e8c167d5687/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-luca-control-unit-3844acac48/se-491216117e8c167d5687)
 - Redistribution: unknown
 - Original SHA-256: c26fcac2697055db3e097d8b1b44ba44ce94fe45558a853a8e428ad8ee70b0f8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004721_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004721_2D-front.dxf&p_Doc_Ref=MCADPD0004721_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-luca-control-unit-3844acac48%3Ase-491216117e8c167d5687/download?source=1)
 - Delivery: original; DXF; 54785 bytes
 - Delivery SHA-256: c26fcac2697055db3e097d8b1b44ba44ce94fe45558a853a8e428ad8ee70b0f8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004721_3D-simplified.stp&p_Doc_Ref=MCADPD0004721_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-luca-control-unit-3844acac48%3Ase-fcb48ea9934121c2c2b6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-luca-control-unit-3844acac48/se-fcb48ea9934121c2c2b6)
 - Redistribution: unknown
 - Original SHA-256: 6f124a8c36f3938a7e0ca0b46ca8fb396bc36b5799492dcfcaa053a370bc78eb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004721_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004721_3D-simplified.stp&p_Doc_Ref=MCADPD0004721_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-luca-control-unit-3844acac48%3Ase-fcb48ea9934121c2c2b6/download?source=1)
 - Delivery: source-bundle; ZIP; 150447 bytes
 - Delivery SHA-256: 3e556b6e8a85cb53d9a88f8b51e4b97ead251c55fd4ec1aa2ffafe86b0e5ce13
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named S1-S2 mechanical interlock.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: S1-S2 mechanical interlock ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601855441&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-601855441; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601855441&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-601855441; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s1-s2-mechanical-interlock-a3b7437157%3Aabb-960d24dfef5ce10c881c/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601855441&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s1-s2-mechanical-interlock-a3b7437157%3Aabb-960d24dfef5ce10c881c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s1-s2-mechanical-interlock-a3b7437157/abb-960d24dfef5ce10c881c)
 - Redistribution: unknown
 - Original SHA-256: 4e1dfa909a9fd48f4d40450f8c4a6e7d9d97d1c441eee6e71711e7e93bafdf55
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601855441&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601855441&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s1-s2-mechanical-interlock-a3b7437157%3Aabb-960d24dfef5ce10c881c/download?source=1)
 - Delivery: source-bundle; ZIP; 28135 bytes
 - Delivery SHA-256: f799172c132bf5265884c40e020bba71ebabb2ae841c4860b440840207da611e
 

@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-96-Series-Socket-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-96-series-socket-f1316eb890%3Anative-87541ae18ba7f375fd8409cf-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-96-series-socket-f1316eb890/native-87541ae18ba7f375fd8409cf-zip)
 - Redistribution: unknown
 - Original SHA-256: 87541ae18ba7f375fd8409cf76134af0e2b0d8d3d7be157e9fbc83d1280ab36f
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-96-Series-Socket-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-96-series-socket-f1316eb890%3Anative-87541ae18ba7f375fd8409cf-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-96-Series-Socket-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-96-series-socket-f1316eb890%3Anative-87541ae18ba7f375fd8409cf-zip/download?source=1)
 - Delivery: original; ZIP; 5305219 bytes
 - Delivery SHA-256: 87541ae18ba7f375fd8409cf76134af0e2b0d8d3d7be157e9fbc83d1280ab36f
 
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-96-Series-Socket-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-96-series-socket-f1316eb890%3Anative-5afb9ac50bb7f41a34e50037-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-96-series-socket-f1316eb890/native-5afb9ac50bb7f41a34e50037-zip)
 - Redistribution: unknown
 - Original SHA-256: 5afb9ac50bb7f41a34e5003733f7e6da58d90a647edf384e1b5a2423bbe47157
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-96-Series-Socket-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-96-series-socket-f1316eb890%3Anative-5afb9ac50bb7f41a34e50037-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-96-Series-Socket-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-96-series-socket-f1316eb890%3Anative-5afb9ac50bb7f41a34e50037-zip/download?source=1)
 - Delivery: original; ZIP; 23871099 bytes
 - Delivery SHA-256: 5afb9ac50bb7f41a34e5003733f7e6da58d90a647edf384e1b5a2423bbe47157
 

@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT63-80F3U.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT63-80F3U.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot63-ot80f3u-3cdb756c1d%3A915542524d2e190b1679/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot63-ot80f3u-3cdb756c1d/915542524d2e190b1679)
 - Redistribution: unknown
 - Original SHA-256: 915542524d2e190b1679f3acd553740cc746734e74e07a9ca31c9a6d16e2e62a
@@ -143,9 +143,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:07Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT63-80F3U.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot63-ot80f3u-3cdb756c1d%3A915542524d2e190b1679/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT63-80F3U.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot63-ot80f3u-3cdb756c1d%3A915542524d2e190b1679/download?source=1)
 - Delivery: original; STEP; 2223554 bytes
 - Delivery SHA-256: 915542524d2e190b1679f3acd553740cc746734e74e07a9ca31c9a6d16e2e62a
 

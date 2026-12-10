@@ -38,9 +38,9 @@ Use the manufacturer configuration named Multi9 GFP 2P A SI UL1053.
 
 - Manufacturer drawing identity: Multi9 GFP 2P A SI UL1053 ([source](https://www.se.com/us/en/download/document/MCADFD0002518_3D-CAD/))
 - Named pole configuration: 2P ([source](https://www.se.com/us/en/download/document/MCADFD0002518_3D-CAD/))
-- Source document: MCADFD0002518\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002518_2D-front.dxf&p_Doc_Ref=MCADFD0002518_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002518\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002518_3D-simplified.stp&p_Doc_Ref=MCADFD0002518_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36 × 88.5 × 74.5 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002518_3D-simplified.stp&p_Doc_Ref=MCADFD0002518_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002518\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-gfp-2p-a-si-ul1053-75603600f7%3Ase-5fd66f00adeebe8cf5a6/download?source=1))
+- Source document: MCADFD0002518\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-gfp-2p-a-si-ul1053-75603600f7%3Ase-f070ac227f1d2c862ccf/download?source=1))
+- Source-model envelope: 36 × 88.5 × 74.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-gfp-2p-a-si-ul1053-75603600f7%3Ase-f070ac227f1d2c862ccf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002518_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002518_2D-front.dxf&p_Doc_Ref=MCADFD0002518_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-gfp-2p-a-si-ul1053-75603600f7%3Ase-5fd66f00adeebe8cf5a6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi9-gfp-2p-a-si-ul1053-75603600f7/se-5fd66f00adeebe8cf5a6)
 - Redistribution: unknown
 - Original SHA-256: 0d6c1f90205c0670bcf9eab6c73179aa8ce0840f293b5d5a762ef2df2a893fc4
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002518_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002518_2D-front.dxf&p_Doc_Ref=MCADFD0002518_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-gfp-2p-a-si-ul1053-75603600f7%3Ase-5fd66f00adeebe8cf5a6/download?source=1)
 - Delivery: original; DXF; 38672 bytes
 - Delivery SHA-256: 0d6c1f90205c0670bcf9eab6c73179aa8ce0840f293b5d5a762ef2df2a893fc4
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002518_3D-simplified.stp&p_Doc_Ref=MCADFD0002518_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-gfp-2p-a-si-ul1053-75603600f7%3Ase-f070ac227f1d2c862ccf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi9-gfp-2p-a-si-ul1053-75603600f7/se-f070ac227f1d2c862ccf)
 - Redistribution: unknown
 - Original SHA-256: 97721dc36e87b99e5abf7e25ad92d53e2ae8dfc4b562f8a4c843fd389f3b53cb
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002518_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002518_3D-simplified.stp&p_Doc_Ref=MCADFD0002518_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-gfp-2p-a-si-ul1053-75603600f7%3Ase-f070ac227f1d2c862ccf/download?source=1)
 - Delivery: source-bundle; ZIP; 120524 bytes
 - Delivery SHA-256: c0d02b139aaf4d58c973eea5f20fb073cc03bbfd9a28761202f7db2a238365c5
 

@@ -37,8 +37,8 @@ Use the manufacturer configuration named PM5310R Meter, modbus, up to 31st H, 25
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM5310R Meter, modbus, up to 31st H, 256K 2DI/2DO 35 alarms, RJ45 LVCT ([source](https://www.se.com/us/en/download/document/METSEPM5310R_3D/))
-- Source document: METSEPM5310R\_3D; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5310R_3D&p_enDocType=CAD))
-- Source-model envelope: 110.2 × 108.1 × 90.1 mm ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5310R_3D&p_enDocType=CAD))
+- Source document: METSEPM5310R\_3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5310r-meter-modbus-up-to-31st-h-256k-2di-2do-35-alarms-rj45-lvct-72ced680bd%3Ase-635b510b510c61236fe1/download?source=1))
+- Source-model envelope: 110.2 × 108.1 × 90.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5310r-meter-modbus-up-to-31st-h-256k-2di-2do-35-alarms-rj45-lvct-72ced680bd%3Ase-635b510b510c61236fe1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEPM5310R_3D/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=METSEPM5310R_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5310r-meter-modbus-up-to-31st-h-256k-2di-2do-35-alarms-rj45-lvct-72ced680bd%3Ase-635b510b510c61236fe1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5310r-meter-modbus-up-to-31st-h-256k-2di-2do-35-alarms-rj45-lvct-72ced680bd/se-635b510b510c61236fe1)
 - Redistribution: unknown
 - Original SHA-256: da3c0f57042ed5525130c143ae803e3ccd447d6c9c702f2b464f78cbf414da63
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEPM5310R_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=METSEPM5310R_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5310r-meter-modbus-up-to-31st-h-256k-2di-2do-35-alarms-rj45-lvct-72ced680bd%3Ase-635b510b510c61236fe1/download?source=1)
 - Delivery: source-bundle; ZIP; 562060 bytes
 - Delivery SHA-256: 92c010caf885c4b0efc34547f6b6a5142b7e6bd33c718fe640db4f0b609456da
 

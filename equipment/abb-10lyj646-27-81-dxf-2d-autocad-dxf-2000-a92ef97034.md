@@ -41,12 +41,12 @@ The supplied configuration is “10LYJ646\_27.81”. Keep those frame, mounting 
 - Source configurations grouped on this page: 10LYJ646\_27.81; 10LYJ646: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 10LYJ646\_27.81; 10LYJ646 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Motor drawing designation (10LYJ646): HORZ TEFC 284-6TC W/INT SHAFT GROUND ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Drawing views (10LYJ646.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 10LYJ646 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 10LYJ646\_27.81; 10LYJ646 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
+- Motor drawing designation (10LYJ646): HORZ TEFC 284-6TC W/INT SHAFT GROUND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A64209b1da0d8a1e8c690/download?source=1))
+- Drawing views (10LYJ646.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A64209b1da0d8a1e8c690/download?source=1))
+- Manufacturer reference: 10LYJ646 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A64209b1da0d8a1e8c690/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A64209b1da0d8a1e8c690/download?source=1))
+- Manufacturer reference: 10LYJ646\_27.81; 10LYJ646 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A4c92da99e4bcd8ed1f92/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A4c92da99e4bcd8ed1f92/download?source=1))
 
 ## What the equipment does
 
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 10LYJ646
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A64209b1da0d8a1e8c690/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034/64209b1da0d8a1e8c690)
 - Redistribution: unknown
 - Original SHA-256: 64209b1da0d8a1e8c69051dee9c480a700ff7f98e350124c3b08dfb794a2a33d
@@ -133,9 +133,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:37:16Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A64209b1da0d8a1e8c690/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A64209b1da0d8a1e8c690/download?source=1)
 - Delivery: original; PDF; 171793 bytes
 - Delivery SHA-256: 64209b1da0d8a1e8c69051dee9c480a700ff7f98e350124c3b08dfb794a2a33d
 
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 10LYJ646\_27.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A4c92da99e4bcd8ed1f92/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034/4c92da99e4bcd8ed1f92)
 - Redistribution: unknown
 - Original SHA-256: 4c92da99e4bcd8ed1f92621d3c083296d625adbc82dfeaea39c18c736e01036c
@@ -152,9 +152,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:10:49Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A4c92da99e4bcd8ed1f92/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034%3A4c92da99e4bcd8ed1f92/download?source=1)
 - Delivery: original; IGS; 33261250 bytes
 - Delivery SHA-256: 4c92da99e4bcd8ed1f92621d3c083296d625adbc82dfeaea39c18c736e01036c
 

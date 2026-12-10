@@ -37,9 +37,9 @@ Use the manufacturer configuration named SF1200 CONTACTOR 100-250V AC/DC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SF1200 CONTACTOR 100-250V AC/DC ([source](https://www.se.com/us/en/download/document/LC1SF1200KUE_3D-CAD/))
-- Source document: LC1SF1200KUE\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1SF1200KUE_2D-front.dxf&p_Doc_Ref=LC1SF1200KUE_3D-CAD&p_enDocType=CAD))
-- Source document: LC1SF1200KUE\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1SF1200KUE_3D-simplified.stp&p_Doc_Ref=LC1SF1200KUE_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 228.3 × 338 × 233.7 mm ([source](https://download.se.com/files?p_File_Name=LC1SF1200KUE_3D-simplified.stp&p_Doc_Ref=LC1SF1200KUE_3D-CAD&p_enDocType=CAD))
+- Source document: LC1SF1200KUE\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sf1200-contactor-100-250v-ac-dc-6fb18c04e5%3Ase-ec73f95b7811c2f69d46/download?source=1))
+- Source document: LC1SF1200KUE\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sf1200-contactor-100-250v-ac-dc-6fb18c04e5%3Ase-ce32a6258881f080aa8f/download?source=1))
+- Source-model envelope: 228.3 × 338 × 233.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sf1200-contactor-100-250v-ac-dc-6fb18c04e5%3Ase-ce32a6258881f080aa8f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1SF1200KUE_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1SF1200KUE_2D-front.dxf&p_Doc_Ref=LC1SF1200KUE_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sf1200-contactor-100-250v-ac-dc-6fb18c04e5%3Ase-ec73f95b7811c2f69d46/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sf1200-contactor-100-250v-ac-dc-6fb18c04e5/se-ec73f95b7811c2f69d46)
 - Redistribution: unknown
 - Original SHA-256: 4d00c450a1c1417a84b49585952a5d53cd18d8e3d7571d09dc483595aed35a62
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1SF1200KUE_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1SF1200KUE_2D-front.dxf&p_Doc_Ref=LC1SF1200KUE_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sf1200-contactor-100-250v-ac-dc-6fb18c04e5%3Ase-ec73f95b7811c2f69d46/download?source=1)
 - Delivery: original; DXF; 55979 bytes
 - Delivery SHA-256: 4d00c450a1c1417a84b49585952a5d53cd18d8e3d7571d09dc483595aed35a62
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1SF1200KUE_3D-simplified.stp&p_Doc_Ref=LC1SF1200KUE_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sf1200-contactor-100-250v-ac-dc-6fb18c04e5%3Ase-ce32a6258881f080aa8f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sf1200-contactor-100-250v-ac-dc-6fb18c04e5/se-ce32a6258881f080aa8f)
 - Redistribution: unknown
 - Original SHA-256: 1838193ffc1a62ef1b03ff9db326108cbda69f634f382d8bc33ab4298f58700e
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1SF1200KUE_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1SF1200KUE_3D-simplified.stp&p_Doc_Ref=LC1SF1200KUE_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sf1200-contactor-100-250v-ac-dc-6fb18c04e5%3Ase-ce32a6258881f080aa8f/download?source=1)
 - Delivery: source-bundle; ZIP; 467278 bytes
 - Delivery SHA-256: 27e5f7978a0d5cdca6bb6eca893cad46e910b877c05a8a36bd62cd4179318fe7
 

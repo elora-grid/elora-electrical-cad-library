@@ -43,32 +43,32 @@ The supplied configuration is “40LYE246\_23.81”. Keep those frame, mounting 
 - Source configurations grouped on this page: 40LYE246\_23.81; 40LYE246\_25.06; 40LYE246\_26.06; 40LYE246: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
 - Manufacturer reference: 40LYE246\_23.81; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
-- Drawing views (40LYE246.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246\_25.06; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
-- Model envelope: 40LYE246\_25.06.step: 636.5 × 345.9 × 482.2 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246\_26.06; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246\_25.06; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246\_23.81; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246\_23.81; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246\_23.81; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246\_25.06; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246\_25.06; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246\_26.06; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246\_26.06; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 40LYE246\_26.06; 40LYE246 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
+- Drawing views (40LYE246.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A54a0422410a005ad96c9/download?source=1))
+- Manufacturer reference: 40LYE246\_25.06; 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A678b057f618439c414d0/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A678b057f618439c414d0/download?source=1))
+- Model envelope: 40LYE246\_25.06.step: 636.5 × 345.9 × 482.2 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Ae6786db861a7ce34b076/download?source=1))
+- Manufacturer reference: 40LYE246\_26.06; 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A4da9b5356847bdf111af/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A4da9b5356847bdf111af/download?source=1))
+- Manufacturer reference: 40LYE246\_25.06; 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Ae6786db861a7ce34b076/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Ae6786db861a7ce34b076/download?source=1))
+- Manufacturer reference: 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A54a0422410a005ad96c9/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A54a0422410a005ad96c9/download?source=1))
+- Manufacturer reference: 40LYE246\_23.81; 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A20a9813b55eb795ac861/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A20a9813b55eb795ac861/download?source=1))
+- Manufacturer reference: 40LYE246\_23.81; 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Aad7cfbfc329d54a966a6/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Aad7cfbfc329d54a966a6/download?source=1))
+- Manufacturer reference: 40LYE246\_23.81; 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Ab57e736ca9d8c6716a94/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Ab57e736ca9d8c6716a94/download?source=1))
+- Manufacturer reference: 40LYE246\_25.06; 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A121aeaf6a4109d31c082/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A121aeaf6a4109d31c082/download?source=1))
+- Manufacturer reference: 40LYE246\_25.06; 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A78b1cc36ffbc93f20568/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A78b1cc36ffbc93f20568/download?source=1))
+- Manufacturer reference: 40LYE246\_26.06; 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A6f4362c613dca9f39275/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A6f4362c613dca9f39275/download?source=1))
+- Manufacturer reference: 40LYE246\_26.06; 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A111cc2eb9d8047a2893a/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A111cc2eb9d8047a2893a/download?source=1))
+- Manufacturer reference: 40LYE246\_26.06; 40LYE246 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Af21b4bdd58d6ce75fff6/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Af21b4bdd58d6ce75fff6/download?source=1))
 
 ## What the equipment does
 
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 40LYE246
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A54a0422410a005ad96c9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/54a0422410a005ad96c9)
 - Redistribution: unknown
 - Original SHA-256: 54a0422410a005ad96c9f94635b9254ca75c269079c443bd4a3fdb5bde786c79
@@ -167,9 +167,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:32Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A54a0422410a005ad96c9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A54a0422410a005ad96c9/download?source=1)
 - Delivery: original; PDF; 137761 bytes
 - Delivery SHA-256: 54a0422410a005ad96c9f94635b9254ca75c269079c443bd4a3fdb5bde786c79
 
@@ -177,7 +177,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 40LYE246\_23.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A7105fe405284bedf0699/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/7105fe405284bedf0699)
 - Redistribution: unknown
 - Original SHA-256: 7105fe405284bedf0699e102357a32f869f7bac59d91381d217c2340f89c0f0b
@@ -186,9 +186,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:25Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A7105fe405284bedf0699/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A7105fe405284bedf0699/download?source=1)
 - Delivery: original; STEP; 5659150 bytes
 - Delivery SHA-256: 7105fe405284bedf0699e102357a32f869f7bac59d91381d217c2340f89c0f0b
 
@@ -196,7 +196,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 40LYE246\_25.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A678b057f618439c414d0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/678b057f618439c414d0)
 - Redistribution: unknown
 - Original SHA-256: 678b057f618439c414d002e8ccb0594da535a8c1d589d75e42302be01657149c
@@ -205,9 +205,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:00:55Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A678b057f618439c414d0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A678b057f618439c414d0/download?source=1)
 - Delivery: original; DWG; 1094267 bytes
 - Delivery SHA-256: 678b057f618439c414d002e8ccb0594da535a8c1d589d75e42302be01657149c
 
@@ -215,7 +215,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 40LYE246\_25.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Ae6786db861a7ce34b076/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/e6786db861a7ce34b076)
 - Redistribution: unknown
 - Original SHA-256: e6786db861a7ce34b0769336993226a1a9e95b05694bea8163018dbf9eb5cc78
@@ -224,9 +224,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:08:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Ae6786db861a7ce34b076/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Ae6786db861a7ce34b076/download?source=1)
 - Delivery: original; STEP; 5810881 bytes
 - Delivery SHA-256: e6786db861a7ce34b0769336993226a1a9e95b05694bea8163018dbf9eb5cc78
 
@@ -234,7 +234,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 40LYE246\_26.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A4da9b5356847bdf111af/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/4da9b5356847bdf111af)
 - Redistribution: unknown
 - Original SHA-256: 4da9b5356847bdf111afc264ae78f219946c54668b94dacd37f096e26231b28e
@@ -243,9 +243,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A4da9b5356847bdf111af/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A4da9b5356847bdf111af/download?source=1)
 - Delivery: original; DXF; 3068517 bytes
 - Delivery SHA-256: 4da9b5356847bdf111afc264ae78f219946c54668b94dacd37f096e26231b28e
 
@@ -253,7 +253,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 40LYE246\_26.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A435fdd0c76efd470a61e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/435fdd0c76efd470a61e)
 - Redistribution: unknown
 - Original SHA-256: 435fdd0c76efd470a61e6eb6b3c59992a060961cfd27bf96e9f97cd1fd9239b0
@@ -262,9 +262,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:51Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A435fdd0c76efd470a61e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A435fdd0c76efd470a61e/download?source=1)
 - Delivery: original; STEP; 5770225 bytes
 - Delivery SHA-256: 435fdd0c76efd470a61e6eb6b3c59992a060961cfd27bf96e9f97cd1fd9239b0
 
@@ -272,7 +272,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 40LYE246\_23.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A20a9813b55eb795ac861/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/20a9813b55eb795ac861)
 - Redistribution: unknown
 - Original SHA-256: 20a9813b55eb795ac861258ce7cc239567587732ce38ef95c66b99250b69845f
@@ -281,9 +281,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:13:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A20a9813b55eb795ac861/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A20a9813b55eb795ac861/download?source=1)
 - Delivery: original; IGS; 11816774 bytes
 - Delivery SHA-256: 20a9813b55eb795ac861258ce7cc239567587732ce38ef95c66b99250b69845f
 
@@ -291,7 +291,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 40LYE246\_23.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Aad7cfbfc329d54a966a6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/ad7cfbfc329d54a966a6)
 - Redistribution: unknown
 - Original SHA-256: ad7cfbfc329d54a966a61dd8d4b2e5aa4578a4158b442ed9a74682703eef4e06
@@ -300,9 +300,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Aad7cfbfc329d54a966a6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Aad7cfbfc329d54a966a6/download?source=1)
 - Delivery: original; SAT; 7218795 bytes
 - Delivery SHA-256: ad7cfbfc329d54a966a61dd8d4b2e5aa4578a4158b442ed9a74682703eef4e06
 
@@ -310,7 +310,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 40LYE246\_23.81
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Ab57e736ca9d8c6716a94/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/b57e736ca9d8c6716a94)
 - Redistribution: unknown
 - Original SHA-256: b57e736ca9d8c6716a94b40cfc2c658e82b8c81dceef3487fb2914ac57fa12c3
@@ -319,9 +319,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:38Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Ab57e736ca9d8c6716a94/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_23.81&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Ab57e736ca9d8c6716a94/download?source=1)
 - Delivery: original; SLDPRT; 2342912 bytes
 - Delivery SHA-256: b57e736ca9d8c6716a94b40cfc2c658e82b8c81dceef3487fb2914ac57fa12c3
 
@@ -329,7 +329,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 40LYE246\_25.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A121aeaf6a4109d31c082/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/121aeaf6a4109d31c082)
 - Redistribution: unknown
 - Original SHA-256: 121aeaf6a4109d31c082a826cc0af781b16957a9a7df0961c403173f828d9194
@@ -338,9 +338,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A121aeaf6a4109d31c082/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A121aeaf6a4109d31c082/download?source=1)
 - Delivery: original; SAT; 7441187 bytes
 - Delivery SHA-256: 121aeaf6a4109d31c082a826cc0af781b16957a9a7df0961c403173f828d9194
 
@@ -348,7 +348,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 40LYE246\_25.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A78b1cc36ffbc93f20568/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/78b1cc36ffbc93f20568)
 - Redistribution: unknown
 - Original SHA-256: 78b1cc36ffbc93f20568eca346b0a0d31d771fb8a178acb1deb24c2e47fc796d
@@ -357,9 +357,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:39Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A78b1cc36ffbc93f20568/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_25.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A78b1cc36ffbc93f20568/download?source=1)
 - Delivery: original; SLDPRT; 2364416 bytes
 - Delivery SHA-256: 78b1cc36ffbc93f20568eca346b0a0d31d771fb8a178acb1deb24c2e47fc796d
 
@@ -367,7 +367,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 40LYE246\_26.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A6f4362c613dca9f39275/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/6f4362c613dca9f39275)
 - Redistribution: unknown
 - Original SHA-256: 6f4362c613dca9f39275e41c32ad17cf551ee21cc73c45df350b650ead626b67
@@ -376,9 +376,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:13:20Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A6f4362c613dca9f39275/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A6f4362c613dca9f39275/download?source=1)
 - Delivery: original; IGS; 11926326 bytes
 - Delivery SHA-256: 6f4362c613dca9f39275e41c32ad17cf551ee21cc73c45df350b650ead626b67
 
@@ -386,7 +386,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 40LYE246\_26.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A111cc2eb9d8047a2893a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/111cc2eb9d8047a2893a)
 - Redistribution: unknown
 - Original SHA-256: 111cc2eb9d8047a2893a6628615f0e137cf4340f821e32e3fac7c35fc8266c6e
@@ -395,9 +395,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A111cc2eb9d8047a2893a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3A111cc2eb9d8047a2893a/download?source=1)
 - Delivery: original; SAT; 7426014 bytes
 - Delivery SHA-256: 111cc2eb9d8047a2893a6628615f0e137cf4340f821e32e3fac7c35fc8266c6e
 
@@ -405,7 +405,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 40LYE246\_26.06
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Af21b4bdd58d6ce75fff6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c/f21b4bdd58d6ce75fff6)
 - Redistribution: unknown
 - Original SHA-256: f21b4bdd58d6ce75fff64d309a7a6761844edff0038fb3b6f9ad0c3a892959c0
@@ -414,9 +414,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:39Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Af21b4bdd58d6ce75fff6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE246_26.06&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye246-23-81-dwg-2d-autocad-dwg-2000-11d4c1cd4c%3Af21b4bdd58d6ce75fff6/download?source=1)
 - Delivery: original; SLDPRT; 2367488 bytes
 - Delivery SHA-256: f21b4bdd58d6ce75fff64d309a7a6761844edff0038fb3b6f9ad0c3a892959c0
 

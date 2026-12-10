@@ -38,9 +38,9 @@ Use the manufacturer configuration named Straight Terminal Extension 3P G630-800
 
 - Manufacturer drawing identity: Straight Terminal Extension 3P G630-800 ([source](https://www.se.com/us/en/download/document/LA9G3603-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LA9G3603-CAD/))
-- Source document: LA9G3603-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=LA9G3603_2D-front.dxf&p_Doc_Ref=LA9G3603-CAD&p_enDocType=CAD))
-- Source document: LA9G3603-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=FR7_3P_STB_simplified_00.stp&p_Doc_Ref=LA9G3603-CAD&p_enDocType=CAD))
-- Source-model envelope: 188 × 90 × 10.3 mm ([source](https://download.se.com/files?p_File_Name=FR7_3P_STB_simplified_00.stp&p_Doc_Ref=LA9G3603-CAD&p_enDocType=CAD))
+- Source document: LA9G3603-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-straight-terminal-extension-3p-g630-800-1747e4bce4%3Ase-21bd7962afc2eb48547c/download?source=1))
+- Source document: LA9G3603-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-straight-terminal-extension-3p-g630-800-1747e4bce4%3Ase-4ddf5d3bd4c3f8fd6478/download?source=1))
+- Source-model envelope: 188 × 90 × 10.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-straight-terminal-extension-3p-g630-800-1747e4bce4%3Ase-4ddf5d3bd4c3f8fd6478/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LA9G3603-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9G3603_2D-front.dxf&p_Doc_Ref=LA9G3603-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-straight-terminal-extension-3p-g630-800-1747e4bce4%3Ase-21bd7962afc2eb48547c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-straight-terminal-extension-3p-g630-800-1747e4bce4/se-21bd7962afc2eb48547c)
 - Redistribution: unknown
 - Original SHA-256: 8b6a447f1b484c13d4a81df9ac5cc74fea2e33ffcde455b0b9e772ac6e9fe285
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G3603-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9G3603_2D-front.dxf&p_Doc_Ref=LA9G3603-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-straight-terminal-extension-3p-g630-800-1747e4bce4%3Ase-21bd7962afc2eb48547c/download?source=1)
 - Delivery: original; DXF; 19695 bytes
 - Delivery SHA-256: 8b6a447f1b484c13d4a81df9ac5cc74fea2e33ffcde455b0b9e772ac6e9fe285
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=FR7_3P_STB_simplified_00.stp&p_Doc_Ref=LA9G3603-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-straight-terminal-extension-3p-g630-800-1747e4bce4%3Ase-4ddf5d3bd4c3f8fd6478/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-straight-terminal-extension-3p-g630-800-1747e4bce4/se-4ddf5d3bd4c3f8fd6478)
 - Redistribution: unknown
 - Original SHA-256: 314d6032209a9eb3e964390ec310a7bbb3741641d12bc9b59ab22e7802746108
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G3603-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=FR7_3P_STB_simplified_00.stp&p_Doc_Ref=LA9G3603-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-straight-terminal-extension-3p-g630-800-1747e4bce4%3Ase-4ddf5d3bd4c3f8fd6478/download?source=1)
 - Delivery: original; STEP; 80255 bytes
 - Delivery SHA-256: 314d6032209a9eb3e964390ec310a7bbb3741641d12bc9b59ab22e7802746108
 

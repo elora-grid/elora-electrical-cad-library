@@ -36,7 +36,7 @@ Use the manufacturer configuration named 2085 ECR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 2085 ECR ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 15.7 × 59.1 × 96.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-ECR-STP-3D-CAD-Block.zip))
+- Source-model envelope: 15.7 × 59.1 × 96.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ecr-918b19a46a%3Anhp-199561/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-ECR-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ecr-918b19a46a%3Anhp-199594/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2085-ecr-918b19a46a/nhp-199594)
 - Redistribution: unknown
 - Original SHA-256: 0f4749f0982061d7e429890f1297453d1f43845c2ad754c3b8c4b482e0cca12f
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:09.823533+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-ECR-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ecr-918b19a46a%3Anhp-199594/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-ECR-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ecr-918b19a46a%3Anhp-199594/download?source=1)
 - Delivery: original; DXF; 145829 bytes
 - Delivery SHA-256: 0f4749f0982061d7e429890f1297453d1f43845c2ad754c3b8c4b482e0cca12f
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-ECR-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ecr-918b19a46a%3Anhp-199561/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2085-ecr-918b19a46a/nhp-199561)
 - Redistribution: unknown
 - Original SHA-256: ec3b22cff5cf8a1a96deb7c6da47b32006d7404978f5c803973f6423c4e7966f
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:47:47.289999+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-ECR-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ecr-918b19a46a%3Anhp-199561/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2085-ECR-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2085-ecr-918b19a46a%3Anhp-199561/download?source=1)
 - Delivery: original; ZIP; 270763 bytes
 - Delivery SHA-256: ec3b22cff5cf8a1a96deb7c6da47b32006d7404978f5c803973f6423c4e7966f
 

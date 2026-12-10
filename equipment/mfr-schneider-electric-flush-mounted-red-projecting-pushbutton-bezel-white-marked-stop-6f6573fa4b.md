@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted red projecting pushbutton
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted red projecting pushbutton bezel white marked STOP ([source](https://www.se.com/us/en/download/document/MCADID0002797_3D-CAD/))
-- Source document: MCADID0002797\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002797_2D-front.dxf&p_Doc_Ref=MCADID0002797_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002797\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002797_3D-simplified.stp&p_Doc_Ref=MCADID0002797_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.4 × 30.4 × 36.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002797_3D-simplified.stp&p_Doc_Ref=MCADID0002797_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002797\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-bezel-white-marked-stop-6f6573fa4b%3Ase-998c384cc6a7a1516ea1/download?source=1))
+- Source document: MCADID0002797\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-bezel-white-marked-stop-6f6573fa4b%3Ase-8cb42f32b32e16cb328b/download?source=1))
+- Source-model envelope: 36.4 × 30.4 × 36.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-bezel-white-marked-stop-6f6573fa4b%3Ase-8cb42f32b32e16cb328b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002797_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002797_2D-front.dxf&p_Doc_Ref=MCADID0002797_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-bezel-white-marked-stop-6f6573fa4b%3Ase-998c384cc6a7a1516ea1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-bezel-white-marked-stop-6f6573fa4b/se-998c384cc6a7a1516ea1)
 - Redistribution: unknown
 - Original SHA-256: 848990387eea9a8d6d282427d3f808def56fba24fda07366f7c70a2de5924f92
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002797_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002797_2D-front.dxf&p_Doc_Ref=MCADID0002797_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-bezel-white-marked-stop-6f6573fa4b%3Ase-998c384cc6a7a1516ea1/download?source=1)
 - Delivery: original; DXF; 102016 bytes
 - Delivery SHA-256: 848990387eea9a8d6d282427d3f808def56fba24fda07366f7c70a2de5924f92
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002797_3D-simplified.stp&p_Doc_Ref=MCADID0002797_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-bezel-white-marked-stop-6f6573fa4b%3Ase-8cb42f32b32e16cb328b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-bezel-white-marked-stop-6f6573fa4b/se-8cb42f32b32e16cb328b)
 - Redistribution: unknown
 - Original SHA-256: b722d7a603f15cf28305d48228eac3c41c7226c0c72945acaf5c47a4c67461e8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002797_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002797_3D-simplified.stp&p_Doc_Ref=MCADID0002797_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-bezel-white-marked-stop-6f6573fa4b%3Ase-8cb42f32b32e16cb328b/download?source=1)
 - Delivery: source-bundle; ZIP; 383334 bytes
 - Delivery SHA-256: 4656e2ba810a30d92ccf78c1fea3b28becc03c8d4eae01a9e7bf95263b49df2f
 

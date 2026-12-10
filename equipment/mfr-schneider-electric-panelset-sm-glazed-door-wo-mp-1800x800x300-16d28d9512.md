@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SM - glazed door wo/mp 1800x80
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SM - glazed door wo/mp 1800x800x300 ([source](https://www.se.com/us/en/download/document/NSYSM18830T_3D-CAD/))
-- Source document: NSYSM18830T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYSM18830T_2D-front.dxf&p_Doc_Ref=NSYSM18830T_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSM18830T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYSM18830T_3D-simplified.stp&p_Doc_Ref=NSYSM18830T_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 802 × 1804.1 × 340.5 mm ([source](https://download.se.com/files?p_File_Name=NSYSM18830T_3D-simplified.stp&p_Doc_Ref=NSYSM18830T_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSM18830T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-1800x800x300-16d28d9512%3Ase-4999cbc95d28db937d73/download?source=1))
+- Source document: NSYSM18830T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-1800x800x300-16d28d9512%3Ase-8b1c509493a07f599b0e/download?source=1))
+- Source-model envelope: 802 × 1804.1 × 340.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-1800x800x300-16d28d9512%3Ase-8b1c509493a07f599b0e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSM18830T_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSM18830T_2D-front.dxf&p_Doc_Ref=NSYSM18830T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-1800x800x300-16d28d9512%3Ase-4999cbc95d28db937d73/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-1800x800x300-16d28d9512/se-4999cbc95d28db937d73)
 - Redistribution: unknown
 - Original SHA-256: f5a3cc1a3d73d6a133e3d8fa90ad94c14cff2949104814d5cd8edafbba40d151
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSM18830T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSM18830T_2D-front.dxf&p_Doc_Ref=NSYSM18830T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-1800x800x300-16d28d9512%3Ase-4999cbc95d28db937d73/download?source=1)
 - Delivery: original; DXF; 29643 bytes
 - Delivery SHA-256: f5a3cc1a3d73d6a133e3d8fa90ad94c14cff2949104814d5cd8edafbba40d151
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSM18830T_3D-simplified.stp&p_Doc_Ref=NSYSM18830T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-1800x800x300-16d28d9512%3Ase-8b1c509493a07f599b0e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-1800x800x300-16d28d9512/se-8b1c509493a07f599b0e)
 - Redistribution: unknown
 - Original SHA-256: 3f1d063ee9d28a7d09f1953d699a63a5497b6e668f5915b8e6472509d5459852
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSM18830T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSM18830T_3D-simplified.stp&p_Doc_Ref=NSYSM18830T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-1800x800x300-16d28d9512%3Ase-8b1c509493a07f599b0e/download?source=1)
 - Delivery: source-bundle; ZIP; 690806 bytes
 - Delivery SHA-256: 09f91526101ec01438ccbfe05084ae917025a894ddb68b422c5c180fd4ac1963
 

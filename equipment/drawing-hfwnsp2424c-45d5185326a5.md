@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains HFWNSP2424C.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/encsubpanels.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-hfwnsp2424c-45d5185326a5%3Acad-hfwnsp2424c-dwg-931e47c9df61ef/download?source=1)
 - Archive member: HFWNSP2424C.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

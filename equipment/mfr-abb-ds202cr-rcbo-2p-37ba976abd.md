@@ -39,8 +39,8 @@ DS202CR 2D CAD Drawing
 - Manufacturer configuration: DS202CR 2D CAD Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0592&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: DS202CR RCBO 2P ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0592&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 2P ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0592&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108467A0592; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0592&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: 9AKK108467A0585; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0585&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
+- Source document: 9AKK108467A0592; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds202cr-rcbo-2p-37ba976abd%3Aabb-4912cf785cad5e6f8ebd/download?source=1))
+- Source document: 9AKK108467A0585; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds202cr-rcbo-2p-37ba976abd%3Aabb-2928c8b8eda34eb3fe3a/download?source=1))
 
 ## What the equipment does
 
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0592&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds202cr-rcbo-2p-37ba976abd%3Aabb-4912cf785cad5e6f8ebd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ds202cr-rcbo-2p-37ba976abd/abb-4912cf785cad5e6f8ebd)
 - Redistribution: unknown
 - Original SHA-256: 90a0a84f9bb6ac9815982ab2c4e7cf37311a993a413145d3d7b8d57194082da5
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0592&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0592&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds202cr-rcbo-2p-37ba976abd%3Aabb-4912cf785cad5e6f8ebd/download?source=1)
 - Delivery: original; DWG; 440693 bytes
 - Delivery SHA-256: 90a0a84f9bb6ac9815982ab2c4e7cf37311a993a413145d3d7b8d57194082da5
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108467A0592.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0592&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds202cr-rcbo-2p-37ba976abd%3Aabb-4912cf785cad5e6f8ebd/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 90a0a84f9bb6ac9815982ab2c4e7cf37311a993a413145d3d7b8d57194082da5
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0592&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0592&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds202cr-rcbo-2p-37ba976abd%3Aabb-4912cf785cad5e6f8ebd/download?source=1)
 - Delivery: converted; DXF; 1807018 bytes
 - Delivery SHA-256: 05610a91ed1239f6a3a0ed6738f952dc36574e7c2cf35a788b457ffeb1b191bd
 
@@ -138,7 +138,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0585&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds202cr-rcbo-2p-37ba976abd%3Aabb-2928c8b8eda34eb3fe3a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ds202cr-rcbo-2p-37ba976abd/abb-2928c8b8eda34eb3fe3a)
 - Redistribution: unknown
 - Original SHA-256: fd78f509fed8c1cdcd1555a63d86ed80624aa93c580356820c0b62710edd7e57
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0585&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0585&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds202cr-rcbo-2p-37ba976abd%3Aabb-2928c8b8eda34eb3fe3a/download?source=1)
 - Delivery: original; PDF; 358985 bytes
 - Delivery SHA-256: fd78f509fed8c1cdcd1555a63d86ed80624aa93c580356820c0b62710edd7e57
 

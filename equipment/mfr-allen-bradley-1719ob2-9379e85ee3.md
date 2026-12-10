@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1719OB2.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1719OB2 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 110.2 × 16 × 100 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1719OB2-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 110.2 × 16 × 100 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1719ob2-9379e85ee3%3Anhp-205947/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1719OB2-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1719ob2-9379e85ee3%3Anhp-205947/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1719ob2-9379e85ee3/nhp-205947)
 - Redistribution: unknown
 - Original SHA-256: a4b7537516e7dc1d9456e70eed32e79a37330995849b2e599cb7da8a835c0402
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:47:46.963193+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1719OB2-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1719ob2-9379e85ee3%3Anhp-205947/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1719OB2-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1719ob2-9379e85ee3%3Anhp-205947/download?source=1)
 - Delivery: original; ZIP; 270093 bytes
 - Delivery SHA-256: a4b7537516e7dc1d9456e70eed32e79a37330995849b2e599cb7da8a835c0402
 

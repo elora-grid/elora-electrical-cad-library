@@ -37,8 +37,8 @@ Use the manufacturer configuration named OS400DS04K.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OS400DS04K ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS400DS04K.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 229.6 × 205.7 × 377.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: OS400DS04K.IGS ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400ds04k-e8da980cfc%3Aabb-6f1a1ebfb4ad157de64c/download?source=1))
+- Source-model envelope: 229.6 × 205.7 × 377.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400ds04k-e8da980cfc%3Aabb-6f1a1ebfb4ad157de64c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400ds04k-e8da980cfc%3Aabb-6f1a1ebfb4ad157de64c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400ds04k-e8da980cfc/abb-6f1a1ebfb4ad157de64c)
 - Redistribution: unknown
 - Original SHA-256: 3b0f6f0871fc45af8d5d35373654ac588c108ed96ced71d936c8db5d1dad7f4b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400ds04k-e8da980cfc%3Aabb-6f1a1ebfb4ad157de64c/download?source=1)
 - Delivery: source-bundle; ZIP; 274979 bytes
 - Delivery SHA-256: 80661771743a45613e92bc5a18c3055fa75241643013fca27829bc1c70c06f50
 

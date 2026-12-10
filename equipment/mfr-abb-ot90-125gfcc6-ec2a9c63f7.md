@@ -39,8 +39,8 @@ OT125GFCC6A, OT125GFCC6T, OT90GFCC6A, OT90GFCC6T, igs-file
 
 - Manufacturer configuration: OT125GFCC6A, OT125GFCC6T, OT90GFCC6A, OT90GFCC6T, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GFCC6_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT90..125GFCC6 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GFCC6_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT90-125GFCC6\_STEP.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GFCC6_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 379 × 559 × 225.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GFCC6_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT90-125GFCC6\_STEP.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot90-125gfcc6-ec2a9c63f7%3Aabb-f7e4a2e02d96c982d7b7/download?source=1))
+- Source-model envelope: 379 × 559 × 225.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot90-125gfcc6-ec2a9c63f7%3Aabb-f7e4a2e02d96c982d7b7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GFCC6_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GFCC6_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot90-125gfcc6-ec2a9c63f7%3Aabb-f7e4a2e02d96c982d7b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot90-125gfcc6-ec2a9c63f7/abb-f7e4a2e02d96c982d7b7)
 - Redistribution: unknown
 - Original SHA-256: ba549341e8262669eed02c89d9d52e4d9cc60f7b3a4325320ba55dcfd4a2433c
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GFCC6_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GFCC6_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot90-125gfcc6-ec2a9c63f7%3Aabb-f7e4a2e02d96c982d7b7/download?source=1)
 - Delivery: source-bundle; ZIP; 211105 bytes
 - Delivery SHA-256: 8bacdf2a310a397ba02b355140d148b573000ba93dc8fc8cf5455822482a76f1
 

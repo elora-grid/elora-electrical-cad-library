@@ -37,8 +37,8 @@ Use the manufacturer configuration named PM5570 Meter, 2 ethernet, up to 63th H,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM5570 Meter, 2 ethernet, up to 63th H, 1,1M 2DI/2AI/2DO 52 alarms ([source](https://www.se.com/us/en/download/document/METSEPM5580_3D/))
-- Source document: METSEPM5580\_3D; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5580_3D&p_enDocType=CAD))
-- Source-model envelope: 110.1 × 105.5 × 93.9 mm ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5580_3D&p_enDocType=CAD))
+- Source document: METSEPM5580\_3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5570-meter-2-ethernet-up-to-63th-h-1-1m-2di-2ai-2do-52-alarms-c42a6d6d2d%3Ase-e2b31068060877d0f51c/download?source=1))
+- Source-model envelope: 110.1 × 105.5 × 93.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5570-meter-2-ethernet-up-to-63th-h-1-1m-2di-2ai-2do-52-alarms-c42a6d6d2d%3Ase-e2b31068060877d0f51c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEPM5580_3D/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=METSEPM5580_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5570-meter-2-ethernet-up-to-63th-h-1-1m-2di-2ai-2do-52-alarms-c42a6d6d2d%3Ase-e2b31068060877d0f51c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5570-meter-2-ethernet-up-to-63th-h-1-1m-2di-2ai-2do-52-alarms-c42a6d6d2d/se-e2b31068060877d0f51c)
 - Redistribution: unknown
 - Original SHA-256: 638524360695a1261174e81008963fb064f746d0b9382e1a789509665eadf41b
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEPM5580_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=METSEPM5580_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5570-meter-2-ethernet-up-to-63th-h-1-1m-2di-2ai-2do-52-alarms-c42a6d6d2d%3Ase-e2b31068060877d0f51c/download?source=1)
 - Delivery: source-bundle; ZIP; 809514 bytes
 - Delivery SHA-256: f45fbbff2899c3d4944c31d0e854540a9e7c561215a53e995c815ff1f5336570
 

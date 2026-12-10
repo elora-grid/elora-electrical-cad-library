@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10006/TBI-FS_LOD200_AllSizes.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-tbi-fs-fans%3Agreenheck-tbi-fs-lod200-allsizes-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-tbi-fs-fans/greenheck-tbi-fs-lod200-allsizes-zip)
 - Redistribution: unknown
 - Original SHA-256: be66bdd376cc1a6244871bcc6f0858656c7ae15169eb5b7a544e70f0d1d86929
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 3D CAD geometry
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/TBI-FS-Inline-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-tbi-fs-fans%3Agreenheck-tbi-fs-inline-3d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-tbi-fs-fans/greenheck-tbi-fs-inline-3d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 6071040fbdb08d3da85ddd64ce3e2c957b5520248edf46f24238f1135131ab1b
@@ -140,7 +140,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (TBI-FS-Inline-3D.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/TBI-FS-Inline-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-tbi-fs-fans%3Agreenheck-tbi-fs-inline-3d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6071040fbdb08d3da85ddd64ce3e2c957b5520248edf46f24238f1135131ab1b
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimensional CAD
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/TBI-FS-Inline-3-24.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-tbi-fs-fans%3Agreenheck-tbi-fs-inline-3-24-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-tbi-fs-fans/greenheck-tbi-fs-inline-3-24-dwg)
 - Redistribution: unknown
 - Original SHA-256: 09348b013db22814ac7896d8a1d380c57a65758066cc225be25d411d8f71c3fd
@@ -180,7 +180,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (TBI-FS-Inline-3-24.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/TBI-FS-Inline-3-24.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-tbi-fs-fans%3Agreenheck-tbi-fs-inline-3-24-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 09348b013db22814ac7896d8a1d380c57a65758066cc225be25d411d8f71c3fd

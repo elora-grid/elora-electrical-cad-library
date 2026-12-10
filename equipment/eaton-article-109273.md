@@ -2,7 +2,7 @@
 
 Eaton PFGCM-25/2/003-A — Residual current circuit breaker (RCCB), 25A, 2pole, 30mA, type A. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109273) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-109273.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-109273.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/cbb5b94f-fdb9-4686-a803-4d0a86a637c2/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109273) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-109273.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-109273.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109273)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 109273 ([source](https://ecat.eaton.com/downloads/cbb5b94f-fdb9-4686-a803-4d0a86a637c2/cad_files_001.zip))
-- Manufacturer type: PFGCM-25/2/003-A ([source](https://ecat.eaton.com/downloads/cbb5b94f-fdb9-4686-a803-4d0a86a637c2/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/cbb5b94f-fdb9-4686-a803-4d0a86a637c2/cad_files_001.zip))
+- Manufacturer reference: 109273 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109273))
+- Manufacturer type: PFGCM-25/2/003-A ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109273))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109273))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-residual-current-circuit-breakers-mcad-3d-models-pfgcm-2p.stp to place
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/cbb5b94f-fdb9-4686-a803-4d0a86a637c2/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/cbb5b94f-fdb9-4686-a803-4d0a86a637c2/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109273)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-residual-current-circuit-breakers-mcad-3d-models-pfgcm-2p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109273%3Anative-05c7891edde7f0162812ba30-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-109273/native-05c7891edde7f0162812ba30-step)
 - Redistribution: unknown
 - Original SHA-256: 05c7891edde7f0162812ba303272a1cf4aeec8a5376e615ec99b35ba5eff347b
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-residual-current-circuit-breakers-mcad-3d-models-pfgcm-2p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109273%3Anative-05c7891edde7f0162812ba30-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-residual-current-circuit-breakers-mcad-3d-models-pfgcm-2p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109273%3Anative-05c7891edde7f0162812ba30-step/download?source=1)
 - Delivery: source-bundle; ZIP; 48361 bytes
 - Delivery SHA-256: bfec461b1ca962aac2eef69d7b0a56b6916a901d5715544f0d15f31fd4742be2
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-residual-current-circuit-breakers-mcad-drawings-pfgcm-2p.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109273%3Anative-ccaacc600c322871280902b9-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-109273/native-ccaacc600c322871280902b9-dwg)
 - Redistribution: unknown
 - Original SHA-256: ccaacc600c322871280902b92b6adf4c4f5668a6032fa25c0d7a30dd5a33f016
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-residual-current-circuit-breakers-mcad-drawings-pfgcm-2p.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109273%3Anative-ccaacc600c322871280902b9-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-residual-current-circuit-breakers-mcad-drawings-pfgcm-2p.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-109273%3Anative-ccaacc600c322871280902b9-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 430364 bytes
 - Delivery SHA-256: 21fb3c4c2b480246663d4c43511607a7266546e29ecffdfd843e24885ce0951c
 

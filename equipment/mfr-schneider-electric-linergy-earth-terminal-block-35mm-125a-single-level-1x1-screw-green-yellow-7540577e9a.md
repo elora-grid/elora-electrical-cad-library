@@ -36,9 +36,9 @@ Use the manufacturer configuration named Linergy earth terminal block - 35mm² 1
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Linergy earth terminal block - 35mm² 125A single-level 1x1 screw - green-yellow ([source](https://www.se.com/us/en/download/document/MCADPE0010586_3D-CAD/))
-- Source document: MCADPE0010586\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010586_2D-front.dxf&p_Doc_Ref=MCADPE0010586_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010586\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010586_3D-simplified.stp&p_Doc_Ref=MCADPE0010586_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 16 × 65 × 60 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010586_3D-simplified.stp&p_Doc_Ref=MCADPE0010586_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010586\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-35mm-125a-single-level-1x1-screw-green-yellow-7540577e9a%3Ase-c1dc0b283de8aaa255e1/download?source=1))
+- Source document: MCADPE0010586\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-35mm-125a-single-level-1x1-screw-green-yellow-7540577e9a%3Ase-409e1612988fce07ea95/download?source=1))
+- Source-model envelope: 16 × 65 × 60 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-35mm-125a-single-level-1x1-screw-green-yellow-7540577e9a%3Ase-409e1612988fce07ea95/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010586_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010586_2D-front.dxf&p_Doc_Ref=MCADPE0010586_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-35mm-125a-single-level-1x1-screw-green-yellow-7540577e9a%3Ase-c1dc0b283de8aaa255e1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-earth-terminal-block-35mm-125a-single-level-1x1-screw-green-yellow-7540577e9a/se-c1dc0b283de8aaa255e1)
 - Redistribution: unknown
 - Original SHA-256: ebcb115d1a18283360c957b11767f9b29ad1bcddaef5ded5f09af1f9b493a67b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010586_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010586_2D-front.dxf&p_Doc_Ref=MCADPE0010586_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-35mm-125a-single-level-1x1-screw-green-yellow-7540577e9a%3Ase-c1dc0b283de8aaa255e1/download?source=1)
 - Delivery: original; DXF; 17810 bytes
 - Delivery SHA-256: ebcb115d1a18283360c957b11767f9b29ad1bcddaef5ded5f09af1f9b493a67b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010586_3D-simplified.stp&p_Doc_Ref=MCADPE0010586_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-35mm-125a-single-level-1x1-screw-green-yellow-7540577e9a%3Ase-409e1612988fce07ea95/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-earth-terminal-block-35mm-125a-single-level-1x1-screw-green-yellow-7540577e9a/se-409e1612988fce07ea95)
 - Redistribution: unknown
 - Original SHA-256: 382cc1151405fa36d14a6239c3115b4f6b726d7abca01820989c053fcbc9c638
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010586_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010586_3D-simplified.stp&p_Doc_Ref=MCADPE0010586_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-earth-terminal-block-35mm-125a-single-level-1x1-screw-green-yellow-7540577e9a%3Ase-409e1612988fce07ea95/download?source=1)
 - Delivery: source-bundle; ZIP; 54514 bytes
 - Delivery SHA-256: 4bca23a4df345b592c063b20567c3a1a94e8cf2ff7d25e953ce9902ac8533898
 

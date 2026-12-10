@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003603_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsd3710p20%3Anative-5f35848fc9de98f1ff3d8682-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsd3710p20/native-5f35848fc9de98f1ff3d8682-step)
 - Redistribution: unknown
 - Original SHA-256: 5f35848fc9de98f1ff3d8682d7ddc3c4a6466849665e1f36ab9084eae67b27be
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/dk/en/product/reference/XCSD3710P20)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003603_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsd3710p20%3Anative-5f35848fc9de98f1ff3d8682-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/dk/en/product/reference/XCSD3710P20)
 - Delivery: original; STEP; 197222 bytes
 - Delivery SHA-256: 5f35848fc9de98f1ff3d8682d7ddc3c4a6466849665e1f36ab9084eae67b27be
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003603_3D-CAD_4?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsd3710p20%3Anative-a214ce19f29f295d13638a6e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsd3710p20/native-a214ce19f29f295d13638a6e-dwg)
 - Redistribution: unknown
 - Original SHA-256: a214ce19f29f295d13638a6eb4d5460da7be81fc2a1264ae044a99a066a84e06
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/dk/en/product/reference/XCSD3710P20)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003603_3D-CAD_4?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsd3710p20%3Anative-a214ce19f29f295d13638a6e-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/dk/en/product/reference/XCSD3710P20)
 - Delivery: original; DWG; 19672 bytes
 - Delivery SHA-256: a214ce19f29f295d13638a6eb4d5460da7be81fc2a1264ae044a99a066a84e06

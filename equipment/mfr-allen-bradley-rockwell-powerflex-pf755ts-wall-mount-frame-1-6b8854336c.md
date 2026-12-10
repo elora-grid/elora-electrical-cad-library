@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Rockwell-Powerflex-PF755TS-Wall-Mount-Frame-1-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-1-6b8854336c%3Anative-7d83809aa7eddc3061a7492d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-1-6b8854336c/native-7d83809aa7eddc3061a7492d-step)
 - Redistribution: unknown
 - Original SHA-256: 7d83809aa7eddc3061a7492d07a3e52ef1060e6e605917437c8e17751331d9df
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Rockwell-Powerflex-PF755TS-Wall-Mount-Frame-1-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-1-6b8854336c%3Anative-7d83809aa7eddc3061a7492d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Rockwell-Powerflex-PF755TS-Wall-Mount-Frame-1-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-1-6b8854336c%3Anative-7d83809aa7eddc3061a7492d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1268485 bytes
 - Delivery SHA-256: be511e95acf838612e14b86b3d28e8a1022e487eefcb4b1c50c39386b3504f4b
 

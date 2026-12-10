@@ -38,9 +38,9 @@ Use the manufacturer configuration named Cable terminal block 3P for D115-170C.
 
 - Manufacturer drawing identity: Cable terminal block 3P for D115-170C ([source](https://www.se.com/us/en/download/document/LAD91703C_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LAD91703C_3D-CAD/))
-- Source document: LAD91703C\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LAD91703C_2D-front.dxf&p_Doc_Ref=LAD91703C_3D-CAD&p_enDocType=CAD))
-- Source document: LAD91703C\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LAD91703C_3D-simplified.stp&p_Doc_Ref=LAD91703C_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 97 × 61.2 × 96 mm ([source](https://download.se.com/files?p_File_Name=LAD91703C_3D-simplified.stp&p_Doc_Ref=LAD91703C_3D-CAD&p_enDocType=CAD))
+- Source document: LAD91703C\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cable-terminal-block-3p-for-d115-170c-12ff5e7361%3Ase-5be32a5f45c80bc27b3c/download?source=1))
+- Source document: LAD91703C\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cable-terminal-block-3p-for-d115-170c-12ff5e7361%3Ase-6400f31d484a9ff3d214/download?source=1))
+- Source-model envelope: 97 × 61.2 × 96 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cable-terminal-block-3p-for-d115-170c-12ff5e7361%3Ase-6400f31d484a9ff3d214/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LAD91703C_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD91703C_2D-front.dxf&p_Doc_Ref=LAD91703C_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cable-terminal-block-3p-for-d115-170c-12ff5e7361%3Ase-5be32a5f45c80bc27b3c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-cable-terminal-block-3p-for-d115-170c-12ff5e7361/se-5be32a5f45c80bc27b3c)
 - Redistribution: unknown
 - Original SHA-256: c66ce9bf316ed1a0069a13f974472926908f129c095d53aaf19913b512ffd765
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD91703C_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD91703C_2D-front.dxf&p_Doc_Ref=LAD91703C_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cable-terminal-block-3p-for-d115-170c-12ff5e7361%3Ase-5be32a5f45c80bc27b3c/download?source=1)
 - Delivery: original; DXF; 38882 bytes
 - Delivery SHA-256: c66ce9bf316ed1a0069a13f974472926908f129c095d53aaf19913b512ffd765
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD91703C_3D-simplified.stp&p_Doc_Ref=LAD91703C_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cable-terminal-block-3p-for-d115-170c-12ff5e7361%3Ase-6400f31d484a9ff3d214/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-cable-terminal-block-3p-for-d115-170c-12ff5e7361/se-6400f31d484a9ff3d214)
 - Redistribution: unknown
 - Original SHA-256: 002492dd9608e89e0e933d90f8c6c6246105d9d575441f957db2d97c92b99a88
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD91703C_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD91703C_3D-simplified.stp&p_Doc_Ref=LAD91703C_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cable-terminal-block-3p-for-d115-170c-12ff5e7361%3Ase-6400f31d484a9ff3d214/download?source=1)
 - Delivery: source-bundle; ZIP; 134022 bytes
 - Delivery SHA-256: 3895e37f21dc0f9cb710cf8f6caa1d849a85744d97b468d3a5d1f4b006f22bd3
 

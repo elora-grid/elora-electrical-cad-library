@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005134_2D-front.dxf&p_Doc_Ref=MCADPD0005134_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-sb111975-3d-simplified-cd9acf8c8e%3Anative-ef39afb014c2c0629f1cc6fd-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-sb111975-3d-simplified-cd9acf8c8e/native-ef39afb014c2c0629f1cc6fd-dxf)
 - Redistribution: unknown
 - Original SHA-256: ef39afb014c2c0629f1cc6fdf37b2a9b3461e001bb934f3083b0cfb5d27fe5c3
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005134_2D-front.dxf&p_Doc_Ref=MCADPD0005134_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-sb111975-3d-simplified-cd9acf8c8e%3Anative-ef39afb014c2c0629f1cc6fd-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005134_2D-front.dxf&p_Doc_Ref=MCADPD0005134_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-sb111975-3d-simplified-cd9acf8c8e%3Anative-ef39afb014c2c0629f1cc6fd-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 47628 bytes
 - Delivery SHA-256: 514936c2ac2c9dce553392ebb98ccdc08bd7cc778d154d8bf9600af0ead5f3b1
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005134_3D-simplified.stp&p_Doc_Ref=MCADPD0005134_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-sb111975-3d-simplified-cd9acf8c8e%3Anative-a91f1b5885987a8069eaea9e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-sb111975-3d-simplified-cd9acf8c8e/native-a91f1b5885987a8069eaea9e-step)
 - Redistribution: unknown
 - Original SHA-256: a91f1b5885987a8069eaea9ecd25f5c1724982f88c51a182aaee3caca24864e9
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005134_3D-simplified.stp&p_Doc_Ref=MCADPD0005134_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-sb111975-3d-simplified-cd9acf8c8e%3Anative-a91f1b5885987a8069eaea9e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005134_3D-simplified.stp&p_Doc_Ref=MCADPD0005134_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-sb111975-3d-simplified-cd9acf8c8e%3Anative-a91f1b5885987a8069eaea9e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2192348 bytes
 - Delivery SHA-256: 58e1de4539d27b0ac1440949e82e4e74c7677b2c25b0302a238c0df72aaff0b2
 

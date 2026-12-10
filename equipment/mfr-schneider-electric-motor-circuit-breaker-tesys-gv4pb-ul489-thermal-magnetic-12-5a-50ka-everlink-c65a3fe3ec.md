@@ -36,9 +36,9 @@ Use the manufacturer configuration named Motor Circuit Breaker TeSys GV4PB UL489
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Motor Circuit Breaker TeSys GV4PB UL489 Thermal/Magnetic 12.5A 50KA Everlink ([source](https://www.se.com/us/en/download/document/MCADPD0004050_3D-CAD/))
-- Source document: MCADPD0004050\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004050_2D-front.dxf&p_Doc_Ref=MCADPD0004050_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004050\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004050_3D-simplified.stp&p_Doc_Ref=MCADPD0004050_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 170.9 × 114.5 × 81 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004050_3D-simplified.stp&p_Doc_Ref=MCADPD0004050_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004050\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-tesys-gv4pb-ul489-thermal-magnetic-12-5a-50ka-everlink-c65a3fe3ec%3Ase-8ac036f83bfea07b49f8/download?source=1))
+- Source document: MCADPD0004050\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-tesys-gv4pb-ul489-thermal-magnetic-12-5a-50ka-everlink-c65a3fe3ec%3Ase-49a323814b518f48964a/download?source=1))
+- Source-model envelope: 170.9 × 114.5 × 81 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-tesys-gv4pb-ul489-thermal-magnetic-12-5a-50ka-everlink-c65a3fe3ec%3Ase-49a323814b518f48964a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004050_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004050_2D-front.dxf&p_Doc_Ref=MCADPD0004050_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-tesys-gv4pb-ul489-thermal-magnetic-12-5a-50ka-everlink-c65a3fe3ec%3Ase-8ac036f83bfea07b49f8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-motor-circuit-breaker-tesys-gv4pb-ul489-thermal-magnetic-12-5a-50ka-everlink-c65a3fe3ec/se-8ac036f83bfea07b49f8)
 - Redistribution: unknown
 - Original SHA-256: 0f5b462bffdb6b4812da1f5c9f35d69b9b784a8aedd1c1e198e3fa404fefd091
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004050_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004050_2D-front.dxf&p_Doc_Ref=MCADPD0004050_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-tesys-gv4pb-ul489-thermal-magnetic-12-5a-50ka-everlink-c65a3fe3ec%3Ase-8ac036f83bfea07b49f8/download?source=1)
 - Delivery: original; DXF; 34809 bytes
 - Delivery SHA-256: 0f5b462bffdb6b4812da1f5c9f35d69b9b784a8aedd1c1e198e3fa404fefd091
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004050_3D-simplified.stp&p_Doc_Ref=MCADPD0004050_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-tesys-gv4pb-ul489-thermal-magnetic-12-5a-50ka-everlink-c65a3fe3ec%3Ase-49a323814b518f48964a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-motor-circuit-breaker-tesys-gv4pb-ul489-thermal-magnetic-12-5a-50ka-everlink-c65a3fe3ec/se-49a323814b518f48964a)
 - Redistribution: unknown
 - Original SHA-256: a630b613945195784a1c0660ff34161dcc8d0d0f8fd1e67de114a24baf37a36b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004050_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004050_3D-simplified.stp&p_Doc_Ref=MCADPD0004050_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-motor-circuit-breaker-tesys-gv4pb-ul489-thermal-magnetic-12-5a-50ka-everlink-c65a3fe3ec%3Ase-49a323814b518f48964a/download?source=1)
 - Delivery: source-bundle; ZIP; 289395 bytes
 - Delivery SHA-256: 1b3648938e9c14efc56481354f9d68fcd258c8a484116ba5e5fcb1d5c34ac4ac
 

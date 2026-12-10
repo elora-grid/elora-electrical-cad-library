@@ -37,7 +37,7 @@ SpaceLogic Modbus Glass Touch Panel, Thermostat with 8 buttons
 
 - Manufacturer configuration: SpaceLogic Modbus Glass Touch Panel, Thermostat with 8 buttons ([source](https://www.se.com/us/en/download/document/SLGM08TH_CAD/))
 - Manufacturer drawing identity: SLGM08TH file ([source](https://www.se.com/us/en/download/document/SLGM08TH_CAD/))
-- Source document: SLGM08TH\_CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=SLGM08TH_CAD&p_enDocType=CAD))
+- Source document: SLGM08TH\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm08th-file-105b99621e%3Ase-ebd04603bf30d4d0df2f/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=SLGM08TH_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm08th-file-105b99621e%3Ase-ebd04603bf30d4d0df2f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-slgm08th-file-105b99621e/se-ebd04603bf30d4d0df2f)
 - Redistribution: unknown
 - Original SHA-256: 8bafa66d172306b63bac65ec06ebeab5c150a76891ccd6ff7765d76c62c3b915
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SLGM08TH_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SLGM08TH_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm08th-file-105b99621e%3Ase-ebd04603bf30d4d0df2f/download?source=1)
 - Delivery: original; DWG; 628316 bytes
 - Delivery SHA-256: 8bafa66d172306b63bac65ec06ebeab5c150a76891ccd6ff7765d76c62c3b915
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SLGM08TH.dwg).
-- [Official source](https://download.se.com/files?p_Doc_Ref=SLGM08TH_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm08th-file-105b99621e%3Ase-ebd04603bf30d4d0df2f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 8bafa66d172306b63bac65ec06ebeab5c150a76891ccd6ff7765d76c62c3b915
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SLGM08TH_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SLGM08TH_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm08th-file-105b99621e%3Ase-ebd04603bf30d4d0df2f/download?source=1)
 - Delivery: converted; DXF; 2744011 bytes
 - Delivery SHA-256: 3172d4f0581037e631d0fc08ae943f25ab31bdda16d29ae244517240d66e0dfd
 

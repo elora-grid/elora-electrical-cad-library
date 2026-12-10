@@ -36,9 +36,9 @@ Use the manufacturer configuration named Network Option Ethernet M580 / Network 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Network Option Ethernet M580 / Network Option Switch ([source](https://www.se.com/us/en/download/document/MCADID0000200_3D-CAD/))
-- Source document: MCADID0000200\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0000200_2D-front.dxf&p_Doc_Ref=MCADID0000200_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0000200\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0000200_3D-simplified.stp&p_Doc_Ref=MCADID0000200_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 32 × 103.8 × 105.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0000200_3D-simplified.stp&p_Doc_Ref=MCADID0000200_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0000200\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-network-option-ethernet-m580-network-option-switch-0965df94e2%3Ase-5d2e6f31b0d1c127221e/download?source=1))
+- Source document: MCADID0000200\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-network-option-ethernet-m580-network-option-switch-0965df94e2%3Ase-7452d96c96ed7d5c2963/download?source=1))
+- Source-model envelope: 32 × 103.8 × 105.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-network-option-ethernet-m580-network-option-switch-0965df94e2%3Ase-7452d96c96ed7d5c2963/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0000200_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0000200_2D-front.dxf&p_Doc_Ref=MCADID0000200_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-network-option-ethernet-m580-network-option-switch-0965df94e2%3Ase-5d2e6f31b0d1c127221e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-network-option-ethernet-m580-network-option-switch-0965df94e2/se-5d2e6f31b0d1c127221e)
 - Redistribution: unknown
 - Original SHA-256: 4860934bede1077c4cd95605b4cadc5f1720e703d04d0724e798dc7f0ddfcc4e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0000200_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0000200_2D-front.dxf&p_Doc_Ref=MCADID0000200_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-network-option-ethernet-m580-network-option-switch-0965df94e2%3Ase-5d2e6f31b0d1c127221e/download?source=1)
 - Delivery: original; DXF; 34478 bytes
 - Delivery SHA-256: 4860934bede1077c4cd95605b4cadc5f1720e703d04d0724e798dc7f0ddfcc4e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0000200_3D-simplified.stp&p_Doc_Ref=MCADID0000200_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-network-option-ethernet-m580-network-option-switch-0965df94e2%3Ase-7452d96c96ed7d5c2963/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-network-option-ethernet-m580-network-option-switch-0965df94e2/se-7452d96c96ed7d5c2963)
 - Redistribution: unknown
 - Original SHA-256: 6e65d1441a8f946aa51cae886517703a41acfb2cc87b98c9daf067245d9c134a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0000200_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0000200_3D-simplified.stp&p_Doc_Ref=MCADID0000200_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-network-option-ethernet-m580-network-option-switch-0965df94e2%3Ase-7452d96c96ed7d5c2963/download?source=1)
 - Delivery: source-bundle; ZIP; 130915 bytes
 - Delivery SHA-256: 616181f4a109e07e0a4a3dd12776c5357dd08d645cdefdcbd06f6e0499aa940b
 

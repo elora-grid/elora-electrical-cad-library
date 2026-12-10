@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 54V ([source](https://www.meanwell.com/Upload/PDF/HEP-185/HEP-185-SPEC.PDF#page=2))
-- Rated Current: 3.45A ([source](https://www.meanwell.com/Upload/PDF/HEP-185/HEP-185-SPEC.PDF#page=2))
-- Rated Power: 186.3W ([source](https://www.meanwell.com/Upload/PDF/HEP-185/HEP-185-SPEC.PDF#page=2))
+- Dc Voltage: 54V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-185-datasheet/download))
+- Rated Current: 3.45A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-185-datasheet/download))
+- Rated Power: 186.3W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-185-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HEP-185-3D.zip is the original MEAN WELL archive. Its 2 indexed drawing/model me
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HEP-185. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HEP-185/HEP-185-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-185-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HEP-185 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HEP-185/HEP-185-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hep-185-54%3Afamily-cad-a475af5f280e5ecb/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a475af5f280e5ecbd852385a00f2f24e5233a701485f6a1f4bfc1ad703838d5b

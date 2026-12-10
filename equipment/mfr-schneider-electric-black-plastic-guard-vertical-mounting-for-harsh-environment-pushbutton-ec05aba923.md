@@ -36,9 +36,9 @@ Use the manufacturer configuration named black plastic guard vertical mounting f
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: black plastic guard vertical mounting for harsh environment pushbutton ([source](https://www.se.com/us/en/download/document/MCADID0002869_3D-CAD/))
-- Source document: MCADID0002869\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002869_2D-front.dxf&p_Doc_Ref=MCADID0002869_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002869\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002869_3D-simplified.stp&p_Doc_Ref=MCADID0002869_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 47 × 22 × 39.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002869_3D-simplified.stp&p_Doc_Ref=MCADID0002869_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002869\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-plastic-guard-vertical-mounting-for-harsh-environment-pushbutton-ec05aba923%3Ase-fc1c8256a5adf17bc8eb/download?source=1))
+- Source document: MCADID0002869\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-plastic-guard-vertical-mounting-for-harsh-environment-pushbutton-ec05aba923%3Ase-9055c56a8f820b99223d/download?source=1))
+- Source-model envelope: 47 × 22 × 39.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-plastic-guard-vertical-mounting-for-harsh-environment-pushbutton-ec05aba923%3Ase-9055c56a8f820b99223d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002869_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002869_2D-front.dxf&p_Doc_Ref=MCADID0002869_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-plastic-guard-vertical-mounting-for-harsh-environment-pushbutton-ec05aba923%3Ase-fc1c8256a5adf17bc8eb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-plastic-guard-vertical-mounting-for-harsh-environment-pushbutton-ec05aba923/se-fc1c8256a5adf17bc8eb)
 - Redistribution: unknown
 - Original SHA-256: 3816c4add54942597a808af6efac68f4af09cd655ec5ef6b0c8553af438a9ea8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002869_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002869_2D-front.dxf&p_Doc_Ref=MCADID0002869_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-plastic-guard-vertical-mounting-for-harsh-environment-pushbutton-ec05aba923%3Ase-fc1c8256a5adf17bc8eb/download?source=1)
 - Delivery: original; DXF; 25855 bytes
 - Delivery SHA-256: 3816c4add54942597a808af6efac68f4af09cd655ec5ef6b0c8553af438a9ea8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002869_3D-simplified.stp&p_Doc_Ref=MCADID0002869_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-plastic-guard-vertical-mounting-for-harsh-environment-pushbutton-ec05aba923%3Ase-9055c56a8f820b99223d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-plastic-guard-vertical-mounting-for-harsh-environment-pushbutton-ec05aba923/se-9055c56a8f820b99223d)
 - Redistribution: unknown
 - Original SHA-256: b025a272feeee9df779b06207653fb6dbc3722791b93d592d136de8878ca7f5e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002869_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002869_3D-simplified.stp&p_Doc_Ref=MCADID0002869_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-plastic-guard-vertical-mounting-for-harsh-environment-pushbutton-ec05aba923%3Ase-9055c56a8f820b99223d/download?source=1)
 - Delivery: source-bundle; ZIP; 50123 bytes
 - Delivery SHA-256: 8778e79ae9a6966a1cb475ec2e692b012cee3264c649bc68a6b18e3e92a37ef6
 

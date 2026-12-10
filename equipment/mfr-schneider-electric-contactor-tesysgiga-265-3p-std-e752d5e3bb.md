@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LC1G265EHES207N_2D-front.dxf&p_Doc_Ref=LC1G265EHEN-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-3p-std-e752d5e3bb%3Anative-b1e1a45ec1309b5a5e073f6b-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-265-3p-std-e752d5e3bb/native-b1e1a45ec1309b5a5e073f6b-dxf)
 - Redistribution: unknown
 - Original SHA-256: b1e1a45ec1309b5a5e073f6beb429eba6a7be468479843d345fe6d81360905a0
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LC1G265EHES207N_2D-front.dxf&p_Doc_Ref=LC1G265EHEN-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-3p-std-e752d5e3bb%3Anative-b1e1a45ec1309b5a5e073f6b-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1G265EHES207N_2D-front.dxf&p_Doc_Ref=LC1G265EHEN-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-3p-std-e752d5e3bb%3Anative-b1e1a45ec1309b5a5e073f6b-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 30117 bytes
 - Delivery SHA-256: 56644e6880fccfe39992ad0e8830d9d2ed536da0662c2a4adfb8125393640508
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=fr6_265_330_3p_std_asm_20211210.stp&p_Doc_Ref=LC1G265EHEN-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-3p-std-e752d5e3bb%3Anative-b20179e93acea145dd9cc1c5-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-265-3p-std-e752d5e3bb/native-b20179e93acea145dd9cc1c5-step)
 - Redistribution: unknown
 - Original SHA-256: b20179e93acea145dd9cc1c5851e88f901f608938e93ecf2def8a1c4579479aa
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=fr6_265_330_3p_std_asm_20211210.stp&p_Doc_Ref=LC1G265EHEN-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-3p-std-e752d5e3bb%3Anative-b20179e93acea145dd9cc1c5-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=fr6_265_330_3p_std_asm_20211210.stp&p_Doc_Ref=LC1G265EHEN-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-3p-std-e752d5e3bb%3Anative-b20179e93acea145dd9cc1c5-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1266316 bytes
 - Delivery SHA-256: 2afb2357257bc0a892014d4bef0401e3fe8044cec0e9117799e623182cf553b0
 

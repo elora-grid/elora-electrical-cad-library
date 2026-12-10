@@ -48,7 +48,7 @@ Official 3D-design guide explains component downloads and manufacturer-authorise
 
 nVent ERIFLEX supplied the original files through https://www.nvent.com/en-gb/eriflex/products/nvent-eriflex-flexbus-system. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [nVent ERIFLEX official source](https://www.nvent.com/sites/default/files/acquiadam/assets/FleXbus_Diseno_3D-SP.pdf)
+- [nVent ERIFLEX official source](https://eloragrid.ai/tools/cad-library/equipment/nvent-flexbus)
 
 ## Choosing a file
 

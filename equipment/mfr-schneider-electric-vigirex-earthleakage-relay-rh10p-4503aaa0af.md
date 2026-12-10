@@ -36,9 +36,9 @@ Use the manufacturer configuration named Vigirex - EARTHLEAKAGE RELAY RH10P.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Vigirex - EARTHLEAKAGE RELAY RH10P ([source](https://www.se.com/us/en/download/document/MCADPP0002985_3D-CAD/))
-- Source document: MCADPP0002985\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0002985_2D-front.dxf&p_Doc_Ref=MCADPP0002985_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0002985\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0002985_3D-simplified.stp&p_Doc_Ref=MCADPP0002985_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 72 × 73.1 × 70.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0002985_3D-simplified.stp&p_Doc_Ref=MCADPP0002985_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0002985\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vigirex-earthleakage-relay-rh10p-4503aaa0af%3Ase-a1711dfeb05a97ab3f18/download?source=1))
+- Source document: MCADPP0002985\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vigirex-earthleakage-relay-rh10p-4503aaa0af%3Ase-bd601fd0b1fe87be298d/download?source=1))
+- Source-model envelope: 72 × 73.1 × 70.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vigirex-earthleakage-relay-rh10p-4503aaa0af%3Ase-bd601fd0b1fe87be298d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0002985_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0002985_2D-front.dxf&p_Doc_Ref=MCADPP0002985_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vigirex-earthleakage-relay-rh10p-4503aaa0af%3Ase-a1711dfeb05a97ab3f18/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vigirex-earthleakage-relay-rh10p-4503aaa0af/se-a1711dfeb05a97ab3f18)
 - Redistribution: unknown
 - Original SHA-256: ea92f1f33744b7630f90effad7baf96ba2cfbf1951a5c7da82c400b8e108dc29
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0002985_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0002985_2D-front.dxf&p_Doc_Ref=MCADPP0002985_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vigirex-earthleakage-relay-rh10p-4503aaa0af%3Ase-a1711dfeb05a97ab3f18/download?source=1)
 - Delivery: original; DXF; 24317 bytes
 - Delivery SHA-256: ea92f1f33744b7630f90effad7baf96ba2cfbf1951a5c7da82c400b8e108dc29
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0002985_3D-simplified.stp&p_Doc_Ref=MCADPP0002985_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vigirex-earthleakage-relay-rh10p-4503aaa0af%3Ase-bd601fd0b1fe87be298d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vigirex-earthleakage-relay-rh10p-4503aaa0af/se-bd601fd0b1fe87be298d)
 - Redistribution: unknown
 - Original SHA-256: 21357a495961fac59e6619950474c787f300d2b3e8d121536ca8420a01cb8dcd
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0002985_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0002985_3D-simplified.stp&p_Doc_Ref=MCADPP0002985_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vigirex-earthleakage-relay-rh10p-4503aaa0af%3Ase-bd601fd0b1fe87be298d/download?source=1)
 - Delivery: source-bundle; ZIP; 55751 bytes
 - Delivery SHA-256: 854dac6479de23ea951604713334fda57e14ac4af5f94148e6fc837e8ce0f7ca
 

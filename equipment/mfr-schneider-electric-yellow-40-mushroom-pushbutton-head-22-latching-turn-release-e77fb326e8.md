@@ -36,9 +36,9 @@ Use the manufacturer configuration named yellow Ø40 mushroom pushbutton head Ø
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: yellow Ø40 mushroom pushbutton head Ø22 latching turn release ([source](https://www.se.com/us/en/download/document/MCADID0002416_3D-CAD/))
-- Source document: MCADID0002416\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002416_2D-front.dxf&p_Doc_Ref=MCADID0002416_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002416\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002416_3D-simplified.stp&p_Doc_Ref=MCADID0002416_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 38.2 × 38.8 × 53.1 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002416_3D-simplified.stp&p_Doc_Ref=MCADID0002416_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002416\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-40-mushroom-pushbutton-head-22-latching-turn-release-e77fb326e8%3Ase-0b87a420a80d66499619/download?source=1))
+- Source document: MCADID0002416\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-40-mushroom-pushbutton-head-22-latching-turn-release-e77fb326e8%3Ase-5ec33b40b7683edcdac2/download?source=1))
+- Source-model envelope: 38.2 × 38.8 × 53.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-40-mushroom-pushbutton-head-22-latching-turn-release-e77fb326e8%3Ase-5ec33b40b7683edcdac2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002416_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002416_2D-front.dxf&p_Doc_Ref=MCADID0002416_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-40-mushroom-pushbutton-head-22-latching-turn-release-e77fb326e8%3Ase-0b87a420a80d66499619/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-yellow-40-mushroom-pushbutton-head-22-latching-turn-release-e77fb326e8/se-0b87a420a80d66499619)
 - Redistribution: unknown
 - Original SHA-256: 7f34a05a0fef5c65838c6f5aec8b497897b31f30fc3bf97e868bd5340bb6fd87
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002416_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002416_2D-front.dxf&p_Doc_Ref=MCADID0002416_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-40-mushroom-pushbutton-head-22-latching-turn-release-e77fb326e8%3Ase-0b87a420a80d66499619/download?source=1)
 - Delivery: original; DXF; 15536 bytes
 - Delivery SHA-256: 7f34a05a0fef5c65838c6f5aec8b497897b31f30fc3bf97e868bd5340bb6fd87
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002416_3D-simplified.stp&p_Doc_Ref=MCADID0002416_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-40-mushroom-pushbutton-head-22-latching-turn-release-e77fb326e8%3Ase-5ec33b40b7683edcdac2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-yellow-40-mushroom-pushbutton-head-22-latching-turn-release-e77fb326e8/se-5ec33b40b7683edcdac2)
 - Redistribution: unknown
 - Original SHA-256: 50b745a1e0c9dc85f849bbd83cb5871f1cfe6dcd8d433733eaedfab0a01a066f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002416_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002416_3D-simplified.stp&p_Doc_Ref=MCADID0002416_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-40-mushroom-pushbutton-head-22-latching-turn-release-e77fb326e8%3Ase-5ec33b40b7683edcdac2/download?source=1)
 - Delivery: source-bundle; ZIP; 23931 bytes
 - Delivery SHA-256: 92fb7bff1df2935d71a278c251887696bc62f3e6652979bd1b51aeaaac868f5d
 

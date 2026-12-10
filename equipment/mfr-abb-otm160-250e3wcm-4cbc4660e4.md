@@ -39,9 +39,9 @@ OTM160E3WCM, OTM160E3WCM230C, OTM200E3WCM, OTM200E3WCM230C, OTM250E3WCM, OTM250E
 
 - Manufacturer configuration: OTM160E3WCM, OTM160E3WCM230C, OTM200E3WCM, OTM200E3WCM230C, OTM250E3WCM, OTM250E3WCM230C, dxf-file, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303013F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTM160-250E3WCM ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303013F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC303013F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303013F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: OTM160-250E3WCM ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E3WCM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 170 × 180 × 297 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E3WCM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC303013F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm160-250e3wcm-4cbc4660e4%3Aabb-72375a88d28ff14872af/download?source=1))
+- Source document: OTM160-250E3WCM ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm160-250e3wcm-4cbc4660e4%3Aabb-26654c77784abc4982ce/download?source=1))
+- Source-model envelope: 170 × 180 × 297 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm160-250e3wcm-4cbc4660e4%3Aabb-26654c77784abc4982ce/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303013F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303013F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm160-250e3wcm-4cbc4660e4%3Aabb-72375a88d28ff14872af/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm160-250e3wcm-4cbc4660e4/abb-72375a88d28ff14872af)
 - Redistribution: unknown
 - Original SHA-256: bda34b0d9b1f55ac766d1290834aee49735168b46b37a5846b188a44edc83f3d
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303013F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303013F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm160-250e3wcm-4cbc4660e4%3Aabb-72375a88d28ff14872af/download?source=1)
 - Delivery: source-bundle; ZIP; 403267 bytes
 - Delivery SHA-256: f203b302c9aaceb8732cae0b5470b559f15c85adf07994e3627575f156000777
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E3WCM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm160-250e3wcm-4cbc4660e4%3Aabb-26654c77784abc4982ce/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm160-250e3wcm-4cbc4660e4/abb-26654c77784abc4982ce)
 - Redistribution: unknown
 - Original SHA-256: c265f7eb94fdf84740b3ddb2c90c108b7d083e0b88a384b5eff5dbd93ba2e424
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E3WCM&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E3WCM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm160-250e3wcm-4cbc4660e4%3Aabb-26654c77784abc4982ce/download?source=1)
 - Delivery: source-bundle; ZIP; 238081 bytes
 - Delivery SHA-256: 325c99d8df444ee14f375cea6efbb010d50f0b31000627acf67e6f7a0f30868d
 

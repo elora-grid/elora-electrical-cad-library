@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001741_2D-front.dxf&p_Doc_Ref=MCADID0001741_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-8-9-functions-1-s-100-h-24-240-vac-dc-1co-spring-terminal-af5a7f977c%3Anative-f09690236cae18d0e4dae23f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-time-delay-relay-8-9-functions-1-s-100-h-24-240-vac-dc-1co-spring-terminal-af5a7f977c/native-f09690236cae18d0e4dae23f-dxf)
 - Redistribution: unknown
 - Original SHA-256: f09690236cae18d0e4dae23f0100674fba273e9ba9c3c8378cd855e744058923
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001741_2D-front.dxf&p_Doc_Ref=MCADID0001741_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-8-9-functions-1-s-100-h-24-240-vac-dc-1co-spring-terminal-af5a7f977c%3Anative-f09690236cae18d0e4dae23f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001741_2D-front.dxf&p_Doc_Ref=MCADID0001741_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-8-9-functions-1-s-100-h-24-240-vac-dc-1co-spring-terminal-af5a7f977c%3Anative-f09690236cae18d0e4dae23f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 23586 bytes
 - Delivery SHA-256: a5732a3fff6460b8898ee7c0c4b67e5e9ff32015ba86b996244b42f661583d55
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001741_3D-simplified.stp&p_Doc_Ref=MCADID0001741_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-8-9-functions-1-s-100-h-24-240-vac-dc-1co-spring-terminal-af5a7f977c%3Anative-6c9477555cb440290b95b374-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-time-delay-relay-8-9-functions-1-s-100-h-24-240-vac-dc-1co-spring-terminal-af5a7f977c/native-6c9477555cb440290b95b374-step)
 - Redistribution: unknown
 - Original SHA-256: 6c9477555cb440290b95b374c239c509e6adaa07f7251c4cdbf13042b39807c6
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001741_3D-simplified.stp&p_Doc_Ref=MCADID0001741_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-8-9-functions-1-s-100-h-24-240-vac-dc-1co-spring-terminal-af5a7f977c%3Anative-6c9477555cb440290b95b374-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001741_3D-simplified.stp&p_Doc_Ref=MCADID0001741_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-time-delay-relay-8-9-functions-1-s-100-h-24-240-vac-dc-1co-spring-terminal-af5a7f977c%3Anative-6c9477555cb440290b95b374-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1289181 bytes
 - Delivery SHA-256: 94f1f6e000705d64937d993affa9beae1a28070b8e1686c05841594a9faf2dea
 

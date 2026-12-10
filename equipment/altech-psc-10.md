@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D mechanical model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_10/PSC_10.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-10%3Aaltech-psc-10-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-psc-10/altech-psc-10-step)
 - Redistribution: unknown
 - Original SHA-256: 835d93bcee9072f3fc17b83bf313f0bac58a875886c355d38f8c53368e7fe333
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech Corporation
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_10/PSC_10.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-10%3Aaltech-psc-10-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_10/PSC_10.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-10%3Aaltech-psc-10-step/download?source=1)
 - Delivery: original; STEP; 2550399 bytes
 - Delivery SHA-256: 835d93bcee9072f3fc17b83bf313f0bac58a875886c355d38f8c53368e7fe333
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_10/PSC_10_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-10%3Aaltech-psc-10-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e4bbacd28957e6374c10f2038b776f7600c44a6f5d82b0a4b355854188f2d233
@@ -115,13 +115,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PSC\_10 DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_10/PSC_10_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-10%3Aaltech-psc-10-dxf/download?source=1)
 
 ### PSC\_10\_D.dxf
 
 - Format: DXF
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_10/PSC_10_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-10%3Aaltech-psc-10-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 386883a7ace1026fcdd16d44d8e3a31eb159647f6bee832e4f42af88ad8eb4e2
@@ -130,6 +130,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PSC\_10 DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_10/PSC_10_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-10%3Aaltech-psc-10-dxf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

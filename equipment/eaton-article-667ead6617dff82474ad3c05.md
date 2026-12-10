@@ -2,7 +2,7 @@
 
 Eaton 170M7569 — High speed square body fuse, 4000 A, AC 1000 V, 166 kA, 2 x size 4, 120 x 230 x 87 mm, aR, IEC, type K indicator. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-667ead6617dff82474ad3c05) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-667ead6617dff82474ad3c05.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-667ead6617dff82474ad3c05.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/f3c33863-b1ab-431f-9767-c6c3e289a9f2/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-667ead6617dff82474ad3c05) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-667ead6617dff82474ad3c05.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-667ead6617dff82474ad3c05.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-667ead6617dff82474ad3c05)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -33,8 +33,8 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170M7569 ([source](https://ecat.eaton.com/downloads/f3c33863-b1ab-431f-9767-c6c3e289a9f2/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/f3c33863-b1ab-431f-9767-c6c3e289a9f2/cad_files_001.zip))
+- Manufacturer reference: 170M7569 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-667ead6617dff82474ad3c05))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-667ead6617dff82474ad3c05))
 
 ## What the equipment does
 
@@ -58,7 +58,7 @@ Use eaton-fuse-links-and-accessories-mcad-3d-models-170m7569.stp to place the or
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/f3c33863-b1ab-431f-9767-c6c3e289a9f2/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/f3c33863-b1ab-431f-9767-c6c3e289a9f2/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-667ead6617dff82474ad3c05)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-fuse-links-and-accessories-mcad-3d-models-170m7569.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-667ead6617dff82474ad3c05%3Anative-5dee95b617b21a9210e25904-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-667ead6617dff82474ad3c05/native-5dee95b617b21a9210e25904-step)
 - Redistribution: unknown
 - Original SHA-256: 5dee95b617b21a9210e25904e0b6f33cd1f2d413eab64d1fc9c27090f6f1d784
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-fuse-links-and-accessories-mcad-3d-models-170m7569.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-667ead6617dff82474ad3c05%3Anative-5dee95b617b21a9210e25904-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-fuse-links-and-accessories-mcad-3d-models-170m7569.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-667ead6617dff82474ad3c05%3Anative-5dee95b617b21a9210e25904-step/download?source=1)
 - Delivery: source-bundle; ZIP; 598422 bytes
 - Delivery SHA-256: 9a2420b3c98aaab7e8b6f7693972ed2367a7647233ff3ac197bf1811672e8645
 

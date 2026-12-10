@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/powersupplies.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-powersupplies%3Aad-powersupplies-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0381a6baaecfbe54f89bcfe7868e76a4a232bb817684c135f7a9afedafa41c04

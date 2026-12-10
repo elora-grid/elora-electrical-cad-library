@@ -41,23 +41,23 @@ The supplied configuration is “36LYT259\_22.25”. Keep those frame, mounting 
 - Source configurations grouped on this page: 36LYT259\_22.25; 36LYT259\_23.76; 36LYT259: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E))
 - Manufacturer reference: 36LYT259\_22.25; 36LYT259 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E))
-- Motor drawing designation (36LYT259): HOR 182-4T TEFC B ODE MOUNT DRV INT SH GND ECS ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT259\_23.76; 36LYT259 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT259 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT259\_22.25; 36LYT259 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT259\_22.25; 36LYT259 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT259\_22.25; 36LYT259 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT259\_23.76; 36LYT259 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT259\_23.76; 36LYT259 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT259\_23.76; 36LYT259 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
+- Motor drawing designation (36LYT259): HOR 182-4T TEFC B ODE MOUNT DRV INT SH GND ECS ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A95427cd21aead26a4fe9/download?source=1))
+- Manufacturer reference: 36LYT259\_23.76; 36LYT259 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ad6d96bac57b0c13ea3a4/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ad6d96bac57b0c13ea3a4/download?source=1))
+- Manufacturer reference: 36LYT259 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A95427cd21aead26a4fe9/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A95427cd21aead26a4fe9/download?source=1))
+- Manufacturer reference: 36LYT259\_22.25; 36LYT259 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A64dd53d69feefc1c056d/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A64dd53d69feefc1c056d/download?source=1))
+- Manufacturer reference: 36LYT259\_22.25; 36LYT259 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ac5be78c7b109a467082b/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ac5be78c7b109a467082b/download?source=1))
+- Manufacturer reference: 36LYT259\_22.25; 36LYT259 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ad04a8296e33c82c41f58/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ad04a8296e33c82c41f58/download?source=1))
+- Manufacturer reference: 36LYT259\_23.76; 36LYT259 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Abd276dcf33d9084d3eb8/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Abd276dcf33d9084d3eb8/download?source=1))
+- Manufacturer reference: 36LYT259\_23.76; 36LYT259 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Aff33869559137af9d3c7/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Aff33869559137af9d3c7/download?source=1))
+- Manufacturer reference: 36LYT259\_23.76; 36LYT259 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A8fc51d801625c08cca09/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A8fc51d801625c08cca09/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 36LYT259
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A95427cd21aead26a4fe9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2/95427cd21aead26a4fe9)
 - Redistribution: unknown
 - Original SHA-256: 95427cd21aead26a4fe997667adc95e4d4f0f5eae68395194e2955cb7df86bac
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:31:35Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A95427cd21aead26a4fe9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A95427cd21aead26a4fe9/download?source=1)
 - Delivery: original; PDF; 114416 bytes
 - Delivery SHA-256: 95427cd21aead26a4fe997667adc95e4d4f0f5eae68395194e2955cb7df86bac
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYT259\_22.25
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A923235b900a655a0c534/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2/923235b900a655a0c534)
 - Redistribution: unknown
 - Original SHA-256: 923235b900a655a0c534ceff1b5d49986e124f767517617ea09d91178a5b5924
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:27:51Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A923235b900a655a0c534/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A923235b900a655a0c534/download?source=1)
 - Delivery: original; STEP; 23543708 bytes
 - Delivery SHA-256: 923235b900a655a0c534ceff1b5d49986e124f767517617ea09d91178a5b5924
 
@@ -180,7 +180,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 36LYT259\_23.76
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ad6d96bac57b0c13ea3a4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2/d6d96bac57b0c13ea3a4)
 - Redistribution: unknown
 - Original SHA-256: d6d96bac57b0c13ea3a4bf07e5dc0cbf7b8ebfd6780e3e6a897c0eaf6539c072
@@ -189,9 +189,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:00:56Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ad6d96bac57b0c13ea3a4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ad6d96bac57b0c13ea3a4/download?source=1)
 - Delivery: original; DWG; 1088634 bytes
 - Delivery SHA-256: d6d96bac57b0c13ea3a4bf07e5dc0cbf7b8ebfd6780e3e6a897c0eaf6539c072
 
@@ -199,7 +199,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYT259\_23.76
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A8fc51d801625c08cca09/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2/8fc51d801625c08cca09)
 - Redistribution: unknown
 - Original SHA-256: 8fc51d801625c08cca09782c61b0878f9fc1b845a2216b2ea80f5821a50c91e0
@@ -208,9 +208,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:27:15Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A8fc51d801625c08cca09/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A8fc51d801625c08cca09/download?source=1)
 - Delivery: original; STEP; 23543197 bytes
 - Delivery SHA-256: 8fc51d801625c08cca09782c61b0878f9fc1b845a2216b2ea80f5821a50c91e0
 
@@ -218,7 +218,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 36LYT259\_22.25
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A64dd53d69feefc1c056d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2/64dd53d69feefc1c056d)
 - Redistribution: unknown
 - Original SHA-256: 64dd53d69feefc1c056d2cbab895f467d98768a37c3695950574553887b28cfc
@@ -227,9 +227,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:01:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A64dd53d69feefc1c056d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3A64dd53d69feefc1c056d/download?source=1)
 - Delivery: original; IGS; 48149416 bytes
 - Delivery SHA-256: 64dd53d69feefc1c056d2cbab895f467d98768a37c3695950574553887b28cfc
 
@@ -237,7 +237,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYT259\_22.25
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ac5be78c7b109a467082b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2/c5be78c7b109a467082b)
 - Redistribution: unknown
 - Original SHA-256: c5be78c7b109a467082ba3dc46e6684134d2d8d30d771b078c38b5c13aa64c16
@@ -246,9 +246,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:30:15Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ac5be78c7b109a467082b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ac5be78c7b109a467082b/download?source=1)
 - Delivery: original; SAT; 26555619 bytes
 - Delivery SHA-256: c5be78c7b109a467082ba3dc46e6684134d2d8d30d771b078c38b5c13aa64c16
 
@@ -256,7 +256,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYT259\_22.25
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ad04a8296e33c82c41f58/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2/d04a8296e33c82c41f58)
 - Redistribution: unknown
 - Original SHA-256: d04a8296e33c82c41f585fa3cca6e2351b51d9fb55519327c364c67edf6ebcdb
@@ -265,9 +265,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:13:42Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ad04a8296e33c82c41f58/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Ad04a8296e33c82c41f58/download?source=1)
 - Delivery: original; SLDPRT; 12297977 bytes
 - Delivery SHA-256: d04a8296e33c82c41f585fa3cca6e2351b51d9fb55519327c364c67edf6ebcdb
 
@@ -275,7 +275,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYT259\_23.76
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Abd276dcf33d9084d3eb8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2/bd276dcf33d9084d3eb8)
 - Redistribution: unknown
 - Original SHA-256: bd276dcf33d9084d3eb8a0ff9e4950bf3ea1eba9b47b7a772ff292547a4211fe
@@ -284,9 +284,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:30:14Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Abd276dcf33d9084d3eb8/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Abd276dcf33d9084d3eb8/download?source=1)
 - Delivery: original; SAT; 26557564 bytes
 - Delivery SHA-256: bd276dcf33d9084d3eb8a0ff9e4950bf3ea1eba9b47b7a772ff292547a4211fe
 
@@ -294,7 +294,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYT259\_23.76
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Aff33869559137af9d3c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2/ff33869559137af9d3c7)
 - Redistribution: unknown
 - Original SHA-256: ff33869559137af9d3c7488a7094a66ae04af9b53a03d7fff69bfe3cd5b643b9
@@ -303,9 +303,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:13:35Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Aff33869559137af9d3c7/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2%3Aff33869559137af9d3c7/download?source=1)
 - Delivery: original; SLDPRT; 12237862 bytes
 - Delivery SHA-256: ff33869559137af9d3c7488a7094a66ae04af9b53a03d7fff69bfe3cd5b643b9
 

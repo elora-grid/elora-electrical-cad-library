@@ -37,9 +37,9 @@ Use the manufacturer configuration named Modular timing relay, 8 A, 0.05 s…300
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular timing relay, 8 A, 0.05 s…300 h, 1 CO, asymmetrical flashing, 24...240 V AC/DC ([source](https://www.se.com/us/en/download/document/RE22R1MLMR-3d/))
-- Source document: RE22R1MLMR-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RE22R1MLMR_2D-front.dxf&p_Doc_Ref=RE22R1MLMR-3d&p_enDocType=CAD))
-- Source document: RE22R1MLMR-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RE22R1MLMR.stp&p_Doc_Ref=RE22R1MLMR-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://download.se.com/files?p_File_Name=RE22R1MLMR.stp&p_Doc_Ref=RE22R1MLMR-3d&p_enDocType=CAD))
+- Source document: RE22R1MLMR-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-asymmetrical-flashing-24-240-v-ac-dc-e602f368d3%3Ase-60f40c483b91e1a174b7/download?source=1))
+- Source document: RE22R1MLMR-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-asymmetrical-flashing-24-240-v-ac-dc-e602f368d3%3Ase-7666b592216eb3024b58/download?source=1))
+- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-asymmetrical-flashing-24-240-v-ac-dc-e602f368d3%3Ase-7666b592216eb3024b58/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RE22R1MLMR-3d/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=RE22R1MLMR_2D-front.dxf&p_Doc_Ref=RE22R1MLMR-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-asymmetrical-flashing-24-240-v-ac-dc-e602f368d3%3Ase-60f40c483b91e1a174b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-asymmetrical-flashing-24-240-v-ac-dc-e602f368d3/se-60f40c483b91e1a174b7)
 - Redistribution: unknown
 - Original SHA-256: aede09b998669e85803d195651b77f1792664446eba065df8663ec53d0ca08a8
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RE22R1MLMR-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RE22R1MLMR_2D-front.dxf&p_Doc_Ref=RE22R1MLMR-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-asymmetrical-flashing-24-240-v-ac-dc-e602f368d3%3Ase-60f40c483b91e1a174b7/download?source=1)
 - Delivery: source-bundle; ZIP; 27950 bytes
 - Delivery SHA-256: db57bedd705e38d7cc71b229dd625bc9e3871f9f1fc56af1be117e4a6c2fa3c1
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=RE22R1MLMR.stp&p_Doc_Ref=RE22R1MLMR-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-asymmetrical-flashing-24-240-v-ac-dc-e602f368d3%3Ase-7666b592216eb3024b58/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-asymmetrical-flashing-24-240-v-ac-dc-e602f368d3/se-7666b592216eb3024b58)
 - Redistribution: unknown
 - Original SHA-256: a0280ab1e0f1c7d77d7d7694138df899d26f061eece185ecf171761fce557597
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RE22R1MLMR-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RE22R1MLMR.stp&p_Doc_Ref=RE22R1MLMR-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-asymmetrical-flashing-24-240-v-ac-dc-e602f368d3%3Ase-7666b592216eb3024b58/download?source=1)
 - Delivery: source-bundle; ZIP; 128832 bytes
 - Delivery SHA-256: cc28c9431bba5f3c9e4514f51a7eb207f548d699e8fdb0534e9ca143f635bf99
 

@@ -36,7 +36,7 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307710.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A26 + TA25DU ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307710.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307710.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307710.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307710.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ta25du-97a2ccede9%3Aabb-7d4faa799188b0523cfe/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307710.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ta25du-97a2ccede9%3Aabb-7d4faa799188b0523cfe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a26-ta25du-97a2ccede9/abb-7d4faa799188b0523cfe)
 - Redistribution: unknown
 - Original SHA-256: 7861667e19761000538a0ac3688f1ca8666beda574286867ae0ba632daf7c413
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307710.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307710.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ta25du-97a2ccede9%3Aabb-7d4faa799188b0523cfe/download?source=1)
 - Delivery: original; PDF; 95242 bytes
 - Delivery SHA-256: 7861667e19761000538a0ac3688f1ca8666beda574286867ae0ba632daf7c413
 

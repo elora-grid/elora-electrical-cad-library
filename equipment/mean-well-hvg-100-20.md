@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 20V ([source](https://www.meanwell.com/Upload/PDF/HVG-100/HVG-100-SPEC.PDF#page=2))
-- Rated Current: 4.8A ([source](https://www.meanwell.com/Upload/PDF/HVG-100/HVG-100-SPEC.PDF#page=2))
-- Rated Power: 96W ([source](https://www.meanwell.com/Upload/PDF/HVG-100/HVG-100-SPEC.PDF#page=2))
+- Dc Voltage: 20V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hvg-100-datasheet/download))
+- Rated Current: 4.8A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hvg-100-datasheet/download))
+- Rated Power: 96W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hvg-100-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HVG-100-3D.zip is the original MEAN WELL archive. Open HVG-100.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HVG-100. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HVG-100/HVG-100-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hvg-100-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HVG-100 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HVG-100/HVG-100-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hvg-100-20%3Afamily-cad-03585fcb8afd0c95/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 03585fcb8afd0c952ae3b260af1fdaca69729f95d72aade22474920867cb1290

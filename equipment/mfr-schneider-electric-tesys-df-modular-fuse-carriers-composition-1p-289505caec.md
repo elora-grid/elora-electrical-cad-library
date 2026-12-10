@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys DF - Modular fuse carriers, compo
 
 - Manufacturer drawing identity: TeSys DF - Modular fuse carriers, composition 1P ([source](https://www.se.com/us/en/download/document/MCADPP0003420_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADPP0003420_3D-CAD/))
-- Source document: MCADPP0003420\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003420_2D-front.dxf&p_Doc_Ref=MCADPP0003420_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003420\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003420_3D-simplified.stp&p_Doc_Ref=MCADPP0003420_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.5 × 88.3 × 64.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003420_3D-simplified.stp&p_Doc_Ref=MCADPP0003420_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003420\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-modular-fuse-carriers-composition-1p-289505caec%3Ase-e4e2bf85b8f2c2af7561/download?source=1))
+- Source document: MCADPP0003420\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-modular-fuse-carriers-composition-1p-289505caec%3Ase-963684abbb752a7994c5/download?source=1))
+- Source-model envelope: 17.5 × 88.3 × 64.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-modular-fuse-carriers-composition-1p-289505caec%3Ase-963684abbb752a7994c5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003420_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003420_2D-front.dxf&p_Doc_Ref=MCADPP0003420_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-modular-fuse-carriers-composition-1p-289505caec%3Ase-e4e2bf85b8f2c2af7561/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-df-modular-fuse-carriers-composition-1p-289505caec/se-e4e2bf85b8f2c2af7561)
 - Redistribution: unknown
 - Original SHA-256: e6cf26814294552e77e4a9a667816f10c59d0df1b7e247f51264f8e56230e912
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003420_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003420_2D-front.dxf&p_Doc_Ref=MCADPP0003420_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-modular-fuse-carriers-composition-1p-289505caec%3Ase-e4e2bf85b8f2c2af7561/download?source=1)
 - Delivery: original; DXF; 21068 bytes
 - Delivery SHA-256: e6cf26814294552e77e4a9a667816f10c59d0df1b7e247f51264f8e56230e912
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003420_3D-simplified.stp&p_Doc_Ref=MCADPP0003420_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-modular-fuse-carriers-composition-1p-289505caec%3Ase-963684abbb752a7994c5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-df-modular-fuse-carriers-composition-1p-289505caec/se-963684abbb752a7994c5)
 - Redistribution: unknown
 - Original SHA-256: c7739c8a2dbd509ba356dedd0c6a04c4a6216445a518e8e195d82d53823eb8e9
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003420_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003420_3D-simplified.stp&p_Doc_Ref=MCADPP0003420_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-modular-fuse-carriers-composition-1p-289505caec%3Ase-963684abbb752a7994c5/download?source=1)
 - Delivery: source-bundle; ZIP; 62263 bytes
 - Delivery SHA-256: 464087a5a101c746e911a64f3642ab5ac3380988e821f2ecc89b46ab4b21192f
 

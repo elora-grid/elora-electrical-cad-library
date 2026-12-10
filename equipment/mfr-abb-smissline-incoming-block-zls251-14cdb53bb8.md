@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE Incoming block ZLS251.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE Incoming block ZLS251 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20INCOMING%20BLOCK%20ZLS251&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE INCOMING BLOCK ZLS251 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20INCOMING%20BLOCK%20ZLS251&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 87.5 × 57.7 × 36 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20INCOMING%20BLOCK%20ZLS251&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE INCOMING BLOCK ZLS251 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-incoming-block-zls251-14cdb53bb8%3Aabb-36b7e067297d1ecb2067/download?source=1))
+- Source-model envelope: 87.5 × 57.7 × 36 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-incoming-block-zls251-14cdb53bb8%3Aabb-36b7e067297d1ecb2067/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20INCOMING%20BLOCK%20ZLS251&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20INCOMING%20BLOCK%20ZLS251&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-incoming-block-zls251-14cdb53bb8%3Aabb-36b7e067297d1ecb2067/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-incoming-block-zls251-14cdb53bb8/abb-36b7e067297d1ecb2067)
 - Redistribution: unknown
 - Original SHA-256: 78e6bb5fd1cf31809aa613f438459ccfc523215e382f7b618fdeb528cb233e41
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20INCOMING%20BLOCK%20ZLS251&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20INCOMING%20BLOCK%20ZLS251&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-incoming-block-zls251-14cdb53bb8%3Aabb-36b7e067297d1ecb2067/download?source=1)
 - Delivery: source-bundle; ZIP; 61621 bytes
 - Delivery SHA-256: 02381b353d4955163bcd94a600f6dda9cd102086ecd535b70949765db1aaa112
 

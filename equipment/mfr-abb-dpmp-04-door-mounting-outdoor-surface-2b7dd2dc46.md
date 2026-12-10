@@ -36,8 +36,8 @@ Use the manufacturer configuration named DPMP-04 Door Mounting Outdoor Surface:.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: DPMP-04 Door Mounting Outdoor Surface: ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374901&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AXD10002374901; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374901&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 180 × 290 × 262.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374901&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 3AXD10002374901; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-04-door-mounting-outdoor-surface-2b7dd2dc46%3Aabb-675f3ab29aa0caa21275/download?source=1))
+- Source-model envelope: 180 × 290 × 262.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-04-door-mounting-outdoor-surface-2b7dd2dc46%3Aabb-675f3ab29aa0caa21275/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374901&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374901&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-04-door-mounting-outdoor-surface-2b7dd2dc46%3Aabb-675f3ab29aa0caa21275/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-dpmp-04-door-mounting-outdoor-surface-2b7dd2dc46/abb-675f3ab29aa0caa21275)
 - Redistribution: unknown
 - Original SHA-256: 1984fdea932f85cddcbdfbc85dbb2e100c3355e5b124117387c5cabf0045ac15
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374901&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374901&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-04-door-mounting-outdoor-surface-2b7dd2dc46%3Aabb-675f3ab29aa0caa21275/download?source=1)
 - Delivery: source-bundle; ZIP; 76939 bytes
 - Delivery SHA-256: d0241e4d061b1d77a186b31b4c15cbdd92feb3bc66a6f3f54a71521a99a3aa3b
 

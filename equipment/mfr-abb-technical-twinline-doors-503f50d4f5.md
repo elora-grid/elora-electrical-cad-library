@@ -34,7 +34,7 @@ Use the manufacturer configuration named Technical - TwinLine Doors.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Technical - TwinLine Doors ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000028D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CPC000029D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000029D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CPC000029D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-doors-503f50d4f5%3Aabb-b3565c99d2af297c2af8/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000029D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-doors-503f50d4f5%3Aabb-b3565c99d2af297c2af8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-technical-twinline-doors-503f50d4f5/abb-b3565c99d2af297c2af8)
 - Redistribution: unknown
 - Original SHA-256: f80bf09633463e0fa59d0f710668682a3eacbb1f8c6972f60d7fa76d6f241eab
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000029D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000029D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-doors-503f50d4f5%3Aabb-b3565c99d2af297c2af8/download?source=1)
 - Delivery: original; SVG; 632567 bytes
 - Delivery SHA-256: f80bf09633463e0fa59d0f710668682a3eacbb1f8c6972f60d7fa76d6f241eab
 

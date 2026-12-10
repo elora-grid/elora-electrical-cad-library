@@ -34,8 +34,8 @@ Use the manufacturer configuration named Wiring , Combo Non-Combo SZ 0-4 FVNR (5
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Wiring , Combo Non-Combo SZ 0-4 FVNR (55-182600) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC912167D0201; revision N ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=N))
-- Source document: 1SQC912167D0201; revision N ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N))
+- Source document: 1SQC912167D0201; revision N ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-combo-non-combo-sz-0-4-fvnr-55-182600-8a4ffdda8c%3Aabb-9c2a06472be21b88b7d8/download?source=1))
+- Source document: 1SQC912167D0201; revision N ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-combo-non-combo-sz-0-4-fvnr-55-182600-8a4ffdda8c%3Aabb-c98d2e2be1bca5dfac9c/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=N)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-combo-non-combo-sz-0-4-fvnr-55-182600-8a4ffdda8c%3Aabb-9c2a06472be21b88b7d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-combo-non-combo-sz-0-4-fvnr-55-182600-8a4ffdda8c/abb-9c2a06472be21b88b7d8)
 - Redistribution: unknown
 - Original SHA-256: 147d08a4f6bb4829f37ee7de4f15e140a9150f0ab1b9287bf63a13ebc95a63c3
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=N)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-combo-non-combo-sz-0-4-fvnr-55-182600-8a4ffdda8c%3Aabb-9c2a06472be21b88b7d8/download?source=1)
 - Delivery: original; DWG; 323109 bytes
 - Delivery SHA-256: 147d08a4f6bb4829f37ee7de4f15e140a9150f0ab1b9287bf63a13ebc95a63c3
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC912167D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=N)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-combo-non-combo-sz-0-4-fvnr-55-182600-8a4ffdda8c%3Aabb-9c2a06472be21b88b7d8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 147d08a4f6bb4829f37ee7de4f15e140a9150f0ab1b9287bf63a13ebc95a63c3
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=N)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-combo-non-combo-sz-0-4-fvnr-55-182600-8a4ffdda8c%3Aabb-9c2a06472be21b88b7d8/download?source=1)
 - Delivery: converted; DXF; 865072 bytes
 - Delivery SHA-256: 7233a4fa6799d54ca242a6900c79756625912ed87fd6aa93bb1a19acbd72d48d
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-combo-non-combo-sz-0-4-fvnr-55-182600-8a4ffdda8c%3Aabb-c98d2e2be1bca5dfac9c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-combo-non-combo-sz-0-4-fvnr-55-182600-8a4ffdda8c/abb-c98d2e2be1bca5dfac9c)
 - Redistribution: unknown
 - Original SHA-256: 516062feb919b1e518021ba31c5e9c97a4554e5afd8881fb65a92db5e2c66133
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912167D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-combo-non-combo-sz-0-4-fvnr-55-182600-8a4ffdda8c%3Aabb-c98d2e2be1bca5dfac9c/download?source=1)
 - Delivery: original; PDF; 154586 bytes
 - Delivery SHA-256: 516062feb919b1e518021ba31c5e9c97a4554e5afd8881fb65a92db5e2c66133
 

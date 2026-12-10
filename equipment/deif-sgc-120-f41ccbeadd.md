@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference sgc-120-data-sheet-4921240630-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/icad4xgn/sgc-120-data-sheet-4921240630-uk.pdf?rnd=133578851416970000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-sgc-120-data-sheet-4921240630-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 94a7884870e575185a1d965a2b4f2a31f98810bb95c061d8993eaa045849faa2
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:46Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/icad4xgn/sgc-120-data-sheet-4921240630-uk.pdf?rnd=133578851416970000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-sgc-120-data-sheet-4921240630-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

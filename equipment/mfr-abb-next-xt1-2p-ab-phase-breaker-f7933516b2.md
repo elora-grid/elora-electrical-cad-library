@@ -40,8 +40,8 @@ CAD model
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900691D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT XT1 2p AB phase breaker ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900691D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 2p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900691D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900691D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900691D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 76.2 × 182.7 × 264.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900691D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900691D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt1-2p-ab-phase-breaker-f7933516b2%3Aabb-3350c443697f5e51865d/download?source=1))
+- Source-model envelope: 76.2 × 182.7 × 264.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt1-2p-ab-phase-breaker-f7933516b2%3Aabb-3350c443697f5e51865d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900691D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900691D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt1-2p-ab-phase-breaker-f7933516b2%3Aabb-3350c443697f5e51865d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-xt1-2p-ab-phase-breaker-f7933516b2/abb-3350c443697f5e51865d)
 - Redistribution: unknown
 - Original SHA-256: e510cda956ddba790dc0a2108498bb4a1851385b6be0e415ee39f199c53dc7aa
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900691D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900691D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt1-2p-ab-phase-breaker-f7933516b2%3Aabb-3350c443697f5e51865d/download?source=1)
 - Delivery: original; ZIP; 1305561 bytes
 - Delivery SHA-256: e510cda956ddba790dc0a2108498bb4a1851385b6be0e415ee39f199c53dc7aa
 

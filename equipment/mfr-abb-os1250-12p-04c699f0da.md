@@ -37,7 +37,7 @@ OS1250B12P, OS1250D12P, OS1250DA12P, dxf-file, 1SCC318398F0201.dxf
 
 - Manufacturer configuration: OS1250B12P, OS1250D12P, OS1250DA12P, dxf-file, 1SCC318398F0201.dxf ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318398F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS1250 12P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318398F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318398F0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318398F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318398F0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250-12p-04c699f0da%3Aabb-d063f5a79dca6a54bb7f/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318398F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250-12p-04c699f0da%3Aabb-d063f5a79dca6a54bb7f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os1250-12p-04c699f0da/abb-d063f5a79dca6a54bb7f)
 - Redistribution: unknown
 - Original SHA-256: 4955cf4b0c6652885e459a83e814d871af8bae98f2b27f8b80c7c73b44cd0d68
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318398F0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318398F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250-12p-04c699f0da%3Aabb-d063f5a79dca6a54bb7f/download?source=1)
 - Delivery: source-bundle; ZIP; 891201 bytes
 - Delivery SHA-256: b5d11659e5793f27aee72e1fb1cb62dec42134979f2a5cb50e63f0ffb0f5c0ea
 

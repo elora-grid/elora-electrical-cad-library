@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB5AW35M5_CAD_2023&p_File_Name=XB5AW35M5.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5aw35m5%3Anative-9613bb3051742e82b50ea74b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb5aw35m5/native-9613bb3051742e82b50ea74b-step)
 - Redistribution: unknown
 - Original SHA-256: 9613bb3051742e82b50ea74b6b4ac81f831fafcd7bf7501d85d0be30006c2839
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/nl/en/product/XB5AW35M5/illuminated-push-button-harmony-xb5-plastic-orange-flush-22mm-universal-led-plain-lens-1no-%2B-1nc-230-240v-ac/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB5AW35M5_CAD_2023&p_File_Name=XB5AW35M5.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5aw35m5%3Anative-9613bb3051742e82b50ea74b-step/download?source=1)
 - [Rights evidence](https://www.se.com/nl/en/product/XB5AW35M5/illuminated-push-button-harmony-xb5-plastic-orange-flush-22mm-universal-led-plain-lens-1no-%2B-1nc-230-240v-ac/)
 - Delivery: original; STEP; 4007563 bytes
 - Delivery SHA-256: 9613bb3051742e82b50ea74b6b4ac81f831fafcd7bf7501d85d0be30006c2839
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB5AW35M5_CAD_2023&p_File_Name=xb5aw35m5_2d-bottom.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5aw35m5%3Anative-d6c5ddd14ca7e22471eb240d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb5aw35m5/native-d6c5ddd14ca7e22471eb240d-dwg)
 - Redistribution: unknown
 - Original SHA-256: d6c5ddd14ca7e22471eb240d52eb78a67b5435e7d70e5ab82097f1933f4133cf
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/nl/en/product/XB5AW35M5/illuminated-push-button-harmony-xb5-plastic-orange-flush-22mm-universal-led-plain-lens-1no-%2B-1nc-230-240v-ac/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB5AW35M5_CAD_2023&p_File_Name=xb5aw35m5_2d-bottom.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5aw35m5%3Anative-d6c5ddd14ca7e22471eb240d-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/nl/en/product/XB5AW35M5/illuminated-push-button-harmony-xb5-plastic-orange-flush-22mm-universal-led-plain-lens-1no-%2B-1nc-230-240v-ac/)
 - Delivery: original; DWG; 33266 bytes
 - Delivery SHA-256: d6c5ddd14ca7e22471eb240d52eb78a67b5435e7d70e5ab82097f1933f4133cf

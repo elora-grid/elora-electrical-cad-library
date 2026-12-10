@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/1150/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-721%3Anative-634cf412f1cec32e2fd610a7-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-xt40-721/native-634cf412f1cec32e2fd610a7-zip)
 - Redistribution: unknown
 - Original SHA-256: 634cf412f1cec32e2fd610a7e97c4075b14bd7ed2042bd04226987e78d579c51
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/us/xt40-721.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/us/mwdownloads/download/link/id/1150/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-721%3Anative-634cf412f1cec32e2fd610a7-zip/download?source=1)
 - [Rights evidence](https://products.pulspower.com/us/xt40-721.html)
 - Delivery: original; ZIP; 1642918 bytes
 - Delivery SHA-256: 634cf412f1cec32e2fd610a7e97c4075b14bd7ed2042bd04226987e78d579c51
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/660/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-721%3Anative-2bc55591b65827dda0bdd35a-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-xt40-721/native-2bc55591b65827dda0bdd35a-dxf)
 - Redistribution: unknown
 - Original SHA-256: 2bc55591b65827dda0bdd35a29f0ad20f7382ae83804f0cb5e774fa7a15fa675
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/us/xt40-721.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/us/mwdownloads/download/link/id/660/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-721%3Anative-2bc55591b65827dda0bdd35a-dxf/download?source=1)
 - [Rights evidence](https://products.pulspower.com/us/xt40-721.html)
 - Delivery: original; DXF; 2550607 bytes
 - Delivery SHA-256: 2bc55591b65827dda0bdd35a29f0ad20f7382ae83804f0cb5e774fa7a15fa675
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/919/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-721%3Anative-a0e3215c44c03f5d578241e6-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-xt40-721/native-a0e3215c44c03f5d578241e6-dwg)
 - Redistribution: unknown
 - Original SHA-256: a0e3215c44c03f5d578241e62f11e6539a4e4b57158f02e42d9c84f6c7675274
@@ -162,7 +162,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/us/xt40-721.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/us/mwdownloads/download/link/id/919/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-721%3Anative-a0e3215c44c03f5d578241e6-dwg/download?source=1)
 - [Rights evidence](https://products.pulspower.com/us/xt40-721.html)
 - Delivery: original; DWG; 1462148 bytes
 - Delivery SHA-256: a0e3215c44c03f5d578241e62f11e6539a4e4b57158f02e42d9c84f6c7675274
@@ -171,7 +171,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/384/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-721%3Anative-f6e41fe7f7ebd716386dcebe-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-xt40-721/native-f6e41fe7f7ebd716386dcebe-edz)
 - Redistribution: unknown
 - Original SHA-256: f6e41fe7f7ebd716386dcebeeb1c58ffae1c211f45adb0e43c5356c8a88912eb
@@ -182,7 +182,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/us/xt40-721.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/us/mwdownloads/download/link/id/384/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-721%3Anative-f6e41fe7f7ebd716386dcebe-edz/download?source=1)
 - [Rights evidence](https://products.pulspower.com/us/xt40-721.html)
 - Delivery: original; EDZ; 1180315 bytes
 - Delivery SHA-256: f6e41fe7f7ebd716386dcebeeb1c58ffae1c211f45adb0e43c5356c8a88912eb

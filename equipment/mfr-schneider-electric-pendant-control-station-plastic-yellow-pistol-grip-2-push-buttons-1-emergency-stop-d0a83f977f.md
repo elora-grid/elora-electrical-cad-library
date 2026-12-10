@@ -38,9 +38,9 @@ Use the manufacturer configuration named Pendant control station, plastic, yello
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Pendant control station, plastic, yellow, pistol grip, 2 push buttons, 1 emergency stop ([source](https://www.se.com/us/en/download/document/XACA2074-3d/))
-- Source document: XACA2053-3D; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XACA2053_2D-front.dxf&p_Doc_Ref=XACA2053-3D&p_enDocType=CAD))
-- Source document: XACA2074-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XACA2074-3d&p_enDocType=CAD))
-- Source-model envelope: 52 × 304.2 × 93.6 mm ([source](https://download.se.com/files?p_Doc_Ref=XACA2074-3d&p_enDocType=CAD))
+- Source document: XACA2053-3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-push-buttons-1-emergency-stop-d0a83f977f%3Ase-e3ccc8d700e52c3e0849/download?source=1))
+- Source document: XACA2074-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-push-buttons-1-emergency-stop-d0a83f977f%3Ase-2f33e10a0a698ee7e0de/download?source=1))
+- Source-model envelope: 52 × 304.2 × 93.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-push-buttons-1-emergency-stop-d0a83f977f%3Ase-2f33e10a0a698ee7e0de/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XACA2074-3d/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XACA2053_2D-front.dxf&p_Doc_Ref=XACA2053-3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-push-buttons-1-emergency-stop-d0a83f977f%3Ase-e3ccc8d700e52c3e0849/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-push-buttons-1-emergency-stop-d0a83f977f/se-e3ccc8d700e52c3e0849)
 - Redistribution: unknown
 - Original SHA-256: 0bf769ebd041e8afcdcdc22fa1e75543d3cf095188653b99e1eec5ec432c1221
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XACA2053-3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XACA2053_2D-front.dxf&p_Doc_Ref=XACA2053-3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-push-buttons-1-emergency-stop-d0a83f977f%3Ase-e3ccc8d700e52c3e0849/download?source=1)
 - Delivery: original; DXF; 115148 bytes
 - Delivery SHA-256: 0bf769ebd041e8afcdcdc22fa1e75543d3cf095188653b99e1eec5ec432c1221
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XACA2074-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-push-buttons-1-emergency-stop-d0a83f977f%3Ase-2f33e10a0a698ee7e0de/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-push-buttons-1-emergency-stop-d0a83f977f/se-2f33e10a0a698ee7e0de)
 - Redistribution: unknown
 - Original SHA-256: 37cb9aac843f323a03762dbe716a9a72987099211ee6d5928bfeeeaea3f2c13d
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XACA2074-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XACA2074-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-push-buttons-1-emergency-stop-d0a83f977f%3Ase-2f33e10a0a698ee7e0de/download?source=1)
 - Delivery: source-bundle; ZIP; 561226 bytes
 - Delivery SHA-256: be7f60fe0e4f5625b8958a6bfe2e4eeaf847c6b7948de0d7fb32b507efbcc448
 

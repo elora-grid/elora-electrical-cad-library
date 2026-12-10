@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference tas-321dg-installation-instructions-4189300014-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/ye3dfaor/tas-321dg-installation-instructions-4189300014-uk.pdf?rnd=133578853411700000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-tas-321dg-installation-instructions-4189300014-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0f0d7c6aa35ce730c5bd404ab74801b29192b0af57a0337df0b25df9746bd87d
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:55Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/ye3dfaor/tas-321dg-installation-instructions-4189300014-uk.pdf?rnd=133578853411700000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-tas-321dg-installation-instructions-4189300014-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LR9G - Thermal overload relay LR9
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LR9G - Thermal overload relay LR9G 630A Screw ([source](https://www.se.com/us/en/download/document/MCADPD0004674_3D-CAD/))
-- Source document: MCADPD0004674\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004674_2D-front.dxf&p_Doc_Ref=MCADPD0004674_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004674\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004674_3D-simplified.stp&p_Doc_Ref=MCADPD0004674_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 210.6 × 148.1 × 185.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004674_3D-simplified.stp&p_Doc_Ref=MCADPD0004674_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004674\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-thermal-overload-relay-lr9g-630a-screw-7707a9297e%3Ase-1f1013a723f476eb2a9b/download?source=1))
+- Source document: MCADPD0004674\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-thermal-overload-relay-lr9g-630a-screw-7707a9297e%3Ase-b82d97ad99d9a9c042fa/download?source=1))
+- Source-model envelope: 210.6 × 148.1 × 185.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-thermal-overload-relay-lr9g-630a-screw-7707a9297e%3Ase-b82d97ad99d9a9c042fa/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004674_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004674_2D-front.dxf&p_Doc_Ref=MCADPD0004674_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-thermal-overload-relay-lr9g-630a-screw-7707a9297e%3Ase-1f1013a723f476eb2a9b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9g-thermal-overload-relay-lr9g-630a-screw-7707a9297e/se-1f1013a723f476eb2a9b)
 - Redistribution: unknown
 - Original SHA-256: 7463c1eaa5a256edcf12ce3e4ba846a2aceb6043a2a30b5882ac631dde7cce13
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004674_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004674_2D-front.dxf&p_Doc_Ref=MCADPD0004674_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-thermal-overload-relay-lr9g-630a-screw-7707a9297e%3Ase-1f1013a723f476eb2a9b/download?source=1)
 - Delivery: original; DXF; 61057 bytes
 - Delivery SHA-256: 7463c1eaa5a256edcf12ce3e4ba846a2aceb6043a2a30b5882ac631dde7cce13
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004674_3D-simplified.stp&p_Doc_Ref=MCADPD0004674_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-thermal-overload-relay-lr9g-630a-screw-7707a9297e%3Ase-b82d97ad99d9a9c042fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9g-thermal-overload-relay-lr9g-630a-screw-7707a9297e/se-b82d97ad99d9a9c042fa)
 - Redistribution: unknown
 - Original SHA-256: 44dda08e1071094f98aa0df198ca4ee4866f2359252b37c4ce8ebeacdd7cf2df
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004674_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004674_3D-simplified.stp&p_Doc_Ref=MCADPD0004674_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-thermal-overload-relay-lr9g-630a-screw-7707a9297e%3Ase-b82d97ad99d9a9c042fa/download?source=1)
 - Delivery: source-bundle; ZIP; 197775 bytes
 - Delivery SHA-256: eaa264049d9c5751a6e89c0ad7211cd91e168da920709ab1d9b5cf9a5864fea8
 

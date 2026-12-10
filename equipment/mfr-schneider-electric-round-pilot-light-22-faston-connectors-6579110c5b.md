@@ -36,9 +36,9 @@ Use the manufacturer configuration named round pilot light Ø22 - faston connect
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: round pilot light Ø22 - faston connectors ([source](https://www.se.com/us/en/download/document/MCADID0005476_3D-CAD/))
-- Source document: MCADID0005476\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005476_2D-front.dxf&p_Doc_Ref=MCADID0005476_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005476\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005476_3D-simplified.stp&p_Doc_Ref=MCADID0005476_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.1 × 51.8 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005476_3D-simplified.stp&p_Doc_Ref=MCADID0005476_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005476\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-22-faston-connectors-6579110c5b%3Ase-a772fa18523d16b50ae8/download?source=1))
+- Source document: MCADID0005476\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-22-faston-connectors-6579110c5b%3Ase-66cef700cc1dc97819ba/download?source=1))
+- Source-model envelope: 28.5 × 28.1 × 51.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-22-faston-connectors-6579110c5b%3Ase-66cef700cc1dc97819ba/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005476_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005476_2D-front.dxf&p_Doc_Ref=MCADID0005476_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-22-faston-connectors-6579110c5b%3Ase-a772fa18523d16b50ae8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-round-pilot-light-22-faston-connectors-6579110c5b/se-a772fa18523d16b50ae8)
 - Redistribution: unknown
 - Original SHA-256: 696cfd2c63a018b2ae57aaded7d85bd95a6f6dc84e2b9ec6bbe8b23ad5485b24
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005476_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005476_2D-front.dxf&p_Doc_Ref=MCADID0005476_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-22-faston-connectors-6579110c5b%3Ase-a772fa18523d16b50ae8/download?source=1)
 - Delivery: original; DXF; 12691 bytes
 - Delivery SHA-256: 696cfd2c63a018b2ae57aaded7d85bd95a6f6dc84e2b9ec6bbe8b23ad5485b24
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005476_3D-simplified.stp&p_Doc_Ref=MCADID0005476_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-22-faston-connectors-6579110c5b%3Ase-66cef700cc1dc97819ba/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-round-pilot-light-22-faston-connectors-6579110c5b/se-66cef700cc1dc97819ba)
 - Redistribution: unknown
 - Original SHA-256: 7bd3d80ee4e29a26a61a2dceed5c7c6218890e9fd415f883c2d02d118315053a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005476_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005476_3D-simplified.stp&p_Doc_Ref=MCADID0005476_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-22-faston-connectors-6579110c5b%3Ase-66cef700cc1dc97819ba/download?source=1)
 - Delivery: source-bundle; ZIP; 25438 bytes
 - Delivery SHA-256: a87383405a5f25730f7d878cddd8a667b4d9f4ff698e81d583731aa8b2e93f2d
 

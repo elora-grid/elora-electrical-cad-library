@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic T300 wiring adapter for PPAC
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic T300 wiring adapter for PPACS sensors - screw terminal - RJ45 ([source](https://www.se.com/us/en/download/document/EMS59575_3D-CAD/))
-- Source document: EMS59575\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59575_2D-front.dxf&p_Doc_Ref=EMS59575_3D-CAD&p_enDocType=CAD))
-- Source document: EMS59575\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59575_3D-simplified.stp&p_Doc_Ref=EMS59575_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45.2 × 17.5 × 717.1 mm ([source](https://download.se.com/files?p_File_Name=EMS59575_3D-simplified.stp&p_Doc_Ref=EMS59575_3D-CAD&p_enDocType=CAD))
+- Source document: EMS59575\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-wiring-adapter-for-ppacs-sensors-screw-terminal-rj45-179368490b%3Ase-f2d30fa439f36784d1be/download?source=1))
+- Source document: EMS59575\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-wiring-adapter-for-ppacs-sensors-screw-terminal-rj45-179368490b%3Ase-8af0e4e0e220effa9564/download?source=1))
+- Source-model envelope: 45.2 × 17.5 × 717.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-wiring-adapter-for-ppacs-sensors-screw-terminal-rj45-179368490b%3Ase-8af0e4e0e220effa9564/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EMS59575_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59575_2D-front.dxf&p_Doc_Ref=EMS59575_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-wiring-adapter-for-ppacs-sensors-screw-terminal-rj45-179368490b%3Ase-f2d30fa439f36784d1be/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-t300-wiring-adapter-for-ppacs-sensors-screw-terminal-rj45-179368490b/se-f2d30fa439f36784d1be)
 - Redistribution: unknown
 - Original SHA-256: f4369a3e549551fb75fdc2658c64b04cd0be5c815030c4298921a8a12a77f2cd
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59575_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59575_2D-front.dxf&p_Doc_Ref=EMS59575_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-wiring-adapter-for-ppacs-sensors-screw-terminal-rj45-179368490b%3Ase-f2d30fa439f36784d1be/download?source=1)
 - Delivery: original; DXF; 28187 bytes
 - Delivery SHA-256: f4369a3e549551fb75fdc2658c64b04cd0be5c815030c4298921a8a12a77f2cd
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59575_3D-simplified.stp&p_Doc_Ref=EMS59575_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-wiring-adapter-for-ppacs-sensors-screw-terminal-rj45-179368490b%3Ase-8af0e4e0e220effa9564/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-t300-wiring-adapter-for-ppacs-sensors-screw-terminal-rj45-179368490b/se-8af0e4e0e220effa9564)
 - Redistribution: unknown
 - Original SHA-256: 83b1f9f180fcb0355c7210d0c26dcf7a601a699593f27559b6dd4b34477961fb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59575_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59575_3D-simplified.stp&p_Doc_Ref=EMS59575_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-wiring-adapter-for-ppacs-sensors-screw-terminal-rj45-179368490b%3Ase-8af0e4e0e220effa9564/download?source=1)
 - Delivery: source-bundle; ZIP; 85352 bytes
 - Delivery SHA-256: 42b97d1cee18fc7216387b6fc27ff60d8394d03484221500dbe1cb0f694ebbcb
 

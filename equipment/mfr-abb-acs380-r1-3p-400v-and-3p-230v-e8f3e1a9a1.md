@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000493031&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r1-3p-400v-and-3p-230v-e8f3e1a9a1%3Anative-9c3fd98c8794eadf4e5aa889-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs380-r1-3p-400v-and-3p-230v-e8f3e1a9a1/native-9c3fd98c8794eadf4e5aa889-zip)
 - Redistribution: unknown
 - Original SHA-256: 9c3fd98c8794eadf4e5aa8896729a61f10e36f34138f307e371562641b1cf548
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000493031&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r1-3p-400v-and-3p-230v-e8f3e1a9a1%3Anative-9c3fd98c8794eadf4e5aa889-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000493031&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs380-r1-3p-400v-and-3p-230v-e8f3e1a9a1%3Anative-9c3fd98c8794eadf4e5aa889-zip/download?source=1)
 - Delivery: original; ZIP; 3780529 bytes
 - Delivery SHA-256: 9c3fd98c8794eadf4e5aa8896729a61f10e36f34138f307e371562641b1cf548
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L24ERQBFC1B-Right-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l24erqbfc1b-43a12cbcab%3Anative-7b9ace65012101f9156185e0-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1769l24erqbfc1b-43a12cbcab/native-7b9ace65012101f9156185e0-dwg)
 - Redistribution: unknown
 - Original SHA-256: 7b9ace65012101f9156185e0b8792e391e2e6217cc35d45887ce23f723adb285
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L24ERQBFC1B-Right-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l24erqbfc1b-43a12cbcab%3Anative-7b9ace65012101f9156185e0-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L24ERQBFC1B-Right-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l24erqbfc1b-43a12cbcab%3Anative-7b9ace65012101f9156185e0-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 30636 bytes
 - Delivery SHA-256: 12fec098126e1560c35025ed8c664e10534c25c01d34c8e0298d1382f5d741e7
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L24ERQBFC1B-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l24erqbfc1b-43a12cbcab%3Anative-94ee32fd2a2763ca02aaf097-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1769l24erqbfc1b-43a12cbcab/native-94ee32fd2a2763ca02aaf097-step)
 - Redistribution: unknown
 - Original SHA-256: 94ee32fd2a2763ca02aaf097c42774b75e5def90b6808c52cfa3295ae8851e08
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L24ERQBFC1B-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l24erqbfc1b-43a12cbcab%3Anative-94ee32fd2a2763ca02aaf097-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L24ERQBFC1B-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l24erqbfc1b-43a12cbcab%3Anative-94ee32fd2a2763ca02aaf097-step/download?source=1)
 - Delivery: source-bundle; ZIP; 871760 bytes
 - Delivery SHA-256: d04c54f760ccbf730ce5c7bb9224b000418a5611554c9ff138e03ae9a078094a
 

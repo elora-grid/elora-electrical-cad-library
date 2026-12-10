@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003174_2D-front.dxf&p_Doc_Ref=MCADPP0003174_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fusible-disconnect-switch-30a-600vac-a1-handle-included-for-nema-1-3-3r-4-enclosures-s-9b826fb30b%3Anative-636c3eda37fb129edb953568-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fusible-disconnect-switch-30a-600vac-a1-handle-included-for-nema-1-3-3r-4-enclosures-s-9b826fb30b/native-636c3eda37fb129edb953568-dxf)
 - Redistribution: unknown
 - Original SHA-256: 636c3eda37fb129edb9535682397e5a581172d1ee893ea865b7439ed1c1a2768
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPP0003174_2D-front.dxf&p_Doc_Ref=MCADPP0003174_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fusible-disconnect-switch-30a-600vac-a1-handle-included-for-nema-1-3-3r-4-enclosures-s-9b826fb30b%3Anative-636c3eda37fb129edb953568-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003174_2D-front.dxf&p_Doc_Ref=MCADPP0003174_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fusible-disconnect-switch-30a-600vac-a1-handle-included-for-nema-1-3-3r-4-enclosures-s-9b826fb30b%3Anative-636c3eda37fb129edb953568-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 101773 bytes
 - Delivery SHA-256: 2af401bec6adea5d3cce50f01a233662ee1c2066e467392b3757655223e5cd93
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003174_3D-simplified.stp&p_Doc_Ref=MCADPP0003174_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fusible-disconnect-switch-30a-600vac-a1-handle-included-for-nema-1-3-3r-4-enclosures-s-9b826fb30b%3Anative-3604d6df4696c2c531354e0f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fusible-disconnect-switch-30a-600vac-a1-handle-included-for-nema-1-3-3r-4-enclosures-s-9b826fb30b/native-3604d6df4696c2c531354e0f-step)
 - Redistribution: unknown
 - Original SHA-256: 3604d6df4696c2c531354e0ff139d98f4b71c795cfbfa9ee952570a07d3f8ef5
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPP0003174_3D-simplified.stp&p_Doc_Ref=MCADPP0003174_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fusible-disconnect-switch-30a-600vac-a1-handle-included-for-nema-1-3-3r-4-enclosures-s-9b826fb30b%3Anative-3604d6df4696c2c531354e0f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003174_3D-simplified.stp&p_Doc_Ref=MCADPP0003174_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fusible-disconnect-switch-30a-600vac-a1-handle-included-for-nema-1-3-3r-4-enclosures-s-9b826fb30b%3Anative-3604d6df4696c2c531354e0f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1085572 bytes
 - Delivery SHA-256: 035cc9ae6d2a4d7ea7a24dd218fc55b4000dcd5583965717402d3816157619e1
 

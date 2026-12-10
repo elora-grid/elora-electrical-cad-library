@@ -78,7 +78,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-enclacc%3Aad-enclacc-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8e75f2d89776d2fc0f9565a952d7df2032b23c878b2457a28910b46d59bb55d0

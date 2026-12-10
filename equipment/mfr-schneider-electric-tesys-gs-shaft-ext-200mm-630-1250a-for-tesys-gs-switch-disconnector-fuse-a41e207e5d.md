@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - SHAFT EXT.200MM 630-1250A fo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - SHAFT EXT.200MM 630-1250A for TeSys GS switch disconnector fuse ([source](https://www.se.com/us/en/download/document/MCADPD0003790_3D-CAD/))
-- Source document: MCADPD0003790\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003790_2D-front.dxf&p_Doc_Ref=MCADPD0003790_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003790\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003790_3D-simplified.stp&p_Doc_Ref=MCADPD0003790_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 37.5 × 365 × 25.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003790_3D-simplified.stp&p_Doc_Ref=MCADPD0003790_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003790\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-ext-200mm-630-1250a-for-tesys-gs-switch-disconnector-fuse-a41e207e5d%3Ase-aa41135f78ffe71f91e8/download?source=1))
+- Source document: MCADPD0003790\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-ext-200mm-630-1250a-for-tesys-gs-switch-disconnector-fuse-a41e207e5d%3Ase-ebdd7bb40dd51e580e59/download?source=1))
+- Source-model envelope: 37.5 × 365 × 25.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-ext-200mm-630-1250a-for-tesys-gs-switch-disconnector-fuse-a41e207e5d%3Ase-ebdd7bb40dd51e580e59/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003790_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003790_2D-front.dxf&p_Doc_Ref=MCADPD0003790_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-ext-200mm-630-1250a-for-tesys-gs-switch-disconnector-fuse-a41e207e5d%3Ase-aa41135f78ffe71f91e8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-shaft-ext-200mm-630-1250a-for-tesys-gs-switch-disconnector-fuse-a41e207e5d/se-aa41135f78ffe71f91e8)
 - Redistribution: unknown
 - Original SHA-256: 905b1b71be054c7ee5622c72537e6486f2a19f0057211e9d886efbf4554c85fa
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003790_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003790_2D-front.dxf&p_Doc_Ref=MCADPD0003790_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-ext-200mm-630-1250a-for-tesys-gs-switch-disconnector-fuse-a41e207e5d%3Ase-aa41135f78ffe71f91e8/download?source=1)
 - Delivery: original; DXF; 43055 bytes
 - Delivery SHA-256: 905b1b71be054c7ee5622c72537e6486f2a19f0057211e9d886efbf4554c85fa
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003790_3D-simplified.stp&p_Doc_Ref=MCADPD0003790_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-ext-200mm-630-1250a-for-tesys-gs-switch-disconnector-fuse-a41e207e5d%3Ase-ebdd7bb40dd51e580e59/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-shaft-ext-200mm-630-1250a-for-tesys-gs-switch-disconnector-fuse-a41e207e5d/se-ebdd7bb40dd51e580e59)
 - Redistribution: unknown
 - Original SHA-256: 569a5af27cbf1137f617925a6c1f56e005801568a6e08eff97c31084d09b0c89
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003790_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003790_3D-simplified.stp&p_Doc_Ref=MCADPD0003790_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-ext-200mm-630-1250a-for-tesys-gs-switch-disconnector-fuse-a41e207e5d%3Ase-ebdd7bb40dd51e580e59/download?source=1)
 - Delivery: source-bundle; ZIP; 59611 bytes
 - Delivery SHA-256: 4d67caefb0c928d5cbf1160e55b07b294122b790c4da7b6ad3a27559ccbcae9b
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named CT MAX.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT MAX ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A5223&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK106930A5223 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A5223&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK106930A5223 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct-max-c4a95bc5f5%3Aabb-3a64109d71bb11a46d75/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A5223&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct-max-c4a95bc5f5%3Aabb-3a64109d71bb11a46d75/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ct-max-c4a95bc5f5/abb-3a64109d71bb11a46d75)
 - Redistribution: unknown
 - Original SHA-256: b69aa08ce81a0974b7065b113224e7697ab7ea7a68a425d7de8413e5c8ff49f5
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A5223&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A5223&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct-max-c4a95bc5f5%3Aabb-3a64109d71bb11a46d75/download?source=1)
 - Delivery: source-bundle; ZIP; 350728 bytes
 - Delivery SHA-256: 1034580bdb4e6e018b246a62c56094482a5891f50e012be856450ab87a315a96
 

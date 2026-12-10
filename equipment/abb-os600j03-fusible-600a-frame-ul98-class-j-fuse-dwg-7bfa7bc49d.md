@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference D 2501 8013-018\_PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-018_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-os600j03-fusible-600a-frame-ul98-class-j-fuse-dwg-7bfa7bc49d%3A291016ae3fcb8d58355a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-os600j03-fusible-600a-frame-ul98-class-j-fuse-dwg-7bfa7bc49d/291016ae3fcb8d58355a)
 - Redistribution: unknown
 - Original SHA-256: 291016ae3fcb8d58355a59d657758238ae46f6d2f86241f1abb948e8db7af859
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-018_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os600j03-fusible-600a-frame-ul98-class-j-fuse-dwg-7bfa7bc49d%3A291016ae3fcb8d58355a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-018_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os600j03-fusible-600a-frame-ul98-class-j-fuse-dwg-7bfa7bc49d%3A291016ae3fcb8d58355a/download?source=1)
 - Delivery: original; PDF; 88963 bytes
 - Delivery SHA-256: 291016ae3fcb8d58355a59d657758238ae46f6d2f86241f1abb948e8db7af859
 

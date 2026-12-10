@@ -78,7 +78,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/tio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-tio%3Aad-tio-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9ae4da496d59934a7f46e262100ffe1d1704f4e0c1f69d2341d289966bb4b007

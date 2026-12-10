@@ -36,8 +36,8 @@ Use the manufacturer configuration named EVlink Pro AC T2 attached cable RDC-DD 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EVlink Pro AC T2 attached cable RDC-DD 6mA Eichrecht Energy Meter-Simplified ([source](https://www.se.com/us/en/download/document/EVB3I22NC0M_3D-Simplified/))
-- Source document: EVB3I22NC0M\_3D-Simplified; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=EVB3I22NC0M_3D-Simplified&p_enDocType=CAD))
-- Source-model envelope: 584 × 561.9 × 186.6 mm ([source](https://download.se.com/files?p_Doc_Ref=EVB3I22NC0M_3D-Simplified&p_enDocType=CAD))
+- Source document: EVB3I22NC0M\_3D-Simplified; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2-attached-cable-rdc-dd-6ma-eichrecht-energy-meter-simplified-53a73a9b1e%3Ase-e925a6609a5071901050/download?source=1))
+- Source-model envelope: 584 × 561.9 × 186.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2-attached-cable-rdc-dd-6ma-eichrecht-energy-meter-simplified-53a73a9b1e%3Ase-e925a6609a5071901050/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EVB3I22NC0M_3D-Simplified/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=EVB3I22NC0M_3D-Simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2-attached-cable-rdc-dd-6ma-eichrecht-energy-meter-simplified-53a73a9b1e%3Ase-e925a6609a5071901050/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-evlink-pro-ac-t2-attached-cable-rdc-dd-6ma-eichrecht-energy-meter-simplified-53a73a9b1e/se-e925a6609a5071901050)
 - Redistribution: unknown
 - Original SHA-256: a587255852e82253d304cec34c4257ce8025fa6a666e81c0bb124ec52560a7dc
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EVB3I22NC0M_3D-Simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVB3I22NC0M_3D-Simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2-attached-cable-rdc-dd-6ma-eichrecht-energy-meter-simplified-53a73a9b1e%3Ase-e925a6609a5071901050/download?source=1)
 - Delivery: source-bundle; ZIP; 611326 bytes
 - Delivery SHA-256: d52283cdd5a6dafecfaae0ce9893819ecabec3b822258b689ecfa4897b04e5e6
 

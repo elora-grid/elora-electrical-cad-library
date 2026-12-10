@@ -36,9 +36,9 @@ Use the manufacturer configuration named ADVC Controller Range ADVC3-CO-FV-230-G
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ADVC Controller Range ADVC3-CO-FV-230-GPO-STD-ESP ([source](https://www.se.com/us/en/download/document/8502160000_3D-CAD/))
-- Source document: 8502160000\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=8502160000_2D-front.dxf&p_Doc_Ref=8502160000_3D-CAD&p_enDocType=CAD))
-- Source document: 8502160000\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=8502160000_3D-simplified.stp&p_Doc_Ref=8502160000_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 444 × 655.6 × 305.9 mm ([source](https://download.se.com/files?p_File_Name=8502160000_3D-simplified.stp&p_Doc_Ref=8502160000_3D-CAD&p_enDocType=CAD))
+- Source document: 8502160000\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-advc-controller-range-advc3-co-fv-230-gpo-std-esp-6efc721597%3Ase-467061903aebc65f49fa/download?source=1))
+- Source document: 8502160000\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-advc-controller-range-advc3-co-fv-230-gpo-std-esp-6efc721597%3Ase-5e2a77270eda8911437e/download?source=1))
+- Source-model envelope: 444 × 655.6 × 305.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-advc-controller-range-advc3-co-fv-230-gpo-std-esp-6efc721597%3Ase-5e2a77270eda8911437e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/8502160000_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=8502160000_2D-front.dxf&p_Doc_Ref=8502160000_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-advc-controller-range-advc3-co-fv-230-gpo-std-esp-6efc721597%3Ase-467061903aebc65f49fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-advc-controller-range-advc3-co-fv-230-gpo-std-esp-6efc721597/se-467061903aebc65f49fa)
 - Redistribution: unknown
 - Original SHA-256: 45ade19701e6cb7b2a32ba898cf487bce7ddff5cec3280e78bfa62cf5d1fff1d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/8502160000_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=8502160000_2D-front.dxf&p_Doc_Ref=8502160000_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-advc-controller-range-advc3-co-fv-230-gpo-std-esp-6efc721597%3Ase-467061903aebc65f49fa/download?source=1)
 - Delivery: original; DXF; 31533 bytes
 - Delivery SHA-256: 45ade19701e6cb7b2a32ba898cf487bce7ddff5cec3280e78bfa62cf5d1fff1d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=8502160000_3D-simplified.stp&p_Doc_Ref=8502160000_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-advc-controller-range-advc3-co-fv-230-gpo-std-esp-6efc721597%3Ase-5e2a77270eda8911437e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-advc-controller-range-advc3-co-fv-230-gpo-std-esp-6efc721597/se-5e2a77270eda8911437e)
 - Redistribution: unknown
 - Original SHA-256: ca20e9ed9aed740c8acb656de41295e4928c3a1a425c88bd565a1ff53d381023
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/8502160000_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=8502160000_3D-simplified.stp&p_Doc_Ref=8502160000_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-advc-controller-range-advc3-co-fv-230-gpo-std-esp-6efc721597%3Ase-5e2a77270eda8911437e/download?source=1)
 - Delivery: source-bundle; ZIP; 131077 bytes
 - Delivery SHA-256: d04ec5a2d59c1e32b5050a3f84636898509750072d18479d9128d949a10adda6
 

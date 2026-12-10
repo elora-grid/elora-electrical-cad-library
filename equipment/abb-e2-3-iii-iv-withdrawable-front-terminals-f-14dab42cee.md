@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1103
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1103&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-iii-iv-withdrawable-front-terminals-f-14dab42cee%3Ae62a132ba78d7eee23a8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e2-3-iii-iv-withdrawable-front-terminals-f-14dab42cee/e62a132ba78d7eee23a8)
 - Redistribution: unknown
 - Original SHA-256: e62a132ba78d7eee23a81b87ba06cee70d4ba148e55f42eca11d2931741cc7cf
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:53:55Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1103&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-iii-iv-withdrawable-front-terminals-f-14dab42cee%3Ae62a132ba78d7eee23a8/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1103&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-iii-iv-withdrawable-front-terminals-f-14dab42cee%3Ae62a132ba78d7eee23a8/download?source=1)
 - Delivery: original; PDF; 4137886 bytes
 - Delivery SHA-256: e62a132ba78d7eee23a81b87ba06cee70d4ba148e55f42eca11d2931741cc7cf
 

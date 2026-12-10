@@ -38,9 +38,9 @@ Use the manufacturer configuration named UNEQUIPPED CONTACTOR 2600A 3P.
 
 - Manufacturer drawing identity: UNEQUIPPED CONTACTOR 2600A 3P ([source](https://www.se.com/us/en/download/document/LC1F2600MD_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1F2600MD_3D-CAD/))
-- Source document: LC1F2600MD\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1F2600MD_2D-front.dxf&p_Doc_Ref=LC1F2600MD_3D-CAD&p_enDocType=CAD))
-- Source document: LC1F2600MD\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1F2600MD_3D-simplified.stp&p_Doc_Ref=LC1F2600MD_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 512.5 × 382 × 250.8 mm ([source](https://download.se.com/files?p_File_Name=LC1F2600MD_3D-simplified.stp&p_Doc_Ref=LC1F2600MD_3D-CAD&p_enDocType=CAD))
+- Source document: LC1F2600MD\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unequipped-contactor-2600a-3p-70999aa9ea%3Ase-546dfc3a5d4a9a01adc8/download?source=1))
+- Source document: LC1F2600MD\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unequipped-contactor-2600a-3p-70999aa9ea%3Ase-1c4e7f01fc1aa79a9445/download?source=1))
+- Source-model envelope: 512.5 × 382 × 250.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unequipped-contactor-2600a-3p-70999aa9ea%3Ase-1c4e7f01fc1aa79a9445/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1F2600MD_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1F2600MD_2D-front.dxf&p_Doc_Ref=LC1F2600MD_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unequipped-contactor-2600a-3p-70999aa9ea%3Ase-546dfc3a5d4a9a01adc8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-unequipped-contactor-2600a-3p-70999aa9ea/se-546dfc3a5d4a9a01adc8)
 - Redistribution: unknown
 - Original SHA-256: 453064802c74b1f1f391ec9b28d13a3e769ea152a5352e3d2a4a4fa09fa0bc00
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1F2600MD_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1F2600MD_2D-front.dxf&p_Doc_Ref=LC1F2600MD_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unequipped-contactor-2600a-3p-70999aa9ea%3Ase-546dfc3a5d4a9a01adc8/download?source=1)
 - Delivery: original; DXF; 75920 bytes
 - Delivery SHA-256: 453064802c74b1f1f391ec9b28d13a3e769ea152a5352e3d2a4a4fa09fa0bc00
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1F2600MD_3D-simplified.stp&p_Doc_Ref=LC1F2600MD_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unequipped-contactor-2600a-3p-70999aa9ea%3Ase-1c4e7f01fc1aa79a9445/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-unequipped-contactor-2600a-3p-70999aa9ea/se-1c4e7f01fc1aa79a9445)
 - Redistribution: unknown
 - Original SHA-256: e23df95e367300aa1ea56b42fc4b135b396fe27964d086939a60dc01525c1f01
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1F2600MD_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1F2600MD_3D-simplified.stp&p_Doc_Ref=LC1F2600MD_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unequipped-contactor-2600a-3p-70999aa9ea%3Ase-1c4e7f01fc1aa79a9445/download?source=1)
 - Delivery: source-bundle; ZIP; 367731 bytes
 - Delivery SHA-256: b0e8ce44ef598df4971cf7e56bb3247fc6c7c609dc11b99806be642ea9a6c90e
 

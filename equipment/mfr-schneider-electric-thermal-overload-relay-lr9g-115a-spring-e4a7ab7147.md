@@ -36,9 +36,9 @@ Use the manufacturer configuration named Thermal overload relay LR9G 115A Spring
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Thermal overload relay LR9G 115A Spring ([source](https://www.se.com/us/en/download/document/LR9G225/))
-- Source document: LR9G225; revision 01 ([source](https://download.se.com/files?p_File_Name=LR9G115_2D-front.dxf&p_Doc_Ref=LR9G225&p_enDocType=CAD))
-- Source document: LR9G225; revision 01 ([source](https://download.se.com/files?p_File_Name=FR5_OLR_Spring_simplified_00.stp&p_Doc_Ref=LR9G225&p_enDocType=CAD))
-- Source-model envelope: 105.7 × 107.2 × 125.5 mm ([source](https://download.se.com/files?p_File_Name=FR5_OLR_Spring_simplified_00.stp&p_Doc_Ref=LR9G225&p_enDocType=CAD))
+- Source document: LR9G225; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-115a-spring-e4a7ab7147%3Ase-822c7881059d9f7e55d3/download?source=1))
+- Source document: LR9G225; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-115a-spring-e4a7ab7147%3Ase-9182eecc1b0218f7ec43/download?source=1))
+- Source-model envelope: 105.7 × 107.2 × 125.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-115a-spring-e4a7ab7147%3Ase-9182eecc1b0218f7ec43/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LR9G225/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LR9G115_2D-front.dxf&p_Doc_Ref=LR9G225&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-115a-spring-e4a7ab7147%3Ase-822c7881059d9f7e55d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-thermal-overload-relay-lr9g-115a-spring-e4a7ab7147/se-822c7881059d9f7e55d3)
 - Redistribution: unknown
 - Original SHA-256: b39f21128c5e7b1a40e9eef92c4562b06c1279d382074ed4d5d4c4560cbd040e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LR9G225/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LR9G115_2D-front.dxf&p_Doc_Ref=LR9G225&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-115a-spring-e4a7ab7147%3Ase-822c7881059d9f7e55d3/download?source=1)
 - Delivery: source-bundle; ZIP; 24408 bytes
 - Delivery SHA-256: 076a7a6b4ae8c398b90676c4652836b927205055f5c304c9c0ea10b39512b0e8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=FR5_OLR_Spring_simplified_00.stp&p_Doc_Ref=LR9G225&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-115a-spring-e4a7ab7147%3Ase-9182eecc1b0218f7ec43/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-thermal-overload-relay-lr9g-115a-spring-e4a7ab7147/se-9182eecc1b0218f7ec43)
 - Redistribution: unknown
 - Original SHA-256: 58d3adafc8d691a378faa5e9b06215c8eded5186725f86dd6d3a902e10722438
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LR9G225/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=FR5_OLR_Spring_simplified_00.stp&p_Doc_Ref=LR9G225&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-115a-spring-e4a7ab7147%3Ase-9182eecc1b0218f7ec43/download?source=1)
 - Delivery: source-bundle; ZIP; 743646 bytes
 - Delivery SHA-256: cc7b8b4cf3f1265b7ce96e4eb5719b851ec72fb7efc7157874aaa778459ea78e
 

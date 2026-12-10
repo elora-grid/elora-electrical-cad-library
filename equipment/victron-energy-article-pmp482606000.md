@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.victronenergy.com/upload/documents/MutliPlus-II-48V6k5-230V-GX.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482606000%3Anative-f313c0957409ee6863d55839-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-pmp482606000/native-f313c0957409ee6863d55839-pdf)
 - Redistribution: unknown
 - Original SHA-256: f313c0957409ee6863d558391eeea42b49c5446812be8602007be3f9d949d0ae
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii-gx)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/MutliPlus-II-48V6k5-230V-GX.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482606000%3Anative-f313c0957409ee6863d55839-pdf/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii-gx)
 - Delivery: original; PDF; 759377 bytes
 - Delivery SHA-256: f313c0957409ee6863d558391eeea42b49c5446812be8602007be3f9d949d0ae

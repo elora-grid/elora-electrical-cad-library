@@ -2,7 +2,7 @@
 
 Eaton XV-303-70-C00-A00-2C — Touch panel XV-303, 24 V DC, 7 Inch, 2 x Ethernet, 1 x RS-232, 1 x RS-485, 1 x CAN, Linux, Capacitive multi touch, PLC. Manufacturer CAD files for communications equipment selection and layout, identified by article EP-401364.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dae35b3dbe1277270cf2d86a) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-dae35b3dbe1277270cf2d86a.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-dae35b3dbe1277270cf2d86a.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dae35b3dbe1277270cf2d86a) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-dae35b3dbe1277270cf2d86a.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-dae35b3dbe1277270cf2d86a.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dae35b3dbe1277270cf2d86a%3Anative-3315488c5f1a3bbf7aff3e12-step/download?source=1)
 
 - Category: Communications
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: EP-401364 ([source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip))
-- Manufacturer type: XV-303-70-C00-A00-2C ([source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip))
+- Manufacturer reference: EP-401364 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dae35b3dbe1277270cf2d86a%3Anative-3315488c5f1a3bbf7aff3e12-step/download?source=1))
+- Manufacturer type: XV-303-70-C00-A00-2C ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dae35b3dbe1277270cf2d86a%3Anative-3315488c5f1a3bbf7aff3e12-step/download?source=1))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dae35b3dbe1277270cf2d86a%3Anative-3315488c5f1a3bbf7aff3e12-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-programmable-displays-mcad-3d-models-xv-303-70-c00-a00-xc.stp to place
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dae35b3dbe1277270cf2d86a%3Anative-3315488c5f1a3bbf7aff3e12-step/download?source=1)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dae35b3dbe1277270cf2d86a%3Anative-3315488c5f1a3bbf7aff3e12-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-dae35b3dbe1277270cf2d86a/native-3315488c5f1a3bbf7aff3e12-step)
 - Redistribution: unknown
 - Original SHA-256: 3315488c5f1a3bbf7aff3e12099d3fa7d519b1ae0160f19e9010117e2709b129
@@ -103,10 +103,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dae35b3dbe1277270cf2d86a)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dae35b3dbe1277270cf2d86a%3Anative-3315488c5f1a3bbf7aff3e12-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dae35b3dbe1277270cf2d86a)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 278872 bytes
 - Delivery SHA-256: eff8ae63484ba02a0611676cce2463aa026d5b91493fd363d2ce851f58fd5aa8
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dae35b3dbe1277270cf2d86a%3Anative-3315488c5f1a3bbf7aff3e12-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-dae35b3dbe1277270cf2d86a/native-ffb98708c0f76b3ffe536184-dwg)
 - Redistribution: unknown
 - Original SHA-256: ffb98708c0f76b3ffe536184abd6bcdfb4900980077a1b59c88bbae0b54b4f73
@@ -124,10 +124,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dae35b3dbe1277270cf2d86a)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dae35b3dbe1277270cf2d86a%3Anative-3315488c5f1a3bbf7aff3e12-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dae35b3dbe1277270cf2d86a)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 534676 bytes
 - Delivery SHA-256: bcc904b7f5c77c9bef668eb7c92b4e200c45af44f9ab6eb3e5039ebe104dba68

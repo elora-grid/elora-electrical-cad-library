@@ -36,7 +36,7 @@ Use the manufacturer configuration named 193 EXP PS AC DC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 193 EXP PS AC DC ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 120 × 45 × 98 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-193-EXP-PS-AC-DC-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 120 × 45 × 98 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-193-exp-ps-ac-dc-334356e2ba%3Anhp-205154/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-193-EXP-PS-AC-DC-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-193-exp-ps-ac-dc-334356e2ba%3Anhp-205154/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-193-exp-ps-ac-dc-334356e2ba/nhp-205154)
 - Redistribution: unknown
 - Original SHA-256: c9af5f9c2930c73d0730373aa217c36874c63e836003fffde3a3d754165fa9e9
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:06:23.788446+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-193-EXP-PS-AC-DC-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-193-exp-ps-ac-dc-334356e2ba%3Anhp-205154/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-193-EXP-PS-AC-DC-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-193-exp-ps-ac-dc-334356e2ba%3Anhp-205154/download?source=1)
 - Delivery: original; ZIP; 1311493 bytes
 - Delivery SHA-256: c9af5f9c2930c73d0730373aa217c36874c63e836003fffde3a3d754165fa9e9
 

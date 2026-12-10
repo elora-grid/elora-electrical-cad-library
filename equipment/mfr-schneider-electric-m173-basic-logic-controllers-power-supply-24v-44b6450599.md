@@ -37,9 +37,9 @@ Use the manufacturer configuration named M173 Basic logic controllers Power supp
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: M173 Basic logic controllers Power supply 24V ([source](https://www.se.com/us/en/download/document/tm173obm22r_3DCAD_2024/))
-- Source document: tm173obm22r\_3DCAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=tm173obm22r_2D-front.dxf&p_Doc_Ref=tm173obm22r_3DCAD_2024&p_enDocType=CAD))
-- Source document: tm173obm22r\_3DCAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=tm173obm22r_simplified.stp&p_Doc_Ref=tm173obm22r_3DCAD_2024&p_enDocType=CAD))
-- Source-model envelope: 72 × 120.4 × 59.9 mm ([source](https://download.se.com/files?p_File_Name=tm173obm22r_simplified.stp&p_Doc_Ref=tm173obm22r_3DCAD_2024&p_enDocType=CAD))
+- Source document: tm173obm22r\_3DCAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m173-basic-logic-controllers-power-supply-24v-44b6450599%3Ase-4f185420647414de8353/download?source=1))
+- Source document: tm173obm22r\_3DCAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m173-basic-logic-controllers-power-supply-24v-44b6450599%3Ase-edf48966adfaf7b499e7/download?source=1))
+- Source-model envelope: 72 × 120.4 × 59.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m173-basic-logic-controllers-power-supply-24v-44b6450599%3Ase-edf48966adfaf7b499e7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/tm173obm22r_3DCAD_2024/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=tm173obm22r_2D-front.dxf&p_Doc_Ref=tm173obm22r_3DCAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m173-basic-logic-controllers-power-supply-24v-44b6450599%3Ase-4f185420647414de8353/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-m173-basic-logic-controllers-power-supply-24v-44b6450599/se-4f185420647414de8353)
 - Redistribution: unknown
 - Original SHA-256: 7fc48650cbf22362b13ad6d7b3bfc9de1f3ee86a53a15084d76a50df4e3a21fa
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/tm173obm22r_3DCAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=tm173obm22r_2D-front.dxf&p_Doc_Ref=tm173obm22r_3DCAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m173-basic-logic-controllers-power-supply-24v-44b6450599%3Ase-4f185420647414de8353/download?source=1)
 - Delivery: original; DXF; 54435 bytes
 - Delivery SHA-256: 7fc48650cbf22362b13ad6d7b3bfc9de1f3ee86a53a15084d76a50df4e3a21fa
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=tm173obm22r_simplified.stp&p_Doc_Ref=tm173obm22r_3DCAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m173-basic-logic-controllers-power-supply-24v-44b6450599%3Ase-edf48966adfaf7b499e7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-m173-basic-logic-controllers-power-supply-24v-44b6450599/se-edf48966adfaf7b499e7)
 - Redistribution: unknown
 - Original SHA-256: 91f5fc67118eeefa1aaab464572fe73512b6b7efa782b77c606cbf93fd51d334
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/tm173obm22r_3DCAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=tm173obm22r_simplified.stp&p_Doc_Ref=tm173obm22r_3DCAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m173-basic-logic-controllers-power-supply-24v-44b6450599%3Ase-edf48966adfaf7b499e7/download?source=1)
 - Delivery: source-bundle; ZIP; 443732 bytes
 - Delivery SHA-256: fd85743241d03065b91dcd3ace375f08e8dd92dc2601ee787d05643c60c8b0fc
 

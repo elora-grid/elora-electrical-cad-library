@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912769D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539773-1c7b5c9e47%3Anative-af6cecd4fd5138d22f9f71eb-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539773-1c7b5c9e47/native-af6cecd4fd5138d22f9f71eb-dwg)
 - Redistribution: unknown
 - Original SHA-256: af6cecd4fd5138d22f9f71eb37bd833256fa659fd907a3e53de1c4923b4d2ed5
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912769D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539773-1c7b5c9e47%3Anative-af6cecd4fd5138d22f9f71eb-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912769D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539773-1c7b5c9e47%3Anative-af6cecd4fd5138d22f9f71eb-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 172687 bytes
 - Delivery SHA-256: a4b4afa79a00290d36465eef5e82cc45802e68c58c5d74d6a837f54b341a30cc
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912769D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539773-1c7b5c9e47%3Anative-a0002b77e2a238cd9f1022da-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539773-1c7b5c9e47/native-a0002b77e2a238cd9f1022da-pdf)
 - Redistribution: unknown
 - Original SHA-256: a0002b77e2a238cd9f1022daa8d4b6a145c52688efbc6d22661c85c00d553733
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912769D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539773-1c7b5c9e47%3Anative-a0002b77e2a238cd9f1022da-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912769D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539773-1c7b5c9e47%3Anative-a0002b77e2a238cd9f1022da-pdf/download?source=1)
 - Delivery: original; PDF; 99872 bytes
 - Delivery SHA-256: a0002b77e2a238cd9f1022daa8d4b6a145c52688efbc6d22661c85c00d553733
 

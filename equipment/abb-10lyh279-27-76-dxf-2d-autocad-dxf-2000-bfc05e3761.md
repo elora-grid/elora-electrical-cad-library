@@ -41,12 +41,12 @@ The supplied configuration is “10LYH279\_27.76”. Keep those frame, mounting 
 - Source configurations grouped on this page: 10LYH279\_27.76; 10LYH279: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279_27.76&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
 - Manufacturer reference: 10LYH279\_27.76; 10LYH279 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279_27.76&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279_27.76&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
-- Model envelope: 10LYH279\_27.76.step: 705 × 433.5 × 522.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279_27.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Motor drawing designation (10LYH279): HORZ TEFC 284-6T W/INT SH GND ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 10LYH279\_27.76; 10LYH279 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279_27.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279_27.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 10LYH279 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
+- Model envelope: 10LYH279\_27.76.step: 705 × 433.5 × 522.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A87140f4fe063260bb9a4/download?source=1))
+- Motor drawing designation (10LYH279): HORZ TEFC 284-6T W/INT SH GND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A3e8d12d3d180d80675dc/download?source=1))
+- Manufacturer reference: 10LYH279\_27.76; 10LYH279 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A87140f4fe063260bb9a4/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A87140f4fe063260bb9a4/download?source=1))
+- Manufacturer reference: 10LYH279 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A3e8d12d3d180d80675dc/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A3e8d12d3d180d80675dc/download?source=1))
 
 ## What the equipment does
 
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 10LYH279
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A3e8d12d3d180d80675dc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761/3e8d12d3d180d80675dc)
 - Redistribution: unknown
 - Original SHA-256: 3e8d12d3d180d80675dc550ce31034d0f0b82733554187944d7adb52609b6e76
@@ -133,9 +133,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:38:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A3e8d12d3d180d80675dc/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A3e8d12d3d180d80675dc/download?source=1)
 - Delivery: original; PDF; 185565 bytes
 - Delivery SHA-256: 3e8d12d3d180d80675dc550ce31034d0f0b82733554187944d7adb52609b6e76
 
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 10LYH279\_27.76
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279_27.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A87140f4fe063260bb9a4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761/87140f4fe063260bb9a4)
 - Redistribution: unknown
 - Original SHA-256: 87140f4fe063260bb9a4fb3f888df4c9d4118c7f20077460a6965abe963c22cc
@@ -152,9 +152,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:04Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279_27.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A87140f4fe063260bb9a4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279_27.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761%3A87140f4fe063260bb9a4/download?source=1)
 - Delivery: original; STEP; 4569948 bytes
 - Delivery SHA-256: 87140f4fe063260bb9a4fb3f888df4c9d4118c7f20077460a6965abe963c22cc
 

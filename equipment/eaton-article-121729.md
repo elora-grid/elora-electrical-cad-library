@@ -2,7 +2,7 @@
 
 Eaton PKE-XTUA-12 — Trip block, 3 - 12 A, Motor protection, Connection to SmartWire-DT: yes, For use with: PKE12 basic device, PKE32 basic device. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121729) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-121729.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-121729.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121729) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-121729.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-121729.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121729)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 121729 ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
-- Manufacturer type: PKE-XTUA-12 ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
+- Manufacturer reference: 121729 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121729))
+- Manufacturer type: PKE-XTUA-12 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121729))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121729))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pke\_xtu12.stp to place the original solid geometry in your 3D assembly. The
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121729)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke_xtu12.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121729%3Anative-453153f1b9902cf9b6d20306-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-121729/native-453153f1b9902cf9b6d20306-step)
 - Redistribution: unknown
 - Original SHA-256: 453153f1b9902cf9b6d2030698e920a90021901f6387edb058cafea6af2d07ae
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke_xtu12.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121729%3Anative-453153f1b9902cf9b6d20306-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke_xtu12.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121729%3Anative-453153f1b9902cf9b6d20306-step/download?source=1)
 - Delivery: source-bundle; ZIP; 58087 bytes
 - Delivery SHA-256: 7bfe483bbfc52b5c1b7133991a7bb0d1d78b3ce8d3d3fa25f6dbff19189b1118
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pke-xtu12.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121729%3Anative-355f11eb68f9889e7e70b93a-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-121729/native-355f11eb68f9889e7e70b93a-dwg)
 - Redistribution: unknown
 - Original SHA-256: 355f11eb68f9889e7e70b93ae154b3fe94c17ae33276653918833421364eb062
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pke-xtu12.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121729%3Anative-355f11eb68f9889e7e70b93a-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pke-xtu12.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121729%3Anative-355f11eb68f9889e7e70b93a-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 362082 bytes
 - Delivery SHA-256: 3d939c87b713c2d7868f70a2b38fa55b81f043829f8579db5fa12cbf0df6f8e1
 

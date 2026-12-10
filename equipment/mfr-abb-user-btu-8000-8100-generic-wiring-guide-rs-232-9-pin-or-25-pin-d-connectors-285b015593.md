@@ -34,7 +34,7 @@ Use the manufacturer configuration named User -Btu 8000/8100 Generic Wiring Guid
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: User -Btu 8000/8100 Generic Wiring Guide RS-232 (9-Pin or 25-Pin "D" Connectors) ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F21002277&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UD/21002277; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F21002277&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UD/21002277; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-btu-8000-8100-generic-wiring-guide-rs-232-9-pin-or-25-pin-d-connectors-285b015593%3Aabb-eb7b62121764197438ae/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F21002277&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-btu-8000-8100-generic-wiring-guide-rs-232-9-pin-or-25-pin-d-connectors-285b015593%3Aabb-eb7b62121764197438ae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-user-btu-8000-8100-generic-wiring-guide-rs-232-9-pin-or-25-pin-d-connectors-285b015593/abb-eb7b62121764197438ae)
 - Redistribution: unknown
 - Original SHA-256: 524706a1833b4e5febf2f237c6f2dd4f2ef7ed5ba5a1fe1134c7f204e2f6d066
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F21002277&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F21002277&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-btu-8000-8100-generic-wiring-guide-rs-232-9-pin-or-25-pin-d-connectors-285b015593%3Aabb-eb7b62121764197438ae/download?source=1)
 - Delivery: original; PDF; 71565 bytes
 - Delivery SHA-256: 524706a1833b4e5febf2f237c6f2dd4f2ef7ed5ba5a1fe1134c7f204e2f6d066
 

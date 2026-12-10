@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, Measuring disconnect, 2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, Measuring disconnect, 2pts, 6mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010626_3D-CAD/))
-- Source document: MCADPE0010626\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010626_2D-front.dxf&p_Doc_Ref=MCADPE0010626_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010626\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010626_3D-simplified.stp&p_Doc_Ref=MCADPE0010626_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 8.1 × 105 × 52.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010626_3D-simplified.stp&p_Doc_Ref=MCADPE0010626_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010626\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-disconnect-2pts-6mm-090a78fa67%3Ase-7220feefdc7e181c4ba5/download?source=1))
+- Source document: MCADPE0010626\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-disconnect-2pts-6mm-090a78fa67%3Ase-2df951db4f159360dfb2/download?source=1))
+- Source-model envelope: 8.1 × 105 × 52.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-disconnect-2pts-6mm-090a78fa67%3Ase-2df951db4f159360dfb2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010626_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010626_2D-front.dxf&p_Doc_Ref=MCADPE0010626_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-disconnect-2pts-6mm-090a78fa67%3Ase-7220feefdc7e181c4ba5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-measuring-disconnect-2pts-6mm-090a78fa67/se-7220feefdc7e181c4ba5)
 - Redistribution: unknown
 - Original SHA-256: c4f7cac2604f77f2aed620d83cfa0b3d5d0c6bf8cc653183eb96dc590f452878
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010626_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010626_2D-front.dxf&p_Doc_Ref=MCADPE0010626_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-disconnect-2pts-6mm-090a78fa67%3Ase-7220feefdc7e181c4ba5/download?source=1)
 - Delivery: original; DXF; 20610 bytes
 - Delivery SHA-256: c4f7cac2604f77f2aed620d83cfa0b3d5d0c6bf8cc653183eb96dc590f452878
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010626_3D-simplified.stp&p_Doc_Ref=MCADPE0010626_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-disconnect-2pts-6mm-090a78fa67%3Ase-2df951db4f159360dfb2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-measuring-disconnect-2pts-6mm-090a78fa67/se-2df951db4f159360dfb2)
 - Redistribution: unknown
 - Original SHA-256: 30fd4e4f51db54b1d7270320b14b76f248102cc15fe4769c6ae4eb446c15b223
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010626_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010626_3D-simplified.stp&p_Doc_Ref=MCADPE0010626_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-measuring-disconnect-2pts-6mm-090a78fa67%3Ase-2df951db4f159360dfb2/download?source=1)
 - Delivery: source-bundle; ZIP; 153276 bytes
 - Delivery SHA-256: 43aac5cf629f00a7ea70922813f3fdf8b859e2362cd00dfccbef1f31315a3d93
 

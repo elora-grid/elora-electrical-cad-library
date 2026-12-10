@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900446D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT FRAME 16 40 OFFSET - IF1640F ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900446D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900446D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900446D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 939.8 × 682.6 × 29.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900446D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900446D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-frame-16-40-offset-if1640f-f86ef9e080%3Aabb-ceb73b08a0d610d0f6cc/download?source=1))
+- Source-model envelope: 939.8 × 682.6 × 29.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-frame-16-40-offset-if1640f-f86ef9e080%3Aabb-ceb73b08a0d610d0f6cc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900446D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900446D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-frame-16-40-offset-if1640f-f86ef9e080%3Aabb-ceb73b08a0d610d0f6cc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-frame-16-40-offset-if1640f-f86ef9e080/abb-ceb73b08a0d610d0f6cc)
 - Redistribution: unknown
 - Original SHA-256: 528da00f8240dc6bcf1958f1ed83c9900f1031ee7cb4d9e31967bf66e765d276
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900446D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900446D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-frame-16-40-offset-if1640f-f86ef9e080%3Aabb-ceb73b08a0d610d0f6cc/download?source=1)
 - Delivery: original; ZIP; 634389 bytes
 - Delivery SHA-256: 528da00f8240dc6bcf1958f1ed83c9900f1031ee7cb4d9e31967bf66e765d276
 

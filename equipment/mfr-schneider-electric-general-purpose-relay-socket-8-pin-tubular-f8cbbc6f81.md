@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 2D drawing for 8501NR51 ([source](https://www.se.com/us/en/download/document/E0700301-01/))
 - Manufacturer drawing identity: General Purpose Relay Socket ( 8 Pin Tubular) ([source](https://www.se.com/us/en/download/document/E0700301-01/))
-- Source document: E0700301-01; revision 1.2 ([source](https://download.se.com/files?p_File_Name=E0700301-01.dxf&p_Doc_Ref=E0700301-01&p_enDocType=CAD))
+- Source document: E0700301-01; revision 1.2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-general-purpose-relay-socket-8-pin-tubular-f8cbbc6f81%3Ase-8828be7a2033385155d4/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=E0700301-01.dxf&p_Doc_Ref=E0700301-01&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-general-purpose-relay-socket-8-pin-tubular-f8cbbc6f81%3Ase-8828be7a2033385155d4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-general-purpose-relay-socket-8-pin-tubular-f8cbbc6f81/se-8828be7a2033385155d4)
 - Redistribution: unknown
 - Original SHA-256: 2270c98a09787892d1f433b07443a3a082f6334f740212f5f978e49516fcd1e5
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/E0700301-01/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=E0700301-01.dxf&p_Doc_Ref=E0700301-01&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-general-purpose-relay-socket-8-pin-tubular-f8cbbc6f81%3Ase-8828be7a2033385155d4/download?source=1)
 - Delivery: source-bundle; ZIP; 129557 bytes
 - Delivery SHA-256: d24d15c9687925d3817578e6d7126eb7f7403cd560bba0e1cae824acb7382a05
 

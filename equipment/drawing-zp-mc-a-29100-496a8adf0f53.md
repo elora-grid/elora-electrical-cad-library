@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZP-MC-A-29100.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/zipportmultiwireconn.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zp-mc-a-29100-496a8adf0f53%3Acad-zp-mc-a-29100-dwg-90ebbff1923341/download?source=1)
 - Archive member: Enclosures and Wiring/ZIPport Multi-Wire Connectors/ZP-MC-A-29100.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

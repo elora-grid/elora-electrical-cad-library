@@ -35,7 +35,7 @@ Use the manufacturer configuration named NHP DTATM Throughterminal.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NHP DTATM Throughterminal ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 85 × 69.7 × 17.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NHP-DTATM-Throughterminal-3D-CAD-Block.stp))
+- Source-model envelope: 85 × 69.7 × 17.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtatm-throughterminal-6e20109a1f%3Anhp-179688/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NHP-DTATM-Throughterminal-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtatm-throughterminal-6e20109a1f%3Anhp-179688/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtatm-throughterminal-6e20109a1f/nhp-179688)
 - Redistribution: unknown
 - Original SHA-256: 248d3c5d5987980598a937cf2066fa66f4305f8b044d57f16c62f4b718f41e63
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:09:23.585558+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NHP-DTATM-Throughterminal-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtatm-throughterminal-6e20109a1f%3Anhp-179688/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NHP-DTATM-Throughterminal-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtatm-throughterminal-6e20109a1f%3Anhp-179688/download?source=1)
 - Delivery: source-bundle; ZIP; 231092 bytes
 - Delivery SHA-256: 1390a6657bbb10b9834aedcb318d198436e15168b41b54170003c30873b82668
 

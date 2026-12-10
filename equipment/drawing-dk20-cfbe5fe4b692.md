@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DK20.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dk20-cfbe5fe4b692%3Acad-dk20-dwg-8f54a91d2a4b5f/download?source=1)
 - Archive member: Enclosures and Wiring/Enclosure Accessories/DK20.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SSDK20.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dk20-cfbe5fe4b692%3Acad-dk20-dwg-8f54a91d2a4b5f/download?source=1)
 - Archive member: Enclosures and Wiring/Enclosure Accessories/SSDK20.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

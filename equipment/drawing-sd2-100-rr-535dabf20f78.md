@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SD2-100-RR.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/nonfused_disconnects.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sd2-100-rr-535dabf20f78%3Acad-sd2-100-rr-dwg-b1389d02ef4678/download?source=1)
 - Archive member: Power Products/Non-fused Disconnects/SD2-100-RR.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A9486&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-rcbo-ds301c-036e19027e%3Anative-75b00f9881fc43818260edb7-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-abb-rcbo-ds301c-036e19027e/native-75b00f9881fc43818260edb7-pdf)
 - Redistribution: unknown
 - Original SHA-256: 75b00f9881fc43818260edb7ef68f2ac4ebf1400a3b6d037e98022e61b00bf0d
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A9486&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-rcbo-ds301c-036e19027e%3Anative-75b00f9881fc43818260edb7-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A9486&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-rcbo-ds301c-036e19027e%3Anative-75b00f9881fc43818260edb7-pdf/download?source=1)
 - Delivery: original; PDF; 1460854 bytes
 - Delivery SHA-256: 75b00f9881fc43818260edb7ef68f2ac4ebf1400a3b6d037e98022e61b00bf0d
 
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A9487&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-rcbo-ds301c-036e19027e%3Anative-49f0931edcd0a6c799ded851-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-abb-rcbo-ds301c-036e19027e/native-49f0931edcd0a6c799ded851-step)
 - Redistribution: unknown
 - Original SHA-256: 49f0931edcd0a6c799ded851df1552809b1f5bb632f68f2c66b7c92c2eb221c0
@@ -111,9 +111,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A9487&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-rcbo-ds301c-036e19027e%3Anative-49f0931edcd0a6c799ded851-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A9487&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-rcbo-ds301c-036e19027e%3Anative-49f0931edcd0a6c799ded851-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3945076 bytes
 - Delivery SHA-256: ccf135f4dba4ec90388b523b05cb5743e37aef732122fd6ba91ad0c8aa223b10
 

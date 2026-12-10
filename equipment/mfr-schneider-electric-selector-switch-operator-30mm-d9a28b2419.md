@@ -36,8 +36,8 @@ Use the manufacturer configuration named SELECTOR SWITCH OPERATOR 30MM.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SELECTOR SWITCH OPERATOR 30MM ([source](https://www.se.com/us/en/download/document/9001KS11FB_3DCAD/))
-- Source document: 9001KS11FB\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=9001KS11FB_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 42.9 × 55.4 × 44.2 mm ([source](https://download.se.com/files?p_Doc_Ref=9001KS11FB_3DCAD&p_enDocType=CAD))
+- Source document: 9001KS11FB\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-operator-30mm-d9a28b2419%3Ase-23a5d91fcfa2a678168b/download?source=1))
+- Source-model envelope: 42.9 × 55.4 × 44.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-operator-30mm-d9a28b2419%3Ase-23a5d91fcfa2a678168b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001KS11FB_3DCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=9001KS11FB_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-operator-30mm-d9a28b2419%3Ase-23a5d91fcfa2a678168b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-operator-30mm-d9a28b2419/se-23a5d91fcfa2a678168b)
 - Redistribution: unknown
 - Original SHA-256: 4773fab102eaf99f0f20fd3f0405ba3f469869224ecb2bf0848ed67d17784950
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001KS11FB_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=9001KS11FB_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-operator-30mm-d9a28b2419%3Ase-23a5d91fcfa2a678168b/download?source=1)
 - Delivery: source-bundle; ZIP; 33456 bytes
 - Delivery SHA-256: 66aa2a436061214a08a0611980587f4d924304c613939447c738bd4278e28fbf
 

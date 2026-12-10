@@ -36,9 +36,9 @@ Use the manufacturer configuration named Enclosed switch disconnector VBF\*\*GE 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Enclosed switch disconnector VBF\*\*GE or VCF\*\*GE for high performance application, 3 poles, 10A to 32A, red or black handle, 60x60 ([source](https://www.se.com/us/en/download/document/MCADPD0004145_3D-CAD/))
-- Source document: MCADPD0004145\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004145_2D-front.dxf&p_Doc_Ref=MCADPD0004145_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004145\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004145_3D-simplified.stp&p_Doc_Ref=MCADPD0004145_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 147 × 129.1 × 93 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004145_3D-simplified.stp&p_Doc_Ref=MCADPD0004145_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004145\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf-ge-or-vcf-ge-for-high-performance-application-3-poles-12ad387387%3Ase-5cece65d84a7c8add408/download?source=1))
+- Source document: MCADPD0004145\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf-ge-or-vcf-ge-for-high-performance-application-3-poles-12ad387387%3Ase-190b3374436c6aba91bc/download?source=1))
+- Source-model envelope: 147 × 129.1 × 93 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf-ge-or-vcf-ge-for-high-performance-application-3-poles-12ad387387%3Ase-190b3374436c6aba91bc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004145_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004145_2D-front.dxf&p_Doc_Ref=MCADPD0004145_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf-ge-or-vcf-ge-for-high-performance-application-3-poles-12ad387387%3Ase-5cece65d84a7c8add408/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-enclosed-switch-disconnector-vbf-ge-or-vcf-ge-for-high-performance-application-3-poles-12ad387387/se-5cece65d84a7c8add408)
 - Redistribution: unknown
 - Original SHA-256: b2a0622f2e05b1755628ec55b9c3e52b9ce8d47eef897b9e46d9f17beb5232a4
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004145_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004145_2D-front.dxf&p_Doc_Ref=MCADPD0004145_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf-ge-or-vcf-ge-for-high-performance-application-3-poles-12ad387387%3Ase-5cece65d84a7c8add408/download?source=1)
 - Delivery: original; DXF; 32510 bytes
 - Delivery SHA-256: b2a0622f2e05b1755628ec55b9c3e52b9ce8d47eef897b9e46d9f17beb5232a4
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004145_3D-simplified.stp&p_Doc_Ref=MCADPD0004145_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf-ge-or-vcf-ge-for-high-performance-application-3-poles-12ad387387%3Ase-190b3374436c6aba91bc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-enclosed-switch-disconnector-vbf-ge-or-vcf-ge-for-high-performance-application-3-poles-12ad387387/se-190b3374436c6aba91bc)
 - Redistribution: unknown
 - Original SHA-256: 1bd7f1ca53b8ba5f5d1ed82e0f9deb17a4247e91277608169fe8afb54d9d17ed
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004145_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004145_3D-simplified.stp&p_Doc_Ref=MCADPD0004145_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf-ge-or-vcf-ge-for-high-performance-application-3-poles-12ad387387%3Ase-190b3374436c6aba91bc/download?source=1)
 - Delivery: source-bundle; ZIP; 75514 bytes
 - Delivery SHA-256: 0713d22edfb0d8f62215f9bd82bd252261897263af8fdd1ac6ab7445f12d43a3
 

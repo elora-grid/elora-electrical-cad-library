@@ -36,8 +36,8 @@ Use the manufacturer configuration named Harmony XB4, Emergency stop head, switc
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony XB4, Emergency stop head, switching off, metal, red mushroom Ø40, Ø22, trigger latching turn to release, marked EMO ([source](https://www.se.com/us/en/download/document/ZB4BS84430-3dCAD/))
-- Source document: ZB4BS84430-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=ZB4BS84430-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 39.4 × 39.9 × 58.1 mm ([source](https://download.se.com/files?p_Doc_Ref=ZB4BS84430-3dCAD&p_enDocType=CAD))
+- Source document: ZB4BS84430-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-emergency-stop-head-switching-off-metal-red-mushroom-40-22-trigger-latchin-416a898425%3Ase-805a2ce3f4367f607454/download?source=1))
+- Source-model envelope: 39.4 × 39.9 × 58.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-emergency-stop-head-switching-off-metal-red-mushroom-40-22-trigger-latchin-416a898425%3Ase-805a2ce3f4367f607454/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZB4BS84430-3dCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZB4BS84430-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-emergency-stop-head-switching-off-metal-red-mushroom-40-22-trigger-latchin-416a898425%3Ase-805a2ce3f4367f607454/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb4-emergency-stop-head-switching-off-metal-red-mushroom-40-22-trigger-latchin-416a898425/se-805a2ce3f4367f607454)
 - Redistribution: unknown
 - Original SHA-256: e5954e3cf082038d2d728622824006cdfff2349e882b2705570a2b3ef8dcca9a
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB4BS84430-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZB4BS84430-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-emergency-stop-head-switching-off-metal-red-mushroom-40-22-trigger-latchin-416a898425%3Ase-805a2ce3f4367f607454/download?source=1)
 - Delivery: source-bundle; ZIP; 835555 bytes
 - Delivery SHA-256: 778d0e0ff0917ea47e099369f4ed46a27aa1cc2b56d9a24e70e46185444e4a02
 

@@ -2,7 +2,7 @@
 
 Eaton T3-3-8244/EZ — Step switch, 32 A, Center mounting, 3 contact unit(s), Contacts: 6, Maintained, 0-6, Design: 8244. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-019433) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-019433.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-019433.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-019433) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-019433.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-019433.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-019433)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 019433 ([source](https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad_files_001.zip))
-- Manufacturer type: T3-3-8244/EZ ([source](https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad_files_001.zip))
+- Manufacturer reference: 019433 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-019433))
+- Manufacturer type: T3-3-8244/EZ ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-019433))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-019433))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t3\_3\_ez.stp to place the original solid geometry in your 3D assembly. The 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-019433)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_3_ez.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-019433%3Anative-59914b96bba43b6d7e5cec76-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-019433/native-59914b96bba43b6d7e5cec76-step)
 - Redistribution: unknown
 - Original SHA-256: 59914b96bba43b6d7e5cec7687a021555483865ef1702abc9e072bd2875a8739
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_3_ez.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-019433%3Anative-59914b96bba43b6d7e5cec76-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_3_ez.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-019433%3Anative-59914b96bba43b6d7e5cec76-step/download?source=1)
 - Delivery: source-bundle; ZIP; 454481 bytes
 - Delivery SHA-256: 91616d675ee87f179ff52a976e7e15563463e806eff342de0cfb72fc5404f2a7
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t3-3-ez.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-019433%3Anative-5e553114a1fc6613ce926e0a-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-019433/native-5e553114a1fc6613ce926e0a-dwg)
 - Redistribution: unknown
 - Original SHA-256: 5e553114a1fc6613ce926e0a7e4ed2be200c3d9f87b51e252a1041c1532febfe
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t3-3-ez.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-019433%3Anative-5e553114a1fc6613ce926e0a-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t3-3-ez.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-019433%3Anative-5e553114a1fc6613ce926e0a-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 101279 bytes
 - Delivery SHA-256: 07cdb8a8b40b3f0a1ccb2c4eab5a22c615692ed618a60b7e7e7175cedda5f113
 

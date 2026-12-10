@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 12V ([source](https://www.meanwell.com/Upload/PDF/RSP-320/RSP-320-SPEC.PDF#page=2))
-- Rated Current: 26.7A ([source](https://www.meanwell.com/Upload/PDF/RSP-320/RSP-320-SPEC.PDF#page=2))
-- Rated Power: 320.4W ([source](https://www.meanwell.com/Upload/PDF/RSP-320/RSP-320-SPEC.PDF#page=2))
+- Dc Voltage: 12V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-320-datasheet/download))
+- Rated Current: 26.7A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-320-datasheet/download))
+- Rated Power: 320.4W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-320-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ RSP-320-3D.zip is the original MEAN WELL archive. Open RSP-320.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=RSP-320. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/RSP-320/RSP-320-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-320-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the RSP-320 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/RSP-320/RSP-320-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-rsp-320-12%3Afamily-cad-0794e1e04c48ecbd/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0794e1e04c48ecbdda7a2512a816c7ca81f39302d4f5a9ef8fcb79d2f847fb38

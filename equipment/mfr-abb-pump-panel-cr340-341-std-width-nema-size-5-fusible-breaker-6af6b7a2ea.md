@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912505D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-6af6b7a2ea%3Anative-ec760e0812bdcb7e776e3af2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-6af6b7a2ea/native-ec760e0812bdcb7e776e3af2-step)
 - Redistribution: unknown
 - Original SHA-256: ec760e0812bdcb7e776e3af26b2baf09fd150bfabe7bb904b96a92b26e2b6100
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912505D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-6af6b7a2ea%3Anative-ec760e0812bdcb7e776e3af2-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912505D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-6af6b7a2ea%3Anative-ec760e0812bdcb7e776e3af2-step/download?source=1)
 - Delivery: source-bundle; ZIP; 9342050 bytes
 - Delivery SHA-256: f87209015543c43fbbc97095d75f71def8d9bcfa52f5ca3ec615f9c0e5abd359
 

@@ -38,8 +38,8 @@ igs-file, OSS250G1L, OSS250G1L/3, OSS250G1L/4, 1SCA022727R5080, 1SCA022731R9390,
 
 - Manufacturer configuration: igs-file, OSS250G1L, OSS250G1L/3, OSS250G1L/4, 1SCA022727R5080, 1SCA022731R9390, 1SCA022731R9470, TERMINAL SHROUD ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS250G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSS250G1L ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS250G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSS250G1L.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS250G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 124.1 × 77.2 × 55.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS250G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OSS250G1L.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss250g1l-1e6455280f%3Aabb-e4343142442adc962413/download?source=1))
+- Source-model envelope: 124.1 × 77.2 × 55.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss250g1l-1e6455280f%3Aabb-e4343142442adc962413/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS250G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSS250G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss250g1l-1e6455280f%3Aabb-e4343142442adc962413/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oss250g1l-1e6455280f/abb-e4343142442adc962413)
 - Redistribution: unknown
 - Original SHA-256: d22de241af1421cea5c1f0201ca8dffcf1d49327dffa68180bdee44c2d50b27c
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS250G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS250G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss250g1l-1e6455280f%3Aabb-e4343142442adc962413/download?source=1)
 - Delivery: source-bundle; ZIP; 200100 bytes
 - Delivery SHA-256: 23f6a235282b7281054a433626c9fc3e364c5be61b734c673408170ef8f0e64f
 

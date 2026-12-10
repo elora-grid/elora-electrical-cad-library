@@ -2,7 +2,7 @@
 
 Eaton ZB150-175/KK — Overload relay, ZB150, Ir= 145 - 175 A, 1 N/O, 1 N/C, Separate mounting, IP00. Retained manufacturer CAD files and drawings for protection design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107317) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-107317.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-107317.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/0e2b127b-1ec0-4435-8da2-b7c155df01ba/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107317) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-107317.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-107317.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107317)
 
 - Category: Protection & metering
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 107317 ([source](https://ecat.eaton.com/downloads/0e2b127b-1ec0-4435-8da2-b7c155df01ba/cad_files_001.zip))
-- Manufacturer type: ZB150-175/KK ([source](https://ecat.eaton.com/downloads/0e2b127b-1ec0-4435-8da2-b7c155df01ba/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/0e2b127b-1ec0-4435-8da2-b7c155df01ba/cad_files_001.zip))
+- Manufacturer reference: 107317 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107317))
+- Manufacturer type: ZB150-175/KK ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107317))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107317))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use zb150\_kk.stp to place the original solid geometry in your 3D assembly. The 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/0e2b127b-1ec0-4435-8da2-b7c155df01ba/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/0e2b127b-1ec0-4435-8da2-b7c155df01ba/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107317)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/zb150_kk.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107317%3Anative-9c456cc62b5f597c890f2816-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-107317/native-9c456cc62b5f597c890f2816-step)
 - Redistribution: unknown
 - Original SHA-256: 9c456cc62b5f597c890f2816bfe3cef9225df061205eef8f8a945491f4d03a58
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/zb150_kk.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107317%3Anative-9c456cc62b5f597c890f2816-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/zb150_kk.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107317%3Anative-9c456cc62b5f597c890f2816-step/download?source=1)
 - Delivery: source-bundle; ZIP; 178223 bytes
 - Delivery SHA-256: 82c4dbac8627fbe9b62d8e644c6c6e755a56d5ff0c7d6f71da397e1e663b9db4
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/zb150_kk.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107317%3Anative-a35f6b08f110a81db70f20e3-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-107317/native-a35f6b08f110a81db70f20e3-dwg)
 - Redistribution: unknown
 - Original SHA-256: a35f6b08f110a81db70f20e3aaf245b10c6ffb71373d51adc813af6229384eaa
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/zb150_kk.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107317%3Anative-a35f6b08f110a81db70f20e3-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/zb150_kk.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-107317%3Anative-a35f6b08f110a81db70f20e3-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 408215 bytes
 - Delivery SHA-256: 8e220f7c72e62d3537858b37966cb283a1742a1d169bbcf6cbdee4e3ce76652d
 

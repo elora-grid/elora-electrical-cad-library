@@ -38,8 +38,8 @@ Use the manufacturer configuration named SWITCH SURFACE IP66 1G 1POLE 10A LESS E
 
 - Manufacturer drawing identity: SWITCH SURFACE IP66 1G 1POLE 10A LESS ENCLOSURE ([source](https://www.se.com/us/en/download/document/PDLP56SW110LEGY_3D-CAD/))
 - Named ingress-protection rating: IP66 ([source](https://www.se.com/us/en/download/document/PDLP56SW110LEGY_3D-CAD/))
-- Source document: PDLP56SW110LEGY\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=PDLP56SW110LEGY_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 101.5 × 123 × 112.2 mm ([source](https://download.se.com/files?p_Doc_Ref=PDLP56SW110LEGY_3D-CAD&p_enDocType=CAD))
+- Source document: PDLP56SW110LEGY\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-switch-surface-ip66-1g-1pole-10a-less-enclosure-3225bd0bbd%3Ase-48ab0d0d5c5109ab6cdb/download?source=1))
+- Source-model envelope: 101.5 × 123 × 112.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-switch-surface-ip66-1g-1pole-10a-less-enclosure-3225bd0bbd%3Ase-48ab0d0d5c5109ab6cdb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/PDLP56SW110LEGY_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=PDLP56SW110LEGY_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-switch-surface-ip66-1g-1pole-10a-less-enclosure-3225bd0bbd%3Ase-48ab0d0d5c5109ab6cdb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-switch-surface-ip66-1g-1pole-10a-less-enclosure-3225bd0bbd/se-48ab0d0d5c5109ab6cdb)
 - Redistribution: unknown
 - Original SHA-256: f23179b027e591c943bb1a5c3b999f3e372c31c2b0586bf63d8332a4a0e53d71
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PDLP56SW110LEGY_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=PDLP56SW110LEGY_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-switch-surface-ip66-1g-1pole-10a-less-enclosure-3225bd0bbd%3Ase-48ab0d0d5c5109ab6cdb/download?source=1)
 - Delivery: source-bundle; ZIP; 689375 bytes
 - Delivery SHA-256: 6196285c3b5634cc15e00deceaf385d725626f32e176859cc80b7696e3ff0575
 

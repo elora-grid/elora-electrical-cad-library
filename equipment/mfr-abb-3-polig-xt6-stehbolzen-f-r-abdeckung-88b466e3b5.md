@@ -34,7 +34,7 @@ Use the manufacturer configuration named 3-polig XT6 Stehbolzen für Abdeckung.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 3-polig XT6 Stehbolzen für Abdeckung ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9994&LanguageCode=de&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A9994; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9994&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A9994; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-polig-xt6-stehbolzen-f-r-abdeckung-88b466e3b5%3Aabb-f23a37e3bf80ec17fada/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9994&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-polig-xt6-stehbolzen-f-r-abdeckung-88b466e3b5%3Aabb-f23a37e3bf80ec17fada/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-3-polig-xt6-stehbolzen-f-r-abdeckung-88b466e3b5/abb-f23a37e3bf80ec17fada)
 - Redistribution: unknown
 - Original SHA-256: 53f9d993253d59b4191e2bdb4b3c2e2fd4240db3e331c4b43ff038481f222d5f
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9994&LanguageCode=de&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9994&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-polig-xt6-stehbolzen-f-r-abdeckung-88b466e3b5%3Aabb-f23a37e3bf80ec17fada/download?source=1)
 - Delivery: original; PDF; 133329 bytes
 - Delivery SHA-256: 53f9d993253d59b4191e2bdb4b3c2e2fd4240db3e331c4b43ff038481f222d5f
 

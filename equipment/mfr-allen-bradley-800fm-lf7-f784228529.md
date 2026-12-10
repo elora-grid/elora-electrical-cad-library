@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800FM-LF7-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800fm-lf7-f784228529%3Anative-df7b4ea5d13bbc7a4fd34805-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800fm-lf7-f784228529/native-df7b4ea5d13bbc7a4fd34805-dwg)
 - Redistribution: unknown
 - Original SHA-256: df7b4ea5d13bbc7a4fd3480520102b4b06647ce66a37f6136ae0115ed3b9ec7c
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800FM-LF7-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800fm-lf7-f784228529%3Anative-df7b4ea5d13bbc7a4fd34805-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800FM-LF7-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800fm-lf7-f784228529%3Anative-df7b4ea5d13bbc7a4fd34805-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 71338 bytes
 - Delivery SHA-256: 4fdbb4e6594f2a1509324f16c8fda2445bb1881a5b46c9db0cd698a63adf7816
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named Circuit breaker C60H-DC 6A to 63A 2P ra
 
 - Manufacturer drawing identity: Circuit breaker C60H-DC 6A to 63A 2P railways ([source](https://www.se.com/us/en/download/document/MCADFD0002557_3D-CAD/))
 - Named pole configuration: 2P ([source](https://www.se.com/us/en/download/document/MCADFD0002557_3D-CAD/))
-- Source document: MCADFD0002557\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002557_2D-front.dxf&p_Doc_Ref=MCADFD0002557_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002557\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002557_3D-simplified.stp&p_Doc_Ref=MCADFD0002557_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35.4 × 86.2 × 75.1 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002557_3D-simplified.stp&p_Doc_Ref=MCADFD0002557_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002557\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-c60h-dc-6a-to-63a-2p-railways-999d259592%3Ase-6a9eda2f045a6aa57d68/download?source=1))
+- Source document: MCADFD0002557\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-c60h-dc-6a-to-63a-2p-railways-999d259592%3Ase-c4c46afb98f52743610a/download?source=1))
+- Source-model envelope: 35.4 × 86.2 × 75.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-c60h-dc-6a-to-63a-2p-railways-999d259592%3Ase-c4c46afb98f52743610a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002557_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002557_2D-front.dxf&p_Doc_Ref=MCADFD0002557_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-c60h-dc-6a-to-63a-2p-railways-999d259592%3Ase-6a9eda2f045a6aa57d68/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-c60h-dc-6a-to-63a-2p-railways-999d259592/se-6a9eda2f045a6aa57d68)
 - Redistribution: unknown
 - Original SHA-256: 68cf24f7da17aa4003af019fa810ac39fd9e31588f312762fb382f0616505800
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002557_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002557_2D-front.dxf&p_Doc_Ref=MCADFD0002557_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-c60h-dc-6a-to-63a-2p-railways-999d259592%3Ase-6a9eda2f045a6aa57d68/download?source=1)
 - Delivery: original; DXF; 39352 bytes
 - Delivery SHA-256: 68cf24f7da17aa4003af019fa810ac39fd9e31588f312762fb382f0616505800
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002557_3D-simplified.stp&p_Doc_Ref=MCADFD0002557_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-c60h-dc-6a-to-63a-2p-railways-999d259592%3Ase-c4c46afb98f52743610a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-c60h-dc-6a-to-63a-2p-railways-999d259592/se-c4c46afb98f52743610a)
 - Redistribution: unknown
 - Original SHA-256: ec431747844461a072922e3df0ad5efdc6796f0a26fa07e4b04ca6e31d6d6d98
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002557_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002557_3D-simplified.stp&p_Doc_Ref=MCADFD0002557_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-c60h-dc-6a-to-63a-2p-railways-999d259592%3Ase-c4c46afb98f52743610a/download?source=1)
 - Delivery: source-bundle; ZIP; 197293 bytes
 - Delivery SHA-256: 69ad26dd73b631478afee9dda778294c878036f8a7c3e5e3c1faa38b39730ff6
 

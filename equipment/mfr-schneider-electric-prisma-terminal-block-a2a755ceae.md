@@ -36,9 +36,9 @@ Use the manufacturer configuration named Prisma - TERMINAL BLOCK.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Prisma - TERMINAL BLOCK ([source](https://www.se.com/us/en/download/document/MCADPP0003184_3D-CAD/))
-- Source document: MCADPP0003184\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003184_2D-front.dxf&p_Doc_Ref=MCADPP0003184_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003184\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003184_3D-simplified.stp&p_Doc_Ref=MCADPP0003184_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 62 × 54 × 36 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003184_3D-simplified.stp&p_Doc_Ref=MCADPP0003184_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003184\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-terminal-block-a2a755ceae%3Ase-5122b9bd3389a7e7db39/download?source=1))
+- Source document: MCADPP0003184\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-terminal-block-a2a755ceae%3Ase-c9316faa0bc9582ccbda/download?source=1))
+- Source-model envelope: 62 × 54 × 36 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-terminal-block-a2a755ceae%3Ase-c9316faa0bc9582ccbda/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003184_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003184_2D-front.dxf&p_Doc_Ref=MCADPP0003184_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-terminal-block-a2a755ceae%3Ase-5122b9bd3389a7e7db39/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-prisma-terminal-block-a2a755ceae/se-5122b9bd3389a7e7db39)
 - Redistribution: unknown
 - Original SHA-256: 961a7faf99604d4068aeb8021c1c299b95d747db1b01793e7383548658709c15
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003184_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003184_2D-front.dxf&p_Doc_Ref=MCADPP0003184_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-terminal-block-a2a755ceae%3Ase-5122b9bd3389a7e7db39/download?source=1)
 - Delivery: original; DXF; 37705 bytes
 - Delivery SHA-256: 961a7faf99604d4068aeb8021c1c299b95d747db1b01793e7383548658709c15
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003184_3D-simplified.stp&p_Doc_Ref=MCADPP0003184_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-terminal-block-a2a755ceae%3Ase-c9316faa0bc9582ccbda/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-prisma-terminal-block-a2a755ceae/se-c9316faa0bc9582ccbda)
 - Redistribution: unknown
 - Original SHA-256: e3221069073f35ea1b43e46a5cac6cd4d03be83b163f80dc6ad39d7b6fe7e2e5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003184_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003184_3D-simplified.stp&p_Doc_Ref=MCADPP0003184_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-terminal-block-a2a755ceae%3Ase-c9316faa0bc9582ccbda/download?source=1)
 - Delivery: source-bundle; ZIP; 355546 bytes
 - Delivery SHA-256: 1c601b8540feb2f30d9fd346e4bbb5bc9e4140c03fafa63378b3ef8707f884e2
 

@@ -37,9 +37,9 @@ Use the manufacturer configuration named 3 or 4 pole contactor TeSys LP1K, 6A to
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 3 or 4 pole contactor TeSys LP1K, 6A to 20A, with screw clamp terminals ([source](https://www.se.com/us/en/download/document/MCADPP0003360_3D-CAD/))
-- Source document: MCADPP0003360\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003360_2D-front.dxf&p_Doc_Ref=MCADPP0003360_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003362\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003362_3D-simplified.stp&p_Doc_Ref=MCADPP0003362_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 58 × 56.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003362_3D-simplified.stp&p_Doc_Ref=MCADPP0003362_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003360\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-or-4-pole-contactor-tesys-lp1k-6a-to-20a-with-screw-clamp-terminals-bb1ee47d2f%3Ase-5fd736d5a5ea40e145dd/download?source=1))
+- Source document: MCADPP0003362\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-or-4-pole-contactor-tesys-lp1k-6a-to-20a-with-screw-clamp-terminals-bb1ee47d2f%3Ase-b837ed542cba624f0af2/download?source=1))
+- Source-model envelope: 45 × 58 × 56.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-or-4-pole-contactor-tesys-lp1k-6a-to-20a-with-screw-clamp-terminals-bb1ee47d2f%3Ase-b837ed542cba624f0af2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003360_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003360_2D-front.dxf&p_Doc_Ref=MCADPP0003360_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-or-4-pole-contactor-tesys-lp1k-6a-to-20a-with-screw-clamp-terminals-bb1ee47d2f%3Ase-5fd736d5a5ea40e145dd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-3-or-4-pole-contactor-tesys-lp1k-6a-to-20a-with-screw-clamp-terminals-bb1ee47d2f/se-5fd736d5a5ea40e145dd)
 - Redistribution: unknown
 - Original SHA-256: eef7eee858945e99a186f82a059ea766e4aae3b0fb1a815a501cec064a88e7ec
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003360_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003360_2D-front.dxf&p_Doc_Ref=MCADPP0003360_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-or-4-pole-contactor-tesys-lp1k-6a-to-20a-with-screw-clamp-terminals-bb1ee47d2f%3Ase-5fd736d5a5ea40e145dd/download?source=1)
 - Delivery: original; DXF; 46729 bytes
 - Delivery SHA-256: eef7eee858945e99a186f82a059ea766e4aae3b0fb1a815a501cec064a88e7ec
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003362_3D-simplified.stp&p_Doc_Ref=MCADPP0003362_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-or-4-pole-contactor-tesys-lp1k-6a-to-20a-with-screw-clamp-terminals-bb1ee47d2f%3Ase-b837ed542cba624f0af2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-3-or-4-pole-contactor-tesys-lp1k-6a-to-20a-with-screw-clamp-terminals-bb1ee47d2f/se-b837ed542cba624f0af2)
 - Redistribution: unknown
 - Original SHA-256: e1a8dc1fdfc23e36530f18f1e1033b4200687678b766adaacf81bd00b2e16312
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003362_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003362_3D-simplified.stp&p_Doc_Ref=MCADPP0003362_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3-or-4-pole-contactor-tesys-lp1k-6a-to-20a-with-screw-clamp-terminals-bb1ee47d2f%3Ase-b837ed542cba624f0af2/download?source=1)
 - Delivery: source-bundle; ZIP; 132659 bytes
 - Delivery SHA-256: e53d0ab7f9b7c08c1709b5e19babcef24d2604cd85506cfc1d37c1e1e3b3b7bb
 

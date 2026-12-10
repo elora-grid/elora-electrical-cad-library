@@ -38,9 +38,9 @@ Use the manufacturer configuration named PrismaSeT P-TransferPacT Mounting Plate
 
 - Manufacturer drawing identity: PrismaSeT P-TransferPacT Mounting Plate 800-1600A Vertical 3P/4P L650 D600 ([source](https://www.se.com/us/en/download/document/LVS03431_3D-CAD/))
 - Named pole configuration: 3P / 4P ([source](https://www.se.com/us/en/download/document/LVS03431_3D-CAD/))
-- Source document: LVS03431\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVS03431_2D-front.dxf&p_Doc_Ref=LVS03431_3D-CAD&p_enDocType=CAD))
-- Source document: LVS03431\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVS03431_3D-simplified.stp&p_Doc_Ref=LVS03431_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 611 × 1143.2 × 568.3 mm ([source](https://download.se.com/files?p_File_Name=LVS03431_3D-simplified.stp&p_Doc_Ref=LVS03431_3D-CAD&p_enDocType=CAD))
+- Source document: LVS03431\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-mounting-plate-800-1600a-vertical-3p-4p-l650-d600-b8043d7d0f%3Ase-6f71ef7da7df46c6a994/download?source=1))
+- Source document: LVS03431\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-mounting-plate-800-1600a-vertical-3p-4p-l650-d600-b8043d7d0f%3Ase-03526ce03e2786b10669/download?source=1))
+- Source-model envelope: 611 × 1143.2 × 568.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-mounting-plate-800-1600a-vertical-3p-4p-l650-d600-b8043d7d0f%3Ase-03526ce03e2786b10669/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LVS03431_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVS03431_2D-front.dxf&p_Doc_Ref=LVS03431_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-mounting-plate-800-1600a-vertical-3p-4p-l650-d600-b8043d7d0f%3Ase-6f71ef7da7df46c6a994/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-prismaset-p-transferpact-mounting-plate-800-1600a-vertical-3p-4p-l650-d600-b8043d7d0f/se-6f71ef7da7df46c6a994)
 - Redistribution: unknown
 - Original SHA-256: 50b43c5ed61cef87ffec920d9d8f7d2a869fb2e302f923d5546ad454e8e3d042
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVS03431_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVS03431_2D-front.dxf&p_Doc_Ref=LVS03431_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-mounting-plate-800-1600a-vertical-3p-4p-l650-d600-b8043d7d0f%3Ase-6f71ef7da7df46c6a994/download?source=1)
 - Delivery: source-bundle; ZIP; 107820 bytes
 - Delivery SHA-256: 1dbdb0e5095080592a50e9f0c986b4447c1b574877fd555cf7e2c3a24569e2af
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVS03431_3D-simplified.stp&p_Doc_Ref=LVS03431_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-mounting-plate-800-1600a-vertical-3p-4p-l650-d600-b8043d7d0f%3Ase-03526ce03e2786b10669/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-prismaset-p-transferpact-mounting-plate-800-1600a-vertical-3p-4p-l650-d600-b8043d7d0f/se-03526ce03e2786b10669)
 - Redistribution: unknown
 - Original SHA-256: df00a4f3dae7866de70838e549186e0d34d4957319dba17b10b43273566128a0
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVS03431_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVS03431_3D-simplified.stp&p_Doc_Ref=LVS03431_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-mounting-plate-800-1600a-vertical-3p-4p-l650-d600-b8043d7d0f%3Ase-03526ce03e2786b10669/download?source=1)
 - Delivery: source-bundle; ZIP; 679596 bytes
 - Delivery SHA-256: a3f269eb5782ac93595cc5d9b007123e3aef7f38b2ac7e8a3ea477037ce414e9
 

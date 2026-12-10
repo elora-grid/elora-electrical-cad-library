@@ -36,9 +36,9 @@ Use the manufacturer configuration named ZB4BW3\_3 pushbutton 3D.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ZB4BW3\_3 pushbutton 3D ([source](https://www.se.com/us/en/download/document/ZB4BW3_3_3DCAD/))
-- Source document: ZB4BW3\_3\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ZB4BW3_3_2D-front.dxf&p_Doc_Ref=ZB4BW3_3_3DCAD&p_enDocType=CAD))
-- Source document: ZB4BW3\_3\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ZB4BW3_3.STEP&p_Doc_Ref=ZB4BW3_3_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.1 × 29 mm ([source](https://download.se.com/files?p_File_Name=ZB4BW3_3.STEP&p_Doc_Ref=ZB4BW3_3_3DCAD&p_enDocType=CAD))
+- Source document: ZB4BW3\_3\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bw3-3-pushbutton-3d-8d73630923%3Ase-7158b0935f78c8234d05/download?source=1))
+- Source document: ZB4BW3\_3\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bw3-3-pushbutton-3d-8d73630923%3Ase-1c0966d9457895284e35/download?source=1))
+- Source-model envelope: 28.5 × 28.1 × 29 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bw3-3-pushbutton-3d-8d73630923%3Ase-1c0966d9457895284e35/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZB4BW3_3_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ZB4BW3_3_2D-front.dxf&p_Doc_Ref=ZB4BW3_3_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bw3-3-pushbutton-3d-8d73630923%3Ase-7158b0935f78c8234d05/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zb4bw3-3-pushbutton-3d-8d73630923/se-7158b0935f78c8234d05)
 - Redistribution: unknown
 - Original SHA-256: a6bc41f52589fe78ff431e09755e5626b563d73adc9efdb96368cac81689aa04
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB4BW3_3_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ZB4BW3_3_2D-front.dxf&p_Doc_Ref=ZB4BW3_3_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bw3-3-pushbutton-3d-8d73630923%3Ase-7158b0935f78c8234d05/download?source=1)
 - Delivery: original; DXF; 20019 bytes
 - Delivery SHA-256: a6bc41f52589fe78ff431e09755e5626b563d73adc9efdb96368cac81689aa04
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=ZB4BW3_3.STEP&p_Doc_Ref=ZB4BW3_3_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bw3-3-pushbutton-3d-8d73630923%3Ase-1c0966d9457895284e35/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zb4bw3-3-pushbutton-3d-8d73630923/se-1c0966d9457895284e35)
 - Redistribution: unknown
 - Original SHA-256: ef37978d057c98c19938a20f5bf26c68c85862f3caad531c60d8b0b2b177b603
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB4BW3_3_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ZB4BW3_3.STEP&p_Doc_Ref=ZB4BW3_3_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bw3-3-pushbutton-3d-8d73630923%3Ase-1c0966d9457895284e35/download?source=1)
 - Delivery: source-bundle; ZIP; 25080 bytes
 - Delivery SHA-256: 407c35de0507503e7084736895e98c5a382737563e52738396e8fae8d4ce5055
 

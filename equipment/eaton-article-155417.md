@@ -2,7 +2,7 @@
 
 Eaton NZML3-VE400-AVE — Circuit-breaker, 3p, 400A, withdrawable unit. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-155417) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-155417.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-155417.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-155417) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-155417.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-155417.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-155417)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 155417 ([source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip))
-- Manufacturer type: NZML3-VE400-AVE ([source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip))
+- Manufacturer reference: 155417 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-155417))
+- Manufacturer type: NZML3-VE400-AVE ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-155417))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-155417))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm3-3p-xave.stp to place the orig
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-155417)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p-xave.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-155417%3Anative-a4f2c37298df65412022d315-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-155417/native-a4f2c37298df65412022d315-step)
 - Redistribution: unknown
 - Original SHA-256: a4f2c37298df65412022d315b72470ad5ce257d74186c4ffb7422726473d174e
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p-xave.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-155417%3Anative-a4f2c37298df65412022d315-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-3p-xave.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-155417%3Anative-a4f2c37298df65412022d315-step/download?source=1)
 - Delivery: source-bundle; ZIP; 244031 bytes
 - Delivery SHA-256: 6393d418bca3aa1550288024b76dab70209721d830081476693c8a3bf1fb7430
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-3p-xave.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-155417%3Anative-ed8b67da87c6bb2ec1c0af68-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-155417/native-ed8b67da87c6bb2ec1c0af68-dwg)
 - Redistribution: unknown
 - Original SHA-256: ed8b67da87c6bb2ec1c0af681f38c80dfe7dddb01eb3d2771766e132a289e00a
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-3p-xave.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-155417%3Anative-ed8b67da87c6bb2ec1c0af68-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-3p-xave.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-155417%3Anative-ed8b67da87c6bb2ec1c0af68-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 497000 bytes
 - Delivery SHA-256: 701814c395d6a6e776cafa201bbecf05c83cd0e73a8ceefb5d590935cbf7f654
 

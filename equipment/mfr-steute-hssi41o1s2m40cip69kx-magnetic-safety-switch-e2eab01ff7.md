@@ -37,7 +37,7 @@ Use the manufacturer configuration named HSSI41O1S2M40CIP69KX Magnetic Safety Sw
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: HSSI41O1S2M40CIP69KX Magnetic Safety Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 60.5 × 12 × 20 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-HSSI41O1S2M40CIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 60.5 × 12 × 20 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-hssi41o1s2m40cip69kx-magnetic-safety-switch-e2eab01ff7%3Anhp-186025/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-HSSI41O1S2M40CIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-hssi41o1s2m40cip69kx-magnetic-safety-switch-e2eab01ff7%3Anhp-186025/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-hssi41o1s2m40cip69kx-magnetic-safety-switch-e2eab01ff7/nhp-186025)
 - Redistribution: unknown
 - Original SHA-256: 39491d88f21025e36691d7d4b29bdbdad77c623d517926aeaa067243d89daf37
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:19.309705+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-HSSI41O1S2M40CIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-hssi41o1s2m40cip69kx-magnetic-safety-switch-e2eab01ff7%3Anhp-186025/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-HSSI41O1S2M40CIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-hssi41o1s2m40cip69kx-magnetic-safety-switch-e2eab01ff7%3Anhp-186025/download?source=1)
 - Delivery: original; ZIP; 30336 bytes
 - Delivery SHA-256: 39491d88f21025e36691d7d4b29bdbdad77c623d517926aeaa067243d89daf37
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named Multi9 N40N 1P-N 1A-40A Miniature Circu
 
 - Manufacturer drawing identity: Multi9 N40N 1P-N 1A-40A Miniature Circuit Breaker ([source](https://www.se.com/us/en/download/document/MCADFD0002514_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADFD0002514_3D-CAD/))
-- Source document: MCADFD0002514\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002514_2D-front.dxf&p_Doc_Ref=MCADFD0002514_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002514\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002514_3D-simplified.stp&p_Doc_Ref=MCADFD0002514_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.5 × 90.6 × 73.8 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002514_3D-simplified.stp&p_Doc_Ref=MCADFD0002514_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002514\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-n40n-1p-n-1a-40a-miniature-circuit-breaker-3e6ac7d100%3Ase-768c865855cdf679f6a7/download?source=1))
+- Source document: MCADFD0002514\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-n40n-1p-n-1a-40a-miniature-circuit-breaker-3e6ac7d100%3Ase-064e35d8112b6c42b618/download?source=1))
+- Source-model envelope: 17.5 × 90.6 × 73.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-n40n-1p-n-1a-40a-miniature-circuit-breaker-3e6ac7d100%3Ase-064e35d8112b6c42b618/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002514_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002514_2D-front.dxf&p_Doc_Ref=MCADFD0002514_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-n40n-1p-n-1a-40a-miniature-circuit-breaker-3e6ac7d100%3Ase-768c865855cdf679f6a7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi9-n40n-1p-n-1a-40a-miniature-circuit-breaker-3e6ac7d100/se-768c865855cdf679f6a7)
 - Redistribution: unknown
 - Original SHA-256: 5f0521a9e26127617076b50bc5fdb5b75a76e868d3ca2a11ddbcbebd112d3bf2
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002514_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002514_2D-front.dxf&p_Doc_Ref=MCADFD0002514_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-n40n-1p-n-1a-40a-miniature-circuit-breaker-3e6ac7d100%3Ase-768c865855cdf679f6a7/download?source=1)
 - Delivery: original; DXF; 32550 bytes
 - Delivery SHA-256: 5f0521a9e26127617076b50bc5fdb5b75a76e868d3ca2a11ddbcbebd112d3bf2
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002514_3D-simplified.stp&p_Doc_Ref=MCADFD0002514_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-n40n-1p-n-1a-40a-miniature-circuit-breaker-3e6ac7d100%3Ase-064e35d8112b6c42b618/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi9-n40n-1p-n-1a-40a-miniature-circuit-breaker-3e6ac7d100/se-064e35d8112b6c42b618)
 - Redistribution: unknown
 - Original SHA-256: 47a341431458b545ea11131c46ce73e15794c4044f3edd5f524b07ddb21a1b50
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002514_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002514_3D-simplified.stp&p_Doc_Ref=MCADFD0002514_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-n40n-1p-n-1a-40a-miniature-circuit-breaker-3e6ac7d100%3Ase-064e35d8112b6c42b618/download?source=1)
 - Delivery: source-bundle; ZIP; 135060 bytes
 - Delivery SHA-256: f3e4b4493e8e98c03d980358d2ac6be8dc53dfdeeb43477ec45a818cea7ac88a
 

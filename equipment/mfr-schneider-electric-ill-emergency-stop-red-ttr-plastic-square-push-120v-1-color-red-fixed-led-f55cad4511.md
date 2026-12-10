@@ -36,9 +36,9 @@ Use the manufacturer configuration named Ill. emergency stop red ttr plastic squ
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Ill. emergency stop red ttr plastic square push 120v 1 color red fixed LED ([source](https://www.se.com/us/en/download/document/MCADID0002742_3D-CAD/))
-- Source document: MCADID0002742\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002742_2D-front.dxf&p_Doc_Ref=MCADID0002742_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002742\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002742_3D-simplified.stp&p_Doc_Ref=MCADID0002742_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 59.4 × 61.1 × 60.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002742_3D-simplified.stp&p_Doc_Ref=MCADID0002742_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002742\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-120v-1-color-red-fixed-led-f55cad4511%3Ase-a2b8d7fe78b6d26bfb93/download?source=1))
+- Source document: MCADID0002742\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-120v-1-color-red-fixed-led-f55cad4511%3Ase-750d68ff2ff25b801b88/download?source=1))
+- Source-model envelope: 59.4 × 61.1 × 60.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-120v-1-color-red-fixed-led-f55cad4511%3Ase-750d68ff2ff25b801b88/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002742_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002742_2D-front.dxf&p_Doc_Ref=MCADID0002742_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-120v-1-color-red-fixed-led-f55cad4511%3Ase-a2b8d7fe78b6d26bfb93/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-120v-1-color-red-fixed-led-f55cad4511/se-a2b8d7fe78b6d26bfb93)
 - Redistribution: unknown
 - Original SHA-256: be09e69631a03d7e6449218d209f9229471d7a4d246d9421f0913527c1814ce1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002742_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002742_2D-front.dxf&p_Doc_Ref=MCADID0002742_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-120v-1-color-red-fixed-led-f55cad4511%3Ase-a2b8d7fe78b6d26bfb93/download?source=1)
 - Delivery: source-bundle; ZIP; 76850 bytes
 - Delivery SHA-256: 38d7ae0cc896633cf96a7a4311cfba842952209e7ce6475d71d10bf9568af191
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002742_3D-simplified.stp&p_Doc_Ref=MCADID0002742_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-120v-1-color-red-fixed-led-f55cad4511%3Ase-750d68ff2ff25b801b88/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-120v-1-color-red-fixed-led-f55cad4511/se-750d68ff2ff25b801b88)
 - Redistribution: unknown
 - Original SHA-256: 66dd793a795df526552e70431837d49b833ac080d029a2b2b94db93c412b8ae4
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002742_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002742_3D-simplified.stp&p_Doc_Ref=MCADID0002742_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-120v-1-color-red-fixed-led-f55cad4511%3Ase-750d68ff2ff25b801b88/download?source=1)
 - Delivery: source-bundle; ZIP; 805765 bytes
 - Delivery SHA-256: b51938c52459303a2da71da45f201eaa77d5a6460056d83cbeb1e586f83c1815
 

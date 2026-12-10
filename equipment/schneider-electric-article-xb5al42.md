@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB5AL42_CAD_2023&p_File_Name=XB5AL42.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5al42%3Anative-0c5579531dd66e127134fca9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb5al42/native-0c5579531dd66e127134fca9-step)
 - Redistribution: unknown
 - Original SHA-256: 0c5579531dd66e127134fca9e0b0942a54ba1c32d572b7985a950e78b00c1c2a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/XB5AL42/push-button-harmony-xb5-plastic-projecting-red-22mm-spring-return-unmarked-1nc/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB5AL42_CAD_2023&p_File_Name=XB5AL42.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5al42%3Anative-0c5579531dd66e127134fca9-step/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/XB5AL42/push-button-harmony-xb5-plastic-projecting-red-22mm-spring-return-unmarked-1nc/)
 - Delivery: original; STEP; 1924899 bytes
 - Delivery SHA-256: 0c5579531dd66e127134fca9e0b0942a54ba1c32d572b7985a950e78b00c1c2a
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB5AL42_CAD_2023&p_File_Name=xb5al42_2d-bottom.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5al42%3Anative-f02991f4399fcb7df0f350d9-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb5al42/native-f02991f4399fcb7df0f350d9-dwg)
 - Redistribution: unknown
 - Original SHA-256: f02991f4399fcb7df0f350d9153c9c42951378ed6118158cd2d9e3ef4f3d50c8
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/XB5AL42/push-button-harmony-xb5-plastic-projecting-red-22mm-spring-return-unmarked-1nc/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB5AL42_CAD_2023&p_File_Name=xb5al42_2d-bottom.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5al42%3Anative-f02991f4399fcb7df0f350d9-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/XB5AL42/push-button-harmony-xb5-plastic-projecting-red-22mm-spring-return-unmarked-1nc/)
 - Delivery: original; DWG; 29299 bytes
 - Delivery SHA-256: f02991f4399fcb7df0f350d9153c9c42951378ed6118158cd2d9e3ef4f3d50c8

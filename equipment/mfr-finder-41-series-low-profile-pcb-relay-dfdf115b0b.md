@@ -36,7 +36,7 @@ Use the manufacturer configuration named 41 Series Low Profile PCB Relay.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 41 Series Low Profile PCB Relay ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 12.7 × 29 × 20.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-41-Series-Low-Profile-PCB-Relay-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 12.7 × 29 × 20.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-41-series-low-profile-pcb-relay-dfdf115b0b%3Anhp-188156/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-41-Series-Low-Profile-PCB-Relay-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-41-series-low-profile-pcb-relay-dfdf115b0b%3Anhp-188155/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-41-series-low-profile-pcb-relay-dfdf115b0b/nhp-188155)
 - Redistribution: unknown
 - Original SHA-256: 11582a74604f68f99a8522d08af320099b3689e32471cf50fce5947cf56e722d
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:02:14.828450+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-41-Series-Low-Profile-PCB-Relay-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-41-series-low-profile-pcb-relay-dfdf115b0b%3Anhp-188155/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-41-Series-Low-Profile-PCB-Relay-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-41-series-low-profile-pcb-relay-dfdf115b0b%3Anhp-188155/download?source=1)
 - Delivery: original; ZIP; 800955 bytes
 - Delivery SHA-256: 11582a74604f68f99a8522d08af320099b3689e32471cf50fce5947cf56e722d
 
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-41-Series-Low-Profile-PCB-Relay-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-41-series-low-profile-pcb-relay-dfdf115b0b%3Anhp-188156/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-41-series-low-profile-pcb-relay-dfdf115b0b/nhp-188156)
 - Redistribution: unknown
 - Original SHA-256: ff8550778a450a0a255c1153d90dbee1af985960030d7d0df3e9a2b6250cfb96
@@ -135,9 +135,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:10:15.427021+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-41-Series-Low-Profile-PCB-Relay-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-41-series-low-profile-pcb-relay-dfdf115b0b%3Anhp-188156/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-41-Series-Low-Profile-PCB-Relay-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-41-series-low-profile-pcb-relay-dfdf115b0b%3Anhp-188156/download?source=1)
 - Delivery: original; ZIP; 1164638 bytes
 - Delivery SHA-256: ff8550778a450a0a255c1153d90dbee1af985960030d7d0df3e9a2b6250cfb96
 

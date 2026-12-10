@@ -36,9 +36,9 @@ Use the manufacturer configuration named SpaceLogic Central I/O UI-8/DO-FC-4-2.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SpaceLogic Central I/O UI-8/DO-FC-4-2 ([source](https://www.se.com/us/en/download/document/SXWUI8D4X10002_3D-CAD/))
-- Source document: SXWUI8D4X10002\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWUI8D4X10002_2D-front.dxf&p_Doc_Ref=SXWUI8D4X10002_3D-CAD&p_enDocType=CAD))
-- Source document: SXWUI8D4X10002\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWUI8D4X10002_3D-simplified.stp&p_Doc_Ref=SXWUI8D4X10002_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90.4 × 114 × 54.1 mm ([source](https://download.se.com/files?p_File_Name=SXWUI8D4X10002_3D-simplified.stp&p_Doc_Ref=SXWUI8D4X10002_3D-CAD&p_enDocType=CAD))
+- Source document: SXWUI8D4X10002\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-8-do-fc-4-2-04b0867e05%3Ase-cc8fd1791e9e58dd8ef6/download?source=1))
+- Source document: SXWUI8D4X10002\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-8-do-fc-4-2-04b0867e05%3Ase-84ca46b0bdb5941fc5c8/download?source=1))
+- Source-model envelope: 90.4 × 114 × 54.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-8-do-fc-4-2-04b0867e05%3Ase-84ca46b0bdb5941fc5c8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SXWUI8D4X10002_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWUI8D4X10002_2D-front.dxf&p_Doc_Ref=SXWUI8D4X10002_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-8-do-fc-4-2-04b0867e05%3Ase-cc8fd1791e9e58dd8ef6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-central-i-o-ui-8-do-fc-4-2-04b0867e05/se-cc8fd1791e9e58dd8ef6)
 - Redistribution: unknown
 - Original SHA-256: ff5315bbdc43cc016e859367915d4ab787cb7ca137c80d076bac8754eaec15db
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWUI8D4X10002_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWUI8D4X10002_2D-front.dxf&p_Doc_Ref=SXWUI8D4X10002_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-8-do-fc-4-2-04b0867e05%3Ase-cc8fd1791e9e58dd8ef6/download?source=1)
 - Delivery: original; DXF; 27448 bytes
 - Delivery SHA-256: ff5315bbdc43cc016e859367915d4ab787cb7ca137c80d076bac8754eaec15db
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWUI8D4X10002_3D-simplified.stp&p_Doc_Ref=SXWUI8D4X10002_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-8-do-fc-4-2-04b0867e05%3Ase-84ca46b0bdb5941fc5c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-central-i-o-ui-8-do-fc-4-2-04b0867e05/se-84ca46b0bdb5941fc5c8)
 - Redistribution: unknown
 - Original SHA-256: 7165d2dba89467fa9b93b7cc95091e517c1de3f76f4b5f28dbb70d6a2539f323
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWUI8D4X10002_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWUI8D4X10002_3D-simplified.stp&p_Doc_Ref=SXWUI8D4X10002_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-central-i-o-ui-8-do-fc-4-2-04b0867e05%3Ase-84ca46b0bdb5941fc5c8/download?source=1)
 - Delivery: source-bundle; ZIP; 218728 bytes
 - Delivery SHA-256: 49c4d888f587468c4935ff2629f0c8353d20d09da341d8c4e4992b6696d46fba
 

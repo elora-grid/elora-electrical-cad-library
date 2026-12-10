@@ -34,7 +34,7 @@ Use the manufacturer configuration named 2 x AS(L).. Contactors + BER16C-3 Conne
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 2 x AS(L).. Contactors + BER16C-3 Connection Set for Reversing Starter ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900507D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB900507D3501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900507D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB900507D3501.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-as-l-contactors-ber16c-3-connection-set-for-reversing-starter-7c5c3ea0ec%3Aabb-ce9e50fe4b8c962af611/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900507D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-as-l-contactors-ber16c-3-connection-set-for-reversing-starter-7c5c3ea0ec%3Aabb-ce9e50fe4b8c962af611/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-2-x-as-l-contactors-ber16c-3-connection-set-for-reversing-starter-7c5c3ea0ec/abb-ce9e50fe4b8c962af611)
 - Redistribution: unknown
 - Original SHA-256: 6eb37a3322585c76d8b726d4108de6e0bccb57c9d6fa8e0e5590529aa45c5246
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900507D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900507D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-as-l-contactors-ber16c-3-connection-set-for-reversing-starter-7c5c3ea0ec%3Aabb-ce9e50fe4b8c962af611/download?source=1)
 - Delivery: original; PDF; 125376 bytes
 - Delivery SHA-256: 6eb37a3322585c76d8b726d4108de6e0bccb57c9d6fa8e0e5590529aa45c5246
 

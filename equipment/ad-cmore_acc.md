@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore_acc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-cmore_acc%3Aad-cmore_acc-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8599a3704728e864ea2959f2cdf340b62ea07b4c4cd8018826adf8ae6b2e2c54

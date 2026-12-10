@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT16-40F3U\_B50.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT16-40F3U_B50.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot16-ot40f3u-b50-6000f9cc2a%3A52883689cd6f0a025463/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot16-ot40f3u-b50-6000f9cc2a/52883689cd6f0a025463)
 - Redistribution: unknown
 - Original SHA-256: 52883689cd6f0a0254631eedd613d32fa5d3ba7387287a38e594e0636702536e
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:14Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT16-40F3U_B50.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot16-ot40f3u-b50-6000f9cc2a%3A52883689cd6f0a025463/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT16-40F3U_B50.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot16-ot40f3u-b50-6000f9cc2a%3A52883689cd6f0a025463/download?source=1)
 - Delivery: original; STEP; 1892548 bytes
 - Delivery SHA-256: 52883689cd6f0a0254631eedd613d32fa5d3ba7387287a38e594e0636702536e
 

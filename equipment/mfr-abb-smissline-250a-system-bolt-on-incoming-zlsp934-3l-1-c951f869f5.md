@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE 250A System bolt on incoming 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE 250A System bolt on incoming ZLSP934-3L-1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2395&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107991A2395; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2395&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 144.6 × 108 × 57 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2395&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107991A2395; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-bolt-on-incoming-zlsp934-3l-1-c951f869f5%3Aabb-f5c00c258484fbf0d0c2/download?source=1))
+- Source-model envelope: 144.6 × 108 × 57 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-bolt-on-incoming-zlsp934-3l-1-c951f869f5%3Aabb-f5c00c258484fbf0d0c2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2395&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2395&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-bolt-on-incoming-zlsp934-3l-1-c951f869f5%3Aabb-f5c00c258484fbf0d0c2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-250a-system-bolt-on-incoming-zlsp934-3l-1-c951f869f5/abb-f5c00c258484fbf0d0c2)
 - Redistribution: unknown
 - Original SHA-256: 4ac248c9a2d0306c36bb164f18aa4eaf1d2b7cb2e834006b17007fdbf77cf222
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2395&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2395&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-bolt-on-incoming-zlsp934-3l-1-c951f869f5%3Aabb-f5c00c258484fbf0d0c2/download?source=1)
 - Delivery: source-bundle; ZIP; 420567 bytes
 - Delivery SHA-256: c1841358216f71005e8736cd70ade251debce65cecb33e045930ff35ca0ff7b6
 

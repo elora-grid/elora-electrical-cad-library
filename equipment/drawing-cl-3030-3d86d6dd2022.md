@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains CL-3030.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-cl-3030-3d86d6dd2022%3Acad-cl-3030-dwg-4d0dacc29166f9/download?source=1)
 - Archive member: Enclosures and Wiring/Wire Duct/Accessories/CL-3030.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

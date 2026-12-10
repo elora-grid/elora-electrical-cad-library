@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "wiring",
+  "page": 84,
+  "entries": [
+    {
+      "id": "southwire-article-562605",
+      "name": "562605 — SPEC 45307",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-562605",
+      "recordPath": "equipment/southwire-article-562605.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-562605.json"
+    },
+    {
+      "id": "nexans-article-10588395",
+      "name": "10588395 — YSLF 24kV 3x1x150A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588395",
+      "recordPath": "equipment/nexans-article-10588395.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588395.json"
+    },
+    {
+      "id": "prysmian-article-311330",
+      "name": "311330 — TECK90 Cable - SPEC 8200",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-311330",
+      "recordPath": "equipment/prysmian-article-311330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-311330.json"
+    },
+    {
+      "id": "southwire-article-563407",
+      "name": "563407 — SPEC 45307",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-563407",
+      "recordPath": "equipment/southwire-article-563407.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-563407.json"
+    },
+    {
+      "id": "nexans-article-10588396",
+      "name": "10588396 — YSLF 24kV 3x1x240A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588396",
+      "recordPath": "equipment/nexans-article-10588396.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588396.json"
+    },
+    {
+      "id": "prysmian-article-311560",
+      "name": "311560 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-311560",
+      "recordPath": "equipment/prysmian-article-311560.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-311560.json"
+    },
+    {
+      "id": "southwire-article-564934",
+      "name": "564934 — SPEC 46258",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-564934",
+      "recordPath": "equipment/southwire-article-564934.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-564934.json"
+    },
+    {
+      "id": "nexans-article-10588397",
+      "name": "10588397 — YSLF-O 24kV 3x1x240A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588397",
+      "recordPath": "equipment/nexans-article-10588397.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588397.json"
+    },
+    {
+      "id": "prysmian-article-311570",
+      "name": "311570 — TECK90 Cable - SPEC 8075",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-311570",
+      "recordPath": "equipment/prysmian-article-311570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-311570.json"
+    },
+    {
+      "id": "southwire-article-564935",
+      "name": "564935 — SPEC 46258",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-564935",
+      "recordPath": "equipment/southwire-article-564935.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-564935.json"
+    },
+    {
+      "id": "nexans-article-10588398",
+      "name": "10588398 — YSLF-O 24kV 3x1x50A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588398",
+      "recordPath": "equipment/nexans-article-10588398.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588398.json"
+    },
+    {
+      "id": "prysmian-article-312910",
+      "name": "312910 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-312910",
+      "recordPath": "equipment/prysmian-article-312910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-312910.json"
+    },
+    {
+      "id": "southwire-article-564936",
+      "name": "564936 — SPEC 46258",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-564936",
+      "recordPath": "equipment/southwire-article-564936.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-564936.json"
+    },
+    {
+      "id": "nexans-article-10588399",
+      "name": "10588399 — YSLF-O 24kV 3x1x95A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588399",
+      "recordPath": "equipment/nexans-article-10588399.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588399.json"
+    },
+    {
+      "id": "prysmian-article-312990",
+      "name": "312990 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-312990",
+      "recordPath": "equipment/prysmian-article-312990.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-312990.json"
+    },
+    {
+      "id": "southwire-article-568457",
+      "name": "568457 — SPEC 45201",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-568457",
+      "recordPath": "equipment/southwire-article-568457.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-568457.json"
+    },
+    {
+      "id": "nexans-article-10588400",
+      "name": "10588400 — YSLF-O 24kV 3x1x150A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588400",
+      "recordPath": "equipment/nexans-article-10588400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588400.json"
+    },
+    {
+      "id": "prysmian-article-315020",
+      "name": "315020 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-315020",
+      "recordPath": "equipment/prysmian-article-315020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-315020.json"
+    },
+    {
+      "id": "southwire-article-568458",
+      "name": "568458 — SPEC 45201",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-568458",
+      "recordPath": "equipment/southwire-article-568458.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-568458.json"
+    },
+    {
+      "id": "nexans-article-10588401",
+      "name": "10588401 — YSLF-OJ 24kV 3x1x50A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588401",
+      "recordPath": "equipment/nexans-article-10588401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588401.json"
+    },
+    {
+      "id": "prysmian-article-317890",
+      "name": "317890 — TECK90 Cable - SPEC 8075",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-317890",
+      "recordPath": "equipment/prysmian-article-317890.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-317890.json"
+    },
+    {
+      "id": "southwire-article-573500",
+      "name": "573500 — SPEC 45201 – 10 AWG, 4 conductors",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-573500",
+      "recordPath": "equipment/southwire-article-573500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-573500.json"
+    },
+    {
+      "id": "nexans-article-10588402",
+      "name": "10588402 — YSLF-OJ 24kV 3x1x95A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588402",
+      "recordPath": "equipment/nexans-article-10588402.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588402.json"
+    },
+    {
+      "id": "prysmian-article-318730",
+      "name": "318730 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-318730",
+      "recordPath": "equipment/prysmian-article-318730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-318730.json"
+    },
+    {
+      "id": "southwire-article-573502",
+      "name": "573502 — SPEC 45201 – 12 AWG, 4 conductors",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-573502",
+      "recordPath": "equipment/southwire-article-573502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-573502.json"
+    },
+    {
+      "id": "nexans-article-10588403",
+      "name": "10588403 — YSLF-OJ 24kV 3x1x150A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588403",
+      "recordPath": "equipment/nexans-article-10588403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588403.json"
+    },
+    {
+      "id": "prysmian-article-318740",
+      "name": "318740 — TECK90 Cable - SPEC 8075",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-318740",
+      "recordPath": "equipment/prysmian-article-318740.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-318740.json"
+    },
+    {
+      "id": "southwire-article-574460",
+      "name": "574460 — SPEC 45307 – 6 AWG, 4 conductors plus ground",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-574460",
+      "recordPath": "equipment/southwire-article-574460.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-574460.json"
+    },
+    {
+      "id": "nexans-article-10588404",
+      "name": "10588404 — YSLF-OJ 24kV 3x1x240A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588404",
+      "recordPath": "equipment/nexans-article-10588404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588404.json"
+    },
+    {
+      "id": "prysmian-article-318750",
+      "name": "318750 — TECK90 Cable - SPEC 8075",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-318750",
+      "recordPath": "equipment/prysmian-article-318750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-318750.json"
+    },
+    {
+      "id": "southwire-article-575988",
+      "name": "575988 — SPEC 46457",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-575988",
+      "recordPath": "equipment/southwire-article-575988.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-575988.json"
+    },
+    {
+      "id": "nexans-article-10588405",
+      "name": "10588405 — YSLF-OJ 24kV 3x1x95A KGF25",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588405",
+      "recordPath": "equipment/nexans-article-10588405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588405.json"
+    },
+    {
+      "id": "prysmian-article-319480",
+      "name": "319480 — TECK90 Cable - SPEC 8075",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-319480",
+      "recordPath": "equipment/prysmian-article-319480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-319480.json"
+    },
+    {
+      "id": "southwire-article-576202",
+      "name": "576202 — SPEC 46455",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-576202",
+      "recordPath": "equipment/southwire-article-576202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-576202.json"
+    },
+    {
+      "id": "nexans-article-10588406",
+      "name": "10588406 — YSLF-OJ 24kV 3x1x240A KGF25",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588406",
+      "recordPath": "equipment/nexans-article-10588406.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588406.json"
+    },
+    {
+      "id": "prysmian-article-321940",
+      "name": "321940 — TECK90 Cable - SPEC 8175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-321940",
+      "recordPath": "equipment/prysmian-article-321940.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-321940.json"
+    },
+    {
+      "id": "southwire-article-576220",
+      "name": "576220 — SPEC 45312",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-576220",
+      "recordPath": "equipment/southwire-article-576220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-576220.json"
+    },
+    {
+      "id": "nexans-article-10588407",
+      "name": "10588407 — YSLF-J 24kV 3x1x50A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588407",
+      "recordPath": "equipment/nexans-article-10588407.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588407.json"
+    },
+    {
+      "id": "prysmian-article-330090",
+      "name": "330090 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-330090",
+      "recordPath": "equipment/prysmian-article-330090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-330090.json"
+    },
+    {
+      "id": "southwire-article-576651",
+      "name": "576651 — SPEC 46259 – 4/0 AWG, black jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-576651",
+      "recordPath": "equipment/southwire-article-576651.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-576651.json"
+    },
+    {
+      "id": "nexans-article-10588408",
+      "name": "10588408 — YSLF-J 24kV 3x1x95A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588408",
+      "recordPath": "equipment/nexans-article-10588408.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588408.json"
+    },
+    {
+      "id": "prysmian-article-330280",
+      "name": "330280 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-330280",
+      "recordPath": "equipment/prysmian-article-330280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-330280.json"
+    },
+    {
+      "id": "southwire-article-576888",
+      "name": "576888 — SPEC 45303 – 350 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-576888",
+      "recordPath": "equipment/southwire-article-576888.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-576888.json"
+    },
+    {
+      "id": "nexans-article-10588409",
+      "name": "10588409 — YSLF-J 24kV 3x1x150A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588409",
+      "recordPath": "equipment/nexans-article-10588409.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588409.json"
+    },
+    {
+      "id": "prysmian-article-330520",
+      "name": "330520 — TECK90 Cable - SPEC 8150",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-330520",
+      "recordPath": "equipment/prysmian-article-330520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-330520.json"
+    },
+    {
+      "id": "southwire-article-577531",
+      "name": "577531 — SPEC 46259",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-577531",
+      "recordPath": "equipment/southwire-article-577531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-577531.json"
+    },
+    {
+      "id": "nexans-article-10588410",
+      "name": "10588410 — YSLF-J 24kV 3x1x240A KGF50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588410",
+      "recordPath": "equipment/nexans-article-10588410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588410.json"
+    },
+    {
+      "id": "prysmian-article-331120",
+      "name": "331120 — TECK90 Cable - SPEC 8150",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-331120",
+      "recordPath": "equipment/prysmian-article-331120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-331120.json"
+    },
+    {
+      "id": "southwire-article-577687",
+      "name": "577687 — SPEC 46459",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-577687",
+      "recordPath": "equipment/southwire-article-577687.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-577687.json"
+    },
+    {
+      "id": "nexans-article-10588411",
+      "name": "10588411 — YSLF-J 24kV 3x1x50A KGF25",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588411",
+      "recordPath": "equipment/nexans-article-10588411.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588411.json"
+    },
+    {
+      "id": "prysmian-article-331130",
+      "name": "331130 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-331130",
+      "recordPath": "equipment/prysmian-article-331130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-331130.json"
+    },
+    {
+      "id": "southwire-article-577688",
+      "name": "577688 — SPEC 46459",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-577688",
+      "recordPath": "equipment/southwire-article-577688.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-577688.json"
+    },
+    {
+      "id": "nexans-article-10588412",
+      "name": "10588412 — YSLF-J 24kV 3x1x95A KGF25",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588412",
+      "recordPath": "equipment/nexans-article-10588412.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588412.json"
+    },
+    {
+      "id": "prysmian-article-331190",
+      "name": "331190 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-331190",
+      "recordPath": "equipment/prysmian-article-331190.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-331190.json"
+    },
+    {
+      "id": "southwire-article-577738",
+      "name": "577738 — SPEC 46459",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-577738",
+      "recordPath": "equipment/southwire-article-577738.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-577738.json"
+    },
+    {
+      "id": "nexans-article-10588413",
+      "name": "10588413 — YSLF-J 24kV 3x1x150A KGF25",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588413",
+      "recordPath": "equipment/nexans-article-10588413.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588413.json"
+    },
+    {
+      "id": "prysmian-article-331250",
+      "name": "331250 — TECK90 Cable - SPEC 8175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-331250",
+      "recordPath": "equipment/prysmian-article-331250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-331250.json"
+    },
+    {
+      "id": "southwire-article-578426",
+      "name": "578426 — SPEC 45201",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-578426",
+      "recordPath": "equipment/southwire-article-578426.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-578426.json"
+    },
+    {
+      "id": "nexans-article-10588414",
+      "name": "10588414 — YSLF-J 24kV 3x1x240A KGF25",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588414",
+      "recordPath": "equipment/nexans-article-10588414.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588414.json"
+    },
+    {
+      "id": "prysmian-article-331260",
+      "name": "331260 — TECK90 Cable - SPEC 8125",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-331260",
+      "recordPath": "equipment/prysmian-article-331260.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-331260.json"
+    },
+    {
+      "id": "southwire-article-578712",
+      "name": "578712 — SPEC 46455",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-578712",
+      "recordPath": "equipment/southwire-article-578712.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-578712.json"
+    },
+    {
+      "id": "nexans-article-10588455",
+      "name": "10588455 — YSLF-OF 24kV 3x1x95A G48",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588455",
+      "recordPath": "equipment/nexans-article-10588455.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588455.json"
+    },
+    {
+      "id": "prysmian-article-333160",
+      "name": "333160 — TECK90 Cable - SPEC 8075",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-333160",
+      "recordPath": "equipment/prysmian-article-333160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-333160.json"
+    },
+    {
+      "id": "southwire-article-580730",
+      "name": "580730 — SPEC 45307",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-580730",
+      "recordPath": "equipment/southwire-article-580730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-580730.json"
+    },
+    {
+      "id": "nexans-article-10588456",
+      "name": "10588456 — YSLF 24kV 3x1x50A MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588456",
+      "recordPath": "equipment/nexans-article-10588456.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588456.json"
+    },
+    {
+      "id": "prysmian-article-333410",
+      "name": "333410 — TECK90 Cable - SPEC 8200",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-333410",
+      "recordPath": "equipment/prysmian-article-333410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-333410.json"
+    },
+    {
+      "id": "southwire-article-582274",
+      "name": "582274 — SPEC 45301",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-582274",
+      "recordPath": "equipment/southwire-article-582274.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-582274.json"
+    },
+    {
+      "id": "nexans-article-10588457",
+      "name": "10588457 — YSLF 24kV 3x1x95A MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588457",
+      "recordPath": "equipment/nexans-article-10588457.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588457.json"
+    },
+    {
+      "id": "prysmian-article-333750",
+      "name": "333750 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-333750",
+      "recordPath": "equipment/prysmian-article-333750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-333750.json"
+    },
+    {
+      "id": "southwire-article-583246",
+      "name": "583246 — LV and MV Armor SPEC 46259",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-583246",
+      "recordPath": "equipment/southwire-article-583246.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-583246.json"
+    },
+    {
+      "id": "nexans-article-10588458",
+      "name": "10588458 — YSLF 24kV 3x1x150A MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588458",
+      "recordPath": "equipment/nexans-article-10588458.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588458.json"
+    },
+    {
+      "id": "prysmian-article-346870",
+      "name": "346870 — TECK90 Cable - SPEC 8075",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-346870",
+      "recordPath": "equipment/prysmian-article-346870.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-346870.json"
+    },
+    {
+      "id": "southwire-article-585675",
+      "name": "585675 — LV and MV Armor SPEC 46460",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-585675",
+      "recordPath": "equipment/southwire-article-585675.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-585675.json"
+    },
+    {
+      "id": "nexans-article-10588459",
+      "name": "10588459 — YSLF 24kV 3x1x240A MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588459",
+      "recordPath": "equipment/nexans-article-10588459.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588459.json"
+    },
+    {
+      "id": "prysmian-article-346880",
+      "name": "346880 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-346880",
+      "recordPath": "equipment/prysmian-article-346880.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-346880.json"
+    },
+    {
+      "id": "southwire-article-585676",
+      "name": "585676 — LV and MV Armor SPEC 46460",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-585676",
+      "recordPath": "equipment/southwire-article-585676.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-585676.json"
+    },
+    {
+      "id": "nexans-article-10588480",
+      "name": "10588480 — YSLF-O 24kV 3x1x50A MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588480",
+      "recordPath": "equipment/nexans-article-10588480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588480.json"
+    },
+    {
+      "id": "prysmian-article-346890",
+      "name": "346890 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-346890",
+      "recordPath": "equipment/prysmian-article-346890.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-346890.json"
+    },
+    {
+      "id": "southwire-article-585677",
+      "name": "585677 — SPEC 46460 — CU Compressed 15kV NLEPR, 2 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-585677",
+      "recordPath": "equipment/southwire-article-585677.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-585677.json"
+    },
+    {
+      "id": "nexans-article-10588481",
+      "name": "10588481 — YSLF-O 24kV 3x1x95A MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588481",
+      "recordPath": "equipment/nexans-article-10588481.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588481.json"
+    },
+    {
+      "id": "prysmian-article-346900",
+      "name": "346900 — TECK90 Cable - SPEC 8075",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-346900",
+      "recordPath": "equipment/prysmian-article-346900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-346900.json"
+    },
+    {
+      "id": "southwire-article-587658",
+      "name": "587658 — SPEC 45314 — Type MC Power Cable, 4C Aluminum, 750 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-587658",
+      "recordPath": "equipment/southwire-article-587658.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-587658.json"
+    },
+    {
+      "id": "nexans-article-10588482",
+      "name": "10588482 — YSLF-O 24kV 3x1x150A MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588482",
+      "recordPath": "equipment/nexans-article-10588482.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588482.json"
+    },
+    {
+      "id": "prysmian-article-780200",
+      "name": "780200 — TECK90 Cable - SPEC 8075",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780200",
+      "recordPath": "equipment/prysmian-article-780200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780200.json"
+    },
+    {
+      "id": "southwire-article-587887",
+      "name": "587887 — SPEC 46457 — AL Compact 15kV NLEPR, 750 kcmil, red jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-587887",
+      "recordPath": "equipment/southwire-article-587887.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-587887.json"
+    },
+    {
+      "id": "nexans-article-10588483",
+      "name": "10588483 — YSLF-O 24kV 3x1x240A MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588483",
+      "recordPath": "equipment/nexans-article-10588483.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588483.json"
+    },
+    {
+      "id": "prysmian-article-780210",
+      "name": "780210 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780210",
+      "recordPath": "equipment/prysmian-article-780210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780210.json"
+    },
+    {
+      "id": "southwire-article-588666",
+      "name": "588666 — LV and MV Armor SPEC 45303",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-588666",
+      "recordPath": "equipment/southwire-article-588666.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-588666.json"
+    },
+    {
+      "id": "nexans-article-10588485",
+      "name": "10588485 — YSLF-OJ 24kV 3x1x50A KGF25 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588485",
+      "recordPath": "equipment/nexans-article-10588485.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588485.json"
+    },
+    {
+      "id": "prysmian-article-780220",
+      "name": "780220 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780220",
+      "recordPath": "equipment/prysmian-article-780220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780220.json"
+    },
+    {
+      "id": "southwire-article-592523",
+      "name": "592523 — LV and MV Armor SPEC 46460",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-592523",
+      "recordPath": "equipment/southwire-article-592523.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-592523.json"
+    },
+    {
+      "id": "nexans-article-10588487",
+      "name": "10588487 — YSLF-OJ 24kV 3x1x50A KGF50 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588487",
+      "recordPath": "equipment/nexans-article-10588487.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588487.json"
+    },
+    {
+      "id": "prysmian-article-780230",
+      "name": "780230 — TECK90 Cable - SPEC 8075",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780230",
+      "recordPath": "equipment/prysmian-article-780230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780230.json"
+    },
+    {
+      "id": "southwire-article-592657",
+      "name": "592657 — SPEC 46258 – 4/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-592657",
+      "recordPath": "equipment/southwire-article-592657.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-592657.json"
+    },
+    {
+      "id": "nexans-article-10588488",
+      "name": "10588488 — YSLF-OJ 24kV 3x1x95A KGF25 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588488",
+      "recordPath": "equipment/nexans-article-10588488.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588488.json"
+    },
+    {
+      "id": "prysmian-article-780240",
+      "name": "780240 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780240",
+      "recordPath": "equipment/prysmian-article-780240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780240.json"
+    },
+    {
+      "id": "southwire-article-597561",
+      "name": "597561 — SPEC 46459 – 250 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-597561",
+      "recordPath": "equipment/southwire-article-597561.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-597561.json"
+    },
+    {
+      "id": "nexans-article-10588489",
+      "name": "10588489 — YSLF-OJ 24kV 3x1x95A KGF50 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588489",
+      "recordPath": "equipment/nexans-article-10588489.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588489.json"
+    },
+    {
+      "id": "prysmian-article-780250",
+      "name": "780250 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780250",
+      "recordPath": "equipment/prysmian-article-780250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780250.json"
+    },
+    {
+      "id": "southwire-article-597780",
+      "name": "597780 — SPEC 46257 – 4/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-597780",
+      "recordPath": "equipment/southwire-article-597780.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-597780.json"
+    },
+    {
+      "id": "nexans-article-10588490",
+      "name": "10588490 — YSLF-OJ 24kV 3x1x150A KGF50 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588490",
+      "recordPath": "equipment/nexans-article-10588490.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588490.json"
+    },
+    {
+      "id": "prysmian-article-780260",
+      "name": "780260 — TECK90 Cable - SPEC 8150",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780260",
+      "recordPath": "equipment/prysmian-article-780260.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780260.json"
+    },
+    {
+      "id": "southwire-article-597781",
+      "name": "597781 — SPEC 46459 – 2/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-597781",
+      "recordPath": "equipment/southwire-article-597781.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-597781.json"
+    },
+    {
+      "id": "nexans-article-10588491",
+      "name": "10588491 — YSLF-OJ 24kV 3x1x240A KGF50 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588491",
+      "recordPath": "equipment/nexans-article-10588491.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588491.json"
+    },
+    {
+      "id": "prysmian-article-780270",
+      "name": "780270 — TECK90 Cable - SPEC 8075",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780270",
+      "recordPath": "equipment/prysmian-article-780270.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780270.json"
+    },
+    {
+      "id": "southwire-article-601377",
+      "name": "601377 — SPEC 45301 – 250 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-601377",
+      "recordPath": "equipment/southwire-article-601377.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-601377.json"
+    },
+    {
+      "id": "nexans-article-10588492",
+      "name": "10588492 — YSLF-J 24kV 3x1x95A KGF50 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588492",
+      "recordPath": "equipment/nexans-article-10588492.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588492.json"
+    },
+    {
+      "id": "prysmian-article-780280",
+      "name": "780280 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780280",
+      "recordPath": "equipment/prysmian-article-780280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780280.json"
+    },
+    {
+      "id": "southwire-article-605212",
+      "name": "605212 — SPEC 46455 – 500 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-605212",
+      "recordPath": "equipment/southwire-article-605212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-605212.json"
+    },
+    {
+      "id": "nexans-article-10588493",
+      "name": "10588493 — YSLF-J 24kV 3x1x150A KGF50 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588493",
+      "recordPath": "equipment/nexans-article-10588493.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588493.json"
+    },
+    {
+      "id": "prysmian-article-780290",
+      "name": "780290 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780290",
+      "recordPath": "equipment/prysmian-article-780290.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780290.json"
+    },
+    {
+      "id": "southwire-article-605410",
+      "name": "605410 — SPEC 45307",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-605410",
+      "recordPath": "equipment/southwire-article-605410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-605410.json"
+    },
+    {
+      "id": "nexans-article-10588494",
+      "name": "10588494 — YSLF-J 24kV 3x1x240A KGF50 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588494",
+      "recordPath": "equipment/nexans-article-10588494.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588494.json"
+    },
+    {
+      "id": "prysmian-article-780310",
+      "name": "780310 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780310",
+      "recordPath": "equipment/prysmian-article-780310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780310.json"
+    },
+    {
+      "id": "southwire-article-606467",
+      "name": "606467 — SPEC 46026",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606467",
+      "recordPath": "equipment/southwire-article-606467.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606467.json"
+    },
+    {
+      "id": "nexans-article-10588496",
+      "name": "10588496 — YSLF-OF 24kV 3x1x95A G48 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588496",
+      "recordPath": "equipment/nexans-article-10588496.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588496.json"
+    },
+    {
+      "id": "prysmian-article-780320",
+      "name": "780320 — TECK90 Cable - SPEC 8050",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-780320",
+      "recordPath": "equipment/prysmian-article-780320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-780320.json"
+    },
+    {
+      "id": "southwire-article-606939",
+      "name": "606939 — SPEC 45301 – CU 600/1000V XLPE AIA PVC Jacket XHHW-2 – 8 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606939",
+      "recordPath": "equipment/southwire-article-606939.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606939.json"
+    },
+    {
+      "id": "nexans-article-10588497",
+      "name": "10588497 — YSLF-OF 24kV 3x1x240A G24",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588497",
+      "recordPath": "equipment/nexans-article-10588497.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588497.json"
+    },
+    {
+      "id": "prysmian-article-792940",
+      "name": "792940 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-792940",
+      "recordPath": "equipment/prysmian-article-792940.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-792940.json"
+    },
+    {
+      "id": "southwire-article-606947",
+      "name": "606947 — SPEC 45301 – CU 600/1000V XLPE AIA PVC Jacket XHHW-2 – 6 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606947",
+      "recordPath": "equipment/southwire-article-606947.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606947.json"
+    },
+    {
+      "id": "nexans-article-10588498",
+      "name": "10588498 — YSLF-OFJ 24kV 3x1x240A KGF50 G96 MP",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588498",
+      "recordPath": "equipment/nexans-article-10588498.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588498.json"
+    },
+    {
+      "id": "prysmian-article-792960",
+      "name": "792960 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-792960",
+      "recordPath": "equipment/prysmian-article-792960.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-792960.json"
+    },
+    {
+      "id": "southwire-article-606954",
+      "name": "606954 — SPEC 45301 – CU 600/1000V XLPE AIA PVC Jacket XHHW-2 – 4 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-606954",
+      "recordPath": "equipment/southwire-article-606954.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-606954.json"
+    },
+    {
+      "id": "nexans-article-10588500",
+      "name": "10588500 — YSLF-O 24kV 1x50A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10588500",
+      "recordPath": "equipment/nexans-article-10588500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10588500.json"
+    },
+    {
+      "id": "prysmian-article-792980",
+      "name": "792980 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-792980",
+      "recordPath": "equipment/prysmian-article-792980.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-792980.json"
+    },
+    {
+      "id": "southwire-article-640853",
+      "name": "640853 — SPEC 45360",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-640853",
+      "recordPath": "equipment/southwire-article-640853.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-640853.json"
+    },
+    {
+      "id": "prysmian-article-793000",
+      "name": "793000 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-793000",
+      "recordPath": "equipment/prysmian-article-793000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-793000.json"
+    },
+    {
+      "id": "southwire-article-640878",
+      "name": "640878 — SPEC 45360",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-640878",
+      "recordPath": "equipment/southwire-article-640878.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-640878.json"
+    },
+    {
+      "id": "prysmian-article-793140",
+      "name": "793140 — TECK90 Cable - SPEC 8125",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-793140",
+      "recordPath": "equipment/prysmian-article-793140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-793140.json"
+    },
+    {
+      "id": "southwire-article-640881",
+      "name": "640881 — SPEC 45360",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-640881",
+      "recordPath": "equipment/southwire-article-640881.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-640881.json"
+    },
+    {
+      "id": "prysmian-article-793160",
+      "name": "793160 — TECK90 Cable - SPEC 8175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-793160",
+      "recordPath": "equipment/prysmian-article-793160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-793160.json"
+    },
+    {
+      "id": "southwire-article-640889",
+      "name": "640889 — SPEC 45360",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-640889",
+      "recordPath": "equipment/southwire-article-640889.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-640889.json"
+    },
+    {
+      "id": "prysmian-article-793180",
+      "name": "793180 — TECK90 Cable - SPEC 8175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-793180",
+      "recordPath": "equipment/prysmian-article-793180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-793180.json"
+    },
+    {
+      "id": "southwire-article-640898",
+      "name": "640898 — SPEC 45360 – 4/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-640898",
+      "recordPath": "equipment/southwire-article-640898.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-640898.json"
+    },
+    {
+      "id": "prysmian-article-793200",
+      "name": "793200 — TECK90 Cable - SPEC 8150",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-793200",
+      "recordPath": "equipment/prysmian-article-793200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-793200.json"
+    },
+    {
+      "id": "southwire-article-640905",
+      "name": "640905 — SPEC 45360 – 350 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-640905",
+      "recordPath": "equipment/southwire-article-640905.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-640905.json"
+    },
+    {
+      "id": "prysmian-article-794520",
+      "name": "794520 — TECK90 Cable - SPEC 8125",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-794520",
+      "recordPath": "equipment/prysmian-article-794520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-794520.json"
+    },
+    {
+      "id": "southwire-article-640988",
+      "name": "640988 — SPEC 45313 – 750 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-640988",
+      "recordPath": "equipment/southwire-article-640988.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-640988.json"
+    },
+    {
+      "id": "prysmian-article-794540",
+      "name": "794540 — TECK90 Cable - SPEC 8025",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-794540",
+      "recordPath": "equipment/prysmian-article-794540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-794540.json"
+    },
+    {
+      "id": "southwire-article-641478",
+      "name": "641478 — SPEC 45311 – 750 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-641478",
+      "recordPath": "equipment/southwire-article-641478.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-641478.json"
+    },
+    {
+      "id": "prysmian-article-236240",
+      "name": "236240 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236240",
+      "recordPath": "equipment/prysmian-article-236240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236240.json"
+    },
+    {
+      "id": "southwire-article-644649",
+      "name": "644649 — Type MC Power Cable — SPEC 45313",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644649",
+      "recordPath": "equipment/southwire-article-644649.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644649.json"
+    },
+    {
+      "id": "prysmian-article-247000",
+      "name": "247000 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-247000",
+      "recordPath": "equipment/prysmian-article-247000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-247000.json"
+    },
+    {
+      "id": "southwire-article-644652",
+      "name": "644652 — Type MC Power Cable — SPEC 45313",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644652",
+      "recordPath": "equipment/southwire-article-644652.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644652.json"
+    },
+    {
+      "id": "prysmian-article-279660",
+      "name": "279660 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-279660",
+      "recordPath": "equipment/prysmian-article-279660.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-279660.json"
+    },
+    {
+      "id": "southwire-article-644656",
+      "name": "644656 — Type MC Power Cable — SPEC 45313",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644656",
+      "recordPath": "equipment/southwire-article-644656.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644656.json"
+    },
+    {
+      "id": "prysmian-article-279670",
+      "name": "279670 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-279670",
+      "recordPath": "equipment/prysmian-article-279670.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-279670.json"
+    },
+    {
+      "id": "southwire-article-646658",
+      "name": "646658 — Type MC Power Cable — SPEC 45311",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-646658",
+      "recordPath": "equipment/southwire-article-646658.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-646658.json"
+    },
+    {
+      "id": "prysmian-article-283200",
+      "name": "283200 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-283200",
+      "recordPath": "equipment/prysmian-article-283200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-283200.json"
+    },
+    {
+      "id": "southwire-article-646907",
+      "name": "646907 — SPEC 46461 – 15 kV MV-105 copper cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-646907",
+      "recordPath": "equipment/southwire-article-646907.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-646907.json"
+    },
+    {
+      "id": "prysmian-article-283210",
+      "name": "283210 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-283210",
+      "recordPath": "equipment/prysmian-article-283210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-283210.json"
+    },
+    {
+      "id": "southwire-article-647042",
+      "name": "647042 — SPEC 46459 – 15 kV MV-105 aluminum cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-647042",
+      "recordPath": "equipment/southwire-article-647042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-647042.json"
+    },
+    {
+      "id": "prysmian-article-283220",
+      "name": "283220 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-283220",
+      "recordPath": "equipment/prysmian-article-283220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-283220.json"
+    },
+    {
+      "id": "southwire-article-649332",
+      "name": "649332 — SPEC 45312 – Type MC aluminum power cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-649332",
+      "recordPath": "equipment/southwire-article-649332.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-649332.json"
+    },
+    {
+      "id": "prysmian-article-284560",
+      "name": "284560 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-284560",
+      "recordPath": "equipment/prysmian-article-284560.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-284560.json"
+    },
+    {
+      "id": "southwire-article-649443",
+      "name": "649443 — SPEC 46461 – 15 kV MV-105 copper cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-649443",
+      "recordPath": "equipment/southwire-article-649443.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-649443.json"
+    },
+    {
+      "id": "prysmian-article-293600",
+      "name": "293600 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-293600",
+      "recordPath": "equipment/prysmian-article-293600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-293600.json"
+    },
+    {
+      "id": "southwire-article-653575",
+      "name": "SPEC 46254 – 653575",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-653575",
+      "recordPath": "equipment/southwire-article-653575.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-653575.json"
+    },
+    {
+      "id": "prysmian-article-294530",
+      "name": "294530 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-294530",
+      "recordPath": "equipment/prysmian-article-294530.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-294530.json"
+    },
+    {
+      "id": "southwire-article-653578",
+      "name": "SPEC 46254 – 653578",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-653578",
+      "recordPath": "equipment/southwire-article-653578.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-653578.json"
+    },
+    {
+      "id": "prysmian-article-295360",
+      "name": "295360 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-295360",
+      "recordPath": "equipment/prysmian-article-295360.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-295360.json"
+    },
+    {
+      "id": "southwire-article-655383",
+      "name": "SPEC 45303 – 655383",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-655383",
+      "recordPath": "equipment/southwire-article-655383.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-655383.json"
+    },
+    {
+      "id": "prysmian-article-295390",
+      "name": "295390 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-295390",
+      "recordPath": "equipment/prysmian-article-295390.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-295390.json"
+    },
+    {
+      "id": "southwire-article-655386",
+      "name": "SPEC 45303 – 655386",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-655386",
+      "recordPath": "equipment/southwire-article-655386.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-655386.json"
+    },
+    {
+      "id": "prysmian-article-295890",
+      "name": "295890 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-295890",
+      "recordPath": "equipment/prysmian-article-295890.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-295890.json"
+    },
+    {
+      "id": "southwire-article-665396",
+      "name": "665396 — SPEC 45303 — Type MC Power Cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-665396",
+      "recordPath": "equipment/southwire-article-665396.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-665396.json"
+    },
+    {
+      "id": "prysmian-article-296440",
+      "name": "296440 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-296440",
+      "recordPath": "equipment/prysmian-article-296440.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-296440.json"
+    },
+    {
+      "id": "southwire-article-665399",
+      "name": "665399 — SPEC 45309 — Type MC Power Cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-665399",
+      "recordPath": "equipment/southwire-article-665399.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-665399.json"
+    },
+    {
+      "id": "prysmian-article-296450",
+      "name": "296450 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-296450",
+      "recordPath": "equipment/prysmian-article-296450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-296450.json"
+    },
+    {
+      "id": "southwire-article-665402",
+      "name": "665402 — SPEC 45309 — Type MC Power Cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-665402",
+      "recordPath": "equipment/southwire-article-665402.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-665402.json"
+    },
+    {
+      "id": "prysmian-article-297730",
+      "name": "297730 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-297730",
+      "recordPath": "equipment/prysmian-article-297730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-297730.json"
+    },
+    {
+      "id": "southwire-article-665410",
+      "name": "665410 — SPEC 45309 — Type MC Power Cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-665410",
+      "recordPath": "equipment/southwire-article-665410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-665410.json"
+    },
+    {
+      "id": "prysmian-article-298020",
+      "name": "298020 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-298020",
+      "recordPath": "equipment/prysmian-article-298020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-298020.json"
+    },
+    {
+      "id": "southwire-article-668519",
+      "name": "668519 — SPEC 45307 — CU 600/1000V XLPE Insulation AIA PVC Jacket XHHW-2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-668519",
+      "recordPath": "equipment/southwire-article-668519.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-668519.json"
+    },
+    {
+      "id": "prysmian-article-300380",
+      "name": "300380 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-300380",
+      "recordPath": "equipment/prysmian-article-300380.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-300380.json"
+    },
+    {
+      "id": "southwire-article-668660",
+      "name": "668660 — SPEC 46469 — CU Compressed 15kV NLEPR Insulation 133% IL AIA Black CPE Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-668660",
+      "recordPath": "equipment/southwire-article-668660.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-668660.json"
+    },
+    {
+      "id": "prysmian-article-300780",
+      "name": "300780 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-300780",
+      "recordPath": "equipment/prysmian-article-300780.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-300780.json"
+    },
+    {
+      "id": "southwire-article-668666",
+      "name": "668666 — SPEC 46469 — CU Compressed 15kV NLEPR Insulation 133% IL AIA Black CPE Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-668666",
+      "recordPath": "equipment/southwire-article-668666.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-668666.json"
+    },
+    {
+      "id": "prysmian-article-325110",
+      "name": "325110 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-325110",
+      "recordPath": "equipment/prysmian-article-325110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-325110.json"
+    },
+    {
+      "id": "southwire-article-668670",
+      "name": "668670 — SPEC 46469 — CU Compressed 15kV NLEPR Insulation 133% IL AIA Black CPE Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-668670",
+      "recordPath": "equipment/southwire-article-668670.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-668670.json"
+    },
+    {
+      "id": "prysmian-article-325120",
+      "name": "325120 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-325120",
+      "recordPath": "equipment/prysmian-article-325120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-325120.json"
+    },
+    {
+      "id": "southwire-article-668673",
+      "name": "668673 — SPEC 46469 – CU Compressed 15kV NLEPR Insulation 133% IL AIA Black CPE Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-668673",
+      "recordPath": "equipment/southwire-article-668673.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-668673.json"
+    },
+    {
+      "id": "prysmian-article-325700",
+      "name": "325700 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-325700",
+      "recordPath": "equipment/prysmian-article-325700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-325700.json"
+    },
+    {
+      "id": "southwire-article-671545",
+      "name": "671545 — SPEC 46457 – AL Compact 15kV NLEPR Insulation 133% IL AIA Black PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-671545",
+      "recordPath": "equipment/southwire-article-671545.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-671545.json"
+    },
+    {
+      "id": "prysmian-article-346980",
+      "name": "346980 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-346980",
+      "recordPath": "equipment/prysmian-article-346980.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-346980.json"
+    },
+    {
+      "id": "southwire-article-671658",
+      "name": "671658 — SPEC 45311 – AL 600/1000V XLPE Insulation AIA PVC Jacket XHHW-2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-671658",
+      "recordPath": "equipment/southwire-article-671658.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-671658.json"
+    },
+    {
+      "id": "prysmian-article-346990",
+      "name": "346990 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-346990",
+      "recordPath": "equipment/prysmian-article-346990.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-346990.json"
+    },
+    {
+      "id": "southwire-article-671892",
+      "name": "671892 — SPEC 45301 – CU 600/1000V XLPE Insulation AIA PVC Jacket XHHW-2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-671892",
+      "recordPath": "equipment/southwire-article-671892.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-671892.json"
+    },
+    {
+      "id": "prysmian-article-356740",
+      "name": "356740 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-356740",
+      "recordPath": "equipment/prysmian-article-356740.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-356740.json"
+    },
+    {
+      "id": "southwire-article-672989",
+      "name": "672989 — SPEC 45307 — CU 600/1000V XLPE Insulation AIA PVC Jacket XHHW-2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-672989",
+      "recordPath": "equipment/southwire-article-672989.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-672989.json"
+    },
+    {
+      "id": "prysmian-article-357100",
+      "name": "357100 — FREP® Cable - SPEC 4300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-357100",
+      "recordPath": "equipment/prysmian-article-357100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-357100.json"
+    },
+    {
+      "id": "southwire-article-677353",
+      "name": "677353 — SPEC 45312 — AL 600/1000V XLPE Insulation 50% Ground AIA PVC Jacket XHHW-2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-677353",
+      "recordPath": "equipment/southwire-article-677353.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-677353.json"
+    },
+    {
+      "id": "prysmian-article-365750",
+      "name": "365750 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-365750",
+      "recordPath": "equipment/prysmian-article-365750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-365750.json"
+    },
+    {
+      "id": "southwire-article-677577",
+      "name": "677577 — SPEC 46259 — CU Compressed 5/8kV NLEPR Insulation 133/100% IL AIA CPE-TP Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-677577",
+      "recordPath": "equipment/southwire-article-677577.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-677577.json"
+    },
+    {
+      "id": "prysmian-article-383830",
+      "name": "383830 — FREP® Cable - SPEC 4350",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-383830",
+      "recordPath": "equipment/prysmian-article-383830.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-383830.json"
+    },
+    {
+      "id": "southwire-article-677629",
+      "name": "677629 — SPEC 46470 — AL Compact 15kV NLEPR Insulation 173% IL AIA Black PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-677629",
+      "recordPath": "equipment/southwire-article-677629.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-677629.json"
+    },
+    {
+      "id": "prysmian-article-395073v",
+      "name": "395073V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395073v",
+      "recordPath": "equipment/prysmian-article-395073v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395073v.json"
+    },
+    {
+      "id": "southwire-article-677742",
+      "name": "677742 — CU Compressed 8kV NLEPR Insulation 133% IL AIA PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-677742",
+      "recordPath": "equipment/southwire-article-677742.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-677742.json"
+    },
+    {
+      "id": "prysmian-article-395083v",
+      "name": "395083V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395083v",
+      "recordPath": "equipment/prysmian-article-395083v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395083v.json"
+    },
+    {
+      "id": "southwire-article-679419",
+      "name": "679419 — CU Compressed 15kV NLEPR Insulation 133% IL AIA Red PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-679419",
+      "recordPath": "equipment/southwire-article-679419.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-679419.json"
+    },
+    {
+      "id": "prysmian-article-395093v",
+      "name": "395093V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395093v",
+      "recordPath": "equipment/prysmian-article-395093v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395093v.json"
+    },
+    {
+      "id": "southwire-article-890086",
+      "name": "890086 — CU Compressed 2.4kV NLEPR Insulation 100% IL AIA PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890086",
+      "recordPath": "equipment/southwire-article-890086.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890086.json"
+    },
+    {
+      "id": "prysmian-article-395103v",
+      "name": "395103V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395103v",
+      "recordPath": "equipment/prysmian-article-395103v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395103v.json"
+    },
+    {
+      "id": "southwire-article-890229",
+      "name": "890229 — CU 600/1000V XLPE Insulation AIA PVC Jacket XHHW-2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890229",
+      "recordPath": "equipment/southwire-article-890229.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890229.json"
+    },
+    {
+      "id": "prysmian-article-395113v",
+      "name": "395113V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395113v",
+      "recordPath": "equipment/prysmian-article-395113v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395113v.json"
+    },
+    {
+      "id": "southwire-article-890339",
+      "name": "890339 — SPEC 45301",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890339",
+      "recordPath": "equipment/southwire-article-890339.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890339.json"
+    },
+    {
+      "id": "prysmian-article-395123v",
+      "name": "395123V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395123v",
+      "recordPath": "equipment/prysmian-article-395123v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395123v.json"
+    },
+    {
+      "id": "southwire-article-890391",
+      "name": "890391 — SPEC 45301",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890391",
+      "recordPath": "equipment/southwire-article-890391.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890391.json"
+    },
+    {
+      "id": "prysmian-article-395133v",
+      "name": "395133V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395133v",
+      "recordPath": "equipment/prysmian-article-395133v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395133v.json"
+    },
+    {
+      "id": "southwire-article-890405",
+      "name": "890405 — SPEC 45301",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890405",
+      "recordPath": "equipment/southwire-article-890405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890405.json"
+    },
+    {
+      "id": "prysmian-article-395143v",
+      "name": "395143V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395143v",
+      "recordPath": "equipment/prysmian-article-395143v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395143v.json"
+    },
+    {
+      "id": "southwire-article-890645",
+      "name": "890645 — SPEC 46026",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890645",
+      "recordPath": "equipment/southwire-article-890645.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890645.json"
+    },
+    {
+      "id": "prysmian-article-395153v",
+      "name": "395153V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395153v",
+      "recordPath": "equipment/prysmian-article-395153v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395153v.json"
+    },
+    {
+      "id": "southwire-article-952374",
+      "name": "952374 — CU 600/1000V XLPE Insulation 50% Ground AIA PVC Jacket XHHW-2. CT Rated -Sunlight Resistant - For Direct Burial - Silicone Free",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-952374",
+      "recordPath": "equipment/southwire-article-952374.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-952374.json"
+    },
+    {
+      "id": "prysmian-article-395163v",
+      "name": "395163V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395163v",
+      "recordPath": "equipment/prysmian-article-395163v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395163v.json"
+    },
+    {
+      "id": "southwire-article-957886",
+      "name": "957886 — CU Compressed 15kV NLEPR Insulation 133% IL AIA Red PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-957886",
+      "recordPath": "equipment/southwire-article-957886.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-957886.json"
+    },
+    {
+      "id": "prysmian-article-395173v",
+      "name": "395173V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395173v",
+      "recordPath": "equipment/prysmian-article-395173v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395173v.json"
+    },
+    {
+      "id": "southwire-article-308593",
+      "name": "308593 — Quadruplex 600 Volt USE-2 HI-SCORE Underground Service Entrance or Street Lighting",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-308593",
+      "recordPath": "equipment/southwire-article-308593.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-308593.json"
+    },
+    {
+      "id": "prysmian-article-395183v",
+      "name": "395183V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395183v",
+      "recordPath": "equipment/prysmian-article-395183v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395183v.json"
+    },
+    {
+      "id": "southwire-article-308619",
+      "name": "308619 — Quadruplex 600 Volt USE-2 HI-SCORE Underground Service Entrance or Street Lighting",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-308619",
+      "recordPath": "equipment/southwire-article-308619.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-308619.json"
+    },
+    {
+      "id": "prysmian-article-395193v",
+      "name": "395193V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395193v",
+      "recordPath": "equipment/prysmian-article-395193v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395193v.json"
+    },
+    {
+      "id": "southwire-article-308635",
+      "name": "308635 — SWARTHMORE — Quadruplex 600 Volt USE-2 HI-SCORE Underground Service Entrance or Street Lighting",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-308635",
+      "recordPath": "equipment/southwire-article-308635.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-308635.json"
+    },
+    {
+      "id": "prysmian-article-395203v",
+      "name": "395203V — CVTC® VFD Cable - SPEC 4585",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-395203v",
+      "recordPath": "equipment/prysmian-article-395203v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-395203v.json"
+    },
+    {
+      "id": "southwire-article-308650",
+      "name": "308650 — WAKE FOREST — Quadruplex 600 Volt USE-2 HI-SCORE Underground Service Entrance or Street Lighting",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-308650",
+      "recordPath": "equipment/southwire-article-308650.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-308650.json"
+    },
+    {
+      "id": "prysmian-article-15493-400205",
+      "name": "15493.400205 — Uniblend® PVC Cable - SPEC 6255",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-400205",
+      "recordPath": "equipment/prysmian-article-15493-400205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-400205.json"
+    },
+    {
+      "id": "southwire-article-30865001",
+      "name": "30865001 — 4/0 AL 600VUD QX WAKE FOREST/HISCORE/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-30865001",
+      "recordPath": "equipment/southwire-article-30865001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-30865001.json"
+    },
+    {
+      "id": "prysmian-article-15493-400405",
+      "name": "15493.400405 — Uniblend® PVC Cable - SPEC 6255",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-400405",
+      "recordPath": "equipment/prysmian-article-15493-400405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-400405.json"
+    },
+    {
+      "id": "southwire-article-308676",
+      "name": "308676 — SLIPPERY ROCK — Quadruplex 600 Volt USE-2 HI-SCORE Underground Service Entrance or Street Lighting",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-308676",
+      "recordPath": "equipment/southwire-article-308676.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-308676.json"
+    },
+    {
+      "id": "prysmian-article-15493-400605",
+      "name": "15493.400605 — Uniblend® PVC Cable - SPEC 6255",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-400605",
+      "recordPath": "equipment/prysmian-article-15493-400605.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-400605.json"
+    },
+    {
+      "id": "southwire-article-30867601",
+      "name": "30867601 — 350 AL 600VUD QX SLIPPERY ROCK/HISCORE/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-30867601",
+      "recordPath": "equipment/southwire-article-30867601.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-30867601.json"
+    },
+    {
+      "id": "prysmian-article-15493-405105",
+      "name": "15493.405105 — Uniblend® PVC Cable - SPEC 6255",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-405105",
+      "recordPath": "equipment/prysmian-article-15493-405105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-405105.json"
+    },
+    {
+      "id": "southwire-article-310797",
+      "name": "310797 — Quadruplex 600 Volt USE-2 HI-SCORE Underground Service Entrance or Street Lighting – WOFFORD",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-310797",
+      "recordPath": "equipment/southwire-article-310797.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-310797.json"
+    },
+    {
+      "id": "prysmian-article-15493-405205",
+      "name": "15493.405205 — Uniblend® PVC Cable - SPEC 6255",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-405205",
+      "recordPath": "equipment/prysmian-article-15493-405205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-405205.json"
+    },
+    {
+      "id": "southwire-article-31079701",
+      "name": "31079701 — 500 AL 600VUD QX WOFFORD/HISCORE/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-31079701",
+      "recordPath": "equipment/southwire-article-31079701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-31079701.json"
+    },
+    {
+      "id": "prysmian-article-15493-405405",
+      "name": "15493.405405 — Uniblend® PVC Cable - SPEC 6255",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-405405",
+      "recordPath": "equipment/prysmian-article-15493-405405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-405405.json"
+    },
+    {
+      "id": "southwire-article-662890",
+      "name": "662890 — Quadruplex 600 Volt USE-2 HI-SCORE Underground Service Entrance or Street Lighting – WABASH",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662890",
+      "recordPath": "equipment/southwire-article-662890.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662890.json"
+    },
+    {
+      "id": "prysmian-article-15493-406005",
+      "name": "15493.406005 — Uniblend® PVC Cable - SPEC 6255",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-406005",
+      "recordPath": "equipment/prysmian-article-15493-406005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-406005.json"
+    },
+    {
+      "id": "southwire-article-663538",
+      "name": "663538 — Quadruplex 600 Volt USE-2 HI-SCORE Underground Service Entrance or Street Lighting",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-663538",
+      "recordPath": "equipment/southwire-article-663538.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-663538.json"
+    },
+    {
+      "id": "prysmian-article-15493-406205",
+      "name": "15493.406205 — Uniblend® PVC Cable - SPEC 6255",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-406205",
+      "recordPath": "equipment/prysmian-article-15493-406205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-406205.json"
+    },
+    {
+      "id": "southwire-article-105437",
+      "name": "105437 — Single 600 Volt USE-2 Aluminum Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105437",
+      "recordPath": "equipment/southwire-article-105437.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105437.json"
+    },
+    {
+      "id": "prysmian-article-15493-406505",
+      "name": "15493.406505 — Uniblend® PVC Cable - SPEC 6255",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-406505",
+      "recordPath": "equipment/prysmian-article-15493-406505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-406505.json"
+    },
+    {
+      "id": "southwire-article-105445",
+      "name": "105445 — Single 600 Volt USE-2 Aluminum Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105445",
+      "recordPath": "equipment/southwire-article-105445.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105445.json"
+    },
+    {
+      "id": "prysmian-article-15493-407005",
+      "name": "15493.407005 — Uniblend® PVC Cable - SPEC 6255",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-407005",
+      "recordPath": "equipment/prysmian-article-15493-407005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-407005.json"
+    },
+    {
+      "id": "southwire-article-105452",
+      "name": "105452 — Single 600 Volt USE-2 Aluminum Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105452",
+      "recordPath": "equipment/southwire-article-105452.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105452.json"
+    },
+    {
+      "id": "prysmian-article-15493-407505",
+      "name": "15493.407505 — Uniblend® PVC Cable - SPEC 6255",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-407505",
+      "recordPath": "equipment/prysmian-article-15493-407505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-407505.json"
+    },
+    {
+      "id": "southwire-article-105460",
+      "name": "105460 — Single 600 Volt USE-2 Aluminum Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105460",
+      "recordPath": "equipment/southwire-article-105460.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105460.json"
+    },
+    {
+      "id": "prysmian-article-15493-440205",
+      "name": "15493.440205 — Uniblend® PVC Cable - SPEC 6455",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-440205",
+      "recordPath": "equipment/prysmian-article-15493-440205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-440205.json"
+    },
+    {
+      "id": "southwire-article-105478",
+      "name": "105478 — Single 600 Volt USE-2 Aluminum Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105478",
+      "recordPath": "equipment/southwire-article-105478.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105478.json"
+    },
+    {
+      "id": "prysmian-article-15493-445105",
+      "name": "15493.445105 — Uniblend® PVC Cable - SPEC 6455",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-445105",
+      "recordPath": "equipment/prysmian-article-15493-445105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-445105.json"
+    }
+  ]
+}

@@ -79,7 +79,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: CAD
 - Purpose: y Typical Wiring Diagram (CAD) (english)
-- [Official source](https://www.deepseaelectronics.com/genset/advanced-paralleling-gen-set-controllers/dseg8900/downloads/technical-drawing-cad/1469)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-dse-dseg8900%3Auk-dse-dseg8900-8fb5698db054/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: CAD
 - Purpose: y Typical Wiring Diagram (CAD) (english)
-- [Official source](https://www.deepseaelectronics.com/genset/advanced-paralleling-gen-set-controllers/dseg8900/downloads/technical-drawing-cad/1470)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-dse-dseg8900%3Auk-dse-dseg8900-2c1431d38aec/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

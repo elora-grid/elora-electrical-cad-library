@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 2D CAD dimensions drawing and wiring diagram for MA1000R circuit breaker enclosure. Circuit Breakers: MAL, MHL, MXL, LAL, LHL, and Q4L. Files available in DXF, DWF, and DWG formats ([source](https://www.se.com/us/en/download/document/3100/))
 - Manufacturer drawing identity: : MA1000R Circuit Breaker Enclosure, 125A-1000A. NEMA 3R ([source](https://www.se.com/us/en/download/document/3100/))
-- Source document: 3100; revision 1.2 ([source](https://download.se.com/files?p_File_Name=3100.dxf&p_Doc_Ref=3100&p_enDocType=CAD))
+- Source document: 3100; revision 1.2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ma1000r-circuit-breaker-enclosure-125a-1000a-nema-3r-225d4c6028%3Ase-dc213ed3ecdf9186c9e1/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=3100.dxf&p_Doc_Ref=3100&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ma1000r-circuit-breaker-enclosure-125a-1000a-nema-3r-225d4c6028%3Ase-dc213ed3ecdf9186c9e1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ma1000r-circuit-breaker-enclosure-125a-1000a-nema-3r-225d4c6028/se-dc213ed3ecdf9186c9e1)
 - Redistribution: unknown
 - Original SHA-256: 0aa4db3cf054919591045b526a1c9d292a301f8a6c699ebf8cf91a49e19907fb
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/3100/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=3100.dxf&p_Doc_Ref=3100&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ma1000r-circuit-breaker-enclosure-125a-1000a-nema-3r-225d4c6028%3Ase-dc213ed3ecdf9186c9e1/download?source=1)
 - Delivery: source-bundle; ZIP; 40231 bytes
 - Delivery SHA-256: 70d067118da970e23acf074e3d46040db52a259fead46f673a351dea2d8b709e
 

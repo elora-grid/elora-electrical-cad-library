@@ -36,8 +36,8 @@ Use the manufacturer configuration named Modular 3-phase undervoltage control re
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular 3-phase undervoltage control relay, 8 A, 2 CO, 380…480 V AC ([source](https://www.se.com/us/en/download/document/rm22tu23-3d/))
-- Source document: rm22tu23-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=rm22tu23-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 95.4 × 79.5 mm ([source](https://download.se.com/files?p_Doc_Ref=rm22tu23-3d&p_enDocType=CAD))
+- Source document: rm22tu23-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-undervoltage-control-relay-8-a-2-co-380-480-v-ac-52778f6d9a%3Ase-b7f5d54200fa9ad72739/download?source=1))
+- Source-model envelope: 22.9 × 95.4 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-undervoltage-control-relay-8-a-2-co-380-480-v-ac-52778f6d9a%3Ase-b7f5d54200fa9ad72739/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/rm22tu23-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=rm22tu23-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-undervoltage-control-relay-8-a-2-co-380-480-v-ac-52778f6d9a%3Ase-b7f5d54200fa9ad72739/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-3-phase-undervoltage-control-relay-8-a-2-co-380-480-v-ac-52778f6d9a/se-b7f5d54200fa9ad72739)
 - Redistribution: unknown
 - Original SHA-256: 9e0d06c42fe16f327a7009a455ea6a8ac4241379ce1044259606a812626e8ac0
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rm22tu23-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=rm22tu23-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-undervoltage-control-relay-8-a-2-co-380-480-v-ac-52778f6d9a%3Ase-b7f5d54200fa9ad72739/download?source=1)
 - Delivery: source-bundle; ZIP; 513023 bytes
 - Delivery SHA-256: 53f2e5e6634fbfb651c40ed54b0ce2bf4827b2830c53532e8840df3b1bc1c229
 

@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 7.5V ([source](https://www.meanwell.com/Upload/PDF/HRPG-600/HRPG-600-SPEC.PDF#page=1))
-- Rated Current: 80A ([source](https://www.meanwell.com/Upload/PDF/HRPG-600/HRPG-600-SPEC.PDF#page=1))
-- Rated Power: 600W ([source](https://www.meanwell.com/Upload/PDF/HRPG-600/HRPG-600-SPEC.PDF#page=1))
+- Dc Voltage: 7.5V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-600-datasheet/download))
+- Rated Current: 80A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-600-datasheet/download))
+- Rated Power: 600W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-600-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HRPG-600-3D.zip is the original MEAN WELL archive. Open HRPG,MSP-600.stp inside 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HRPG-600. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HRPG-600/HRPG-600-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-600-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HRPG-600 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HRPG-600/HRPG-600-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hrpg-600-7-5%3Afamily-cad-3b7adba7bd60a8d9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3b7adba7bd60a8d9d662c7d2f4437ba7c133d05da04db83222d2bcf0068af9d4

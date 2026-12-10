@@ -34,7 +34,7 @@ Use the manufacturer configuration named REM615 ANSI 5.1 configuration E.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: REM615 ANSI 5.1 configuration E ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3649&LanguageCode=en&DocumentPartId=pdf&Action=Launch))
-- Source document: 9AKK108469A3649; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3649&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A3649; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rem615-ansi-5-1-configuration-e-dbd2c420fd%3Aabb-c5822f2b50272560088f/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3649&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rem615-ansi-5-1-configuration-e-dbd2c420fd%3Aabb-c5822f2b50272560088f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rem615-ansi-5-1-configuration-e-dbd2c420fd/abb-c5822f2b50272560088f)
 - Redistribution: unknown
 - Original SHA-256: e0eae655d0d11c51933264aa12689f9c9fe05d46054299118eb62b165dba9fbe
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3649&LanguageCode=en&DocumentPartId=pdf&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3649&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rem615-ansi-5-1-configuration-e-dbd2c420fd%3Aabb-c5822f2b50272560088f/download?source=1)
 - Delivery: original; PDF; 680249 bytes
 - Delivery SHA-256: e0eae655d0d11c51933264aa12689f9c9fe05d46054299118eb62b165dba9fbe
 

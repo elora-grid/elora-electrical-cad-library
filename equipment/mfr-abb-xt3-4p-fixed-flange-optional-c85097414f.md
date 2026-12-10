@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT3 4p FIXED FLANGE OPTIONAL.
 
 - Manufacturer drawing identity: XT3 4p FIXED FLANGE OPTIONAL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0502; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 61 × 5.6 × 78 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0502; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1))
+- Source-model envelope: 61 × 5.6 × 78 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f/abb-303934c0e005a2f96dc6)
 - Redistribution: unknown
 - Original SHA-256: 7406fb0a439a2460df93044802c10c6fdd739373d089d9c62d4c8f8d5b83ef63
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1)
 - Delivery: original; STEP; 21843 bytes
 - Delivery SHA-256: 7406fb0a439a2460df93044802c10c6fdd739373d089d9c62d4c8f8d5b83ef63
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0502.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 7406fb0a439a2460df93044802c10c6fdd739373d089d9c62d4c8f8d5b83ef63
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1)
 - Delivery: converted; DXF; 32507 bytes
 - Delivery SHA-256: e9cb2dc34065995bf239e9c77c0d1fa3b8a72f7af76d4a875ed68be965d83174
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: 3MF
 - Purpose: mesh converted from 1SDH001295R0502.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 7406fb0a439a2460df93044802c10c6fdd739373d089d9c62d4c8f8d5b83ef63
@@ -153,7 +153,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1)
 - Delivery: converted; 3MF; 2241 bytes
 - Delivery SHA-256: d36fa0f9c834b75e23d88543dcb60db75029039217b8824bbc07c5eaf47482df
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: brep solid converted from 1SDH001295R0502.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 7406fb0a439a2460df93044802c10c6fdd739373d089d9c62d4c8f8d5b83ef63
@@ -172,7 +172,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1)
 - Delivery: converted; IGES; 37098 bytes
 - Delivery SHA-256: 44071f7ae1145ae223c43b48629a6064b0b3b218d6c68068f8ee25c0b2cb9438
 
@@ -180,7 +180,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STL
 - Purpose: mesh converted from 1SDH001295R0502.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 7406fb0a439a2460df93044802c10c6fdd739373d089d9c62d4c8f8d5b83ef63
@@ -191,7 +191,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0502&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-4p-fixed-flange-optional-c85097414f%3Aabb-303934c0e005a2f96dc6/download?source=1)
 - Delivery: converted; STL; 4884 bytes
 - Delivery SHA-256: 61d30d85005232f1db88fe7ca9398e5e47ca9148b07f7098fe1bdf67739b7652
 

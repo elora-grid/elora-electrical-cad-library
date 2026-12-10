@@ -36,9 +36,9 @@ Use the manufacturer configuration named 60mm,24V,R,Buzzer,L bracket with Pole.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 60mm,24V,R,Buzzer,L bracket with Pole ([source](https://www.se.com/us/en/download/document/XV6_C2_1_LENS_3DCAD/))
-- Source document: XV6\_C2\_1\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV6_C2_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C2_1_LENS_3DCAD&p_enDocType=CAD))
-- Source document: XV6\_C2\_1\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV6_C2_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C2_1_LENS_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 60 × 462.6 × 90.3 mm ([source](https://download.se.com/files?p_File_Name=XV6_C2_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C2_1_LENS_3DCAD&p_enDocType=CAD))
+- Source document: XV6\_C2\_1\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-04f66ea2bf%3Ase-0459ac37102083331273/download?source=1))
+- Source document: XV6\_C2\_1\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-04f66ea2bf%3Ase-fec75df9b0d5e1676168/download?source=1))
+- Source-model envelope: 60 × 462.6 × 90.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-04f66ea2bf%3Ase-fec75df9b0d5e1676168/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XV6_C2_1_LENS_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C2_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C2_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-04f66ea2bf%3Ase-0459ac37102083331273/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-04f66ea2bf/se-0459ac37102083331273)
 - Redistribution: unknown
 - Original SHA-256: 5d014afc7f31ac16db8b4171ecbdf05afd3639cd7bd7c5ffae117abff6c2003d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV6_C2_1_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C2_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C2_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-04f66ea2bf%3Ase-0459ac37102083331273/download?source=1)
 - Delivery: source-bundle; ZIP; 172599 bytes
 - Delivery SHA-256: b313d7c6905a6beb8681b6d6abd6a4f7d537a9d5f4ac969c59426ec9eb03e98e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C2_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C2_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-04f66ea2bf%3Ase-fec75df9b0d5e1676168/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-04f66ea2bf/se-fec75df9b0d5e1676168)
 - Redistribution: unknown
 - Original SHA-256: a0e552bf85770a9288d8e50077b31bf81d90cec27c6ed6bda859c20c4d4b3af5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV6_C2_1_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C2_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C2_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-04f66ea2bf%3Ase-fec75df9b0d5e1676168/download?source=1)
 - Delivery: source-bundle; ZIP; 969769 bytes
 - Delivery SHA-256: e3b0a188ddf6029691a63d603a6d42a718cfc9bbc7eee37c1a6131ad42d35a6c
 

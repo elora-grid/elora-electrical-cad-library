@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA-COMCON-3A.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore_micro.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea-comcon-3a-cfbbe0026286%3Acad-ea-comcon-3a-dwg-9f52e44fe6fe7d/download?source=1)
 - Archive member: Operator Interface/Cmore Micro Graphic/EA-COMCON-3A.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA3-COMCON-3A.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore_micro.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea-comcon-3a-cfbbe0026286%3Acad-ea-comcon-3a-dwg-9f52e44fe6fe7d/download?source=1)
 - Archive member: Operator Interface/Cmore Micro Graphic/EA3-COMCON-3A.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

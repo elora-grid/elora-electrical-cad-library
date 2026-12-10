@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_22W_HD_DC_2D-front.dxf&p_Doc_Ref=HMI_22W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-22w-hd-dc-56716ac211%3Anative-ef9eac49c456c07d5cf815df-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-22w-hd-dc-56716ac211/native-ef9eac49c456c07d5cf815df-dxf)
 - Redistribution: unknown
 - Original SHA-256: ef9eac49c456c07d5cf815dfb89a154d22c4777042e0b8a5e306ad7090703212
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_22W_HD_DC_2D-front.dxf&p_Doc_Ref=HMI_22W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-22w-hd-dc-56716ac211%3Anative-ef9eac49c456c07d5cf815df-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_22W_HD_DC_2D-front.dxf&p_Doc_Ref=HMI_22W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-22w-hd-dc-56716ac211%3Anative-ef9eac49c456c07d5cf815df-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 8755 bytes
 - Delivery SHA-256: 12b59ab295accac4555a95d66e74d1160023c71e19f624f447bea433ebdc74c3
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_22W_HD_DC_3D-simpl.STEP&p_Doc_Ref=HMI_22W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-22w-hd-dc-56716ac211%3Anative-9fe4c9cc38aad7899c558eaf-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-22w-hd-dc-56716ac211/native-9fe4c9cc38aad7899c558eaf-step)
 - Redistribution: unknown
 - Original SHA-256: 9fe4c9cc38aad7899c558eaf71796c61171a494bd2c98f4882e09871d58bf7f6
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_22W_HD_DC_3D-simpl.STEP&p_Doc_Ref=HMI_22W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-22w-hd-dc-56716ac211%3Anative-9fe4c9cc38aad7899c558eaf-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_22W_HD_DC_3D-simpl.STEP&p_Doc_Ref=HMI_22W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-22w-hd-dc-56716ac211%3Anative-9fe4c9cc38aad7899c558eaf-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2223506 bytes
 - Delivery SHA-256: 210ba348744ffe42b7716b3517a0101022147c11f1c42112cdfe7ca821976599
 

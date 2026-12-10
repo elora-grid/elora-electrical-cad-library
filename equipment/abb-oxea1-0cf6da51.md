@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer 2D drawing for OXEA1; ABB document OXEA1.DXF, revision A
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OXEA1.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-oxea1-0cf6da51%3Adrawing-6b18289c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-oxea1-0cf6da51/drawing-6b18289c)
 - Redistribution: unknown
 - Original SHA-256: 291f9a60e2ad2af3e71557da864cff9ce7c5362f61ac55ab724b2e2d7b197a03
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OXEA1.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: The released public source has the exact same normalized equipment title as the STEP model. The complete source and decoded drawing notices were checked; no explicit reproduction prohibition was identified. Copyright remains with ABB; no redistribution licence is asserted.
 - [Rights evidence](https://library.abb.com/)
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OXEA1.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-oxea1-0cf6da51%3Adrawing-6b18289c/download?source=1)
 - Delivery: original; DXF; 44192732 bytes
 - Delivery SHA-256: 291f9a60e2ad2af3e71557da864cff9ce7c5362f61ac55ab724b2e2d7b197a03
 

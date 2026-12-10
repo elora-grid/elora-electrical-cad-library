@@ -36,7 +36,7 @@ Dimension drawings, Fuse Monitor OFM 690
 
 - Manufacturer configuration: Dimension drawings, Fuse Monitor OFM 690 ([source](https://search.abb.com/library/Download.aspx?DocumentID=13%20OFM%20690-1.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: / Accessories / Fuse Monitor OFM 690 ([source](https://search.abb.com/library/Download.aspx?DocumentID=13%20OFM%20690-1.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 13 OFM 690-1.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=13%20OFM%20690-1.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 13 OFM 690-1.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-accessories-fuse-monitor-ofm-690-9a1290b8a8%3Aabb-ae66bacd7222d5924b77/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=13%20OFM%20690-1.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-accessories-fuse-monitor-ofm-690-9a1290b8a8%3Aabb-ae66bacd7222d5924b77/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-accessories-fuse-monitor-ofm-690-9a1290b8a8/abb-ae66bacd7222d5924b77)
 - Redistribution: unknown
 - Original SHA-256: d8d52ef7c70a8491f53f06b8abda9940615890df1d20919c14747ed5be13b4b5
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=13%20OFM%20690-1.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=13%20OFM%20690-1.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-accessories-fuse-monitor-ofm-690-9a1290b8a8%3Aabb-ae66bacd7222d5924b77/download?source=1)
 - Delivery: original; PDF; 11712 bytes
 - Delivery SHA-256: d8d52ef7c70a8491f53f06b8abda9940615890df1d20919c14747ed5be13b4b5
 

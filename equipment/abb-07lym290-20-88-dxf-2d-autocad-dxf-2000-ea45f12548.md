@@ -40,15 +40,15 @@ The supplied configuration is “07LYM290\_20.88”. Keep those frame, mounting 
 - Source configurations grouped on this page: 07LYM290\_20.88; 07LYM290: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 07LYM290\_20.88; 07LYM290 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- Motor drawing designation (07LYM290): STD HORZ 213-5TC TENV V\*S MASTER INVERTER ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYM290 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYM290\_20.88; 07LYM290 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYM290\_20.88; 07LYM290 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYM290\_20.88; 07LYM290 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
+- Motor drawing designation (07LYM290): STD HORZ 213-5TC TENV V\*S MASTER INVERTER ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A660fe1156d9559d42375/download?source=1))
+- Manufacturer reference: 07LYM290 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A660fe1156d9559d42375/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A660fe1156d9559d42375/download?source=1))
+- Manufacturer reference: 07LYM290\_20.88; 07LYM290 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A28f811e1c5248f72d166/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A28f811e1c5248f72d166/download?source=1))
+- Manufacturer reference: 07LYM290\_20.88; 07LYM290 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3Af1eb3bb35f5f586477a8/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3Af1eb3bb35f5f586477a8/download?source=1))
+- Manufacturer reference: 07LYM290\_20.88; 07LYM290 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A1acdb13549416e8aebbd/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A1acdb13549416e8aebbd/download?source=1))
 
 ## What the equipment does
 
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 07LYM290
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A660fe1156d9559d42375/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548/660fe1156d9559d42375)
 - Redistribution: unknown
 - Original SHA-256: 660fe1156d9559d423750c7a10974ba2574d19273b73b3fb7b8d35d5830fd67e
@@ -138,9 +138,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:39:15Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A660fe1156d9559d42375/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A660fe1156d9559d42375/download?source=1)
 - Delivery: original; PDF; 200134 bytes
 - Delivery SHA-256: 660fe1156d9559d423750c7a10974ba2574d19273b73b3fb7b8d35d5830fd67e
 
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 07LYM290\_20.88
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3Ac94b18489780d36f18c2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548/c94b18489780d36f18c2)
 - Redistribution: unknown
 - Original SHA-256: c94b18489780d36f18c2aa17b3a8f802731bc861246121fb57a8e9da1fe7fc3f
@@ -157,9 +157,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:34Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3Ac94b18489780d36f18c2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3Ac94b18489780d36f18c2/download?source=1)
 - Delivery: original; STEP; 6876026 bytes
 - Delivery SHA-256: c94b18489780d36f18c2aa17b3a8f802731bc861246121fb57a8e9da1fe7fc3f
 
@@ -167,7 +167,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 07LYM290\_20.88
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A28f811e1c5248f72d166/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548/28f811e1c5248f72d166)
 - Redistribution: unknown
 - Original SHA-256: 28f811e1c5248f72d16696b84e3bfe4b8ceb25564b49c545be595e95680fb0db
@@ -176,9 +176,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:25Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A28f811e1c5248f72d166/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A28f811e1c5248f72d166/download?source=1)
 - Delivery: original; IGS; 14971724 bytes
 - Delivery SHA-256: 28f811e1c5248f72d16696b84e3bfe4b8ceb25564b49c545be595e95680fb0db
 
@@ -186,7 +186,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 07LYM290\_20.88
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3Af1eb3bb35f5f586477a8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548/f1eb3bb35f5f586477a8)
 - Redistribution: unknown
 - Original SHA-256: f1eb3bb35f5f586477a8e95782dac8e1452925fd7e5f93d949819d8ab1732a67
@@ -195,9 +195,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:25Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3Af1eb3bb35f5f586477a8/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3Af1eb3bb35f5f586477a8/download?source=1)
 - Delivery: original; SAT; 8501921 bytes
 - Delivery SHA-256: f1eb3bb35f5f586477a8e95782dac8e1452925fd7e5f93d949819d8ab1732a67
 
@@ -205,7 +205,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 07LYM290\_20.88
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A1acdb13549416e8aebbd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548/1acdb13549416e8aebbd)
 - Redistribution: unknown
 - Original SHA-256: 1acdb13549416e8aebbd3dc62734682abc4b3c52e65f42a5eab5dc0dfb674c43
@@ -214,9 +214,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A1acdb13549416e8aebbd/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM290_20.88&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym290-20-88-dxf-2d-autocad-dxf-2000-ea45f12548%3A1acdb13549416e8aebbd/download?source=1)
 - Delivery: original; SLDPRT; 2417263 bytes
 - Delivery SHA-256: 1acdb13549416e8aebbd3dc62734682abc4b3c52e65f42a5eab5dc0dfb674c43
 

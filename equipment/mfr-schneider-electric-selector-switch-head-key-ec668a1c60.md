@@ -36,8 +36,8 @@ Use the manufacturer configuration named Selector switch head\_key.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Selector switch head\_key ([source](https://www.se.com/us/en/download/document/ZB5AG4_3DCAD/))
-- Source document: ZB5AG4\_3DCAD; revision 1.2 ([source](https://download.se.com/files?p_Doc_Ref=ZB5AG4_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 28.4 × 73.1 × 28.3 mm ([source](https://download.se.com/files?p_Doc_Ref=ZB5AG4_3DCAD&p_enDocType=CAD))
+- Source document: ZB5AG4\_3DCAD; revision 1.2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-head-key-ec668a1c60%3Ase-26b06e7d36ae1e6d9f0b/download?source=1))
+- Source-model envelope: 28.4 × 73.1 × 28.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-head-key-ec668a1c60%3Ase-26b06e7d36ae1e6d9f0b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZB5AG4_3DCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZB5AG4_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-head-key-ec668a1c60%3Ase-26b06e7d36ae1e6d9f0b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-head-key-ec668a1c60/se-26b06e7d36ae1e6d9f0b)
 - Redistribution: unknown
 - Original SHA-256: a60a7dccd1912af30cbb8c79d91a6d801496a3132f3a7643977be987dda25131
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB5AG4_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZB5AG4_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-head-key-ec668a1c60%3Ase-26b06e7d36ae1e6d9f0b/download?source=1)
 - Delivery: original; STEP; 63204 bytes
 - Delivery SHA-256: a60a7dccd1912af30cbb8c79d91a6d801496a3132f3a7643977be987dda25131
 

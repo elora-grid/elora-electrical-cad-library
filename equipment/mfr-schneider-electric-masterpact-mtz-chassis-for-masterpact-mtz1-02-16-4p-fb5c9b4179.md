@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005070_2D-front.dxf&p_Doc_Ref=MCADPD0005070_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-masterpact-mtz1-02-16-4p-fb5c9b4179%3Anative-6dbfa0c74c094df8077961d8-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-chassis-for-masterpact-mtz1-02-16-4p-fb5c9b4179/native-6dbfa0c74c094df8077961d8-dxf)
 - Redistribution: unknown
 - Original SHA-256: 6dbfa0c74c094df8077961d8c8a4863966baf924c396dbb4cf7e69037edf79ac
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005070_2D-front.dxf&p_Doc_Ref=MCADPD0005070_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-masterpact-mtz1-02-16-4p-fb5c9b4179%3Anative-6dbfa0c74c094df8077961d8-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005070_2D-front.dxf&p_Doc_Ref=MCADPD0005070_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-masterpact-mtz1-02-16-4p-fb5c9b4179%3Anative-6dbfa0c74c094df8077961d8-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 24803 bytes
 - Delivery SHA-256: 1b89ed1cb87b8b4321dfe9020d008dab7575f745671ca101aacc14e36f1856f3
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005070_3D-simplified.stp&p_Doc_Ref=MCADPD0005070_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-masterpact-mtz1-02-16-4p-fb5c9b4179%3Anative-3afee7d6ce16e2687fedc5a9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-chassis-for-masterpact-mtz1-02-16-4p-fb5c9b4179/native-3afee7d6ce16e2687fedc5a9-step)
 - Redistribution: unknown
 - Original SHA-256: 3afee7d6ce16e2687fedc5a938cab1847a62f65ba9bea5981e47123d4f17adf5
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005070_3D-simplified.stp&p_Doc_Ref=MCADPD0005070_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-masterpact-mtz1-02-16-4p-fb5c9b4179%3Anative-3afee7d6ce16e2687fedc5a9-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005070_3D-simplified.stp&p_Doc_Ref=MCADPD0005070_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-chassis-for-masterpact-mtz1-02-16-4p-fb5c9b4179%3Anative-3afee7d6ce16e2687fedc5a9-step/download?source=1)
 - Delivery: source-bundle; ZIP; 951167 bytes
 - Delivery SHA-256: ea051361c0936babf1e1b4c95223e3b06f411a9b32e4247d4cb0adde80a2cd9d
 

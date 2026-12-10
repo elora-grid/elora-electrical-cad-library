@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys G - Contactor TeSysG 620A 3P 100-
 
 - Manufacturer drawing identity: TeSys G - Contactor TeSysG 620A 3P 100-250V AC-DC ([source](https://www.se.com/us/en/download/document/MCADPD0004531_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004531_3D-CAD/))
-- Source document: MCADPD0004531\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004531_2D-front.dxf&p_Doc_Ref=MCADPD0004531_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004531\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004531_3D-simplified.stp&p_Doc_Ref=MCADPD0004531_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 210.6 × 284 × 265.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004531_3D-simplified.stp&p_Doc_Ref=MCADPD0004531_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004531\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-620a-3p-100-250v-ac-dc-3094616bde%3Ase-9b54b83da7ebf80f1fc7/download?source=1))
+- Source document: MCADPD0004531\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-620a-3p-100-250v-ac-dc-3094616bde%3Ase-44ae289562f764b33f13/download?source=1))
+- Source-model envelope: 210.6 × 284 × 265.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-620a-3p-100-250v-ac-dc-3094616bde%3Ase-44ae289562f764b33f13/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004531_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004531_2D-front.dxf&p_Doc_Ref=MCADPD0004531_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-620a-3p-100-250v-ac-dc-3094616bde%3Ase-9b54b83da7ebf80f1fc7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-contactor-tesysg-620a-3p-100-250v-ac-dc-3094616bde/se-9b54b83da7ebf80f1fc7)
 - Redistribution: unknown
 - Original SHA-256: 9d17f4a5c63f789c8cf108efc6a3d02c1e82b8f936f79f0f17711b8d386401d1
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004531_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004531_2D-front.dxf&p_Doc_Ref=MCADPD0004531_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-620a-3p-100-250v-ac-dc-3094616bde%3Ase-9b54b83da7ebf80f1fc7/download?source=1)
 - Delivery: original; DXF; 62256 bytes
 - Delivery SHA-256: 9d17f4a5c63f789c8cf108efc6a3d02c1e82b8f936f79f0f17711b8d386401d1
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004531_3D-simplified.stp&p_Doc_Ref=MCADPD0004531_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-620a-3p-100-250v-ac-dc-3094616bde%3Ase-44ae289562f764b33f13/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-contactor-tesysg-620a-3p-100-250v-ac-dc-3094616bde/se-44ae289562f764b33f13)
 - Redistribution: unknown
 - Original SHA-256: a21fc41f5104c9d24fe13e34c1cac9ed5b360a4dd89e9d0d8563df2f998a4d05
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004531_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004531_3D-simplified.stp&p_Doc_Ref=MCADPD0004531_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-620a-3p-100-250v-ac-dc-3094616bde%3Ase-44ae289562f764b33f13/download?source=1)
 - Delivery: source-bundle; ZIP; 257852 bytes
 - Delivery SHA-256: fd4a6304872d6e25e98bf05824a7620c21ba9dd15e13ad674191e56cdec1f11a
 

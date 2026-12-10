@@ -36,7 +36,7 @@ Use the manufacturer configuration named 553070 Flexibar Clamp.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 553070 Flexibar Clamp ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 78 × 45.7 × 105 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553070-Flexibar-Clamp-STEP-3D-CAD-Block.step))
+- Source-model envelope: 78 × 45.7 × 105 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05%3Anhp-199198/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553070-Flexibar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05%3Anhp-198846/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05/nhp-198846)
 - Redistribution: unknown
 - Original SHA-256: cebb809ada740733d41e816ce0630d6391a2da3cc15a6ecf7a4f8ab9670ae361
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:07.403328+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553070-Flexibar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05%3Anhp-198846/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553070-Flexibar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05%3Anhp-198846/download?source=1)
 - Delivery: original; DWG; 55033 bytes
 - Delivery SHA-256: cebb809ada740733d41e816ce0630d6391a2da3cc15a6ecf7a4f8ab9670ae361
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (553070-Flexibar-Clamp-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553070-Flexibar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05%3Anhp-198846/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: cebb809ada740733d41e816ce0630d6391a2da3cc15a6ecf7a4f8ab9670ae361
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:07.403328+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553070-Flexibar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05%3Anhp-198846/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553070-Flexibar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05%3Anhp-198846/download?source=1)
 - Delivery: converted; DXF; 113123 bytes
 - Delivery SHA-256: f5b07cab2fb69ba2d2302cf651d0f91bee29e4ac310bc516e841ebc2cf28a491
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553070-Flexibar-Clamp-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05%3Anhp-199198/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05/nhp-199198)
 - Redistribution: unknown
 - Original SHA-256: 4676e777ae68b2f377b2037745caf1c3aae73779dfbb73c140e7f41bce13abd2
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:51:16.650128+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553070-Flexibar-Clamp-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05%3Anhp-199198/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553070-Flexibar-Clamp-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553070-flexibar-clamp-8660252a05%3Anhp-199198/download?source=1)
 - Delivery: source-bundle; ZIP; 77060 bytes
 - Delivery SHA-256: 61a9c17edc0c822827b8d4c805eb572a2d6d6b9b130f08f95fb571f86db18fcf
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named Relay Deca 3NO 2NC 3P DC Snap-in.
 
 - Manufacturer drawing identity: Relay Deca 3NO 2NC 3P DC Snap-in ([source](https://www.se.com/us/en/download/document/SB115276_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/SB115276_3D-CAD/))
-- Source document: SB115276\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115276_2D-front.dxf&p_Doc_Ref=SB115276_3D-CAD&p_enDocType=CAD))
-- Source document: SB115276\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115276_3D-simplified.stp&p_Doc_Ref=SB115276_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 106.9 × 94.4 mm ([source](https://download.se.com/files?p_File_Name=SB115276_3D-simplified.stp&p_Doc_Ref=SB115276_3D-CAD&p_enDocType=CAD))
+- Source document: SB115276\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-3p-dc-snap-in-26ab798ff8%3Ase-5eeb06190faf88b8d2a3/download?source=1))
+- Source document: SB115276\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-3p-dc-snap-in-26ab798ff8%3Ase-742995f7f4f6f8b67202/download?source=1))
+- Source-model envelope: 44.8 × 106.9 × 94.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-3p-dc-snap-in-26ab798ff8%3Ase-742995f7f4f6f8b67202/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115276_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115276_2D-front.dxf&p_Doc_Ref=SB115276_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-3p-dc-snap-in-26ab798ff8%3Ase-5eeb06190faf88b8d2a3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-relay-deca-3no-2nc-3p-dc-snap-in-26ab798ff8/se-5eeb06190faf88b8d2a3)
 - Redistribution: unknown
 - Original SHA-256: e5e4987d938e4823239b91c03f5b74e8f0a9435c9fa271be0263882838e84c88
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115276_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115276_2D-front.dxf&p_Doc_Ref=SB115276_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-3p-dc-snap-in-26ab798ff8%3Ase-5eeb06190faf88b8d2a3/download?source=1)
 - Delivery: original; DXF; 114377 bytes
 - Delivery SHA-256: e5e4987d938e4823239b91c03f5b74e8f0a9435c9fa271be0263882838e84c88
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115276_3D-simplified.stp&p_Doc_Ref=SB115276_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-3p-dc-snap-in-26ab798ff8%3Ase-742995f7f4f6f8b67202/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-relay-deca-3no-2nc-3p-dc-snap-in-26ab798ff8/se-742995f7f4f6f8b67202)
 - Redistribution: unknown
 - Original SHA-256: e1e47eef6d068116143754cbfd303649441960f50e9aa049ed7bea85c91afe02
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115276_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115276_3D-simplified.stp&p_Doc_Ref=SB115276_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-deca-3no-2nc-3p-dc-snap-in-26ab798ff8%3Ase-742995f7f4f6f8b67202/download?source=1)
 - Delivery: source-bundle; ZIP; 285580 bytes
 - Delivery SHA-256: 0aeca0e130a6eb42d7f61f2dec45389f89f5f358f7596b3dd51df7decc9b76ff
 

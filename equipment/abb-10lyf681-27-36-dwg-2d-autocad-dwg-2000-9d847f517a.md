@@ -40,11 +40,11 @@ The supplied configuration is “10LYF681\_27.36”. Keep those frame, mounting 
 - Source configurations grouped on this page: 10LYF681\_27.36; 10LYF681: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
 - Manufacturer reference: 10LYF681\_27.36; 10LYF681 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Motor drawing designation (10LYF681): HORZ TENV 284-6T INV W/THRU SH ENCODER DESIGN & COVER ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 10LYF681 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 10LYF681\_27.36; 10LYF681 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
+- Motor drawing designation (10LYF681): HORZ TENV 284-6T INV W/THRU SH ENCODER DESIGN & COVER ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3A3c8df596241f2f0ede11/download?source=1))
+- Manufacturer reference: 10LYF681 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3A3c8df596241f2f0ede11/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3A3c8df596241f2f0ede11/download?source=1))
+- Manufacturer reference: 10LYF681\_27.36; 10LYF681 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3A6f243adecc26a86f88e5/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3A6f243adecc26a86f88e5/download?source=1))
 
 ## What the equipment does
 
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 10LYF681
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3A3c8df596241f2f0ede11/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a/3c8df596241f2f0ede11)
 - Redistribution: unknown
 - Original SHA-256: 3c8df596241f2f0ede11452d2474f9915c35f8f79e877b2fa9ea2780b7923a6b
@@ -152,9 +152,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:38:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3A3c8df596241f2f0ede11/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3A3c8df596241f2f0ede11/download?source=1)
 - Delivery: original; PDF; 191514 bytes
 - Delivery SHA-256: 3c8df596241f2f0ede11452d2474f9915c35f8f79e877b2fa9ea2780b7923a6b
 
@@ -162,7 +162,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 10LYF681\_27.36
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3A6f243adecc26a86f88e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a/6f243adecc26a86f88e5)
 - Redistribution: unknown
 - Original SHA-256: 6f243adecc26a86f88e5a5dc48f2fb62e8dcfcf3e66926f2af976a2b76bc55e5
@@ -171,9 +171,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3A6f243adecc26a86f88e5/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3A6f243adecc26a86f88e5/download?source=1)
 - Delivery: original; SLDPRT; 7569963 bytes
 - Delivery SHA-256: 6f243adecc26a86f88e5a5dc48f2fb62e8dcfcf3e66926f2af976a2b76bc55e5
 
@@ -181,7 +181,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 10LYF681\_27.36, revision E. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a%3Aofficial-dxf-9440c0170023eacdf871/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

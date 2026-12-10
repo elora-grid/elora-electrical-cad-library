@@ -36,7 +36,7 @@ Dimension drawings / OZXB 2, OZXB 2L, transfer switch, transfer switches
 
 - Manufacturer configuration: Dimension drawings / OZXB 2, OZXB 2L, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=S00180.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OZXB2, OZXB2L ([source](https://search.abb.com/library/Download.aspx?DocumentID=S00180.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: S00180.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=S00180.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: S00180.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ozxb2-ozxb2l-e3158328fb%3Aabb-8400d96eba1b22312373/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=S00180.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ozxb2-ozxb2l-e3158328fb%3Aabb-8400d96eba1b22312373/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ozxb2-ozxb2l-e3158328fb/abb-8400d96eba1b22312373)
 - Redistribution: unknown
 - Original SHA-256: f7128efb9498f031c7e7b09548621e4a54ae2c4514aab947cdda41da01c259fc
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=S00180.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=S00180.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ozxb2-ozxb2l-e3158328fb%3Aabb-8400d96eba1b22312373/download?source=1)
 - Delivery: original; PDF; 42833 bytes
 - Delivery SHA-256: f7128efb9498f031c7e7b09548621e4a54ae2c4514aab947cdda41da01c259fc
 

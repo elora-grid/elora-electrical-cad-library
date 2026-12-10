@@ -37,8 +37,8 @@ Use the manufacturer configuration named PM5331 Meter, modbus, up to 31st H, 256
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM5331 Meter, modbus, up to 31st H, 256K 2DI/2DO 35 alarms, MID ([source](https://www.se.com/us/en/download/document/METSEPM5331_3D/))
-- Source document: METSEPM5331\_3D; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5331_3D&p_enDocType=CAD))
-- Source-model envelope: 110.2 × 108.1 × 90.1 mm ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5331_3D&p_enDocType=CAD))
+- Source document: METSEPM5331\_3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5331-meter-modbus-up-to-31st-h-256k-2di-2do-35-alarms-mid-0fcadc5352%3Ase-f05a4a28b0d6326ca0f6/download?source=1))
+- Source-model envelope: 110.2 × 108.1 × 90.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5331-meter-modbus-up-to-31st-h-256k-2di-2do-35-alarms-mid-0fcadc5352%3Ase-f05a4a28b0d6326ca0f6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEPM5331_3D/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=METSEPM5331_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5331-meter-modbus-up-to-31st-h-256k-2di-2do-35-alarms-mid-0fcadc5352%3Ase-f05a4a28b0d6326ca0f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5331-meter-modbus-up-to-31st-h-256k-2di-2do-35-alarms-mid-0fcadc5352/se-f05a4a28b0d6326ca0f6)
 - Redistribution: unknown
 - Original SHA-256: d89509228f7683609d4cfe4eeb49c25bc5fa21fea84e01ce355a68e2bd0729de
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEPM5331_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=METSEPM5331_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5331-meter-modbus-up-to-31st-h-256k-2di-2do-35-alarms-mid-0fcadc5352%3Ase-f05a4a28b0d6326ca0f6/download?source=1)
 - Delivery: source-bundle; ZIP; 572676 bytes
 - Delivery SHA-256: 57a328ad4f0e56ae217e487e21b3deeff277cce81476e7dc04c6c9a0b6b405bd
 

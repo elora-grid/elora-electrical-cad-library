@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_10_SVGADC_2D-front.dxf&p_Doc_Ref=HMI_10_SVGA_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10-svga-dc-c80159510e%3Anative-6408b8bc348dc06d818f3057-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-10-svga-dc-c80159510e/native-6408b8bc348dc06d818f3057-dxf)
 - Redistribution: unknown
 - Original SHA-256: 6408b8bc348dc06d818f30576fc700f6638ec289487b6e1e7f7dd1068db59709
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_10_SVGADC_2D-front.dxf&p_Doc_Ref=HMI_10_SVGA_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10-svga-dc-c80159510e%3Anative-6408b8bc348dc06d818f3057-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_10_SVGADC_2D-front.dxf&p_Doc_Ref=HMI_10_SVGA_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10-svga-dc-c80159510e%3Anative-6408b8bc348dc06d818f3057-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 19080 bytes
 - Delivery SHA-256: 200dd66572dc7437fe96ae140c1597069f35a7b5b7b3b344a09e01b2da6395c6
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_10_SVGADC_3D-simpl.stp&p_Doc_Ref=HMI_10_SVGA_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10-svga-dc-c80159510e%3Anative-90528e9371474f29da644544-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-10-svga-dc-c80159510e/native-90528e9371474f29da644544-step)
 - Redistribution: unknown
 - Original SHA-256: 90528e9371474f29da644544c857b65bfa9fa081d7ce963803d1553b7b5b8180
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_10_SVGADC_3D-simpl.stp&p_Doc_Ref=HMI_10_SVGA_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10-svga-dc-c80159510e%3Anative-90528e9371474f29da644544-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_10_SVGADC_3D-simpl.stp&p_Doc_Ref=HMI_10_SVGA_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-10-svga-dc-c80159510e%3Anative-90528e9371474f29da644544-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2129043 bytes
 - Delivery SHA-256: 3c9e7d94de1ca44149a6479631b0b48443b1a64810767776a8bff77830ce0a91
 

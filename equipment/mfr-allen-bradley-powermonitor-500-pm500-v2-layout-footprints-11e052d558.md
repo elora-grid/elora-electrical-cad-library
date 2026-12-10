@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Powermonitor-500-PM500-V2-Layout-Footprints-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powermonitor-500-pm500-v2-layout-footprints-11e052d558%3Anhp-199803/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-powermonitor-500-pm500-v2-layout-footprints-11e052d558/nhp-199803)
 - Redistribution: unknown
 - Original SHA-256: ab18eed1c419bb19f86e673b53f1e2e150312ea832be1b5bd0da801e6d1bd016
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:58:29.046435+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Powermonitor-500-PM500-V2-Layout-Footprints-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powermonitor-500-pm500-v2-layout-footprints-11e052d558%3Anhp-199803/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Powermonitor-500-PM500-V2-Layout-Footprints-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powermonitor-500-pm500-v2-layout-footprints-11e052d558%3Anhp-199803/download?source=1)
 - Delivery: source-bundle; ZIP; 57318 bytes
 - Delivery SHA-256: e9e232aea30d9c4f5564560c735dea49b02743fe42d835489a007f7c80d0a4cc
 

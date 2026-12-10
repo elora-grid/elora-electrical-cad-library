@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://docs.rs-online.com/aa29/A700000014719404.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d12m7%3Anative-20db6bb67840c9af520913ed-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d12m7/native-20db6bb67840c9af520913ed-pdf)
 - Redistribution: unknown
 - Original SHA-256: 20db6bb67840c9af520913ed6261536cb373c322fcb4f59f5e55b2f8b16bbaf6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/in/en/product/LC1D12M7/tesys-d-contactor-3p3-no-ac3-440-v-12-a-220-v-ac-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://docs.rs-online.com/aa29/A700000014719404.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d12m7%3Anative-20db6bb67840c9af520913ed-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/in/en/product/LC1D12M7/tesys-d-contactor-3p3-no-ac3-440-v-12-a-220-v-ac-coil/)
 - Delivery: original; PDF; 27486 bytes
 - Delivery SHA-256: 20db6bb67840c9af520913ed6261536cb373c322fcb4f59f5e55b2f8b16bbaf6

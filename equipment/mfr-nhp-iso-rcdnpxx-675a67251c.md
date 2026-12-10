@@ -35,7 +35,7 @@ Use the manufacturer configuration named RCDNPxx.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RCDNPxx ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 95 × 110.2 × 191.2 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-RCDNPxx-3D-CAD-Block.step))
+- Source-model envelope: 95 × 110.2 × 191.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-rcdnpxx-675a67251c%3Anhp-201510/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-RCDNPxx-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-rcdnpxx-675a67251c%3Anhp-201648/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-rcdnpxx-675a67251c/nhp-201648)
 - Redistribution: unknown
 - Original SHA-256: 442bcf4061a056a9969b8ed69fa48822f1ba81240c7bf2d8db687d170cd0645d
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:27.706291+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-RCDNPxx-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-rcdnpxx-675a67251c%3Anhp-201648/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-RCDNPxx-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-rcdnpxx-675a67251c%3Anhp-201648/download?source=1)
 - Delivery: original; DWG; 586393 bytes
 - Delivery SHA-256: 442bcf4061a056a9969b8ed69fa48822f1ba81240c7bf2d8db687d170cd0645d
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-RCDNPxx-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-RCDNPxx-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-rcdnpxx-675a67251c%3Anhp-201648/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 442bcf4061a056a9969b8ed69fa48822f1ba81240c7bf2d8db687d170cd0645d
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:27.706291+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-RCDNPxx-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-rcdnpxx-675a67251c%3Anhp-201648/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-RCDNPxx-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-rcdnpxx-675a67251c%3Anhp-201648/download?source=1)
 - Delivery: converted; DXF; 2450773 bytes
 - Delivery SHA-256: 55b77231f0eb63eb913932748faf2411bcc03fb9ad2c61d5c8314109ca007470
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-RCDNPxx-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-rcdnpxx-675a67251c%3Anhp-201510/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-rcdnpxx-675a67251c/nhp-201510)
 - Redistribution: unknown
 - Original SHA-256: 68a549695346e0a97ef93dbfb65be22a902d0a297a6675581dbad03a09106236
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:32:48.104324+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-RCDNPxx-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-rcdnpxx-675a67251c%3Anhp-201510/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-RCDNPxx-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-rcdnpxx-675a67251c%3Anhp-201510/download?source=1)
 - Delivery: source-bundle; ZIP; 937143 bytes
 - Delivery SHA-256: abaeceaea9f6a5e17a3fc09c96330b950e6d3889bdf326b9b244f4e44c78fbcc
 

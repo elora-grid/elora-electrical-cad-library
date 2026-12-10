@@ -34,7 +34,7 @@ Use the manufacturer configuration named Pro DC 320 and 180 v2 with Credit Card 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Pro DC 320 and 180 v2 with Credit Card Terminal - 2D views and simplified model ([source](https://www.se.com/us/en/download/document/SB115330_3D-CAD/))
-- Source document: SB115330\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115330_2D-front.dxf&p_Doc_Ref=SB115330_3D-CAD&p_enDocType=CAD))
+- Source document: SB115330\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pro-dc-320-and-180-v2-with-credit-card-terminal-2d-views-and-simplified-model-635dd54026%3Ase-3188d35ac068b33d4d6e/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115330_2D-front.dxf&p_Doc_Ref=SB115330_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pro-dc-320-and-180-v2-with-credit-card-terminal-2d-views-and-simplified-model-635dd54026%3Ase-3188d35ac068b33d4d6e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pro-dc-320-and-180-v2-with-credit-card-terminal-2d-views-and-simplified-model-635dd54026/se-3188d35ac068b33d4d6e)
 - Redistribution: unknown
 - Original SHA-256: d1618f07d75cea16b4c0209038b29164e8a82bfcdf25f951f2aba5c20692c889
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115330_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115330_2D-front.dxf&p_Doc_Ref=SB115330_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pro-dc-320-and-180-v2-with-credit-card-terminal-2d-views-and-simplified-model-635dd54026%3Ase-3188d35ac068b33d4d6e/download?source=1)
 - Delivery: source-bundle; ZIP; 43778 bytes
 - Delivery SHA-256: aa8c465ef508f43cf8e0cfe2acaf7090b8f816de116ffa682c51139a927d8a1a
 

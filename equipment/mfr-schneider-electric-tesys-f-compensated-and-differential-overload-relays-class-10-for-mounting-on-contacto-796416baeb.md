@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys F Compensated and differential ov
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys F Compensated and differential overload relays Class 10 for mounting on contactor or independent mounting ([source](https://www.se.com/us/en/download/document/MCADPD0004666_3D-CAD/))
-- Source document: MCADPD0004666\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004666_2D-front.dxf&p_Doc_Ref=MCADPD0004666_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004666\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004666_3D-simplified.stp&p_Doc_Ref=MCADPD0004666_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 120 × 101 × 123.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004666_3D-simplified.stp&p_Doc_Ref=MCADPD0004666_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004666\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-compensated-and-differential-overload-relays-class-10-for-mounting-on-contacto-796416baeb%3Ase-45aded401a8496542d6d/download?source=1))
+- Source document: MCADPD0004666\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-compensated-and-differential-overload-relays-class-10-for-mounting-on-contacto-796416baeb%3Ase-d5abbd63cc90ae3a24e5/download?source=1))
+- Source-model envelope: 120 × 101 × 123.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-compensated-and-differential-overload-relays-class-10-for-mounting-on-contacto-796416baeb%3Ase-d5abbd63cc90ae3a24e5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004666_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004666_2D-front.dxf&p_Doc_Ref=MCADPD0004666_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-compensated-and-differential-overload-relays-class-10-for-mounting-on-contacto-796416baeb%3Ase-45aded401a8496542d6d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-compensated-and-differential-overload-relays-class-10-for-mounting-on-contacto-796416baeb/se-45aded401a8496542d6d)
 - Redistribution: unknown
 - Original SHA-256: 50021c54f4cb689be4fd249ee6f3ce031a7af4be6241217baac9df9c03afeef8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004666_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004666_2D-front.dxf&p_Doc_Ref=MCADPD0004666_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-compensated-and-differential-overload-relays-class-10-for-mounting-on-contacto-796416baeb%3Ase-45aded401a8496542d6d/download?source=1)
 - Delivery: original; DXF; 37122 bytes
 - Delivery SHA-256: 50021c54f4cb689be4fd249ee6f3ce031a7af4be6241217baac9df9c03afeef8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004666_3D-simplified.stp&p_Doc_Ref=MCADPD0004666_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-compensated-and-differential-overload-relays-class-10-for-mounting-on-contacto-796416baeb%3Ase-d5abbd63cc90ae3a24e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-compensated-and-differential-overload-relays-class-10-for-mounting-on-contacto-796416baeb/se-d5abbd63cc90ae3a24e5)
 - Redistribution: unknown
 - Original SHA-256: e30bf5e57c9e6a70442cb3842f9bf5e19e758ba34ce4d1aca51b08aedd841c60
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004666_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004666_3D-simplified.stp&p_Doc_Ref=MCADPD0004666_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-compensated-and-differential-overload-relays-class-10-for-mounting-on-contacto-796416baeb%3Ase-d5abbd63cc90ae3a24e5/download?source=1)
 - Delivery: source-bundle; ZIP; 120051 bytes
 - Delivery SHA-256: 885fe49a3d461312473979f632bf52364471b53d4aaa3e919a4e781b532b8bf4
 

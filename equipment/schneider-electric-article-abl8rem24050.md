@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=SB104375)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8rem24050%3Anative-4be83eee44a8db76c8f6ef59-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl8rem24050/native-4be83eee44a8db76c8f6ef59-step)
 - Redistribution: unknown
 - Original SHA-256: 4be83eee44a8db76c8f6ef595d8f657c653e42f65be085376c376e0ddbfbc287
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/au/en/product/ABL8REM24050/regulated-switch-power-supply-phaseo-abl7-abl8-1-or-2-phase-100-240v-ac-24v-5a/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SB104375)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8rem24050%3Anative-4be83eee44a8db76c8f6ef59-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/product/ABL8REM24050/regulated-switch-power-supply-phaseo-abl7-abl8-1-or-2-phase-100-240v-ac-24v-5a/)
 - Delivery: original; STEP; 820268 bytes
 - Delivery SHA-256: 4be83eee44a8db76c8f6ef595d8f657c653e42f65be085376c376e0ddbfbc287
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=ABL8REM24050_2D_Drwng)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8rem24050%3Anative-627d4087058adbe74a7c7766-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl8rem24050/native-627d4087058adbe74a7c7766-pdf)
 - Redistribution: unknown
 - Original SHA-256: 627d4087058adbe74a7c776677b63f18bc8bcb56b71e2f92dcf0b01bf1698bad
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/au/en/product/ABL8REM24050/regulated-switch-power-supply-phaseo-abl7-abl8-1-or-2-phase-100-240v-ac-24v-5a/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ABL8REM24050_2D_Drwng)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8rem24050%3Anative-627d4087058adbe74a7c7766-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/product/ABL8REM24050/regulated-switch-power-supply-phaseo-abl7-abl8-1-or-2-phase-100-240v-ac-24v-5a/)
 - Delivery: original; PDF; 19411 bytes
 - Delivery SHA-256: 627d4087058adbe74a7c776677b63f18bc8bcb56b71e2f92dcf0b01bf1698bad

@@ -79,7 +79,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10013/AFL-501_LOD200.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-afl-501-louvers%3Agreenheck-afl-501-lod200-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-afl-501-louvers/greenheck-afl-501-lod200-zip)
 - Redistribution: unknown
 - Original SHA-256: 8f631946b5d4cd9cdf670524fb06e7f1ee93c6935d82bdfda9fb8dd092b0400b

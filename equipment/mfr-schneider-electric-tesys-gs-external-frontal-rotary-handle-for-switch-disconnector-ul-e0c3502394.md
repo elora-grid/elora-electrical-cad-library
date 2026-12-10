@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - external frontal rotary hand
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - external frontal rotary handle - for switch disconnector UL ([source](https://www.se.com/us/en/download/document/MCADPD0003856_3D-CAD/))
-- Source document: MCADPD0003856\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003856_2D-front.dxf&p_Doc_Ref=MCADPD0003856_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003856\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003856_3D-simplified.stp&p_Doc_Ref=MCADPD0003856_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 77 × 48.6 × 110 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003856_3D-simplified.stp&p_Doc_Ref=MCADPD0003856_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003856\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-frontal-rotary-handle-for-switch-disconnector-ul-e0c3502394%3Ase-94689ece22247ab8418d/download?source=1))
+- Source document: MCADPD0003856\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-frontal-rotary-handle-for-switch-disconnector-ul-e0c3502394%3Ase-1f966366be143980f628/download?source=1))
+- Source-model envelope: 77 × 48.6 × 110 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-frontal-rotary-handle-for-switch-disconnector-ul-e0c3502394%3Ase-1f966366be143980f628/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003856_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003856_2D-front.dxf&p_Doc_Ref=MCADPD0003856_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-frontal-rotary-handle-for-switch-disconnector-ul-e0c3502394%3Ase-94689ece22247ab8418d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-external-frontal-rotary-handle-for-switch-disconnector-ul-e0c3502394/se-94689ece22247ab8418d)
 - Redistribution: unknown
 - Original SHA-256: c6739f4d8dadcb272862cf84d75b9a024a4985c6b895bc537f4955671c8cc494
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003856_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003856_2D-front.dxf&p_Doc_Ref=MCADPD0003856_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-frontal-rotary-handle-for-switch-disconnector-ul-e0c3502394%3Ase-94689ece22247ab8418d/download?source=1)
 - Delivery: original; DXF; 19661 bytes
 - Delivery SHA-256: c6739f4d8dadcb272862cf84d75b9a024a4985c6b895bc537f4955671c8cc494
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003856_3D-simplified.stp&p_Doc_Ref=MCADPD0003856_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-frontal-rotary-handle-for-switch-disconnector-ul-e0c3502394%3Ase-1f966366be143980f628/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-external-frontal-rotary-handle-for-switch-disconnector-ul-e0c3502394/se-1f966366be143980f628)
 - Redistribution: unknown
 - Original SHA-256: 7b88bd245ce2c7bf184a582f5e44042393a7f7bf5193a2b3bd9d98f7315956a3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003856_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003856_3D-simplified.stp&p_Doc_Ref=MCADPD0003856_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-external-frontal-rotary-handle-for-switch-disconnector-ul-e0c3502394%3Ase-1f966366be143980f628/download?source=1)
 - Delivery: source-bundle; ZIP; 103949 bytes
 - Delivery SHA-256: b980db63407a1a921adb1aa089f897ba19234768a773e847b9976528ba6a7e71
 

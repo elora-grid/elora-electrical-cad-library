@@ -2,7 +2,7 @@
 
 Eaton Z-S/KO — Capacitor block, 1, 5 microfarads, 240V AC. Retained manufacturer CAD files and drawings for power quality design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-270588) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-270588.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-270588.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-270588) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-270588.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-270588.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-270588)
 
 - Category: Power quality & drives
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 270588 ([source](https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad_files_001.zip))
-- Manufacturer type: Z-S/KO ([source](https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad_files_001.zip))
+- Manufacturer reference: 270588 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-270588))
+- Manufacturer type: Z-S/KO ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-270588))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-270588))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-low-capacitance-capacitors-mcad-3d-models-z-s-relay-ko.stp to place th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/16bd728e-86bf-4122-9f5f-f51e7f1a56bd/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-270588)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-low-capacitance-capacitors-mcad-3d-models-z-s-relay-ko.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-270588%3Anative-eb0f7d713161cf94755711d7-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-270588/native-eb0f7d713161cf94755711d7-step)
 - Redistribution: unknown
 - Original SHA-256: eb0f7d713161cf94755711d716c1e93b82a70a5b323637e4acde6ff82bda808d
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-low-capacitance-capacitors-mcad-3d-models-z-s-relay-ko.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-270588%3Anative-eb0f7d713161cf94755711d7-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-low-capacitance-capacitors-mcad-3d-models-z-s-relay-ko.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-270588%3Anative-eb0f7d713161cf94755711d7-step/download?source=1)
 - Delivery: source-bundle; ZIP; 35593 bytes
 - Delivery SHA-256: 2f657ca2b6bd266b3737f79aa49a293d133a15be3445af2ae93774984bf9fa80
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-low-capacitance-capacitors-mcad-drawings-z-s-relay-ko.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-270588%3Anative-5a880ad5f0d4c07cae6945cf-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-270588/native-5a880ad5f0d4c07cae6945cf-dwg)
 - Redistribution: unknown
 - Original SHA-256: 5a880ad5f0d4c07cae6945cf37c434e685526ac14917738191f01d002f5eea87
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-low-capacitance-capacitors-mcad-drawings-z-s-relay-ko.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-270588%3Anative-5a880ad5f0d4c07cae6945cf-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-low-capacitance-capacitors-mcad-drawings-z-s-relay-ko.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-270588%3Anative-5a880ad5f0d4c07cae6945cf-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 439974 bytes
 - Delivery SHA-256: 28dcf3d224e95ae2c220660dface12b81587691f55ccd994e1ab26b6d1a79575
 

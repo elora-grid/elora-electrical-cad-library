@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D4-Pt-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d4-pt-84f5a1a605%3Anative-b2bff504ae862bc4de7e5fb8-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-ime-conto-d4-pt-84f5a1a605/native-b2bff504ae862bc4de7e5fb8-zip)
 - Redistribution: unknown
 - Original SHA-256: b2bff504ae862bc4de7e5fb874a41d3cae401c7475e1fb83a52b072b2b56becc
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: IME
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D4-Pt-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d4-pt-84f5a1a605%3Anative-b2bff504ae862bc4de7e5fb8-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D4-Pt-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d4-pt-84f5a1a605%3Anative-b2bff504ae862bc4de7e5fb8-zip/download?source=1)
 - Delivery: original; ZIP; 154251 bytes
 - Delivery SHA-256: b2bff504ae862bc4de7e5fb874a41d3cae401c7475e1fb83a52b072b2b56becc
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D4-Pt-STEP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d4-pt-84f5a1a605%3Anative-a9a1c49009f0c40852173dba-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-ime-conto-d4-pt-84f5a1a605/native-a9a1c49009f0c40852173dba-step)
 - Redistribution: unknown
 - Original SHA-256: a9a1c49009f0c40852173dba7fafff65fe5d4325df2c949666089784dd52949c
@@ -124,9 +124,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: IME
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D4-Pt-STEP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d4-pt-84f5a1a605%3Anative-a9a1c49009f0c40852173dba-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D4-Pt-STEP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d4-pt-84f5a1a605%3Anative-a9a1c49009f0c40852173dba-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2858684 bytes
 - Delivery SHA-256: ea91bed518712aff7958a69afbbbfe2e92a83fd76ad754ba622e28654b3b2d67
 

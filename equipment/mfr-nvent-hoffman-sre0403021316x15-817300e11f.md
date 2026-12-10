@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-SRE0403021316X15-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-sre0403021316x15-817300e11f%3Anative-7484a126c5cc006022be9a53-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-sre0403021316x15-817300e11f/native-7484a126c5cc006022be9a53-dwg)
 - Redistribution: unknown
 - Original SHA-256: 7484a126c5cc006022be9a5343bf54abbb16a311fec63ee9b613065b89c6a887
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: nVent HOFFMAN
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-SRE0403021316X15-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-sre0403021316x15-817300e11f%3Anative-7484a126c5cc006022be9a53-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-SRE0403021316X15-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-sre0403021316x15-817300e11f%3Anative-7484a126c5cc006022be9a53-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 237986 bytes
 - Delivery SHA-256: 9a3c587abfdf215aeea60e37f35ccd03f0ba9360ffda6f77de50833a054ae426
 

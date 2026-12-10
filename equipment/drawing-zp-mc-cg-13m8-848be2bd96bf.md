@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZP-MC-CG-13M8.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/zipportmultiwireconn.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zp-mc-cg-13m8-848be2bd96bf%3Acad-zp-mc-cg-13m8-dwg-3eb8d5eff12ca5/download?source=1)
 - Archive member: Enclosures and Wiring/ZIPport Multi-Wire Connectors/ZP-MC-CG-13M8.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

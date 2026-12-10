@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-C-10-15A-FP-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-c-10-15a-fp-c021a627f3%3Anative-04368b5f2b177a390acb49cf-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-c-10-15a-fp-c021a627f3/native-04368b5f2b177a390acb49cf-dwg)
 - Redistribution: unknown
 - Original SHA-256: 04368b5f2b177a390acb49cf995043194a86f03553e27b2e7cbc4eb495a6e079
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-C-10-15A-FP-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-c-10-15a-fp-c021a627f3%3Anative-04368b5f2b177a390acb49cf-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-C-10-15A-FP-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-c-10-15a-fp-c021a627f3%3Anative-04368b5f2b177a390acb49cf-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 410798 bytes
 - Delivery SHA-256: 6a7b6e9eb368f79b16f4b5d2ac687bb5440dd1e47443afb13710fe70819ce026
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-C-10-15A-FP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-c-10-15a-fp-c021a627f3%3Anative-e1da209635ba5b58a9fcb87d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-c-10-15a-fp-c021a627f3/native-e1da209635ba5b58a9fcb87d-step)
 - Redistribution: unknown
 - Original SHA-256: e1da209635ba5b58a9fcb87d45f4440baad0625c4f892f150187e0f36da699a0
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-C-10-15A-FP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-c-10-15a-fp-c021a627f3%3Anative-e1da209635ba5b58a9fcb87d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-C-10-15A-FP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-c-10-15a-fp-c021a627f3%3Anative-e1da209635ba5b58a9fcb87d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2030777 bytes
 - Delivery SHA-256: 1a7f93253b632a54b0f597bed9daab0e73a97ada8b55d47aa6e5a48533111fa8
 

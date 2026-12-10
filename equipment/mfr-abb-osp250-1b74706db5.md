@@ -38,8 +38,8 @@ stp-file, OSP250, OSP250D, OSP250N, OSP250B, 1SCA022735R9340, 1SCA022735R9260, 1
 
 - Manufacturer configuration: stp-file, OSP250, OSP250D, OSP250N, OSP250B, 1SCA022735R9340, 1SCA022735R9260, 1SCA022770R4030, FOURTH POLE, NEUTRAL POLE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSP250_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSP250 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSP250_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSP250\_.STP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSP250_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 193.2 × 154.2 × 62.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSP250_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: OSP250\_.STP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp250-1b74706db5%3Aabb-6c64ac5d3bbd6389a790/download?source=1))
+- Source-model envelope: 193.2 × 154.2 × 62.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp250-1b74706db5%3Aabb-6c64ac5d3bbd6389a790/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSP250_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSP250_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp250-1b74706db5%3Aabb-6c64ac5d3bbd6389a790/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osp250-1b74706db5/abb-6c64ac5d3bbd6389a790)
 - Redistribution: unknown
 - Original SHA-256: cb20263c96642d78fb6f72cb5724d75a70e20e3c5fa7722826eb2e1bdd8805df
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSP250_.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSP250_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp250-1b74706db5%3Aabb-6c64ac5d3bbd6389a790/download?source=1)
 - Delivery: original; STEP; 2641483 bytes
 - Delivery SHA-256: cb20263c96642d78fb6f72cb5724d75a70e20e3c5fa7722826eb2e1bdd8805df
 

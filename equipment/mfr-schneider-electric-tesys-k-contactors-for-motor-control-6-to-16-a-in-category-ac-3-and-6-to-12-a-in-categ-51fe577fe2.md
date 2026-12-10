@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys k - Contactors for motor control,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys k - Contactors for motor control, 6 to 16 A in category AC-3 and 6 to 12 A in category AC-4. Control circuit: a.c. ([source](https://www.se.com/us/en/download/document/MCADPP0003739_3D-CAD/))
-- Source document: MCADPP0003739\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003739_2D-front.dxf&p_Doc_Ref=MCADPP0003739_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003739\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003739_3D-simplified.stp&p_Doc_Ref=MCADPP0003739_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 58 × 56.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003739_3D-simplified.stp&p_Doc_Ref=MCADPP0003739_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003739\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-contactors-for-motor-control-6-to-16-a-in-category-ac-3-and-6-to-12-a-in-categ-51fe577fe2%3Ase-24baff0a65d3cbc204c9/download?source=1))
+- Source document: MCADPP0003739\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-contactors-for-motor-control-6-to-16-a-in-category-ac-3-and-6-to-12-a-in-categ-51fe577fe2%3Ase-6a3bf3d8cf23b8c8f3a2/download?source=1))
+- Source-model envelope: 45 × 58 × 56.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-contactors-for-motor-control-6-to-16-a-in-category-ac-3-and-6-to-12-a-in-categ-51fe577fe2%3Ase-6a3bf3d8cf23b8c8f3a2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003739_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003739_2D-front.dxf&p_Doc_Ref=MCADPP0003739_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-contactors-for-motor-control-6-to-16-a-in-category-ac-3-and-6-to-12-a-in-categ-51fe577fe2%3Ase-24baff0a65d3cbc204c9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-k-contactors-for-motor-control-6-to-16-a-in-category-ac-3-and-6-to-12-a-in-categ-51fe577fe2/se-24baff0a65d3cbc204c9)
 - Redistribution: unknown
 - Original SHA-256: 90c60b2c302e1dc576c405b8836fe06e491643e75fdd61135b978da3ce2d8ba9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003739_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003739_2D-front.dxf&p_Doc_Ref=MCADPP0003739_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-contactors-for-motor-control-6-to-16-a-in-category-ac-3-and-6-to-12-a-in-categ-51fe577fe2%3Ase-24baff0a65d3cbc204c9/download?source=1)
 - Delivery: original; DXF; 67502 bytes
 - Delivery SHA-256: 90c60b2c302e1dc576c405b8836fe06e491643e75fdd61135b978da3ce2d8ba9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003739_3D-simplified.stp&p_Doc_Ref=MCADPP0003739_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-contactors-for-motor-control-6-to-16-a-in-category-ac-3-and-6-to-12-a-in-categ-51fe577fe2%3Ase-6a3bf3d8cf23b8c8f3a2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-k-contactors-for-motor-control-6-to-16-a-in-category-ac-3-and-6-to-12-a-in-categ-51fe577fe2/se-6a3bf3d8cf23b8c8f3a2)
 - Redistribution: unknown
 - Original SHA-256: 647dfadecc2019a9ea3250e530926002a85c410914548b1fbb12844f73d83158
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003739_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003739_3D-simplified.stp&p_Doc_Ref=MCADPP0003739_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-contactors-for-motor-control-6-to-16-a-in-category-ac-3-and-6-to-12-a-in-categ-51fe577fe2%3Ase-6a3bf3d8cf23b8c8f3a2/download?source=1)
 - Delivery: source-bundle; ZIP; 218709 bytes
 - Delivery SHA-256: 9f199e5c9b59c755f5b8ae23b231c856cf933f0a97b217f67b8f52e705136c31
 

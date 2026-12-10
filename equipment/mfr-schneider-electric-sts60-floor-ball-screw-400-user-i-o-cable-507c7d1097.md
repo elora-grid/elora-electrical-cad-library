@@ -37,9 +37,9 @@ Use the manufacturer configuration named STS60 - Floor - Ball screw 400 - User I
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: STS60 - Floor - Ball screw 400 - User I/O cable ([source](https://www.se.com/us/en/download/document/MCADID0001279_3D-CAD/))
-- Source document: MCADID0001279\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001279_2D-front.dxf&p_Doc_Ref=MCADID0001279_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001279\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001279_3D-simplified.stp&p_Doc_Ref=MCADID0001279_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 1132.6 × 1199.4 × 1168.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001279_3D-simplified.stp&p_Doc_Ref=MCADID0001279_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001279\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-400-user-i-o-cable-507c7d1097%3Ase-4c0ad55bcdb7556fcf37/download?source=1))
+- Source document: MCADID0001279\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-400-user-i-o-cable-507c7d1097%3Ase-9e07eabacc6b67b92b75/download?source=1))
+- Source-model envelope: 1132.6 × 1199.4 × 1168.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-400-user-i-o-cable-507c7d1097%3Ase-9e07eabacc6b67b92b75/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001279_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001279_2D-front.dxf&p_Doc_Ref=MCADID0001279_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-400-user-i-o-cable-507c7d1097%3Ase-4c0ad55bcdb7556fcf37/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sts60-floor-ball-screw-400-user-i-o-cable-507c7d1097/se-4c0ad55bcdb7556fcf37)
 - Redistribution: unknown
 - Original SHA-256: 3fb4e3dfce31c47d95ddd253b20e9060c6156301374688a8d7a4f1421a12b05d
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001279_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001279_2D-front.dxf&p_Doc_Ref=MCADID0001279_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-400-user-i-o-cable-507c7d1097%3Ase-4c0ad55bcdb7556fcf37/download?source=1)
 - Delivery: original; DXF; 98106 bytes
 - Delivery SHA-256: 3fb4e3dfce31c47d95ddd253b20e9060c6156301374688a8d7a4f1421a12b05d
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001279_3D-simplified.stp&p_Doc_Ref=MCADID0001279_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-400-user-i-o-cable-507c7d1097%3Ase-9e07eabacc6b67b92b75/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sts60-floor-ball-screw-400-user-i-o-cable-507c7d1097/se-9e07eabacc6b67b92b75)
 - Redistribution: unknown
 - Original SHA-256: 790734a0a338dc4f97dbb88d72a6d44cc6387aedb2b317adc6878f5fd2fa54ee
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001279_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001279_3D-simplified.stp&p_Doc_Ref=MCADID0001279_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts60-floor-ball-screw-400-user-i-o-cable-507c7d1097%3Ase-9e07eabacc6b67b92b75/download?source=1)
 - Delivery: source-bundle; ZIP; 295538 bytes
 - Delivery SHA-256: 7461420034ec1c3bf28f62cf4c2faf9f9b5378fdacc8e1b21bfcda6457df68ce
 

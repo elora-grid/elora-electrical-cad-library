@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/estopstation.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-estopstation%3Aad-estopstation-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d1797be919de7516224e70073d192ec9aa34d5d9f42a4e311e944b337b238bc4

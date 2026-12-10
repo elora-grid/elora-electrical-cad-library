@@ -34,7 +34,7 @@ Use the manufacturer configuration named CT 60.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT 60 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001240A1001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2TFH001240A1001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001240A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2TFH001240A1001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct-60-df3996d509%3Aabb-e66f09981ac6aa05107f/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001240A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct-60-df3996d509%3Aabb-e66f09981ac6aa05107f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ct-60-df3996d509/abb-e66f09981ac6aa05107f)
 - Redistribution: unknown
 - Original SHA-256: af2e80381c4b16db1d4352d755042594205d441540080c42367856e932d1db5f
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001240A1001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001240A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct-60-df3996d509%3Aabb-e66f09981ac6aa05107f/download?source=1)
 - Delivery: original; PDF; 410605 bytes
 - Delivery SHA-256: af2e80381c4b16db1d4352d755042594205d441540080c42367856e932d1db5f
 

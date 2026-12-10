@@ -39,8 +39,8 @@ OS32GDS03K, OS63GDS03K, igs-file
 
 - Manufacturer configuration: OS32GDS03K, OS63GDS03K, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS03K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS32...63GDS03K ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS03K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS63GDS03K.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS03K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 126 × 132.5 × 172.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS03K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS63GDS03K.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gds03k-1f4de1613f%3Aabb-001050b3ff492b52d418/download?source=1))
+- Source-model envelope: 126 × 132.5 × 172.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gds03k-1f4de1613f%3Aabb-001050b3ff492b52d418/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS03K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS03K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gds03k-1f4de1613f%3Aabb-001050b3ff492b52d418/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os32-63gds03k-1f4de1613f/abb-001050b3ff492b52d418)
 - Redistribution: unknown
 - Original SHA-256: 0da89b523e2075535465910b8b6f53031d7ce023d881b26e78baae9c044eb2a1
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS03K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS03K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gds03k-1f4de1613f%3Aabb-001050b3ff492b52d418/download?source=1)
 - Delivery: source-bundle; ZIP; 578311 bytes
 - Delivery SHA-256: cf4d927eb8fa7310fbf30179e52034d5a0a189f2141c0f91737146d5e4878a4a
 

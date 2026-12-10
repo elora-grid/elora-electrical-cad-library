@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800029F0100.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800029F0100.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-protection-ep-200734ce87%3Aa064f9e417f22db5f041/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-stp-protection-ep-200734ce87/a064f9e417f22db5f041)
 - Redistribution: unknown
 - Original SHA-256: a064f9e417f22db5f041cfe5f25ce735e0600baa61cc3055917997a5a2b6da5b
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:21Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800029F0100.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-protection-ep-200734ce87%3Aa064f9e417f22db5f041/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800029F0100.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-protection-ep-200734ce87%3Aa064f9e417f22db5f041/download?source=1)
 - Delivery: original; PDF; 81456 bytes
 - Delivery SHA-256: a064f9e417f22db5f041cfe5f25ce735e0600baa61cc3055917997a5a2b6da5b
 

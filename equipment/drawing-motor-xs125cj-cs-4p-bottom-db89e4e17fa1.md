@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS125CJ\_CS-4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs125cj-cs-4p-bottom-db89e4e17fa1%3Acad-motor-xs125cj-cs-4p-bottom-dwg-889bf9aee82818/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS125CJ\_CS-4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs125cj-cs-4p-bottom-db89e4e17fa1/cad-motor-xs125cj-cs-4p-bottom-dwg-889bf9aee82818)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS125CJ\_CS-4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs125cj-cs-4p-bottom-db89e4e17fa1%3Acad-motor-xs125cj-cs-4p-bottom-dwg-889bf9aee82818/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS125CJ\_CS-4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs125cj-cs-4p-bottom-db89e4e17fa1/cad-motor-xs125cj-cs-4p-front-dwg-25bd08e1123352)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS125CJ\_CS-4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs125cj-cs-4p-bottom-db89e4e17fa1%3Acad-motor-xs125cj-cs-4p-bottom-dwg-889bf9aee82818/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS125CJ\_CS-4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs125cj-cs-4p-bottom-db89e4e17fa1/cad-motor-xs125cj-cs-4p-top-dwg-6cc42da2f912d5)
 - Redistribution: unknown

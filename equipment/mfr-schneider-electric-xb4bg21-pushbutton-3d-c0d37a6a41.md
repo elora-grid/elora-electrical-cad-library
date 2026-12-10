@@ -38,9 +38,9 @@ Use the manufacturer configuration named XB4BG21 pushbutton 3D.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XB4BG21 pushbutton 3D ([source](https://www.se.com/us/en/download/document/XB4BG21_3DCAD/))
-- Source document: XB4BG21\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XB4BG21_2D-front.dxf&p_Doc_Ref=XB4BG21_3DCAD&p_enDocType=CAD))
-- Source document: XB4BG21\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XB4BG21.stp&p_Doc_Ref=XB4BG21_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 46.2 × 96 mm ([source](https://download.se.com/files?p_File_Name=XB4BG21.stp&p_Doc_Ref=XB4BG21_3DCAD&p_enDocType=CAD))
+- Source document: XB4BG21\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bg21-pushbutton-3d-c0d37a6a41%3Ase-7076fc4069c0e99562c3/download?source=1))
+- Source document: XB4BG21\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bg21-pushbutton-3d-c0d37a6a41%3Ase-7c0e92e5dccc2d1f615a/download?source=1))
+- Source-model envelope: 29.9 × 46.2 × 96 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bg21-pushbutton-3d-c0d37a6a41%3Ase-7c0e92e5dccc2d1f615a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB4BG21_3DCAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XB4BG21_2D-front.dxf&p_Doc_Ref=XB4BG21_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bg21-pushbutton-3d-c0d37a6a41%3Ase-7076fc4069c0e99562c3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xb4bg21-pushbutton-3d-c0d37a6a41/se-7076fc4069c0e99562c3)
 - Redistribution: unknown
 - Original SHA-256: 8a1feeefb17565bb92d373f5abf2617224c1e44f93566e98ba19f1dc036cdbf5
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB4BG21_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XB4BG21_2D-front.dxf&p_Doc_Ref=XB4BG21_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bg21-pushbutton-3d-c0d37a6a41%3Ase-7076fc4069c0e99562c3/download?source=1)
 - Delivery: source-bundle; ZIP; 27162 bytes
 - Delivery SHA-256: 064e007ba62fc838f6e5ff7f2800b25a564940039c2186795a6b70ddeab0f8c4
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XB4BG21.stp&p_Doc_Ref=XB4BG21_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bg21-pushbutton-3d-c0d37a6a41%3Ase-7c0e92e5dccc2d1f615a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xb4bg21-pushbutton-3d-c0d37a6a41/se-7c0e92e5dccc2d1f615a)
 - Redistribution: unknown
 - Original SHA-256: 32a287e206745207a65087a1cc42947f4045d5f3f5618db1b4ce48067fcc90de
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB4BG21_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XB4BG21.stp&p_Doc_Ref=XB4BG21_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bg21-pushbutton-3d-c0d37a6a41%3Ase-7c0e92e5dccc2d1f615a/download?source=1)
 - Delivery: source-bundle; ZIP; 526989 bytes
 - Delivery SHA-256: ef37c5f23f8d5f1a338cef378f92cb681337224b87e278126a9109996e328ca3
 

@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SQC913855D0201
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913855D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-311-size-1-w-comp-relay-55-537221s1-dwg-0c6fff04d0%3A55a4f08a8e78bcd8de93/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-wiring-diagram-311-size-1-w-comp-relay-55-537221s1-dwg-0c6fff04d0/55a4f08a8e78bcd8de93)
 - Redistribution: unknown
 - Original SHA-256: 55a4f08a8e78bcd8de935d2c9cb25e211894ab2d83e896db918ed536b5cf4277
@@ -141,9 +141,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:36:07Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913855D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-311-size-1-w-comp-relay-55-537221s1-dwg-0c6fff04d0%3A55a4f08a8e78bcd8de93/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913855D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-311-size-1-w-comp-relay-55-537221s1-dwg-0c6fff04d0%3A55a4f08a8e78bcd8de93/download?source=1)
 - Delivery: original; PDF; 158058 bytes
 - Delivery SHA-256: 55a4f08a8e78bcd8de935d2c9cb25e211894ab2d83e896db918ed536b5cf4277
 

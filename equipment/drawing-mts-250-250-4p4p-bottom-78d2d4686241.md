@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-250\_250-4P4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-250-250-4p4p-bottom-78d2d4686241%3Acad-mts-250-250-4p4p-bottom-dwg-f4c99fb0205822/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-250\_250-4P4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-250-250-4p4p-bottom-78d2d4686241/cad-mts-250-250-4p4p-bottom-dwg-f4c99fb0205822)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-250\_250-4P4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-250-250-4p4p-bottom-78d2d4686241%3Acad-mts-250-250-4p4p-bottom-dwg-f4c99fb0205822/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-250\_250-4P4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-250-250-4p4p-bottom-78d2d4686241/cad-mts-250-250-4p4p-front-dwg-41ea2aaa625d9e)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-250\_250-4P4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-250-250-4p4p-bottom-78d2d4686241%3Acad-mts-250-250-4p4p-bottom-dwg-f4c99fb0205822/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-250\_250-4P4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-250-250-4p4p-bottom-78d2d4686241/cad-mts-250-250-4p4p-top-dwg-062b3673c2cf99)
 - Redistribution: unknown

@@ -38,8 +38,8 @@ E1.2 3D Drawing Emax 2 UL
 
 - Manufacturer configuration: E1.2 3D Drawing Emax 2 UL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0027&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E1.2 III W REAR SEGREGATION EF ES - UL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0027&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001336R0027; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0027&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 419 × 4 × 800 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0027&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001336R0027; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-w-rear-segregation-ef-es-ul-15570da8e5%3Aabb-513e1d8f6bc994357856/download?source=1))
+- Source-model envelope: 419 × 4 × 800 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-w-rear-segregation-ef-es-ul-15570da8e5%3Aabb-513e1d8f6bc994357856/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0027&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0027&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-w-rear-segregation-ef-es-ul-15570da8e5%3Aabb-513e1d8f6bc994357856/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e1-2-iii-w-rear-segregation-ef-es-ul-15570da8e5/abb-513e1d8f6bc994357856)
 - Redistribution: unknown
 - Original SHA-256: fb5d5d8fa0e19b9442f97703febc72dec07f1658ae475122e01ff23baeb1a877
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0027&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0027&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-w-rear-segregation-ef-es-ul-15570da8e5%3Aabb-513e1d8f6bc994357856/download?source=1)
 - Delivery: original; STEP; 44379 bytes
 - Delivery SHA-256: fb5d5d8fa0e19b9442f97703febc72dec07f1658ae475122e01ff23baeb1a877
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0027.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0027&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-w-rear-segregation-ef-es-ul-15570da8e5%3Aabb-513e1d8f6bc994357856/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fb5d5d8fa0e19b9442f97703febc72dec07f1658ae475122e01ff23baeb1a877
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0027&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0027&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-w-rear-segregation-ef-es-ul-15570da8e5%3Aabb-513e1d8f6bc994357856/download?source=1)
 - Delivery: converted; DXF; 33122 bytes
 - Delivery SHA-256: 4981deaa252fde640f8b964705287d5c29b89d483c8292e8a43f7c66a5703229
 

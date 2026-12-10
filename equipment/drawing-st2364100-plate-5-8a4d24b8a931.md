@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ST2364100-PLATE-5.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/trappedkey.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-st2364100-plate-5-8a4d24b8a931%3Acad-st2364100-plate-5-dwg-91ade2a111b88b/download?source=1)
 - Archive member: ST2364100-PLATE-5.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

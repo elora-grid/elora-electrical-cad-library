@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer 3D mechanical STEP archive
-- [Official source](https://www.meanwell.com.cn/upload/pdf/HDR-100/HDR-100-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hdr-100%3Amean-well-hdr-100-3d-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-hdr-100/mean-well-hdr-100-3d-zip)
 - Redistribution: unknown
 - Original SHA-256: 2cfa7965bd5889bccd010214e4e93e944396f109dbeb97539326fa57c62aaef3
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: MEAN WELL
-- [Hosting evidence](https://www.meanwell.com.cn/upload/pdf/HDR-100/HDR-100-3D.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hdr-100%3Amean-well-hdr-100-3d-zip/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://www.meanwell.com.cn/upload/pdf/HDR-100/HDR-100-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hdr-100%3Amean-well-hdr-100-3d-zip/download?source=1)
 - Delivery: original; ZIP; 471258 bytes
 - Delivery SHA-256: 2cfa7965bd5889bccd010214e4e93e944396f109dbeb97539326fa57c62aaef3
 

@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS410Pxx-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps410pxx-be49f0efba%3Anative-04ff81dd8b05912c52cc0505-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ps410pxx-be49f0efba/native-04ff81dd8b05912c52cc0505-dwg)
 - Redistribution: unknown
 - Original SHA-256: 04ff81dd8b05912c52cc05051b6dcec2b1b5ef34d309d07536a750848c192690
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS410Pxx-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps410pxx-be49f0efba%3Anative-04ff81dd8b05912c52cc0505-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS410Pxx-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps410pxx-be49f0efba%3Anative-04ff81dd8b05912c52cc0505-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 909657 bytes
 - Delivery SHA-256: 6dd54da71c1a26438a4e0d5db600c6960efd2f978b520f37eccf45a2789e33f3
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS410Pxx-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps410pxx-be49f0efba%3Anative-ec07648de1e01634841be6e1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ps410pxx-be49f0efba/native-ec07648de1e01634841be6e1-step)
 - Redistribution: unknown
 - Original SHA-256: ec07648de1e01634841be6e15c7ae91f8e9306694bf11d1d284ed091a65c8f23
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS410Pxx-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps410pxx-be49f0efba%3Anative-ec07648de1e01634841be6e1-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS410Pxx-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps410pxx-be49f0efba%3Anative-ec07648de1e01634841be6e1-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3322983 bytes
 - Delivery SHA-256: ae97f2c5f41908bcb58a36efe971344cbabf1366cfc0ebedf9d5a9a7b674e1de
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Wireless and batteryless pushbutton XB5
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Wireless and batteryless pushbutton XB5 R 22mm - Capsules ([source](https://www.se.com/us/en/download/document/MCADID0002811_3D-CAD/))
-- Source document: MCADID0002811\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002811_2D-front.dxf&p_Doc_Ref=MCADID0002811_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002811\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002811_3D-simplified.stp&p_Doc_Ref=MCADID0002811_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17 × 4.5 × 16.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002811_3D-simplified.stp&p_Doc_Ref=MCADID0002811_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002811\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-and-batteryless-pushbutton-xb5-r-22mm-capsules-c262fd4ac8%3Ase-2dc3f9faa2bf4d46fd28/download?source=1))
+- Source document: MCADID0002811\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-and-batteryless-pushbutton-xb5-r-22mm-capsules-c262fd4ac8%3Ase-5a9a18af5821b0feedee/download?source=1))
+- Source-model envelope: 17 × 4.5 × 16.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-and-batteryless-pushbutton-xb5-r-22mm-capsules-c262fd4ac8%3Ase-5a9a18af5821b0feedee/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002811_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002811_2D-front.dxf&p_Doc_Ref=MCADID0002811_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-and-batteryless-pushbutton-xb5-r-22mm-capsules-c262fd4ac8%3Ase-2dc3f9faa2bf4d46fd28/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-wireless-and-batteryless-pushbutton-xb5-r-22mm-capsules-c262fd4ac8/se-2dc3f9faa2bf4d46fd28)
 - Redistribution: unknown
 - Original SHA-256: 9d2c095852a401dabd44f3f216c06d5cd8eed9be45008d7ddcef75459b34939f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002811_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002811_2D-front.dxf&p_Doc_Ref=MCADID0002811_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-and-batteryless-pushbutton-xb5-r-22mm-capsules-c262fd4ac8%3Ase-2dc3f9faa2bf4d46fd28/download?source=1)
 - Delivery: original; DXF; 29490 bytes
 - Delivery SHA-256: 9d2c095852a401dabd44f3f216c06d5cd8eed9be45008d7ddcef75459b34939f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002811_3D-simplified.stp&p_Doc_Ref=MCADID0002811_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-and-batteryless-pushbutton-xb5-r-22mm-capsules-c262fd4ac8%3Ase-5a9a18af5821b0feedee/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-wireless-and-batteryless-pushbutton-xb5-r-22mm-capsules-c262fd4ac8/se-5a9a18af5821b0feedee)
 - Redistribution: unknown
 - Original SHA-256: 0bcfef9296597a3ee657b7a6b18b2afced918317223e7d27af171beaf865e5d5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002811_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002811_3D-simplified.stp&p_Doc_Ref=MCADID0002811_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-and-batteryless-pushbutton-xb5-r-22mm-capsules-c262fd4ac8%3Ase-5a9a18af5821b0feedee/download?source=1)
 - Delivery: source-bundle; ZIP; 29758 bytes
 - Delivery SHA-256: ddc655ae380718c37b7fa0616590cd09a9ec57ecd08dfaef6cbcb8c5f335a482
 

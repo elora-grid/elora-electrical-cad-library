@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - Shaftfor fuse disconnect swi
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - Shaftfor fuse disconnect switch TeSys GS, 12x12 mm, NFC or DIN standard or BS fuses ([source](https://www.se.com/us/en/download/document/MCADPD0003847_3D-CAD/))
-- Source document: MCADPD0003847\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003847_2D-front.dxf&p_Doc_Ref=MCADPD0003847_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003847\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003847_3D-simplified.stp&p_Doc_Ref=MCADPD0003847_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28 × 400 × 28 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003847_3D-simplified.stp&p_Doc_Ref=MCADPD0003847_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003847\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaftfor-fuse-disconnect-switch-tesys-gs-12x12-mm-nfc-or-din-standard-or-bs-f-47fc0557a5%3Ase-0d4febde54cf4d5fbb91/download?source=1))
+- Source document: MCADPD0003847\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaftfor-fuse-disconnect-switch-tesys-gs-12x12-mm-nfc-or-din-standard-or-bs-f-47fc0557a5%3Ase-af3bc2a68f14736f4a43/download?source=1))
+- Source-model envelope: 28 × 400 × 28 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaftfor-fuse-disconnect-switch-tesys-gs-12x12-mm-nfc-or-din-standard-or-bs-f-47fc0557a5%3Ase-af3bc2a68f14736f4a43/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003847_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003847_2D-front.dxf&p_Doc_Ref=MCADPD0003847_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaftfor-fuse-disconnect-switch-tesys-gs-12x12-mm-nfc-or-din-standard-or-bs-f-47fc0557a5%3Ase-0d4febde54cf4d5fbb91/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-shaftfor-fuse-disconnect-switch-tesys-gs-12x12-mm-nfc-or-din-standard-or-bs-f-47fc0557a5/se-0d4febde54cf4d5fbb91)
 - Redistribution: unknown
 - Original SHA-256: 2aa4e7cd9a3cd7f61c89d262393e68d0f433cedcc50c5217ab3047e10e06a7a1
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003847_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003847_2D-front.dxf&p_Doc_Ref=MCADPD0003847_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaftfor-fuse-disconnect-switch-tesys-gs-12x12-mm-nfc-or-din-standard-or-bs-f-47fc0557a5%3Ase-0d4febde54cf4d5fbb91/download?source=1)
 - Delivery: original; DXF; 18262 bytes
 - Delivery SHA-256: 2aa4e7cd9a3cd7f61c89d262393e68d0f433cedcc50c5217ab3047e10e06a7a1
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003847_3D-simplified.stp&p_Doc_Ref=MCADPD0003847_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaftfor-fuse-disconnect-switch-tesys-gs-12x12-mm-nfc-or-din-standard-or-bs-f-47fc0557a5%3Ase-af3bc2a68f14736f4a43/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-shaftfor-fuse-disconnect-switch-tesys-gs-12x12-mm-nfc-or-din-standard-or-bs-f-47fc0557a5/se-af3bc2a68f14736f4a43)
 - Redistribution: unknown
 - Original SHA-256: a82dab1a2a606a813f7c4a82423d095b76f63ee1eed9d268d99acfc46a88c284
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003847_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003847_3D-simplified.stp&p_Doc_Ref=MCADPD0003847_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaftfor-fuse-disconnect-switch-tesys-gs-12x12-mm-nfc-or-din-standard-or-bs-f-47fc0557a5%3Ase-af3bc2a68f14736f4a43/download?source=1)
 - Delivery: original; STEP; 73782 bytes
 - Delivery SHA-256: a82dab1a2a606a813f7c4a82423d095b76f63ee1eed9d268d99acfc46a88c284
 

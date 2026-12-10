@@ -34,7 +34,7 @@ Use the manufacturer configuration named S3-S4-S5 Circuit Breaker Fixed version 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: S3-S4-S5 Circuit Breaker Fixed version Motor operator ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812481&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-601812481; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812481&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-601812481; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3-s4-s5-circuit-breaker-fixed-version-motor-operator-3d8e555791%3Aabb-27f9afe9efdeb09ea44e/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812481&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3-s4-s5-circuit-breaker-fixed-version-motor-operator-3d8e555791%3Aabb-27f9afe9efdeb09ea44e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s3-s4-s5-circuit-breaker-fixed-version-motor-operator-3d8e555791/abb-27f9afe9efdeb09ea44e)
 - Redistribution: unknown
 - Original SHA-256: 317726cf85d06cc61bf15c09523215751642038eb4eaec89c41df855216ce620
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812481&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812481&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3-s4-s5-circuit-breaker-fixed-version-motor-operator-3d8e555791%3Aabb-27f9afe9efdeb09ea44e/download?source=1)
 - Delivery: source-bundle; ZIP; 19951 bytes
 - Delivery SHA-256: 6cfb222e859022770216209595a15a2e68a711a5866b013c5def385b87625406
 

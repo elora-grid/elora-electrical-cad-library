@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=FLEX2000.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexset-switchboard-1600a-and-2000a-main-bus-6ecbd6a1ca%3Anative-1292591c0e4e0839e89c2ee6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flexset-switchboard-1600a-and-2000a-main-bus-6ecbd6a1ca/native-1292591c0e4e0839e89c2ee6-step)
 - Redistribution: unknown
 - Original SHA-256: 1292591c0e4e0839e89c2ee6639b53a116960698d04288989016e9c09e2fa8fe
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=FLEX2000.stp&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexset-switchboard-1600a-and-2000a-main-bus-6ecbd6a1ca%3Anative-1292591c0e4e0839e89c2ee6-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=FLEX2000.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexset-switchboard-1600a-and-2000a-main-bus-6ecbd6a1ca%3Anative-1292591c0e4e0839e89c2ee6-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3960931 bytes
 - Delivery SHA-256: 9953c71ff8f7e863481de834b1e2d792dc00ae882b1e8a4c3f85af01e0f01e35
 

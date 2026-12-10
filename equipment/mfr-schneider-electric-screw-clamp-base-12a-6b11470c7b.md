@@ -36,9 +36,9 @@ Use the manufacturer configuration named SCREW CLAMP BASE 12A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SCREW CLAMP BASE 12A ([source](https://www.se.com/us/en/download/document/SB115119_3D-CAD/))
-- Source document: SB115120\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115120_2D-front.dxf&p_Doc_Ref=SB115120_3D-CAD&p_enDocType=CAD))
-- Source document: SB115120\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115120_3D-simplified.stp&p_Doc_Ref=SB115120_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 158.4 × 126.8 mm ([source](https://download.se.com/files?p_File_Name=SB115120_3D-simplified.stp&p_Doc_Ref=SB115120_3D-CAD&p_enDocType=CAD))
+- Source document: SB115120\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-clamp-base-12a-6b11470c7b%3Ase-8828ab57b2deb5fb51b4/download?source=1))
+- Source document: SB115120\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-clamp-base-12a-6b11470c7b%3Ase-516c144a100c01f00114/download?source=1))
+- Source-model envelope: 45 × 158.4 × 126.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-clamp-base-12a-6b11470c7b%3Ase-516c144a100c01f00114/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115119_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115120_2D-front.dxf&p_Doc_Ref=SB115120_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-clamp-base-12a-6b11470c7b%3Ase-8828ab57b2deb5fb51b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-clamp-base-12a-6b11470c7b/se-8828ab57b2deb5fb51b4)
 - Redistribution: unknown
 - Original SHA-256: da5e16021e5417254e2bd7778c8311c0aef145f5ad4699423e1160a6787b9b28
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115120_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115120_2D-front.dxf&p_Doc_Ref=SB115120_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-clamp-base-12a-6b11470c7b%3Ase-8828ab57b2deb5fb51b4/download?source=1)
 - Delivery: original; DXF; 55620 bytes
 - Delivery SHA-256: da5e16021e5417254e2bd7778c8311c0aef145f5ad4699423e1160a6787b9b28
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115120_3D-simplified.stp&p_Doc_Ref=SB115120_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-clamp-base-12a-6b11470c7b%3Ase-516c144a100c01f00114/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-clamp-base-12a-6b11470c7b/se-516c144a100c01f00114)
 - Redistribution: unknown
 - Original SHA-256: 0d973ee436d042fea57f6a3cfa4bc99ec28d132b53aac2a7dbf06c1fe416eba4
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115120_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115120_3D-simplified.stp&p_Doc_Ref=SB115120_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-clamp-base-12a-6b11470c7b%3Ase-516c144a100c01f00114/download?source=1)
 - Delivery: source-bundle; ZIP; 308216 bytes
 - Delivery SHA-256: 176c51399839566f01028c70ae726362fa5e368dc988db26526a861a6953880e
 

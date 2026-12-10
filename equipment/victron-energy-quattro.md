@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-24V8kVA230V-48V8kVA230V-48V10kVA230V-48V5kVA120V-12V5kVA230V-12V5kVA120V-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-quattro%3Avictron-energy-dimensiondrawing-24v8kva230v-48v8kva230v-48v10kva230v-48v5kva120v-12v5kva230v-12v5kva120v-3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-quattro/victron-energy-dimensiondrawing-24v8kva230v-48v8kva230v-48v10kva230v-48v5kva120v-12v5kva230v-12v5kva120v-3d-step)
 - Redistribution: unknown
 - Original SHA-256: ed4a0893fc490aa55fbe7e2836cdcd5d76f6d64cd6be12dae490fcb3bf65f807
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-quattro)
 - Delivery: original; STEP; 31788085 bytes
 - Delivery SHA-256: ed4a0893fc490aa55fbe7e2836cdcd5d76f6d64cd6be12dae490fcb3bf65f807
 
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-Quattro-Inverter-12V-24V-48V-3000VA-(step).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-quattro%3Avictron-energy-multiplus-quattro-inverter-12v-24v-48v-3000va-step-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-quattro/victron-energy-multiplus-quattro-inverter-12v-24v-48v-3000va-step-step)
 - Redistribution: unknown
 - Original SHA-256: 8d3edbcc84da5ad63121e5b8d5607907f0b389dff3c83a3d7fda1da9ee58878e
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-quattro)
 - Delivery: original; STEP; 2518678 bytes
 - Delivery SHA-256: 8d3edbcc84da5ad63121e5b8d5607907f0b389dff3c83a3d7fda1da9ee58878e
 
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-Quattro-Inverter-24V-48V-5000VA-(step).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-quattro%3Avictron-energy-multiplus-quattro-inverter-24v-48v-5000va-step-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-quattro/victron-energy-multiplus-quattro-inverter-24v-48v-5000va-step-step)
 - Redistribution: unknown
 - Original SHA-256: 64bc58b0d992e43f59617d4f6da0352a83f15683d0f0fa8e6052a39c5be606b0
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-quattro)
 - Delivery: original; STEP; 1834050 bytes
 - Delivery SHA-256: 64bc58b0d992e43f59617d4f6da0352a83f15683d0f0fa8e6052a39c5be606b0
 
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/Quattro-24V8kVA230V-48V8kVA230V-48V10kVA230V-48V5kVA120V-(step).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-quattro%3Avictron-energy-quattro-24v8kva230v-48v8kva230v-48v10kva230v-48v5kva120v-step-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-quattro/victron-energy-quattro-24v8kva230v-48v8kva230v-48v10kva230v-48v5kva120v-step-step)
 - Redistribution: unknown
 - Original SHA-256: ed4a0893fc490aa55fbe7e2836cdcd5d76f6d64cd6be12dae490fcb3bf65f807
@@ -167,7 +167,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-quattro)
 - Delivery: original; STEP; 31788085 bytes
 - Delivery SHA-256: ed4a0893fc490aa55fbe7e2836cdcd5d76f6d64cd6be12dae490fcb3bf65f807
 
@@ -175,7 +175,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/Quattro-48V-10000VA-120V-(stp).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-quattro%3Avictron-energy-quattro-48v-10000va-120v-stp-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-quattro/victron-energy-quattro-48v-10000va-120v-stp-step)
 - Redistribution: unknown
 - Original SHA-256: caa16a666e2b8ff56126cd98223a2365834f20c441b1a3fb5d1fe48fe9af30d0
@@ -188,7 +188,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-quattro)
 - Delivery: original; STEP; 26535838 bytes
 - Delivery SHA-256: caa16a666e2b8ff56126cd98223a2365834f20c441b1a3fb5d1fe48fe9af30d0
 
@@ -196,7 +196,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/Quattro-48V-15000VA-230V-277V-(stp).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-quattro%3Avictron-energy-quattro-48v-15000va-230v-277v-stp-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-quattro/victron-energy-quattro-48v-15000va-230v-277v-stp-step)
 - Redistribution: unknown
 - Original SHA-256: b804416afeb2949fd1726aa6d0e8d43afbd4890a21a10bb089fa084d115be589
@@ -209,7 +209,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-quattro)
 - Delivery: original; STEP; 6775505 bytes
 - Delivery SHA-256: b804416afeb2949fd1726aa6d0e8d43afbd4890a21a10bb089fa084d115be589
 

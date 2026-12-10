@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=SSP3A250B7R-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-panel-mount-random-switching-input-18-36-v-ac-output-48-7ad5dc6cd5%3Anative-99e4753a6d057bc445afe7b5-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-50-a-panel-mount-random-switching-input-18-36-v-ac-output-48-7ad5dc6cd5/native-99e4753a6d057bc445afe7b5-step)
 - Redistribution: unknown
 - Original SHA-256: 99e4753a6d057bc445afe7b5901f636587232bfdb48c83cdb8ee51b92c61a6c8
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=SSP3A250B7R-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-panel-mount-random-switching-input-18-36-v-ac-output-48-7ad5dc6cd5%3Anative-99e4753a6d057bc445afe7b5-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SSP3A250B7R-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-panel-mount-random-switching-input-18-36-v-ac-output-48-7ad5dc6cd5%3Anative-99e4753a6d057bc445afe7b5-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1432438 bytes
 - Delivery SHA-256: 7983687f714b059e686dca7d387e8a921b2152c8b6530377b8afbf157436ae31
 

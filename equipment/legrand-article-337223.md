@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://assets.legrand.com/pim/DOCUMENT/ex223001_0325.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-337223%3Anative-1a794d3299cb3df914dff964-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-337223/native-1a794d3299cb3df914dff964-pdf)
 - Redistribution: unknown
 - Original SHA-256: 1a794d3299cb3df914dff96493f91e34986fc9660f6e5e24fbf0ea6f1dd8dd49
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://ekatalog.legrand.ch/de_CH/xl3-s-160-verteiler-3x24-te-metall/pr/337223/92981)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/DOCUMENT/ex223001_0325.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-337223%3Anative-1a794d3299cb3df914dff964-pdf/download?source=1)
 - [Rights evidence](https://ekatalog.legrand.ch/de_CH/xl3-s-160-verteiler-3x24-te-metall/pr/337223/92981)
 - Delivery: original; PDF; 45117 bytes
 - Delivery SHA-256: 1a794d3299cb3df914dff96493f91e34986fc9660f6e5e24fbf0ea6f1dd8dd49

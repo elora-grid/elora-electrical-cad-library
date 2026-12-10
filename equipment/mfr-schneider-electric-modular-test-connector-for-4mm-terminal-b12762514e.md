@@ -36,9 +36,9 @@ Use the manufacturer configuration named MODULAR TEST CONNECTOR FOR 4MM² TERMIN
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MODULAR TEST CONNECTOR FOR 4MM² TERMINAL ([source](https://www.se.com/us/en/download/document/MCADPE0010383_3D-CAD/))
-- Source document: MCADPE0010383\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010383_2D-front.dxf&p_Doc_Ref=MCADPE0010383_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010383\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010383_3D-simplified.stp&p_Doc_Ref=MCADPE0010383_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 22.5 × 61 × 7.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010383_3D-simplified.stp&p_Doc_Ref=MCADPE0010383_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010383\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-test-connector-for-4mm-terminal-b12762514e%3Ase-6b9fa8b51d0f6cfdbed3/download?source=1))
+- Source document: MCADPE0010383\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-test-connector-for-4mm-terminal-b12762514e%3Ase-8a31bd04f3f6112693e8/download?source=1))
+- Source-model envelope: 22.5 × 61 × 7.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-test-connector-for-4mm-terminal-b12762514e%3Ase-8a31bd04f3f6112693e8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010383_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010383_2D-front.dxf&p_Doc_Ref=MCADPE0010383_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-test-connector-for-4mm-terminal-b12762514e%3Ase-6b9fa8b51d0f6cfdbed3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-test-connector-for-4mm-terminal-b12762514e/se-6b9fa8b51d0f6cfdbed3)
 - Redistribution: unknown
 - Original SHA-256: 6d0a4848fd1538cf18eca5b18815a216f6b86e078db4645a58051530d4096f41
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010383_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010383_2D-front.dxf&p_Doc_Ref=MCADPE0010383_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-test-connector-for-4mm-terminal-b12762514e%3Ase-6b9fa8b51d0f6cfdbed3/download?source=1)
 - Delivery: original; DXF; 23261 bytes
 - Delivery SHA-256: 6d0a4848fd1538cf18eca5b18815a216f6b86e078db4645a58051530d4096f41
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010383_3D-simplified.stp&p_Doc_Ref=MCADPE0010383_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-test-connector-for-4mm-terminal-b12762514e%3Ase-8a31bd04f3f6112693e8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-test-connector-for-4mm-terminal-b12762514e/se-8a31bd04f3f6112693e8)
 - Redistribution: unknown
 - Original SHA-256: 75c6c0f490bd9ab239a6edccde6cb578ab59bfa630bc177d451cb52414bd2973
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010383_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010383_3D-simplified.stp&p_Doc_Ref=MCADPE0010383_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-test-connector-for-4mm-terminal-b12762514e%3Ase-8a31bd04f3f6112693e8/download?source=1)
 - Delivery: source-bundle; ZIP; 47313 bytes
 - Delivery SHA-256: fc9dd71eebd31483e2fa1ffc6027fbd70e908d9f41ea61c31f96d2246caf31ab
 

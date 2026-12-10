@@ -36,7 +36,7 @@ Pełen zakres przykładowych tablic licznikowych. Tablice naścienne i wolnostoj
 
 - Manufacturer configuration: Pełen zakres przykładowych tablic licznikowych. Tablice naścienne i wolnostojące ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7753&LanguageCode=pl&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: Meter Boards ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7753&LanguageCode=pl&DocumentPartId=&Action=Launch))
-- Source document: 9AKK105713A7753 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7753&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK105713A7753 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-meter-boards-5cb044f226%3Aabb-8ee721aa567786771b15/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7753&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-meter-boards-5cb044f226%3Aabb-8ee721aa567786771b15/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-meter-boards-5cb044f226/abb-8ee721aa567786771b15)
 - Redistribution: unknown
 - Original SHA-256: fb2fd63407eb03f5c2e2b200c9796ff1ef6ec0cd8d68e1125b84726a75d02d04
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7753&LanguageCode=pl&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7753&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-meter-boards-5cb044f226%3Aabb-8ee721aa567786771b15/download?source=1)
 - Delivery: original; DWG; 574458 bytes
 - Delivery SHA-256: fb2fd63407eb03f5c2e2b200c9796ff1ef6ec0cd8d68e1125b84726a75d02d04
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK105713A7753.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7753&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-meter-boards-5cb044f226%3Aabb-8ee721aa567786771b15/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fb2fd63407eb03f5c2e2b200c9796ff1ef6ec0cd8d68e1125b84726a75d02d04
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7753&LanguageCode=pl&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7753&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-meter-boards-5cb044f226%3Aabb-8ee721aa567786771b15/download?source=1)
 - Delivery: converted; DXF; 1449246 bytes
 - Delivery SHA-256: 048321e82965b6ebd2295a2337732d768b9b283ee23bffb731ec89923dc373c1
 

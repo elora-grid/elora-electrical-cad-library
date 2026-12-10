@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7BX01V-LV-Base-Mount-Contact-Block-DWG-3D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7bx01v-lv-base-mount-contact-block-5d8551f596%3Anhp-193149/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7bx01v-lv-base-mount-contact-block-5d8551f596/nhp-193149)
 - Redistribution: unknown
 - Original SHA-256: 392d27d45c14da0c41ca2c488d32df2f3eda6f3cbb6d3762054f170ecf2a2e1b
@@ -101,9 +101,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:10.117845+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7BX01V-LV-Base-Mount-Contact-Block-DWG-3D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7bx01v-lv-base-mount-contact-block-5d8551f596%3Anhp-193149/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7BX01V-LV-Base-Mount-Contact-Block-DWG-3D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7bx01v-lv-base-mount-contact-block-5d8551f596%3Anhp-193149/download?source=1)
 - Delivery: original; DWG; 99426 bytes
 - Delivery SHA-256: 392d27d45c14da0c41ca2c488d32df2f3eda6f3cbb6d3762054f170ecf2a2e1b
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Sprecher-Schuh-D7BX01V-LV-Base-Mount-Contact-Block-DWG-3D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7BX01V-LV-Base-Mount-Contact-Block-DWG-3D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7bx01v-lv-base-mount-contact-block-5d8551f596%3Anhp-193149/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 392d27d45c14da0c41ca2c488d32df2f3eda6f3cbb6d3762054f170ecf2a2e1b
@@ -120,9 +120,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:10.117845+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7BX01V-LV-Base-Mount-Contact-Block-DWG-3D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7bx01v-lv-base-mount-contact-block-5d8551f596%3Anhp-193149/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7BX01V-LV-Base-Mount-Contact-Block-DWG-3D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7bx01v-lv-base-mount-contact-block-5d8551f596%3Anhp-193149/download?source=1)
 - Delivery: converted; DXF; 239555 bytes
 - Delivery SHA-256: 395dbf65365d99b825d4f670a7af1d194ae5ae1bed9370101a1afa8f5c2c2f95
 

@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_01xx\_Unterteil.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-01xx-unterteil-9cf172d4bc07%3Areviewed-1229491a52332e6b35e4/download?source=1)
 - Archive member: ENYSTAR\_Unterteile.zip!/ENYSTAR\_Unterteile/FP\_01xx\_Unterteil.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_01xx\_Unterteil.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Unterteile.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-01xx-unterteil-9cf172d4bc07%3Areviewed-1c155aa8ea62e1171163/download?source=1)
 - Archive member: ENYSTAR\_Unterteile/FP\_01xx\_Unterteil.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

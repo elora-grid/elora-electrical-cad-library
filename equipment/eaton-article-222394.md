@@ -2,7 +2,7 @@
 
 Eaton PKZM4-58 — Motor-protective circuit-breaker, Ir= 50 - 58 A, Screw terminals, Terminations: IP00. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222394) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-222394.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-222394.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222394) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-222394.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-222394.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222394)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 222394 ([source](https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad_files_001.zip))
-- Manufacturer type: PKZM4-58 ([source](https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad_files_001.zip))
+- Manufacturer reference: 222394 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222394))
+- Manufacturer type: PKZM4-58 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222394))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222394))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pkzm4.stp to place the original solid geometry in your 3D assembly. The ZIP 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/ce58321d-d7c1-4e24-8bc3-6f61dd3af484/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222394)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm4.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222394%3Anative-94a59775abf1a878f0684865-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-222394/native-94a59775abf1a878f0684865-step)
 - Redistribution: unknown
 - Original SHA-256: 94a59775abf1a878f0684865d34add896aa14af08609ff4a616c3140f41e3ab5
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm4.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222394%3Anative-94a59775abf1a878f0684865-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm4.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222394%3Anative-94a59775abf1a878f0684865-step/download?source=1)
 - Delivery: source-bundle; ZIP; 75769 bytes
 - Delivery SHA-256: 0ecdce4609437ea3d74508070e82cbc8c10e73ea1cd242ed8b15d9fb50f97134
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm4.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222394%3Anative-11e72b826a83cc17b109a5b5-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-222394/native-11e72b826a83cc17b109a5b5-dwg)
 - Redistribution: unknown
 - Original SHA-256: 11e72b826a83cc17b109a5b576c4f4f8f34a3885d0ab20dae121a57f5d9a48d4
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm4.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222394%3Anative-11e72b826a83cc17b109a5b5-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm4.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222394%3Anative-11e72b826a83cc17b109a5b5-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 427438 bytes
 - Delivery SHA-256: dd27a8a54a8f89ef0266f7b3701bbe5c3ac55dac2187453a2a1df9d9eb314918
 

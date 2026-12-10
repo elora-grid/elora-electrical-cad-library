@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://files.danfoss.com/download/Drives/MCAD%20FC%20D1h%20177r0374_1.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-134f0380%3Anative-608e8b13ec7a17f8723df3e9-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/danfoss-article-134f0380/native-608e8b13ec7a17f8723df3e9-dxf)
 - Redistribution: unknown
 - Original SHA-256: 608e8b13ec7a17f8723df3e9ed6a3b90633a41815bf321dd01d4dfb60b5f219c
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Danfoss
 - [Hosting evidence](https://store.danfoss.com/lt/lt/Drives/Low-Voltage-Drives/VLT%C2%AE-HVAC-Drive-FC-102/FC-102N110T4E54H2XGCXXXSXXXXAXBXCXXXXDX/p/134F0380)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://files.danfoss.com/download/Drives/MCAD%20FC%20D1h%20177r0374_1.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-134f0380%3Anative-608e8b13ec7a17f8723df3e9-dxf/download?source=1)
 - [Rights evidence](https://store.danfoss.com/lt/lt/Drives/Low-Voltage-Drives/VLT%C2%AE-HVAC-Drive-FC-102/FC-102N110T4E54H2XGCXXXSXXXXAXBXCXXXXDX/p/134F0380)
 - Delivery: original; DXF; 1656947 bytes
 - Delivery SHA-256: 608e8b13ec7a17f8723df3e9ed6a3b90633a41815bf321dd01d4dfb60b5f219c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://files.danfoss.com/download/Drives/MCAD%20FC%20D1h%20177r0374_2.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-134f0380%3Anative-409783f20eed4c547498336a-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/danfoss-article-134f0380/native-409783f20eed4c547498336a-dxf)
 - Redistribution: unknown
 - Original SHA-256: 409783f20eed4c547498336a08eac82f4780437bb8022cad3ad234a54469b239
@@ -140,7 +140,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Danfoss
 - [Hosting evidence](https://store.danfoss.com/lt/lt/Drives/Low-Voltage-Drives/VLT%C2%AE-HVAC-Drive-FC-102/FC-102N110T4E54H2XGCXXXSXXXXAXBXCXXXXDX/p/134F0380)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://files.danfoss.com/download/Drives/MCAD%20FC%20D1h%20177r0374_2.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-134f0380%3Anative-409783f20eed4c547498336a-dxf/download?source=1)
 - [Rights evidence](https://store.danfoss.com/lt/lt/Drives/Low-Voltage-Drives/VLT%C2%AE-HVAC-Drive-FC-102/FC-102N110T4E54H2XGCXXXSXXXXAXBXCXXXXDX/p/134F0380)
 - Delivery: original; DXF; 1246623 bytes
 - Delivery SHA-256: 409783f20eed4c547498336a08eac82f4780437bb8022cad3ad234a54469b239
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://files.danfoss.com/download/Drives/MCAD%20FC%20D1h%20177r0374_3.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-134f0380%3Anative-a27118ac8cb04d34fced1bbc-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/danfoss-article-134f0380/native-a27118ac8cb04d34fced1bbc-dxf)
 - Redistribution: unknown
 - Original SHA-256: a27118ac8cb04d34fced1bbc6a98c3d5007fa47dfb1d0e9f15bf06fbb5cab4b4
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Danfoss
 - [Hosting evidence](https://store.danfoss.com/lt/lt/Drives/Low-Voltage-Drives/VLT%C2%AE-HVAC-Drive-FC-102/FC-102N110T4E54H2XGCXXXSXXXXAXBXCXXXXDX/p/134F0380)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://files.danfoss.com/download/Drives/MCAD%20FC%20D1h%20177r0374_3.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-134f0380%3Anative-a27118ac8cb04d34fced1bbc-dxf/download?source=1)
 - [Rights evidence](https://store.danfoss.com/lt/lt/Drives/Low-Voltage-Drives/VLT%C2%AE-HVAC-Drive-FC-102/FC-102N110T4E54H2XGCXXXSXXXXAXBXCXXXXDX/p/134F0380)
 - Delivery: original; DXF; 148107 bytes
 - Delivery SHA-256: a27118ac8cb04d34fced1bbc6a98c3d5007fa47dfb1d0e9f15bf06fbb5cab4b4

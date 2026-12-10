@@ -36,9 +36,9 @@ Use the manufacturer configuration named Masterpact MTZ - LV847829 - 3D-Simplifi
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Masterpact MTZ - LV847829 - 3D-Simplified ([source](https://www.se.com/us/en/download/document/MCADPD0005087_3D-CAD/))
-- Source document: MCADPD0005087\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005087_2D-front.dxf&p_Doc_Ref=MCADPD0005087_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005087\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005087_3D-simplified.stp&p_Doc_Ref=MCADPD0005087_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 93 × 161 × 31.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005087_3D-simplified.stp&p_Doc_Ref=MCADPD0005087_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005087\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-lv847829-3d-simplified-6b08bdfa3e%3Ase-05e93eb11ff3d985edc2/download?source=1))
+- Source document: MCADPD0005087\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-lv847829-3d-simplified-6b08bdfa3e%3Ase-c528400806bd42402f80/download?source=1))
+- Source-model envelope: 93 × 161 × 31.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-lv847829-3d-simplified-6b08bdfa3e%3Ase-c528400806bd42402f80/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005087_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005087_2D-front.dxf&p_Doc_Ref=MCADPD0005087_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-lv847829-3d-simplified-6b08bdfa3e%3Ase-05e93eb11ff3d985edc2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-lv847829-3d-simplified-6b08bdfa3e/se-05e93eb11ff3d985edc2)
 - Redistribution: unknown
 - Original SHA-256: ed16e3958ae354b7f094a3eff3b96c10db8493425e18abc7cf6ec48adc415f2e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005087_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005087_2D-front.dxf&p_Doc_Ref=MCADPD0005087_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-lv847829-3d-simplified-6b08bdfa3e%3Ase-05e93eb11ff3d985edc2/download?source=1)
 - Delivery: original; DXF; 17092 bytes
 - Delivery SHA-256: ed16e3958ae354b7f094a3eff3b96c10db8493425e18abc7cf6ec48adc415f2e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005087_3D-simplified.stp&p_Doc_Ref=MCADPD0005087_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-lv847829-3d-simplified-6b08bdfa3e%3Ase-c528400806bd42402f80/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-lv847829-3d-simplified-6b08bdfa3e/se-c528400806bd42402f80)
 - Redistribution: unknown
 - Original SHA-256: efd7b4602e2f66c14d034117310cb4b907d51dda6b72abe0a4d02611b075aeb4
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005087_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005087_3D-simplified.stp&p_Doc_Ref=MCADPD0005087_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-lv847829-3d-simplified-6b08bdfa3e%3Ase-c528400806bd42402f80/download?source=1)
 - Delivery: original; STEP; 99973 bytes
 - Delivery SHA-256: efd7b4602e2f66c14d034117310cb4b907d51dda6b72abe0a4d02611b075aeb4
 

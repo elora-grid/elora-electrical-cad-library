@@ -36,9 +36,9 @@ Use the manufacturer configuration named circuit breaker Compact NSX160F - TMD -
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: circuit breaker Compact NSX160F - TMD - 125 A - 2 pole 2d ([source](https://www.se.com/us/en/download/document/MCADPP0000002_3D-CAD/))
-- Source document: MCADPP0000002\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000002_2D-front.dxf&p_Doc_Ref=MCADPP0000002_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0000002\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000002_3D-simplified.stp&p_Doc_Ref=MCADPP0000002_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 70 × 161 × 127.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0000002_3D-simplified.stp&p_Doc_Ref=MCADPP0000002_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0000002\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx160f-tmd-125-a-2-pole-2d-63cd67dfad%3Ase-2548e7e566e421b917d0/download?source=1))
+- Source document: MCADPP0000002\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx160f-tmd-125-a-2-pole-2d-63cd67dfad%3Ase-b9165e5bb73c194b48b7/download?source=1))
+- Source-model envelope: 70 × 161 × 127.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx160f-tmd-125-a-2-pole-2d-63cd67dfad%3Ase-b9165e5bb73c194b48b7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0000002_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000002_2D-front.dxf&p_Doc_Ref=MCADPP0000002_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx160f-tmd-125-a-2-pole-2d-63cd67dfad%3Ase-2548e7e566e421b917d0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-compact-nsx160f-tmd-125-a-2-pole-2d-63cd67dfad/se-2548e7e566e421b917d0)
 - Redistribution: unknown
 - Original SHA-256: f93932ed148889715d1bcd2b61289d3000070d3012e6080d6cedf31fa45660f0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000002_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000002_2D-front.dxf&p_Doc_Ref=MCADPP0000002_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx160f-tmd-125-a-2-pole-2d-63cd67dfad%3Ase-2548e7e566e421b917d0/download?source=1)
 - Delivery: original; DXF; 25832 bytes
 - Delivery SHA-256: f93932ed148889715d1bcd2b61289d3000070d3012e6080d6cedf31fa45660f0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000002_3D-simplified.stp&p_Doc_Ref=MCADPP0000002_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx160f-tmd-125-a-2-pole-2d-63cd67dfad%3Ase-b9165e5bb73c194b48b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-compact-nsx160f-tmd-125-a-2-pole-2d-63cd67dfad/se-b9165e5bb73c194b48b7)
 - Redistribution: unknown
 - Original SHA-256: 25fee5734aa1569e8d7e5016f2895351ff6acfa1d58f99120e95a5ef187ff24e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000002_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000002_3D-simplified.stp&p_Doc_Ref=MCADPP0000002_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx160f-tmd-125-a-2-pole-2d-63cd67dfad%3Ase-b9165e5bb73c194b48b7/download?source=1)
 - Delivery: source-bundle; ZIP; 33270 bytes
 - Delivery SHA-256: 0361ad6e9dc8d1840ff4838918a6663530f7e65efc2cdb04631af6c560ba18fc
 

@@ -2,7 +2,7 @@
 
 Eaton DILA-XHI02-PI — Auxiliary contact module DILA, Two-pole, Ith= 16 A, 2 N/C, Front fastening, Push in terminals, DILA, DILM7 - DILM38. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199315) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199315.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199315.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199315) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199315.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199315.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199315)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 199315 ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
-- Manufacturer type: DILA-XHI02-PI ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
+- Manufacturer reference: 199315 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199315))
+- Manufacturer type: DILA-XHI02-PI ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199315))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199315))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-contact-blocks-mcad-3d-models-dil-a-xhi-4-pi.stp to place the original
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199315)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-dil-a-xhi-4-pi.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199315%3Anative-33129af58e0bceba50f140df-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199315/native-33129af58e0bceba50f140df-step)
 - Redistribution: unknown
 - Original SHA-256: 33129af58e0bceba50f140dfb5f6d7b9b7e395e9525c6e6962d31610eba0f4f1
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-dil-a-xhi-4-pi.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199315%3Anative-33129af58e0bceba50f140df-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-dil-a-xhi-4-pi.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199315%3Anative-33129af58e0bceba50f140df-step/download?source=1)
 - Delivery: source-bundle; ZIP; 136562 bytes
 - Delivery SHA-256: 0f4cbb6d4e0c8a3bafe1be77aae99b4acf71e2d2c4a10295d1e8a3a568a447c0
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhi-4-pi.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199315%3Anative-ff662e1e725c581bb1e6e401-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199315/native-ff662e1e725c581bb1e6e401-dwg)
 - Redistribution: unknown
 - Original SHA-256: ff662e1e725c581bb1e6e4015dc94b6cde2f7087c345ed5f7a7814e3ee3d9316
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhi-4-pi.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199315%3Anative-ff662e1e725c581bb1e6e401-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhi-4-pi.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199315%3Anative-ff662e1e725c581bb1e6e401-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 436602 bytes
 - Delivery SHA-256: 27bf6288f48aa7942988148849e3cb4e111dd33b5b35648181c069a8327043f6
 

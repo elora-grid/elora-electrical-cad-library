@@ -2,7 +2,7 @@
 
 Eaton PF7-80/4/03-A-DE — Residual current circuit breaker (RCCB), 80A, 4 p, 300mA, type A. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263618) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-263618.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-263618.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/cd91495f-beeb-4bc4-ae16-6c4fbbe95476/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263618) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-263618.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-263618.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263618)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 263618 ([source](https://ecat.eaton.com/downloads/cd91495f-beeb-4bc4-ae16-6c4fbbe95476/cad_files_001.zip))
-- Manufacturer type: PF7-80/4/03-A-DE ([source](https://ecat.eaton.com/downloads/cd91495f-beeb-4bc4-ae16-6c4fbbe95476/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/cd91495f-beeb-4bc4-ae16-6c4fbbe95476/cad_files_001.zip))
+- Manufacturer reference: 263618 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263618))
+- Manufacturer type: PF7-80/4/03-A-DE ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263618))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263618))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-residual-current-circuit-breakers-3d-models-pfi-4p.stp to place the or
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/cd91495f-beeb-4bc4-ae16-6c4fbbe95476/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/cd91495f-beeb-4bc4-ae16-6c4fbbe95476/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263618)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-residual-current-circuit-breakers-3d-models-pfi-4p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-263618%3Anative-cf6bb4b86ba21820fa497a16-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-263618/native-cf6bb4b86ba21820fa497a16-step)
 - Redistribution: unknown
 - Original SHA-256: cf6bb4b86ba21820fa497a16d85df4b245ad7348f073243c76d71b540836403b
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-residual-current-circuit-breakers-3d-models-pfi-4p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-263618%3Anative-cf6bb4b86ba21820fa497a16-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-residual-current-circuit-breakers-3d-models-pfi-4p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-263618%3Anative-cf6bb4b86ba21820fa497a16-step/download?source=1)
 - Delivery: source-bundle; ZIP; 83534 bytes
 - Delivery SHA-256: a0e740578ac8575be1a086a836282ae82764af16394e7c9bb953c1e5e9e4904e
 

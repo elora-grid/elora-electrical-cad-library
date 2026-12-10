@@ -36,9 +36,9 @@ Use the manufacturer configuration named PREWIRED COIL TERMINALS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PREWIRED COIL TERMINALS ([source](https://www.se.com/us/en/download/document/SB115107_3D-CAD/))
-- Source document: SB115107\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115107_2D-front.dxf&p_Doc_Ref=SB115107_3D-CAD&p_enDocType=CAD))
-- Source document: SB115107\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115107_3D-simplified.stp&p_Doc_Ref=SB115107_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 46.7 × 73 mm ([source](https://download.se.com/files?p_File_Name=SB115107_3D-simplified.stp&p_Doc_Ref=SB115107_3D-CAD&p_enDocType=CAD))
+- Source document: SB115107\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prewired-coil-terminals-ab0e0f78b1%3Ase-d732136f296a105c64e3/download?source=1))
+- Source document: SB115107\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prewired-coil-terminals-ab0e0f78b1%3Ase-09423fcb193cfd2c2fb4/download?source=1))
+- Source-model envelope: 44.8 × 46.7 × 73 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prewired-coil-terminals-ab0e0f78b1%3Ase-09423fcb193cfd2c2fb4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115107_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115107_2D-front.dxf&p_Doc_Ref=SB115107_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prewired-coil-terminals-ab0e0f78b1%3Ase-d732136f296a105c64e3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-prewired-coil-terminals-ab0e0f78b1/se-d732136f296a105c64e3)
 - Redistribution: unknown
 - Original SHA-256: 7a81ce743f6ac67665b1aef44e48da3282b24aa47181095c29402c0c0fd0fd6a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115107_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115107_2D-front.dxf&p_Doc_Ref=SB115107_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prewired-coil-terminals-ab0e0f78b1%3Ase-d732136f296a105c64e3/download?source=1)
 - Delivery: original; DXF; 37380 bytes
 - Delivery SHA-256: 7a81ce743f6ac67665b1aef44e48da3282b24aa47181095c29402c0c0fd0fd6a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115107_3D-simplified.stp&p_Doc_Ref=SB115107_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prewired-coil-terminals-ab0e0f78b1%3Ase-09423fcb193cfd2c2fb4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-prewired-coil-terminals-ab0e0f78b1/se-09423fcb193cfd2c2fb4)
 - Redistribution: unknown
 - Original SHA-256: 8ab71b16a1c51ec363e8444927f2a2eadf7d7425c261b3d15c68b525b10851bb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115107_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115107_3D-simplified.stp&p_Doc_Ref=SB115107_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prewired-coil-terminals-ab0e0f78b1%3Ase-09423fcb193cfd2c2fb4/download?source=1)
 - Delivery: source-bundle; ZIP; 236049 bytes
 - Delivery SHA-256: 2413435d2b269cceafbc7f7959fa9c91a285c15a40f5fb8aa6f809217ab63981
 

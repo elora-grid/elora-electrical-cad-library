@@ -38,9 +38,9 @@ Use the manufacturer configuration named L Rear Terminal Extension 3P G630-800.
 
 - Manufacturer drawing identity: L Rear Terminal Extension 3P G630-800 ([source](https://www.se.com/us/en/download/document/LA9G3683-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LA9G3683-CAD/))
-- Source document: LA9G3683-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=LA9G3683_2D-front.dxf&p_Doc_Ref=LA9G3683-CAD&p_enDocType=CAD))
-- Source document: LA9G3683-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=FR7_3P_REB_simplified_00.stp&p_Doc_Ref=LA9G3683-CAD&p_enDocType=CAD))
-- Source-model envelope: 188 × 70 × 48 mm ([source](https://download.se.com/files?p_File_Name=FR7_3P_REB_simplified_00.stp&p_Doc_Ref=LA9G3683-CAD&p_enDocType=CAD))
+- Source document: LA9G3683-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-l-rear-terminal-extension-3p-g630-800-a815521c4f%3Ase-72299f576709a5f01d4e/download?source=1))
+- Source document: LA9G3683-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-l-rear-terminal-extension-3p-g630-800-a815521c4f%3Ase-b3cfa1abec55f1a108e2/download?source=1))
+- Source-model envelope: 188 × 70 × 48 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-l-rear-terminal-extension-3p-g630-800-a815521c4f%3Ase-b3cfa1abec55f1a108e2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LA9G3683-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9G3683_2D-front.dxf&p_Doc_Ref=LA9G3683-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-l-rear-terminal-extension-3p-g630-800-a815521c4f%3Ase-72299f576709a5f01d4e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-l-rear-terminal-extension-3p-g630-800-a815521c4f/se-72299f576709a5f01d4e)
 - Redistribution: unknown
 - Original SHA-256: 3971ce93ab6f0a11c8b3940569c3b78dca824c53eee6381b37082686f5d7ebe6
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G3683-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9G3683_2D-front.dxf&p_Doc_Ref=LA9G3683-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-l-rear-terminal-extension-3p-g630-800-a815521c4f%3Ase-72299f576709a5f01d4e/download?source=1)
 - Delivery: original; DXF; 14609 bytes
 - Delivery SHA-256: 3971ce93ab6f0a11c8b3940569c3b78dca824c53eee6381b37082686f5d7ebe6
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=FR7_3P_REB_simplified_00.stp&p_Doc_Ref=LA9G3683-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-l-rear-terminal-extension-3p-g630-800-a815521c4f%3Ase-b3cfa1abec55f1a108e2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-l-rear-terminal-extension-3p-g630-800-a815521c4f/se-b3cfa1abec55f1a108e2)
 - Redistribution: unknown
 - Original SHA-256: 2220e6425d3a6431bd97e686890cf1203d003457e517f7cef7f4270a7d61c6a9
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G3683-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=FR7_3P_REB_simplified_00.stp&p_Doc_Ref=LA9G3683-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-l-rear-terminal-extension-3p-g630-800-a815521c4f%3Ase-b3cfa1abec55f1a108e2/download?source=1)
 - Delivery: original; STEP; 50861 bytes
 - Delivery SHA-256: 2220e6425d3a6431bd97e686890cf1203d003457e517f7cef7f4270a7d61c6a9
 

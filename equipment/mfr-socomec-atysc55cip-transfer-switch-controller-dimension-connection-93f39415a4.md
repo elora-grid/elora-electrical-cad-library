@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-ATYSC55CIP-Transfer-Switch-Controller-Dimension-Connection-2D-STP-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atysc55cip-transfer-switch-controller-dimension-connection-93f39415a4%3Anhp-37619/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-atysc55cip-transfer-switch-controller-dimension-connection-93f39415a4/nhp-37619)
 - Redistribution: unknown
 - Original SHA-256: 812be60400184a979c9fbafe8bd03fab074b6e35b5053d7c65adbfb1711265cc
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:10:47.718906+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-ATYSC55CIP-Transfer-Switch-Controller-Dimension-Connection-2D-STP-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atysc55cip-transfer-switch-controller-dimension-connection-93f39415a4%3Anhp-37619/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-ATYSC55CIP-Transfer-Switch-Controller-Dimension-Connection-2D-STP-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-atysc55cip-transfer-switch-controller-dimension-connection-93f39415a4%3Anhp-37619/download?source=1)
 - Delivery: original; ZIP; 1211235 bytes
 - Delivery SHA-256: 812be60400184a979c9fbafe8bd03fab074b6e35b5053d7c65adbfb1711265cc
 

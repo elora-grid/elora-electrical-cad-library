@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Wohner-DINFuse-Disconnectors-2D-DXF-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-wohner-dinfuse-disconnectors-03fabbac8e%3Anhp-37667/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-wohner-dinfuse-disconnectors-03fabbac8e/nhp-37667)
 - Redistribution: unknown
 - Original SHA-256: ffbba72c31b0a5530bf5c4e6fdb917db54b62032990e339c5d60ccea745b6729
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:50:56.441770+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Wohner-DINFuse-Disconnectors-2D-DXF-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-wohner-dinfuse-disconnectors-03fabbac8e%3Anhp-37667/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Wohner-DINFuse-Disconnectors-2D-DXF-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-wohner-dinfuse-disconnectors-03fabbac8e%3Anhp-37667/download?source=1)
 - Delivery: original; ZIP; 351268 bytes
 - Delivery SHA-256: ffbba72c31b0a5530bf5c4e6fdb917db54b62032990e339c5d60ccea745b6729
 

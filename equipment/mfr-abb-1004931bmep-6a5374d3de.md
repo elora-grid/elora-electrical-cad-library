@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1004931BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=1004931BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: 1004931BMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=1004931BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1004931BMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1004931BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1004931BMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1004931bmep-6a5374d3de%3Aabb-87571d1b92fc3d66bb97/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1004931BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1004931bmep-6a5374d3de%3Aabb-87571d1b92fc3d66bb97/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1004931bmep-6a5374d3de/abb-87571d1b92fc3d66bb97)
 - Redistribution: unknown
 - Original SHA-256: 58efcd926e28b79075b04f6503bc4d74f46fa8e0b2d75b37ce8358f194c0d799
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1004931BMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1004931BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1004931bmep-6a5374d3de%3Aabb-87571d1b92fc3d66bb97/download?source=1)
 - Delivery: original; PDF; 43832 bytes
 - Delivery SHA-256: 58efcd926e28b79075b04f6503bc4d74f46fa8e0b2d75b37ce8358f194c0d799
 

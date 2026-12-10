@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Mini-VARIO - terminal shroud - fo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Mini-VARIO - terminal shroud - for auxiliary contact block ([source](https://www.se.com/us/en/download/document/MCADPD0005445_3D-CAD/))
-- Source document: MCADPD0005445\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005445_2D-front.dxf&p_Doc_Ref=MCADPD0005445_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005445\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005445_3D-simplified.stp&p_Doc_Ref=MCADPD0005445_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 11.4 × 28.5 × 18 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005445_3D-simplified.stp&p_Doc_Ref=MCADPD0005445_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005445\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-auxiliary-contact-block-6bf23492e7%3Ase-cc4772dd150b5c70e3ec/download?source=1))
+- Source document: MCADPD0005445\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-auxiliary-contact-block-6bf23492e7%3Ase-5394eb86df7fbd9cb7da/download?source=1))
+- Source-model envelope: 11.4 × 28.5 × 18 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-auxiliary-contact-block-6bf23492e7%3Ase-5394eb86df7fbd9cb7da/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005445_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005445_2D-front.dxf&p_Doc_Ref=MCADPD0005445_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-auxiliary-contact-block-6bf23492e7%3Ase-cc4772dd150b5c70e3ec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-auxiliary-contact-block-6bf23492e7/se-cc4772dd150b5c70e3ec)
 - Redistribution: unknown
 - Original SHA-256: 5f850a11d3b4120bd7a7410763ba307f0d71d34e65402026afe57202ddf70d7d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005445_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005445_2D-front.dxf&p_Doc_Ref=MCADPD0005445_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-auxiliary-contact-block-6bf23492e7%3Ase-cc4772dd150b5c70e3ec/download?source=1)
 - Delivery: original; DXF; 20098 bytes
 - Delivery SHA-256: 5f850a11d3b4120bd7a7410763ba307f0d71d34e65402026afe57202ddf70d7d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005445_3D-simplified.stp&p_Doc_Ref=MCADPD0005445_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-auxiliary-contact-block-6bf23492e7%3Ase-5394eb86df7fbd9cb7da/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-auxiliary-contact-block-6bf23492e7/se-5394eb86df7fbd9cb7da)
 - Redistribution: unknown
 - Original SHA-256: 6f79c7f2467cfadc3d74a8821ab7ff4df9cc04537d9c559ca0c64a12cbb9362d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005445_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005445_3D-simplified.stp&p_Doc_Ref=MCADPD0005445_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-auxiliary-contact-block-6bf23492e7%3Ase-5394eb86df7fbd9cb7da/download?source=1)
 - Delivery: original; STEP; 103039 bytes
 - Delivery SHA-256: 6f79c7f2467cfadc3d74a8821ab7ff4df9cc04537d9c559ca0c64a12cbb9362d
 

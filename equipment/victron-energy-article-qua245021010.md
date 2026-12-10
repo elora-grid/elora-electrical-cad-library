@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-Quattro-Inverter-24V-48V-5000VA-%28step%29.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-qua245021010%3Anative-64bc58b0d992e43f59617d4f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-qua245021010/native-64bc58b0d992e43f59617d4f-step)
 - Redistribution: unknown
 - Original SHA-256: 64bc58b0d992e43f59617d4f6da0352a83f15683d0f0fa8e6052a39c5be606b0
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/quattro)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/MultiPlus-Quattro-Inverter-24V-48V-5000VA-%28step%29.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-qua245021010%3Anative-64bc58b0d992e43f59617d4f-step/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/quattro)
 - Delivery: original; STEP; 1834050 bytes
 - Delivery SHA-256: 64bc58b0d992e43f59617d4f6da0352a83f15683d0f0fa8e6052a39c5be606b0
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-Quattro-Inverter-24V-48V-5000VA.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-qua245021010%3Anative-0370980271e9c8b606297f78-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-qua245021010/native-0370980271e9c8b606297f78-pdf)
 - Redistribution: unknown
 - Original SHA-256: 0370980271e9c8b606297f78fd61609d3364c0811c5a281047c5c49541024f7a
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/quattro)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/MultiPlus-Quattro-Inverter-24V-48V-5000VA.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-qua245021010%3Anative-0370980271e9c8b606297f78-pdf/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/quattro)
 - Delivery: original; PDF; 564683 bytes
 - Delivery SHA-256: 0370980271e9c8b606297f78fd61609d3364c0811c5a281047c5c49541024f7a

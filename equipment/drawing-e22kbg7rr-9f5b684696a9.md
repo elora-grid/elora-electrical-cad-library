@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains E22KBG7RR.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/22mm_nonmetal_pilot.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-e22kbg7rr-9f5b684696a9%3Acad-e22kbg7rr-dwg-2e6550c8ceb941/download?source=1)
 - Archive member: Pushbuttons Switches Indicators/22mm Non-metal/Eaton Cutler-Hammer E22 Series/E22KBG7RR.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

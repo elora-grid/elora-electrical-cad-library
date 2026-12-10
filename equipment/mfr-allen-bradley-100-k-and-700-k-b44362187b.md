@@ -36,7 +36,7 @@ Use the manufacturer configuration named 100-K and 700-K.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 100-K and 700-K ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 56 × 53 × 44.8 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-K-and-700-K-STP-3D-CAD-Block.zip))
+- Source-model envelope: 56 × 53 × 44.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-k-and-700-k-b44362187b%3Anhp-197738/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-K-and-700-K-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-k-and-700-k-b44362187b%3Anhp-197736/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-k-and-700-k-b44362187b/nhp-197736)
 - Redistribution: unknown
 - Original SHA-256: 492220a7a72339abdb527d26e36bc0e56f1fa6480dec48abc1a9e3cd428b43eb
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:47:28.941807+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-K-and-700-K-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-k-and-700-k-b44362187b%3Anhp-197736/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-K-and-700-K-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-k-and-700-k-b44362187b%3Anhp-197736/download?source=1)
 - Delivery: source-bundle; ZIP; 34764 bytes
 - Delivery SHA-256: 5a7f6e7541c6b56b2396ea6bdd144a3b5cb073b6f037e7979e7d7001b4e4176c
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-K-and-700-K-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-k-and-700-k-b44362187b%3Anhp-197738/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-k-and-700-k-b44362187b/nhp-197738)
 - Redistribution: unknown
 - Original SHA-256: 21a9843f913fa7af4d0b9d0628b30d4ea6db2631c61c73e7a46e194e1213d7d2
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:46:38.916887+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-K-and-700-K-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-k-and-700-k-b44362187b%3Anhp-197738/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-K-and-700-K-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-k-and-700-k-b44362187b%3Anhp-197738/download?source=1)
 - Delivery: original; ZIP; 173492 bytes
 - Delivery SHA-256: 21a9843f913fa7af4d0b9d0628b30d4ea6db2631c61c73e7a46e194e1213d7d2
 

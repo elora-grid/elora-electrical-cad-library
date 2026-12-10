@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SR33-29.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/softstarters.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sr33-29-cebff321f797%3Acad-sr33-29-dwg-4b31cf92bf0a3f/download?source=1)
 - Archive member: Drives-Motors-Motion/Compact Soft Starters/SR33-29.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004218_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la9d50978%3Anative-bf59ffef7f20dd08ca40bab6-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-la9d50978/native-bf59ffef7f20dd08ca40bab6-zip)
 - Redistribution: unknown
 - Original SHA-256: bf59ffef7f20dd08ca40bab62b6cb4f41476fffb42e2f567c47f55ee94ba63f6
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LA9D50978/mechanical-interlock-tesys-deca-contactors-lc1d80d95-ac-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004218_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la9d50978%3Anative-bf59ffef7f20dd08ca40bab6-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LA9D50978/mechanical-interlock-tesys-deca-contactors-lc1d80d95-ac-coil/)
 - Delivery: original; ZIP; 207893 bytes
 - Delivery SHA-256: bf59ffef7f20dd08ca40bab62b6cb4f41476fffb42e2f567c47f55ee94ba63f6

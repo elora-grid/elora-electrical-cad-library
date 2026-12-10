@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900783D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT XT4 Accessory Blank Filler - SR01AF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900783D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900783D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900783D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 395.7 × 176.3 × 34.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900783D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900783D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt4-accessory-blank-filler-sr01af-9dfd1a392e%3Aabb-1102deb42687a6323e6f/download?source=1))
+- Source-model envelope: 395.7 × 176.3 × 34.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt4-accessory-blank-filler-sr01af-9dfd1a392e%3Aabb-1102deb42687a6323e6f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900783D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900783D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt4-accessory-blank-filler-sr01af-9dfd1a392e%3Aabb-1102deb42687a6323e6f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-xt4-accessory-blank-filler-sr01af-9dfd1a392e/abb-1102deb42687a6323e6f)
 - Redistribution: unknown
 - Original SHA-256: 176e3bb09a86f9ac7dab0245f44b006ea720ddfed71428ea6f6b78133f3a5a49
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900783D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900783D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt4-accessory-blank-filler-sr01af-9dfd1a392e%3Aabb-1102deb42687a6323e6f/download?source=1)
 - Delivery: original; ZIP; 235030 bytes
 - Delivery SHA-256: 176e3bb09a86f9ac7dab0245f44b006ea720ddfed71428ea6f6b78133f3a5a49
 

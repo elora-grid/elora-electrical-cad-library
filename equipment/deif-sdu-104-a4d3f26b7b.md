@@ -36,8 +36,8 @@ Manufacturer reference sdu-104-2d-cad-drawing.dwg; sdu-104-2d-pdf.pdf; sdu-104-3
 
 ## Source-linked technical facts
 
-- Manufacturer nominal dimensions: 156 mm length × 125 mm height × 59 mm depth; data sheet 4921240625G, page 16. ([source](https://deif-cdn-umbraco.azureedge.net/media/avqgbtql/sdu-104-data-sheet-4921240625-uk.pdf?rnd=134069040828770000&v=9))
-- Mounting and nominal weight: DIN mounting; 0.79 kg. ([source](https://deif-cdn-umbraco.azureedge.net/media/avqgbtql/sdu-104-data-sheet-4921240625-uk.pdf?rnd=134069040828770000&v=9))
+- Manufacturer nominal dimensions: 156 mm length × 125 mm height × 59 mm depth; data sheet 4921240625G, page 16. ([source](https://eloragrid.ai/api/cad/v1/documents/deif-sdu-104-data-sheet-4921240625-uk/download))
+- Mounting and nominal weight: DIN mounting; 0.79 kg. ([source](https://eloragrid.ai/api/cad/v1/documents/deif-sdu-104-data-sheet-4921240625-uk/download))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference sdu-104-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/cjqnmtzl/sdu-104-2d-cad-drawing.dwg?rnd=133625651248730000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sdu-104-a4d3f26b7b%3A4a225bf141451df4c9c0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4a225bf141451df4c9c06a668031484af3e3b30f9f3d131f65d29d90fdd8d7be
@@ -101,14 +101,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:40:55Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/cjqnmtzl/sdu-104-2d-cad-drawing.dwg?rnd=133625651248730000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sdu-104-a4d3f26b7b%3A4a225bf141451df4c9c0/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sdu-104-2d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference sdu-104-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/z5ekna4x/sdu-104-2d-pdf.pdf?rnd=133625652222370000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sdu-104-a4d3f26b7b%3Ac3c7d43a887727725021/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c3c7d43a887727725021c536506fbf85e3fa8ad9d18005050b9bd25a5e09f4e2
@@ -116,14 +116,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:40:57Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/z5ekna4x/sdu-104-2d-pdf.pdf?rnd=133625652222370000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sdu-104-a4d3f26b7b%3Ac3c7d43a887727725021/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sdu-104-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference sdu-104-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/eyghgavr/sdu-104-3d-step-file.stp?rnd=133625649219700000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sdu-104-a4d3f26b7b%3A1be61a77e14b035293ee/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1be61a77e14b035293eed20b05a62a43b7c69c19d3f22628936ce6c66b9c26dd
@@ -131,14 +131,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:50:35Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/eyghgavr/sdu-104-3d-step-file.stp?rnd=133625649219700000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sdu-104-a4d3f26b7b%3A1be61a77e14b035293ee/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sdu-104-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference sdu-104-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/ebxndu4y/sdu-104-3d-pdf.pdf?rnd=133625646515700000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sdu-104-a4d3f26b7b%3Ad9034feafef4054d8536/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d9034feafef4054d853619eeb966899d24173fb003cf672ff4e43786d5d00927
@@ -146,14 +146,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:50:40Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/ebxndu4y/sdu-104-3d-pdf.pdf?rnd=133625646515700000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sdu-104-a4d3f26b7b%3Ad9034feafef4054d8536/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sdu-104-data-sheet-4921240625-uk.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 4921240625
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/avqgbtql/sdu-104-data-sheet-4921240625-uk.pdf?rnd=134069040828770000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-sdu-104-data-sheet-4921240625-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9855cc60d8b4e8b8e4b64ab4509514ebbcb623a16d6c6809aaffd72e3b6fd474
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: G
 - Retrieved: 2026-11-04T01:53:55Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/avqgbtql/sdu-104-data-sheet-4921240625-uk.pdf?rnd=134069040828770000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-sdu-104-data-sheet-4921240625-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

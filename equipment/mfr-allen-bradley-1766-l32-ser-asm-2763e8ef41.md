@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1766-L32-SER-ASM-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1766-l32-ser-asm-2763e8ef41%3Anative-40f3946b5bebfcf42a7866cb-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1766-l32-ser-asm-2763e8ef41/native-40f3946b5bebfcf42a7866cb-zip)
 - Redistribution: unknown
 - Original SHA-256: 40f3946b5bebfcf42a7866cbbd5af1f028efe93e57d012f269dbaaa7c0f83c23
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1766-L32-SER-ASM-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1766-l32-ser-asm-2763e8ef41%3Anative-40f3946b5bebfcf42a7866cb-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1766-L32-SER-ASM-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1766-l32-ser-asm-2763e8ef41%3Anative-40f3946b5bebfcf42a7866cb-zip/download?source=1)
 - Delivery: original; ZIP; 3735639 bytes
 - Delivery SHA-256: 40f3946b5bebfcf42a7866cbbd5af1f028efe93e57d012f269dbaaa7c0f83c23
 

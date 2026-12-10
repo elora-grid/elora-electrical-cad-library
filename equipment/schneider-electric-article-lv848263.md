@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider2/2020q3/documents/85dd7d6303962a7de741ce0d0b687a931bc9a548)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848263%3Anative-5db3df84ab647b3b72cf90e3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv848263/native-5db3df84ab647b3b72cf90e3-step)
 - Redistribution: unknown
 - Original SHA-256: 5db3df84ab647b3b72cf90e3826f270a25c6cfdc0ace904207ed7b2c3ce22d8c
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://shop.se.com/pro/ae/en/product/lv848263-switch-disconnector-masterpact-mtz2-12ha-1250a-145ka-690vac-50-60hz-icm-3p-drawout/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider2/2020q3/documents/85dd7d6303962a7de741ce0d0b687a931bc9a548)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848263%3Anative-5db3df84ab647b3b72cf90e3-step/download?source=1)
 - [Rights evidence](https://shop.se.com/pro/ae/en/product/lv848263-switch-disconnector-masterpact-mtz2-12ha-1250a-145ka-690vac-50-60hz-icm-3p-drawout/)
 - Delivery: original; STEP; 993818 bytes
 - Delivery SHA-256: 5db3df84ab647b3b72cf90e3826f270a25c6cfdc0ace904207ed7b2c3ce22d8c
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider2/2020q3/documents/d1f3f2926aaeec32b37b16cfbf1a8e3c787a67f6)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848263%3Anative-9b073c535447108e743f624e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv848263/native-9b073c535447108e743f624e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 9b073c535447108e743f624eac58cde77631ac1d7d03c201d88c794c1f8d14de
@@ -139,7 +139,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://shop.se.com/pro/ae/en/product/lv848263-switch-disconnector-masterpact-mtz2-12ha-1250a-145ka-690vac-50-60hz-icm-3p-drawout/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider2/2020q3/documents/d1f3f2926aaeec32b37b16cfbf1a8e3c787a67f6)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848263%3Anative-9b073c535447108e743f624e-dwg/download?source=1)
 - [Rights evidence](https://shop.se.com/pro/ae/en/product/lv848263-switch-disconnector-masterpact-mtz2-12ha-1250a-145ka-690vac-50-60hz-icm-3p-drawout/)
 - Delivery: original; DWG; 8420322 bytes
 - Delivery SHA-256: 9b073c535447108e743f624eac58cde77631ac1d7d03c201d88c794c1f8d14de

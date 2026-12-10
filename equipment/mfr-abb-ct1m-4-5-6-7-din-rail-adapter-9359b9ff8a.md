@@ -37,9 +37,9 @@ Use the manufacturer configuration named CT1M-4/5/6/7 DIN Rail Adapter.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT1M-4/5/6/7 DIN Rail Adapter ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9519&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108470A9522; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9522&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: 9AKK108470A9519; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9519&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 58 × 68 × 14.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9519&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108470A9522; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a%3Aabb-df7549679501f43cc33b/download?source=1))
+- Source document: 9AKK108470A9519; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a%3Aabb-38181825d6df3addd7b0/download?source=1))
+- Source-model envelope: 58 × 68 × 14.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a%3Aabb-38181825d6df3addd7b0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9519&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9522&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a%3Aabb-df7549679501f43cc33b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a/abb-df7549679501f43cc33b)
 - Redistribution: unknown
 - Original SHA-256: 9430c558571bd40c3810f2fb3c2c048326d13431879442f7953d19ba01cb7ff2
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9522&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9522&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a%3Aabb-df7549679501f43cc33b/download?source=1)
 - Delivery: original; PDF; 1433148 bytes
 - Delivery SHA-256: 9430c558571bd40c3810f2fb3c2c048326d13431879442f7953d19ba01cb7ff2
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9519&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a%3Aabb-38181825d6df3addd7b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a/abb-38181825d6df3addd7b0)
 - Redistribution: unknown
 - Original SHA-256: 1ef06dfbf10b63cdf0cf5ea1bc29cb6dbb500f2d558a4d33bed5bb9c3499ec6c
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9519&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9519&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a%3Aabb-38181825d6df3addd7b0/download?source=1)
 - Delivery: original; STEP; 236877 bytes
 - Delivery SHA-256: 1ef06dfbf10b63cdf0cf5ea1bc29cb6dbb500f2d558a4d33bed5bb9c3499ec6c
 

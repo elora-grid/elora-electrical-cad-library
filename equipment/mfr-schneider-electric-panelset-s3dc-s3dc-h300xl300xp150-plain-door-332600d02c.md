@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT S3DC - S3DC H300xL300xP150 pla
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT S3DC - S3DC H300xL300xP150 plain door ([source](https://www.se.com/us/en/download/document/NSYS3DC3315_3D-CAD/))
-- Source document: NSYS3DC3315\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYS3DC3315_2D-front.dxf&p_Doc_Ref=NSYS3DC3315_3D-CAD&p_enDocType=CAD))
-- Source document: NSYS3DC3315\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYS3DC3315_3D-simplified.stp&p_Doc_Ref=NSYS3DC3315_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 300 × 300 × 159 mm ([source](https://download.se.com/files?p_File_Name=NSYS3DC3315_3D-simplified.stp&p_Doc_Ref=NSYS3DC3315_3D-CAD&p_enDocType=CAD))
+- Source document: NSYS3DC3315\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-s3dc-h300xl300xp150-plain-door-332600d02c%3Ase-44234449e36490d4f126/download?source=1))
+- Source document: NSYS3DC3315\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-s3dc-h300xl300xp150-plain-door-332600d02c%3Ase-ade6e9ba2138a101ce99/download?source=1))
+- Source-model envelope: 300 × 300 × 159 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-s3dc-h300xl300xp150-plain-door-332600d02c%3Ase-ade6e9ba2138a101ce99/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYS3DC3315_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3DC3315_2D-front.dxf&p_Doc_Ref=NSYS3DC3315_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-s3dc-h300xl300xp150-plain-door-332600d02c%3Ase-44234449e36490d4f126/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3dc-s3dc-h300xl300xp150-plain-door-332600d02c/se-44234449e36490d4f126)
 - Redistribution: unknown
 - Original SHA-256: 597c02efc51446457ecc39361d89eb1943bf603b0dc48f989b8fdda60511b64e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3DC3315_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3DC3315_2D-front.dxf&p_Doc_Ref=NSYS3DC3315_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-s3dc-h300xl300xp150-plain-door-332600d02c%3Ase-44234449e36490d4f126/download?source=1)
 - Delivery: original; DXF; 17591 bytes
 - Delivery SHA-256: 597c02efc51446457ecc39361d89eb1943bf603b0dc48f989b8fdda60511b64e
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3DC3315_3D-simplified.stp&p_Doc_Ref=NSYS3DC3315_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-s3dc-h300xl300xp150-plain-door-332600d02c%3Ase-ade6e9ba2138a101ce99/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3dc-s3dc-h300xl300xp150-plain-door-332600d02c/se-ade6e9ba2138a101ce99)
 - Redistribution: unknown
 - Original SHA-256: 1fee928b2fad5154a65015c4d10fa19cf2a023527c812c8a3f4a159c3c42d3a8
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3DC3315_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3DC3315_3D-simplified.stp&p_Doc_Ref=NSYS3DC3315_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-s3dc-h300xl300xp150-plain-door-332600d02c%3Ase-ade6e9ba2138a101ce99/download?source=1)
 - Delivery: source-bundle; ZIP; 128936 bytes
 - Delivery SHA-256: 58e456b24ceb9237713c584687eb5308feccdc5dbbe7db25b5fc5851a77402c7
 

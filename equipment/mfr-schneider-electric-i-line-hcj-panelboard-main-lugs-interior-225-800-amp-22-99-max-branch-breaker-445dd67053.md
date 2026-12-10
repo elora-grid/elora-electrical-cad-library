@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 2D CAD DRAWING FOR: HC3248DB9, HCJ14484, HCJ23734, HCJ32734, HCJ50914, HCJ14486, HCJ23736, HCJ32736, HCJ50916, HCJ14484CU, HCJ23734CU, HCJ14486CU, HCJ32736CU, HCJ14488, HCJ23738, HCJ32738, HCJ50918 ([source](https://www.se.com/us/en/download/document/PBA470/))
 - Manufacturer drawing identity: I-Line HCJ Panelboard Main Lugs Interior 225-800 Amp 22-99 Max. Branch Breaker ([source](https://www.se.com/us/en/download/document/PBA470/))
-- Source document: PBA470; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PBA470_EN.DXF&p_Doc_Ref=PBA470&p_enDocType=CAD))
+- Source document: PBA470; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcj-panelboard-main-lugs-interior-225-800-amp-22-99-max-branch-breaker-445dd67053%3Ase-ffce26d983ec4ba2ea96/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=PBA470_EN.DXF&p_Doc_Ref=PBA470&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcj-panelboard-main-lugs-interior-225-800-amp-22-99-max-branch-breaker-445dd67053%3Ase-ffce26d983ec4ba2ea96/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-i-line-hcj-panelboard-main-lugs-interior-225-800-amp-22-99-max-branch-breaker-445dd67053/se-ffce26d983ec4ba2ea96)
 - Redistribution: unknown
 - Original SHA-256: ffe986da2659c533038851d0d36ae60cee31af301fd9615f9ee035bd8b940299
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PBA470/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PBA470_EN.DXF&p_Doc_Ref=PBA470&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcj-panelboard-main-lugs-interior-225-800-amp-22-99-max-branch-breaker-445dd67053%3Ase-ffce26d983ec4ba2ea96/download?source=1)
 - Delivery: source-bundle; ZIP; 552111 bytes
 - Delivery SHA-256: 4ac0547dbc6d117b797aa1bb02ede7bb99fe040176efa56a045fac94fb46ebdc
 

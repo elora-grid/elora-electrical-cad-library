@@ -36,9 +36,9 @@ Use the manufacturer configuration named Basic logic controllers Power supply 24
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Basic logic controllers Power supply 24V ([source](https://www.se.com/us/en/download/document/otbm22r_3DCAD_2024/))
-- Source document: otbm22r\_3DCAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=otbm22r_2D-front.dxf&p_Doc_Ref=otbm22r_3DCAD_2024&p_enDocType=CAD))
-- Source document: otbm22r\_3DCAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=otbm22r_simplified.stp&p_Doc_Ref=otbm22r_3DCAD_2024&p_enDocType=CAD))
-- Source-model envelope: 72 × 120.4 × 59.9 mm ([source](https://download.se.com/files?p_File_Name=otbm22r_simplified.stp&p_Doc_Ref=otbm22r_3DCAD_2024&p_enDocType=CAD))
+- Source document: otbm22r\_3DCAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-logic-controllers-power-supply-24v-062ec96977%3Ase-3d433aa3714ae7a8a75a/download?source=1))
+- Source document: otbm22r\_3DCAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-logic-controllers-power-supply-24v-062ec96977%3Ase-d5e97af3098eb60e4e8c/download?source=1))
+- Source-model envelope: 72 × 120.4 × 59.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-logic-controllers-power-supply-24v-062ec96977%3Ase-d5e97af3098eb60e4e8c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/otbm22r_3DCAD_2024/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=otbm22r_2D-front.dxf&p_Doc_Ref=otbm22r_3DCAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-logic-controllers-power-supply-24v-062ec96977%3Ase-3d433aa3714ae7a8a75a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-basic-logic-controllers-power-supply-24v-062ec96977/se-3d433aa3714ae7a8a75a)
 - Redistribution: unknown
 - Original SHA-256: 7fc48650cbf22362b13ad6d7b3bfc9de1f3ee86a53a15084d76a50df4e3a21fa
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/otbm22r_3DCAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=otbm22r_2D-front.dxf&p_Doc_Ref=otbm22r_3DCAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-logic-controllers-power-supply-24v-062ec96977%3Ase-3d433aa3714ae7a8a75a/download?source=1)
 - Delivery: original; DXF; 54435 bytes
 - Delivery SHA-256: 7fc48650cbf22362b13ad6d7b3bfc9de1f3ee86a53a15084d76a50df4e3a21fa
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=otbm22r_simplified.stp&p_Doc_Ref=otbm22r_3DCAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-logic-controllers-power-supply-24v-062ec96977%3Ase-d5e97af3098eb60e4e8c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-basic-logic-controllers-power-supply-24v-062ec96977/se-d5e97af3098eb60e4e8c)
 - Redistribution: unknown
 - Original SHA-256: be16e0e13d93b956a25083ae976640b76ebac776f6638a8f520eff3ee4c01018
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/otbm22r_3DCAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=otbm22r_simplified.stp&p_Doc_Ref=otbm22r_3DCAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-logic-controllers-power-supply-24v-062ec96977%3Ase-d5e97af3098eb60e4e8c/download?source=1)
 - Delivery: source-bundle; ZIP; 425216 bytes
 - Delivery SHA-256: 8a365f3fc28434d9e38fed0ddb5a7f7dfb07b63b7f0889a887b5659a5b420d3c
 

@@ -38,8 +38,8 @@ Use the manufacturer configuration named A1 1p DIN Rail.
 
 - Manufacturer drawing identity: A1 1p DIN Rail ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0001&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 1p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0001&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001294R0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0001&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 48 × 9 × 151.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0001&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001294R0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-1p-din-rail-12495e4422%3Aabb-346e32f582258b38c22a/download?source=1))
+- Source-model envelope: 48 × 9 × 151.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-1p-din-rail-12495e4422%3Aabb-346e32f582258b38c22a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0001&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0001&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-1p-din-rail-12495e4422%3Aabb-346e32f582258b38c22a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a1-1p-din-rail-12495e4422/abb-346e32f582258b38c22a)
 - Redistribution: unknown
 - Original SHA-256: 38fd8c58eca0975dd4e3a5b5fa42a028bba077ded062ce1d29cf3b050cf74c81
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0001&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0001&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-1p-din-rail-12495e4422%3Aabb-346e32f582258b38c22a/download?source=1)
 - Delivery: source-bundle; ZIP; 28693 bytes
 - Delivery SHA-256: fe656b38954ff75035bb08b01a168a97673f248ac8ff33675e9384fd397b8c0c
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001294R0001.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0001&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-1p-din-rail-12495e4422%3Aabb-346e32f582258b38c22a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 38fd8c58eca0975dd4e3a5b5fa42a028bba077ded062ce1d29cf3b050cf74c81
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0001&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0001&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a1-1p-din-rail-12495e4422%3Aabb-346e32f582258b38c22a/download?source=1)
 - Delivery: converted; DXF; 78590 bytes
 - Delivery SHA-256: 3e9e97ee3200ac240b72aaeafdea6a16da814f893ff83718b8308d88d01c4855
 

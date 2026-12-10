@@ -38,9 +38,9 @@ Use the manufacturer configuration named Circuit breaker Compact NSX100-250 3P B
 
 - Manufacturer drawing identity: Circuit breaker Compact NSX100-250 3P B/25kA with Micrologic 4.2 Vigi 100A ([source](https://www.se.com/us/en/download/document/MCADPP0000352_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0000352_3D-CAD/))
-- Source document: MCADPP0000352\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000352_2D-front.dxf&p_Doc_Ref=MCADPP0000352_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0000352\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000352_3D-simplified.stp&p_Doc_Ref=MCADPP0000352_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 104.7 × 161.4 × 126.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0000352_3D-simplified.stp&p_Doc_Ref=MCADPP0000352_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0000352\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100-250-3p-b-25ka-with-micrologic-4-2-vigi-100a-7a9a1a9c21%3Ase-6459ac497ed7b2e9b29d/download?source=1))
+- Source document: MCADPP0000352\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100-250-3p-b-25ka-with-micrologic-4-2-vigi-100a-7a9a1a9c21%3Ase-63b019c4be78129ab75d/download?source=1))
+- Source-model envelope: 104.7 × 161.4 × 126.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100-250-3p-b-25ka-with-micrologic-4-2-vigi-100a-7a9a1a9c21%3Ase-63b019c4be78129ab75d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0000352_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000352_2D-front.dxf&p_Doc_Ref=MCADPP0000352_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100-250-3p-b-25ka-with-micrologic-4-2-vigi-100a-7a9a1a9c21%3Ase-6459ac497ed7b2e9b29d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-compact-nsx100-250-3p-b-25ka-with-micrologic-4-2-vigi-100a-7a9a1a9c21/se-6459ac497ed7b2e9b29d)
 - Redistribution: unknown
 - Original SHA-256: ad2d826e52f21fd431e4cfbc05322108768cf221a30b7461c6bd400b98caced9
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000352_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000352_2D-front.dxf&p_Doc_Ref=MCADPP0000352_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100-250-3p-b-25ka-with-micrologic-4-2-vigi-100a-7a9a1a9c21%3Ase-6459ac497ed7b2e9b29d/download?source=1)
 - Delivery: original; DXF; 49230 bytes
 - Delivery SHA-256: ad2d826e52f21fd431e4cfbc05322108768cf221a30b7461c6bd400b98caced9
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000352_3D-simplified.stp&p_Doc_Ref=MCADPP0000352_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100-250-3p-b-25ka-with-micrologic-4-2-vigi-100a-7a9a1a9c21%3Ase-63b019c4be78129ab75d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-compact-nsx100-250-3p-b-25ka-with-micrologic-4-2-vigi-100a-7a9a1a9c21/se-63b019c4be78129ab75d)
 - Redistribution: unknown
 - Original SHA-256: 1ab0e32e8c14867a8320d8c9e2eda3e846386efb333e4f934c50d97fbbbca29d
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000352_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000352_3D-simplified.stp&p_Doc_Ref=MCADPP0000352_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-compact-nsx100-250-3p-b-25ka-with-micrologic-4-2-vigi-100a-7a9a1a9c21%3Ase-63b019c4be78129ab75d/download?source=1)
 - Delivery: source-bundle; ZIP; 190738 bytes
 - Delivery SHA-256: e0f7e09d5b5b94d1d5af234899446b2089524f0a7f057266063c6f827b8b80f1
 

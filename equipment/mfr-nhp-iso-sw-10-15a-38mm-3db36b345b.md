@@ -36,7 +36,7 @@ Use the manufacturer configuration named SW 10 15A 38mm.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SW 10 15A 38mm ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 101.4 × 92.1 × 105.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-15A-38mm-3D-CAD-Block.step))
+- Source-model envelope: 101.4 × 92.1 × 105.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b%3Anhp-201517/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-15A-38mm-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b%3Anhp-201653/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b/nhp-201653)
 - Redistribution: unknown
 - Original SHA-256: d0337764754ba18a486bbe737fed34a6e4735e4e5d0a2a595f657cffdcac3332
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:47:45.915289+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-15A-38mm-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b%3Anhp-201653/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-15A-38mm-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b%3Anhp-201653/download?source=1)
 - Delivery: original; DWG; 268400 bytes
 - Delivery SHA-256: d0337764754ba18a486bbe737fed34a6e4735e4e5d0a2a595f657cffdcac3332
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-SW-10-15A-38mm-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-15A-38mm-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b%3Anhp-201653/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d0337764754ba18a486bbe737fed34a6e4735e4e5d0a2a595f657cffdcac3332
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:47:45.915289+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-15A-38mm-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b%3Anhp-201653/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-15A-38mm-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b%3Anhp-201653/download?source=1)
 - Delivery: converted; DXF; 1208855 bytes
 - Delivery SHA-256: 8035d8071da7b6337a09da4b434c7294aa938d771efbd6ca87b98aefb49be6fd
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-15A-38mm-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b%3Anhp-201517/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b/nhp-201517)
 - Redistribution: unknown
 - Original SHA-256: d56960a00ff9269b61bbc16b2b5bfeeeef7f642f10aab66e39c8cf3e508e6378
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:22:24.576258+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-15A-38mm-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b%3Anhp-201517/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SW-10-15A-38mm-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-sw-10-15a-38mm-3db36b345b%3Anhp-201517/download?source=1)
 - Delivery: original; STEP; 2448442 bytes
 - Delivery SHA-256: d56960a00ff9269b61bbc16b2b5bfeeeef7f642f10aab66e39c8cf3e508e6378
 

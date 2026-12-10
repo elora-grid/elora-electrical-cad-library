@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C7_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C7_4_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-body-extender-3-pin-blink-63196ae865%3Anative-35034a6467c300735bb3c25a-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-rygb-buzzer-body-extender-3-pin-blink-63196ae865/native-35034a6467c300735bb3c25a-dxf)
 - Redistribution: unknown
 - Original SHA-256: 35034a6467c300735bb3c25a0cf5b7e16ad0a9c3f21318924fa5b2dd3c6c6ad3
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C7_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C7_4_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-body-extender-3-pin-blink-63196ae865%3Anative-35034a6467c300735bb3c25a-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C7_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C7_4_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-body-extender-3-pin-blink-63196ae865%3Anative-35034a6467c300735bb3c25a-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 310792 bytes
 - Delivery SHA-256: 2c56512ced984e6c525e43e0a64be8a687f4514ad13748bdd20e0b815b0e1852
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C7_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C7_4_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-body-extender-3-pin-blink-63196ae865%3Anative-bbde666ad3ec9ee82102c6bb-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-rygb-buzzer-body-extender-3-pin-blink-63196ae865/native-bbde666ad3ec9ee82102c6bb-step)
 - Redistribution: unknown
 - Original SHA-256: bbde666ad3ec9ee82102c6bb6a190d4077b32e454495d4676c2fb7753070007c
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C7_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C7_4_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-body-extender-3-pin-blink-63196ae865%3Anative-bbde666ad3ec9ee82102c6bb-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C7_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C7_4_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-body-extender-3-pin-blink-63196ae865%3Anative-bbde666ad3ec9ee82102c6bb-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1819836 bytes
 - Delivery SHA-256: dbe33e65b033c5b03c764db470af9aa32fb10f379a21ff71135742740b0db927
 

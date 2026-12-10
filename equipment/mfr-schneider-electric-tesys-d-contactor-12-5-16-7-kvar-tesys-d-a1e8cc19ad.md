@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys D - Contactor 12,5/16,7 kVAR; TeS
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - Contactor 12,5/16,7 kVAR; TeSys D ([source](https://www.se.com/us/en/download/document/MCADPD0004461_3D-CAD/))
-- Source document: MCADPD0004461\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004461_2D-front.dxf&p_Doc_Ref=MCADPD0004461_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004461\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004461_3D-simplified.stp&p_Doc_Ref=MCADPD0004461_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 90.2 × 121.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004461_3D-simplified.stp&p_Doc_Ref=MCADPD0004461_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004461\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-12-5-16-7-kvar-tesys-d-a1e8cc19ad%3Ase-db99d6fa8c2f7cb89b32/download?source=1))
+- Source document: MCADPD0004461\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-12-5-16-7-kvar-tesys-d-a1e8cc19ad%3Ase-356dc54a02e99fffbc06/download?source=1))
+- Source-model envelope: 44.8 × 90.2 × 121.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-12-5-16-7-kvar-tesys-d-a1e8cc19ad%3Ase-356dc54a02e99fffbc06/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004461_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004461_2D-front.dxf&p_Doc_Ref=MCADPD0004461_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-12-5-16-7-kvar-tesys-d-a1e8cc19ad%3Ase-db99d6fa8c2f7cb89b32/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-12-5-16-7-kvar-tesys-d-a1e8cc19ad/se-db99d6fa8c2f7cb89b32)
 - Redistribution: unknown
 - Original SHA-256: bc4fdb55a6dc5cddb3a5ca6f1588db4a2e71e4c498bed9bc40de13fc803b7ba5
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004461_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004461_2D-front.dxf&p_Doc_Ref=MCADPD0004461_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-12-5-16-7-kvar-tesys-d-a1e8cc19ad%3Ase-db99d6fa8c2f7cb89b32/download?source=1)
 - Delivery: original; DXF; 106312 bytes
 - Delivery SHA-256: bc4fdb55a6dc5cddb3a5ca6f1588db4a2e71e4c498bed9bc40de13fc803b7ba5
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004461_3D-simplified.stp&p_Doc_Ref=MCADPD0004461_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-12-5-16-7-kvar-tesys-d-a1e8cc19ad%3Ase-356dc54a02e99fffbc06/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-12-5-16-7-kvar-tesys-d-a1e8cc19ad/se-356dc54a02e99fffbc06)
 - Redistribution: unknown
 - Original SHA-256: 65aaec0b5e6da4cc06284197201e3ebc7cb8730ba668c8f51a61e1eda2940076
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004461_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004461_3D-simplified.stp&p_Doc_Ref=MCADPD0004461_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-12-5-16-7-kvar-tesys-d-a1e8cc19ad%3Ase-356dc54a02e99fffbc06/download?source=1)
 - Delivery: source-bundle; ZIP; 345846 bytes
 - Delivery SHA-256: 121611a728e1f45c66bf83909223be34008719cac4c20dac661f9d9320a718b2
 

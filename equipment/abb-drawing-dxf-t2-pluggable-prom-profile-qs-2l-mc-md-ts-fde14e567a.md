@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800021F2900.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F2900.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-mc-md-ts-fde14e567a%3A28d8e8ff95e90eb627e1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-mc-md-ts-fde14e567a/28d8e8ff95e90eb627e1)
 - Redistribution: unknown
 - Original SHA-256: 28d8e8ff95e90eb627e1bfc0ee31d6231fd6168264e3a9ca54aefeaa52bf45dd
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F2900.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-mc-md-ts-fde14e567a%3A28d8e8ff95e90eb627e1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F2900.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-mc-md-ts-fde14e567a%3A28d8e8ff95e90eb627e1/download?source=1)
 - Delivery: original; PDF; 88649 bytes
 - Delivery SHA-256: 28d8e8ff95e90eb627e1bfc0ee31d6231fd6168264e3a9ca54aefeaa52bf45dd
 

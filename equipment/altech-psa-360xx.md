@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D mechanical model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSA_360xx/PSA_360xx.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psa-360xx%3Aaltech-psa-360xx-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-psa-360xx/altech-psa-360xx-step)
 - Redistribution: unknown
 - Original SHA-256: d247886b0f22b318a624c875d2dd88fd18d9e8b23ca58011d204d391732d563f
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech Corporation
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSA_360xx/PSA_360xx.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psa-360xx%3Aaltech-psa-360xx-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSA_360xx/PSA_360xx.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psa-360xx%3Aaltech-psa-360xx-step/download?source=1)
 - Delivery: original; STEP; 4523045 bytes
 - Delivery SHA-256: d247886b0f22b318a624c875d2dd88fd18d9e8b23ca58011d204d391732d563f
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSA_360xx/PSA_360xx_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psa-360xx%3Aaltech-psa-360xx-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 256c54354e6c21690b9c2948a18bf497e70d321e2a930119c458b04ec7e41f64
@@ -115,13 +115,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PSA\_360xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSA_360xx/PSA_360xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psa-360xx%3Aaltech-psa-360xx-dxf/download?source=1)
 
 ### PSA\_360xx\_D.dxf
 
 - Format: DXF
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSA_360xx/PSA_360xx_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psa-360xx%3Aaltech-psa-360xx-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4756b96764b7712e3d77daa4a3d25b33c2caf4a6a141df40c0124cfe3738f623
@@ -130,6 +130,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PSA\_360xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSA_PSB_Flex/PSA_360xx/PSA_360xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psa-360xx%3Aaltech-psa-360xx-dxf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

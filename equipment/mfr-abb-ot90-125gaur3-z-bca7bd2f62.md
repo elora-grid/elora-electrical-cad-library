@@ -39,8 +39,8 @@ OT125GAUR3AZ, OT125GAUR3TZ, OT90GAUR3AZ, OT90GAUR3TZ, igs-file
 
 - Manufacturer configuration: OT125GAUR3AZ, OT125GAUR3TZ, OT90GAUR3AZ, OT90GAUR3TZ, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GAUR3_Z_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT90..125GAUR3 Z ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GAUR3_Z_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT90-125GAUR3\_Z\_STEP.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GAUR3_Z_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 482.2 × 280 × 403.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GAUR3_Z_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT90-125GAUR3\_Z\_STEP.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot90-125gaur3-z-bca7bd2f62%3Aabb-5577727475e00e26192a/download?source=1))
+- Source-model envelope: 482.2 × 280 × 403.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot90-125gaur3-z-bca7bd2f62%3Aabb-5577727475e00e26192a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GAUR3_Z_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GAUR3_Z_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot90-125gaur3-z-bca7bd2f62%3Aabb-5577727475e00e26192a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot90-125gaur3-z-bca7bd2f62/abb-5577727475e00e26192a)
 - Redistribution: unknown
 - Original SHA-256: 5e9ea56902b7edd1bd5984226f3ae9a43a4985b46c027dd2ad0f691875e54564
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GAUR3_Z_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT90-125GAUR3_Z_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot90-125gaur3-z-bca7bd2f62%3Aabb-5577727475e00e26192a/download?source=1)
 - Delivery: source-bundle; ZIP; 412268 bytes
 - Delivery SHA-256: 386aa5a14e72d6b4435f73b359b9bb61a1b93142a2168ef47cf0f6cc16fece3b
 

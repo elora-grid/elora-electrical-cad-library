@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Integral 18, 32, 63 - Instantaneo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Integral 18, 32, 63 - Instantaneous signalling contact block for Integral 63 ([source](https://www.se.com/us/en/download/document/MCADPD0004175_3D-CAD/))
-- Source document: MCADPD0004175\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004175_2D-front.dxf&p_Doc_Ref=MCADPD0004175_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004175\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004175_3D-simplified.stp&p_Doc_Ref=MCADPD0004175_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 18.3 × 33 × 55 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004175_3D-simplified.stp&p_Doc_Ref=MCADPD0004175_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004175\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-instantaneous-signalling-contact-block-for-integral-63-c5c6dcc685%3Ase-3c9cb7d0ca5f99a92bd5/download?source=1))
+- Source document: MCADPD0004175\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-instantaneous-signalling-contact-block-for-integral-63-c5c6dcc685%3Ase-9a489e95f2cfdfa23f55/download?source=1))
+- Source-model envelope: 18.3 × 33 × 55 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-instantaneous-signalling-contact-block-for-integral-63-c5c6dcc685%3Ase-9a489e95f2cfdfa23f55/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004175_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004175_2D-front.dxf&p_Doc_Ref=MCADPD0004175_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-instantaneous-signalling-contact-block-for-integral-63-c5c6dcc685%3Ase-3c9cb7d0ca5f99a92bd5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-integral-18-32-63-instantaneous-signalling-contact-block-for-integral-63-c5c6dcc685/se-3c9cb7d0ca5f99a92bd5)
 - Redistribution: unknown
 - Original SHA-256: 24a1835ca301aa85f024b1c432e79346d6e97ef40b1ce048e125fe185acfe22d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004175_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004175_2D-front.dxf&p_Doc_Ref=MCADPD0004175_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-instantaneous-signalling-contact-block-for-integral-63-c5c6dcc685%3Ase-3c9cb7d0ca5f99a92bd5/download?source=1)
 - Delivery: original; DXF; 15849 bytes
 - Delivery SHA-256: 24a1835ca301aa85f024b1c432e79346d6e97ef40b1ce048e125fe185acfe22d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004175_3D-simplified.stp&p_Doc_Ref=MCADPD0004175_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-instantaneous-signalling-contact-block-for-integral-63-c5c6dcc685%3Ase-9a489e95f2cfdfa23f55/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-integral-18-32-63-instantaneous-signalling-contact-block-for-integral-63-c5c6dcc685/se-9a489e95f2cfdfa23f55)
 - Redistribution: unknown
 - Original SHA-256: 7bd4848b19f54e13c51880c2565974e6041710cee61acee8f8c4df0fe78a89cd
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004175_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004175_3D-simplified.stp&p_Doc_Ref=MCADPD0004175_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-instantaneous-signalling-contact-block-for-integral-63-c5c6dcc685%3Ase-9a489e95f2cfdfa23f55/download?source=1)
 - Delivery: source-bundle; ZIP; 52826 bytes
 - Delivery SHA-256: b40a06e7a7d986697e901ca11f669e97b7f6a520924fdf7c45d32a7bb1ddce9b
 

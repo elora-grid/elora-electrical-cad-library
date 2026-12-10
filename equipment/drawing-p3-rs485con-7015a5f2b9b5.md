@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-RS485CON.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-rs485con-7015a5f2b9b5%3Acad-p3-rs485con-dwg-75479e92a57fc0/download?source=1)
 - Archive member: PLC Families/P3000/P3-RS485CON.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

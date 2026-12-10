@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900743D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: RG SWBD Frame 48X 45 Offset 2S - IF4845F4A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900743D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900743D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900743D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 1089.9 × 1926.7 × 37 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900743D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900743D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-45-offset-2s-if4845f4a-26f791ae1d%3Aabb-25cb344ea03242dcb8af/download?source=1))
+- Source-model envelope: 1089.9 × 1926.7 × 37 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-45-offset-2s-if4845f4a-26f791ae1d%3Aabb-25cb344ea03242dcb8af/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900743D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900743D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-45-offset-2s-if4845f4a-26f791ae1d%3Aabb-25cb344ea03242dcb8af/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-48x-45-offset-2s-if4845f4a-26f791ae1d/abb-25cb344ea03242dcb8af)
 - Redistribution: unknown
 - Original SHA-256: 08035e28fa20317735862157670f2b2ea955f75a8679f1010f6b38b28f834dd1
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900743D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900743D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-45-offset-2s-if4845f4a-26f791ae1d%3Aabb-25cb344ea03242dcb8af/download?source=1)
 - Delivery: original; ZIP; 983012 bytes
 - Delivery SHA-256: 08035e28fa20317735862157670f2b2ea955f75a8679f1010f6b38b28f834dd1
 

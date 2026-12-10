@@ -36,9 +36,9 @@ Use the manufacturer configuration named PUSH BUTTON MUSHROOM GUARD 30MM T-K.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PUSH BUTTON MUSHROOM GUARD 30MM T-K ([source](https://www.se.com/us/en/download/document/9001K68_3DCAD/))
-- Source document: 9001K68\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001K68_2D-front.dwg.DXF&p_Doc_Ref=9001K68_3DCAD&p_enDocType=CAD))
-- Source document: 9001K68\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001K68.STEP&p_Doc_Ref=9001K68_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 70 × 70 × 29 mm ([source](https://download.se.com/files?p_File_Name=9001K68.STEP&p_Doc_Ref=9001K68_3DCAD&p_enDocType=CAD))
+- Source document: 9001K68\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-mushroom-guard-30mm-t-k-4b4b926729%3Ase-f9f31f16ceaa8456be30/download?source=1))
+- Source document: 9001K68\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-mushroom-guard-30mm-t-k-4b4b926729%3Ase-380b9c15c73fe85b35f3/download?source=1))
+- Source-model envelope: 70 × 70 × 29 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-mushroom-guard-30mm-t-k-4b4b926729%3Ase-380b9c15c73fe85b35f3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001K68_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001K68_2D-front.dwg.DXF&p_Doc_Ref=9001K68_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-mushroom-guard-30mm-t-k-4b4b926729%3Ase-f9f31f16ceaa8456be30/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-mushroom-guard-30mm-t-k-4b4b926729/se-f9f31f16ceaa8456be30)
 - Redistribution: unknown
 - Original SHA-256: 0ad680945a1eb958893716074e71c0497036f90abf9064de4e07d13e5f41c98d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001K68_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001K68_2D-front.dwg.DXF&p_Doc_Ref=9001K68_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-mushroom-guard-30mm-t-k-4b4b926729%3Ase-f9f31f16ceaa8456be30/download?source=1)
 - Delivery: original; DXF; 85157 bytes
 - Delivery SHA-256: 0ad680945a1eb958893716074e71c0497036f90abf9064de4e07d13e5f41c98d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001K68.STEP&p_Doc_Ref=9001K68_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-mushroom-guard-30mm-t-k-4b4b926729%3Ase-380b9c15c73fe85b35f3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-mushroom-guard-30mm-t-k-4b4b926729/se-380b9c15c73fe85b35f3)
 - Redistribution: unknown
 - Original SHA-256: 2a11b3635dafc678e829d2e1b481cb72e8b5c6b82f14154b137ea9d53bb2671b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001K68_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001K68.STEP&p_Doc_Ref=9001K68_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-mushroom-guard-30mm-t-k-4b4b926729%3Ase-380b9c15c73fe85b35f3/download?source=1)
 - Delivery: original; STEP; 72377 bytes
 - Delivery SHA-256: 2a11b3635dafc678e829d2e1b481cb72e8b5c6b82f14154b137ea9d53bb2671b
 

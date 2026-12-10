@@ -37,9 +37,9 @@ Use the manufacturer configuration named EM3570 Enclosure for Din Ethernet meter
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EM3570 Enclosure for Din Ethernet meter METSEEM35x ([source](https://www.se.com/us/en/download/document/METSEEM3570ENC_3D-CAD/))
-- Source document: METSEEM3570ENC\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEEM3570ENC_2D-front.dxf&p_Doc_Ref=METSEEM3570ENC_3D-CAD&p_enDocType=CAD))
-- Source document: METSEEM3570ENC\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEEM3570ENC_3D-simplified.stp&p_Doc_Ref=METSEEM3570ENC_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 271.2 × 276.8 × 148.1 mm ([source](https://download.se.com/files?p_File_Name=METSEEM3570ENC_3D-simplified.stp&p_Doc_Ref=METSEEM3570ENC_3D-CAD&p_enDocType=CAD))
+- Source document: METSEEM3570ENC\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-enclosure-for-din-ethernet-meter-metseem35x-13c948e504%3Ase-f72088e6bdd99def2e71/download?source=1))
+- Source document: METSEEM3570ENC\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-enclosure-for-din-ethernet-meter-metseem35x-13c948e504%3Ase-992d27d2778d5c6db40a/download?source=1))
+- Source-model envelope: 271.2 × 276.8 × 148.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-enclosure-for-din-ethernet-meter-metseem35x-13c948e504%3Ase-992d27d2778d5c6db40a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEEM3570ENC_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEEM3570ENC_2D-front.dxf&p_Doc_Ref=METSEEM3570ENC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-enclosure-for-din-ethernet-meter-metseem35x-13c948e504%3Ase-f72088e6bdd99def2e71/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3570-enclosure-for-din-ethernet-meter-metseem35x-13c948e504/se-f72088e6bdd99def2e71)
 - Redistribution: unknown
 - Original SHA-256: 855c205eace3d057f026d2bfb4cb98e4481251365b6dfae860998d264efad903
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEEM3570ENC_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEEM3570ENC_2D-front.dxf&p_Doc_Ref=METSEEM3570ENC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-enclosure-for-din-ethernet-meter-metseem35x-13c948e504%3Ase-f72088e6bdd99def2e71/download?source=1)
 - Delivery: original; DXF; 58392 bytes
 - Delivery SHA-256: 855c205eace3d057f026d2bfb4cb98e4481251365b6dfae860998d264efad903
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEEM3570ENC_3D-simplified.stp&p_Doc_Ref=METSEEM3570ENC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-enclosure-for-din-ethernet-meter-metseem35x-13c948e504%3Ase-992d27d2778d5c6db40a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3570-enclosure-for-din-ethernet-meter-metseem35x-13c948e504/se-992d27d2778d5c6db40a)
 - Redistribution: unknown
 - Original SHA-256: 3b1150239effac9f7c0c4c6d431f5a7dbc3f20cbb14393f8f3478657c8a3fb8c
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEEM3570ENC_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEEM3570ENC_3D-simplified.stp&p_Doc_Ref=METSEEM3570ENC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-enclosure-for-din-ethernet-meter-metseem35x-13c948e504%3Ase-992d27d2778d5c6db40a/download?source=1)
 - Delivery: source-bundle; ZIP; 238208 bytes
 - Delivery SHA-256: 65e5c19b11938a9519fb0a3d341fc44bf81775fe06e320405a08b2eb40bca076
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named IRC5 Compact, SxTPU3, 2nd gen, rev00.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: IRC5 Compact, SxTPU3, 2nd gen, rev00 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6213&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107680A6213; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6213&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 121.4 × 299.9 × 202.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6213&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107680A6213; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irc5-compact-sxtpu3-2nd-gen-rev00-54748bb54e%3Aabb-079c639f7963c418d7da/download?source=1))
+- Source-model envelope: 121.4 × 299.9 × 202.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irc5-compact-sxtpu3-2nd-gen-rev00-54748bb54e%3Aabb-079c639f7963c418d7da/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6213&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6213&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irc5-compact-sxtpu3-2nd-gen-rev00-54748bb54e%3Aabb-079c639f7963c418d7da/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-irc5-compact-sxtpu3-2nd-gen-rev00-54748bb54e/abb-079c639f7963c418d7da)
 - Redistribution: unknown
 - Original SHA-256: 4bf3ab9ac6afd93ccb01de04f5017a17482b9703bbf1d0d72c8a9d5456422f8b
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6213&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6213&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irc5-compact-sxtpu3-2nd-gen-rev00-54748bb54e%3Aabb-079c639f7963c418d7da/download?source=1)
 - Delivery: original; ZIP; 2311400 bytes
 - Delivery SHA-256: 4bf3ab9ac6afd93ccb01de04f5017a17482b9703bbf1d0d72c8a9d5456422f8b
 

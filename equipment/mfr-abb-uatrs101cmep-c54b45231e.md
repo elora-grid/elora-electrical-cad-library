@@ -36,7 +36,7 @@ UATRS101CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UATRS101CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS101CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UATRS101CMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS101CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UATRS101CMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS101CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UATRS101CMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatrs101cmep-c54b45231e%3Aabb-a8d6f0313699ad4983cd/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UATRS101CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatrs101cmep-c54b45231e%3Aabb-a8d6f0313699ad4983cd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uatrs101cmep-c54b45231e/abb-a8d6f0313699ad4983cd)
 - Redistribution: unknown
 - Original SHA-256: 7aa0e2e5ea78ea9b6fccd8cbff3965b722d7fbd63adb1970601231a7c634d9d6
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATRS101CMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATRS101CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatrs101cmep-c54b45231e%3Aabb-a8d6f0313699ad4983cd/download?source=1)
 - Delivery: original; PDF; 40996 bytes
 - Delivery SHA-256: 7aa0e2e5ea78ea9b6fccd8cbff3965b722d7fbd63adb1970601231a7c634d9d6
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=PDLP56CV315LEGY_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-swt-socket-surface-ip66-250v-15ax-less-enclosure-heavy-duty-switch-4af0bd0879%3Anative-7b41c85284e0f7dc7e4a56ed-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-comb-swt-socket-surface-ip66-250v-15ax-less-enclosure-heavy-duty-switch-4af0bd0879/native-7b41c85284e0f7dc7e4a56ed-step)
 - Redistribution: unknown
 - Original SHA-256: 7b41c85284e0f7dc7e4a56ed8339db2eabfcbe95e08eff6450f0ab99b5418831
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=PDLP56CV315LEGY_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-swt-socket-surface-ip66-250v-15ax-less-enclosure-heavy-duty-switch-4af0bd0879%3Anative-7b41c85284e0f7dc7e4a56ed-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=PDLP56CV315LEGY_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-swt-socket-surface-ip66-250v-15ax-less-enclosure-heavy-duty-switch-4af0bd0879%3Anative-7b41c85284e0f7dc7e4a56ed-step/download?source=1)
 - Delivery: source-bundle; ZIP; 308712 bytes
 - Delivery SHA-256: f06237911a7af262a8d2c294bee7a0da65cb6dd8e2f72ed69d3e7d45967288e5
 

@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://do1jvmih5t6vs.cloudfront.net/userfiles/ad/documents/schneider_electric_lc1d50a3p7_full_engineering_drawing.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50a3p7%3Anative-249fc0d3d194150ec3896a48-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d50a3p7/native-249fc0d3d194150ec3896a48-pdf)
 - Redistribution: unknown
 - Original SHA-256: 249fc0d3d194150ec3896a48e27d189b0b93612de855419706cfd9b3eeb0dc00
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/ie/en/product/LC1D50A3P7/contactor-tesys-deca-3p3-no-ac3-ac3e-400v-50a-230v-ac-50-60hz-coil-spring-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://do1jvmih5t6vs.cloudfront.net/userfiles/ad/documents/schneider_electric_lc1d50a3p7_full_engineering_drawing.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50a3p7%3Anative-249fc0d3d194150ec3896a48-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/ie/en/product/LC1D50A3P7/contactor-tesys-deca-3p3-no-ac3-ac3e-400v-50a-230v-ac-50-60hz-coil-spring-terminals/)
 - Delivery: original; PDF; 46814 bytes
 - Delivery SHA-256: 249fc0d3d194150ec3896a48e27d189b0b93612de855419706cfd9b3eeb0dc00

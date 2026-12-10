@@ -36,7 +36,7 @@ Use the manufacturer configuration named 140G-M EXT3.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 140G-M EXT3 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 209.5 × 153.8 × 454.8 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-M-EXT3-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 209.5 × 153.8 × 454.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-m-ext3-cea1f58190%3Anhp-194760/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-M-EXT3-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-m-ext3-cea1f58190%3Anhp-194760/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-140g-m-ext3-cea1f58190/nhp-194760)
 - Redistribution: unknown
 - Original SHA-256: 5e66845618149fc02b6729d8d4df39119e0a03b347818bf7791aea7ed02bf7cc
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:21:20.388013+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-M-EXT3-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-m-ext3-cea1f58190%3Anhp-194760/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-M-EXT3-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-m-ext3-cea1f58190%3Anhp-194760/download?source=1)
 - Delivery: original; ZIP; 2316333 bytes
 - Delivery SHA-256: 5e66845618149fc02b6729d8d4df39119e0a03b347818bf7791aea7ed02bf7cc
 

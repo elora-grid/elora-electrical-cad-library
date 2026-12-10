@@ -2,7 +2,7 @@
 
 Eaton DILM12-XDSB0/5 — Three-phase busbar link for 5 DILM7-12. Retained manufacturer CAD files and drawings for busbar design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-240086) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-240086.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-240086.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-240086) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-240086.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-240086.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-240086)
 
 - Category: Busbar & distribution
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 240086 ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Manufacturer type: DILM12-XDSB0/5 ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
+- Manufacturer reference: 240086 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-240086))
+- Manufacturer type: DILM12-XDSB0/5 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-240086))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-240086))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dilm12\_xdsb0\_5.stp to place the original solid geometry in your 3D assembl
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-240086)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dilm12_xdsb0_5.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-240086%3Anative-99a7a04d195e29c8ec38f366-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-240086/native-99a7a04d195e29c8ec38f366-step)
 - Redistribution: unknown
 - Original SHA-256: 99a7a04d195e29c8ec38f3668627b4c4fcfe3107d3d4718ee6f85669d31bfff3
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dilm12_xdsb0_5.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-240086%3Anative-99a7a04d195e29c8ec38f366-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dilm12_xdsb0_5.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-240086%3Anative-99a7a04d195e29c8ec38f366-step/download?source=1)
 - Delivery: source-bundle; ZIP; 99447 bytes
 - Delivery SHA-256: c06f66598f827d244f77351f06bad5ac6e949ab19274741c4b1b8470f8a8875c
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-busbar-mcad-drawings-dilm12-xdsb0-5.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-240086%3Anative-c15262f08dc4e67d8a62690e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-240086/native-c15262f08dc4e67d8a62690e-dwg)
 - Redistribution: unknown
 - Original SHA-256: c15262f08dc4e67d8a62690e2bddb022c90e2dc73432f2458d276fc58a15ad14
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-busbar-mcad-drawings-dilm12-xdsb0-5.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-240086%3Anative-c15262f08dc4e67d8a62690e-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-busbar-mcad-drawings-dilm12-xdsb0-5.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-240086%3Anative-c15262f08dc4e67d8a62690e-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 442730 bytes
 - Delivery SHA-256: 60129f7d1487fdc00fe101ec9eaf586888cda334b7531267f8c7b0632ab8b294
 

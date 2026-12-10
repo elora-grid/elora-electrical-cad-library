@@ -34,7 +34,7 @@ Use the manufacturer configuration named MPS NQ 400A MAX MAIN BREAKER INTERIOR (
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MPS NQ 400A MAX MAIN BREAKER INTERIOR (FULL HEIGHT) 400A VMB 30,42,54 CKTS ([source](https://www.se.com/us/en/download/document/PBA581/))
-- Source document: PBA581; revision 1.2 ([source](https://download.se.com/files?p_File_Name=PBA581.dxf&p_Doc_Ref=PBA581&p_enDocType=CAD))
+- Source document: PBA581; revision 1.2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mps-nq-400a-max-main-breaker-interior-full-height-400a-vmb-30-42-54-ckts-b31f8c84d3%3Ase-27a23f71baff42297e66/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=PBA581.dxf&p_Doc_Ref=PBA581&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mps-nq-400a-max-main-breaker-interior-full-height-400a-vmb-30-42-54-ckts-b31f8c84d3%3Ase-27a23f71baff42297e66/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mps-nq-400a-max-main-breaker-interior-full-height-400a-vmb-30-42-54-ckts-b31f8c84d3/se-27a23f71baff42297e66)
 - Redistribution: unknown
 - Original SHA-256: 6eadf065025c4cd1bb375228ac85833f714a3021a44aced32af675e23c89ecea
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PBA581/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PBA581.dxf&p_Doc_Ref=PBA581&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mps-nq-400a-max-main-breaker-interior-full-height-400a-vmb-30-42-54-ckts-b31f8c84d3%3Ase-27a23f71baff42297e66/download?source=1)
 - Delivery: source-bundle; ZIP; 64053 bytes
 - Delivery SHA-256: 59423482048d2b86ed91a15eda22e5b46d8f603ff7ba210a1185cdc363341b69
 

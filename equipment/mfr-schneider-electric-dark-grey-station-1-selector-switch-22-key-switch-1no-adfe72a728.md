@@ -36,9 +36,9 @@ Use the manufacturer configuration named Dark grey station - 1 selector switch �
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Dark grey station - 1 selector switch Ø22 key switch 1NO ([source](https://www.se.com/us/en/download/document/MCADID0002092_3D-CAD/))
-- Source document: MCADID0002092\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002092_2D-front.dxf&p_Doc_Ref=MCADID0002092_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002092\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002092_3D-simplified.stp&p_Doc_Ref=MCADID0002092_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 68 × 83.5 × 68 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002092_3D-simplified.stp&p_Doc_Ref=MCADID0002092_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002092\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-selector-switch-22-key-switch-1no-adfe72a728%3Ase-91c68d89b554e4ccea3f/download?source=1))
+- Source document: MCADID0002092\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-selector-switch-22-key-switch-1no-adfe72a728%3Ase-7a8d44fce4281b199a87/download?source=1))
+- Source-model envelope: 68 × 83.5 × 68 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-selector-switch-22-key-switch-1no-adfe72a728%3Ase-7a8d44fce4281b199a87/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002092_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002092_2D-front.dxf&p_Doc_Ref=MCADID0002092_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-selector-switch-22-key-switch-1no-adfe72a728%3Ase-91c68d89b554e4ccea3f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dark-grey-station-1-selector-switch-22-key-switch-1no-adfe72a728/se-91c68d89b554e4ccea3f)
 - Redistribution: unknown
 - Original SHA-256: bb59e0e05f0772c12caf09b84b099607a5d5ef1794ca2571f004c291b129fad8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002092_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002092_2D-front.dxf&p_Doc_Ref=MCADID0002092_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-selector-switch-22-key-switch-1no-adfe72a728%3Ase-91c68d89b554e4ccea3f/download?source=1)
 - Delivery: original; DXF; 37058 bytes
 - Delivery SHA-256: bb59e0e05f0772c12caf09b84b099607a5d5ef1794ca2571f004c291b129fad8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002092_3D-simplified.stp&p_Doc_Ref=MCADID0002092_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-selector-switch-22-key-switch-1no-adfe72a728%3Ase-7a8d44fce4281b199a87/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dark-grey-station-1-selector-switch-22-key-switch-1no-adfe72a728/se-7a8d44fce4281b199a87)
 - Redistribution: unknown
 - Original SHA-256: 6a4e2493bf6b6e6ccdf2a6bc3c19171fee8efedc0cbedb7ade6916128cfc17fb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002092_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002092_3D-simplified.stp&p_Doc_Ref=MCADID0002092_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-selector-switch-22-key-switch-1no-adfe72a728%3Ase-7a8d44fce4281b199a87/download?source=1)
 - Delivery: source-bundle; ZIP; 143737 bytes
 - Delivery SHA-256: 779473fbfcc1f8f4d7104a5f5f688fdba55621e566f70c0135faf1d7c18a25fc
 

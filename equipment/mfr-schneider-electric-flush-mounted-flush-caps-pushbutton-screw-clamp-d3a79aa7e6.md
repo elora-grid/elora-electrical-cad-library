@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted flush caps pushbutton scr
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted flush caps pushbutton screw clamp ([source](https://www.se.com/us/en/download/document/MCADID0002180_3D-CAD/))
-- Source document: MCADID0002180\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002180_2D-front.dxf&p_Doc_Ref=MCADID0002180_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002180\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002180_3D-simplified.stp&p_Doc_Ref=MCADID0002180_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 41.2 × 54.3 × 36.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002180_3D-simplified.stp&p_Doc_Ref=MCADID0002180_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002180\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-screw-clamp-d3a79aa7e6%3Ase-003edc67caa77a7005f0/download?source=1))
+- Source document: MCADID0002180\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-screw-clamp-d3a79aa7e6%3Ase-e0182a125072f5382fad/download?source=1))
+- Source-model envelope: 41.2 × 54.3 × 36.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-screw-clamp-d3a79aa7e6%3Ase-e0182a125072f5382fad/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002180_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002180_2D-front.dxf&p_Doc_Ref=MCADID0002180_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-screw-clamp-d3a79aa7e6%3Ase-003edc67caa77a7005f0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-screw-clamp-d3a79aa7e6/se-003edc67caa77a7005f0)
 - Redistribution: unknown
 - Original SHA-256: ac3268ac00330ba40b6050332c24946a235c2bb38f9708eee1dd6eda9fcc9aba
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002180_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002180_2D-front.dxf&p_Doc_Ref=MCADID0002180_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-screw-clamp-d3a79aa7e6%3Ase-003edc67caa77a7005f0/download?source=1)
 - Delivery: source-bundle; ZIP; 26938 bytes
 - Delivery SHA-256: 5f63198879d945e606c4998e509f7f163b968f570e9eca976caf66eb5b538e6f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002180_3D-simplified.stp&p_Doc_Ref=MCADID0002180_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-screw-clamp-d3a79aa7e6%3Ase-e0182a125072f5382fad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-screw-clamp-d3a79aa7e6/se-e0182a125072f5382fad)
 - Redistribution: unknown
 - Original SHA-256: d7a18b6a037449c7a43211f8ba7abdeb0dda8326d9ff3931f957747aa717fafa
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002180_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002180_3D-simplified.stp&p_Doc_Ref=MCADID0002180_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-screw-clamp-d3a79aa7e6%3Ase-e0182a125072f5382fad/download?source=1)
 - Delivery: source-bundle; ZIP; 755062 bytes
 - Delivery SHA-256: d2c47ac7979d6692a5a2046f122bf5324789d3a79013dcca5d39bd004213e869
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Explosive atmosphere - LED pilot light 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Explosive atmosphere - LED pilot light 24 240V ([source](https://www.se.com/us/en/download/document/MCADID0002130_3D-CAD/))
-- Source document: MCADID0002130\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002130_2D-front.dxf&p_Doc_Ref=MCADID0002130_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002130\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002130_3D-simplified.stp&p_Doc_Ref=MCADID0002130_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 46.3 × 70.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002130_3D-simplified.stp&p_Doc_Ref=MCADID0002130_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002130\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-led-pilot-light-24-240v-f829327873%3Ase-9891d792ff8bc9fd0bad/download?source=1))
+- Source document: MCADID0002130\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-led-pilot-light-24-240v-f829327873%3Ase-bb77b7c4804a4a92ac94/download?source=1))
+- Source-model envelope: 29.9 × 46.3 × 70.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-led-pilot-light-24-240v-f829327873%3Ase-bb77b7c4804a4a92ac94/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002130_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002130_2D-front.dxf&p_Doc_Ref=MCADID0002130_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-led-pilot-light-24-240v-f829327873%3Ase-9891d792ff8bc9fd0bad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-led-pilot-light-24-240v-f829327873/se-9891d792ff8bc9fd0bad)
 - Redistribution: unknown
 - Original SHA-256: 8bb1faa74030dd78d0c5573ff435e9e221f4d790009f9675aa9bc3cb3b86a579
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002130_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002130_2D-front.dxf&p_Doc_Ref=MCADID0002130_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-led-pilot-light-24-240v-f829327873%3Ase-9891d792ff8bc9fd0bad/download?source=1)
 - Delivery: original; DXF; 35931 bytes
 - Delivery SHA-256: 8bb1faa74030dd78d0c5573ff435e9e221f4d790009f9675aa9bc3cb3b86a579
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002130_3D-simplified.stp&p_Doc_Ref=MCADID0002130_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-led-pilot-light-24-240v-f829327873%3Ase-bb77b7c4804a4a92ac94/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-led-pilot-light-24-240v-f829327873/se-bb77b7c4804a4a92ac94)
 - Redistribution: unknown
 - Original SHA-256: 90aabeb76e1f47bdd01167ec87c65ad11a7fda2e7d36aa5141667da920b760bf
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002130_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002130_3D-simplified.stp&p_Doc_Ref=MCADID0002130_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-led-pilot-light-24-240v-f829327873%3Ase-bb77b7c4804a4a92ac94/download?source=1)
 - Delivery: source-bundle; ZIP; 150646 bytes
 - Delivery SHA-256: a4b6604caa441ccf337b4570238ec4ba0f40130075f6e6b3459ac15aed93af64
 

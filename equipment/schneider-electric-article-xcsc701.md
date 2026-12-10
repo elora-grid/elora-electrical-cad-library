@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003599_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsc701%3Anative-b0a98d027ca61d6f510ec645-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsc701/native-b0a98d027ca61d6f510ec645-step)
 - Redistribution: unknown
 - Original SHA-256: b0a98d027ca61d6f510ec64520dd53e6d3b31568f052d429bae948e3963ca7db
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSC701)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003599_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsc701%3Anative-b0a98d027ca61d6f510ec645-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSC701)
 - Delivery: original; STEP; 727375 bytes
 - Delivery SHA-256: b0a98d027ca61d6f510ec64520dd53e6d3b31568f052d429bae948e3963ca7db
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCSB501-TO-801_CAD2D-MECHANICAL_SIDE?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsc701%3Anative-20e2ccf7c10d46108432b149-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsc701/native-20e2ccf7c10d46108432b149-dwg)
 - Redistribution: unknown
 - Original SHA-256: 20e2ccf7c10d46108432b149efdb7a2c4ea970fc6d32af8b626bc84d761627dd
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSC701)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCSB501-TO-801_CAD2D-MECHANICAL_SIDE?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsc701%3Anative-20e2ccf7c10d46108432b149-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSC701)
 - Delivery: original; DWG; 51467 bytes
 - Delivery SHA-256: 20e2ccf7c10d46108432b149efdb7a2c4ea970fc6d32af8b626bc84d761627dd
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCSB501-TO-801_CAD2D-MECHANICAL_FRONT?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsc701%3Anative-5d9ff1439d4c3ac4f200df13-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsc701/native-5d9ff1439d4c3ac4f200df13-dwg)
 - Redistribution: unknown
 - Original SHA-256: 5d9ff1439d4c3ac4f200df13f013e261aa94ef2bdd40d2fefbbbeacddec16361
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSC701)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCSB501-TO-801_CAD2D-MECHANICAL_FRONT?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsc701%3Anative-5d9ff1439d4c3ac4f200df13-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSC701)
 - Delivery: original; DWG; 70498 bytes
 - Delivery SHA-256: 5d9ff1439d4c3ac4f200df13f013e261aa94ef2bdd40d2fefbbbeacddec16361

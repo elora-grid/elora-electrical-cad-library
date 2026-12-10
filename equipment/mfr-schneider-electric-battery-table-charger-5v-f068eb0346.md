@@ -36,8 +36,8 @@ Use the manufacturer configuration named BATTERY TABLE CHARGER 5V.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BATTERY TABLE CHARGER 5V ([source](https://www.se.com/us/en/download/document/ZARC703_3DCAD/))
-- Source document: ZARC703\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=ZARC703_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 136 × 26.3 × 89.4 mm ([source](https://download.se.com/files?p_Doc_Ref=ZARC703_3DCAD&p_enDocType=CAD))
+- Source document: ZARC703\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-battery-table-charger-5v-f068eb0346%3Ase-f17a46db624041b17316/download?source=1))
+- Source-model envelope: 136 × 26.3 × 89.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-battery-table-charger-5v-f068eb0346%3Ase-f17a46db624041b17316/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZARC703_3DCAD/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZARC703_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-battery-table-charger-5v-f068eb0346%3Ase-f17a46db624041b17316/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-battery-table-charger-5v-f068eb0346/se-f17a46db624041b17316)
 - Redistribution: unknown
 - Original SHA-256: 6d5d8783deb0e8fe3fa70527ee582ddb0d305b07c1357fd2268b4cecb0cc8e44
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZARC703_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZARC703_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-battery-table-charger-5v-f068eb0346%3Ase-f17a46db624041b17316/download?source=1)
 - Delivery: source-bundle; ZIP; 565222 bytes
 - Delivery SHA-256: 1809d701f015773f56db0d87458a312f9d14edf7e3cd71407de1f959688b01b1
 

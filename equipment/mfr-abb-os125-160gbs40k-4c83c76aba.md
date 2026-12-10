@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GBS40N1K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gbs40k-4c83c76aba%3Anative-26c71f5e1ba629d68ec9987a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os125-160gbs40k-4c83c76aba/native-26c71f5e1ba629d68ec9987a-step)
 - Redistribution: unknown
 - Original SHA-256: 26c71f5e1ba629d68ec9987a676e43eb1ada0d2e269ee97ef14670bb93d3e9dc
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GBS40N1K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gbs40k-4c83c76aba%3Anative-26c71f5e1ba629d68ec9987a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GBS40N1K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gbs40k-4c83c76aba%3Anative-26c71f5e1ba629d68ec9987a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1981208 bytes
 - Delivery SHA-256: 8ef65e41a3d4a1548252d0066ab047b06cd4cbbd80a594fbdb5b5a854119538f
 

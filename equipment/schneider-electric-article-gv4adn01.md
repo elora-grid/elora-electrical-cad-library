@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004030_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv4adn01%3Anative-2f19bd24325f9db2ddf21710-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-gv4adn01/native-2f19bd24325f9db2ddf21710-zip)
 - Redistribution: unknown
 - Original SHA-256: 2f19bd24325f9db2ddf217102a5a58344aa116410e75b4a446f7afcfd368bcdc
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/GV4ADN01/rotary-handle-tesys-gv4-direct-fixed-black-ip54/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004030_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv4adn01%3Anative-2f19bd24325f9db2ddf21710-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/GV4ADN01/rotary-handle-tesys-gv4-direct-fixed-black-ip54/)
 - Delivery: original; ZIP; 265686 bytes
 - Delivery SHA-256: 2f19bd24325f9db2ddf217102a5a58344aa116410e75b4a446f7afcfd368bcdc

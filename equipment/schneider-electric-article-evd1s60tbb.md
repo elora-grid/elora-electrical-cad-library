@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=EVD1S60TBB_3D-simplified)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evd1s60tbb%3Anative-21aa58e2219d3f7b9003aa70-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-evd1s60tbb/native-21aa58e2219d3f7b9003aa70-dxf)
 - Redistribution: unknown
 - Original SHA-256: 21aa58e2219d3f7b9003aa70ba1f157f69fd78012f126a95ab86dc9b74b4fa93
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/EVD1S60TBB/fast-charging-station-evlink-pro-dc-60kw-wallbox-ccs2-%2B-ccs2-connectors-3-6m-cable-range-with-cable-management-system/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVD1S60TBB_3D-simplified)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evd1s60tbb%3Anative-21aa58e2219d3f7b9003aa70-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/EVD1S60TBB/fast-charging-station-evlink-pro-dc-60kw-wallbox-ccs2-%2B-ccs2-connectors-3-6m-cable-range-with-cable-management-system/)
 - Delivery: original; DXF; 215717 bytes
 - Delivery SHA-256: 21aa58e2219d3f7b9003aa70ba1f157f69fd78012f126a95ab86dc9b74b4fa93

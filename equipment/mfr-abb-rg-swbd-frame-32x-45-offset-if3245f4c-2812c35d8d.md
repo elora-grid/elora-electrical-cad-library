@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088046D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-32x-45-offset-if3245f4c-2812c35d8d%3Anative-8976ee6d091f863d19ed5a43-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-32x-45-offset-if3245f4c-2812c35d8d/native-8976ee6d091f863d19ed5a43-step)
 - Redistribution: unknown
 - Original SHA-256: 8976ee6d091f863d19ed5a43e347a67d583f793846be40dc8904220fa742a559
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088046D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-32x-45-offset-if3245f4c-2812c35d8d%3Anative-8976ee6d091f863d19ed5a43-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088046D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-32x-45-offset-if3245f4c-2812c35d8d%3Anative-8976ee6d091f863d19ed5a43-step/download?source=1)
 - Delivery: source-bundle; ZIP; 785243 bytes
 - Delivery SHA-256: 091fde4bfdd43d3d930d968def1670612fc4bb51935f0537e6cab12baed6552b
 

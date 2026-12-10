@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference mvr-m257-data-sheet-4921240673-br.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/4f0g3dp3/mvr-m257-data-sheet-4921240673-br.pdf?rnd=134243570929730000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-mvr-m257-data-sheet-4921240673-br/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: cf26926fac0a313db8ebbd748d00c5293dcd4b88dc530e85172a0aab5a840347
@@ -102,14 +102,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:22Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/4f0g3dp3/mvr-m257-data-sheet-4921240673-br.pdf?rnd=134243570929730000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-mvr-m257-data-sheet-4921240673-br/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### option-d-arc-protection-4189341408-uk.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference option-d-arc-protection-4189341408-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/rf3dufme/option-d-arc-protection-4189341408-uk.pdf?rnd=134342049651870000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-mvr-200-318a9c4be2%3A34d70cec9b878c17eb36/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 34d70cec9b878c17eb3617261ae4de86a0541a71b29cf1afa72dad7343eec398
@@ -117,14 +117,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:25Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/rf3dufme/option-d-arc-protection-4189341408-uk.pdf?rnd=134342049651870000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-mvr-200-318a9c4be2%3A34d70cec9b878c17eb36/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### mvr-21x-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference mvr-21x-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/5eabfx1y/mvr-21x-3d-step-file.stp?rnd=133825319270730000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-mvr-200-318a9c4be2%3A0c0f180e42accae77260/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0c0f180e42accae77260dda923a74a59450bcdad7285dd37ed42a19807b38a7c
@@ -132,14 +132,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:53:12Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/5eabfx1y/mvr-21x-3d-step-file.stp?rnd=133825319270730000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-mvr-200-318a9c4be2%3A0c0f180e42accae77260/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### mvr-21x-2d-cad-drawing.dwg
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference mvr-21x-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/05clhnzn/mvr-21x-2d-cad-drawing.dwg?rnd=133825316370770000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-mvr-200-318a9c4be2%3A9dce69710bd486efd762/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9dce69710bd486efd762c113c9217eeab72ea70be6532bcbd42817b79451de83
@@ -147,14 +147,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:28Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/05clhnzn/mvr-21x-2d-cad-drawing.dwg?rnd=133825316370770000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-mvr-200-318a9c4be2%3A9dce69710bd486efd762/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### mvr-200-series-autocad-dimensions-and-faceplates.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference mvr-200-series-autocad-dimensions-and-faceplates.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/qpzdwnwk/mvr-200-series-autocad-dimensions-and-faceplates.zip?rnd=133680331568830000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-mvr-200-318a9c4be2%3Ad66affea344c357fb41e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d66affea344c357fb41e4d2b5cc4938878e2627ee6c7d28badc4eaa8be63720a
@@ -162,7 +162,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:25Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/qpzdwnwk/mvr-200-series-autocad-dimensions-and-faceplates.zip?rnd=133680331568830000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-mvr-200-318a9c4be2%3Ad66affea344c357fb41e/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

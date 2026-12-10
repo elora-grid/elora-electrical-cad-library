@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 9AKK106103A4766
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4766&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t1-4-pole-iges-file-9ce08162be%3A2bd21056c7ffb643b286/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-t1-4-pole-iges-file-9ce08162be/2bd21056c7ffb643b286)
 - Redistribution: unknown
 - Original SHA-256: 2bd21056c7ffb643b286b445e7e91ab83c84bf0a250527053646f45eefd6ecc2
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:31Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4766&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-t1-4-pole-iges-file-9ce08162be%3A2bd21056c7ffb643b286/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4766&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-t1-4-pole-iges-file-9ce08162be%3A2bd21056c7ffb643b286/download?source=1)
 - Delivery: original; PDF; 121957 bytes
 - Delivery SHA-256: 2bd21056c7ffb643b286b445e7e91ab83c84bf0a250527053646f45eefd6ecc2
 

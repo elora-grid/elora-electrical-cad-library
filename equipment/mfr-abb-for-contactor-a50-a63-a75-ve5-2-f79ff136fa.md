@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307796.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactor-a50-a63-a75-ve5-2-f79ff136fa%3Anative-05ef9d8233c91258da1de1cf-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-contactor-a50-a63-a75-ve5-2-f79ff136fa/native-05ef9d8233c91258da1de1cf-dxf)
 - Redistribution: unknown
 - Original SHA-256: 05ef9d8233c91258da1de1cf422ff250975e3b95da965df217565470b5149992
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307796.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactor-a50-a63-a75-ve5-2-f79ff136fa%3Anative-05ef9d8233c91258da1de1cf-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307796.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactor-a50-a63-a75-ve5-2-f79ff136fa%3Anative-05ef9d8233c91258da1de1cf-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 195975 bytes
 - Delivery SHA-256: 568919b84f40e1dd8eb6f3a7f8756627370f4f8ac951ee84f78c6fbecea8d9ef
 

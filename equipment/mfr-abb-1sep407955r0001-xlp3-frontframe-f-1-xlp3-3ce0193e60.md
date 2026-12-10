@@ -36,8 +36,8 @@ Use the manufacturer configuration named 1SEP407955R0001 XLP3 Frontframe f/1 XLP
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1SEP407955R0001 XLP3 Frontframe f/1 XLP3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0744&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108467A0744; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0744&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 430 × 1.5 × 309.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0744&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108467A0744; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep407955r0001-xlp3-frontframe-f-1-xlp3-3ce0193e60%3Aabb-c68b77a7e97145ad855d/download?source=1))
+- Source-model envelope: 430 × 1.5 × 309.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep407955r0001-xlp3-frontframe-f-1-xlp3-3ce0193e60%3Aabb-c68b77a7e97145ad855d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0744&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0744&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep407955r0001-xlp3-frontframe-f-1-xlp3-3ce0193e60%3Aabb-c68b77a7e97145ad855d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep407955r0001-xlp3-frontframe-f-1-xlp3-3ce0193e60/abb-c68b77a7e97145ad855d)
 - Redistribution: unknown
 - Original SHA-256: 2ea8e560c48d8021b712c7e707c122415fae4314fdb05ba882513f8eb3cd9bba
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0744&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A0744&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep407955r0001-xlp3-frontframe-f-1-xlp3-3ce0193e60%3Aabb-c68b77a7e97145ad855d/download?source=1)
 - Delivery: original; STEP; 89888 bytes
 - Delivery SHA-256: 2ea8e560c48d8021b712c7e707c122415fae4314fdb05ba882513f8eb3cd9bba
 

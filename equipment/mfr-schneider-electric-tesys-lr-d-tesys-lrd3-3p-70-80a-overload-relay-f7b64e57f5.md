@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys LR.D - TeSys LRD3 - 3P - 70…80A
 
 - Manufacturer drawing identity: TeSys LR.D - TeSys LRD3 - 3P - 70…80A - overload relay ([source](https://www.se.com/us/en/download/document/MCADPD0004679_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004679_3D-CAD/))
-- Source document: MCADPD0004679\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004679_2D-front.dxf&p_Doc_Ref=MCADPD0004679_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004679\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004679_3D-simplified.stp&p_Doc_Ref=MCADPD0004679_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54.8 × 98.8 × 115.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004679_3D-simplified.stp&p_Doc_Ref=MCADPD0004679_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004679\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-tesys-lrd3-3p-70-80a-overload-relay-f7b64e57f5%3Ase-4c4db6ac0c9e1071a975/download?source=1))
+- Source document: MCADPD0004679\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-tesys-lrd3-3p-70-80a-overload-relay-f7b64e57f5%3Ase-eebbc522ef579ef4872e/download?source=1))
+- Source-model envelope: 54.8 × 98.8 × 115.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-tesys-lrd3-3p-70-80a-overload-relay-f7b64e57f5%3Ase-eebbc522ef579ef4872e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004679_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004679_2D-front.dxf&p_Doc_Ref=MCADPD0004679_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-tesys-lrd3-3p-70-80a-overload-relay-f7b64e57f5%3Ase-4c4db6ac0c9e1071a975/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr-d-tesys-lrd3-3p-70-80a-overload-relay-f7b64e57f5/se-4c4db6ac0c9e1071a975)
 - Redistribution: unknown
 - Original SHA-256: c0a5881921cc21f47413cf186c7a0fef438245e4770c79a108c00eea0c40a40f
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004679_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004679_2D-front.dxf&p_Doc_Ref=MCADPD0004679_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-tesys-lrd3-3p-70-80a-overload-relay-f7b64e57f5%3Ase-4c4db6ac0c9e1071a975/download?source=1)
 - Delivery: original; DXF; 61238 bytes
 - Delivery SHA-256: c0a5881921cc21f47413cf186c7a0fef438245e4770c79a108c00eea0c40a40f
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004679_3D-simplified.stp&p_Doc_Ref=MCADPD0004679_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-tesys-lrd3-3p-70-80a-overload-relay-f7b64e57f5%3Ase-eebbc522ef579ef4872e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr-d-tesys-lrd3-3p-70-80a-overload-relay-f7b64e57f5/se-eebbc522ef579ef4872e)
 - Redistribution: unknown
 - Original SHA-256: 39eb522b5b3a28e20e0ca64baa5671011338f9f91028e8d28001d8e63aada77b
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004679_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004679_3D-simplified.stp&p_Doc_Ref=MCADPD0004679_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-tesys-lrd3-3p-70-80a-overload-relay-f7b64e57f5%3Ase-eebbc522ef579ef4872e/download?source=1)
 - Delivery: source-bundle; ZIP; 158212 bytes
 - Delivery SHA-256: 730fd2e64e2b0b12b9828702413a97caa4d174bfd32d12d859d89812b28f2d61
 

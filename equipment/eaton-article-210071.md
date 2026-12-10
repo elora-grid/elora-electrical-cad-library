@@ -2,7 +2,7 @@
 
 Eaton Z5-100/FF250 — Overload relay, Ir= 70 - 100 A, 1 N/O, 1 N/C, For use with: DILM250. Retained manufacturer CAD files and drawings for protection design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-210071) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-210071.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-210071.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/2e69803f-30ab-4249-b2d8-4c7455be1dc9/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-210071) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-210071.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-210071.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-210071)
 
 - Category: Protection & metering
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 210071 ([source](https://ecat.eaton.com/downloads/2e69803f-30ab-4249-b2d8-4c7455be1dc9/cad_files_001.zip))
-- Manufacturer type: Z5-100/FF250 ([source](https://ecat.eaton.com/downloads/2e69803f-30ab-4249-b2d8-4c7455be1dc9/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/2e69803f-30ab-4249-b2d8-4c7455be1dc9/cad_files_001.zip))
+- Manufacturer reference: 210071 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-210071))
+- Manufacturer type: Z5-100/FF250 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-210071))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-210071))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use z5\_ff250.stp to place the original solid geometry in your 3D assembly. The 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/2e69803f-30ab-4249-b2d8-4c7455be1dc9/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/2e69803f-30ab-4249-b2d8-4c7455be1dc9/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-210071)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/z5_ff250.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-210071%3Anative-16ef7e9fc19ddfab9f4c0d07-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-210071/native-16ef7e9fc19ddfab9f4c0d07-step)
 - Redistribution: unknown
 - Original SHA-256: 16ef7e9fc19ddfab9f4c0d0771d901cceaff94638edfbd34567ff3d5f2ba9a33
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/z5_ff250.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-210071%3Anative-16ef7e9fc19ddfab9f4c0d07-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/z5_ff250.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-210071%3Anative-16ef7e9fc19ddfab9f4c0d07-step/download?source=1)
 - Delivery: source-bundle; ZIP; 170366 bytes
 - Delivery SHA-256: a6a9aa33956ecb51b79694269aa5c5b308a1ae8883e16a5519be73157be62a5d
 

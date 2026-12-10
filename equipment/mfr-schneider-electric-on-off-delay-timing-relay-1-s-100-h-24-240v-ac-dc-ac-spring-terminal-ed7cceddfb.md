@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001738_2D-front.dxf&p_Doc_Ref=MCADID0001738_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-on-off-delay-timing-relay-1-s-100-h-24-240v-ac-dc-ac-spring-terminal-ed7cceddfb%3Anative-2c73c9bd9ce3d740558da008-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-on-off-delay-timing-relay-1-s-100-h-24-240v-ac-dc-ac-spring-terminal-ed7cceddfb/native-2c73c9bd9ce3d740558da008-dxf)
 - Redistribution: unknown
 - Original SHA-256: 2c73c9bd9ce3d740558da008863b272d47ae8709e6ace3d562d6769da25c3423
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001738_2D-front.dxf&p_Doc_Ref=MCADID0001738_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-on-off-delay-timing-relay-1-s-100-h-24-240v-ac-dc-ac-spring-terminal-ed7cceddfb%3Anative-2c73c9bd9ce3d740558da008-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001738_2D-front.dxf&p_Doc_Ref=MCADID0001738_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-on-off-delay-timing-relay-1-s-100-h-24-240v-ac-dc-ac-spring-terminal-ed7cceddfb%3Anative-2c73c9bd9ce3d740558da008-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 23585 bytes
 - Delivery SHA-256: 495de7b9a50064fca73abd8dc459da4dcf24f69e44f9ece9aeff4aca57c8bb10
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001738_3D-simplified.stp&p_Doc_Ref=MCADID0001738_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-on-off-delay-timing-relay-1-s-100-h-24-240v-ac-dc-ac-spring-terminal-ed7cceddfb%3Anative-109f71f60e3241355505b54f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-on-off-delay-timing-relay-1-s-100-h-24-240v-ac-dc-ac-spring-terminal-ed7cceddfb/native-109f71f60e3241355505b54f-step)
 - Redistribution: unknown
 - Original SHA-256: 109f71f60e3241355505b54fdf2e11e616d8af09e4e48c6d75c3a1485622bf2e
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001738_3D-simplified.stp&p_Doc_Ref=MCADID0001738_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-on-off-delay-timing-relay-1-s-100-h-24-240v-ac-dc-ac-spring-terminal-ed7cceddfb%3Anative-109f71f60e3241355505b54f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001738_3D-simplified.stp&p_Doc_Ref=MCADID0001738_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-on-off-delay-timing-relay-1-s-100-h-24-240v-ac-dc-ac-spring-terminal-ed7cceddfb%3Anative-109f71f60e3241355505b54f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1256979 bytes
 - Delivery SHA-256: 3006f78c7a6ea3a7357d5528232716abf87e58a901a6c1fcdbf387acbdb69c90
 

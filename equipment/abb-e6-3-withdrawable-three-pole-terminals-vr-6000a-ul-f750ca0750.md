@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1321
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1321&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-withdrawable-three-pole-terminals-vr-6000a-ul-f750ca0750%3A21fd046c01386319d8c6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e6-3-withdrawable-three-pole-terminals-vr-6000a-ul-f750ca0750/21fd046c01386319d8c6)
 - Redistribution: unknown
 - Original SHA-256: 21fd046c01386319d8c680c90b3e9434517a31068db1be48d14630ee61cf02d8
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:54:05Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1321&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-withdrawable-three-pole-terminals-vr-6000a-ul-f750ca0750%3A21fd046c01386319d8c6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1321&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-withdrawable-three-pole-terminals-vr-6000a-ul-f750ca0750%3A21fd046c01386319d8c6/download?source=1)
 - Delivery: original; PDF; 4426937 bytes
 - Delivery SHA-256: 21fd046c01386319d8c680c90b3e9434517a31068db1be48d14630ee61cf02d8
 

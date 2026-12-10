@@ -37,7 +37,7 @@ OS1250D30K, dxf-file, 1SCC318416F0201.dxf
 
 - Manufacturer configuration: OS1250D30K, dxf-file, 1SCC318416F0201.dxf ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318416F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS1250D30K ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318416F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318416F0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318416F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318416F0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250d30k-c27c56c7bb%3Aabb-bf73b679c623ba239df7/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318416F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250d30k-c27c56c7bb%3Aabb-bf73b679c623ba239df7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os1250d30k-c27c56c7bb/abb-bf73b679c623ba239df7)
 - Redistribution: unknown
 - Original SHA-256: 7670a11fa65c7bd758475173fbe4375ec29c4880e20de7b2a63fa590793464ce
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318416F0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318416F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250d30k-c27c56c7bb%3Aabb-bf73b679c623ba239df7/download?source=1)
 - Delivery: source-bundle; ZIP; 805380 bytes
 - Delivery SHA-256: fb522fe0f468dc688453080f6d78d766e200da5834260a9737eb0cfa721e8646
 

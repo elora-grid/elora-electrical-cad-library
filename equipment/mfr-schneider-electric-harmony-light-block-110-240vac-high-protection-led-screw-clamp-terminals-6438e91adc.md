@@ -36,9 +36,9 @@ Use the manufacturer configuration named HARMONY LIGHT BLOCK 110…240VAC HIGH P
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: HARMONY LIGHT BLOCK 110…240VAC HIGH PROTECTION LED SCREW CLAMP TERMINALS ([source](https://www.se.com/us/en/download/document/MCADID0002841_3D-CAD/))
-- Source document: MCADID0002841\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002841_2D-front.dxf&p_Doc_Ref=MCADID0002841_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002841\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002841_3D-simplified.stp&p_Doc_Ref=MCADID0002841_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 9.8 × 32 × 43.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002841_3D-simplified.stp&p_Doc_Ref=MCADID0002841_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002841\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-light-block-110-240vac-high-protection-led-screw-clamp-terminals-6438e91adc%3Ase-3a678981144ae3e47df8/download?source=1))
+- Source document: MCADID0002841\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-light-block-110-240vac-high-protection-led-screw-clamp-terminals-6438e91adc%3Ase-1ae631756f8244d07ed5/download?source=1))
+- Source-model envelope: 9.8 × 32 × 43.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-light-block-110-240vac-high-protection-led-screw-clamp-terminals-6438e91adc%3Ase-1ae631756f8244d07ed5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002841_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002841_2D-front.dxf&p_Doc_Ref=MCADID0002841_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-light-block-110-240vac-high-protection-led-screw-clamp-terminals-6438e91adc%3Ase-3a678981144ae3e47df8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-light-block-110-240vac-high-protection-led-screw-clamp-terminals-6438e91adc/se-3a678981144ae3e47df8)
 - Redistribution: unknown
 - Original SHA-256: a8c353e8156f3d60bdbd65667a3789717215d46413cba98745a308c66be1c609
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002841_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002841_2D-front.dxf&p_Doc_Ref=MCADID0002841_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-light-block-110-240vac-high-protection-led-screw-clamp-terminals-6438e91adc%3Ase-3a678981144ae3e47df8/download?source=1)
 - Delivery: original; DXF; 22365 bytes
 - Delivery SHA-256: a8c353e8156f3d60bdbd65667a3789717215d46413cba98745a308c66be1c609
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002841_3D-simplified.stp&p_Doc_Ref=MCADID0002841_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-light-block-110-240vac-high-protection-led-screw-clamp-terminals-6438e91adc%3Ase-1ae631756f8244d07ed5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-light-block-110-240vac-high-protection-led-screw-clamp-terminals-6438e91adc/se-1ae631756f8244d07ed5)
 - Redistribution: unknown
 - Original SHA-256: 1e5cffa4a7021712e926c58cf92f74900535ea861ef17996bbbf1a3626a83184
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002841_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002841_3D-simplified.stp&p_Doc_Ref=MCADID0002841_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-light-block-110-240vac-high-protection-led-screw-clamp-terminals-6438e91adc%3Ase-1ae631756f8244d07ed5/download?source=1)
 - Delivery: original; STEP; 125848 bytes
 - Delivery SHA-256: 1e5cffa4a7021712e926c58cf92f74900535ea861ef17996bbbf1a3626a83184
 

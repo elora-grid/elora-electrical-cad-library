@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT PLA - NSYPMP7502DLP - 2rows mo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT PLA - NSYPMP7502DLP - 2rows mounting plate f/DLP /PLAx7 ([source](https://www.se.com/us/en/download/document/NSYPMP7502DLP_3D-CAD/))
-- Source document: NSYPMP7502DLP\_3D-CAD; revision V1 ([source](https://download.se.com/files?p_File_Name=NSYPMP7502DLP_2D-front.dxf&p_Doc_Ref=NSYPMP7502DLP_3D-CAD&p_enDocType=CAD))
-- Source document: NSYPMP7502DLP\_3D-CAD; revision V1 ([source](https://download.se.com/files?p_File_Name=NSYPMP7502DLP_3D-Simplified.stp&p_Doc_Ref=NSYPMP7502DLP_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 633 × 299 × 28 mm ([source](https://download.se.com/files?p_File_Name=NSYPMP7502DLP_3D-Simplified.stp&p_Doc_Ref=NSYPMP7502DLP_3D-CAD&p_enDocType=CAD))
+- Source document: NSYPMP7502DLP\_3D-CAD; revision V1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-pla-nsypmp7502dlp-2rows-mounting-plate-f-dlp-plax7-10b278377a%3Ase-c74ea0467d43a3b59765/download?source=1))
+- Source document: NSYPMP7502DLP\_3D-CAD; revision V1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-pla-nsypmp7502dlp-2rows-mounting-plate-f-dlp-plax7-10b278377a%3Ase-3a0848a218ce6e899efb/download?source=1))
+- Source-model envelope: 633 × 299 × 28 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-pla-nsypmp7502dlp-2rows-mounting-plate-f-dlp-plax7-10b278377a%3Ase-3a0848a218ce6e899efb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYPMP7502DLP_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYPMP7502DLP_2D-front.dxf&p_Doc_Ref=NSYPMP7502DLP_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-pla-nsypmp7502dlp-2rows-mounting-plate-f-dlp-plax7-10b278377a%3Ase-c74ea0467d43a3b59765/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-pla-nsypmp7502dlp-2rows-mounting-plate-f-dlp-plax7-10b278377a/se-c74ea0467d43a3b59765)
 - Redistribution: unknown
 - Original SHA-256: aff68b17fafdd12d3ba1d4d2360d8fe0b0d0566ffc653d17a1678506f3de2e4a
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYPMP7502DLP_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYPMP7502DLP_2D-front.dxf&p_Doc_Ref=NSYPMP7502DLP_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-pla-nsypmp7502dlp-2rows-mounting-plate-f-dlp-plax7-10b278377a%3Ase-c74ea0467d43a3b59765/download?source=1)
 - Delivery: original; DXF; 97686 bytes
 - Delivery SHA-256: aff68b17fafdd12d3ba1d4d2360d8fe0b0d0566ffc653d17a1678506f3de2e4a
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYPMP7502DLP_3D-Simplified.stp&p_Doc_Ref=NSYPMP7502DLP_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-pla-nsypmp7502dlp-2rows-mounting-plate-f-dlp-plax7-10b278377a%3Ase-3a0848a218ce6e899efb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-pla-nsypmp7502dlp-2rows-mounting-plate-f-dlp-plax7-10b278377a/se-3a0848a218ce6e899efb)
 - Redistribution: unknown
 - Original SHA-256: ace2bf7a1d18fc21258de4290bb0f6abafb6e9d7cbed26abd91dab7fe826707d
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYPMP7502DLP_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYPMP7502DLP_3D-Simplified.stp&p_Doc_Ref=NSYPMP7502DLP_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-pla-nsypmp7502dlp-2rows-mounting-plate-f-dlp-plax7-10b278377a%3Ase-3a0848a218ce6e899efb/download?source=1)
 - Delivery: source-bundle; ZIP; 35191 bytes
 - Delivery SHA-256: 3e3c5ae4875aac9f633bf2320dbf28c456f03aacf1ccd34f0b637b99eb120fa0
 

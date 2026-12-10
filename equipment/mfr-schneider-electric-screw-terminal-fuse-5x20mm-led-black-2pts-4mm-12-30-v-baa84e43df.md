@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, Fuse 5x20mm, LED, black
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, Fuse 5x20mm, LED, black, 2pts, 4mm², 12-30 V ([source](https://www.se.com/us/en/download/document/MCADPE0010602_3D-CAD/))
-- Source document: MCADPE0010602\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010602_2D-front.dxf&p_Doc_Ref=MCADPE0010602_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010602\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010602_3D-simplified.stp&p_Doc_Ref=MCADPE0010602_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 8.2 × 72.7 × 55.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010602_3D-simplified.stp&p_Doc_Ref=MCADPE0010602_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010602\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-led-black-2pts-4mm-12-30-v-baa84e43df%3Ase-a493b1cfc80ca3ef8cb5/download?source=1))
+- Source document: MCADPE0010602\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-led-black-2pts-4mm-12-30-v-baa84e43df%3Ase-01c21b6fa129f6be15d3/download?source=1))
+- Source-model envelope: 8.2 × 72.7 × 55.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-led-black-2pts-4mm-12-30-v-baa84e43df%3Ase-01c21b6fa129f6be15d3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010602_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010602_2D-front.dxf&p_Doc_Ref=MCADPE0010602_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-led-black-2pts-4mm-12-30-v-baa84e43df%3Ase-a493b1cfc80ca3ef8cb5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-fuse-5x20mm-led-black-2pts-4mm-12-30-v-baa84e43df/se-a493b1cfc80ca3ef8cb5)
 - Redistribution: unknown
 - Original SHA-256: ed712070b074aefaae8004e163110562c91c65c2c8a13248f4f4f6296273bb16
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010602_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010602_2D-front.dxf&p_Doc_Ref=MCADPE0010602_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-led-black-2pts-4mm-12-30-v-baa84e43df%3Ase-a493b1cfc80ca3ef8cb5/download?source=1)
 - Delivery: original; DXF; 26973 bytes
 - Delivery SHA-256: ed712070b074aefaae8004e163110562c91c65c2c8a13248f4f4f6296273bb16
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010602_3D-simplified.stp&p_Doc_Ref=MCADPE0010602_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-led-black-2pts-4mm-12-30-v-baa84e43df%3Ase-01c21b6fa129f6be15d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-fuse-5x20mm-led-black-2pts-4mm-12-30-v-baa84e43df/se-01c21b6fa129f6be15d3)
 - Redistribution: unknown
 - Original SHA-256: 23c6743476599123bc196f89b2123d1d3962ba0dce8711d05ccfa08ecf54d94f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010602_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010602_3D-simplified.stp&p_Doc_Ref=MCADPE0010602_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-led-black-2pts-4mm-12-30-v-baa84e43df%3Ase-01c21b6fa129f6be15d3/download?source=1)
 - Delivery: source-bundle; ZIP; 77127 bytes
 - Delivery SHA-256: d899cba91ca4499f4903a7848eabe981ee88cdaf59e321ccc4838d8a6e266b8f
 

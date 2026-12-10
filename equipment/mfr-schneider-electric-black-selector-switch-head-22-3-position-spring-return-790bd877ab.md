@@ -36,9 +36,9 @@ Use the manufacturer configuration named Black Selector switch head Ã˜22 3-pos
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Black Selector switch head Ã˜22 3-position spring return ([source](https://www.se.com/us/en/download/document/MCADID0005577_3D-CAD/))
-- Source document: MCADID0005577\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005577_2D-front.dxf&p_Doc_Ref=MCADID0005577_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005577\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005577_3D-simplified.stp&p_Doc_Ref=MCADID0005577_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.4 × 38.8 × 46.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005577_3D-simplified.stp&p_Doc_Ref=MCADID0005577_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005577\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-spring-return-790bd877ab%3Ase-06b5d3a1caafc1c2a7ca/download?source=1))
+- Source document: MCADID0005577\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-spring-return-790bd877ab%3Ase-a59b35739ee175e59e90/download?source=1))
+- Source-model envelope: 29.4 × 38.8 × 46.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-spring-return-790bd877ab%3Ase-a59b35739ee175e59e90/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005577_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005577_2D-front.dxf&p_Doc_Ref=MCADID0005577_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-spring-return-790bd877ab%3Ase-06b5d3a1caafc1c2a7ca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-selector-switch-head-22-3-position-spring-return-790bd877ab/se-06b5d3a1caafc1c2a7ca)
 - Redistribution: unknown
 - Original SHA-256: da1c52985a176e2e6cfd428598dc274c1cb35200a23d276e30a4ac66ebf1e14b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005577_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005577_2D-front.dxf&p_Doc_Ref=MCADID0005577_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-spring-return-790bd877ab%3Ase-06b5d3a1caafc1c2a7ca/download?source=1)
 - Delivery: original; DXF; 44761 bytes
 - Delivery SHA-256: da1c52985a176e2e6cfd428598dc274c1cb35200a23d276e30a4ac66ebf1e14b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005577_3D-simplified.stp&p_Doc_Ref=MCADID0005577_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-spring-return-790bd877ab%3Ase-a59b35739ee175e59e90/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-selector-switch-head-22-3-position-spring-return-790bd877ab/se-a59b35739ee175e59e90)
 - Redistribution: unknown
 - Original SHA-256: a50f7960afdac36b8528fa340e45d43567d147d54d45001ef1305ae36bd2aa14
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005577_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005577_3D-simplified.stp&p_Doc_Ref=MCADID0005577_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-selector-switch-head-22-3-position-spring-return-790bd877ab%3Ase-a59b35739ee175e59e90/download?source=1)
 - Delivery: source-bundle; ZIP; 281750 bytes
 - Delivery SHA-256: b9d679f43144b1e8818be31fa10ac70ec8ee57cb9636e09c55a5b9bd83aaa4df
 

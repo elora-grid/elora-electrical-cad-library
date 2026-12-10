@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/SE-1000/SE-1000-SPEC.PDF#page=1))
-- Rated Current: 20.8A ([source](https://www.meanwell.com/Upload/PDF/SE-1000/SE-1000-SPEC.PDF#page=1))
-- Rated Power: 998.4W ([source](https://www.meanwell.com/Upload/PDF/SE-1000/SE-1000-SPEC.PDF#page=1))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-se-1000-datasheet/download))
+- Rated Current: 20.8A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-se-1000-datasheet/download))
+- Rated Power: 998.4W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-se-1000-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ SE-1000-3D.zip is the original MEAN WELL archive. Open SE-1000.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=SE-1000. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/SE-1000/SE-1000-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-se-1000-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the SE-1000 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/SE-1000/SE-1000-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-se-1000-48%3Afamily-cad-122185287487affc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 122185287487affc38e78d61c259ec4d87a12c79cef79bd965b89715b6776869

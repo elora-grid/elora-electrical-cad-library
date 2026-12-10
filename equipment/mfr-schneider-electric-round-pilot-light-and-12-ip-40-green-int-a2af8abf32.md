@@ -38,8 +38,8 @@ Use the manufacturer configuration named ROUND PILOT LIGHT AND 12 IP 40 GREEN IN
 
 - Manufacturer drawing identity: ROUND PILOT LIGHT AND 12 IP 40 GREEN INT ([source](https://www.se.com/us/en/download/document/xvla333_3DCAD/))
 - Named ingress-protection rating: IP 40 ([source](https://www.se.com/us/en/download/document/xvla333_3DCAD/))
-- Source document: xvla333\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=xvla333_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 14.3 × 43 × 14.1 mm ([source](https://download.se.com/files?p_Doc_Ref=xvla333_3DCAD&p_enDocType=CAD))
+- Source document: xvla333\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-and-12-ip-40-green-int-a2af8abf32%3Ase-1c804ad2448933b19af4/download?source=1))
+- Source-model envelope: 14.3 × 43 × 14.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-and-12-ip-40-green-int-a2af8abf32%3Ase-1c804ad2448933b19af4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/xvla333_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=xvla333_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-and-12-ip-40-green-int-a2af8abf32%3Ase-1c804ad2448933b19af4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-round-pilot-light-and-12-ip-40-green-int-a2af8abf32/se-1c804ad2448933b19af4)
 - Redistribution: unknown
 - Original SHA-256: aa575939cd0ad9f3abf70db1a94dcc888a85571da9441b43d296ea26f5b2437e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xvla333_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=xvla333_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-and-12-ip-40-green-int-a2af8abf32%3Ase-1c804ad2448933b19af4/download?source=1)
 - Delivery: source-bundle; ZIP; 549883 bytes
 - Delivery SHA-256: d268fa7212def284c4c6722fb414151b6a4f0bb0601e1a66e4787d80113a6ba7
 

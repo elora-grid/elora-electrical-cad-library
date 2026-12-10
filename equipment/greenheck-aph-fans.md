@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10009/APH_LOD200_AllSizes.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-aph-fans%3Agreenheck-aph-lod200-allsizes-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-aph-fans/greenheck-aph-lod200-allsizes-zip)
 - Redistribution: unknown
 - Original SHA-256: 87bc1fb40d24f31af4d187a869cc0172f01c04718db7ba6c7e6cec9d5412258f
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 3D CAD geometry
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10003/APH-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-aph-fans%3Agreenheck-aph-3d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-aph-fans/greenheck-aph-3d-dwg)
 - Redistribution: unknown
 - Original SHA-256: f1adda2655ebc20dac7eef8e5f2bc24f625fefd52b8ea313cf731807cc3b8383
@@ -138,7 +138,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (APH-3D.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10003/APH-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-aph-fans%3Agreenheck-aph-3d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f1adda2655ebc20dac7eef8e5f2bc24f625fefd52b8ea313cf731807cc3b8383
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimensional CAD
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10003/APH-12_1_B_I_II_III.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-aph-fans%3Agreenheck-aph-12-1-b-i-ii-iii-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-aph-fans/greenheck-aph-12-1-b-i-ii-iii-dwg)
 - Redistribution: unknown
 - Original SHA-256: 7edc6a6739d629adb84e56ef51e715da40cd8ddf638700cec7b524791c3f453b
@@ -178,7 +178,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (APH-12\_1\_B\_I\_II\_III.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10003/APH-12_1_B_I_II_III.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-aph-fans%3Agreenheck-aph-12-1-b-i-ii-iii-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 7edc6a6739d629adb84e56ef51e715da40cd8ddf638700cec7b524791c3f453b

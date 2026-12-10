@@ -36,9 +36,9 @@ Use the manufacturer configuration named unmarked legend Ø60 for emergency swit
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: unmarked legend Ø60 for emergency switching off pushbutton ([source](https://www.se.com/us/en/download/document/zby9101-3d/))
-- Source document: zby9101-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zby9101-3d_2D-front.DXF&p_Doc_Ref=zby9101-3d&p_enDocType=CAD))
-- Source document: zby9101-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zby9101-3d.stp&p_Doc_Ref=zby9101-3d&p_enDocType=CAD))
-- Source-model envelope: 60 × 59.4 × 0.8 mm ([source](https://download.se.com/files?p_File_Name=zby9101-3d.stp&p_Doc_Ref=zby9101-3d&p_enDocType=CAD))
+- Source document: zby9101-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unmarked-legend-60-for-emergency-switching-off-pushbutton-38276b0d94%3Ase-91f2f8801299f3b15e17/download?source=1))
+- Source document: zby9101-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unmarked-legend-60-for-emergency-switching-off-pushbutton-38276b0d94%3Ase-0e17c41b5e9c614bf69f/download?source=1))
+- Source-model envelope: 60 × 59.4 × 0.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unmarked-legend-60-for-emergency-switching-off-pushbutton-38276b0d94%3Ase-0e17c41b5e9c614bf69f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zby9101-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=zby9101-3d_2D-front.DXF&p_Doc_Ref=zby9101-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unmarked-legend-60-for-emergency-switching-off-pushbutton-38276b0d94%3Ase-91f2f8801299f3b15e17/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-unmarked-legend-60-for-emergency-switching-off-pushbutton-38276b0d94/se-91f2f8801299f3b15e17)
 - Redistribution: unknown
 - Original SHA-256: 703017fa9e7913cd6ff23c2351f1610372438b70c145a268bbc2e055ea948bce
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zby9101-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zby9101-3d_2D-front.DXF&p_Doc_Ref=zby9101-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unmarked-legend-60-for-emergency-switching-off-pushbutton-38276b0d94%3Ase-91f2f8801299f3b15e17/download?source=1)
 - Delivery: original; DXF; 104865 bytes
 - Delivery SHA-256: 703017fa9e7913cd6ff23c2351f1610372438b70c145a268bbc2e055ea948bce
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=zby9101-3d.stp&p_Doc_Ref=zby9101-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unmarked-legend-60-for-emergency-switching-off-pushbutton-38276b0d94%3Ase-0e17c41b5e9c614bf69f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-unmarked-legend-60-for-emergency-switching-off-pushbutton-38276b0d94/se-0e17c41b5e9c614bf69f)
 - Redistribution: unknown
 - Original SHA-256: 68c6e38ea1480938bdc7c19feb23ce90c82352db4b86345961609a09c6116aab
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zby9101-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zby9101-3d.stp&p_Doc_Ref=zby9101-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-unmarked-legend-60-for-emergency-switching-off-pushbutton-38276b0d94%3Ase-0e17c41b5e9c614bf69f/download?source=1)
 - Delivery: source-bundle; ZIP; 415135 bytes
 - Delivery SHA-256: 9ef7ba2899bb987415b15f6df9164acc74725ab03806e30823dcb786ecc1768b
 

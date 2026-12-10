@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912780D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539784-a176dc5363%3Anative-05713504a1ffd37cce3f4122-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539784-a176dc5363/native-05713504a1ffd37cce3f4122-dwg)
 - Redistribution: unknown
 - Original SHA-256: 05713504a1ffd37cce3f4122750057cb40dfe8fa007d82747535ef6361985f0c
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912780D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539784-a176dc5363%3Anative-05713504a1ffd37cce3f4122-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912780D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539784-a176dc5363%3Anative-05713504a1ffd37cce3f4122-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 181782 bytes
 - Delivery SHA-256: b60688340181dff896b1a8c011b5fb28ff4bf4918f120a2df2ae2c9bebc26f44
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912780D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539784-a176dc5363%3Anative-1feff5cfe2e809fb97389e5d-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539784-a176dc5363/native-1feff5cfe2e809fb97389e5d-pdf)
 - Redistribution: unknown
 - Original SHA-256: 1feff5cfe2e809fb97389e5db46d3026a9482bc5010b2f9a1196437e40e876da
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912780D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539784-a176dc5363%3Anative-1feff5cfe2e809fb97389e5d-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912780D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-306-w-o-cpt-55-539784-a176dc5363%3Anative-1feff5cfe2e809fb97389e5d-pdf/download?source=1)
 - Delivery: original; PDF; 71507 bytes
 - Delivery SHA-256: 1feff5cfe2e809fb97389e5db46d3026a9482bc5010b2f9a1196437e40e876da
 

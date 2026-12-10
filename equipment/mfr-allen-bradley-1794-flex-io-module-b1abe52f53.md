@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1794 Flex IO Module.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1794 Flex IO Module ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 49.5 × 63.6 × 94 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794-Flex-IO-Module-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 49.5 × 63.6 × 94 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794-flex-io-module-b1abe52f53%3Anhp-206482/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794-Flex-IO-Module-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794-flex-io-module-b1abe52f53%3Anhp-206494/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1794-flex-io-module-b1abe52f53/nhp-206494)
 - Redistribution: unknown
 - Original SHA-256: a1f3b91d3fd4208bd7db14627b306cf950a4339def5a5d3ff7df1cf76e27c900
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:17:07.911514+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794-Flex-IO-Module-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794-flex-io-module-b1abe52f53%3Anhp-206494/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794-Flex-IO-Module-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794-flex-io-module-b1abe52f53%3Anhp-206494/download?source=1)
 - Delivery: source-bundle; ZIP; 194270 bytes
 - Delivery SHA-256: d2852df3dbd0f2761bf80015e0ceee2e97aff2eb041e0836f5c6b17f4932ccc4
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794-Flex-IO-Module-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794-flex-io-module-b1abe52f53%3Anhp-206482/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1794-flex-io-module-b1abe52f53/nhp-206482)
 - Redistribution: unknown
 - Original SHA-256: dcdb181d5c5cc89b507c4d024ad26bd04063f29f600a92d4745799f3c3d5fd3d
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:25:09.266415+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794-Flex-IO-Module-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794-flex-io-module-b1abe52f53%3Anhp-206482/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794-Flex-IO-Module-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794-flex-io-module-b1abe52f53%3Anhp-206482/download?source=1)
 - Delivery: original; ZIP; 2808975 bytes
 - Delivery SHA-256: dcdb181d5c5cc89b507c4d024ad26bd04063f29f600a92d4745799f3c3d5fd3d
 

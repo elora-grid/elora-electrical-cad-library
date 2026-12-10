@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference dnv-rai-b-medb00003an-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/0g5bo3dk/dnv-rai-b-medb00003an-uk.pdf?rnd=134328995209600000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-brw-2-bw-9e209ec387%3A3727824c7e7252be3e61/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3727824c7e7252be3e6197192f3baedfdd16e75d0ad467c35a80f816a53f2bc5
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:37Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/0g5bo3dk/dnv-rai-b-medb00003an-uk.pdf?rnd=134328995209600000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-brw-2-bw-9e209ec387%3A3727824c7e7252be3e61/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### brw-bw-2d-cad-drawings.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference brw-bw-2d-cad-drawings.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/nlokvc3l/brw-bw-2d-cad-drawings.zip?rnd=133626753385270000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-brw-2-bw-9e209ec387%3Af8c6d36655bb02a0a77a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f8c6d36655bb02a0a77a829ad625d0e1eb114e89c14366d62d372f13de626ecd
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:39Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/nlokvc3l/brw-bw-2d-cad-drawings.zip?rnd=133626753385270000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-brw-2-bw-9e209ec387%3Af8c6d36655bb02a0a77a/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### brw-bw-2d-pdfs.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference brw-bw-2d-pdfs.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/4x5nancl/brw-bw-2d-pdfs.zip?rnd=133639720067230000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-brw-2-bw-9e209ec387%3A6a5555abd30ebad6e6e4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 6a5555abd30ebad6e6e483a87727616970be601ff21b041693dab5828597af2d
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:09Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/4x5nancl/brw-bw-2d-pdfs.zip?rnd=133639720067230000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-brw-2-bw-9e209ec387%3A6a5555abd30ebad6e6e4/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### brw-bw-3d-pdfs.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference brw-bw-3d-pdfs.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/icwnolsi/brw-bw-3d-pdfs.zip?rnd=133640299639700000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-brw-2-bw-9e209ec387%3A8c8637b337176d4a1a4a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8c8637b337176d4a1a4a547937fe51fc9342df3399b9b95dd16b0fcfaeea1d51
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:30Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/icwnolsi/brw-bw-3d-pdfs.zip?rnd=133640299639700000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-brw-2-bw-9e209ec387%3A8c8637b337176d4a1a4a/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

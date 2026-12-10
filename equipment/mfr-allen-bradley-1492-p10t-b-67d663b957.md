@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1492-P10T B.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1492-P10T B ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 10 × 101.5 × 51.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P10T-B-STP-3D-CAD-Block.zip))
+- Source-model envelope: 10 × 101.5 × 51.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p10t-b-67d663b957%3Anhp-194444/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P10T-B-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p10t-b-67d663b957%3Anhp-194444/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-p10t-b-67d663b957/nhp-194444)
 - Redistribution: unknown
 - Original SHA-256: ea41060da1be4acf94adb6bd8ad675c8601163e759a40057c982e32c744fa5c0
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:42:01.483350+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P10T-B-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p10t-b-67d663b957%3Anhp-194444/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P10T-B-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p10t-b-67d663b957%3Anhp-194444/download?source=1)
 - Delivery: original; ZIP; 153286 bytes
 - Delivery SHA-256: ea41060da1be4acf94adb6bd8ad675c8601163e759a40057c982e32c744fa5c0
 

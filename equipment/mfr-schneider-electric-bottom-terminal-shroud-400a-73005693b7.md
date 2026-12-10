@@ -36,9 +36,9 @@ Use the manufacturer configuration named Bottom Terminal Shroud 400A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Bottom Terminal Shroud 400A ([source](https://www.se.com/us/en/download/document/MCADPD0004631_3D-CAD/))
-- Source document: MCADPD0004631\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004631_2D-front.dxf&p_Doc_Ref=MCADPD0004631_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004631\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004631_3D-simplified.stp&p_Doc_Ref=MCADPD0004631_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 230 × 25 × 146 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004631_3D-simplified.stp&p_Doc_Ref=MCADPD0004631_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004631\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-terminal-shroud-400a-73005693b7%3Ase-3121e3fa82be727bfb83/download?source=1))
+- Source document: MCADPD0004631\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-terminal-shroud-400a-73005693b7%3Ase-d292a47c0fe087142d3c/download?source=1))
+- Source-model envelope: 230 × 25 × 146 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-terminal-shroud-400a-73005693b7%3Ase-d292a47c0fe087142d3c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004631_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004631_2D-front.dxf&p_Doc_Ref=MCADPD0004631_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-terminal-shroud-400a-73005693b7%3Ase-3121e3fa82be727bfb83/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bottom-terminal-shroud-400a-73005693b7/se-3121e3fa82be727bfb83)
 - Redistribution: unknown
 - Original SHA-256: 6efdf6f5ef5dc809e43ccf36fb0e2f152ba5338ce17597705dd23f7391c99512
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004631_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004631_2D-front.dxf&p_Doc_Ref=MCADPD0004631_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-terminal-shroud-400a-73005693b7%3Ase-3121e3fa82be727bfb83/download?source=1)
 - Delivery: original; DXF; 13980 bytes
 - Delivery SHA-256: 6efdf6f5ef5dc809e43ccf36fb0e2f152ba5338ce17597705dd23f7391c99512
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004631_3D-simplified.stp&p_Doc_Ref=MCADPD0004631_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-terminal-shroud-400a-73005693b7%3Ase-d292a47c0fe087142d3c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bottom-terminal-shroud-400a-73005693b7/se-d292a47c0fe087142d3c)
 - Redistribution: unknown
 - Original SHA-256: 8efd7d22e19126771572bbfbbfd31a922019dea8c436854100f99ba9ada5b96b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004631_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004631_3D-simplified.stp&p_Doc_Ref=MCADPD0004631_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-terminal-shroud-400a-73005693b7%3Ase-d292a47c0fe087142d3c/download?source=1)
 - Delivery: original; STEP; 45957 bytes
 - Delivery SHA-256: 8efd7d22e19126771572bbfbbfd31a922019dea8c436854100f99ba9ada5b96b
 

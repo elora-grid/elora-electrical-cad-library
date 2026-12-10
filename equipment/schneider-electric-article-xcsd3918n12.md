@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003604_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsd3918n12%3Anative-6d701045e643b891e31cd14c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsd3918n12/native-6d701045e643b891e31cd14c-step)
 - Redistribution: unknown
 - Original SHA-256: 6d701045e643b891e31cd14c259a1b48069587552ba874d1225ee62c00ece378
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSD3918N12)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003604_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsd3918n12%3Anative-6d701045e643b891e31cd14c-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSD3918N12)
 - Delivery: original; STEP; 289320 bytes
 - Delivery SHA-256: 6d701045e643b891e31cd14c259a1b48069587552ba874d1225ee62c00ece378
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003604_3D-CAD_4?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsd3918n12%3Anative-42ad505c465db0bfc3fcb1ea-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsd3918n12/native-42ad505c465db0bfc3fcb1ea-dwg)
 - Redistribution: unknown
 - Original SHA-256: 42ad505c465db0bfc3fcb1ea28c03e8b1f9c89e9fdbc084b9bda71d3173fc97a
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSD3918N12)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003604_3D-CAD_4?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsd3918n12%3Anative-42ad505c465db0bfc3fcb1ea-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSD3918N12)
 - Delivery: original; DWG; 21530 bytes
 - Delivery SHA-256: 42ad505c465db0bfc3fcb1ea28c03e8b1f9c89e9fdbc084b9bda71d3173fc97a

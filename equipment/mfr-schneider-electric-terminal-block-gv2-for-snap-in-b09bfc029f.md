@@ -36,9 +36,9 @@ Use the manufacturer configuration named TERMINAL BLOCK GV2 FOR SNAP-IN.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TERMINAL BLOCK GV2 FOR SNAP-IN ([source](https://www.se.com/us/en/download/document/GV2G1A_3D-CAD/))
-- Source document: GV2G1A\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2G1A_2D-front.dxf&p_Doc_Ref=GV2G1A_3D-CAD&p_enDocType=CAD))
-- Source document: GV2G1A\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2G1A_3D-simplified.stp&p_Doc_Ref=GV2G1A_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 39.7 × 81.5 mm ([source](https://download.se.com/files?p_File_Name=GV2G1A_3D-simplified.stp&p_Doc_Ref=GV2G1A_3D-CAD&p_enDocType=CAD))
+- Source document: GV2G1A\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-block-gv2-for-snap-in-b09bfc029f%3Ase-e0fb8cf4385bfd4fdbf2/download?source=1))
+- Source document: GV2G1A\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-block-gv2-for-snap-in-b09bfc029f%3Ase-ca633e10bc0a90e598d3/download?source=1))
+- Source-model envelope: 44.5 × 39.7 × 81.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-block-gv2-for-snap-in-b09bfc029f%3Ase-ca633e10bc0a90e598d3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GV2G1A_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2G1A_2D-front.dxf&p_Doc_Ref=GV2G1A_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-block-gv2-for-snap-in-b09bfc029f%3Ase-e0fb8cf4385bfd4fdbf2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-block-gv2-for-snap-in-b09bfc029f/se-e0fb8cf4385bfd4fdbf2)
 - Redistribution: unknown
 - Original SHA-256: e4e72daf1c459f24e204000a63599b93526cd874cd73cf10126b78f265c32c93
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2G1A_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2G1A_2D-front.dxf&p_Doc_Ref=GV2G1A_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-block-gv2-for-snap-in-b09bfc029f%3Ase-e0fb8cf4385bfd4fdbf2/download?source=1)
 - Delivery: original; DXF; 76193 bytes
 - Delivery SHA-256: e4e72daf1c459f24e204000a63599b93526cd874cd73cf10126b78f265c32c93
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2G1A_3D-simplified.stp&p_Doc_Ref=GV2G1A_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-block-gv2-for-snap-in-b09bfc029f%3Ase-ca633e10bc0a90e598d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-block-gv2-for-snap-in-b09bfc029f/se-ca633e10bc0a90e598d3)
 - Redistribution: unknown
 - Original SHA-256: b851ad85467f33547856977bcd43f2215f70438576b22bf9a5bbd581d937e8a5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2G1A_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2G1A_3D-simplified.stp&p_Doc_Ref=GV2G1A_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-block-gv2-for-snap-in-b09bfc029f%3Ase-ca633e10bc0a90e598d3/download?source=1)
 - Delivery: source-bundle; ZIP; 115911 bytes
 - Delivery SHA-256: b3730edcae5d20ba88c298c7790ea5a8d9bf6deda176be30e8628d7aad66a504
 

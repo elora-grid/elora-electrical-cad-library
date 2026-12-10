@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=EVH5A07N2C5_3D-Simplified)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evh5a07n2c5%3Anative-251228285c47ef8bc49355f9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-evh5a07n2c5/native-251228285c47ef8bc49355f9-step)
 - Redistribution: unknown
 - Original SHA-256: 251228285c47ef8bc49355f94ff074bf45dbaad2259cf5d7ff10b876a47c361b
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/schneider-charge/charging-station-1p-n-attached-cable-5m-74kw-32a-evh5a07n2c5?itemno=EVH5A07N2C5)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVH5A07N2C5_3D-Simplified)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evh5a07n2c5%3Anative-251228285c47ef8bc49355f9-step/download?source=1)
 - [Rights evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/schneider-charge/charging-station-1p-n-attached-cable-5m-74kw-32a-evh5a07n2c5?itemno=EVH5A07N2C5)
 - Delivery: original; STEP; 16415239 bytes
 - Delivery SHA-256: 251228285c47ef8bc49355f94ff074bf45dbaad2259cf5d7ff10b876a47c361b
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=EVH5A07N2C5_2D-Dimension)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evh5a07n2c5%3Anative-62364263e8da00ae22b5afe4-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-evh5a07n2c5/native-62364263e8da00ae22b5afe4-pdf)
 - Redistribution: unknown
 - Original SHA-256: 62364263e8da00ae22b5afe4524f48e369c6befa70c18a94c191278eb3af949b
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/schneider-charge/charging-station-1p-n-attached-cable-5m-74kw-32a-evh5a07n2c5?itemno=EVH5A07N2C5)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVH5A07N2C5_2D-Dimension)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evh5a07n2c5%3Anative-62364263e8da00ae22b5afe4-pdf/download?source=1)
 - [Rights evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/schneider-charge/charging-station-1p-n-attached-cable-5m-74kw-32a-evh5a07n2c5?itemno=EVH5A07N2C5)
 - Delivery: original; PDF; 788799 bytes
 - Delivery SHA-256: 62364263e8da00ae22b5afe4524f48e369c6befa70c18a94c191278eb3af949b

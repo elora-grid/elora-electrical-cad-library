@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A6186&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds201-2019-ds201t-2019-3c5ea8baec%3Anative-c7e12b7b7f08173ce921f181-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ds201-2019-ds201t-2019-3c5ea8baec/native-c7e12b7b7f08173ce921f181-step)
 - Redistribution: unknown
 - Original SHA-256: c7e12b7b7f08173ce921f181ad09feed48296bf1db8c5deada44d2d94cc30a32
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A6186&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds201-2019-ds201t-2019-3c5ea8baec%3Anative-c7e12b7b7f08173ce921f181-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A6186&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds201-2019-ds201t-2019-3c5ea8baec%3Anative-c7e12b7b7f08173ce921f181-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3884723 bytes
 - Delivery SHA-256: 418467018b49f2582d16d82cd2698d992c9dbb4a6260b057dbbc9e4de3ce61ce
 

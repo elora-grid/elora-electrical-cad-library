@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Manufacturer IGES CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTA16S_OKA16S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ota16s-oka16s-b016b9c413%3Anative-ff48bdbde6f7552dc25f4002-iges/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ota16s-oka16s-b016b9c413/native-ff48bdbde6f7552dc25f4002-iges)
 - Redistribution: unknown
 - Original SHA-256: ff48bdbde6f7552dc25f40020dd8e84ea67e6b7444044ba0bbf8fdffa1b7ebae
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTA16S_OKA16S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ota16s-oka16s-b016b9c413%3Anative-ff48bdbde6f7552dc25f4002-iges/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTA16S_OKA16S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ota16s-oka16s-b016b9c413%3Anative-ff48bdbde6f7552dc25f4002-iges/download?source=1)
 - Delivery: source-bundle; ZIP; 1806934 bytes
 - Delivery SHA-256: da48c9e3f1ea90705c2f4a660cfc88be37c76c30c4898584d79c061e72265a1f
 

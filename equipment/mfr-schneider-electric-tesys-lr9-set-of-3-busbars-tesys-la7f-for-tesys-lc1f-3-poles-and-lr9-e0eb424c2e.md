@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LR9 - Set of 3 busbars TeSys LA7F
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LR9 - Set of 3 busbars TeSys LA7F, for TeSys LC1F 3 poles and LR9 ([source](https://www.se.com/us/en/download/document/MCADPD0004211_3D-CAD/))
-- Source document: MCADPD0004211\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004211_2D-front.dxf&p_Doc_Ref=MCADPD0004211_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004211\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004211_3D-simplified.stp&p_Doc_Ref=MCADPD0004211_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 58.5 × 16 × 3 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004211_3D-simplified.stp&p_Doc_Ref=MCADPD0004211_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004211\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-set-of-3-busbars-tesys-la7f-for-tesys-lc1f-3-poles-and-lr9-e0eb424c2e%3Ase-53c3c96fbfa8eaf9eac1/download?source=1))
+- Source document: MCADPD0004211\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-set-of-3-busbars-tesys-la7f-for-tesys-lc1f-3-poles-and-lr9-e0eb424c2e%3Ase-e1815ca09e8d1bd930e7/download?source=1))
+- Source-model envelope: 58.5 × 16 × 3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-set-of-3-busbars-tesys-la7f-for-tesys-lc1f-3-poles-and-lr9-e0eb424c2e%3Ase-e1815ca09e8d1bd930e7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004211_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004211_2D-front.dxf&p_Doc_Ref=MCADPD0004211_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-set-of-3-busbars-tesys-la7f-for-tesys-lc1f-3-poles-and-lr9-e0eb424c2e%3Ase-53c3c96fbfa8eaf9eac1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9-set-of-3-busbars-tesys-la7f-for-tesys-lc1f-3-poles-and-lr9-e0eb424c2e/se-53c3c96fbfa8eaf9eac1)
 - Redistribution: unknown
 - Original SHA-256: adf2ee7869937ca979f2b9a08676f3f3da4e7e5f60625ec323705597871fe482
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004211_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004211_2D-front.dxf&p_Doc_Ref=MCADPD0004211_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-set-of-3-busbars-tesys-la7f-for-tesys-lc1f-3-poles-and-lr9-e0eb424c2e%3Ase-53c3c96fbfa8eaf9eac1/download?source=1)
 - Delivery: original; DXF; 14204 bytes
 - Delivery SHA-256: adf2ee7869937ca979f2b9a08676f3f3da4e7e5f60625ec323705597871fe482
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004211_3D-simplified.stp&p_Doc_Ref=MCADPD0004211_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-set-of-3-busbars-tesys-la7f-for-tesys-lc1f-3-poles-and-lr9-e0eb424c2e%3Ase-e1815ca09e8d1bd930e7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9-set-of-3-busbars-tesys-la7f-for-tesys-lc1f-3-poles-and-lr9-e0eb424c2e/se-e1815ca09e8d1bd930e7)
 - Redistribution: unknown
 - Original SHA-256: eb074dde25375a125cf363194f8c35c9a219535ccd7c59b7e1196413b8649b6b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004211_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004211_3D-simplified.stp&p_Doc_Ref=MCADPD0004211_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-set-of-3-busbars-tesys-la7f-for-tesys-lc1f-3-poles-and-lr9-e0eb424c2e%3Ase-e1815ca09e8d1bd930e7/download?source=1)
 - Delivery: original; STEP; 20244 bytes
 - Delivery SHA-256: eb074dde25375a125cf363194f8c35c9a219535ccd7c59b7e1196413b8649b6b
 

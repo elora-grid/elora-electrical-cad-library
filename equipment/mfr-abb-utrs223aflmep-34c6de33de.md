@@ -36,7 +36,7 @@ UTRS223AFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTRS223AFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS223AFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTRS223AFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS223AFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTRS223AFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS223AFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UTRS223AFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs223aflmep-34c6de33de%3Aabb-8300a5536a50fa46ee6b/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS223AFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs223aflmep-34c6de33de%3Aabb-8300a5536a50fa46ee6b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-utrs223aflmep-34c6de33de/abb-8300a5536a50fa46ee6b)
 - Redistribution: unknown
 - Original SHA-256: 089e3d3dbac874ab002f168dfbc5f5c07423b08d1b93ea9f0edcb3caed599fec
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS223AFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS223AFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs223aflmep-34c6de33de%3Aabb-8300a5536a50fa46ee6b/download?source=1)
 - Delivery: original; PDF; 150961 bytes
 - Delivery SHA-256: 089e3d3dbac874ab002f168dfbc5f5c07423b08d1b93ea9f0edcb3caed599fec
 

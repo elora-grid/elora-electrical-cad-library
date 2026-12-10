@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT4 3p WITHDRAWABLE EXTERNAL TERMINALS 
 
 - Manufacturer drawing identity: XT4 3p WITHDRAWABLE EXTERNAL TERMINALS FCCuAl 2x150mm2 LOW ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0667&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0667&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0667; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0667&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 98 × 59 × 71 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0667&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0667; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-external-terminals-fccual-2x150mm2-low-ee590cfdfd%3Aabb-a0a860a367a61ee67948/download?source=1))
+- Source-model envelope: 98 × 59 × 71 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-external-terminals-fccual-2x150mm2-low-ee590cfdfd%3Aabb-a0a860a367a61ee67948/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0667&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0667&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-external-terminals-fccual-2x150mm2-low-ee590cfdfd%3Aabb-a0a860a367a61ee67948/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt4-3p-withdrawable-external-terminals-fccual-2x150mm2-low-ee590cfdfd/abb-a0a860a367a61ee67948)
 - Redistribution: unknown
 - Original SHA-256: b14077198065796265044d1818585ca8ac107fca5ec20e5b72cf9e5668c55c6f
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0667&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0667&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-external-terminals-fccual-2x150mm2-low-ee590cfdfd%3Aabb-a0a860a367a61ee67948/download?source=1)
 - Delivery: source-bundle; ZIP; 24731 bytes
 - Delivery SHA-256: de6725be5bd7c6ba963822f4a406f1165fc2bda86b858bac513ef4088ee89f4b
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0667.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0667&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-external-terminals-fccual-2x150mm2-low-ee590cfdfd%3Aabb-a0a860a367a61ee67948/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b14077198065796265044d1818585ca8ac107fca5ec20e5b72cf9e5668c55c6f
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0667&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0667&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-external-terminals-fccual-2x150mm2-low-ee590cfdfd%3Aabb-a0a860a367a61ee67948/download?source=1)
 - Delivery: converted; DXF; 64672 bytes
 - Delivery SHA-256: d63c341b0fbaca39dde5f4d51e1a635b4c1f0c335c7f70b78c3e2f6e4c08d31c
 

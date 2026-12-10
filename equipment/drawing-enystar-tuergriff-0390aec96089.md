@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ENYSTAR\_Tuergriff.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-enystar-tuergriff-0390aec96089%3Areviewed-e099d2795ec1758e6d65/download?source=1)
 - Archive member: ENYSTAR\_Zubehoer.zip!/ENYSTAR\_Zubehör/ENYSTAR\_Tuergriff.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ENYSTAR\_Tuergriff.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Zubehoer.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-enystar-tuergriff-0390aec96089%3Areviewed-9d28740cc768d51fe2fa/download?source=1)
 - Archive member: ENYSTAR\_Zubehör/ENYSTAR\_Tuergriff.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

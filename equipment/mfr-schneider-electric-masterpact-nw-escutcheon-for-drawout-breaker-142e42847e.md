@@ -36,9 +36,9 @@ Use the manufacturer configuration named Masterpact NW - ESCUTCHEON FOR DRAWOUT 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Masterpact NW - ESCUTCHEON FOR DRAWOUT BREAKER ([source](https://www.se.com/us/en/download/document/MCADPP0002908_3D-CAD/))
-- Source document: MCADPP0002908\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0002908_2D-front.dxf&p_Doc_Ref=MCADPP0002908_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0002908\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0002908_3D-simplified.stp&p_Doc_Ref=MCADPP0002908_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 372 × 387 × 11.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0002908_3D-simplified.stp&p_Doc_Ref=MCADPP0002908_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0002908\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-nw-escutcheon-for-drawout-breaker-142e42847e%3Ase-58c12692d1fb5958a54a/download?source=1))
+- Source document: MCADPP0002908\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-nw-escutcheon-for-drawout-breaker-142e42847e%3Ase-5ae5a6652c6124004307/download?source=1))
+- Source-model envelope: 372 × 387 × 11.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-nw-escutcheon-for-drawout-breaker-142e42847e%3Ase-5ae5a6652c6124004307/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0002908_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0002908_2D-front.dxf&p_Doc_Ref=MCADPP0002908_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-nw-escutcheon-for-drawout-breaker-142e42847e%3Ase-58c12692d1fb5958a54a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-nw-escutcheon-for-drawout-breaker-142e42847e/se-58c12692d1fb5958a54a)
 - Redistribution: unknown
 - Original SHA-256: fddf09da5cf56c7ffde74401ab15a85ab9fa230514329b7f677a629d31fefe5c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0002908_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0002908_2D-front.dxf&p_Doc_Ref=MCADPP0002908_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-nw-escutcheon-for-drawout-breaker-142e42847e%3Ase-58c12692d1fb5958a54a/download?source=1)
 - Delivery: original; DXF; 49064 bytes
 - Delivery SHA-256: fddf09da5cf56c7ffde74401ab15a85ab9fa230514329b7f677a629d31fefe5c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0002908_3D-simplified.stp&p_Doc_Ref=MCADPP0002908_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-nw-escutcheon-for-drawout-breaker-142e42847e%3Ase-5ae5a6652c6124004307/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-nw-escutcheon-for-drawout-breaker-142e42847e/se-5ae5a6652c6124004307)
 - Redistribution: unknown
 - Original SHA-256: bf6cb956f63f90a77eb1778f604e7ba9d071f679c96259e4f3814a39738bc2f9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0002908_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0002908_3D-simplified.stp&p_Doc_Ref=MCADPP0002908_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-nw-escutcheon-for-drawout-breaker-142e42847e%3Ase-5ae5a6652c6124004307/download?source=1)
 - Delivery: source-bundle; ZIP; 96095 bytes
 - Delivery SHA-256: 582ae24f75e2fc6b298dea34911eaee0a69b0ab7005f88bfad4b94573d50ac25
 

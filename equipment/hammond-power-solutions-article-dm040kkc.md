@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://engprd01.hammondpowersolutions.com/encl/pn/NH6-N3R/pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-dm040kkc%3Anative-adf527264704f2c782674992-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-dm040kkc/native-adf527264704f2c782674992-pdf)
 - Redistribution: unknown
 - Original SHA-256: adf527264704f2c7826749928e2a400fbf9b302ef8512b1655ac40a43ba218ad
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://engprd01.hammondpowersolutions.com/encl/pn/NH6-N3R/pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-dm040kkc%3Anative-adf527264704f2c782674992-pdf/download?source=1)
 - [Rights evidence](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
 - Delivery: original; PDF; 54538 bytes
 - Delivery SHA-256: adf527264704f2c7826749928e2a400fbf9b302ef8512b1655ac40a43ba218ad

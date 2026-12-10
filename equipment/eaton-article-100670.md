@@ -2,7 +2,7 @@
 
 Eaton NZM4-XTVDV-60-NA — Door coupling rotary handle, black, lockable, max 60mm shaft, size 4. Retained manufacturer CAD files and drawings for enclosures design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-100670) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-100670.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-100670.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-100670) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-100670.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-100670.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-100670)
 
 - Category: Enclosures & hardware
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 100670 ([source](https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad_files_001.zip))
-- Manufacturer type: NZM4-XTVDV-60-NA ([source](https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad_files_001.zip))
+- Manufacturer reference: 100670 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-100670))
+- Manufacturer type: NZM4-XTVDV-60-NA ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-100670))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-100670))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-handle-mechanisms-mcad-3d-models-nzm4-xtvd-60.stp to place the origina
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-100670)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm4-xtvd-60.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-100670%3Anative-f94214606be3cc33aeb29d18-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-100670/native-f94214606be3cc33aeb29d18-step)
 - Redistribution: unknown
 - Original SHA-256: f94214606be3cc33aeb29d18e05c59902e34eaefe7d54d67c5fbdbc5f39a3f78
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm4-xtvd-60.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-100670%3Anative-f94214606be3cc33aeb29d18-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm4-xtvd-60.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-100670%3Anative-f94214606be3cc33aeb29d18-step/download?source=1)
 - Delivery: source-bundle; ZIP; 70185 bytes
 - Delivery SHA-256: 1ce5955667dfe4a4c824698f92a8d272ec2b3542272659368384218d75c8d678
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm4-xtvd-60.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-100670%3Anative-c6eb9c4226d43be3cf7ad260-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-100670/native-c6eb9c4226d43be3cf7ad260-dwg)
 - Redistribution: unknown
 - Original SHA-256: c6eb9c4226d43be3cf7ad260db0a593705d2002a62bf113aba04bb6e8f6be30e
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm4-xtvd-60.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-100670%3Anative-c6eb9c4226d43be3cf7ad260-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm4-xtvd-60.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-100670%3Anative-c6eb9c4226d43be3cf7ad260-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 449361 bytes
 - Delivery SHA-256: b046f2499461ef0a6bf74c2d15fcbaf0f946bc9a993068bca605b475a612531d
 

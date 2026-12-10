@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F0500.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-pluggable-prom-profile-triple-3p-ts-00296575aa%3A4a84ca9f5456eabbf3af/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-stp-t1-pluggable-prom-profile-triple-3p-ts-00296575aa/4a84ca9f5456eabbf3af)
 - Redistribution: unknown
 - Original SHA-256: 4a84ca9f5456eabbf3afa5fbd781460b65313d497b70fa5f0449178fe4aea153
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:37:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-pluggable-prom-profile-triple-3p-ts-00296575aa%3A4a84ca9f5456eabbf3af/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-pluggable-prom-profile-triple-3p-ts-00296575aa%3A4a84ca9f5456eabbf3af/download?source=1)
 - Delivery: original; PDF; 169358 bytes
 - Delivery SHA-256: 4a84ca9f5456eabbf3afa5fbd781460b65313d497b70fa5f0449178fe4aea153
 

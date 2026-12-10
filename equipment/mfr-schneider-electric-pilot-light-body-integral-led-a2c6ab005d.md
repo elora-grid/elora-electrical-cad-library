@@ -36,9 +36,9 @@ Use the manufacturer configuration named pilot light body integral LED.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: pilot light body integral LED ([source](https://www.se.com/us/en/download/document/MCADID0002426_3D-CAD/))
-- Source document: MCADID0002426\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002426_2D-front.dxf&p_Doc_Ref=MCADID0002426_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002426\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002426_3D-simplified.stp&p_Doc_Ref=MCADID0002426_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 45.5 × 43.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002426_3D-simplified.stp&p_Doc_Ref=MCADID0002426_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002426\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-body-integral-led-a2c6ab005d%3Ase-8e62cf862a5c9f789b01/download?source=1))
+- Source document: MCADID0002426\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-body-integral-led-a2c6ab005d%3Ase-e6fcbe0ba069a0b21b4d/download?source=1))
+- Source-model envelope: 29.9 × 45.5 × 43.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-body-integral-led-a2c6ab005d%3Ase-e6fcbe0ba069a0b21b4d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002426_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002426_2D-front.dxf&p_Doc_Ref=MCADID0002426_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-body-integral-led-a2c6ab005d%3Ase-8e62cf862a5c9f789b01/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pilot-light-body-integral-led-a2c6ab005d/se-8e62cf862a5c9f789b01)
 - Redistribution: unknown
 - Original SHA-256: 3c49fc0262dc374c8f55a5090d67a37bd7f1d99678cc826fb676f9013f206bbb
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002426_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002426_2D-front.dxf&p_Doc_Ref=MCADID0002426_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-body-integral-led-a2c6ab005d%3Ase-8e62cf862a5c9f789b01/download?source=1)
 - Delivery: original; DXF; 42652 bytes
 - Delivery SHA-256: 3c49fc0262dc374c8f55a5090d67a37bd7f1d99678cc826fb676f9013f206bbb
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002426_3D-simplified.stp&p_Doc_Ref=MCADID0002426_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-body-integral-led-a2c6ab005d%3Ase-e6fcbe0ba069a0b21b4d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pilot-light-body-integral-led-a2c6ab005d/se-e6fcbe0ba069a0b21b4d)
 - Redistribution: unknown
 - Original SHA-256: 71f4a575cc750db7751c96152b311668dc4440f24308897dff0f8596a873f428
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002426_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002426_3D-simplified.stp&p_Doc_Ref=MCADID0002426_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-body-integral-led-a2c6ab005d%3Ase-e6fcbe0ba069a0b21b4d/download?source=1)
 - Delivery: source-bundle; ZIP; 60181 bytes
 - Delivery SHA-256: ffb6764f36f0669ad6a47963159e9d88b72e542925f179a0027325f452b74a41
 

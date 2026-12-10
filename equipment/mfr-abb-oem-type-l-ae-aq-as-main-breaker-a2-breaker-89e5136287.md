@@ -36,7 +36,7 @@ OEM AEL /AQL / ASL panel interior with A2 main breaker PDF drawing
 
 - Manufacturer configuration: OEM AEL /AQL / ASL panel interior with A2 main breaker PDF drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173018D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEM Type L - AE, AQ & AS, MAIN BREAKER - A2 BREAKER ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173018D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC173018D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173018D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC173018D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-type-l-ae-aq-as-main-breaker-a2-breaker-89e5136287%3Aabb-b2b8da682cf14272264e/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173018D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-type-l-ae-aq-as-main-breaker-a2-breaker-89e5136287%3Aabb-b2b8da682cf14272264e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oem-type-l-ae-aq-as-main-breaker-a2-breaker-89e5136287/abb-b2b8da682cf14272264e)
 - Redistribution: unknown
 - Original SHA-256: ebb09a8679b697332ecf19c8756916c0c4db21fc1d8fe14a55f7e6128dc56322
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173018D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173018D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-type-l-ae-aq-as-main-breaker-a2-breaker-89e5136287%3Aabb-b2b8da682cf14272264e/download?source=1)
 - Delivery: original; PDF; 1708945 bytes
 - Delivery SHA-256: ebb09a8679b697332ecf19c8756916c0c4db21fc1d8fe14a55f7e6128dc56322
 

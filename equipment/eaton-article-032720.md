@@ -2,7 +2,7 @@
 
 Eaton BK25/3-PKZ0 — Extension terminal, 3p, 25mm². Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-032720) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-032720.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-032720.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-032720) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-032720.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-032720.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-032720)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 032720 ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
-- Manufacturer type: BK25/3-PKZ0 ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
+- Manufacturer reference: 032720 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-032720))
+- Manufacturer type: BK25/3-PKZ0 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-032720))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-032720))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use bk25\_3\_pkz0.stp to place the original solid geometry in your 3D assembly. 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-032720)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/bk25_3_pkz0.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-032720%3Anative-ad3031768d64fdfa0a142f94-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-032720/native-ad3031768d64fdfa0a142f94-step)
 - Redistribution: unknown
 - Original SHA-256: ad3031768d64fdfa0a142f9456649cca330323b9635fc86aff66ef709f8d26e9
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/bk25_3_pkz0.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-032720%3Anative-ad3031768d64fdfa0a142f94-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/bk25_3_pkz0.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-032720%3Anative-ad3031768d64fdfa0a142f94-step/download?source=1)
 - Delivery: source-bundle; ZIP; 92590 bytes
 - Delivery SHA-256: 2346a0dcae7e35e81bfab2b53d2f5694a42914b61c2d112500c76878e715b977
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-bk25-3-pkz0.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-032720%3Anative-f0187ac2fdb01d9275e34482-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-032720/native-f0187ac2fdb01d9275e34482-dwg)
 - Redistribution: unknown
 - Original SHA-256: f0187ac2fdb01d9275e34482f51e0f73d1a4389fcc9ab2a5a1eca40cbf37ef2b
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-bk25-3-pkz0.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-032720%3Anative-f0187ac2fdb01d9275e34482-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-bk25-3-pkz0.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-032720%3Anative-f0187ac2fdb01d9275e34482-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 407357 bytes
 - Delivery SHA-256: 9e1ce4aea73e246932cf0ee71ab8df5fb8364c74adfb6c60803504342b416e42
 

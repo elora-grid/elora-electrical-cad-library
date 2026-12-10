@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P2-02HSC.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p2000.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p2-02hsc-eed98dac5a8c%3Acad-p2-02hsc-dwg-c1b62d4e4b843c/download?source=1)
 - Archive member: PLC Families/P2000/P2-02HSC.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

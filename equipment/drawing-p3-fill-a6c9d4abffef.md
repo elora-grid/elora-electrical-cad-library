@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-FILL.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-fill-a6c9d4abffef%3Acad-p3-fill-dwg-0861344564f335/download?source=1)
 - Archive member: PLC Families/P3000/P3-FILL.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

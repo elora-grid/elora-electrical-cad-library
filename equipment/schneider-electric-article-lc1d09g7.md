@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://stoklink.com/cdn/shop/files/schneider-LC1D09G7_2DSalesDrawing.pdf?v=10063632660372152602)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d09g7%3Anative-ff1899e1ea15c27fabfa3f04-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d09g7/native-ff1899e1ea15c27fabfa3f04-pdf)
 - Redistribution: unknown
 - Original SHA-256: ff1899e1ea15c27fabfa3f04fe8c943c4090a02aa3e7b0f03960e29a69e34422
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LC1D09G7/iec-contactor-tesys-deca-nonreversing-9a-5hp-at-480vac-up-to-100ka-sccr-3-phase-3-no-120vac-50-60hz-coil-open-style/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://stoklink.com/cdn/shop/files/schneider-LC1D09G7_2DSalesDrawing.pdf?v=10063632660372152602)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d09g7%3Anative-ff1899e1ea15c27fabfa3f04-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LC1D09G7/iec-contactor-tesys-deca-nonreversing-9a-5hp-at-480vac-up-to-100ka-sccr-3-phase-3-no-120vac-50-60hz-coil-open-style/)
 - Delivery: original; PDF; 27480 bytes
 - Delivery SHA-256: ff1899e1ea15c27fabfa3f04fe8c943c4090a02aa3e7b0f03960e29a69e34422

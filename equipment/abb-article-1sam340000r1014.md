@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://library.e.abb.com/public/b3af20600148dc65c125791400627efc/1SAM300402F0002.pdf?x-sign=wQ9KuEebA%2fuTRrIT1A0gC3PF6cqdzg59DLasvK0%2bf2WQ4Sa%2b7dII54WhIxh8sUqs)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam340000r1014%3Anative-6b5560072f12a4cd78e2f7d2-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-1sam340000r1014/native-6b5560072f12a4cd78e2f7d2-pdf)
 - Redistribution: unknown
 - Original SHA-256: 6b5560072f12a4cd78e2f7d23f2ad0918c6aad6a44603c0ce795589c4e1475db
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://www.abbconnect.nl/details/index.aspx?id=1597350)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://library.e.abb.com/public/b3af20600148dc65c125791400627efc/1SAM300402F0002.pdf?x-sign=wQ9KuEebA%2fuTRrIT1A0gC3PF6cqdzg59DLasvK0%2bf2WQ4Sa%2b7dII54WhIxh8sUqs)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam340000r1014%3Anative-6b5560072f12a4cd78e2f7d2-pdf/download?source=1)
 - [Rights evidence](https://www.abbconnect.nl/details/index.aspx?id=1597350)
 - Delivery: original; PDF; 258327 bytes
 - Delivery SHA-256: 6b5560072f12a4cd78e2f7d23f2ad0918c6aad6a44603c0ce795589c4e1475db

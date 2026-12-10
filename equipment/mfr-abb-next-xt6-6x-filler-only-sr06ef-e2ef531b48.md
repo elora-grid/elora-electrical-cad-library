@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900782D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT XT6 6X Filler Only - SR06EF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900782D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900782D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900782D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 93.4 × 210.1 × 16 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900782D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900782D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt6-6x-filler-only-sr06ef-e2ef531b48%3Aabb-d24887b28a29fc4e68f4/download?source=1))
+- Source-model envelope: 93.4 × 210.1 × 16 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt6-6x-filler-only-sr06ef-e2ef531b48%3Aabb-d24887b28a29fc4e68f4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900782D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900782D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt6-6x-filler-only-sr06ef-e2ef531b48%3Aabb-d24887b28a29fc4e68f4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-xt6-6x-filler-only-sr06ef-e2ef531b48/abb-d24887b28a29fc4e68f4)
 - Redistribution: unknown
 - Original SHA-256: ee57b4e85d78158e3618c3e58fb4022feeb7f6b010d4faeb545a7c3c76b4a20a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900782D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900782D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt6-6x-filler-only-sr06ef-e2ef531b48%3Aabb-d24887b28a29fc4e68f4/download?source=1)
 - Delivery: original; ZIP; 41404 bytes
 - Delivery SHA-256: ee57b4e85d78158e3618c3e58fb4022feeb7f6b010d4faeb545a7c3c76b4a20a
 

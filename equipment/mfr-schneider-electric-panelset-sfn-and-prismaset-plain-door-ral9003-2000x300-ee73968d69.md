@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN and PrismaSeT Plain door R
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN and PrismaSeT Plain door RAL9003 2000x300 ([source](https://www.se.com/us/en/download/document/NSYSFND203ED_3D-CAD/))
-- Source document: NSYSFND203ED\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND203ED_2D-front.dxf&p_Doc_Ref=NSYSFND203ED_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFND203ED\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND203ED_3D-simplified.stp&p_Doc_Ref=NSYSFND203ED_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 272 × 1982 × 82.7 mm ([source](https://download.se.com/files?p_File_Name=NSYSFND203ED_3D-simplified.stp&p_Doc_Ref=NSYSFND203ED_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSFND203ED\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-plain-door-ral9003-2000x300-ee73968d69%3Ase-7f8a6c840009491dd223/download?source=1))
+- Source document: NSYSFND203ED\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-plain-door-ral9003-2000x300-ee73968d69%3Ase-184d735f5220b7e41e32/download?source=1))
+- Source-model envelope: 272 × 1982 × 82.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-plain-door-ral9003-2000x300-ee73968d69%3Ase-184d735f5220b7e41e32/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFND203ED_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND203ED_2D-front.dxf&p_Doc_Ref=NSYSFND203ED_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-plain-door-ral9003-2000x300-ee73968d69%3Ase-7f8a6c840009491dd223/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-prismaset-plain-door-ral9003-2000x300-ee73968d69/se-7f8a6c840009491dd223)
 - Redistribution: unknown
 - Original SHA-256: 42b93fb3f8255c8e81905af71423cff8dfd2acfe82cb5e9db8eca48b75a3aab8
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND203ED_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND203ED_2D-front.dxf&p_Doc_Ref=NSYSFND203ED_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-plain-door-ral9003-2000x300-ee73968d69%3Ase-7f8a6c840009491dd223/download?source=1)
 - Delivery: original; DXF; 28501 bytes
 - Delivery SHA-256: 42b93fb3f8255c8e81905af71423cff8dfd2acfe82cb5e9db8eca48b75a3aab8
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND203ED_3D-simplified.stp&p_Doc_Ref=NSYSFND203ED_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-plain-door-ral9003-2000x300-ee73968d69%3Ase-184d735f5220b7e41e32/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-prismaset-plain-door-ral9003-2000x300-ee73968d69/se-184d735f5220b7e41e32)
 - Redistribution: unknown
 - Original SHA-256: 9361a150e968cfd0fdf2562fced91deba75b7fb3987ba84fd0a56d01e56966a6
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND203ED_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND203ED_3D-simplified.stp&p_Doc_Ref=NSYSFND203ED_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-plain-door-ral9003-2000x300-ee73968d69%3Ase-184d735f5220b7e41e32/download?source=1)
 - Delivery: source-bundle; ZIP; 343130 bytes
 - Delivery SHA-256: 67135d5775385ef6509dcb9eaf0f25e8d7afb64b03e5b60d5257e3414c783e15
 

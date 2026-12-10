@@ -36,9 +36,9 @@ Use the manufacturer configuration named Auxiliary contact, Multi9 M9A, OF, 1 C/
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Auxiliary contact, Multi9 M9A, OF, 1 C/O, 2mA to 100mA, 24VAC to 250VAC, 24VDC to 220VDC, bottom connection ([source](https://www.se.com/us/en/download/document/M9A26914_3D-CAD/))
-- Source document: M9A26914\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=M9A26914_2D-front.dxf&p_Doc_Ref=M9A26914_3D-CAD&p_enDocType=CAD))
-- Source document: M9A26914\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=M9A26914_3D-simplified.stp&p_Doc_Ref=M9A26914_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 12.7 × 85.3 × 71.5 mm ([source](https://download.se.com/files?p_File_Name=M9A26914_3D-simplified.stp&p_Doc_Ref=M9A26914_3D-CAD&p_enDocType=CAD))
+- Source document: M9A26914\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-multi9-m9a-of-1-c-o-2ma-to-100ma-24vac-to-250vac-24vdc-to-220vdc-bot-d0e89a52cb%3Ase-d45bb93b61dccd3715f1/download?source=1))
+- Source document: M9A26914\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-multi9-m9a-of-1-c-o-2ma-to-100ma-24vac-to-250vac-24vdc-to-220vdc-bot-d0e89a52cb%3Ase-33d6b3dbbbce7bf0bc65/download?source=1))
+- Source-model envelope: 12.7 × 85.3 × 71.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-multi9-m9a-of-1-c-o-2ma-to-100ma-24vac-to-250vac-24vdc-to-220vdc-bot-d0e89a52cb%3Ase-33d6b3dbbbce7bf0bc65/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/M9A26914_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=M9A26914_2D-front.dxf&p_Doc_Ref=M9A26914_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-multi9-m9a-of-1-c-o-2ma-to-100ma-24vac-to-250vac-24vdc-to-220vdc-bot-d0e89a52cb%3Ase-d45bb93b61dccd3715f1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-auxiliary-contact-multi9-m9a-of-1-c-o-2ma-to-100ma-24vac-to-250vac-24vdc-to-220vdc-bot-d0e89a52cb/se-d45bb93b61dccd3715f1)
 - Redistribution: unknown
 - Original SHA-256: 88a64bb0cd14d309b610149774ab87c5dc988a2ec36f62e50d081cd032275fa5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/M9A26914_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=M9A26914_2D-front.dxf&p_Doc_Ref=M9A26914_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-multi9-m9a-of-1-c-o-2ma-to-100ma-24vac-to-250vac-24vdc-to-220vdc-bot-d0e89a52cb%3Ase-d45bb93b61dccd3715f1/download?source=1)
 - Delivery: original; DXF; 39808 bytes
 - Delivery SHA-256: 88a64bb0cd14d309b610149774ab87c5dc988a2ec36f62e50d081cd032275fa5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=M9A26914_3D-simplified.stp&p_Doc_Ref=M9A26914_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-multi9-m9a-of-1-c-o-2ma-to-100ma-24vac-to-250vac-24vdc-to-220vdc-bot-d0e89a52cb%3Ase-33d6b3dbbbce7bf0bc65/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-auxiliary-contact-multi9-m9a-of-1-c-o-2ma-to-100ma-24vac-to-250vac-24vdc-to-220vdc-bot-d0e89a52cb/se-33d6b3dbbbce7bf0bc65)
 - Redistribution: unknown
 - Original SHA-256: 9cf84fabf93870f6ec28b4042ba189e6e01fbcba5ea70a53d5dde40024d95962
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/M9A26914_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=M9A26914_3D-simplified.stp&p_Doc_Ref=M9A26914_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-multi9-m9a-of-1-c-o-2ma-to-100ma-24vac-to-250vac-24vdc-to-220vdc-bot-d0e89a52cb%3Ase-33d6b3dbbbce7bf0bc65/download?source=1)
 - Delivery: source-bundle; ZIP; 112902 bytes
 - Delivery SHA-256: 430f71a6621f6b2fdc77143974647476a91dcfe9172d69fa385f77f4e8244daf
 

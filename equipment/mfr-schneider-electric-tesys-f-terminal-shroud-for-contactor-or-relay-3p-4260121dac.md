@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys F - terminal shroud for contactor
 
 - Manufacturer drawing identity: TeSys F - terminal shroud for contactor or relay 3P ([source](https://www.se.com/us/en/download/document/MCADPD0005363_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0005363_3D-CAD/))
-- Source document: MCADPD0005363\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005363_2D-front.dxf&p_Doc_Ref=MCADPD0005363_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005363\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005363_3D-simplified.stp&p_Doc_Ref=MCADPD0005363_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 43 × 69.8 × 26 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005363_3D-simplified.stp&p_Doc_Ref=MCADPD0005363_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005363\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-terminal-shroud-for-contactor-or-relay-3p-4260121dac%3Ase-a354c69d35df62a03a0d/download?source=1))
+- Source document: MCADPD0005363\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-terminal-shroud-for-contactor-or-relay-3p-4260121dac%3Ase-8ac462f65a46602abe9b/download?source=1))
+- Source-model envelope: 43 × 69.8 × 26 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-terminal-shroud-for-contactor-or-relay-3p-4260121dac%3Ase-8ac462f65a46602abe9b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005363_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005363_2D-front.dxf&p_Doc_Ref=MCADPD0005363_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-terminal-shroud-for-contactor-or-relay-3p-4260121dac%3Ase-a354c69d35df62a03a0d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-terminal-shroud-for-contactor-or-relay-3p-4260121dac/se-a354c69d35df62a03a0d)
 - Redistribution: unknown
 - Original SHA-256: eca04c9250091295a1bb9516b2e1d466476c28278ac3aec0b0fd56569b6a3e79
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005363_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005363_2D-front.dxf&p_Doc_Ref=MCADPD0005363_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-terminal-shroud-for-contactor-or-relay-3p-4260121dac%3Ase-a354c69d35df62a03a0d/download?source=1)
 - Delivery: original; DXF; 14720 bytes
 - Delivery SHA-256: eca04c9250091295a1bb9516b2e1d466476c28278ac3aec0b0fd56569b6a3e79
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005363_3D-simplified.stp&p_Doc_Ref=MCADPD0005363_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-terminal-shroud-for-contactor-or-relay-3p-4260121dac%3Ase-8ac462f65a46602abe9b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-terminal-shroud-for-contactor-or-relay-3p-4260121dac/se-8ac462f65a46602abe9b)
 - Redistribution: unknown
 - Original SHA-256: 3fef664542e549c8de278d6d5b844fba8a55fae3df825c87e708b09e170022cc
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005363_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005363_3D-simplified.stp&p_Doc_Ref=MCADPD0005363_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-terminal-shroud-for-contactor-or-relay-3p-4260121dac%3Ase-8ac462f65a46602abe9b/download?source=1)
 - Delivery: source-bundle; ZIP; 28627 bytes
 - Delivery SHA-256: cdc3fccba0c157dd2d14064e1e1f27af8abfb916b9fb44d7370ffa43d75ed106
 

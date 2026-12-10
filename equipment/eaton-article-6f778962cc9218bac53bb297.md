@@ -2,7 +2,7 @@
 
 Eaton 63A 550V FUSEHOLDER 1.2KG — Fuse-holder, low voltage, 63 A, AC 550 V, BS88/F2, 1P, BS. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6f778962cc9218bac53bb297) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6f778962cc9218bac53bb297.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6f778962cc9218bac53bb297.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6f778962cc9218bac53bb297) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6f778962cc9218bac53bb297.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6f778962cc9218bac53bb297.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6f778962cc9218bac53bb297)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 63ENSFBSWHITE ([source](https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad_files_001.zip))
-- Manufacturer type: 63A 550V FUSEHOLDER 1.2KG ([source](https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad_files_001.zip))
+- Manufacturer reference: 63ENSFBSWHITE ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6f778962cc9218bac53bb297))
+- Manufacturer type: 63A 550V FUSEHOLDER 1.2KG ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6f778962cc9218bac53bb297))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6f778962cc9218bac53bb297))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-iec-lv-fuse-holders-mcad-3d-models-63ensfbs.stp to place the original 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6f778962cc9218bac53bb297)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-iec-lv-fuse-holders-mcad-3d-models-63ensfbs.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6f778962cc9218bac53bb297%3Anative-e0a4379f49e04df168ebb5ab-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-6f778962cc9218bac53bb297/native-e0a4379f49e04df168ebb5ab-step)
 - Redistribution: unknown
 - Original SHA-256: e0a4379f49e04df168ebb5ab4572762bc7d7228466ac5b1fd7c721b30b1eb835
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-iec-lv-fuse-holders-mcad-3d-models-63ensfbs.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6f778962cc9218bac53bb297%3Anative-e0a4379f49e04df168ebb5ab-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-iec-lv-fuse-holders-mcad-3d-models-63ensfbs.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6f778962cc9218bac53bb297%3Anative-e0a4379f49e04df168ebb5ab-step/download?source=1)
 - Delivery: source-bundle; ZIP; 397152 bytes
 - Delivery SHA-256: 16de5fee198bf2743134b5cff7cfdfdd2a15d882b57e4d689b10731eb302547d
 

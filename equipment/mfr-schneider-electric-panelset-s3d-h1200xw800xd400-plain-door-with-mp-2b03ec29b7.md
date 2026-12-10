@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D12840P_2D-front.dxf&p_Doc_Ref=NSYS3D12840P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1200xw800xd400-plain-door-with-mp-2b03ec29b7%3Anative-87ff800066df135e1795d1a0-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-h1200xw800xd400-plain-door-with-mp-2b03ec29b7/native-87ff800066df135e1795d1a0-dxf)
 - Redistribution: unknown
 - Original SHA-256: 87ff800066df135e1795d1a0d3aab87153a3a334825628506994e44f4c34ec6d
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D12840P_2D-front.dxf&p_Doc_Ref=NSYS3D12840P_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1200xw800xd400-plain-door-with-mp-2b03ec29b7%3Anative-87ff800066df135e1795d1a0-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D12840P_2D-front.dxf&p_Doc_Ref=NSYS3D12840P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1200xw800xd400-plain-door-with-mp-2b03ec29b7%3Anative-87ff800066df135e1795d1a0-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 17229 bytes
 - Delivery SHA-256: 007a2ace0db2d43202cc5e7333b041cbf481167c9659bda27687e834ab9fce17
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D12840P_3D-Simplified.stp&p_Doc_Ref=NSYS3D12840P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1200xw800xd400-plain-door-with-mp-2b03ec29b7%3Anative-d552903ce855dc39594bd6ad-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-h1200xw800xd400-plain-door-with-mp-2b03ec29b7/native-d552903ce855dc39594bd6ad-step)
 - Redistribution: unknown
 - Original SHA-256: d552903ce855dc39594bd6ad70dd5bead05c6ce1f3b554de6a56d712f9f7bd07
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D12840P_3D-Simplified.stp&p_Doc_Ref=NSYS3D12840P_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1200xw800xd400-plain-door-with-mp-2b03ec29b7%3Anative-d552903ce855dc39594bd6ad-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D12840P_3D-Simplified.stp&p_Doc_Ref=NSYS3D12840P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1200xw800xd400-plain-door-with-mp-2b03ec29b7%3Anative-d552903ce855dc39594bd6ad-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1180864 bytes
 - Delivery SHA-256: 24e1858700771218abac080cb8e6133fe9370671b85b23216f42220dc5755463
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named Protective cover for Ø22 push button h
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Protective cover for Ø22 push button head, plastic, black ([source](https://www.se.com/us/en/download/document/zbgp-3d/))
-- Source document: zbgp-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=zbgp-3d&p_enDocType=CAD))
-- Source-model envelope: 33.7 × 90.8 × 20.6 mm ([source](https://download.se.com/files?p_Doc_Ref=zbgp-3d&p_enDocType=CAD))
+- Source document: zbgp-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-protective-cover-for-22-push-button-head-plastic-black-fcf55ec8b2%3Ase-a78f4431bf27a42902c7/download?source=1))
+- Source-model envelope: 33.7 × 90.8 × 20.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-protective-cover-for-22-push-button-head-plastic-black-fcf55ec8b2%3Ase-a78f4431bf27a42902c7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zbgp-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=zbgp-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-protective-cover-for-22-push-button-head-plastic-black-fcf55ec8b2%3Ase-a78f4431bf27a42902c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-protective-cover-for-22-push-button-head-plastic-black-fcf55ec8b2/se-a78f4431bf27a42902c7)
 - Redistribution: unknown
 - Original SHA-256: 96d84fb0772cba25a124115d431763db7febffb532c92c5185ebb6a8214fa61a
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbgp-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=zbgp-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-protective-cover-for-22-push-button-head-plastic-black-fcf55ec8b2%3Ase-a78f4431bf27a42902c7/download?source=1)
 - Delivery: original; STEP; 74512 bytes
 - Delivery SHA-256: 96d84fb0772cba25a124115d431763db7febffb532c92c5185ebb6a8214fa61a
 

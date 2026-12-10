@@ -36,9 +36,9 @@ Use the manufacturer configuration named Socket RSZ - separate contact - \< 250 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Socket RSZ - separate contact - \< 250 V AC - screw connector ([source](https://www.se.com/us/en/download/document/MCADID0001856_3D-CAD/))
-- Source document: MCADID0001856\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001856_2D-front.dxf&p_Doc_Ref=MCADID0001856_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001856\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001856_3D-simplified.stp&p_Doc_Ref=MCADID0001856_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 15.5 × 61 × 78.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001856_3D-simplified.stp&p_Doc_Ref=MCADID0001856_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001856\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-socket-rsz-separate-contact-250-v-ac-screw-connector-28cf31cead%3Ase-31aeee40d5e9bcfed915/download?source=1))
+- Source document: MCADID0001856\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-socket-rsz-separate-contact-250-v-ac-screw-connector-28cf31cead%3Ase-251605165f7c9d604fcd/download?source=1))
+- Source-model envelope: 15.5 × 61 × 78.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-socket-rsz-separate-contact-250-v-ac-screw-connector-28cf31cead%3Ase-251605165f7c9d604fcd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001856_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001856_2D-front.dxf&p_Doc_Ref=MCADID0001856_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-socket-rsz-separate-contact-250-v-ac-screw-connector-28cf31cead%3Ase-31aeee40d5e9bcfed915/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-socket-rsz-separate-contact-250-v-ac-screw-connector-28cf31cead/se-31aeee40d5e9bcfed915)
 - Redistribution: unknown
 - Original SHA-256: e6aebf4153e493fc77c731d669dd346302aeda32ccc37538651a51e656e4d0f4
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001856_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001856_2D-front.dxf&p_Doc_Ref=MCADID0001856_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-socket-rsz-separate-contact-250-v-ac-screw-connector-28cf31cead%3Ase-31aeee40d5e9bcfed915/download?source=1)
 - Delivery: original; DXF; 26704 bytes
 - Delivery SHA-256: e6aebf4153e493fc77c731d669dd346302aeda32ccc37538651a51e656e4d0f4
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001856_3D-simplified.stp&p_Doc_Ref=MCADID0001856_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-socket-rsz-separate-contact-250-v-ac-screw-connector-28cf31cead%3Ase-251605165f7c9d604fcd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-socket-rsz-separate-contact-250-v-ac-screw-connector-28cf31cead/se-251605165f7c9d604fcd)
 - Redistribution: unknown
 - Original SHA-256: 5a768bb536ddd517745f40160c1e8e4c8122e88011859f9cc1ca7fdd38beed68
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001856_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001856_3D-simplified.stp&p_Doc_Ref=MCADID0001856_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-socket-rsz-separate-contact-250-v-ac-screw-connector-28cf31cead%3Ase-251605165f7c9d604fcd/download?source=1)
 - Delivery: source-bundle; ZIP; 71461 bytes
 - Delivery SHA-256: 92be71947e71c6e4e9ce4825947a4fa1f7de8001604f648a6a79a2d05a16f509
 

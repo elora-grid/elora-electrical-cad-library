@@ -36,12 +36,12 @@ The supplied configuration is “10LYH955\_30.42”. Keep those frame, mounting 
 
 - Manufacturer reference: 10LYH955\_30.42 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 10LYH955\_30.42 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 10LYH955\_30.42 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 10LYH955\_30.42 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
+- Manufacturer reference: 10LYH955\_30.42 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3A7fc010a8b0b67f7a68a6/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3A7fc010a8b0b67f7a68a6/download?source=1))
+- Manufacturer reference: 10LYH955\_30.42 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3Afc2373bfee140a9d1284/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3Afc2373bfee140a9d1284/download?source=1))
+- Manufacturer reference: 10LYH955\_30.42 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3A7ed64f5aa9c8442540e5/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3A7ed64f5aa9c8442540e5/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 10LYH955\_30.42
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3Ae0072369e5e80bbdfb65/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74/e0072369e5e80bbdfb65)
 - Redistribution: unknown
 - Original SHA-256: e0072369e5e80bbdfb65f6e97a4862755d91b7e3650fbb4fab7ea97f0485a787
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3Ae0072369e5e80bbdfb65/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3Ae0072369e5e80bbdfb65/download?source=1)
 - Delivery: original; STEP; 5516383 bytes
 - Delivery SHA-256: e0072369e5e80bbdfb65f6e97a4862755d91b7e3650fbb4fab7ea97f0485a787
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 10LYH955\_30.42
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3A7fc010a8b0b67f7a68a6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74/7fc010a8b0b67f7a68a6)
 - Redistribution: unknown
 - Original SHA-256: 7fc010a8b0b67f7a68a61631a3b98833ee3e122806a38c3d3569fc17ac77d7f8
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:08Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3A7fc010a8b0b67f7a68a6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3A7fc010a8b0b67f7a68a6/download?source=1)
 - Delivery: original; IGS; 13328362 bytes
 - Delivery SHA-256: 7fc010a8b0b67f7a68a61631a3b98833ee3e122806a38c3d3569fc17ac77d7f8
 
@@ -180,7 +180,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 10LYH955\_30.42
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3Afc2373bfee140a9d1284/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74/fc2373bfee140a9d1284)
 - Redistribution: unknown
 - Original SHA-256: fc2373bfee140a9d1284f90103a40d7d3c0addaf90c6b05b5d97274d7574b8c1
@@ -189,9 +189,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:09Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3Afc2373bfee140a9d1284/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3Afc2373bfee140a9d1284/download?source=1)
 - Delivery: original; SAT; 5288838 bytes
 - Delivery SHA-256: fc2373bfee140a9d1284f90103a40d7d3c0addaf90c6b05b5d97274d7574b8c1
 
@@ -199,7 +199,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 10LYH955\_30.42
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3A7ed64f5aa9c8442540e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74/7ed64f5aa9c8442540e5)
 - Redistribution: unknown
 - Original SHA-256: 7ed64f5aa9c8442540e567c685aef2b7a087267529920c7c25c05134ae25f6d9
@@ -208,9 +208,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3A7ed64f5aa9c8442540e5/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3A7ed64f5aa9c8442540e5/download?source=1)
 - Delivery: original; SLDPRT; 2589696 bytes
 - Delivery SHA-256: 7ed64f5aa9c8442540e567c685aef2b7a087267529920c7c25c05134ae25f6d9
 
@@ -218,7 +218,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 10LYH955\_30.42, revision D. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH955_30.42&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyh955-30-42-dwg-2d-autocad-dwg-2000-ee0f314e74%3Aofficial-dxf-45da29fc62df41c89c6e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

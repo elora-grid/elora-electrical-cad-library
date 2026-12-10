@@ -35,7 +35,7 @@ Use the manufacturer configuration named DC720 kW ranges of charers. 1 connector
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: DC720 kW ranges of charers. 1 connector CCS2 and 10m cable range ([source](https://www.se.com/us/en/download/document/SB116058_3D/))
-- Source document: SB116058\_3D; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB116058_2D-front.dxf&p_Doc_Ref=SB116058_3D&p_enDocType=CAD))
+- Source document: SB116058\_3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc720-kw-ranges-of-charers-1-connector-ccs2-and-10m-cable-range-f007fbaad4%3Ase-2703795863379bc1bf31/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB116058_2D-front.dxf&p_Doc_Ref=SB116058_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc720-kw-ranges-of-charers-1-connector-ccs2-and-10m-cable-range-f007fbaad4%3Ase-2703795863379bc1bf31/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dc720-kw-ranges-of-charers-1-connector-ccs2-and-10m-cable-range-f007fbaad4/se-2703795863379bc1bf31)
 - Redistribution: unknown
 - Original SHA-256: 88ad9cdf50d276b317abc34c553e504bba005571c13f83bf64b883a207b31810
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB116058_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB116058_2D-front.dxf&p_Doc_Ref=SB116058_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc720-kw-ranges-of-charers-1-connector-ccs2-and-10m-cable-range-f007fbaad4%3Ase-2703795863379bc1bf31/download?source=1)
 - Delivery: source-bundle; ZIP; 78626 bytes
 - Delivery SHA-256: 4bae262d51d608ab86dfef4048c48d03749e210deace4ea46e2cfee39bd5d55a
 

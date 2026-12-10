@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.mennekes.co.uk/fileadmin/products_media/downloads/cad-daten/stp/11032f_stp.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-11032f%3Anative-6ac3e5de39fb2cdbb92d5f39-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-11032f/native-6ac3e5de39fb2cdbb92d5f39-zip)
 - Redistribution: unknown
 - Original SHA-256: 6ac3e5de39fb2cdbb92d5f39cbe8522a6baaead73d3f9f3f3cecc7632e16a46e
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MENNEKES
 - [Hosting evidence](https://www.mennekes.co.uk/product-details/11032F/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.mennekes.co.uk/fileadmin/products_media/downloads/cad-daten/stp/11032f_stp.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-11032f%3Anative-6ac3e5de39fb2cdbb92d5f39-zip/download?source=1)
 - [Rights evidence](https://www.mennekes.co.uk/product-details/11032F/)
 - Delivery: original; ZIP; 775512 bytes
 - Delivery SHA-256: 6ac3e5de39fb2cdbb92d5f39cbe8522a6baaead73d3f9f3f3cecc7632e16a46e

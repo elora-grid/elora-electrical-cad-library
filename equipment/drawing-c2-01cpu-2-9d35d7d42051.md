@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C2-01CPU-2.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c2-01cpu-2-9d35d7d42051%3Acad-c2-01cpu-2-dwg-f4ce67ebb40b37/download?source=1)
 - Archive member: PLC Families/CLICK/C2-01CPU-2.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

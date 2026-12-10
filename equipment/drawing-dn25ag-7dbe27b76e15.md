@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN25AG.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn25ag-7dbe27b76e15%3Acad-dn25ag-dwg-74bc70d80c901e/download?source=1)
 - Archive member: Enclosures and Wiring/Wire Duct/DINOSAUR Flexible Duct/DN25AG.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

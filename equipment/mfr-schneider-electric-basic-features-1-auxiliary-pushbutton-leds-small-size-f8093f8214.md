@@ -36,9 +36,9 @@ Use the manufacturer configuration named Basic features - 1 auxiliary pushbutton
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Basic features - 1 auxiliary pushbutton LEDs small size ([source](https://www.se.com/us/en/download/document/MCADID0002348_3D-CAD/))
-- Source document: MCADID0002348\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002348_2D-front.dxf&p_Doc_Ref=MCADID0002348_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002348\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002348_3D-simplified.stp&p_Doc_Ref=MCADID0002348_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 85.8 × 190.5 × 42.5 mm ([source](https://download.se.com/files?p_Doc_Ref=MCADID0002348_3D-CAD&p_enDocType=CAD&p_Archive_Name=MCADID0002348_3D-CAD.zip))
+- Source document: MCADID0002348\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214%3Ase-355f33dc0e9262f37ad9/download?source=1))
+- Source document: MCADID0002348\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214%3Ase-03a5afaf7a385ce8bc4b/download?source=1))
+- Source-model envelope: 85.8 × 190.5 × 42.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214%3Ase-03a5afaf7a385ce8bc4b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002348_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002348_2D-front.dxf&p_Doc_Ref=MCADID0002348_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214%3Ase-355f33dc0e9262f37ad9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214/se-355f33dc0e9262f37ad9)
 - Redistribution: unknown
 - Original SHA-256: d1409905dad6cf5780a07d5d751e8990165fb4ada36196b62f7af8d5ea9e5b4d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002348_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002348_2D-front.dxf&p_Doc_Ref=MCADID0002348_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214%3Ase-355f33dc0e9262f37ad9/download?source=1)
 - Delivery: source-bundle; ZIP; 67709 bytes
 - Delivery SHA-256: 8b711c000b2e52dad95ea36eb375d8352966647fc27b385be5cc7852965b3ded
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002348_3D-simplified.stp&p_Doc_Ref=MCADID0002348_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214%3Ase-03a5afaf7a385ce8bc4b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214/se-03a5afaf7a385ce8bc4b)
 - Redistribution: unknown
 - Original SHA-256: 63c431e92d9854ec564e8184d1760c83ceb55ca4be253cd45e82546fddac5b0f
@@ -129,8 +129,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002348_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002348_3D-simplified.stp&p_Doc_Ref=MCADID0002348_3D-CAD&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADID0002348_3D-CAD&p_enDocType=CAD&p_Archive_Name=MCADID0002348_3D-CAD.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214%3Ase-03a5afaf7a385ce8bc4b/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214%3Ase-03a5afaf7a385ce8bc4b/download?source=1)
 - Delivery: source-bundle; ZIP; 1106363 bytes
 - Delivery SHA-256: ce751fcad993be638bb53ab5ff389a5cde6b3b84f79f9ce43bc475fdb77035ae
 

@@ -39,8 +39,8 @@ SWITCH FUSE, OS100GB22N1, 1SCA116974R1001, OS100GB22N1P, 1SCA114602R1001, OS125G
 
 - Manufacturer configuration: SWITCH FUSE, OS100GB22N1, 1SCA116974R1001, OS100GB22N1P, 1SCA114602R1001, OS125GB22N1, 1SCA115902R1001, OS125GB22N1P, 1SCA115903R1001, OS160GB22N1, 1SCA115898R1001, OS160GB22N1P, 1SCA115899R1001, OS160GB22N2, 1SCA120814R1001, OS200GB22N1P, 1SCA132202R1001, OS100-200GB22N.stp, stp-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB22N.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS100-200GB22N ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB22N.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS100-200GB22N.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB22N.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 172 × 186.3 × 114 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB22N.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS100-200GB22N.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100-200gb22n-54f7d37fcb%3Aabb-001187f3edf808940176/download?source=1))
+- Source-model envelope: 172 × 186.3 × 114 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100-200gb22n-54f7d37fcb%3Aabb-001187f3edf808940176/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB22N.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB22N.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100-200gb22n-54f7d37fcb%3Aabb-001187f3edf808940176/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os100-200gb22n-54f7d37fcb/abb-001187f3edf808940176)
 - Redistribution: unknown
 - Original SHA-256: 61c3c6ddba18acffd81161209cd1233c253dce53a12608c6313120ff4da41246
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB22N.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS100-200GB22N.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100-200gb22n-54f7d37fcb%3Aabb-001187f3edf808940176/download?source=1)
 - Delivery: original; STEP; 2130230 bytes
 - Delivery SHA-256: 61c3c6ddba18acffd81161209cd1233c253dce53a12608c6313120ff4da41246
 

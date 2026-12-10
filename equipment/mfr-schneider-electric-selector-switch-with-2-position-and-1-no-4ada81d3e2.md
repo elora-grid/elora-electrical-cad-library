@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB4BGxx15_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-with-2-position-and-1-no-4ada81d3e2%3Anative-e4591de1ba237d1a43f42b96-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-with-2-position-and-1-no-4ada81d3e2/native-e4591de1ba237d1a43f42b96-step)
 - Redistribution: unknown
 - Original SHA-256: e4591de1ba237d1a43f42b968b37d4c7586af8b72f15dd3f1755dc49f177bf74
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=XB4BGxx15_3D&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-with-2-position-and-1-no-4ada81d3e2%3Anative-e4591de1ba237d1a43f42b96-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB4BGxx15_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-with-2-position-and-1-no-4ada81d3e2%3Anative-e4591de1ba237d1a43f42b96-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1191233 bytes
 - Delivery SHA-256: e5e3c7bb43fcef31b955e2395f9b284e8036c69e0120a778dd353e977d0f1d17
 

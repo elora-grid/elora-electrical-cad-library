@@ -40,9 +40,9 @@ Use the manufacturer configuration named TeSys G - Terminal Shrouds 3P G265-500 
 - Manufacturer drawing identity: TeSys G - Terminal Shrouds 3P G265-500 IP20 ([source](https://www.se.com/us/en/download/document/MCADPD0004260_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004260_3D-CAD/))
 - Named ingress-protection rating: IP20 ([source](https://www.se.com/us/en/download/document/MCADPD0004260_3D-CAD/))
-- Source document: MCADPD0004260\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004260_2D-front.dxf&p_Doc_Ref=MCADPD0004260_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004260\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004260_3D-simplified.stp&p_Doc_Ref=MCADPD0004260_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 140 × 121.5 × 96.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004260_3D-simplified.stp&p_Doc_Ref=MCADPD0004260_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004260\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-terminal-shrouds-3p-g265-500-ip20-1c8493d44d%3Ase-942be9122633701a7c67/download?source=1))
+- Source document: MCADPD0004260\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-terminal-shrouds-3p-g265-500-ip20-1c8493d44d%3Ase-47644dbd89b1f67ad2b4/download?source=1))
+- Source-model envelope: 140 × 121.5 × 96.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-terminal-shrouds-3p-g265-500-ip20-1c8493d44d%3Ase-47644dbd89b1f67ad2b4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004260_3D-CAD/))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004260_2D-front.dxf&p_Doc_Ref=MCADPD0004260_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-terminal-shrouds-3p-g265-500-ip20-1c8493d44d%3Ase-942be9122633701a7c67/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-terminal-shrouds-3p-g265-500-ip20-1c8493d44d/se-942be9122633701a7c67)
 - Redistribution: unknown
 - Original SHA-256: 2456e4b2ef85bf06fbcb84d31f5d4399033f3262cf97f845f27f788b08b6bb5a
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004260_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004260_2D-front.dxf&p_Doc_Ref=MCADPD0004260_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-terminal-shrouds-3p-g265-500-ip20-1c8493d44d%3Ase-942be9122633701a7c67/download?source=1)
 - Delivery: original; DXF; 31974 bytes
 - Delivery SHA-256: 2456e4b2ef85bf06fbcb84d31f5d4399033f3262cf97f845f27f788b08b6bb5a
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004260_3D-simplified.stp&p_Doc_Ref=MCADPD0004260_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-terminal-shrouds-3p-g265-500-ip20-1c8493d44d%3Ase-47644dbd89b1f67ad2b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-terminal-shrouds-3p-g265-500-ip20-1c8493d44d/se-47644dbd89b1f67ad2b4)
 - Redistribution: unknown
 - Original SHA-256: 1e48291a70db31814b0b513bd7c76b04360f2d01ade5c531ad16fe308b938b79
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004260_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004260_3D-simplified.stp&p_Doc_Ref=MCADPD0004260_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-terminal-shrouds-3p-g265-500-ip20-1c8493d44d%3Ase-47644dbd89b1f67ad2b4/download?source=1)
 - Delivery: source-bundle; ZIP; 69177 bytes
 - Delivery SHA-256: caed16662e2a71203bb291694e1fb4c694431e5bfd48684fb09545ebadee02be
 

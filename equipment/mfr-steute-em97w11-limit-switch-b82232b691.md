@@ -37,7 +37,7 @@ Use the manufacturer configuration named EM97W11 Limit Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EM97W11 Limit Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 30.8 × 30 × 77 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EM97W11-Limit-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 30.8 × 30 × 77 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-em97w11-limit-switch-b82232b691%3Anhp-186224/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EM97W11-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-em97w11-limit-switch-b82232b691%3Anhp-186224/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-em97w11-limit-switch-b82232b691/nhp-186224)
 - Redistribution: unknown
 - Original SHA-256: ec09273316d6b9b29810407c60c85451c6bec7bc418003224ea47f3e1e7dce4e
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:19:35.752882+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EM97W11-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-em97w11-limit-switch-b82232b691%3Anhp-186224/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EM97W11-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-em97w11-limit-switch-b82232b691%3Anhp-186224/download?source=1)
 - Delivery: original; ZIP; 2078148 bytes
 - Delivery SHA-256: ec09273316d6b9b29810407c60c85451c6bec7bc418003224ea47f3e1e7dce4e
 

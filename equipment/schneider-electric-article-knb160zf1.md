@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Archive_Name=MCADPP0003556_3D-CAD.zip&p_Doc_Ref=MCADPP0003556_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-knb160zf1%3Anative-3802555b3aecd1c907f9b2e6-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-knb160zf1/native-3802555b3aecd1c907f9b2e6-zip)
 - Redistribution: unknown
 - Original SHA-256: 3802555b3aecd1c907f9b2e6963268a5833dc5d7351c20ced54b1baddb12e33f
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/in/en/product/KNB160ZF1/fixing-brackets-canalis-kn-40a-to-160a-suspended-on-m8-rod-maximum-load-80kg/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Archive_Name=MCADPP0003556_3D-CAD.zip&p_Doc_Ref=MCADPP0003556_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-knb160zf1%3Anative-3802555b3aecd1c907f9b2e6-zip/download?source=1)
 - [Rights evidence](https://www.se.com/in/en/product/KNB160ZF1/fixing-brackets-canalis-kn-40a-to-160a-suspended-on-m8-rod-maximum-load-80kg/)
 - Delivery: original; ZIP; 146221 bytes
 - Delivery SHA-256: 3802555b3aecd1c907f9b2e6963268a5833dc5d7351c20ced54b1baddb12e33f

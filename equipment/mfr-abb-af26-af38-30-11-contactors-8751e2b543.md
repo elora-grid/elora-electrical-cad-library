@@ -37,8 +37,8 @@ Dimension Drawing
 
 - Manufacturer configuration: Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505026D3501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: AF26...AF38..-30-11 contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505026D3501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505026D3501.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505026D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: 1SBB505026D3501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505026D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB505026D3501.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-30-11-contactors-8751e2b543%3Aabb-df35cedb08269882fc32/download?source=1))
+- Source document: 1SBB505026D3501.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-30-11-contactors-8751e2b543%3Aabb-a72df63b7dd8f250a8c1/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505026D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-30-11-contactors-8751e2b543%3Aabb-df35cedb08269882fc32/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-af26-af38-30-11-contactors-8751e2b543/abb-df35cedb08269882fc32)
 - Redistribution: unknown
 - Original SHA-256: 5e17fbceb303d55299a126d1d36ed23640dae373846b113750394a420a52ec25
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505026D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505026D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-30-11-contactors-8751e2b543%3Aabb-df35cedb08269882fc32/download?source=1)
 - Delivery: source-bundle; ZIP; 447483 bytes
 - Delivery SHA-256: 0c815cf68a53c78007107afd6f5c61b269a3296d26eeee5d6cb72cf7f3603c46
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505026D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-30-11-contactors-8751e2b543%3Aabb-a72df63b7dd8f250a8c1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-af26-af38-30-11-contactors-8751e2b543/abb-a72df63b7dd8f250a8c1)
 - Redistribution: unknown
 - Original SHA-256: 3c140f8e29c91aecd88afc7bb87dbed3161801d29ac0b03eeeb358bf411e13ef
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505026D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505026D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-af26-af38-30-11-contactors-8751e2b543%3Aabb-a72df63b7dd8f250a8c1/download?source=1)
 - Delivery: original; PDF; 156365 bytes
 - Delivery SHA-256: 3c140f8e29c91aecd88afc7bb87dbed3161801d29ac0b03eeeb358bf411e13ef
 

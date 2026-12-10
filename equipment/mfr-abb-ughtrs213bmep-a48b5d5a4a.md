@@ -36,7 +36,7 @@ UGHTRS213BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UGHTRS213BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UGHTRS213BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UGHTRS213BMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UGHTRS213BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UGHTRS213BMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UGHTRS213BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UGHTRS213BMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ughtrs213bmep-a48b5d5a4a%3Aabb-5b06243e03859c5f6109/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UGHTRS213BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ughtrs213bmep-a48b5d5a4a%3Aabb-5b06243e03859c5f6109/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ughtrs213bmep-a48b5d5a4a/abb-5b06243e03859c5f6109)
 - Redistribution: unknown
 - Original SHA-256: 88a2a41909b08b4727094171bc9ae4b2bd71a30537a03f29ccdf631088210d76
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UGHTRS213BMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UGHTRS213BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ughtrs213bmep-a48b5d5a4a%3Aabb-5b06243e03859c5f6109/download?source=1)
 - Delivery: original; PDF; 134959 bytes
 - Delivery SHA-256: 88a2a41909b08b4727094171bc9ae4b2bd71a30537a03f29ccdf631088210d76
 

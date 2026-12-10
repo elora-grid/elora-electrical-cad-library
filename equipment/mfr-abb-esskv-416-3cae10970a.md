@@ -38,8 +38,8 @@ ESSKV-416.stp, ESKE-E16, 1SCA137431R1001, ATEX Plastic gland ESSKV-416, 1SCA1281
 
 - Manufacturer configuration: ESSKV-416.stp, ESKE-E16, 1SCA137431R1001, ATEX Plastic gland ESSKV-416, 1SCA128106R1001, Cable gland ([source](https://search.abb.com/library/Download.aspx?DocumentID=ESSKV-416.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: ESSKV-416 ([source](https://search.abb.com/library/Download.aspx?DocumentID=ESSKV-416.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: ESSKV-416.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=ESSKV-416.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 24 × 34 × 22 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=ESSKV-416.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: ESSKV-416.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-esskv-416-3cae10970a%3Aabb-5b5efa3234c9240b7e7c/download?source=1))
+- Source-model envelope: 24 × 34 × 22 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-esskv-416-3cae10970a%3Aabb-5b5efa3234c9240b7e7c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=ESSKV-416.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ESSKV-416.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-esskv-416-3cae10970a%3Aabb-5b5efa3234c9240b7e7c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-esskv-416-3cae10970a/abb-5b5efa3234c9240b7e7c)
 - Redistribution: unknown
 - Original SHA-256: e5e84eba69dd97d6ae613776f86e245e9618b340215156814acf1b77fb1cb5dc
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ESSKV-416.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ESSKV-416.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-esskv-416-3cae10970a%3Aabb-5b5efa3234c9240b7e7c/download?source=1)
 - Delivery: original; STEP; 119650 bytes
 - Delivery SHA-256: e5e84eba69dd97d6ae613776f86e245e9618b340215156814acf1b77fb1cb5dc
 

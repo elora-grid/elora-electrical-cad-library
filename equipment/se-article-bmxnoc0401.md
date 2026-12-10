@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXNOC0401_3D-Simpl.stp&p_Doc_Ref=BMXNOC0401_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxnoc0401%3Anative-672c66a144e1c9534a098c42-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 672c66a144e1c9534a098c42ddae9e28dbaa6f84800c304b9afc1aa9eed3fbd4
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXNOC0401_3D-Simpl.stp&p_Doc_Ref=BMXNOC0401_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxnoc0401%3Anative-672c66a144e1c9534a098c42-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=bmxnoc0401_2d-front.dxf&p_Doc_Ref=BMXNOC0401_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxnoc0401%3Anative-bb68ea5c2494a86150ebba22-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: bb68ea5c2494a86150ebba221ca4f91643c024ecd722578cbde9c6170d675320
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=bmxnoc0401_2d-front.dxf&p_Doc_Ref=BMXNOC0401_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxnoc0401%3Anative-bb68ea5c2494a86150ebba22-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

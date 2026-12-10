@@ -36,7 +36,7 @@ QGLA 111A\*Control Unit QGLA 111A\*Control Unit
 
 - Manufacturer configuration: QGLA 111A\*Control Unit QGLA 111A\*Control Unit ([source](https://search.abb.com/library/Download.aspx?DocumentID=3BSE009757D0064&LanguageCode=en&DocumentPartId=001&Action=Launch))
 - Manufacturer drawing identity: QGLA 111A\*Control Unit ([source](https://search.abb.com/library/Download.aspx?DocumentID=3BSE009757D0064&LanguageCode=en&DocumentPartId=001&Action=Launch))
-- Source document: 3BSE009757D0064 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3BSE009757D0064&LanguageCode=en&DocumentPartId=001&Action=Launch&DocumentRevisionId=-))
+- Source document: 3BSE009757D0064 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-qgla-111a-control-unit-91b70d3cbe%3Aabb-9203fb602c84fc445621/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3BSE009757D0064&LanguageCode=en&DocumentPartId=001&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-qgla-111a-control-unit-91b70d3cbe%3Aabb-9203fb602c84fc445621/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-qgla-111a-control-unit-91b70d3cbe/abb-9203fb602c84fc445621)
 - Redistribution: unknown
 - Original SHA-256: cfcebbba65a76eef1999e3d16a8fa156b1f4a5d9eab85da5adc5f369170cd932
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3BSE009757D0064&LanguageCode=en&DocumentPartId=001&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3BSE009757D0064&LanguageCode=en&DocumentPartId=001&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-qgla-111a-control-unit-91b70d3cbe%3Aabb-9203fb602c84fc445621/download?source=1)
 - Delivery: original; PDF; 125765 bytes
 - Delivery SHA-256: cfcebbba65a76eef1999e3d16a8fa156b1f4a5d9eab85da5adc5f369170cd932
 

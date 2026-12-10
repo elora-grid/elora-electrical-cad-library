@@ -38,8 +38,8 @@ stp-file, OSP160GD, 1SCA114768R1001, FOURTH POLE
 
 - Manufacturer configuration: stp-file, OSP160GD, 1SCA114768R1001, FOURTH POLE ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1224&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSP160GD ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1224&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108470A1224; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1224&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 140 × 129.5 × 41.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1224&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 9AKK108470A1224; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp160gd-b08c4fa111%3Aabb-f5849f68b10288929ed5/download?source=1))
+- Source-model envelope: 140 × 129.5 × 41.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp160gd-b08c4fa111%3Aabb-f5849f68b10288929ed5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1224&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1224&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp160gd-b08c4fa111%3Aabb-f5849f68b10288929ed5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osp160gd-b08c4fa111/abb-f5849f68b10288929ed5)
 - Redistribution: unknown
 - Original SHA-256: 5b58a4e2f7870e8b7bfda06c5da37108f10343e234720d3586f9adccfa80b1f9
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1224&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1224&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp160gd-b08c4fa111%3Aabb-f5849f68b10288929ed5/download?source=1)
 - Delivery: original; STEP; 2971881 bytes
 - Delivery SHA-256: 5b58a4e2f7870e8b7bfda06c5da37108f10343e234720d3586f9adccfa80b1f9
 

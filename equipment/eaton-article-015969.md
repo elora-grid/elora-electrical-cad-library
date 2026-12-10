@@ -2,7 +2,7 @@
 
 Eaton T0-7-8076/E — Measuring point changeover switch, 20 A, flush mounting, 7 contact units, Contacts: 14, 45 °, maintained, 0 (Off) position, 6-TEST-OFF-1-2-3-4-5. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015969) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-015969.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-015969.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015969) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-015969.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-015969.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015969)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 015969 ([source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip))
-- Manufacturer type: T0-7-8076/E ([source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip))
+- Manufacturer reference: 015969 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015969))
+- Manufacturer type: T0-7-8076/E ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015969))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015969))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t0\_7\_e.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/08215029-91a4-4aa9-8fff-36d9afc194ec/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015969)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_7_e.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-015969%3Anative-bd22403387d2dd3d33317b3f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-015969/native-bd22403387d2dd3d33317b3f-step)
 - Redistribution: unknown
 - Original SHA-256: bd22403387d2dd3d33317b3fae978d8861b3cbcf35a17c83744b24fbcc78e065
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_7_e.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-015969%3Anative-bd22403387d2dd3d33317b3f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_7_e.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-015969%3Anative-bd22403387d2dd3d33317b3f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 280464 bytes
 - Delivery SHA-256: d5c9f295039a60f5af745e902a90ecb260a6cddd8a821944c6fc5f3a070bdb56
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t0-7-e.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-015969%3Anative-95591ffbeeb7153aedb07089-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-015969/native-95591ffbeeb7153aedb07089-dwg)
 - Redistribution: unknown
 - Original SHA-256: 95591ffbeeb7153aedb07089353ac061a921d7a3fe010472ecff58ed80458092
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t0-7-e.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-015969%3Anative-95591ffbeeb7153aedb07089-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t0-7-e.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-015969%3Anative-95591ffbeeb7153aedb07089-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 386241 bytes
 - Delivery SHA-256: 4ed9f72781d9e3d17d5b5d5b6b5335e6ebe8ed9a9d5fd61e6facc1d10e5f9c68
 

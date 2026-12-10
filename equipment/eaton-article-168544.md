@@ -2,7 +2,7 @@
 
 Eaton N3-400-SVE — Switch-disconnector 3p + plug-in contacts. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168544) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168544.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168544.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168544) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168544.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168544.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168544)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 168544 ([source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip))
-- Manufacturer type: N3-400-SVE ([source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip))
+- Manufacturer reference: 168544 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168544))
+- Manufacturer type: N3-400-SVE ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168544))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168544))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use nzmh3\_me220\_sve.stp to place the original solid geometry in your 3D assemb
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168544)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzmh3_me220_sve.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168544%3Anative-838ea7ae3dd24384c3caab46-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-168544/native-838ea7ae3dd24384c3caab46-step)
 - Redistribution: unknown
 - Original SHA-256: 838ea7ae3dd24384c3caab4607f825bf0e7da204e361170996a542cc903f8785
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzmh3_me220_sve.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168544%3Anative-838ea7ae3dd24384c3caab46-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzmh3_me220_sve.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168544%3Anative-838ea7ae3dd24384c3caab46-step/download?source=1)
 - Delivery: source-bundle; ZIP; 367203 bytes
 - Delivery SHA-256: 5ed05cb66dfed869adab6d63ae53d9ab861d59c65d3bb6ac668f520879cb8747
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-protector-mcad-drawings-nzmh3-me220-sve.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168544%3Anative-a5f6372575ba0a2d439a276e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-168544/native-a5f6372575ba0a2d439a276e-dwg)
 - Redistribution: unknown
 - Original SHA-256: a5f6372575ba0a2d439a276e7175403874af1f595c7e7a930c90f4552b961ee3
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-protector-mcad-drawings-nzmh3-me220-sve.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168544%3Anative-a5f6372575ba0a2d439a276e-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-protector-mcad-drawings-nzmh3-me220-sve.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168544%3Anative-a5f6372575ba0a2d439a276e-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 507500 bytes
 - Delivery SHA-256: ff0e9429fef029fc45b907d6c538824e9ca9d3d87af096a634d0f8430855c572
 

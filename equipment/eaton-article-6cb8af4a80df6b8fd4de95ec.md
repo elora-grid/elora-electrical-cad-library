@@ -2,7 +2,7 @@
 
 Eaton DDC-1250/2/M4/P-G — DC switch disconnector, 1250 A, 2 pole, 1 N/O, 1 N/C, with grey knob, rear mounting. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6cb8af4a80df6b8fd4de95ec) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6cb8af4a80df6b8fd4de95ec.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6cb8af4a80df6b8fd4de95ec.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6cb8af4a80df6b8fd4de95ec) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6cb8af4a80df6b8fd4de95ec.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6cb8af4a80df6b8fd4de95ec.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6cb8af4a80df6b8fd4de95ec)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 6098958 ([source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip))
-- Manufacturer type: DDC-1250/2/M4/P-G ([source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip))
+- Manufacturer reference: 6098958 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6cb8af4a80df6b8fd4de95ec))
+- Manufacturer type: DDC-1250/2/M4/P-G ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6cb8af4a80df6b8fd4de95ec))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6cb8af4a80df6b8fd4de95ec))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use ddc\_1250\_2\_m4\_p\_g.stp to place the original solid geometry in your 3D a
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6cb8af4a80df6b8fd4de95ec)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/ddc_1250_2_m4_p_g.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6cb8af4a80df6b8fd4de95ec%3Anative-f89c598e785b9395c35d151d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-6cb8af4a80df6b8fd4de95ec/native-f89c598e785b9395c35d151d-step)
 - Redistribution: unknown
 - Original SHA-256: f89c598e785b9395c35d151db0e7d9504793b16acec45c85913a7a53f9e7b191
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/ddc_1250_2_m4_p_g.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6cb8af4a80df6b8fd4de95ec%3Anative-f89c598e785b9395c35d151d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/ddc_1250_2_m4_p_g.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6cb8af4a80df6b8fd4de95ec%3Anative-f89c598e785b9395c35d151d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 734983 bytes
 - Delivery SHA-256: 33352246f761a0d78f718931d5e5236d024997eb0239191ec3a7cdd70dbf1065
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosure-mcad-drawings-ddc-1250-2-m4-p-g.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6cb8af4a80df6b8fd4de95ec%3Anative-651ee97de696ea1ace667d5d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-6cb8af4a80df6b8fd4de95ec/native-651ee97de696ea1ace667d5d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 651ee97de696ea1ace667d5d5c85ddc0f6a542b1cc3ca8ed4adeb40469e8be07
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosure-mcad-drawings-ddc-1250-2-m4-p-g.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6cb8af4a80df6b8fd4de95ec%3Anative-651ee97de696ea1ace667d5d-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosure-mcad-drawings-ddc-1250-2-m4-p-g.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6cb8af4a80df6b8fd4de95ec%3Anative-651ee97de696ea1ace667d5d-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 435478 bytes
 - Delivery SHA-256: 1966de013a483ea56c0f24d7aeaf13be8cce0ce8f100d26fdefb1de8867e766c
 

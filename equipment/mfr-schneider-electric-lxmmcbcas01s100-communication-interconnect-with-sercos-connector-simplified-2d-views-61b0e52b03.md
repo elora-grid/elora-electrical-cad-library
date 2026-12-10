@@ -37,9 +37,9 @@ Use the manufacturer configuration named LXMMCBCAS01S100 Communication interconn
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: LXMMCBCAS01S100 Communication interconnect with Sercos connector Simplified + 2D views ([source](https://www.se.com/us/en/download/document/MCADID0005706_3D-CAD/))
-- Source document: MCADID0005706\_3D-CAD; revision 2.0 ([source](https://download.se.com/files?p_File_Name=LXMMCBCAS01S100_2D-front.dxf&p_Doc_Ref=MCADID0005706_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005706\_3D-CAD; revision 2.0 ([source](https://download.se.com/files?p_File_Name=LXMMCBCAS01S100_3D-simplified.stp&p_Doc_Ref=MCADID0005706_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 83.1 × 35.1 × 100.8 mm ([source](https://download.se.com/files?p_File_Name=LXMMCBCAS01S100_3D-simplified.stp&p_Doc_Ref=MCADID0005706_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005706\_3D-CAD; revision 2.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lxmmcbcas01s100-communication-interconnect-with-sercos-connector-simplified-2d-views-61b0e52b03%3Ase-30720a35cf870b154c2d/download?source=1))
+- Source document: MCADID0005706\_3D-CAD; revision 2.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lxmmcbcas01s100-communication-interconnect-with-sercos-connector-simplified-2d-views-61b0e52b03%3Ase-249f1c506a2247e8056b/download?source=1))
+- Source-model envelope: 83.1 × 35.1 × 100.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lxmmcbcas01s100-communication-interconnect-with-sercos-connector-simplified-2d-views-61b0e52b03%3Ase-249f1c506a2247e8056b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005706_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LXMMCBCAS01S100_2D-front.dxf&p_Doc_Ref=MCADID0005706_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lxmmcbcas01s100-communication-interconnect-with-sercos-connector-simplified-2d-views-61b0e52b03%3Ase-30720a35cf870b154c2d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lxmmcbcas01s100-communication-interconnect-with-sercos-connector-simplified-2d-views-61b0e52b03/se-30720a35cf870b154c2d)
 - Redistribution: unknown
 - Original SHA-256: fbedf2f9d0b065a61917ce9977a006391fb8573cc34751a4da788dabfb0f2b48
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005706_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LXMMCBCAS01S100_2D-front.dxf&p_Doc_Ref=MCADID0005706_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lxmmcbcas01s100-communication-interconnect-with-sercos-connector-simplified-2d-views-61b0e52b03%3Ase-30720a35cf870b154c2d/download?source=1)
 - Delivery: original; DXF; 110502 bytes
 - Delivery SHA-256: fbedf2f9d0b065a61917ce9977a006391fb8573cc34751a4da788dabfb0f2b48
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LXMMCBCAS01S100_3D-simplified.stp&p_Doc_Ref=MCADID0005706_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lxmmcbcas01s100-communication-interconnect-with-sercos-connector-simplified-2d-views-61b0e52b03%3Ase-249f1c506a2247e8056b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lxmmcbcas01s100-communication-interconnect-with-sercos-connector-simplified-2d-views-61b0e52b03/se-249f1c506a2247e8056b)
 - Redistribution: unknown
 - Original SHA-256: ef50472aa5563ebc5572023b5fb9a1604640e1b1f75f3efc8a445e839ad2d85b
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005706_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LXMMCBCAS01S100_3D-simplified.stp&p_Doc_Ref=MCADID0005706_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lxmmcbcas01s100-communication-interconnect-with-sercos-connector-simplified-2d-views-61b0e52b03%3Ase-249f1c506a2247e8056b/download?source=1)
 - Delivery: source-bundle; ZIP; 551039 bytes
 - Delivery SHA-256: ba56d74b7cf98cd95cb6183db8ca33b9460608242d153878a84ccc955001e83a
 

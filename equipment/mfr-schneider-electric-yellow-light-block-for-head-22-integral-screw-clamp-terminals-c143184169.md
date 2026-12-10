@@ -36,9 +36,9 @@ Use the manufacturer configuration named Yellow light block for head Ø22 integr
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Yellow light block for head Ø22 integral screw clamp terminals ([source](https://www.se.com/us/en/download/document/MCADID0002840_3D-CAD/))
-- Source document: MCADID0002840\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002840_2D-front.dxf&p_Doc_Ref=MCADID0002840_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002840\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002840_3D-simplified.stp&p_Doc_Ref=MCADID0002840_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 9.8 × 32 × 43.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002840_3D-simplified.stp&p_Doc_Ref=MCADID0002840_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002840\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-light-block-for-head-22-integral-screw-clamp-terminals-c143184169%3Ase-4e3b44ce0ff944d4909d/download?source=1))
+- Source document: MCADID0002840\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-light-block-for-head-22-integral-screw-clamp-terminals-c143184169%3Ase-e7e4fd1315fe85aa78c6/download?source=1))
+- Source-model envelope: 9.8 × 32 × 43.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-light-block-for-head-22-integral-screw-clamp-terminals-c143184169%3Ase-e7e4fd1315fe85aa78c6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002840_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002840_2D-front.dxf&p_Doc_Ref=MCADID0002840_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-light-block-for-head-22-integral-screw-clamp-terminals-c143184169%3Ase-4e3b44ce0ff944d4909d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-yellow-light-block-for-head-22-integral-screw-clamp-terminals-c143184169/se-4e3b44ce0ff944d4909d)
 - Redistribution: unknown
 - Original SHA-256: 5981635c9c916166f6593e2f53a292def13a691d0f3f620321a9b59e74fbda7d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002840_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002840_2D-front.dxf&p_Doc_Ref=MCADID0002840_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-light-block-for-head-22-integral-screw-clamp-terminals-c143184169%3Ase-4e3b44ce0ff944d4909d/download?source=1)
 - Delivery: original; DXF; 22404 bytes
 - Delivery SHA-256: 5981635c9c916166f6593e2f53a292def13a691d0f3f620321a9b59e74fbda7d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002840_3D-simplified.stp&p_Doc_Ref=MCADID0002840_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-light-block-for-head-22-integral-screw-clamp-terminals-c143184169%3Ase-e7e4fd1315fe85aa78c6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-yellow-light-block-for-head-22-integral-screw-clamp-terminals-c143184169/se-e7e4fd1315fe85aa78c6)
 - Redistribution: unknown
 - Original SHA-256: c8d38bd3f698e261b1ea72e7723237cda8c7e35830bcd8d6196b67d859f92489
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002840_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002840_3D-simplified.stp&p_Doc_Ref=MCADID0002840_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-light-block-for-head-22-integral-screw-clamp-terminals-c143184169%3Ase-e7e4fd1315fe85aa78c6/download?source=1)
 - Delivery: original; STEP; 125826 bytes
 - Delivery SHA-256: c8d38bd3f698e261b1ea72e7723237cda8c7e35830bcd8d6196b67d859f92489
 

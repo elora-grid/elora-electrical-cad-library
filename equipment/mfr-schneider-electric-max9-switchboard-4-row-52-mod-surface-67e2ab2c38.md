@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB413S_2D-front.dxf&p_Doc_Ref=MX9SB413S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-52-mod-surface-67e2ab2c38%3Anative-475cdc294e004a5573d90bfa-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-4-row-52-mod-surface-67e2ab2c38/native-475cdc294e004a5573d90bfa-dxf)
 - Redistribution: unknown
 - Original SHA-256: 475cdc294e004a5573d90bfa4a30d110b6e2c693569c272e202ba8f45824c713
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB413S_2D-front.dxf&p_Doc_Ref=MX9SB413S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-52-mod-surface-67e2ab2c38%3Anative-475cdc294e004a5573d90bfa-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB413S_2D-front.dxf&p_Doc_Ref=MX9SB413S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-52-mod-surface-67e2ab2c38%3Anative-475cdc294e004a5573d90bfa-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 7685 bytes
 - Delivery SHA-256: ae3dacf60feba0183f82937f1f2948ef8472576c5b2172230ee65f4e6ef5b8f1
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB413S_3D-simplified.stp&p_Doc_Ref=MX9SB413S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-52-mod-surface-67e2ab2c38%3Anative-166bb7475b119b93f2fb9c8d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-4-row-52-mod-surface-67e2ab2c38/native-166bb7475b119b93f2fb9c8d-step)
 - Redistribution: unknown
 - Original SHA-256: 166bb7475b119b93f2fb9c8dd920b422ac20cc40cac14b4b650f18198e05cfad
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB413S_3D-simplified.stp&p_Doc_Ref=MX9SB413S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-52-mod-surface-67e2ab2c38%3Anative-166bb7475b119b93f2fb9c8d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB413S_3D-simplified.stp&p_Doc_Ref=MX9SB413S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-52-mod-surface-67e2ab2c38%3Anative-166bb7475b119b93f2fb9c8d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1599555 bytes
 - Delivery SHA-256: 4bf0eb92b23473dc442b6fe9e853d33278ad7e9cb86ec0728614f09b396bcbc0
 

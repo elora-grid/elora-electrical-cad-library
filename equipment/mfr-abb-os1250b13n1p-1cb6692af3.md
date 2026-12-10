@@ -37,7 +37,7 @@ OS1250B13N1P, dxf-file, 1SCC318410F0201.dxf
 
 - Manufacturer configuration: OS1250B13N1P, dxf-file, 1SCC318410F0201.dxf ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318410F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS1250B13N1P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318410F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318410F0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318410F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318410F0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250b13n1p-1cb6692af3%3Aabb-364d77890b3bae6caaa1/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318410F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250b13n1p-1cb6692af3%3Aabb-364d77890b3bae6caaa1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os1250b13n1p-1cb6692af3/abb-364d77890b3bae6caaa1)
 - Redistribution: unknown
 - Original SHA-256: 128c6710ca9c4b3acfd608fdf3e0aced6672133f6ca28e9210f2d30d19d4e8fb
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318410F0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318410F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250b13n1p-1cb6692af3%3Aabb-364d77890b3bae6caaa1/download?source=1)
 - Delivery: source-bundle; ZIP; 977239 bytes
 - Delivery SHA-256: 412572afe037dc30bfe16fcd08df2b6f40529cb6abd5db20c3dbbd36aba36fe2
 

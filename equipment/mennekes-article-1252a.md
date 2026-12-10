@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.mennekes.org/fileadmin/products_media/downloads/cad-daten/stp/1252a_stp.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-1252a%3Anative-76bb7daca5f73c4239f53e1e-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-1252a/native-76bb7daca5f73c4239f53e1e-zip)
 - Redistribution: unknown
 - Original SHA-256: 76bb7daca5f73c4239f53e1e2997622c35e51ce9c2b8c0d8e5952242ce0c48c2
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MENNEKES
 - [Hosting evidence](https://www.mennekes.org/industry/product-details/1252A/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.mennekes.org/fileadmin/products_media/downloads/cad-daten/stp/1252a_stp.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-1252a%3Anative-76bb7daca5f73c4239f53e1e-zip/download?source=1)
 - [Rights evidence](https://www.mennekes.org/industry/product-details/1252A/)
 - Delivery: original; ZIP; 652560 bytes
 - Delivery SHA-256: 76bb7daca5f73c4239f53e1e2997622c35e51ce9c2b8c0d8e5952242ce0c48c2

@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-CLIP-FM5.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-clip-fm5-d185c346c0a2%3Acad-dn-clip-fm5-dwg-6a1f2bf804d2be/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Accessories and DIN Rail/DN-CLIP-FM5.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-CLIP-FM5-5.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-clip-fm5-d185c346c0a2%3Acad-dn-clip-fm5-dwg-6a1f2bf804d2be/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Accessories and DIN Rail/DN-CLIP-FM5-5.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

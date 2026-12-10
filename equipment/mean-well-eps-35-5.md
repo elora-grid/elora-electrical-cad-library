@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 5V ([source](https://www.meanwell.com/Upload/PDF/EPS-35/EPS-35-SPEC.PDF#page=1))
-- Rated Current: 6A ([source](https://www.meanwell.com/Upload/PDF/EPS-35/EPS-35-SPEC.PDF#page=1))
-- Rated Power: 30W ([source](https://www.meanwell.com/Upload/PDF/EPS-35/EPS-35-SPEC.PDF#page=1))
+- Dc Voltage: 5V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-35-datasheet/download))
+- Rated Current: 6A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-35-datasheet/download))
+- Rated Power: 30W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-35-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ EPS-35-3D.zip is the original MEAN WELL archive. Open EPS-35.stp inside it to pl
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=EPS-35. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/EPS-35/EPS-35-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-35-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the EPS-35 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/EPS-35/EPS-35-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-eps-35-5%3Afamily-cad-de9e4285ccc5bf96/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: de9e4285ccc5bf96c8e12d5edfacdd822fe4c4ae6f3236bddfbda924034844b1

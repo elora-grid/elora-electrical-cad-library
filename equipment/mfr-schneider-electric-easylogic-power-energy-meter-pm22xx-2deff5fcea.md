@@ -36,9 +36,9 @@ Use the manufacturer configuration named EasyLogic Power & Energy meter PM22xx.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EasyLogic Power & Energy meter PM22xx ([source](https://www.se.com/us/en/download/document/MCADDE0000210_3D-CAD/))
-- Source document: MCADDE0000210\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000210_2D-front.dxf&p_Doc_Ref=MCADDE0000210_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000210\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000210_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000210_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 102.1 × 96 × 64.7 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000210_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000210_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000210\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-power-energy-meter-pm22xx-2deff5fcea%3Ase-b804f02e97c7c0d2c9f0/download?source=1))
+- Source document: MCADDE0000210\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-power-energy-meter-pm22xx-2deff5fcea%3Ase-debe9c550a7e3e095f3a/download?source=1))
+- Source-model envelope: 102.1 × 96 × 64.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-power-energy-meter-pm22xx-2deff5fcea%3Ase-debe9c550a7e3e095f3a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000210_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000210_2D-front.dxf&p_Doc_Ref=MCADDE0000210_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-power-energy-meter-pm22xx-2deff5fcea%3Ase-b804f02e97c7c0d2c9f0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easylogic-power-energy-meter-pm22xx-2deff5fcea/se-b804f02e97c7c0d2c9f0)
 - Redistribution: unknown
 - Original SHA-256: 858a17c72da9beb81639b8d2c3745b15d2a6882b10fb1144728edd71747f1843
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000210_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000210_2D-front.dxf&p_Doc_Ref=MCADDE0000210_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-power-energy-meter-pm22xx-2deff5fcea%3Ase-b804f02e97c7c0d2c9f0/download?source=1)
 - Delivery: source-bundle; ZIP; 44913 bytes
 - Delivery SHA-256: 1ff277cd9728a582d6d82ef4d05aa31790ff74f6ef787c16ee73f73082cc1fd8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000210_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000210_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-power-energy-meter-pm22xx-2deff5fcea%3Ase-debe9c550a7e3e095f3a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easylogic-power-energy-meter-pm22xx-2deff5fcea/se-debe9c550a7e3e095f3a)
 - Redistribution: unknown
 - Original SHA-256: 1a108f52294b2536fe04c30a878b628574b6168a2e435a595547fa4a04c56929
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000210_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000210_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000210_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-power-energy-meter-pm22xx-2deff5fcea%3Ase-debe9c550a7e3e095f3a/download?source=1)
 - Delivery: source-bundle; ZIP; 772493 bytes
 - Delivery SHA-256: 76bbd8a3709b83af62685ce6feb18263678037b86f42248ea304e4ad2f79bb6d
 

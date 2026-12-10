@@ -37,9 +37,9 @@ Use the manufacturer configuration named XALD211\_CAD\_2023.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XALD211\_CAD\_2023 ([source](https://www.se.com/us/en/download/document/XALD211_CAD_2023/))
-- Source document: XALD211\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xald211_2d-front.dxf&p_Doc_Ref=XALD211_CAD_2023&p_enDocType=CAD))
-- Source document: XALD211\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALD211.stp&p_Doc_Ref=XALD211_CAD_2023&p_enDocType=CAD))
-- Source-model envelope: 69.9 × 106.7 × 63.1 mm ([source](https://download.se.com/files?p_Doc_Ref=XALD211_CAD_2023&p_enDocType=CAD&p_Archive_Name=XALD211_CAD_2023.zip))
+- Source document: XALD211\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald211-cad-2023-5f22982ce3%3Ase-adc08f06c8f21cc11869/download?source=1))
+- Source document: XALD211\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald211-cad-2023-5f22982ce3%3Ase-9276d1a1aed6707add3a/download?source=1))
+- Source-model envelope: 69.9 × 106.7 × 63.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald211-cad-2023-5f22982ce3%3Ase-9276d1a1aed6707add3a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALD211_CAD_2023/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xald211_2d-front.dxf&p_Doc_Ref=XALD211_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald211-cad-2023-5f22982ce3%3Ase-adc08f06c8f21cc11869/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald211-cad-2023-5f22982ce3/se-adc08f06c8f21cc11869)
 - Redistribution: unknown
 - Original SHA-256: 47cc95dea5547913485f6d9eda95a0886f1adc07637a310244df58b634edc38a
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD211_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xald211_2d-front.dxf&p_Doc_Ref=XALD211_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald211-cad-2023-5f22982ce3%3Ase-adc08f06c8f21cc11869/download?source=1)
 - Delivery: original; DXF; 72131 bytes
 - Delivery SHA-256: 47cc95dea5547913485f6d9eda95a0886f1adc07637a310244df58b634edc38a
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALD211.stp&p_Doc_Ref=XALD211_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald211-cad-2023-5f22982ce3%3Ase-9276d1a1aed6707add3a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald211-cad-2023-5f22982ce3/se-9276d1a1aed6707add3a)
 - Redistribution: unknown
 - Original SHA-256: c71954cf4dea0f7d28f1e3d57a18adef029d3acea3ec08a780f897921d4f7ab6
@@ -130,8 +130,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD211_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD211.stp&p_Doc_Ref=XALD211_CAD_2023&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XALD211_CAD_2023&p_enDocType=CAD&p_Archive_Name=XALD211_CAD_2023.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald211-cad-2023-5f22982ce3%3Ase-9276d1a1aed6707add3a/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald211-cad-2023-5f22982ce3%3Ase-9276d1a1aed6707add3a/download?source=1)
 - Delivery: source-bundle; ZIP; 1044978 bytes
 - Delivery SHA-256: 22c104b1574df3259801e247c2378697900bc6fd93cf00831705f44576f37f99
 

@@ -37,7 +37,7 @@ Use the manufacturer configuration named 100 E26 38 4P.
 
 - Manufacturer drawing identity: 100 E26 38 4P ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 - Named pole configuration: 4P ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 45 × 85.9 × 100.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-100-E26-38-4P-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 45 × 85.9 × 100.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-e26-38-4p-30284c2d05%3Anhp-208629/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-100-E26-38-4P-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-e26-38-4p-30284c2d05%3Anhp-208629/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-e26-38-4p-30284c2d05/nhp-208629)
 - Redistribution: unknown
 - Original SHA-256: eebae17651a4802a1b97bfffc52cf04f7393a047bb94603c48d16178495c6598
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:46:42.477528+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-100-E26-38-4P-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-e26-38-4p-30284c2d05%3Anhp-208629/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-100-E26-38-4P-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-e26-38-4p-30284c2d05%3Anhp-208629/download?source=1)
 - Delivery: original; ZIP; 219335 bytes
 - Delivery SHA-256: eebae17651a4802a1b97bfffc52cf04f7393a047bb94603c48d16178495c6598
 

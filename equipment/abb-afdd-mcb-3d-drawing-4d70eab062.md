@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 9AKK108469A2984
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A2984&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-afdd-mcb-3d-drawing-4d70eab062%3Aaf701705efe7a75e6da3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-afdd-mcb-3d-drawing-4d70eab062/af701705efe7a75e6da3)
 - Redistribution: unknown
 - Original SHA-256: af701705efe7a75e6da359e9b9a7c1a1fa007e8efbcecca98e834f9dd653a6f3
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:44:49Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A2984&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-afdd-mcb-3d-drawing-4d70eab062%3Aaf701705efe7a75e6da3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A2984&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-afdd-mcb-3d-drawing-4d70eab062%3Aaf701705efe7a75e6da3/download?source=1)
 - Delivery: original; PDF; 480259 bytes
 - Delivery SHA-256: af701705efe7a75e6da359e9b9a7c1a1fa007e8efbcecca98e834f9dd653a6f3
 

@@ -2,7 +2,7 @@
 
 Eaton A-PKZ0(230V50HZ)-PI — Shunt release PKZ0(4), PKE, AC, 230 V 50 Hz, Push in terminals. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199339) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199339.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199339.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/d6c59d25-ff77-4872-a052-3505e2df64a1/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199339) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199339.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199339.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199339)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 199339 ([source](https://ecat.eaton.com/downloads/d6c59d25-ff77-4872-a052-3505e2df64a1/cad_files_001.zip))
-- Manufacturer type: A-PKZ0(230V50HZ)-PI ([source](https://ecat.eaton.com/downloads/d6c59d25-ff77-4872-a052-3505e2df64a1/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/d6c59d25-ff77-4872-a052-3505e2df64a1/cad_files_001.zip))
+- Manufacturer reference: 199339 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199339))
+- Manufacturer type: A-PKZ0(230V50HZ)-PI ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199339))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199339))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-undervoltage-releases-mcad-3d-models-a-pkz-pi.stp to place the origina
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/d6c59d25-ff77-4872-a052-3505e2df64a1/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/d6c59d25-ff77-4872-a052-3505e2df64a1/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199339)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-undervoltage-releases-mcad-3d-models-a-pkz-pi.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199339%3Anative-c1a818b4790be8d37f42857f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199339/native-c1a818b4790be8d37f42857f-step)
 - Redistribution: unknown
 - Original SHA-256: c1a818b4790be8d37f42857f711733a33323e3146a129f5f376d730deeb75711
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-undervoltage-releases-mcad-3d-models-a-pkz-pi.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199339%3Anative-c1a818b4790be8d37f42857f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-undervoltage-releases-mcad-3d-models-a-pkz-pi.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199339%3Anative-c1a818b4790be8d37f42857f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 72201 bytes
 - Delivery SHA-256: 842e6da86d99340bd4abdd820bbc0e72d2e9acb21f13268412e4231ee0f0fab8
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/a_pkz_pi.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199339%3Anative-75f5db1623c365d5aab956d4-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199339/native-75f5db1623c365d5aab956d4-dwg)
 - Redistribution: unknown
 - Original SHA-256: 75f5db1623c365d5aab956d4822b28f62276533bd59de078fddd7e232ae6e490
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/a_pkz_pi.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199339%3Anative-75f5db1623c365d5aab956d4-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/a_pkz_pi.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199339%3Anative-75f5db1623c365d5aab956d4-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 432631 bytes
 - Delivery SHA-256: ceb932f2a8c9020820e4dcd62d3ba7fe39d15d2a770837f34ed1d55a1232995b
 

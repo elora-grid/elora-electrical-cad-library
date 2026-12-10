@@ -1,0 +1,90 @@
+# Prysmian — 311910 — FREP® Cable - SPEC 4325
+
+Prysmian 311910 — FREP® Cable - SPEC 4325. Overall-shielded control cable with stranded tinned copper conductors, FR-EPR insulation and a CPE jacket. Manufacturer datasheet for shielded control cable selection and layout, identified by part number 311910.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/prysmian-article-311910) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/prysmian-article-311910.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/prysmian-article-311910.json) · [Official manufacturer source](https://na.prysmian.com/product-center/electrification/frep-cable-spec-4325)
+
+- Category: Wiring & terminals
+- Entry type: product
+- Part number: 311910
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-12-09
+
+Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: 311910 — FREP® Cable - SPEC 4325
+- Manufacturer: Prysmian
+- Resource type: Product
+- Part number: 311910
+- Manufacturer reference: 311910
+- Conductors: 4 × 10 AWG
+- Nominal outside diameter: 0.565 in (14.35 mm)
+- Temperature rating: 90°C wet or dry
+- Series voltage ratings: 600 V or 1000 V
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 0
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-12-09
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 311910 ([source](https://na.prysmian.com/product-center/electrification/frep-cable-spec-4325))
+- Part number: 311910 ([source](https://na.prysmian.com/product-center/electrification/frep-cable-spec-4325))
+- Conductors: 4 × 10 AWG ([source](https://na.prysmian.com/product-center/electrification/frep-cable-spec-4325))
+- Nominal outside diameter: 0.565 in (14.35 mm) ([source](https://na.prysmian.com/product-center/electrification/frep-cable-spec-4325))
+- Temperature rating: 90°C wet or dry ([source](https://na.prysmian.com/product-center/electrification/frep-cable-spec-4325))
+- Series voltage ratings: 600 V or 1000 V ([source](https://na.prysmian.com/product-center/electrification/frep-cable-spec-4325))
+- Available files: PDF ([source](https://na.prysmian.com/product-center/electrification/frep-cable-spec-4325))
+
+## What the equipment does
+
+Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
+
+Prysmian 311910 — FREP® Cable - SPEC 4325. Overall-shielded control cable with stranded tinned copper conductors, FR-EPR insulation and a CPE jacket. Manufacturer datasheet for shielded control cable selection and layout, identified by part number 311910.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- Match Prysmian 311910 and the exact source filename shown above.
+- The source was checked on 2026-12-09. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 311910 — FREP® Cable - SPEC 4325?
+
+0 inspected originals for Prysmian 311910 — FREP® Cable - SPEC 4325: .
+
+### Where did these Prysmian files come from?
+
+Prysmian supplied the original files through https://na.prysmian.com/product-center/electrification/frep-cable-spec-4325. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [Prysmian official source](https://na.prysmian.com/product-center/electrification/frep-cable-spec-4325)
+
+## Choosing a file
+
+## Equipment references and drawing guides
+
+- [Terminal strip assembly](https://eloragrid.ai/objects/terminal-strip)
+- [Cable gland](https://eloragrid.ai/objects/ga-cable-gland)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/prysmian-article-311910)
+
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+No individual file listed. Browse the official source or Request CAD on the equipment page.
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

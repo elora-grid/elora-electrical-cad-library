@@ -36,9 +36,9 @@ Use the manufacturer configuration named EasyPact TVS contactors - Mechanical in
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EasyPact TVS contactors - Mechanical interlock for Easypact TVS LC1E80/E95 and TeSys LC1D80/D95 contactors ([source](https://www.se.com/us/en/download/document/MCADPD0004218_3D-CAD/))
-- Source document: MCADPD0004218\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004218_2D-front.dxf&p_Doc_Ref=MCADPD0004218_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004218\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004218_3D-simplified.stp&p_Doc_Ref=MCADPD0004218_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 56 × 84.4 × 165 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004218_3D-simplified.stp&p_Doc_Ref=MCADPD0004218_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004218\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-easypact-tvs-lc1e80-e95-and-tesys-lc1-4cd4685667%3Ase-fb66a4b02467b8976305/download?source=1))
+- Source document: MCADPD0004218\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-easypact-tvs-lc1e80-e95-and-tesys-lc1-4cd4685667%3Ase-3f11539d39eacc0e81e9/download?source=1))
+- Source-model envelope: 56 × 84.4 × 165 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-easypact-tvs-lc1e80-e95-and-tesys-lc1-4cd4685667%3Ase-3f11539d39eacc0e81e9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004218_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004218_2D-front.dxf&p_Doc_Ref=MCADPD0004218_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-easypact-tvs-lc1e80-e95-and-tesys-lc1-4cd4685667%3Ase-fb66a4b02467b8976305/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-easypact-tvs-lc1e80-e95-and-tesys-lc1-4cd4685667/se-fb66a4b02467b8976305)
 - Redistribution: unknown
 - Original SHA-256: 02cfc5f352f9a50bb59bd442430c2b0187e604b4f0f6dca99c343e810ffe3c03
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004218_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004218_2D-front.dxf&p_Doc_Ref=MCADPD0004218_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-easypact-tvs-lc1e80-e95-and-tesys-lc1-4cd4685667%3Ase-fb66a4b02467b8976305/download?source=1)
 - Delivery: original; DXF; 26393 bytes
 - Delivery SHA-256: 02cfc5f352f9a50bb59bd442430c2b0187e604b4f0f6dca99c343e810ffe3c03
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004218_3D-simplified.stp&p_Doc_Ref=MCADPD0004218_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-easypact-tvs-lc1e80-e95-and-tesys-lc1-4cd4685667%3Ase-3f11539d39eacc0e81e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-easypact-tvs-lc1e80-e95-and-tesys-lc1-4cd4685667/se-3f11539d39eacc0e81e9)
 - Redistribution: unknown
 - Original SHA-256: fdd63c6d276fa5b15de92a2bf7ca8cb4ef520dac4d8f01f205d8afe76d87fee9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004218_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004218_3D-simplified.stp&p_Doc_Ref=MCADPD0004218_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-easypact-tvs-lc1e80-e95-and-tesys-lc1-4cd4685667%3Ase-3f11539d39eacc0e81e9/download?source=1)
 - Delivery: source-bundle; ZIP; 42381 bytes
 - Delivery SHA-256: 88e2f45f0f26ef302e0a5472d17962c5291f4a0acdb15afc2b9342e31d785785
 

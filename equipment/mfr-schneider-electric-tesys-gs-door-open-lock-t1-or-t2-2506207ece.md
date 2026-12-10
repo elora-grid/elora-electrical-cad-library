@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - DOOR OPEN LOCK T1 or T2.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - DOOR OPEN LOCK T1 or T2 ([source](https://www.se.com/us/en/download/document/MCADPD0003786_3D-CAD/))
-- Source document: MCADPD0003786\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003786_2D-front.dxf&p_Doc_Ref=MCADPD0003786_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003786\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003786_3D-simplified.stp&p_Doc_Ref=MCADPD0003786_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 30.9 × 79.9 × 362.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003786_3D-simplified.stp&p_Doc_Ref=MCADPD0003786_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003786\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-door-open-lock-t1-or-t2-2506207ece%3Ase-c175c77b90c901408bbd/download?source=1))
+- Source document: MCADPD0003786\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-door-open-lock-t1-or-t2-2506207ece%3Ase-aaff8c34d0cc196ac9c8/download?source=1))
+- Source-model envelope: 30.9 × 79.9 × 362.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-door-open-lock-t1-or-t2-2506207ece%3Ase-aaff8c34d0cc196ac9c8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003786_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003786_2D-front.dxf&p_Doc_Ref=MCADPD0003786_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-door-open-lock-t1-or-t2-2506207ece%3Ase-c175c77b90c901408bbd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-door-open-lock-t1-or-t2-2506207ece/se-c175c77b90c901408bbd)
 - Redistribution: unknown
 - Original SHA-256: 9df573716eb63b1c58f80429104c5185fe456bca742a64ec8e116f53851a2072
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003786_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003786_2D-front.dxf&p_Doc_Ref=MCADPD0003786_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-door-open-lock-t1-or-t2-2506207ece%3Ase-c175c77b90c901408bbd/download?source=1)
 - Delivery: original; DXF; 35024 bytes
 - Delivery SHA-256: 9df573716eb63b1c58f80429104c5185fe456bca742a64ec8e116f53851a2072
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003786_3D-simplified.stp&p_Doc_Ref=MCADPD0003786_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-door-open-lock-t1-or-t2-2506207ece%3Ase-aaff8c34d0cc196ac9c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-door-open-lock-t1-or-t2-2506207ece/se-aaff8c34d0cc196ac9c8)
 - Redistribution: unknown
 - Original SHA-256: 1f008005152b0f9ef2b5694bd6694667de7563f9d578195c8b8180c64eceab68
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003786_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003786_3D-simplified.stp&p_Doc_Ref=MCADPD0003786_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-door-open-lock-t1-or-t2-2506207ece%3Ase-aaff8c34d0cc196ac9c8/download?source=1)
 - Delivery: source-bundle; ZIP; 94435 bytes
 - Delivery SHA-256: 9348f85d085d0d49df4d254a187f8fa6c93d817679cd90b3b61b61c4f2a1aee9
 

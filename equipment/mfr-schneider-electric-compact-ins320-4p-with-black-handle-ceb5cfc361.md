@@ -38,9 +38,9 @@ Use the manufacturer configuration named ComPact INS320 4P with black handle.
 
 - Manufacturer drawing identity: ComPact INS320 4P with black handle ([source](https://www.se.com/us/en/download/document/SB115149_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/SB115149_3D-CAD/))
-- Source document: SB115149\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115149_2D-front.dxf&p_Doc_Ref=SB115149_3D-CAD&p_enDocType=CAD))
-- Source document: SB115149\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115149_3D-simplified.stp&p_Doc_Ref=SB115149_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 184.8 × 206 × 160 mm ([source](https://download.se.com/files?p_File_Name=SB115149_3D-simplified.stp&p_Doc_Ref=SB115149_3D-CAD&p_enDocType=CAD))
+- Source document: SB115149\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins320-4p-with-black-handle-ceb5cfc361%3Ase-e865cf21fc1c5d465b9f/download?source=1))
+- Source document: SB115149\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins320-4p-with-black-handle-ceb5cfc361%3Ase-60d500757353d8b16b04/download?source=1))
+- Source-model envelope: 184.8 × 206 × 160 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins320-4p-with-black-handle-ceb5cfc361%3Ase-60d500757353d8b16b04/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115149_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115149_2D-front.dxf&p_Doc_Ref=SB115149_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins320-4p-with-black-handle-ceb5cfc361%3Ase-e865cf21fc1c5d465b9f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-ins320-4p-with-black-handle-ceb5cfc361/se-e865cf21fc1c5d465b9f)
 - Redistribution: unknown
 - Original SHA-256: f58daf5cd2ad5218340250a45118ddc600a59dbbe657962352adcf6ebfebbcad
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115149_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115149_2D-front.dxf&p_Doc_Ref=SB115149_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins320-4p-with-black-handle-ceb5cfc361%3Ase-e865cf21fc1c5d465b9f/download?source=1)
 - Delivery: original; DXF; 42284 bytes
 - Delivery SHA-256: f58daf5cd2ad5218340250a45118ddc600a59dbbe657962352adcf6ebfebbcad
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115149_3D-simplified.stp&p_Doc_Ref=SB115149_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins320-4p-with-black-handle-ceb5cfc361%3Ase-60d500757353d8b16b04/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-ins320-4p-with-black-handle-ceb5cfc361/se-60d500757353d8b16b04)
 - Redistribution: unknown
 - Original SHA-256: 07c04415b9cb5cb0214b89acecb2756fc80696a6190efea71d46c6c55f5b9dca
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115149_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115149_3D-simplified.stp&p_Doc_Ref=SB115149_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-ins320-4p-with-black-handle-ceb5cfc361%3Ase-60d500757353d8b16b04/download?source=1)
 - Delivery: source-bundle; ZIP; 97046 bytes
 - Delivery SHA-256: aada2a3dcb2e2f98cd29860461c95d1e88cd84ce830098f7d85e8a5d2ef76d72
 

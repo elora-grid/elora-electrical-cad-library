@@ -42,7 +42,7 @@ Manufacturer reference mib-mic-2-mounting-instructions-4189320052-uk.pdf; mib-80
 - Source configurations grouped on this page: MIB 8000C; MIC-2 MKII; MIC-2 MKII FCT; MIC-2 MKII DIN; MIC-2 MKII FCT DIN ([source](https://www.deif.com/documentation/mib-8000c/))
 - Manufacturer reference: mib-mic-2-mounting-instructions-4189320052-uk.pdf; mib-8000c-3d-pdf.pdf; mib-8000c-3d-step-file.stp; mib-mic-2d-cad-drawing.dwg ([source](https://www.deif.com/documentation/mib-8000c/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
-- Model envelope: mic-2-mkii-3d-step-file.stp: 108 × 64.8 × 99.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/zrgbgynz/mic-2-mkii-3d-step-file.stp?rnd=133628436699430000&v=9))
+- Model envelope: mic-2-mkii-3d-step-file.stp: 108 × 64.8 × 99.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/tools/cad-library/equipment/deif-mib-8000c-7c74babd51))
 - Manufacturer reference: mib-mic-2-mounting-instructions-4189320052-uk.pdf; mib-mic-2d-cad-drawing.dwg; mic-2-mkii-3d-step-file.stp; mic-2-mkii-3d-pdf.pdf ([source](https://www.deif.com/documentation/mic-2-mkii/))
 - Manufacturer reference: mib-mic-2-mounting-instructions-4189320052-uk.pdf; mib-mic-2d-cad-drawing.dwg; mic-2-mkii-3d-step-file.stp; mic-2-mkii-3d-pdf.pdf ([source](https://www.deif.com/documentation/mic-2-mkii-fct/))
 - Manufacturer reference: mib-mic-2d-cad-drawing.dwg; mic-2-mkii-3d-pdf.pdf; mic-2-mkii-3d-step-file.stp ([source](https://www.deif.com/documentation/mic-2-mkii-din/))
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference mib-mic-2-mounting-instructions-4189320052-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/ropjknzi/mib-mic-2-mounting-instructions-4189320052-uk.pdf?rnd=133578853830000000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-mib-8000c-7c74babd51%3Ab17e124c2a7e68b1e6e2/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b17e124c2a7e68b1e6e2394df34b5cffb4788cc0e829afbbf9c2f28638900528
@@ -108,14 +108,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:09Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/ropjknzi/mib-mic-2-mounting-instructions-4189320052-uk.pdf?rnd=133578853830000000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-mib-8000c-7c74babd51%3Ab17e124c2a7e68b1e6e2/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### mib-8000c-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference mib-8000c-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/mxnbnh5y/mib-8000c-3d-pdf.pdf?rnd=133628431045930000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-mib-8000c-7c74babd51%3A8c061c43e583e8048aa3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8c061c43e583e8048aa359f4f1540e2e8fb4a57fa963b28020772ee53ec0a1c3
@@ -123,14 +123,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:14Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/mxnbnh5y/mib-8000c-3d-pdf.pdf?rnd=133628431045930000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-mib-8000c-7c74babd51%3A8c061c43e583e8048aa3/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### mib-8000c-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference mib-8000c-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/njijop2v/mib-8000c-3d-step-file.stp?rnd=133628431513870000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-mib-8000c-7c74babd51%3Af7287ba502f67bdab443/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f7287ba502f67bdab44345e59244e291ee5f0d4ecf7351a4537340282e352dad
@@ -138,14 +138,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:52:43Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/njijop2v/mib-8000c-3d-step-file.stp?rnd=133628431513870000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-mib-8000c-7c74babd51%3Af7287ba502f67bdab443/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### mib-mic-2d-cad-drawing.dwg
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference mib-mic-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/ug2l4nmf/mib-mic-2d-cad-drawing.dwg?rnd=133628432243330000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-mib-8000c-7c74babd51%3Ab6a6c598b1888d08037a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b6a6c598b1888d08037a6424a2ca73ffc99435d9decbb912ab9d1f0a60d59e5e
@@ -153,7 +153,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:12Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/ug2l4nmf/mib-mic-2d-cad-drawing.dwg?rnd=133628432243330000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-mib-8000c-7c74babd51%3Ab6a6c598b1888d08037a/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

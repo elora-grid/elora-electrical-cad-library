@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/stratusheat.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-stratusheat%3Aad-stratusheat-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0d4065719cbe860595cf949b7b6e7e144e4ce0a9988b29f6f4c5ccdceec12c8f

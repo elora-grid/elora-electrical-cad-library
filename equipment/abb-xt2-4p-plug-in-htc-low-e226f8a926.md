@@ -42,9 +42,9 @@ The supplied configuration is “XT2 4p PLUG-IN HTC LOW”. Keep those frame, mo
 - Manufacturer reference: 1SDH001295R0332 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0332&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0332&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0332\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_HTC\_INF.stp: 120 × 82.5 × 65.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0332&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0374 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0374&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0374&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0374\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_HTC\_INF.stp: 120 × 82.5 × 65.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0374&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0374 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-htc-low-e226f8a926%3A6db8b44b4a0e2b9b5e8c/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-htc-low-e226f8a926%3A6db8b44b4a0e2b9b5e8c/download?source=1))
+- Model envelope: 1SDH001295R0374\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_HTC\_INF.stp: 120 × 82.5 × 65.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-htc-low-e226f8a926%3A6db8b44b4a0e2b9b5e8c/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0374
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0374&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-htc-low-e226f8a926%3A6db8b44b4a0e2b9b5e8c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-4p-plug-in-htc-low-e226f8a926/6db8b44b4a0e2b9b5e8c)
 - Redistribution: unknown
 - Original SHA-256: 6db8b44b4a0e2b9b5e8c75af34abdd92951b9fb34f8037b988aa9803a43d8ea7
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:48:17.631861Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0374&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-htc-low-e226f8a926%3A6db8b44b4a0e2b9b5e8c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0374&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-htc-low-e226f8a926%3A6db8b44b4a0e2b9b5e8c/download?source=1)
 - Delivery: original; STEP; 175171 bytes
 - Delivery SHA-256: 6db8b44b4a0e2b9b5e8c75af34abdd92951b9fb34f8037b988aa9803a43d8ea7
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0374\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_HTC\_INF.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0374&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-htc-low-e226f8a926%3A6db8b44b4a0e2b9b5e8c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6db8b44b4a0e2b9b5e8c75af34abdd92951b9fb34f8037b988aa9803a43d8ea7
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:48:17.631861Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0374&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-htc-low-e226f8a926%3A6db8b44b4a0e2b9b5e8c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0374&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-htc-low-e226f8a926%3A6db8b44b4a0e2b9b5e8c/download?source=1)
 - Delivery: converted; DXF; 60457 bytes
 - Delivery SHA-256: b8d4924da3608e8a5bd24f290b59c436ce0f0a7f991504237b512cb771f79652
 

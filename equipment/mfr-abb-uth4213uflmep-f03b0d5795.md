@@ -36,7 +36,7 @@ UTH4213UFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTH4213UFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH4213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTH4213UFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH4213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTH4213UFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH4213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UTH4213UFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth4213uflmep-f03b0d5795%3Aabb-e12552d6b282e8ed9c8a/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTH4213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth4213uflmep-f03b0d5795%3Aabb-e12552d6b282e8ed9c8a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uth4213uflmep-f03b0d5795/abb-e12552d6b282e8ed9c8a)
 - Redistribution: unknown
 - Original SHA-256: 230bc5f0c6e5efca464fc2040eaeaee046a6b35775b41318c0a6fd70acf5a2f4
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH4213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH4213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth4213uflmep-f03b0d5795%3Aabb-e12552d6b282e8ed9c8a/download?source=1)
 - Delivery: original; PDF; 142662 bytes
 - Delivery SHA-256: 230bc5f0c6e5efca464fc2040eaeaee046a6b35775b41318c0a6fd70acf5a2f4
 

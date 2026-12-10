@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EPDB306.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/edisonpdb.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-epdb306-2ba1f3562d1c%3Acad-epdb306-dwg-4cce4ef05449ef/download?source=1)
 - Archive member: Power Products/Edison Power Distribution Blocks/EPDB306.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

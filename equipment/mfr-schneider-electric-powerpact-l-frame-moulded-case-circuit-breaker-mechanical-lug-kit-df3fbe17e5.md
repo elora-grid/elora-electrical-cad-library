@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerPact L-FRAME MOULDED CASE CIRCUIT 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerPact L-FRAME MOULDED CASE CIRCUIT BREAKER MECHANICAL LUG KIT ([source](https://www.se.com/us/en/download/document/MCADPP0003389_3D-CAD/))
-- Source document: MCADPP0003389\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003389_2D-front.dxf&p_Doc_Ref=MCADPP0003389_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003389\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003389_3D-simplified.stp&p_Doc_Ref=MCADPP0003389_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54.2 × 101.9 × 139.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003389_3D-simplified.stp&p_Doc_Ref=MCADPP0003389_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003389\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-moulded-case-circuit-breaker-mechanical-lug-kit-df3fbe17e5%3Ase-15c5c0bb0349bd628a65/download?source=1))
+- Source document: MCADPP0003389\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-moulded-case-circuit-breaker-mechanical-lug-kit-df3fbe17e5%3Ase-7704f82a549c6cd0c434/download?source=1))
+- Source-model envelope: 54.2 × 101.9 × 139.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-moulded-case-circuit-breaker-mechanical-lug-kit-df3fbe17e5%3Ase-7704f82a549c6cd0c434/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003389_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003389_2D-front.dxf&p_Doc_Ref=MCADPP0003389_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-moulded-case-circuit-breaker-mechanical-lug-kit-df3fbe17e5%3Ase-15c5c0bb0349bd628a65/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-l-frame-moulded-case-circuit-breaker-mechanical-lug-kit-df3fbe17e5/se-15c5c0bb0349bd628a65)
 - Redistribution: unknown
 - Original SHA-256: 84b5242b985f5515f26356929e052f7ca04e02973dea22abfd77f16240b404a0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003389_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003389_2D-front.dxf&p_Doc_Ref=MCADPP0003389_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-moulded-case-circuit-breaker-mechanical-lug-kit-df3fbe17e5%3Ase-15c5c0bb0349bd628a65/download?source=1)
 - Delivery: original; DXF; 25620 bytes
 - Delivery SHA-256: 84b5242b985f5515f26356929e052f7ca04e02973dea22abfd77f16240b404a0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003389_3D-simplified.stp&p_Doc_Ref=MCADPP0003389_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-moulded-case-circuit-breaker-mechanical-lug-kit-df3fbe17e5%3Ase-7704f82a549c6cd0c434/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-l-frame-moulded-case-circuit-breaker-mechanical-lug-kit-df3fbe17e5/se-7704f82a549c6cd0c434)
 - Redistribution: unknown
 - Original SHA-256: 46e5d9fab90e17eb2e27ce94d61eda1e479921b9899868411038bbd57e0215f5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003389_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003389_3D-simplified.stp&p_Doc_Ref=MCADPP0003389_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-moulded-case-circuit-breaker-mechanical-lug-kit-df3fbe17e5%3Ase-7704f82a549c6cd0c434/download?source=1)
 - Delivery: source-bundle; ZIP; 644905 bytes
 - Delivery SHA-256: 1e518aa59bb69cd508fcb26675c62351a8ce3146ad6230e3b2b7f74bb1a370e2
 

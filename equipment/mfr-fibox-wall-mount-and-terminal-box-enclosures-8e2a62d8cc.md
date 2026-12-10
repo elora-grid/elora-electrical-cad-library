@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Fibox-Wall-Mount-and-Terminal-Box-Enclosures-2D-DWG-DXF-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-fibox-wall-mount-and-terminal-box-enclosures-8e2a62d8cc%3Anative-2f066e4d8ee40b87e017bfa8-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-fibox-wall-mount-and-terminal-box-enclosures-8e2a62d8cc/native-2f066e4d8ee40b87e017bfa8-zip)
 - Redistribution: unknown
 - Original SHA-256: 2f066e4d8ee40b87e017bfa8c2fc38d0095d1e64fa4de4c0059d78a253dfe462
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fibox
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Fibox-Wall-Mount-and-Terminal-Box-Enclosures-2D-DWG-DXF-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-fibox-wall-mount-and-terminal-box-enclosures-8e2a62d8cc%3Anative-2f066e4d8ee40b87e017bfa8-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Fibox-Wall-Mount-and-Terminal-Box-Enclosures-2D-DWG-DXF-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-fibox-wall-mount-and-terminal-box-enclosures-8e2a62d8cc%3Anative-2f066e4d8ee40b87e017bfa8-zip/download?source=1)
 - Delivery: original; ZIP; 20705457 bytes
 - Delivery SHA-256: 2f066e4d8ee40b87e017bfa8c2fc38d0095d1e64fa4de4c0059d78a253dfe462
 
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Fibox-Wall-Mount-and-Terminal-Box-Enclosures-3D-CAD-Files-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-fibox-wall-mount-and-terminal-box-enclosures-8e2a62d8cc%3Anative-1ba11a11995dcd9c59e96b33-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-fibox-wall-mount-and-terminal-box-enclosures-8e2a62d8cc/native-1ba11a11995dcd9c59e96b33-zip)
 - Redistribution: unknown
 - Original SHA-256: 1ba11a11995dcd9c59e96b337e320a64b111454924839a24d11b8fe6e9b1c702
@@ -157,9 +157,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fibox
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Fibox-Wall-Mount-and-Terminal-Box-Enclosures-3D-CAD-Files-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-fibox-wall-mount-and-terminal-box-enclosures-8e2a62d8cc%3Anative-1ba11a11995dcd9c59e96b33-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Fibox-Wall-Mount-and-Terminal-Box-Enclosures-3D-CAD-Files-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-fibox-wall-mount-and-terminal-box-enclosures-8e2a62d8cc%3Anative-1ba11a11995dcd9c59e96b33-zip/download?source=1)
 - Delivery: original; ZIP; 30337501 bytes
 - Delivery SHA-256: 1ba11a11995dcd9c59e96b337e320a64b111454924839a24d11b8fe6e9b1c702
 

@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0351&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-iv-terminals-lhr-4000a-1afa7b057e%3Anative-67ebfd5e2f22678cf99dae03-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e4-2-iv-terminals-lhr-4000a-1afa7b057e/native-67ebfd5e2f22678cf99dae03-step)
 - Redistribution: unknown
 - Original SHA-256: 67ebfd5e2f22678cf99dae03f42e6893f1174a5fa6bdefb1dbb171f442867e32
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0351&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-iv-terminals-lhr-4000a-1afa7b057e%3Anative-67ebfd5e2f22678cf99dae03-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0351&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-iv-terminals-lhr-4000a-1afa7b057e%3Anative-67ebfd5e2f22678cf99dae03-step/download?source=1)
 - Delivery: source-bundle; ZIP; 32561 bytes
 - Delivery SHA-256: ae8f514512d9ee1553a17081bc68f49730326c37ed395c589f5b98890a813527
 

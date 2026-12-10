@@ -36,7 +36,7 @@ WellTell wireless I/O client (2102238 bd) to XMV Modbus w/RTD (RS-485)
 
 - Manufacturer configuration: WellTell wireless I/O client (2102238 bd) to XMV Modbus w/RTD (RS-485) ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103810&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: User - 2103810 (Rev. B) - WellTell wireless I/O client (2102238 bd) to XMV Modbus w/RTD (RS-485) ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103810&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UD/2103810; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103810&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: UD/2103810; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2103810-rev-b-welltell-wireless-i-o-client-2102238-bd-to-xmv-modbus-w-rtd-rs-485-aefb180d11%3Aabb-94f7ef60ab4664a045bb/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103810&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2103810-rev-b-welltell-wireless-i-o-client-2102238-bd-to-xmv-modbus-w-rtd-rs-485-aefb180d11%3Aabb-94f7ef60ab4664a045bb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-user-2103810-rev-b-welltell-wireless-i-o-client-2102238-bd-to-xmv-modbus-w-rtd-rs-485-aefb180d11/abb-94f7ef60ab4664a045bb)
 - Redistribution: unknown
 - Original SHA-256: 586eae2b848b9db869cc63e1d8b3d776aed8dc3d35480aa841c416d251606384
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103810&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103810&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2103810-rev-b-welltell-wireless-i-o-client-2102238-bd-to-xmv-modbus-w-rtd-rs-485-aefb180d11%3Aabb-94f7ef60ab4664a045bb/download?source=1)
 - Delivery: original; PDF; 80555 bytes
 - Delivery SHA-256: 586eae2b848b9db869cc63e1d8b3d776aed8dc3d35480aa841c416d251606384
 

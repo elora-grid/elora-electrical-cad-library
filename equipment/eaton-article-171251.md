@@ -2,7 +2,7 @@
 
 Eaton PLI-C3/1 — Miniature circuit breaker (MCB) with plug-in terminal, 3 A, 1p, characteristic: C. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171251) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-171251.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-171251.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/046d7e11-0722-4c03-9c25-f0bae94d5215/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171251) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-171251.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-171251.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171251)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 171251 ([source](https://ecat.eaton.com/downloads/046d7e11-0722-4c03-9c25-f0bae94d5215/cad_files_001.zip))
-- Manufacturer type: PLI-C3/1 ([source](https://ecat.eaton.com/downloads/046d7e11-0722-4c03-9c25-f0bae94d5215/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/046d7e11-0722-4c03-9c25-f0bae94d5215/cad_files_001.zip))
+- Manufacturer reference: 171251 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171251))
+- Manufacturer type: PLI-C3/1 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171251))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171251))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-pli\_mcb\_1p-3d-model.stp to place the original solid geometry in your
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/046d7e11-0722-4c03-9c25-f0bae94d5215/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/046d7e11-0722-4c03-9c25-f0bae94d5215/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171251)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-pli_mcb_1p-3d-model.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-171251%3Anative-a24e6e938d52529b0c621938-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-171251/native-a24e6e938d52529b0c621938-step)
 - Redistribution: unknown
 - Original SHA-256: a24e6e938d52529b0c62193847a3d1e4b9d5860dcf917570a3b6ac7fb86ad43c
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-pli_mcb_1p-3d-model.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-171251%3Anative-a24e6e938d52529b0c621938-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-pli_mcb_1p-3d-model.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-171251%3Anative-a24e6e938d52529b0c621938-step/download?source=1)
 - Delivery: source-bundle; ZIP; 32406 bytes
 - Delivery SHA-256: 66cefab48ba6b82c4d9f134f8a93bc28783675f4df5e1265904047fdd5a4f9a7
 

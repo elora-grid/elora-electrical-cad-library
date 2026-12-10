@@ -36,7 +36,7 @@ Use the manufacturer configuration named MSST1050N316.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MSST1050N316 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 998 × 80 × 525 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MSST1050N316-3D-CAD-Block.stp))
+- Source-model envelope: 998 × 80 × 525 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msst1050n316-d3496480ce%3Anhp-204876/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MSST1050N316-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msst1050n316-d3496480ce%3Anhp-204875/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-msst1050n316-d3496480ce/nhp-204875)
 - Redistribution: unknown
 - Original SHA-256: 0ef30d88b2273ed36e0a635f698968e575119d038732374c52fcc6ab681a9a9e
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:52:43.592723+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MSST1050N316-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msst1050n316-d3496480ce%3Anhp-204875/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MSST1050N316-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msst1050n316-d3496480ce%3Anhp-204875/download?source=1)
 - Delivery: source-bundle; ZIP; 41192 bytes
 - Delivery SHA-256: e4a0a8a266eb5c3eed22c32a1c22b95fb4e724a9bf4a9def151869eec5dddcb4
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MSST1050N316-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msst1050n316-d3496480ce%3Anhp-204876/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-msst1050n316-d3496480ce/nhp-204876)
 - Redistribution: unknown
 - Original SHA-256: d2585ee6d605f1b169ed3d54d1ec2749db926b3eeec0a3c29152c573f07b8dcc
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:49:28.826521+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MSST1050N316-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msst1050n316-d3496480ce%3Anhp-204876/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MSST1050N316-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msst1050n316-d3496480ce%3Anhp-204876/download?source=1)
 - Delivery: source-bundle; ZIP; 55107 bytes
 - Delivery SHA-256: 64da0b999eceb63ac369c491ca2d274c4ef523f1b32d22e04688f164b33473e1
 

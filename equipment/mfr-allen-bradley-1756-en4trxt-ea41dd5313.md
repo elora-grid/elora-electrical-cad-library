@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-en4trxt-ea41dd5313%3Anative-cac7e4691bb7a73653aab3d2-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756-en4trxt-ea41dd5313/native-cac7e4691bb7a73653aab3d2-zip)
 - Redistribution: unknown
 - Original SHA-256: cac7e4691bb7a73653aab3d20b0fdb766a80844de70f4148a921b75c95d8dba6
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-en4trxt-ea41dd5313%3Anative-cac7e4691bb7a73653aab3d2-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-en4trxt-ea41dd5313%3Anative-cac7e4691bb7a73653aab3d2-zip/download?source=1)
 - Delivery: original; ZIP; 4794769 bytes
 - Delivery SHA-256: cac7e4691bb7a73653aab3d20b0fdb766a80844de70f4148a921b75c95d8dba6
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original 3D model (Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-en4trxt-ea41dd5313%3Anative-cac7e4691bb7a73653aab3d2-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: cac7e4691bb7a73653aab3d20b0fdb766a80844de70f4148a921b75c95d8dba6
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-en4trxt-ea41dd5313%3Anative-cac7e4691bb7a73653aab3d2-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-en4trxt-ea41dd5313%3Anative-cac7e4691bb7a73653aab3d2-zip/download?source=1)
 - Delivery: converted; DXF; 3216932 bytes
 - Delivery SHA-256: 7e058c48d2e27533de167753ad55c09779ba36afd80aff60b544dbe5c8dd15cc
 

@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.meanwell.com/upload/pdf/DDR-60/DDR-60-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-ddr-60g-12%3Anative-68c3fd9da6f008c20ab2c0e2-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-article-ddr-60g-12/native-68c3fd9da6f008c20ab2c0e2-zip)
 - Redistribution: unknown
 - Original SHA-256: 68c3fd9da6f008c20ab2c0e27261628e66b51fbf552cb8a33b60bcb789ff509c
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MEAN WELL
 - [Hosting evidence](https://www.meanwell.com/webapp/product/search.aspx?prod=DDR-60)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.meanwell.com/upload/pdf/DDR-60/DDR-60-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-ddr-60g-12%3Anative-68c3fd9da6f008c20ab2c0e2-zip/download?source=1)
 - [Rights evidence](https://www.meanwell.com/webapp/product/search.aspx?prod=DDR-60)
 - Delivery: original; ZIP; 397673 bytes
 - Delivery SHA-256: 68c3fd9da6f008c20ab2c0e27261628e66b51fbf552cb8a33b60bcb789ff509c

@@ -38,8 +38,8 @@ CAD Data MCB Sel. S702+Aux IGES
 
 - Manufacturer configuration: CAD Data MCB Sel. S702+Aux IGES ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0060&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: S700 Aux 2pole ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0060&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CDX405000C0060 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0060&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 145 × 88.2 × 78.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0060&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 2CDX405000C0060 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-aux-2pole-1e5e6b918f%3Aabb-ab25878ffe637dd4e2c4/download?source=1))
+- Source-model envelope: 145 × 88.2 × 78.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-aux-2pole-1e5e6b918f%3Aabb-ab25878ffe637dd4e2c4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0060&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0060&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-aux-2pole-1e5e6b918f%3Aabb-ab25878ffe637dd4e2c4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s700-aux-2pole-1e5e6b918f/abb-ab25878ffe637dd4e2c4)
 - Redistribution: unknown
 - Original SHA-256: 674e4b83c06d7a64e2c6c933806246bbd91bf341f99bdbdd7fb166fb9a7b1466
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0060&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0060&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-aux-2pole-1e5e6b918f%3Aabb-ab25878ffe637dd4e2c4/download?source=1)
 - Delivery: original; STEP; 1869847 bytes
 - Delivery SHA-256: 674e4b83c06d7a64e2c6c933806246bbd91bf341f99bdbdd7fb166fb9a7b1466
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named Circuit breaker, TeSys Deca, 3P, 0.5A -
 
 - Manufacturer drawing identity: Circuit breaker, TeSys Deca, 3P, 0.5A - 25A ([source](https://www.se.com/us/en/download/document/SB116033_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/SB116033_3D-CAD/))
-- Source document: SB116033\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB116033_2D-front.dxf&p_Doc_Ref=SB116033_3D-CAD&p_enDocType=CAD))
-- Source document: SB116033\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB116033_3D-simplified.stp&p_Doc_Ref=SB116033_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 118.4 × 96.9 mm ([source](https://download.se.com/files?p_File_Name=SB116033_3D-simplified.stp&p_Doc_Ref=SB116033_3D-CAD&p_enDocType=CAD))
+- Source document: SB116033\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-deca-3p-0-5a-25a-5d37fcc459%3Ase-d628b9b8a2b3bdfd8d3b/download?source=1))
+- Source document: SB116033\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-deca-3p-0-5a-25a-5d37fcc459%3Ase-294bcb958ab61dc7f802/download?source=1))
+- Source-model envelope: 45 × 118.4 × 96.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-deca-3p-0-5a-25a-5d37fcc459%3Ase-294bcb958ab61dc7f802/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB116033_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB116033_2D-front.dxf&p_Doc_Ref=SB116033_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-deca-3p-0-5a-25a-5d37fcc459%3Ase-d628b9b8a2b3bdfd8d3b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-tesys-deca-3p-0-5a-25a-5d37fcc459/se-d628b9b8a2b3bdfd8d3b)
 - Redistribution: unknown
 - Original SHA-256: 67cc389dd0776b8ffab33e2b6a13c2a1cac806b86ecfe386d5b53cb815590570
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB116033_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB116033_2D-front.dxf&p_Doc_Ref=SB116033_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-deca-3p-0-5a-25a-5d37fcc459%3Ase-d628b9b8a2b3bdfd8d3b/download?source=1)
 - Delivery: original; DXF; 64557 bytes
 - Delivery SHA-256: 67cc389dd0776b8ffab33e2b6a13c2a1cac806b86ecfe386d5b53cb815590570
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB116033_3D-simplified.stp&p_Doc_Ref=SB116033_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-deca-3p-0-5a-25a-5d37fcc459%3Ase-294bcb958ab61dc7f802/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-tesys-deca-3p-0-5a-25a-5d37fcc459/se-294bcb958ab61dc7f802)
 - Redistribution: unknown
 - Original SHA-256: 01c079ec998810838824fd4e74e4f2bfeccbfc96f6be9238ec9d445b95a1a18f
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB116033_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB116033_3D-simplified.stp&p_Doc_Ref=SB116033_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-deca-3p-0-5a-25a-5d37fcc459%3Ase-294bcb958ab61dc7f802/download?source=1)
 - Delivery: source-bundle; ZIP; 331806 bytes
 - Delivery SHA-256: ea01f0fe62dcd378fc0dad18ad3a057b1652759518e5a33fa21c4b976e4fe9c9
 

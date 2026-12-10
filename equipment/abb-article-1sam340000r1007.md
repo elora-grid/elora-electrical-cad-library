@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://library.e.abb.com/public/c47469fa01836ff8c125791400627dc5/1SAM300402F0001.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam340000r1007%3Anative-6c528859bf9887914ad9d0a3-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-1sam340000r1007/native-6c528859bf9887914ad9d0a3-pdf)
 - Redistribution: unknown
 - Original SHA-256: 6c528859bf9887914ad9d0a32f459b2e18c3f26918cf168d3f0f25544b94656c
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://shop.in.abb.com/1sam340000r1007/ms132-2-5t-circuit-breaker-for-primary-transformer-protection.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://library.e.abb.com/public/c47469fa01836ff8c125791400627dc5/1SAM300402F0001.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam340000r1007%3Anative-6c528859bf9887914ad9d0a3-pdf/download?source=1)
 - [Rights evidence](https://shop.in.abb.com/1sam340000r1007/ms132-2-5t-circuit-breaker-for-primary-transformer-protection.html)
 - Delivery: original; PDF; 32353 bytes
 - Delivery SHA-256: 6c528859bf9887914ad9d0a32f459b2e18c3f26918cf168d3f0f25544b94656c

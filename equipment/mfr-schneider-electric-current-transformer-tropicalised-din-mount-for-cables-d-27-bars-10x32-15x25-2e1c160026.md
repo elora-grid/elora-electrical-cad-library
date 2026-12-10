@@ -36,9 +36,9 @@ Use the manufacturer configuration named Current transformer tropicalised DIN mo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Current transformer tropicalised DIN mount for cables d. 27 - bars 10x32 15x25 ([source](https://www.se.com/us/en/download/document/MCADDE0000187_3D-CAD/))
-- Source document: MCADDE0000187\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000187_2D-front.dxf&p_Doc_Ref=MCADDE0000187_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000187\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000187_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000187_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 57.7 × 94.7 × 62.8 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000187_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000187_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000187\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-27-bars-10x32-15x25-2e1c160026%3Ase-1b7cceacde54ad33ecba/download?source=1))
+- Source document: MCADDE0000187\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-27-bars-10x32-15x25-2e1c160026%3Ase-390afd20e7d9d14aa303/download?source=1))
+- Source-model envelope: 57.7 × 94.7 × 62.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-27-bars-10x32-15x25-2e1c160026%3Ase-390afd20e7d9d14aa303/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000187_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000187_2D-front.dxf&p_Doc_Ref=MCADDE0000187_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-27-bars-10x32-15x25-2e1c160026%3Ase-1b7cceacde54ad33ecba/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-27-bars-10x32-15x25-2e1c160026/se-1b7cceacde54ad33ecba)
 - Redistribution: unknown
 - Original SHA-256: 6bb8f71bcbc7981f5121a8a31273d03861896df15e2e785d8dc386f4ddb4533d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000187_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000187_2D-front.dxf&p_Doc_Ref=MCADDE0000187_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-27-bars-10x32-15x25-2e1c160026%3Ase-1b7cceacde54ad33ecba/download?source=1)
 - Delivery: original; DXF; 25074 bytes
 - Delivery SHA-256: 6bb8f71bcbc7981f5121a8a31273d03861896df15e2e785d8dc386f4ddb4533d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000187_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000187_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-27-bars-10x32-15x25-2e1c160026%3Ase-390afd20e7d9d14aa303/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-27-bars-10x32-15x25-2e1c160026/se-390afd20e7d9d14aa303)
 - Redistribution: unknown
 - Original SHA-256: 27c1facaa342bb3348742d2af75ace4fde4457f1c84b7510c0131f0d6452189d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000187_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000187_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000187_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-27-bars-10x32-15x25-2e1c160026%3Ase-390afd20e7d9d14aa303/download?source=1)
 - Delivery: source-bundle; ZIP; 69660 bytes
 - Delivery SHA-256: d492270611c6042437329746da36d32b0aaf9b8aa0391f3b3cdfc7148c386ff0
 

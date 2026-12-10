@@ -37,7 +37,7 @@ ISCC311720F0001, OS315DS30K, OS400DS30K, dxf-file
 
 - Manufacturer configuration: ISCC311720F0001, OS315DS30K, OS400DS30K, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311720F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS315 400DS30K ([source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311720F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: ISCC311720F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311720F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: ISCC311720F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400ds30k-d215f4e7e9%3Aabb-cdd15ffa7be1a5ce870e/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311720F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400ds30k-d215f4e7e9%3Aabb-cdd15ffa7be1a5ce870e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os315-400ds30k-d215f4e7e9/abb-cdd15ffa7be1a5ce870e)
 - Redistribution: unknown
 - Original SHA-256: 33b7bbb5c0fb561d70dc097708bf699988e75d8e4f078e6df0a1f91876f65d00
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311720F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311720F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400ds30k-d215f4e7e9%3Aabb-cdd15ffa7be1a5ce870e/download?source=1)
 - Delivery: source-bundle; ZIP; 708905 bytes
 - Delivery SHA-256: b5e48381220b9450937ddf5ab57339b4d5e5bd02843cfae1b4d30893f0190633
 

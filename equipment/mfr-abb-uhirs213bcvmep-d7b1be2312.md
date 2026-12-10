@@ -36,7 +36,7 @@ UHIRS213BCVMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UHIRS213BCVMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UHIRS213BCVMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UHIRS213BCVMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UHIRS213BCVMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UHIRS213BCVMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UHIRS213BCVMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UHIRS213BCVMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uhirs213bcvmep-d7b1be2312%3Aabb-ac918c7adf70269c51e6/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UHIRS213BCVMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uhirs213bcvmep-d7b1be2312%3Aabb-ac918c7adf70269c51e6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uhirs213bcvmep-d7b1be2312/abb-ac918c7adf70269c51e6)
 - Redistribution: unknown
 - Original SHA-256: e1bb0bca76439c4dd2531722c1a45d82eb53ffe2341e42a9908cc17120582fba
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UHIRS213BCVMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UHIRS213BCVMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uhirs213bcvmep-d7b1be2312%3Aabb-ac918c7adf70269c51e6/download?source=1)
 - Delivery: original; PDF; 43301 bytes
 - Delivery SHA-256: e1bb0bca76439c4dd2531722c1a45d82eb53ffe2341e42a9908cc17120582fba
 

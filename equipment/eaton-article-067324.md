@@ -2,7 +2,7 @@
 
 Eaton T0-6-8370/IVS — Changeover switch, 20 A, service distr. board mounting, 6 contact units, Contacts: 12, 90 °, maintained, 1-2, Design no. 8370. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-067324) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-067324.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-067324.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-067324) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-067324.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-067324.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-067324)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 067324 ([source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip))
-- Manufacturer type: T0-6-8370/IVS ([source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip))
+- Manufacturer reference: 067324 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-067324))
+- Manufacturer type: T0-6-8370/IVS ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-067324))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-067324))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t0\_6\_ivs.stp to place the original solid geometry in your 3D assembly. The
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-067324)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_6_ivs.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-067324%3Anative-3552d2ff9536e037886ab61d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-067324/native-3552d2ff9536e037886ab61d-step)
 - Redistribution: unknown
 - Original SHA-256: 3552d2ff9536e037886ab61dc79d6f5ee37f848c4e7f97df5ce8c8bf2cec97b9
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_6_ivs.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-067324%3Anative-3552d2ff9536e037886ab61d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_6_ivs.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-067324%3Anative-3552d2ff9536e037886ab61d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 366979 bytes
 - Delivery SHA-256: 20a732129e1901918c7f0f7d38d45aa37e22bd3be0d138c11286a2234ee854a3
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t0-6-ivs.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-067324%3Anative-3c386749c0817c65c6d714a8-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-067324/native-3c386749c0817c65c6d714a8-dwg)
 - Redistribution: unknown
 - Original SHA-256: 3c386749c0817c65c6d714a8c21d495d9b8ed0a0e8a70bb2c99c7f108fce199a
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t0-6-ivs.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-067324%3Anative-3c386749c0817c65c6d714a8-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t0-6-ivs.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-067324%3Anative-3c386749c0817c65c6d714a8-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 363665 bytes
 - Delivery SHA-256: d8508c1b995d4d880f80ae155e025f81acec63c100441d945a028a27ac2fa9e6
 

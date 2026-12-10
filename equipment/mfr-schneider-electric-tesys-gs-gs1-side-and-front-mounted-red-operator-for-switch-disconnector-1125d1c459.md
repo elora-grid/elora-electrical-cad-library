@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - GS1 side and front mounted r
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - GS1 side and front mounted red operator for switch disconnector ([source](https://www.se.com/us/en/download/document/MCADPD0003802_3D-CAD/))
-- Source document: MCADPD0003802\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003802_2D-front.dxf&p_Doc_Ref=MCADPD0003802_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003802\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003802_3D-simplified.stp&p_Doc_Ref=MCADPD0003802_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 107 × 75.7 × 73.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003802_3D-simplified.stp&p_Doc_Ref=MCADPD0003802_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003802\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-gs1-side-and-front-mounted-red-operator-for-switch-disconnector-1125d1c459%3Ase-eeb68f2454e3eba20605/download?source=1))
+- Source document: MCADPD0003802\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-gs1-side-and-front-mounted-red-operator-for-switch-disconnector-1125d1c459%3Ase-90671da6a00b1936201d/download?source=1))
+- Source-model envelope: 107 × 75.7 × 73.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-gs1-side-and-front-mounted-red-operator-for-switch-disconnector-1125d1c459%3Ase-90671da6a00b1936201d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003802_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003802_2D-front.dxf&p_Doc_Ref=MCADPD0003802_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-gs1-side-and-front-mounted-red-operator-for-switch-disconnector-1125d1c459%3Ase-eeb68f2454e3eba20605/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-gs1-side-and-front-mounted-red-operator-for-switch-disconnector-1125d1c459/se-eeb68f2454e3eba20605)
 - Redistribution: unknown
 - Original SHA-256: 4bc68e7dc75df8b1fc93d9dc774a8deab3e2c8bdcce3693d66b1aa5e11bf178a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003802_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003802_2D-front.dxf&p_Doc_Ref=MCADPD0003802_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-gs1-side-and-front-mounted-red-operator-for-switch-disconnector-1125d1c459%3Ase-eeb68f2454e3eba20605/download?source=1)
 - Delivery: original; DXF; 24286 bytes
 - Delivery SHA-256: 4bc68e7dc75df8b1fc93d9dc774a8deab3e2c8bdcce3693d66b1aa5e11bf178a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003802_3D-simplified.stp&p_Doc_Ref=MCADPD0003802_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-gs1-side-and-front-mounted-red-operator-for-switch-disconnector-1125d1c459%3Ase-90671da6a00b1936201d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-gs1-side-and-front-mounted-red-operator-for-switch-disconnector-1125d1c459/se-90671da6a00b1936201d)
 - Redistribution: unknown
 - Original SHA-256: 476b4aa38de26378108a92725cd1a1c488156fc58c3f25b97f9b455f291f417c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003802_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003802_3D-simplified.stp&p_Doc_Ref=MCADPD0003802_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-gs1-side-and-front-mounted-red-operator-for-switch-disconnector-1125d1c459%3Ase-90671da6a00b1936201d/download?source=1)
 - Delivery: source-bundle; ZIP; 37823 bytes
 - Delivery SHA-256: 3abbb7e88682faaecbe1298c010826e5c54c5fbaa2a588deb7ef2cf686735d59
 

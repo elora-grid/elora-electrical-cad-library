@@ -2,7 +2,7 @@
 
 Eaton TM-1-8290/IVS — ON-OFF switches, TM, 10 A, service distribution board mounting, 1 contact unit(s), Contacts: 1, 90 °, maintained, With 0 (Off) position, 0-1. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-225334) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-225334.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-225334.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-225334) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-225334.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-225334.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-225334)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 225334 ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
-- Manufacturer type: TM-1-8290/IVS ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
+- Manufacturer reference: 225334 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-225334))
+- Manufacturer type: TM-1-8290/IVS ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-225334))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-225334))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use tm1\_ivs.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-225334)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm1_ivs.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-225334%3Anative-dff5b498625419062d486d60-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-225334/native-dff5b498625419062d486d60-step)
 - Redistribution: unknown
 - Original SHA-256: dff5b498625419062d486d605ddbe447912be3f9ffa9d525465baed257ed904d
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm1_ivs.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-225334%3Anative-dff5b498625419062d486d60-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm1_ivs.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-225334%3Anative-dff5b498625419062d486d60-step/download?source=1)
 - Delivery: source-bundle; ZIP; 308066 bytes
 - Delivery SHA-256: 8529f89ebb66d2842b0b1168b01f161e6edb1d772cb63915253a7768e641f5b6
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm1-ivs.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-225334%3Anative-41f265d37b5896cf1962be21-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-225334/native-41f265d37b5896cf1962be21-dwg)
 - Redistribution: unknown
 - Original SHA-256: 41f265d37b5896cf1962be2183137e7bb7dd3fd4df23f9a617765972a9d49235
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm1-ivs.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-225334%3Anative-41f265d37b5896cf1962be21-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm1-ivs.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-225334%3Anative-41f265d37b5896cf1962be21-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1277482 bytes
 - Delivery SHA-256: a704c62940120322dea73cb3796ce60a91796838ae4fbb7e5f68be363832c888
 

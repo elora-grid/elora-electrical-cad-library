@@ -39,9 +39,9 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC318035F0002, OSM200D4M, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318035F0002&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSM200D4M ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318035F0002&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318035F0002; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318035F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source document: OSM200D4.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSM200D4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 199 × 187.4 × 366 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSM200D4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318035F0002; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm200d4m-b656b45a22%3Aabb-70dceb099d506ca2a78c/download?source=1))
+- Source document: OSM200D4.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm200d4m-b656b45a22%3Aabb-9c85d6e679094baa61e5/download?source=1))
+- Source-model envelope: 199 × 187.4 × 366 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm200d4m-b656b45a22%3Aabb-9c85d6e679094baa61e5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318035F0002&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318035F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm200d4m-b656b45a22%3Aabb-70dceb099d506ca2a78c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osm200d4m-b656b45a22/abb-70dceb099d506ca2a78c)
 - Redistribution: unknown
 - Original SHA-256: 73f93e549970a3105654726fa0e4c2cd03c0c932bce742dc72dac88292c97cf9
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318035F0002&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318035F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm200d4m-b656b45a22%3Aabb-70dceb099d506ca2a78c/download?source=1)
 - Delivery: source-bundle; ZIP; 539527 bytes
 - Delivery SHA-256: ab7935425f63f2dffadc54abea13f1d3146958405690484d3c22ced6f7cbd0ca
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSM200D4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm200d4m-b656b45a22%3Aabb-9c85d6e679094baa61e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osm200d4m-b656b45a22/abb-9c85d6e679094baa61e5)
 - Redistribution: unknown
 - Original SHA-256: 2521268813c0dba38805ed0030fda3be4bf9eb3824a05d0e2a176ff6d6d7c44e
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSM200D4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSM200D4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm200d4m-b656b45a22%3Aabb-9c85d6e679094baa61e5/download?source=1)
 - Delivery: source-bundle; ZIP; 189299 bytes
 - Delivery SHA-256: 26c00f5055e6c8166873377efd18f4cd1fda65bae8b37eeacef17d582d4220b7
 

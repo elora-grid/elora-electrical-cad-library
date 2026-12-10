@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN PC Plain partial door H670
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN PC Plain partial door H670xW600 ([source](https://www.se.com/us/en/download/document/NSYSFNPCPD600_3D-CAD/))
-- Source document: NSYSFNPCPD600\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFNPCPD600_2D-front.dxf&p_Doc_Ref=NSYSFNPCPD600_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFNPCPD600\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFNPCPD600_3D-simplified.stp&p_Doc_Ref=NSYSFNPCPD600_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 569 × 669 × 40.8 mm ([source](https://download.se.com/files?p_File_Name=NSYSFNPCPD600_3D-simplified.stp&p_Doc_Ref=NSYSFNPCPD600_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSFNPCPD600\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-pc-plain-partial-door-h670xw600-921c2d1930%3Ase-c5218bb656c5b1fc6c2b/download?source=1))
+- Source document: NSYSFNPCPD600\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-pc-plain-partial-door-h670xw600-921c2d1930%3Ase-62f1f02a791544c27da9/download?source=1))
+- Source-model envelope: 569 × 669 × 40.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-pc-plain-partial-door-h670xw600-921c2d1930%3Ase-62f1f02a791544c27da9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFNPCPD600_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFNPCPD600_2D-front.dxf&p_Doc_Ref=NSYSFNPCPD600_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-pc-plain-partial-door-h670xw600-921c2d1930%3Ase-c5218bb656c5b1fc6c2b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-pc-plain-partial-door-h670xw600-921c2d1930/se-c5218bb656c5b1fc6c2b)
 - Redistribution: unknown
 - Original SHA-256: cc2ec600a701442495f7b3aaf454b583a5053ffbb7e97d4d952683ba0d63c153
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFNPCPD600_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFNPCPD600_2D-front.dxf&p_Doc_Ref=NSYSFNPCPD600_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-pc-plain-partial-door-h670xw600-921c2d1930%3Ase-c5218bb656c5b1fc6c2b/download?source=1)
 - Delivery: original; DXF; 16975 bytes
 - Delivery SHA-256: cc2ec600a701442495f7b3aaf454b583a5053ffbb7e97d4d952683ba0d63c153
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFNPCPD600_3D-simplified.stp&p_Doc_Ref=NSYSFNPCPD600_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-pc-plain-partial-door-h670xw600-921c2d1930%3Ase-62f1f02a791544c27da9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-pc-plain-partial-door-h670xw600-921c2d1930/se-62f1f02a791544c27da9)
 - Redistribution: unknown
 - Original SHA-256: fe422d9df13e3eb8e28bf33effb5e10e0095454714e56a1612adedbeabd6cf5a
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFNPCPD600_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFNPCPD600_3D-simplified.stp&p_Doc_Ref=NSYSFNPCPD600_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-pc-plain-partial-door-h670xw600-921c2d1930%3Ase-62f1f02a791544c27da9/download?source=1)
 - Delivery: source-bundle; ZIP; 297808 bytes
 - Delivery SHA-256: 20e7638f5dbdb45c7cb3f172f4b2666f3006f8a28fc8d22fad4c5611ff1beaf9
 

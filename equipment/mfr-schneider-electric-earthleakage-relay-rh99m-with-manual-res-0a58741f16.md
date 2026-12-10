@@ -36,9 +36,9 @@ Use the manufacturer configuration named EARTHLEAKAGE RELAY RH99M WITH MANUAL RE
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EARTHLEAKAGE RELAY RH99M WITH MANUAL RES ([source](https://www.se.com/us/en/download/document/MCADPP0002984_3D-CAD/))
-- Source document: MCADPP0002984\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0002984_2D-front.dxf&p_Doc_Ref=MCADPP0002984_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0002984\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0002984_3D-simplified.stp&p_Doc_Ref=MCADPP0002984_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54 × 89.5 × 73.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0002984_3D-simplified.stp&p_Doc_Ref=MCADPP0002984_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0002984\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earthleakage-relay-rh99m-with-manual-res-0a58741f16%3Ase-2f0e6becb40ef1e82a66/download?source=1))
+- Source document: MCADPP0002984\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earthleakage-relay-rh99m-with-manual-res-0a58741f16%3Ase-c00d34367bd7f39a02c6/download?source=1))
+- Source-model envelope: 54 × 89.5 × 73.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earthleakage-relay-rh99m-with-manual-res-0a58741f16%3Ase-c00d34367bd7f39a02c6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0002984_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0002984_2D-front.dxf&p_Doc_Ref=MCADPP0002984_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earthleakage-relay-rh99m-with-manual-res-0a58741f16%3Ase-2f0e6becb40ef1e82a66/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-earthleakage-relay-rh99m-with-manual-res-0a58741f16/se-2f0e6becb40ef1e82a66)
 - Redistribution: unknown
 - Original SHA-256: bf859c018d4bd6f9775fb9f1b97e88fc2c47b18e97a68512e120a83299013d42
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0002984_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0002984_2D-front.dxf&p_Doc_Ref=MCADPP0002984_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earthleakage-relay-rh99m-with-manual-res-0a58741f16%3Ase-2f0e6becb40ef1e82a66/download?source=1)
 - Delivery: original; DXF; 55558 bytes
 - Delivery SHA-256: bf859c018d4bd6f9775fb9f1b97e88fc2c47b18e97a68512e120a83299013d42
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0002984_3D-simplified.stp&p_Doc_Ref=MCADPP0002984_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earthleakage-relay-rh99m-with-manual-res-0a58741f16%3Ase-c00d34367bd7f39a02c6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-earthleakage-relay-rh99m-with-manual-res-0a58741f16/se-c00d34367bd7f39a02c6)
 - Redistribution: unknown
 - Original SHA-256: 7e69e4bdfe4ea0931f3715d2b5ec18e26ce8c0f34436c424cf299ef7114f5dde
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0002984_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0002984_3D-simplified.stp&p_Doc_Ref=MCADPP0002984_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-earthleakage-relay-rh99m-with-manual-res-0a58741f16%3Ase-c00d34367bd7f39a02c6/download?source=1)
 - Delivery: source-bundle; ZIP; 176362 bytes
 - Delivery SHA-256: ee3e1542eb52bc71e5f442331fd19eeae563bd6770693ffd0fa474aaf424eb93
 

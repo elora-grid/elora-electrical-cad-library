@@ -38,9 +38,9 @@ Use the manufacturer configuration named BUSBAR SUPPORT 3P END COVERS.
 
 - Manufacturer drawing identity: BUSBAR SUPPORT 3P END COVERS ([source](https://www.se.com/us/en/download/document/MCADPE0010902_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPE0010902_3D-CAD/))
-- Source document: MCADPE0010902\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010902_2D-front.dxf&p_Doc_Ref=MCADPE0010902_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010902\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010902_3D-simplified.stp&p_Doc_Ref=MCADPE0010902_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 167 × 31 × 11.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010902_3D-simplified.stp&p_Doc_Ref=MCADPE0010902_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010902\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-busbar-support-3p-end-covers-3676934f53%3Ase-3072cbb3f7e4c80a2a88/download?source=1))
+- Source document: MCADPE0010902\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-busbar-support-3p-end-covers-3676934f53%3Ase-2bf6db719ddc0d294093/download?source=1))
+- Source-model envelope: 167 × 31 × 11.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-busbar-support-3p-end-covers-3676934f53%3Ase-2bf6db719ddc0d294093/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010902_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010902_2D-front.dxf&p_Doc_Ref=MCADPE0010902_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-busbar-support-3p-end-covers-3676934f53%3Ase-3072cbb3f7e4c80a2a88/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-busbar-support-3p-end-covers-3676934f53/se-3072cbb3f7e4c80a2a88)
 - Redistribution: unknown
 - Original SHA-256: 48d980902a47b4009c6bc4d4c7bacba1c47bbfd4017f2e21d34995dc661ba5eb
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010902_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010902_2D-front.dxf&p_Doc_Ref=MCADPE0010902_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-busbar-support-3p-end-covers-3676934f53%3Ase-3072cbb3f7e4c80a2a88/download?source=1)
 - Delivery: original; DXF; 17442 bytes
 - Delivery SHA-256: 48d980902a47b4009c6bc4d4c7bacba1c47bbfd4017f2e21d34995dc661ba5eb
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010902_3D-simplified.stp&p_Doc_Ref=MCADPE0010902_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-busbar-support-3p-end-covers-3676934f53%3Ase-2bf6db719ddc0d294093/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-busbar-support-3p-end-covers-3676934f53/se-2bf6db719ddc0d294093)
 - Redistribution: unknown
 - Original SHA-256: 47dd7cfe9b500fa27c216d4fdfa7ea4267c84d3bce0b467b247d3992c6bab432
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010902_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010902_3D-simplified.stp&p_Doc_Ref=MCADPE0010902_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-busbar-support-3p-end-covers-3676934f53%3Ase-2bf6db719ddc0d294093/download?source=1)
 - Delivery: source-bundle; ZIP; 27000 bytes
 - Delivery SHA-256: 2948a6b379a5f23300d835e4c0e2b8ef737c9b4c605176d9d843b4b214b18fd1
 

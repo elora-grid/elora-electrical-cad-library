@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZAG16.dwg; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/129/zag_2d.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zag16-452be319d6ae%3Areviewed-ed06cf6a725f2e0caab8/download?source=1)
 - Archive member: ZAG16.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-zag16-452be319d6ae/reviewed-ed06cf6a725f2e0caab8)
 - Redistribution: unknown

@@ -34,7 +34,7 @@ Use the manufacturer configuration named CP-D 12/2.1.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CP-D 12/2.1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0863&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108464A0863; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0863&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108464A0863; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-d-12-2-1-3ad1ae26ed%3Aabb-5d370ef203a44e262ab6/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0863&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-d-12-2-1-3ad1ae26ed%3Aabb-5d370ef203a44e262ab6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cp-d-12-2-1-3ad1ae26ed/abb-5d370ef203a44e262ab6)
 - Redistribution: unknown
 - Original SHA-256: bdadb8409b410f95d81b53537d8c0a7af7f609ab810f79bc72c1aaf6a279cb34
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0863&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0863&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-d-12-2-1-3ad1ae26ed%3Aabb-5d370ef203a44e262ab6/download?source=1)
 - Delivery: original; DWG; 242632 bytes
 - Delivery SHA-256: bdadb8409b410f95d81b53537d8c0a7af7f609ab810f79bc72c1aaf6a279cb34
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108464A0863.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0863&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-d-12-2-1-3ad1ae26ed%3Aabb-5d370ef203a44e262ab6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: bdadb8409b410f95d81b53537d8c0a7af7f609ab810f79bc72c1aaf6a279cb34
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0863&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0863&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-d-12-2-1-3ad1ae26ed%3Aabb-5d370ef203a44e262ab6/download?source=1)
 - Delivery: converted; DXF; 122221 bytes
 - Delivery SHA-256: 22437ebe1d0ee83528f7156ddb35637ff66583577f1b7d1e017b52e9d68c604b
 

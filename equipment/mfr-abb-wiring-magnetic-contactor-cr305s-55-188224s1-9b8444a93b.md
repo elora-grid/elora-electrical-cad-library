@@ -34,8 +34,8 @@ Use the manufacturer configuration named WIRING MAGNETIC CONTACTOR CR305S(55-188
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING MAGNETIC CONTACTOR CR305S(55-188224S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC913555D0201; revision F ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
-- Source document: 1SQC913555D0201; revision F ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=F))
+- Source document: 1SQC913555D0201; revision F ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-contactor-cr305s-55-188224s1-9b8444a93b%3Aabb-8a6484eb37de836f0469/download?source=1))
+- Source document: 1SQC913555D0201; revision F ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-contactor-cr305s-55-188224s1-9b8444a93b%3Aabb-d8e9bc1624cc7e87e562/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-contactor-cr305s-55-188224s1-9b8444a93b%3Aabb-8a6484eb37de836f0469/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-magnetic-contactor-cr305s-55-188224s1-9b8444a93b/abb-8a6484eb37de836f0469)
 - Redistribution: unknown
 - Original SHA-256: bcc159b4e76daea679b4e290e00e325ab3189ef565727033044db98cd0f2d24d
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-contactor-cr305s-55-188224s1-9b8444a93b%3Aabb-8a6484eb37de836f0469/download?source=1)
 - Delivery: original; DWG; 171315 bytes
 - Delivery SHA-256: bcc159b4e76daea679b4e290e00e325ab3189ef565727033044db98cd0f2d24d
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913555D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-contactor-cr305s-55-188224s1-9b8444a93b%3Aabb-8a6484eb37de836f0469/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: bcc159b4e76daea679b4e290e00e325ab3189ef565727033044db98cd0f2d24d
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-contactor-cr305s-55-188224s1-9b8444a93b%3Aabb-8a6484eb37de836f0469/download?source=1)
 - Delivery: converted; DXF; 396089 bytes
 - Delivery SHA-256: aa28e612309ab8a2a9f58329983014422c09dd11f074d86a312ed7684a919b6f
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-contactor-cr305s-55-188224s1-9b8444a93b%3Aabb-d8e9bc1624cc7e87e562/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-magnetic-contactor-cr305s-55-188224s1-9b8444a93b/abb-d8e9bc1624cc7e87e562)
 - Redistribution: unknown
 - Original SHA-256: 6e5bd8d613a55a7f8fe3f348537080d23d8d25dd7e543966ad13460617bb915d
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913555D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-contactor-cr305s-55-188224s1-9b8444a93b%3Aabb-d8e9bc1624cc7e87e562/download?source=1)
 - Delivery: original; PDF; 64066 bytes
 - Delivery SHA-256: 6e5bd8d613a55a7f8fe3f348537080d23d8d25dd7e543966ad13460617bb915d
 

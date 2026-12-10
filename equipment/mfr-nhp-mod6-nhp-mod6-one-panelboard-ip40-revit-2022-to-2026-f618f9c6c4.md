@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-MOD6Plus-One-Panelboard-IP40-Revit2022-2026-BIM.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-mod6-one-panelboard-ip40-revit-2022-to-2026-f618f9c6c4%3Anative-28adb1f4ea914403654599ac-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-mod6-one-panelboard-ip40-revit-2022-to-2026-f618f9c6c4/native-28adb1f4ea914403654599ac-zip)
 - Redistribution: unknown
 - Original SHA-256: 28adb1f4ea914403654599ac310355a7d7de9bcda379c69db6bfe5d29a181a28
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-MOD6Plus-One-Panelboard-IP40-Revit2022-2026-BIM.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-mod6-one-panelboard-ip40-revit-2022-to-2026-f618f9c6c4%3Anative-28adb1f4ea914403654599ac-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/NHP-MOD6Plus-One-Panelboard-IP40-Revit2022-2026-BIM.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-mod6-one-panelboard-ip40-revit-2022-to-2026-f618f9c6c4%3Anative-28adb1f4ea914403654599ac-zip/download?source=1)
 - Delivery: original; ZIP; 4197959 bytes
 - Delivery SHA-256: 28adb1f4ea914403654599ac310355a7d7de9bcda379c69db6bfe5d29a181a28
 

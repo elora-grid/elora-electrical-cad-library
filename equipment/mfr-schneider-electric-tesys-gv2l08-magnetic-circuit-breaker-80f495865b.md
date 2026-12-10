@@ -37,9 +37,9 @@ Use the manufacturer configuration named Tesys - GV2L08 - MAGNETIC CIRCUIT BREAK
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Tesys - GV2L08 - MAGNETIC CIRCUIT BREAKER ([source](https://www.se.com/us/en/download/document/GV2L08_CAD-simplified/))
-- Source document: GV2L08\_CAD-simplified; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2L08_2D-front.dxf&p_Doc_Ref=GV2L08_CAD-simplified&p_enDocType=CAD))
-- Source document: GV2L08\_CAD-simplified; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2L_3D-Simplified.stp&p_Doc_Ref=GV2L08_CAD-simplified&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 89 × 96.7 mm ([source](https://download.se.com/files?p_File_Name=GV2L_3D-Simplified.stp&p_Doc_Ref=GV2L08_CAD-simplified&p_enDocType=CAD))
+- Source document: GV2L08\_CAD-simplified; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2l08-magnetic-circuit-breaker-80f495865b%3Ase-aa95428bced0ead437bc/download?source=1))
+- Source document: GV2L08\_CAD-simplified; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2l08-magnetic-circuit-breaker-80f495865b%3Ase-abec9a27695d6a549925/download?source=1))
+- Source-model envelope: 44.5 × 89 × 96.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2l08-magnetic-circuit-breaker-80f495865b%3Ase-abec9a27695d6a549925/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GV2L08_CAD-simplified/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2L08_2D-front.dxf&p_Doc_Ref=GV2L08_CAD-simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2l08-magnetic-circuit-breaker-80f495865b%3Ase-aa95428bced0ead437bc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2l08-magnetic-circuit-breaker-80f495865b/se-aa95428bced0ead437bc)
 - Redistribution: unknown
 - Original SHA-256: 5abe70045b4c23b050772fc8f43d40cfad6582d049e858752012e22d4a07edb0
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2L08_CAD-simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2L08_2D-front.dxf&p_Doc_Ref=GV2L08_CAD-simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2l08-magnetic-circuit-breaker-80f495865b%3Ase-aa95428bced0ead437bc/download?source=1)
 - Delivery: original; DXF; 95011 bytes
 - Delivery SHA-256: 5abe70045b4c23b050772fc8f43d40cfad6582d049e858752012e22d4a07edb0
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2L_3D-Simplified.stp&p_Doc_Ref=GV2L08_CAD-simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2l08-magnetic-circuit-breaker-80f495865b%3Ase-abec9a27695d6a549925/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2l08-magnetic-circuit-breaker-80f495865b/se-abec9a27695d6a549925)
 - Redistribution: unknown
 - Original SHA-256: b7e77e0991fa6e012dd8bccc5fdb513d814e4cc85153c186cc457727ffd69ef9
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2L08_CAD-simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2L_3D-Simplified.stp&p_Doc_Ref=GV2L08_CAD-simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2l08-magnetic-circuit-breaker-80f495865b%3Ase-abec9a27695d6a549925/download?source=1)
 - Delivery: source-bundle; ZIP; 185694 bytes
 - Delivery SHA-256: 3e8b3a860c8642ab6e910554f91095b3db9c99b86ac94cca1948347f385225dc
 

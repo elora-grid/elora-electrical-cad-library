@@ -34,7 +34,7 @@ Use the manufacturer configuration named NEMA SIZE 3, 4(55-194074S1).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NEMA SIZE 3, 4(55-194074S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913427D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC913427D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913427D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC913427D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-nema-size-3-4-55-194074s1-c0b31ab228%3Aabb-7052cb51da112709b8fa/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913427D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-nema-size-3-4-55-194074s1-c0b31ab228%3Aabb-7052cb51da112709b8fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-nema-size-3-4-55-194074s1-c0b31ab228/abb-7052cb51da112709b8fa)
 - Redistribution: unknown
 - Original SHA-256: 28bd7de42b46b0db6aab938be641a896284a7d34c9e1c2824c365f6558ca4c93
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913427D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913427D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-nema-size-3-4-55-194074s1-c0b31ab228%3Aabb-7052cb51da112709b8fa/download?source=1)
 - Delivery: original; PDF; 56120 bytes
 - Delivery SHA-256: 28bd7de42b46b0db6aab938be641a896284a7d34c9e1c2824c365f6558ca4c93
 

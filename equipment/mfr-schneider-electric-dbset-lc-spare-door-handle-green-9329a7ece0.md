@@ -36,9 +36,9 @@ Use the manufacturer configuration named DBSET LC SPARE DOOR HANDLE GREEN.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: DBSET LC SPARE DOOR HANDLE GREEN ([source](https://www.se.com/us/en/download/document/QWKDDH_3D-CAD/))
-- Source document: QWKDDH\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=QWKDDH_2D-front.dxf&p_Doc_Ref=QWKDDH_3D-CAD&p_enDocType=CAD))
-- Source document: QWKDDH\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=QWKDDH_3D-simplified.stp&p_Doc_Ref=QWKDDH_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 60.2 × 65 × 36.2 mm ([source](https://download.se.com/files?p_File_Name=QWKDDH_3D-simplified.stp&p_Doc_Ref=QWKDDH_3D-CAD&p_enDocType=CAD))
+- Source document: QWKDDH\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dbset-lc-spare-door-handle-green-9329a7ece0%3Ase-c81ec6b14d98904be9f9/download?source=1))
+- Source document: QWKDDH\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dbset-lc-spare-door-handle-green-9329a7ece0%3Ase-ca40479876c081db89df/download?source=1))
+- Source-model envelope: 60.2 × 65 × 36.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dbset-lc-spare-door-handle-green-9329a7ece0%3Ase-ca40479876c081db89df/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/QWKDDH_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=QWKDDH_2D-front.dxf&p_Doc_Ref=QWKDDH_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dbset-lc-spare-door-handle-green-9329a7ece0%3Ase-c81ec6b14d98904be9f9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dbset-lc-spare-door-handle-green-9329a7ece0/se-c81ec6b14d98904be9f9)
 - Redistribution: unknown
 - Original SHA-256: 9d9fbcdb57fe5b71c964bf1676178231f4a200b57fff8916c3fcc0d0768cd5d2
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/QWKDDH_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=QWKDDH_2D-front.dxf&p_Doc_Ref=QWKDDH_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dbset-lc-spare-door-handle-green-9329a7ece0%3Ase-c81ec6b14d98904be9f9/download?source=1)
 - Delivery: original; DXF; 29288 bytes
 - Delivery SHA-256: 9d9fbcdb57fe5b71c964bf1676178231f4a200b57fff8916c3fcc0d0768cd5d2
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=QWKDDH_3D-simplified.stp&p_Doc_Ref=QWKDDH_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dbset-lc-spare-door-handle-green-9329a7ece0%3Ase-ca40479876c081db89df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dbset-lc-spare-door-handle-green-9329a7ece0/se-ca40479876c081db89df)
 - Redistribution: unknown
 - Original SHA-256: 3647c8def2e990e2e91b2565b83af2e465763d38ce3291b41cbc87628d231cb7
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/QWKDDH_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=QWKDDH_3D-simplified.stp&p_Doc_Ref=QWKDDH_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dbset-lc-spare-door-handle-green-9329a7ece0%3Ase-ca40479876c081db89df/download?source=1)
 - Delivery: source-bundle; ZIP; 111367 bytes
 - Delivery SHA-256: 6cf87f44039082234a94417be2baad87452ca159f2f9b074614a56df4429b166
 

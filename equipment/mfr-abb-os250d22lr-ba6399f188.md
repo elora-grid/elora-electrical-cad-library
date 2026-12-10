@@ -37,7 +37,7 @@ OS250D22LR, OS250D22LRP, dxf-file
 
 - Manufacturer configuration: OS250D22LR, OS250D22LRP, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318003F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS250D22LR ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318003F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318003F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318003F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC318003F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d22lr-ba6399f188%3Aabb-d6ee955b69a11866b2b7/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318003F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d22lr-ba6399f188%3Aabb-d6ee955b69a11866b2b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os250d22lr-ba6399f188/abb-d6ee955b69a11866b2b7)
 - Redistribution: unknown
 - Original SHA-256: 21f1d47092b7ea88677b4a2a329cc199c9c572ce59a25a539d0f7e58d7d79e43
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318003F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318003F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d22lr-ba6399f188%3Aabb-d6ee955b69a11866b2b7/download?source=1)
 - Delivery: source-bundle; ZIP; 617602 bytes
 - Delivery SHA-256: aae96d2ac992a99294e1cc3260f79f95668a5ef487f6d9f7b18d6bbe38a6032b
 

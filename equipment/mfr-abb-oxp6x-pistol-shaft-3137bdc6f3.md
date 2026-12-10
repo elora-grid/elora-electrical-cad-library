@@ -34,7 +34,7 @@ Use the manufacturer configuration named OXP6X Pistol Shaft.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OXP6X Pistol Shaft ([source](https://search.abb.com/library/Download.aspx?DocumentID=D_2501_8001_007_PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: D\_2501\_8001\_007\_PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D_2501_8001_007_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: D\_2501\_8001\_007\_PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oxp6x-pistol-shaft-3137bdc6f3%3Aabb-d62c2289f67dc206783b/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D_2501_8001_007_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oxp6x-pistol-shaft-3137bdc6f3%3Aabb-d62c2289f67dc206783b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oxp6x-pistol-shaft-3137bdc6f3/abb-d62c2289f67dc206783b)
 - Redistribution: unknown
 - Original SHA-256: 5846085e7e52382d331f1c0fdbf50e959dcb69ebdfbbeef97398222954f3bbcd
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D_2501_8001_007_PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D_2501_8001_007_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oxp6x-pistol-shaft-3137bdc6f3%3Aabb-d62c2289f67dc206783b/download?source=1)
 - Delivery: original; PDF; 59197 bytes
 - Delivery SHA-256: 5846085e7e52382d331f1c0fdbf50e959dcb69ebdfbbeef97398222954f3bbcd
 

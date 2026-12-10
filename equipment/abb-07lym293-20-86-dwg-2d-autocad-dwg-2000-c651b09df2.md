@@ -41,14 +41,14 @@ The supplied configuration is “07LYM293\_20.86”. Keep those frame, mounting 
 - Source configurations grouped on this page: 07LYM293\_20.86; 07LYM293: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 07LYM293\_20.86; 07LYM293 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Model envelope: 07LYM293\_20.86.step: 529.7 × 327.7 × 384.2 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Motor drawing designation (07LYM293): STD HORZ 213-5TC TENV V\*S MASTER VECTOR W/ BEI HS35 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 07LYM293\_20.86; 07LYM293 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 07LYM293 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 07LYM293\_20.86; 07LYM293 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
+- Model envelope: 07LYM293\_20.86.step: 529.7 × 327.7 × 384.2 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Ae52e2c6e53171a1575c3/download?source=1))
+- Motor drawing designation (07LYM293): STD HORZ 213-5TC TENV V\*S MASTER VECTOR W/ BEI HS35 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Aada961cc36386121302a/download?source=1))
+- Manufacturer reference: 07LYM293\_20.86; 07LYM293 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Ae52e2c6e53171a1575c3/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Ae52e2c6e53171a1575c3/download?source=1))
+- Manufacturer reference: 07LYM293 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Aada961cc36386121302a/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Aada961cc36386121302a/download?source=1))
+- Manufacturer reference: 07LYM293\_20.86; 07LYM293 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Ae4d3261921a54372cb01/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Ae4d3261921a54372cb01/download?source=1))
 
 ## What the equipment does
 
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 07LYM293
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Aada961cc36386121302a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2/ada961cc36386121302a)
 - Redistribution: unknown
 - Original SHA-256: ada961cc36386121302ada6c35b7e2f191c5efbdc97e22d20b45a9413e3d6d0a
@@ -157,9 +157,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:39:15Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Aada961cc36386121302a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Aada961cc36386121302a/download?source=1)
 - Delivery: original; PDF; 198242 bytes
 - Delivery SHA-256: ada961cc36386121302ada6c35b7e2f191c5efbdc97e22d20b45a9413e3d6d0a
 
@@ -167,7 +167,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 07LYM293\_20.86
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Ae52e2c6e53171a1575c3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2/e52e2c6e53171a1575c3)
 - Redistribution: unknown
 - Original SHA-256: e52e2c6e53171a1575c35a75dd56b713dc292f7cfe0cd2750a677431ac21aa40
@@ -176,9 +176,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:29Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Ae52e2c6e53171a1575c3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Ae52e2c6e53171a1575c3/download?source=1)
 - Delivery: original; STEP; 5192851 bytes
 - Delivery SHA-256: e52e2c6e53171a1575c35a75dd56b713dc292f7cfe0cd2750a677431ac21aa40
 
@@ -186,7 +186,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 07LYM293\_20.86
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Ae4d3261921a54372cb01/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2/e4d3261921a54372cb01)
 - Redistribution: unknown
 - Original SHA-256: e4d3261921a54372cb0161782db3f5af5362c9663b15ed9ff9e33f63a3a96c1c
@@ -195,9 +195,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:29Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Ae4d3261921a54372cb01/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Ae4d3261921a54372cb01/download?source=1)
 - Delivery: original; SLDPRT; 1920006 bytes
 - Delivery SHA-256: e4d3261921a54372cb0161782db3f5af5362c9663b15ed9ff9e33f63a3a96c1c
 
@@ -205,7 +205,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 07LYM293\_20.86, revision B. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2%3Aofficial-dxf-c6cf0a1c363ce69726b1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

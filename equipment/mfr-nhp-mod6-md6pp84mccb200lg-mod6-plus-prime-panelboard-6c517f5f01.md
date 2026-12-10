@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/MD6PP84MCCB200LG-MOD6-Plus-Prime-Panelboard-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-md6pp84mccb200lg-mod6-plus-prime-panelboard-6c517f5f01%3Anative-91c2e93ac1d8bd1e58c7b456-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-md6pp84mccb200lg-mod6-plus-prime-panelboard-6c517f5f01/native-91c2e93ac1d8bd1e58c7b456-dwg)
 - Redistribution: unknown
 - Original SHA-256: 91c2e93ac1d8bd1e58c7b456a5f205975387e96e300c78970380d23bb7e300f1
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/MD6PP84MCCB200LG-MOD6-Plus-Prime-Panelboard-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-md6pp84mccb200lg-mod6-plus-prime-panelboard-6c517f5f01%3Anative-91c2e93ac1d8bd1e58c7b456-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/MD6PP84MCCB200LG-MOD6-Plus-Prime-Panelboard-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-md6pp84mccb200lg-mod6-plus-prime-panelboard-6c517f5f01%3Anative-91c2e93ac1d8bd1e58c7b456-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 2962761 bytes
 - Delivery SHA-256: 65fce34dbd04c7a38f6bd8918ad9190a4218ad59feb3a9c714f93c4c539fa9d6
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted yellow pushbutton head re
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted yellow pushbutton head recessed ([source](https://www.se.com/us/en/download/document/MCADID0002779_3D-CAD/))
-- Source document: MCADID0002779\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002779_2D-front.dxf&p_Doc_Ref=MCADID0002779_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002779\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002779_3D-simplified.stp&p_Doc_Ref=MCADID0002779_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.4 × 29.9 × 36 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002779_3D-simplified.stp&p_Doc_Ref=MCADID0002779_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002779\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-yellow-pushbutton-head-recessed-7e220e3eca%3Ase-81f3d9f5bf3084067c05/download?source=1))
+- Source document: MCADID0002779\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-yellow-pushbutton-head-recessed-7e220e3eca%3Ase-3cdc3093d31476e76196/download?source=1))
+- Source-model envelope: 36.4 × 29.9 × 36 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-yellow-pushbutton-head-recessed-7e220e3eca%3Ase-3cdc3093d31476e76196/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002779_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002779_2D-front.dxf&p_Doc_Ref=MCADID0002779_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-yellow-pushbutton-head-recessed-7e220e3eca%3Ase-81f3d9f5bf3084067c05/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-yellow-pushbutton-head-recessed-7e220e3eca/se-81f3d9f5bf3084067c05)
 - Redistribution: unknown
 - Original SHA-256: 103878a4e295eb2171ada84f191e4ad68128f62723475182ebdfb284e282079a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002779_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002779_2D-front.dxf&p_Doc_Ref=MCADID0002779_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-yellow-pushbutton-head-recessed-7e220e3eca%3Ase-81f3d9f5bf3084067c05/download?source=1)
 - Delivery: original; DXF; 26078 bytes
 - Delivery SHA-256: 103878a4e295eb2171ada84f191e4ad68128f62723475182ebdfb284e282079a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002779_3D-simplified.stp&p_Doc_Ref=MCADID0002779_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-yellow-pushbutton-head-recessed-7e220e3eca%3Ase-3cdc3093d31476e76196/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-yellow-pushbutton-head-recessed-7e220e3eca/se-3cdc3093d31476e76196)
 - Redistribution: unknown
 - Original SHA-256: 8d8e93ac3c55ef023ab979d17df07cacf2f180098f0e6eeaf2a3c16440e1fba0
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002779_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002779_3D-simplified.stp&p_Doc_Ref=MCADID0002779_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-yellow-pushbutton-head-recessed-7e220e3eca%3Ase-3cdc3093d31476e76196/download?source=1)
 - Delivery: source-bundle; ZIP; 52663 bytes
 - Delivery SHA-256: fc5387735514b38ae01ef1ab6945aaef4531ebd353befd8e789ee1d0cf0286a7
 

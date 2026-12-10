@@ -80,7 +80,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimension drawing
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/EHH-401_DETAILS.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-ehh-401-louvers%3Agreenheck-ehh-401-details-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 91b34d40785ec04b0db66c207005071e602721eadc5f78a8863914ee6c7a42d8
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10012/EHH-401_LOD200.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-ehh-401-louvers%3Agreenheck-ehh-401-lod200-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-ehh-401-louvers/greenheck-ehh-401-lod200-zip)
 - Redistribution: unknown
 - Original SHA-256: 2f19402eaab9d768e77cbf4023c553a8fd43395c30cce33d6c3f442c1ccac80f
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10012/EHH-401_LOD200.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-ehh-401-louvers%3Agreenheck-ehh-401-lod200-zip/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10012/EHH-401_LOD200.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-ehh-401-louvers%3Agreenheck-ehh-401-lod200-zip/download?source=1)
 - Delivery: original; ZIP; 1263890 bytes
 - Delivery SHA-256: 2f19402eaab9d768e77cbf4023c553a8fd43395c30cce33d6c3f442c1ccac80f
 

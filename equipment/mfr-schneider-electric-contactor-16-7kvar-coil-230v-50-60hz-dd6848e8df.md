@@ -36,9 +36,9 @@ Use the manufacturer configuration named CONTACTOR 16,7KVAR COIL 230V 50/60HZ.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CONTACTOR 16,7KVAR COIL 230V 50/60HZ ([source](https://www.se.com/us/en/download/document/LC1DFKP7_3D-CAD/))
-- Source document: LC1DFKP7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1DFKP7_2D-front.dxf&p_Doc_Ref=LC1DFKP7_3D-CAD&p_enDocType=CAD))
-- Source document: LC1DFKP7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1DFKP7_3D-simplified.stp&p_Doc_Ref=LC1DFKP7_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45.9 × 123.9 × 121.9 mm ([source](https://download.se.com/files?p_File_Name=LC1DFKP7_3D-simplified.stp&p_Doc_Ref=LC1DFKP7_3D-CAD&p_enDocType=CAD))
+- Source document: LC1DFKP7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-16-7kvar-coil-230v-50-60hz-dd6848e8df%3Ase-7b6c71b65dfbf838f755/download?source=1))
+- Source document: LC1DFKP7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-16-7kvar-coil-230v-50-60hz-dd6848e8df%3Ase-181f04813ca0669fe64f/download?source=1))
+- Source-model envelope: 45.9 × 123.9 × 121.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-16-7kvar-coil-230v-50-60hz-dd6848e8df%3Ase-181f04813ca0669fe64f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1DFKP7_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1DFKP7_2D-front.dxf&p_Doc_Ref=LC1DFKP7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-16-7kvar-coil-230v-50-60hz-dd6848e8df%3Ase-7b6c71b65dfbf838f755/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-16-7kvar-coil-230v-50-60hz-dd6848e8df/se-7b6c71b65dfbf838f755)
 - Redistribution: unknown
 - Original SHA-256: a365b7012ca7178eaf7a91aaefe3c26c8d48ccae67411db4b3a8778c99860797
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1DFKP7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1DFKP7_2D-front.dxf&p_Doc_Ref=LC1DFKP7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-16-7kvar-coil-230v-50-60hz-dd6848e8df%3Ase-7b6c71b65dfbf838f755/download?source=1)
 - Delivery: source-bundle; ZIP; 72762 bytes
 - Delivery SHA-256: 33d0fe81cbf6c6876db65c0439e3d74f18a742abd491a004d27cece2356cca91
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1DFKP7_3D-simplified.stp&p_Doc_Ref=LC1DFKP7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-16-7kvar-coil-230v-50-60hz-dd6848e8df%3Ase-181f04813ca0669fe64f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-16-7kvar-coil-230v-50-60hz-dd6848e8df/se-181f04813ca0669fe64f)
 - Redistribution: unknown
 - Original SHA-256: 4b8812884751765d00ec999c20fc7e03f664fbeeef0fa7ffb491f9819688bd24
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1DFKP7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1DFKP7_3D-simplified.stp&p_Doc_Ref=LC1DFKP7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-16-7kvar-coil-230v-50-60hz-dd6848e8df%3Ase-181f04813ca0669fe64f/download?source=1)
 - Delivery: source-bundle; ZIP; 792739 bytes
 - Delivery SHA-256: 4c50779c5173f88550f791f9c406c86e2364a5b719d9a6c3d20f3412c057fe11
 

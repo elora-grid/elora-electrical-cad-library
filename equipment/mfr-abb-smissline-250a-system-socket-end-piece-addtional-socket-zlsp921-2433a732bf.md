@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE 250A System socket end piece 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE 250A System socket end piece addtional socket ZLSP921 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20ADDTIONAL%20SOCKET%20ZLSP921&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SOCKET END PIECE ADDTIONAL SOCKET ZLSP921; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20ADDTIONAL%20SOCKET%20ZLSP921&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 62.7 × 44.6 × 27 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20ADDTIONAL%20SOCKET%20ZLSP921&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SOCKET END PIECE ADDTIONAL SOCKET ZLSP921; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-socket-end-piece-addtional-socket-zlsp921-2433a732bf%3Aabb-9959f97976636433e874/download?source=1))
+- Source-model envelope: 62.7 × 44.6 × 27 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-socket-end-piece-addtional-socket-zlsp921-2433a732bf%3Aabb-9959f97976636433e874/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20ADDTIONAL%20SOCKET%20ZLSP921&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20ADDTIONAL%20SOCKET%20ZLSP921&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-socket-end-piece-addtional-socket-zlsp921-2433a732bf%3Aabb-9959f97976636433e874/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-250a-system-socket-end-piece-addtional-socket-zlsp921-2433a732bf/abb-9959f97976636433e874)
 - Redistribution: unknown
 - Original SHA-256: 4a1d0d34bdbed8800009ff8056e63f3e32d8ffcab35a1e8a790afd831fd33a8e
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20ADDTIONAL%20SOCKET%20ZLSP921&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20ADDTIONAL%20SOCKET%20ZLSP921&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-socket-end-piece-addtional-socket-zlsp921-2433a732bf%3Aabb-9959f97976636433e874/download?source=1)
 - Delivery: source-bundle; ZIP; 42583 bytes
 - Delivery SHA-256: c5f7c0a70d780f80254aece341971e9da97b648f762eff20b51895e422a13a60
 

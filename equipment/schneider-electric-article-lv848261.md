@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/c302c6cd38273b7053d0344e3b12c0f6d1acb23d.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848261%3Anative-2668a76ed687b32ac071a3de-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv848261/native-2668a76ed687b32ac071a3de-step)
 - Redistribution: unknown
 - Original SHA-256: 2668a76ed687b32ac071a3de078a093704595f21ad2403b16bad353290a9252d
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LV848261/circuit-breaker-frame-masterpact-mtz2-12l1-drawout-for-micrologic-x-1250a-150ka-415vac-icu-3p/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/c302c6cd38273b7053d0344e3b12c0f6d1acb23d.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848261%3Anative-2668a76ed687b32ac071a3de-step/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LV848261/circuit-breaker-frame-masterpact-mtz2-12l1-drawout-for-micrologic-x-1250a-150ka-415vac-icu-3p/)
 - Delivery: original; STEP; 1342173 bytes
 - Delivery SHA-256: 2668a76ed687b32ac071a3de078a093704595f21ad2403b16bad353290a9252d
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/18da75e00d641f9daad46532622cde23e59024e4.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848261%3Anative-038560a1670e8e13116b94d5-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv848261/native-038560a1670e8e13116b94d5-dwg)
 - Redistribution: unknown
 - Original SHA-256: 038560a1670e8e13116b94d55a08e846777a80567e09a08e67c50ec856ee1670
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LV848261/circuit-breaker-frame-masterpact-mtz2-12l1-drawout-for-micrologic-x-1250a-150ka-415vac-icu-3p/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/18da75e00d641f9daad46532622cde23e59024e4.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848261%3Anative-038560a1670e8e13116b94d5-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LV848261/circuit-breaker-frame-masterpact-mtz2-12l1-drawout-for-micrologic-x-1250a-150ka-415vac-icu-3p/)
 - Delivery: original; DWG; 29494 bytes
 - Delivery SHA-256: 038560a1670e8e13116b94d55a08e846777a80567e09a08e67c50ec856ee1670

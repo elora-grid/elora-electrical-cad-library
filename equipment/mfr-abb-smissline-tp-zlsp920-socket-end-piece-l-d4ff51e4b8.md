@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE TP ZLSP920 socket end piece L
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP ZLSP920 socket end piece L ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP920L_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLSP920L\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP920L_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZLSP920L\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp920-socket-end-piece-l-d4ff51e4b8%3Aabb-985ad8e12ed4d667f561/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP920L_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp920-socket-end-piece-l-d4ff51e4b8%3Aabb-985ad8e12ed4d667f561/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-zlsp920-socket-end-piece-l-d4ff51e4b8/abb-985ad8e12ed4d667f561)
 - Redistribution: unknown
 - Original SHA-256: d4b3dcc20a8a731543856027dc8a16ddbe0f86717058a202bc80bc700650cca2
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP920L_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP920L_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp920-socket-end-piece-l-d4ff51e4b8%3Aabb-985ad8e12ed4d667f561/download?source=1)
 - Delivery: source-bundle; ZIP; 71759 bytes
 - Delivery SHA-256: ffd153911ece7361947867db8122cd33fcc2a2ec6b1b9fa61e008a1fc319b753
 

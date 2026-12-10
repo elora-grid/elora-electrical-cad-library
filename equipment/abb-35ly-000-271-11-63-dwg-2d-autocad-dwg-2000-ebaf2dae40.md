@@ -42,23 +42,23 @@ The supplied configuration is “35LY-000-271\_11.63”. Keep those frame, mount
 - Source configurations grouped on this page: 35LY-000-271\_11.63; 35LY-000-271\_13.00; 35LY-000-271: Dimension Sheet; 35LY-000-271\_12.13 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
 - Manufacturer reference: 35LY-000-271\_11.63; 35LY-000-271 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
-- Drawing views (35LY-000-271.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 35LY-000-271\_13.00; 35LY-000-271 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 35LY-000-271 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 35LY-000-271\_11.63; 35LY-000-271 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 35LY-000-271\_11.63; 35LY-000-271 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 35LY-000-271\_12.13; 35LY-000-271 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_12.13&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_12.13&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 35LY-000-271\_13.00; 35LY-000-271 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 35LY-000-271\_13.00; 35LY-000-271 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 35LY-000-271\_13.00; 35LY-000-271 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
+- Drawing views (35LY-000-271.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A82b6687af3cc2663a26a/download?source=1))
+- Manufacturer reference: 35LY-000-271\_13.00; 35LY-000-271 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A74a289e07e184e043ed2/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A74a289e07e184e043ed2/download?source=1))
+- Manufacturer reference: 35LY-000-271 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A82b6687af3cc2663a26a/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A82b6687af3cc2663a26a/download?source=1))
+- Manufacturer reference: 35LY-000-271\_11.63; 35LY-000-271 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A54febd6488cb3f0ac525/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A54febd6488cb3f0ac525/download?source=1))
+- Manufacturer reference: 35LY-000-271\_11.63; 35LY-000-271 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A72edc42ca21780301e74/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A72edc42ca21780301e74/download?source=1))
+- Manufacturer reference: 35LY-000-271\_12.13; 35LY-000-271 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A95ea97cd43427e375f36/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A95ea97cd43427e375f36/download?source=1))
+- Manufacturer reference: 35LY-000-271\_13.00; 35LY-000-271 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3Ab248507a780f89720a9c/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3Ab248507a780f89720a9c/download?source=1))
+- Manufacturer reference: 35LY-000-271\_13.00; 35LY-000-271 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3Abaf45ac698f9313f39e9/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3Abaf45ac698f9313f39e9/download?source=1))
+- Manufacturer reference: 35LY-000-271\_13.00; 35LY-000-271 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A38ce18b65ab818a3379e/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A38ce18b65ab818a3379e/download?source=1))
 
 ## What the equipment does
 
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 35LY-000-271
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A82b6687af3cc2663a26a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40/82b6687af3cc2663a26a)
 - Redistribution: unknown
 - Original SHA-256: 82b6687af3cc2663a26a65b74afca89c614bc755d7a4911dc163b28fb3cba94c
@@ -152,9 +152,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:34Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A82b6687af3cc2663a26a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A82b6687af3cc2663a26a/download?source=1)
 - Delivery: original; PDF; 126819 bytes
 - Delivery SHA-256: 82b6687af3cc2663a26a65b74afca89c614bc755d7a4911dc163b28fb3cba94c
 
@@ -162,7 +162,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 35LY-000-271\_11.63
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A53159be1eeeffbcf20ed/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40/53159be1eeeffbcf20ed)
 - Redistribution: unknown
 - Original SHA-256: 53159be1eeeffbcf20edb9d0b3d89fe0577202bb7225225dae3a9311601c3652
@@ -171,9 +171,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:43Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A53159be1eeeffbcf20ed/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A53159be1eeeffbcf20ed/download?source=1)
 - Delivery: original; STEP; 6579716 bytes
 - Delivery SHA-256: 53159be1eeeffbcf20edb9d0b3d89fe0577202bb7225225dae3a9311601c3652
 
@@ -181,7 +181,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 35LY-000-271\_13.00
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A74a289e07e184e043ed2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40/74a289e07e184e043ed2)
 - Redistribution: unknown
 - Original SHA-256: 74a289e07e184e043ed221183fd8b1f47708294a8684daacde01adaab1fa4633
@@ -190,9 +190,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:13Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A74a289e07e184e043ed2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A74a289e07e184e043ed2/download?source=1)
 - Delivery: original; DXF; 2730264 bytes
 - Delivery SHA-256: 74a289e07e184e043ed221183fd8b1f47708294a8684daacde01adaab1fa4633
 
@@ -200,7 +200,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 35LY-000-271\_11.63
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A54febd6488cb3f0ac525/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40/54febd6488cb3f0ac525)
 - Redistribution: unknown
 - Original SHA-256: 54febd6488cb3f0ac5259016fb5b4544cce3d43ad0b4d5c515bc26cab6e9fa79
@@ -209,9 +209,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:14:32Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A54febd6488cb3f0ac525/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A54febd6488cb3f0ac525/download?source=1)
 - Delivery: original; IGS; 13068832 bytes
 - Delivery SHA-256: 54febd6488cb3f0ac5259016fb5b4544cce3d43ad0b4d5c515bc26cab6e9fa79
 
@@ -219,7 +219,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 35LY-000-271\_11.63
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A72edc42ca21780301e74/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40/72edc42ca21780301e74)
 - Redistribution: unknown
 - Original SHA-256: 72edc42ca21780301e742c0f28868ae249037a787fa1c8fbd28d7aa6cd5d8b6e
@@ -228,9 +228,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:43Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A72edc42ca21780301e74/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_11.63&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A72edc42ca21780301e74/download?source=1)
 - Delivery: original; SAT; 7785070 bytes
 - Delivery SHA-256: 72edc42ca21780301e742c0f28868ae249037a787fa1c8fbd28d7aa6cd5d8b6e
 
@@ -238,7 +238,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 35LY-000-271\_12.13
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_12.13&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A95ea97cd43427e375f36/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40/95ea97cd43427e375f36)
 - Redistribution: unknown
 - Original SHA-256: 95ea97cd43427e375f36ea8f6b8219c6e0d8654f01d3d701d1f57ca41d7c2404
@@ -247,9 +247,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:42Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_12.13&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A95ea97cd43427e375f36/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_12.13&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A95ea97cd43427e375f36/download?source=1)
 - Delivery: original; SAT; 7769033 bytes
 - Delivery SHA-256: 95ea97cd43427e375f36ea8f6b8219c6e0d8654f01d3d701d1f57ca41d7c2404
 
@@ -257,7 +257,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 35LY-000-271\_13.00
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3Ab248507a780f89720a9c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40/b248507a780f89720a9c)
 - Redistribution: unknown
 - Original SHA-256: b248507a780f89720a9cb8351ca64cb1759f8b43f8705f67892b92d5e8a41f23
@@ -266,9 +266,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:14:21Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3Ab248507a780f89720a9c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3Ab248507a780f89720a9c/download?source=1)
 - Delivery: original; IGS; 12834722 bytes
 - Delivery SHA-256: b248507a780f89720a9cb8351ca64cb1759f8b43f8705f67892b92d5e8a41f23
 
@@ -276,7 +276,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 35LY-000-271\_13.00
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3Abaf45ac698f9313f39e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40/baf45ac698f9313f39e9)
 - Redistribution: unknown
 - Original SHA-256: baf45ac698f9313f39e99f035f14f797299e5a5d8d76dc4e8a53462f8e191946
@@ -285,9 +285,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3Abaf45ac698f9313f39e9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3Abaf45ac698f9313f39e9/download?source=1)
 - Delivery: original; SAT; 7661624 bytes
 - Delivery SHA-256: baf45ac698f9313f39e99f035f14f797299e5a5d8d76dc4e8a53462f8e191946
 
@@ -295,7 +295,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LY-000-271\_13.00
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A38ce18b65ab818a3379e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40/38ce18b65ab818a3379e)
 - Redistribution: unknown
 - Original SHA-256: 38ce18b65ab818a3379e613b46e087839ef46209d234cb813ccdd3410f62cfcf
@@ -304,9 +304,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:54Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A38ce18b65ab818a3379e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LY-000-271_13.00&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35ly-000-271-11-63-dwg-2d-autocad-dwg-2000-ebaf2dae40%3A38ce18b65ab818a3379e/download?source=1)
 - Delivery: original; SLDPRT; 2462759 bytes
 - Delivery SHA-256: 38ce18b65ab818a3379e613b46e087839ef46209d234cb813ccdd3410f62cfcf
 

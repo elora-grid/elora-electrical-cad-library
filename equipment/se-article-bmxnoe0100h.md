@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXNOE0100H_3D-Simpl.stp&p_Doc_Ref=BMXNOE0100H_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxnoe0100h%3Anative-29d5791afe26770ddb4753ee-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 29d5791afe26770ddb4753eeb6f2ea00c94aaa1262b993d3755e7077b42d70ed
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXNOE0100H_3D-Simpl.stp&p_Doc_Ref=BMXNOE0100H_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxnoe0100h%3Anative-29d5791afe26770ddb4753ee-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXNOE0100H_2D-front.dxf&p_Doc_Ref=BMXNOE0100H_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxnoe0100h%3Anative-a938bdb24499aecbcf5ac6f8-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a938bdb24499aecbcf5ac6f8a2fb34bcdde6ef591a8a24a70c3de060c023b97e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXNOE0100H_2D-front.dxf&p_Doc_Ref=BMXNOE0100H_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxnoe0100h%3Anative-a938bdb24499aecbcf5ac6f8-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

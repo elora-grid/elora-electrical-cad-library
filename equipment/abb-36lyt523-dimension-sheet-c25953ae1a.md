@@ -39,12 +39,12 @@ The supplied configuration is “36LYT523: Dimension Sheet”. Keep those frame,
 - Source configurations grouped on this page: 36LYT523: Dimension Sheet; 36LYT523\_18.08 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Manufacturer reference: 36LYT523 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT523\_18.08; 36LYT523 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT523\_18.08; 36LYT523 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT523\_18.08; 36LYT523 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 36LYT523\_18.08; 36LYT523 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3A0f6e045a7969278b5815/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3A0f6e045a7969278b5815/download?source=1))
+- Manufacturer reference: 36LYT523\_18.08; 36LYT523 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3A0c0c351ef08e9a7e44e0/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3A0c0c351ef08e9a7e44e0/download?source=1))
+- Manufacturer reference: 36LYT523\_18.08; 36LYT523 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3Aa9f81087ca906766809d/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3Aa9f81087ca906766809d/download?source=1))
 
 ## What the equipment does
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYT523\_18.08
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3A0f6e045a7969278b5815/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt523-dimension-sheet-c25953ae1a/0f6e045a7969278b5815)
 - Redistribution: unknown
 - Original SHA-256: 0f6e045a7969278b58152a94398a0380f57db8b396b9c318dd1a5883378cd0aa
@@ -132,9 +132,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:03:53Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3A0f6e045a7969278b5815/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3A0f6e045a7969278b5815/download?source=1)
 - Delivery: original; SAT; 38341499 bytes
 - Delivery SHA-256: 0f6e045a7969278b58152a94398a0380f57db8b396b9c318dd1a5883378cd0aa
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYT523\_18.08
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3Aa9f81087ca906766809d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt523-dimension-sheet-c25953ae1a/a9f81087ca906766809d)
 - Redistribution: unknown
 - Original SHA-256: a9f81087ca906766809d58217241f4c7bda9e379bf5795cb24c13261cf965cd4
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T03:59:08Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3Aa9f81087ca906766809d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3Aa9f81087ca906766809d/download?source=1)
 - Delivery: original; STEP; 37541749 bytes
 - Delivery SHA-256: a9f81087ca906766809d58217241f4c7bda9e379bf5795cb24c13261cf965cd4
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYT523\_18.08
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3A0c0c351ef08e9a7e44e0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt523-dimension-sheet-c25953ae1a/0c0c351ef08e9a7e44e0)
 - Redistribution: unknown
 - Original SHA-256: 0c0c351ef08e9a7e44e0e855804b8882466d232f4c0ddaf05926eee4288a3d14
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:29:09Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3A0c0c351ef08e9a7e44e0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt523-dimension-sheet-c25953ae1a%3A0c0c351ef08e9a7e44e0/download?source=1)
 - Delivery: original; SLDPRT; 25518744 bytes
 - Delivery SHA-256: 0c0c351ef08e9a7e44e0e855804b8882466d232f4c0ddaf05926eee4288a3d14
 

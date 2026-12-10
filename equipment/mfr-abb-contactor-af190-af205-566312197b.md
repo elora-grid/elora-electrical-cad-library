@@ -35,8 +35,8 @@ Use the manufacturer configuration named Contactor, AF190, AF205.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor, AF190, AF205 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1056.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SFB535001G1056.DWG ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1056.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: 1SFB535001G1122; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1122&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SFB535001G1056.DWG ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af190-af205-566312197b%3Aabb-e15254773bdf185b1d61/download?source=1))
+- Source document: 1SFB535001G1122; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af190-af205-566312197b%3Aabb-9a5c61a274602ca3044b/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1056.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af190-af205-566312197b%3Aabb-e15254773bdf185b1d61/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-af190-af205-566312197b/abb-e15254773bdf185b1d61)
 - Redistribution: unknown
 - Original SHA-256: 1bf85e6e5aebcf6ad86a5cb1ed405933e4b0a1ffed745f12d3eedbdace510fe4
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1056.DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1056.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af190-af205-566312197b%3Aabb-e15254773bdf185b1d61/download?source=1)
 - Delivery: original; DWG; 645226 bytes
 - Delivery SHA-256: 1bf85e6e5aebcf6ad86a5cb1ed405933e4b0a1ffed745f12d3eedbdace510fe4
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SFB535001G1056.DWG.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1056.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af190-af205-566312197b%3Aabb-e15254773bdf185b1d61/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 1bf85e6e5aebcf6ad86a5cb1ed405933e4b0a1ffed745f12d3eedbdace510fe4
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1056.DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1056.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af190-af205-566312197b%3Aabb-e15254773bdf185b1d61/download?source=1)
 - Delivery: converted; DXF; 3253412 bytes
 - Delivery SHA-256: b3150b7702dc227ff384220d9d59d83a3aeb6ee6b8e32206d81442e30188395b
 
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1122&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af190-af205-566312197b%3Aabb-9a5c61a274602ca3044b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-af190-af205-566312197b/abb-9a5c61a274602ca3044b)
 - Redistribution: unknown
 - Original SHA-256: 33f01b35a18aa0414aa9d3ce99a012454352ef3606789596e30d9edbea97e4db
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1122&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1122&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af190-af205-566312197b%3Aabb-9a5c61a274602ca3044b/download?source=1)
 - Delivery: original; PDF; 393381 bytes
 - Delivery SHA-256: 33f01b35a18aa0414aa9d3ce99a012454352ef3606789596e30d9edbea97e4db
 

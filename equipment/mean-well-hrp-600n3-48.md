@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/HRP-600N3/HRP-600N3-SPEC.PDF#page=2))
-- Rated Current: 13A ([source](https://www.meanwell.com/Upload/PDF/HRP-600N3/HRP-600N3-SPEC.PDF#page=2))
-- Rated Power: 624W ([source](https://www.meanwell.com/Upload/PDF/HRP-600N3/HRP-600N3-SPEC.PDF#page=2))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrp-600n3-datasheet/download))
+- Rated Current: 13A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrp-600n3-datasheet/download))
+- Rated Power: 624W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrp-600n3-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HRP-600N3-3D.zip is the original MEAN WELL archive. Open HRP-600N3.stp inside it
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HRP-600N3. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HRP-600N3/HRP-600N3-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrp-600n3-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HRP-600N3 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HRP-600N3/HRP-600N3-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hrp-600n3-48%3Afamily-cad-66910453a3f996b1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 66910453a3f996b17468dbec706c3b7d8fae5b5c9a138c49fe1da6465973b931

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Prisma - BUS BAR TRI+N 160ALG988MM.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Prisma - BUS BAR TRI+N 160ALG988MM ([source](https://www.se.com/us/en/download/document/MCADPP0003192_3D-CAD/))
-- Source document: MCADPP0003192\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003192_2D-front.dxf&p_Doc_Ref=MCADPP0003192_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003192\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003192_3D-simplified.stp&p_Doc_Ref=MCADPP0003192_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 891 × 80 × 82.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003192_3D-simplified.stp&p_Doc_Ref=MCADPP0003192_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003192\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-bus-bar-tri-n-160alg988mm-9aef5d044f%3Ase-abd67aa1d7f9e83d89e5/download?source=1))
+- Source document: MCADPP0003192\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-bus-bar-tri-n-160alg988mm-9aef5d044f%3Ase-4db65e8ce451a7f8cd52/download?source=1))
+- Source-model envelope: 891 × 80 × 82.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-bus-bar-tri-n-160alg988mm-9aef5d044f%3Ase-4db65e8ce451a7f8cd52/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003192_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003192_2D-front.dxf&p_Doc_Ref=MCADPP0003192_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-bus-bar-tri-n-160alg988mm-9aef5d044f%3Ase-abd67aa1d7f9e83d89e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-prisma-bus-bar-tri-n-160alg988mm-9aef5d044f/se-abd67aa1d7f9e83d89e5)
 - Redistribution: unknown
 - Original SHA-256: c954bbc8a47ef45d760a22484e5f756baa0ac4b96143ae91b71b68b1779bad30
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003192_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003192_2D-front.dxf&p_Doc_Ref=MCADPP0003192_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-bus-bar-tri-n-160alg988mm-9aef5d044f%3Ase-abd67aa1d7f9e83d89e5/download?source=1)
 - Delivery: source-bundle; ZIP; 31643 bytes
 - Delivery SHA-256: 4aba4d5773df33e3c61028db8a733ba3a182aefd0250d0c19dd27b7210f5de97
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003192_3D-simplified.stp&p_Doc_Ref=MCADPP0003192_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-bus-bar-tri-n-160alg988mm-9aef5d044f%3Ase-4db65e8ce451a7f8cd52/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-prisma-bus-bar-tri-n-160alg988mm-9aef5d044f/se-4db65e8ce451a7f8cd52)
 - Redistribution: unknown
 - Original SHA-256: 3b2c7faa50a25d0a773189a16dbe515fcda258bf7c222b3f2bc8854dcb6aa4d7
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003192_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003192_3D-simplified.stp&p_Doc_Ref=MCADPP0003192_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prisma-bus-bar-tri-n-160alg988mm-9aef5d044f%3Ase-4db65e8ce451a7f8cd52/download?source=1)
 - Delivery: source-bundle; ZIP; 494425 bytes
 - Delivery SHA-256: d9b6a578a869fbf8a54160b70500f436e7a6d20d3f5de2fea76c493d67b9ae27
 

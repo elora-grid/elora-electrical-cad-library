@@ -39,9 +39,9 @@ Use the manufacturer configuration named ATV660 Compact Drive System / ATV960 Hi
 
 - Manufacturer drawing identity: ATV660 Compact Drive System / ATV960 High Performance , 110kW / 90kW..180kW / 160kW; 400V/480V (CE, IP23) ([source](https://www.se.com/us/en/download/document/MCADID0001022_3D-CAD/))
 - Named ingress-protection rating: IP23 ([source](https://www.se.com/us/en/download/document/MCADID0001022_3D-CAD/))
-- Source document: MCADID0001022\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001022_2D-front.dxf&p_Doc_Ref=MCADID0001022_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001022\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001022_3D-simplified.stp&p_Doc_Ref=MCADID0001022_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 400 × 2352.5 × 640.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001022_3D-simplified.stp&p_Doc_Ref=MCADID0001022_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001022\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv660-compact-drive-system-atv960-high-performance-110kw-90kw-180kw-160kw-400v-480v-c-ca74f5960c%3Ase-bed27ac9aa76c9d53976/download?source=1))
+- Source document: MCADID0001022\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv660-compact-drive-system-atv960-high-performance-110kw-90kw-180kw-160kw-400v-480v-c-ca74f5960c%3Ase-b4a066de02f584afa294/download?source=1))
+- Source-model envelope: 400 × 2352.5 × 640.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv660-compact-drive-system-atv960-high-performance-110kw-90kw-180kw-160kw-400v-480v-c-ca74f5960c%3Ase-b4a066de02f584afa294/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001022_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001022_2D-front.dxf&p_Doc_Ref=MCADID0001022_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv660-compact-drive-system-atv960-high-performance-110kw-90kw-180kw-160kw-400v-480v-c-ca74f5960c%3Ase-bed27ac9aa76c9d53976/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-atv660-compact-drive-system-atv960-high-performance-110kw-90kw-180kw-160kw-400v-480v-c-ca74f5960c/se-bed27ac9aa76c9d53976)
 - Redistribution: unknown
 - Original SHA-256: 6f3caa908c0a64273c3be3cd11d3fc8ef6c26720c6f765fbb79e93715bae5714
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001022_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001022_2D-front.dxf&p_Doc_Ref=MCADID0001022_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv660-compact-drive-system-atv960-high-performance-110kw-90kw-180kw-160kw-400v-480v-c-ca74f5960c%3Ase-bed27ac9aa76c9d53976/download?source=1)
 - Delivery: original; DXF; 25607 bytes
 - Delivery SHA-256: 6f3caa908c0a64273c3be3cd11d3fc8ef6c26720c6f765fbb79e93715bae5714
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001022_3D-simplified.stp&p_Doc_Ref=MCADID0001022_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv660-compact-drive-system-atv960-high-performance-110kw-90kw-180kw-160kw-400v-480v-c-ca74f5960c%3Ase-b4a066de02f584afa294/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-atv660-compact-drive-system-atv960-high-performance-110kw-90kw-180kw-160kw-400v-480v-c-ca74f5960c/se-b4a066de02f584afa294)
 - Redistribution: unknown
 - Original SHA-256: a9e043b3dcd5d2a9f6300e17f5737b649d263d556e74003100f9e2f9a6832403
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001022_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001022_3D-simplified.stp&p_Doc_Ref=MCADID0001022_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-atv660-compact-drive-system-atv960-high-performance-110kw-90kw-180kw-160kw-400v-480v-c-ca74f5960c%3Ase-b4a066de02f584afa294/download?source=1)
 - Delivery: original; STEP; 100570 bytes
 - Delivery SHA-256: a9e043b3dcd5d2a9f6300e17f5737b649d263d556e74003100f9e2f9a6832403
 

@@ -36,7 +36,7 @@ Use the manufacturer configuration named 2080 LC70 24PT.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 2080 LC70 24PT ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 156.6 × 80 × 110.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-LC70-24PT-STP-3D-CAD-Block.zip))
+- Source-model envelope: 156.6 × 80 × 110.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-lc70-24pt-7abae56911%3Anhp-199571/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-LC70-24PT-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-lc70-24pt-7abae56911%3Anhp-199571/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2080-lc70-24pt-7abae56911/nhp-199571)
 - Redistribution: unknown
 - Original SHA-256: 331033cef0dadf5b9becbd3865149072e575851db2c402699d013cb58435c22b
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:23:09.517337+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-LC70-24PT-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-lc70-24pt-7abae56911%3Anhp-199571/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-LC70-24PT-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-lc70-24pt-7abae56911%3Anhp-199571/download?source=1)
 - Delivery: original; ZIP; 2517236 bytes
 - Delivery SHA-256: 331033cef0dadf5b9becbd3865149072e575851db2c402699d013cb58435c22b
 

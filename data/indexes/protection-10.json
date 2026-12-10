@@ -2871,6 +2871,127 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse8313",
       "recordPath": "equipment/schneider-electric-article-xcse8313.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse8313.json"
+    },
+    {
+      "id": "honeywell-article-hon5020ssv-unit",
+      "name": "HON5020SSV_UNIT — SSV-Unit for HON 5020 SSV",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon5020ssv-unit",
+      "recordPath": "equipment/honeywell-article-hon5020ssv-unit.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon5020ssv-unit.json"
+    },
+    {
+      "id": "honeywell-article-hon790",
+      "name": "HON790 — HON 790",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon790",
+      "recordPath": "equipment/honeywell-article-hon790.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon790.json"
+    },
+    {
+      "id": "nkt-article-csa-58-72",
+      "name": "CSA 58-72 — NKT high-voltage cable connector surge arrester",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-csa-58-72",
+      "recordPath": "equipment/nkt-article-csa-58-72.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-csa-58-72.json"
+    },
+    {
+      "id": "nkt-article-csa-m12",
+      "name": "CSA M12 — NKT medium-voltage cable connector surge arrester",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-csa-m12",
+      "recordPath": "equipment/nkt-article-csa-m12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-csa-m12.json"
+    },
+    {
+      "id": "nkt-article-csa-m16",
+      "name": "CSA M16 — NKT medium-voltage cable-connector surge arrester",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-csa-m16",
+      "recordPath": "equipment/nkt-article-csa-m16.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-csa-m16.json"
+    },
+    {
+      "id": "nkt-article-csap-a-6-24-kv",
+      "name": "CSAP-A 6-24 kV — NKT screened separable surge arrester",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-csap-a-6-24-kv",
+      "recordPath": "equipment/nkt-article-csap-a-6-24-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-csap-a-6-24-kv.json"
+    },
+    {
+      "id": "nkt-article-csb",
+      "name": "CSB — NKT separable metal oxide surge arrester",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-csb",
+      "recordPath": "equipment/nkt-article-csb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-csb.json"
+    },
+    {
+      "id": "nkt-article-csb-58-72",
+      "name": "CSB 58-72 — NKT separable metal-oxide surge arrester",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-csb-58-72",
+      "recordPath": "equipment/nkt-article-csb-58-72.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-csb-58-72.json"
+    },
+    {
+      "id": "nkt-article-cvt24-cvt24-l",
+      "name": "CVT24 / CVT24-L — NKT medium-voltage cable voltage sensor",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-cvt24-cvt24-l",
+      "recordPath": "equipment/nkt-article-cvt24-cvt24-l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-cvt24-cvt24-l.json"
+    },
+    {
+      "id": "nexans-article-584854",
+      "name": "584854 — 400PB-10SA - Interface C - Surge arrester",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-584854",
+      "recordPath": "equipment/nexans-article-584854.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-584854.json"
+    },
+    {
+      "id": "nexans-article-800sa",
+      "name": "800SA - Interface C - Surge arrester",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-800sa",
+      "recordPath": "equipment/nexans-article-800sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-800sa.json"
     }
   ]
 }

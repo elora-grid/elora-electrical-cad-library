@@ -37,7 +37,7 @@ Use the manufacturer configuration named GF10SD10S Footswitch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: GF10SD10S Footswitch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 70.6 × 70 × 221 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GF10SD10S-Footswitch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 70.6 × 70 × 221 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gf10sd10s-footswitch-5bffede82d%3Anhp-185999/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GF10SD10S-Footswitch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gf10sd10s-footswitch-5bffede82d%3Anhp-185999/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-gf10sd10s-footswitch-5bffede82d/nhp-185999)
 - Redistribution: unknown
 - Original SHA-256: 1c623ea0b112d4f3ece715ce63a85a0c8712c48eb3d5862b9f4b79985ea96f18
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:54:59.293238+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GF10SD10S-Footswitch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gf10sd10s-footswitch-5bffede82d%3Anhp-185999/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GF10SD10S-Footswitch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gf10sd10s-footswitch-5bffede82d%3Anhp-185999/download?source=1)
 - Delivery: original; ZIP; 485763 bytes
 - Delivery SHA-256: 1c623ea0b112d4f3ece715ce63a85a0c8712c48eb3d5862b9f4b79985ea96f18
 

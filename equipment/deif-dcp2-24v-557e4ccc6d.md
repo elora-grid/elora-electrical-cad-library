@@ -38,7 +38,7 @@ Manufacturer reference dcp2-3d-step-file.stp identifies this auxiliary-power ref
 
 - Manufacturer reference: dcp2-3d-step-file.stp ([source](https://www.deif.com/documentation/dcp2-24v/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
-- Model envelope: dcp2-3d-step-file.stp: 202 × 136.2 × 150.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/jyfo5dx0/dcp2-3d-step-file.stp?rnd=133626785181770000&v=9))
+- Model envelope: dcp2-3d-step-file.stp: 202 × 136.2 × 150.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-dcp2-24v-557e4ccc6d%3A52ffa06dd4203a1dbc0d/download?source=1))
 
 ## What the equipment does
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference dcp2-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/jyfo5dx0/dcp2-3d-step-file.stp?rnd=133626785181770000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-dcp2-24v-557e4ccc6d%3A52ffa06dd4203a1dbc0d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 52ffa06dd4203a1dbc0d065cdc2bd042804ec4cc757b3ec0d92c0868c3a3c01c
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:54Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/jyfo5dx0/dcp2-3d-step-file.stp?rnd=133626785181770000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-dcp2-24v-557e4ccc6d%3A52ffa06dd4203a1dbc0d/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

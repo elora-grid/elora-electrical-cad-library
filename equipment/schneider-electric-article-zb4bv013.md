@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZB4BV013_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb4bv013%3Anative-7f9bd459812ac0c2e2d76f22-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-zb4bv013/native-7f9bd459812ac0c2e2d76f22-zip)
 - Redistribution: unknown
 - Original SHA-256: 7f9bd459812ac0c2e2d76f221dfbf1fb1fb26c0c1f32fe45b974da5bc2d5523b
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ZB4BV013/head-for-pilot-light-harmony-xb4-metal-white-22mm-universal-led-plain-lens/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZB4BV013_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb4bv013%3Anative-7f9bd459812ac0c2e2d76f22-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ZB4BV013/head-for-pilot-light-harmony-xb4-metal-white-22mm-universal-led-plain-lens/)
 - Delivery: original; ZIP; 75837 bytes
 - Delivery SHA-256: 7f9bd459812ac0c2e2d76f221dfbf1fb1fb26c0c1f32fe45b974da5bc2d5523b
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZB4BV013_2DSalesDrawing)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb4bv013%3Anative-e2031231ed9eee366ab02cae-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-zb4bv013/native-e2031231ed9eee366ab02cae-pdf)
 - Redistribution: unknown
 - Original SHA-256: e2031231ed9eee366ab02cae25670f18fd97c66e647595c0f0c9bf063a3a5e7d
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ZB4BV013/head-for-pilot-light-harmony-xb4-metal-white-22mm-universal-led-plain-lens/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZB4BV013_2DSalesDrawing)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb4bv013%3Anative-e2031231ed9eee366ab02cae-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ZB4BV013/head-for-pilot-light-harmony-xb4-metal-white-22mm-universal-led-plain-lens/)
 - Delivery: original; PDF; 12564 bytes
 - Delivery SHA-256: e2031231ed9eee366ab02cae25670f18fd97c66e647595c0f0c9bf063a3a5e7d

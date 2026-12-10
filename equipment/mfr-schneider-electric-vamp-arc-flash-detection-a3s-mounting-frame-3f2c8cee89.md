@@ -36,9 +36,9 @@ Use the manufacturer configuration named Vamp Arc Flash Detection A3S Mounting F
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Vamp Arc Flash Detection A3S Mounting Frame ([source](https://www.se.com/us/en/download/document/REL52902_3D-CAD/))
-- Source document: REL52902\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL52902_2D-front.dxf&p_Doc_Ref=REL52902_3D-CAD&p_enDocType=CAD))
-- Source document: REL52902\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL52902_3D-simplified.stp&p_Doc_Ref=REL52902_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 104 × 144 × 20 mm ([source](https://download.se.com/files?p_File_Name=REL52902_3D-simplified.stp&p_Doc_Ref=REL52902_3D-CAD&p_enDocType=CAD))
+- Source document: REL52902\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3s-mounting-frame-3f2c8cee89%3Ase-da7a737bc9019e3127e6/download?source=1))
+- Source document: REL52902\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3s-mounting-frame-3f2c8cee89%3Ase-5e6b67364e48b135383f/download?source=1))
+- Source-model envelope: 104 × 144 × 20 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3s-mounting-frame-3f2c8cee89%3Ase-5e6b67364e48b135383f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/REL52902_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL52902_2D-front.dxf&p_Doc_Ref=REL52902_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3s-mounting-frame-3f2c8cee89%3Ase-da7a737bc9019e3127e6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vamp-arc-flash-detection-a3s-mounting-frame-3f2c8cee89/se-da7a737bc9019e3127e6)
 - Redistribution: unknown
 - Original SHA-256: 05b431cce3372be2e4d99a84d980d68030cb7b2665740ef3b7ebec18d541c0b4
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL52902_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL52902_2D-front.dxf&p_Doc_Ref=REL52902_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3s-mounting-frame-3f2c8cee89%3Ase-da7a737bc9019e3127e6/download?source=1)
 - Delivery: original; DXF; 16426 bytes
 - Delivery SHA-256: 05b431cce3372be2e4d99a84d980d68030cb7b2665740ef3b7ebec18d541c0b4
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL52902_3D-simplified.stp&p_Doc_Ref=REL52902_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3s-mounting-frame-3f2c8cee89%3Ase-5e6b67364e48b135383f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vamp-arc-flash-detection-a3s-mounting-frame-3f2c8cee89/se-5e6b67364e48b135383f)
 - Redistribution: unknown
 - Original SHA-256: 3dd54fcf771c61acb46403b94a7e613d913f2bf0976e87bcff6b582e30194b0f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL52902_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL52902_3D-simplified.stp&p_Doc_Ref=REL52902_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a3s-mounting-frame-3f2c8cee89%3Ase-5e6b67364e48b135383f/download?source=1)
 - Delivery: original; STEP; 75631 bytes
 - Delivery SHA-256: 3dd54fcf771c61acb46403b94a7e613d913f2bf0976e87bcff6b582e30194b0f
 

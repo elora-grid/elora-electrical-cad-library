@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-Sensor-TE-25-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-sensor-te-25-b62e257d66%3Anhp-173079/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-sensor-te-25-b62e257d66/nhp-173079)
 - Redistribution: unknown
 - Original SHA-256: ad19db36d3bf7308a273c3d2bbb4f8bf0fb0dc24897e2b16ab94851f3e83faf2
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:58:56.994079+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-Sensor-TE-25-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-sensor-te-25-b62e257d66%3Anhp-173079/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-Sensor-TE-25-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-sensor-te-25-b62e257d66%3Anhp-173079/download?source=1)
 - Delivery: original; ZIP; 643728 bytes
 - Delivery SHA-256: ad19db36d3bf7308a273c3d2bbb4f8bf0fb0dc24897e2b16ab94851f3e83faf2
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-Sensor-TE-25-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-sensor-te-25-b62e257d66%3Anhp-160218/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-sensor-te-25-b62e257d66/nhp-160218)
 - Redistribution: unknown
 - Original SHA-256: b4b369cd42606bf715ef992dd343b8a6cf63b094f21c53edfb139fdf9b4fa126
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:41.923741+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-Sensor-TE-25-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-sensor-te-25-b62e257d66%3Anhp-160218/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-Sensor-TE-25-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-sensor-te-25-b62e257d66%3Anhp-160218/download?source=1)
 - Delivery: original; ZIP; 595134 bytes
 - Delivery SHA-256: b4b369cd42606bf715ef992dd343b8a6cf63b094f21c53edfb139fdf9b4fa126
 

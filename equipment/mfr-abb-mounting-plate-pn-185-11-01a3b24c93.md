@@ -34,7 +34,7 @@ Use the manufacturer configuration named Mounting Plate, PN 185-11.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mounting Plate, PN 185-11 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-85&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-85 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-85&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-85 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate-pn-185-11-01a3b24c93%3Aabb-37916d0a78324e4fc3aa/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-85&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate-pn-185-11-01a3b24c93%3Aabb-37916d0a78324e4fc3aa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mounting-plate-pn-185-11-01a3b24c93/abb-37916d0a78324e4fc3aa)
 - Redistribution: unknown
 - Original SHA-256: e5c06a3308a4659ff5ddd1717d1b45cb872802196850d81b2418a5ca715ccc22
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-85&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-85&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate-pn-185-11-01a3b24c93%3Aabb-37916d0a78324e4fc3aa/download?source=1)
 - Delivery: original; PDF; 53240 bytes
 - Delivery SHA-256: e5c06a3308a4659ff5ddd1717d1b45cb872802196850d81b2418a5ca715ccc22
 

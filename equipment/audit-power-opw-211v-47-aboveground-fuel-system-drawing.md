@@ -78,7 +78,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Aboveground fuel-system component dimensional drawing
-- [Official source](https://www.opwglobal.com/docs/libraries/retail-fueling/cad-drawings/above-ground/211v-47.dwg?sfvrsn=d7a34455_2&download=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-power-opw-211v-47-aboveground-fuel-system-drawing%3Aaudit-power-opw-211v-47-aboveground-fuel-system-drawing-211v-47-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a887c45df3833ce087f7a5318a39252f3146993ece7480b461122966d55162d3

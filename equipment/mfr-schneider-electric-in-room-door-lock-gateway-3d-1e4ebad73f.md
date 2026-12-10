@@ -37,9 +37,9 @@ Use the manufacturer configuration named In-Room Door Lock Gateway 3D.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: In-Room Door Lock Gateway 3D ([source](https://www.se.com/us/en/download/document/SXWHIRDLG10001_CAD_3D/))
-- Source document: SXWHIRDLG10001\_CAD\_2D; revision 1 ([source](https://download.se.com/files?p_File_Name=SXWHIRDLG10001_2D-front.dxf&p_Doc_Ref=SXWHIRDLG10001_CAD_2D&p_enDocType=CAD))
-- Source document: SXWHIRDLG10001\_CAD\_3D; revision 1 ([source](https://download.se.com/files?p_Doc_Ref=SXWHIRDLG10001_CAD_3D&p_enDocType=CAD))
-- Source-model envelope: 49.7 × 50 × 21.2 mm ([source](https://download.se.com/files?p_Doc_Ref=SXWHIRDLG10001_CAD_3D&p_enDocType=CAD))
+- Source document: SXWHIRDLG10001\_CAD\_2D; revision 1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f%3Ase-9aac8210070119bce4c9/download?source=1))
+- Source document: SXWHIRDLG10001\_CAD\_3D; revision 1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f%3Ase-b1f9751b76293228541d/download?source=1))
+- Source-model envelope: 49.7 × 50 × 21.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f%3Ase-b1f9751b76293228541d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SXWHIRDLG10001_CAD_3D/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWHIRDLG10001_2D-front.dxf&p_Doc_Ref=SXWHIRDLG10001_CAD_2D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f%3Ase-9aac8210070119bce4c9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f/se-9aac8210070119bce4c9)
 - Redistribution: unknown
 - Original SHA-256: cbbc3c7d380bc8eea143f646b013c806ca616a62277f0ef6361393786aca858a
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWHIRDLG10001_CAD_2D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWHIRDLG10001_2D-front.dxf&p_Doc_Ref=SXWHIRDLG10001_CAD_2D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f%3Ase-9aac8210070119bce4c9/download?source=1)
 - Delivery: original; DXF; 77317 bytes
 - Delivery SHA-256: cbbc3c7d380bc8eea143f646b013c806ca616a62277f0ef6361393786aca858a
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=SXWHIRDLG10001_CAD_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f%3Ase-b1f9751b76293228541d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f/se-b1f9751b76293228541d)
 - Redistribution: unknown
 - Original SHA-256: 882a9ea57d2fd75131cee05cc5af9f61c6cabb326156c0e42602a3116f102f3f
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWHIRDLG10001_CAD_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SXWHIRDLG10001_CAD_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f%3Ase-b1f9751b76293228541d/download?source=1)
 - Delivery: source-bundle; ZIP; 196910 bytes
 - Delivery SHA-256: b1ee43922c1a8b3029d0cdfdab9e83b4f1dbad89ff1ccebe7beb3cc41346879a
 

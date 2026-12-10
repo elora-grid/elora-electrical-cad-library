@@ -2,7 +2,7 @@
 
 Find the Elsteel source catalogue for switchgear and assembly equipment used in switchboard or switchroom design. Select the exact product at the original source to establish available drawings and model formats. Manufacturer brochure describes modular enclosures supported by Techno Module Designer. Native exports and access need verification.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/market-elsteel-engineering-sources) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/market-elsteel-engineering-sources.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/market-elsteel-engineering-sources.json) · [Official manufacturer source](https://login.elsteel.com/images/brochures/15/Special%20Enclosure%20flyer.pdf)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/market-elsteel-engineering-sources) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/market-elsteel-engineering-sources.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/market-elsteel-engineering-sources.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/market-elsteel-engineering-sources)
 
 - Category: Switchboards & switchgear
 - Entry type: library
@@ -34,10 +34,10 @@ This is a manufacturer source collection. Use the original catalogue to select a
 
 ## Source-linked technical facts
 
-- Evidence: manufacturer configurator evidence; exports unverified ([source](https://login.elsteel.com/images/brochures/15/Special%20Enclosure%20flyer.pdf))
-- Source collection: Elsteel ([source](https://login.elsteel.com/images/brochures/15/Special%20Enclosure%20flyer.pdf))
-- Design scope: switchgear and assembly ([source](https://login.elsteel.com/images/brochures/15/Special%20Enclosure%20flyer.pdf))
-- File status: Individual products, formats and downloads must be confirmed at the source; no files acquired for this collection page. ([source](https://login.elsteel.com/images/brochures/15/Special%20Enclosure%20flyer.pdf))
+- Evidence: manufacturer configurator evidence; exports unverified ([source](https://eloragrid.ai/tools/cad-library/equipment/market-elsteel-engineering-sources))
+- Source collection: Elsteel ([source](https://eloragrid.ai/tools/cad-library/equipment/market-elsteel-engineering-sources))
+- Design scope: switchgear and assembly ([source](https://eloragrid.ai/tools/cad-library/equipment/market-elsteel-engineering-sources))
+- File status: Individual products, formats and downloads must be confirmed at the source; no files acquired for this collection page. ([source](https://eloragrid.ai/tools/cad-library/equipment/market-elsteel-engineering-sources))
 
 ## What this resource helps you do
 
@@ -59,7 +59,7 @@ Find the Elsteel source catalogue for switchgear and assembly equipment used in 
 
 Elsteel supplied the original files through https://login.elsteel.com/images/brochures/15/Special%20Enclosure%20flyer.pdf. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Elsteel official source](https://login.elsteel.com/images/brochures/15/Special%20Enclosure%20flyer.pdf)
+- [Elsteel official source](https://eloragrid.ai/tools/cad-library/equipment/market-elsteel-engineering-sources)
 
 ## Choosing a file
 

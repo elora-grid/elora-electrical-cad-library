@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys D - LX4D7.D COIL FOR CONTACTOR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - LX4D7.D COIL FOR CONTACTOR ([source](https://www.se.com/us/en/download/document/LX4D7ED_3D-CAD/))
-- Source document: LX4D7ED\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LX4D7ED_2D-front.dxf&p_Doc_Ref=LX4D7ED_3D-CAD&p_enDocType=CAD))
-- Source document: LX4D7ED\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LX4D7ED_3D-simplified.stp&p_Doc_Ref=LX4D7ED_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 74.8 × 84.4 × 108.5 mm ([source](https://download.se.com/files?p_File_Name=LX4D7ED_3D-simplified.stp&p_Doc_Ref=LX4D7ED_3D-CAD&p_enDocType=CAD))
+- Source document: LX4D7ED\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lx4d7-d-coil-for-contactor-6059be4acd%3Ase-c439a8725c5b386b316a/download?source=1))
+- Source document: LX4D7ED\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lx4d7-d-coil-for-contactor-6059be4acd%3Ase-da0d2898b4a138f73039/download?source=1))
+- Source-model envelope: 74.8 × 84.4 × 108.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lx4d7-d-coil-for-contactor-6059be4acd%3Ase-da0d2898b4a138f73039/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LX4D7ED_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LX4D7ED_2D-front.dxf&p_Doc_Ref=LX4D7ED_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lx4d7-d-coil-for-contactor-6059be4acd%3Ase-c439a8725c5b386b316a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-lx4d7-d-coil-for-contactor-6059be4acd/se-c439a8725c5b386b316a)
 - Redistribution: unknown
 - Original SHA-256: 95c64d3b3850ea9dda14afcc868e47463a0ac1273626242867716444a96771c4
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LX4D7ED_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LX4D7ED_2D-front.dxf&p_Doc_Ref=LX4D7ED_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lx4d7-d-coil-for-contactor-6059be4acd%3Ase-c439a8725c5b386b316a/download?source=1)
 - Delivery: original; DXF; 18784 bytes
 - Delivery SHA-256: 95c64d3b3850ea9dda14afcc868e47463a0ac1273626242867716444a96771c4
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LX4D7ED_3D-simplified.stp&p_Doc_Ref=LX4D7ED_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lx4d7-d-coil-for-contactor-6059be4acd%3Ase-da0d2898b4a138f73039/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-lx4d7-d-coil-for-contactor-6059be4acd/se-da0d2898b4a138f73039)
 - Redistribution: unknown
 - Original SHA-256: eab6fd19c7dd8eae6ac877441fb855d9ebafc3bebaeb6b01df2e5c9282828465
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LX4D7ED_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LX4D7ED_3D-simplified.stp&p_Doc_Ref=LX4D7ED_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lx4d7-d-coil-for-contactor-6059be4acd%3Ase-da0d2898b4a138f73039/download?source=1)
 - Delivery: source-bundle; ZIP; 44852 bytes
 - Delivery SHA-256: 2ae7a0a50089ed0f8b271cbb092ac1bdd94ab731272c833a4e8983ce92f66ade
 

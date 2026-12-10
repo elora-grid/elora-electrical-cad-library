@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE TP ZLSP921 socket end addtion
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP ZLSP921 socket end addtional socket 250A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP921_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLSP921\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP921_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZLSP921\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp921-socket-end-addtional-socket-250a-3f9e0ca354%3Aabb-f51e8ff2c8259a741adb/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP921_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp921-socket-end-addtional-socket-250a-3f9e0ca354%3Aabb-f51e8ff2c8259a741adb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-zlsp921-socket-end-addtional-socket-250a-3f9e0ca354/abb-f51e8ff2c8259a741adb)
 - Redistribution: unknown
 - Original SHA-256: b51260e4df7eaa677b334bf7bd7873bcfc79208bee2741cdcb39f0d9e8b00a96
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP921_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP921_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp921-socket-end-addtional-socket-250a-3f9e0ca354%3Aabb-f51e8ff2c8259a741adb/download?source=1)
 - Delivery: source-bundle; ZIP; 57318 bytes
 - Delivery SHA-256: 487c9ad3e6c50cb3e9c1bc60b99911b741ea3a7e5ff81039bdf01bcd86471411
 

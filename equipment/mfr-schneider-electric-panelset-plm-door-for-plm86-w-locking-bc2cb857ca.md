@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT PLM Door for PLM86 w/ locking.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT PLM Door for PLM86 w/ locking ([source](https://www.se.com/us/en/download/document/NSYDPLM86G_3D-CAD/))
-- Source document: NSYDPLM86G\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM86G_2D-front.dxf&p_Doc_Ref=NSYDPLM86G_3D-CAD&p_enDocType=CAD))
-- Source document: NSYDPLM86G\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM86G_3D-simplified.stp&p_Doc_Ref=NSYDPLM86G_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 634 × 828 × 47.7 mm ([source](https://download.se.com/files?p_File_Name=NSYDPLM86G_3D-simplified.stp&p_Doc_Ref=NSYDPLM86G_3D-CAD&p_enDocType=CAD))
+- Source document: NSYDPLM86G\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm86-w-locking-bc2cb857ca%3Ase-3ecbf0cc3a8c68ae0e01/download?source=1))
+- Source document: NSYDPLM86G\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm86-w-locking-bc2cb857ca%3Ase-61954c839936e3257aa9/download?source=1))
+- Source-model envelope: 634 × 828 × 47.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm86-w-locking-bc2cb857ca%3Ase-61954c839936e3257aa9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYDPLM86G_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM86G_2D-front.dxf&p_Doc_Ref=NSYDPLM86G_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm86-w-locking-bc2cb857ca%3Ase-3ecbf0cc3a8c68ae0e01/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-door-for-plm86-w-locking-bc2cb857ca/se-3ecbf0cc3a8c68ae0e01)
 - Redistribution: unknown
 - Original SHA-256: 99b42f73045bfeb5072fcc2eccbf2c4247c2ff142fc594bbb56643db2c6f116c
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM86G_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM86G_2D-front.dxf&p_Doc_Ref=NSYDPLM86G_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm86-w-locking-bc2cb857ca%3Ase-3ecbf0cc3a8c68ae0e01/download?source=1)
 - Delivery: original; DXF; 24491 bytes
 - Delivery SHA-256: 99b42f73045bfeb5072fcc2eccbf2c4247c2ff142fc594bbb56643db2c6f116c
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM86G_3D-simplified.stp&p_Doc_Ref=NSYDPLM86G_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm86-w-locking-bc2cb857ca%3Ase-61954c839936e3257aa9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-door-for-plm86-w-locking-bc2cb857ca/se-61954c839936e3257aa9)
 - Redistribution: unknown
 - Original SHA-256: 1e6dcbb8736afda3438f69c24568ae253581c716e84c2b43456bf321e34ec942
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM86G_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM86G_3D-simplified.stp&p_Doc_Ref=NSYDPLM86G_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm86-w-locking-bc2cb857ca%3Ase-61954c839936e3257aa9/download?source=1)
 - Delivery: source-bundle; ZIP; 113313 bytes
 - Delivery SHA-256: 316171b334027bcb2d8d69a0a4b01e0887e18f72493cc79580cf7eede8e53154
 

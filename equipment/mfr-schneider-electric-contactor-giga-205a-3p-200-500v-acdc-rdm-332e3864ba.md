@@ -41,9 +41,9 @@ Contactor Giga 205A 3P 200-500V ACDC RDM EN
 - Manufacturer configuration: Contactor Giga 205A 3P 200-500V ACDC RDM EN ([source](https://www.se.com/us/en/download/document/LC1G300LSEMC_CAD/))
 - Manufacturer drawing identity: Contactor Giga 205A 3P 200-500V ACDC RDM ([source](https://www.se.com/us/en/download/document/LC1G300LSEMC_CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1G300LSEMC_CAD/))
-- Source document: LC1G205LSEMC\_CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1G205LSEMC_2D-front.dxf&p_Doc_Ref=LC1G205LSEMC_CAD&p_enDocType=CAD))
-- Source document: LC1G300LSEMC\_CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1G300LSEMC_3D-simplified.stp&p_Doc_Ref=LC1G300LSEMC_CAD&p_enDocType=CAD))
-- Source-model envelope: 140 × 225 × 226.1 mm ([source](https://download.se.com/files?p_File_Name=LC1G300LSEMC_3D-simplified.stp&p_Doc_Ref=LC1G300LSEMC_CAD&p_enDocType=CAD))
+- Source document: LC1G205LSEMC\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-giga-205a-3p-200-500v-acdc-rdm-332e3864ba%3Ase-ac3c2c7514ff805033e9/download?source=1))
+- Source document: LC1G300LSEMC\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-giga-205a-3p-200-500v-acdc-rdm-332e3864ba%3Ase-59b656b59d3d553d7d01/download?source=1))
+- Source-model envelope: 140 × 225 × 226.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-giga-205a-3p-200-500v-acdc-rdm-332e3864ba%3Ase-59b656b59d3d553d7d01/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1G300LSEMC_CAD/))
 
 ## What the equipment does
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1G205LSEMC_2D-front.dxf&p_Doc_Ref=LC1G205LSEMC_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-giga-205a-3p-200-500v-acdc-rdm-332e3864ba%3Ase-ac3c2c7514ff805033e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-giga-205a-3p-200-500v-acdc-rdm-332e3864ba/se-ac3c2c7514ff805033e9)
 - Redistribution: unknown
 - Original SHA-256: 98cc4edf304ea1427c5adef7c9eaebe9187a32ad04e98de6c347daa1e4578d88
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1G205LSEMC_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1G205LSEMC_2D-front.dxf&p_Doc_Ref=LC1G205LSEMC_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-giga-205a-3p-200-500v-acdc-rdm-332e3864ba%3Ase-ac3c2c7514ff805033e9/download?source=1)
 - Delivery: original; DXF; 85911 bytes
 - Delivery SHA-256: 98cc4edf304ea1427c5adef7c9eaebe9187a32ad04e98de6c347daa1e4578d88
 
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1G300LSEMC_3D-simplified.stp&p_Doc_Ref=LC1G300LSEMC_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-giga-205a-3p-200-500v-acdc-rdm-332e3864ba%3Ase-59b656b59d3d553d7d01/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-giga-205a-3p-200-500v-acdc-rdm-332e3864ba/se-59b656b59d3d553d7d01)
 - Redistribution: unknown
 - Original SHA-256: 7fcc74a36f24ec53528cb5174cd4940d474d0f97797edf745ddefaa124951873
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1G300LSEMC_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1G300LSEMC_3D-simplified.stp&p_Doc_Ref=LC1G300LSEMC_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-giga-205a-3p-200-500v-acdc-rdm-332e3864ba%3Ase-59b656b59d3d553d7d01/download?source=1)
 - Delivery: source-bundle; ZIP; 370363 bytes
 - Delivery SHA-256: 0fa62907015952b6bfb24c616a08d4dfac04292133d9dafb9f4d9d345c428d40
 

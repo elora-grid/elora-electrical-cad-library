@@ -42,9 +42,9 @@ The supplied configuration is “XT2 4p PLUG-IN PS 200mm UP”. Keep those frame
 - Manufacturer reference: 1SDH001295R0349 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0349&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0349&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0349\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_PS\_200mm\_SUP.stp: 88.4 × 80.5 × 203.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0349&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0392 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0392&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0392&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0392\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PS\_200mm\_SUP.stp: 88.4 × 80.5 × 203.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0392&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0392 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-200mm-up-2aa8984695%3A1c72a526793f2c9b9557/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-200mm-up-2aa8984695%3A1c72a526793f2c9b9557/download?source=1))
+- Model envelope: 1SDH001295R0392\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PS\_200mm\_SUP.stp: 88.4 × 80.5 × 203.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-200mm-up-2aa8984695%3A1c72a526793f2c9b9557/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0392
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0392&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-200mm-up-2aa8984695%3A1c72a526793f2c9b9557/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-4p-plug-in-ps-200mm-up-2aa8984695/1c72a526793f2c9b9557)
 - Redistribution: unknown
 - Original SHA-256: 1c72a526793f2c9b9557e197948adfb14e7d876d8b1a95e3435115842adabafb
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:25.154684Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0392&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-200mm-up-2aa8984695%3A1c72a526793f2c9b9557/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0392&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-200mm-up-2aa8984695%3A1c72a526793f2c9b9557/download?source=1)
 - Delivery: original; STEP; 93907 bytes
 - Delivery SHA-256: 1c72a526793f2c9b9557e197948adfb14e7d876d8b1a95e3435115842adabafb
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0392\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PS\_200mm\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0392&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-200mm-up-2aa8984695%3A1c72a526793f2c9b9557/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 1c72a526793f2c9b9557e197948adfb14e7d876d8b1a95e3435115842adabafb
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:25.154684Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0392&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-200mm-up-2aa8984695%3A1c72a526793f2c9b9557/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0392&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-ps-200mm-up-2aa8984695%3A1c72a526793f2c9b9557/download?source=1)
 - Delivery: converted; DXF; 53991 bytes
 - Delivery SHA-256: 4535a5a1796b8e2653b75236293bbe84429df51f756c9fa456f63396d2b6e255
 

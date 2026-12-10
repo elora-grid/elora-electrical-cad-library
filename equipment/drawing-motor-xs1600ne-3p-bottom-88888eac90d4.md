@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS1600NE-3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs1600ne-3p-bottom-88888eac90d4%3Acad-motor-xs1600ne-3p-bottom-dwg-5f7338c63b01f5/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS1600NE-3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs1600ne-3p-bottom-88888eac90d4/cad-motor-xs1600ne-3p-bottom-dwg-5f7338c63b01f5)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS1600NE-3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs1600ne-3p-bottom-88888eac90d4%3Acad-motor-xs1600ne-3p-bottom-dwg-5f7338c63b01f5/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS1600NE-3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs1600ne-3p-bottom-88888eac90d4/cad-motor-xs1600ne-3p-front-dwg-5a3a74fcfa137a)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS1600NE-3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs1600ne-3p-bottom-88888eac90d4%3Acad-motor-xs1600ne-3p-bottom-dwg-5f7338c63b01f5/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS1600NE-3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs1600ne-3p-bottom-88888eac90d4/cad-motor-xs1600ne-3p-top-dwg-d2b16b70fa9172)
 - Redistribution: unknown

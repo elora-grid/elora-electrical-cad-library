@@ -36,7 +36,7 @@ Use the manufacturer configuration named EEXMC30 HAE Magnetic Coded Actuator.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EEXMC30 HAE Magnetic Coded Actuator ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 30 × 16 × 29.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXMC30-HAE-Magnetic-Coded-Actuator-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 30 × 16 × 29.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexmc30-hae-magnetic-coded-actuator-52186b41e0%3Anhp-185817/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXMC30-HAE-Magnetic-Coded-Actuator-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexmc30-hae-magnetic-coded-actuator-52186b41e0%3Anhp-185817/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-eexmc30-hae-magnetic-coded-actuator-52186b41e0/nhp-185817)
 - Redistribution: unknown
 - Original SHA-256: 1b6f1b93ae7fbc82ff7d33da58c50985be83347660449f5c6164c3084777b36e
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:29:24.696361+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXMC30-HAE-Magnetic-Coded-Actuator-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexmc30-hae-magnetic-coded-actuator-52186b41e0%3Anhp-185817/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXMC30-HAE-Magnetic-Coded-Actuator-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexmc30-hae-magnetic-coded-actuator-52186b41e0%3Anhp-185817/download?source=1)
 - Delivery: original; ZIP; 7073 bytes
 - Delivery SHA-256: 1b6f1b93ae7fbc82ff7d33da58c50985be83347660449f5c6164c3084777b36e
 

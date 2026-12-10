@@ -38,9 +38,9 @@ Use the manufacturer configuration named Contactor TeSysG265 3P Adv 200-500V ACD
 
 - Manufacturer drawing identity: Contactor TeSysG265 3P Adv 200-500V ACDC ([source](https://www.se.com/us/en/download/document/LC1G500LSEA/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1G500LSEA/))
-- Source document: LC1G500LSEA; revision 01 ([source](https://download.se.com/files?p_File_Name=LC1G265BEEA_2D-front.dxf&p_Doc_Ref=LC1G500LSEA&p_enDocType=CAD))
-- Source document: LC1G500LSEA; revision 01 ([source](https://download.se.com/files?p_File_Name=FR6_3P_ADV_simplified_00.stp&p_Doc_Ref=LC1G500LSEA&p_enDocType=CAD))
-- Source-model envelope: 140 × 289.9 × 223.2 mm ([source](https://download.se.com/files?p_File_Name=FR6_3P_ADV_simplified_00.stp&p_Doc_Ref=LC1G500LSEA&p_enDocType=CAD))
+- Source document: LC1G500LSEA; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysg265-3p-adv-200-500v-acdc-94c9623474%3Ase-12760503b6d63ad2ff17/download?source=1))
+- Source document: LC1G500LSEA; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysg265-3p-adv-200-500v-acdc-94c9623474%3Ase-071de3c8333ce082d0db/download?source=1))
+- Source-model envelope: 140 × 289.9 × 223.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysg265-3p-adv-200-500v-acdc-94c9623474%3Ase-071de3c8333ce082d0db/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1G500LSEA/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1G265BEEA_2D-front.dxf&p_Doc_Ref=LC1G500LSEA&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysg265-3p-adv-200-500v-acdc-94c9623474%3Ase-12760503b6d63ad2ff17/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysg265-3p-adv-200-500v-acdc-94c9623474/se-12760503b6d63ad2ff17)
 - Redistribution: unknown
 - Original SHA-256: 2b0ee2e48fe89e9b913bd7e5579b50f107310c7a2dfb0b89cdfc97d6d766406c
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1G500LSEA/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1G265BEEA_2D-front.dxf&p_Doc_Ref=LC1G500LSEA&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysg265-3p-adv-200-500v-acdc-94c9623474%3Ase-12760503b6d63ad2ff17/download?source=1)
 - Delivery: source-bundle; ZIP; 25372 bytes
 - Delivery SHA-256: a4c873807b94655e55b23d3b76ef359f86b6329d3ddc520880d8a163ea471c0b
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=FR6_3P_ADV_simplified_00.stp&p_Doc_Ref=LC1G500LSEA&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysg265-3p-adv-200-500v-acdc-94c9623474%3Ase-071de3c8333ce082d0db/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysg265-3p-adv-200-500v-acdc-94c9623474/se-071de3c8333ce082d0db)
 - Redistribution: unknown
 - Original SHA-256: 92a483f563acb41595a2e8c71c5b73d00da5ba79f9e7592fb1222945dfce9f41
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1G500LSEA/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=FR6_3P_ADV_simplified_00.stp&p_Doc_Ref=LC1G500LSEA&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysg265-3p-adv-200-500v-acdc-94c9623474%3Ase-071de3c8333ce082d0db/download?source=1)
 - Delivery: source-bundle; ZIP; 524301 bytes
 - Delivery SHA-256: af7b30662487415cdfaa8bf01e76318c6847ac801b534df250ba9b506d1de788
 

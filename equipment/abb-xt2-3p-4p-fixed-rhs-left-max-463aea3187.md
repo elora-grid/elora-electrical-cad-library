@@ -42,9 +42,9 @@ The supplied configuration is “XT2 3p 4p Fixed RHS left max”. Keep those fra
 - Manufacturer reference: 1SDH001295R0832 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0832&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0832&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0832.stp: 568.5 × 117.3 × 75.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0832&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0840 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0840.stp: 568.5 × 117.3 × 75.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0840 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187%3A6ad4b5cd0a95104638d9/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187%3A6ad4b5cd0a95104638d9/download?source=1))
+- Model envelope: 1SDH001295R0840.stp: 568.5 × 117.3 × 75.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187%3A6ad4b5cd0a95104638d9/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0840
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187%3A6ad4b5cd0a95104638d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187/6ad4b5cd0a95104638d9)
 - Redistribution: unknown
 - Original SHA-256: 6ad4b5cd0a95104638d9ea1df84e6ede213e72eb0f3162898fb41dd1e7d3c58f
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T02:12:16.712063Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187%3A6ad4b5cd0a95104638d9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187%3A6ad4b5cd0a95104638d9/download?source=1)
 - Delivery: original; STEP; 7817843 bytes
 - Delivery SHA-256: 6ad4b5cd0a95104638d9ea1df84e6ede213e72eb0f3162898fb41dd1e7d3c58f
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0840.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187%3A6ad4b5cd0a95104638d9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6ad4b5cd0a95104638d9ea1df84e6ede213e72eb0f3162898fb41dd1e7d3c58f
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T02:12:16.712063Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187%3A6ad4b5cd0a95104638d9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187%3A6ad4b5cd0a95104638d9/download?source=1)
 - Delivery: converted; DXF; 834386 bytes
 - Delivery SHA-256: 7a7dd9f999fb8f7b9c8639f46c5a1114be9b8795beddee2de7c1d2e4e3248913
 

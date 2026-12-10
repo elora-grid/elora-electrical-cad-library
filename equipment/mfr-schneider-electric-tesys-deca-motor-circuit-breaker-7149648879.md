@@ -36,9 +36,9 @@ Use the manufacturer configuration named Tesys Deca, Motor circuit breaker.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Tesys Deca, Motor circuit breaker ([source](https://www.se.com/us/en/download/document/GV2P08_3D-simplified/))
-- Source document: GV2P08\_3D-simplified; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2P08_2D-front.dxf&p_Doc_Ref=GV2P08_3D-simplified&p_enDocType=CAD))
-- Source document: GV2P08\_3D-simplified; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2P08_3D-simplified.stp&p_Doc_Ref=GV2P08_3D-simplified&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 89 × 96.2 mm ([source](https://download.se.com/files?p_File_Name=GV2P08_3D-simplified.stp&p_Doc_Ref=GV2P08_3D-simplified&p_enDocType=CAD))
+- Source document: GV2P08\_3D-simplified; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-motor-circuit-breaker-7149648879%3Ase-ea2221d10285fc649019/download?source=1))
+- Source document: GV2P08\_3D-simplified; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-motor-circuit-breaker-7149648879%3Ase-d3491576aede14d83ac8/download?source=1))
+- Source-model envelope: 44.5 × 89 × 96.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-motor-circuit-breaker-7149648879%3Ase-d3491576aede14d83ac8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GV2P08_3D-simplified/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2P08_2D-front.dxf&p_Doc_Ref=GV2P08_3D-simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-motor-circuit-breaker-7149648879%3Ase-ea2221d10285fc649019/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-motor-circuit-breaker-7149648879/se-ea2221d10285fc649019)
 - Redistribution: unknown
 - Original SHA-256: 17ea4aeb27c757ffd74195ccf375d5881ea47cc05354409244836e9ceb2d0646
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2P08_3D-simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2P08_2D-front.dxf&p_Doc_Ref=GV2P08_3D-simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-motor-circuit-breaker-7149648879%3Ase-ea2221d10285fc649019/download?source=1)
 - Delivery: original; DXF; 109291 bytes
 - Delivery SHA-256: 17ea4aeb27c757ffd74195ccf375d5881ea47cc05354409244836e9ceb2d0646
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2P08_3D-simplified.stp&p_Doc_Ref=GV2P08_3D-simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-motor-circuit-breaker-7149648879%3Ase-d3491576aede14d83ac8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-motor-circuit-breaker-7149648879/se-d3491576aede14d83ac8)
 - Redistribution: unknown
 - Original SHA-256: 3670f9a08c5cc886678f46ea6bc91a99cf8594647e4abb1be43f6528db17b46e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2P08_3D-simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2P08_3D-simplified.stp&p_Doc_Ref=GV2P08_3D-simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-motor-circuit-breaker-7149648879%3Ase-d3491576aede14d83ac8/download?source=1)
 - Delivery: source-bundle; ZIP; 255171 bytes
 - Delivery SHA-256: 6613a8dafeaa980cc250d7dc1a289e727e6686fa5a7e3a187d0339a8f589e23f
 

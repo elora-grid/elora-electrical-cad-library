@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D12840T_2D-front.dxf&p_Doc_Ref=NSYS3D12840T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d12840t-s3d-glazed-door-h1200xw800xd400-9ac8684666%3Anative-73b0596dd7b7f4c119192bfa-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d12840t-s3d-glazed-door-h1200xw800xd400-9ac8684666/native-73b0596dd7b7f4c119192bfa-dxf)
 - Redistribution: unknown
 - Original SHA-256: 73b0596dd7b7f4c119192bfa4b25e5c198ff8d59e2c4295bed0fe6fdb244f0fa
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D12840T_2D-front.dxf&p_Doc_Ref=NSYS3D12840T_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d12840t-s3d-glazed-door-h1200xw800xd400-9ac8684666%3Anative-73b0596dd7b7f4c119192bfa-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D12840T_2D-front.dxf&p_Doc_Ref=NSYS3D12840T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d12840t-s3d-glazed-door-h1200xw800xd400-9ac8684666%3Anative-73b0596dd7b7f4c119192bfa-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 36604 bytes
 - Delivery SHA-256: cc6b9724d92cf5c8e8929438fa3c3bb9c80f001bd08d492eaf011ff26ac2c8af
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D12840T_3D-Simplified.stp&p_Doc_Ref=NSYS3D12840T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d12840t-s3d-glazed-door-h1200xw800xd400-9ac8684666%3Anative-b6667433cdf303e3f47db414-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d12840t-s3d-glazed-door-h1200xw800xd400-9ac8684666/native-b6667433cdf303e3f47db414-step)
 - Redistribution: unknown
 - Original SHA-256: b6667433cdf303e3f47db414edadb9cef4f70f4b3103111da285b48943492b00
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D12840T_3D-Simplified.stp&p_Doc_Ref=NSYS3D12840T_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d12840t-s3d-glazed-door-h1200xw800xd400-9ac8684666%3Anative-b6667433cdf303e3f47db414-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D12840T_3D-Simplified.stp&p_Doc_Ref=NSYS3D12840T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d12840t-s3d-glazed-door-h1200xw800xd400-9ac8684666%3Anative-b6667433cdf303e3f47db414-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1048417 bytes
 - Delivery SHA-256: 213ab36221175fa771c7f741f4b57a4ca264aea40f00b8d91b568cd59e44a123
 

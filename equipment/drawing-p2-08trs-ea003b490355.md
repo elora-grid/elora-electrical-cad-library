@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P2-08TRS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p2000.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p2-08trs-ea003b490355%3Acad-p2-08trs-dwg-cfa043caa33500/download?source=1)
 - Archive member: PLC Families/P2000/P2-08TRS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer XT5 documents (PDF)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002011A1001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt5-3p-fixed-htc-es-bottom-75c24ec093%3Anative-e6dddbcfe0bbb997e57a1d7f-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt5-3p-fixed-htc-es-bottom-75c24ec093/native-e6dddbcfe0bbb997e57a1d7f-pdf)
 - Redistribution: unknown
 - Original SHA-256: e6dddbcfe0bbb997e57a1d7fd1085ed04074db0acf8e5bb4bef459d755392102
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1957&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002011A1001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt5-3p-fixed-htc-es-bottom-75c24ec093%3Anative-e6dddbcfe0bbb997e57a1d7f-pdf/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1957&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 - Delivery: original; PDF; 14991976 bytes
 - Delivery SHA-256: e6dddbcfe0bbb997e57a1d7fd1085ed04074db0acf8e5bb4bef459d755392102
@@ -155,7 +155,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer XT5 documents (PDF)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDC210099D0205&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt5-3p-fixed-htc-es-bottom-75c24ec093%3Anative-cb1b4a16f0060877b9c625f0-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt5-3p-fixed-htc-es-bottom-75c24ec093/native-cb1b4a16f0060877b9c625f0-pdf)
 - Redistribution: unknown
 - Original SHA-256: cb1b4a16f0060877b9c625f0f5f8effef4da7a08f1a6d14f65b16feab66d679e
@@ -166,7 +166,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1957&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDC210099D0205&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt5-3p-fixed-htc-es-bottom-75c24ec093%3Anative-cb1b4a16f0060877b9c625f0-pdf/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1957&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 - Delivery: original; PDF; 65966437 bytes
 - Delivery SHA-256: cb1b4a16f0060877b9c625f0f5f8effef4da7a08f1a6d14f65b16feab66d679e

@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1110
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1110&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-2000a-withdrawable-flat-terminals-fl-b188211e2e%3A7eb36e638a4a920cbf48/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e2-3-2000a-withdrawable-flat-terminals-fl-b188211e2e/7eb36e638a4a920cbf48)
 - Redistribution: unknown
 - Original SHA-256: 7eb36e638a4a920cbf48be0fcc5c438c5d551122d4890ed7cebfe55b7fe91a89
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:54:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1110&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-2000a-withdrawable-flat-terminals-fl-b188211e2e%3A7eb36e638a4a920cbf48/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1110&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-2000a-withdrawable-flat-terminals-fl-b188211e2e%3A7eb36e638a4a920cbf48/download?source=1)
 - Delivery: original; PDF; 5262568 bytes
 - Delivery SHA-256: 7eb36e638a4a920cbf48be0fcc5c438c5d551122d4890ed7cebfe55b7fe91a89
 

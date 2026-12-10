@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.deepseaelectronics.com/genset/expansion-modules/dse2131/downloads/3d-models/1343)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dse2131%3Anative-9b851d791ef0a34e0e372b62-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/deep-sea-electronics-article-dse2131/native-9b851d791ef0a34e0e372b62-zip)
 - Redistribution: unknown
 - Original SHA-256: 9b851d791ef0a34e0e372b62602c06689c8acbca49344d3db69cc0d579594d48
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Deep Sea Electronics
 - [Hosting evidence](https://www.deepseaelectronics.com/genset/expansion-modules/dse2131)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.deepseaelectronics.com/genset/expansion-modules/dse2131/downloads/3d-models/1343)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dse2131%3Anative-9b851d791ef0a34e0e372b62-zip/download?source=1)
 - [Rights evidence](https://www.deepseaelectronics.com/genset/expansion-modules/dse2131)
 - Delivery: original; ZIP; 344345 bytes
 - Delivery SHA-256: 9b851d791ef0a34e0e372b62602c06689c8acbca49344d3db69cc0d579594d48

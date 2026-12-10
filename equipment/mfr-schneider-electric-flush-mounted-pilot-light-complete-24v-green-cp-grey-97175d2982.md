@@ -36,9 +36,9 @@ Use the manufacturer configuration named FLUSH MOUNTED Pilot light, complete, 24
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: FLUSH MOUNTED Pilot light, complete, 24V, Green CP GREY ([source](https://www.se.com/us/en/download/document/MCADID0002197_3D-CAD/))
-- Source document: MCADID0002197\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002197_2D-front.dxf&p_Doc_Ref=MCADID0002197_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002197\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002197_3D-simplified.stp&p_Doc_Ref=MCADID0002197_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 41.3 × 54.4 × 36.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002197_3D-simplified.stp&p_Doc_Ref=MCADID0002197_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002197\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-pilot-light-complete-24v-green-cp-grey-97175d2982%3Ase-72ef0048629df723ec3a/download?source=1))
+- Source document: MCADID0002197\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-pilot-light-complete-24v-green-cp-grey-97175d2982%3Ase-9549b0449011f7fccf57/download?source=1))
+- Source-model envelope: 41.3 × 54.4 × 36.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-pilot-light-complete-24v-green-cp-grey-97175d2982%3Ase-9549b0449011f7fccf57/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002197_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002197_2D-front.dxf&p_Doc_Ref=MCADID0002197_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-pilot-light-complete-24v-green-cp-grey-97175d2982%3Ase-72ef0048629df723ec3a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-pilot-light-complete-24v-green-cp-grey-97175d2982/se-72ef0048629df723ec3a)
 - Redistribution: unknown
 - Original SHA-256: 4603ede082dca141448065358563777dce6e1befe9a969406596565513cbf5e1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002197_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002197_2D-front.dxf&p_Doc_Ref=MCADID0002197_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-pilot-light-complete-24v-green-cp-grey-97175d2982%3Ase-72ef0048629df723ec3a/download?source=1)
 - Delivery: source-bundle; ZIP; 73987 bytes
 - Delivery SHA-256: e2fce4f1d2464eb9b25eaee72e1b2a07269417b3285ca503f3d06211f2b06763
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002197_3D-simplified.stp&p_Doc_Ref=MCADID0002197_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-pilot-light-complete-24v-green-cp-grey-97175d2982%3Ase-9549b0449011f7fccf57/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-pilot-light-complete-24v-green-cp-grey-97175d2982/se-9549b0449011f7fccf57)
 - Redistribution: unknown
 - Original SHA-256: 9afac496edf04518b91afca35ed2eaf5728e047b9d489cbf14979873efdd9463
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002197_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002197_3D-simplified.stp&p_Doc_Ref=MCADID0002197_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-pilot-light-complete-24v-green-cp-grey-97175d2982%3Ase-9549b0449011f7fccf57/download?source=1)
 - Delivery: source-bundle; ZIP; 821451 bytes
 - Delivery SHA-256: da1a2e168a7196195d603564490903bdcd009290f2a7a8fc3e1430b74a2b948e
 

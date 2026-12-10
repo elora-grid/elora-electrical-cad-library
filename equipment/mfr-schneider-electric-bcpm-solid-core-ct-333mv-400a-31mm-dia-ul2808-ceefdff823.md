@@ -36,9 +36,9 @@ Use the manufacturer configuration named BCPM Solid core CT 333mV 400A 31mm Dia 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BCPM Solid core CT 333mV 400A 31mm Dia UL2808 ([source](https://www.se.com/us/en/download/document/METSECTLV31040U_3D-CAD/))
-- Source document: METSECTLV31040U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTLV31040U_2D-front.dxf&p_Doc_Ref=METSECTLV31040U_3D-CAD&p_enDocType=CAD))
-- Source document: METSECTLV31040U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTLV31040U_3D-simplified.stp&p_Doc_Ref=METSECTLV31040U_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 67.8 × 110.3 × 20.9 mm ([source](https://download.se.com/files?p_File_Name=METSECTLV31040U_3D-simplified.stp&p_Doc_Ref=METSECTLV31040U_3D-CAD&p_enDocType=CAD))
+- Source document: METSECTLV31040U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-400a-31mm-dia-ul2808-ceefdff823%3Ase-4e50f4997ef7efe770ff/download?source=1))
+- Source document: METSECTLV31040U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-400a-31mm-dia-ul2808-ceefdff823%3Ase-52944a32b03099ca1609/download?source=1))
+- Source-model envelope: 67.8 × 110.3 × 20.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-400a-31mm-dia-ul2808-ceefdff823%3Ase-52944a32b03099ca1609/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSECTLV31040U_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTLV31040U_2D-front.dxf&p_Doc_Ref=METSECTLV31040U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-400a-31mm-dia-ul2808-ceefdff823%3Ase-4e50f4997ef7efe770ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bcpm-solid-core-ct-333mv-400a-31mm-dia-ul2808-ceefdff823/se-4e50f4997ef7efe770ff)
 - Redistribution: unknown
 - Original SHA-256: 739ec8426e2812ab610b0e96e31a75a7b02a123bfdf3cac0e073c308186e48cc
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTLV31040U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTLV31040U_2D-front.dxf&p_Doc_Ref=METSECTLV31040U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-400a-31mm-dia-ul2808-ceefdff823%3Ase-4e50f4997ef7efe770ff/download?source=1)
 - Delivery: original; DXF; 34776 bytes
 - Delivery SHA-256: 739ec8426e2812ab610b0e96e31a75a7b02a123bfdf3cac0e073c308186e48cc
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTLV31040U_3D-simplified.stp&p_Doc_Ref=METSECTLV31040U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-400a-31mm-dia-ul2808-ceefdff823%3Ase-52944a32b03099ca1609/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bcpm-solid-core-ct-333mv-400a-31mm-dia-ul2808-ceefdff823/se-52944a32b03099ca1609)
 - Redistribution: unknown
 - Original SHA-256: 15bbf93848f8b0ef508e20625c3e9290eb7024a485f0eecf58a408ac780caeb8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTLV31040U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTLV31040U_3D-simplified.stp&p_Doc_Ref=METSECTLV31040U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-400a-31mm-dia-ul2808-ceefdff823%3Ase-52944a32b03099ca1609/download?source=1)
 - Delivery: source-bundle; ZIP; 41710 bytes
 - Delivery SHA-256: 7158fb5aaba428482aeb0f06d18db6dfa5d68622d6946907f3f0eceea531bc56
 

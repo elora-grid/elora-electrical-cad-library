@@ -1,0 +1,2791 @@
+{
+  "schemaVersion": 1,
+  "category": "protection",
+  "page": 13,
+  "entries": [
+    {
+      "id": "obo-bettermann-article-5218888",
+      "name": "5218888 — Roof cable holder for flat roofs, with raised cable bracket",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218888",
+      "recordPath": "equipment/obo-bettermann-article-5218888.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218888.json"
+    },
+    {
+      "id": "dehn-article-102050",
+      "name": "102050 — ULP KS D370 SW",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-102050",
+      "recordPath": "equipment/dehn-article-102050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-102050.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-upc-75-1-25",
+      "name": "UPC.75/1.25 — Universal Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-upc-75-1-25",
+      "recordPath": "equipment/harger-lightning-grounding-article-upc-75-1-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-upc-75-1-25.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218977",
+      "name": "5218977 — Roof conductor holder for flat roofs, with raised cable bracket",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218977",
+      "recordPath": "equipment/obo-bettermann-article-5218977.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218977.json"
+    },
+    {
+      "id": "dehn-article-102060",
+      "name": "102060 — ULP KS D280 SW",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-102060",
+      "recordPath": "equipment/dehn-article-102060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-102060.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-upc8c",
+      "name": "UPC8C — Universal Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-upc8c",
+      "recordPath": "equipment/harger-lightning-grounding-article-upc8c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-upc8c.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218886",
+      "name": "5218886 — Mesh cable tray adapter for roof conductor holder",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218886",
+      "recordPath": "equipment/obo-bettermann-article-5218886.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218886.json"
+    },
+    {
+      "id": "dehn-article-102075",
+      "name": "102075 — BES 8.5KG KT10 16 D240 SET",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-102075",
+      "recordPath": "equipment/dehn-article-102075.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-102075.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218999",
+      "name": "5218999 — Roof conductor holder, for plastic film roofs",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218999",
+      "recordPath": "equipment/obo-bettermann-article-5218999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218999.json"
+    },
+    {
+      "id": "dehn-article-102340",
+      "name": "102340 — BES 17KG KT16 ULP D337 SET",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-102340",
+      "recordPath": "equipment/dehn-article-102340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-102340.json"
+    },
+    {
+      "id": "obo-bettermann-article-5230527",
+      "name": "5230527 — Rod holder, 20 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5230527",
+      "recordPath": "equipment/obo-bettermann-article-5230527.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5230527.json"
+    },
+    {
+      "id": "dehn-article-103019",
+      "name": "103019 — TBM 19.35M FP565 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103019",
+      "recordPath": "equipment/dehn-article-103019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103019.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-wave-ss0s",
+      "name": "Siren Stations — WAVE-SS0S",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-wave-ss0s",
+      "recordPath": "equipment/harger-lightning-grounding-article-wave-ss0s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-wave-ss0s.json"
+    },
+    {
+      "id": "obo-bettermann-article-5400155",
+      "name": "5400155 — Air-termination/earth entry rod, rounded-off on both ends FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5400155",
+      "recordPath": "equipment/obo-bettermann-article-5400155.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5400155.json"
+    },
+    {
+      "id": "dehn-article-103022",
+      "name": "103022 — TBM 22.35M FP565 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103022",
+      "recordPath": "equipment/dehn-article-103022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103022.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-wave-tr01",
+      "name": "WAVE-TR01 — Wave Transmitter Controller",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-wave-tr01",
+      "recordPath": "equipment/harger-lightning-grounding-article-wave-tr01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-wave-tr01.json"
+    },
+    {
+      "id": "obo-bettermann-article-5400627",
+      "name": "5400627 — Air-termination/earth entry rod, rounded-off on both ends CU",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5400627",
+      "recordPath": "equipment/obo-bettermann-article-5400627.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5400627.json"
+    },
+    {
+      "id": "dehn-article-103025",
+      "name": "103025 — TBM 24.85M FP565 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103025",
+      "recordPath": "equipment/dehn-article-103025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103025.json"
+    },
+    {
+      "id": "obo-bettermann-article-5400810",
+      "name": "5400810 — 10 m air-termination rod with 6-legged air-termination rod stand",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5400810",
+      "recordPath": "equipment/obo-bettermann-article-5400810.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5400810.json"
+    },
+    {
+      "id": "dehn-article-103030",
+      "name": "103030 — Type KöFU I — KÖFU I TBM FP400",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103030",
+      "recordPath": "equipment/dehn-article-103030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103030.json"
+    },
+    {
+      "id": "obo-bettermann-article-5400812",
+      "name": "5400812 — 12 m air-termination rod with 6-legged air-termination rod stand",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5400812",
+      "recordPath": "equipment/obo-bettermann-article-5400812.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5400812.json"
+    },
+    {
+      "id": "dehn-article-103013",
+      "name": "103013 — TBM 13.35M FP400 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103013",
+      "recordPath": "equipment/dehn-article-103013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103013.json"
+    },
+    {
+      "id": "obo-bettermann-article-5400814",
+      "name": "5400814 — 14 m air-termination rod with 8-legged air-termination rod stand",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5400814",
+      "recordPath": "equipment/obo-bettermann-article-5400814.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5400814.json"
+    },
+    {
+      "id": "a-n-wallis-article-ja-506",
+      "name": "Square Tape Clamps — JA 506",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ja-506",
+      "recordPath": "equipment/a-n-wallis-article-ja-506.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ja-506.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218997",
+      "name": "5218997 — Roof conductor holder for flat roofs",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218997",
+      "recordPath": "equipment/obo-bettermann-article-5218997.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218997.json"
+    },
+    {
+      "id": "obo-bettermann-article-5400817",
+      "name": "5400817 — 19 m air-termination rod with 12-legged air-termination rod stand",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5400817",
+      "recordPath": "equipment/obo-bettermann-article-5400817.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5400817.json"
+    },
+    {
+      "id": "dehn-article-103040",
+      "name": "103040 — AKO TBM FP400 — Foundation Basket for On-site Concrete Foundations, Small design",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103040",
+      "recordPath": "equipment/dehn-article-103040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103040.json"
+    },
+    {
+      "id": "obo-bettermann-article-5401950",
+      "name": "5401950 — Angled air-termination rod for PV frames",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5401950",
+      "recordPath": "equipment/obo-bettermann-article-5401950.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5401950.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-253",
+      "name": "Square Tape Clamps — JG 253",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-253",
+      "recordPath": "equipment/a-n-wallis-article-jg-253.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-253.json"
+    },
+    {
+      "id": "dehn-article-103121",
+      "name": "103121 — TBM 6M SCFU STTZN AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103121",
+      "recordPath": "equipment/dehn-article-103121.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103121.json"
+    },
+    {
+      "id": "obo-bettermann-article-5401970",
+      "name": "5401970 — Air-termination rod for FangFix-Junior",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5401970",
+      "recordPath": "equipment/obo-bettermann-article-5401970.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5401970.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-254",
+      "name": "JG 254 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-254",
+      "recordPath": "equipment/a-n-wallis-article-jg-254.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-254.json"
+    },
+    {
+      "id": "dehn-article-103122",
+      "name": "103122 — TBM 7M SCFU STTZN AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103122",
+      "recordPath": "equipment/dehn-article-103122.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103122.json"
+    },
+    {
+      "id": "obo-bettermann-article-5402891",
+      "name": "5402891 — Stand 6.9 kg with female thread",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5402891",
+      "recordPath": "equipment/obo-bettermann-article-5402891.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5402891.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-256",
+      "name": "JG 256 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-256",
+      "recordPath": "equipment/a-n-wallis-article-jg-256.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-256.json"
+    },
+    {
+      "id": "dehn-article-103123",
+      "name": "103123 — TBM 8M SCFU STTZN AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103123",
+      "recordPath": "equipment/dehn-article-103123.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103123.json"
+    },
+    {
+      "id": "obo-bettermann-article-5402958",
+      "name": "5402958 — Concrete base min. 16 kg with female thread",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5402958",
+      "recordPath": "equipment/obo-bettermann-article-5402958.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5402958.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-302",
+      "name": "JG 302 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-302",
+      "recordPath": "equipment/a-n-wallis-article-jg-302.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-302.json"
+    },
+    {
+      "id": "dehn-article-103016",
+      "name": "103016 — TBM 16.35M FP400 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103016",
+      "recordPath": "equipment/dehn-article-103016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103016.json"
+    },
+    {
+      "id": "dehn-article-103041",
+      "name": "103041 — AKO TBM FP565 — Foundation Basket for On-site Concrete Foundations, Large design",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103041",
+      "recordPath": "equipment/dehn-article-103041.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103041.json"
+    },
+    {
+      "id": "dehn-article-103031",
+      "name": "103031 — Type KöFU II — KÖFU II TBM FP565",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103031",
+      "recordPath": "equipment/dehn-article-103031.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103031.json"
+    },
+    {
+      "id": "dehn-article-103124",
+      "name": "103124 — TBM 9M SCFU STTZN AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103124",
+      "recordPath": "equipment/dehn-article-103124.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103124.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-305",
+      "name": "JG 305 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-305",
+      "recordPath": "equipment/a-n-wallis-article-jg-305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-305.json"
+    },
+    {
+      "id": "dehn-article-103125",
+      "name": "103125 — TBM 10M SCFU STTZN AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103125",
+      "recordPath": "equipment/dehn-article-103125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103125.json"
+    },
+    {
+      "id": "dehn-article-103126",
+      "name": "103126 — TBM 11M SCFU STTZN AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103126",
+      "recordPath": "equipment/dehn-article-103126.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103126.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-313",
+      "name": "JG 313 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-313",
+      "recordPath": "equipment/a-n-wallis-article-jg-313.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-313.json"
+    },
+    {
+      "id": "dehn-article-103210",
+      "name": "103210 — FS 16 10 1500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103210",
+      "recordPath": "equipment/dehn-article-103210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103210.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-316",
+      "name": "JG 316 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-316",
+      "recordPath": "equipment/a-n-wallis-article-jg-316.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-316.json"
+    },
+    {
+      "id": "dehn-article-103211",
+      "name": "103211 — FS M16 10 1500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103211",
+      "recordPath": "equipment/dehn-article-103211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103211.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-383",
+      "name": "JG 383 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-383",
+      "recordPath": "equipment/a-n-wallis-article-jg-383.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-383.json"
+    },
+    {
+      "id": "dehn-article-103220",
+      "name": "103220 — FS 16 10 2000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103220",
+      "recordPath": "equipment/dehn-article-103220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103220.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-386",
+      "name": "JG 386 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-386",
+      "recordPath": "equipment/a-n-wallis-article-jg-386.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-386.json"
+    },
+    {
+      "id": "dehn-article-103221",
+      "name": "103221 — FS M16 10 2000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103221",
+      "recordPath": "equipment/dehn-article-103221.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103221.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403117",
+      "name": "5403117 — Concrete base for FangFix system, min. 10 kg",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403117",
+      "recordPath": "equipment/obo-bettermann-article-5403117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403117.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-403",
+      "name": "JG 403 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-403",
+      "recordPath": "equipment/a-n-wallis-article-jg-403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-403.json"
+    },
+    {
+      "id": "dehn-article-103230",
+      "name": "103230 — FS 16 10 2500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103230",
+      "recordPath": "equipment/dehn-article-103230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103230.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-404",
+      "name": "JG 404 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-404",
+      "recordPath": "equipment/a-n-wallis-article-jg-404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-404.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403103",
+      "name": "5403103 — Stand for FangFix system, min. 10 kg",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403103",
+      "recordPath": "equipment/obo-bettermann-article-5403103.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403103.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403124",
+      "name": "5403124 — Base for FangFix system 10 kg",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403124",
+      "recordPath": "equipment/obo-bettermann-article-5403124.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403124.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-405",
+      "name": "JG 405 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-405",
+      "recordPath": "equipment/a-n-wallis-article-jg-405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-405.json"
+    },
+    {
+      "id": "dehn-article-103231",
+      "name": "103231 — FS M16 10 2500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103231",
+      "recordPath": "equipment/dehn-article-103231.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103231.json"
+    },
+    {
+      "id": "dehn-article-103240",
+      "name": "103240 — FS 16 10 3000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103240",
+      "recordPath": "equipment/dehn-article-103240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103240.json"
+    },
+    {
+      "id": "dehn-article-103241",
+      "name": "103241 — FS M16 10 3000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103241",
+      "recordPath": "equipment/dehn-article-103241.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103241.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403227",
+      "name": "5403227 — Concrete base for FangFix system, min. 16 kg",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403227",
+      "recordPath": "equipment/obo-bettermann-article-5403227.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403227.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-503",
+      "name": "JG 503 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-503",
+      "recordPath": "equipment/a-n-wallis-article-jg-503.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-503.json"
+    },
+    {
+      "id": "dehn-article-103250",
+      "name": "103250 — FS 16 10 3500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103250",
+      "recordPath": "equipment/dehn-article-103250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103250.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403308",
+      "name": "5403308 — Stand for FangFix Junior system",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403308",
+      "recordPath": "equipment/obo-bettermann-article-5403308.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403308.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-504",
+      "name": "JG 504 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-504",
+      "recordPath": "equipment/a-n-wallis-article-jg-504.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-504.json"
+    },
+    {
+      "id": "dehn-article-103251",
+      "name": "103251 — FS M16 10 3500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103251",
+      "recordPath": "equipment/dehn-article-103251.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103251.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403324",
+      "name": "5403324 — Base for FangFix Junior",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403324",
+      "recordPath": "equipment/obo-bettermann-article-5403324.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403324.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-506",
+      "name": "JG 506 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-506",
+      "recordPath": "equipment/a-n-wallis-article-jg-506.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-506.json"
+    },
+    {
+      "id": "dehn-article-103260",
+      "name": "103260 — FS 16 10 4000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103260",
+      "recordPath": "equipment/dehn-article-103260.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103260.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403335",
+      "name": "5403335 — Air-termination rod holder for sloping roof",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403335",
+      "recordPath": "equipment/obo-bettermann-article-5403335.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403335.json"
+    },
+    {
+      "id": "dehn-article-103261",
+      "name": "103261 — FS M16 10 4000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103261",
+      "recordPath": "equipment/dehn-article-103261.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103261.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403336",
+      "name": "5403336 — Air-termination rod fastening for metal roofs",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403336",
+      "recordPath": "equipment/obo-bettermann-article-5403336.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403336.json"
+    },
+    {
+      "id": "dehn-article-103280",
+      "name": "103280 — FS 16 10 5000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103280",
+      "recordPath": "equipment/dehn-article-103280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103280.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403337",
+      "name": "5403337 — Air-termination rod fastening for Kalzip metal roofs",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403337",
+      "recordPath": "equipment/obo-bettermann-article-5403337.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403337.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403219",
+      "name": "5403219 — Terminal for FangFix system",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403219",
+      "recordPath": "equipment/obo-bettermann-article-5403219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403219.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403352",
+      "name": "5403352 — Air-termination rod set 1.5 m",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403352",
+      "recordPath": "equipment/obo-bettermann-article-5403352.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403352.json"
+    },
+    {
+      "id": "dehn-article-103410",
+      "name": "103410 — RFS 16 10 1500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103410",
+      "recordPath": "equipment/dehn-article-103410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103410.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403354",
+      "name": "5403354 — Air-termination rod set 2 m",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403354",
+      "recordPath": "equipment/obo-bettermann-article-5403354.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403354.json"
+    },
+    {
+      "id": "dehn-article-103417",
+      "name": "103417 — RFS 16 10 1500 CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103417",
+      "recordPath": "equipment/dehn-article-103417.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103417.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403356",
+      "name": "5403356 — Air-termination rod set 3 m",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403356",
+      "recordPath": "equipment/obo-bettermann-article-5403356.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403356.json"
+    },
+    {
+      "id": "dehn-article-103420",
+      "name": "103420 — RFS 16 10 2000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103420",
+      "recordPath": "equipment/dehn-article-103420.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103420.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403358",
+      "name": "5403358 — Air-termination rod set 4 m",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403358",
+      "recordPath": "equipment/obo-bettermann-article-5403358.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403358.json"
+    },
+    {
+      "id": "dehn-article-103429",
+      "name": "103429 — RFS 16 10 2000 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103429",
+      "recordPath": "equipment/dehn-article-103429.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103429.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403391",
+      "name": "5403391 — UniBase 6 universal stand",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403391",
+      "recordPath": "equipment/obo-bettermann-article-5403391.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403391.json"
+    },
+    {
+      "id": "dehn-article-103430",
+      "name": "103430 — RFS 16 10 2500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103430",
+      "recordPath": "equipment/dehn-article-103430.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103430.json"
+    },
+    {
+      "id": "dehn-article-103439",
+      "name": "103439 — RFS 16 10 2500 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103439",
+      "recordPath": "equipment/dehn-article-103439.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103439.json"
+    },
+    {
+      "id": "dehn-article-103440",
+      "name": "103440 — RFS 16 10 3000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103440",
+      "recordPath": "equipment/dehn-article-103440.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103440.json"
+    },
+    {
+      "id": "dehn-article-103419",
+      "name": "103419 — RFS 16 10 1500 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103419",
+      "recordPath": "equipment/dehn-article-103419.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103419.json"
+    },
+    {
+      "id": "obo-bettermann-article-5405068",
+      "name": "5405068 — Air-termination tip",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5405068",
+      "recordPath": "equipment/obo-bettermann-article-5405068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5405068.json"
+    },
+    {
+      "id": "obo-bettermann-article-5405769",
+      "name": "5405769 — Mushroom-shaped air-termination with connectors",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5405769",
+      "recordPath": "equipment/obo-bettermann-article-5405769.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5405769.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403238",
+      "name": "5403238 — Base for FangFix system 16 kg for mounting the isFang tripod",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403238",
+      "recordPath": "equipment/obo-bettermann-article-5403238.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403238.json"
+    },
+    {
+      "id": "dehn-article-103449",
+      "name": "103449 — RFS 16 10 3000 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103449",
+      "recordPath": "equipment/dehn-article-103449.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103449.json"
+    },
+    {
+      "id": "dehn-article-103450",
+      "name": "103450 — RFS 16 10 3500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103450",
+      "recordPath": "equipment/dehn-article-103450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103450.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408028",
+      "name": "5408028 — Connection plate for two isCon® conductors",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408028",
+      "recordPath": "equipment/obo-bettermann-article-5408028.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408028.json"
+    },
+    {
+      "id": "dehn-article-103460",
+      "name": "103460 — RFS 16 10 4000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103460",
+      "recordPath": "equipment/dehn-article-103460.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103460.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408058",
+      "name": "5408058 — isCon® information panel",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408058",
+      "recordPath": "equipment/obo-bettermann-article-5408058.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408058.json"
+    },
+    {
+      "id": "dehn-article-103480",
+      "name": "103480 — RFS 16 10 5000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-103480",
+      "recordPath": "equipment/dehn-article-103480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-103480.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408059",
+      "name": "5408059 — isCon® information panel EN",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408059",
+      "recordPath": "equipment/obo-bettermann-article-5408059.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408059.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403235",
+      "name": "5403235 — Base for FangFix system 16 kg",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403235",
+      "recordPath": "equipment/obo-bettermann-article-5403235.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403235.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408101",
+      "name": "5408101 — FangFix reducing sleeve",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408101",
+      "recordPath": "equipment/obo-bettermann-article-5408101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408101.json"
+    },
+    {
+      "id": "dehn-article-104150",
+      "name": "104150 — FS 16 1500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-104150",
+      "recordPath": "equipment/dehn-article-104150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-104150.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408245",
+      "name": "5408245 — DK connector",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408245",
+      "recordPath": "equipment/obo-bettermann-article-5408245.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408245.json"
+    },
+    {
+      "id": "dehn-article-104200",
+      "name": "104200 — FS 16 2000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-104200",
+      "recordPath": "equipment/dehn-article-104200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-104200.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408458",
+      "name": "5408458 — Air-termination tip",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408458",
+      "recordPath": "equipment/obo-bettermann-article-5408458.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408458.json"
+    },
+    {
+      "id": "dehn-article-104600",
+      "name": "104600 — FS 16 6000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-104600",
+      "recordPath": "equipment/dehn-article-104600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-104600.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408504",
+      "name": "5408504 — Connection joint",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408504",
+      "recordPath": "equipment/obo-bettermann-article-5408504.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408504.json"
+    },
+    {
+      "id": "dehn-article-105140",
+      "name": "105140 — WB D40 WA V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105140",
+      "recordPath": "equipment/dehn-article-105140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105140.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408557",
+      "name": "5408557 — Extension",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408557",
+      "recordPath": "equipment/obo-bettermann-article-5408557.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408557.json"
+    },
+    {
+      "id": "dehn-article-104250",
+      "name": "104250 — FS 16 2500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-104250",
+      "recordPath": "equipment/dehn-article-104250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-104250.json"
+    },
+    {
+      "id": "dehn-article-104300",
+      "name": "104300 — FS 16 3000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-104300",
+      "recordPath": "equipment/dehn-article-104300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-104300.json"
+    },
+    {
+      "id": "dehn-article-105162",
+      "name": "105162 — Railing clamp with spacer",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105162",
+      "recordPath": "equipment/dehn-article-105162.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105162.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408849",
+      "name": "5408849 — Adjustable insulating beam − pipe",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408849",
+      "recordPath": "equipment/obo-bettermann-article-5408849.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408849.json"
+    },
+    {
+      "id": "dehn-article-105163",
+      "name": "105163 — Fixing clamp with tensioning strap and spacer",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105163",
+      "recordPath": "equipment/dehn-article-105163.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105163.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408852",
+      "name": "5408852 — Adjustable insulating beam − wall",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408852",
+      "recordPath": "equipment/obo-bettermann-article-5408852.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408852.json"
+    },
+    {
+      "id": "dehn-article-105170",
+      "name": "105170 — FS D40 16 10 4000 KSV AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105170",
+      "recordPath": "equipment/dehn-article-105170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105170.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408026",
+      "name": "5408026 — Connection plate for one isCon® cable",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408026",
+      "recordPath": "equipment/obo-bettermann-article-5408026.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408026.json"
+    },
+    {
+      "id": "dehn-article-105171",
+      "name": "105171 — FS D40 16 10 5000 KSV AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105171",
+      "recordPath": "equipment/dehn-article-105171.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105171.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408949",
+      "name": "5408949 — isFang support for installation on insulated air-termination rod",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408949",
+      "recordPath": "equipment/obo-bettermann-article-5408949.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408949.json"
+    },
+    {
+      "id": "dehn-article-105172",
+      "name": "105172 — FS D40 16 10 6000 KSV AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105172",
+      "recordPath": "equipment/dehn-article-105172.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105172.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408950",
+      "name": "5408950 — isFang support for wall mounting, 80 mm spacing",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408950",
+      "recordPath": "equipment/obo-bettermann-article-5408950.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408950.json"
+    },
+    {
+      "id": "dehn-article-105173",
+      "name": "105173 — FS D40 16 10 7000 KSV AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105173",
+      "recordPath": "equipment/dehn-article-105173.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105173.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408952",
+      "name": "5408952 — isFang support for wall mounting, 30 mm spacing",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408952",
+      "recordPath": "equipment/obo-bettermann-article-5408952.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408952.json"
+    },
+    {
+      "id": "dehn-article-105174",
+      "name": "105174 — FS D40 16 10 8000 KSV AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105174",
+      "recordPath": "equipment/dehn-article-105174.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105174.json"
+    },
+    {
+      "id": "dehn-article-105160",
+      "name": "105160 — BSC D40.50 SB50.300 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105160",
+      "recordPath": "equipment/dehn-article-105160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105160.json"
+    },
+    {
+      "id": "dehn-article-105175",
+      "name": "105175 — FS D40 22 16 10 4500 KSV AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105175",
+      "recordPath": "equipment/dehn-article-105175.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105175.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408956",
+      "name": "5408956 — isFang support for pipe mounting, ø 50−300 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408956",
+      "recordPath": "equipment/obo-bettermann-article-5408956.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408956.json"
+    },
+    {
+      "id": "dehn-article-105176",
+      "name": "105176 — FS D40 22 16 10 5500 KSV AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105176",
+      "recordPath": "equipment/dehn-article-105176.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105176.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408958",
+      "name": "5408958 — isFang support for pipe mounting, ø 40−50 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408958",
+      "recordPath": "equipment/obo-bettermann-article-5408958.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408958.json"
+    },
+    {
+      "id": "dehn-article-105177",
+      "name": "105177 — FS D40 22 16 10 6500 KSV AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105177",
+      "recordPath": "equipment/dehn-article-105177.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105177.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408960",
+      "name": "5408960 — isFang support for pipe mounting, ø 50−60 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408960",
+      "recordPath": "equipment/obo-bettermann-article-5408960.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408960.json"
+    },
+    {
+      "id": "dehn-article-105178",
+      "name": "105178 — FS D40 22 16 10 7500 KSV AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105178",
+      "recordPath": "equipment/dehn-article-105178.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105178.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408964",
+      "name": "5408964 — isFang support for corner pipe mounting, 50 x 50 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408964",
+      "recordPath": "equipment/obo-bettermann-article-5408964.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408964.json"
+    },
+    {
+      "id": "dehn-article-105179",
+      "name": "105179 — FS D40 22 16 10 8500 KSV AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105179",
+      "recordPath": "equipment/dehn-article-105179.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105179.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408976",
+      "name": "5408976 — Insulated lightning protection set, 3-corner fastening",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408976",
+      "recordPath": "equipment/obo-bettermann-article-5408976.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408976.json"
+    },
+    {
+      "id": "dehn-article-105185",
+      "name": "105185 — FS T D40 1500 5200 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105185",
+      "recordPath": "equipment/dehn-article-105185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105185.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408978",
+      "name": "5408978 — Insulated lightning protection set, V fastening",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408978",
+      "recordPath": "equipment/obo-bettermann-article-5408978.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408978.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408630",
+      "name": "5408630 — Articulated connector",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408630",
+      "recordPath": "equipment/obo-bettermann-article-5408630.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408630.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408980",
+      "name": "5408980 — Insulated lightning protection set, IR fastening",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408980",
+      "recordPath": "equipment/obo-bettermann-article-5408980.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408980.json"
+    },
+    {
+      "id": "dehn-article-105186",
+      "name": "105186 — FS T D50 1600 6500 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105186",
+      "recordPath": "equipment/dehn-article-105186.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105186.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408982",
+      "name": "5408982 — Insulated lightning protection set, VRS fastening",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408982",
+      "recordPath": "equipment/obo-bettermann-article-5408982.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408982.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-35",
+      "name": "EBC 35 — Inspection Housing Earth Bars (for Heavy Duty Earth Inspection Housings)",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-35",
+      "recordPath": "equipment/a-n-wallis-article-ebc-35.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-35.json"
+    },
+    {
+      "id": "dehn-article-105190",
+      "name": "105190 — FS D40 16 10 4000 KSV V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105190",
+      "recordPath": "equipment/dehn-article-105190.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105190.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408984",
+      "name": "5408984 — Fastening plate",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408984",
+      "recordPath": "equipment/obo-bettermann-article-5408984.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408984.json"
+    },
+    {
+      "id": "dehn-article-105191",
+      "name": "105191 — FS D40 16 10 5000 KSV V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105191",
+      "recordPath": "equipment/dehn-article-105191.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105191.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408986",
+      "name": "5408986 — Wall connection, angled",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408986",
+      "recordPath": "equipment/obo-bettermann-article-5408986.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408986.json"
+    },
+    {
+      "id": "dehn-article-105192",
+      "name": "105192 — FS D40 16 10 6000 KSV V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105192",
+      "recordPath": "equipment/dehn-article-105192.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105192.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408988",
+      "name": "5408988 — Fastening bolts",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408988",
+      "recordPath": "equipment/obo-bettermann-article-5408988.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408988.json"
+    },
+    {
+      "id": "dehn-article-105193",
+      "name": "105193 — FS D40 16 10 7000 KSV V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105193",
+      "recordPath": "equipment/dehn-article-105193.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105193.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408990",
+      "name": "5408990 — Holder, V support",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408990",
+      "recordPath": "equipment/obo-bettermann-article-5408990.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408990.json"
+    },
+    {
+      "id": "dehn-article-105194",
+      "name": "105194 — FS D40 16 10 8000 KSV V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105194",
+      "recordPath": "equipment/dehn-article-105194.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105194.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408992",
+      "name": "5408992 — Fold fastening",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408992",
+      "recordPath": "equipment/obo-bettermann-article-5408992.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408992.json"
+    },
+    {
+      "id": "dehn-article-105195",
+      "name": "105195 — FS D40 22 16 10 4500 KSV V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105195",
+      "recordPath": "equipment/dehn-article-105195.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105195.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408994",
+      "name": "5408994 — Pipe fastening",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408994",
+      "recordPath": "equipment/obo-bettermann-article-5408994.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408994.json"
+    },
+    {
+      "id": "dehn-article-105196",
+      "name": "105196 — FS D40 22 16 10 5500 KSV V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105196",
+      "recordPath": "equipment/dehn-article-105196.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105196.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408996",
+      "name": "5408996 — Multi adapter",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408996",
+      "recordPath": "equipment/obo-bettermann-article-5408996.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408996.json"
+    },
+    {
+      "id": "a-n-wallis-article-eml-603",
+      "name": "EML 603 — Solid Copper Lattice Mats",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-eml-603",
+      "recordPath": "equipment/a-n-wallis-article-eml-603.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-eml-603.json"
+    },
+    {
+      "id": "dehn-article-105197",
+      "name": "105197 — FS D40 22 16 10 6500 KSV V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105197",
+      "recordPath": "equipment/dehn-article-105197.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105197.json"
+    },
+    {
+      "id": "obo-bettermann-article-5014018",
+      "name": "5014018 — Spacer",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5014018",
+      "recordPath": "equipment/obo-bettermann-article-5014018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5014018.json"
+    },
+    {
+      "id": "a-n-wallis-article-eml-903",
+      "name": "EML 903 — Solid Copper Lattice Mats",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-eml-903",
+      "recordPath": "equipment/a-n-wallis-article-eml-903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-eml-903.json"
+    },
+    {
+      "id": "dehn-article-105198",
+      "name": "105198 — FS D40 22 16 10 7500 KSV V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105198",
+      "recordPath": "equipment/dehn-article-105198.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105198.json"
+    },
+    {
+      "id": "obo-bettermann-article-5018706",
+      "name": "5018706 — Stainless steel flat conductor A4",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5018706",
+      "recordPath": "equipment/obo-bettermann-article-5018706.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5018706.json"
+    },
+    {
+      "id": "a-n-wallis-article-eml-903-spc",
+      "name": "EML 903 SPC — Solid Copper Lattice Mats",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-eml-903-spc",
+      "recordPath": "equipment/a-n-wallis-article-eml-903-spc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-eml-903-spc.json"
+    },
+    {
+      "id": "dehn-article-105199",
+      "name": "105199 — Air-Termination Rods D40 — FS D40 22 16 10 8500 KSV V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105199",
+      "recordPath": "equipment/dehn-article-105199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105199.json"
+    },
+    {
+      "id": "obo-bettermann-article-5018730",
+      "name": "5018730 — Stainless steel flat conductor",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5018730",
+      "recordPath": "equipment/obo-bettermann-article-5018730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5018730.json"
+    },
+    {
+      "id": "a-n-wallis-article-erh-01w",
+      "name": "ERH 01W — Concrete Earth Inspection Housing",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erh-01w",
+      "recordPath": "equipment/a-n-wallis-article-erh-01w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erh-01w.json"
+    },
+    {
+      "id": "dehn-article-105200",
+      "name": "105200 — Hinged design, St/tZn",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105200",
+      "recordPath": "equipment/dehn-article-105200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105200.json"
+    },
+    {
+      "id": "obo-bettermann-article-5019342",
+      "name": "5019342 — Galvanised steel flat conductor for earth",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5019342",
+      "recordPath": "equipment/obo-bettermann-article-5019342.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5019342.json"
+    },
+    {
+      "id": "a-n-wallis-article-erh-02w",
+      "name": "ERH 02W — Concrete Earth Inspection Housing",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erh-02w",
+      "recordPath": "equipment/a-n-wallis-article-erh-02w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erh-02w.json"
+    },
+    {
+      "id": "dehn-article-105243",
+      "name": "105243 — Counter plate for supporting tube stands Ø50",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105243",
+      "recordPath": "equipment/dehn-article-105243.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105243.json"
+    },
+    {
+      "id": "obo-bettermann-article-5019344",
+      "name": "5019344 — Galvanised steel flat conductor for earth",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5019344",
+      "recordPath": "equipment/obo-bettermann-article-5019344.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5019344.json"
+    },
+    {
+      "id": "dehn-article-105244",
+      "name": "105244 — Supporting tube stand for GRP/Al supporting tubes and Ø40 air-termination rods",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105244",
+      "recordPath": "equipment/dehn-article-105244.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105244.json"
+    },
+    {
+      "id": "obo-bettermann-article-5019345",
+      "name": "5019345 — Flat conductor, galvanised steel",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5019345",
+      "recordPath": "equipment/obo-bettermann-article-5019345.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5019345.json"
+    },
+    {
+      "id": "a-n-wallis-article-erh-07w",
+      "name": "ERH 07W — Concrete Earth Inspection Housing",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erh-07w",
+      "recordPath": "equipment/a-n-wallis-article-erh-07w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erh-07w.json"
+    },
+    {
+      "id": "dehn-article-105260",
+      "name": "105260 — FS D40 16 10 4000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105260",
+      "recordPath": "equipment/dehn-article-105260.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105260.json"
+    },
+    {
+      "id": "obo-bettermann-article-5019347",
+      "name": "5019347 — Flat conductor, galvanised steel",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5019347",
+      "recordPath": "equipment/obo-bettermann-article-5019347.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5019347.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408910",
+      "name": "5408910 — isFang support for wall mounting, 200 mm spacing",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408910",
+      "recordPath": "equipment/obo-bettermann-article-5408910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408910.json"
+    },
+    {
+      "id": "obo-bettermann-article-5019355",
+      "name": "5019355 — Flat conductor, galvanised steel",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5019355",
+      "recordPath": "equipment/obo-bettermann-article-5019355.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5019355.json"
+    },
+    {
+      "id": "obo-bettermann-article-5019360",
+      "name": "5019360 — Flat conductor, galvanised steel — 5052 DIN 40X5",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5019360",
+      "recordPath": "equipment/obo-bettermann-article-5019360.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5019360.json"
+    },
+    {
+      "id": "obo-bettermann-article-5019350",
+      "name": "5019350 — Galvanised steel flat conductor for earth",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5019350",
+      "recordPath": "equipment/obo-bettermann-article-5019350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5019350.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021081",
+      "name": "5021081 — Round conductor, galvanised steel",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021081",
+      "recordPath": "equipment/obo-bettermann-article-5021081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021081.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408954",
+      "name": "5408954 — isFang support for wall mounting, 200–300 mm spacing",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408954",
+      "recordPath": "equipment/obo-bettermann-article-5408954.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408954.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021103",
+      "name": "5021103 — Round conductor, galvanised steel",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021103",
+      "recordPath": "equipment/obo-bettermann-article-5021103.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021103.json"
+    },
+    {
+      "id": "dehn-article-105342",
+      "name": "105342 — Wall mounting bracket for vertical mounting",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105342",
+      "recordPath": "equipment/dehn-article-105342.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105342.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021235",
+      "name": "5021235 — Round conductor, stainless steel A2, RD 8-V2A",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021235",
+      "recordPath": "equipment/obo-bettermann-article-5021235.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021235.json"
+    },
+    {
+      "id": "dehn-article-105188",
+      "name": "105188 — FS T D60 1800 8000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105188",
+      "recordPath": "equipment/dehn-article-105188.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105188.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021239",
+      "name": "5021239 — Round conductor, stainless steel A2, RD 10-V2A",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021239",
+      "recordPath": "equipment/obo-bettermann-article-5021239.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021239.json"
+    },
+    {
+      "id": "dehn-article-105348",
+      "name": "105348 — WB D40.50 SE WA110 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105348",
+      "recordPath": "equipment/dehn-article-105348.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105348.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021294",
+      "name": "5021294 — Round conductor, aluminium, RD 8-ALU-T",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021294",
+      "recordPath": "equipment/obo-bettermann-article-5021294.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021294.json"
+    },
+    {
+      "id": "dehn-article-105349",
+      "name": "105349 — WB D40.50 V700.1300 STTZN V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105349",
+      "recordPath": "equipment/dehn-article-105349.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105349.json"
+    },
+    {
+      "id": "dehn-article-105351",
+      "name": "105351 — Hinged design, St/tZn — DBS KB D40.50 RA620 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105351",
+      "recordPath": "equipment/dehn-article-105351.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105351.json"
+    },
+    {
+      "id": "dehn-article-105352",
+      "name": "105352 — Mast holder, heavy version — WB D40.100 SE WA150 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105352",
+      "recordPath": "equipment/dehn-article-105352.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105352.json"
+    },
+    {
+      "id": "dehn-article-105344",
+      "name": "105344 — WB D40.50 V150.200 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105344",
+      "recordPath": "equipment/dehn-article-105344.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105344.json"
+    },
+    {
+      "id": "dehn-article-105347",
+      "name": "105347 — WB D40.50 V230.400 STTZN V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105347",
+      "recordPath": "equipment/dehn-article-105347.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105347.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021484",
+      "name": "5021484 — Round conductor, copper — RD 8-CU 25",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021484",
+      "recordPath": "equipment/obo-bettermann-article-5021484.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021484.json"
+    },
+    {
+      "id": "dehn-article-105357",
+      "name": "105357 — Hinged design, St/tZn — DBS KB D40.50 RA220 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105357",
+      "recordPath": "equipment/dehn-article-105357.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105357.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021640",
+      "name": "5021640 — Round conductor, stainless steel A4",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021640",
+      "recordPath": "equipment/obo-bettermann-article-5021640.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021640.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021502",
+      "name": "5021502 — Round conductor, copper — RD 10-CU",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021502",
+      "recordPath": "equipment/obo-bettermann-article-5021502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021502.json"
+    },
+    {
+      "id": "dehn-article-105374",
+      "name": "105374 — Connection clamp — AS D40 KSV 6.10 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105374",
+      "recordPath": "equipment/dehn-article-105374.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105374.json"
+    },
+    {
+      "id": "dehn-article-105343",
+      "name": "105343 — Holder for air-termination rods D40 and DEHNcon-H with adjustment range",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105343",
+      "recordPath": "equipment/dehn-article-105343.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105343.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021644",
+      "name": "5021644 — Round conductor, stainless steel A4 — RD 8-V4A",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021644",
+      "recordPath": "equipment/obo-bettermann-article-5021644.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021644.json"
+    },
+    {
+      "id": "dehn-article-105354",
+      "name": "105354 — Railing clamp — BS D40.50 D48.60 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105354",
+      "recordPath": "equipment/dehn-article-105354.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105354.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021647",
+      "name": "5021647 — Round conductor, stainless steel A4 — RD 10-V4A",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021647",
+      "recordPath": "equipment/obo-bettermann-article-5021647.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021647.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021642",
+      "name": "5021642 — Round conductor, stainless steel A4 — RD 10-V4A",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021642",
+      "recordPath": "equipment/obo-bettermann-article-5021642.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021642.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021654",
+      "name": "5021654 — Copper cable",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021654",
+      "recordPath": "equipment/obo-bettermann-article-5021654.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021654.json"
+    },
+    {
+      "id": "dehn-article-105375",
+      "name": "105375 — Connection clamp — AS D50 KSV 6.10 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105375",
+      "recordPath": "equipment/dehn-article-105375.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105375.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021656",
+      "name": "5021656 — Copper cable Tin-plated",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021656",
+      "recordPath": "equipment/obo-bettermann-article-5021656.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021656.json"
+    },
+    {
+      "id": "dehn-article-105400",
+      "name": "105400 — Self-supporting air-termination rod — FS D40 16 10 4000 AL DBS KB STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105400",
+      "recordPath": "equipment/dehn-article-105400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105400.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021700",
+      "name": "5021700 — Aluminium bare stranded conductor 50 mm²",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021700",
+      "recordPath": "equipment/obo-bettermann-article-5021700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021700.json"
+    },
+    {
+      "id": "dehn-article-105450",
+      "name": "105450 — FS D40 22 16 10 4500 AL DBS KB STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105450",
+      "recordPath": "equipment/dehn-article-105450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105450.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021740",
+      "name": "5021740 — Wire end sleeve for aluminium cables 50 mm²",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021740",
+      "recordPath": "equipment/obo-bettermann-article-5021740.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021740.json"
+    },
+    {
+      "id": "dehn-article-105650",
+      "name": "105650 — FS D40 22 16 10 6500 AL DBS KB STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105650",
+      "recordPath": "equipment/dehn-article-105650.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105650.json"
+    },
+    {
+      "id": "obo-bettermann-article-5091683",
+      "name": "5091683 — Card reader PCS-CS..",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5091683",
+      "recordPath": "equipment/obo-bettermann-article-5091683.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5091683.json"
+    },
+    {
+      "id": "dehn-article-105500",
+      "name": "105500 — FS D40 16 10 5000 AL DBS KB STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105500",
+      "recordPath": "equipment/dehn-article-105500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105500.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207258",
+      "name": "5207258 — Bonding base",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207258",
+      "recordPath": "equipment/obo-bettermann-article-5207258.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207258.json"
+    },
+    {
+      "id": "dehn-article-105710",
+      "name": "105710 — FS T D40 1.5 5.2M AL DBS RA680 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105710",
+      "recordPath": "equipment/dehn-article-105710.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105710.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207266",
+      "name": "5207266 — Bonding base including industrial bonding pad",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207266",
+      "recordPath": "equipment/obo-bettermann-article-5207266.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207266.json"
+    },
+    {
+      "id": "a-n-wallis-article-bim-253",
+      "name": "BIM 253 — Bimetallic Connectors",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-bim-253",
+      "recordPath": "equipment/a-n-wallis-article-bim-253.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-bim-253.json"
+    },
+    {
+      "id": "dehn-article-105711",
+      "name": "105711 — FS T D40 1.5 5.2M AL DBS RA560 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105711",
+      "recordPath": "equipment/dehn-article-105711.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105711.json"
+    },
+    {
+      "id": "dehn-article-105550",
+      "name": "105550 — FS D40 22 16 10 5500 AL DBS KB STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105550",
+      "recordPath": "equipment/dehn-article-105550.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105550.json"
+    },
+    {
+      "id": "dehn-article-105712",
+      "name": "105712 — FS T D50 1.6 6.5M AL VBS RA680 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105712",
+      "recordPath": "equipment/dehn-article-105712.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105712.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207342",
+      "name": "5207342 — Cable bracket, raised construction type, for Rd 8 mm, through-way Ø 5 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207342",
+      "recordPath": "equipment/obo-bettermann-article-5207342.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207342.json"
+    },
+    {
+      "id": "dehn-article-105713",
+      "name": "105713 — FS T D50 1.6 6.5M AL DBS RA1435 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105713",
+      "recordPath": "equipment/dehn-article-105713.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105713.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207347",
+      "name": "5207347 — Cable bracket for Rd 8 mm, through-way Ø 7 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207347",
+      "recordPath": "equipment/obo-bettermann-article-5207347.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207347.json"
+    },
+    {
+      "id": "dehn-article-105714",
+      "name": "105714 — FS T D50 1.8 8.0M AL VBS RA680 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105714",
+      "recordPath": "equipment/dehn-article-105714.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105714.json"
+    },
+    {
+      "id": "dehn-article-105600",
+      "name": "105600 — FS D40 16 10 6000 AL DBS KB STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105600",
+      "recordPath": "equipment/dehn-article-105600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105600.json"
+    },
+    {
+      "id": "dehn-article-105715",
+      "name": "105715 — FS T D50 1.8 8.0M AL VBS RA1330 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105715",
+      "recordPath": "equipment/dehn-article-105715.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105715.json"
+    },
+    {
+      "id": "dehn-article-105700",
+      "name": "105700 — FS D40 16 10 7000 AL DBS KB STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105700",
+      "recordPath": "equipment/dehn-article-105700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105700.json"
+    },
+    {
+      "id": "dehn-article-105716",
+      "name": "105716 — FS T D50 1.8 8.0M AL DBS RA1435 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105716",
+      "recordPath": "equipment/dehn-article-105716.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105716.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207451",
+      "name": "5207451 — Cable bracket, Rd 8−10 mm with bonding base",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207451",
+      "recordPath": "equipment/obo-bettermann-article-5207451.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207451.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207339",
+      "name": "5207339 — Cable bracket for Rd 8 mm, through-way Ø 5 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207339",
+      "recordPath": "equipment/obo-bettermann-article-5207339.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207339.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207460",
+      "name": "5207460 — Cable bracket Rd 8–10 mm — 177 30 M8",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207460",
+      "recordPath": "equipment/obo-bettermann-article-5207460.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207460.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207371",
+      "name": "5207371 — Washer for cable bracket, type 177",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207371",
+      "recordPath": "equipment/obo-bettermann-article-5207371.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207371.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207487",
+      "name": "5207487 — Cable bracket Rd 8–10 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207487",
+      "recordPath": "equipment/obo-bettermann-article-5207487.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207487.json"
+    },
+    {
+      "id": "a-n-wallis-article-ja-406",
+      "name": "JA 406 — Square Tape Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ja-406",
+      "recordPath": "equipment/a-n-wallis-article-ja-406.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ja-406.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207444",
+      "name": "5207444 — Cable bracket Rd 8–10 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207444",
+      "recordPath": "equipment/obo-bettermann-article-5207444.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207444.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207746",
+      "name": "5207746 — Cable bracket Rd 8–10 mm, copper-plated",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207746",
+      "recordPath": "equipment/obo-bettermann-article-5207746.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207746.json"
+    },
+    {
+      "id": "a-n-wallis-article-jg-508",
+      "name": "Square Tape Clamps — JG 508",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-jg-508",
+      "recordPath": "equipment/a-n-wallis-article-jg-508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-jg-508.json"
+    },
+    {
+      "id": "dehn-article-105900",
+      "name": "105900 — FS D40 22 16 10 9000 AL DBS KB STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105900",
+      "recordPath": "equipment/dehn-article-105900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105900.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207754",
+      "name": "5207754 — Cable bracket Rd 8–10 mm, copper-plated",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207754",
+      "recordPath": "equipment/obo-bettermann-article-5207754.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207754.json"
+    },
+    {
+      "id": "dehn-article-105750",
+      "name": "105750 — FS D40 22 16 10 7500 AL DBS KB STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105750",
+      "recordPath": "equipment/dehn-article-105750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105750.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207762",
+      "name": "5207762 — Cable bracket Rd 8–10 mm, copper-plated — 177 55 CU",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207762",
+      "recordPath": "equipment/obo-bettermann-article-5207762.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207762.json"
+    },
+    {
+      "id": "dehn-article-105911",
+      "name": "105911 — FS D60 10 11M AL SBS STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105911",
+      "recordPath": "equipment/dehn-article-105911.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105911.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207800",
+      "name": "5207800 — Cable bracket for Rd 8 mm, through-way Ø 5 mm, copper-plated",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207800",
+      "recordPath": "equipment/obo-bettermann-article-5207800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207800.json"
+    },
+    {
+      "id": "dehn-article-105922",
+      "name": "105922 — FS D100 10 12M AL DBS STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105922",
+      "recordPath": "equipment/dehn-article-105922.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105922.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207819",
+      "name": "5207819 — Cable bracket for Rd 8 mm, through-way Ø 7 mm, copper-plated",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207819",
+      "recordPath": "equipment/obo-bettermann-article-5207819.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207819.json"
+    },
+    {
+      "id": "dehn-article-105923",
+      "name": "105923 — FS D100 10 13M AL DBS STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105923",
+      "recordPath": "equipment/dehn-article-105923.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105923.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207851",
+      "name": "5207851 — Cable bracket Rd 8–10 mm with pre-mounted wood screw",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207851",
+      "recordPath": "equipment/obo-bettermann-article-5207851.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207851.json"
+    }
+  ]
+}

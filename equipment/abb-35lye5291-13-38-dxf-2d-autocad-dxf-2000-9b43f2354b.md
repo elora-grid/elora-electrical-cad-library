@@ -40,13 +40,13 @@ The supplied configuration is “35LYE5291\_13.38”. Keep those frame, mounting
 - Source configurations grouped on this page: 35LYE5291\_13.38; 35LYE5291: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G))
 - Manufacturer reference: 35LYE5291\_13.38; 35LYE5291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G))
 - Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G))
-- Motor drawing designation (35LYE5291): HORZ 143-5TC TEFC B TOP MOUNT DRV INT SH GND ECS ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYE5291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYE5291\_13.38; 35LYE5291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=G))
-- Manufacturer reference: 35LYE5291\_13.38; 35LYE5291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G))
-- Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G))
+- Motor drawing designation (35LYE5291): HORZ 143-5TC TEFC B TOP MOUNT DRV INT SH GND ECS ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3Aa1c6e74ace62da5a4729/download?source=1))
+- Manufacturer reference: 35LYE5291 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3Aa1c6e74ace62da5a4729/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3Aa1c6e74ace62da5a4729/download?source=1))
+- Manufacturer reference: 35LYE5291\_13.38; 35LYE5291 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3Aa06fdbc6fbb782279963/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3Aa06fdbc6fbb782279963/download?source=1))
+- Manufacturer reference: 35LYE5291\_13.38; 35LYE5291 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3A14ce5438c2eee3a39956/download?source=1))
+- Document revision: G ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3A14ce5438c2eee3a39956/download?source=1))
 
 ## What the equipment does
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 35LYE5291
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3Aa1c6e74ace62da5a4729/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b/a1c6e74ace62da5a4729)
 - Redistribution: unknown
 - Original SHA-256: a1c6e74ace62da5a47291b2c5f6fed3e957403ac3ff5e15e69700580f7dcf456
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3Aa1c6e74ace62da5a4729/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3Aa1c6e74ace62da5a4729/download?source=1)
 - Delivery: original; PDF; 127828 bytes
 - Delivery SHA-256: a1c6e74ace62da5a47291b2c5f6fed3e957403ac3ff5e15e69700580f7dcf456
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 35LYE5291\_13.38
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3A14ce5438c2eee3a39956/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b/14ce5438c2eee3a39956)
 - Redistribution: unknown
 - Original SHA-256: 14ce5438c2eee3a39956eb1257926639b404c653d2e74b112c9ef012c5ae4020
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:18:43Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3A14ce5438c2eee3a39956/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3A14ce5438c2eee3a39956/download?source=1)
 - Delivery: original; STEP; 16844007 bytes
 - Delivery SHA-256: 14ce5438c2eee3a39956eb1257926639b404c653d2e74b112c9ef012c5ae4020
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LYE5291\_13.38
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=G)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3Aa06fdbc6fbb782279963/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b/a06fdbc6fbb782279963)
 - Redistribution: unknown
 - Original SHA-256: a06fdbc6fbb78227996395245a790e8403851d8a0ca72ed1dfb167df999bcffb
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:12Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=G)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3Aa06fdbc6fbb782279963/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=G)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b%3Aa06fdbc6fbb782279963/download?source=1)
 - Delivery: original; SLDPRT; 6471030 bytes
 - Delivery SHA-256: a06fdbc6fbb78227996395245a790e8403851d8a0ca72ed1dfb167df999bcffb
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005210_2D-front.dxf&p_Doc_Ref=MCADPD0005210_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qmb-fusible-power-distribution-panelboards-circuit-breaker-sub-feed-lug-kit-b9c7a7a782%3Anative-5386e04873b61be19521f9e4-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-qmb-fusible-power-distribution-panelboards-circuit-breaker-sub-feed-lug-kit-b9c7a7a782/native-5386e04873b61be19521f9e4-dxf)
 - Redistribution: unknown
 - Original SHA-256: 5386e04873b61be19521f9e455470ebe4b2796051034149f8484bb917ddfadd9
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005210_2D-front.dxf&p_Doc_Ref=MCADPD0005210_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qmb-fusible-power-distribution-panelboards-circuit-breaker-sub-feed-lug-kit-b9c7a7a782%3Anative-5386e04873b61be19521f9e4-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005210_2D-front.dxf&p_Doc_Ref=MCADPD0005210_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qmb-fusible-power-distribution-panelboards-circuit-breaker-sub-feed-lug-kit-b9c7a7a782%3Anative-5386e04873b61be19521f9e4-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 20041 bytes
 - Delivery SHA-256: 3c2c06de4cef2fa9cc4ffca6e0862c5606c5b7c24295dbd66702c3e074d10ae6
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005210_3D-simplified.stp&p_Doc_Ref=MCADPD0005210_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qmb-fusible-power-distribution-panelboards-circuit-breaker-sub-feed-lug-kit-b9c7a7a782%3Anative-71096c2c44cf580bf23c2d3a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-qmb-fusible-power-distribution-panelboards-circuit-breaker-sub-feed-lug-kit-b9c7a7a782/native-71096c2c44cf580bf23c2d3a-step)
 - Redistribution: unknown
 - Original SHA-256: 71096c2c44cf580bf23c2d3a3d11266cb9648f943e51fbbfd4bddd3fdab40c3d
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005210_3D-simplified.stp&p_Doc_Ref=MCADPD0005210_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qmb-fusible-power-distribution-panelboards-circuit-breaker-sub-feed-lug-kit-b9c7a7a782%3Anative-71096c2c44cf580bf23c2d3a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005210_3D-simplified.stp&p_Doc_Ref=MCADPD0005210_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qmb-fusible-power-distribution-panelboards-circuit-breaker-sub-feed-lug-kit-b9c7a7a782%3Anative-71096c2c44cf580bf23c2d3a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3376513 bytes
 - Delivery SHA-256: 21dd27b9861377960f031626d369518eee6b9925cef31078caaf403eb63c0a05
 

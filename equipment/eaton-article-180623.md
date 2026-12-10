@@ -2,7 +2,7 @@
 
 Eaton FBSMV-40/2/003-A-400 — Residual-current circuit breaker trip block for FAZ, 40A, 2p, 30mA, typeA, 400V. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180623) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180623.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180623.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/9219fd7b-c5f4-4a96-8267-8fecdfa5501a/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180623) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180623.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180623.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180623)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 180623 ([source](https://ecat.eaton.com/downloads/9219fd7b-c5f4-4a96-8267-8fecdfa5501a/cad_files_001.zip))
-- Manufacturer type: FBSMV-40/2/003-A-400 ([source](https://ecat.eaton.com/downloads/9219fd7b-c5f4-4a96-8267-8fecdfa5501a/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/9219fd7b-c5f4-4a96-8267-8fecdfa5501a/cad_files_001.zip))
+- Manufacturer reference: 180623 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180623))
+- Manufacturer type: FBSMV-40/2/003-A-400 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180623))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180623))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-fbsmv\_2p-3d-model.stp to place the original solid geometry in your 3D
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/9219fd7b-c5f4-4a96-8267-8fecdfa5501a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/9219fd7b-c5f4-4a96-8267-8fecdfa5501a/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180623)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-fbsmv_2p-3d-model.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180623%3Anative-c339b80213a17708b5186502-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-180623/native-c339b80213a17708b5186502-step)
 - Redistribution: unknown
 - Original SHA-256: c339b80213a17708b5186502abfdcff07479fec6b22fdea766f60e1f6a6a6ce1
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-fbsmv_2p-3d-model.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180623%3Anative-c339b80213a17708b5186502-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-fbsmv_2p-3d-model.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180623%3Anative-c339b80213a17708b5186502-step/download?source=1)
 - Delivery: source-bundle; ZIP; 42970 bytes
 - Delivery SHA-256: 1f1892ea3357f5116d0da34ce51f139b380e0fe209e7305c6d6e9b96cb975de4
 

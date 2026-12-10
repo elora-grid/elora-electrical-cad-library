@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/421001.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-421001%3Anative-05edb747a9937ad59c90e8b7-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-421001/native-05edb747a9937ad59c90e8b7-dwg)
 - Redistribution: unknown
 - Original SHA-256: 05edb747a9937ad59c90e8b76d05ab2d0e4874b56f9ef61b4140db93513de5e8
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/commande-rotative-standard-directe-pour-dpx3250-ou-dpx3160-differentiel-et-electronique)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/421001.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-421001%3Anative-05edb747a9937ad59c90e8b7-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/commande-rotative-standard-directe-pour-dpx3250-ou-dpx3160-differentiel-et-electronique)
 - Delivery: original; DWG; 86639 bytes
 - Delivery SHA-256: 05edb747a9937ad59c90e8b76d05ab2d0e4874b56f9ef61b4140db93513de5e8

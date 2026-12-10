@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains HPB106-3.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/edisonpdb.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-hpb106-3-9db240fcfba6%3Acad-hpb106-3-dwg-2176d6df4c6636/download?source=1)
 - Archive member: Power Products/Edison Power Distribution Blocks/HPB106-3.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

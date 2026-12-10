@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "wiring",
+  "page": 85,
+  "entries": [
+    {
+      "id": "southwire-article-105486",
+      "name": "105486 — Single 600 Volt USE-2 Aluminum Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105486",
+      "recordPath": "equipment/southwire-article-105486.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105486.json"
+    },
+    {
+      "id": "prysmian-article-15493-445205",
+      "name": "15493.445205 — Uniblend® PVC Cable - SPEC 6455",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-445205",
+      "recordPath": "equipment/prysmian-article-15493-445205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-445205.json"
+    },
+    {
+      "id": "southwire-article-105494",
+      "name": "105494 — Single 600 Volt USE-2 Aluminum Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105494",
+      "recordPath": "equipment/southwire-article-105494.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105494.json"
+    },
+    {
+      "id": "prysmian-article-15493-445405",
+      "name": "15493.445405 — Uniblend® PVC Cable - SPEC 6455",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-445405",
+      "recordPath": "equipment/prysmian-article-15493-445405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-445405.json"
+    },
+    {
+      "id": "southwire-article-105502",
+      "name": "105502 — Single 600 Volt USE-2 Aluminum Underground Service Entrance — GONZAGA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105502",
+      "recordPath": "equipment/southwire-article-105502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105502.json"
+    },
+    {
+      "id": "prysmian-article-15493-446005",
+      "name": "15493.446005 — Uniblend® PVC Cable - SPEC 6455",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-446005",
+      "recordPath": "equipment/prysmian-article-15493-446005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-446005.json"
+    },
+    {
+      "id": "southwire-article-105510",
+      "name": "105510 — Single 600 Volt USE-2 Aluminum Underground Service Entrance — RUTGERS",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105510",
+      "recordPath": "equipment/southwire-article-105510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105510.json"
+    },
+    {
+      "id": "prysmian-article-15493-446205",
+      "name": "15493.446205 — Uniblend® PVC Cable - SPEC 6455",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-446205",
+      "recordPath": "equipment/prysmian-article-15493-446205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-446205.json"
+    },
+    {
+      "id": "southwire-article-105528",
+      "name": "105528 — Single 600 Volt USE-2 Aluminum Underground Service Entrance — EMORY",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105528",
+      "recordPath": "equipment/southwire-article-105528.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105528.json"
+    },
+    {
+      "id": "prysmian-article-15493-446505",
+      "name": "15493.446505 — Uniblend® PVC Cable - SPEC 6455",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-446505",
+      "recordPath": "equipment/prysmian-article-15493-446505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-446505.json"
+    },
+    {
+      "id": "southwire-article-105536",
+      "name": "105536 — Single 600 Volt USE-2 Aluminum Underground Service Entrance — DUKE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105536",
+      "recordPath": "equipment/southwire-article-105536.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105536.json"
+    },
+    {
+      "id": "prysmian-article-15493-447005",
+      "name": "15493.447005 — Uniblend® PVC Cable - SPEC 6455",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-447005",
+      "recordPath": "equipment/prysmian-article-15493-447005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-447005.json"
+    },
+    {
+      "id": "southwire-article-105551",
+      "name": "105551 — Single 600 Volt USE-2 Aluminum Underground Service Entrance — SEWANEE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-105551",
+      "recordPath": "equipment/southwire-article-105551.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-105551.json"
+    },
+    {
+      "id": "prysmian-article-15493-447505",
+      "name": "15493.447505 — Uniblend® PVC Cable - SPEC 6455",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-447505",
+      "recordPath": "equipment/prysmian-article-15493-447505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-447505.json"
+    },
+    {
+      "id": "southwire-article-142679",
+      "name": "142679 — Triplex 600 Volt USE-2 Underground Service Entrance — MOLLOY",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-142679",
+      "recordPath": "equipment/southwire-article-142679.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-142679.json"
+    },
+    {
+      "id": "prysmian-article-15493-485105",
+      "name": "15493.485105 — Uniblend® PVC Cable - SPEC 6605",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-485105",
+      "recordPath": "equipment/prysmian-article-15493-485105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-485105.json"
+    },
+    {
+      "id": "southwire-article-154435",
+      "name": "154435 — Single 600 Volt USE-2 Aluminum Underground Service Entrance — PRINCETON",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-154435",
+      "recordPath": "equipment/southwire-article-154435.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-154435.json"
+    },
+    {
+      "id": "prysmian-article-15493-485205",
+      "name": "15493.485205 — Uniblend® PVC Cable - SPEC 6605",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-485205",
+      "recordPath": "equipment/prysmian-article-15493-485205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-485205.json"
+    },
+    {
+      "id": "southwire-article-161877",
+      "name": "161877 — Single 600 Volt USE-2 Aluminum Underground Service Entrance — HOFSTRA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-161877",
+      "recordPath": "equipment/southwire-article-161877.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-161877.json"
+    },
+    {
+      "id": "prysmian-article-15493-485405",
+      "name": "15493.485405 — Uniblend® PVC Cable - SPEC 6605",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-485405",
+      "recordPath": "equipment/prysmian-article-15493-485405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-485405.json"
+    },
+    {
+      "id": "southwire-article-205724",
+      "name": "205724 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-205724",
+      "recordPath": "equipment/southwire-article-205724.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-205724.json"
+    },
+    {
+      "id": "prysmian-article-15493-486005",
+      "name": "15493.486005 — Uniblend® PVC Cable - SPEC 6605",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-486005",
+      "recordPath": "equipment/prysmian-article-15493-486005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-486005.json"
+    },
+    {
+      "id": "southwire-article-237024",
+      "name": "237024 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-237024",
+      "recordPath": "equipment/southwire-article-237024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-237024.json"
+    },
+    {
+      "id": "prysmian-article-15493-486205",
+      "name": "15493.486205 — Uniblend® PVC Cable - SPEC 6605",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-486205",
+      "recordPath": "equipment/prysmian-article-15493-486205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-486205.json"
+    },
+    {
+      "id": "southwire-article-241661",
+      "name": "241661 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-241661",
+      "recordPath": "equipment/southwire-article-241661.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-241661.json"
+    },
+    {
+      "id": "prysmian-article-15493-486505",
+      "name": "15493.486505 — Uniblend® PVC Cable - SPEC 6605",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15493-486505",
+      "recordPath": "equipment/prysmian-article-15493-486505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15493-486505.json"
+    },
+    {
+      "id": "southwire-article-242511",
+      "name": "242511 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-242511",
+      "recordPath": "equipment/southwire-article-242511.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-242511.json"
+    },
+    {
+      "id": "southwire-article-243311",
+      "name": "243311 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-243311",
+      "recordPath": "equipment/southwire-article-243311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-243311.json"
+    },
+    {
+      "id": "prysmian-article-15593-400205",
+      "name": "15593.400205 — Uniblend® CPE Cable - SPEC 6275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-400205",
+      "recordPath": "equipment/prysmian-article-15593-400205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-400205.json"
+    },
+    {
+      "id": "southwire-article-24331101",
+      "name": "24331101 — 2/0 AL 600VUD TX CONVERSE/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-24331101",
+      "recordPath": "equipment/southwire-article-24331101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-24331101.json"
+    },
+    {
+      "id": "prysmian-article-15593-400405",
+      "name": "15593.400405 — Uniblend® CPE Cable - SPEC 6275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-400405",
+      "recordPath": "equipment/prysmian-article-15593-400405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-400405.json"
+    },
+    {
+      "id": "southwire-article-245480",
+      "name": "245480 — Single 600 Volt USE-2 Aluminum Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-245480",
+      "recordPath": "equipment/southwire-article-245480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-245480.json"
+    },
+    {
+      "id": "prysmian-article-15593-400605",
+      "name": "15593.400605 — Uniblend® CPE Cable - SPEC 6275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-400605",
+      "recordPath": "equipment/prysmian-article-15593-400605.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-400605.json"
+    },
+    {
+      "id": "southwire-article-258954",
+      "name": "258954 — Single 600 Volt USE-2 Aluminum Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-258954",
+      "recordPath": "equipment/southwire-article-258954.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-258954.json"
+    },
+    {
+      "id": "prysmian-article-15593-405105",
+      "name": "15593.405105 — Uniblend® CPE Cable - SPEC 6275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-405105",
+      "recordPath": "equipment/prysmian-article-15593-405105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-405105.json"
+    },
+    {
+      "id": "southwire-article-267500",
+      "name": "267500 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-267500",
+      "recordPath": "equipment/southwire-article-267500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-267500.json"
+    },
+    {
+      "id": "prysmian-article-15593-405205",
+      "name": "15593.405205 — Uniblend® CPE Cable - SPEC 6275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-405205",
+      "recordPath": "equipment/prysmian-article-15593-405205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-405205.json"
+    },
+    {
+      "id": "southwire-article-272641",
+      "name": "272641 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-272641",
+      "recordPath": "equipment/southwire-article-272641.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-272641.json"
+    },
+    {
+      "id": "prysmian-article-15593-405405",
+      "name": "15593.405405 — Uniblend® CPE Cable - SPEC 6275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-405405",
+      "recordPath": "equipment/prysmian-article-15593-405405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-405405.json"
+    },
+    {
+      "id": "southwire-article-27264101",
+      "name": "27264101 — 2 AL 600VUD TX STEPHENS/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-27264101",
+      "recordPath": "equipment/southwire-article-27264101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-27264101.json"
+    },
+    {
+      "id": "prysmian-article-15593-406005",
+      "name": "15593.406005 — Uniblend® CPE Cable - SPEC 6275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-406005",
+      "recordPath": "equipment/prysmian-article-15593-406005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-406005.json"
+    },
+    {
+      "id": "southwire-article-272658",
+      "name": "272658 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-272658",
+      "recordPath": "equipment/southwire-article-272658.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-272658.json"
+    },
+    {
+      "id": "prysmian-article-15593-406205",
+      "name": "15593.406205 — Uniblend® CPE Cable - SPEC 6275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-406205",
+      "recordPath": "equipment/prysmian-article-15593-406205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-406205.json"
+    },
+    {
+      "id": "southwire-article-272674",
+      "name": "272674 — Triplex 600 Volt USE-2 Underground Service Entrance — BERGEN",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-272674",
+      "recordPath": "equipment/southwire-article-272674.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-272674.json"
+    },
+    {
+      "id": "prysmian-article-15593-406505",
+      "name": "15593.406505 — Uniblend® CPE Cable - SPEC 6275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-406505",
+      "recordPath": "equipment/prysmian-article-15593-406505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-406505.json"
+    },
+    {
+      "id": "southwire-article-272682",
+      "name": "272682 — Triplex 600 Volt USE-2 Underground Service Entrance — HUNTER",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-272682",
+      "recordPath": "equipment/southwire-article-272682.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-272682.json"
+    },
+    {
+      "id": "prysmian-article-15593-407005",
+      "name": "15593.407005 — Uniblend® CPE Cable - SPEC 6275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-407005",
+      "recordPath": "equipment/prysmian-article-15593-407005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-407005.json"
+    },
+    {
+      "id": "southwire-article-272690",
+      "name": "272690 — Triplex 600 Volt USE-2 Underground Service Entrance — ROCKLAND",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-272690",
+      "recordPath": "equipment/southwire-article-272690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-272690.json"
+    },
+    {
+      "id": "prysmian-article-15593-407505",
+      "name": "15593.407505 — Uniblend® CPE Cable - SPEC 6275",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-407505",
+      "recordPath": "equipment/prysmian-article-15593-407505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-407505.json"
+    },
+    {
+      "id": "southwire-article-272708",
+      "name": "272708 — Triplex 600 Volt USE-2 Underground Service Entrance — MONMOUTH",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-272708",
+      "recordPath": "equipment/southwire-article-272708.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-272708.json"
+    },
+    {
+      "id": "prysmian-article-15593-440205",
+      "name": "15593.440205 — Uniblend® CPE Cable - SPEC 6475",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-440205",
+      "recordPath": "equipment/prysmian-article-15593-440205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-440205.json"
+    },
+    {
+      "id": "southwire-article-272716",
+      "name": "272716 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-272716",
+      "recordPath": "equipment/southwire-article-272716.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-272716.json"
+    },
+    {
+      "id": "prysmian-article-15593-445105",
+      "name": "15593.445105 — Uniblend® CPE Cable - SPEC 6475",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-445105",
+      "recordPath": "equipment/prysmian-article-15593-445105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-445105.json"
+    },
+    {
+      "id": "southwire-article-272732",
+      "name": "272732 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-272732",
+      "recordPath": "equipment/southwire-article-272732.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-272732.json"
+    },
+    {
+      "id": "prysmian-article-15593-445205",
+      "name": "15593.445205 — Uniblend® CPE Cable - SPEC 6475",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-445205",
+      "recordPath": "equipment/prysmian-article-15593-445205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-445205.json"
+    },
+    {
+      "id": "southwire-article-277996",
+      "name": "277996 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-277996",
+      "recordPath": "equipment/southwire-article-277996.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-277996.json"
+    },
+    {
+      "id": "prysmian-article-15593-445405",
+      "name": "15593.445405 — Uniblend® CPE Cable - SPEC 6475",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-445405",
+      "recordPath": "equipment/prysmian-article-15593-445405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-445405.json"
+    },
+    {
+      "id": "southwire-article-37811701",
+      "name": "37811701 — 2 3EAL 600VUD TX STEPHENS/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-37811701",
+      "recordPath": "equipment/southwire-article-37811701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-37811701.json"
+    },
+    {
+      "id": "prysmian-article-15593-446005",
+      "name": "15593.446005 — Uniblend® CPE Cable - SPEC 6475",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-446005",
+      "recordPath": "equipment/prysmian-article-15593-446005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-446005.json"
+    },
+    {
+      "id": "southwire-article-55414802",
+      "name": "55414802 — 1/0 AL 600VUD QX NOTRE DAME/YS/USE-2 1500 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55414802",
+      "recordPath": "equipment/southwire-article-55414802.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55414802.json"
+    },
+    {
+      "id": "prysmian-article-15593-446205",
+      "name": "15593.446205 — Uniblend® CPE Cable - SPEC 6475",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-446205",
+      "recordPath": "equipment/prysmian-article-15593-446205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-446205.json"
+    },
+    {
+      "id": "southwire-article-554174",
+      "name": "554174 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-554174",
+      "recordPath": "equipment/southwire-article-554174.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-554174.json"
+    },
+    {
+      "id": "prysmian-article-15593-446505",
+      "name": "15593.446505 — Uniblend® CPE Cable - SPEC 6475",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-446505",
+      "recordPath": "equipment/prysmian-article-15593-446505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-446505.json"
+    },
+    {
+      "id": "southwire-article-55417502",
+      "name": "55417502 — 2 AL 600VUD TX STEPHENS/YS/USE-2 1500 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55417502",
+      "recordPath": "equipment/southwire-article-55417502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55417502.json"
+    },
+    {
+      "id": "prysmian-article-15593-447005",
+      "name": "15593.447005 — Uniblend® CPE Cable - SPEC 6475",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-447005",
+      "recordPath": "equipment/prysmian-article-15593-447005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-447005.json"
+    },
+    {
+      "id": "southwire-article-61172401",
+      "name": "61172401 — 250 AL 600VUD QX RUST/USE-2 1500 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-61172401",
+      "recordPath": "equipment/southwire-article-61172401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-61172401.json"
+    },
+    {
+      "id": "prysmian-article-15593-447505",
+      "name": "15593.447505 — Uniblend® CPE Cable - SPEC 6475",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-15593-447505",
+      "recordPath": "equipment/prysmian-article-15593-447505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-15593-447505.json"
+    },
+    {
+      "id": "southwire-article-613823",
+      "name": "613823 — Triplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-613823",
+      "recordPath": "equipment/southwire-article-613823.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-613823.json"
+    },
+    {
+      "id": "southwire-article-377127",
+      "name": "377127 — Triplex 600 Volt RHH/RHW-2 or USE-2 AlumaFlex® Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-377127",
+      "recordPath": "equipment/southwire-article-377127.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-377127.json"
+    },
+    {
+      "id": "southwire-article-378117",
+      "name": "378117 — Triplex 600 Volt RHH/RHW-2 or USE-2 AlumaFlex® Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-378117",
+      "recordPath": "equipment/southwire-article-378117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-378117.json"
+    },
+    {
+      "id": "southwire-article-378166",
+      "name": "378166 — Triplex 600 Volt RHH/RHW-2 or USE-2 AlumaFlex® Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-378166",
+      "recordPath": "equipment/southwire-article-378166.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-378166.json"
+    },
+    {
+      "id": "southwire-article-378182",
+      "name": "378182 — Triplex 600 Volt RHH/RHW-2 or USE-2 AlumaFlex® Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-378182",
+      "recordPath": "equipment/southwire-article-378182.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-378182.json"
+    },
+    {
+      "id": "southwire-article-398982",
+      "name": "398982 — Triplex 600 Volt RHH/RHW-2 or USE-2 AlumaFlex® Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-398982",
+      "recordPath": "equipment/southwire-article-398982.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-398982.json"
+    },
+    {
+      "id": "southwire-article-399063",
+      "name": "399063 — Triplex 600 Volt RHH/RHW-2 or USE-2 AlumaFlex® Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-399063",
+      "recordPath": "equipment/southwire-article-399063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-399063.json"
+    },
+    {
+      "id": "southwire-article-554171",
+      "name": "554171 — Triplex 600 Volt RHH/RHW-2 or USE-2 AlumaFlex® Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-554171",
+      "recordPath": "equipment/southwire-article-554171.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-554171.json"
+    },
+    {
+      "id": "southwire-article-55417101",
+      "name": "55417101 — 2 3EAL 600VUD TX RAMAPO/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55417101",
+      "recordPath": "equipment/southwire-article-55417101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55417101.json"
+    },
+    {
+      "id": "southwire-article-650770",
+      "name": "650770 — BERGEN — Triplex 600 Volt RHH/RHW-2 or USE-2 AlumaFlex® Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-650770",
+      "recordPath": "equipment/southwire-article-650770.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-650770.json"
+    },
+    {
+      "id": "southwire-article-691964",
+      "name": "691964 — WAKE FOREST — Quadruplex 600 Volt RHH/RHW-2 or USE-2 AlumaFlex Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-691964",
+      "recordPath": "equipment/southwire-article-691964.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-691964.json"
+    },
+    {
+      "id": "southwire-article-695924",
+      "name": "695924 — HUNTER — Triplex 600 Volt RHH/RHW-2 or USE-2 AlumaFlex® Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-695924",
+      "recordPath": "equipment/southwire-article-695924.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-695924.json"
+    },
+    {
+      "id": "southwire-article-10552803",
+      "name": "10552803 — 500 AL 95 MILS 600VUD EMORY/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-10552803",
+      "recordPath": "equipment/southwire-article-10552803.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-10552803.json"
+    },
+    {
+      "id": "southwire-article-10555102",
+      "name": "10555102 — 750 AL 110 MILS 600VUD SEWANEE/USE-2 500 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-10555102",
+      "recordPath": "equipment/southwire-article-10555102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-10555102.json"
+    },
+    {
+      "id": "southwire-article-27354001",
+      "name": "27354001 — 8 AL 600VUD DX BARD/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-27354001",
+      "recordPath": "equipment/southwire-article-27354001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-27354001.json"
+    },
+    {
+      "id": "southwire-article-27355701",
+      "name": "27355701 — 6 AL 600VUD DX CLAFLIN/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-27355701",
+      "recordPath": "equipment/southwire-article-27355701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-27355701.json"
+    },
+    {
+      "id": "southwire-article-27356501",
+      "name": "27356501 — 4 AL 600VUD DX DELGADO/YS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-27356501",
+      "recordPath": "equipment/southwire-article-27356501.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-27356501.json"
+    },
+    {
+      "id": "southwire-article-43007418",
+      "name": "43007418 — 2-7 MB CPRESS CU 15KV 220 mils 133% TRXLP 90C 6x14CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-43007418",
+      "recordPath": "equipment/southwire-article-43007418.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-43007418.json"
+    },
+    {
+      "id": "southwire-article-62816199",
+      "name": "62816199 — 2/0-19 MB CPRESS CU 15KV 220 mils 133% TRXLP 90C 11x14CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-62816199",
+      "recordPath": "equipment/southwire-article-62816199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-62816199.json"
+    },
+    {
+      "id": "southwire-article-34730202",
+      "name": "34730202 — 1000-61 MB CPRESS AL 25KV 260 mils 100% TRXLP 90C 20x10CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-34730202",
+      "recordPath": "equipment/southwire-article-34730202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-34730202.json"
+    },
+    {
+      "id": "southwire-article-61342401",
+      "name": "61342401 — 4/0-19 MB CPRESS AL SUPER SMOOTH 25KV 260 mils 100% TRXLP 90C 11x14CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-61342401",
+      "recordPath": "equipment/southwire-article-61342401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-61342401.json"
+    },
+    {
+      "id": "prysmian-article-17001-120105",
+      "name": "17001.120105 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120105",
+      "recordPath": "equipment/prysmian-article-17001-120105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120105.json"
+    },
+    {
+      "id": "southwire-article-62820899",
+      "name": "62820899 — 1/0-19 MB CPRESS CU 25KV 260 mils 100% TRXLP 90C 9x14CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-62820899",
+      "recordPath": "equipment/southwire-article-62820899.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-62820899.json"
+    },
+    {
+      "id": "prysmian-article-17001-120108",
+      "name": "17001.120108 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120108",
+      "recordPath": "equipment/prysmian-article-17001-120108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120108.json"
+    },
+    {
+      "id": "southwire-article-62821199",
+      "name": "62821199 — 2/0-19 MB CPRESS CU 25KV 260 mils 100% TRXLP 90C 11x14CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-62821199",
+      "recordPath": "equipment/southwire-article-62821199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-62821199.json"
+    },
+    {
+      "id": "prysmian-article-17001-120109",
+      "name": "17001.120109 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120109",
+      "recordPath": "equipment/prysmian-article-17001-120109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120109.json"
+    },
+    {
+      "id": "southwire-article-62821899",
+      "name": "62821899 — 350-37 MB CPRESS CU 25KV 260 mils 100% TRXLP 90C 18x12CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-62821899",
+      "recordPath": "equipment/southwire-article-62821899.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-62821899.json"
+    },
+    {
+      "id": "prysmian-article-17001-120205",
+      "name": "17001.120205 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120205",
+      "recordPath": "equipment/prysmian-article-17001-120205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120205.json"
+    },
+    {
+      "id": "southwire-article-62822199",
+      "name": "62822199 — 500-37 MB CPRESS CU 25KV 260 mils 100% TRXLP 90C 17x10CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-62822199",
+      "recordPath": "equipment/southwire-article-62822199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-62822199.json"
+    },
+    {
+      "id": "prysmian-article-17001-120208",
+      "name": "17001.120208 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120208",
+      "recordPath": "equipment/prysmian-article-17001-120208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120208.json"
+    },
+    {
+      "id": "southwire-article-62823599",
+      "name": "62823599 — 1000-61 MB CPRESS CU 25KV 260 mils 100% TRXLP 90C 21x8CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-62823599",
+      "recordPath": "equipment/southwire-article-62823599.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-62823599.json"
+    },
+    {
+      "id": "prysmian-article-17001-120209",
+      "name": "17001.120209 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120209",
+      "recordPath": "equipment/prysmian-article-17001-120209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120209.json"
+    },
+    {
+      "id": "southwire-article-11557901",
+      "name": "11557901 — 4/0-19 MB CPRESS AL 15KV 175 mils 100% TRXLP 90C 20x12CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-11557901",
+      "recordPath": "equipment/southwire-article-11557901.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-11557901.json"
+    },
+    {
+      "id": "prysmian-article-17001-120405",
+      "name": "17001.120405 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120405",
+      "recordPath": "equipment/prysmian-article-17001-120405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120405.json"
+    },
+    {
+      "id": "southwire-article-30466726",
+      "name": "30466726 — 1/0-19 MB CPRESS AL 15KV 175 mils 100% TRXLP 90C 16x14CN POLY JACKET",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-30466726",
+      "recordPath": "equipment/southwire-article-30466726.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-30466726.json"
+    },
+    {
+      "id": "prysmian-article-17001-120408",
+      "name": "17001.120408 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120408",
+      "recordPath": "equipment/prysmian-article-17001-120408.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120408.json"
+    },
+    {
+      "id": "southwire-article-60404025",
+      "name": "60404025 — 4/0-19 MB CPRESS AL 15KV 220 mils 133% EPR 105C 11x14CN HiDri Plus POLYJACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-60404025",
+      "recordPath": "equipment/southwire-article-60404025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-60404025.json"
+    },
+    {
+      "id": "prysmian-article-17001-120409",
+      "name": "17001.120409 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120409",
+      "recordPath": "equipment/prysmian-article-17001-120409.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120409.json"
+    },
+    {
+      "id": "southwire-article-60697999",
+      "name": "60697999 — 3/0-19 MB CPRESS AL 15KV 220 mils 133% TRXLP 90C 25x14CN HiDri Plus POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-60697999",
+      "recordPath": "equipment/southwire-article-60697999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-60697999.json"
+    },
+    {
+      "id": "prysmian-article-17001-120605",
+      "name": "17001.120605 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120605",
+      "recordPath": "equipment/prysmian-article-17001-120605.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120605.json"
+    },
+    {
+      "id": "southwire-article-61612901",
+      "name": "61612901 — 2 SOL AL 15KV 220 mils 133% EPR 105C 10x14CN HiDri Plus POLY JACKET/REDSTRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-61612901",
+      "recordPath": "equipment/southwire-article-61612901.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-61612901.json"
+    },
+    {
+      "id": "prysmian-article-17001-120608",
+      "name": "17001.120608 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120608",
+      "recordPath": "equipment/prysmian-article-17001-120608.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120608.json"
+    },
+    {
+      "id": "southwire-article-62202601",
+      "name": "62202601 — 350-37 MB CPRESS AL 15KV 175 mils 100% EPR 105C 18x14CN POLY JACKET",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-62202601",
+      "recordPath": "equipment/southwire-article-62202601.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-62202601.json"
+    },
+    {
+      "id": "prysmian-article-17001-120609",
+      "name": "17001.120609 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-120609",
+      "recordPath": "equipment/prysmian-article-17001-120609.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-120609.json"
+    },
+    {
+      "id": "southwire-article-62530901",
+      "name": "62530901 — 2/0-19 MB CPRESS AL 15KV 220 mils 133% EPR 105C 20x14CN RIP CORD POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-62530901",
+      "recordPath": "equipment/southwire-article-62530901.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-62530901.json"
+    },
+    {
+      "id": "prysmian-article-17001-125105",
+      "name": "17001.125105 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-125105",
+      "recordPath": "equipment/prysmian-article-17001-125105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-125105.json"
+    },
+    {
+      "id": "southwire-article-25895426",
+      "name": "25895426 — 1000 AL 110 MILS 600VUD FORDHAM/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-25895426",
+      "recordPath": "equipment/southwire-article-25895426.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-25895426.json"
+    },
+    {
+      "id": "prysmian-article-17001-125108",
+      "name": "17001.125108 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-125108",
+      "recordPath": "equipment/prysmian-article-17001-125108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-125108.json"
+    },
+    {
+      "id": "southwire-article-10546006",
+      "name": "10546006 — 1/0 AL 80 MILS 600VUD HARVARD/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-10546006",
+      "recordPath": "equipment/southwire-article-10546006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-10546006.json"
+    },
+    {
+      "id": "prysmian-article-17001-125109",
+      "name": "17001.125109 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-125109",
+      "recordPath": "equipment/prysmian-article-17001-125109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-125109.json"
+    },
+    {
+      "id": "southwire-article-10547805",
+      "name": "10547805 — 2/0 AL 80 MILS 600VUD YALE/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-10547805",
+      "recordPath": "equipment/southwire-article-10547805.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-10547805.json"
+    },
+    {
+      "id": "prysmian-article-17001-125205",
+      "name": "17001.125205 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-125205",
+      "recordPath": "equipment/prysmian-article-17001-125205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-125205.json"
+    },
+    {
+      "id": "southwire-article-10549403",
+      "name": "10549403 — 4/0 AL 80 MILS 600VUD BELOIT/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-10549403",
+      "recordPath": "equipment/southwire-article-10549403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-10549403.json"
+    },
+    {
+      "id": "prysmian-article-17001-125208",
+      "name": "17001.125208 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-125208",
+      "recordPath": "equipment/prysmian-article-17001-125208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-125208.json"
+    },
+    {
+      "id": "southwire-article-10550219",
+      "name": "10550219 — 300 AL 95 MILS 600VUD GONZAGA/USE-2 3000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-10550219",
+      "recordPath": "equipment/southwire-article-10550219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-10550219.json"
+    },
+    {
+      "id": "prysmian-article-17001-125209",
+      "name": "17001.125209 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-125209",
+      "recordPath": "equipment/prysmian-article-17001-125209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-125209.json"
+    },
+    {
+      "id": "southwire-article-10551003",
+      "name": "10551003 — 350 AL 95 MILS 600VUD RUTGERS/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-10551003",
+      "recordPath": "equipment/southwire-article-10551003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-10551003.json"
+    },
+    {
+      "id": "prysmian-article-17001-125305",
+      "name": "17001.125305 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-125305",
+      "recordPath": "equipment/prysmian-article-17001-125305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-125305.json"
+    },
+    {
+      "id": "southwire-article-16187705",
+      "name": "16187705 — 250 AL 95 MILS 600VUD HOFSTRA/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-16187705",
+      "recordPath": "equipment/southwire-article-16187705.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-16187705.json"
+    },
+    {
+      "id": "prysmian-article-17001-125308",
+      "name": "17001.125308 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-125308",
+      "recordPath": "equipment/prysmian-article-17001-125308.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-125308.json"
+    },
+    {
+      "id": "southwire-article-24548003",
+      "name": "24548003 — 500 AL 95 MILS 600VUD EMORY/SF/USE-2 3000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-24548003",
+      "recordPath": "equipment/southwire-article-24548003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-24548003.json"
+    },
+    {
+      "id": "prysmian-article-17001-125309",
+      "name": "17001.125309 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-125309",
+      "recordPath": "equipment/prysmian-article-17001-125309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-125309.json"
+    },
+    {
+      "id": "southwire-article-10545205",
+      "name": "10545205 — 1 AL 80 MILS 600VUD KENYON/USE-2 1000 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-10545205",
+      "recordPath": "equipment/southwire-article-10545205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-10545205.json"
+    },
+    {
+      "id": "prysmian-article-17001-135405",
+      "name": "17001.135405 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-135405",
+      "recordPath": "equipment/prysmian-article-17001-135405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-135405.json"
+    },
+    {
+      "id": "southwire-article-273540",
+      "name": "273540 — Duplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-273540",
+      "recordPath": "equipment/southwire-article-273540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-273540.json"
+    },
+    {
+      "id": "prysmian-article-17001-135408",
+      "name": "17001.135408 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-135408",
+      "recordPath": "equipment/prysmian-article-17001-135408.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-135408.json"
+    },
+    {
+      "id": "southwire-article-273557",
+      "name": "273557 — Duplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-273557",
+      "recordPath": "equipment/southwire-article-273557.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-273557.json"
+    },
+    {
+      "id": "prysmian-article-17001-135409",
+      "name": "17001.135409 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-135409",
+      "recordPath": "equipment/prysmian-article-17001-135409.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-135409.json"
+    },
+    {
+      "id": "southwire-article-273565",
+      "name": "273565 — DELGADO — Duplex 600 Volt USE-2 Underground Service Entrance",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-273565",
+      "recordPath": "equipment/southwire-article-273565.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-273565.json"
+    },
+    {
+      "id": "prysmian-article-17001-136005",
+      "name": "17001.136005 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-136005",
+      "recordPath": "equipment/prysmian-article-17001-136005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-136005.json"
+    },
+    {
+      "id": "southwire-article-61769999",
+      "name": "61769999 — 2-7 MB CPRESS CU 15KV 220 mils 133% EPR 105C 17x14CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-61769999",
+      "recordPath": "equipment/southwire-article-61769999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-61769999.json"
+    },
+    {
+      "id": "prysmian-article-17001-136008",
+      "name": "17001.136008 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-136008",
+      "recordPath": "equipment/prysmian-article-17001-136008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-136008.json"
+    },
+    {
+      "id": "southwire-article-62149415",
+      "name": "62149415 — 4/0-19 MB CPRESS CU 15KV 220 mils 133% EPR 105C 11x12CN POLY JACKET",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-62149415",
+      "recordPath": "equipment/southwire-article-62149415.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-62149415.json"
+    },
+    {
+      "id": "prysmian-article-17001-136009",
+      "name": "17001.136009 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-136009",
+      "recordPath": "equipment/prysmian-article-17001-136009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-136009.json"
+    },
+    {
+      "id": "southwire-article-62797399",
+      "name": "62797399 — 2/0-19 MB CPRESS CU 15KV 220 mils 133% EPR 105C 11x14CN POLY JACKET/RED STRIPE",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-62797399",
+      "recordPath": "equipment/southwire-article-62797399.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-62797399.json"
+    },
+    {
+      "id": "prysmian-article-17001-136205",
+      "name": "17001.136205 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-136205",
+      "recordPath": "equipment/prysmian-article-17001-136205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-136205.json"
+    },
+    {
+      "id": "prysmian-article-17001-136208",
+      "name": "17001.136208 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-136208",
+      "recordPath": "equipment/prysmian-article-17001-136208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-136208.json"
+    },
+    {
+      "id": "prysmian-article-17001-136209",
+      "name": "17001.136209 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-136209",
+      "recordPath": "equipment/prysmian-article-17001-136209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-136209.json"
+    },
+    {
+      "id": "prysmian-article-17001-136505",
+      "name": "17001.136505 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-136505",
+      "recordPath": "equipment/prysmian-article-17001-136505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-136505.json"
+    },
+    {
+      "id": "prysmian-article-17001-136508",
+      "name": "17001.136508 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-136508",
+      "recordPath": "equipment/prysmian-article-17001-136508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-136508.json"
+    },
+    {
+      "id": "prysmian-article-17001-136509",
+      "name": "17001.136509 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-136509",
+      "recordPath": "equipment/prysmian-article-17001-136509.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-136509.json"
+    },
+    {
+      "id": "prysmian-article-17001-137005",
+      "name": "17001.137005 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-137005",
+      "recordPath": "equipment/prysmian-article-17001-137005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-137005.json"
+    },
+    {
+      "id": "prysmian-article-17001-137008",
+      "name": "17001.137008 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-137008",
+      "recordPath": "equipment/prysmian-article-17001-137008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-137008.json"
+    },
+    {
+      "id": "prysmian-article-17001-137009",
+      "name": "17001.137009 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-137009",
+      "recordPath": "equipment/prysmian-article-17001-137009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-137009.json"
+    },
+    {
+      "id": "prysmian-article-17001-137508",
+      "name": "17001.137508 — Aluminum Uniblend® PVC Cable - SPEC 6160",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-137508",
+      "recordPath": "equipment/prysmian-article-17001-137508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-137508.json"
+    },
+    {
+      "id": "prysmian-article-17001-137509",
+      "name": "17001.137509 — Aluminum Uniblend® PVC Cable - SPEC 6161",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-137509",
+      "recordPath": "equipment/prysmian-article-17001-137509.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-137509.json"
+    },
+    {
+      "id": "prysmian-article-17001-637505",
+      "name": "17001.637505 — Uniblend® PVC Cable - SPEC 6155",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17001-637505",
+      "recordPath": "equipment/prysmian-article-17001-637505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17001-637505.json"
+    },
+    {
+      "id": "prysmian-article-17031-130105",
+      "name": "17031.130105 — Uniblend® PVC Cable - SPEC 6355",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-130105",
+      "recordPath": "equipment/prysmian-article-17031-130105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-130105.json"
+    },
+    {
+      "id": "prysmian-article-17031-130108",
+      "name": "17031.130108 — Aluminum Uniblend® Cable - SPEC 6360",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-130108",
+      "recordPath": "equipment/prysmian-article-17031-130108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-130108.json"
+    },
+    {
+      "id": "prysmian-article-17031-130109",
+      "name": "17031.130109 — Aluminum Uniblend® PVC Cable - SPEC 6361",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-130109",
+      "recordPath": "equipment/prysmian-article-17031-130109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-130109.json"
+    },
+    {
+      "id": "prysmian-article-17031-130205",
+      "name": "17031.130205 — Uniblend® PVC Cable - SPEC 6355",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-130205",
+      "recordPath": "equipment/prysmian-article-17031-130205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-130205.json"
+    },
+    {
+      "id": "prysmian-article-17031-130208",
+      "name": "17031.130208 — Aluminum Uniblend® Cable - SPEC 6360",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-130208",
+      "recordPath": "equipment/prysmian-article-17031-130208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-130208.json"
+    },
+    {
+      "id": "prysmian-article-17031-130209",
+      "name": "17031.130209 — Aluminum Uniblend® PVC Cable - SPEC 6361",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-130209",
+      "recordPath": "equipment/prysmian-article-17031-130209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-130209.json"
+    },
+    {
+      "id": "prysmian-article-17031-135105",
+      "name": "17031.135105 — Uniblend® PVC Cable - SPEC 6355",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135105",
+      "recordPath": "equipment/prysmian-article-17031-135105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135105.json"
+    },
+    {
+      "id": "prysmian-article-17031-135108",
+      "name": "17031.135108 — Aluminum Uniblend® Cable - SPEC 6360",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135108",
+      "recordPath": "equipment/prysmian-article-17031-135108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135108.json"
+    },
+    {
+      "id": "prysmian-article-17031-135109",
+      "name": "17031.135109 — Aluminum Uniblend® PVC Cable - SPEC 6361",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135109",
+      "recordPath": "equipment/prysmian-article-17031-135109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135109.json"
+    },
+    {
+      "id": "prysmian-article-17031-135205",
+      "name": "17031.135205 — Uniblend® PVC Cable - SPEC 6355",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135205",
+      "recordPath": "equipment/prysmian-article-17031-135205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135205.json"
+    },
+    {
+      "id": "prysmian-article-17031-135208",
+      "name": "17031.135208 — Aluminum Uniblend® Cable - SPEC 6360",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135208",
+      "recordPath": "equipment/prysmian-article-17031-135208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135208.json"
+    },
+    {
+      "id": "prysmian-article-17031-135209",
+      "name": "17031.135209 — Aluminum Uniblend® PVC Cable - SPEC 6361",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135209",
+      "recordPath": "equipment/prysmian-article-17031-135209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135209.json"
+    },
+    {
+      "id": "prysmian-article-17031-135305",
+      "name": "17031.135305 — Uniblend® PVC Cable - SPEC 6355",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135305",
+      "recordPath": "equipment/prysmian-article-17031-135305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135305.json"
+    },
+    {
+      "id": "prysmian-article-17031-135308",
+      "name": "17031.135308 — Aluminum Uniblend® Cable - SPEC 6360",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135308",
+      "recordPath": "equipment/prysmian-article-17031-135308.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135308.json"
+    },
+    {
+      "id": "prysmian-article-17031-135309",
+      "name": "17031.135309 — Aluminum Uniblend® PVC Cable - SPEC 6361",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135309",
+      "recordPath": "equipment/prysmian-article-17031-135309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135309.json"
+    },
+    {
+      "id": "prysmian-article-17031-135405",
+      "name": "17031.135405 — Uniblend® PVC Cable - SPEC 6355",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135405",
+      "recordPath": "equipment/prysmian-article-17031-135405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135405.json"
+    },
+    {
+      "id": "prysmian-article-17031-135408",
+      "name": "17031.135408 — Aluminum Uniblend® Cable - SPEC 6360",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135408",
+      "recordPath": "equipment/prysmian-article-17031-135408.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135408.json"
+    },
+    {
+      "id": "prysmian-article-17031-135409",
+      "name": "17031.135409 — Aluminum Uniblend® PVC Cable - SPEC 6361",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-135409",
+      "recordPath": "equipment/prysmian-article-17031-135409.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-135409.json"
+    },
+    {
+      "id": "prysmian-article-17031-136005",
+      "name": "17031.136005 — Uniblend® PVC Cable - SPEC 6355",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-136005",
+      "recordPath": "equipment/prysmian-article-17031-136005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-136005.json"
+    },
+    {
+      "id": "prysmian-article-17031-136008",
+      "name": "17031.136008 — Aluminum Uniblend® Cable - SPEC 6360",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-136008",
+      "recordPath": "equipment/prysmian-article-17031-136008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-136008.json"
+    },
+    {
+      "id": "prysmian-article-17031-136009",
+      "name": "17031.136009 — Aluminum Uniblend® PVC Cable - SPEC 6361",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-136009",
+      "recordPath": "equipment/prysmian-article-17031-136009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-136009.json"
+    },
+    {
+      "id": "prysmian-article-17031-136205",
+      "name": "17031.136205 — Uniblend® PVC Cable - SPEC 6355",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-136205",
+      "recordPath": "equipment/prysmian-article-17031-136205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-136205.json"
+    },
+    {
+      "id": "prysmian-article-17031-136208",
+      "name": "17031.136208 — Aluminum Uniblend® Cable - SPEC 6360",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-136208",
+      "recordPath": "equipment/prysmian-article-17031-136208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-136208.json"
+    },
+    {
+      "id": "prysmian-article-17031-136209",
+      "name": "17031.136209 — Aluminum Uniblend® PVC Cable - SPEC 6361",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-136209",
+      "recordPath": "equipment/prysmian-article-17031-136209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-136209.json"
+    },
+    {
+      "id": "prysmian-article-17031-136505",
+      "name": "17031.136505 — Uniblend® PVC Cable - SPEC 6355",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-136505",
+      "recordPath": "equipment/prysmian-article-17031-136505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-136505.json"
+    },
+    {
+      "id": "prysmian-article-17031-136508",
+      "name": "17031.136508 — Aluminum Uniblend® Cable - SPEC 6360",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-136508",
+      "recordPath": "equipment/prysmian-article-17031-136508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-136508.json"
+    },
+    {
+      "id": "prysmian-article-17031-136509",
+      "name": "17031.136509 — Aluminum Uniblend® PVC Cable - SPEC 6361",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-136509",
+      "recordPath": "equipment/prysmian-article-17031-136509.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-136509.json"
+    },
+    {
+      "id": "prysmian-article-17031-137005",
+      "name": "17031.137005 — Uniblend® PVC Cable - SPEC 6355",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-137005",
+      "recordPath": "equipment/prysmian-article-17031-137005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-137005.json"
+    },
+    {
+      "id": "prysmian-article-17031-137008",
+      "name": "17031.137008 — Aluminum Uniblend® Cable - SPEC 6360",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-137008",
+      "recordPath": "equipment/prysmian-article-17031-137008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-137008.json"
+    },
+    {
+      "id": "prysmian-article-17031-137009",
+      "name": "17031.137009 — Aluminum Uniblend® PVC Cable - SPEC 6361",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-137009",
+      "recordPath": "equipment/prysmian-article-17031-137009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-137009.json"
+    },
+    {
+      "id": "prysmian-article-17031-137505",
+      "name": "17031.137505 — Uniblend® PVC Cable - SPEC 6355",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-137505",
+      "recordPath": "equipment/prysmian-article-17031-137505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-137505.json"
+    },
+    {
+      "id": "prysmian-article-17031-137508",
+      "name": "17031.137508 — Aluminum Uniblend® Cable - SPEC 6360",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-137508",
+      "recordPath": "equipment/prysmian-article-17031-137508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-137508.json"
+    },
+    {
+      "id": "prysmian-article-17031-137509",
+      "name": "17031.137509 — Aluminum Uniblend® PVC Cable - SPEC 6361",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17031-137509",
+      "recordPath": "equipment/prysmian-article-17031-137509.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17031-137509.json"
+    },
+    {
+      "id": "prysmian-article-17061-135105",
+      "name": "17061.135105 — Uniblend® PVC Cable - SPEC 6555",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135105",
+      "recordPath": "equipment/prysmian-article-17061-135105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135105.json"
+    },
+    {
+      "id": "prysmian-article-17061-135107",
+      "name": "17061.135107 — Aluminum Uniblend® PVC Cable - SPEC 6562",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135107",
+      "recordPath": "equipment/prysmian-article-17061-135107.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135107.json"
+    },
+    {
+      "id": "prysmian-article-17061-135108",
+      "name": "17061.135108 — Aluminum Uniblend® PVC Cable - SPEC 6560",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135108",
+      "recordPath": "equipment/prysmian-article-17061-135108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135108.json"
+    },
+    {
+      "id": "prysmian-article-17061-135109",
+      "name": "17061.135109 — Aluminum Uniblend® PVC Cable - SPEC 6561",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135109",
+      "recordPath": "equipment/prysmian-article-17061-135109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135109.json"
+    },
+    {
+      "id": "prysmian-article-17061-135205",
+      "name": "17061.135205 — Uniblend® PVC Cable - SPEC 6555",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135205",
+      "recordPath": "equipment/prysmian-article-17061-135205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135205.json"
+    },
+    {
+      "id": "prysmian-article-17061-135207",
+      "name": "17061.135207 — Aluminum Uniblend® PVC Cable - SPEC 6562",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135207",
+      "recordPath": "equipment/prysmian-article-17061-135207.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135207.json"
+    },
+    {
+      "id": "prysmian-article-17061-135208",
+      "name": "17061.135208 — Aluminum Uniblend® PVC Cable - SPEC 6560",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135208",
+      "recordPath": "equipment/prysmian-article-17061-135208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135208.json"
+    },
+    {
+      "id": "prysmian-article-17061-135209",
+      "name": "17061.135209 — Aluminum Uniblend® PVC Cable - SPEC 6561",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135209",
+      "recordPath": "equipment/prysmian-article-17061-135209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135209.json"
+    },
+    {
+      "id": "prysmian-article-17061-135305",
+      "name": "17061.135305 — Uniblend® PVC Cable - SPEC 6555",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135305",
+      "recordPath": "equipment/prysmian-article-17061-135305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135305.json"
+    },
+    {
+      "id": "prysmian-article-17061-135307",
+      "name": "17061.135307 — Aluminum Uniblend® PVC Cable - SPEC 6562",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135307",
+      "recordPath": "equipment/prysmian-article-17061-135307.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135307.json"
+    },
+    {
+      "id": "prysmian-article-17061-135308",
+      "name": "17061.135308 — Aluminum Uniblend® PVC Cable - SPEC 6560",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135308",
+      "recordPath": "equipment/prysmian-article-17061-135308.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135308.json"
+    },
+    {
+      "id": "prysmian-article-17061-135309",
+      "name": "17061.135309 — Aluminum Uniblend® PVC Cable - SPEC 6561",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135309",
+      "recordPath": "equipment/prysmian-article-17061-135309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135309.json"
+    },
+    {
+      "id": "prysmian-article-17061-135405",
+      "name": "17061.135405 — Uniblend® PVC Cable - SPEC 6555",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135405",
+      "recordPath": "equipment/prysmian-article-17061-135405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135405.json"
+    },
+    {
+      "id": "prysmian-article-17061-135407",
+      "name": "17061.135407 — Aluminum Uniblend® PVC Cable - SPEC 6562",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135407",
+      "recordPath": "equipment/prysmian-article-17061-135407.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135407.json"
+    },
+    {
+      "id": "prysmian-article-17061-135408",
+      "name": "17061.135408 — Aluminum Uniblend® PVC Cable - SPEC 6560",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135408",
+      "recordPath": "equipment/prysmian-article-17061-135408.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135408.json"
+    },
+    {
+      "id": "prysmian-article-17061-135409",
+      "name": "17061.135409 — Aluminum Uniblend® PVC Cable - SPEC 6561",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-135409",
+      "recordPath": "equipment/prysmian-article-17061-135409.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-135409.json"
+    },
+    {
+      "id": "prysmian-article-17061-136005",
+      "name": "17061.136005 — Uniblend® PVC Cable - SPEC 6555",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136005",
+      "recordPath": "equipment/prysmian-article-17061-136005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136005.json"
+    },
+    {
+      "id": "prysmian-article-17061-136007",
+      "name": "17061.136007 — Aluminum Uniblend® PVC Cable - SPEC 6562",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136007",
+      "recordPath": "equipment/prysmian-article-17061-136007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136007.json"
+    },
+    {
+      "id": "prysmian-article-17061-136008",
+      "name": "17061.136008 — Aluminum Uniblend® PVC Cable - SPEC 6560",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136008",
+      "recordPath": "equipment/prysmian-article-17061-136008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136008.json"
+    },
+    {
+      "id": "prysmian-article-17061-136009",
+      "name": "17061.136009 — Aluminum Uniblend® PVC Cable - SPEC 6561",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136009",
+      "recordPath": "equipment/prysmian-article-17061-136009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136009.json"
+    },
+    {
+      "id": "prysmian-article-17061-136205",
+      "name": "17061.136205 — Uniblend® PVC Cable - SPEC 6555",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136205",
+      "recordPath": "equipment/prysmian-article-17061-136205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136205.json"
+    },
+    {
+      "id": "prysmian-article-17061-136207",
+      "name": "17061.136207 — Aluminum Uniblend® PVC Cable - SPEC 6562",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136207",
+      "recordPath": "equipment/prysmian-article-17061-136207.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136207.json"
+    },
+    {
+      "id": "prysmian-article-17061-136208",
+      "name": "17061.136208 — Aluminum Uniblend® PVC Cable - SPEC 6560",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136208",
+      "recordPath": "equipment/prysmian-article-17061-136208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136208.json"
+    },
+    {
+      "id": "prysmian-article-17061-136209",
+      "name": "17061.136209 — Aluminum Uniblend® PVC Cable - SPEC 6561",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136209",
+      "recordPath": "equipment/prysmian-article-17061-136209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136209.json"
+    },
+    {
+      "id": "prysmian-article-17061-136505",
+      "name": "17061.136505 — Uniblend® PVC Cable - SPEC 6555",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136505",
+      "recordPath": "equipment/prysmian-article-17061-136505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136505.json"
+    },
+    {
+      "id": "prysmian-article-17061-136507",
+      "name": "17061.136507 — Aluminum Uniblend® PVC Cable - SPEC 6562",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136507",
+      "recordPath": "equipment/prysmian-article-17061-136507.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136507.json"
+    },
+    {
+      "id": "prysmian-article-17061-136508",
+      "name": "17061.136508 — Aluminum Uniblend® PVC Cable - SPEC 6560",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136508",
+      "recordPath": "equipment/prysmian-article-17061-136508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136508.json"
+    },
+    {
+      "id": "prysmian-article-17061-136509",
+      "name": "17061.136509 — Aluminum Uniblend® PVC Cable - SPEC 6561",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-136509",
+      "recordPath": "equipment/prysmian-article-17061-136509.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-136509.json"
+    },
+    {
+      "id": "prysmian-article-17061-137005",
+      "name": "17061.137005 — Uniblend® PVC Cable - SPEC 6555",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-137005",
+      "recordPath": "equipment/prysmian-article-17061-137005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-137005.json"
+    },
+    {
+      "id": "prysmian-article-17061-137007",
+      "name": "17061.137007 — Aluminum Uniblend® PVC Cable - SPEC 6562",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-137007",
+      "recordPath": "equipment/prysmian-article-17061-137007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-137007.json"
+    },
+    {
+      "id": "prysmian-article-17061-137008",
+      "name": "17061.137008 — Aluminum Uniblend® PVC Cable - SPEC 6560",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-137008",
+      "recordPath": "equipment/prysmian-article-17061-137008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-137008.json"
+    },
+    {
+      "id": "prysmian-article-17061-137009",
+      "name": "17061.137009 — Aluminum Uniblend® PVC Cable - SPEC 6561",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-137009",
+      "recordPath": "equipment/prysmian-article-17061-137009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-137009.json"
+    },
+    {
+      "id": "prysmian-article-17061-137505",
+      "name": "17061.137505 — Uniblend® PVC Cable - SPEC 6555",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-137505",
+      "recordPath": "equipment/prysmian-article-17061-137505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-137505.json"
+    },
+    {
+      "id": "prysmian-article-17061-137507",
+      "name": "17061.137507 — Aluminum Uniblend® PVC Cable - SPEC 6562",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-137507",
+      "recordPath": "equipment/prysmian-article-17061-137507.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-137507.json"
+    },
+    {
+      "id": "prysmian-article-17061-137508",
+      "name": "17061.137508 — Aluminum Uniblend® PVC Cable - SPEC 6560",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-137508",
+      "recordPath": "equipment/prysmian-article-17061-137508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-137508.json"
+    },
+    {
+      "id": "prysmian-article-17061-137509",
+      "name": "17061.137509 — Aluminum Uniblend® PVC Cable - SPEC 6561",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17061-137509",
+      "recordPath": "equipment/prysmian-article-17061-137509.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17061-137509.json"
+    },
+    {
+      "id": "prysmian-article-17101-120105",
+      "name": "17101.120105 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-120105",
+      "recordPath": "equipment/prysmian-article-17101-120105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-120105.json"
+    },
+    {
+      "id": "prysmian-article-17101-120205",
+      "name": "17101.120205 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-120205",
+      "recordPath": "equipment/prysmian-article-17101-120205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-120205.json"
+    },
+    {
+      "id": "prysmian-article-17101-120405",
+      "name": "17101.120405 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-120405",
+      "recordPath": "equipment/prysmian-article-17101-120405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-120405.json"
+    },
+    {
+      "id": "prysmian-article-17101-120605",
+      "name": "17101.120605 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-120605",
+      "recordPath": "equipment/prysmian-article-17101-120605.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-120605.json"
+    },
+    {
+      "id": "prysmian-article-17101-125105",
+      "name": "17101.125105 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-125105",
+      "recordPath": "equipment/prysmian-article-17101-125105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-125105.json"
+    },
+    {
+      "id": "prysmian-article-17101-125205",
+      "name": "17101.125205 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-125205",
+      "recordPath": "equipment/prysmian-article-17101-125205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-125205.json"
+    },
+    {
+      "id": "prysmian-article-17101-125305",
+      "name": "17101.125305 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-125305",
+      "recordPath": "equipment/prysmian-article-17101-125305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-125305.json"
+    },
+    {
+      "id": "prysmian-article-17101-135405",
+      "name": "17101.135405 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-135405",
+      "recordPath": "equipment/prysmian-article-17101-135405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-135405.json"
+    },
+    {
+      "id": "prysmian-article-17101-136005",
+      "name": "17101.136005 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-136005",
+      "recordPath": "equipment/prysmian-article-17101-136005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-136005.json"
+    },
+    {
+      "id": "prysmian-article-17101-136205",
+      "name": "17101.136205 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-136205",
+      "recordPath": "equipment/prysmian-article-17101-136205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-136205.json"
+    },
+    {
+      "id": "prysmian-article-17101-136505",
+      "name": "17101.136505 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-136505",
+      "recordPath": "equipment/prysmian-article-17101-136505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-136505.json"
+    },
+    {
+      "id": "prysmian-article-17101-137005",
+      "name": "17101.137005 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-137005",
+      "recordPath": "equipment/prysmian-article-17101-137005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-137005.json"
+    },
+    {
+      "id": "prysmian-article-17101-137505",
+      "name": "17101.137505 — Uniblend® CPE Cable - SPEC 6175",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17101-137505",
+      "recordPath": "equipment/prysmian-article-17101-137505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17101-137505.json"
+    },
+    {
+      "id": "prysmian-article-17131-130105",
+      "name": "17131.130105 — Uniblend® CPE Cable - SPEC 6375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17131-130105",
+      "recordPath": "equipment/prysmian-article-17131-130105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17131-130105.json"
+    },
+    {
+      "id": "prysmian-article-17131-130205",
+      "name": "17131.130205 — Uniblend® CPE Cable - SPEC 6375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17131-130205",
+      "recordPath": "equipment/prysmian-article-17131-130205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17131-130205.json"
+    },
+    {
+      "id": "prysmian-article-17131-135105",
+      "name": "17131.135105 — Uniblend® CPE Cable - SPEC 6375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17131-135105",
+      "recordPath": "equipment/prysmian-article-17131-135105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17131-135105.json"
+    },
+    {
+      "id": "prysmian-article-17131-135205",
+      "name": "17131.135205 — Uniblend® CPE Cable - SPEC 6375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17131-135205",
+      "recordPath": "equipment/prysmian-article-17131-135205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17131-135205.json"
+    },
+    {
+      "id": "prysmian-article-17131-135305",
+      "name": "17131.135305 — Uniblend® CPE Cable - SPEC 6375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17131-135305",
+      "recordPath": "equipment/prysmian-article-17131-135305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17131-135305.json"
+    },
+    {
+      "id": "prysmian-article-17131-135405",
+      "name": "17131.135405 — Uniblend® CPE Cable - SPEC 6375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17131-135405",
+      "recordPath": "equipment/prysmian-article-17131-135405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17131-135405.json"
+    },
+    {
+      "id": "prysmian-article-17131-136005",
+      "name": "17131.136005 — Uniblend® CPE Cable - SPEC 6375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17131-136005",
+      "recordPath": "equipment/prysmian-article-17131-136005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17131-136005.json"
+    },
+    {
+      "id": "prysmian-article-17131-136205",
+      "name": "17131.136205 — Uniblend® CPE Cable - SPEC 6375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17131-136205",
+      "recordPath": "equipment/prysmian-article-17131-136205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17131-136205.json"
+    },
+    {
+      "id": "prysmian-article-17131-136505",
+      "name": "17131.136505 — Uniblend® CPE Cable - SPEC 6375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17131-136505",
+      "recordPath": "equipment/prysmian-article-17131-136505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17131-136505.json"
+    },
+    {
+      "id": "prysmian-article-17131-137005",
+      "name": "17131.137005 — Uniblend® CPE Cable - SPEC 6375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17131-137005",
+      "recordPath": "equipment/prysmian-article-17131-137005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17131-137005.json"
+    },
+    {
+      "id": "prysmian-article-17131-637505",
+      "name": "17131.637505 — Uniblend® CPE Cable - SPEC 6375",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17131-637505",
+      "recordPath": "equipment/prysmian-article-17131-637505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17131-637505.json"
+    },
+    {
+      "id": "prysmian-article-17161-135105",
+      "name": "17161.135105 — Uniblend® CPE Cable - SPEC 6575",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17161-135105",
+      "recordPath": "equipment/prysmian-article-17161-135105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17161-135105.json"
+    },
+    {
+      "id": "prysmian-article-17161-135205",
+      "name": "17161.135205 — Uniblend® CPE Cable - SPEC 6575",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17161-135205",
+      "recordPath": "equipment/prysmian-article-17161-135205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17161-135205.json"
+    },
+    {
+      "id": "prysmian-article-17161-135305",
+      "name": "17161.135305 — Uniblend® CPE Cable - SPEC 6575",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17161-135305",
+      "recordPath": "equipment/prysmian-article-17161-135305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17161-135305.json"
+    }
+  ]
+}

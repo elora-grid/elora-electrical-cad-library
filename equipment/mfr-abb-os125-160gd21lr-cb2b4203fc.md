@@ -39,8 +39,8 @@ stp-file, OS125GD21LR, OS160GD21LR, 1SCA120319R1001, 1SCA120268R1001, SPECIAL CO
 
 - Manufacturer configuration: stp-file, OS125GD21LR, OS160GD21LR, 1SCA120319R1001, 1SCA120268R1001, SPECIAL CONNECTED SWITCH FUSE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GD21LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS125-160GD21LR ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GD21LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS125-160GD21LR.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GD21LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 122 × 244.3 × 156.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GD21LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS125-160GD21LR.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gd21lr-cb2b4203fc%3Aabb-e4b9a6251fee48c84911/download?source=1))
+- Source-model envelope: 122 × 244.3 × 156.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gd21lr-cb2b4203fc%3Aabb-e4b9a6251fee48c84911/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GD21LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GD21LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gd21lr-cb2b4203fc%3Aabb-e4b9a6251fee48c84911/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os125-160gd21lr-cb2b4203fc/abb-e4b9a6251fee48c84911)
 - Redistribution: unknown
 - Original SHA-256: d62d2f27f4fa3c4b2d146a967b3e1d50dce6365eaab1659275fe8937b50bbf51
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GD21LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GD21LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gd21lr-cb2b4203fc%3Aabb-e4b9a6251fee48c84911/download?source=1)
 - Delivery: source-bundle; ZIP; 563776 bytes
 - Delivery SHA-256: 3028b9fa945c8503729cc6321194102ba71fc6cd7b4f01a67aa9aaf1380b17fc
 

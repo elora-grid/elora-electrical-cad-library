@@ -34,7 +34,7 @@ Use the manufacturer configuration named 2 x AS(L).. Contactor + VM3 Mechanical 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 2 x AS(L).. Contactor + VM3 Mechanical Interlock Unit ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900505D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB900505D3501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900505D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB900505D3501.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-as-l-contactor-vm3-mechanical-interlock-unit-09020f9700%3Aabb-3511d4e2a18f28ee437e/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900505D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-as-l-contactor-vm3-mechanical-interlock-unit-09020f9700%3Aabb-3511d4e2a18f28ee437e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-2-x-as-l-contactor-vm3-mechanical-interlock-unit-09020f9700/abb-3511d4e2a18f28ee437e)
 - Redistribution: unknown
 - Original SHA-256: 468d146a2f76fcd6cc01e943bc49343db43620f786c848ee4872bd40b7f43c3d
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900505D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900505D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-2-x-as-l-contactor-vm3-mechanical-interlock-unit-09020f9700%3Aabb-3511d4e2a18f28ee437e/download?source=1)
 - Delivery: original; PDF; 278734 bytes
 - Delivery SHA-256: 468d146a2f76fcd6cc01e943bc49343db43620f786c848ee4872bd40b7f43c3d
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Vario VZ main pole module for switch di
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Vario VZ main pole module for switch disconnector ([source](https://www.se.com/us/en/download/document/MCADPD0005429_3D-CAD/))
-- Source document: MCADPD0005429\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005429_2D-front.dxf&p_Doc_Ref=MCADPD0005429_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005429\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005429_3D-simplified.stp&p_Doc_Ref=MCADPD0005429_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35 × 72.8 × 18.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005429_3D-simplified.stp&p_Doc_Ref=MCADPD0005429_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005429\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vario-vz-main-pole-module-for-switch-disconnector-ddcbe3b5b4%3Ase-073fc2389264df71fb96/download?source=1))
+- Source document: MCADPD0005429\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vario-vz-main-pole-module-for-switch-disconnector-ddcbe3b5b4%3Ase-ae47a2cefe50a5b707e4/download?source=1))
+- Source-model envelope: 35 × 72.8 × 18.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vario-vz-main-pole-module-for-switch-disconnector-ddcbe3b5b4%3Ase-ae47a2cefe50a5b707e4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005429_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005429_2D-front.dxf&p_Doc_Ref=MCADPD0005429_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vario-vz-main-pole-module-for-switch-disconnector-ddcbe3b5b4%3Ase-073fc2389264df71fb96/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vario-vz-main-pole-module-for-switch-disconnector-ddcbe3b5b4/se-073fc2389264df71fb96)
 - Redistribution: unknown
 - Original SHA-256: da85d39a503947ebec9f449e7409545ca319c399b8b66e747e362f38a18b0083
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005429_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005429_2D-front.dxf&p_Doc_Ref=MCADPD0005429_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vario-vz-main-pole-module-for-switch-disconnector-ddcbe3b5b4%3Ase-073fc2389264df71fb96/download?source=1)
 - Delivery: original; DXF; 18926 bytes
 - Delivery SHA-256: da85d39a503947ebec9f449e7409545ca319c399b8b66e747e362f38a18b0083
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005429_3D-simplified.stp&p_Doc_Ref=MCADPD0005429_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vario-vz-main-pole-module-for-switch-disconnector-ddcbe3b5b4%3Ase-ae47a2cefe50a5b707e4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vario-vz-main-pole-module-for-switch-disconnector-ddcbe3b5b4/se-ae47a2cefe50a5b707e4)
 - Redistribution: unknown
 - Original SHA-256: f98abe2e8e5c0ab826c56c0c738c170a930d6704fc043878ed1906e7c60b20ec
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005429_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005429_3D-simplified.stp&p_Doc_Ref=MCADPD0005429_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vario-vz-main-pole-module-for-switch-disconnector-ddcbe3b5b4%3Ase-ae47a2cefe50a5b707e4/download?source=1)
 - Delivery: source-bundle; ZIP; 37417 bytes
 - Delivery SHA-256: 476782e71561135aae0da04c7a792cdded49f127e2a932e6fc9ba3fbb4d626e9
 

@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F3000.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F3000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-pluggable-prom-high-profile-double-1l-ff563c447d%3A9666eb2e1e766aed4749/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-igs-t1-t2-pluggable-prom-high-profile-double-1l-ff563c447d/9666eb2e1e766aed4749)
 - Redistribution: unknown
 - Original SHA-256: 9666eb2e1e766aed4749e915e0941d50aafba275f27d9d65c530c2345a92d389
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F3000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-pluggable-prom-high-profile-double-1l-ff563c447d%3A9666eb2e1e766aed4749/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F3000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-pluggable-prom-high-profile-double-1l-ff563c447d%3A9666eb2e1e766aed4749/download?source=1)
 - Delivery: original; PDF; 80183 bytes
 - Delivery SHA-256: 9666eb2e1e766aed4749e915e0941d50aafba275f27d9d65c530c2345a92d389
 

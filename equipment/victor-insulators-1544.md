@@ -40,13 +40,13 @@ Use the row for 1544 on PDF page 11. The download is the complete catalogue, not
 
 ## Source-linked technical facts
 
-- Height (in.): 10 ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=11))
-- Bolt circle (in.): 3 ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=11))
-- ANSI TR reference: 4 ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=11))
-- Cantilever strength (lb): 2000 ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=11))
-- Application voltage (kV): 15 ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=11))
-- BIL (kV): 110 ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=11))
-- Base design: Pedestal ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=11))
+- Height (in.): 10 ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1544%3Acatalogue/download?source=1))
+- Bolt circle (in.): 3 ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1544%3Acatalogue/download?source=1))
+- ANSI TR reference: 4 ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1544%3Acatalogue/download?source=1))
+- Cantilever strength (lb): 2000 ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1544%3Acatalogue/download?source=1))
+- Application voltage (kV): 15 ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1544%3Acatalogue/download?source=1))
+- BIL (kV): 110 ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1544%3Acatalogue/download?source=1))
+- Base design: Pedestal ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1544%3Acatalogue/download?source=1))
 
 ## What the equipment does
 
@@ -70,7 +70,7 @@ Use Victor-Insulators-2026-Catalog\_full-Substation.pdf to read the original she
 
 Victor Insulators supplied the original files through https://www.victorinsulators.com/products/substation-products/station-posts/. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Victor Insulators official source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=11)
+- [Victor Insulators official source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1544%3Acatalogue/download?source=1)
 
 ## Choosing a file
 
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer catalogue with 1544 data and outline references on PDF page 11
-- [Official source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1544%3Acatalogue/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victor-insulators-1544/catalogue)
 - Redistribution: unknown
 - Original SHA-256: cd4b2c7e19718be233ee6820589e786bc30f6f80eaff72afd5889943d3fad5ec
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://www.victorinsulators.com/products/substation-products/station-posts/)
 - Rights review: Current manufacturer download listing and the complete catalogue text were inspected. No explicit reproduction prohibition was identified in this catalogue. Copyright remains with the named manufacturer; no redistribution licence is asserted.
 - [Rights evidence](https://www.victorinsulators.com/products/substation-products/station-posts/)
-- [Rights evidence](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1544%3Acatalogue/download?source=1)
 - Delivery: original; PDF; 14636783 bytes
 - Delivery SHA-256: cd4b2c7e19718be233ee6820589e786bc30f6f80eaff72afd5889943d3fad5ec
 

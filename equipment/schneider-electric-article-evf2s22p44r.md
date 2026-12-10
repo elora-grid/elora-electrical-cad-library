@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=SB110566_3D-Simplified)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evf2s22p44r%3Anative-4b59687e7aa8f939f2ea7b5e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-evf2s22p44r/native-4b59687e7aa8f939f2ea7b5e-step)
 - Redistribution: unknown
 - Original SHA-256: 4b59687e7aa8f939f2ea7b5e09b9b093038edd451ec0bebda96ea09750c4e75e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink/parking-floor-standing-22kw-2xt2-shutter-ev-charging-evf2s22p44r?itemno=EVF2S22P44R)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SB110566_3D-Simplified)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evf2s22p44r%3Anative-4b59687e7aa8f939f2ea7b5e-step/download?source=1)
 - [Rights evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink/parking-floor-standing-22kw-2xt2-shutter-ev-charging-evf2s22p44r?itemno=EVF2S22P44R)
 - Delivery: original; STEP; 135591 bytes
 - Delivery SHA-256: 4b59687e7aa8f939f2ea7b5e09b9b093038edd451ec0bebda96ea09750c4e75e

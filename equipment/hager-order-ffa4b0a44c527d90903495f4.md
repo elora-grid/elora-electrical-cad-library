@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer CAD-library source view; application helper dimensions and attributes remain in the unchanged native file
-- [Official source](https://assets1.sc.hager.com/poland/exe/cadprofi-hager-2024-03.exe)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hager-order-ffa4b0a44c527d90903495f4%3Anative-e38138fc4799eed321506fcc-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hager-order-ffa4b0a44c527d90903495f4/native-e38138fc4799eed321506fcc-dxf)
 - Redistribution: unknown
 - Original SHA-256: e38138fc4799eed321506fcc183ad06f6b1a592cc9776dfb700a502dbfffd782
@@ -101,9 +101,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Hager
-- [Hosting evidence](https://assets1.sc.hager.com/poland/exe/cadprofi-hager-2024-03.exe)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/hager-order-ffa4b0a44c527d90903495f4%3Anative-e38138fc4799eed321506fcc-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://assets1.sc.hager.com/poland/exe/cadprofi-hager-2024-03.exe)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hager-order-ffa4b0a44c527d90903495f4%3Anative-e38138fc4799eed321506fcc-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 8316 bytes
 - Delivery SHA-256: e64245bef5500f02539ffb3b1132db3a1bbccc4a668ab79bb24dc2240a280245
 

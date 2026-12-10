@@ -39,8 +39,8 @@ OTPK402014PBL.stp OTP125B6U 1SCA022401R6700 OTP125BA6U 1SCA022401R7690 OTP125BL6
 
 - Manufacturer configuration: OTPK402014PBL.stp OTP125B6U 1SCA022401R6700 OTP125BA6U 1SCA022401R7690 OTP125BL6U 1SCA106262R1001 OTP75A6U 1SCA022401R2890 OTP75T6U 1SCA022401R2030 OTP90A6U 1SCA022430R2620 OTP90T6U 1SCA022430R2460 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PBL.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTPK402014PBL ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PBL.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTPK402014PBL.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PBL.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 200 × 400 × 185.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PBL.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTPK402014PBL.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk402014pbl-1d9223147f%3Aabb-9722d1941094dfc1532b/download?source=1))
+- Source-model envelope: 200 × 400 × 185.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk402014pbl-1d9223147f%3Aabb-9722d1941094dfc1532b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PBL.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PBL.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk402014pbl-1d9223147f%3Aabb-9722d1941094dfc1532b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otpk402014pbl-1d9223147f/abb-9722d1941094dfc1532b)
 - Redistribution: unknown
 - Original SHA-256: 6373c307fcd5a19ceb69f51fce948f4ff1329fdd937a8bfaef5224959097f5fe
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PBL.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PBL.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk402014pbl-1d9223147f%3Aabb-9722d1941094dfc1532b/download?source=1)
 - Delivery: original; STEP; 3502923 bytes
 - Delivery SHA-256: 6373c307fcd5a19ceb69f51fce948f4ff1329fdd937a8bfaef5224959097f5fe
 

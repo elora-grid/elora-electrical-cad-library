@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTMC8-Combo-Unit-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtmc8-combo-unit-d03154dfd1%3Anhp-185093/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-rapid-test-nhp-rapid-test-nrtmc8-combo-unit-d03154dfd1/nhp-185093)
 - Redistribution: unknown
 - Original SHA-256: 0c075ac099ea41a63f396e84de94767ee457fd43e7c70598dfe62d6014f56d27
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:07.875815+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTMC8-Combo-Unit-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtmc8-combo-unit-d03154dfd1%3Anhp-185093/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTMC8-Combo-Unit-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtmc8-combo-unit-d03154dfd1%3Anhp-185093/download?source=1)
 - Delivery: original; DWG; 141415 bytes
 - Delivery SHA-256: 0c075ac099ea41a63f396e84de94767ee457fd43e7c70598dfe62d6014f56d27
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-Rapid-Test-NRTMC8-Combo-Unit-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTMC8-Combo-Unit-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtmc8-combo-unit-d03154dfd1%3Anhp-185093/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0c075ac099ea41a63f396e84de94767ee457fd43e7c70598dfe62d6014f56d27
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:07.875815+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTMC8-Combo-Unit-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtmc8-combo-unit-d03154dfd1%3Anhp-185093/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/NHP-Rapid-Test-NRTMC8-Combo-Unit-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-nhp-rapid-test-nrtmc8-combo-unit-d03154dfd1%3Anhp-185093/download?source=1)
 - Delivery: converted; DXF; 396056 bytes
 - Delivery SHA-256: dab647361914ad966352e91a651e53934bc181ef78e2a1d47e243a0094ffaa06
 

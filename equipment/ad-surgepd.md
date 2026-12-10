@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/surgepd.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-surgepd%3Aad-surgepd-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e199a4e1cfcc2670af32b00538137a94ec1bbe0a6d13c3181d250ddfa929f82b

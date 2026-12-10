@@ -34,7 +34,7 @@ Use the manufacturer configuration named 3-polig Abdeckung XT5 3pol Nacharbeit.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 3-polig Abdeckung XT5 3pol Nacharbeit ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9992&LanguageCode=de&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A9992; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9992&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A9992; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-polig-abdeckung-xt5-3pol-nacharbeit-538f44cf50%3Aabb-f61a32d50059af018c7d/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9992&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-polig-abdeckung-xt5-3pol-nacharbeit-538f44cf50%3Aabb-f61a32d50059af018c7d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-3-polig-abdeckung-xt5-3pol-nacharbeit-538f44cf50/abb-f61a32d50059af018c7d)
 - Redistribution: unknown
 - Original SHA-256: 35572e3c5ade29dcb006db5abe6566ca5c381bf849c75bfe6cfa2d30ece23c1d
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9992&LanguageCode=de&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9992&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-polig-abdeckung-xt5-3pol-nacharbeit-538f44cf50%3Aabb-f61a32d50059af018c7d/download?source=1)
 - Delivery: original; PDF; 126308 bytes
 - Delivery SHA-256: 35572e3c5ade29dcb006db5abe6566ca5c381bf849c75bfe6cfa2d30ece23c1d
 

@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SEP407792R0041\_FF-XLP00-4P1\_2d\_drawing, XLP Accessories,EasyLine ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A4807&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: 1SEP407792R0041 FF-XLP00-4P1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A4807&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A4808; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A4808&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A4808; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep407792r0041-ff-xlp00-4p1-16d8fbd64d%3Aabb-be57426f5b478cfd975a/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A4808&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep407792r0041-ff-xlp00-4p1-16d8fbd64d%3Aabb-be57426f5b478cfd975a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep407792r0041-ff-xlp00-4p1-16d8fbd64d/abb-be57426f5b478cfd975a)
 - Redistribution: unknown
 - Original SHA-256: 64023a0d67acf91f9e511caec61deeb74fac4a7a8c0215878affff25300edc4d
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A4808&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A4808&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep407792r0041-ff-xlp00-4p1-16d8fbd64d%3Aabb-be57426f5b478cfd975a/download?source=1)
 - Delivery: source-bundle; ZIP; 820733 bytes
 - Delivery SHA-256: ce53f09f5eae54945c5a2f3147c4b4462b58cddb99a783699400239df850b597
 

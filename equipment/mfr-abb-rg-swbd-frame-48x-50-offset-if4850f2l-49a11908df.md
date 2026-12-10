@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088120D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-50-offset-if4850f2l-49a11908df%3Anative-b2c5e584f317c1033fbce9dc-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-48x-50-offset-if4850f2l-49a11908df/native-b2c5e584f317c1033fbce9dc-step)
 - Redistribution: unknown
 - Original SHA-256: b2c5e584f317c1033fbce9dc736eaa3dd709e78bb24e2070e17274b91d47b7b5
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088120D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-50-offset-if4850f2l-49a11908df%3Anative-b2c5e584f317c1033fbce9dc-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088120D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-50-offset-if4850f2l-49a11908df%3Anative-b2c5e584f317c1033fbce9dc-step/download?source=1)
 - Delivery: source-bundle; ZIP; 855939 bytes
 - Delivery SHA-256: c08bfebf47e74c1ee07e693aab5344763a4f623ffa0a646111ec5edfd62fb1eb
 

@@ -37,9 +37,9 @@ Use the manufacturer configuration named CT1M-2 DIN Rail Adapter.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT1M-2 DIN Rail Adapter ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9517&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108470A9520; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9520&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: 9AKK108470A9517; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9517&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 45 × 50 × 17.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9517&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108470A9520; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f%3Aabb-2ab18c6d9a26d4169634/download?source=1))
+- Source document: 9AKK108470A9517; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f%3Aabb-0a110c5d96950e3d0b2a/download?source=1))
+- Source-model envelope: 45 × 50 × 17.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f%3Aabb-0a110c5d96950e3d0b2a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9517&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9520&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f%3Aabb-2ab18c6d9a26d4169634/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f/abb-2ab18c6d9a26d4169634)
 - Redistribution: unknown
 - Original SHA-256: b5ac371c2747c00361ae10c932e61d4d838eb2b40cc549baa378afff466fd6a5
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9520&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9520&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f%3Aabb-2ab18c6d9a26d4169634/download?source=1)
 - Delivery: original; PDF; 1433216 bytes
 - Delivery SHA-256: b5ac371c2747c00361ae10c932e61d4d838eb2b40cc549baa378afff466fd6a5
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9517&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f%3Aabb-0a110c5d96950e3d0b2a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f/abb-0a110c5d96950e3d0b2a)
 - Redistribution: unknown
 - Original SHA-256: a7f7039bdfe2748457e330cc19fcb45f9abd5cfc14e5dd02fdb9b35fde8261fa
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9517&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9517&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f%3Aabb-0a110c5d96950e3d0b2a/download?source=1)
 - Delivery: source-bundle; ZIP; 30490 bytes
 - Delivery SHA-256: d2bf4a2230d565e6474c8057f27c61d92f44e19a4b465171e9855f282d1e33fa
 

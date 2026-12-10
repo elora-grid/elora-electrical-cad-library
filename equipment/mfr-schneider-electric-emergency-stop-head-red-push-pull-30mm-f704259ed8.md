@@ -36,8 +36,8 @@ Use the manufacturer configuration named EMERGENCY STOP HEAD RED PUSH PULL 30MM.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EMERGENCY STOP HEAD RED PUSH PULL 30MM ([source](https://www.se.com/us/en/download/document/zb5at844_3DCAD/))
-- Source document: zb5at844\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=zb5at844_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 29.5 × 57.3 × 30 mm ([source](https://download.se.com/files?p_Doc_Ref=zb5at844_3DCAD&p_enDocType=CAD))
+- Source document: zb5at844\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-head-red-push-pull-30mm-f704259ed8%3Ase-aa1f90dc1aa6be697f2a/download?source=1))
+- Source-model envelope: 29.5 × 57.3 × 30 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-head-red-push-pull-30mm-f704259ed8%3Ase-aa1f90dc1aa6be697f2a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zb5at844_3DCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=zb5at844_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-head-red-push-pull-30mm-f704259ed8%3Ase-aa1f90dc1aa6be697f2a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emergency-stop-head-red-push-pull-30mm-f704259ed8/se-aa1f90dc1aa6be697f2a)
 - Redistribution: unknown
 - Original SHA-256: 01e0c56c422c0429242b1d4e4c84f535399e11ae85a8d9fa00ad6b5c15f1d0dd
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zb5at844_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=zb5at844_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-head-red-push-pull-30mm-f704259ed8%3Ase-aa1f90dc1aa6be697f2a/download?source=1)
 - Delivery: source-bundle; ZIP; 430523 bytes
 - Delivery SHA-256: 0c5441fe421f4341cd7c4e00f8ff50a59cb4caed5dfa08daa6dd3d9abc8d948c
 

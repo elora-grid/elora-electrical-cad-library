@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference tdu-2d-cad-drawings.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/utyduzte/tdu-2d-cad-drawings.zip?rnd=133628310238300000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-tdu-series-5efcad8ec8%3A60edccaf37e1b625304f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 60edccaf37e1b625304f986de03d986d81718c496b28e36ad3f81fb95dd08032
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:57Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/utyduzte/tdu-2d-cad-drawings.zip?rnd=133628310238300000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-tdu-series-5efcad8ec8%3A60edccaf37e1b625304f/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### tdu-2d-pdfs.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference tdu-2d-pdfs.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/4hzllfiu/tdu-2d-pdfs.zip?rnd=133874667948470000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-tdu-series-5efcad8ec8%3A3ed1c00bf8ff56e50175/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3ed1c00bf8ff56e50175ea618963a240a10b097bdf0be1aaa79d8ed2536062d2
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:59Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/4hzllfiu/tdu-2d-pdfs.zip?rnd=133874667948470000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-tdu-series-5efcad8ec8%3A3ed1c00bf8ff56e50175/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### tdu-3d-pdfs.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference tdu-3d-pdfs.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/krtjjtf0/tdu-3d-pdfs.zip?rnd=133874672777800000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-tdu-series-5efcad8ec8%3A39ee0deb89a6d562008d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 39ee0deb89a6d562008d0c1e2c70a98b9479a6164f06adc49dfb34fb6d6bd6ca
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:38Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/krtjjtf0/tdu-3d-pdfs.zip?rnd=133874672777800000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-tdu-series-5efcad8ec8%3A39ee0deb89a6d562008d/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### tdu-3d-step-files.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference tdu-3d-step-files.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/wvaeov5y/tdu-3d-step-files.zip?rnd=133628311956830000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-tdu-series-5efcad8ec8%3Adf0f35cdfbfdd794bb48/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: df0f35cdfbfdd794bb48cfc1121a7bd14f4f7769e2de3e581e8ed8d1f2f43416
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:55:01Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/wvaeov5y/tdu-3d-step-files.zip?rnd=133628311956830000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-tdu-series-5efcad8ec8%3Adf0f35cdfbfdd794bb48/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

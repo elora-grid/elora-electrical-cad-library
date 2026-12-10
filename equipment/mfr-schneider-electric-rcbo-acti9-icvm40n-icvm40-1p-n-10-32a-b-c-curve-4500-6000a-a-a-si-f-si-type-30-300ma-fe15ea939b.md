@@ -38,9 +38,9 @@ Use the manufacturer configuration named (RCBO), Acti9 iCVm40N, iCVm40, 1P+N, 10
 
 - Manufacturer drawing identity: (RCBO), Acti9 iCVm40N, iCVm40, 1P+N, 10-32A, B-C curve, 4500-6000A, A,A-SI,F-SI type, 30-300mA ([source](https://www.se.com/us/en/download/document/SB115427_3D-CAD/))
 - Named pole configuration: 1P+N ([source](https://www.se.com/us/en/download/document/SB115427_3D-CAD/))
-- Source document: SB115427\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115427_2D-front.dxf&p_Doc_Ref=SB115427_3D-CAD&p_enDocType=CAD))
-- Source document: SB115427\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115427_3D-simplified.stp&p_Doc_Ref=SB115427_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.6 × 107.2 × 73.4 mm ([source](https://download.se.com/files?p_File_Name=SB115427_3D-simplified.stp&p_Doc_Ref=SB115427_3D-CAD&p_enDocType=CAD))
+- Source document: SB115427\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcbo-acti9-icvm40n-icvm40-1p-n-10-32a-b-c-curve-4500-6000a-a-a-si-f-si-type-30-300ma-fe15ea939b%3Ase-8bd36e7b553d86279efe/download?source=1))
+- Source document: SB115427\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcbo-acti9-icvm40n-icvm40-1p-n-10-32a-b-c-curve-4500-6000a-a-a-si-f-si-type-30-300ma-fe15ea939b%3Ase-a9fcf04b80254e0f6211/download?source=1))
+- Source-model envelope: 17.6 × 107.2 × 73.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcbo-acti9-icvm40n-icvm40-1p-n-10-32a-b-c-curve-4500-6000a-a-a-si-f-si-type-30-300ma-fe15ea939b%3Ase-a9fcf04b80254e0f6211/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115427_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115427_2D-front.dxf&p_Doc_Ref=SB115427_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcbo-acti9-icvm40n-icvm40-1p-n-10-32a-b-c-curve-4500-6000a-a-a-si-f-si-type-30-300ma-fe15ea939b%3Ase-8bd36e7b553d86279efe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-rcbo-acti9-icvm40n-icvm40-1p-n-10-32a-b-c-curve-4500-6000a-a-a-si-f-si-type-30-300ma-fe15ea939b/se-8bd36e7b553d86279efe)
 - Redistribution: unknown
 - Original SHA-256: 7eaf99ac593f8def81402f8636e325ef8ea9321c96736f871aaff8ab52b8df3a
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115427_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115427_2D-front.dxf&p_Doc_Ref=SB115427_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcbo-acti9-icvm40n-icvm40-1p-n-10-32a-b-c-curve-4500-6000a-a-a-si-f-si-type-30-300ma-fe15ea939b%3Ase-8bd36e7b553d86279efe/download?source=1)
 - Delivery: original; DXF; 96238 bytes
 - Delivery SHA-256: 7eaf99ac593f8def81402f8636e325ef8ea9321c96736f871aaff8ab52b8df3a
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115427_3D-simplified.stp&p_Doc_Ref=SB115427_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcbo-acti9-icvm40n-icvm40-1p-n-10-32a-b-c-curve-4500-6000a-a-a-si-f-si-type-30-300ma-fe15ea939b%3Ase-a9fcf04b80254e0f6211/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-rcbo-acti9-icvm40n-icvm40-1p-n-10-32a-b-c-curve-4500-6000a-a-a-si-f-si-type-30-300ma-fe15ea939b/se-a9fcf04b80254e0f6211)
 - Redistribution: unknown
 - Original SHA-256: f3e3fb3d91df2c9b1340851f4c544fc6893a9049b263221d775b462ad180dc16
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115427_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115427_3D-simplified.stp&p_Doc_Ref=SB115427_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcbo-acti9-icvm40n-icvm40-1p-n-10-32a-b-c-curve-4500-6000a-a-a-si-f-si-type-30-300ma-fe15ea939b%3Ase-a9fcf04b80254e0f6211/download?source=1)
 - Delivery: source-bundle; ZIP; 480542 bytes
 - Delivery SHA-256: ace826fb043e911545085696aed9855c9b11d5b29808483d4ecc13514db1c2bc
 

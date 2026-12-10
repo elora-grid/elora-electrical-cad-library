@@ -38,9 +38,9 @@ Use the manufacturer configuration named LC1F2600 CONTACTOR 100-250V AC/DC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: LC1F2600 CONTACTOR 100-250V AC/DC ([source](https://www.se.com/us/en/download/document/LC1F2600KUE_3D-CAD/))
-- Source document: LC1F2600KUE\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1F2600KUE_2D-front.dxf&p_Doc_Ref=LC1F2600KUE_3D-CAD&p_enDocType=CAD))
-- Source document: LC1F2600KUE\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1F2600KUE_3D-simplified.stp&p_Doc_Ref=LC1F2600KUE_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 515.5 × 382 × 250.8 mm ([source](https://download.se.com/files?p_Doc_Ref=LC1F2600KUE_3D-CAD&p_enDocType=CAD&p_Archive_Name=LC1F2600KUE_3D-CAD.zip))
+- Source document: LC1F2600KUE\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lc1f2600-contactor-100-250v-ac-dc-9f2f779499%3Ase-1aaed957bd977bd6f1fa/download?source=1))
+- Source document: LC1F2600KUE\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lc1f2600-contactor-100-250v-ac-dc-9f2f779499%3Ase-9f3ef7e9c9101e4929f9/download?source=1))
+- Source-model envelope: 515.5 × 382 × 250.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lc1f2600-contactor-100-250v-ac-dc-9f2f779499%3Ase-9f3ef7e9c9101e4929f9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1F2600KUE_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1F2600KUE_2D-front.dxf&p_Doc_Ref=LC1F2600KUE_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lc1f2600-contactor-100-250v-ac-dc-9f2f779499%3Ase-1aaed957bd977bd6f1fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lc1f2600-contactor-100-250v-ac-dc-9f2f779499/se-1aaed957bd977bd6f1fa)
 - Redistribution: unknown
 - Original SHA-256: 4062e669a37281b3e51e9b7e53415d405f7bdde1623134a9b6a1ced484b434da
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1F2600KUE_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1F2600KUE_2D-front.dxf&p_Doc_Ref=LC1F2600KUE_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lc1f2600-contactor-100-250v-ac-dc-9f2f779499%3Ase-1aaed957bd977bd6f1fa/download?source=1)
 - Delivery: original; DXF; 87382 bytes
 - Delivery SHA-256: 4062e669a37281b3e51e9b7e53415d405f7bdde1623134a9b6a1ced484b434da
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1F2600KUE_3D-simplified.stp&p_Doc_Ref=LC1F2600KUE_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lc1f2600-contactor-100-250v-ac-dc-9f2f779499%3Ase-9f3ef7e9c9101e4929f9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lc1f2600-contactor-100-250v-ac-dc-9f2f779499/se-9f3ef7e9c9101e4929f9)
 - Redistribution: unknown
 - Original SHA-256: 86da7cba09c47300015b34b8a7fe9706d437e6afd81510d0508abe7e88afb57f
@@ -131,8 +131,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1F2600KUE_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1F2600KUE_3D-simplified.stp&p_Doc_Ref=LC1F2600KUE_3D-CAD&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1F2600KUE_3D-CAD&p_enDocType=CAD&p_Archive_Name=LC1F2600KUE_3D-CAD.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lc1f2600-contactor-100-250v-ac-dc-9f2f779499%3Ase-9f3ef7e9c9101e4929f9/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lc1f2600-contactor-100-250v-ac-dc-9f2f779499%3Ase-9f3ef7e9c9101e4929f9/download?source=1)
 - Delivery: source-bundle; ZIP; 822954 bytes
 - Delivery SHA-256: 7c36d5151bc49b78a19e4b221430d4d3943a6793976a23061e31b9003b812d75
 

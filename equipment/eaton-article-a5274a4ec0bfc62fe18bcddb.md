@@ -2,7 +2,7 @@
 
 Eaton 170M3809D — Fuse-link, high speed, 50 A, AC 690 V, DIN 1, aR, DIN, IEC, dual indicator, live gripping lugs. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a5274a4ec0bfc62fe18bcddb) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-a5274a4ec0bfc62fe18bcddb.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-a5274a4ec0bfc62fe18bcddb.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/f65639e1-39c2-4cbf-afd6-fb2c651c89cc/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a5274a4ec0bfc62fe18bcddb) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-a5274a4ec0bfc62fe18bcddb.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-a5274a4ec0bfc62fe18bcddb.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a5274a4ec0bfc62fe18bcddb)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -33,8 +33,8 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170M3809D ([source](https://ecat.eaton.com/downloads/f65639e1-39c2-4cbf-afd6-fb2c651c89cc/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/f65639e1-39c2-4cbf-afd6-fb2c651c89cc/cad_files_001.zip))
+- Manufacturer reference: 170M3809D ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a5274a4ec0bfc62fe18bcddb))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a5274a4ec0bfc62fe18bcddb))
 
 ## What the equipment does
 
@@ -58,7 +58,7 @@ Use eaton-hs-sq-body-fuses-mcad-3d-models-690v-din-1-hsdnh.stp to place the orig
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/f65639e1-39c2-4cbf-afd6-fb2c651c89cc/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/f65639e1-39c2-4cbf-afd6-fb2c651c89cc/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a5274a4ec0bfc62fe18bcddb)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-hs-sq-body-fuses-mcad-3d-models-690v-din-1-hsdnh.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-a5274a4ec0bfc62fe18bcddb%3Anative-9bf923340e90f47e10c0c8b2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-a5274a4ec0bfc62fe18bcddb/native-9bf923340e90f47e10c0c8b2-step)
 - Redistribution: unknown
 - Original SHA-256: 9bf923340e90f47e10c0c8b23d0180a96b9a86d929eb8dcabebed2fb43c1c1e5
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-hs-sq-body-fuses-mcad-3d-models-690v-din-1-hsdnh.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-a5274a4ec0bfc62fe18bcddb%3Anative-9bf923340e90f47e10c0c8b2-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-hs-sq-body-fuses-mcad-3d-models-690v-din-1-hsdnh.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-a5274a4ec0bfc62fe18bcddb%3Anative-9bf923340e90f47e10c0c8b2-step/download?source=1)
 - Delivery: source-bundle; ZIP; 78509 bytes
 - Delivery SHA-256: cb32db4e38a2fb8f1841f512473ab71808a0d2c4b55e17853a44d6b887291340
 

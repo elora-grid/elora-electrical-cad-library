@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KR9P38LRR_3D.stp&p_Doc_Ref=9001KR9P38LRR_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001kr9p38lrr%3Anative-9d9c3edd98ccb118533d9b23-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9d9c3edd98ccb118533d9b236d36bb213f20010d9fcd847f48ea09f2895b7620
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KR9P38LRR_3D.stp&p_Doc_Ref=9001KR9P38LRR_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001kr9p38lrr%3Anative-9d9c3edd98ccb118533d9b23-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KR9P35R_2D+Front+View.dxf&p_Doc_Ref=9001KR9P35R_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001kr9p38lrr%3Anative-e2b63223ab5f6fffa25475e1-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e2b63223ab5f6fffa25475e11e83d960db0613c6c0f116ac5263957fd4229b88
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KR9P35R_2D+Front+View.dxf&p_Doc_Ref=9001KR9P35R_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001kr9p38lrr%3Anative-e2b63223ab5f6fffa25475e1-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

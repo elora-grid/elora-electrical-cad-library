@@ -36,9 +36,9 @@ Use the manufacturer configuration named Kit for combination with contactor GV7A
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Kit for combination with contactor GV7AC06 or GV7AC07 for TeSys GV7RE or for TeSys GV7RS ([source](https://www.se.com/us/en/download/document/MCADPD0004081_3D-CAD/))
-- Source document: MCADPD0004081\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004081_2D-front.dxf&p_Doc_Ref=MCADPD0004081_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004081\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004081_3D-simplified.stp&p_Doc_Ref=MCADPD0004081_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 118.5 × 154.2 × 207.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004081_3D-simplified.stp&p_Doc_Ref=MCADPD0004081_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004081\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-combination-with-contactor-gv7ac06-or-gv7ac07-for-tesys-gv7re-or-for-tesys-gv7-acfaae2043%3Ase-85c3e6d3fe3c50683c8a/download?source=1))
+- Source document: MCADPD0004081\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-combination-with-contactor-gv7ac06-or-gv7ac07-for-tesys-gv7re-or-for-tesys-gv7-acfaae2043%3Ase-4ac789344e19409de8d1/download?source=1))
+- Source-model envelope: 118.5 × 154.2 × 207.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-combination-with-contactor-gv7ac06-or-gv7ac07-for-tesys-gv7re-or-for-tesys-gv7-acfaae2043%3Ase-4ac789344e19409de8d1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004081_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004081_2D-front.dxf&p_Doc_Ref=MCADPD0004081_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-combination-with-contactor-gv7ac06-or-gv7ac07-for-tesys-gv7re-or-for-tesys-gv7-acfaae2043%3Ase-85c3e6d3fe3c50683c8a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-kit-for-combination-with-contactor-gv7ac06-or-gv7ac07-for-tesys-gv7re-or-for-tesys-gv7-acfaae2043/se-85c3e6d3fe3c50683c8a)
 - Redistribution: unknown
 - Original SHA-256: 2bc83a24e297e2083d7162bec123f1274f7bb998e543076ede9c87b120d743a5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004081_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004081_2D-front.dxf&p_Doc_Ref=MCADPD0004081_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-combination-with-contactor-gv7ac06-or-gv7ac07-for-tesys-gv7re-or-for-tesys-gv7-acfaae2043%3Ase-85c3e6d3fe3c50683c8a/download?source=1)
 - Delivery: original; DXF; 23216 bytes
 - Delivery SHA-256: 2bc83a24e297e2083d7162bec123f1274f7bb998e543076ede9c87b120d743a5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004081_3D-simplified.stp&p_Doc_Ref=MCADPD0004081_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-combination-with-contactor-gv7ac06-or-gv7ac07-for-tesys-gv7re-or-for-tesys-gv7-acfaae2043%3Ase-4ac789344e19409de8d1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-kit-for-combination-with-contactor-gv7ac06-or-gv7ac07-for-tesys-gv7re-or-for-tesys-gv7-acfaae2043/se-4ac789344e19409de8d1)
 - Redistribution: unknown
 - Original SHA-256: dfe7536799dff6a51f5a28e1959b00bda9c6edbd44ec343b8fbbdfa39f744fe6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004081_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004081_3D-simplified.stp&p_Doc_Ref=MCADPD0004081_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-combination-with-contactor-gv7ac06-or-gv7ac07-for-tesys-gv7re-or-for-tesys-gv7-acfaae2043%3Ase-4ac789344e19409de8d1/download?source=1)
 - Delivery: source-bundle; ZIP; 48083 bytes
 - Delivery SHA-256: f65c2b9e0c24fc1a8c58048d5f197331b2167a9ef035855664735d207d9e92c3
 

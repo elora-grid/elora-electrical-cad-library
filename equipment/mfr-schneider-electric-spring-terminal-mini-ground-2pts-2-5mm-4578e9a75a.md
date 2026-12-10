@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spring terminal, Mini, Ground, 2pts, 2,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spring terminal, Mini, Ground, 2pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010507_3D-CAD/))
-- Source document: MCADPE0010507\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010507_2D-front.dxf&p_Doc_Ref=MCADPE0010507_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010507\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010507_3D-simplified.stp&p_Doc_Ref=MCADPE0010507_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 10.7 × 32 × 29.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010507_3D-simplified.stp&p_Doc_Ref=MCADPE0010507_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010507\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-ground-2pts-2-5mm-4578e9a75a%3Ase-02feee8aa7c60bb77bd7/download?source=1))
+- Source document: MCADPE0010507\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-ground-2pts-2-5mm-4578e9a75a%3Ase-fb6a10598c368fdfffdd/download?source=1))
+- Source-model envelope: 10.7 × 32 × 29.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-ground-2pts-2-5mm-4578e9a75a%3Ase-fb6a10598c368fdfffdd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010507_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010507_2D-front.dxf&p_Doc_Ref=MCADPE0010507_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-ground-2pts-2-5mm-4578e9a75a%3Ase-02feee8aa7c60bb77bd7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-mini-ground-2pts-2-5mm-4578e9a75a/se-02feee8aa7c60bb77bd7)
 - Redistribution: unknown
 - Original SHA-256: 9d41185a7d3ed05610e6fcfd97a76aad842e4d5b478b7b601b860512108af341
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010507_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010507_2D-front.dxf&p_Doc_Ref=MCADPE0010507_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-ground-2pts-2-5mm-4578e9a75a%3Ase-02feee8aa7c60bb77bd7/download?source=1)
 - Delivery: original; DXF; 46730 bytes
 - Delivery SHA-256: 9d41185a7d3ed05610e6fcfd97a76aad842e4d5b478b7b601b860512108af341
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010507_3D-simplified.stp&p_Doc_Ref=MCADPE0010507_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-ground-2pts-2-5mm-4578e9a75a%3Ase-fb6a10598c368fdfffdd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-mini-ground-2pts-2-5mm-4578e9a75a/se-fb6a10598c368fdfffdd)
 - Redistribution: unknown
 - Original SHA-256: f4052acdf18ce17a775d1972cbf4f9e9538909343a8a8b0fe00fc0ff1d611919
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010507_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010507_3D-simplified.stp&p_Doc_Ref=MCADPE0010507_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-mini-ground-2pts-2-5mm-4578e9a75a%3Ase-fb6a10598c368fdfffdd/download?source=1)
 - Delivery: source-bundle; ZIP; 79972 bytes
 - Delivery SHA-256: 903c433b2e28b9b11d9e0708d83dc00a10fbc60d5331ef2e8b46b04c040ef4f1
 

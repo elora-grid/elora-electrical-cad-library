@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-400\_400-4P3P-RHclsbb-bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-400-400-4p3p-rhclsbb-bottom-448c380cd485%3Acad-bts-400-400-4p3p-rhclsbb-bottom-dwg-ac2fdcb6da7a1f/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-400\_400-4P3P-RHclsbb-bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-400-400-4p3p-rhclsbb-bottom-448c380cd485/cad-bts-400-400-4p3p-rhclsbb-bottom-dwg-ac2fdcb6da7a1f)
 - Redistribution: unknown
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-400\_400-4P3P-RHclsbb-front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-400-400-4p3p-rhclsbb-bottom-448c380cd485%3Acad-bts-400-400-4p3p-rhclsbb-bottom-dwg-ac2fdcb6da7a1f/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-400\_400-4P3P-RHclsbb-front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-400-400-4p3p-rhclsbb-bottom-448c380cd485/cad-bts-400-400-4p3p-rhclsbb-front-dwg-5665743628fd63)
 - Redistribution: unknown

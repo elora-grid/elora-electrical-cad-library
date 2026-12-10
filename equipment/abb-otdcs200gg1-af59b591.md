@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer 2D drawing for OTDCS200GG1; ABB document 1SCC301840F0201, revision A
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301840F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdcs200gg1-af59b591%3Adrawing-6e49e381/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-otdcs200gg1-af59b591/drawing-6e49e381)
 - Redistribution: unknown
 - Original SHA-256: def8c278d2a7c34b123e91337a4b06503a8133a1d5652abe1bea234057c2e052
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDCS200GG1.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: The released public source has the exact same normalized equipment title as the STEP model. The complete source and decoded drawing notices were checked; no explicit reproduction prohibition was identified. Copyright remains with ABB; no redistribution licence is asserted.
 - [Rights evidence](https://library.abb.com/)
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301840F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdcs200gg1-af59b591%3Adrawing-6e49e381/download?source=1)
 - Delivery: original; DXF; 11254568 bytes
 - Delivery SHA-256: def8c278d2a7c34b123e91337a4b06503a8133a1d5652abe1bea234057c2e052
 

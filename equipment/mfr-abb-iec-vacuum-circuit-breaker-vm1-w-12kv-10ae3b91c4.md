@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RDA047656_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-iec-vacuum-circuit-breaker-vm1-w-12kv-10ae3b91c4%3Anative-cdb614fbfb389ca7da1ebdfe-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-iec-vacuum-circuit-breaker-vm1-w-12kv-10ae3b91c4/native-cdb614fbfb389ca7da1ebdfe-step)
 - Redistribution: unknown
 - Original SHA-256: cdb614fbfb389ca7da1ebdfe80d5b1fba74f580cf50b46ecb7724368d5dcea1a
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RDA047656_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-iec-vacuum-circuit-breaker-vm1-w-12kv-10ae3b91c4%3Anative-cdb614fbfb389ca7da1ebdfe-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RDA047656_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-iec-vacuum-circuit-breaker-vm1-w-12kv-10ae3b91c4%3Anative-cdb614fbfb389ca7da1ebdfe-step/download?source=1)
 - Delivery: source-bundle; ZIP; 37090995 bytes
 - Delivery SHA-256: 067143a2948099a86b6106fcf019f2f331dcc2e3379b62abfc5bef0f6543940e
 

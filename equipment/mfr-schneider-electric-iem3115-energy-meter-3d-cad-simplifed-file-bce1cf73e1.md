@@ -36,8 +36,8 @@ Use the manufacturer configuration named iEM3115\_Energy Meter\_3D CAD\_Simplife
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: iEM3115\_Energy Meter\_3D CAD\_Simplifed File ([source](https://www.se.com/us/en/download/document/A9MEM3115_3D-Simplified/))
-- Source document: A9MEM3115\_3D-Simplified; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=A9MEM3115_3D-Simplified&p_enDocType=CAD))
-- Source-model envelope: 90.2 × 94.5 × 69.1 mm ([source](https://download.se.com/files?p_Doc_Ref=A9MEM3115_3D-Simplified&p_enDocType=CAD))
+- Source document: A9MEM3115\_3D-Simplified; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-iem3115-energy-meter-3d-cad-simplifed-file-bce1cf73e1%3Ase-6bd14559b7a67f20babb/download?source=1))
+- Source-model envelope: 90.2 × 94.5 × 69.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-iem3115-energy-meter-3d-cad-simplifed-file-bce1cf73e1%3Ase-6bd14559b7a67f20babb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/A9MEM3115_3D-Simplified/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=A9MEM3115_3D-Simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-iem3115-energy-meter-3d-cad-simplifed-file-bce1cf73e1%3Ase-6bd14559b7a67f20babb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-iem3115-energy-meter-3d-cad-simplifed-file-bce1cf73e1/se-6bd14559b7a67f20babb)
 - Redistribution: unknown
 - Original SHA-256: f0a5cef501d7818319055f01fc13b0ab662e4c66998e1b9f997d85b22b1ef997
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/A9MEM3115_3D-Simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=A9MEM3115_3D-Simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-iem3115-energy-meter-3d-cad-simplifed-file-bce1cf73e1%3Ase-6bd14559b7a67f20babb/download?source=1)
 - Delivery: source-bundle; ZIP; 364800 bytes
 - Delivery SHA-256: e71a75714cb3236cc93c802b9c9ef0fa1bc67af94e3782ba707c72417d0caf7c
 

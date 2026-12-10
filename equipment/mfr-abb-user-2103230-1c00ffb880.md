@@ -36,7 +36,7 @@ NGC Anally Module, Aux Heater Switch Settings
 
 - Manufacturer configuration: NGC Anally Module, Aux Heater Switch Settings ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103230&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: User - 2103230 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103230&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UD/2103230; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103230&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
+- Source document: UD/2103230; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2103230-1c00ffb880%3Aabb-8992321b9d8c5a02e8a4/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103230&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2103230-1c00ffb880%3Aabb-8992321b9d8c5a02e8a4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-user-2103230-1c00ffb880/abb-8992321b9d8c5a02e8a4)
 - Redistribution: unknown
 - Original SHA-256: a924f09db3944d364a4777f7f25e41f20ab8c92d0e91955098313e31a4b0c662
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103230&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103230&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2103230-1c00ffb880%3Aabb-8992321b9d8c5a02e8a4/download?source=1)
 - Delivery: original; PDF; 102571 bytes
 - Delivery SHA-256: a924f09db3944d364a4777f7f25e41f20ab8c92d0e91955098313e31a4b0c662
 

@@ -36,7 +36,7 @@ UATZRS101CFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UATZRS101CFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UATZRS101CFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UATZRS101CFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UATZRS101CFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatzrs101cflmep-ca75443148%3Aabb-60962cf7199b0c7c979a/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UATZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatzrs101cflmep-ca75443148%3Aabb-60962cf7199b0c7c979a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uatzrs101cflmep-ca75443148/abb-60962cf7199b0c7c979a)
 - Redistribution: unknown
 - Original SHA-256: c2605e54837d8d276a66484ab385f9dcd9d6230af926726fd1b87b71c3bc9503
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uatzrs101cflmep-ca75443148%3Aabb-60962cf7199b0c7c979a/download?source=1)
 - Delivery: original; PDF; 142055 bytes
 - Delivery SHA-256: c2605e54837d8d276a66484ab385f9dcd9d6230af926726fd1b87b71c3bc9503
 

@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: .STP FILE FOR: RCTV\_6000A-6P\_top-bot ([source](https://www.se.com/us/en/download/document/RCTV_6000A-6P_top-bot/))
 - Manufacturer drawing identity: RCTV TOP\_BOTTOM MASTERPACT MTZ3 6000 A 6P ([source](https://www.se.com/us/en/download/document/RCTV_6000A-6P_top-bot/))
-- Source document: RCTV\_6000A-6P\_top-bot; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=RCTV_6000A-6P_top-bot&p_enDocType=CAD))
-- Source-model envelope: 643 × 672.8 × 202.5 mm ([source](https://download.se.com/files?p_Doc_Ref=RCTV_6000A-6P_top-bot&p_enDocType=CAD))
+- Source document: RCTV\_6000A-6P\_top-bot; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rctv-top-bottom-masterpact-mtz3-6000-a-6p-52ea771786%3Ase-b287d25acaca14c028a5/download?source=1))
+- Source-model envelope: 643 × 672.8 × 202.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rctv-top-bottom-masterpact-mtz3-6000-a-6p-52ea771786%3Ase-b287d25acaca14c028a5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RCTV_6000A-6P_top-bot/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=RCTV_6000A-6P_top-bot&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rctv-top-bottom-masterpact-mtz3-6000-a-6p-52ea771786%3Ase-b287d25acaca14c028a5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-rctv-top-bottom-masterpact-mtz3-6000-a-6p-52ea771786/se-b287d25acaca14c028a5)
 - Redistribution: unknown
 - Original SHA-256: c8b5be13c0622af37dc3a51d0196724799c1789c663dd9fddc6d31fa6779ddc2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RCTV_6000A-6P_top-bot/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=RCTV_6000A-6P_top-bot&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rctv-top-bottom-masterpact-mtz3-6000-a-6p-52ea771786%3Ase-b287d25acaca14c028a5/download?source=1)
 - Delivery: source-bundle; ZIP; 664968 bytes
 - Delivery SHA-256: d4143db8756a7fc9cc47473134c490845850fcea1481938b8d74815aa07b0f3b
 

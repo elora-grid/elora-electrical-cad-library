@@ -40,20 +40,20 @@ The supplied configuration is “37LYN346\_17.45”. Keep those frame, mounting 
 - Source configurations grouped on this page: 37LYN346\_17.45; 37LYN346\_16.32; 37LYN346: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D))
 - Manufacturer reference: 37LYN346\_17.45; 37LYN346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 37LYN346\_16.32; 37LYN346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 37LYN346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 37LYN346\_17.45; 37LYN346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 37LYN346\_17.45; 37LYN346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 37LYN346\_16.32; 37LYN346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 37LYN346\_16.32; 37LYN346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 37LYN346\_16.32; 37LYN346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
+- Manufacturer reference: 37LYN346\_16.32; 37LYN346 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A3ab04cbbd36a81e24425/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A3ab04cbbd36a81e24425/download?source=1))
+- Manufacturer reference: 37LYN346 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Aeb0b156323e50d051563/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Aeb0b156323e50d051563/download?source=1))
+- Manufacturer reference: 37LYN346\_17.45; 37LYN346 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Af04b962de5ed8c238d38/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Af04b962de5ed8c238d38/download?source=1))
+- Manufacturer reference: 37LYN346\_17.45; 37LYN346 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Ad9486fb70954b9ecb43e/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Ad9486fb70954b9ecb43e/download?source=1))
+- Manufacturer reference: 37LYN346\_16.32; 37LYN346 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A7f976c217e4e9460b6b0/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A7f976c217e4e9460b6b0/download?source=1))
+- Manufacturer reference: 37LYN346\_16.32; 37LYN346 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A378fde552f27b6026ff6/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A378fde552f27b6026ff6/download?source=1))
+- Manufacturer reference: 37LYN346\_16.32; 37LYN346 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A6dbcf56dd59e4da41eca/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A6dbcf56dd59e4da41eca/download?source=1))
 
 ## What the equipment does
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 37LYN346
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Aeb0b156323e50d051563/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c/eb0b156323e50d051563)
 - Redistribution: unknown
 - Original SHA-256: eb0b156323e50d0515633c2fe7a0a3ed5483a7a24c04be2d64f9c29e72579920
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:28Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Aeb0b156323e50d051563/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Aeb0b156323e50d051563/download?source=1)
 - Delivery: original; PDF; 131649 bytes
 - Delivery SHA-256: eb0b156323e50d0515633c2fe7a0a3ed5483a7a24c04be2d64f9c29e72579920
 
@@ -156,7 +156,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYN346\_17.45
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A4c3da267ea050fa278fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c/4c3da267ea050fa278fe)
 - Redistribution: unknown
 - Original SHA-256: 4c3da267ea050fa278fefe1f51f2b72048e8691c4e5e76b05668e818cd138c84
@@ -165,9 +165,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A4c3da267ea050fa278fe/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A4c3da267ea050fa278fe/download?source=1)
 - Delivery: original; STEP; 4730530 bytes
 - Delivery SHA-256: 4c3da267ea050fa278fefe1f51f2b72048e8691c4e5e76b05668e818cd138c84
 
@@ -175,7 +175,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 37LYN346\_16.32
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A3ab04cbbd36a81e24425/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c/3ab04cbbd36a81e24425)
 - Redistribution: unknown
 - Original SHA-256: 3ab04cbbd36a81e24425a9059d25daa40be550ee41da1895f74a611aa4efbafb
@@ -184,9 +184,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:00:12Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A3ab04cbbd36a81e24425/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A3ab04cbbd36a81e24425/download?source=1)
 - Delivery: original; DWG; 820503 bytes
 - Delivery SHA-256: 3ab04cbbd36a81e24425a9059d25daa40be550ee41da1895f74a611aa4efbafb
 
@@ -194,7 +194,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 37LYN346\_17.45
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Af04b962de5ed8c238d38/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c/f04b962de5ed8c238d38)
 - Redistribution: unknown
 - Original SHA-256: f04b962de5ed8c238d38cd426eca23ed3aaa5f725da93f937ab38e95da980628
@@ -203,9 +203,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:11:44Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Af04b962de5ed8c238d38/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Af04b962de5ed8c238d38/download?source=1)
 - Delivery: original; IGS; 10537656 bytes
 - Delivery SHA-256: f04b962de5ed8c238d38cd426eca23ed3aaa5f725da93f937ab38e95da980628
 
@@ -213,7 +213,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYN346\_17.45
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Ad9486fb70954b9ecb43e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c/d9486fb70954b9ecb43e)
 - Redistribution: unknown
 - Original SHA-256: d9486fb70954b9ecb43e1541c2f1c3adcbc3a0df1844db441f056f10c2cb7966
@@ -222,9 +222,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:12Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Ad9486fb70954b9ecb43e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3Ad9486fb70954b9ecb43e/download?source=1)
 - Delivery: original; SLDPRT; 2101760 bytes
 - Delivery SHA-256: d9486fb70954b9ecb43e1541c2f1c3adcbc3a0df1844db441f056f10c2cb7966
 
@@ -232,7 +232,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 37LYN346\_16.32
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A7f976c217e4e9460b6b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c/7f976c217e4e9460b6b0)
 - Redistribution: unknown
 - Original SHA-256: 7f976c217e4e9460b6b09579685071a47ee3f942dbfe4611fa3e822d3b831574
@@ -241,9 +241,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:11:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A7f976c217e4e9460b6b0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A7f976c217e4e9460b6b0/download?source=1)
 - Delivery: original; IGS; 10438518 bytes
 - Delivery SHA-256: 7f976c217e4e9460b6b09579685071a47ee3f942dbfe4611fa3e822d3b831574
 
@@ -251,7 +251,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 37LYN346\_16.32
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A378fde552f27b6026ff6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c/378fde552f27b6026ff6)
 - Redistribution: unknown
 - Original SHA-256: 378fde552f27b6026ff682b696e4e07714aa2aabe4ad43486dc7b74dd8810628
@@ -260,9 +260,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:07:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A378fde552f27b6026ff6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A378fde552f27b6026ff6/download?source=1)
 - Delivery: original; SAT; 5653858 bytes
 - Delivery SHA-256: 378fde552f27b6026ff682b696e4e07714aa2aabe4ad43486dc7b74dd8810628
 
@@ -270,7 +270,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYN346\_16.32
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A6dbcf56dd59e4da41eca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c/6dbcf56dd59e4da41eca)
 - Redistribution: unknown
 - Original SHA-256: 6dbcf56dd59e4da41eca88c1d3cd62ced0b0b3c6eec3644baafd32a9862ee89a
@@ -279,9 +279,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:09Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A6dbcf56dd59e4da41eca/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c%3A6dbcf56dd59e4da41eca/download?source=1)
 - Delivery: original; SLDPRT; 2079232 bytes
 - Delivery SHA-256: 6dbcf56dd59e4da41eca88c1d3cd62ced0b0b3c6eec3644baafd32a9862ee89a
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TESYS F CONTACTOR 1000 W/O COIL.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TESYS F CONTACTOR 1000 W/O COIL ([source](https://www.se.com/us/en/download/document/LC1F2100LS411P7_3D-CAD/))
-- Source document: SB115178\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115178_2D-front.dxf&p_Doc_Ref=SB115178_3D-CAD&p_enDocType=CAD))
-- Source document: SB115178\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115178_3D-simplified.stp&p_Doc_Ref=SB115178_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 448.8 × 332 × 238.4 mm ([source](https://download.se.com/files?p_File_Name=SB115178_3D-simplified.stp&p_Doc_Ref=SB115178_3D-CAD&p_enDocType=CAD))
+- Source document: SB115178\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-1000-w-o-coil-d9e3d22721%3Ase-98ff8348e5f1caf63627/download?source=1))
+- Source document: SB115178\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-1000-w-o-coil-d9e3d22721%3Ase-0ff7a5042e88ba3b19cc/download?source=1))
+- Source-model envelope: 448.8 × 332 × 238.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-1000-w-o-coil-d9e3d22721%3Ase-0ff7a5042e88ba3b19cc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1F2100LS411P7_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115178_2D-front.dxf&p_Doc_Ref=SB115178_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-1000-w-o-coil-d9e3d22721%3Ase-98ff8348e5f1caf63627/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-contactor-1000-w-o-coil-d9e3d22721/se-98ff8348e5f1caf63627)
 - Redistribution: unknown
 - Original SHA-256: befc2becaa8a463095e4dc064e5151817fc4c20e44249bdc9215d8c275952da9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115178_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115178_2D-front.dxf&p_Doc_Ref=SB115178_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-1000-w-o-coil-d9e3d22721%3Ase-98ff8348e5f1caf63627/download?source=1)
 - Delivery: original; DXF; 61346 bytes
 - Delivery SHA-256: befc2becaa8a463095e4dc064e5151817fc4c20e44249bdc9215d8c275952da9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115178_3D-simplified.stp&p_Doc_Ref=SB115178_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-1000-w-o-coil-d9e3d22721%3Ase-0ff7a5042e88ba3b19cc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-contactor-1000-w-o-coil-d9e3d22721/se-0ff7a5042e88ba3b19cc)
 - Redistribution: unknown
 - Original SHA-256: c1169aa5125184467aa51b1b8fec734066526cd98b5a94792f52375036252435
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115178_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115178_3D-simplified.stp&p_Doc_Ref=SB115178_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-1000-w-o-coil-d9e3d22721%3Ase-0ff7a5042e88ba3b19cc/download?source=1)
 - Delivery: source-bundle; ZIP; 474393 bytes
 - Delivery SHA-256: 7f28d405a829ad546a94a975171b4ba70f449e35f25b4e93fc6fe6b7493ef647
 

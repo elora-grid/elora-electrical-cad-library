@@ -36,7 +36,7 @@ Use the manufacturer configuration named ACS580-01, ACH580-01, ACQ580-01 IP21, R
 
 - Manufacturer drawing identity: ACS580-01, ACH580-01, ACQ580-01 IP21, R4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000332430&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named ingress-protection rating: IP21 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000332430&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AXD10000332430 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000332430&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 3AXD10000332430 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ach580-01-acq580-01-ip21-r4-e8dad5ebe9%3Aabb-27099113538473ba84c1/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000332430&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ach580-01-acq580-01-ip21-r4-e8dad5ebe9%3Aabb-27099113538473ba84c1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs580-01-ach580-01-acq580-01-ip21-r4-e8dad5ebe9/abb-27099113538473ba84c1)
 - Redistribution: unknown
 - Original SHA-256: 45ade40f7b9ffaef7965854894b69558a12ab8fa30c209935df21e4d3b0d3097
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000332430&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000332430&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ach580-01-acq580-01-ip21-r4-e8dad5ebe9%3Aabb-27099113538473ba84c1/download?source=1)
 - Delivery: original; ZIP; 1140253 bytes
 - Delivery SHA-256: 45ade40f7b9ffaef7965854894b69558a12ab8fa30c209935df21e4d3b0d3097
 

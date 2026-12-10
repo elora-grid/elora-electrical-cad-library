@@ -38,7 +38,7 @@ Use the manufacturer configuration named K1 2 SW 40 50A 3P LB.
 
 - Manufacturer drawing identity: K1 2 SW 40 50A 3P LB ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 - Named pole configuration: 3P ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 96 × 88.5 × 96 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-40-50A-3P-LB-3D-CAD-Block.step))
+- Source-model envelope: 96 × 88.5 × 96 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046%3Anhp-201853/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-40-50A-3P-LB-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046%3Anhp-201819/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046/nhp-201819)
 - Redistribution: unknown
 - Original SHA-256: b87497908f57d99520f27c31364d06b657b1de5f9d9570aa583d6b8a2a611c38
@@ -111,9 +111,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:24.826456+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-40-50A-3P-LB-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046%3Anhp-201819/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-40-50A-3P-LB-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046%3Anhp-201819/download?source=1)
 - Delivery: original; DWG; 579966 bytes
 - Delivery SHA-256: b87497908f57d99520f27c31364d06b657b1de5f9d9570aa583d6b8a2a611c38
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-K1-2-SW-40-50A-3P-LB-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-40-50A-3P-LB-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046%3Anhp-201819/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b87497908f57d99520f27c31364d06b657b1de5f9d9570aa583d6b8a2a611c38
@@ -130,9 +130,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:24.826456+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-40-50A-3P-LB-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046%3Anhp-201819/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-40-50A-3P-LB-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046%3Anhp-201819/download?source=1)
 - Delivery: converted; DXF; 2527156 bytes
 - Delivery SHA-256: cd24dad7d78f76a15d8545a00bbde037401b4311bbcebe8a6964a61433b2ff75
 
@@ -140,7 +140,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-40-50A-3P-LB-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046%3Anhp-201853/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046/nhp-201853)
 - Redistribution: unknown
 - Original SHA-256: 0e2a2d1549b1187e3076389f7f398734a4a3c4799f200e7118653a10465761c8
@@ -149,9 +149,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:32:09.448218+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-40-50A-3P-LB-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046%3Anhp-201853/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-40-50A-3P-LB-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-40-50a-3p-lb-9f4c94b046%3Anhp-201853/download?source=1)
 - Delivery: source-bundle; ZIP; 825303 bytes
 - Delivery SHA-256: 818f21e5463744082c6d7e389d95376c467136bb5edb6e3e8735c07976e56b30
 

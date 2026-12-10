@@ -34,7 +34,7 @@ Use the manufacturer configuration named EXTENDED STARTER CR309HH(55-533945S1).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EXTENDED STARTER CR309HH(55-533945S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913515D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913515D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913515D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D))
+- Source document: 1SQC913515D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-extended-starter-cr309hh-55-533945s1-d5a09b422b%3Aabb-58d598d44da82215b8a8/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913515D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-extended-starter-cr309hh-55-533945s1-d5a09b422b%3Aabb-58d598d44da82215b8a8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-extended-starter-cr309hh-55-533945s1-d5a09b422b/abb-58d598d44da82215b8a8)
 - Redistribution: unknown
 - Original SHA-256: f43118c283921973c5e71647f075e7907722235f493cb3d498d3d3e047a2284d
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913515D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913515D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-extended-starter-cr309hh-55-533945s1-d5a09b422b%3Aabb-58d598d44da82215b8a8/download?source=1)
 - Delivery: original; DWG; 188945 bytes
 - Delivery SHA-256: f43118c283921973c5e71647f075e7907722235f493cb3d498d3d3e047a2284d
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913515D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913515D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-extended-starter-cr309hh-55-533945s1-d5a09b422b%3Aabb-58d598d44da82215b8a8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f43118c283921973c5e71647f075e7907722235f493cb3d498d3d3e047a2284d
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913515D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913515D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-extended-starter-cr309hh-55-533945s1-d5a09b422b%3Aabb-58d598d44da82215b8a8/download?source=1)
 - Delivery: converted; DXF; 546762 bytes
 - Delivery SHA-256: 730437373762380834b948bf2acf70f7efb21f368179e1fbf78091e93f213c15
 

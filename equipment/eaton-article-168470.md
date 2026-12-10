@@ -2,7 +2,7 @@
 
 Eaton N3-4-400-SVE — Switch-disconnector 4p + plug-in contacts. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168470) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168470.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168470.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168470) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168470.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168470.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168470)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 168470 ([source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip))
-- Manufacturer type: N3-4-400-SVE ([source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip))
+- Manufacturer reference: 168470 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168470))
+- Manufacturer type: N3-4-400-SVE ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168470))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168470))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use nzmn3\_4\_a320\_sve.stp to place the original solid geometry in your 3D asse
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168470)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzmn3_4_a320_sve.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168470%3Anative-dd6dbc2df2a4a7802f2be7d5-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-168470/native-dd6dbc2df2a4a7802f2be7d5-step)
 - Redistribution: unknown
 - Original SHA-256: dd6dbc2df2a4a7802f2be7d550067f21dee35ad56661689b230adf7191a8edfe
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzmn3_4_a320_sve.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168470%3Anative-dd6dbc2df2a4a7802f2be7d5-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzmn3_4_a320_sve.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168470%3Anative-dd6dbc2df2a4a7802f2be7d5-step/download?source=1)
 - Delivery: source-bundle; ZIP; 449528 bytes
 - Delivery SHA-256: 3a08c949e722e1e7b9f1e6d6d8dbb51e55ee37d9f828ca0ab4bb4f32867962ec
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-molded-case-switch-mcad-drawings-nzmn3-4-a320-sve.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168470%3Anative-eb0ca0435f99ee0e9cfc305a-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-168470/native-eb0ca0435f99ee0e9cfc305a-dwg)
 - Redistribution: unknown
 - Original SHA-256: eb0ca0435f99ee0e9cfc305ab22c7be1550d1170bb9a138959252ed188e41e6a
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-molded-case-switch-mcad-drawings-nzmn3-4-a320-sve.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168470%3Anative-eb0ca0435f99ee0e9cfc305a-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-molded-case-switch-mcad-drawings-nzmn3-4-a320-sve.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168470%3Anative-eb0ca0435f99ee0e9cfc305a-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 507382 bytes
 - Delivery SHA-256: 2803d248afd48cd1a069ca82d4dcb296eb895689b5a8fee3c508d407f94a848e
 

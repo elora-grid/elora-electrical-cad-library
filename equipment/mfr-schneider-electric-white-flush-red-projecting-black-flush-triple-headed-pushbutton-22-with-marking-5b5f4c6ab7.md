@@ -37,9 +37,9 @@ Use the manufacturer configuration named white flush/red projecting/black flush 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: white flush/red projecting/black flush triple-headed pushbutton Ø22 with marking ([source](https://www.se.com/us/en/download/document/MCADID0002712_3D-CAD/))
-- Source document: MCADID0002713\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002713_2D-front.dxf&p_Doc_Ref=MCADID0002713_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002357\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002357_3D-simplified.stp&p_Doc_Ref=MCADID0002357_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.4 × 49.4 × 34.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002357_3D-simplified.stp&p_Doc_Ref=MCADID0002357_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002713\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-red-projecting-black-flush-triple-headed-pushbutton-22-with-marking-5b5f4c6ab7%3Ase-c94071153d8e958f0b92/download?source=1))
+- Source document: MCADID0002357\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-red-projecting-black-flush-triple-headed-pushbutton-22-with-marking-5b5f4c6ab7%3Ase-663872cf2c648640603f/download?source=1))
+- Source-model envelope: 29.4 × 49.4 × 34.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-red-projecting-black-flush-triple-headed-pushbutton-22-with-marking-5b5f4c6ab7%3Ase-663872cf2c648640603f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002712_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002713_2D-front.dxf&p_Doc_Ref=MCADID0002713_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-red-projecting-black-flush-triple-headed-pushbutton-22-with-marking-5b5f4c6ab7%3Ase-c94071153d8e958f0b92/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-white-flush-red-projecting-black-flush-triple-headed-pushbutton-22-with-marking-5b5f4c6ab7/se-c94071153d8e958f0b92)
 - Redistribution: unknown
 - Original SHA-256: 4e27bcf6d108334a60ea00744f64d3b94ff01b9d475898f7dcdc966eae42cf36
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002713_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002713_2D-front.dxf&p_Doc_Ref=MCADID0002713_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-red-projecting-black-flush-triple-headed-pushbutton-22-with-marking-5b5f4c6ab7%3Ase-c94071153d8e958f0b92/download?source=1)
 - Delivery: original; DXF; 38605 bytes
 - Delivery SHA-256: 4e27bcf6d108334a60ea00744f64d3b94ff01b9d475898f7dcdc966eae42cf36
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002357_3D-simplified.stp&p_Doc_Ref=MCADID0002357_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-red-projecting-black-flush-triple-headed-pushbutton-22-with-marking-5b5f4c6ab7%3Ase-663872cf2c648640603f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-white-flush-red-projecting-black-flush-triple-headed-pushbutton-22-with-marking-5b5f4c6ab7/se-663872cf2c648640603f)
 - Redistribution: unknown
 - Original SHA-256: d61bf77df3a7697c06b9e2bf50a51890da3ee2a89895ed4411eb3ba903dace60
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002357_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002357_3D-simplified.stp&p_Doc_Ref=MCADID0002357_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-flush-red-projecting-black-flush-triple-headed-pushbutton-22-with-marking-5b5f4c6ab7%3Ase-663872cf2c648640603f/download?source=1)
 - Delivery: source-bundle; ZIP; 63713 bytes
 - Delivery SHA-256: d370f2549c5e6a38d81597dced85e1dbfda55eb49105580d920ebf7c58c084e1
 

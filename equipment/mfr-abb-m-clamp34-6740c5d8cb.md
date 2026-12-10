@@ -34,7 +34,7 @@ Use the manufacturer configuration named M-clamp34.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: M-clamp34 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A8382&LanguageCode=en&LanguageCode=fi&LanguageCode=sv&DocumentPartId=PDF&Action=Launch))
-- Source document: 9AKK108470A8382; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A8382&LanguageCode=en&LanguageCode=fi&LanguageCode=sv&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108470A8382; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m-clamp34-6740c5d8cb%3Aabb-7e12de35548d4b567431/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A8382&LanguageCode=en&LanguageCode=fi&LanguageCode=sv&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m-clamp34-6740c5d8cb%3Aabb-7e12de35548d4b567431/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-m-clamp34-6740c5d8cb/abb-7e12de35548d4b567431)
 - Redistribution: unknown
 - Original SHA-256: 9e07ee9f6cae00c2a558d5607e6ad2bf4770b4c056f3a426ae6ffd4e46cf729a
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A8382&LanguageCode=en&LanguageCode=fi&LanguageCode=sv&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A8382&LanguageCode=en&LanguageCode=fi&LanguageCode=sv&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m-clamp34-6740c5d8cb%3Aabb-7e12de35548d4b567431/download?source=1)
 - Delivery: original; PDF; 100359 bytes
 - Delivery SHA-256: 9e07ee9f6cae00c2a558d5607e6ad2bf4770b4c056f3a426ae6ffd4e46cf729a
 

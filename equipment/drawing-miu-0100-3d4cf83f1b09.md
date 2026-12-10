@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MiU\_0100.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-miu-0100-3d4cf83f1b09%3Areviewed-7a61381fd74abba5d67e/download?source=1)
 - Archive member: Mi\_Unterteile.zip!/MiU\_0100.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MiU\_0100.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Unterteile.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-miu-0100-3d4cf83f1b09%3Areviewed-a38186e3af4799ca3e47/download?source=1)
 - Archive member: MiU\_0100.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

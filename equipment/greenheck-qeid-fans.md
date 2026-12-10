@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10006/QEID_LOD200_AllSizes.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-fans%3Agreenheck-qeid-lod200-allsizes-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-qeid-fans/greenheck-qeid-lod200-allsizes-zip)
 - Redistribution: unknown
 - Original SHA-256: 1148756807419e101a3098b2ffaa689b42e6032231c9972ac257b44ba63aaf92
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 3D CAD geometry
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/QEID-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-fans%3Agreenheck-qeid-3d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-qeid-fans/greenheck-qeid-3d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 32ea8b15cc53cf05bb5d23e6ce8acf689408e47ea9927e81b94bd94a55a2670f
@@ -140,7 +140,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (QEID-3D.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/QEID-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-fans%3Agreenheck-qeid-3d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 32ea8b15cc53cf05bb5d23e6ce8acf689408e47ea9927e81b94bd94a55a2670f
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimensional CAD
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10011/QEID-12-100.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-fans%3Agreenheck-qeid-12-100-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-qeid-fans/greenheck-qeid-12-100-dwg)
 - Redistribution: unknown
 - Original SHA-256: 471667d298cd01b6bbd6b9db462781cdd583caf17c10ed9350788b7ae3566e81
@@ -180,7 +180,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (QEID-12-100.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10011/QEID-12-100.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-fans%3Agreenheck-qeid-12-100-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 471667d298cd01b6bbd6b9db462781cdd583caf17c10ed9350788b7ae3566e81

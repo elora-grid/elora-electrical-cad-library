@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains T60030-2SR.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/tfuses.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-t60030-2sr-4e3fade04b6c%3Acad-t60030-2sr-dwg-0ec1105bbe17ec/download?source=1)
 - Archive member: Power Products/Edison Class T Fuses/T60030-2SR.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider2/2020q3/documents/ec5ecf12fbd7dae4c455e21988321231e399ae09)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848339%3Anative-9848f5c08cc4b2853770e57d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv848339/native-9848f5c08cc4b2853770e57d-step)
 - Redistribution: unknown
 - Original SHA-256: 9848f5c08cc4b2853770e57de6d9b7422749ce0ac2bf2badc99020dd8becbefb
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LV848339/circuit-breaker-frame-masterpact-mtz3-40h1-drawout-for-micrologic-x-4000a-100ka-415vac-icu-4p/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider2/2020q3/documents/ec5ecf12fbd7dae4c455e21988321231e399ae09)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848339%3Anative-9848f5c08cc4b2853770e57d-step/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LV848339/circuit-breaker-frame-masterpact-mtz3-40h1-drawout-for-micrologic-x-4000a-100ka-415vac-icu-4p/)
 - Delivery: original; STEP; 2660674 bytes
 - Delivery SHA-256: 9848f5c08cc4b2853770e57de6d9b7422749ce0ac2bf2badc99020dd8becbefb

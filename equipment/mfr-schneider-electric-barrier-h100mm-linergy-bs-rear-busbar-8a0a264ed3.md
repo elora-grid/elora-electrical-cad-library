@@ -36,9 +36,9 @@ Use the manufacturer configuration named BARRIER H100MM /LINERGY BS REAR BUSBAR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BARRIER H100MM /LINERGY BS REAR BUSBAR ([source](https://www.se.com/us/en/download/document/MCADPP0003313_3D-CAD/))
-- Source document: MCADPP0003313\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003313_2D-front.dxf&p_Doc_Ref=MCADPP0003313_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003313\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003313_3D-simplified.stp&p_Doc_Ref=MCADPP0003313_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 487.2 × 100 × 163.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003313_3D-simplified.stp&p_Doc_Ref=MCADPP0003313_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003313\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-h100mm-linergy-bs-rear-busbar-8a0a264ed3%3Ase-4fa9b3750958996cc05f/download?source=1))
+- Source document: MCADPP0003313\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-h100mm-linergy-bs-rear-busbar-8a0a264ed3%3Ase-d391ce39317f97bd988a/download?source=1))
+- Source-model envelope: 487.2 × 100 × 163.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-h100mm-linergy-bs-rear-busbar-8a0a264ed3%3Ase-d391ce39317f97bd988a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003313_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003313_2D-front.dxf&p_Doc_Ref=MCADPP0003313_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-h100mm-linergy-bs-rear-busbar-8a0a264ed3%3Ase-4fa9b3750958996cc05f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-barrier-h100mm-linergy-bs-rear-busbar-8a0a264ed3/se-4fa9b3750958996cc05f)
 - Redistribution: unknown
 - Original SHA-256: 8fdfc58a1da7cb53e7522f3bd5552c8d15010f45328f992f4ceb4b6ca53af28a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003313_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003313_2D-front.dxf&p_Doc_Ref=MCADPP0003313_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-h100mm-linergy-bs-rear-busbar-8a0a264ed3%3Ase-4fa9b3750958996cc05f/download?source=1)
 - Delivery: original; DXF; 30534 bytes
 - Delivery SHA-256: 8fdfc58a1da7cb53e7522f3bd5552c8d15010f45328f992f4ceb4b6ca53af28a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003313_3D-simplified.stp&p_Doc_Ref=MCADPP0003313_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-h100mm-linergy-bs-rear-busbar-8a0a264ed3%3Ase-d391ce39317f97bd988a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-barrier-h100mm-linergy-bs-rear-busbar-8a0a264ed3/se-d391ce39317f97bd988a)
 - Redistribution: unknown
 - Original SHA-256: 805dc49b8345acdb9bcfd4ffe5ba5b7a323a1c9fab2fa5fec3960d32d3078d98
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003313_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003313_3D-simplified.stp&p_Doc_Ref=MCADPP0003313_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-h100mm-linergy-bs-rear-busbar-8a0a264ed3%3Ase-d391ce39317f97bd988a/download?source=1)
 - Delivery: source-bundle; ZIP; 925047 bytes
 - Delivery SHA-256: 62749dc5f63cb10985aeab0401b8b0f95886ea70bea1be4c44bbe02caa022e7e
 

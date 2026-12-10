@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900479D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT COMP LUG NO FT 2 - 600 mcm - LGCL26 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900479D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900479D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900479D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 376.2 × 51.1 × 339.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900479D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC900479D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-2-600-mcm-lgcl26-37c9a439a9%3Aabb-03a4abdd5a3128305d10/download?source=1))
+- Source-model envelope: 376.2 × 51.1 × 339.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-2-600-mcm-lgcl26-37c9a439a9%3Aabb-03a4abdd5a3128305d10/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900479D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900479D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-2-600-mcm-lgcl26-37c9a439a9%3Aabb-03a4abdd5a3128305d10/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-comp-lug-no-ft-2-600-mcm-lgcl26-37c9a439a9/abb-03a4abdd5a3128305d10)
 - Redistribution: unknown
 - Original SHA-256: ffb6682373dc3ab072c2cf4650301f9e68c9a297654ab0e12efa92acfb38f011
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900479D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900479D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-2-600-mcm-lgcl26-37c9a439a9%3Aabb-03a4abdd5a3128305d10/download?source=1)
 - Delivery: original; ZIP; 179793 bytes
 - Delivery SHA-256: ffb6682373dc3ab072c2cf4650301f9e68c9a297654ab0e12efa92acfb38f011
 

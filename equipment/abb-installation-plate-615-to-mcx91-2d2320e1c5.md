@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2RCA031734P0001
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RCA031734P0001&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-installation-plate-615-to-mcx91-2d2320e1c5%3Aff306ca42f81ab0b7941/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ff306ca42f81ab0b79418adb4c8be4e3a2a08556b2d2936934f565e3fa75bafb
@@ -110,6 +110,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: A
 - Retrieved: 2026-11-04T00:37:55Z
 - Rights review: Copying or disclosure expressly prohibited. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RCA031734P0001&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-installation-plate-615-to-mcx91-2d2320e1c5%3Aff306ca42f81ab0b7941/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/HEP-1000/HEP-1000-SPEC.PDF#page=2))
-- Rated Current: 42A ([source](https://www.meanwell.com/Upload/PDF/HEP-1000/HEP-1000-SPEC.PDF#page=2))
-- Rated Power: 1008W ([source](https://www.meanwell.com/Upload/PDF/HEP-1000/HEP-1000-SPEC.PDF#page=2))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-1000-datasheet/download))
+- Rated Current: 42A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-1000-datasheet/download))
+- Rated Power: 1008W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-1000-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HEP-1000-3D.zip is the original MEAN WELL archive. Its 2 indexed drawing/model m
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HEP-1000. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HEP-1000/HEP-1000-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-1000-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HEP-1000 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HEP-1000/HEP-1000-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hep-1000-24%3Afamily-cad-b2b83c8aa08e1652/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b2b83c8aa08e1652af0a4013b4cd0af328dceb7bd13273b2ed040f0da74fca44

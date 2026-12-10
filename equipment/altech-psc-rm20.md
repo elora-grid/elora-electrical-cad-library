@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer mechanical 3D model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_RM20/PSC_RM20.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-rm20%3Aaltech-psc-rm20-stp/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-psc-rm20/altech-psc-rm20-stp)
 - Redistribution: unknown
 - Original SHA-256: 13e376ebae18d68ab126c9d6e3ccfda0f823b047f41532de8af781ccb63e268b
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_RM20/PSC_RM20.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-rm20%3Aaltech-psc-rm20-stp/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_RM20/PSC_RM20.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-rm20%3Aaltech-psc-rm20-stp/download?source=1)
 - Delivery: original; STEP; 1903816 bytes
 - Delivery SHA-256: 13e376ebae18d68ab126c9d6e3ccfda0f823b047f41532de8af781ccb63e268b
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer mechanical 2D dimension drawing
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_RM20/PSC_RM20_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-rm20%3Aaltech-psc-rm20-d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b38062136ceea862fcd04bed37c16730fc8f10b93777c394bc487a53e820ece5
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer mechanical 2D dimension drawing
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_RM20/PSC_RM20_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-rm20%3Aaltech-psc-rm20-d-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d35be53310370c7e65fe788c9ab5c972b8ba8fb8074d29eb080bd838481030b5

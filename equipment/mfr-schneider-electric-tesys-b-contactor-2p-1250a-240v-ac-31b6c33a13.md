@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004396_2D-front.dxf&p_Doc_Ref=MCADPD0004396_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-1250a-240v-ac-31b6c33a13%3Anative-20117da360138bd8d7fe280e-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-b-contactor-2p-1250a-240v-ac-31b6c33a13/native-20117da360138bd8d7fe280e-dxf)
 - Redistribution: unknown
 - Original SHA-256: 20117da360138bd8d7fe280e55e39fc494d29f8cbdbc25cca58ced47d081fad2
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004396_2D-front.dxf&p_Doc_Ref=MCADPD0004396_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-1250a-240v-ac-31b6c33a13%3Anative-20117da360138bd8d7fe280e-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004396_2D-front.dxf&p_Doc_Ref=MCADPD0004396_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-1250a-240v-ac-31b6c33a13%3Anative-20117da360138bd8d7fe280e-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 290874 bytes
 - Delivery SHA-256: 89823b290c41c29cdb218c639df341fb338d48117ba42e7c1db64ec813a401b1
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004396_3D-simplified.stp&p_Doc_Ref=MCADPD0004396_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-1250a-240v-ac-31b6c33a13%3Anative-a2a2814ff3cdc1e228c4a10a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-b-contactor-2p-1250a-240v-ac-31b6c33a13/native-a2a2814ff3cdc1e228c4a10a-step)
 - Redistribution: unknown
 - Original SHA-256: a2a2814ff3cdc1e228c4a10a501ee266e918321ee4f234a6f2d843ff5107710e
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004396_3D-simplified.stp&p_Doc_Ref=MCADPD0004396_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-1250a-240v-ac-31b6c33a13%3Anative-a2a2814ff3cdc1e228c4a10a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004396_3D-simplified.stp&p_Doc_Ref=MCADPD0004396_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-1250a-240v-ac-31b6c33a13%3Anative-a2a2814ff3cdc1e228c4a10a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3559612 bytes
 - Delivery SHA-256: 5e17ebce4750f6eac096719b40698987859bfcb955bd4d7dd718292fc3f4cad0
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named DPMP-01 Door Mounting Platform EMC Shie
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: DPMP-01 Door Mounting Platform EMC Shield Flush: ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374898&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AXD10002374898; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374898&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 209 × 363 × 121.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374898&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 3AXD10002374898; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-01-door-mounting-platform-emc-shield-flush-94c79e5b19%3Aabb-8a3ece5fce69f3b8677e/download?source=1))
+- Source-model envelope: 209 × 363 × 121.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-01-door-mounting-platform-emc-shield-flush-94c79e5b19%3Aabb-8a3ece5fce69f3b8677e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374898&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374898&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-01-door-mounting-platform-emc-shield-flush-94c79e5b19%3Aabb-8a3ece5fce69f3b8677e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-dpmp-01-door-mounting-platform-emc-shield-flush-94c79e5b19/abb-8a3ece5fce69f3b8677e)
 - Redistribution: unknown
 - Original SHA-256: 0af003738a083391bb6bc3ca00f6db829a1aa31b8ce39bae881263377dc9a29b
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374898&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10002374898&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dpmp-01-door-mounting-platform-emc-shield-flush-94c79e5b19%3Aabb-8a3ece5fce69f3b8677e/download?source=1)
 - Delivery: original; STEP; 897612 bytes
 - Delivery SHA-256: 0af003738a083391bb6bc3ca00f6db829a1aa31b8ce39bae881263377dc9a29b
 

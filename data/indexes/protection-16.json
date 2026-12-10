@@ -1,0 +1,1742 @@
+{
+  "schemaVersion": 1,
+  "category": "protection",
+  "page": 16,
+  "entries": [
+    {
+      "id": "dehn-article-540210",
+      "name": "540210 — SPK Z 25 BRS AK1X10 2X6.8 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-540210",
+      "recordPath": "equipment/dehn-article-540210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-540210.json"
+    },
+    {
+      "id": "dehn-article-540910",
+      "name": "540910 — BRS 27.60 AQ4 25 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-540910",
+      "recordPath": "equipment/dehn-article-540910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-540910.json"
+    },
+    {
+      "id": "dehn-article-540911",
+      "name": "540911 — BRS 27.114 AQ4 25 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-540911",
+      "recordPath": "equipment/dehn-article-540911.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-540911.json"
+    },
+    {
+      "id": "dehn-article-546001",
+      "name": "546001 — EZ 55 FL45 ASM10 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-546001",
+      "recordPath": "equipment/dehn-article-546001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-546001.json"
+    },
+    {
+      "id": "dehn-article-540912",
+      "name": "540912 — BRS 27.168 AQ4 25 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-540912",
+      "recordPath": "equipment/dehn-article-540912.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-540912.json"
+    },
+    {
+      "id": "dehn-article-546025",
+      "name": "546025 — EZ 16 FL13 ASM6 STGALZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-546025",
+      "recordPath": "equipment/dehn-article-546025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-546025.json"
+    },
+    {
+      "id": "dehn-article-540920",
+      "name": "540920 — BRS 10.27 AQ2.5 10 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-540920",
+      "recordPath": "equipment/dehn-article-540920.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-540920.json"
+    },
+    {
+      "id": "dehn-article-546002",
+      "name": "546002 — EZ 16 FL13 ASM6 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-546002",
+      "recordPath": "equipment/dehn-article-546002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-546002.json"
+    },
+    {
+      "id": "dehn-article-546000",
+      "name": "546000 — EZ 55 FL45 ASM10 STGALZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-546000",
+      "recordPath": "equipment/dehn-article-546000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-546000.json"
+    },
+    {
+      "id": "dehn-article-546211",
+      "name": "546211 — EZ 55 FL45 ASM10 4KSP V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-546211",
+      "recordPath": "equipment/dehn-article-546211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-546211.json"
+    },
+    {
+      "id": "dehn-article-563169",
+      "name": "563169 — AK RPA V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563169",
+      "recordPath": "equipment/dehn-article-563169.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563169.json"
+    },
+    {
+      "id": "dehn-article-101001",
+      "name": "101001 — FS 10 1000 M10 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-101001",
+      "recordPath": "equipment/dehn-article-101001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-101001.json"
+    },
+    {
+      "id": "dehn-article-104903",
+      "name": "104903 — EES 16 1000 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-104903",
+      "recordPath": "equipment/dehn-article-104903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-104903.json"
+    },
+    {
+      "id": "dehn-article-104905",
+      "name": "104905 — EES 16 1500 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-104905",
+      "recordPath": "equipment/dehn-article-104905.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-104905.json"
+    },
+    {
+      "id": "dehn-article-104906",
+      "name": "104906 — EES 16 2000 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-104906",
+      "recordPath": "equipment/dehn-article-104906.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-104906.json"
+    },
+    {
+      "id": "dehn-article-105071",
+      "name": "105071 — FSP 10 1000 MVK 8.10 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105071",
+      "recordPath": "equipment/dehn-article-105071.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105071.json"
+    },
+    {
+      "id": "dehn-article-105079",
+      "name": "105079 — MVK 8.10 M10 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105079",
+      "recordPath": "equipment/dehn-article-105079.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105079.json"
+    },
+    {
+      "id": "dehn-article-105300",
+      "name": "105300 — SR D50 M10 3200 GFK AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105300",
+      "recordPath": "equipment/dehn-article-105300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105300.json"
+    },
+    {
+      "id": "dehn-article-105340",
+      "name": "105340 — Wall mounting bracket for horizontal mounting, flat (WB D50 WA V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105340",
+      "recordPath": "equipment/dehn-article-105340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105340.json"
+    },
+    {
+      "id": "dehn-article-105341",
+      "name": "105341 — Wall mounting bracket, horizontal, corner (EB D50 WA V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105341",
+      "recordPath": "equipment/dehn-article-105341.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105341.json"
+    },
+    {
+      "id": "dehn-article-105355",
+      "name": "105355 — Railing clamp (BS D40.50 D70.90 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105355",
+      "recordPath": "equipment/dehn-article-105355.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105355.json"
+    },
+    {
+      "id": "dehn-article-105301",
+      "name": "105301 — SR D50 M10 4700 GFK AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105301",
+      "recordPath": "equipment/dehn-article-105301.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105301.json"
+    },
+    {
+      "id": "dehn-article-105302",
+      "name": "105302 — SR D50 M10 6200 TB GFK AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105302",
+      "recordPath": "equipment/dehn-article-105302.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105302.json"
+    },
+    {
+      "id": "dehn-article-105470",
+      "name": "105470 — Two-piece, total height 7200 mm (DICS WB D50 10 7200 GFK AL V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105470",
+      "recordPath": "equipment/dehn-article-105470.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105470.json"
+    },
+    {
+      "id": "dehn-article-105601",
+      "name": "105601 — Bracing for stands (ABST 3F D50 2900 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105601",
+      "recordPath": "equipment/dehn-article-105601.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105601.json"
+    },
+    {
+      "id": "dehn-article-105440",
+      "name": "105440 — One-piece, total height 4200 mm (DICS WB D50.10 4.2M GFK AL V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105440",
+      "recordPath": "equipment/dehn-article-105440.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105440.json"
+    },
+    {
+      "id": "dehn-article-105455",
+      "name": "105455 — One-piece, total height 5700 mm (DICS WB D50 10 5700 GFK AL V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105455",
+      "recordPath": "equipment/dehn-article-105455.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105455.json"
+    },
+    {
+      "id": "dehn-article-106090",
+      "name": "106090 — With conductor holder and fixing plate (DIDH 7.10 530 BP V2A GFK)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106090",
+      "recordPath": "equipment/dehn-article-106090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106090.json"
+    },
+    {
+      "id": "dehn-article-106100",
+      "name": "106100 — DIDH 7.10 690 BP V2A GFK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106100",
+      "recordPath": "equipment/dehn-article-106100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106100.json"
+    },
+    {
+      "id": "dehn-article-106105",
+      "name": "106105 — DIDH 7.10 1030 BP V2A GFK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106105",
+      "recordPath": "equipment/dehn-article-106105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106105.json"
+    },
+    {
+      "id": "dehn-article-106115",
+      "name": "106115 — DIDH 16 530 BP V2A GFK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106115",
+      "recordPath": "equipment/dehn-article-106115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106115.json"
+    },
+    {
+      "id": "dehn-article-106125",
+      "name": "106125 — Spacer bar (DIST 16 3000 GFK)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106125",
+      "recordPath": "equipment/dehn-article-106125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106125.json"
+    },
+    {
+      "id": "dehn-article-106120",
+      "name": "106120 — DIDH 16 690 BP V2A GFK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106120",
+      "recordPath": "equipment/dehn-article-106120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106120.json"
+    },
+    {
+      "id": "dehn-article-106127",
+      "name": "106127 — Fixing plate (BP BB16 V2A ZG)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106127",
+      "recordPath": "equipment/dehn-article-106127.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106127.json"
+    },
+    {
+      "id": "dehn-article-106128",
+      "name": "106128 — Conductor holder with fixing bush (LH 7.10 BB16 V2A ZG)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106128",
+      "recordPath": "equipment/dehn-article-106128.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106128.json"
+    },
+    {
+      "id": "dehn-article-106129",
+      "name": "106129 — Rod holder with fixing bush (SH 16 BB16 V2A ZG)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106129",
+      "recordPath": "equipment/dehn-article-106129.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106129.json"
+    },
+    {
+      "id": "dehn-article-106150",
+      "name": "106150 — DEHNiso spacer with MMV clamp (DIDH 6.10 675 MMV KT V2A GFK)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106150",
+      "recordPath": "equipment/dehn-article-106150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106150.json"
+    },
+    {
+      "id": "dehn-article-106160",
+      "name": "106160 — DEHNiso spacer with DEHNgrip conductor holder (DIDH 8 675 KT V2A GFK)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106160",
+      "recordPath": "equipment/dehn-article-106160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106160.json"
+    },
+    {
+      "id": "dehn-article-106165",
+      "name": "106165 — Spacers with conductor holder (DIDH 7.10 515 V2A GFK16)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106165",
+      "recordPath": "equipment/dehn-article-106165.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106165.json"
+    },
+    {
+      "id": "dehn-article-106170",
+      "name": "106170 — Spacers with conductor holder (DIDH 7.10 675 V2A GFK16)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106170",
+      "recordPath": "equipment/dehn-article-106170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106170.json"
+    },
+    {
+      "id": "dehn-article-106175",
+      "name": "106175 — Spacers with conductor holder (DIDH 7.10 1015 V2A GFK16)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106175",
+      "recordPath": "equipment/dehn-article-106175.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106175.json"
+    },
+    {
+      "id": "dehn-article-106178",
+      "name": "106178 — Spacers with rod holder (DIDH 16 515 V2A GFK16)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106178",
+      "recordPath": "equipment/dehn-article-106178.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106178.json"
+    },
+    {
+      "id": "dehn-article-106123",
+      "name": "106123 — DIDH 16 1030 BP V2A GFK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106123",
+      "recordPath": "equipment/dehn-article-106123.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106123.json"
+    },
+    {
+      "id": "dehn-article-105306",
+      "name": "105306 — SR D50 3200 FS16.10 2500 GFK AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-105306",
+      "recordPath": "equipment/dehn-article-105306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-105306.json"
+    },
+    {
+      "id": "dehn-article-106207",
+      "name": "106207 — FS 16 10 1660 GFK AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106207",
+      "recordPath": "equipment/dehn-article-106207.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106207.json"
+    },
+    {
+      "id": "dehn-article-106126",
+      "name": "106126 — Fixing bush (BB16 IGM8 ZG)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106126",
+      "recordPath": "equipment/dehn-article-106126.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106126.json"
+    },
+    {
+      "id": "dehn-article-106217",
+      "name": "106217 — DIST 16 M10 675 GFK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106217",
+      "recordPath": "equipment/dehn-article-106217.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106217.json"
+    },
+    {
+      "id": "dehn-article-106220",
+      "name": "106220 — DIST 16 M10 1015 GFK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106220",
+      "recordPath": "equipment/dehn-article-106220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106220.json"
+    },
+    {
+      "id": "dehn-article-106180",
+      "name": "106180 — Spacers with rod holder (DIDH 16 675 V2A GFK16)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106180",
+      "recordPath": "equipment/dehn-article-106180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106180.json"
+    },
+    {
+      "id": "dehn-article-106185",
+      "name": "106185 — Spacers with rod holder (DIDH 16 1015 V2A GFK16)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106185",
+      "recordPath": "equipment/dehn-article-106185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106185.json"
+    },
+    {
+      "id": "dehn-article-106210",
+      "name": "106210 — FS 16 10 2000 GFK AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106210",
+      "recordPath": "equipment/dehn-article-106210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106210.json"
+    },
+    {
+      "id": "dehn-article-106225",
+      "name": "106225 — DIDH 16 530 RS40.60 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106225",
+      "recordPath": "equipment/dehn-article-106225.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106225.json"
+    },
+    {
+      "id": "dehn-article-106226",
+      "name": "106226 — DIDH 16 690 RS40.60 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106226",
+      "recordPath": "equipment/dehn-article-106226.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106226.json"
+    },
+    {
+      "id": "dehn-article-106245",
+      "name": "106245 — DIDH 16 530 SB50.300 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106245",
+      "recordPath": "equipment/dehn-article-106245.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106245.json"
+    },
+    {
+      "id": "dehn-article-106228",
+      "name": "106228 — DIDH 16 1030 RS40.60 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106228",
+      "recordPath": "equipment/dehn-article-106228.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106228.json"
+    },
+    {
+      "id": "dehn-article-106246",
+      "name": "106246 — DIDH 16 690 SB50.300 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106246",
+      "recordPath": "equipment/dehn-article-106246.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106246.json"
+    },
+    {
+      "id": "dehn-article-106248",
+      "name": "106248 — DIDH 16 1030 SB50.300 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106248",
+      "recordPath": "equipment/dehn-article-106248.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106248.json"
+    },
+    {
+      "id": "dehn-article-106301",
+      "name": "106301 — Fixing bolt (BB16 GSM10 AL)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106301",
+      "recordPath": "equipment/dehn-article-106301.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106301.json"
+    },
+    {
+      "id": "dehn-article-106309",
+      "name": "106309 — Fixing bolt (BB16 GSM10 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106309",
+      "recordPath": "equipment/dehn-article-106309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106309.json"
+    },
+    {
+      "id": "dehn-article-106310",
+      "name": "106310 — Fixing bracket (BW90 B11 B5.1 6.5 11 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106310",
+      "recordPath": "equipment/dehn-article-106310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106310.json"
+    },
+    {
+      "id": "dehn-article-106312",
+      "name": "106312 — Railing clamp (BS 4K 20.50 BB16 ZG V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106312",
+      "recordPath": "equipment/dehn-article-106312.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106312.json"
+    },
+    {
+      "id": "dehn-article-106315",
+      "name": "106315 — Fixing bracket (BW45 B11 B5.1 6.5 11 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106315",
+      "recordPath": "equipment/dehn-article-106315.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106315.json"
+    },
+    {
+      "id": "dehn-article-106320",
+      "name": "106320 — Clip (BUE SPB25 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106320",
+      "recordPath": "equipment/dehn-article-106320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106320.json"
+    },
+    {
+      "id": "dehn-article-106311",
+      "name": "106311 — Fixing bracket (BW90 BB16 B5.1 6.5 11 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106311",
+      "recordPath": "equipment/dehn-article-106311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106311.json"
+    },
+    {
+      "id": "dehn-article-106319",
+      "name": "106319 — Connection clamp with fixing bolt (AK 3.18 BB16 V2A AL)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106319",
+      "recordPath": "equipment/dehn-article-106319.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106319.json"
+    },
+    {
+      "id": "dehn-article-106316",
+      "name": "106316 — Corner bracket (EBW90 BB16 B5.1 6.5 11 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106316",
+      "recordPath": "equipment/dehn-article-106316.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106316.json"
+    },
+    {
+      "id": "dehn-article-106321",
+      "name": "106321 — Clip for fixing spacers to pipes (BB SPB30 BB16 V2A AL)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106321",
+      "recordPath": "equipment/dehn-article-106321.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106321.json"
+    },
+    {
+      "id": "dehn-article-106322",
+      "name": "106322 — Attachment with fixing bush (AS SPB25 BB16 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106322",
+      "recordPath": "equipment/dehn-article-106322.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106322.json"
+    },
+    {
+      "id": "dehn-article-106325",
+      "name": "106325 — Adapter for angled support (AD WAS 16 BB16 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106325",
+      "recordPath": "equipment/dehn-article-106325.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106325.json"
+    },
+    {
+      "id": "dehn-article-106326",
+      "name": "106326 — Adapter for angled support (AD WAS 50 BB16 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106326",
+      "recordPath": "equipment/dehn-article-106326.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106326.json"
+    },
+    {
+      "id": "dehn-article-106328",
+      "name": "106328 — Spacers for supporting tubes (DIDH 7.10 690 D50 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106328",
+      "recordPath": "equipment/dehn-article-106328.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106328.json"
+    },
+    {
+      "id": "dehn-article-106331",
+      "name": "106331 — Spacers for supporting tubes (DIDH 7.10 1030 D50 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106331",
+      "recordPath": "equipment/dehn-article-106331.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106331.json"
+    },
+    {
+      "id": "dehn-article-106341",
+      "name": "106341 — Fixing adapter (BA90 RD8 BB16 V2A ZG)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106341",
+      "recordPath": "equipment/dehn-article-106341.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106341.json"
+    },
+    {
+      "id": "dehn-article-106340",
+      "name": "106340 — Fixing adapter (BA RD8 BB16 V2A ZG)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106340",
+      "recordPath": "equipment/dehn-article-106340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106340.json"
+    },
+    {
+      "id": "dehn-article-106342",
+      "name": "106342 — Fixing adapter (BA130 RD8 BB16 V2A ZG)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106342",
+      "recordPath": "equipment/dehn-article-106342.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106342.json"
+    },
+    {
+      "id": "dehn-article-107399",
+      "name": "107399 — Adapter set (RED D40 V2A DBS VBS)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-107399",
+      "recordPath": "equipment/dehn-article-107399.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-107399.json"
+    },
+    {
+      "id": "dehn-article-200027",
+      "name": "200027 — LH 6.8 SB50.120 SPSM8 CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-200027",
+      "recordPath": "equipment/dehn-article-200027.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-200027.json"
+    },
+    {
+      "id": "dehn-article-200029",
+      "name": "200029 — LH 6.8 SB50.120 SPSM8 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-200029",
+      "recordPath": "equipment/dehn-article-200029.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-200029.json"
+    },
+    {
+      "id": "dehn-article-200039",
+      "name": "200039 — LH 6.8 SB50.150 SPSM8 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-200039",
+      "recordPath": "equipment/dehn-article-200039.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-200039.json"
+    },
+    {
+      "id": "dehn-article-106352",
+      "name": "106352 — Pipe clamp (RS D40.60 BB16 V2A ZG)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106352",
+      "recordPath": "equipment/dehn-article-106352.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106352.json"
+    },
+    {
+      "id": "dehn-article-106353",
+      "name": "106353 — Pipe clamp (RS D70.90 BB16 V2A ZG)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-106353",
+      "recordPath": "equipment/dehn-article-106353.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-106353.json"
+    },
+    {
+      "id": "dehn-article-200057",
+      "name": "200057 — LH 8 SB100 SCL CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-200057",
+      "recordPath": "equipment/dehn-article-200057.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-200057.json"
+    },
+    {
+      "id": "dehn-article-200059",
+      "name": "200059 — LH 8 SB100 SCL V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-200059",
+      "recordPath": "equipment/dehn-article-200059.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-200059.json"
+    },
+    {
+      "id": "dehn-article-200067",
+      "name": "200067 — LH 8 SB80.120 SCL CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-200067",
+      "recordPath": "equipment/dehn-article-200067.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-200067.json"
+    },
+    {
+      "id": "dehn-article-200069",
+      "name": "200069 — LH 8 SB80.120 SCL V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-200069",
+      "recordPath": "equipment/dehn-article-200069.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-200069.json"
+    },
+    {
+      "id": "dehn-article-200077",
+      "name": "200077 — LH 8 SB80.100 SCG GALCU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-200077",
+      "recordPath": "equipment/dehn-article-200077.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-200077.json"
+    },
+    {
+      "id": "dehn-article-200079",
+      "name": "200079 — LH 8 SB80.100 SCG V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-200079",
+      "recordPath": "equipment/dehn-article-200079.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-200079.json"
+    },
+    {
+      "id": "dehn-article-200087",
+      "name": "200087 — LH 8 SB100.120 SCG GALCU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-200087",
+      "recordPath": "equipment/dehn-article-200087.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-200087.json"
+    },
+    {
+      "id": "dehn-article-200089",
+      "name": "200089 — LH 8 SB100.120 SCG V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-200089",
+      "recordPath": "equipment/dehn-article-200089.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-200089.json"
+    },
+    {
+      "id": "dehn-article-273019",
+      "name": "273019 — Conductor holder with claw",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-273019",
+      "recordPath": "equipment/dehn-article-273019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-273019.json"
+    },
+    {
+      "id": "dehn-article-273740",
+      "name": "273740 — LH ZS 7.10 AB D10X140 STTZN ZG",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-273740",
+      "recordPath": "equipment/dehn-article-273740.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-273740.json"
+    },
+    {
+      "id": "dehn-article-273741",
+      "name": "273741 — LH ZS 7.10 AB D10X180 STTZN ZG",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-273741",
+      "recordPath": "equipment/dehn-article-273741.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-273741.json"
+    },
+    {
+      "id": "dehn-article-202169",
+      "name": "202169 — DEHNQUICK (UEL DQ 6.10 B6.5 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-202169",
+      "recordPath": "equipment/dehn-article-202169.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-202169.json"
+    },
+    {
+      "id": "dehn-article-273742",
+      "name": "273742 — LH ZS 7.10 AB D10X240 STTZN ZG",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-273742",
+      "recordPath": "equipment/dehn-article-273742.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-273742.json"
+    },
+    {
+      "id": "dehn-article-202000",
+      "name": "202000 — DEHNQUICK (UEL DQ 6.10 B8.5 STTZN)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-202000",
+      "recordPath": "equipment/dehn-article-202000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-202000.json"
+    },
+    {
+      "id": "dehn-article-202001",
+      "name": "202001 — DEHNQUICK (UEL DQ 6.10 B8.5 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-202001",
+      "recordPath": "equipment/dehn-article-202001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-202001.json"
+    },
+    {
+      "id": "dehn-article-275716",
+      "name": "275716 — LH ZS 16 SBB PA V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-275716",
+      "recordPath": "equipment/dehn-article-275716.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-275716.json"
+    },
+    {
+      "id": "dehn-article-275730",
+      "name": "275730 — LH ZS 6.11 FL30 SBB PA V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-275730",
+      "recordPath": "equipment/dehn-article-275730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-275730.json"
+    },
+    {
+      "id": "dehn-article-275711",
+      "name": "275711 — LH ZS 6.11 SBB PA V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-275711",
+      "recordPath": "equipment/dehn-article-275711.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-275711.json"
+    },
+    {
+      "id": "dehn-article-276006",
+      "name": "276006 — Cover disc, plastic",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-276006",
+      "recordPath": "equipment/dehn-article-276006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-276006.json"
+    },
+    {
+      "id": "dehn-article-276017",
+      "name": "276017 — Plastic base — KS 35 14 B8.5 UVS BR",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-276017",
+      "recordPath": "equipment/dehn-article-276017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-276017.json"
+    },
+    {
+      "id": "dehn-article-276009",
+      "name": "276009 — Cover disc, StSt",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-276009",
+      "recordPath": "equipment/dehn-article-276009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-276009.json"
+    },
+    {
+      "id": "dehn-article-276007",
+      "name": "276007 — Cover disc, plastic",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-276007",
+      "recordPath": "equipment/dehn-article-276007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-276007.json"
+    },
+    {
+      "id": "dehn-article-300002",
+      "name": "300002 — KSV 8.12.5 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-300002",
+      "recordPath": "equipment/dehn-article-300002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-300002.json"
+    },
+    {
+      "id": "dehn-article-300029",
+      "name": "300029 — KSV 200 13 FER V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-300029",
+      "recordPath": "equipment/dehn-article-300029.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-300029.json"
+    },
+    {
+      "id": "dehn-article-300017",
+      "name": "300017 — KSV 8.12.5 CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-300017",
+      "recordPath": "equipment/dehn-article-300017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-300017.json"
+    },
+    {
+      "id": "dehn-article-276016",
+      "name": "276016 — Plastic base",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-276016",
+      "recordPath": "equipment/dehn-article-276016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-276016.json"
+    },
+    {
+      "id": "dehn-article-301000",
+      "name": "301000 — KSV 7.10 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-301000",
+      "recordPath": "equipment/dehn-article-301000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-301000.json"
+    },
+    {
+      "id": "dehn-article-301010",
+      "name": "301010 — KSV 7.10 FER STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-301010",
+      "recordPath": "equipment/dehn-article-301010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-301010.json"
+    },
+    {
+      "id": "dehn-article-301017",
+      "name": "301017 — KSV 6.10 FER CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-301017",
+      "recordPath": "equipment/dehn-article-301017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-301017.json"
+    },
+    {
+      "id": "dehn-article-300027",
+      "name": "300027 — KSV 200 13 FER CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-300027",
+      "recordPath": "equipment/dehn-article-300027.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-300027.json"
+    },
+    {
+      "id": "dehn-article-301020",
+      "name": "301020 — KSVL 6.10 FER V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-301020",
+      "recordPath": "equipment/dehn-article-301020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-301020.json"
+    },
+    {
+      "id": "dehn-article-301019",
+      "name": "301019 — KSV 6.10 FER V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-301019",
+      "recordPath": "equipment/dehn-article-301019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-301019.json"
+    },
+    {
+      "id": "dehn-article-301099",
+      "name": "301099 — KSV 6.10 FER V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-301099",
+      "recordPath": "equipment/dehn-article-301099.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-301099.json"
+    },
+    {
+      "id": "dehn-article-301009",
+      "name": "301009 — KSV 6.10 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-301009",
+      "recordPath": "equipment/dehn-article-301009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-301009.json"
+    },
+    {
+      "id": "dehn-article-302010",
+      "name": "302010 — KSV 2X7.10 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-302010",
+      "recordPath": "equipment/dehn-article-302010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-302010.json"
+    },
+    {
+      "id": "dehn-article-301089",
+      "name": "301089 — KSV 6.10 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-301089",
+      "recordPath": "equipment/dehn-article-301089.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-301089.json"
+    },
+    {
+      "id": "dehn-article-301007",
+      "name": "301007 — KSV 6.10 CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-301007",
+      "recordPath": "equipment/dehn-article-301007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-301007.json"
+    },
+    {
+      "id": "dehn-article-301229",
+      "name": "301229 — AP 2X6.10 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-301229",
+      "recordPath": "equipment/dehn-article-301229.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-301229.json"
+    },
+    {
+      "id": "dehn-article-390120",
+      "name": "390120 — DEHNQUICK with nail plug (LH DQ 6.10 ND6X60 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390120",
+      "recordPath": "equipment/dehn-article-390120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390120.json"
+    },
+    {
+      "id": "dehn-article-390121",
+      "name": "390121 — DEHNQUICK with nail plug (LH DQ 6.10 ND8X80 STTZN)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390121",
+      "recordPath": "equipment/dehn-article-390121.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390121.json"
+    },
+    {
+      "id": "dehn-article-390122",
+      "name": "390122 — DEHNQUICK with nail plug (LH DQ 6.10 ND8X80 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390122",
+      "recordPath": "equipment/dehn-article-390122.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390122.json"
+    },
+    {
+      "id": "dehn-article-390110",
+      "name": "390110 — Clamping piece (KB 6.10 B9 STTZN)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390110",
+      "recordPath": "equipment/dehn-article-390110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390110.json"
+    },
+    {
+      "id": "dehn-article-390119",
+      "name": "390119 — Clamping piece (KB 6.10 B9 V2A)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390119",
+      "recordPath": "equipment/dehn-article-390119.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390119.json"
+    },
+    {
+      "id": "dehn-article-393069",
+      "name": "393069 — MVK 16 16 FRM10X50 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-393069",
+      "recordPath": "equipment/dehn-article-393069.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-393069.json"
+    },
+    {
+      "id": "dehn-article-480018",
+      "name": "480018 — EES 16.10 1500 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-480018",
+      "recordPath": "equipment/dehn-article-480018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-480018.json"
+    },
+    {
+      "id": "dehn-article-480019",
+      "name": "480019 — EES 16.10 1750 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-480019",
+      "recordPath": "equipment/dehn-article-480019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-480019.json"
+    },
+    {
+      "id": "dehn-article-480020",
+      "name": "480020 — EES 16.10 2000 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-480020",
+      "recordPath": "equipment/dehn-article-480020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-480020.json"
+    },
+    {
+      "id": "dehn-article-480021",
+      "name": "480021 — EES 16.10 2500 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-480021",
+      "recordPath": "equipment/dehn-article-480021.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-480021.json"
+    },
+    {
+      "id": "dehn-article-390150",
+      "name": "390150 — KB 6.10 FRM10X35 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390150",
+      "recordPath": "equipment/dehn-article-390150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390150.json"
+    },
+    {
+      "id": "dehn-article-540905",
+      "name": "540905 — SPB 14X0.3 L100M V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-540905",
+      "recordPath": "equipment/dehn-article-540905.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-540905.json"
+    },
+    {
+      "id": "dehn-article-540930",
+      "name": "540930 — SPK 14X0.3 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-540930",
+      "recordPath": "equipment/dehn-article-540930.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-540930.json"
+    },
+    {
+      "id": "dehn-article-540931",
+      "name": "540931 — Endless tensioning strap — SPB 14X0.3 L50M V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-540931",
+      "recordPath": "equipment/dehn-article-540931.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-540931.json"
+    },
+    {
+      "id": "dehn-article-860110",
+      "name": "860110 — AF 10 V4A 1000",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860110",
+      "recordPath": "equipment/dehn-article-860110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860110.json"
+    },
+    {
+      "id": "dehn-article-860115",
+      "name": "860115 — AF 10 V4A 1500",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860115",
+      "recordPath": "equipment/dehn-article-860115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860115.json"
+    },
+    {
+      "id": "dehn-article-860129",
+      "name": "860129 — AF 10 V4A 2000",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860129",
+      "recordPath": "equipment/dehn-article-860129.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860129.json"
+    },
+    {
+      "id": "dehn-article-860130",
+      "name": "860130 — AF 10 V4A 3000",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860130",
+      "recordPath": "equipment/dehn-article-860130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860130.json"
+    },
+    {
+      "id": "dehn-article-860210",
+      "name": "860210 — AF 30X3.5 V4A 1000",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860210",
+      "recordPath": "equipment/dehn-article-860210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860210.json"
+    },
+    {
+      "id": "dehn-article-860215",
+      "name": "860215 — AF 30X3.5 V4A 1500",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860215",
+      "recordPath": "equipment/dehn-article-860215.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860215.json"
+    },
+    {
+      "id": "dehn-article-860230",
+      "name": "860230 — AF 30X3.5 V4A 3000",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860230",
+      "recordPath": "equipment/dehn-article-860230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860230.json"
+    },
+    {
+      "id": "dehn-article-860240",
+      "name": "860240 — AF 30X3.5 V4A 4000",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860240",
+      "recordPath": "equipment/dehn-article-860240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860240.json"
+    },
+    {
+      "id": "dehn-article-860315",
+      "name": "860315 — AF 30X3.5 V4A ZW 1500",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860315",
+      "recordPath": "equipment/dehn-article-860315.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860315.json"
+    },
+    {
+      "id": "dehn-article-860330",
+      "name": "860330 — AF 30X3.5 V4A ZW 3000",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860330",
+      "recordPath": "equipment/dehn-article-860330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860330.json"
+    },
+    {
+      "id": "dehn-article-390157",
+      "name": "390157 — KB 6.10 FRM10X35 CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390157",
+      "recordPath": "equipment/dehn-article-390157.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390157.json"
+    },
+    {
+      "id": "dehn-article-390159",
+      "name": "390159 — KB 6.10 FRM10X35 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-390159",
+      "recordPath": "equipment/dehn-article-390159.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-390159.json"
+    },
+    {
+      "id": "dehn-article-540130",
+      "name": "540130 — UKSV 6.10 AQ16 50 V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-540130",
+      "recordPath": "equipment/dehn-article-540130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-540130.json"
+    },
+    {
+      "id": "dehn-article-860430",
+      "name": "860430 — AF 30X3.5 V4A B6.5X12 3000",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860430",
+      "recordPath": "equipment/dehn-article-860430.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860430.json"
+    },
+    {
+      "id": "norgren-article-v07-100-nnka",
+      "name": "V07-100-NNKA | Miniature pressure relief valve, 1/8\" PTF, 4-102 psi, without gauge",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v07-100-nnka",
+      "recordPath": "equipment/norgren-article-v07-100-nnka.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v07-100-nnka.json"
+    },
+    {
+      "id": "norgren-article-v07-200-nnaa",
+      "name": "V07-200-NNAA — Norgren pneumatic pressure relief valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v07-200-nnaa",
+      "recordPath": "equipment/norgren-article-v07-200-nnaa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v07-200-nnaa.json"
+    },
+    {
+      "id": "smc-article-vg342-x87",
+      "name": "VG342-X87, Dual Residual Pressure Release Valve, 3 port Solenoid Valve, ISO13849-1",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vg342-x87",
+      "recordPath": "equipment/smc-article-vg342-x87.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vg342-x87.json"
+    },
+    {
+      "id": "smc-article-vp500-700-x536",
+      "name": "VP500/700-X536, Single Residual Pressure Release Valve",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vp500-700-x536",
+      "recordPath": "equipment/smc-article-vp500-700-x536.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vp500-700-x536.json"
+    },
+    {
+      "id": "smc-article-vp544-744-x538",
+      "name": "VP544/744-X538, Dual Residual Pressure Release Valve, 3 port Solenoid Valve, ISO13849-1",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vp544-744-x538",
+      "recordPath": "equipment/smc-article-vp544-744-x538.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vp544-744-x538.json"
+    },
+    {
+      "id": "smc-article-vp544-744-x555-585",
+      "name": "VP544/744-X555/585, Dual Residual Pressure Release Valve with Soft Start-up Function, ISO13849-1",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vp544-744-x555-585",
+      "recordPath": "equipment/smc-article-vp544-744-x555-585.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vp544-744-x555-585.json"
+    }
+  ]
+}

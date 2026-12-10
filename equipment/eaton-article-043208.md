@@ -2,7 +2,7 @@
 
 Eaton AV/I23-150 — MCB enclosure, IP65, mounting rail vertical, HxWxD=250x187.5x175mm. Retained manufacturer CAD files and drawings for enclosures design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-043208) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-043208.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-043208.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-043208) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-043208.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-043208.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-043208)
 
 - Category: Enclosures & hardware
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 043208 ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
-- Manufacturer type: AV/I23-150 ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
+- Manufacturer reference: 043208 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-043208))
+- Manufacturer type: AV/I23-150 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-043208))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-043208))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use av\_i23\_150.stp to place the original solid geometry in your 3D assembly. T
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-043208)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/av_i23_150.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-043208%3Anative-6f0a8b59e779f846044cb454-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-043208/native-6f0a8b59e779f846044cb454-step)
 - Redistribution: unknown
 - Original SHA-256: 6f0a8b59e779f846044cb454be71834e5f7c55ae1dd436b9c5c7bda74695bfed
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/av_i23_150.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-043208%3Anative-6f0a8b59e779f846044cb454-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/av_i23_150.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-043208%3Anative-6f0a8b59e779f846044cb454-step/download?source=1)
 - Delivery: source-bundle; ZIP; 626842 bytes
 - Delivery SHA-256: 612e65ccacbbd5114a1ee3b0d81b782ee71d38d7d8171616e4a790ee1398ef6c
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-empty-consumer-units-mcad-drawings-av-i23-150.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-043208%3Anative-4b3392b6b5b4b7a476a12dbd-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-043208/native-4b3392b6b5b4b7a476a12dbd-dwg)
 - Redistribution: unknown
 - Original SHA-256: 4b3392b6b5b4b7a476a12dbd8e482acdd2de39cf10cf43f84a41a5d49ecb0d70
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-empty-consumer-units-mcad-drawings-av-i23-150.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-043208%3Anative-4b3392b6b5b4b7a476a12dbd-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-empty-consumer-units-mcad-drawings-av-i23-150.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-043208%3Anative-4b3392b6b5b4b7a476a12dbd-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 457070 bytes
 - Delivery SHA-256: 7c86041f3e5e78195d259810c6c6c12d4d6a9f73ba0f019dd985d47d28dc8a53
 

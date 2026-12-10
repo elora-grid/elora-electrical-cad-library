@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-250\_250-3P4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-250-250-3p4p-bottom-fcc60cf9b0f5%3Acad-bts-250-250-3p4p-bottom-dwg-4b9eecfcef1e23/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-250\_250-3P4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-250-250-3p4p-bottom-fcc60cf9b0f5/cad-bts-250-250-3p4p-bottom-dwg-4b9eecfcef1e23)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-250\_250-3P4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-250-250-3p4p-bottom-fcc60cf9b0f5%3Acad-bts-250-250-3p4p-bottom-dwg-4b9eecfcef1e23/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-250\_250-3P4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-250-250-3p4p-bottom-fcc60cf9b0f5/cad-bts-250-250-3p4p-front-dwg-0ddc52d112a682)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-250\_250-3P4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-250-250-3p4p-bottom-fcc60cf9b0f5%3Acad-bts-250-250-3p4p-bottom-dwg-4b9eecfcef1e23/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-250\_250-3P4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-250-250-3p4p-bottom-fcc60cf9b0f5/cad-bts-250-250-3p4p-top-dwg-677ddf45eeb4a1)
 - Redistribution: unknown

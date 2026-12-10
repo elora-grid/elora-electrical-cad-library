@@ -36,9 +36,9 @@ Use the manufacturer configuration named Harmony XB2, Control station, plastic, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony XB2, Control station, plastic, white lid, 1 red mushroom Ø40 push button, Ø22, 1 NC ([source](https://www.se.com/us/en/download/document/XB2BS544CXAL_3DCAD/))
-- Source document: XB2BS544CXAL\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XB2BS544CXAL_2D-front.dxf&p_Doc_Ref=XB2BS544CXAL_3DCAD&p_enDocType=CAD))
-- Source document: XB2BS544CXAL\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xb2bs544cxal_3d-simplified_updated+by+YG.stp&p_Doc_Ref=XB2BS544CXAL_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 68 × 68 × 76.1 mm ([source](https://download.se.com/files?p_File_Name=xb2bs544cxal_3d-simplified_updated+by+YG.stp&p_Doc_Ref=XB2BS544CXAL_3DCAD&p_enDocType=CAD))
+- Source document: XB2BS544CXAL\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb2-control-station-plastic-white-lid-1-red-mushroom-40-push-button-22-1-nc-30a0466b20%3Ase-9c071ed833dbd7d9e56f/download?source=1))
+- Source document: XB2BS544CXAL\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb2-control-station-plastic-white-lid-1-red-mushroom-40-push-button-22-1-nc-30a0466b20%3Ase-0fd83b1d0e57b20cc845/download?source=1))
+- Source-model envelope: 68 × 68 × 76.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb2-control-station-plastic-white-lid-1-red-mushroom-40-push-button-22-1-nc-30a0466b20%3Ase-0fd83b1d0e57b20cc845/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB2BS544CXAL_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XB2BS544CXAL_2D-front.dxf&p_Doc_Ref=XB2BS544CXAL_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb2-control-station-plastic-white-lid-1-red-mushroom-40-push-button-22-1-nc-30a0466b20%3Ase-9c071ed833dbd7d9e56f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb2-control-station-plastic-white-lid-1-red-mushroom-40-push-button-22-1-nc-30a0466b20/se-9c071ed833dbd7d9e56f)
 - Redistribution: unknown
 - Original SHA-256: f9ba0914f10793d0e62bb4d37deb0b86ad39d3d89e11277b83d82670343de324
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB2BS544CXAL_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XB2BS544CXAL_2D-front.dxf&p_Doc_Ref=XB2BS544CXAL_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb2-control-station-plastic-white-lid-1-red-mushroom-40-push-button-22-1-nc-30a0466b20%3Ase-9c071ed833dbd7d9e56f/download?source=1)
 - Delivery: original; DXF; 86482 bytes
 - Delivery SHA-256: f9ba0914f10793d0e62bb4d37deb0b86ad39d3d89e11277b83d82670343de324
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=xb2bs544cxal_3d-simplified_updated+by+YG.stp&p_Doc_Ref=XB2BS544CXAL_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb2-control-station-plastic-white-lid-1-red-mushroom-40-push-button-22-1-nc-30a0466b20%3Ase-0fd83b1d0e57b20cc845/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb2-control-station-plastic-white-lid-1-red-mushroom-40-push-button-22-1-nc-30a0466b20/se-0fd83b1d0e57b20cc845)
 - Redistribution: unknown
 - Original SHA-256: 04593fd96cb4caa635e90ced080924f5148db47ee61fbf5b4c339ac056dce4fc
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB2BS544CXAL_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xb2bs544cxal_3d-simplified_updated+by+YG.stp&p_Doc_Ref=XB2BS544CXAL_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb2-control-station-plastic-white-lid-1-red-mushroom-40-push-button-22-1-nc-30a0466b20%3Ase-0fd83b1d0e57b20cc845/download?source=1)
 - Delivery: source-bundle; ZIP; 285557 bytes
 - Delivery SHA-256: 1db10d54d134cad91a4c1151cc6afdcee943a73e2899422a951acb67fe9f880e
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named Thermal overload relay LR9G 500A Spring
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Thermal overload relay LR9G 500A Spring ([source](https://www.se.com/us/en/download/document/LR9G500/))
-- Source document: LR9G500; revision 01 ([source](https://download.se.com/files?p_Doc_Ref=LR9G500&p_enDocType=CAD))
-- Source-model envelope: 140 × 114.3 × 139.2 mm ([source](https://download.se.com/files?p_Doc_Ref=LR9G500&p_enDocType=CAD))
+- Source document: LR9G500; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-spring-f8c3cbd48b%3Ase-ba11d1dcdabca5b02b50/download?source=1))
+- Source-model envelope: 140 × 114.3 × 139.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-spring-f8c3cbd48b%3Ase-ba11d1dcdabca5b02b50/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LR9G500/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=LR9G500&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-spring-f8c3cbd48b%3Ase-ba11d1dcdabca5b02b50/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-spring-f8c3cbd48b/se-ba11d1dcdabca5b02b50)
 - Redistribution: unknown
 - Original SHA-256: 7aea81d5752ea87d251e905228f22772c5e17931cec66580fe84680045bf2f01
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LR9G500/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LR9G500&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-spring-f8c3cbd48b%3Ase-ba11d1dcdabca5b02b50/download?source=1)
 - Delivery: source-bundle; ZIP; 323230 bytes
 - Delivery SHA-256: 0d711f8664b7a22fd7207af1f0937505d056521032801bb135abb9c7025f03b1
 

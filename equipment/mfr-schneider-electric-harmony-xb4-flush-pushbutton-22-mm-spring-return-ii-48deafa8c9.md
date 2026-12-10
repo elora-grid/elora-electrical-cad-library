@@ -37,9 +37,9 @@ Use the manufacturer configuration named Harmony XB4, flush pushbutton Ø22 mm s
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony XB4, flush pushbutton Ø22 mm spring return "II" ([source](https://www.se.com/us/en/download/document/MCADID0005943_3D-CAD/))
-- Source document: MCADID0005943\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005943_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005943_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005943\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005943_3D-simplified.stp&p_Doc_Ref=MCADID0005943_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.1 × 27 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005943_3D-simplified.stp&p_Doc_Ref=MCADID0005943_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005943\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-flush-pushbutton-22-mm-spring-return-ii-48deafa8c9%3Ase-89995cabdd31c02fc075/download?source=1))
+- Source document: MCADID0005943\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-flush-pushbutton-22-mm-spring-return-ii-48deafa8c9%3Ase-7e6599f34490ad87a1be/download?source=1))
+- Source-model envelope: 28.5 × 28.1 × 27 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-flush-pushbutton-22-mm-spring-return-ii-48deafa8c9%3Ase-7e6599f34490ad87a1be/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005943_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005943_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005943_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-flush-pushbutton-22-mm-spring-return-ii-48deafa8c9%3Ase-89995cabdd31c02fc075/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb4-flush-pushbutton-22-mm-spring-return-ii-48deafa8c9/se-89995cabdd31c02fc075)
 - Redistribution: unknown
 - Original SHA-256: 65042cd9d8c64b35215413547127d0a4129cb290fe37a5682f549d016a5f7d26
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005943_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005943_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005943_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-flush-pushbutton-22-mm-spring-return-ii-48deafa8c9%3Ase-89995cabdd31c02fc075/download?source=1)
 - Delivery: original; DXF; 13294 bytes
 - Delivery SHA-256: 65042cd9d8c64b35215413547127d0a4129cb290fe37a5682f549d016a5f7d26
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005943_3D-simplified.stp&p_Doc_Ref=MCADID0005943_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-flush-pushbutton-22-mm-spring-return-ii-48deafa8c9%3Ase-7e6599f34490ad87a1be/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb4-flush-pushbutton-22-mm-spring-return-ii-48deafa8c9/se-7e6599f34490ad87a1be)
 - Redistribution: unknown
 - Original SHA-256: 21e1ae3822b5ba6058c73d2a4e44b525d7dfbe35ce9a06620b9248d31d562a7e
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005943_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005943_3D-simplified.stp&p_Doc_Ref=MCADID0005943_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-flush-pushbutton-22-mm-spring-return-ii-48deafa8c9%3Ase-7e6599f34490ad87a1be/download?source=1)
 - Delivery: original; STEP; 47191 bytes
 - Delivery SHA-256: 21e1ae3822b5ba6058c73d2a4e44b525d7dfbe35ce9a06620b9248d31d562a7e
 

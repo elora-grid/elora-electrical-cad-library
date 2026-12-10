@@ -40,8 +40,8 @@ TEY/TEF 2-Pole 25A-60A breaker CAD model
 - Manufacturer configuration: TEY/TEF 2-Pole 25A-60A breaker CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173160D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: TEY-TEF 2P 25-60A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173160D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 2P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173160D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC173160D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173160D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 50.8 × 99 × 133.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173160D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC173160D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-tey-tef-2p-25-60a-7e3a0e36cd%3Aabb-85fd3eefb4d4956e569b/download?source=1))
+- Source-model envelope: 50.8 × 99 × 133.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-tey-tef-2p-25-60a-7e3a0e36cd%3Aabb-85fd3eefb4d4956e569b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173160D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173160D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-tey-tef-2p-25-60a-7e3a0e36cd%3Aabb-85fd3eefb4d4956e569b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-tey-tef-2p-25-60a-7e3a0e36cd/abb-85fd3eefb4d4956e569b)
 - Redistribution: unknown
 - Original SHA-256: 7f432a8ef4e9a895a9be5dc182c3b4ccd036fea3cc957add68e8db33eddcdf4e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173160D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173160D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-tey-tef-2p-25-60a-7e3a0e36cd%3Aabb-85fd3eefb4d4956e569b/download?source=1)
 - Delivery: original; ZIP; 544802 bytes
 - Delivery SHA-256: 7f432a8ef4e9a895a9be5dc182c3b4ccd036fea3cc957add68e8db33eddcdf4e
 

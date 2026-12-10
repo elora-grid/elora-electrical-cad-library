@@ -39,9 +39,9 @@ Use the manufacturer configuration named TESYS D REVERSING CONTACTOR-3P-AC3- \<=
 
 - Manufacturer drawing identity: TESYS D REVERSING CONTACTOR-3P-AC3- \<= 4 ([source](https://www.se.com/us/en/download/document/LC2D25BNE_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC2D25BNE_3D-CAD/))
-- Source document: LC2D25BNE\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC2D25BNE_2D-front.dxf&p_Doc_Ref=LC2D25BNE_3D-CAD&p_enDocType=CAD))
-- Source document: LC2D25BNE\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC2D25BNE_3D-simplified.stp&p_Doc_Ref=LC2D25BNE_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90.2 × 94.8 × 91.8 mm ([source](https://download.se.com/files?p_File_Name=LC2D25BNE_3D-simplified.stp&p_Doc_Ref=LC2D25BNE_3D-CAD&p_enDocType=CAD))
+- Source document: LC2D25BNE\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-4-2dd215f74c%3Ase-3d2ef96b316162dd7c47/download?source=1))
+- Source document: LC2D25BNE\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-4-2dd215f74c%3Ase-f66d4a2b72579ce16ab6/download?source=1))
+- Source-model envelope: 90.2 × 94.8 × 91.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-4-2dd215f74c%3Ase-f66d4a2b72579ce16ab6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC2D25BNE_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC2D25BNE_2D-front.dxf&p_Doc_Ref=LC2D25BNE_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-4-2dd215f74c%3Ase-3d2ef96b316162dd7c47/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-4-2dd215f74c/se-3d2ef96b316162dd7c47)
 - Redistribution: unknown
 - Original SHA-256: a2d109521dbdb3c93e661bd3ab9f7c23604432066f3ba23180751987e7be4879
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC2D25BNE_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC2D25BNE_2D-front.dxf&p_Doc_Ref=LC2D25BNE_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-4-2dd215f74c%3Ase-3d2ef96b316162dd7c47/download?source=1)
 - Delivery: original; DXF; 86408 bytes
 - Delivery SHA-256: a2d109521dbdb3c93e661bd3ab9f7c23604432066f3ba23180751987e7be4879
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC2D25BNE_3D-simplified.stp&p_Doc_Ref=LC2D25BNE_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-4-2dd215f74c%3Ase-f66d4a2b72579ce16ab6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-4-2dd215f74c/se-f66d4a2b72579ce16ab6)
 - Redistribution: unknown
 - Original SHA-256: 65fbefff49a99c965b2a9104dba1fcbb4c65ffa15c04439a86ac79ac3f3732c8
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC2D25BNE_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC2D25BNE_3D-simplified.stp&p_Doc_Ref=LC2D25BNE_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-4-2dd215f74c%3Ase-f66d4a2b72579ce16ab6/download?source=1)
 - Delivery: source-bundle; ZIP; 606335 bytes
 - Delivery SHA-256: 11bbaa8c9f154c7c6226761bf78127523567e72c12a04b3c93d9b1457c6dedc1
 

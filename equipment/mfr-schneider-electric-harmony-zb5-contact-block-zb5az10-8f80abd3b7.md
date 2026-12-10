@@ -36,8 +36,8 @@ Use the manufacturer configuration named Harmony ZB5 contact block ZB5AZ10.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony ZB5 contact block ZB5AZ10 ([source](https://www.se.com/us/en/download/document/ZB5AZ10_3DCAD/))
-- Source document: ZB5AZ10\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=ZB5AZ10_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 29.8 × 41.2 × 32.2 mm ([source](https://download.se.com/files?p_Doc_Ref=ZB5AZ10_3DCAD&p_enDocType=CAD))
+- Source document: ZB5AZ10\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-zb5-contact-block-zb5az10-8f80abd3b7%3Ase-e7f007b312c8adf174d3/download?source=1))
+- Source-model envelope: 29.8 × 41.2 × 32.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-zb5-contact-block-zb5az10-8f80abd3b7%3Ase-e7f007b312c8adf174d3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZB5AZ10_3DCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZB5AZ10_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-zb5-contact-block-zb5az10-8f80abd3b7%3Ase-e7f007b312c8adf174d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-zb5-contact-block-zb5az10-8f80abd3b7/se-e7f007b312c8adf174d3)
 - Redistribution: unknown
 - Original SHA-256: 23ac9a24da01fe64e07dcd1de8b40fda977e24e7711af09cedf1cf9eced83eef
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB5AZ10_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZB5AZ10_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-zb5-contact-block-zb5az10-8f80abd3b7%3Ase-e7f007b312c8adf174d3/download?source=1)
 - Delivery: source-bundle; ZIP; 465699 bytes
 - Delivery SHA-256: b137ea42b1c110fd13fbfc93a8cacbc22e8290e863c9e28a630e7e9a1b638542
 

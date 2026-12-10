@@ -36,9 +36,9 @@ Use the manufacturer configuration named MOUNTING PLATE.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MOUNTING PLATE ([source](https://www.se.com/us/en/download/document/DX1AP52_3D-CAD/))
-- Source document: DX1AP52\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=DX1AP52_2D-front.dxf&p_Doc_Ref=DX1AP52_3D-CAD&p_enDocType=CAD))
-- Source document: DX1AP52\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=DX1AP52_3D-simplified.stp&p_Doc_Ref=DX1AP52_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 75 × 89 × 45 mm ([source](https://download.se.com/files?p_File_Name=DX1AP52_3D-simplified.stp&p_Doc_Ref=DX1AP52_3D-CAD&p_enDocType=CAD))
+- Source document: DX1AP52\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-6760189251%3Ase-2340d2b4f6cc7d02e7b6/download?source=1))
+- Source document: DX1AP52\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-6760189251%3Ase-c452a2f20aa085e7d2c8/download?source=1))
+- Source-model envelope: 75 × 89 × 45 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-6760189251%3Ase-c452a2f20aa085e7d2c8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/DX1AP52_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=DX1AP52_2D-front.dxf&p_Doc_Ref=DX1AP52_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-6760189251%3Ase-2340d2b4f6cc7d02e7b6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-6760189251/se-2340d2b4f6cc7d02e7b6)
 - Redistribution: unknown
 - Original SHA-256: 14fc1365df110674e8d3c02cd63382c19ec912337f98ac9e7e3d9aa0ab69c031
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/DX1AP52_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=DX1AP52_2D-front.dxf&p_Doc_Ref=DX1AP52_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-6760189251%3Ase-2340d2b4f6cc7d02e7b6/download?source=1)
 - Delivery: original; DXF; 15883 bytes
 - Delivery SHA-256: 14fc1365df110674e8d3c02cd63382c19ec912337f98ac9e7e3d9aa0ab69c031
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=DX1AP52_3D-simplified.stp&p_Doc_Ref=DX1AP52_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-6760189251%3Ase-c452a2f20aa085e7d2c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-6760189251/se-c452a2f20aa085e7d2c8)
 - Redistribution: unknown
 - Original SHA-256: 9c6f06fff900b3776c5caa6e70c384743f5d733bad18f034797eb2de9adc9f8b
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/DX1AP52_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=DX1AP52_3D-simplified.stp&p_Doc_Ref=DX1AP52_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-6760189251%3Ase-c452a2f20aa085e7d2c8/download?source=1)
 - Delivery: source-bundle; ZIP; 416087 bytes
 - Delivery SHA-256: 667a4884e65b2add831c61d235cd14309658009a2cc99f4e5a171d7e1c709982
 

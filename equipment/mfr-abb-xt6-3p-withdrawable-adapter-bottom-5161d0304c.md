@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT6 3p Withdrawable Adapter Bottom.
 
 - Manufacturer drawing identity: XT6 3p Withdrawable Adapter Bottom ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1285&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1285&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH002065A1285; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1285&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 133.5 × 210 × 67.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1285&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH002065A1285; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-adapter-bottom-5161d0304c%3Aabb-ba7d204ab792f37207d4/download?source=1))
+- Source-model envelope: 133.5 × 210 × 67.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-adapter-bottom-5161d0304c%3Aabb-ba7d204ab792f37207d4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1285&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1285&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-adapter-bottom-5161d0304c%3Aabb-ba7d204ab792f37207d4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt6-3p-withdrawable-adapter-bottom-5161d0304c/abb-ba7d204ab792f37207d4)
 - Redistribution: unknown
 - Original SHA-256: 86db875358725108a7c7fe1c26a7cee47f9d0c9148e7809296ad9bd8d9d7840f
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1285&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1285&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-adapter-bottom-5161d0304c%3Aabb-ba7d204ab792f37207d4/download?source=1)
 - Delivery: original; STEP; 1925967 bytes
 - Delivery SHA-256: 86db875358725108a7c7fe1c26a7cee47f9d0c9148e7809296ad9bd8d9d7840f
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH002065A1285.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1285&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-adapter-bottom-5161d0304c%3Aabb-ba7d204ab792f37207d4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 86db875358725108a7c7fe1c26a7cee47f9d0c9148e7809296ad9bd8d9d7840f
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1285&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1285&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-adapter-bottom-5161d0304c%3Aabb-ba7d204ab792f37207d4/download?source=1)
 - Delivery: converted; DXF; 138954 bytes
 - Delivery SHA-256: c8fd0b4431902cb4b43068a3862f6972120718ae324b9c2ac0a49d2148def440
 

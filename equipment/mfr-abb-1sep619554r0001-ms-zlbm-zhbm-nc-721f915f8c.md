@@ -36,8 +36,8 @@ Use the manufacturer configuration named 1SEP619554R0001-MS-ZLBM/ZHBM-NC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1SEP619554R0001-MS-ZLBM/ZHBM-NC ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7974&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A7974; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7974&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 37 × 21 × 17 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7974&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A7974; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619554r0001-ms-zlbm-zhbm-nc-721f915f8c%3Aabb-c6292258c28d7ea1759e/download?source=1))
+- Source-model envelope: 37 × 21 × 17 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619554r0001-ms-zlbm-zhbm-nc-721f915f8c%3Aabb-c6292258c28d7ea1759e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7974&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7974&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619554r0001-ms-zlbm-zhbm-nc-721f915f8c%3Aabb-c6292258c28d7ea1759e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep619554r0001-ms-zlbm-zhbm-nc-721f915f8c/abb-c6292258c28d7ea1759e)
 - Redistribution: unknown
 - Original SHA-256: b50742c4cafb0e0943ba315767dfb9c77e039944230e9ca2c560b95291ba7509
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7974&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7974&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619554r0001-ms-zlbm-zhbm-nc-721f915f8c%3Aabb-c6292258c28d7ea1759e/download?source=1)
 - Delivery: source-bundle; ZIP; 178287 bytes
 - Delivery SHA-256: 78caa8decf2cd7ae12a2e37bce1b2651c20e33365857f9dc1389d2e1a52d6e75
 

@@ -2,7 +2,7 @@
 
 Eaton T3-8-8456/E — Reversing multi-speed switch, 32 A, flush mounting, 8 contact units, Contacts: 15, 45 °, maintained, 0 (Off) position, 3-2-1-0-1-2-3, Design no. 8456. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-005698) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-005698.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-005698.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/33b02d3e-79bf-4806-b1e4-bf4c52574932/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-005698) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-005698.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-005698.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-005698)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 005698 ([source](https://ecat.eaton.com/downloads/33b02d3e-79bf-4806-b1e4-bf4c52574932/cad_files_001.zip))
-- Manufacturer type: T3-8-8456/E ([source](https://ecat.eaton.com/downloads/33b02d3e-79bf-4806-b1e4-bf4c52574932/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/33b02d3e-79bf-4806-b1e4-bf4c52574932/cad_files_001.zip))
+- Manufacturer reference: 005698 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-005698))
+- Manufacturer type: T3-8-8456/E ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-005698))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-005698))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t3\_8\_e.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/33b02d3e-79bf-4806-b1e4-bf4c52574932/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/33b02d3e-79bf-4806-b1e4-bf4c52574932/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-005698)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_8_e.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-005698%3Anative-a2385d99ced08f012916ee25-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-005698/native-a2385d99ced08f012916ee25-step)
 - Redistribution: unknown
 - Original SHA-256: a2385d99ced08f012916ee25636066c83e8228430313063f766fdad0d82dcb7f
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_8_e.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-005698%3Anative-a2385d99ced08f012916ee25-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_8_e.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-005698%3Anative-a2385d99ced08f012916ee25-step/download?source=1)
 - Delivery: source-bundle; ZIP; 421930 bytes
 - Delivery SHA-256: a1bd0ab64a6666d4811acc5d51304cd15b71a85fde7a44794b7ac7474c8a1b80
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t3-8-e.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-005698%3Anative-89735410923c9eb5302fb65d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-005698/native-89735410923c9eb5302fb65d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 89735410923c9eb5302fb65d7e6e228744e2dc1ea589876639717334fb04ef5c
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t3-8-e.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-005698%3Anative-89735410923c9eb5302fb65d-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t3-8-e.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-005698%3Anative-89735410923c9eb5302fb65d-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 158015 bytes
 - Delivery SHA-256: e8c67a37ab6132e9dfc989f1b73864c54c55f190ce01beb7e3ecf45616fcaa47
 

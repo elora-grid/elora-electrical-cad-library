@@ -36,9 +36,9 @@ Use the manufacturer configuration named Selector switch, Harmony 9001K, metal, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Selector switch, Harmony 9001K, metal, key switch, 30mm, key E10, 2 positions, spring return right to left, 1 CO ([source](https://www.se.com/us/en/download/document/9001KS34K1H13_3DCAD/))
-- Source document: 9001KS34K1H13\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001KS34K1H13_2D-front.dwg.DXF&p_Doc_Ref=9001KS34K1H13_3DCAD&p_enDocType=CAD))
-- Source document: 9001KS34K1H13\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001KS34K1H13.stp&p_Doc_Ref=9001KS34K1H13_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 42.9 × 44.2 × 113 mm ([source](https://download.se.com/files?p_File_Name=9001KS34K1H13.stp&p_Doc_Ref=9001KS34K1H13_3DCAD&p_enDocType=CAD))
+- Source document: 9001KS34K1H13\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-key-switch-30mm-key-e10-2-positions-spring-return-ac94956a35%3Ase-1f307f767c5236c0c311/download?source=1))
+- Source document: 9001KS34K1H13\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-key-switch-30mm-key-e10-2-positions-spring-return-ac94956a35%3Ase-19ddb92350013de5ad64/download?source=1))
+- Source-model envelope: 42.9 × 44.2 × 113 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-key-switch-30mm-key-e10-2-positions-spring-return-ac94956a35%3Ase-19ddb92350013de5ad64/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001KS34K1H13_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001KS34K1H13_2D-front.dwg.DXF&p_Doc_Ref=9001KS34K1H13_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-key-switch-30mm-key-e10-2-positions-spring-return-ac94956a35%3Ase-1f307f767c5236c0c311/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-harmony-9001k-metal-key-switch-30mm-key-e10-2-positions-spring-return-ac94956a35/se-1f307f767c5236c0c311)
 - Redistribution: unknown
 - Original SHA-256: 8a47d91447334112d5a9d1bdf282795168c20c8d21acb660e49f15015c48b5cf
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001KS34K1H13_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KS34K1H13_2D-front.dwg.DXF&p_Doc_Ref=9001KS34K1H13_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-key-switch-30mm-key-e10-2-positions-spring-return-ac94956a35%3Ase-1f307f767c5236c0c311/download?source=1)
 - Delivery: original; DXF; 103040 bytes
 - Delivery SHA-256: 8a47d91447334112d5a9d1bdf282795168c20c8d21acb660e49f15015c48b5cf
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001KS34K1H13.stp&p_Doc_Ref=9001KS34K1H13_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-key-switch-30mm-key-e10-2-positions-spring-return-ac94956a35%3Ase-19ddb92350013de5ad64/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-harmony-9001k-metal-key-switch-30mm-key-e10-2-positions-spring-return-ac94956a35/se-19ddb92350013de5ad64)
 - Redistribution: unknown
 - Original SHA-256: cf4ddcaf2fb917c1a71274937b3287a9228cc2c83184b8df93c7f66f3da880d9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001KS34K1H13_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KS34K1H13.stp&p_Doc_Ref=9001KS34K1H13_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-key-switch-30mm-key-e10-2-positions-spring-return-ac94956a35%3Ase-19ddb92350013de5ad64/download?source=1)
 - Delivery: source-bundle; ZIP; 235923 bytes
 - Delivery SHA-256: 313325c7b6604805b3b5a8d50bf2c1f4eb08059c783b5779680b8a5b2658477f
 

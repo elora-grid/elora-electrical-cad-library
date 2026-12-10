@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1306
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1306&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-3-fixed-terminals-vr-3600a-ul-0434ba7403%3A9427e6ec492d15c6d26a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e4-3-fixed-terminals-vr-3600a-ul-0434ba7403/9427e6ec492d15c6d26a)
 - Redistribution: unknown
 - Original SHA-256: 9427e6ec492d15c6d26af3b4bb2e7124a7f13328a054c24ab194db1167d62d07
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:48:29Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1306&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-3-fixed-terminals-vr-3600a-ul-0434ba7403%3A9427e6ec492d15c6d26a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1306&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-3-fixed-terminals-vr-3600a-ul-0434ba7403%3A9427e6ec492d15c6d26a/download?source=1)
 - Delivery: original; PDF; 1371293 bytes
 - Delivery SHA-256: 9427e6ec492d15c6d26af3b4bb2e7124a7f13328a054c24ab194db1167d62d07
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named 4-polig Abdeckung XT5 4pol Original.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 4-polig Abdeckung XT5 4pol Original ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A0003&LanguageCode=de&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108470A0003; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A0003&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 9AKK108470A0003; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-polig-abdeckung-xt5-4pol-original-7c013e0736%3Aabb-6a78dc21b42d2dd9d443/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A0003&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-polig-abdeckung-xt5-4pol-original-7c013e0736%3Aabb-6a78dc21b42d2dd9d443/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-4-polig-abdeckung-xt5-4pol-original-7c013e0736/abb-6a78dc21b42d2dd9d443)
 - Redistribution: unknown
 - Original SHA-256: 3a7e38615a1e6194c0662d59bdd4459eddfd298d50d4448a40ebd3a7f6b065f5
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A0003&LanguageCode=de&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A0003&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-polig-abdeckung-xt5-4pol-original-7c013e0736%3Aabb-6a78dc21b42d2dd9d443/download?source=1)
 - Delivery: original; PDF; 125639 bytes
 - Delivery SHA-256: 3a7e38615a1e6194c0662d59bdd4459eddfd298d50d4448a40ebd3a7f6b065f5
 

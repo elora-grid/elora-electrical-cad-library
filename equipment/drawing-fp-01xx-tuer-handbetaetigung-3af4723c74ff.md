@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_01xx\_Tuer\_Handbetaetigung.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-01xx-tuer-handbetaetigung-3af4723c74ff%3Areviewed-9e2403b637eebcccffe7/download?source=1)
 - Archive member: ENYSTAR\_Tueren.zip!/ENYSTAR\_Tueren/Handbetaetigung/FP\_01xx\_Tuer\_Handbetaetigung.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_01xx\_Tuer\_Handbetaetigung.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Tueren.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-01xx-tuer-handbetaetigung-3af4723c74ff%3Areviewed-f64ef3be3ffdbd57f57c/download?source=1)
 - Archive member: ENYSTAR\_Tueren/Handbetaetigung/FP\_01xx\_Tuer\_Handbetaetigung.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -36,7 +36,7 @@ Interchange drawing, S04010.pdf, S04010, OS400J04, OES400J4
 
 - Manufacturer configuration: Interchange drawing, S04010.pdf, S04010, OS400J04, OES400J4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=S04010.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: Interchange , OS400J04 / OES400J4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=S04010.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: S04010.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=S04010.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: S04010.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interchange-os400j04-oes400j4-aa48f0d2f2%3Aabb-cf6f3cde1ea28904d965/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=S04010.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interchange-os400j04-oes400j4-aa48f0d2f2%3Aabb-cf6f3cde1ea28904d965/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-interchange-os400j04-oes400j4-aa48f0d2f2/abb-cf6f3cde1ea28904d965)
 - Redistribution: unknown
 - Original SHA-256: 6319ced9308bf82030008d4a999f469040b6411fcda8e4ee9ba10d2d0bbe1abf
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=S04010.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=S04010.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interchange-os400j04-oes400j4-aa48f0d2f2%3Aabb-cf6f3cde1ea28904d965/download?source=1)
 - Delivery: original; PDF; 717135 bytes
 - Delivery SHA-256: 6319ced9308bf82030008d4a999f469040b6411fcda8e4ee9ba10d2d0bbe1abf
 

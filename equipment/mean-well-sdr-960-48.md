@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/SDR-960/SDR-960-SPEC.PDF#page=1))
-- Rated Current: 20A ([source](https://www.meanwell.com/Upload/PDF/SDR-960/SDR-960-SPEC.PDF#page=1))
-- Rated Power: 960W ([source](https://www.meanwell.com/Upload/PDF/SDR-960/SDR-960-SPEC.PDF#page=1))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-sdr-960-datasheet/download))
+- Rated Current: 20A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-sdr-960-datasheet/download))
+- Rated Power: 960W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-sdr-960-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ SDR-960-3D.zip is the original MEAN WELL archive. Open SDR-960.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=SDR-960. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/SDR-960/SDR-960-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-sdr-960-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the SDR-960 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/SDR-960/SDR-960-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-sdr-960-48%3Afamily-cad-805e5a7c9e081742/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 805e5a7c9e08174295601b3039e0c00e2a9ab3488bc005b49f32bb215ed50d88

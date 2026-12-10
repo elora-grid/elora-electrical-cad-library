@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900578D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT 1X FILLER ONLY - SR01EF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900578D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900578D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900578D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 215.9 × 34.2 × 20.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900578D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900578D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-1x-filler-only-sr01ef-cf3b144a03%3Aabb-746c6f41f9367c0c75bb/download?source=1))
+- Source-model envelope: 215.9 × 34.2 × 20.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-1x-filler-only-sr01ef-cf3b144a03%3Aabb-746c6f41f9367c0c75bb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900578D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900578D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-1x-filler-only-sr01ef-cf3b144a03%3Aabb-746c6f41f9367c0c75bb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-1x-filler-only-sr01ef-cf3b144a03/abb-746c6f41f9367c0c75bb)
 - Redistribution: unknown
 - Original SHA-256: d8e4789af064265905edd0a22477a8b2a4b0120d512dd97afd1abc78d4902144
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900578D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900578D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-1x-filler-only-sr01ef-cf3b144a03%3Aabb-746c6f41f9367c0c75bb/download?source=1)
 - Delivery: original; ZIP; 205480 bytes
 - Delivery SHA-256: d8e4789af064265905edd0a22477a8b2a4b0120d512dd97afd1abc78d4902144
 

@@ -78,7 +78,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Supporting neutral grounding enclosure outline PDF; not editable CAD
-- [Official source](https://www.postglover.com/wp-content/uploads/2021/05/NG105-06_Neutral_Grounding_Options.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/post-glover-neutral-grounding-resistor-enclosure-outline%3Apost-glover-ng105-06-neutral-grounding-options-pdf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 73ec10fbedcbe994fbeefed498c15dd46ddc8078937c261c8e6aefde326b32e0

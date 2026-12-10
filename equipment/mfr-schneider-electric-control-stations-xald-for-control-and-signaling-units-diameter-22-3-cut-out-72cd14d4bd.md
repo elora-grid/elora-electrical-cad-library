@@ -36,9 +36,9 @@ Use the manufacturer configuration named Control stations XALD for control and s
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control stations XALD for control and signaling units diameter 22\_3 cut out ([source](https://www.se.com/us/en/download/document/MCADID0002087_3D-CAD/))
-- Source document: MCADID0002087\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002087_2D-front.dxf&p_Doc_Ref=MCADID0002087_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002087\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002087_3D-simplified.stp&p_Doc_Ref=MCADID0002087_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 68 × 135.6 × 55 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002087_3D-simplified.stp&p_Doc_Ref=MCADID0002087_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002087\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-stations-xald-for-control-and-signaling-units-diameter-22-3-cut-out-72cd14d4bd%3Ase-ea3ee87ba29b36c36bd7/download?source=1))
+- Source document: MCADID0002087\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-stations-xald-for-control-and-signaling-units-diameter-22-3-cut-out-72cd14d4bd%3Ase-f1e86195fdb5bfb96e09/download?source=1))
+- Source-model envelope: 68 × 135.6 × 55 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-stations-xald-for-control-and-signaling-units-diameter-22-3-cut-out-72cd14d4bd%3Ase-f1e86195fdb5bfb96e09/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002087_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002087_2D-front.dxf&p_Doc_Ref=MCADID0002087_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-stations-xald-for-control-and-signaling-units-diameter-22-3-cut-out-72cd14d4bd%3Ase-ea3ee87ba29b36c36bd7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-stations-xald-for-control-and-signaling-units-diameter-22-3-cut-out-72cd14d4bd/se-ea3ee87ba29b36c36bd7)
 - Redistribution: unknown
 - Original SHA-256: ca573ec9ff20d6d180a2d06bba2cbbaa384322674ae6ed9f9742eb0d66ad7c79
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002087_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002087_2D-front.dxf&p_Doc_Ref=MCADID0002087_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-stations-xald-for-control-and-signaling-units-diameter-22-3-cut-out-72cd14d4bd%3Ase-ea3ee87ba29b36c36bd7/download?source=1)
 - Delivery: original; DXF; 30970 bytes
 - Delivery SHA-256: ca573ec9ff20d6d180a2d06bba2cbbaa384322674ae6ed9f9742eb0d66ad7c79
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002087_3D-simplified.stp&p_Doc_Ref=MCADID0002087_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-stations-xald-for-control-and-signaling-units-diameter-22-3-cut-out-72cd14d4bd%3Ase-f1e86195fdb5bfb96e09/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-stations-xald-for-control-and-signaling-units-diameter-22-3-cut-out-72cd14d4bd/se-f1e86195fdb5bfb96e09)
 - Redistribution: unknown
 - Original SHA-256: 83352882ac45ba6add2d008ae72714e67563183ece0d4a595416b8112994a71e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002087_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002087_3D-simplified.stp&p_Doc_Ref=MCADID0002087_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-stations-xald-for-control-and-signaling-units-diameter-22-3-cut-out-72cd14d4bd%3Ase-f1e86195fdb5bfb96e09/download?source=1)
 - Delivery: source-bundle; ZIP; 129486 bytes
 - Delivery SHA-256: 75c8dc134e3b2023248657e79b3fd661218fb6bf5294e873d7b2e8a9a63fd6fd
 

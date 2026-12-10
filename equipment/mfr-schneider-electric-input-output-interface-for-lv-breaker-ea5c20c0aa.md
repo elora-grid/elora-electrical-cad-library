@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LV434063_2D-front.dxf&p_Doc_Ref=LV434063_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-input-output-interface-for-lv-breaker-ea5c20c0aa%3Anative-c0cd2854777a963e1658a45f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-input-output-interface-for-lv-breaker-ea5c20c0aa/native-c0cd2854777a963e1658a45f-dxf)
 - Redistribution: unknown
 - Original SHA-256: c0cd2854777a963e1658a45f1a73aae4bb6b86e39654bf4dd239501d2e4e6a34
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LV434063_2D-front.dxf&p_Doc_Ref=LV434063_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-input-output-interface-for-lv-breaker-ea5c20c0aa%3Anative-c0cd2854777a963e1658a45f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV434063_2D-front.dxf&p_Doc_Ref=LV434063_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-input-output-interface-for-lv-breaker-ea5c20c0aa%3Anative-c0cd2854777a963e1658a45f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 31297 bytes
 - Delivery SHA-256: 4c61fb25cdebec051a5d4c2708d1313018a7dd2cae22581413ab3f51811a015c
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LV434063_3D-simplified.stp&p_Doc_Ref=LV434063_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-input-output-interface-for-lv-breaker-ea5c20c0aa%3Anative-24821513f729306f1ff95d89-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-input-output-interface-for-lv-breaker-ea5c20c0aa/native-24821513f729306f1ff95d89-step)
 - Redistribution: unknown
 - Original SHA-256: 24821513f729306f1ff95d8914cbf0559e3d0f3417a418d0c500c766ded6a8f1
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LV434063_3D-simplified.stp&p_Doc_Ref=LV434063_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-input-output-interface-for-lv-breaker-ea5c20c0aa%3Anative-24821513f729306f1ff95d89-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV434063_3D-simplified.stp&p_Doc_Ref=LV434063_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-input-output-interface-for-lv-breaker-ea5c20c0aa%3Anative-24821513f729306f1ff95d89-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1559210 bytes
 - Delivery SHA-256: 23a3cd537cc18559a6ab146e13e6720d45d229e9e9e08b21ca96a13f1405c247
 

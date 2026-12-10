@@ -37,7 +37,7 @@ Use the manufacturer configuration named NHP MD6RL RCBO.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NHP MD6RL RCBO ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 144.6 × 17.6 × 74.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6RL-RCBO-3D-CAD-Block.stp))
+- Source-model envelope: 144.6 × 17.6 × 74.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5%3Anhp-160289/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6RL-RCBO-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5%3Anhp-157734/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5/nhp-157734)
 - Redistribution: unknown
 - Original SHA-256: ad78879fb6f1f6b2c8f110c208f79f228d304793bc5d5f54850aa8791553e776
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:46:50.173411+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6RL-RCBO-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5%3Anhp-157734/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6RL-RCBO-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5%3Anhp-157734/download?source=1)
 - Delivery: original; DWG; 249392 bytes
 - Delivery SHA-256: ad78879fb6f1f6b2c8f110c208f79f228d304793bc5d5f54850aa8791553e776
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-MD6RL-RCBO-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6RL-RCBO-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5%3Anhp-157734/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ad78879fb6f1f6b2c8f110c208f79f228d304793bc5d5f54850aa8791553e776
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:46:50.173411+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6RL-RCBO-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5%3Anhp-157734/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6RL-RCBO-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5%3Anhp-157734/download?source=1)
 - Delivery: converted; DXF; 1017211 bytes
 - Delivery SHA-256: 50ac011b4d59c3c53d76a57fd9d2965830d6de5395dbd1e31cfa8aae3ee8696e
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6RL-RCBO-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5%3Anhp-160289/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5/nhp-160289)
 - Redistribution: unknown
 - Original SHA-256: f730fd516bb8a06e3bccf5d27aad3c23aade17b4f9ab00184f01d4abee5a3864
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:11:01.019581+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6RL-RCBO-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5%3Anhp-160289/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6RL-RCBO-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6rl-rcbo-671efcc0b5%3Anhp-160289/download?source=1)
 - Delivery: original; STEP; 1233297 bytes
 - Delivery SHA-256: f730fd516bb8a06e3bccf5d27aad3c23aade17b4f9ab00184f01d4abee5a3864
 

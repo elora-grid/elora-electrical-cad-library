@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001628_2D-front.dxf&p_Doc_Ref=MCADID0001628_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-ip31-conformity-for-variable-speed-drive-altivar-03a3e6e18a%3Anative-148e92b3a14b1e2ac122f70a-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-kit-for-ip31-conformity-for-variable-speed-drive-altivar-03a3e6e18a/native-148e92b3a14b1e2ac122f70a-dxf)
 - Redistribution: unknown
 - Original SHA-256: 148e92b3a14b1e2ac122f70a60c504a1f2bd52fdf972b09cc98216f9ab1ca588
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001628_2D-front.dxf&p_Doc_Ref=MCADID0001628_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-ip31-conformity-for-variable-speed-drive-altivar-03a3e6e18a%3Anative-148e92b3a14b1e2ac122f70a-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001628_2D-front.dxf&p_Doc_Ref=MCADID0001628_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-ip31-conformity-for-variable-speed-drive-altivar-03a3e6e18a%3Anative-148e92b3a14b1e2ac122f70a-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 133532 bytes
 - Delivery SHA-256: 38ad9ca13eaf1e92b0c4d1daa22b481d52df98ac9e480348077c2773093fe761
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001628_3D-simplified.stp&p_Doc_Ref=MCADID0001628_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-ip31-conformity-for-variable-speed-drive-altivar-03a3e6e18a%3Anative-9979755fee3e82976bddd8aa-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-kit-for-ip31-conformity-for-variable-speed-drive-altivar-03a3e6e18a/native-9979755fee3e82976bddd8aa-step)
 - Redistribution: unknown
 - Original SHA-256: 9979755fee3e82976bddd8aa4e9bba0ab12c072257dd8ec3ee6ce836c8565b96
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001628_3D-simplified.stp&p_Doc_Ref=MCADID0001628_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-ip31-conformity-for-variable-speed-drive-altivar-03a3e6e18a%3Anative-9979755fee3e82976bddd8aa-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001628_3D-simplified.stp&p_Doc_Ref=MCADID0001628_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-kit-for-ip31-conformity-for-variable-speed-drive-altivar-03a3e6e18a%3Anative-9979755fee3e82976bddd8aa-step/download?source=1)
 - Delivery: source-bundle; ZIP; 9758457 bytes
 - Delivery SHA-256: ca81624ec16846fc8d39ed4cb161dde5b87f4f8a0d2e6c3f1c795331d80d51bb
 

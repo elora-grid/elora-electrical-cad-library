@@ -38,8 +38,8 @@ OEZXPE280.stp 1SCA022399R0210
 
 - Manufacturer configuration: OEZXPE280.stp 1SCA022399R0210 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE280.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXPE280 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE280.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXPE280.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE280.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 803.5 × 231.2 × 67.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE280.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXPE280.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe280-853fa981b4%3Aabb-b6f0c09f36e1fb29ed02/download?source=1))
+- Source-model envelope: 803.5 × 231.2 × 67.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe280-853fa981b4%3Aabb-b6f0c09f36e1fb29ed02/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE280.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE280.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe280-853fa981b4%3Aabb-b6f0c09f36e1fb29ed02/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxpe280-853fa981b4/abb-b6f0c09f36e1fb29ed02)
 - Redistribution: unknown
 - Original SHA-256: ec43aac3062de8e80f69c184b79dfffc59a1fd2b83b5f1764ba91ba21edee1fd
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE280.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE280.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe280-853fa981b4%3Aabb-b6f0c09f36e1fb29ed02/download?source=1)
 - Delivery: original; STEP; 1670970 bytes
 - Delivery SHA-256: ec43aac3062de8e80f69c184b79dfffc59a1fd2b83b5f1764ba91ba21edee1fd
 

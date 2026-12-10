@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D40AG7_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40ag7%3Anative-85e1566e1bed439616678315-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d40ag7/native-85e1566e1bed439616678315-zip)
 - Redistribution: unknown
 - Original SHA-256: 85e1566e1bed4396166783151226d03e7b44dbfba432bea230ef3fd66410b314
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/nl/en/product/LC1D40AG7/contactor-tesys-deca3p3noac3-ac3e440v-40a120v-ac-60hz-coil-screw-clamp-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D40AG7_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40ag7%3Anative-85e1566e1bed439616678315-zip/download?source=1)
 - [Rights evidence](https://www.se.com/nl/en/product/LC1D40AG7/contactor-tesys-deca3p3noac3-ac3e440v-40a120v-ac-60hz-coil-screw-clamp-terminals/)
 - Delivery: original; ZIP; 150342 bytes
 - Delivery SHA-256: 85e1566e1bed4396166783151226d03e7b44dbfba432bea230ef3fd66410b314

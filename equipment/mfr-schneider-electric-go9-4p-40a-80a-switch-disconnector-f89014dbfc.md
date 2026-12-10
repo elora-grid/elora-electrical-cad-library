@@ -38,9 +38,9 @@ Use the manufacturer configuration named Go9 4P 40A-80A Switch Disconnector.
 
 - Manufacturer drawing identity: Go9 4P 40A-80A Switch Disconnector ([source](https://www.se.com/us/en/download/document/SB115470_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/SB115470_3D-CAD/))
-- Source document: SB115470\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115470_2D-front.dxf&p_Doc_Ref=SB115470_3D-CAD&p_enDocType=CAD))
-- Source document: SB115470\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115470_3D-simplified.stp&p_Doc_Ref=SB115470_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 71.7 × 84.7 × 76 mm ([source](https://download.se.com/files?p_File_Name=SB115470_3D-simplified.stp&p_Doc_Ref=SB115470_3D-CAD&p_enDocType=CAD))
+- Source document: SB115470\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-4p-40a-80a-switch-disconnector-f89014dbfc%3Ase-509c105f2a6062a64905/download?source=1))
+- Source document: SB115470\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-4p-40a-80a-switch-disconnector-f89014dbfc%3Ase-06a50f63539d14fb1d89/download?source=1))
+- Source-model envelope: 71.7 × 84.7 × 76 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-4p-40a-80a-switch-disconnector-f89014dbfc%3Ase-06a50f63539d14fb1d89/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115470_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115470_2D-front.dxf&p_Doc_Ref=SB115470_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-4p-40a-80a-switch-disconnector-f89014dbfc%3Ase-509c105f2a6062a64905/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-go9-4p-40a-80a-switch-disconnector-f89014dbfc/se-509c105f2a6062a64905)
 - Redistribution: unknown
 - Original SHA-256: 520cd43dd93e24b1a72858486385df205d6d8eb66a18940af966e3535da894af
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115470_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115470_2D-front.dxf&p_Doc_Ref=SB115470_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-4p-40a-80a-switch-disconnector-f89014dbfc%3Ase-509c105f2a6062a64905/download?source=1)
 - Delivery: original; DXF; 46102 bytes
 - Delivery SHA-256: 520cd43dd93e24b1a72858486385df205d6d8eb66a18940af966e3535da894af
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115470_3D-simplified.stp&p_Doc_Ref=SB115470_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-4p-40a-80a-switch-disconnector-f89014dbfc%3Ase-06a50f63539d14fb1d89/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-go9-4p-40a-80a-switch-disconnector-f89014dbfc/se-06a50f63539d14fb1d89)
 - Redistribution: unknown
 - Original SHA-256: 0cfbbea1861268babce4d901bf88233ffc4275dbb02fdb73ded3516e6255e68c
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115470_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115470_3D-simplified.stp&p_Doc_Ref=SB115470_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-4p-40a-80a-switch-disconnector-f89014dbfc%3Ase-06a50f63539d14fb1d89/download?source=1)
 - Delivery: source-bundle; ZIP; 254820 bytes
 - Delivery SHA-256: 7368eb09918e74b2fe841dd0be62f9cd7adab1c33b6e5da3580628bd988e2318
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named EasyPact TVS contactors - LC1E300 3D st
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EasyPact TVS contactors - LC1E300 3D step ([source](https://www.se.com/us/en/download/document/MCADPD0004493_3D-CAD/))
-- Source document: MCADPD0004493\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004493_2D-front.dxf&p_Doc_Ref=MCADPD0004493_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004493\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004493_3D-simplified.stp&p_Doc_Ref=MCADPD0004493_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 206 × 216.8 × 207 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004493_3D-simplified.stp&p_Doc_Ref=MCADPD0004493_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004493\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e300-3d-step-a37153bf7b%3Ase-7bf6f602d4c911011658/download?source=1))
+- Source document: MCADPD0004493\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e300-3d-step-a37153bf7b%3Ase-a497cdb04bd7d4e3924c/download?source=1))
+- Source-model envelope: 206 × 216.8 × 207 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e300-3d-step-a37153bf7b%3Ase-a497cdb04bd7d4e3924c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004493_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004493_2D-front.dxf&p_Doc_Ref=MCADPD0004493_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e300-3d-step-a37153bf7b%3Ase-7bf6f602d4c911011658/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-lc1e300-3d-step-a37153bf7b/se-7bf6f602d4c911011658)
 - Redistribution: unknown
 - Original SHA-256: 2bc3292faf2b562959b3f3a1849e69f96984086a1b46cb202de59cbad6d3df1c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004493_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004493_2D-front.dxf&p_Doc_Ref=MCADPD0004493_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e300-3d-step-a37153bf7b%3Ase-7bf6f602d4c911011658/download?source=1)
 - Delivery: original; DXF; 75866 bytes
 - Delivery SHA-256: 2bc3292faf2b562959b3f3a1849e69f96984086a1b46cb202de59cbad6d3df1c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004493_3D-simplified.stp&p_Doc_Ref=MCADPD0004493_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e300-3d-step-a37153bf7b%3Ase-a497cdb04bd7d4e3924c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-lc1e300-3d-step-a37153bf7b/se-a497cdb04bd7d4e3924c)
 - Redistribution: unknown
 - Original SHA-256: 3f3b78d58d87fe69d33d0f2a375219ee1adf936856d34818cf3442eab01ac058
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004493_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004493_3D-simplified.stp&p_Doc_Ref=MCADPD0004493_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-lc1e300-3d-step-a37153bf7b%3Ase-a497cdb04bd7d4e3924c/download?source=1)
 - Delivery: source-bundle; ZIP; 855221 bytes
 - Delivery SHA-256: 36d913dbc9e8a4231063080aecf5462e7a80836857e571446afb2d6c4e8c96d3
 

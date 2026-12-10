@@ -37,7 +37,7 @@ OT1600E12C, OT1600E12CP, dxf-file, transfer switch, transfer switches
 
 - Manufacturer configuration: OT1600E12C, OT1600E12CP, dxf-file, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303112F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT1600E12C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303112F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC303112F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303112F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC303112F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot1600e12c-ebd8d1e415%3Aabb-4fceb93d373bd2cdc934/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303112F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot1600e12c-ebd8d1e415%3Aabb-4fceb93d373bd2cdc934/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot1600e12c-ebd8d1e415/abb-4fceb93d373bd2cdc934)
 - Redistribution: unknown
 - Original SHA-256: 27ed540932fd9278c9bff2bddae5330ca842b826f9dbc6c5996e93159ac07cc7
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303112F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303112F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot1600e12c-ebd8d1e415%3Aabb-4fceb93d373bd2cdc934/download?source=1)
 - Delivery: source-bundle; ZIP; 311505 bytes
 - Delivery SHA-256: 84c06b568d88bc9f0a21f647715a079ffab5be4c2f6c307de744c43045df3e85
 

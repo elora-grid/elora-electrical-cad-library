@@ -36,9 +36,9 @@ Use the manufacturer configuration named Beacon 24VAC/DC, Green, Flashing.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Beacon 24VAC/DC, Green, Flashing ([source](https://www.se.com/us/en/download/document/XVB7L6x_3DCAD/))
-- Source document: XVB7L6x\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XVB7L6x_2D-front.dxf&p_Doc_Ref=XVB7L6x_3DCAD&p_enDocType=CAD))
-- Source document: XVB7L6x\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XVB7L6x_3D-simplified.stp&p_Doc_Ref=XVB7L6x_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 70 × 63.8 × 70.3 mm ([source](https://download.se.com/files?p_File_Name=XVB7L6x_3D-simplified.stp&p_Doc_Ref=XVB7L6x_3DCAD&p_enDocType=CAD))
+- Source document: XVB7L6x\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-flashing-e214affb25%3Ase-7fecbc25551ce119bead/download?source=1))
+- Source document: XVB7L6x\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-flashing-e214affb25%3Ase-53eb2f0b37e948cacb49/download?source=1))
+- Source-model envelope: 70 × 63.8 × 70.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-flashing-e214affb25%3Ase-53eb2f0b37e948cacb49/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XVB7L6x_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XVB7L6x_2D-front.dxf&p_Doc_Ref=XVB7L6x_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-flashing-e214affb25%3Ase-7fecbc25551ce119bead/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-beacon-24vac-dc-green-flashing-e214affb25/se-7fecbc25551ce119bead)
 - Redistribution: unknown
 - Original SHA-256: 8992d5646206b1294731543c262e2849cf200515089e79a70d01064e84261fb1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XVB7L6x_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XVB7L6x_2D-front.dxf&p_Doc_Ref=XVB7L6x_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-flashing-e214affb25%3Ase-7fecbc25551ce119bead/download?source=1)
 - Delivery: original; DXF; 47648 bytes
 - Delivery SHA-256: 8992d5646206b1294731543c262e2849cf200515089e79a70d01064e84261fb1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XVB7L6x_3D-simplified.stp&p_Doc_Ref=XVB7L6x_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-flashing-e214affb25%3Ase-53eb2f0b37e948cacb49/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-beacon-24vac-dc-green-flashing-e214affb25/se-53eb2f0b37e948cacb49)
 - Redistribution: unknown
 - Original SHA-256: c25edb8e23197a1413edf3e6292daea51f8f9e86fa6fc74e5afb2807cca22725
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XVB7L6x_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XVB7L6x_3D-simplified.stp&p_Doc_Ref=XVB7L6x_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-flashing-e214affb25%3Ase-53eb2f0b37e948cacb49/download?source=1)
 - Delivery: source-bundle; ZIP; 119253 bytes
 - Delivery SHA-256: 08d65b93df766bfe42a5e399af4cccf66f56a633dc3d94203dcbf50c8ba47db0
 

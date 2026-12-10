@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: Revit family / Revit project / PDF archive
 - Purpose: Manufacturer BIM family archive. Check exact bay/option and revision before use.
-- [Official source](https://www.ormazabal.com/wp-content/uploads/2022/11/BIM-Ormazabal-ga-gae.rar)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-ga-gae-bim%3Aarchive-604d06dc51db/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 247a6e1c2c1fba4cfd927f311cd8c62b7ce4de7b8dbd0afcf793ac1ee4794dcf

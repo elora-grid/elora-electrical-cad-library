@@ -36,9 +36,9 @@ Use the manufacturer configuration named Modular timing relay, 0.7 A, 1 s..100 h
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular timing relay, 0.7 A, 1 s..100 h, solid state output, off delay, 24...240 V AC ([source](https://www.se.com/us/en/download/document/re17lcbm-3d/))
-- Source document: re17lcbm-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=re17lcbm-3d_2D-front.DXF&p_Doc_Ref=re17lcbm-3d&p_enDocType=CAD))
-- Source document: re17lcbm-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=re17lcbm-3d.stp&p_Doc_Ref=re17lcbm-3d&p_enDocType=CAD))
-- Source-model envelope: 17.9 × 92.8 × 72 mm ([source](https://download.se.com/files?p_File_Name=re17lcbm-3d.stp&p_Doc_Ref=re17lcbm-3d&p_enDocType=CAD))
+- Source document: re17lcbm-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-0-7-a-1-s-100-h-solid-state-output-off-delay-24-240-v-ac-3da07d9ef9%3Ase-ae314dd6d7b80f4c5f0d/download?source=1))
+- Source document: re17lcbm-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-0-7-a-1-s-100-h-solid-state-output-off-delay-24-240-v-ac-3da07d9ef9%3Ase-08eb5af9b1cd40b07753/download?source=1))
+- Source-model envelope: 17.9 × 92.8 × 72 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-0-7-a-1-s-100-h-solid-state-output-off-delay-24-240-v-ac-3da07d9ef9%3Ase-08eb5af9b1cd40b07753/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/re17lcbm-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=re17lcbm-3d_2D-front.DXF&p_Doc_Ref=re17lcbm-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-0-7-a-1-s-100-h-solid-state-output-off-delay-24-240-v-ac-3da07d9ef9%3Ase-ae314dd6d7b80f4c5f0d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-0-7-a-1-s-100-h-solid-state-output-off-delay-24-240-v-ac-3da07d9ef9/se-ae314dd6d7b80f4c5f0d)
 - Redistribution: unknown
 - Original SHA-256: f082cd0cd23a50c3ed40c880c7aabda25bbba7abf7b3f09f4e43866ef8be2d5b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/re17lcbm-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=re17lcbm-3d_2D-front.DXF&p_Doc_Ref=re17lcbm-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-0-7-a-1-s-100-h-solid-state-output-off-delay-24-240-v-ac-3da07d9ef9%3Ase-ae314dd6d7b80f4c5f0d/download?source=1)
 - Delivery: source-bundle; ZIP; 26362 bytes
 - Delivery SHA-256: 43656cc5aa074450c4fbefc367b9f4b94ca2861ab517628e04db6837e8f6b4c4
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=re17lcbm-3d.stp&p_Doc_Ref=re17lcbm-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-0-7-a-1-s-100-h-solid-state-output-off-delay-24-240-v-ac-3da07d9ef9%3Ase-08eb5af9b1cd40b07753/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-0-7-a-1-s-100-h-solid-state-output-off-delay-24-240-v-ac-3da07d9ef9/se-08eb5af9b1cd40b07753)
 - Redistribution: unknown
 - Original SHA-256: 9801b6bf789f15a468377c33cb8f15e53c67e623c70a312c212b1598e7728fb4
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/re17lcbm-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=re17lcbm-3d.stp&p_Doc_Ref=re17lcbm-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-0-7-a-1-s-100-h-solid-state-output-off-delay-24-240-v-ac-3da07d9ef9%3Ase-08eb5af9b1cd40b07753/download?source=1)
 - Delivery: source-bundle; ZIP; 484604 bytes
 - Delivery SHA-256: 61a92b22aa6a741512b78447f309245ac6caecfd2c57419e534cb896e2ab1cc7
 

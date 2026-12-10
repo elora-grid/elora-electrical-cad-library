@@ -2,7 +2,7 @@
 
 Eaton EMR6-N100-N-1 — Level monitoring relays, 110 - 130 V AC, 50/60 Hz, 220 - 240 V AC, 50/60 Hz, 5 - 100 kΩ. Retained manufacturer CAD files and drawings for protection design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184758) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184758.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184758.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184758) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184758.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184758.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184758)
 
 - Category: Protection & metering
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 184758 ([source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip))
-- Manufacturer type: EMR6-N100-N-1 ([source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip))
+- Manufacturer reference: 184758 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184758))
+- Manufacturer type: EMR6-N100-N-1 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184758))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184758))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use emr6\_n\_n\_1.stp to place the original solid geometry in your 3D assembly. 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184758)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/emr6_n_n_1.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184758%3Anative-f9ca6a6f798994a0645d689a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-184758/native-f9ca6a6f798994a0645d689a-step)
 - Redistribution: unknown
 - Original SHA-256: f9ca6a6f798994a0645d689ab403e76819aabf11a6dd2da6fb5ffc1d51eee70b
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/emr6_n_n_1.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184758%3Anative-f9ca6a6f798994a0645d689a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/emr6_n_n_1.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184758%3Anative-f9ca6a6f798994a0645d689a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 153891 bytes
 - Delivery SHA-256: ea2a93b81cb95372cc9903f9460c7757dfc78ef6a5f830ede84f59f5ae1919de
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-level-monitoring-relays-mcad-drawings-emr6-n-n-1.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184758%3Anative-700d4413b1ebcaa28d37737a-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-184758/native-700d4413b1ebcaa28d37737a-dwg)
 - Redistribution: unknown
 - Original SHA-256: 700d4413b1ebcaa28d37737ab1c0fb7e0f7f0f29f4a78831d707539fc836fad1
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-level-monitoring-relays-mcad-drawings-emr6-n-n-1.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184758%3Anative-700d4413b1ebcaa28d37737a-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-level-monitoring-relays-mcad-drawings-emr6-n-n-1.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184758%3Anative-700d4413b1ebcaa28d37737a-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 391632 bytes
 - Delivery SHA-256: f6f44f04984e03212269025b3a4b4d9b227969616c3bba65dcfaa9827284c367
 

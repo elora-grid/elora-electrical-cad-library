@@ -34,7 +34,7 @@ Use the manufacturer configuration named Contactor, AF265, AF305,AF370.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor, AF265, AF305,AF370 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1060&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SFB535001G1060 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1060&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SFB535001G1060 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af265-af305-af370-bdb43a4715%3Aabb-1f5a7b8bcd147e51d788/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1060&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af265-af305-af370-bdb43a4715%3Aabb-1f5a7b8bcd147e51d788/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-af265-af305-af370-bdb43a4715/abb-1f5a7b8bcd147e51d788)
 - Redistribution: unknown
 - Original SHA-256: d23eb84fa8fb10bc6ed5e69641e9bfd89c86364b2975a7a2aa4dcacbaea0df9a
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1060&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1060&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af265-af305-af370-bdb43a4715%3Aabb-1f5a7b8bcd147e51d788/download?source=1)
 - Delivery: original; PDF; 361349 bytes
 - Delivery SHA-256: d23eb84fa8fb10bc6ed5e69641e9bfd89c86364b2975a7a2aa4dcacbaea0df9a
 

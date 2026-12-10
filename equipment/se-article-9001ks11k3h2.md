@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KS11K3H2_2D.dxf&p_Doc_Ref=9001KS11K3H2_2D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001ks11k3h2%3Anative-c24f342a6c635dd7cbfd765b-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c24f342a6c635dd7cbfd765ba32038aa545a290df4696f8f89e63a5f0550ebc2
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KS11K3H2_2D.dxf&p_Doc_Ref=9001KS11K3H2_2D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001ks11k3h2%3Anative-c24f342a6c635dd7cbfd765b-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 15V ([source](https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF#page=2))
-- Rated Current: 5A ([source](https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF#page=2))
-- Rated Power: 75W ([source](https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF#page=2))
+- Dc Voltage: 15V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-75-datasheet/download))
+- Rated Current: 5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-75-datasheet/download))
+- Rated Power: 75W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-75-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ LRS-75-3D.zip is the original MEAN WELL archive. Open LRS-75-3D.stp inside it to
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-75. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-75-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the LRS-75 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/LRS-75/LRS-75-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-lrs-75-15%3Afamily-cad-87f47d2f5d75a58f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 87f47d2f5d75a58f274568fe00a430798b062a8438276dd3631580735d98c039

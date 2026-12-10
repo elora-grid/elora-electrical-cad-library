@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZB4BS944_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb4bs944%3Anative-b756aaeee4568962288bf596-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-zb4bs944/native-b756aaeee4568962288bf596-zip)
 - Redistribution: unknown
 - Original SHA-256: b756aaeee4568962288bf596c7411e2b811c8c3bd1071b4356420668cd82d6b0
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ZB4BS944/emergency-stop-head-harmony-xb4-switching-off-metal-red-mushroom-40mm-22mm-trigger-latching-key-release/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZB4BS944_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb4bs944%3Anative-b756aaeee4568962288bf596-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ZB4BS944/emergency-stop-head-harmony-xb4-switching-off-metal-red-mushroom-40mm-22mm-trigger-latching-key-release/)
 - Delivery: original; ZIP; 66773 bytes
 - Delivery SHA-256: b756aaeee4568962288bf596c7411e2b811c8c3bd1071b4356420668cd82d6b0
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZB4BS944_2DSalesDrawing)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb4bs944%3Anative-ffe25a1424b53ea326cad778-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-zb4bs944/native-ffe25a1424b53ea326cad778-pdf)
 - Redistribution: unknown
 - Original SHA-256: ffe25a1424b53ea326cad778a342ce8a379acfd1e8f62ca7b27f82d54d339872
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ZB4BS944/emergency-stop-head-harmony-xb4-switching-off-metal-red-mushroom-40mm-22mm-trigger-latching-key-release/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZB4BS944_2DSalesDrawing)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb4bs944%3Anative-ffe25a1424b53ea326cad778-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ZB4BS944/emergency-stop-head-harmony-xb4-switching-off-metal-red-mushroom-40mm-22mm-trigger-latching-key-release/)
 - Delivery: original; PDF; 13246 bytes
 - Delivery SHA-256: ffe25a1424b53ea326cad778a342ce8a379acfd1e8f62ca7b27f82d54d339872

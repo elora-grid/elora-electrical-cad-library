@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7469&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep101889r0002-xlp00-a40-95-b-3bc-below-db8f415e28%3Anative-558b5099131fddbb92201ad4-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep101889r0002-xlp00-a40-95-b-3bc-below-db8f415e28/native-558b5099131fddbb92201ad4-dxf)
 - Redistribution: unknown
 - Original SHA-256: 558b5099131fddbb92201ad40fd4defb6a95cad41c2847df4f48a0269986e791
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7469&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep101889r0002-xlp00-a40-95-b-3bc-below-db8f415e28%3Anative-558b5099131fddbb92201ad4-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7469&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep101889r0002-xlp00-a40-95-b-3bc-below-db8f415e28%3Anative-558b5099131fddbb92201ad4-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 1324860 bytes
 - Delivery SHA-256: cfbe212bba169e5892e145c9d909a0b26de8180da6bc9e4bec772bcf26a9348b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A0340&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep101889r0002-xlp00-a40-95-b-3bc-below-db8f415e28%3Anative-ede7883d8e0d5a62923a924e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep101889r0002-xlp00-a40-95-b-3bc-below-db8f415e28/native-ede7883d8e0d5a62923a924e-step)
 - Redistribution: unknown
 - Original SHA-256: ede7883d8e0d5a62923a924e62b38f45126f1a592fa218c078c81eda4222ff51
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A0340&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep101889r0002-xlp00-a40-95-b-3bc-below-db8f415e28%3Anative-ede7883d8e0d5a62923a924e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A0340&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep101889r0002-xlp00-a40-95-b-3bc-below-db8f415e28%3Anative-ede7883d8e0d5a62923a924e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 458616 bytes
 - Delivery SHA-256: 3f3775a618f9d6fd74297af705d76e4b898cbd367040b451dcd219d6ddce01cb
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic; ION8650 socket meter with s
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic; ION8650 socket meter with switchboard case ([source](https://www.se.com/us/en/download/document/SB209323_3d-simplified/))
-- Source document: MCADDE0000163\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000163_2D-front.dxf&p_Doc_Ref=MCADDE0000163_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000163\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000163_3D-simplified.stp&p_Doc_Ref=MCADDE0000163_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 163.9 × 266.3 × 246.4 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000163_3D-simplified.stp&p_Doc_Ref=MCADDE0000163_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000163\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion8650-socket-meter-with-switchboard-case-2b7b875ed5%3Ase-dfdf3ef8294a130339b8/download?source=1))
+- Source document: MCADDE0000163\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion8650-socket-meter-with-switchboard-case-2b7b875ed5%3Ase-b808e9c148fba558b56c/download?source=1))
+- Source-model envelope: 163.9 × 266.3 × 246.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion8650-socket-meter-with-switchboard-case-2b7b875ed5%3Ase-b808e9c148fba558b56c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB209323_3d-simplified/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000163_2D-front.dxf&p_Doc_Ref=MCADDE0000163_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion8650-socket-meter-with-switchboard-case-2b7b875ed5%3Ase-dfdf3ef8294a130339b8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-ion8650-socket-meter-with-switchboard-case-2b7b875ed5/se-dfdf3ef8294a130339b8)
 - Redistribution: unknown
 - Original SHA-256: 5d02ebeddcab0ef8ca51e2fc8dbdc11ddc2137f6269082a697b1870fc70ba828
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000163_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000163_2D-front.dxf&p_Doc_Ref=MCADDE0000163_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion8650-socket-meter-with-switchboard-case-2b7b875ed5%3Ase-dfdf3ef8294a130339b8/download?source=1)
 - Delivery: original; DXF; 95497 bytes
 - Delivery SHA-256: 5d02ebeddcab0ef8ca51e2fc8dbdc11ddc2137f6269082a697b1870fc70ba828
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000163_3D-simplified.stp&p_Doc_Ref=MCADDE0000163_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion8650-socket-meter-with-switchboard-case-2b7b875ed5%3Ase-b808e9c148fba558b56c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-ion8650-socket-meter-with-switchboard-case-2b7b875ed5/se-b808e9c148fba558b56c)
 - Redistribution: unknown
 - Original SHA-256: 5a91921da64b602eab767de0e41477e1416eddda8ae919268d41c8cfc0bc2bad
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000163_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000163_3D-simplified.stp&p_Doc_Ref=MCADDE0000163_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion8650-socket-meter-with-switchboard-case-2b7b875ed5%3Ase-b808e9c148fba558b56c/download?source=1)
 - Delivery: source-bundle; ZIP; 147703 bytes
 - Delivery SHA-256: 0de97547f8a4805a0800b68fe90cb14c6cdff27aae99ae602efc8b9dd2c8424a
 

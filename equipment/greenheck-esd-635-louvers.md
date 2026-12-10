@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10012/ESD-635_LOD200.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-esd-635-louvers%3Agreenheck-esd-635-lod200-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-esd-635-louvers/greenheck-esd-635-lod200-zip)
 - Redistribution: unknown
 - Original SHA-256: b97c29b1605d2c8396b783726bc5a8cf911daae137590de7b29ade99ede557f4
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimensional CAD
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/ESD-635_DETAILS.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-esd-635-louvers%3Agreenheck-esd-635-details-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-esd-635-louvers/greenheck-esd-635-details-dwg)
 - Redistribution: unknown
 - Original SHA-256: 0b325b345d0bb329f8ae8848265e0bab6db86c8ce47d54af66de8f013251db80
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (ESD-635\_DETAILS.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/ESD-635_DETAILS.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-esd-635-louvers%3Agreenheck-esd-635-details-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0b325b345d0bb329f8ae8848265e0bab6db86c8ce47d54af66de8f013251db80

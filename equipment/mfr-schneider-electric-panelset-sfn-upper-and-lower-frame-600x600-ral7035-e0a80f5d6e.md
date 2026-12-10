@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN Upper and lower frame 600x
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN Upper and lower frame 600x600 RAL7035 ([source](https://www.se.com/us/en/download/document/NSYSFNC66_3D-CAD/))
-- Source document: NSYSFNC66\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFNC66_2D-front.dxf&p_Doc_Ref=NSYSFNC66_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFNC66\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFNC66_3D-simplified.stp&p_Doc_Ref=NSYSFNC66_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 600 × 301 × 600 mm ([source](https://download.se.com/files?p_File_Name=NSYSFNC66_3D-simplified.stp&p_Doc_Ref=NSYSFNC66_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSFNC66\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-600x600-ral7035-e0a80f5d6e%3Ase-881c981f7d74cb75935d/download?source=1))
+- Source document: NSYSFNC66\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-600x600-ral7035-e0a80f5d6e%3Ase-2ee51e6e2b4b22c34614/download?source=1))
+- Source-model envelope: 600 × 301 × 600 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-600x600-ral7035-e0a80f5d6e%3Ase-2ee51e6e2b4b22c34614/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFNC66_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFNC66_2D-front.dxf&p_Doc_Ref=NSYSFNC66_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-600x600-ral7035-e0a80f5d6e%3Ase-881c981f7d74cb75935d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-600x600-ral7035-e0a80f5d6e/se-881c981f7d74cb75935d)
 - Redistribution: unknown
 - Original SHA-256: a5d9c5c215772f2f6c3db7e8199fb906aac9269cc680c301059a3cff08b956d2
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFNC66_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFNC66_2D-front.dxf&p_Doc_Ref=NSYSFNC66_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-600x600-ral7035-e0a80f5d6e%3Ase-881c981f7d74cb75935d/download?source=1)
 - Delivery: original; DXF; 51050 bytes
 - Delivery SHA-256: a5d9c5c215772f2f6c3db7e8199fb906aac9269cc680c301059a3cff08b956d2
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFNC66_3D-simplified.stp&p_Doc_Ref=NSYSFNC66_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-600x600-ral7035-e0a80f5d6e%3Ase-2ee51e6e2b4b22c34614/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-600x600-ral7035-e0a80f5d6e/se-2ee51e6e2b4b22c34614)
 - Redistribution: unknown
 - Original SHA-256: 3032d33c23618a738c632679f17c637f64df5190786dfb832f5d62cabab5b384
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFNC66_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFNC66_3D-simplified.stp&p_Doc_Ref=NSYSFNC66_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-600x600-ral7035-e0a80f5d6e%3Ase-2ee51e6e2b4b22c34614/download?source=1)
 - Delivery: source-bundle; ZIP; 487652 bytes
 - Delivery SHA-256: 220c47fe39aafdcc4b63445aa2c1f512e07b65a4f1e6dcd7893685d7f74fd7fd
 

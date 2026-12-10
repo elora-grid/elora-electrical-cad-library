@@ -34,8 +34,8 @@ Use the manufacturer configuration named Wiring , FVNR, 305, W/O CPT -(55-539830
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Wiring , FVNR, 305, W/O CPT -(55-539830) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC912826D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Source document: 1SQC912826D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC912826D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539830-fe3003a59c%3Aabb-e78d9dc2cfcdabe4c2f8/download?source=1))
+- Source document: 1SQC912826D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539830-fe3003a59c%3Aabb-1adf9c4edcbc0e1af0cb/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539830-fe3003a59c%3Aabb-e78d9dc2cfcdabe4c2f8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539830-fe3003a59c/abb-e78d9dc2cfcdabe4c2f8)
 - Redistribution: unknown
 - Original SHA-256: aa4cec961692ff46e5d75fb45d56abc3857b9a3ee32f5d0c6b6bde993ef94480
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539830-fe3003a59c%3Aabb-e78d9dc2cfcdabe4c2f8/download?source=1)
 - Delivery: source-bundle; ZIP; 126046 bytes
 - Delivery SHA-256: a63c6ac4b379ca4f537601fdf5041d82855da25f98308cf21cf38cc796b8fb5b
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC912826D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539830-fe3003a59c%3Aabb-e78d9dc2cfcdabe4c2f8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: aa4cec961692ff46e5d75fb45d56abc3857b9a3ee32f5d0c6b6bde993ef94480
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539830-fe3003a59c%3Aabb-e78d9dc2cfcdabe4c2f8/download?source=1)
 - Delivery: converted; DXF; 650342 bytes
 - Delivery SHA-256: 3fb976092fc60f82d1befd44e8246f2e282b691c54bb1da999f7c22ecf3bf0e5
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539830-fe3003a59c%3Aabb-1adf9c4edcbc0e1af0cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539830-fe3003a59c/abb-1adf9c4edcbc0e1af0cb)
 - Redistribution: unknown
 - Original SHA-256: 700e13b2af62fce58193a08de6ac4295883446e0331ebfbaeb6890ce89e732cb
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912826D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-305-w-o-cpt-55-539830-fe3003a59c%3Aabb-1adf9c4edcbc0e1af0cb/download?source=1)
 - Delivery: original; PDF; 53718 bytes
 - Delivery SHA-256: 700e13b2af62fce58193a08de6ac4295883446e0331ebfbaeb6890ce89e732cb
 

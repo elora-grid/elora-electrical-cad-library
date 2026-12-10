@@ -39,9 +39,9 @@ Use the manufacturer configuration named 1250A CONTACTOR 3P NO COIL.
 
 - Manufacturer drawing identity: 1250A CONTACTOR 3P NO COIL ([source](https://www.se.com/us/en/download/document/LC1F1250F7_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1F1250F7_3D-CAD/))
-- Source document: LC1F1250F7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1F1250F7_2D-front.dxf&p_Doc_Ref=LC1F1250F7_3D-CAD&p_enDocType=CAD))
-- Source document: LC1F1250F7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1F1250F7_3D-simplified.stp&p_Doc_Ref=LC1F1250F7_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 308 × 338 × 252.8 mm ([source](https://download.se.com/files?p_File_Name=LC1F1250F7_3D-simplified.stp&p_Doc_Ref=LC1F1250F7_3D-CAD&p_enDocType=CAD))
+- Source document: LC1F1250F7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1250a-contactor-3p-no-coil-637bcc5019%3Ase-2f5c681af4ac78556ffa/download?source=1))
+- Source document: LC1F1250F7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1250a-contactor-3p-no-coil-637bcc5019%3Ase-150c5fcf77e61f4119ab/download?source=1))
+- Source-model envelope: 308 × 338 × 252.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1250a-contactor-3p-no-coil-637bcc5019%3Ase-150c5fcf77e61f4119ab/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1F1250F7_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1F1250F7_2D-front.dxf&p_Doc_Ref=LC1F1250F7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1250a-contactor-3p-no-coil-637bcc5019%3Ase-2f5c681af4ac78556ffa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-1250a-contactor-3p-no-coil-637bcc5019/se-2f5c681af4ac78556ffa)
 - Redistribution: unknown
 - Original SHA-256: 7ae84c61fa7e06440a97d3615cdf60726a4ad84877457218fd786667911b7dc0
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1F1250F7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1F1250F7_2D-front.dxf&p_Doc_Ref=LC1F1250F7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1250a-contactor-3p-no-coil-637bcc5019%3Ase-2f5c681af4ac78556ffa/download?source=1)
 - Delivery: original; DXF; 56144 bytes
 - Delivery SHA-256: 7ae84c61fa7e06440a97d3615cdf60726a4ad84877457218fd786667911b7dc0
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1F1250F7_3D-simplified.stp&p_Doc_Ref=LC1F1250F7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1250a-contactor-3p-no-coil-637bcc5019%3Ase-150c5fcf77e61f4119ab/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-1250a-contactor-3p-no-coil-637bcc5019/se-150c5fcf77e61f4119ab)
 - Redistribution: unknown
 - Original SHA-256: 8870f4345d5833f773e65dfb1c7462ca7323778d8b5add2789e9144950abd008
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1F1250F7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1F1250F7_3D-simplified.stp&p_Doc_Ref=LC1F1250F7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1250a-contactor-3p-no-coil-637bcc5019%3Ase-150c5fcf77e61f4119ab/download?source=1)
 - Delivery: source-bundle; ZIP; 433294 bytes
 - Delivery SHA-256: eac7c752bcb1f4f986d84b12e04f80d0b2b1271eae7f343eda2fc4baa23c21da
 

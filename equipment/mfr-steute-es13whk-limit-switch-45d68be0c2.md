@@ -37,7 +37,7 @@ Use the manufacturer configuration named ES13WHK Limit Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ES13WHK Limit Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 40 × 100.6 × 16.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES13WHK-Limit-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 40 × 100.6 × 16.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es13whk-limit-switch-45d68be0c2%3Anhp-186127/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES13WHK-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es13whk-limit-switch-45d68be0c2%3Anhp-186127/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-es13whk-limit-switch-45d68be0c2/nhp-186127)
 - Redistribution: unknown
 - Original SHA-256: 12a2c9f23fd074c9f29e25f1f4f95c64921f69d37addc7f9ccca5a29286754e8
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:19.336235+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES13WHK-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es13whk-limit-switch-45d68be0c2%3Anhp-186127/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ES13WHK-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-es13whk-limit-switch-45d68be0c2%3Anhp-186127/download?source=1)
 - Delivery: original; ZIP; 62882 bytes
 - Delivery SHA-256: 12a2c9f23fd074c9f29e25f1f4f95c64921f69d37addc7f9ccca5a29286754e8
 

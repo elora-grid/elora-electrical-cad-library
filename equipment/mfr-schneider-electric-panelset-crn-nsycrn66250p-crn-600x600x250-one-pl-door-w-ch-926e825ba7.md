@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN66250P_2D-front.dxf&p_Doc_Ref=NSYCRN66250P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn66250p-crn-600x600x250-one-pl-door-w-ch-926e825ba7%3Anative-7033fead63196d7eadacb95d-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-nsycrn66250p-crn-600x600x250-one-pl-door-w-ch-926e825ba7/native-7033fead63196d7eadacb95d-dxf)
 - Redistribution: unknown
 - Original SHA-256: 7033fead63196d7eadacb95d03d89e9b917bbae8e3d2c00667075b3bd58e6953
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYCRN66250P_2D-front.dxf&p_Doc_Ref=NSYCRN66250P_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn66250p-crn-600x600x250-one-pl-door-w-ch-926e825ba7%3Anative-7033fead63196d7eadacb95d-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN66250P_2D-front.dxf&p_Doc_Ref=NSYCRN66250P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn66250p-crn-600x600x250-one-pl-door-w-ch-926e825ba7%3Anative-7033fead63196d7eadacb95d-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 6654 bytes
 - Delivery SHA-256: 0cecc69f40086c5eaa0b3b48cbb1191bbd929685fa6465cff1f99712e289e2c7
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN66250P_3D-Simplified.stp&p_Doc_Ref=NSYCRN66250P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn66250p-crn-600x600x250-one-pl-door-w-ch-926e825ba7%3Anative-e65276b43bd55dc326f51d79-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-nsycrn66250p-crn-600x600x250-one-pl-door-w-ch-926e825ba7/native-e65276b43bd55dc326f51d79-step)
 - Redistribution: unknown
 - Original SHA-256: e65276b43bd55dc326f51d7957ef2769d55122e642aa6154b028c4bb4935b7e0
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYCRN66250P_3D-Simplified.stp&p_Doc_Ref=NSYCRN66250P_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn66250p-crn-600x600x250-one-pl-door-w-ch-926e825ba7%3Anative-e65276b43bd55dc326f51d79-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN66250P_3D-Simplified.stp&p_Doc_Ref=NSYCRN66250P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn66250p-crn-600x600x250-one-pl-door-w-ch-926e825ba7%3Anative-e65276b43bd55dc326f51d79-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1116787 bytes
 - Delivery SHA-256: 117e7a010b0169090f3c725cda4b8807a22fc4e4b5456ebad7dbe4365e49fb36
 

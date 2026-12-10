@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: \[2D - 3D\] ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0112&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: T6 IV F - Flange for motor operator (MO) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0112&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001291R0112 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0112&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 152 × 6.5 × 173 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0112&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SDH001291R0112 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-flange-for-motor-operator-mo-73219e1cd5%3Aabb-2aaa562878e6eb1ef1d4/download?source=1))
+- Source-model envelope: 152 × 6.5 × 173 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-flange-for-motor-operator-mo-73219e1cd5%3Aabb-2aaa562878e6eb1ef1d4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0112&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0112&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-flange-for-motor-operator-mo-73219e1cd5%3Aabb-2aaa562878e6eb1ef1d4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t6-iv-f-flange-for-motor-operator-mo-73219e1cd5/abb-2aaa562878e6eb1ef1d4)
 - Redistribution: unknown
 - Original SHA-256: 8015c09f8eb6a4d38d5ba0cadec5a4c519a2fed4438465fb3bade39d52f9e518
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0112&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0112&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-flange-for-motor-operator-mo-73219e1cd5%3Aabb-2aaa562878e6eb1ef1d4/download?source=1)
 - Delivery: original; ZIP; 12660 bytes
 - Delivery SHA-256: 8015c09f8eb6a4d38d5ba0cadec5a4c519a2fed4438465fb3bade39d52f9e518
 

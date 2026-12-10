@@ -40,14 +40,14 @@ Use the 315368-70 column on PDF page 1. The download is the complete catalogue, 
 
 ## Source-linked technical facts
 
-- Leakage Distance, Reference Standard, in. \[mm\]: 231 \[5867\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/1300kV.pdf#page=1))
-- Leakage Distance, High Leak, in. \[mm\]: 350 \[8890\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/1300kV.pdf#page=1))
-- Leakage Distance, Extra High Leak, inches \[mm\]: 390 \[9906\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/1300kV.pdf#page=1))
-- Cantilever Strength, lbs. \[kN\]: 2000 \[8.9\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/1300kV.pdf#page=1))
-- Tensile Strength, lbs. \[kN\]: 40000 \[177.9\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/1300kV.pdf#page=1))
-- Compression Strength, lbs. \[kN\]: 100000 \[444.8\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/1300kV.pdf#page=1))
-- Impulse Withstand, kV: 1300 ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/1300kV.pdf#page=1))
-- Net Weight, Each, lbs. \[kg\]: 502.7 \[228.0\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/1300kV.pdf#page=1))
+- Leakage Distance, Reference Standard, in. \[mm\]: 231 \[5867\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315368-70%3Acatalogue/download?source=1))
+- Leakage Distance, High Leak, in. \[mm\]: 350 \[8890\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315368-70%3Acatalogue/download?source=1))
+- Leakage Distance, Extra High Leak, inches \[mm\]: 390 \[9906\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315368-70%3Acatalogue/download?source=1))
+- Cantilever Strength, lbs. \[kN\]: 2000 \[8.9\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315368-70%3Acatalogue/download?source=1))
+- Tensile Strength, lbs. \[kN\]: 40000 \[177.9\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315368-70%3Acatalogue/download?source=1))
+- Compression Strength, lbs. \[kN\]: 100000 \[444.8\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315368-70%3Acatalogue/download?source=1))
+- Impulse Withstand, kV: 1300 ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315368-70%3Acatalogue/download?source=1))
+- Net Weight, Each, lbs. \[kg\]: 502.7 \[228.0\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315368-70%3Acatalogue/download?source=1))
 
 ## What the equipment does
 
@@ -71,7 +71,7 @@ Use 1300kV.pdf to read the original sheet, including its annotations and any mar
 
 LAPP Insulators supplied the original files through https://us.lappinsulators.com/documentation/. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [LAPP Insulators official source](https://us.lappinsulators.com/wp-content/uploads/2026/07/1300kV.pdf#page=1)
+- [LAPP Insulators official source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315368-70%3Acatalogue/download?source=1)
 
 ## Choosing a file
 
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer catalogue with 315368-70 data and outline references on PDF page 1
-- [Official source](https://us.lappinsulators.com/wp-content/uploads/2026/07/1300kV.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315368-70%3Acatalogue/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/lapp-insulators-315368-70/catalogue)
 - Redistribution: unknown
 - Original SHA-256: 3eb9c10efb8e1b1907c8090c3e7a1976d2813bd0d0391483d99101648f509326
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://us.lappinsulators.com/documentation/)
 - Rights review: Current manufacturer download listing and the complete catalogue text were inspected. No explicit reproduction prohibition was identified in this catalogue. Copyright remains with the named manufacturer; no redistribution licence is asserted.
 - [Rights evidence](https://us.lappinsulators.com/documentation/)
-- [Rights evidence](https://us.lappinsulators.com/wp-content/uploads/2026/07/1300kV.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-315368-70%3Acatalogue/download?source=1)
 - Delivery: original; PDF; 234312 bytes
 - Delivery SHA-256: 3eb9c10efb8e1b1907c8090c3e7a1976d2813bd0d0391483d99101648f509326
 

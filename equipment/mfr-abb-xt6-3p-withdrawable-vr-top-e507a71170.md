@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT6 3p Withdrawable VR top.
 
 - Manufacturer drawing identity: XT6 3p Withdrawable VR top ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1267&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1267&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH002065A1267; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1267&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 92.5 × 180 × 40 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1267&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH002065A1267; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-vr-top-e507a71170%3Aabb-ab7eb82fea2b84d5b099/download?source=1))
+- Source-model envelope: 92.5 × 180 × 40 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-vr-top-e507a71170%3Aabb-ab7eb82fea2b84d5b099/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1267&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1267&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-vr-top-e507a71170%3Aabb-ab7eb82fea2b84d5b099/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt6-3p-withdrawable-vr-top-e507a71170/abb-ab7eb82fea2b84d5b099)
 - Redistribution: unknown
 - Original SHA-256: 892f1c9d2a95005b98f73e9ec32753381421517899ba81d86c8852e7308d6608
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1267&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1267&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-vr-top-e507a71170%3Aabb-ab7eb82fea2b84d5b099/download?source=1)
 - Delivery: source-bundle; ZIP; 72811 bytes
 - Delivery SHA-256: 8c1974a6f51f4c05d23a201cfe9f8098aa33e2006a1213b8d728d5d321ef29f2
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH002065A1267.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1267&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-vr-top-e507a71170%3Aabb-ab7eb82fea2b84d5b099/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 892f1c9d2a95005b98f73e9ec32753381421517899ba81d86c8852e7308d6608
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1267&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1267&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-3p-withdrawable-vr-top-e507a71170%3Aabb-ab7eb82fea2b84d5b099/download?source=1)
 - Delivery: converted; DXF; 76336 bytes
 - Delivery SHA-256: 3375057fb8878c2cdf1acc37f45b6b243f9661290f31a39d9b30dc36f3844910
 

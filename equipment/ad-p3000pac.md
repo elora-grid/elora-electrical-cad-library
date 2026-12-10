@@ -78,7 +78,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-p3000pac%3Aad-p3000pac-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ed6f7b177d85ad16fa26931a04cb0fa487077db158f6de9bf92751562b71a010

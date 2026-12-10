@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004217_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la9d4002%3Anative-246fe0f63967faa9d1dfbec7-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-la9d4002/native-246fe0f63967faa9d1dfbec7-zip)
 - Redistribution: unknown
 - Original SHA-256: 246fe0f63967faa9d1dfbec729002dd254da92ec29f1747be5826e052a0048fc
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/ca/en/product/LA9D4002/mechanical-and-electrical-interlock-tesys-deca-reversing-changeover-2-contactors-lc1d80d95-ac-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004217_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la9d4002%3Anative-246fe0f63967faa9d1dfbec7-zip/download?source=1)
 - [Rights evidence](https://www.se.com/ca/en/product/LA9D4002/mechanical-and-electrical-interlock-tesys-deca-reversing-changeover-2-contactors-lc1d80d95-ac-coil/)
 - Delivery: original; ZIP; 229776 bytes
 - Delivery SHA-256: 246fe0f63967faa9d1dfbec729002dd254da92ec29f1747be5826e052a0048fc

@@ -2,7 +2,7 @@
 
 Find the Tavrida Electric source catalogue for circuit protection and switching equipment used in switchboard or switchroom design. Select the exact product at the original source to establish available drawings and model formats. Official VCB guide contains dimensioned equipment drawings. PDF reference does not establish editable CAD availability.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/market-tavrida-electric-engineering-sources) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/market-tavrida-electric-engineering-sources.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/market-tavrida-electric-engineering-sources.json) · [Official manufacturer source](https://www.tavrida.com/upload/iblock/b39/lrnfjyp62jwtwq9twbxw19c53bgb5uz4/TES_VCB15_25_Guide_PG_EN_21.pdf)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/market-tavrida-electric-engineering-sources) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/market-tavrida-electric-engineering-sources.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/market-tavrida-electric-engineering-sources.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/market-tavrida-electric-engineering-sources)
 
 - Category: Breakers & accessories
 - Entry type: library
@@ -34,10 +34,10 @@ This is a manufacturer source collection. Use the original catalogue to select a
 
 ## Source-linked technical facts
 
-- Evidence: manufacturer dimensioned PDF ([source](https://www.tavrida.com/upload/iblock/b39/lrnfjyp62jwtwq9twbxw19c53bgb5uz4/TES_VCB15_25_Guide_PG_EN_21.pdf))
-- Source collection: Tavrida Electric ([source](https://www.tavrida.com/upload/iblock/b39/lrnfjyp62jwtwq9twbxw19c53bgb5uz4/TES_VCB15_25_Guide_PG_EN_21.pdf))
-- Design scope: circuit protection and switching ([source](https://www.tavrida.com/upload/iblock/b39/lrnfjyp62jwtwq9twbxw19c53bgb5uz4/TES_VCB15_25_Guide_PG_EN_21.pdf))
-- File status: Individual products, formats and downloads must be confirmed at the source; no files acquired for this collection page. ([source](https://www.tavrida.com/upload/iblock/b39/lrnfjyp62jwtwq9twbxw19c53bgb5uz4/TES_VCB15_25_Guide_PG_EN_21.pdf))
+- Evidence: manufacturer dimensioned PDF ([source](https://eloragrid.ai/tools/cad-library/equipment/market-tavrida-electric-engineering-sources))
+- Source collection: Tavrida Electric ([source](https://eloragrid.ai/tools/cad-library/equipment/market-tavrida-electric-engineering-sources))
+- Design scope: circuit protection and switching ([source](https://eloragrid.ai/tools/cad-library/equipment/market-tavrida-electric-engineering-sources))
+- File status: Individual products, formats and downloads must be confirmed at the source; no files acquired for this collection page. ([source](https://eloragrid.ai/tools/cad-library/equipment/market-tavrida-electric-engineering-sources))
 
 ## What this resource helps you do
 
@@ -59,7 +59,7 @@ Find the Tavrida Electric source catalogue for circuit protection and switching 
 
 Tavrida Electric supplied the original files through https://www.tavrida.com/upload/iblock/b39/lrnfjyp62jwtwq9twbxw19c53bgb5uz4/TES\_VCB15\_25\_Guide\_PG\_EN\_21.pdf. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Tavrida Electric official source](https://www.tavrida.com/upload/iblock/b39/lrnfjyp62jwtwq9twbxw19c53bgb5uz4/TES_VCB15_25_Guide_PG_EN_21.pdf)
+- [Tavrida Electric official source](https://eloragrid.ai/tools/cad-library/equipment/market-tavrida-electric-engineering-sources)
 
 ## Choosing a file
 

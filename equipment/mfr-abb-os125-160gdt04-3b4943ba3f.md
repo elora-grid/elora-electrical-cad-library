@@ -40,9 +40,9 @@ OS125GDT04, OS160GDT04, OS125GDT04P, OS160GDT04P, dxf-file, 1SCC318259F0001
 
 - Manufacturer configuration: OS125GDT04, OS160GDT04, OS125GDT04P, OS160GDT04P, dxf-file, 1SCC318259F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318259F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS125-160GDT04 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318259F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318259F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318259F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OS125-160GDT04.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GDT04.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 171.9 × 130 × 202 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GDT04.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318259F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gdt04-3b4943ba3f%3Aabb-be9a2389a97cec26fb4e/download?source=1))
+- Source document: OS125-160GDT04.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gdt04-3b4943ba3f%3Aabb-1b920d410a269e535e9e/download?source=1))
+- Source-model envelope: 171.9 × 130 × 202 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gdt04-3b4943ba3f%3Aabb-1b920d410a269e535e9e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318259F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318259F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gdt04-3b4943ba3f%3Aabb-be9a2389a97cec26fb4e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os125-160gdt04-3b4943ba3f/abb-be9a2389a97cec26fb4e)
 - Redistribution: unknown
 - Original SHA-256: c1960dbe847c2a654964f2aa04ed3642ab873dc25b6c16b25136e421f2611226
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318259F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318259F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gdt04-3b4943ba3f%3Aabb-be9a2389a97cec26fb4e/download?source=1)
 - Delivery: source-bundle; ZIP; 285948 bytes
 - Delivery SHA-256: 752120ef9323e7fe6793edeaeeb2fde8fe4f7922136cca3532cbdfc38909f4cc
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GDT04.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gdt04-3b4943ba3f%3Aabb-1b920d410a269e535e9e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os125-160gdt04-3b4943ba3f/abb-1b920d410a269e535e9e)
 - Redistribution: unknown
 - Original SHA-256: 7b5fd787b5cb527c678fec217f229e16fec8e8be7d57f5115fbd2ea68eae19ff
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GDT04.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS125-160GDT04.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gdt04-3b4943ba3f%3Aabb-1b920d410a269e535e9e/download?source=1)
 - Delivery: source-bundle; ZIP; 323805 bytes
 - Delivery SHA-256: 86ff0de52015aaabe20640019a55af25337e8e9ec12626fbd05ff31601cb9250
 

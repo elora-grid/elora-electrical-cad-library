@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_12_XGA_DC_2D-front.dxf&p_Doc_Ref=HMI_12_XGA_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-12-xga-dc-d28d3b4bfa%3Anative-e9ba43354e8dd58b7ab18f65-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-12-xga-dc-d28d3b4bfa/native-e9ba43354e8dd58b7ab18f65-dxf)
 - Redistribution: unknown
 - Original SHA-256: e9ba43354e8dd58b7ab18f65bd581ffab2a484fa35f71a3f2140ce05ba35b4bc
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_12_XGA_DC_2D-front.dxf&p_Doc_Ref=HMI_12_XGA_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-12-xga-dc-d28d3b4bfa%3Anative-e9ba43354e8dd58b7ab18f65-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_12_XGA_DC_2D-front.dxf&p_Doc_Ref=HMI_12_XGA_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-12-xga-dc-d28d3b4bfa%3Anative-e9ba43354e8dd58b7ab18f65-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 19336 bytes
 - Delivery SHA-256: 68a8f528336407430e71d98c4f172943daf6c60799a472d4be0d2a2c73175c7a
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_12_XGA_DC_3D-simpl.stp&p_Doc_Ref=HMI_12_XGA_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-12-xga-dc-d28d3b4bfa%3Anative-f0871e83cbfedb5b94899b18-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-12-xga-dc-d28d3b4bfa/native-f0871e83cbfedb5b94899b18-step)
 - Redistribution: unknown
 - Original SHA-256: f0871e83cbfedb5b94899b18e2af0dc4c32f6c09273cf6173e335b52fc1264f8
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_12_XGA_DC_3D-simpl.stp&p_Doc_Ref=HMI_12_XGA_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-12-xga-dc-d28d3b4bfa%3Anative-f0871e83cbfedb5b94899b18-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_12_XGA_DC_3D-simpl.stp&p_Doc_Ref=HMI_12_XGA_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-12-xga-dc-d28d3b4bfa%3Anative-f0871e83cbfedb5b94899b18-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2157066 bytes
 - Delivery SHA-256: 731e5bf2d4477cb64b4795b1d11a2c60e433d9e99a07b0172a9f0ab0b3241968
 

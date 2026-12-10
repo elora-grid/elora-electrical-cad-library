@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE TP NT40263 S 18mm.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP NT40263 S 18mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40263_S_18MM&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE NT40263\_S\_18MM ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40263_S_18MM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 92.5 × 76.5 × 24.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40263_S_18MM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE NT40263\_S\_18MM ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-nt40263-s-18mm-b6d05f6113%3Aabb-3201f3c2fdd2bbdbd498/download?source=1))
+- Source-model envelope: 92.5 × 76.5 × 24.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-nt40263-s-18mm-b6d05f6113%3Aabb-3201f3c2fdd2bbdbd498/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40263_S_18MM&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40263_S_18MM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-nt40263-s-18mm-b6d05f6113%3Aabb-3201f3c2fdd2bbdbd498/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-nt40263-s-18mm-b6d05f6113/abb-3201f3c2fdd2bbdbd498)
 - Redistribution: unknown
 - Original SHA-256: 12dafac10efb7ac32fdfef5a9f8f10d3dd66abe8dce284b04a26e7781603ba7c
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40263_S_18MM&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20NT40263_S_18MM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-nt40263-s-18mm-b6d05f6113%3Aabb-3201f3c2fdd2bbdbd498/download?source=1)
 - Delivery: original; STEP; 1080338 bytes
 - Delivery SHA-256: 12dafac10efb7ac32fdfef5a9f8f10d3dd66abe8dce284b04a26e7781603ba7c
 

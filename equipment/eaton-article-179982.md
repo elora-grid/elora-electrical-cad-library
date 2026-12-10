@@ -2,7 +2,7 @@
 
 Eaton M22-SWD-INC — Function element, Encoder, Front fixing. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179982) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-179982.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-179982.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179982) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-179982.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-179982.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179982)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 179982 ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
-- Manufacturer type: M22-SWD-INC ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
+- Manufacturer reference: 179982 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179982))
+- Manufacturer type: M22-SWD-INC ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179982))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179982))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use m22\_swd\_r.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179982)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/m22_swd_r.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-179982%3Anative-8343aa8ee4cd5c234b009f93-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-179982/native-8343aa8ee4cd5c234b009f93-step)
 - Redistribution: unknown
 - Original SHA-256: 8343aa8ee4cd5c234b009f93209181a6ddfa89f3dbc11f6fedd4c0be944c030e
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/m22_swd_r.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-179982%3Anative-8343aa8ee4cd5c234b009f93-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/m22_swd_r.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-179982%3Anative-8343aa8ee4cd5c234b009f93-step/download?source=1)
 - Delivery: source-bundle; ZIP; 174165 bytes
 - Delivery SHA-256: c1887db19bf50c5b06aadb065e05fa0d1fc8e17ee30c89c9ceacae9ad3945445
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-m22-swd-r.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-179982%3Anative-f419f6b963c294b7b2f998c0-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-179982/native-f419f6b963c294b7b2f998c0-dwg)
 - Redistribution: unknown
 - Original SHA-256: f419f6b963c294b7b2f998c0917ce3fd440437678e7f9a37ac71805e30d1a05b
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-m22-swd-r.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-179982%3Anative-f419f6b963c294b7b2f998c0-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-m22-swd-r.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-179982%3Anative-f419f6b963c294b7b2f998c0-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 371947 bytes
 - Delivery SHA-256: b312e9b8037229b8a88051d746c8253cf42561b9b47e7a3d75888cca5cab79c4
 

@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference cnk-ta26269m-cybersecurity-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/sagfw2dc/cnk-ta26269m-cybersecurity-uk.pdf?rnd=134249521423600000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-marine-98b2dae38a%3A219a5936604c94ca85b3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 219a5936604c94ca85b32218dbde457eb0bf50f2417971a579a1f8bf050d4ac5
@@ -101,14 +101,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:21Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/sagfw2dc/cnk-ta26269m-cybersecurity-uk.pdf?rnd=134249521423600000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-marine-98b2dae38a%3A219a5936604c94ca85b3/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ie-250-base-mounted-with-mio-2d-cad-drawing.dwg
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference ie-250-base-mounted-with-mio-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/syidbick/ie-250-base-mounted-with-mio-2d-cad-drawing.dwg?rnd=133807884808170000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-marine-98b2dae38a%3Ac0d4255526e744cfc859/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c0d4255526e744cfc8590a0aea70faca9e5d058ee9446b721443eed9ecc7df8e
@@ -116,14 +116,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:21Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/syidbick/ie-250-base-mounted-with-mio-2d-cad-drawing.dwg?rnd=133807884808170000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-marine-98b2dae38a%3Ac0d4255526e744cfc859/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ie-250-base-mounted-with-mio-3d-step-file.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference ie-250-base-mounted-with-mio-3d-step-file.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/3tpoflin/ie-250-base-mounted-with-mio-3d-step-file.zip?rnd=133807894547830000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-marine-98b2dae38a%3Ae37ad698706d545dd9c2/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e37ad698706d545dd9c213e93fb074194e5217ed9724ca0e818e8259479f4bec
@@ -131,14 +131,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:52Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/3tpoflin/ie-250-base-mounted-with-mio-3d-step-file.zip?rnd=133807894547830000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-marine-98b2dae38a%3Ae37ad698706d545dd9c2/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ie-250-base-mounted-with-mio-2d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference ie-250-base-mounted-with-mio-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/ofbhyzca/ie-250-base-mounted-with-mio-2d-pdf.pdf?rnd=133807889288770000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-marine-98b2dae38a%3A2f6c5d376d6666beac00/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2f6c5d376d6666beac00acb26dc104b0518467af643de39ba7d74229b61ba914
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:56Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/ofbhyzca/ie-250-base-mounted-with-mio-2d-pdf.pdf?rnd=133807889288770000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-marine-98b2dae38a%3A2f6c5d376d6666beac00/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

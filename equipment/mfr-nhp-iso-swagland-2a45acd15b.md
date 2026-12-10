@@ -35,7 +35,7 @@ Use the manufacturer configuration named SWAGLAND.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SWAGLAND ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 70 × 3 × 41 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SWAGLAND-3D-CAD-Block.step))
+- Source-model envelope: 70 × 3 × 41 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-swagland-2a45acd15b%3Anhp-201828/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SWAGLAND-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-swagland-2a45acd15b%3Anhp-201793/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-swagland-2a45acd15b/nhp-201793)
 - Redistribution: unknown
 - Original SHA-256: 6e06a36cee1ddf8669101b0359f3811c073a9c7968000793d9cbf97fadc9a87e
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:20.372204+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SWAGLAND-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-swagland-2a45acd15b%3Anhp-201793/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SWAGLAND-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-swagland-2a45acd15b%3Anhp-201793/download?source=1)
 - Delivery: original; DWG; 30918 bytes
 - Delivery SHA-256: 6e06a36cee1ddf8669101b0359f3811c073a9c7968000793d9cbf97fadc9a87e
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-SWAGLAND-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SWAGLAND-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-swagland-2a45acd15b%3Anhp-201793/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6e06a36cee1ddf8669101b0359f3811c073a9c7968000793d9cbf97fadc9a87e
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:20.372204+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SWAGLAND-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-swagland-2a45acd15b%3Anhp-201793/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SWAGLAND-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-swagland-2a45acd15b%3Anhp-201793/download?source=1)
 - Delivery: converted; DXF; 118958 bytes
 - Delivery SHA-256: 093210e2bd108e6214a4b9d8ca9475a130a2a064b0fc71ec05effe6ead7458ae
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SWAGLAND-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-swagland-2a45acd15b%3Anhp-201828/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-swagland-2a45acd15b/nhp-201828)
 - Redistribution: unknown
 - Original SHA-256: 996820f228f27702b1e199394960d2a76093a289bda2df243f0466d9cf1c4246
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:49:01.668763+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SWAGLAND-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-swagland-2a45acd15b%3Anhp-201828/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-SWAGLAND-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-swagland-2a45acd15b%3Anhp-201828/download?source=1)
 - Delivery: source-bundle; ZIP; 89339 bytes
 - Delivery SHA-256: 11ad0cc39b7483607936d6cd02991a02ab4e8f7a2eea9ef80959dd22eadb1071
 

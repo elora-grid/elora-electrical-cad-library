@@ -2,7 +2,7 @@
 
 Eaton SPET2-335/4 — Surge arrester complete, 4-pole, 335VAC, 4x10kA. Retained manufacturer CAD files and drawings for transformers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168698) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168698.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168698.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168698) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168698.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-168698.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168698)
 
 - Category: Transformers & earthing
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 168698 ([source](https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad_files_001.zip))
-- Manufacturer type: SPET2-335/4 ([source](https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad_files_001.zip))
+- Manufacturer reference: 168698 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168698))
+- Manufacturer type: SPET2-335/4 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168698))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168698))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-t2-arrestor-mcad-3d-models-sp-4p.stp to place the original solid geome
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168698)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-t2-arrestor-mcad-3d-models-sp-4p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168698%3Anative-d6a2a29c611af36438ff4123-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-168698/native-d6a2a29c611af36438ff4123-step)
 - Redistribution: unknown
 - Original SHA-256: d6a2a29c611af36438ff41234b6beeb95bca6ebc04df82029af6ede27ebcbab1
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-t2-arrestor-mcad-3d-models-sp-4p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168698%3Anative-d6a2a29c611af36438ff4123-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-t2-arrestor-mcad-3d-models-sp-4p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-168698%3Anative-d6a2a29c611af36438ff4123-step/download?source=1)
 - Delivery: source-bundle; ZIP; 88477 bytes
 - Delivery SHA-256: f9dea3285561b7cbf0c5fe37fdef0b08fce0eae3d0a90891cbfb095d49694804
 

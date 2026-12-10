@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Integral 18, 32, 63 - A.c coil fo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Integral 18, 32, 63 - A.c coil for Integral 18 contactor breaker ([source](https://www.se.com/us/en/download/document/MCADPD0005168_3D-CAD/))
-- Source document: MCADPD0005168\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005168_2D-front.dxf&p_Doc_Ref=MCADPD0005168_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005168\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005168_3D-simplified.stp&p_Doc_Ref=MCADPD0005168_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 40.8 × 56 × 50.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005168_3D-simplified.stp&p_Doc_Ref=MCADPD0005168_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005168\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-a-c-coil-for-integral-18-contactor-breaker-a6b7da60c4%3Ase-a9fa6f8e5d751e805240/download?source=1))
+- Source document: MCADPD0005168\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-a-c-coil-for-integral-18-contactor-breaker-a6b7da60c4%3Ase-7db5c306712e0de134bc/download?source=1))
+- Source-model envelope: 40.8 × 56 × 50.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-a-c-coil-for-integral-18-contactor-breaker-a6b7da60c4%3Ase-7db5c306712e0de134bc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005168_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005168_2D-front.dxf&p_Doc_Ref=MCADPD0005168_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-a-c-coil-for-integral-18-contactor-breaker-a6b7da60c4%3Ase-a9fa6f8e5d751e805240/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-integral-18-32-63-a-c-coil-for-integral-18-contactor-breaker-a6b7da60c4/se-a9fa6f8e5d751e805240)
 - Redistribution: unknown
 - Original SHA-256: a4f05caca830fd285ee56c670286b94fe7e0fec6011328f095005a783bbfaa87
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005168_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005168_2D-front.dxf&p_Doc_Ref=MCADPD0005168_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-a-c-coil-for-integral-18-contactor-breaker-a6b7da60c4%3Ase-a9fa6f8e5d751e805240/download?source=1)
 - Delivery: original; DXF; 21884 bytes
 - Delivery SHA-256: a4f05caca830fd285ee56c670286b94fe7e0fec6011328f095005a783bbfaa87
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005168_3D-simplified.stp&p_Doc_Ref=MCADPD0005168_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-a-c-coil-for-integral-18-contactor-breaker-a6b7da60c4%3Ase-7db5c306712e0de134bc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-integral-18-32-63-a-c-coil-for-integral-18-contactor-breaker-a6b7da60c4/se-7db5c306712e0de134bc)
 - Redistribution: unknown
 - Original SHA-256: 4593b121fe28d1096975185214e1b0bfea82f1efb471a772fbe7e1ae0bdfd50f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005168_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005168_3D-simplified.stp&p_Doc_Ref=MCADPD0005168_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-a-c-coil-for-integral-18-contactor-breaker-a6b7da60c4%3Ase-7db5c306712e0de134bc/download?source=1)
 - Delivery: source-bundle; ZIP; 39000 bytes
 - Delivery SHA-256: 3403f6f3a48addc42bfc8c9a1a64ca3a490fc072280db1b4d2b6e52011f7d570
 

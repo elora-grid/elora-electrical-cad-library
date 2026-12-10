@@ -36,7 +36,7 @@ UTJ7300UMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTJ7300UMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTJ7300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTJ7300UMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTJ7300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTJ7300UMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTJ7300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UTJ7300UMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utj7300umep-4b7837f45c%3Aabb-ef5307a5393766a50d96/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTJ7300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utj7300umep-4b7837f45c%3Aabb-ef5307a5393766a50d96/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-utj7300umep-4b7837f45c/abb-ef5307a5393766a50d96)
 - Redistribution: unknown
 - Original SHA-256: f11b8ace3c1a4f80d5eae4366c65e0e62b0be82c9ac7dce26c54e1679b405d5f
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTJ7300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTJ7300UMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utj7300umep-4b7837f45c%3Aabb-ef5307a5393766a50d96/download?source=1)
 - Delivery: original; PDF; 136352 bytes
 - Delivery SHA-256: f11b8ace3c1a4f80d5eae4366c65e0e62b0be82c9ac7dce26c54e1679b405d5f
 

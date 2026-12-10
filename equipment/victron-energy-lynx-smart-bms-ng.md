@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/Lynx-Smart-BMS-1000-NG-(M10)-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lynx-smart-bms-ng%3Avictron-energy-lynx-smart-bms-1000-ng-m10-3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lynx-smart-bms-ng/victron-energy-lynx-smart-bms-1000-ng-m10-3d-step)
 - Redistribution: unknown
 - Original SHA-256: 7f044c2251cd70d24788434ff6ee2955c2df08f32d35e1b75e7ecfbcd73d5fae
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lynx-smart-bms-ng)
 - Delivery: original; STEP; 17988944 bytes
 - Delivery SHA-256: 7f044c2251cd70d24788434ff6ee2955c2df08f32d35e1b75e7ecfbcd73d5fae
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/Lynx-Smart-BMS-500-NG-(M10)-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-lynx-smart-bms-ng%3Avictron-energy-lynx-smart-bms-500-ng-m10-3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-lynx-smart-bms-ng/victron-energy-lynx-smart-bms-500-ng-m10-3d-step)
 - Redistribution: unknown
 - Original SHA-256: 0ed439011e5d62139b89182f49f6d3c1d54af8f0cd6e25a5de4bcf5c0b82ba22
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lynx-smart-bms-ng)
 - Delivery: original; STEP; 36902464 bytes
 - Delivery SHA-256: 0ed439011e5d62139b89182f49f6d3c1d54af8f0cd6e25a5de4bcf5c0b82ba22
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Explosive atmosphere - 455 Key selector
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Explosive atmosphere - 455 Key selector switch 2 positions free at left ([source](https://www.se.com/us/en/download/document/MCADID0002115_3D-CAD/))
-- Source document: MCADID0002115\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002115_2D-front.dxf&p_Doc_Ref=MCADID0002115_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002115\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002115_3D-simplified.stp&p_Doc_Ref=MCADID0002115_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 50.6 × 46.3 × 112.2 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002115_3D-simplified.stp&p_Doc_Ref=MCADID0002115_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002115\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-455-key-selector-switch-2-positions-free-at-left-2568f0124a%3Ase-d9713db63ca59a11c451/download?source=1))
+- Source document: MCADID0002115\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-455-key-selector-switch-2-positions-free-at-left-2568f0124a%3Ase-dfc1a64fb6512899e2ee/download?source=1))
+- Source-model envelope: 50.6 × 46.3 × 112.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-455-key-selector-switch-2-positions-free-at-left-2568f0124a%3Ase-dfc1a64fb6512899e2ee/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002115_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002115_2D-front.dxf&p_Doc_Ref=MCADID0002115_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-455-key-selector-switch-2-positions-free-at-left-2568f0124a%3Ase-d9713db63ca59a11c451/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-455-key-selector-switch-2-positions-free-at-left-2568f0124a/se-d9713db63ca59a11c451)
 - Redistribution: unknown
 - Original SHA-256: 7b7ebb443aaf023e56fb06829c2a8902823e22cb51db0ea51bbaf6ef43040790
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002115_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002115_2D-front.dxf&p_Doc_Ref=MCADID0002115_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-455-key-selector-switch-2-positions-free-at-left-2568f0124a%3Ase-d9713db63ca59a11c451/download?source=1)
 - Delivery: original; DXF; 64512 bytes
 - Delivery SHA-256: 7b7ebb443aaf023e56fb06829c2a8902823e22cb51db0ea51bbaf6ef43040790
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002115_3D-simplified.stp&p_Doc_Ref=MCADID0002115_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-455-key-selector-switch-2-positions-free-at-left-2568f0124a%3Ase-dfc1a64fb6512899e2ee/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-455-key-selector-switch-2-positions-free-at-left-2568f0124a/se-dfc1a64fb6512899e2ee)
 - Redistribution: unknown
 - Original SHA-256: 39142f6f0727558e91a5226a68aecb6536af1c3ffcbfc5a955a1605e82f72fef
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002115_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002115_3D-simplified.stp&p_Doc_Ref=MCADID0002115_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-455-key-selector-switch-2-positions-free-at-left-2568f0124a%3Ase-dfc1a64fb6512899e2ee/download?source=1)
 - Delivery: source-bundle; ZIP; 235282 bytes
 - Delivery SHA-256: a465ed45e84b255010b946853257229ff57530615848d3865ebb72198610d067
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE TP Bolt on Incoming 250A ZLS9
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP Bolt on Incoming 250A ZLS934-3L-R ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP934-3LN_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLSP934-3LN\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP934-3LN_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZLSP934-3LN\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-bolt-on-incoming-250a-zls934-3l-r-1b1b5ef883%3Aabb-40818b92c7d6b06049b4/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP934-3LN_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-bolt-on-incoming-250a-zls934-3l-r-1b1b5ef883%3Aabb-40818b92c7d6b06049b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-bolt-on-incoming-250a-zls934-3l-r-1b1b5ef883/abb-40818b92c7d6b06049b4)
 - Redistribution: unknown
 - Original SHA-256: b5c26826ced9f87c6ab86f08dc965636c2156f498fc7debe8ec948488b3ebdf1
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP934-3LN_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP934-3LN_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-bolt-on-incoming-250a-zls934-3l-r-1b1b5ef883%3Aabb-40818b92c7d6b06049b4/download?source=1)
 - Delivery: source-bundle; ZIP; 160692 bytes
 - Delivery SHA-256: ad84f22f5f8d8b573f7f4a114b0442476f835075506074661424a7096fbcf947
 

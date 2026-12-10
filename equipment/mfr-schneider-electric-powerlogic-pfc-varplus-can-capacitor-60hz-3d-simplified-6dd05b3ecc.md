@@ -35,8 +35,8 @@ Use the manufacturer configuration named PowerLogic PFC - VarPlus Can Capacitor 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic PFC - VarPlus Can Capacitor 60Hz - 3D-simplified ([source](https://www.se.com/us/en/download/document/XC_3D-CAD/))
-- Source document: XC\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XC_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 116.1 × 336.4 × 115.5 mm ([source](https://download.se.com/files?p_Doc_Ref=XC_3D-CAD&p_enDocType=CAD))
+- Source document: XC\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pfc-varplus-can-capacitor-60hz-3d-simplified-6dd05b3ecc%3Ase-acb77d17150b80a15920/download?source=1))
+- Source-model envelope: 116.1 × 336.4 × 115.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pfc-varplus-can-capacitor-60hz-3d-simplified-6dd05b3ecc%3Ase-acb77d17150b80a15920/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XC_3D-CAD/))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pfc-varplus-can-capacitor-60hz-3d-simplified-6dd05b3ecc%3Ase-acb77d17150b80a15920/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-pfc-varplus-can-capacitor-60hz-3d-simplified-6dd05b3ecc/se-acb77d17150b80a15920)
 - Redistribution: unknown
 - Original SHA-256: 279dc2470fb2bd0412dd17f2223104d45e6e2c64a340ce3268ce97b354f4ca83
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XC_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-pfc-varplus-can-capacitor-60hz-3d-simplified-6dd05b3ecc%3Ase-acb77d17150b80a15920/download?source=1)
 - Delivery: source-bundle; ZIP; 46669 bytes
 - Delivery SHA-256: 7c903c2892b07b8e043e0527df4b05de8706c21f2e6dd694c8626408d8e56014
 

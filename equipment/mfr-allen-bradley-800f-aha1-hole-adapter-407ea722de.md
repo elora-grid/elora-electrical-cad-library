@@ -36,7 +36,7 @@ Use the manufacturer configuration named 800F AHA1 HOLE ADAPTER.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 800F AHA1 HOLE ADAPTER ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 37.8 × 3.5 × 37.3 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AHA1-HOLE-ADAPTER-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 37.8 × 3.5 × 37.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-aha1-hole-adapter-407ea722de%3Anhp-192058/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AHA1-HOLE-ADAPTER-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-aha1-hole-adapter-407ea722de%3Anhp-192155/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800f-aha1-hole-adapter-407ea722de/nhp-192155)
 - Redistribution: unknown
 - Original SHA-256: 661034701d7539d97fa6b0ebfcb77ca661324433baafb3396531d5f0aaaa0ace
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:51:16.770467+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AHA1-HOLE-ADAPTER-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-aha1-hole-adapter-407ea722de%3Anhp-192155/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AHA1-HOLE-ADAPTER-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-aha1-hole-adapter-407ea722de%3Anhp-192155/download?source=1)
 - Delivery: source-bundle; ZIP; 29107 bytes
 - Delivery SHA-256: 76d00bffbb9236ebe926fa197c867945da345d95c8ab897f5af3523f8c21e8d2
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AHA1-HOLE-ADAPTER-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-aha1-hole-adapter-407ea722de%3Anhp-192058/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800f-aha1-hole-adapter-407ea722de/nhp-192058)
 - Redistribution: unknown
 - Original SHA-256: ec1fd34a4977c94e2f1abbe41ed428838520b488dfdf34803a5e8579a97ae0e0
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:29:24.958666+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AHA1-HOLE-ADAPTER-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-aha1-hole-adapter-407ea722de%3Anhp-192058/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AHA1-HOLE-ADAPTER-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-aha1-hole-adapter-407ea722de%3Anhp-192058/download?source=1)
 - Delivery: original; ZIP; 9451 bytes
 - Delivery SHA-256: ec1fd34a4977c94e2f1abbe41ed428838520b488dfdf34803a5e8579a97ae0e0
 

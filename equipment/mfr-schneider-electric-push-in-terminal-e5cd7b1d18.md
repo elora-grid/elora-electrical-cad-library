@@ -36,9 +36,9 @@ Use the manufacturer configuration named PUSH-IN TERMINAL.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PUSH-IN TERMINAL ([source](https://www.se.com/us/en/download/document/MCADPE0010480_3D-CAD/))
-- Source document: MCADPE0010480\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010480_2D-front.dxf&p_Doc_Ref=MCADPE0010480_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010480\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010480_3D-simplified.stp&p_Doc_Ref=MCADPE0010480_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 102.5 × 56.8 × 5 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010480_3D-simplified.stp&p_Doc_Ref=MCADPE0010480_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010480\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-e5cd7b1d18%3Ase-d92a18a9a136c61b1e75/download?source=1))
+- Source document: MCADPE0010480\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-e5cd7b1d18%3Ase-c92c7355ef674813c6b9/download?source=1))
+- Source-model envelope: 102.5 × 56.8 × 5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-e5cd7b1d18%3Ase-c92c7355ef674813c6b9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010480_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010480_2D-front.dxf&p_Doc_Ref=MCADPE0010480_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-e5cd7b1d18%3Ase-d92a18a9a136c61b1e75/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-e5cd7b1d18/se-d92a18a9a136c61b1e75)
 - Redistribution: unknown
 - Original SHA-256: 14b12ea877cdd8e33aacfbe83d5d790c3090b9f630d2c240319114e98aa301c2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010480_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010480_2D-front.dxf&p_Doc_Ref=MCADPE0010480_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-e5cd7b1d18%3Ase-d92a18a9a136c61b1e75/download?source=1)
 - Delivery: original; DXF; 67888 bytes
 - Delivery SHA-256: 14b12ea877cdd8e33aacfbe83d5d790c3090b9f630d2c240319114e98aa301c2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010480_3D-simplified.stp&p_Doc_Ref=MCADPE0010480_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-e5cd7b1d18%3Ase-c92c7355ef674813c6b9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-e5cd7b1d18/se-c92c7355ef674813c6b9)
 - Redistribution: unknown
 - Original SHA-256: 73c8e8fa38143836e6ee0efe0cb8259950d45de5072e80c36dac18cf01078e29
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010480_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010480_3D-simplified.stp&p_Doc_Ref=MCADPE0010480_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-e5cd7b1d18%3Ase-c92c7355ef674813c6b9/download?source=1)
 - Delivery: source-bundle; ZIP; 144027 bytes
 - Delivery SHA-256: 186f99f30b60b257ff31d10ccf53a9e38244b98e4fa1d590b604603dccb54faa
 

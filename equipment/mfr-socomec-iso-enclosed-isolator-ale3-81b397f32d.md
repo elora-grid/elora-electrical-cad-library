@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-ISO-Enclosed-Isolator-ALE3-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-iso-enclosed-isolator-ale3-81b397f32d%3Anative-9dbaac1f9c0bc23fd8d25f95-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-iso-enclosed-isolator-ale3-81b397f32d/native-9dbaac1f9c0bc23fd8d25f95-dwg)
 - Redistribution: unknown
 - Original SHA-256: 9dbaac1f9c0bc23fd8d25f953e3cfff80b1ab2eab9000d318168f8f0b56cdf9c
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Socomec
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-ISO-Enclosed-Isolator-ALE3-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-iso-enclosed-isolator-ale3-81b397f32d%3Anative-9dbaac1f9c0bc23fd8d25f95-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-ISO-Enclosed-Isolator-ALE3-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-iso-enclosed-isolator-ale3-81b397f32d%3Anative-9dbaac1f9c0bc23fd8d25f95-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 148084 bytes
 - Delivery SHA-256: 8920d90c6d4c496e7c31e8a1be311e7b452afcb086d8a926e5ae8aa66e3baa53
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-ISO-Enclosed-Isolator-ALE3-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-iso-enclosed-isolator-ale3-81b397f32d%3Anative-546967e2ea3e9dd83209bd3b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-iso-enclosed-isolator-ale3-81b397f32d/native-546967e2ea3e9dd83209bd3b-step)
 - Redistribution: unknown
 - Original SHA-256: 546967e2ea3e9dd83209bd3b8459171fbef187512a74adb7977a19ccb40c1935
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Socomec
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-ISO-Enclosed-Isolator-ALE3-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-iso-enclosed-isolator-ale3-81b397f32d%3Anative-546967e2ea3e9dd83209bd3b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-ISO-Enclosed-Isolator-ALE3-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-iso-enclosed-isolator-ale3-81b397f32d%3Anative-546967e2ea3e9dd83209bd3b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1917016 bytes
 - Delivery SHA-256: 8e62748b77007397e511596eaf3b347e5740771223004a252530d565c5f9c3a1
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named CONNECTOR 1P 35MM2 FOR 5MM BUSBAR.
 
 - Manufacturer drawing identity: CONNECTOR 1P 35MM2 FOR 5MM BUSBAR ([source](https://www.se.com/us/en/download/document/MCADPE0011830_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADPE0011830_3D-CAD/))
-- Source document: MCADPE0011830\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011830_2D-front.dxf&p_Doc_Ref=MCADPE0011830_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0011830\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011830_3D-simplified.stp&p_Doc_Ref=MCADPE0011830_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 16 × 41 × 29 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0011830_3D-simplified.stp&p_Doc_Ref=MCADPE0011830_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0011830\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-35mm2-for-5mm-busbar-96bead38ec%3Ase-4e8f6bafa65ba814762f/download?source=1))
+- Source document: MCADPE0011830\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-35mm2-for-5mm-busbar-96bead38ec%3Ase-f86252185e6670d7d54a/download?source=1))
+- Source-model envelope: 16 × 41 × 29 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-35mm2-for-5mm-busbar-96bead38ec%3Ase-f86252185e6670d7d54a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0011830_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011830_2D-front.dxf&p_Doc_Ref=MCADPE0011830_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-35mm2-for-5mm-busbar-96bead38ec%3Ase-4e8f6bafa65ba814762f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-connector-1p-35mm2-for-5mm-busbar-96bead38ec/se-4e8f6bafa65ba814762f)
 - Redistribution: unknown
 - Original SHA-256: 3bf2fdfe9f1b3342ffee6ca7393f29b0cf925ac00033f295eeda1aeea83531b5
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011830_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011830_2D-front.dxf&p_Doc_Ref=MCADPE0011830_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-35mm2-for-5mm-busbar-96bead38ec%3Ase-4e8f6bafa65ba814762f/download?source=1)
 - Delivery: original; DXF; 25037 bytes
 - Delivery SHA-256: 3bf2fdfe9f1b3342ffee6ca7393f29b0cf925ac00033f295eeda1aeea83531b5
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011830_3D-simplified.stp&p_Doc_Ref=MCADPE0011830_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-35mm2-for-5mm-busbar-96bead38ec%3Ase-f86252185e6670d7d54a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-connector-1p-35mm2-for-5mm-busbar-96bead38ec/se-f86252185e6670d7d54a)
 - Redistribution: unknown
 - Original SHA-256: 2fe8847f9c9418168da68d1359ad9d2a9a98b03aaac433d1fbef98a010c9b9ad
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011830_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011830_3D-simplified.stp&p_Doc_Ref=MCADPE0011830_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-connector-1p-35mm2-for-5mm-busbar-96bead38ec%3Ase-f86252185e6670d7d54a/download?source=1)
 - Delivery: source-bundle; ZIP; 33991 bytes
 - Delivery SHA-256: d620348ff869eb5b72c65910f2641341e89e7043c53bc479330e66f49c1af635
 

@@ -40,8 +40,8 @@ Tesys-D-Contactor-D115-CAD 3P-LUG without AUX EN
 - Manufacturer configuration: Tesys-D-Contactor-D115-CAD 3P-LUG without AUX EN ([source](https://www.se.com/us/en/download/document/LC1D115006M5-CAD/))
 - Manufacturer drawing identity: Tesys-D-Contactor-D115 3P-LUG without AUX ([source](https://www.se.com/us/en/download/document/LC1D115006M5-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1D115006M5-CAD/))
-- Source document: LC1D115006M5-CAD; revision 01 ([source](https://download.se.com/files?p_Doc_Ref=LC1D115006M5-CAD&p_enDocType=CAD))
-- Source-model envelope: 120 × 154.9 × 124 mm ([source](https://download.se.com/files?p_Doc_Ref=LC1D115006M5-CAD&p_enDocType=CAD))
+- Source document: LC1D115006M5-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-lug-without-aux-aa010d5cfe%3Ase-04bb1cac320bf238a9b2/download?source=1))
+- Source-model envelope: 120 × 154.9 × 124 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-lug-without-aux-aa010d5cfe%3Ase-04bb1cac320bf238a9b2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D115006M5-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D115006M5-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-lug-without-aux-aa010d5cfe%3Ase-04bb1cac320bf238a9b2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-d115-3p-lug-without-aux-aa010d5cfe/se-04bb1cac320bf238a9b2)
 - Redistribution: unknown
 - Original SHA-256: 39e2a6f366db7955b4fd4813cf23ccb01a9a6195304719adf0b860845e695e8e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D115006M5-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D115006M5-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-lug-without-aux-aa010d5cfe%3Ase-04bb1cac320bf238a9b2/download?source=1)
 - Delivery: source-bundle; ZIP; 115612 bytes
 - Delivery SHA-256: 5404a78e3aaab1fd4a3ec9ab454207b179644ebb640daea26d0daf45f8fda866
 

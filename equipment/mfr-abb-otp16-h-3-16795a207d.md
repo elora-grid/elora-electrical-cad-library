@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC340006F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340006F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTP16 H 3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340006F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC340006F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340006F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC340006F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otp16-h-3-16795a207d%3Aabb-28f6cfa1809bba47d188/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340006F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otp16-h-3-16795a207d%3Aabb-28f6cfa1809bba47d188/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otp16-h-3-16795a207d/abb-28f6cfa1809bba47d188)
 - Redistribution: unknown
 - Original SHA-256: a4adbad5760625504b0477bfe59852549a9bd6a51010a18510eae2873b17c1d2
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340006F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340006F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otp16-h-3-16795a207d%3Aabb-28f6cfa1809bba47d188/download?source=1)
 - Delivery: source-bundle; ZIP; 115757 bytes
 - Delivery SHA-256: 755326f39a77b70d6106c7cf2924d2719a42e6f8246466fccbc7d21d1cd4f0c8
 

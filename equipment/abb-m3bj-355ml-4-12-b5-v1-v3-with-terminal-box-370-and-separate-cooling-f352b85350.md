@@ -36,8 +36,8 @@ Keep the terminal-box side, mounting code and accessories stated in “M3BJ 355M
 
 - Manufacturer reference: 3GZF500735-380 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500735-380&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500735-380&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 3GZF500735-380 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500735-380&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500735-380&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 3GZF500735-380 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-355ml-4-12-b5-v1-v3-with-terminal-box-370-and-separate-cooling-f352b85350%3A14b95dc1deff1efb1848/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-355ml-4-12-b5-v1-v3-with-terminal-box-370-and-separate-cooling-f352b85350%3A14b95dc1deff1efb1848/download?source=1))
 
 ## What the equipment does
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference 3GZF500735-380
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500735-380&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-355ml-4-12-b5-v1-v3-with-terminal-box-370-and-separate-cooling-f352b85350%3A14b95dc1deff1efb1848/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-m3bj-355ml-4-12-b5-v1-v3-with-terminal-box-370-and-separate-cooling-f352b85350/14b95dc1deff1efb1848)
 - Redistribution: unknown
 - Original SHA-256: 14b95dc1deff1efb184850c623d2eac246f79174ef99460d6460b71df2189d85
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:59:04Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500735-380&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-355ml-4-12-b5-v1-v3-with-terminal-box-370-and-separate-cooling-f352b85350%3A14b95dc1deff1efb1848/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500735-380&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-355ml-4-12-b5-v1-v3-with-terminal-box-370-and-separate-cooling-f352b85350%3A14b95dc1deff1efb1848/download?source=1)
 - Delivery: original; ZIP; 488313 bytes
 - Delivery SHA-256: 14b95dc1deff1efb184850c623d2eac246f79174ef99460d6460b71df2189d85
 

@@ -34,8 +34,8 @@ The manufacturer listing identifies the 5-cycle version.
 
 ## Source-linked technical facts
 
-- Voltage shown in drawing title: 72.5 kV ([source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209277a8d4580e276dca4_CSV%2072.5kV%205-Cycle%20Outline%20Drawing.pdf))
-- Drawing status: Proposal outline — not for construction ([source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209277a8d4580e276dca4_CSV%2072.5kV%205-Cycle%20Outline%20Drawing.pdf))
+- Voltage shown in drawing title: 72.5 kV ([source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-72-5-kv-5-cycle-listing%3Aproposal-outline/download?source=1))
+- Drawing status: Proposal outline — not for construction ([source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-72-5-kv-5-cycle-listing%3Aproposal-outline/download?source=1))
 - Cycle version in manufacturer listing: 5-cycle ([source](https://www.southernstatesllc.com/document-category/all-documents))
 
 ## What the equipment does
@@ -60,7 +60,7 @@ Use 684209277a8d4580e276dca4\_CSV 72.5kV 5-Cycle Outline Drawing.pdf to read the
 
 Southern States supplied the original files through https://www.southernstatesllc.com/document-category/all-documents. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Southern States official source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209277a8d4580e276dca4_CSV%2072.5kV%205-Cycle%20Outline%20Drawing.pdf)
+- [Southern States official source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-72-5-kv-5-cycle-listing%3Aproposal-outline/download?source=1)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: CSV 72.5 kV 5-cycle listing proposal outline. Not for construction. The manufacturer listing identifies the 5-cycle version.
-- [Official source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209277a8d4580e276dca4_CSV%2072.5kV%205-Cycle%20Outline%20Drawing.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-72-5-kv-5-cycle-listing%3Aproposal-outline/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 173177f69049c88b2e073e6d8ad4ae4239a6fb2558378d5110930b4d48547fb6
@@ -98,6 +98,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Southern States website terms section 3.2 restrict republication without written permission. This entry retains source links and an email drawing request. No original or derived preview is hosted.
 - [Rights evidence](https://www.southernstatesllc.com/document-category/all-documents)
 - [Rights evidence](https://www.southernstatesllc.com/legal/terms)
-- [Rights evidence](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209277a8d4580e276dca4_CSV%2072.5kV%205-Cycle%20Outline%20Drawing.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-72-5-kv-5-cycle-listing%3Aproposal-outline/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

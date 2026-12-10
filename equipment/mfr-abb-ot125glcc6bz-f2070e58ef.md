@@ -37,8 +37,8 @@ Use the manufacturer configuration named OT125GLCC6BZ.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OT125GLCC6BZ ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLCC6BZ_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT125GLCC6BZ\_STEP.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLCC6BZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 482.3 × 280.1 × 403.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLCC6BZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT125GLCC6BZ\_STEP.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125glcc6bz-f2070e58ef%3Aabb-36f648ea227ef503111d/download?source=1))
+- Source-model envelope: 482.3 × 280.1 × 403.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125glcc6bz-f2070e58ef%3Aabb-36f648ea227ef503111d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLCC6BZ_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLCC6BZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125glcc6bz-f2070e58ef%3Aabb-36f648ea227ef503111d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot125glcc6bz-f2070e58ef/abb-36f648ea227ef503111d)
 - Redistribution: unknown
 - Original SHA-256: 318187020df2d8992618c86f494daf9c2dc81b772d80c77912891a119db662c1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLCC6BZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLCC6BZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125glcc6bz-f2070e58ef%3Aabb-36f648ea227ef503111d/download?source=1)
 - Delivery: source-bundle; ZIP; 359543 bytes
 - Delivery SHA-256: ec3ab8c7321241a0ad6617abca3308ef88215dbaaf9764c08407bce5f8d8129f
 

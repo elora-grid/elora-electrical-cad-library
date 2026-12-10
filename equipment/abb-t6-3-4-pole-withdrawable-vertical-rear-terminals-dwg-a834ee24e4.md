@@ -38,10 +38,10 @@ This reference covers the connection or accessory named in “T6, 3/4 Pole withd
 
 - Manufacturer reference: D 2202 9000-035\_DWG; D 2202 9000-035\_PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-035_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-035_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Manufacturer reference: D 2202 9000-035\_PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-035_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-035_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Manufacturer reference: D 2202 9000-035\_DXF; D 2202 9000-035\_PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-035_DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-035_DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Manufacturer reference: D 2202 9000-035\_PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-vertical-rear-terminals-dwg-a834ee24e4%3Ad8aa239677c395724349/download?source=1))
+- Document revision: - ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-vertical-rear-terminals-dwg-a834ee24e4%3Ad8aa239677c395724349/download?source=1))
+- Manufacturer reference: D 2202 9000-035\_DXF; D 2202 9000-035\_PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-vertical-rear-terminals-dwg-a834ee24e4%3A683dc43f24992897b88c/download?source=1))
+- Document revision: - ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-vertical-rear-terminals-dwg-a834ee24e4%3A683dc43f24992897b88c/download?source=1))
 
 ## What the equipment does
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference D 2202 9000-035\_PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-035_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-vertical-rear-terminals-dwg-a834ee24e4%3Ad8aa239677c395724349/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-t6-3-4-pole-withdrawable-vertical-rear-terminals-dwg-a834ee24e4/d8aa239677c395724349)
 - Redistribution: unknown
 - Original SHA-256: d8aa239677c395724349c5be9d1c48a69100d86975278a138c8fcd74e0d8a842
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:36:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-035_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-vertical-rear-terminals-dwg-a834ee24e4%3Ad8aa239677c395724349/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-035_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-vertical-rear-terminals-dwg-a834ee24e4%3Ad8aa239677c395724349/download?source=1)
 - Delivery: original; PDF; 157883 bytes
 - Delivery SHA-256: d8aa239677c395724349c5be9d1c48a69100d86975278a138c8fcd74e0d8a842
 
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference D 2202 9000-035\_DXF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-035_DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-vertical-rear-terminals-dwg-a834ee24e4%3A683dc43f24992897b88c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 683dc43f24992897b88c78c9dc702b39f63f08e30586c2135447c6f3556f285f
@@ -141,6 +141,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: -
 - Retrieved: 2026-11-04T01:03:42Z
 - Rights review: Confidential drawing notice. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-035_DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-vertical-rear-terminals-dwg-a834ee24e4%3A683dc43f24992897b88c/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

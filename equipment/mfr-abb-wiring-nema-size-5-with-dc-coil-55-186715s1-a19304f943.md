@@ -34,7 +34,7 @@ Use the manufacturer configuration named WIRING NEMA SIZE 5 WITH DC COIL(55-1867
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING NEMA SIZE 5 WITH DC COIL(55-186715S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913548D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913548D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913548D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC913548D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-5-with-dc-coil-55-186715s1-a19304f943%3Aabb-4000c492b84d749f49e0/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913548D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-5-with-dc-coil-55-186715s1-a19304f943%3Aabb-4000c492b84d749f49e0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-5-with-dc-coil-55-186715s1-a19304f943/abb-4000c492b84d749f49e0)
 - Redistribution: unknown
 - Original SHA-256: be42ef1775c62ccc1fa459bd90231dd74459bd4c6ad2b03bb87155ecdf689755
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913548D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913548D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-5-with-dc-coil-55-186715s1-a19304f943%3Aabb-4000c492b84d749f49e0/download?source=1)
 - Delivery: original; PDF; 746263 bytes
 - Delivery SHA-256: be42ef1775c62ccc1fa459bd90231dd74459bd4c6ad2b03bb87155ecdf689755
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001629_2D-front.dxf&p_Doc_Ref=MCADID0001629_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flange-mounting-drive-installation-kit-altivar-process-size-s6-3f565753f7%3Anative-3d64d714908a28bf2954b0ee-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flange-mounting-drive-installation-kit-altivar-process-size-s6-3f565753f7/native-3d64d714908a28bf2954b0ee-dxf)
 - Redistribution: unknown
 - Original SHA-256: 3d64d714908a28bf2954b0ee5b552a8f54885447accd9a6641fd9f6a16e72dbb
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001629_2D-front.dxf&p_Doc_Ref=MCADID0001629_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flange-mounting-drive-installation-kit-altivar-process-size-s6-3f565753f7%3Anative-3d64d714908a28bf2954b0ee-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001629_2D-front.dxf&p_Doc_Ref=MCADID0001629_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flange-mounting-drive-installation-kit-altivar-process-size-s6-3f565753f7%3Anative-3d64d714908a28bf2954b0ee-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 20456 bytes
 - Delivery SHA-256: b456a12e9d300a4fd6b3f6ce7f21ff31619a6a0759f1b6c970a5194fd5032145
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001629_3D-simplified.stp&p_Doc_Ref=MCADID0001629_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flange-mounting-drive-installation-kit-altivar-process-size-s6-3f565753f7%3Anative-9c13d2c7ab9557a3c1ee43b5-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flange-mounting-drive-installation-kit-altivar-process-size-s6-3f565753f7/native-9c13d2c7ab9557a3c1ee43b5-step)
 - Redistribution: unknown
 - Original SHA-256: 9c13d2c7ab9557a3c1ee43b57259289fb7ee7635837b7bb289e6c554096398a2
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001629_3D-simplified.stp&p_Doc_Ref=MCADID0001629_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flange-mounting-drive-installation-kit-altivar-process-size-s6-3f565753f7%3Anative-9c13d2c7ab9557a3c1ee43b5-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001629_3D-simplified.stp&p_Doc_Ref=MCADID0001629_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flange-mounting-drive-installation-kit-altivar-process-size-s6-3f565753f7%3Anative-9c13d2c7ab9557a3c1ee43b5-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1265474 bytes
 - Delivery SHA-256: d38135837a330b14774ef828b4253137beece2a28baae0ec0056823198f2771c
 

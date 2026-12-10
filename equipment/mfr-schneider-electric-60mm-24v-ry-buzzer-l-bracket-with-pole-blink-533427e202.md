@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C3_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C3_2_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-blink-533427e202%3Anative-19190476231a76cf3d229f29-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-blink-533427e202/native-19190476231a76cf3d229f29-dxf)
 - Redistribution: unknown
 - Original SHA-256: 19190476231a76cf3d229f291f3a0ffc0a6bebddc3b900163c3b72a450e7084f
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C3_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C3_2_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-blink-533427e202%3Anative-19190476231a76cf3d229f29-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C3_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C3_2_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-blink-533427e202%3Anative-19190476231a76cf3d229f29-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 198322 bytes
 - Delivery SHA-256: 4bb9f7e267bfe6bfc43f22ec6028f85367272168fca72e1a28495cfe71c1bd5e
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C3_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C3_2_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-blink-533427e202%3Anative-7cf2bc5f7279da4fd581a10d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-blink-533427e202/native-7cf2bc5f7279da4fd581a10d-step)
 - Redistribution: unknown
 - Original SHA-256: 7cf2bc5f7279da4fd581a10da12248e676eb0f8cce8c1ce40516f1383fa07a85
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C3_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C3_2_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-blink-533427e202%3Anative-7cf2bc5f7279da4fd581a10d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C3_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C3_2_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-blink-533427e202%3Anative-7cf2bc5f7279da4fd581a10d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1379709 bytes
 - Delivery SHA-256: a4b6ffb9f8fd047be231effaa792fbba65af20781369049814f2a5ed51b3f15b
 

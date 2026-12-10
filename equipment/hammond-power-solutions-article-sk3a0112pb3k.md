@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://engprd01.hammondpowersolutions.com/info/en/pn/SK3A0112PB3K)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-sk3a0112pb3k%3Anative-b17c9af661c3349639733bdd-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-sk3a0112pb3k/native-b17c9af661c3349639733bdd-pdf)
 - Redistribution: unknown
 - Original SHA-256: b17c9af661c3349639733bdd068f7fcba85e58e6b5413690039779dd8ce47f35
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://americas.hammondpowersolutions.com/en/products/low-voltage-distribution/k-factor-rated-transformer)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://engprd01.hammondpowersolutions.com/info/en/pn/SK3A0112PB3K)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-sk3a0112pb3k%3Anative-b17c9af661c3349639733bdd-pdf/download?source=1)
 - [Rights evidence](https://americas.hammondpowersolutions.com/en/products/low-voltage-distribution/k-factor-rated-transformer)
 - Delivery: original; PDF; 902942 bytes
 - Delivery SHA-256: b17c9af661c3349639733bdd068f7fcba85e58e6b5413690039779dd8ce47f35

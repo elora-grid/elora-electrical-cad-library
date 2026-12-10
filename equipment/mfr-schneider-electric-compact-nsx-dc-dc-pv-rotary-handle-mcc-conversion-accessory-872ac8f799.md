@@ -36,9 +36,9 @@ Use the manufacturer configuration named Compact NSX DC / DC PV - ROTARY HANDLE 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Compact NSX DC / DC PV - ROTARY HANDLE MCC CONVERSION ACCESSORY ([source](https://www.se.com/us/en/download/document/MCADPD0004771_3D-CAD/))
-- Source document: MCADPD0004771\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004771_2D-front.dxf&p_Doc_Ref=MCADPD0004771_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004771\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004771_3D-simplified.stp&p_Doc_Ref=MCADPD0004771_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 160 × 173.6 × 37.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004771_3D-simplified.stp&p_Doc_Ref=MCADPD0004771_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004771\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-rotary-handle-mcc-conversion-accessory-872ac8f799%3Ase-4c1f599c6960e5d33d75/download?source=1))
+- Source document: MCADPD0004771\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-rotary-handle-mcc-conversion-accessory-872ac8f799%3Ase-c1a82677ae0947a22334/download?source=1))
+- Source-model envelope: 160 × 173.6 × 37.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-rotary-handle-mcc-conversion-accessory-872ac8f799%3Ase-c1a82677ae0947a22334/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004771_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004771_2D-front.dxf&p_Doc_Ref=MCADPD0004771_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-rotary-handle-mcc-conversion-accessory-872ac8f799%3Ase-4c1f599c6960e5d33d75/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-dc-dc-pv-rotary-handle-mcc-conversion-accessory-872ac8f799/se-4c1f599c6960e5d33d75)
 - Redistribution: unknown
 - Original SHA-256: bff0e358823104c8bf84236d3fa1fe685fa257523f23ed1bd9c100d5d81c1102
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004771_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004771_2D-front.dxf&p_Doc_Ref=MCADPD0004771_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-rotary-handle-mcc-conversion-accessory-872ac8f799%3Ase-4c1f599c6960e5d33d75/download?source=1)
 - Delivery: original; DXF; 21842 bytes
 - Delivery SHA-256: bff0e358823104c8bf84236d3fa1fe685fa257523f23ed1bd9c100d5d81c1102
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004771_3D-simplified.stp&p_Doc_Ref=MCADPD0004771_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-rotary-handle-mcc-conversion-accessory-872ac8f799%3Ase-c1a82677ae0947a22334/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-dc-dc-pv-rotary-handle-mcc-conversion-accessory-872ac8f799/se-c1a82677ae0947a22334)
 - Redistribution: unknown
 - Original SHA-256: 607be600da43b51168681e3e3e0a769cafa33b3a16aa559717023b58de826a5c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004771_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004771_3D-simplified.stp&p_Doc_Ref=MCADPD0004771_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-rotary-handle-mcc-conversion-accessory-872ac8f799%3Ase-c1a82677ae0947a22334/download?source=1)
 - Delivery: source-bundle; ZIP; 33553 bytes
 - Delivery SHA-256: 9ed29005e258eb9fe72bea9477577486808f5fc3b6deda11773660d1558fcfeb
 

@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer mechanical 3D model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_241/PSC_241.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-241%3Aaltech-psc-241-stp/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-psc-241/altech-psc-241-stp)
 - Redistribution: unknown
 - Original SHA-256: efdca054620ee7a59af48eccc4612377bba972c6cabd65a23dbf6b4749128515
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_241/PSC_241.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-241%3Aaltech-psc-241-stp/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_241/PSC_241.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-241%3Aaltech-psc-241-stp/download?source=1)
 - Delivery: original; STEP; 2030076 bytes
 - Delivery SHA-256: efdca054620ee7a59af48eccc4612377bba972c6cabd65a23dbf6b4749128515
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer mechanical 2D dimension drawing
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_241/PSC_241_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-241%3Aaltech-psc-241-d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0183891af81cbc157803f9d9e6904088f25bc7ea66a6c09401cc6b2202a494a9
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer mechanical 2D dimension drawing
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PSC_Class_2_Compact/PSC_241/PSC_241_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psc-241%3Aaltech-psc-241-d-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c47ca644b0b9c7df864e6acf51e42ba257e541db04adff61900561715ae5e0c2

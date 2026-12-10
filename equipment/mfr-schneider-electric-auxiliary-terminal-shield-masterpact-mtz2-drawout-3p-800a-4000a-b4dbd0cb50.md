@@ -38,9 +38,9 @@ Use the manufacturer configuration named Auxiliary terminal shield, MasterPact M
 
 - Manufacturer drawing identity: Auxiliary terminal shield, MasterPact MTZ2 drawout, 3P, 800A-4000A ([source](https://www.se.com/us/en/download/document/LV848595_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LV848595_3D-CAD/))
-- Source document: LV848595\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LV848595_2D-front.dxf&p_Doc_Ref=LV848595_3D-CAD&p_enDocType=CAD))
-- Source document: LV848595\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LV848595_3D-simplified.stp&p_Doc_Ref=LV848595_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 437 × 86 × 112.7 mm ([source](https://download.se.com/files?p_File_Name=LV848595_3D-simplified.stp&p_Doc_Ref=LV848595_3D-CAD&p_enDocType=CAD))
+- Source document: LV848595\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-terminal-shield-masterpact-mtz2-drawout-3p-800a-4000a-b4dbd0cb50%3Ase-121219aff078341d283d/download?source=1))
+- Source document: LV848595\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-terminal-shield-masterpact-mtz2-drawout-3p-800a-4000a-b4dbd0cb50%3Ase-d264a91f9b7daa789df2/download?source=1))
+- Source-model envelope: 437 × 86 × 112.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-terminal-shield-masterpact-mtz2-drawout-3p-800a-4000a-b4dbd0cb50%3Ase-d264a91f9b7daa789df2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LV848595_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LV848595_2D-front.dxf&p_Doc_Ref=LV848595_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-terminal-shield-masterpact-mtz2-drawout-3p-800a-4000a-b4dbd0cb50%3Ase-121219aff078341d283d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-auxiliary-terminal-shield-masterpact-mtz2-drawout-3p-800a-4000a-b4dbd0cb50/se-121219aff078341d283d)
 - Redistribution: unknown
 - Original SHA-256: 5f6284e080c15b1a418104d3b6cc7156bcfa52d2b91a843565299c71d2a14817
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LV848595_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV848595_2D-front.dxf&p_Doc_Ref=LV848595_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-terminal-shield-masterpact-mtz2-drawout-3p-800a-4000a-b4dbd0cb50%3Ase-121219aff078341d283d/download?source=1)
 - Delivery: original; DXF; 16171 bytes
 - Delivery SHA-256: 5f6284e080c15b1a418104d3b6cc7156bcfa52d2b91a843565299c71d2a14817
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LV848595_3D-simplified.stp&p_Doc_Ref=LV848595_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-terminal-shield-masterpact-mtz2-drawout-3p-800a-4000a-b4dbd0cb50%3Ase-d264a91f9b7daa789df2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-auxiliary-terminal-shield-masterpact-mtz2-drawout-3p-800a-4000a-b4dbd0cb50/se-d264a91f9b7daa789df2)
 - Redistribution: unknown
 - Original SHA-256: c3ea972b6c60063dfe6b3365201ee97d152fa39eaabaafd6265819e007245faf
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LV848595_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV848595_3D-simplified.stp&p_Doc_Ref=LV848595_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-terminal-shield-masterpact-mtz2-drawout-3p-800a-4000a-b4dbd0cb50%3Ase-d264a91f9b7daa789df2/download?source=1)
 - Delivery: original; STEP; 42468 bytes
 - Delivery SHA-256: c3ea972b6c60063dfe6b3365201ee97d152fa39eaabaafd6265819e007245faf
 

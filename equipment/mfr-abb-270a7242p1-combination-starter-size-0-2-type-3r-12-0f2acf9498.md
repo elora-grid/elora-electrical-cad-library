@@ -34,8 +34,8 @@ Use the manufacturer configuration named 270A7242P1 - COMBINATION STARTER SIZE 0
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 270A7242P1 - COMBINATION STARTER SIZE 0-2 TYPE 3R/12 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912024D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC912024D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912024D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
-- Source document: 1SQC912024D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912024D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC912024D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7242p1-combination-starter-size-0-2-type-3r-12-0f2acf9498%3Aabb-210e8887f5e0bb2d0b47/download?source=1))
+- Source document: 1SQC912024D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7242p1-combination-starter-size-0-2-type-3r-12-0f2acf9498%3Aabb-5537d8fe116ff89482cd/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912024D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7242p1-combination-starter-size-0-2-type-3r-12-0f2acf9498%3Aabb-210e8887f5e0bb2d0b47/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-270a7242p1-combination-starter-size-0-2-type-3r-12-0f2acf9498/abb-210e8887f5e0bb2d0b47)
 - Redistribution: unknown
 - Original SHA-256: a5c8e4e93b30b8bfb4ec33b55f6513bf3053bdbb59b5505d4cc537ff8aa8e4be
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912024D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912024D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7242p1-combination-starter-size-0-2-type-3r-12-0f2acf9498%3Aabb-210e8887f5e0bb2d0b47/download?source=1)
 - Delivery: source-bundle; ZIP; 58414 bytes
 - Delivery SHA-256: 54418d4ffc47b1b296f6ce5595dbba39dce78d55efe041145d98331cea401d97
 
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912024D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7242p1-combination-starter-size-0-2-type-3r-12-0f2acf9498%3Aabb-5537d8fe116ff89482cd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-270a7242p1-combination-starter-size-0-2-type-3r-12-0f2acf9498/abb-5537d8fe116ff89482cd)
 - Redistribution: unknown
 - Original SHA-256: eaffbae6bfbccea29eb3445b0b91caebb905834d42e6dd2eab85bdc3fb546c31
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912024D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912024D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7242p1-combination-starter-size-0-2-type-3r-12-0f2acf9498%3Aabb-5537d8fe116ff89482cd/download?source=1)
 - Delivery: original; PDF; 101930 bytes
 - Delivery SHA-256: eaffbae6bfbccea29eb3445b0b91caebb905834d42e6dd2eab85bdc3fb546c31
 

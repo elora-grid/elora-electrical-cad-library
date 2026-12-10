@@ -34,7 +34,7 @@ Use the manufacturer configuration named BACnet MSTP Controller CBXi-8R8-H.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BACnet MSTP Controller CBXi-8R8-H ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3745&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A3745; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3745&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A3745; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-mstp-controller-cbxi-8r8-h-efc44aa949%3Aabb-5a97b9db0cea60f6809c/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3745&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-mstp-controller-cbxi-8r8-h-efc44aa949%3Aabb-5a97b9db0cea60f6809c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bacnet-mstp-controller-cbxi-8r8-h-efc44aa949/abb-5a97b9db0cea60f6809c)
 - Redistribution: unknown
 - Original SHA-256: 6051ae65e0e7203ab45b1f3e720da4be771043ab5b08d85996f9c8718a73d5cd
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3745&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3745&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-mstp-controller-cbxi-8r8-h-efc44aa949%3Aabb-5a97b9db0cea60f6809c/download?source=1)
 - Delivery: source-bundle; ZIP; 244331 bytes
 - Delivery SHA-256: b1cd8813b5ea946f1f55129de076e5ea9b58fb82acae92862c42f92b70962cd4
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108471A3745.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3745&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-mstp-controller-cbxi-8r8-h-efc44aa949%3Aabb-5a97b9db0cea60f6809c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6051ae65e0e7203ab45b1f3e720da4be771043ab5b08d85996f9c8718a73d5cd
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3745&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3745&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-mstp-controller-cbxi-8r8-h-efc44aa949%3Aabb-5a97b9db0cea60f6809c/download?source=1)
 - Delivery: converted; DXF; 519896 bytes
 - Delivery SHA-256: 968a8ab985352c727fc8330e242b877531d8fdecdd0c6bad8ec801a19fb526a2
 

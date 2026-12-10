@@ -2,7 +2,7 @@
 
 Eaton NZM4-XS-L — Main switch assembly kit, handle black, on the left side. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-289806) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-289806.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-289806.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/90884a76-770b-479a-ab6e-12242de421ce/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-289806) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-289806.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-289806.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-289806)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 289806 ([source](https://ecat.eaton.com/downloads/90884a76-770b-479a-ab6e-12242de421ce/cad_files_001.zip))
-- Manufacturer type: NZM4-XS-L ([source](https://ecat.eaton.com/downloads/90884a76-770b-479a-ab6e-12242de421ce/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/90884a76-770b-479a-ab6e-12242de421ce/cad_files_001.zip))
+- Manufacturer reference: 289806 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-289806))
+- Manufacturer type: NZM4-XS-L ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-289806))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-289806))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-handle-mechanisms-mcad-3d-models-nzm4-xs-r-l.stp to place the original
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/90884a76-770b-479a-ab6e-12242de421ce/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/90884a76-770b-479a-ab6e-12242de421ce/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-289806)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm4-xs-r-l.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-289806%3Anative-6300382994c19e592bfdebc6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-289806/native-6300382994c19e592bfdebc6-step)
 - Redistribution: unknown
 - Original SHA-256: 6300382994c19e592bfdebc6f49d32fe514d138ca931c1d53d25a540b520ece7
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm4-xs-r-l.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-289806%3Anative-6300382994c19e592bfdebc6-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm4-xs-r-l.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-289806%3Anative-6300382994c19e592bfdebc6-step/download?source=1)
 - Delivery: source-bundle; ZIP; 126382 bytes
 - Delivery SHA-256: eada20604f06886122ef3e2d359d9a223c3e37b71bc688e0019f83041971a8f8
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm4-xs-r-l.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-289806%3Anative-656601433984a81404e436ab-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-289806/native-656601433984a81404e436ab-dwg)
 - Redistribution: unknown
 - Original SHA-256: 656601433984a81404e436ab22a52dd265f2763a74b9cebcd20f32b190dd7a46
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm4-xs-r-l.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-289806%3Anative-656601433984a81404e436ab-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm4-xs-r-l.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-289806%3Anative-656601433984a81404e436ab-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 490653 bytes
 - Delivery SHA-256: 4513ad8f7aab9fc31610f7f25a8a4aff73b9e70fb1a1bc0105a96f0bc147b0d4
 

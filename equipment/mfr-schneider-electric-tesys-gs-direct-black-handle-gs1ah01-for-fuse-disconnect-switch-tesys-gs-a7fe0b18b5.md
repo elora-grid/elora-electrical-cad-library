@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - Direct black handle GS1AH01 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - Direct black handle GS1AH01 for fuse disconnect switch TeSys GS ([source](https://www.se.com/us/en/download/document/MCADPD0003796_3D-CAD/))
-- Source document: MCADPD0003796\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003796_2D-front.dxf&p_Doc_Ref=MCADPD0003796_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003796\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003796_3D-simplified.stp&p_Doc_Ref=MCADPD0003796_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 101.1 × 120 × 57.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003796_3D-simplified.stp&p_Doc_Ref=MCADPD0003796_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003796\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-direct-black-handle-gs1ah01-for-fuse-disconnect-switch-tesys-gs-a7fe0b18b5%3Ase-b9fa6ea585df37e65627/download?source=1))
+- Source document: MCADPD0003796\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-direct-black-handle-gs1ah01-for-fuse-disconnect-switch-tesys-gs-a7fe0b18b5%3Ase-98e3b14eb0a53a1d599c/download?source=1))
+- Source-model envelope: 101.1 × 120 × 57.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-direct-black-handle-gs1ah01-for-fuse-disconnect-switch-tesys-gs-a7fe0b18b5%3Ase-98e3b14eb0a53a1d599c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003796_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003796_2D-front.dxf&p_Doc_Ref=MCADPD0003796_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-direct-black-handle-gs1ah01-for-fuse-disconnect-switch-tesys-gs-a7fe0b18b5%3Ase-b9fa6ea585df37e65627/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-direct-black-handle-gs1ah01-for-fuse-disconnect-switch-tesys-gs-a7fe0b18b5/se-b9fa6ea585df37e65627)
 - Redistribution: unknown
 - Original SHA-256: 37357b0e1feb55b13514514eac77f7d0799da1a71a34e698184a321b82964735
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003796_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003796_2D-front.dxf&p_Doc_Ref=MCADPD0003796_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-direct-black-handle-gs1ah01-for-fuse-disconnect-switch-tesys-gs-a7fe0b18b5%3Ase-b9fa6ea585df37e65627/download?source=1)
 - Delivery: original; DXF; 33498 bytes
 - Delivery SHA-256: 37357b0e1feb55b13514514eac77f7d0799da1a71a34e698184a321b82964735
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003796_3D-simplified.stp&p_Doc_Ref=MCADPD0003796_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-direct-black-handle-gs1ah01-for-fuse-disconnect-switch-tesys-gs-a7fe0b18b5%3Ase-98e3b14eb0a53a1d599c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-direct-black-handle-gs1ah01-for-fuse-disconnect-switch-tesys-gs-a7fe0b18b5/se-98e3b14eb0a53a1d599c)
 - Redistribution: unknown
 - Original SHA-256: c9b5b6646d70458cd2dcbee1d4775c58a2b2fb8627ced82217ba75bfca0f326c
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003796_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003796_3D-simplified.stp&p_Doc_Ref=MCADPD0003796_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-direct-black-handle-gs1ah01-for-fuse-disconnect-switch-tesys-gs-a7fe0b18b5%3Ase-98e3b14eb0a53a1d599c/download?source=1)
 - Delivery: source-bundle; ZIP; 69543 bytes
 - Delivery SHA-256: 1ad192f2413602307aa5f7d582f324d719398742b4f7c781a5d904d659f084af
 

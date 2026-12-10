@@ -38,9 +38,9 @@ Use the manufacturer configuration named PowerPact L-Frame Molded Case Circuit B
 
 - Manufacturer drawing identity: PowerPact L-Frame Molded Case Circuit Breakers - PowerPact L-Frame Circuit Breaker 3P Long Terminal Shield ([source](https://www.se.com/us/en/download/document/MCADPD0004699_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004699_3D-CAD/))
-- Source document: MCADPD0004699\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004699_2D-front.dxf&p_Doc_Ref=MCADPD0004699_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004699\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004699_3D-simplified.stp&p_Doc_Ref=MCADPD0004699_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 139.7 × 109.1 × 98.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004699_3D-simplified.stp&p_Doc_Ref=MCADPD0004699_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004699\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-powerpact-l-frame-circuit-breaker-3p-lo-e1cf4102fa%3Ase-b5941e3c0e868ef9a5d2/download?source=1))
+- Source document: MCADPD0004699\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-powerpact-l-frame-circuit-breaker-3p-lo-e1cf4102fa%3Ase-308fc39a2b177ae585f8/download?source=1))
+- Source-model envelope: 139.7 × 109.1 × 98.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-powerpact-l-frame-circuit-breaker-3p-lo-e1cf4102fa%3Ase-308fc39a2b177ae585f8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004699_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004699_2D-front.dxf&p_Doc_Ref=MCADPD0004699_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-powerpact-l-frame-circuit-breaker-3p-lo-e1cf4102fa%3Ase-b5941e3c0e868ef9a5d2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-powerpact-l-frame-circuit-breaker-3p-lo-e1cf4102fa/se-b5941e3c0e868ef9a5d2)
 - Redistribution: unknown
 - Original SHA-256: a26dc0114348bc78d66ad03ef50a9e6c15a48b670b7eeb49b90c05089aa8f8a7
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004699_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004699_2D-front.dxf&p_Doc_Ref=MCADPD0004699_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-powerpact-l-frame-circuit-breaker-3p-lo-e1cf4102fa%3Ase-b5941e3c0e868ef9a5d2/download?source=1)
 - Delivery: original; DXF; 29481 bytes
 - Delivery SHA-256: a26dc0114348bc78d66ad03ef50a9e6c15a48b670b7eeb49b90c05089aa8f8a7
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004699_3D-simplified.stp&p_Doc_Ref=MCADPD0004699_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-powerpact-l-frame-circuit-breaker-3p-lo-e1cf4102fa%3Ase-308fc39a2b177ae585f8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-powerpact-l-frame-circuit-breaker-3p-lo-e1cf4102fa/se-308fc39a2b177ae585f8)
 - Redistribution: unknown
 - Original SHA-256: a235143dca7ec24398714bddb8ef3158820886c8301e1756fed1d79be6e6c0d2
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004699_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004699_3D-simplified.stp&p_Doc_Ref=MCADPD0004699_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-powerpact-l-frame-circuit-breaker-3p-lo-e1cf4102fa%3Ase-308fc39a2b177ae585f8/download?source=1)
 - Delivery: source-bundle; ZIP; 126961 bytes
 - Delivery SHA-256: 2f66be418f301dc29e9d373092401ae637d5cc0b9bf2ff6b24a840195858a444
 

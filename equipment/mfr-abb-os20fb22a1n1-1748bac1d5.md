@@ -39,8 +39,8 @@ SWITCH FUSE, OS20FB22A1N1, 1SCA108796R1001, OS20FB22A1N1-2, 1SCA108797R1001, OS2
 
 - Manufacturer configuration: SWITCH FUSE, OS20FB22A1N1, 1SCA108796R1001, OS20FB22A1N1-2, 1SCA108797R1001, OS20FB22A1N1.stp, stp-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS20FB22A1N1.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS20FB22A1N1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS20FB22A1N1.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS20FB22A1N1.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS20FB22A1N1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 140.7 × 97.2 × 104.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS20FB22A1N1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS20FB22A1N1.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os20fb22a1n1-1748bac1d5%3Aabb-520f187e4ff3db929675/download?source=1))
+- Source-model envelope: 140.7 × 97.2 × 104.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os20fb22a1n1-1748bac1d5%3Aabb-520f187e4ff3db929675/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS20FB22A1N1.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS20FB22A1N1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os20fb22a1n1-1748bac1d5%3Aabb-520f187e4ff3db929675/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os20fb22a1n1-1748bac1d5/abb-520f187e4ff3db929675)
 - Redistribution: unknown
 - Original SHA-256: 5d1143ab993328d12289dc256f3b1c72bbb457d61c18df2b53b21a78b184c25a
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS20FB22A1N1.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS20FB22A1N1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os20fb22a1n1-1748bac1d5%3Aabb-520f187e4ff3db929675/download?source=1)
 - Delivery: source-bundle; ZIP; 639675 bytes
 - Delivery SHA-256: 2c22347966cb7f2dbfe7037a07497287d7beff4497299d606dc799f5aba04734
 

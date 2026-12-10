@@ -38,9 +38,9 @@ Use the manufacturer configuration named Masterpact MTZ - Switch-disconnector Ma
 
 - Manufacturer drawing identity: Masterpact MTZ - Switch-disconnector Masterpact MTZ3 40 ...63HA - 4P drawout ([source](https://www.se.com/us/en/download/document/MCADPD0005141_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0005141_3D-CAD/))
-- Source document: MCADPD0005141\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005141_2D-front.dxf&p_Doc_Ref=MCADPD0005141_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005141\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005141_3D-simplified.stp&p_Doc_Ref=MCADPD0005141_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 951.9 × 301 × 300.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005141_3D-simplified.stp&p_Doc_Ref=MCADPD0005141_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005141\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-switch-disconnector-masterpact-mtz3-40-63ha-4p-drawout-050ab58550%3Ase-a637264321a9379cc633/download?source=1))
+- Source document: MCADPD0005141\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-switch-disconnector-masterpact-mtz3-40-63ha-4p-drawout-050ab58550%3Ase-9ab26cffc26cace14249/download?source=1))
+- Source-model envelope: 951.9 × 301 × 300.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-switch-disconnector-masterpact-mtz3-40-63ha-4p-drawout-050ab58550%3Ase-9ab26cffc26cace14249/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005141_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005141_2D-front.dxf&p_Doc_Ref=MCADPD0005141_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-switch-disconnector-masterpact-mtz3-40-63ha-4p-drawout-050ab58550%3Ase-a637264321a9379cc633/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-switch-disconnector-masterpact-mtz3-40-63ha-4p-drawout-050ab58550/se-a637264321a9379cc633)
 - Redistribution: unknown
 - Original SHA-256: 0ff05c9978294c2c1373b81ee2dd80b58a2ef07e59751904c1306616e89822cb
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005141_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005141_2D-front.dxf&p_Doc_Ref=MCADPD0005141_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-switch-disconnector-masterpact-mtz3-40-63ha-4p-drawout-050ab58550%3Ase-a637264321a9379cc633/download?source=1)
 - Delivery: original; DXF; 107180 bytes
 - Delivery SHA-256: 0ff05c9978294c2c1373b81ee2dd80b58a2ef07e59751904c1306616e89822cb
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005141_3D-simplified.stp&p_Doc_Ref=MCADPD0005141_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-switch-disconnector-masterpact-mtz3-40-63ha-4p-drawout-050ab58550%3Ase-9ab26cffc26cace14249/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-switch-disconnector-masterpact-mtz3-40-63ha-4p-drawout-050ab58550/se-9ab26cffc26cace14249)
 - Redistribution: unknown
 - Original SHA-256: 9848f5c08cc4b2853770e57de6d9b7422749ce0ac2bf2badc99020dd8becbefb
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005141_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005141_3D-simplified.stp&p_Doc_Ref=MCADPD0005141_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-switch-disconnector-masterpact-mtz3-40-63ha-4p-drawout-050ab58550%3Ase-9ab26cffc26cace14249/download?source=1)
 - Delivery: source-bundle; ZIP; 475953 bytes
 - Delivery SHA-256: 5819657a6f4d02b8af240ce208c41683badc37d1b9636464e03ebcc3ead7040b
 

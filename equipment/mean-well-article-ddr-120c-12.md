@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.meanwell.com/upload/pdf/DDR-120/DDR-120-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-ddr-120c-12%3Anative-7bcbb7bee4ec646e667fab7e-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-article-ddr-120c-12/native-7bcbb7bee4ec646e667fab7e-zip)
 - Redistribution: unknown
 - Original SHA-256: 7bcbb7bee4ec646e667fab7eecfbe8731f32acffce831f742e380f63919ce830
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MEAN WELL
 - [Hosting evidence](https://www.meanwell.eu/productPdf.aspx?i=857)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.meanwell.com/upload/pdf/DDR-120/DDR-120-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-ddr-120c-12%3Anative-7bcbb7bee4ec646e667fab7e-zip/download?source=1)
 - [Rights evidence](https://www.meanwell.eu/productPdf.aspx?i=857)
 - Delivery: original; ZIP; 414287 bytes
 - Delivery SHA-256: 7bcbb7bee4ec646e667fab7eecfbe8731f32acffce831f742e380f63919ce830

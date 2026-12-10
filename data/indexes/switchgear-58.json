@@ -617,6 +617,182 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1g500ehen",
       "recordPath": "equipment/schneider-electric-article-lc1g500ehen.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1g500ehen.json"
+    },
+    {
+      "id": "fuji-electric-article-sda514",
+      "name": "Phase Segregated Type SF6 Gas Insulated Switchgear Type SDA514 for 72.5 to 145 kV",
+      "manufacturer": "Fuji Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fuji-electric-article-sda514",
+      "recordPath": "equipment/fuji-electric-article-sda514.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fuji-electric-article-sda514.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-hg-va",
+      "name": "Mitsubishi 72 kV sealed composite-insulated switchgear (C-GIS) HG-VA",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-hg-va",
+      "recordPath": "equipment/mitsubishi-electric-article-hg-va.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-hg-va.json"
+    },
+    {
+      "id": "fuji-electric-article-sda524",
+      "name": "Phase Segregated Type SF6 Gas Insulated Switchgear Type SDA524 for 245 kV",
+      "manufacturer": "Fuji Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fuji-electric-article-sda524",
+      "recordPath": "equipment/fuji-electric-article-sda524.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fuji-electric-article-sda524.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-hg-vg",
+      "name": "HG-VG — 72kV Cubicle-type Gas Insulated Switchgear Type HG-VA/VG",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-hg-vg",
+      "recordPath": "equipment/mitsubishi-electric-article-hg-vg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-hg-vg.json"
+    },
+    {
+      "id": "schneider-electric-article-fbx0000m4",
+      "name": "FBX0000M4 — Secondary Gas Insulated Switchgear, FBX, metering functional unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-fbx0000m4",
+      "recordPath": "equipment/schneider-electric-article-fbx0000m4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-fbx0000m4.json"
+    },
+    {
+      "id": "fuji-electric-article-sdf",
+      "name": "Three Phase Encapsulated Type Gas Insulated Switchgear Type SDF for 170 kV",
+      "manufacturer": "Fuji Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fuji-electric-article-sdf",
+      "recordPath": "equipment/fuji-electric-article-sdf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fuji-electric-article-sdf.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-type-hs-x",
+      "name": "12/24kV Cubicle-type Gas Insulated Switchgear Type HS-X",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-type-hs-x",
+      "recordPath": "equipment/mitsubishi-electric-article-type-hs-x.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-type-hs-x.json"
+    },
+    {
+      "id": "schneider-electric-article-fbx2cc1322b20woc1i",
+      "name": "FBX2CC1322B20WOC1I — Gas insulated switchgear, FBX, 1 Circuit breaker, 1 riser, 2 functions, RT2 for PSS application, indoor and non extensible",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-fbx2cc1322b20woc1i",
+      "recordPath": "equipment/schneider-electric-article-fbx2cc1322b20woc1i.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-fbx2cc1322b20woc1i.json"
+    },
+    {
+      "id": "fuji-electric-article-sdh714",
+      "name": "SDH714 — Fuji Electric gas-insulated switchgear",
+      "manufacturer": "Fuji Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fuji-electric-article-sdh714",
+      "recordPath": "equipment/fuji-electric-article-sdh714.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fuji-electric-article-sdh714.json"
+    },
+    {
+      "id": "schneider-electric-article-fbx2cc4112a21wcagi",
+      "name": "FBX2CC4112A21WCAGI — Schneider Electric gas-insulated ring main unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-fbx2cc4112a21wcagi",
+      "recordPath": "equipment/schneider-electric-article-fbx2cc4112a21wcagi.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-fbx2cc4112a21wcagi.json"
+    },
+    {
+      "id": "schneider-electric-article-fbx2dc0512a21woc1o",
+      "name": "FBX2DC0512A21WOC1O — Schneider Electric gas-insulated ring main unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-fbx2dc0512a21woc1o",
+      "recordPath": "equipment/schneider-electric-article-fbx2dc0512a21woc1o.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-fbx2dc0512a21woc1o.json"
+    },
+    {
+      "id": "schneider-electric-article-fbx2rc0112a21wcc3o",
+      "name": "FBX2RC0112A21WCC3O — Schneider Electric gas-insulated ring main unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-fbx2rc0112a21wcc3o",
+      "recordPath": "equipment/schneider-electric-article-fbx2rc0112a21wcc3o.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-fbx2rc0112a21wcc3o.json"
+    },
+    {
+      "id": "schneider-electric-article-fbx3cc4012a21wcagi",
+      "name": "FBX3CC4012A21WCAGI — Gas insulated switchgear, FBX, CT2T2 functions, motorized with or without FPI, 11kV, indoor PSS application, CT ratio 30/75/150/1A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-fbx3cc4012a21wcagi",
+      "recordPath": "equipment/schneider-electric-article-fbx3cc4012a21wcagi.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-fbx3cc4012a21wcagi.json"
+    },
+    {
+      "id": "schneider-electric-article-fbx4nc0412a21woc1o",
+      "name": "FBX4NC0412A21WOC1O — Circuit breaker, FBX, gas insulated switchgear, CT2CT2 for 990KVA, outdoor and not extensible",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-fbx4nc0412a21woc1o",
+      "recordPath": "equipment/schneider-electric-article-fbx4nc0412a21woc1o.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-fbx4nc0412a21woc1o.json"
+    },
+    {
+      "id": "schneider-electric-article-fbx4nc0412a21woc2o",
+      "name": "FBX4NC0412A21WOC2O — Circuit breaker, FBX, gas insulated switchgear, CT2CT2 for 1500KVA, outdoor and non extensible",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-fbx4nc0412a21woc2o",
+      "recordPath": "equipment/schneider-electric-article-fbx4nc0412a21woc2o.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-fbx4nc0412a21woc2o.json"
+    },
+    {
+      "id": "schneider-electric-article-msgfb005",
+      "name": "MSGFB005 — Gas insulated ring main unit, FBX, up to 24kV, 20/21kA 3s, indoor, IEC 62271-200 IEC 62271-1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-msgfb005",
+      "recordPath": "equipment/schneider-electric-article-msgfb005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-msgfb005.json"
     }
   ]
 }

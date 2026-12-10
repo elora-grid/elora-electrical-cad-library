@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/drucktaste_flach.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22s-dl-r%3Anative-d078a31c85acc3506f45f65d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22s-dl-r/native-d078a31c85acc3506f45f65d-step)
 - Redistribution: unknown
 - Original SHA-256: d078a31c85acc3506f45f65d6bc294ea8e32da96c181108e81a8e52aa88be411
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/pl/pl-pl/skuPage.216926.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/drucktaste_flach.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22s-dl-r%3Anative-d078a31c85acc3506f45f65d-step/download?source=1)
 - [Rights evidence](https://www.eaton.com/pl/pl-pl/skuPage.216926.html)
 - Delivery: original; STEP; 120020 bytes
 - Delivery SHA-256: d078a31c85acc3506f45f65d6bc294ea8e32da96c181108e81a8e52aa88be411
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22s-dl-r%3Anative-909b4ff545ca9df3ffde0f8e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22s-dl-r/native-909b4ff545ca9df3ffde0f8e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 909b4ff545ca9df3ffde0f8eb97c3a1ca24891b2753e966c9df371ad6bb7c618
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/pl/pl-pl/skuPage.216926.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22s-dl-r%3Anative-909b4ff545ca9df3ffde0f8e-dwg/download?source=1)
 - [Rights evidence](https://www.eaton.com/pl/pl-pl/skuPage.216926.html)
 - Delivery: original; DWG; 504723 bytes
 - Delivery SHA-256: 909b4ff545ca9df3ffde0f8eb97c3a1ca24891b2753e966c9df371ad6bb7c618
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216926.edz)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22s-dl-r%3Anative-820e66bc71d1ad0fe4671c8b-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22s-dl-r/native-820e66bc71d1ad0fe4671c8b-edz)
 - Redistribution: unknown
 - Original SHA-256: 820e66bc71d1ad0fe4671c8b2f9089a573eeb530c2635902376694a2b263003c
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/pl/pl-pl/skuPage.216926.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216926.edz)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22s-dl-r%3Anative-820e66bc71d1ad0fe4671c8b-edz/download?source=1)
 - [Rights evidence](https://www.eaton.com/pl/pl-pl/skuPage.216926.html)
 - Delivery: original; EDZ; 96567 bytes
 - Delivery SHA-256: 820e66bc71d1ad0fe4671c8b2f9089a573eeb530c2635902376694a2b263003c

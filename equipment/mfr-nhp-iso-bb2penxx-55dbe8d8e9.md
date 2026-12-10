@@ -35,7 +35,7 @@ Use the manufacturer configuration named BB2PENxx.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BB2PENxx ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 100.5 × 101.4 × 196 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB2PENxx-3D-CAD-Block.step))
+- Source-model envelope: 100.5 × 101.4 × 196 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb2penxx-55dbe8d8e9%3Anhp-201832/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB2PENxx-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb2penxx-55dbe8d8e9%3Anhp-201803/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-bb2penxx-55dbe8d8e9/nhp-201803)
 - Redistribution: unknown
 - Original SHA-256: 67ce20b72a472dea9ff097461103fb3d5c7a7e91dc3bcf7bea374149934035a3
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:54:38.847280+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB2PENxx-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb2penxx-55dbe8d8e9%3Anhp-201803/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB2PENxx-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb2penxx-55dbe8d8e9%3Anhp-201803/download?source=1)
 - Delivery: original; DWG; 473415 bytes
 - Delivery SHA-256: 67ce20b72a472dea9ff097461103fb3d5c7a7e91dc3bcf7bea374149934035a3
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-BB2PENxx-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB2PENxx-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb2penxx-55dbe8d8e9%3Anhp-201803/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 67ce20b72a472dea9ff097461103fb3d5c7a7e91dc3bcf7bea374149934035a3
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:54:38.847280+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB2PENxx-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb2penxx-55dbe8d8e9%3Anhp-201803/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB2PENxx-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb2penxx-55dbe8d8e9%3Anhp-201803/download?source=1)
 - Delivery: converted; DXF; 1771274 bytes
 - Delivery SHA-256: 6ec4ba4c8cb3a45ca1acfe00ab619fece159ee0d0a5bc2e7c0de408aa7cf26ac
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB2PENxx-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb2penxx-55dbe8d8e9%3Anhp-201832/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-bb2penxx-55dbe8d8e9/nhp-201832)
 - Redistribution: unknown
 - Original SHA-256: a9f3cf35f135a8e43474889a340417fcf0e7dae268e29f6830866d635c847981
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:23:21.334943+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB2PENxx-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb2penxx-55dbe8d8e9%3Anhp-201832/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-BB2PENxx-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-bb2penxx-55dbe8d8e9%3Anhp-201832/download?source=1)
 - Delivery: original; STEP; 2556204 bytes
 - Delivery SHA-256: a9f3cf35f135a8e43474889a340417fcf0e7dae268e29f6830866d635c847981
 

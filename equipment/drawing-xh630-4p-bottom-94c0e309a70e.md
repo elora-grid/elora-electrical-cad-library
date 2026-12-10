@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH630-4p-bottom.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh630-4p-bottom-94c0e309a70e%3Acad-xh630-4p-bottom-dwg-b909acd84b5eb0/download?source=1)
 - Archive member: Tembreak 1/MCCB/XH630-4p-bottom.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh630-4p-bottom-94c0e309a70e/cad-xh630-4p-bottom-dwg-b909acd84b5eb0)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH630-4p-front.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh630-4p-bottom-94c0e309a70e%3Acad-xh630-4p-bottom-dwg-b909acd84b5eb0/download?source=1)
 - Archive member: Tembreak 1/MCCB/XH630-4p-front.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh630-4p-bottom-94c0e309a70e/cad-xh630-4p-front-dwg-29ffb9536c0e3a)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH630-4p-top.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh630-4p-bottom-94c0e309a70e%3Acad-xh630-4p-bottom-dwg-b909acd84b5eb0/download?source=1)
 - Archive member: Tembreak 1/MCCB/XH630-4p-top.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh630-4p-bottom-94c0e309a70e/cad-xh630-4p-top-dwg-8053104e135e23)
 - Redistribution: unknown

@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_ZR\_8.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-zr-8-8c4f22b72d24%3Areviewed-7cf236d0176e80a9f9fa/download?source=1)
 - Archive member: Mi\_Zwischenrahmen.zip!/Mi\_Zwischenrahmen/Mi\_ZR\_8.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_ZR\_8.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Zwischenrahmen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-zr-8-8c4f22b72d24%3Areviewed-3ecc582e6681b459b997/download?source=1)
 - Archive member: Mi\_Zwischenrahmen/Mi\_ZR\_8.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

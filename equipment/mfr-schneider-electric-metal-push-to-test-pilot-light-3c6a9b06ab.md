@@ -36,9 +36,9 @@ Use the manufacturer configuration named Metal Push to test pilot light.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Metal Push to test pilot light ([source](https://www.se.com/us/en/download/document/MCADID0002135_3D-CAD/))
-- Source document: MCADID0002135\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002135_2D-front.dxf&p_Doc_Ref=MCADID0002135_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002135\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002135_3D-simplified.stp&p_Doc_Ref=MCADID0002135_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 54 × 67.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002135_3D-simplified.stp&p_Doc_Ref=MCADID0002135_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002135\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-push-to-test-pilot-light-3c6a9b06ab%3Ase-8ccaf4d29dd52bb46b77/download?source=1))
+- Source document: MCADID0002135\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-push-to-test-pilot-light-3c6a9b06ab%3Ase-f3b58f7b75f2e20334c1/download?source=1))
+- Source-model envelope: 29.9 × 54 × 67.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-push-to-test-pilot-light-3c6a9b06ab%3Ase-f3b58f7b75f2e20334c1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002135_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002135_2D-front.dxf&p_Doc_Ref=MCADID0002135_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-push-to-test-pilot-light-3c6a9b06ab%3Ase-8ccaf4d29dd52bb46b77/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-metal-push-to-test-pilot-light-3c6a9b06ab/se-8ccaf4d29dd52bb46b77)
 - Redistribution: unknown
 - Original SHA-256: 70b23ba760f64a1d61ce5b5be2f28257e47c0502af1f307ed1a60459e41016d2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002135_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002135_2D-front.dxf&p_Doc_Ref=MCADID0002135_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-push-to-test-pilot-light-3c6a9b06ab%3Ase-8ccaf4d29dd52bb46b77/download?source=1)
 - Delivery: original; DXF; 54834 bytes
 - Delivery SHA-256: 70b23ba760f64a1d61ce5b5be2f28257e47c0502af1f307ed1a60459e41016d2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002135_3D-simplified.stp&p_Doc_Ref=MCADID0002135_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-push-to-test-pilot-light-3c6a9b06ab%3Ase-f3b58f7b75f2e20334c1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-metal-push-to-test-pilot-light-3c6a9b06ab/se-f3b58f7b75f2e20334c1)
 - Redistribution: unknown
 - Original SHA-256: a88c813704e3e3eaac950d30f831e7d10925c35a9013c12f9f65e2560a41ff7a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002135_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002135_3D-simplified.stp&p_Doc_Ref=MCADID0002135_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-push-to-test-pilot-light-3c6a9b06ab%3Ase-f3b58f7b75f2e20334c1/download?source=1)
 - Delivery: source-bundle; ZIP; 112392 bytes
 - Delivery SHA-256: 3b45c9a5825edd1a31b4953cb11200213965a5a3dd84ad28be57cd6e0e7e6427
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P250-3P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p250-3p-8176a358ed%3Anative-4bd69a511677d0de9a78725f-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-mccb-tbpro-p250-3p-8176a358ed/native-4bd69a511677d0de9a78725f-dwg)
 - Redistribution: unknown
 - Original SHA-256: 4bd69a511677d0de9a78725f07c91f36cf8bcb85ce49e9345e5bd5c975fc39ef
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Terasaki
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P250-3P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p250-3p-8176a358ed%3Anative-4bd69a511677d0de9a78725f-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P250-3P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p250-3p-8176a358ed%3Anative-4bd69a511677d0de9a78725f-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 226617 bytes
 - Delivery SHA-256: f827449167d388cf90fca073f85a47a6806ce58b161203e7433af7fa4dcb9014
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P250-3P-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p250-3p-8176a358ed%3Anative-f84f1b888f6cf9b9f9b86aa2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-mccb-tbpro-p250-3p-8176a358ed/native-f84f1b888f6cf9b9f9b86aa2-step)
 - Redistribution: unknown
 - Original SHA-256: f84f1b888f6cf9b9f9b86aa2d398fbdf98447f7f2e1daab85be5c7aecaa01b20
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Terasaki
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P250-3P-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p250-3p-8176a358ed%3Anative-f84f1b888f6cf9b9f9b86aa2-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10040/Terasaki-MCCB-TBPRO-P250-3P-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p250-3p-8176a358ed%3Anative-f84f1b888f6cf9b9f9b86aa2-step/download?source=1)
 - Delivery: source-bundle; ZIP; 12845721 bytes
 - Delivery SHA-256: aa99a7edb6bb9b7c3f3954494d9bfdb2da5b55d19b4d1eee85e6c34b50b9407e
 

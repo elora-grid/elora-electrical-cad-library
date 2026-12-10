@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002309A1120
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1120&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-3-f-w-flange-ef9899f7e2%3A3c973b6defacd411bf7a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e1-3-f-w-flange-ef9899f7e2/3c973b6defacd411bf7a)
 - Redistribution: unknown
 - Original SHA-256: 3c973b6defacd411bf7ade1f95eb1e72afb31f5f4104fb475ca29c83fdf87195
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:54:14Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1120&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-3-f-w-flange-ef9899f7e2%3A3c973b6defacd411bf7a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1120&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-3-f-w-flange-ef9899f7e2%3A3c973b6defacd411bf7a/download?source=1)
 - Delivery: original; PDF; 4634028 bytes
 - Delivery SHA-256: 3c973b6defacd411bf7ade1f95eb1e72afb31f5f4104fb475ca29c83fdf87195
 

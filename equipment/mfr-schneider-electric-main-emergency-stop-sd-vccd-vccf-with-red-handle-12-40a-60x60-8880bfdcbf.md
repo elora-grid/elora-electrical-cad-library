@@ -37,9 +37,9 @@ Use the manufacturer configuration named Main - Emergency stop SD VCCD-VCCF with
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Main - Emergency stop SD VCCD-VCCF with red handle.12-40A. 60x60 ([source](https://www.se.com/us/en/download/document/LC1N2501F7N_3D-CAD/))
-- Source document: MCADPP0003373\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003373_2D-front.dxf&p_Doc_Ref=MCADPP0003373_3D-CAD&p_enDocType=CAD))
-- Source document: LC1N2501F7N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1N2501F7N_3D-simplified.stp&p_Doc_Ref=LC1N2501F7N_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 74.7 × 85.2 mm ([source](https://download.se.com/files?p_File_Name=LC1N2501F7N_3D-simplified.stp&p_Doc_Ref=LC1N2501F7N_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003373\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-sd-vccd-vccf-with-red-handle-12-40a-60x60-8880bfdcbf%3Ase-f13faa2a9f9e9ffce043/download?source=1))
+- Source document: LC1N2501F7N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-sd-vccd-vccf-with-red-handle-12-40a-60x60-8880bfdcbf%3Ase-2afa3da71985ebc8ebfa/download?source=1))
+- Source-model envelope: 45 × 74.7 × 85.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-sd-vccd-vccf-with-red-handle-12-40a-60x60-8880bfdcbf%3Ase-2afa3da71985ebc8ebfa/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1N2501F7N_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003373_2D-front.dxf&p_Doc_Ref=MCADPP0003373_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-sd-vccd-vccf-with-red-handle-12-40a-60x60-8880bfdcbf%3Ase-f13faa2a9f9e9ffce043/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-emergency-stop-sd-vccd-vccf-with-red-handle-12-40a-60x60-8880bfdcbf/se-f13faa2a9f9e9ffce043)
 - Redistribution: unknown
 - Original SHA-256: 8f2dc9596fdb3e895bd3e3e4ccc9434875dfd7a67de1a01bf18d913b89da37b3
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003373_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003373_2D-front.dxf&p_Doc_Ref=MCADPP0003373_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-sd-vccd-vccf-with-red-handle-12-40a-60x60-8880bfdcbf%3Ase-f13faa2a9f9e9ffce043/download?source=1)
 - Delivery: source-bundle; ZIP; 22672 bytes
 - Delivery SHA-256: 7e94141edf085cd10febb1b6f54d0371116c3e20597b79c7571a47acd34cc498
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1N2501F7N_3D-simplified.stp&p_Doc_Ref=LC1N2501F7N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-sd-vccd-vccf-with-red-handle-12-40a-60x60-8880bfdcbf%3Ase-2afa3da71985ebc8ebfa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-emergency-stop-sd-vccd-vccf-with-red-handle-12-40a-60x60-8880bfdcbf/se-2afa3da71985ebc8ebfa)
 - Redistribution: unknown
 - Original SHA-256: 77c5b5b376542e91dac4e5276e2de043752f5ea93e95d1be0728056c42a35bbf
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1N2501F7N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1N2501F7N_3D-simplified.stp&p_Doc_Ref=LC1N2501F7N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-emergency-stop-sd-vccd-vccf-with-red-handle-12-40a-60x60-8880bfdcbf%3Ase-2afa3da71985ebc8ebfa/download?source=1)
 - Delivery: source-bundle; ZIP; 775337 bytes
 - Delivery SHA-256: 45709024065430245d601bac7e07a1fdaf6afbee1b47dc0b016922269c36b67e
 

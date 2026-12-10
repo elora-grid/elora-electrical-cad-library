@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted Ø30.5 illum pushbutton w
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted Ø30.5 illum pushbutton with LED AC 1NO 1NC screw ([source](https://www.se.com/us/en/download/document/MCADID0002156_3D-CAD/))
-- Source document: MCADID0002156\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002156_2D-front.dxf&p_Doc_Ref=MCADID0002156_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002156\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002156_3D-simplified.stp&p_Doc_Ref=MCADID0002156_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.4 × 77.5 × 53.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002156_3D-simplified.stp&p_Doc_Ref=MCADID0002156_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002156\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-30-5-illum-pushbutton-with-led-ac-1no-1nc-screw-2bdaa7db80%3Ase-7805a8e27fb1d329c197/download?source=1))
+- Source document: MCADID0002156\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-30-5-illum-pushbutton-with-led-ac-1no-1nc-screw-2bdaa7db80%3Ase-b9e9a2563feb362314c3/download?source=1))
+- Source-model envelope: 36.4 × 77.5 × 53.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-30-5-illum-pushbutton-with-led-ac-1no-1nc-screw-2bdaa7db80%3Ase-b9e9a2563feb362314c3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002156_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002156_2D-front.dxf&p_Doc_Ref=MCADID0002156_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-30-5-illum-pushbutton-with-led-ac-1no-1nc-screw-2bdaa7db80%3Ase-7805a8e27fb1d329c197/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-30-5-illum-pushbutton-with-led-ac-1no-1nc-screw-2bdaa7db80/se-7805a8e27fb1d329c197)
 - Redistribution: unknown
 - Original SHA-256: 7e004e863d7d12b255ac55292578c1b4150b5d7daee44753ec41da7f06c7d673
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002156_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002156_2D-front.dxf&p_Doc_Ref=MCADID0002156_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-30-5-illum-pushbutton-with-led-ac-1no-1nc-screw-2bdaa7db80%3Ase-7805a8e27fb1d329c197/download?source=1)
 - Delivery: source-bundle; ZIP; 25605 bytes
 - Delivery SHA-256: 1a2aeeb88bff707ebc6a5e57d86c80a3b73b683d5936675b745ce4a8aec54ba0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002156_3D-simplified.stp&p_Doc_Ref=MCADID0002156_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-30-5-illum-pushbutton-with-led-ac-1no-1nc-screw-2bdaa7db80%3Ase-b9e9a2563feb362314c3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-30-5-illum-pushbutton-with-led-ac-1no-1nc-screw-2bdaa7db80/se-b9e9a2563feb362314c3)
 - Redistribution: unknown
 - Original SHA-256: de8b2071a821560a81de51c03cc7182adf8634de0727411364bfed9b10a10b30
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002156_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002156_3D-simplified.stp&p_Doc_Ref=MCADID0002156_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-30-5-illum-pushbutton-with-led-ac-1no-1nc-screw-2bdaa7db80%3Ase-b9e9a2563feb362314c3/download?source=1)
 - Delivery: source-bundle; ZIP; 531099 bytes
 - Delivery SHA-256: e3f35aa95531996ff44f441fd8fa574dedb2d892802ec0e78aa644b6c3bb5901
 

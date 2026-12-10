@@ -38,9 +38,9 @@ Use the manufacturer configuration named Lug connectors for TeSys GV4/BV4 3P.
 
 - Manufacturer drawing identity: Lug connectors for TeSys GV4/BV4 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004038_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004038_3D-CAD/))
-- Source document: MCADPD0004038\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004038_2D-front.dxf&p_Doc_Ref=MCADPD0004038_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004038\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004038_3D-simplified.stp&p_Doc_Ref=MCADPD0004038_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 81 × 27 × 67.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004038_3D-simplified.stp&p_Doc_Ref=MCADPD0004038_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004038\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lug-connectors-for-tesys-gv4-bv4-3p-51448983fe%3Ase-35024cbc07d64e7c6664/download?source=1))
+- Source document: MCADPD0004038\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lug-connectors-for-tesys-gv4-bv4-3p-51448983fe%3Ase-d05d97d819f61846548b/download?source=1))
+- Source-model envelope: 81 × 27 × 67.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lug-connectors-for-tesys-gv4-bv4-3p-51448983fe%3Ase-d05d97d819f61846548b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004038_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004038_2D-front.dxf&p_Doc_Ref=MCADPD0004038_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lug-connectors-for-tesys-gv4-bv4-3p-51448983fe%3Ase-35024cbc07d64e7c6664/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lug-connectors-for-tesys-gv4-bv4-3p-51448983fe/se-35024cbc07d64e7c6664)
 - Redistribution: unknown
 - Original SHA-256: 077e4050674bbcf667afc73bc8d94d00acde310c378e1da5c602d8ff29c841e4
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004038_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004038_2D-front.dxf&p_Doc_Ref=MCADPD0004038_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lug-connectors-for-tesys-gv4-bv4-3p-51448983fe%3Ase-35024cbc07d64e7c6664/download?source=1)
 - Delivery: source-bundle; ZIP; 20540 bytes
 - Delivery SHA-256: 0597318f56ee1fa3cf212d066b9e6c37aac77092528bb0c301b47c755836786b
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004038_3D-simplified.stp&p_Doc_Ref=MCADPD0004038_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lug-connectors-for-tesys-gv4-bv4-3p-51448983fe%3Ase-d05d97d819f61846548b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lug-connectors-for-tesys-gv4-bv4-3p-51448983fe/se-d05d97d819f61846548b)
 - Redistribution: unknown
 - Original SHA-256: 90dd10aa14683b3d5166c5997817831e7a6c2d10c2f46382a169668b44b9454b
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004038_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004038_3D-simplified.stp&p_Doc_Ref=MCADPD0004038_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lug-connectors-for-tesys-gv4-bv4-3p-51448983fe%3Ase-d05d97d819f61846548b/download?source=1)
 - Delivery: source-bundle; ZIP; 222371 bytes
 - Delivery SHA-256: 5521ffa6a5bf388e8a9060ef5aff0ccd507c969338870cc7800c7706159f0967
 

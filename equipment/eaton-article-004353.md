@@ -2,7 +2,7 @@
 
 Eaton T3-6-15898/Z — Reversing star-delta switch, 32 A, rear mounting, 6 contact units, Contacts: 11, 60 °, maintained, 0 (Off) position, D-Y-0-Y-D, Design no. 15898. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-004353) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-004353.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-004353.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-004353) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-004353.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-004353.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-004353)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 004353 ([source](https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad_files_001.zip))
-- Manufacturer type: T3-6-15898/Z ([source](https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad_files_001.zip))
+- Manufacturer reference: 004353 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-004353))
+- Manufacturer type: T3-6-15898/Z ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-004353))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-004353))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t3\_z\_6.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-004353)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_z_6.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-004353%3Anative-f01fdcc6f99b74a90d1d05d8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-004353/native-f01fdcc6f99b74a90d1d05d8-step)
 - Redistribution: unknown
 - Original SHA-256: f01fdcc6f99b74a90d1d05d88822abbe7a27d381767830bb2453091a19477c08
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_z_6.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-004353%3Anative-f01fdcc6f99b74a90d1d05d8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_z_6.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-004353%3Anative-f01fdcc6f99b74a90d1d05d8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 543791 bytes
 - Delivery SHA-256: f59423ad4dd2f9b09728855daea444bbfec2341cf4fcd4451d263947c2e19a67
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t3-z-6.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-004353%3Anative-c770a4dd02cab9747e2c8732-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-004353/native-c770a4dd02cab9747e2c8732-dwg)
 - Redistribution: unknown
 - Original SHA-256: c770a4dd02cab9747e2c87325ac8a72e0de400eef27a098c3ed4ab411aa07678
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t3-z-6.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-004353%3Anative-c770a4dd02cab9747e2c8732-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t3-z-6.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-004353%3Anative-c770a4dd02cab9747e2c8732-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 143522 bytes
 - Delivery SHA-256: 59e61128eefbc1ebc49ea2002fbb8af2bf3abdf5892fe3d8a9f22f39cedddfb9
 

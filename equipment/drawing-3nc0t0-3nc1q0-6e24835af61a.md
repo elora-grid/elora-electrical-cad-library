@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains 3NC0T0, 3NC1Q0.STEP; download the original archive and locate the named member.
-- [Official source](https://americas.fujielectric.com/files/3NC0T0%2C%203NC1Q0.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-3nc0t0-3nc1q0-6e24835af61a%3Acad-3nc0t0-3nc1q0-step-f9d8c074ebf106/download?source=1)
 - Archive member: 3NC0T0, 3NC1Q0.STEP
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spring terminal, 2 Levels, Ground, 4pts
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spring terminal, 2 Levels, Ground, 4pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010524_3D-CAD/))
-- Source document: MCADPE0010524\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010524_2D-front.dxf&p_Doc_Ref=MCADPE0010524_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010524\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010524_3D-simplified.stp&p_Doc_Ref=MCADPE0010524_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.2 × 78 × 53 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010524_3D-simplified.stp&p_Doc_Ref=MCADPE0010524_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010524\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-ground-4pts-2-5mm-3d0bf058b3%3Ase-f0784ad0ba8e260958d3/download?source=1))
+- Source document: MCADPE0010524\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-ground-4pts-2-5mm-3d0bf058b3%3Ase-93eb025f2785cc75c446/download?source=1))
+- Source-model envelope: 5.2 × 78 × 53 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-ground-4pts-2-5mm-3d0bf058b3%3Ase-93eb025f2785cc75c446/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010524_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010524_2D-front.dxf&p_Doc_Ref=MCADPE0010524_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-ground-4pts-2-5mm-3d0bf058b3%3Ase-f0784ad0ba8e260958d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-2-levels-ground-4pts-2-5mm-3d0bf058b3/se-f0784ad0ba8e260958d3)
 - Redistribution: unknown
 - Original SHA-256: f519e8994f5c043e544fea8f0267cc3d6d2f09394c9f6d818a119a542f73e98b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010524_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010524_2D-front.dxf&p_Doc_Ref=MCADPE0010524_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-ground-4pts-2-5mm-3d0bf058b3%3Ase-f0784ad0ba8e260958d3/download?source=1)
 - Delivery: original; DXF; 45854 bytes
 - Delivery SHA-256: f519e8994f5c043e544fea8f0267cc3d6d2f09394c9f6d818a119a542f73e98b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010524_3D-simplified.stp&p_Doc_Ref=MCADPE0010524_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-ground-4pts-2-5mm-3d0bf058b3%3Ase-93eb025f2785cc75c446/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-2-levels-ground-4pts-2-5mm-3d0bf058b3/se-93eb025f2785cc75c446)
 - Redistribution: unknown
 - Original SHA-256: 3f462f213b7bbd5354aa533de347dfb758f1e407535b11e0701ff47c0ed18be7
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010524_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010524_3D-simplified.stp&p_Doc_Ref=MCADPE0010524_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-ground-4pts-2-5mm-3d0bf058b3%3Ase-93eb025f2785cc75c446/download?source=1)
 - Delivery: source-bundle; ZIP; 63907 bytes
 - Delivery SHA-256: de6b0264941e5a86440d0ddff906130ff8c8657eaeebaa9dbec4b1601be3499e
 

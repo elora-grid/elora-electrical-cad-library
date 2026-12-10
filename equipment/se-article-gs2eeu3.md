@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=PWCTR-LP67-0023.dxf&p_Doc_Ref=PWCTR-LP67-0023)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-gs2eeu3%3Anative-9df9d1dd3edce53e3a632b5a-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9df9d1dd3edce53e3a632b5a84db278df31a3c0118bfb7391168ba8cd6518fc3
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=PWCTR-LP67-0023.dxf&p_Doc_Ref=PWCTR-LP67-0023)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-gs2eeu3%3Anative-9df9d1dd3edce53e3a632b5a-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

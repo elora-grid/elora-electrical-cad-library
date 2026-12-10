@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XE225NS-3P-BBAR-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xe225ns-3p-bbar-bottom-0100faa2dc89%3Acad-xe225ns-3p-bbar-bottom-dwg-7fd427a7fd26c4/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XE225NS-3P-BBAR-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xe225ns-3p-bbar-bottom-0100faa2dc89/cad-xe225ns-3p-bbar-bottom-dwg-7fd427a7fd26c4)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XE225NS-3P-BBAR-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xe225ns-3p-bbar-bottom-0100faa2dc89%3Acad-xe225ns-3p-bbar-bottom-dwg-7fd427a7fd26c4/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XE225NS-3P-BBAR-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xe225ns-3p-bbar-bottom-0100faa2dc89/cad-xe225ns-3p-bbar-front-dwg-3378b24254a93d)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XE225NS-3P-BBAR-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xe225ns-3p-bbar-bottom-0100faa2dc89%3Acad-xe225ns-3p-bbar-bottom-dwg-7fd427a7fd26c4/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XE225NS-3P-BBAR-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xe225ns-3p-bbar-bottom-0100faa2dc89/cad-xe225ns-3p-bbar-top-dwg-b471f57cffcf9c)
 - Redistribution: unknown

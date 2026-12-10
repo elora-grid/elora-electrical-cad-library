@@ -39,8 +39,8 @@ OS1200L22, OS1200L22P, igs-file
 
 - Manufacturer configuration: OS1200L22, OS1200L22P, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS1200L22 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS1200\_L22.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 426 × 295.2 × 541.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS1200\_L22.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l22-6ff16a36e7%3Aabb-a5dda6c47865e2ab8622/download?source=1))
+- Source-model envelope: 426 × 295.2 × 541.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l22-6ff16a36e7%3Aabb-a5dda6c47865e2ab8622/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l22-6ff16a36e7%3Aabb-a5dda6c47865e2ab8622/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os1200l22-6ff16a36e7/abb-a5dda6c47865e2ab8622)
 - Redistribution: unknown
 - Original SHA-256: f4830b2a0cb7a2226849d511f60ba533919ed31a82c3c0c9196d613f4d395952
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l22-6ff16a36e7%3Aabb-a5dda6c47865e2ab8622/download?source=1)
 - Delivery: source-bundle; ZIP; 204866 bytes
 - Delivery SHA-256: 0c02a34a96cee016e2985b73207006e30531b63c3ae093e3a5029cdb046d7f32
 

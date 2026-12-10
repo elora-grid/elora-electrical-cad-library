@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/CT\_ext/emonPi\_v2.0.0\_CT\_ext.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/CT_ext/emonPi_v2.0.0_CT_ext.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-76bdf63de320/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-76bdf63de320)
 - Redistribution: permitted
 - Original SHA-256: beab4035207717acfbabf669947ceb8a9883d23d8dbbfcd95619716015d0888c
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: hardware/CT\_ext/emonPi\_v2.0.0\_CT\_ext.sch
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/CT_ext/emonPi_v2.0.0_CT_ext.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-38b5b95e97d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-38b5b95e97d9)
 - Redistribution: permitted
 - Original SHA-256: 96f08985b681b855c74d0a87bec345868045951d60a06590be10e5dde8797560
@@ -138,7 +138,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/fascias/rev1/fascias\_v2.0.0.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/fascias/rev1/fascias_v2.0.0.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-f132d8a7628b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-f132d8a7628b)
 - Redistribution: permitted
 - Original SHA-256: 2d05220e69f94e8cb7f7f2f175b0719943ec2bdcdb71093acc281fc29a77d21e
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/fascias/rev1/fascias\_v2.0.1.zig1.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/fascias/rev1/fascias_v2.0.1.zig1.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-8eb3e71ff40b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-8eb3e71ff40b)
 - Redistribution: permitted
 - Original SHA-256: 2987dac972fd1e14fc78b2a688b6a070bfb656b42186f4fe34199bc6e2cf4c1d
@@ -178,7 +178,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/fascias/rev1/fascias\_v2.1.0.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/fascias/rev1/fascias_v2.1.0.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-bce111eda100/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-bce111eda100)
 - Redistribution: permitted
 - Original SHA-256: a0f24227141640c1c69cf823e65831d0eaf2607bbcff26a976cec4af936b30ea
@@ -198,7 +198,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/fascias/rev1/fascias\_v2.1.0\_dxf\_prepare\_r2.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/fascias/rev1/fascias_v2.1.0_dxf_prepare_r2.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-55913daac666/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-55913daac666)
 - Redistribution: permitted
 - Original SHA-256: 93c0cb6145310df84c842e415ec48aa10fe1c0f0df9e610d1a21a04ca73baf89
@@ -218,7 +218,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/fascias/rev2/back.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/fascias/rev2/back.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-caeb77ed7959/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-caeb77ed7959)
 - Redistribution: permitted
 - Original SHA-256: c130b2b1f84058e9786b847d616286039d6f73e1c4ebb4007e36f0573c0f6473
@@ -238,7 +238,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/fascias/rev2/bottom.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/fascias/rev2/bottom.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-52e39cb36670/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-52e39cb36670)
 - Redistribution: permitted
 - Original SHA-256: 8e6313045c0a09d7aa36746962f652a82cceef8083355bce50b18958a49d52c0
@@ -258,7 +258,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/fascias/rev2/frontA.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/fascias/rev2/frontA.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-7ee045812d27/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-7ee045812d27)
 - Redistribution: permitted
 - Original SHA-256: 0d59aef02573d28ba60fffc763b5a83f5d1197ada220d7b7ea78e2d981016563
@@ -278,7 +278,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/fascias/rev2/frontB.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/fascias/rev2/frontB.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-3bc401c4e040/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-3bc401c4e040)
 - Redistribution: permitted
 - Original SHA-256: 1df375865224cf3e365bef9b69fb4a8638d19e4ff44edcf58310cfa701207550
@@ -298,7 +298,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/fascias/rev2/top.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/fascias/rev2/top.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-681cedd81659/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-681cedd81659)
 - Redistribution: permitted
 - Original SHA-256: 70b60c2432607d9956b821403da45d36fc067c099254a34f0ef13fd93586bcaf
@@ -318,7 +318,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/v2.0.0/emonPi\_v2.0.0.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/v2.0.0/emonPi_v2.0.0.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-33bbefbcf45a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-33bbefbcf45a)
 - Redistribution: permitted
 - Original SHA-256: 86213cd0f72d90c105b1aaecc7c7a6dbce226d52f0ff1ec64e27007d355ff761
@@ -338,7 +338,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: hardware/v2.0.0/emonPi\_v2.0.0.sch
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/v2.0.0/emonPi_v2.0.0.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-11f624a66f83/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-11f624a66f83)
 - Redistribution: permitted
 - Original SHA-256: 534650d64cf0a8a22cfe14b398cc5687b722b17d1f20a15120bc8407850678ba
@@ -358,7 +358,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: BRD
 - Purpose: hardware/v2.0.1/emonPi\_v2.0.1.brd
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/v2.0.1/emonPi_v2.0.1.brd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-48ac1345c269/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-48ac1345c269)
 - Redistribution: permitted
 - Original SHA-256: 3b6da360eaf57fc3dd55fa92fc94d5a9824ce84e5fec089dbe659c0dba12a32d
@@ -378,7 +378,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: hardware/v2.0.1/emonPi\_v2.0.1.sch
-- [Official source](https://raw.githubusercontent.com/openenergymonitor/emonpi2/cd3fd55c51e7b5f0bf3f0e6c802f00b7c4f960e6/hardware/v2.0.1/emonPi_v2.0.1.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-emonpi2%3Aopen-hardware-emonpi2-e6eb51843beb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-emonpi2/open-hardware-emonpi2-e6eb51843beb)
 - Redistribution: permitted
 - Original SHA-256: b83ca7de0e12d9ed1143f3ac5c9ce0a9068ca6c7989654802113e75285ccdb4b

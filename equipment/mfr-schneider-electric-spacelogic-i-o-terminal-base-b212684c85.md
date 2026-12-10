@@ -36,9 +36,9 @@ Use the manufacturer configuration named SpaceLogic I/O Terminal Base.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SpaceLogic I/O Terminal Base ([source](https://www.se.com/us/en/download/document/SXWTBIOW110002_3D-CAD/))
-- Source document: SXWTBIOW110002\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWTBIOW110002_2D-front.dxf&p_Doc_Ref=SXWTBIOW110002_3D-CAD&p_enDocType=CAD))
-- Source document: SXWTBIOW110002\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWTBIOW110002_3D-simplified.stp&p_Doc_Ref=SXWTBIOW110002_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 99.3 × 117.3 × 41.9 mm ([source](https://download.se.com/files?p_File_Name=SXWTBIOW110002_3D-simplified.stp&p_Doc_Ref=SXWTBIOW110002_3D-CAD&p_enDocType=CAD))
+- Source document: SXWTBIOW110002\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-i-o-terminal-base-b212684c85%3Ase-0e6e342c5c41e51f3d33/download?source=1))
+- Source document: SXWTBIOW110002\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-i-o-terminal-base-b212684c85%3Ase-e866793e85a8a3271b51/download?source=1))
+- Source-model envelope: 99.3 × 117.3 × 41.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-i-o-terminal-base-b212684c85%3Ase-e866793e85a8a3271b51/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SXWTBIOW110002_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWTBIOW110002_2D-front.dxf&p_Doc_Ref=SXWTBIOW110002_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-i-o-terminal-base-b212684c85%3Ase-0e6e342c5c41e51f3d33/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-i-o-terminal-base-b212684c85/se-0e6e342c5c41e51f3d33)
 - Redistribution: unknown
 - Original SHA-256: 49657fefeb7472b712c93184f3e59e278c0e49586e0c5a345b5b7305ffb1fe3d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWTBIOW110002_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWTBIOW110002_2D-front.dxf&p_Doc_Ref=SXWTBIOW110002_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-i-o-terminal-base-b212684c85%3Ase-0e6e342c5c41e51f3d33/download?source=1)
 - Delivery: original; DXF; 129773 bytes
 - Delivery SHA-256: 49657fefeb7472b712c93184f3e59e278c0e49586e0c5a345b5b7305ffb1fe3d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWTBIOW110002_3D-simplified.stp&p_Doc_Ref=SXWTBIOW110002_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-i-o-terminal-base-b212684c85%3Ase-e866793e85a8a3271b51/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-i-o-terminal-base-b212684c85/se-e866793e85a8a3271b51)
 - Redistribution: unknown
 - Original SHA-256: ed76cdaf6458157f036d2142cd2515b083034490a20143b0388ba0a23591594a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWTBIOW110002_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWTBIOW110002_3D-simplified.stp&p_Doc_Ref=SXWTBIOW110002_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-i-o-terminal-base-b212684c85%3Ase-e866793e85a8a3271b51/download?source=1)
 - Delivery: source-bundle; ZIP; 482204 bytes
 - Delivery SHA-256: a288ebb0069a9523592ef171753e2a9aeb7af4585f0656d370ad9d9b4ee0b2c6
 

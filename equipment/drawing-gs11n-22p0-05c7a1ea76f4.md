@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains GS11N-22P0.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/gs_durapulse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-gs11n-22p0-05c7a1ea76f4%3Acad-gs11n-22p0-dwg-10770bccda7ad0/download?source=1)
 - Archive member: GS11N-22P0.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

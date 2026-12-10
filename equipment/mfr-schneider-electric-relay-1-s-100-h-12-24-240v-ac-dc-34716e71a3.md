@@ -36,9 +36,9 @@ Use the manufacturer configuration named Relay - 1 s..100 h - 12..24..240V AC/DC
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Relay - 1 s..100 h - 12..24..240V AC/DC ([source](https://www.se.com/us/en/download/document/MCADID0001737_3D-CAD/))
-- Source document: MCADID0001737\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001737_2D-front.dxf&p_Doc_Ref=MCADID0001737_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001737\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001737_3D-simplified.stp&p_Doc_Ref=MCADID0001737_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.5 × 92.7 × 71.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001737_3D-simplified.stp&p_Doc_Ref=MCADID0001737_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001737\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-1-s-100-h-12-24-240v-ac-dc-34716e71a3%3Ase-5bec1381fef3fb3e221e/download?source=1))
+- Source document: MCADID0001737\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-1-s-100-h-12-24-240v-ac-dc-34716e71a3%3Ase-65dc234e00e4866c786a/download?source=1))
+- Source-model envelope: 17.5 × 92.7 × 71.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-1-s-100-h-12-24-240v-ac-dc-34716e71a3%3Ase-65dc234e00e4866c786a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001737_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001737_2D-front.dxf&p_Doc_Ref=MCADID0001737_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-1-s-100-h-12-24-240v-ac-dc-34716e71a3%3Ase-5bec1381fef3fb3e221e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-relay-1-s-100-h-12-24-240v-ac-dc-34716e71a3/se-5bec1381fef3fb3e221e)
 - Redistribution: unknown
 - Original SHA-256: a3e5dff53be5dea29b3c861a96007b7686c12fb44d04e74ea43232a0df9a852e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001737_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001737_2D-front.dxf&p_Doc_Ref=MCADID0001737_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-1-s-100-h-12-24-240v-ac-dc-34716e71a3%3Ase-5bec1381fef3fb3e221e/download?source=1)
 - Delivery: original; DXF; 14082 bytes
 - Delivery SHA-256: a3e5dff53be5dea29b3c861a96007b7686c12fb44d04e74ea43232a0df9a852e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001737_3D-simplified.stp&p_Doc_Ref=MCADID0001737_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-1-s-100-h-12-24-240v-ac-dc-34716e71a3%3Ase-65dc234e00e4866c786a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-relay-1-s-100-h-12-24-240v-ac-dc-34716e71a3/se-65dc234e00e4866c786a)
 - Redistribution: unknown
 - Original SHA-256: 312a9cdf94f8fb57fc28b5246f426126bb946b2fa26f0317750ea37272378caf
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001737_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001737_3D-simplified.stp&p_Doc_Ref=MCADID0001737_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-1-s-100-h-12-24-240v-ac-dc-34716e71a3%3Ase-65dc234e00e4866c786a/download?source=1)
 - Delivery: original; STEP; 27894 bytes
 - Delivery SHA-256: 312a9cdf94f8fb57fc28b5246f426126bb946b2fa26f0317750ea37272378caf
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Electro relay EtherNet DC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Electro relay EtherNet DC ([source](https://www.se.com/us/en/download/document/SB115303_3D-CAD/))
-- Source document: SB115303\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115303_2D-front.dxf&p_Doc_Ref=SB115303_3D-CAD&p_enDocType=CAD))
-- Source document: SB115303\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115303_3D-simplified.stp&p_Doc_Ref=SB115303_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 111.5 × 45.2 × 88.1 mm ([source](https://download.se.com/files?p_File_Name=SB115303_3D-simplified.stp&p_Doc_Ref=SB115303_3D-CAD&p_enDocType=CAD))
+- Source document: SB115303\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-ethernet-dc-4ec1cacee1%3Ase-bf91057967333449ade3/download?source=1))
+- Source document: SB115303\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-ethernet-dc-4ec1cacee1%3Ase-8efbef020ce35b16c6bd/download?source=1))
+- Source-model envelope: 111.5 × 45.2 × 88.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-ethernet-dc-4ec1cacee1%3Ase-8efbef020ce35b16c6bd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115303_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115303_2D-front.dxf&p_Doc_Ref=SB115303_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-ethernet-dc-4ec1cacee1%3Ase-bf91057967333449ade3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-ethernet-dc-4ec1cacee1/se-bf91057967333449ade3)
 - Redistribution: unknown
 - Original SHA-256: 2f90c710dfaa87c2b7af90aa631038ed4cc731e42a540e713a99625ebdb61ef6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115303_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115303_2D-front.dxf&p_Doc_Ref=SB115303_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-ethernet-dc-4ec1cacee1%3Ase-bf91057967333449ade3/download?source=1)
 - Delivery: original; DXF; 112115 bytes
 - Delivery SHA-256: 2f90c710dfaa87c2b7af90aa631038ed4cc731e42a540e713a99625ebdb61ef6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115303_3D-simplified.stp&p_Doc_Ref=SB115303_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-ethernet-dc-4ec1cacee1%3Ase-8efbef020ce35b16c6bd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-ethernet-dc-4ec1cacee1/se-8efbef020ce35b16c6bd)
 - Redistribution: unknown
 - Original SHA-256: 34350cee1b2160c115ce79227210003f0f90052889da7d2202dc8646cb8a5f52
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115303_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115303_3D-simplified.stp&p_Doc_Ref=SB115303_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-ethernet-dc-4ec1cacee1%3Ase-8efbef020ce35b16c6bd/download?source=1)
 - Delivery: source-bundle; ZIP; 492504 bytes
 - Delivery SHA-256: dee70c95edb92c3b17a94c1061a26ad024c99326e134a679af90b12abef67d3c
 

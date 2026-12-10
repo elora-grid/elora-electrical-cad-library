@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7968&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622410r0001-inlineii-v-clamp-240mm2-kit-58e41e82cb%3Anative-0ca1d1319abc393f975c8a55-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep622410r0001-inlineii-v-clamp-240mm2-kit-58e41e82cb/native-0ca1d1319abc393f975c8a55-step)
 - Redistribution: unknown
 - Original SHA-256: 0ca1d1319abc393f975c8a5508fb5874e0302871da593c15e7d2f0c546a1db47
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7968&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622410r0001-inlineii-v-clamp-240mm2-kit-58e41e82cb%3Anative-0ca1d1319abc393f975c8a55-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7968&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622410r0001-inlineii-v-clamp-240mm2-kit-58e41e82cb%3Anative-0ca1d1319abc393f975c8a55-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2014297 bytes
 - Delivery SHA-256: 08372edf2020d3e6e6412f46d492d01b13c40862762d40ef205982c99e866f2c
 

@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains 568343.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cableentry.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-568343-ef9a84a3b39b%3Acad-568343-dwg-0f2cbd63630dd0/download?source=1)
 - Archive member: Enclosures and Wiring/Cable Entry/568343.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

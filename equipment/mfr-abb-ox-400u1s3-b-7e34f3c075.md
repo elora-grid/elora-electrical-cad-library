@@ -38,8 +38,8 @@ Automatic Transfer Switches TruONE, OX\_400U1S3\_B\_, stp-file, 3D
 
 - Manufacturer configuration: Automatic Transfer Switches TruONE, OX\_400U1S3\_B\_, stp-file, 3D ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_400U1S3_B_&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OX 400U1S3 B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_400U1S3_B_&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OX\_400U1S3\_B\_; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_400U1S3_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 382 × 312.5 × 181 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_400U1S3_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OX\_400U1S3\_B\_; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-400u1s3-b-7e34f3c075%3Aabb-9043908687688eb28d44/download?source=1))
+- Source-model envelope: 382 × 312.5 × 181 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-400u1s3-b-7e34f3c075%3Aabb-9043908687688eb28d44/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_400U1S3_B_&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OX_400U1S3_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-400u1s3-b-7e34f3c075%3Aabb-9043908687688eb28d44/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ox-400u1s3-b-7e34f3c075/abb-9043908687688eb28d44)
 - Redistribution: unknown
 - Original SHA-256: 0c253aff0289682b89f5e601b2d25226b0e4af670acb9af32af577e46ce86441
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_400U1S3_B_&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_400U1S3_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-400u1s3-b-7e34f3c075%3Aabb-9043908687688eb28d44/download?source=1)
 - Delivery: source-bundle; ZIP; 582925 bytes
 - Delivery SHA-256: 6f77e6179d377440bd5b6168cfc8e24dd9f6586490e32e93c620909552658fe8
 

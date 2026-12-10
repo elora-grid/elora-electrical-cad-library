@@ -36,9 +36,9 @@ Use the manufacturer configuration named Control relay - 2 C/O.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control relay - 2 C/O ([source](https://www.se.com/us/en/download/document/MCADID0001769_3D-CAD/))
-- Source document: MCADID0001769\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001769_2D-front.dxf&p_Doc_Ref=MCADID0001769_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001769\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001769_3D-simplified.stp&p_Doc_Ref=MCADID0001769_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 80 × 92.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001769_3D-simplified.stp&p_Doc_Ref=MCADID0001769_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001769\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-relay-2-c-o-97e6d1eddb%3Ase-3c90625d257b4c0c5f12/download?source=1))
+- Source document: MCADID0001769\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-relay-2-c-o-97e6d1eddb%3Ase-e6a69847c512c24f6960/download?source=1))
+- Source-model envelope: 22.9 × 80 × 92.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-relay-2-c-o-97e6d1eddb%3Ase-e6a69847c512c24f6960/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001769_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001769_2D-front.dxf&p_Doc_Ref=MCADID0001769_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-relay-2-c-o-97e6d1eddb%3Ase-3c90625d257b4c0c5f12/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-relay-2-c-o-97e6d1eddb/se-3c90625d257b4c0c5f12)
 - Redistribution: unknown
 - Original SHA-256: 2724daf01b168841ec55afb5acd542476bb043e2aa8d7cde27fe32c82693cee1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001769_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001769_2D-front.dxf&p_Doc_Ref=MCADID0001769_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-relay-2-c-o-97e6d1eddb%3Ase-3c90625d257b4c0c5f12/download?source=1)
 - Delivery: original; DXF; 57727 bytes
 - Delivery SHA-256: 2724daf01b168841ec55afb5acd542476bb043e2aa8d7cde27fe32c82693cee1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001769_3D-simplified.stp&p_Doc_Ref=MCADID0001769_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-relay-2-c-o-97e6d1eddb%3Ase-e6a69847c512c24f6960/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-relay-2-c-o-97e6d1eddb/se-e6a69847c512c24f6960)
 - Redistribution: unknown
 - Original SHA-256: 1908503f4f105df3607f50ba41edbb4cc9e6b8c40868c019eb8ecde2205800e2
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001769_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001769_3D-simplified.stp&p_Doc_Ref=MCADID0001769_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-relay-2-c-o-97e6d1eddb%3Ase-e6a69847c512c24f6960/download?source=1)
 - Delivery: source-bundle; ZIP; 109585 bytes
 - Delivery SHA-256: e25fd1e58c0847c588cd446bf5dd834ed7b4063f6b6b222eb8aa2ed1e6d8f89e
 

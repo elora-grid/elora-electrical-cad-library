@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-PCS-043-85A-Soft-Starters-3D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-pcs-043-85a-soft-starters-15ccd57441%3Anhp-184991/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-pcs-043-85a-soft-starters-15ccd57441/nhp-184991)
 - Redistribution: unknown
 - Original SHA-256: 273dcd781a08b85be987a93b84d8b18b932d8fcdb327d21316ddd26c4f6f18b7
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:55:59.892734+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-PCS-043-85A-Soft-Starters-3D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-pcs-043-85a-soft-starters-15ccd57441%3Anhp-184991/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-PCS-043-85A-Soft-Starters-3D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-pcs-043-85a-soft-starters-15ccd57441%3Anhp-184991/download?source=1)
 - Delivery: original; DWG; 524955 bytes
 - Delivery SHA-256: 273dcd781a08b85be987a93b84d8b18b932d8fcdb327d21316ddd26c4f6f18b7
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Sprecher-Schuh-PCS-043-85A-Soft-Starters-3D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-PCS-043-85A-Soft-Starters-3D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-pcs-043-85a-soft-starters-15ccd57441%3Anhp-184991/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 273dcd781a08b85be987a93b84d8b18b932d8fcdb327d21316ddd26c4f6f18b7
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:55:59.892734+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-PCS-043-85A-Soft-Starters-3D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-pcs-043-85a-soft-starters-15ccd57441%3Anhp-184991/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-PCS-043-85A-Soft-Starters-3D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-pcs-043-85a-soft-starters-15ccd57441%3Anhp-184991/download?source=1)
 - Delivery: converted; DXF; 811196 bytes
 - Delivery SHA-256: a1a887badc797bb6a3f5737528a0b6a9723ada2be96b2305b9f1cb89bf09e73f
 

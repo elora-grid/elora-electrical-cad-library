@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-750-Frame-6-IP00-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-750-frame-6-ip00-2d349e44c4%3Anhp-196868/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-powerflex-750-frame-6-ip00-2d349e44c4/nhp-196868)
 - Redistribution: unknown
 - Original SHA-256: 2fe7c6b12368567dd81774e7907ad0594a29633cfb5aa079e19405bd2232f710
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:50:43.709462+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-750-Frame-6-IP00-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-750-frame-6-ip00-2d349e44c4%3Anhp-196868/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-750-Frame-6-IP00-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-750-frame-6-ip00-2d349e44c4%3Anhp-196868/download?source=1)
 - Delivery: source-bundle; ZIP; 1119458 bytes
 - Delivery SHA-256: dc153897a4c13ec8162f9d3413a5a7b39d8e00ef52a7dcb1c0266ad10c33b1ad
 

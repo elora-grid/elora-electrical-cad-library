@@ -38,9 +38,9 @@ Use the manufacturer configuration named variable speed drive ATV610, IP20, with
 
 - Manufacturer drawing identity: variable speed drive ATV610, IP20, without keypad ([source](https://www.se.com/us/en/download/document/MCADID0005944_3D-CAD/))
 - Named ingress-protection rating: IP20 ([source](https://www.se.com/us/en/download/document/MCADID0005944_3D-CAD/))
-- Source document: MCADID0005944\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005944_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005944_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005951\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005951_3D-simplified.stp&p_Doc_Ref=MCADID0005951_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 155 × 345 × 225 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005951_3D-simplified.stp&p_Doc_Ref=MCADID0005951_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005944\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv610-ip20-without-keypad-4cd5fedb4a%3Ase-04f7e2725b98ed91f3fe/download?source=1))
+- Source document: MCADID0005951\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv610-ip20-without-keypad-4cd5fedb4a%3Ase-ef3de86b9e6e85b37dc1/download?source=1))
+- Source-model envelope: 155 × 345 × 225 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv610-ip20-without-keypad-4cd5fedb4a%3Ase-ef3de86b9e6e85b37dc1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005944_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005944_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005944_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv610-ip20-without-keypad-4cd5fedb4a%3Ase-04f7e2725b98ed91f3fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-atv610-ip20-without-keypad-4cd5fedb4a/se-04f7e2725b98ed91f3fe)
 - Redistribution: unknown
 - Original SHA-256: 5ff213c70a84a8670385f0cef82140185e1f03955486996c40811668108ee248
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005944_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005944_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005944_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv610-ip20-without-keypad-4cd5fedb4a%3Ase-04f7e2725b98ed91f3fe/download?source=1)
 - Delivery: original; DXF; 25522 bytes
 - Delivery SHA-256: 5ff213c70a84a8670385f0cef82140185e1f03955486996c40811668108ee248
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005951_3D-simplified.stp&p_Doc_Ref=MCADID0005951_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv610-ip20-without-keypad-4cd5fedb4a%3Ase-ef3de86b9e6e85b37dc1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-atv610-ip20-without-keypad-4cd5fedb4a/se-ef3de86b9e6e85b37dc1)
 - Redistribution: unknown
 - Original SHA-256: 8506178d5a458f9577673cfe043e6729ad711e12bcaf9eff40af3f458ee045c6
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005951_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005951_3D-simplified.stp&p_Doc_Ref=MCADID0005951_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv610-ip20-without-keypad-4cd5fedb4a%3Ase-ef3de86b9e6e85b37dc1/download?source=1)
 - Delivery: source-bundle; ZIP; 454390 bytes
 - Delivery SHA-256: 1e5aa40abfd4201b13cc218d985f5051225db30f4f6218de85a814bc0cff423e
 

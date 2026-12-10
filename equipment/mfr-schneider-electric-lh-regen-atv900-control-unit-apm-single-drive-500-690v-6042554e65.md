@@ -35,9 +35,9 @@ Use the manufacturer configuration named LH/regen ATV900 control unit, APM, sing
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: LH/regen ATV900 control unit, APM, single drive, 500…690V ([source](https://www.se.com/us/en/download/document/MCADID0005927_3D-CAD/))
-- Source document: MCADID0005927\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005927_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005927_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005927\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005927_3D-simplified.stp&p_Doc_Ref=MCADID0005927_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 450 × 520 × 20.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005927_3D-simplified.stp&p_Doc_Ref=MCADID0005927_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005927\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lh-regen-atv900-control-unit-apm-single-drive-500-690v-6042554e65%3Ase-94e39fde1770c85cf1c5/download?source=1))
+- Source document: MCADID0005927\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lh-regen-atv900-control-unit-apm-single-drive-500-690v-6042554e65%3Ase-8376d9a0143854e6bc33/download?source=1))
+- Source-model envelope: 450 × 520 × 20.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lh-regen-atv900-control-unit-apm-single-drive-500-690v-6042554e65%3Ase-8376d9a0143854e6bc33/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005927_3D-CAD/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005927_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005927_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lh-regen-atv900-control-unit-apm-single-drive-500-690v-6042554e65%3Ase-94e39fde1770c85cf1c5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lh-regen-atv900-control-unit-apm-single-drive-500-690v-6042554e65/se-94e39fde1770c85cf1c5)
 - Redistribution: unknown
 - Original SHA-256: 693fd71a05d320acc3b320babf97d31f5e82c3c78b71cc2f856d2983c11fd57f
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005927_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005927_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005927_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lh-regen-atv900-control-unit-apm-single-drive-500-690v-6042554e65%3Ase-94e39fde1770c85cf1c5/download?source=1)
 - Delivery: source-bundle; ZIP; 24814 bytes
 - Delivery SHA-256: 218f6d471601d033301af23a0d2b32850cba244422ab28e69c76196a8dc13355
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005927_3D-simplified.stp&p_Doc_Ref=MCADID0005927_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lh-regen-atv900-control-unit-apm-single-drive-500-690v-6042554e65%3Ase-8376d9a0143854e6bc33/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lh-regen-atv900-control-unit-apm-single-drive-500-690v-6042554e65/se-8376d9a0143854e6bc33)
 - Redistribution: unknown
 - Original SHA-256: baaab6847d9fdc50020a6bc98d73951d6dc76f727a02d6b408060bf1c093782e
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005927_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005927_3D-simplified.stp&p_Doc_Ref=MCADID0005927_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lh-regen-atv900-control-unit-apm-single-drive-500-690v-6042554e65%3Ase-8376d9a0143854e6bc33/download?source=1)
 - Delivery: source-bundle; ZIP; 284326 bytes
 - Delivery SHA-256: b17993dffeb8fc2c20322eac4bb23ce0d377e574d2933285f83dd8fc970e6164
 

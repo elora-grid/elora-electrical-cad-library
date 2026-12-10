@@ -37,7 +37,7 @@ Use the manufacturer configuration named GFS1OSD1OSIP69K Footswitch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: GFS1OSD1OSIP69K Footswitch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 155.9 × 138 × 292 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFS1OSD1OSIP69K-Footswitch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 155.9 × 138 × 292 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfs1osd1osip69k-footswitch-b89ade3a95%3Anhp-186016/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFS1OSD1OSIP69K-Footswitch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfs1osd1osip69k-footswitch-b89ade3a95%3Anhp-186016/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-gfs1osd1osip69k-footswitch-b89ade3a95/nhp-186016)
 - Redistribution: unknown
 - Original SHA-256: 3d5993710682691a98d7c188e36048747486db8350856eccb1c4a0f3e370970c
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:07:48.517797+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFS1OSD1OSIP69K-Footswitch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfs1osd1osip69k-footswitch-b89ade3a95%3Anhp-186016/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFS1OSD1OSIP69K-Footswitch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfs1osd1osip69k-footswitch-b89ade3a95%3Anhp-186016/download?source=1)
 - Delivery: original; ZIP; 1029068 bytes
 - Delivery SHA-256: 3d5993710682691a98d7c188e36048747486db8350856eccb1c4a0f3e370970c
 

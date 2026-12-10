@@ -37,9 +37,9 @@ Use the manufacturer configuration named EM3570 with power supply module.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EM3570 with power supply module ([source](https://www.se.com/us/en/download/document/METSEEM3570_3D-CAD/))
-- Source document: METSEEM3570\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEEM3570_2D-front.dxf&p_Doc_Ref=METSEEM3570_3D-CAD&p_enDocType=CAD))
-- Source document: METSEEM3570\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEEM3570_3D-simplified.stp&p_Doc_Ref=METSEEM3570_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 126 × 95.3 × 70 mm ([source](https://download.se.com/files?p_File_Name=METSEEM3570_3D-simplified.stp&p_Doc_Ref=METSEEM3570_3D-CAD&p_enDocType=CAD))
+- Source document: METSEEM3570\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-with-power-supply-module-821ca5f965%3Ase-b204be4953e5e728451a/download?source=1))
+- Source document: METSEEM3570\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-with-power-supply-module-821ca5f965%3Ase-93cca301e853058c1ce9/download?source=1))
+- Source-model envelope: 126 × 95.3 × 70 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-with-power-supply-module-821ca5f965%3Ase-93cca301e853058c1ce9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEEM3570_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEEM3570_2D-front.dxf&p_Doc_Ref=METSEEM3570_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-with-power-supply-module-821ca5f965%3Ase-b204be4953e5e728451a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3570-with-power-supply-module-821ca5f965/se-b204be4953e5e728451a)
 - Redistribution: unknown
 - Original SHA-256: e925a17bcd125af4faa0fae328e7b42e6fa60590affc7e9522f65a61d45e63d2
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEEM3570_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEEM3570_2D-front.dxf&p_Doc_Ref=METSEEM3570_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-with-power-supply-module-821ca5f965%3Ase-b204be4953e5e728451a/download?source=1)
 - Delivery: original; DXF; 71066 bytes
 - Delivery SHA-256: e925a17bcd125af4faa0fae328e7b42e6fa60590affc7e9522f65a61d45e63d2
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEEM3570_3D-simplified.stp&p_Doc_Ref=METSEEM3570_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-with-power-supply-module-821ca5f965%3Ase-93cca301e853058c1ce9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3570-with-power-supply-module-821ca5f965/se-93cca301e853058c1ce9)
 - Redistribution: unknown
 - Original SHA-256: 13ab2e8ef22d573f0a9ae13f179d9e5800e141a41ecad47b210ac63b62847bf9
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEEM3570_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEEM3570_3D-simplified.stp&p_Doc_Ref=METSEEM3570_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-with-power-supply-module-821ca5f965%3Ase-93cca301e853058c1ce9/download?source=1)
 - Delivery: source-bundle; ZIP; 427523 bytes
 - Delivery SHA-256: cb950ab4e8e09177e9ee3e415a59f130fd17a9a40fc6d6bfc03224452c936f78
 

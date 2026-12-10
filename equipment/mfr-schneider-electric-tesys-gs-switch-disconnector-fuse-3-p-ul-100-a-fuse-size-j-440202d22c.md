@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - switch-disconnector-fuse - 3
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - switch-disconnector-fuse - 3 P - UL - 100 A- fuse size J ([source](https://www.se.com/us/en/download/document/MCADPD0003919_3D-CAD/))
-- Source document: MCADPD0003919\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003919_2D-front.dxf&p_Doc_Ref=MCADPD0003919_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003919\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003919_3D-simplified.stp&p_Doc_Ref=MCADPD0003919_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 149.8 × 122.2 × 186.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003919_3D-simplified.stp&p_Doc_Ref=MCADPD0003919_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003919\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-ul-100-a-fuse-size-j-440202d22c%3Ase-96c59f5bdb6409fa6364/download?source=1))
+- Source document: MCADPD0003919\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-ul-100-a-fuse-size-j-440202d22c%3Ase-e78622ae765c6aee895b/download?source=1))
+- Source-model envelope: 149.8 × 122.2 × 186.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-ul-100-a-fuse-size-j-440202d22c%3Ase-e78622ae765c6aee895b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003919_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003919_2D-front.dxf&p_Doc_Ref=MCADPD0003919_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-ul-100-a-fuse-size-j-440202d22c%3Ase-96c59f5bdb6409fa6364/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-ul-100-a-fuse-size-j-440202d22c/se-96c59f5bdb6409fa6364)
 - Redistribution: unknown
 - Original SHA-256: 6a810de48779d4fdcca46d474796690a25dbb2efe29b8833f90b588ada6bb753
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003919_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003919_2D-front.dxf&p_Doc_Ref=MCADPD0003919_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-ul-100-a-fuse-size-j-440202d22c%3Ase-96c59f5bdb6409fa6364/download?source=1)
 - Delivery: original; DXF; 47199 bytes
 - Delivery SHA-256: 6a810de48779d4fdcca46d474796690a25dbb2efe29b8833f90b588ada6bb753
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003919_3D-simplified.stp&p_Doc_Ref=MCADPD0003919_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-ul-100-a-fuse-size-j-440202d22c%3Ase-e78622ae765c6aee895b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-ul-100-a-fuse-size-j-440202d22c/se-e78622ae765c6aee895b)
 - Redistribution: unknown
 - Original SHA-256: 4a133abc45bc7d3debda43bd26b8120ac63a1867be67b63f689d8954feb86382
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003919_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003919_3D-simplified.stp&p_Doc_Ref=MCADPD0003919_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-ul-100-a-fuse-size-j-440202d22c%3Ase-e78622ae765c6aee895b/download?source=1)
 - Delivery: source-bundle; ZIP; 202780 bytes
 - Delivery SHA-256: 12a75cb02045bf12c6025881c76120ab37d3c119d034cbdec4b85ebd1ce48e76
 

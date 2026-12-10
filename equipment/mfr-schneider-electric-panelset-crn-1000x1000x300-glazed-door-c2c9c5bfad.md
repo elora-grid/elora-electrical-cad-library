@@ -37,9 +37,9 @@ Use the manufacturer configuration named PanelSeT CRN - 1000x1000x300 glazed doo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT CRN - 1000x1000x300 glazed door ([source](https://www.se.com/us/en/download/document/NSYCRN1010300T_3D-CAD/))
-- Source document: NSYCRN1010300T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYCRN1010300T_2D-front.dxf&p_Doc_Ref=NSYCRN1010300T_3D-CAD&p_enDocType=CAD))
-- Source document: NSYCRN1010300T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYCRN1010300T_3D-Simplified.stp&p_Doc_Ref=NSYCRN1010300T_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 1000 × 1005.1 × 312.1 mm ([source](https://download.se.com/files?p_File_Name=NSYCRN1010300T_3D-Simplified.stp&p_Doc_Ref=NSYCRN1010300T_3D-CAD&p_enDocType=CAD))
+- Source document: NSYCRN1010300T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad%3Ase-7e9eddf33155b58557de/download?source=1))
+- Source document: NSYCRN1010300T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad%3Ase-14389baf8e586aedb349/download?source=1))
+- Source-model envelope: 1000 × 1005.1 × 312.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad%3Ase-14389baf8e586aedb349/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYCRN1010300T_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN1010300T_2D-front.dxf&p_Doc_Ref=NSYCRN1010300T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad%3Ase-7e9eddf33155b58557de/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad/se-7e9eddf33155b58557de)
 - Redistribution: unknown
 - Original SHA-256: 1cc5ab3f706edb638b1d533d61863de0331713262302cb4a5d4332557514bab1
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYCRN1010300T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN1010300T_2D-front.dxf&p_Doc_Ref=NSYCRN1010300T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad%3Ase-7e9eddf33155b58557de/download?source=1)
 - Delivery: original; DXF; 56278 bytes
 - Delivery SHA-256: 1cc5ab3f706edb638b1d533d61863de0331713262302cb4a5d4332557514bab1
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN1010300T_3D-Simplified.stp&p_Doc_Ref=NSYCRN1010300T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad%3Ase-14389baf8e586aedb349/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad/se-14389baf8e586aedb349)
 - Redistribution: unknown
 - Original SHA-256: cc7060c355fbfa6810c94cdbe5e63d719fc78fab8c91b0337b09d0d7fe06742e
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYCRN1010300T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN1010300T_3D-Simplified.stp&p_Doc_Ref=NSYCRN1010300T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad%3Ase-14389baf8e586aedb349/download?source=1)
 - Delivery: source-bundle; ZIP; 746099 bytes
 - Delivery SHA-256: 90eee5bbb9a0dae4477b747072fcdaaeb65f3c7a6020f9a8ef0b518388f0f090
 

@@ -36,7 +36,7 @@ Use the manufacturer configuration named 802TWSP Heavy Duty Limit Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 802TWSP Heavy Duty Limit Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 41.3 × 217.1 × 47.8 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/802TWSP-Heavy-Duty-Limit-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 41.3 × 217.1 × 47.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802twsp-heavy-duty-limit-switch-b5fd880ce4%3Anhp-189131/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/802TWSP-Heavy-Duty-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802twsp-heavy-duty-limit-switch-b5fd880ce4%3Anhp-189131/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-802twsp-heavy-duty-limit-switch-b5fd880ce4/nhp-189131)
 - Redistribution: unknown
 - Original SHA-256: 69ea58370716ae12e808ebf515b9e036520759ea103504dfaa177a0900af4bca
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:59:16.794341+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/802TWSP-Heavy-Duty-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802twsp-heavy-duty-limit-switch-b5fd880ce4%3Anhp-189131/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/802TWSP-Heavy-Duty-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802twsp-heavy-duty-limit-switch-b5fd880ce4%3Anhp-189131/download?source=1)
 - Delivery: original; ZIP; 657701 bytes
 - Delivery SHA-256: 69ea58370716ae12e808ebf515b9e036520759ea103504dfaa177a0900af4bca
 

@@ -39,8 +39,8 @@ stp-file, OS400D02K, 1SCA101369R1001
 
 - Manufacturer configuration: stp-file, OS400D02K, 1SCA101369R1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D02K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS400D02K ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D02K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS400D02K.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D02K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 229.6 × 247.5 × 189.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D02K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS400D02K.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d02k-97c5e4aae2%3Aabb-42b14035f4da4939a16a/download?source=1))
+- Source-model envelope: 229.6 × 247.5 × 189.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d02k-97c5e4aae2%3Aabb-42b14035f4da4939a16a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D02K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D02K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d02k-97c5e4aae2%3Aabb-42b14035f4da4939a16a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400d02k-97c5e4aae2/abb-42b14035f4da4939a16a)
 - Redistribution: unknown
 - Original SHA-256: 11e2bf3d3f159a732baf92a0bf5c416a146d313df381422d20108b8ac1a40d10
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400D02K.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400D02K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d02k-97c5e4aae2%3Aabb-42b14035f4da4939a16a/download?source=1)
 - Delivery: source-bundle; ZIP; 125164 bytes
 - Delivery SHA-256: f311d97607960bf767a31729bf54ffdb7bdf87367bce3e971e1f78688b0fa25e
 

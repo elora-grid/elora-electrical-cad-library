@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BPGA 160.dwg; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/127/bpg.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bpga-160-a605c028a3c8%3Areviewed-4abc8112649c325dac31/download?source=1)
 - Archive member: BPGA 160.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bpga-160-a605c028a3c8/reviewed-4abc8112649c325dac31)
 - Redistribution: unknown

@@ -36,7 +36,7 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307705.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A26 + WB75-A ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307705.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307705.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307705.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307705.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-wb75-a-cc3a3213fd%3Aabb-9e74c9a9760bd8b5ce71/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307705.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-wb75-a-cc3a3213fd%3Aabb-9e74c9a9760bd8b5ce71/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a26-wb75-a-cc3a3213fd/abb-9e74c9a9760bd8b5ce71)
 - Redistribution: unknown
 - Original SHA-256: 1dff45e7a263dbeaa309b7462b4627ef8008470ea64739af5ca36ff0d9316ad9
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307705.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307705.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-wb75-a-cc3a3213fd%3Aabb-9e74c9a9760bd8b5ce71/download?source=1)
 - Delivery: original; PDF; 100458 bytes
 - Delivery SHA-256: 1dff45e7a263dbeaa309b7462b4627ef8008470ea64739af5ca36ff0d9316ad9
 

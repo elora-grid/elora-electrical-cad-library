@@ -42,26 +42,26 @@ The supplied configuration is “37LYQ435: Dimension Sheet”. Keep those frame,
 - Source configurations grouped on this page: 37LYQ435: Dimension Sheet; 37LYQ435\_17.89; 37LYQ435\_19.02; 37LYQ435\_21.96; 37LYQ435\_23.51 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H))
 - Manufacturer reference: 37LYQ435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H))
 - Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 37LYQ435\_17.89; 37LYQ435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 37LYQ435\_17.89; 37LYQ435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 37LYQ435\_17.89; 37LYQ435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 37LYQ435\_19.02; 37LYQ435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 37LYQ435\_19.02; 37LYQ435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 37LYQ435\_21.96; 37LYQ435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 37LYQ435\_21.96; 37LYQ435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 37LYQ435\_23.51; 37LYQ435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 37LYQ435\_23.51; 37LYQ435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 37LYQ435\_23.51; 37LYQ435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H))
+- Manufacturer reference: 37LYQ435\_17.89; 37LYQ435 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A1f1ebfda2938f1068d57/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A1f1ebfda2938f1068d57/download?source=1))
+- Manufacturer reference: 37LYQ435\_17.89; 37LYQ435 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ae916f2ef82a537d0eedd/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ae916f2ef82a537d0eedd/download?source=1))
+- Manufacturer reference: 37LYQ435\_17.89; 37LYQ435 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A33f77f1660169ffd5dbb/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A33f77f1660169ffd5dbb/download?source=1))
+- Manufacturer reference: 37LYQ435\_19.02; 37LYQ435 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A057749a00e359c6d1ee1/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A057749a00e359c6d1ee1/download?source=1))
+- Manufacturer reference: 37LYQ435\_19.02; 37LYQ435 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A5cf6242c357e46982374/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A5cf6242c357e46982374/download?source=1))
+- Manufacturer reference: 37LYQ435\_21.96; 37LYQ435 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Abf13c70b29fc41d349f7/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Abf13c70b29fc41d349f7/download?source=1))
+- Manufacturer reference: 37LYQ435\_21.96; 37LYQ435 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ac8dca12fc3ec1921b939/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ac8dca12fc3ec1921b939/download?source=1))
+- Manufacturer reference: 37LYQ435\_23.51; 37LYQ435 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A4acede47ab33ac062ef6/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A4acede47ab33ac062ef6/download?source=1))
+- Manufacturer reference: 37LYQ435\_23.51; 37LYQ435 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Aabb81cf410176a1bcced/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Aabb81cf410176a1bcced/download?source=1))
+- Manufacturer reference: 37LYQ435\_23.51; 37LYQ435 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A48163573784ee9f0980f/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A48163573784ee9f0980f/download?source=1))
 
 ## What the equipment does
 
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 37LYQ435\_17.89
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A1f1ebfda2938f1068d57/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/1f1ebfda2938f1068d57)
 - Redistribution: unknown
 - Original SHA-256: 1f1ebfda2938f1068d5714089f307b50a7da767f15997ec05fda7d4c67050adc
@@ -160,9 +160,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:12:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A1f1ebfda2938f1068d57/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A1f1ebfda2938f1068d57/download?source=1)
 - Delivery: original; IGS; 55820844 bytes
 - Delivery SHA-256: 1f1ebfda2938f1068d5714089f307b50a7da767f15997ec05fda7d4c67050adc
 
@@ -170,7 +170,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYQ435\_17.89
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A999212ca7ee8e03561c9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/999212ca7ee8e03561c9)
 - Redistribution: unknown
 - Original SHA-256: 999212ca7ee8e03561c9dff01ffdf036304618966e19f178ab7de7f3db5be241
@@ -179,9 +179,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:53Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A999212ca7ee8e03561c9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A999212ca7ee8e03561c9/download?source=1)
 - Delivery: original; STEP; 26596074 bytes
 - Delivery SHA-256: 999212ca7ee8e03561c9dff01ffdf036304618966e19f178ab7de7f3db5be241
 
@@ -189,7 +189,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 37LYQ435\_17.89
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ae916f2ef82a537d0eedd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/e916f2ef82a537d0eedd)
 - Redistribution: unknown
 - Original SHA-256: e916f2ef82a537d0eeddd75d908b2e2465109354757a159dc0c45d62d9fd1ef6
@@ -198,9 +198,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:34:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ae916f2ef82a537d0eedd/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ae916f2ef82a537d0eedd/download?source=1)
 - Delivery: original; SAT; 30912164 bytes
 - Delivery SHA-256: e916f2ef82a537d0eeddd75d908b2e2465109354757a159dc0c45d62d9fd1ef6
 
@@ -208,7 +208,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYQ435\_17.89
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A33f77f1660169ffd5dbb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/33f77f1660169ffd5dbb)
 - Redistribution: unknown
 - Original SHA-256: 33f77f1660169ffd5dbbc805fd0d2acddd483c41a43601464c6d3e6caa42e134
@@ -217,9 +217,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:17:02Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A33f77f1660169ffd5dbb/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_17.89&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A33f77f1660169ffd5dbb/download?source=1)
 - Delivery: original; SLDPRT; 15358582 bytes
 - Delivery SHA-256: 33f77f1660169ffd5dbbc805fd0d2acddd483c41a43601464c6d3e6caa42e134
 
@@ -227,7 +227,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 37LYQ435\_19.02
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A057749a00e359c6d1ee1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/057749a00e359c6d1ee1)
 - Redistribution: unknown
 - Original SHA-256: 057749a00e359c6d1ee1d4535d50f79847bfad75d9cd0817fb3f2d0c978dbc80
@@ -236,9 +236,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:04:11Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A057749a00e359c6d1ee1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A057749a00e359c6d1ee1/download?source=1)
 - Delivery: original; IGS; 55728020 bytes
 - Delivery SHA-256: 057749a00e359c6d1ee1d4535d50f79847bfad75d9cd0817fb3f2d0c978dbc80
 
@@ -246,7 +246,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYQ435\_19.02
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ac82bd76396eb8f874e96/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/c82bd76396eb8f874e96)
 - Redistribution: unknown
 - Original SHA-256: c82bd76396eb8f874e9668371df2573ac9ddf9c36a5c1eaf5119b6afe9a09631
@@ -255,9 +255,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:39Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ac82bd76396eb8f874e96/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ac82bd76396eb8f874e96/download?source=1)
 - Delivery: original; STEP; 26595392 bytes
 - Delivery SHA-256: c82bd76396eb8f874e9668371df2573ac9ddf9c36a5c1eaf5119b6afe9a09631
 
@@ -265,7 +265,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 37LYQ435\_19.02
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A5cf6242c357e46982374/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/5cf6242c357e46982374)
 - Redistribution: unknown
 - Original SHA-256: 5cf6242c357e46982374e0e6e8946007127695f6f337286a808afac06086e95d
@@ -274,9 +274,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:34:59Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A5cf6242c357e46982374/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_19.02&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A5cf6242c357e46982374/download?source=1)
 - Delivery: original; SAT; 30932043 bytes
 - Delivery SHA-256: 5cf6242c357e46982374e0e6e8946007127695f6f337286a808afac06086e95d
 
@@ -284,7 +284,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 37LYQ435\_21.96
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Abf13c70b29fc41d349f7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/bf13c70b29fc41d349f7)
 - Redistribution: unknown
 - Original SHA-256: bf13c70b29fc41d349f784ac722427bd577d6a97786838769676b1de740754e3
@@ -293,9 +293,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:02:44Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Abf13c70b29fc41d349f7/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Abf13c70b29fc41d349f7/download?source=1)
 - Delivery: original; IGS; 55735564 bytes
 - Delivery SHA-256: bf13c70b29fc41d349f784ac722427bd577d6a97786838769676b1de740754e3
 
@@ -303,7 +303,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYQ435\_21.96
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A82d82586e676fd6368bd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/82d82586e676fd6368bd)
 - Redistribution: unknown
 - Original SHA-256: 82d82586e676fd6368bda3085b27ecffab2545b7e9a52602aa3fff01bb61cf7c
@@ -312,9 +312,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:50Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A82d82586e676fd6368bd/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A82d82586e676fd6368bd/download?source=1)
 - Delivery: original; STEP; 26595662 bytes
 - Delivery SHA-256: 82d82586e676fd6368bda3085b27ecffab2545b7e9a52602aa3fff01bb61cf7c
 
@@ -322,7 +322,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYQ435\_21.96
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ac8dca12fc3ec1921b939/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/c8dca12fc3ec1921b939)
 - Redistribution: unknown
 - Original SHA-256: c8dca12fc3ec1921b939fa57a5a60f73aa4c61f07b095d469e6b03160fe2c14c
@@ -331,9 +331,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:17:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ac8dca12fc3ec1921b939/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_21.96&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ac8dca12fc3ec1921b939/download?source=1)
 - Delivery: original; SLDPRT; 15339482 bytes
 - Delivery SHA-256: c8dca12fc3ec1921b939fa57a5a60f73aa4c61f07b095d469e6b03160fe2c14c
 
@@ -341,7 +341,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 37LYQ435\_23.51
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A4acede47ab33ac062ef6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/4acede47ab33ac062ef6)
 - Redistribution: unknown
 - Original SHA-256: 4acede47ab33ac062ef64a3edeacf47145098c9c991983f4e835fc8872619f80
@@ -350,9 +350,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:11:59Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A4acede47ab33ac062ef6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A4acede47ab33ac062ef6/download?source=1)
 - Delivery: original; IGS; 55836916 bytes
 - Delivery SHA-256: 4acede47ab33ac062ef64a3edeacf47145098c9c991983f4e835fc8872619f80
 
@@ -360,7 +360,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYQ435\_23.51
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ae0cc997060ea2fa15a06/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/e0cc997060ea2fa15a06)
 - Redistribution: unknown
 - Original SHA-256: e0cc997060ea2fa15a062efb48abcd7b150d94795f7bb0f54f5bc6540da221f6
@@ -369,9 +369,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:27:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ae0cc997060ea2fa15a06/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Ae0cc997060ea2fa15a06/download?source=1)
 - Delivery: original; STEP; 26595356 bytes
 - Delivery SHA-256: e0cc997060ea2fa15a062efb48abcd7b150d94795f7bb0f54f5bc6540da221f6
 
@@ -379,7 +379,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 37LYQ435\_23.51
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Aabb81cf410176a1bcced/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/abb81cf410176a1bcced)
 - Redistribution: unknown
 - Original SHA-256: abb81cf410176a1bcced3ccb35c0c11b0a52718552e936cfc543cb0bc072e595
@@ -388,9 +388,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:34:54Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Aabb81cf410176a1bcced/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3Aabb81cf410176a1bcced/download?source=1)
 - Delivery: original; SAT; 30959832 bytes
 - Delivery SHA-256: abb81cf410176a1bcced3ccb35c0c11b0a52718552e936cfc543cb0bc072e595
 
@@ -398,7 +398,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYQ435\_23.51
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A48163573784ee9f0980f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq435-dimension-sheet-97839af877/48163573784ee9f0980f)
 - Redistribution: unknown
 - Original SHA-256: 48163573784ee9f0980fd938d2afacc7166f9b50f111a7d61dbaf85e3da9313f
@@ -407,9 +407,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:17:02Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A48163573784ee9f0980f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ435_23.51&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq435-dimension-sheet-97839af877%3A48163573784ee9f0980f/download?source=1)
 - Delivery: original; SLDPRT; 15333489 bytes
 - Delivery SHA-256: 48163573784ee9f0980fd938d2afacc7166f9b50f111a7d61dbaf85e3da9313f
 

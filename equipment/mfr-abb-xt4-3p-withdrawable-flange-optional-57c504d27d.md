@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT4 3p WITHDRAWABLE FLANGE OPTIONAL.
 
 - Manufacturer drawing identity: XT4 3p WITHDRAWABLE FLANGE OPTIONAL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0651; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 61 × 5.6 × 78 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0651; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1))
+- Source-model envelope: 61 × 5.6 × 78 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d/abb-0ea58a3c8c3e4ad854bf)
 - Redistribution: unknown
 - Original SHA-256: 27e3f21bb7005cebd4384e26d4df75e7433ca7cd2a9bd79e2183e8ee875b7d50
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1)
 - Delivery: original; STEP; 21907 bytes
 - Delivery SHA-256: 27e3f21bb7005cebd4384e26d4df75e7433ca7cd2a9bd79e2183e8ee875b7d50
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0651.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 27e3f21bb7005cebd4384e26d4df75e7433ca7cd2a9bd79e2183e8ee875b7d50
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1)
 - Delivery: converted; DXF; 32853 bytes
 - Delivery SHA-256: e8e1ea637233e5f93c78e3754b69b2e3fe45c662de93d46a79a4d3582bcc480f
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: 3MF
 - Purpose: mesh converted from 1SDH001295R0651.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 27e3f21bb7005cebd4384e26d4df75e7433ca7cd2a9bd79e2183e8ee875b7d50
@@ -153,7 +153,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1)
 - Delivery: converted; 3MF; 2241 bytes
 - Delivery SHA-256: 2771c297a63cbdd80fc372eecfea55eff3f386e27fda28df8ef00dbe4dfa0449
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: brep solid converted from 1SDH001295R0651.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 27e3f21bb7005cebd4384e26d4df75e7433ca7cd2a9bd79e2183e8ee875b7d50
@@ -172,7 +172,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1)
 - Delivery: converted; IGES; 37179 bytes
 - Delivery SHA-256: ace775a45cca6d029cb2fc026c9c95d9bd2e9dc6a9bf85779d92e8e03ec63d1d
 
@@ -180,7 +180,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STL
 - Purpose: mesh converted from 1SDH001295R0651.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 27e3f21bb7005cebd4384e26d4df75e7433ca7cd2a9bd79e2183e8ee875b7d50
@@ -191,7 +191,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0651&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-withdrawable-flange-optional-57c504d27d%3Aabb-0ea58a3c8c3e4ad854bf/download?source=1)
 - Delivery: converted; STL; 4884 bytes
 - Delivery SHA-256: f95e4e9f310fd56b17bc35cf575cb64787a2e0fdb57e7ac4caa99644b84f2c01
 

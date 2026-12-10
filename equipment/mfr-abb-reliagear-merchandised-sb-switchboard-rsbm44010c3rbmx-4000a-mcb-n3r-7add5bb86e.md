@@ -34,7 +34,7 @@ Use the manufacturer configuration named ReliaGear Merchandised SB Switchboard -
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ReliaGear Merchandised SB Switchboard - RSBM44010C3RBMX 4000A MCB N3R ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0187&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A0187; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0187&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A0187; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbmx-4000a-mcb-n3r-7add5bb86e%3Aabb-13f43580ba51be9fbe21/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0187&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbmx-4000a-mcb-n3r-7add5bb86e%3Aabb-13f43580ba51be9fbe21/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbmx-4000a-mcb-n3r-7add5bb86e/abb-13f43580ba51be9fbe21)
 - Redistribution: unknown
 - Original SHA-256: f88a66bd64f9faa6a2c60abbce426ee8d3790124a700691eb4691f23390fc6ff
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0187&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0187&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbmx-4000a-mcb-n3r-7add5bb86e%3Aabb-13f43580ba51be9fbe21/download?source=1)
 - Delivery: original; PDF; 36366 bytes
 - Delivery SHA-256: f88a66bd64f9faa6a2c60abbce426ee8d3790124a700691eb4691f23390fc6ff
 

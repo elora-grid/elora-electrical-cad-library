@@ -38,9 +38,9 @@ Use the manufacturer configuration named bottom support, Altivar process Modular
 
 - Manufacturer drawing identity: bottom support, Altivar process Modular, standard power module, IP54 cabinet ([source](https://www.se.com/us/en/download/document/MCADID0005965_3D-CAD/))
 - Named ingress-protection rating: IP54 ([source](https://www.se.com/us/en/download/document/MCADID0005965_3D-CAD/))
-- Source document: MCADID0005965\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005965_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005965_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005965\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005965_3D-simplified.stp&p_Doc_Ref=MCADID0005965_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 578 × 255.5 × 466 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005965_3D-simplified.stp&p_Doc_Ref=MCADID0005965_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005965\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-support-altivar-process-modular-standard-power-module-ip54-cabinet-6235bcb271%3Ase-81a2561051c2a2f6836a/download?source=1))
+- Source document: MCADID0005965\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-support-altivar-process-modular-standard-power-module-ip54-cabinet-6235bcb271%3Ase-1bc22bc474055b602c76/download?source=1))
+- Source-model envelope: 578 × 255.5 × 466 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-support-altivar-process-modular-standard-power-module-ip54-cabinet-6235bcb271%3Ase-1bc22bc474055b602c76/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005965_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005965_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005965_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-support-altivar-process-modular-standard-power-module-ip54-cabinet-6235bcb271%3Ase-81a2561051c2a2f6836a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bottom-support-altivar-process-modular-standard-power-module-ip54-cabinet-6235bcb271/se-81a2561051c2a2f6836a)
 - Redistribution: unknown
 - Original SHA-256: 76ea40bce5afc5e219d8d9dd96d142bbdcab815e6f7c8df16a1669c0369f9c4d
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005965_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005965_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005965_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-support-altivar-process-modular-standard-power-module-ip54-cabinet-6235bcb271%3Ase-81a2561051c2a2f6836a/download?source=1)
 - Delivery: original; DXF; 54286 bytes
 - Delivery SHA-256: 76ea40bce5afc5e219d8d9dd96d142bbdcab815e6f7c8df16a1669c0369f9c4d
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005965_3D-simplified.stp&p_Doc_Ref=MCADID0005965_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-support-altivar-process-modular-standard-power-module-ip54-cabinet-6235bcb271%3Ase-1bc22bc474055b602c76/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bottom-support-altivar-process-modular-standard-power-module-ip54-cabinet-6235bcb271/se-1bc22bc474055b602c76)
 - Redistribution: unknown
 - Original SHA-256: f9b4fda4afdad8af8946c075415c83c79ee2b4450448490b7b5da77998e11ecb
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005965_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005965_3D-simplified.stp&p_Doc_Ref=MCADID0005965_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-support-altivar-process-modular-standard-power-module-ip54-cabinet-6235bcb271%3Ase-1bc22bc474055b602c76/download?source=1)
 - Delivery: source-bundle; ZIP; 341431 bytes
 - Delivery SHA-256: 0642ab7cf964b9c640158e84b2322761e201f9c73d183a66710c1daad9b9f211
 

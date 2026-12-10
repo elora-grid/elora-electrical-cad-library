@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001SKT35LGG31_3D.stp&p_Doc_Ref=9001SKT35LGG31_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001skt35lgg31%3Anative-699e27e23d203de56f864de1-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 699e27e23d203de56f864de16dbcaaa1d3b77ab91c96aab73f4d86de3a3e4bb4
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001SKT35LGG31_3D.stp&p_Doc_Ref=9001SKT35LGG31_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001skt35lgg31%3Anative-699e27e23d203de56f864de1-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001SKT35LGG31_2D+Front+View.dxf&p_Doc_Ref=9001SKT35LGG31_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001skt35lgg31%3Anative-dcd711a4c2242e199b22dee9-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: dcd711a4c2242e199b22dee9abf5050e3e659ef2ec3ca5a214aef52fca783018
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001SKT35LGG31_2D+Front+View.dxf&p_Doc_Ref=9001SKT35LGG31_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001skt35lgg31%3Anative-dcd711a4c2242e199b22dee9-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

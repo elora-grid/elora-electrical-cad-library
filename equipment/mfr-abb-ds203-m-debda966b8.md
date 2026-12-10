@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1438&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds203-m-debda966b8%3Anative-bf3d69669ff2e290e697ce93-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ds203-m-debda966b8/native-bf3d69669ff2e290e697ce93-step)
 - Redistribution: unknown
 - Original SHA-256: bf3d69669ff2e290e697ce931dd5f7d01d962f4bc0b16f324db5907600a3cabb
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1438&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds203-m-debda966b8%3Anative-bf3d69669ff2e290e697ce93-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1438&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ds203-m-debda966b8%3Anative-bf3d69669ff2e290e697ce93-step/download?source=1)
 - Delivery: source-bundle; ZIP; 13208532 bytes
 - Delivery SHA-256: 3ec414559aa21b810bb8afb998e26d28d087ed1df6e467937c3f71d6c00b95fb
 

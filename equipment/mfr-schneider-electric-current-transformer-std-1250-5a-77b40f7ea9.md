@@ -36,9 +36,9 @@ Use the manufacturer configuration named CURRENT TRANSFORMER STD 1250/5A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CURRENT TRANSFORMER STD 1250/5A ([source](https://www.se.com/us/en/download/document/MCADDE0000058_3D-CAD/))
-- Source document: MCADDE0000058\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000058_2D-front.dxf&p_Doc_Ref=MCADDE0000058_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000058\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000058_3D-simplified.stp&p_Doc_Ref=MCADDE0000058_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 97.1 × 102.2 × 92.2 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000058_3D-simplified.stp&p_Doc_Ref=MCADDE0000058_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000058\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-std-1250-5a-77b40f7ea9%3Ase-d6234ad7d25ac5a01886/download?source=1))
+- Source document: MCADDE0000058\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-std-1250-5a-77b40f7ea9%3Ase-dfd3d135ab0dbb0bc57d/download?source=1))
+- Source-model envelope: 97.1 × 102.2 × 92.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-std-1250-5a-77b40f7ea9%3Ase-dfd3d135ab0dbb0bc57d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000058_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000058_2D-front.dxf&p_Doc_Ref=MCADDE0000058_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-std-1250-5a-77b40f7ea9%3Ase-d6234ad7d25ac5a01886/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-std-1250-5a-77b40f7ea9/se-d6234ad7d25ac5a01886)
 - Redistribution: unknown
 - Original SHA-256: 8a9a47cd01908b8d79b3f35cb391edbf11598870b5c4f60c12c3cc4719828072
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000058_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000058_2D-front.dxf&p_Doc_Ref=MCADDE0000058_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-std-1250-5a-77b40f7ea9%3Ase-d6234ad7d25ac5a01886/download?source=1)
 - Delivery: original; DXF; 32072 bytes
 - Delivery SHA-256: 8a9a47cd01908b8d79b3f35cb391edbf11598870b5c4f60c12c3cc4719828072
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000058_3D-simplified.stp&p_Doc_Ref=MCADDE0000058_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-std-1250-5a-77b40f7ea9%3Ase-dfd3d135ab0dbb0bc57d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-std-1250-5a-77b40f7ea9/se-dfd3d135ab0dbb0bc57d)
 - Redistribution: unknown
 - Original SHA-256: 512bc4d5c262faeaff26fcefc78965a8e9c86c9dcc26d7249f4529a35fdf2184
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000058_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000058_3D-simplified.stp&p_Doc_Ref=MCADDE0000058_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-std-1250-5a-77b40f7ea9%3Ase-dfd3d135ab0dbb0bc57d/download?source=1)
 - Delivery: source-bundle; ZIP; 147140 bytes
 - Delivery SHA-256: 69d901cd4169f1757e4cd8dc82a871a1a8dfe8254c9a8dbae4a75893ee449345
 

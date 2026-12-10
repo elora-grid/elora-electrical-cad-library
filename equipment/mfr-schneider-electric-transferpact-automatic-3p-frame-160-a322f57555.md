@@ -38,9 +38,9 @@ Use the manufacturer configuration named TransferPacT Automatic 3P Frame 160.
 
 - Manufacturer drawing identity: TransferPacT Automatic 3P Frame 160 ([source](https://www.se.com/us/en/download/document/MCADPD0005247_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0005247_3D-CAD/))
-- Source document: MCADPD0005247\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005247_2D-front.dxf&p_Doc_Ref=MCADPD0005247_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005247\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005247_3D-simplified.stp&p_Doc_Ref=MCADPD0005247_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 351.7 × 168.2 × 96.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005247_3D-simplified.stp&p_Doc_Ref=MCADPD0005247_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005247\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-automatic-3p-frame-160-a322f57555%3Ase-b21b96b318ee435ba8f1/download?source=1))
+- Source document: MCADPD0005247\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-automatic-3p-frame-160-a322f57555%3Ase-f10dd15bb5ea4433d9b3/download?source=1))
+- Source-model envelope: 351.7 × 168.2 × 96.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-automatic-3p-frame-160-a322f57555%3Ase-f10dd15bb5ea4433d9b3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005247_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005247_2D-front.dxf&p_Doc_Ref=MCADPD0005247_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-automatic-3p-frame-160-a322f57555%3Ase-b21b96b318ee435ba8f1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-transferpact-automatic-3p-frame-160-a322f57555/se-b21b96b318ee435ba8f1)
 - Redistribution: unknown
 - Original SHA-256: e27d850930bc28b1d0955e777305d0a057088d4fe57670725003bb4364743ee3
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005247_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005247_2D-front.dxf&p_Doc_Ref=MCADPD0005247_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-automatic-3p-frame-160-a322f57555%3Ase-b21b96b318ee435ba8f1/download?source=1)
 - Delivery: source-bundle; ZIP; 35069 bytes
 - Delivery SHA-256: 984b17076f9bcd9beec6bde45645d44c20488147ea6f0741190bbb37f86d20b6
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005247_3D-simplified.stp&p_Doc_Ref=MCADPD0005247_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-automatic-3p-frame-160-a322f57555%3Ase-f10dd15bb5ea4433d9b3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-transferpact-automatic-3p-frame-160-a322f57555/se-f10dd15bb5ea4433d9b3)
 - Redistribution: unknown
 - Original SHA-256: 350ea180aab3d77ecc4e9b635024e3450213c3a9fb4ca077db8cd6e88d8e3a0b
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005247_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005247_3D-simplified.stp&p_Doc_Ref=MCADPD0005247_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transferpact-automatic-3p-frame-160-a322f57555%3Ase-f10dd15bb5ea4433d9b3/download?source=1)
 - Delivery: source-bundle; ZIP; 516260 bytes
 - Delivery SHA-256: 736a24fe5c63c260591563b357b19d0b5a8f6d23f17582a71cbcbf975db93852
 

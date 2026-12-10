@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_ZR\_30.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-zr-30-b6c79a6e2d3b%3Areviewed-c3cf37bec9fb3d2b4171/download?source=1)
 - Archive member: ENYSTAR\_Zwischenrahmen.zip!/ENYSTAR\_Zwischenrahmen/FP\_ZR\_30.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_ZR\_30.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Zwischenrahmen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-zr-30-b6c79a6e2d3b%3Areviewed-ccd50318fa54fb313cdb/download?source=1)
 - Archive member: ENYSTAR\_Zwischenrahmen/FP\_ZR\_30.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1756 RM2.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1756 RM2 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 139.8 × 155 × 35.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-RM2-STP-3D-CAD-Block.zip))
+- Source-model envelope: 139.8 × 155 × 35.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-rm2-29d97bfcf5%3Anhp-198654/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-RM2-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-rm2-29d97bfcf5%3Anhp-198675/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756-rm2-29d97bfcf5/nhp-198675)
 - Redistribution: unknown
 - Original SHA-256: f6ce78d070b40aaf89e5366c83b2864314dd9103dd8823d62a4970ccc1270b61
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:13:30.065701+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-RM2-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-rm2-29d97bfcf5%3Anhp-198675/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-RM2-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-rm2-29d97bfcf5%3Anhp-198675/download?source=1)
 - Delivery: source-bundle; ZIP; 178497 bytes
 - Delivery SHA-256: e98d4e656c52d095aae38746260cbe7a634bc868cae517ecf2e7e9a38dc761cc
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-RM2-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-rm2-29d97bfcf5%3Anhp-198654/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756-rm2-29d97bfcf5/nhp-198654)
 - Redistribution: unknown
 - Original SHA-256: 8eafcdf5d10ad7fab35d95578b78e1d1bcef3318437d2d5d3d7373c8a7452378
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:23:12.567124+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-RM2-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-rm2-29d97bfcf5%3Anhp-198654/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-RM2-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-rm2-29d97bfcf5%3Anhp-198654/download?source=1)
 - Delivery: original; ZIP; 2541364 bytes
 - Delivery SHA-256: 8eafcdf5d10ad7fab35d95578b78e1d1bcef3318437d2d5d3d7373c8a7452378
 

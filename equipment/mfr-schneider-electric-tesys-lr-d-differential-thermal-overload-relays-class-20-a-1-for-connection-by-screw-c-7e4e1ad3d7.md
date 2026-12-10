@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LR.D - Differential thermal overl
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LR.D - Differential thermal overload relays Class 20 A (1) for connection by screw clamp terminals or connectors ([source](https://www.se.com/us/en/download/document/MCADPD0004678_3D-CAD/))
-- Source document: MCADPD0004678\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004678_2D-front.dxf&p_Doc_Ref=MCADPD0004678_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004678\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004678_3D-simplified.stp&p_Doc_Ref=MCADPD0004678_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 65 × 70.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004678_3D-simplified.stp&p_Doc_Ref=MCADPD0004678_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004678\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-differential-thermal-overload-relays-class-20-a-1-for-connection-by-screw-c-7e4e1ad3d7%3Ase-9af8aab224e4af9a557e/download?source=1))
+- Source document: MCADPD0004678\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-differential-thermal-overload-relays-class-20-a-1-for-connection-by-screw-c-7e4e1ad3d7%3Ase-9d25cd3b1a0607b940e4/download?source=1))
+- Source-model envelope: 44.8 × 65 × 70.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-differential-thermal-overload-relays-class-20-a-1-for-connection-by-screw-c-7e4e1ad3d7%3Ase-9d25cd3b1a0607b940e4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004678_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004678_2D-front.dxf&p_Doc_Ref=MCADPD0004678_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-differential-thermal-overload-relays-class-20-a-1-for-connection-by-screw-c-7e4e1ad3d7%3Ase-9af8aab224e4af9a557e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr-d-differential-thermal-overload-relays-class-20-a-1-for-connection-by-screw-c-7e4e1ad3d7/se-9af8aab224e4af9a557e)
 - Redistribution: unknown
 - Original SHA-256: ff8474d632b1210bf84119b2e58c98f1bcbb140913f46874b2fdd6f44d4a3769
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004678_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004678_2D-front.dxf&p_Doc_Ref=MCADPD0004678_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-differential-thermal-overload-relays-class-20-a-1-for-connection-by-screw-c-7e4e1ad3d7%3Ase-9af8aab224e4af9a557e/download?source=1)
 - Delivery: original; DXF; 41480 bytes
 - Delivery SHA-256: ff8474d632b1210bf84119b2e58c98f1bcbb140913f46874b2fdd6f44d4a3769
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004678_3D-simplified.stp&p_Doc_Ref=MCADPD0004678_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-differential-thermal-overload-relays-class-20-a-1-for-connection-by-screw-c-7e4e1ad3d7%3Ase-9d25cd3b1a0607b940e4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr-d-differential-thermal-overload-relays-class-20-a-1-for-connection-by-screw-c-7e4e1ad3d7/se-9d25cd3b1a0607b940e4)
 - Redistribution: unknown
 - Original SHA-256: f438f2b728645948c68c25bacfa0069f41b37e91d39da00e162112c1408f7784
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004678_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004678_3D-simplified.stp&p_Doc_Ref=MCADPD0004678_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr-d-differential-thermal-overload-relays-class-20-a-1-for-connection-by-screw-c-7e4e1ad3d7%3Ase-9d25cd3b1a0607b940e4/download?source=1)
 - Delivery: source-bundle; ZIP; 160118 bytes
 - Delivery SHA-256: 0c5ded72aabd4099fec6990f5a70f4d0c99f794a55f6c80ff75fee02fcda99d2
 

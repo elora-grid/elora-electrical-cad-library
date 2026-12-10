@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 5V ([source](https://www.meanwell.com/Upload/PDF/RS-50/RS-50-SPEC.PDF#page=1))
-- Rated Current: 10A ([source](https://www.meanwell.com/Upload/PDF/RS-50/RS-50-SPEC.PDF#page=1))
-- Rated Power: 50W ([source](https://www.meanwell.com/Upload/PDF/RS-50/RS-50-SPEC.PDF#page=1))
+- Dc Voltage: 5V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-50-datasheet/download))
+- Rated Current: 10A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-50-datasheet/download))
+- Rated Power: 50W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-50-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ RS-50-3D.zip is the original MEAN WELL archive. Open rs-50\_asm.stp inside it to
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=RS-50. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/RS-50/RS-50-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-50-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the RS-50 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/RS-50/RS-50-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-rs-50-5%3Afamily-cad-177485b9adb19825/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 177485b9adb198250095b8a73fd6de0ad994f0d31e2a8a1eb3b18927b84dd137

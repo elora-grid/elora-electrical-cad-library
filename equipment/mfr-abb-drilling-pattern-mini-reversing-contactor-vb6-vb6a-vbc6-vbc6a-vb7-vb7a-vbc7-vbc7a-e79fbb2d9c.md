@@ -34,7 +34,7 @@ Use the manufacturer configuration named Drilling pattern - Mini Reversing Conta
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Drilling pattern - Mini Reversing Contactor VB6 / VB6A / VBC6 / VBC6A / VB7 / VB7A / VBC7 / VBC7A ([source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200454F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: GJL1200454F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200454F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: GJL1200454F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-drilling-pattern-mini-reversing-contactor-vb6-vb6a-vbc6-vbc6a-vb7-vb7a-vbc7-vbc7a-e79fbb2d9c%3Aabb-25f430d442e3cae793dc/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200454F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-drilling-pattern-mini-reversing-contactor-vb6-vb6a-vbc6-vbc6a-vb7-vb7a-vbc7-vbc7a-e79fbb2d9c%3Aabb-25f430d442e3cae793dc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-drilling-pattern-mini-reversing-contactor-vb6-vb6a-vbc6-vbc6a-vb7-vb7a-vbc7-vbc7a-e79fbb2d9c/abb-25f430d442e3cae793dc)
 - Redistribution: unknown
 - Original SHA-256: ab2ce8dae30df21778e8e8c256aecaf5e7ec8fa65074c1d0c89de3fd5c99ac26
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200454F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200454F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-drilling-pattern-mini-reversing-contactor-vb6-vb6a-vbc6-vbc6a-vb7-vb7a-vbc7-vbc7a-e79fbb2d9c%3Aabb-25f430d442e3cae793dc/download?source=1)
 - Delivery: original; PDF; 42634 bytes
 - Delivery SHA-256: ab2ce8dae30df21778e8e8c256aecaf5e7ec8fa65074c1d0c89de3fd5c99ac26
 

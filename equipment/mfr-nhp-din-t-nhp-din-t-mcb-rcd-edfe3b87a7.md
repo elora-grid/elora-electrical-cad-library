@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/NHP-Din-T-MCB-RCD-2D-DXF-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-din-t-mcb-rcd-edfe3b87a7%3Anhp-37620/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-din-t-mcb-rcd-edfe3b87a7/nhp-37620)
 - Redistribution: unknown
 - Original SHA-256: 22e09b7c2073fb8c67f95211450e8ae2ddaeb19f8384bcff9d041ae5e68704e4
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:11:53.949233+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/NHP-Din-T-MCB-RCD-2D-DXF-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-din-t-mcb-rcd-edfe3b87a7%3Anhp-37620/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/NHP-Din-T-MCB-RCD-2D-DXF-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-din-t-mcb-rcd-edfe3b87a7%3Anhp-37620/download?source=1)
 - Delivery: original; ZIP; 1310310 bytes
 - Delivery SHA-256: 22e09b7c2073fb8c67f95211450e8ae2ddaeb19f8384bcff9d041ae5e68704e4
 

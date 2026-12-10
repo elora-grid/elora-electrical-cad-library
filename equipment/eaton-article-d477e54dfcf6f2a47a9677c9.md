@@ -2,7 +2,7 @@
 
 Eaton SAFECLIP 63A FRONT CONNECTED BLACK — Fuse-holder, LV, 63 A, AC 550 V, BS88/F2, 1P, BS, front connected, black. Manufacturer CAD files for switchgear equipment selection and layout, identified by article SC63H/D.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d477e54dfcf6f2a47a9677c9) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-d477e54dfcf6f2a47a9677c9.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-d477e54dfcf6f2a47a9677c9.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d477e54dfcf6f2a47a9677c9) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-d477e54dfcf6f2a47a9677c9.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-d477e54dfcf6f2a47a9677c9.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d477e54dfcf6f2a47a9677c9%3Anative-bc29a30f19d0e24d992bf0d9-step/download?source=1)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: SC63H/D ([source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip))
-- Manufacturer type: SAFECLIP 63A FRONT CONNECTED BLACK ([source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip))
+- Manufacturer reference: SC63H/D ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d477e54dfcf6f2a47a9677c9%3Anative-bc29a30f19d0e24d992bf0d9-step/download?source=1))
+- Manufacturer type: SAFECLIP 63A FRONT CONNECTED BLACK ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d477e54dfcf6f2a47a9677c9%3Anative-bc29a30f19d0e24d992bf0d9-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d477e54dfcf6f2a47a9677c9%3Anative-bc29a30f19d0e24d992bf0d9-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-iec-lv-fuse-holders-mcad-3d-models-sc63h-d.stp to place the original s
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d477e54dfcf6f2a47a9677c9%3Anative-bc29a30f19d0e24d992bf0d9-step/download?source=1)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d477e54dfcf6f2a47a9677c9%3Anative-bc29a30f19d0e24d992bf0d9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-d477e54dfcf6f2a47a9677c9/native-bc29a30f19d0e24d992bf0d9-step)
 - Redistribution: unknown
 - Original SHA-256: bc29a30f19d0e24d992bf0d9ce54814168e78d8d11fd90b156d8232e0eeb1f5d
@@ -97,10 +97,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d477e54dfcf6f2a47a9677c9)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d477e54dfcf6f2a47a9677c9%3Anative-bc29a30f19d0e24d992bf0d9-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d477e54dfcf6f2a47a9677c9)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 1579282 bytes
 - Delivery SHA-256: e0a9d1dc81e23505780b65a97b62c441606ff22ac0cfac8dd1c53f1faa5703bf

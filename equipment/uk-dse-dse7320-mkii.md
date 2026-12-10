@@ -79,7 +79,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: CAD
 - Purpose: y Typical Wiring Diagram (CAD)
-- [Official source](https://www.deepseaelectronics.com/genset/auto-mains-utility-failure-control-modules/dse7320-mkii/downloads/technical-drawing-cad/929)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-dse-dse7320-mkii%3Auk-dse-dse7320-mkii-13c9ad2d7360/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

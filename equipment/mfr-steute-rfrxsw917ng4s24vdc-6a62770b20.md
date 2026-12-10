@@ -36,7 +36,7 @@ Use the manufacturer configuration named RFRXSW917NG4S24VDC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RFRXSW917NG4S24VDC ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 93.6 × 69.5 × 22.8 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Steute-RFRXSW917NG4S24VDC-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 93.6 × 69.5 × 22.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfrxsw917ng4s24vdc-6a62770b20%3Anhp-206839/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Steute-RFRXSW917NG4S24VDC-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfrxsw917ng4s24vdc-6a62770b20%3Anhp-206839/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rfrxsw917ng4s24vdc-6a62770b20/nhp-206839)
 - Redistribution: unknown
 - Original SHA-256: 926cb9fa657eca5e0389d5343f181e400d3b749504294680605ee5f9f0135250
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:13:08.501791+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Steute-RFRXSW917NG4S24VDC-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfrxsw917ng4s24vdc-6a62770b20%3Anhp-206839/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Steute-RFRXSW917NG4S24VDC-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfrxsw917ng4s24vdc-6a62770b20%3Anhp-206839/download?source=1)
 - Delivery: original; ZIP; 1432924 bytes
 - Delivery SHA-256: 926cb9fa657eca5e0389d5343f181e400d3b749504294680605ee5f9f0135250
 

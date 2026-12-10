@@ -38,9 +38,9 @@ Use the manufacturer configuration named Flexible extension 3P D115-150A6 to MCC
 
 - Manufacturer drawing identity: Flexible extension 3P D115-150A6 to MCCB ([source](https://www.se.com/us/en/download/document/LAD91503111_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LAD91503111_3D-CAD/))
-- Source document: LAD91503111\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LAD91503111_2D-front.dxf&p_Doc_Ref=LAD91503111_3D-CAD&p_enDocType=CAD))
-- Source document: LAD91503111\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LAD91503111_3D-simplified.stp&p_Doc_Ref=LAD91503111_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 102 × 90 × 76.5 mm ([source](https://download.se.com/files?p_File_Name=LAD91503111_3D-simplified.stp&p_Doc_Ref=LAD91503111_3D-CAD&p_enDocType=CAD))
+- Source document: LAD91503111\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-3p-d115-150a6-to-mccb-a7df1c8a22%3Ase-e7bf7829908cb08386ac/download?source=1))
+- Source document: LAD91503111\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-3p-d115-150a6-to-mccb-a7df1c8a22%3Ase-f6c939417e509d4f5bd2/download?source=1))
+- Source-model envelope: 102 × 90 × 76.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-3p-d115-150a6-to-mccb-a7df1c8a22%3Ase-f6c939417e509d4f5bd2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LAD91503111_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD91503111_2D-front.dxf&p_Doc_Ref=LAD91503111_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-3p-d115-150a6-to-mccb-a7df1c8a22%3Ase-e7bf7829908cb08386ac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flexible-extension-3p-d115-150a6-to-mccb-a7df1c8a22/se-e7bf7829908cb08386ac)
 - Redistribution: unknown
 - Original SHA-256: d7db9315779e1b5051ca02a2a38fd4955752eee1b283328ae64e7a5368a03eaa
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD91503111_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD91503111_2D-front.dxf&p_Doc_Ref=LAD91503111_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-3p-d115-150a6-to-mccb-a7df1c8a22%3Ase-e7bf7829908cb08386ac/download?source=1)
 - Delivery: original; DXF; 21574 bytes
 - Delivery SHA-256: d7db9315779e1b5051ca02a2a38fd4955752eee1b283328ae64e7a5368a03eaa
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LAD91503111_3D-simplified.stp&p_Doc_Ref=LAD91503111_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-3p-d115-150a6-to-mccb-a7df1c8a22%3Ase-f6c939417e509d4f5bd2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flexible-extension-3p-d115-150a6-to-mccb-a7df1c8a22/se-f6c939417e509d4f5bd2)
 - Redistribution: unknown
 - Original SHA-256: f47ec35fba6d13a031baf1d28fb2158bc277da6c135075cc673f521f1d541b52
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LAD91503111_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LAD91503111_3D-simplified.stp&p_Doc_Ref=LAD91503111_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flexible-extension-3p-d115-150a6-to-mccb-a7df1c8a22%3Ase-f6c939417e509d4f5bd2/download?source=1)
 - Delivery: source-bundle; ZIP; 34379 bytes
 - Delivery SHA-256: b3f130b3810f28c40b4bd9d42a6dbc5cc683d4d51b2010f9d98bfa18c02b706f
 

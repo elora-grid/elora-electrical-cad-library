@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "wiring",
+  "page": 79,
+  "entries": [
+    {
+      "id": "southwire-article-619127",
+      "name": "619127 — SPEC 85012 — Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619127",
+      "recordPath": "equipment/southwire-article-619127.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619127.json"
+    },
+    {
+      "id": "nexans-article-10132941",
+      "name": "10132941 — TSLF 72kV 1x240A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10132941",
+      "recordPath": "equipment/nexans-article-10132941.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10132941.json"
+    },
+    {
+      "id": "polycab-article-bsid00423",
+      "name": "BSID00423 — Polycab H05V2V2D3-F BSEN 50525-2-11 MC 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsid00423",
+      "recordPath": "equipment/polycab-article-bsid00423.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsid00423.json"
+    },
+    {
+      "id": "prysmian-article-86013",
+      "name": "86013 — Type SJT (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86013",
+      "recordPath": "equipment/prysmian-article-86013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86013.json"
+    },
+    {
+      "id": "southwire-article-619128",
+      "name": "619128 — SPEC 85012 — Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619128",
+      "recordPath": "equipment/southwire-article-619128.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619128.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwt-b26f01ca21",
+      "name": "E9MWT-B26F01CA21 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwt-b26f01ca21",
+      "recordPath": "equipment/ls-cable-system-article-e9mwt-b26f01ca21.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwt-b26f01ca21.json"
+    },
+    {
+      "id": "nexans-article-10196295",
+      "name": "10196295 — TSLF 72 kV 1x1200A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10196295",
+      "recordPath": "equipment/nexans-article-10196295.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10196295.json"
+    },
+    {
+      "id": "polycab-article-bsid00424",
+      "name": "BSID00424 — Polycab H05VVH2-F BSEN 50525-2-11 MC 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsid00424",
+      "recordPath": "equipment/polycab-article-bsid00424.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsid00424.json"
+    },
+    {
+      "id": "prysmian-article-86022",
+      "name": "86022 — Type SJT (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86022",
+      "recordPath": "equipment/prysmian-article-86022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86022.json"
+    },
+    {
+      "id": "southwire-article-619132",
+      "name": "619132 — SPEC 85012 — Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619132",
+      "recordPath": "equipment/southwire-article-619132.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619132.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwt-b51b01ca00",
+      "name": "E9MWT-B51B01CA00 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwt-b51b01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwt-b51b01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwt-b51b01ca00.json"
+    },
+    {
+      "id": "nexans-article-10210291",
+      "name": "10210291 — TSLF 170 kV 1x1200A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10210291",
+      "recordPath": "equipment/nexans-article-10210291.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10210291.json"
+    },
+    {
+      "id": "polycab-article-bsmv00141",
+      "name": "BSMV00141 — Polycab MV AL BS 6622 19/33kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00141",
+      "recordPath": "equipment/polycab-article-bsmv00141.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00141.json"
+    },
+    {
+      "id": "prysmian-article-86023",
+      "name": "86023 — Type SJT (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86023",
+      "recordPath": "equipment/prysmian-article-86023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86023.json"
+    },
+    {
+      "id": "southwire-article-619133",
+      "name": "619133 — SPEC 85012 — Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619133",
+      "recordPath": "equipment/southwire-article-619133.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619133.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwt-b55b01ca20",
+      "name": "E9MWT-B55B01CA20 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwt-b55b01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwt-b55b01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwt-b55b01ca20.json"
+    },
+    {
+      "id": "nexans-article-10215094",
+      "name": "10215094 — TSLF 170 kV 1x1600A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10215094",
+      "recordPath": "equipment/nexans-article-10215094.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10215094.json"
+    },
+    {
+      "id": "polycab-article-bsmv00143",
+      "name": "BSMV00143 — Polycab MV AL BS 6622 12.7/22kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00143",
+      "recordPath": "equipment/polycab-article-bsmv00143.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00143.json"
+    },
+    {
+      "id": "prysmian-article-86333",
+      "name": "86333 — Type SJT (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86333",
+      "recordPath": "equipment/prysmian-article-86333.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86333.json"
+    },
+    {
+      "id": "southwire-article-619134",
+      "name": "619134 — SPEC 85012",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619134",
+      "recordPath": "equipment/southwire-article-619134.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619134.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwt-b56f01ca00",
+      "name": "E9MWT-B56F01CA00 — TR-XLPE/CN/XLPE, Type Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwt-b56f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwt-b56f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwt-b56f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10216095",
+      "name": "10216095 — TSLF 72 kV 1x630A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10216095",
+      "recordPath": "equipment/nexans-article-10216095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10216095.json"
+    },
+    {
+      "id": "prysmian-article-86343",
+      "name": "86343 — Type SJT (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86343",
+      "recordPath": "equipment/prysmian-article-86343.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86343.json"
+    },
+    {
+      "id": "southwire-article-619170",
+      "name": "619170 — SPEC 85012",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619170",
+      "recordPath": "equipment/southwire-article-619170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619170.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwt-b56f01ca20",
+      "name": "E9MWT-B56F01CA20 — TR-XLPE/CN/XLPE, Type MV-105, Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwt-b56f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwt-b56f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwt-b56f01ca20.json"
+    },
+    {
+      "id": "polycab-article-bsmv00145",
+      "name": "BSMV00145 — Polycab MV AL BS 6622 6.35/11kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00145",
+      "recordPath": "equipment/polycab-article-bsmv00145.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00145.json"
+    },
+    {
+      "id": "prysmian-article-86902",
+      "name": "86902 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86902",
+      "recordPath": "equipment/prysmian-article-86902.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86902.json"
+    },
+    {
+      "id": "southwire-article-619173",
+      "name": "619173 — SPEC 85012 – Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619173",
+      "recordPath": "equipment/southwire-article-619173.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619173.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwt-b81b01ca00",
+      "name": "E9MWT-B81B01CA00 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwt-b81b01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwt-b81b01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwt-b81b01ca00.json"
+    },
+    {
+      "id": "nexans-article-10234681",
+      "name": "10234681 — KGF 25 (7 x 2.10mm) (500m)",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10234681",
+      "recordPath": "equipment/nexans-article-10234681.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10234681.json"
+    },
+    {
+      "id": "prysmian-article-86903",
+      "name": "86903 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86903",
+      "recordPath": "equipment/prysmian-article-86903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86903.json"
+    },
+    {
+      "id": "southwire-article-619178",
+      "name": "619178 — SPEC 85012 – Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619178",
+      "recordPath": "equipment/southwire-article-619178.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619178.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwt-b83f01ca00",
+      "name": "E9MWT-B83F01CA00 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwt-b83f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwt-b83f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwt-b83f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10234682",
+      "name": "10234682 — KGF 50 (7 x 3.01mm) (500m)",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10234682",
+      "recordPath": "equipment/nexans-article-10234682.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10234682.json"
+    },
+    {
+      "id": "polycab-article-bsmv00148",
+      "name": "BSMV00148 — Polycab MV Cu BS 6622 3.8/6.6kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00148",
+      "recordPath": "equipment/polycab-article-bsmv00148.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00148.json"
+    },
+    {
+      "id": "prysmian-article-86904",
+      "name": "86904 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86904",
+      "recordPath": "equipment/prysmian-article-86904.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86904.json"
+    },
+    {
+      "id": "southwire-article-619179",
+      "name": "619179 — SPEC 85012 – Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619179",
+      "recordPath": "equipment/southwire-article-619179.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619179.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwt-b86f01ca00",
+      "name": "E9MWT-B86F01CA00 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwt-b86f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwt-b86f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwt-b86f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10239174",
+      "name": "10239174 — TSLF 72 kV 1x240A 14 mm insulation",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10239174",
+      "recordPath": "equipment/nexans-article-10239174.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10239174.json"
+    },
+    {
+      "id": "polycab-article-bsmv00150",
+      "name": "BSMV00150 — Polycab MV Cu BS 6622 8.7/15kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00150",
+      "recordPath": "equipment/polycab-article-bsmv00150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00150.json"
+    },
+    {
+      "id": "prysmian-article-86912",
+      "name": "86912 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86912",
+      "recordPath": "equipment/prysmian-article-86912.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86912.json"
+    },
+    {
+      "id": "southwire-article-619181",
+      "name": "619181 — SPEC 85012 — Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619181",
+      "recordPath": "equipment/southwire-article-619181.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619181.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwt-b86f01ca20",
+      "name": "E9MWT-B86F01CA20 — LS Cable & System medium-voltage primary underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwt-b86f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwt-b86f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwt-b86f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10260708",
+      "name": "10260708 — TSLF 170 kV 1x800A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10260708",
+      "recordPath": "equipment/nexans-article-10260708.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10260708.json"
+    },
+    {
+      "id": "polycab-article-bsmv00159",
+      "name": "BSMV00159 — Polycab MV AL BS 7870-4-10 12.7/22kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00159",
+      "recordPath": "equipment/polycab-article-bsmv00159.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00159.json"
+    },
+    {
+      "id": "prysmian-article-86913",
+      "name": "86913 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86913",
+      "recordPath": "equipment/prysmian-article-86913.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86913.json"
+    },
+    {
+      "id": "southwire-article-619301",
+      "name": "619301 — SPEC 85012 — Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619301",
+      "recordPath": "equipment/southwire-article-619301.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619301.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwu-1a6f01ca20",
+      "name": "E9MWU-1A6F01CA20 — LS Cable & System medium-voltage primary underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwu-1a6f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwu-1a6f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwu-1a6f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10267694",
+      "name": "10267694 — TSLF 170 kV 1x630A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10267694",
+      "recordPath": "equipment/nexans-article-10267694.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10267694.json"
+    },
+    {
+      "id": "polycab-article-bsmv00160",
+      "name": "BSMV00160 — Polycab MV AL BS 7870-4-10 19/33kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00160",
+      "recordPath": "equipment/polycab-article-bsmv00160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00160.json"
+    },
+    {
+      "id": "prysmian-article-86914",
+      "name": "86914 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86914",
+      "recordPath": "equipment/prysmian-article-86914.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86914.json"
+    },
+    {
+      "id": "southwire-article-619382",
+      "name": "619382 — Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619382",
+      "recordPath": "equipment/southwire-article-619382.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619382.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwu-4a3f01ca00",
+      "name": "E9MWU-4A3F01CA00 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwu-4a3f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwu-4a3f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwu-4a3f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10557321",
+      "name": "10557321 — TSLF 170 kV 1x400A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10557321",
+      "recordPath": "equipment/nexans-article-10557321.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10557321.json"
+    },
+    {
+      "id": "prysmian-article-86922",
+      "name": "86922 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86922",
+      "recordPath": "equipment/prysmian-article-86922.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86922.json"
+    },
+    {
+      "id": "southwire-article-619383",
+      "name": "619383 — SPEC 85012",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619383",
+      "recordPath": "equipment/southwire-article-619383.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619383.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwu-4a3f01ca20",
+      "name": "E9MWU-4A3F01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwu-4a3f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwu-4a3f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwu-4a3f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10571468",
+      "name": "10571468 — TSLI 170 kV 1x400A/50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10571468",
+      "recordPath": "equipment/nexans-article-10571468.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10571468.json"
+    },
+    {
+      "id": "prysmian-article-86923",
+      "name": "86923 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86923",
+      "recordPath": "equipment/prysmian-article-86923.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86923.json"
+    },
+    {
+      "id": "southwire-article-619993",
+      "name": "619993 — SPEC 85012",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-619993",
+      "recordPath": "equipment/southwire-article-619993.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-619993.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwu-4a6f01ca20",
+      "name": "E9MWU-4A6F01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwu-4a6f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwu-4a6f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwu-4a6f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10572548",
+      "name": "10572548 — TSLF 72 kV 1x400A 14 mm insulation",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10572548",
+      "recordPath": "equipment/nexans-article-10572548.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10572548.json"
+    },
+    {
+      "id": "polycab-article-bsmv00163",
+      "name": "BSMV00163 — Polycab MV Cu BS 7870-4-10 19/33kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00163",
+      "recordPath": "equipment/polycab-article-bsmv00163.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00163.json"
+    },
+    {
+      "id": "prysmian-article-86924",
+      "name": "86924 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86924",
+      "recordPath": "equipment/prysmian-article-86924.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86924.json"
+    },
+    {
+      "id": "southwire-article-620288",
+      "name": "620288 — Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-620288",
+      "recordPath": "equipment/southwire-article-620288.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-620288.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwu-a66f01ca20",
+      "name": "E9MWU-A66F01CA20 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwu-a66f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwu-a66f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwu-a66f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10211564",
+      "name": "10211564 — N-LINE Project PN 3G1,5 16-100",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10211564",
+      "recordPath": "equipment/nexans-article-10211564.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10211564.json"
+    },
+    {
+      "id": "polycab-article-bsmv00164",
+      "name": "BSMV00164 — Polycab MV Cu BS 7870-4-10 6.35/11kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00164",
+      "recordPath": "equipment/polycab-article-bsmv00164.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00164.json"
+    },
+    {
+      "id": "prysmian-article-86932",
+      "name": "86932 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86932",
+      "recordPath": "equipment/prysmian-article-86932.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86932.json"
+    },
+    {
+      "id": "southwire-article-620646",
+      "name": "620646 — Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-620646",
+      "recordPath": "equipment/southwire-article-620646.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-620646.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwv-1a6f01ca20",
+      "name": "E9MWV-1A6F01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwv-1a6f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwv-1a6f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwv-1a6f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10211565",
+      "name": "10211565 — N-LINE Project PN 3G2,5 16-100",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10211565",
+      "recordPath": "equipment/nexans-article-10211565.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10211565.json"
+    },
+    {
+      "id": "prysmian-article-86933",
+      "name": "86933 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86933",
+      "recordPath": "equipment/prysmian-article-86933.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86933.json"
+    },
+    {
+      "id": "southwire-article-620679",
+      "name": "620679 — SPEC 85079 – 600 V FR-XLPE Shielded PVC Jacket Power Cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-620679",
+      "recordPath": "equipment/southwire-article-620679.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-620679.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwv-4a3f01ca00",
+      "name": "E9MWV-4A3F01CA00 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwv-4a3f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwv-4a3f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwv-4a3f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10227687",
+      "name": "10227687 — N-LINE® FX90 2x1.5 16-100",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10227687",
+      "recordPath": "equipment/nexans-article-10227687.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10227687.json"
+    },
+    {
+      "id": "polycab-article-bsmv00166",
+      "name": "BSMV00166 — Polycab MV AL BS 7870-4-10 19/33kV Triplex",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00166",
+      "recordPath": "equipment/polycab-article-bsmv00166.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00166.json"
+    },
+    {
+      "id": "prysmian-article-86934",
+      "name": "86934 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86934",
+      "recordPath": "equipment/prysmian-article-86934.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86934.json"
+    },
+    {
+      "id": "southwire-article-620738",
+      "name": "620738 — SPEC 85079",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-620738",
+      "recordPath": "equipment/southwire-article-620738.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-620738.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwv-4a6f01ca20",
+      "name": "E9MWV-4A6F01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwv-4a6f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwv-4a6f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwv-4a6f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10254272",
+      "name": "10254272 — N-LINE PN 3G2,5 16-50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10254272",
+      "recordPath": "equipment/nexans-article-10254272.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10254272.json"
+    },
+    {
+      "id": "polycab-article-bsmv00167",
+      "name": "BSMV00167 — Polycab MV AL BS 7870-4-10 6.35/11kV Triplex",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00167",
+      "recordPath": "equipment/polycab-article-bsmv00167.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00167.json"
+    },
+    {
+      "id": "prysmian-article-86952",
+      "name": "86952 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86952",
+      "recordPath": "equipment/prysmian-article-86952.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86952.json"
+    },
+    {
+      "id": "southwire-article-620766",
+      "name": "620766 — SPEC 85200",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-620766",
+      "recordPath": "equipment/southwire-article-620766.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-620766.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwv-4a6f01ca21",
+      "name": "E9MWV-4A6F01CA21 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwv-4a6f01ca21",
+      "recordPath": "equipment/ls-cable-system-article-e9mwv-4a6f01ca21.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwv-4a6f01ca21.json"
+    },
+    {
+      "id": "nexans-article-10254325",
+      "name": "10254325 — N-LINE PN 3G1,5 16-50",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10254325",
+      "recordPath": "equipment/nexans-article-10254325.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10254325.json"
+    },
+    {
+      "id": "polycab-article-bsmv00168",
+      "name": "BSMV00168 — Polycab MV Cu BS 7870-4-10 19/33kV Triplex",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00168",
+      "recordPath": "equipment/polycab-article-bsmv00168.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00168.json"
+    },
+    {
+      "id": "prysmian-article-86953",
+      "name": "86953 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86953",
+      "recordPath": "equipment/prysmian-article-86953.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86953.json"
+    },
+    {
+      "id": "southwire-article-620812",
+      "name": "620812 — 3/C TCU 600 V FR-XLPE Thermoset CPE-TS Jacket Power Cable. Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-620812",
+      "recordPath": "equipment/southwire-article-620812.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-620812.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwv-a16f01ca20",
+      "name": "E9MWV-A16F01CA20 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwv-a16f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwv-a16f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwv-a16f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10261309",
+      "name": "10261309 — N-LINE® FX90-DIM 2x1.5 + 2x1.5 16-100",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10261309",
+      "recordPath": "equipment/nexans-article-10261309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10261309.json"
+    },
+    {
+      "id": "polycab-article-bsmv00169",
+      "name": "BSMV00169 — Polycab MV Cu BS 7870-4-10 6.35/11kV Triplex",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsmv00169",
+      "recordPath": "equipment/polycab-article-bsmv00169.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsmv00169.json"
+    },
+    {
+      "id": "prysmian-article-86954",
+      "name": "86954 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86954",
+      "recordPath": "equipment/prysmian-article-86954.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86954.json"
+    },
+    {
+      "id": "southwire-article-622090",
+      "name": "622090 — SPEC 85012",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622090",
+      "recordPath": "equipment/southwire-article-622090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622090.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwv-a66f01ca20",
+      "name": "E9MWV-A66F01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwv-a66f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwv-a66f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwv-a66f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10545808",
+      "name": "10545808 — N-LINE Project PN 3G2,5 16-250",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10545808",
+      "recordPath": "equipment/nexans-article-10545808.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10545808.json"
+    },
+    {
+      "id": "prysmian-article-86962",
+      "name": "86962 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86962",
+      "recordPath": "equipment/prysmian-article-86962.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86962.json"
+    },
+    {
+      "id": "southwire-article-622094",
+      "name": "622094 — SPEC 85036",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622094",
+      "recordPath": "equipment/southwire-article-622094.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622094.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwv-b26f01ca20",
+      "name": "E9MWV-B26F01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwv-b26f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwv-b26f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwv-b26f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10573733",
+      "name": "10573733 — AXQJ Easy 1 kV 3X50/16",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10573733",
+      "recordPath": "equipment/nexans-article-10573733.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10573733.json"
+    },
+    {
+      "id": "prysmian-article-86963",
+      "name": "86963 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86963",
+      "recordPath": "equipment/prysmian-article-86963.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86963.json"
+    },
+    {
+      "id": "southwire-article-622095",
+      "name": "622095 — Substation Control SPEC 85036",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622095",
+      "recordPath": "equipment/southwire-article-622095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622095.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwv-b56f01ca20",
+      "name": "E9MWV-B56F01CA20 — LS Cable & System medium-voltage primary underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwv-b56f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwv-b56f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwv-b56f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10573734",
+      "name": "10573734 — AXQJ Easy 1 kV 3X95/29",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10573734",
+      "recordPath": "equipment/nexans-article-10573734.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10573734.json"
+    },
+    {
+      "id": "polycab-article-bspc00388",
+      "name": "BSPC00388 — Polycab BS 5467 MC 1.9/3.3kV AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bspc00388",
+      "recordPath": "equipment/polycab-article-bspc00388.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bspc00388.json"
+    },
+    {
+      "id": "prysmian-article-86972",
+      "name": "86972 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86972",
+      "recordPath": "equipment/prysmian-article-86972.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86972.json"
+    },
+    {
+      "id": "southwire-article-622096",
+      "name": "622096 — Substation Control SPEC 85036",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622096",
+      "recordPath": "equipment/southwire-article-622096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622096.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwv-b86f01ca20",
+      "name": "E9MWV-B86F01CA20 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwv-b86f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwv-b86f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwv-b86f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10573735",
+      "name": "10573735 — AXQJ Easy 1 kV 3X240/72",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10573735",
+      "recordPath": "equipment/nexans-article-10573735.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10573735.json"
+    },
+    {
+      "id": "polycab-article-bspc00389",
+      "name": "BSPC00389 — Polycab BS 5467 MC(Shaped Conductor)1.9/3.3kV AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bspc00389",
+      "recordPath": "equipment/polycab-article-bspc00389.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bspc00389.json"
+    },
+    {
+      "id": "prysmian-article-86973",
+      "name": "86973 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86973",
+      "recordPath": "equipment/prysmian-article-86973.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86973.json"
+    },
+    {
+      "id": "southwire-article-622503",
+      "name": "622503 — Multi-Conductor CU 600 V FR-XLPE Drain Wire LCT Shielded Thermoplastic CPE-TP Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622503",
+      "recordPath": "equipment/southwire-article-622503.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622503.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mww-b86f01ca20",
+      "name": "E9MWW-B86F01CA20 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mww-b86f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mww-b86f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mww-b86f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10573736",
+      "name": "10573736 — AXQJ Easy 1 kV 3X150/41",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10573736",
+      "recordPath": "equipment/nexans-article-10573736.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10573736.json"
+    },
+    {
+      "id": "polycab-article-bspw00071",
+      "name": "BSPW00071 — Polycab Type DK BS 6231 Switch Gear & Control Gear Wiring 0.6/1kV AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bspw00071",
+      "recordPath": "equipment/polycab-article-bspw00071.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bspw00071.json"
+    },
+    {
+      "id": "prysmian-article-86974",
+      "name": "86974 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86974",
+      "recordPath": "equipment/prysmian-article-86974.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86974.json"
+    },
+    {
+      "id": "southwire-article-622679",
+      "name": "622679 — Multi-Conductor CU 600 V FR-XLPE Drain Wire LCT Shielded Thermoplastic CPE-TP Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622679",
+      "recordPath": "equipment/southwire-article-622679.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622679.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mww-c26f01ca20",
+      "name": "E9MWW-C26F01CA20 — TR-XLPE/CN/XLPE, Type MV-105, Primary UD, 35kV 100%, 345-MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mww-c26f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mww-c26f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mww-c26f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10573741",
+      "name": "10573741 — AXQJ Easy 1 kV 4X50/16",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10573741",
+      "recordPath": "equipment/nexans-article-10573741.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10573741.json"
+    },
+    {
+      "id": "polycab-article-bsrc00426",
+      "name": "BSRC00426 — Polycab H05V2V2-F&H05V2V2H2-F BSEN 50525-2-11 MC 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsrc00426",
+      "recordPath": "equipment/polycab-article-bsrc00426.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsrc00426.json"
+    },
+    {
+      "id": "prysmian-article-86982",
+      "name": "86982 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86982",
+      "recordPath": "equipment/prysmian-article-86982.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86982.json"
+    },
+    {
+      "id": "southwire-article-622682",
+      "name": "622682 — Multi-Conductor CU 600 V FR-XLPE Drain Wire LCT Shielded Thermoplastic CPE-TP Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622682",
+      "recordPath": "equipment/southwire-article-622682.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622682.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwx-1a6f01ca20",
+      "name": "E9MWx-1A6F01CA20 — TR-XLPE/CN/XLPE, Type Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwx-1a6f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwx-1a6f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwx-1a6f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10573742",
+      "name": "10573742 — AXQJ Easy 1 kV 4X95/29",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10573742",
+      "recordPath": "equipment/nexans-article-10573742.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10573742.json"
+    },
+    {
+      "id": "polycab-article-bsrl00421",
+      "name": "BSRL00421 — Polycab H03VV-F BSEN 50525-2-11 MC 300/300V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsrl00421",
+      "recordPath": "equipment/polycab-article-bsrl00421.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsrl00421.json"
+    },
+    {
+      "id": "prysmian-article-86983",
+      "name": "86983 — Types SJTOW and STOW (18 to 12 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-86983",
+      "recordPath": "equipment/prysmian-article-86983.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-86983.json"
+    },
+    {
+      "id": "southwire-article-622685",
+      "name": "622685 — Substation Control SPEC 85036",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622685",
+      "recordPath": "equipment/southwire-article-622685.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622685.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwx-a66f01ca20",
+      "name": "E9MWx-A66F01CA20 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwx-a66f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwx-a66f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwx-a66f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10573743",
+      "name": "10573743 — AXQJ Easy 1 kV 4X150/41",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10573743",
+      "recordPath": "equipment/nexans-article-10573743.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10573743.json"
+    },
+    {
+      "id": "polycab-article-bsrl00422",
+      "name": "BSRL00422 — Polycab H03VVH2-F BSEN 50525-2-11 MC 300/300V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsrl00422",
+      "recordPath": "equipment/polycab-article-bsrl00422.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsrl00422.json"
+    },
+    {
+      "id": "prysmian-article-89002",
+      "name": "89002 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89002",
+      "recordPath": "equipment/prysmian-article-89002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89002.json"
+    },
+    {
+      "id": "southwire-article-622686",
+      "name": "622686 — SPEC 85036",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622686",
+      "recordPath": "equipment/southwire-article-622686.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622686.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwx-b26f01ca20",
+      "name": "E9MWx-B26F01CA20 — TR-XLPE/CN/XLPE, Type Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwx-b26f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwx-b26f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwx-b26f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10573745",
+      "name": "10573745 — AXQJ Easy 1 kV 4X240/72",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10573745",
+      "recordPath": "equipment/nexans-article-10573745.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10573745.json"
+    },
+    {
+      "id": "polycab-article-bsrl00425",
+      "name": "BSRL00425 — Polycab H03V2V2-F&H03V2V2H2-F BSEN 50525-2-11 MC 300/300V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsrl00425",
+      "recordPath": "equipment/polycab-article-bsrl00425.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsrl00425.json"
+    },
+    {
+      "id": "prysmian-article-89003",
+      "name": "89003 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89003",
+      "recordPath": "equipment/prysmian-article-89003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89003.json"
+    },
+    {
+      "id": "southwire-article-627666",
+      "name": "627666 — SPEC 85200",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-627666",
+      "recordPath": "equipment/southwire-article-627666.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-627666.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwx-b56f01ca20",
+      "name": "E9MWX-B56F01CA20 — TR-XLPE/CN/XLPE, Type MV-105, Primary UD, 35kV 100%, 345-MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwx-b56f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwx-b56f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwx-b56f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10574192",
+      "name": "10574192 — N-LINE FQ/IX EASY 3G1,5 16-100 krt.",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10574192",
+      "recordPath": "equipment/nexans-article-10574192.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10574192.json"
+    },
+    {
+      "id": "polycab-article-encc00313",
+      "name": "ENCC00313 — Polycab H07Z-R BSEN 50525-3-41 450/750V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-encc00313",
+      "recordPath": "equipment/polycab-article-encc00313.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-encc00313.json"
+    },
+    {
+      "id": "prysmian-article-89004",
+      "name": "89004 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89004",
+      "recordPath": "equipment/prysmian-article-89004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89004.json"
+    },
+    {
+      "id": "southwire-article-627829",
+      "name": "SPEC 85036 — 627829",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-627829",
+      "recordPath": "equipment/southwire-article-627829.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-627829.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwx-b86f01ca21",
+      "name": "E9MWX-B86F01CA21 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwx-b86f01ca21",
+      "recordPath": "equipment/ls-cable-system-article-e9mwx-b86f01ca21.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwx-b86f01ca21.json"
+    },
+    {
+      "id": "nexans-article-10574195",
+      "name": "10574195 — N-LINE FQ/IX EASY 4G1,5 16-100 krt.",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10574195",
+      "recordPath": "equipment/nexans-article-10574195.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10574195.json"
+    },
+    {
+      "id": "polycab-article-encc00314",
+      "name": "ENCC00314 — Polycab H05Z-U/H07Z-U BSEN 50525-3-41 SC 300/500V&450/750V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-encc00314",
+      "recordPath": "equipment/polycab-article-encc00314.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-encc00314.json"
+    },
+    {
+      "id": "prysmian-article-89012",
+      "name": "89012 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89012",
+      "recordPath": "equipment/prysmian-article-89012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89012.json"
+    },
+    {
+      "id": "southwire-article-627845",
+      "name": "SPEC 85036 — 627845",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-627845",
+      "recordPath": "equipment/southwire-article-627845.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-627845.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwz-a66f01ca20",
+      "name": "E9MWz-A66F01CA20 — TR-XLPE/CN/XLPE, Type Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwz-a66f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwz-a66f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwz-a66f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10574196",
+      "name": "10574196 — N-LINE FQ/IX EASY 5G1,5 16-100 krt.",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10574196",
+      "recordPath": "equipment/nexans-article-10574196.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10574196.json"
+    },
+    {
+      "id": "prysmian-article-89013",
+      "name": "89013 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89013",
+      "recordPath": "equipment/prysmian-article-89013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89013.json"
+    },
+    {
+      "id": "southwire-article-628694",
+      "name": "628694 — SPEC 85093 – 3/C CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Power Cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-628694",
+      "recordPath": "equipment/southwire-article-628694.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-628694.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwz-b26f01ca20",
+      "name": "E9MWz-B26F01CA20 — TR-XLPE/CN/XLPE, Type Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwz-b26f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwz-b26f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwz-b26f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10574201",
+      "name": "10574201 — N-LINE FQ/IX EASY 3G2,5 16-100 krt.",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10574201",
+      "recordPath": "equipment/nexans-article-10574201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10574201.json"
+    },
+    {
+      "id": "prysmian-article-89014",
+      "name": "89014 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89014",
+      "recordPath": "equipment/prysmian-article-89014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89014.json"
+    },
+    {
+      "id": "southwire-article-628732",
+      "name": "628732 — SPEC 85200",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-628732",
+      "recordPath": "equipment/southwire-article-628732.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-628732.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwz-c26f01ca20",
+      "name": "E9MWZ-C26F01CA20 — TR-XLPE/CN/XLPE, Type MV-105, Primary UD, 35kV 100%, 345-MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwz-c26f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwz-c26f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwz-c26f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10574202",
+      "name": "10574202 — N-LINE FQ/IX EASY 5G2,5 20-50 krt.",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10574202",
+      "recordPath": "equipment/nexans-article-10574202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10574202.json"
+    },
+    {
+      "id": "polycab-article-encc00430",
+      "name": "ENCC00430 — Polycab Classic 100 450/750V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-encc00430",
+      "recordPath": "equipment/polycab-article-encc00430.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-encc00430.json"
+    },
+    {
+      "id": "prysmian-article-89022",
+      "name": "89022 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89022",
+      "recordPath": "equipment/prysmian-article-89022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89022.json"
+    },
+    {
+      "id": "southwire-article-628738",
+      "name": "628738 — SPEC 85200",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-628738",
+      "recordPath": "equipment/southwire-article-628738.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-628738.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9myj-b23f01ca00",
+      "name": "E9MYJ-B23F01CA00 — EPR/CN/XLPE, Type MV-105, Primary UD, 35kV 100%, 345-MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9myj-b23f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9myj-b23f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9myj-b23f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10579020",
+      "name": "10579020 — N-LINE FQ/IX EASY 4G2,5 20-50 krt.",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10579020",
+      "recordPath": "equipment/nexans-article-10579020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10579020.json"
+    },
+    {
+      "id": "polycab-article-encc00431",
+      "name": "ENCC00431 — Polycab Classic 100 CY 450/750V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-encc00431",
+      "recordPath": "equipment/polycab-article-encc00431.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-encc00431.json"
+    },
+    {
+      "id": "prysmian-article-89023",
+      "name": "89023 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89023",
+      "recordPath": "equipment/prysmian-article-89023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89023.json"
+    },
+    {
+      "id": "southwire-article-660952",
+      "name": "660952 — Substation Control SPEC 85200",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-660952",
+      "recordPath": "equipment/southwire-article-660952.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-660952.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9myj-b53f01ca00",
+      "name": "E9MYJ-B53F01CA00 — EPR/CN/XLPE, Type MV-105, Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9myj-b53f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9myj-b53f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9myj-b53f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10579021",
+      "name": "10579021 — N-LINE FQ/IX EASY 3G4 20-50 krt.",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10579021",
+      "recordPath": "equipment/nexans-article-10579021.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10579021.json"
+    },
+    {
+      "id": "polycab-article-encc00432",
+      "name": "ENCC00432 — Polycab Classic 100 SY 450/750V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-encc00432",
+      "recordPath": "equipment/polycab-article-encc00432.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-encc00432.json"
+    },
+    {
+      "id": "prysmian-article-89032",
+      "name": "89032 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89032",
+      "recordPath": "equipment/prysmian-article-89032.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89032.json"
+    },
+    {
+      "id": "southwire-article-661436",
+      "name": "661436 — SPEC 85200",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-661436",
+      "recordPath": "equipment/southwire-article-661436.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-661436.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9myj-b53f01ca01",
+      "name": "E9MYJ-B53F01CA01 — Type MV-105 Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9myj-b53f01ca01",
+      "recordPath": "equipment/ls-cable-system-article-e9myj-b53f01ca01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9myj-b53f01ca01.json"
+    },
+    {
+      "id": "nexans-article-10579022",
+      "name": "10579022 — N-LINE IXLI EASY 2x1,5/1,5. 16-100 krt.",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10579022",
+      "recordPath": "equipment/nexans-article-10579022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10579022.json"
+    },
+    {
+      "id": "polycab-article-enfl00107",
+      "name": "ENFL00107 — Polycab H05Z1Z1-F BSEN 50525-3-11 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enfl00107",
+      "recordPath": "equipment/polycab-article-enfl00107.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enfl00107.json"
+    },
+    {
+      "id": "prysmian-article-89034",
+      "name": "89034 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89034",
+      "recordPath": "equipment/prysmian-article-89034.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89034.json"
+    },
+    {
+      "id": "southwire-article-661502",
+      "name": "661502 — SPEC 85012",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-661502",
+      "recordPath": "equipment/southwire-article-661502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-661502.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9myj-b83f01ca00",
+      "name": "E9MYJ-B83F01CA00 — Type MV-105 Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9myj-b83f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9myj-b83f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9myj-b83f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10579023",
+      "name": "10579023 — N-LINE IXLI EASY 2x2,5/2,5. 20-50 krt.",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10579023",
+      "recordPath": "equipment/nexans-article-10579023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10579023.json"
+    },
+    {
+      "id": "polycab-article-enfl00108",
+      "name": "ENFL00108 — Polycab H05VV-F BSEN 50525-2-11 MC 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enfl00108",
+      "recordPath": "equipment/polycab-article-enfl00108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enfl00108.json"
+    },
+    {
+      "id": "prysmian-article-89042",
+      "name": "89042 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89042",
+      "recordPath": "equipment/prysmian-article-89042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89042.json"
+    },
+    {
+      "id": "southwire-article-668978",
+      "name": "668978 — SPEC 85036",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-668978",
+      "recordPath": "equipment/southwire-article-668978.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-668978.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mys-b83f01ca00",
+      "name": "E9MYS-B83F01CA00 — EPR/CN/XLPE, Type MV-105, Primary UD, 35kV 100%, 345-MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mys-b83f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mys-b83f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mys-b83f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10579024",
+      "name": "10579024 — N-LINE FQ/IX EASY 3G6 20-50 krt.",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10579024",
+      "recordPath": "equipment/nexans-article-10579024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10579024.json"
+    },
+    {
+      "id": "polycab-article-enfl00109",
+      "name": "ENFL00109 — Polycab H05Z-K/H07Z-K BSEN 50525-3-41 SC 300/500V&450/750V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enfl00109",
+      "recordPath": "equipment/polycab-article-enfl00109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enfl00109.json"
+    },
+    {
+      "id": "prysmian-article-89043",
+      "name": "89043 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89043",
+      "recordPath": "equipment/prysmian-article-89043.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89043.json"
+    },
+    {
+      "id": "southwire-article-668982",
+      "name": "668982 — SPEC 85036",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-668982",
+      "recordPath": "equipment/southwire-article-668982.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-668982.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mys-c23f01ca00",
+      "name": "E9MYS-C23F01CA00 — EPR/CN/XLPE, Type MV-105, Primary UD, 35 kV 100%, 345 mils",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mys-c23f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mys-c23f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mys-c23f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10580355",
+      "name": "10580355 — AXQJ Easy 1 kV 3X300/88",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10580355",
+      "recordPath": "equipment/nexans-article-10580355.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10580355.json"
+    },
+    {
+      "id": "polycab-article-enrc00065",
+      "name": "ENRC00065 — Polycab H05BQ-F BSEN 50525-2-21 MC 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enrc00065",
+      "recordPath": "equipment/polycab-article-enrc00065.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enrc00065.json"
+    },
+    {
+      "id": "prysmian-article-89044",
+      "name": "89044 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89044",
+      "recordPath": "equipment/prysmian-article-89044.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89044.json"
+    },
+    {
+      "id": "southwire-article-669064",
+      "name": "669064 — SPEC 85012 — Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-669064",
+      "recordPath": "equipment/southwire-article-669064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-669064.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9myt-4a1b01ca00",
+      "name": "E9MYT-4A1B01CA00 — EPR/CN/XLPE, Type MV-105, Primary UD, 35 kV 100%, 345 mils",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9myt-4a1b01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9myt-4a1b01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9myt-4a1b01ca00.json"
+    },
+    {
+      "id": "nexans-article-10594885",
+      "name": "10594885 — N-LINE FX90 EASY 2x1,5 DOWNLIGHT 16-100",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10594885",
+      "recordPath": "equipment/nexans-article-10594885.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10594885.json"
+    },
+    {
+      "id": "polycab-article-enrc00066",
+      "name": "ENRC00066 — Polycab H07BQ-F BSEN 50525-2-21 MC 450/750V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enrc00066",
+      "recordPath": "equipment/polycab-article-enrc00066.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enrc00066.json"
+    },
+    {
+      "id": "prysmian-article-89052",
+      "name": "89052 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89052",
+      "recordPath": "equipment/prysmian-article-89052.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89052.json"
+    },
+    {
+      "id": "southwire-article-671351",
+      "name": "671351 — SPEC 85012 — Multi-Conductor CU 600 V PE/PVC Insulation PVC Jacket Power Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-671351",
+      "recordPath": "equipment/southwire-article-671351.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-671351.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9myt-4a3f01ca00",
+      "name": "E9MYT-4A3F01CA00 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9myt-4a3f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9myt-4a3f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9myt-4a3f01ca00.json"
+    },
+    {
+      "id": "nexans-article-15164598-201-05",
+      "name": "15164598-201-05 — AXQJ Easy 1 kV 4X300/88",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-15164598-201-05",
+      "recordPath": "equipment/nexans-article-15164598-201-05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-15164598-201-05.json"
+    },
+    {
+      "id": "polycab-article-enrc00067",
+      "name": "ENRC00067 — Polycab H05RN-F BSEN 50525-2-21 MC 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enrc00067",
+      "recordPath": "equipment/polycab-article-enrc00067.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enrc00067.json"
+    },
+    {
+      "id": "prysmian-article-89053",
+      "name": "89053 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89053",
+      "recordPath": "equipment/prysmian-article-89053.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89053.json"
+    },
+    {
+      "id": "southwire-article-672112",
+      "name": "672112 — SPEC 85079 — 2/C, 3/C, 4/C CU 600 V FR-XLPE Shielded PVC Jacket Power Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-672112",
+      "recordPath": "equipment/southwire-article-672112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-672112.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9myt-4a5b01ca20",
+      "name": "E9MYT - 4A5B01CA20 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9myt-4a5b01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9myt-4a5b01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9myt-4a5b01ca20.json"
+    },
+    {
+      "id": "nexans-article-10057165",
+      "name": "10057165 — TSLF 24kV 1x400A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10057165",
+      "recordPath": "equipment/nexans-article-10057165.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10057165.json"
+    },
+    {
+      "id": "polycab-article-enrc00068",
+      "name": "ENRC00068 — Polycab H07RN-F BSEN 50525-2-21 MC 450/750V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enrc00068",
+      "recordPath": "equipment/polycab-article-enrc00068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enrc00068.json"
+    },
+    {
+      "id": "prysmian-article-89054",
+      "name": "89054 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89054",
+      "recordPath": "equipment/prysmian-article-89054.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89054.json"
+    },
+    {
+      "id": "southwire-article-137880",
+      "name": "137880 — SPEC 45264 – 350 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-137880",
+      "recordPath": "equipment/southwire-article-137880.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-137880.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9myt-a63f01ca00",
+      "name": "E9MYT-A63F01CA00 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9myt-a63f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9myt-a63f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9myt-a63f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10060895",
+      "name": "10060895 — TSLF 24kV 1x630A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10060895",
+      "recordPath": "equipment/nexans-article-10060895.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10060895.json"
+    },
+    {
+      "id": "polycab-article-enrc00120",
+      "name": "ENRC00120 — Polycab H03S-K BSEN 50525-2-41 SC 300/300V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enrc00120",
+      "recordPath": "equipment/polycab-article-enrc00120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enrc00120.json"
+    },
+    {
+      "id": "prysmian-article-89062",
+      "name": "89062 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89062",
+      "recordPath": "equipment/prysmian-article-89062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89062.json"
+    },
+    {
+      "id": "southwire-article-443390",
+      "name": "443390 — SPEC 45251 – CU 600V PVC-Nylon Insulation PVC Jacket THHN/THWN-2, 8 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-443390",
+      "recordPath": "equipment/southwire-article-443390.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-443390.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9myt-a65b01ca20",
+      "name": "E9MYT - A65B01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9myt-a65b01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9myt-a65b01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9myt-a65b01ca20.json"
+    },
+    {
+      "id": "nexans-article-10092086",
+      "name": "10092086 — TSLF-O 24kV 3x1x240A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10092086",
+      "recordPath": "equipment/nexans-article-10092086.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10092086.json"
+    },
+    {
+      "id": "prysmian-article-89063",
+      "name": "89063 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89063",
+      "recordPath": "equipment/prysmian-article-89063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89063.json"
+    },
+    {
+      "id": "southwire-article-443408",
+      "name": "443408 — SPEC 45251 – CU 600V PVC-Nylon Insulation PVC Jacket THHN/THWN-2, 6 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-443408",
+      "recordPath": "equipment/southwire-article-443408.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-443408.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9nkj-b86f01ca20",
+      "name": "E9NKJ-B86F01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9nkj-b86f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9nkj-b86f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9nkj-b86f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10094657",
+      "name": "10094657 — TSLF-O 24kV 3x1x50A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10094657",
+      "recordPath": "equipment/nexans-article-10094657.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10094657.json"
+    },
+    {
+      "id": "polycab-article-enrc00122",
+      "name": "ENRC00122 — Polycab H05SS-K BSEN 50525-2-41 SC 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enrc00122",
+      "recordPath": "equipment/polycab-article-enrc00122.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enrc00122.json"
+    },
+    {
+      "id": "prysmian-article-89064",
+      "name": "89064 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89064",
+      "recordPath": "equipment/prysmian-article-89064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89064.json"
+    },
+    {
+      "id": "southwire-article-443416",
+      "name": "443416 — SPEC 45251 – 4 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-443416",
+      "recordPath": "equipment/southwire-article-443416.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-443416.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9nkm-1a3f01ca00",
+      "name": "E9NKM-1A3F01CA00 — LS Cable & System medium-voltage underground power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9nkm-1a3f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9nkm-1a3f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9nkm-1a3f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10094658",
+      "name": "10094658 — TSLF-O 24kV 3x1x95A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10094658",
+      "recordPath": "equipment/nexans-article-10094658.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10094658.json"
+    },
+    {
+      "id": "polycab-article-enrc00123",
+      "name": "ENRC00123 — Polycab H05S-U/H05S-K BSEN 50525-2-41 SC 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enrc00123",
+      "recordPath": "equipment/polycab-article-enrc00123.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enrc00123.json"
+    },
+    {
+      "id": "prysmian-article-89065",
+      "name": "89065 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89065",
+      "recordPath": "equipment/prysmian-article-89065.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89065.json"
+    },
+    {
+      "id": "southwire-article-443424",
+      "name": "443424 — SPEC 45251 – 2 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-443424",
+      "recordPath": "equipment/southwire-article-443424.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-443424.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9nkm-1a6f01ca00",
+      "name": "E9NKM-1A6F01CA00 — TR-XLPE/CN/LLDPE, Type MV-90, Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9nkm-1a6f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9nkm-1a6f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9nkm-1a6f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10094660",
+      "name": "10094660 — TSLF-O 24kV 3x1x150A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10094660",
+      "recordPath": "equipment/nexans-article-10094660.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10094660.json"
+    },
+    {
+      "id": "polycab-article-enrc00124",
+      "name": "ENRC00124 — Polycab H05RR-F BSEN 50525-2-21 MC 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enrc00124",
+      "recordPath": "equipment/polycab-article-enrc00124.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enrc00124.json"
+    },
+    {
+      "id": "prysmian-article-89072",
+      "name": "89072 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89072",
+      "recordPath": "equipment/prysmian-article-89072.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89072.json"
+    },
+    {
+      "id": "southwire-article-443432",
+      "name": "443432 — SPEC 45251 – 1 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-443432",
+      "recordPath": "equipment/southwire-article-443432.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-443432.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9nkt-1a6f01ca00",
+      "name": "E9NKT-1A6F01CA00 — TR-XLPE/CN/LLDPE, Type Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9nkt-1a6f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9nkt-1a6f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9nkt-1a6f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10135466",
+      "name": "10135466 — TSLF 36kV 1x150A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10135466",
+      "recordPath": "equipment/nexans-article-10135466.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10135466.json"
+    },
+    {
+      "id": "polycab-article-enrc00442",
+      "name": "ENRC00442 — Polycab H07RN8-F BSEN 50525-2-21 MC 450/750V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enrc00442",
+      "recordPath": "equipment/polycab-article-enrc00442.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enrc00442.json"
+    },
+    {
+      "id": "prysmian-article-89074",
+      "name": "89074 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89074",
+      "recordPath": "equipment/prysmian-article-89074.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89074.json"
+    },
+    {
+      "id": "southwire-article-443440",
+      "name": "443440 — SPEC 45251 – 1/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-443440",
+      "recordPath": "equipment/southwire-article-443440.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-443440.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9nkt-a33f01ca00",
+      "name": "E9NKT-A33F01CA00 — TR-XLPE/CN/LLDPE, Type Primary UD, 35kV 133%, 420-mils",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9nkt-a33f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9nkt-a33f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9nkt-a33f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10135467",
+      "name": "10135467 — TSLF 36kV 1x400A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10135467",
+      "recordPath": "equipment/nexans-article-10135467.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10135467.json"
+    },
+    {
+      "id": "prysmian-article-89075",
+      "name": "89075 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89075",
+      "recordPath": "equipment/prysmian-article-89075.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89075.json"
+    },
+    {
+      "id": "southwire-article-443457",
+      "name": "443457 — SPEC 45251 – 2/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-443457",
+      "recordPath": "equipment/southwire-article-443457.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-443457.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9nkt-a61b01ca00",
+      "name": "E9NKT-A61B01CA00 — TR-XLPE/CN/LLDPE, Type MV-90, Primary UD, 35kV 133%, 420-MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9nkt-a61b01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9nkt-a61b01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9nkt-a61b01ca00.json"
+    },
+    {
+      "id": "nexans-article-10135468",
+      "name": "10135468 — TSLF 36kV 1x630A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10135468",
+      "recordPath": "equipment/nexans-article-10135468.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10135468.json"
+    },
+    {
+      "id": "prysmian-article-89082",
+      "name": "89082 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89082",
+      "recordPath": "equipment/prysmian-article-89082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89082.json"
+    },
+    {
+      "id": "southwire-article-443465",
+      "name": "443465 — SPEC 45251 – 3/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-443465",
+      "recordPath": "equipment/southwire-article-443465.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-443465.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9nkt-b21b01ca00",
+      "name": "E9NKT-B21B01CA00 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9nkt-b21b01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9nkt-b21b01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9nkt-b21b01ca00.json"
+    },
+    {
+      "id": "nexans-article-10136569",
+      "name": "10136569 — TSLI 24kV 3x1x50A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10136569",
+      "recordPath": "equipment/nexans-article-10136569.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10136569.json"
+    },
+    {
+      "id": "polycab-article-enrc00445",
+      "name": "ENRC00445 — Polycab H05BB-F BSEN 50525-2-21 MC 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-enrc00445",
+      "recordPath": "equipment/polycab-article-enrc00445.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-enrc00445.json"
+    },
+    {
+      "id": "prysmian-article-89083",
+      "name": "89083 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89083",
+      "recordPath": "equipment/prysmian-article-89083.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89083.json"
+    },
+    {
+      "id": "southwire-article-443473",
+      "name": "443473 — SPEC 45251 – 4/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-443473",
+      "recordPath": "equipment/southwire-article-443473.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-443473.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9nkt-b25b01ca20",
+      "name": "E9NKT-B25B01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9nkt-b25b01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9nkt-b25b01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9nkt-b25b01ca20.json"
+    },
+    {
+      "id": "nexans-article-10163157",
+      "name": "10163157 — TSLF 24kV 1x50A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10163157",
+      "recordPath": "equipment/nexans-article-10163157.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10163157.json"
+    },
+    {
+      "id": "prysmian-article-89084",
+      "name": "89084 — Carol® Ultra Flex® Types SJEOOW/SEOOW (18 to 6 AWG)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-89084",
+      "recordPath": "equipment/prysmian-article-89084.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-89084.json"
+    }
+  ]
+}

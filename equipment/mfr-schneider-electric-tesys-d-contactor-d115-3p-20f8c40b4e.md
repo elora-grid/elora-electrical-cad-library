@@ -41,8 +41,8 @@ Tesys D Contactor D115 3P EN
 - Manufacturer configuration: Tesys D Contactor D115 3P EN ([source](https://www.se.com/us/en/download/document/LC1D150P7_CAD_3D/))
 - Manufacturer drawing identity: Tesys D Contactor D115 3P ([source](https://www.se.com/us/en/download/document/LC1D150P7_CAD_3D/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1D150P7_CAD_3D/))
-- Source document: LC1D150P7\_CAD\_3D; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=LC1D150P7_CAD_3D&p_enDocType=CAD))
-- Source-model envelope: 119.9 × 132.3 × 158 mm ([source](https://download.se.com/files?p_Doc_Ref=LC1D150P7_CAD_3D&p_enDocType=CAD))
+- Source document: LC1D150P7\_CAD\_3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-20f8c40b4e%3Ase-4617e23d3bffae0cf1d8/download?source=1))
+- Source-model envelope: 119.9 × 132.3 × 158 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-20f8c40b4e%3Ase-4617e23d3bffae0cf1d8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D150P7_CAD_3D/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D150P7_CAD_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-20f8c40b4e%3Ase-4617e23d3bffae0cf1d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-d115-3p-20f8c40b4e/se-4617e23d3bffae0cf1d8)
 - Redistribution: unknown
 - Original SHA-256: 30a1c7f8c7243f4205d309027da65977bdda9f7d4fe281831b9c79cb4bcabb89
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D150P7_CAD_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D150P7_CAD_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-20f8c40b4e%3Ase-4617e23d3bffae0cf1d8/download?source=1)
 - Delivery: source-bundle; ZIP; 114452 bytes
 - Delivery SHA-256: 0b01f21aeabb0d4ecc7910fea04045851b0197a8b456d97fa9dd1bfe89212e08
 

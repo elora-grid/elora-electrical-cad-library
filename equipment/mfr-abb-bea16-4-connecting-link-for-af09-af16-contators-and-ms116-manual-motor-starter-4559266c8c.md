@@ -37,8 +37,8 @@ Dimension Drawing
 
 - Manufacturer configuration: Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505030D3502.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: BEA16-4 connecting link for AF09...AF16 contators and MS116 manual motor starter ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505030D3502.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505030D3502.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505030D3502.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: 1SBB505030D3502.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505030D3502.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB505030D3502.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-connecting-link-for-af09-af16-contators-and-ms116-manual-motor-starter-4559266c8c%3Aabb-71cc4c0fc491b1f5245f/download?source=1))
+- Source document: 1SBB505030D3502.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-connecting-link-for-af09-af16-contators-and-ms116-manual-motor-starter-4559266c8c%3Aabb-a4bfc767e427b196263b/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505030D3502.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-connecting-link-for-af09-af16-contators-and-ms116-manual-motor-starter-4559266c8c%3Aabb-71cc4c0fc491b1f5245f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bea16-4-connecting-link-for-af09-af16-contators-and-ms116-manual-motor-starter-4559266c8c/abb-71cc4c0fc491b1f5245f)
 - Redistribution: unknown
 - Original SHA-256: 622362c038c08bd8b6805a0be96fefcf508e03c580257eaacb9c55cf2bfb3f66
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505030D3502.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505030D3502.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-connecting-link-for-af09-af16-contators-and-ms116-manual-motor-starter-4559266c8c%3Aabb-71cc4c0fc491b1f5245f/download?source=1)
 - Delivery: source-bundle; ZIP; 624345 bytes
 - Delivery SHA-256: 3323daede6670884ed500b3f733058a22d855821f8c1bcf7b74c4608c4c87580
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505030D3502.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-connecting-link-for-af09-af16-contators-and-ms116-manual-motor-starter-4559266c8c%3Aabb-a4bfc767e427b196263b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bea16-4-connecting-link-for-af09-af16-contators-and-ms116-manual-motor-starter-4559266c8c/abb-a4bfc767e427b196263b)
 - Redistribution: unknown
 - Original SHA-256: a814bebc187ce29296192ad2aafed8e292e04451c7be34cec0e4ccc060cae295
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505030D3502.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505030D3502.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-connecting-link-for-af09-af16-contators-and-ms116-manual-motor-starter-4559266c8c%3Aabb-a4bfc767e427b196263b/download?source=1)
 - Delivery: original; PDF; 142139 bytes
 - Delivery SHA-256: a814bebc187ce29296192ad2aafed8e292e04451c7be34cec0e4ccc060cae295
 

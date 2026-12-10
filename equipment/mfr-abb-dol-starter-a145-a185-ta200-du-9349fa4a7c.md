@@ -34,7 +34,7 @@ Use the manufacturer configuration named DOL Starter, A145/A185 + TA200 DU.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: DOL Starter, A145/A185 + TA200 DU ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-24.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-24.PDF; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-24.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 53540919-24.PDF; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dol-starter-a145-a185-ta200-du-9349fa4a7c%3Aabb-5ae986aefbbc73f0c7cb/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-24.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dol-starter-a145-a185-ta200-du-9349fa4a7c%3Aabb-5ae986aefbbc73f0c7cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-dol-starter-a145-a185-ta200-du-9349fa4a7c/abb-5ae986aefbbc73f0c7cb)
 - Redistribution: unknown
 - Original SHA-256: 11c9c317c6f6e04a98328473a9205c7cd0ae81f4823e22655030cd2b5438f675
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-24.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-24.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dol-starter-a145-a185-ta200-du-9349fa4a7c%3Aabb-5ae986aefbbc73f0c7cb/download?source=1)
 - Delivery: original; PDF; 71896 bytes
 - Delivery SHA-256: 11c9c317c6f6e04a98328473a9205c7cd0ae81f4823e22655030cd2b5438f675
 

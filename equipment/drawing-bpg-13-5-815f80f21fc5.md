@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BPG 13.5.STEP; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/186/BPG%2013.5.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bpg-13-5-815f80f21fc5%3Areviewed-0fb8fffc88bd4c8b30ee/download?source=1)
 - Archive member: BPG 13.5.STEP
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bpg-13-5-815f80f21fc5/reviewed-0fb8fffc88bd4c8b30ee)
 - Redistribution: unknown

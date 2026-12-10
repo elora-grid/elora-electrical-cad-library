@@ -34,7 +34,7 @@ Use the manufacturer configuration named M3BN(K) 588 LK 2 B3, B6, B7, B8, V5, V6
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: M3BN(K) 588 LK 2 B3, B6, B7, B8, V5, V6 WITH BEARING FAN AT D-END, T. BOX RHS ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-15&LanguageCode=en&DocumentPartId=3D&Action=Launch))
-- Source document: 3GZF500096-15; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-15&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 3GZF500096-15; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m3bn-k-588-lk-2-b3-b6-b7-b8-v5-v6-with-bearing-fan-at-d-end-t-box-rhs-656a307f2c%3Aabb-59514d3f03a01a2086ae/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-15&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m3bn-k-588-lk-2-b3-b6-b7-b8-v5-v6-with-bearing-fan-at-d-end-t-box-rhs-656a307f2c%3Aabb-59514d3f03a01a2086ae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-m3bn-k-588-lk-2-b3-b6-b7-b8-v5-v6-with-bearing-fan-at-d-end-t-box-rhs-656a307f2c/abb-59514d3f03a01a2086ae)
 - Redistribution: unknown
 - Original SHA-256: e98e0c3a091b8502923d45f8eda17be2e34705b703500c60b4cbf73641d3beed
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-15&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-15&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m3bn-k-588-lk-2-b3-b6-b7-b8-v5-v6-with-bearing-fan-at-d-end-t-box-rhs-656a307f2c%3Aabb-59514d3f03a01a2086ae/download?source=1)
 - Delivery: original; PDF; 290404 bytes
 - Delivery SHA-256: e98e0c3a091b8502923d45f8eda17be2e34705b703500c60b4cbf73641d3beed
 

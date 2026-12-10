@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000761&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq008458a0000-96ed36bbeb%3Anative-e8186d557c73ddf6ba1ee1aa-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-system-pro-e-power-1stq008458a0000-96ed36bbeb/native-e8186d557c73ddf6ba1ee1aa-step)
 - Redistribution: unknown
 - Original SHA-256: e8186d557c73ddf6ba1ee1aa6b4d2e6ca0db363e5b9006da82b0af8ed310e2e1
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000761&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq008458a0000-96ed36bbeb%3Anative-e8186d557c73ddf6ba1ee1aa-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000761&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq008458a0000-96ed36bbeb%3Anative-e8186d557c73ddf6ba1ee1aa-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1120486 bytes
 - Delivery SHA-256: 4ae96e5f3ba238a3a6b9f36ccaf3eff7974c6a78f2ba849426a4c8ac0f4e3946
 

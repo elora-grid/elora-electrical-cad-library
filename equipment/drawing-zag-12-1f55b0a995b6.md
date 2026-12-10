@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Zag 12.STEP; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/262/Zag%2012.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zag-12-1f55b0a995b6%3Areviewed-6cd45890e222a0522e71/download?source=1)
 - Archive member: Zag 12.STEP
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-zag-12-1f55b0a995b6/reviewed-6cd45890e222a0522e71)
 - Redistribution: unknown
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZAG12.dwg; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/129/zag_2d.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zag-12-1f55b0a995b6%3Areviewed-63bc8726891bfe677fde/download?source=1)
 - Archive member: ZAG12.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-zag-12-1f55b0a995b6/reviewed-63bc8726891bfe677fde)
 - Redistribution: unknown

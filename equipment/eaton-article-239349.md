@@ -2,7 +2,7 @@
 
 Eaton PKZM0-XM32DE — Wiring module, for DILM17-M32. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-239349) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-239349.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-239349.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-239349) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-239349.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-239349.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-239349)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 239349 ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Manufacturer type: PKZM0-XM32DE ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
+- Manufacturer reference: 239349 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-239349))
+- Manufacturer type: PKZM0-XM32DE ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-239349))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-239349))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use 0\_xm32de.stp to place the original solid geometry in your 3D assembly. The 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-239349)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/0_xm32de.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-239349%3Anative-2338afed8d0ea7bdee97ef8e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-239349/native-2338afed8d0ea7bdee97ef8e-step)
 - Redistribution: unknown
 - Original SHA-256: 2338afed8d0ea7bdee97ef8e00a2970dfc84e5c77a855ae1488e53faba4c6691
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/0_xm32de.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-239349%3Anative-2338afed8d0ea7bdee97ef8e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/0_xm32de.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-239349%3Anative-2338afed8d0ea7bdee97ef8e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 33048 bytes
 - Delivery SHA-256: d37d50552c3a533dca301dbe824bd993700a6e4506e5197df95612f7d0056b56
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-other-accessories-mcad-drawings-0-xm32de.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-239349%3Anative-761d44363cb004bae84e52f4-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-239349/native-761d44363cb004bae84e52f4-dwg)
 - Redistribution: unknown
 - Original SHA-256: 761d44363cb004bae84e52f4300b8659749a7d39dcb03e7fa55bf888a643a773
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-other-accessories-mcad-drawings-0-xm32de.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-239349%3Anative-761d44363cb004bae84e52f4-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-other-accessories-mcad-drawings-0-xm32de.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-239349%3Anative-761d44363cb004bae84e52f4-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 428275 bytes
 - Delivery SHA-256: d03b0a1d1a891907feb7a2758d7428ddb09520310e5d6807e242587083eefb0c
 

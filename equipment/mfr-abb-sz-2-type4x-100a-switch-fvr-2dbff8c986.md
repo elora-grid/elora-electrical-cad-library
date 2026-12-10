@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912057D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sz-2-type4x-100a-switch-fvr-2dbff8c986%3Anative-9e2bf7911c89dd60a19dbfdc-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-sz-2-type4x-100a-switch-fvr-2dbff8c986/native-9e2bf7911c89dd60a19dbfdc-step)
 - Redistribution: unknown
 - Original SHA-256: 9e2bf7911c89dd60a19dbfdcc3cf58daec710abe473fb43c05b15aeca395494a
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912057D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sz-2-type4x-100a-switch-fvr-2dbff8c986%3Anative-9e2bf7911c89dd60a19dbfdc-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912057D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sz-2-type4x-100a-switch-fvr-2dbff8c986%3Anative-9e2bf7911c89dd60a19dbfdc-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3565959 bytes
 - Delivery SHA-256: a6b8faf29ea3be9c292993a111063bcc7204274d07ad71d4bcedb80fd2d607c2
 

@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-LB-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-lb-778c2f1d3d%3Anative-bec6529741ee3e225129bfbf-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ai-20-50a-rp-lb-778c2f1d3d/native-bec6529741ee3e225129bfbf-dwg)
 - Redistribution: unknown
 - Original SHA-256: bec6529741ee3e225129bfbf566f2840893a5cbf8e1e7a2a47cc361ac67e3132
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-LB-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-lb-778c2f1d3d%3Anative-bec6529741ee3e225129bfbf-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-LB-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-lb-778c2f1d3d%3Anative-bec6529741ee3e225129bfbf-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1125428 bytes
 - Delivery SHA-256: ce59d69dd8df6d4476247fcbd405455ef83f5972933b7d0c8a4c93d08799d3a9
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-LB-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-lb-778c2f1d3d%3Anative-b8506f31b9430a71392a741a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ai-20-50a-rp-lb-778c2f1d3d/native-b8506f31b9430a71392a741a-step)
 - Redistribution: unknown
 - Original SHA-256: b8506f31b9430a71392a741a302eaef80dbc18cccde5fdaf6dca26607101a958
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-LB-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-lb-778c2f1d3d%3Anative-b8506f31b9430a71392a741a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-20-50A-RP-LB-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-20-50a-rp-lb-778c2f1d3d%3Anative-b8506f31b9430a71392a741a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2109946 bytes
 - Delivery SHA-256: feaf2d0ec4029554f8719c4bcd2d96b4cb7fb742a762e1e9a2019b339b7a661a
 

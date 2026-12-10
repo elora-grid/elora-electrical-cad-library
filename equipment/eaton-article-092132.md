@@ -2,7 +2,7 @@
 
 Eaton T5B-4-49/E — Multi-speed switch, 63 A, flush mounting, 4 contact units, Contacts: 8, 60 °, maintained, 0 (Off) position, 2-0-1, Design number 49. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092132) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-092132.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-092132.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092132) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-092132.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-092132.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092132)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 092132 ([source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip))
-- Manufacturer type: T5B-4-49/E ([source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip))
+- Manufacturer reference: 092132 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092132))
+- Manufacturer type: T5B-4-49/E ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092132))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092132))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t5(b)\_4\_e.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092132)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_4_e.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092132%3Anative-bdfa1ef7ae6ed5e2ac64cac5-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-092132/native-bdfa1ef7ae6ed5e2ac64cac5-step)
 - Redistribution: unknown
 - Original SHA-256: bdfa1ef7ae6ed5e2ac64cac56462a33a6c284f2358bb9c9e556ae57bc5be069c
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_4_e.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092132%3Anative-bdfa1ef7ae6ed5e2ac64cac5-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_4_e.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092132%3Anative-bdfa1ef7ae6ed5e2ac64cac5-step/download?source=1)
 - Delivery: source-bundle; ZIP; 582602 bytes
 - Delivery SHA-256: 9c8b0a762eae65bd0f6807798e4c5c579fdfa25f9b7ba04ab5549dbdddd03ab8
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t5-b-4-e.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092132%3Anative-ee46f65ff9667d5217634a71-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-092132/native-ee46f65ff9667d5217634a71-dwg)
 - Redistribution: unknown
 - Original SHA-256: ee46f65ff9667d5217634a7186e9799b2fa4a37e280f4d18f137f31738e437fe
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t5-b-4-e.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092132%3Anative-ee46f65ff9667d5217634a71-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t5-b-4-e.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092132%3Anative-ee46f65ff9667d5217634a71-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 861012 bytes
 - Delivery SHA-256: dbda79eec2e59958b18c5dd00ec302c1fa4dc5873afcac22536aa8d6056ac9d4
 

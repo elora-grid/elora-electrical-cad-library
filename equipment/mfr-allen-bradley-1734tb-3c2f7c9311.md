@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1734TB.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1734TB ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 13.8 × 79.3 × 133 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TB-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 13.8 × 79.3 × 133 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734tb-3c2f7c9311%3Anhp-207649/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TB-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734tb-3c2f7c9311%3Anhp-207646/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1734tb-3c2f7c9311/nhp-207646)
 - Redistribution: unknown
 - Original SHA-256: c2f480bf9e5e5a459c5dccedb338fcbade8c969876a7242a6b984e608f375e80
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:05:16.659578+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TB-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734tb-3c2f7c9311%3Anhp-207646/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TB-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734tb-3c2f7c9311%3Anhp-207646/download?source=1)
 - Delivery: source-bundle; ZIP; 114090 bytes
 - Delivery SHA-256: 0698a1223a6839b95bd74becf8536efb94c8de761d4b672b708674d31b2675a7
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TB-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734tb-3c2f7c9311%3Anhp-207649/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1734tb-3c2f7c9311/nhp-207649)
 - Redistribution: unknown
 - Original SHA-256: f81e751f1e61bb73025346bb8938228b13b5cd63cf62ad65bad5ca0303027203
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:13:53.236428+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TB-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734tb-3c2f7c9311%3Anhp-207649/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TB-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734tb-3c2f7c9311%3Anhp-207649/download?source=1)
 - Delivery: original; ZIP; 1498452 bytes
 - Delivery SHA-256: f81e751f1e61bb73025346bb8938228b13b5cd63cf62ad65bad5ca0303027203
 

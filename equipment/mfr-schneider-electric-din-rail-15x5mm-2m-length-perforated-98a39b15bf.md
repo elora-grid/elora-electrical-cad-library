@@ -36,9 +36,9 @@ Use the manufacturer configuration named DIN RAIL 15X5MM, 2M LENGTH, PERFORATED.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: DIN RAIL 15X5MM, 2M LENGTH, PERFORATED ([source](https://www.se.com/us/en/download/document/MCADPE0010381_3D-CAD/))
-- Source document: MCADPE0010381\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010381_2D-front.dxf&p_Doc_Ref=MCADPE0010381_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010381\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010381_3D-simplified.stp&p_Doc_Ref=MCADPE0010381_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2000 × 5 × 15 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010381_3D-simplified.stp&p_Doc_Ref=MCADPE0010381_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010381\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-din-rail-15x5mm-2m-length-perforated-98a39b15bf%3Ase-d751fb275875c1a304aa/download?source=1))
+- Source document: MCADPE0010381\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-din-rail-15x5mm-2m-length-perforated-98a39b15bf%3Ase-5076b3a817b06eaa6366/download?source=1))
+- Source-model envelope: 2000 × 5 × 15 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-din-rail-15x5mm-2m-length-perforated-98a39b15bf%3Ase-5076b3a817b06eaa6366/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010381_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010381_2D-front.dxf&p_Doc_Ref=MCADPE0010381_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-din-rail-15x5mm-2m-length-perforated-98a39b15bf%3Ase-d751fb275875c1a304aa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-din-rail-15x5mm-2m-length-perforated-98a39b15bf/se-d751fb275875c1a304aa)
 - Redistribution: unknown
 - Original SHA-256: a0ccb1e29aca8fa5114fab27392f01f70417ed3cd7f3bb65cd81503c94f2a168
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010381_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010381_2D-front.dxf&p_Doc_Ref=MCADPE0010381_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-din-rail-15x5mm-2m-length-perforated-98a39b15bf%3Ase-d751fb275875c1a304aa/download?source=1)
 - Delivery: original; DXF; 13802 bytes
 - Delivery SHA-256: a0ccb1e29aca8fa5114fab27392f01f70417ed3cd7f3bb65cd81503c94f2a168
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010381_3D-simplified.stp&p_Doc_Ref=MCADPE0010381_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-din-rail-15x5mm-2m-length-perforated-98a39b15bf%3Ase-5076b3a817b06eaa6366/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-din-rail-15x5mm-2m-length-perforated-98a39b15bf/se-5076b3a817b06eaa6366)
 - Redistribution: unknown
 - Original SHA-256: 2f96360210502bf99f12ca1b3f3545cf31210ee14bba598e5c0ab8aa2619ac3c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010381_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010381_3D-simplified.stp&p_Doc_Ref=MCADPE0010381_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-din-rail-15x5mm-2m-length-perforated-98a39b15bf%3Ase-5076b3a817b06eaa6366/download?source=1)
 - Delivery: source-bundle; ZIP; 146885 bytes
 - Delivery SHA-256: c91887b9f8b1149a2f6e15ea1b738da896724773604f2b025db953efac615285
 

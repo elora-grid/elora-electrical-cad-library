@@ -37,8 +37,8 @@ Use the manufacturer configuration named OS100J30.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OS100J30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100J30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS100J30.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100J30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 202.3 × 129.4 × 192.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100J30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS100J30.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100j30-c42b5d67c6%3Aabb-b166bcb4650a275e28c7/download?source=1))
+- Source-model envelope: 202.3 × 129.4 × 192.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100j30-c42b5d67c6%3Aabb-b166bcb4650a275e28c7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100J30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS100J30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100j30-c42b5d67c6%3Aabb-b166bcb4650a275e28c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os100j30-c42b5d67c6/abb-b166bcb4650a275e28c7)
 - Redistribution: unknown
 - Original SHA-256: 1ac5b81ee6eba61ad7ca83cd4a034078133c63ca3092c7cb601f62d33afb2343
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS100J30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS100J30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100j30-c42b5d67c6%3Aabb-b166bcb4650a275e28c7/download?source=1)
 - Delivery: source-bundle; ZIP; 119725 bytes
 - Delivery SHA-256: 613469516165b61d47e6158220f7d057f38770ee8494840de8062c4936519a02
 

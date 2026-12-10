@@ -36,9 +36,9 @@ Use the manufacturer configuration named Harmony XAC, Protective guard for mushr
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony XAC, Protective guard for mushroom or selector switch head, bottom mounted ([source](https://www.se.com/us/en/download/document/XACA982-3dCAD/))
-- Source document: XACA982-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xaca982-3dCAD_2D-front.DXF&p_Doc_Ref=XACA982-3dCAD&p_enDocType=CAD))
-- Source document: XACA982-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xaca982-3dCAD.stp&p_Doc_Ref=XACA982-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 81.2 × 66.7 × 34.7 mm ([source](https://download.se.com/files?p_File_Name=xaca982-3dCAD.stp&p_Doc_Ref=XACA982-3dCAD&p_enDocType=CAD))
+- Source document: XACA982-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-protective-guard-for-mushroom-or-selector-switch-head-bottom-mounted-d79553b4ce%3Ase-326e547e13b53d0225ac/download?source=1))
+- Source document: XACA982-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-protective-guard-for-mushroom-or-selector-switch-head-bottom-mounted-d79553b4ce%3Ase-dbbb2456474031d0e88d/download?source=1))
+- Source-model envelope: 81.2 × 66.7 × 34.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-protective-guard-for-mushroom-or-selector-switch-head-bottom-mounted-d79553b4ce%3Ase-dbbb2456474031d0e88d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XACA982-3dCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xaca982-3dCAD_2D-front.DXF&p_Doc_Ref=XACA982-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-protective-guard-for-mushroom-or-selector-switch-head-bottom-mounted-d79553b4ce%3Ase-326e547e13b53d0225ac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-protective-guard-for-mushroom-or-selector-switch-head-bottom-mounted-d79553b4ce/se-326e547e13b53d0225ac)
 - Redistribution: unknown
 - Original SHA-256: 619cc67d77b14d1db0610e21e51e257fcbcd5a7e66aa71143dce0245444edf50
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XACA982-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xaca982-3dCAD_2D-front.DXF&p_Doc_Ref=XACA982-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-protective-guard-for-mushroom-or-selector-switch-head-bottom-mounted-d79553b4ce%3Ase-326e547e13b53d0225ac/download?source=1)
 - Delivery: original; DXF; 108989 bytes
 - Delivery SHA-256: 619cc67d77b14d1db0610e21e51e257fcbcd5a7e66aa71143dce0245444edf50
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=xaca982-3dCAD.stp&p_Doc_Ref=XACA982-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-protective-guard-for-mushroom-or-selector-switch-head-bottom-mounted-d79553b4ce%3Ase-dbbb2456474031d0e88d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-protective-guard-for-mushroom-or-selector-switch-head-bottom-mounted-d79553b4ce/se-dbbb2456474031d0e88d)
 - Redistribution: unknown
 - Original SHA-256: 2e9841672ce712be9b0a02c2770d9116829ccd1f3c555aee1ca9e72d9d9ca841
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XACA982-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xaca982-3dCAD.stp&p_Doc_Ref=XACA982-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-protective-guard-for-mushroom-or-selector-switch-head-bottom-mounted-d79553b4ce%3Ase-dbbb2456474031d0e88d/download?source=1)
 - Delivery: original; STEP; 108796 bytes
 - Delivery SHA-256: 2e9841672ce712be9b0a02c2770d9116829ccd1f3c555aee1ca9e72d9d9ca841
 

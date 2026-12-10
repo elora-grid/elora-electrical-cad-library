@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/SmartSolar-MPPT-RS-450-100-MC4-(step).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-smartsolar-mppt-rs%3Avictron-energy-smartsolar-mppt-rs-450-100-mc4-step-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-smartsolar-mppt-rs/victron-energy-smartsolar-mppt-rs-450-100-mc4-step-step)
 - Redistribution: unknown
 - Original SHA-256: 17e55a690263dea948d51fc8650defe917d06a5af97851bf2b34d516addff383
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-smartsolar-mppt-rs)
 - Delivery: original; STEP; 7142118 bytes
 - Delivery SHA-256: 17e55a690263dea948d51fc8650defe917d06a5af97851bf2b34d516addff383
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/SmartSolar-MPPT-RS-450-200-MC4-(step).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-smartsolar-mppt-rs%3Avictron-energy-smartsolar-mppt-rs-450-200-mc4-step-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-smartsolar-mppt-rs/victron-energy-smartsolar-mppt-rs-450-200-mc4-step-step)
 - Redistribution: unknown
 - Original SHA-256: b7b9c2a6cd46fb439d66660a28e785980bd3f43e4941cb61c769b90ba87d83af
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-smartsolar-mppt-rs)
 - Delivery: original; STEP; 7616431 bytes
 - Delivery SHA-256: b7b9c2a6cd46fb439d66660a28e785980bd3f43e4941cb61c769b90ba87d83af
 

@@ -37,8 +37,8 @@ UL 2D FORMULA A2 terminal cover drawing
 
 - Manufacturer configuration: UL 2D FORMULA A2 terminal cover drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UL A2 Terminal Covers ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: D 2201 9000-010.DWG ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: D 2201 9000-010.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: D 2201 9000-010.DWG ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-terminal-covers-14cde44001%3Aabb-fdf2452bd33b3b5b3d77/download?source=1))
+- Source document: D 2201 9000-010.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-terminal-covers-14cde44001%3Aabb-9a477b114f6a63fba929/download?source=1))
 
 ## What the equipment does
 
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-terminal-covers-14cde44001%3Aabb-fdf2452bd33b3b5b3d77/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ul-a2-terminal-covers-14cde44001/abb-fdf2452bd33b3b5b3d77)
 - Redistribution: unknown
 - Original SHA-256: f5651ee131436731a8eb3772ca417dd8775178fdfd84f556eb7d8cca827f583e
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-terminal-covers-14cde44001%3Aabb-fdf2452bd33b3b5b3d77/download?source=1)
 - Delivery: original; DWG; 115501 bytes
 - Delivery SHA-256: f5651ee131436731a8eb3772ca417dd8775178fdfd84f556eb7d8cca827f583e
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (D 2201 9000-010.DWG.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-terminal-covers-14cde44001%3Aabb-fdf2452bd33b3b5b3d77/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f5651ee131436731a8eb3772ca417dd8775178fdfd84f556eb7d8cca827f583e
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-terminal-covers-14cde44001%3Aabb-fdf2452bd33b3b5b3d77/download?source=1)
 - Delivery: converted; DXF; 460526 bytes
 - Delivery SHA-256: a89f907fc8192c62ccdda9b5369931c1ae1658d8856332c624be517a76bb170b
 
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-terminal-covers-14cde44001%3Aabb-9a477b114f6a63fba929/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ul-a2-terminal-covers-14cde44001/abb-9a477b114f6a63fba929)
 - Redistribution: unknown
 - Original SHA-256: b06c9c83f3a6e2a63e917a50ce9615666cfbb8d41cc1237a273e5d6cb068f343
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-010.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-terminal-covers-14cde44001%3Aabb-9a477b114f6a63fba929/download?source=1)
 - Delivery: original; PDF; 58816 bytes
 - Delivery SHA-256: b06c9c83f3a6e2a63e917a50ce9615666cfbb8d41cc1237a273e5d6cb068f343
 

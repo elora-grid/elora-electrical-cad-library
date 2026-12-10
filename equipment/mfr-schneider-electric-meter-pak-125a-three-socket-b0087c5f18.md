@@ -34,7 +34,7 @@ Use the manufacturer configuration named Meter-Pak 125A, Three Socket.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Meter-Pak 125A, Three Socket ([source](https://www.se.com/us/en/download/document/MP-125A-3G_CAD/))
-- Source document: MP-125A-3G\_CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=MP-125A-3G_CAD&p_enDocType=CAD))
+- Source document: MP-125A-3G\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-meter-pak-125a-three-socket-b0087c5f18%3Ase-6e6b3e53d9894670a4b1/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=MP-125A-3G_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-meter-pak-125a-three-socket-b0087c5f18%3Ase-6e6b3e53d9894670a4b1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-meter-pak-125a-three-socket-b0087c5f18/se-6e6b3e53d9894670a4b1)
 - Redistribution: unknown
 - Original SHA-256: 78df612c0f4dde527ae425598df2388282199a64190ee523f8fa6baa2662cffe
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MP-125A-3G_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MP-125A-3G_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-meter-pak-125a-three-socket-b0087c5f18%3Ase-6e6b3e53d9894670a4b1/download?source=1)
 - Delivery: source-bundle; ZIP; 1294704 bytes
 - Delivery SHA-256: 0a447391e55b00af08f8cc122fba5f8b39775ce9e3f3ceacd359a5498ab5b9e5
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (125A - 3 Gang.dwg).
-- [Official source](https://download.se.com/files?p_Doc_Ref=MP-125A-3G_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-meter-pak-125a-three-socket-b0087c5f18%3Ase-6e6b3e53d9894670a4b1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 78df612c0f4dde527ae425598df2388282199a64190ee523f8fa6baa2662cffe
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MP-125A-3G_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MP-125A-3G_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-meter-pak-125a-three-socket-b0087c5f18%3Ase-6e6b3e53d9894670a4b1/download?source=1)
 - Delivery: converted; DXF; 6612229 bytes
 - Delivery SHA-256: a5d8cfb0c6bd63dfa82567572022b19e0feab9b7eb286330651960642d9dd1c5
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named D4 ES terminal.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: D4 ES terminal ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001236A1001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2TFH001236A1001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001236A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2TFH001236A1001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-d4-es-terminal-e744445bf9%3Aabb-e1667000513663c1ed02/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001236A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-d4-es-terminal-e744445bf9%3Aabb-e1667000513663c1ed02/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-d4-es-terminal-e744445bf9/abb-e1667000513663c1ed02)
 - Redistribution: unknown
 - Original SHA-256: 14ab970fa2947cb71b701eabf4d597ececd32a3ec3bc3764b8ec9833606c00a3
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001236A1001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001236A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-d4-es-terminal-e744445bf9%3Aabb-e1667000513663c1ed02/download?source=1)
 - Delivery: original; PDF; 453072 bytes
 - Delivery SHA-256: 14ab970fa2947cb71b701eabf4d597ececd32a3ec3bc3764b8ec9833606c00a3
 

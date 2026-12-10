@@ -35,8 +35,8 @@ Use the manufacturer configuration named Mechanical Interlocked Contactors, A210
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mechanical Interlocked Contactors, A210, A260, A300 - AF400, AF460 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-10.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540923-10.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-10.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: 53540923-10.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-10.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540923-10.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-a210-a260-a300-af400-af460-07eb2cdafa%3Aabb-40193ff0edb6429b2fe5/download?source=1))
+- Source document: 53540923-10.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-a210-a260-a300-af400-af460-07eb2cdafa%3Aabb-a3672fb1a62784e9abdc/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-10.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-a210-a260-a300-af400-af460-07eb2cdafa%3Aabb-40193ff0edb6429b2fe5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mechanical-interlocked-contactors-a210-a260-a300-af400-af460-07eb2cdafa/abb-40193ff0edb6429b2fe5)
 - Redistribution: unknown
 - Original SHA-256: 86e11cf1af3dd9d6d7a3fa758b1cc899f72b3f628fbdb686cd65b90d6e7e9140
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540923-10.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540923-10.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-a210-a260-a300-af400-af460-07eb2cdafa%3Aabb-40193ff0edb6429b2fe5/download?source=1)
 - Delivery: source-bundle; ZIP; 357827 bytes
 - Delivery SHA-256: bb15ba3889118864bb67ae682fd4c05b55e148ff12a3e3e5e977ff04f78e6059
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-10.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-a210-a260-a300-af400-af460-07eb2cdafa%3Aabb-a3672fb1a62784e9abdc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mechanical-interlocked-contactors-a210-a260-a300-af400-af460-07eb2cdafa/abb-a3672fb1a62784e9abdc)
 - Redistribution: unknown
 - Original SHA-256: 729a2f095c3d3e1d95295664a515be545485ddccc7078f7dfea1e72ec5568612
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540923-10.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540923-10.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-a210-a260-a300-af400-af460-07eb2cdafa%3Aabb-a3672fb1a62784e9abdc/download?source=1)
 - Delivery: original; PDF; 86342 bytes
 - Delivery SHA-256: 729a2f095c3d3e1d95295664a515be545485ddccc7078f7dfea1e72ec5568612
 

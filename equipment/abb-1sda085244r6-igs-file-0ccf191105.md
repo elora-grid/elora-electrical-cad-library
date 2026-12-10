@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDA085244R6\_STP-FILE
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDA085244R6_STP-FILE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sda085244r6-igs-file-0ccf191105%3Ade0a5a507c55454dae34/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-1sda085244r6-igs-file-0ccf191105/de0a5a507c55454dae34)
 - Redistribution: unknown
 - Original SHA-256: de0a5a507c55454dae34358628cfe4fd2d49f0ade2441fb646a0513be1990e53
@@ -124,9 +124,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDA085244R6_STP-FILE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sda085244r6-igs-file-0ccf191105%3Ade0a5a507c55454dae34/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDA085244R6_STP-FILE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sda085244r6-igs-file-0ccf191105%3Ade0a5a507c55454dae34/download?source=1)
 - Delivery: original; STEP; 679710 bytes
 - Delivery SHA-256: de0a5a507c55454dae34358628cfe4fd2d49f0ade2441fb646a0513be1990e53
 
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDA085244R6\_STP-FILE.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDA085244R6_STP-FILE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sda085244r6-igs-file-0ccf191105%3Ade0a5a507c55454dae34/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: de0a5a507c55454dae34358628cfe4fd2d49f0ade2441fb646a0513be1990e53
@@ -143,9 +143,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDA085244R6_STP-FILE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sda085244r6-igs-file-0ccf191105%3Ade0a5a507c55454dae34/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDA085244R6_STP-FILE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sda085244r6-igs-file-0ccf191105%3Ade0a5a507c55454dae34/download?source=1)
 - Delivery: converted; DXF; 200837 bytes
 - Delivery SHA-256: 135aeb9298ed05c72157a313bd2ebd1c4b97ee3e76bdd1b1a0a455a5d6a6b2b8
 

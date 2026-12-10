@@ -36,7 +36,7 @@ CP651 CAD outline drawin
 
 - Manufacturer configuration: CP651 CAD outline drawin ([source](https://search.abb.com/library/Download.aspx?DocumentID=CP651-DIS4361-20141216&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: CP651 ([source](https://search.abb.com/library/Download.aspx?DocumentID=CP651-DIS4361-20141216&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: CP651-DIS4361-20141216 ([source](https://search.abb.com/library/Download.aspx?DocumentID=CP651-DIS4361-20141216&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: CP651-DIS4361-20141216 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp651-6fbbe8c69b%3Aabb-16f685fbbddb300ecd58/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=CP651-DIS4361-20141216&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp651-6fbbe8c69b%3Aabb-16f685fbbddb300ecd58/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cp651-6fbbe8c69b/abb-16f685fbbddb300ecd58)
 - Redistribution: unknown
 - Original SHA-256: 6413e0babdffb735fec75a9d9d56961b83f239f7feaa1b144a25a91782af3620
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP651-DIS4361-20141216&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP651-DIS4361-20141216&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp651-6fbbe8c69b%3Aabb-16f685fbbddb300ecd58/download?source=1)
 - Delivery: original; DWG; 1717860 bytes
 - Delivery SHA-256: 6413e0babdffb735fec75a9d9d56961b83f239f7feaa1b144a25a91782af3620
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (CP651-DIS4361-20141216.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=CP651-DIS4361-20141216&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp651-6fbbe8c69b%3Aabb-16f685fbbddb300ecd58/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6413e0babdffb735fec75a9d9d56961b83f239f7feaa1b144a25a91782af3620
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP651-DIS4361-20141216&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP651-DIS4361-20141216&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp651-6fbbe8c69b%3Aabb-16f685fbbddb300ecd58/download?source=1)
 - Delivery: converted; DXF; 10833017 bytes
 - Delivery SHA-256: 8a8f78073e1f4ee49a0727d1cf6f879d2631482636318601481c711ebfadb125
 

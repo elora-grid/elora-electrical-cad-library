@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1VCD003680.R0001\_2D
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1VCD003680.R0001_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-iec-powercube-modules-type-pb-m-pb-rm-pb-tm-3d-dimensional-drawing-04034d76c1%3A2b2c4b2df290160be8bf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 2b2c4b2df290160be8bf53eb0e1758fa0106ad0631fac791da7c6a3d8b281bc1
@@ -115,6 +115,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: A
 - Retrieved: 2026-11-04T00:40:54Z
 - Rights review: Copying or disclosure expressly prohibited. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1VCD003680.R0001_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-iec-powercube-modules-type-pb-m-pb-rm-pb-tm-3d-dimensional-drawing-04034d76c1%3A2b2c4b2df290160be8bf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

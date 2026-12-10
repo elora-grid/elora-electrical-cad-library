@@ -33,7 +33,7 @@ Use the manufacturer configuration named ACS580-01, ACH580-01, ACQ580-01 R8 moun
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ACS580-01, ACH580-01, ACQ580-01 R8 mounting template ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000258443&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AXD10000258443 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000258443&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 3AXD10000258443 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ach580-01-acq580-01-r8-mounting-template-a32a892e2d%3Aabb-963db795c42d65419294/download?source=1))
 
 ## What the equipment does
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000258443&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ach580-01-acq580-01-r8-mounting-template-a32a892e2d%3Aabb-963db795c42d65419294/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs580-01-ach580-01-acq580-01-r8-mounting-template-a32a892e2d/abb-963db795c42d65419294)
 - Redistribution: unknown
 - Original SHA-256: 90ec7da446ca92b2a84363e4e7fa743d05248cd445378e89d8c322b12d6348a2
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000258443&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000258443&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ach580-01-acq580-01-r8-mounting-template-a32a892e2d%3Aabb-963db795c42d65419294/download?source=1)
 - Delivery: original; ZIP; 322483 bytes
 - Delivery SHA-256: 90ec7da446ca92b2a84363e4e7fa743d05248cd445378e89d8c322b12d6348a2
 

@@ -2,7 +2,7 @@
 
 Eaton T5B-3-8212/Z — Changeover switch, 63 A, rear mounting, 3 contact units, Contacts: 6, 60 °, maintained, 0 (Off) position, 1-0-2, Design number 8212. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092383) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-092383.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-092383.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092383) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-092383.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-092383.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092383)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 092383 ([source](https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad_files_001.zip))
-- Manufacturer type: T5B-3-8212/Z ([source](https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad_files_001.zip))
+- Manufacturer reference: 092383 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092383))
+- Manufacturer type: T5B-3-8212/Z ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092383))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092383))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t5(b)\_3\_z.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-092383)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_3_z.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092383%3Anative-129a9c37241499022d570caa-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-092383/native-129a9c37241499022d570caa-step)
 - Redistribution: unknown
 - Original SHA-256: 129a9c37241499022d570caa8929105c52aa1df8f7bd30b6d7885af7f9a6e304
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_3_z.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092383%3Anative-129a9c37241499022d570caa-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_3_z.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092383%3Anative-129a9c37241499022d570caa-step/download?source=1)
 - Delivery: source-bundle; ZIP; 628670 bytes
 - Delivery SHA-256: a3ce98331f3cc62c35514410467831bca924beb8678ff7f994b80f7ce2a7cc3f
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t5-b-3-z.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092383%3Anative-ca8beb908ac2d26981bac46b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-092383/native-ca8beb908ac2d26981bac46b-dwg)
 - Redistribution: unknown
 - Original SHA-256: ca8beb908ac2d26981bac46b123efb1b93ca90f9f27a1919875a3e20b320d6a2
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t5-b-3-z.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092383%3Anative-ca8beb908ac2d26981bac46b-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t5-b-3-z.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-092383%3Anative-ca8beb908ac2d26981bac46b-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 721581 bytes
 - Delivery SHA-256: a9ac45e321a5d4767637873c47a28318b0630e8b3ce7302e6230c033d84ef552
 

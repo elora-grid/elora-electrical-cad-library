@@ -35,8 +35,8 @@ Use the manufacturer configuration named SLD - Arc Flash Mitigation for battery 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SLD - Arc Flash Mitigation for battery systems in Data Centers ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9507&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108468A9524; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: 9AKK108468A9507; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9507&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108468A9524; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93%3Aabb-f40cdfd518f825a6370e/download?source=1))
+- Source document: 9AKK108468A9507; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93%3Aabb-3d7734c6f2ee43c4f858/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93%3Aabb-f40cdfd518f825a6370e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93/abb-f40cdfd518f825a6370e)
 - Redistribution: unknown
 - Original SHA-256: adc8e0211ee201af3ac924605f872eee593bb6327463eb3870273dfa7969cce0
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9524&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93%3Aabb-f40cdfd518f825a6370e/download?source=1)
 - Delivery: original; DWG; 157031 bytes
 - Delivery SHA-256: adc8e0211ee201af3ac924605f872eee593bb6327463eb3870273dfa7969cce0
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108468A9524.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93%3Aabb-f40cdfd518f825a6370e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: adc8e0211ee201af3ac924605f872eee593bb6327463eb3870273dfa7969cce0
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9524&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93%3Aabb-f40cdfd518f825a6370e/download?source=1)
 - Delivery: converted; DXF; 1004376 bytes
 - Delivery SHA-256: 08728df73f19c83ce92339174822a5b1a60947363f04b368230a8983b5ab677c
 
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9507&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93%3Aabb-3d7734c6f2ee43c4f858/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93/abb-3d7734c6f2ee43c4f858)
 - Redistribution: unknown
 - Original SHA-256: ec7df3b788a0b5ed5cc40b357b194c066784bbd5212cdf447ff168de047c1bdb
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9507&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A9507&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93%3Aabb-3d7734c6f2ee43c4f858/download?source=1)
 - Delivery: original; PDF; 105799 bytes
 - Delivery SHA-256: ec7df3b788a0b5ed5cc40b357b194c066784bbd5212cdf447ff168de047c1bdb
 

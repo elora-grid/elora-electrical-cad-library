@@ -38,9 +38,9 @@ Use the manufacturer configuration named Acti9 K60H 3P 1A…63A, miniature Circu
 
 - Manufacturer drawing identity: Acti9 K60H 3P 1A…63A, miniature Circuit Breaker ([source](https://www.se.com/us/en/download/document/MCADFD0001725_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADFD0001725_3D-CAD/))
-- Source document: MCADFD0001725\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0001725_2D-front.dxf&p_Doc_Ref=MCADFD0001725_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0001725\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0001725_3D-simplified.stp&p_Doc_Ref=MCADFD0001725_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 53.1 × 85.1 × 73.3 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0001725_3D-simplified.stp&p_Doc_Ref=MCADFD0001725_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0001725\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-k60h-3p-1a-63a-miniature-circuit-breaker-4fe1fd356a%3Ase-760397bf5dad6dc04fc8/download?source=1))
+- Source document: MCADFD0001725\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-k60h-3p-1a-63a-miniature-circuit-breaker-4fe1fd356a%3Ase-a52f9090f13f03c00b41/download?source=1))
+- Source-model envelope: 53.1 × 85.1 × 73.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-k60h-3p-1a-63a-miniature-circuit-breaker-4fe1fd356a%3Ase-a52f9090f13f03c00b41/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0001725_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0001725_2D-front.dxf&p_Doc_Ref=MCADFD0001725_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-k60h-3p-1a-63a-miniature-circuit-breaker-4fe1fd356a%3Ase-760397bf5dad6dc04fc8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-k60h-3p-1a-63a-miniature-circuit-breaker-4fe1fd356a/se-760397bf5dad6dc04fc8)
 - Redistribution: unknown
 - Original SHA-256: 05b33fd1a9c6d56d4177140e243ba19ea236746e85439fcf7f564185262fe2e8
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0001725_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0001725_2D-front.dxf&p_Doc_Ref=MCADFD0001725_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-k60h-3p-1a-63a-miniature-circuit-breaker-4fe1fd356a%3Ase-760397bf5dad6dc04fc8/download?source=1)
 - Delivery: original; DXF; 41951 bytes
 - Delivery SHA-256: 05b33fd1a9c6d56d4177140e243ba19ea236746e85439fcf7f564185262fe2e8
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0001725_3D-simplified.stp&p_Doc_Ref=MCADFD0001725_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-k60h-3p-1a-63a-miniature-circuit-breaker-4fe1fd356a%3Ase-a52f9090f13f03c00b41/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-k60h-3p-1a-63a-miniature-circuit-breaker-4fe1fd356a/se-a52f9090f13f03c00b41)
 - Redistribution: unknown
 - Original SHA-256: d3e6246377b81a6588c933f162f5b18bd9c369eac215edbe790aaf9ef6f0ecc6
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0001725_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0001725_3D-simplified.stp&p_Doc_Ref=MCADFD0001725_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-k60h-3p-1a-63a-miniature-circuit-breaker-4fe1fd356a%3Ase-a52f9090f13f03c00b41/download?source=1)
 - Delivery: source-bundle; ZIP; 280417 bytes
 - Delivery SHA-256: 8e3fe52ccbf3db1b34b8a718639ec0e99a7b626e5606104cafb2a88f86d7f107
 

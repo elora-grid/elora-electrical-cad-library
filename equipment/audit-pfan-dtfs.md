@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer STEP enclosure-cooling geometry
-- [Official source](https://www.pfannenberg.com/fileadmin/Redakteur/Products/Downloads/3D_Models/3D-models_STEP_DTFS.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-pfan-dtfs%3Aaudit-pfan-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/audit-pfan-dtfs/audit-pfan-step)
 - Redistribution: unknown
 - Original SHA-256: ed3b35e1d351edfaa9e30a2ae27f8db5431b2c17d86185b54637b1d42e7080ca
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer EPLAN engineering data
-- [Official source](https://www.pfannenberg.com/fileadmin/Redakteur/Products/Downloads/EPLAN/ePLAN_Macros_DTFS.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-pfan-dtfs%3Aaudit-pfan-eplan/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/audit-pfan-dtfs/audit-pfan-eplan)
 - Redistribution: unknown
 - Original SHA-256: ed8c43ac238575f3af66c2703dcfbeff6708377d965164aaa1408bc48566e5d0
@@ -165,7 +165,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer panel cut-out DXF
-- [Official source](https://www.pfannenberg.com/fileadmin/Redakteur/Products/Downloads/Cut-out/Cut-out_DXF_DTFS60x1.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-pfan-dtfs%3Aaudit-pfan-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/audit-pfan-dtfs/audit-pfan-dxf)
 - Redistribution: unknown
 - Original SHA-256: 4a78d6010d8b41c5b11412f074ee41cb49133fafc77bacf7e4f3fb5ff09f4814

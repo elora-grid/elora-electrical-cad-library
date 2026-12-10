@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT4 4p FIXED DIN RAIL.
 
 - Manufacturer drawing identity: XT4 4p FIXED DIN RAIL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0672&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0672&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0672; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0672&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 83 × 9 × 162.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0672&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0672; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-fixed-din-rail-45d9e57c69%3Aabb-8ad15ba08e8e08e29757/download?source=1))
+- Source-model envelope: 83 × 9 × 162.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-fixed-din-rail-45d9e57c69%3Aabb-8ad15ba08e8e08e29757/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0672&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0672&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-fixed-din-rail-45d9e57c69%3Aabb-8ad15ba08e8e08e29757/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt4-4p-fixed-din-rail-45d9e57c69/abb-8ad15ba08e8e08e29757)
 - Redistribution: unknown
 - Original SHA-256: 62d8c2c9ba0899137d39fd2a75707bcdf227f59167837d34610b1cfd0d5eda6c
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0672&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0672&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-fixed-din-rail-45d9e57c69%3Aabb-8ad15ba08e8e08e29757/download?source=1)
 - Delivery: source-bundle; ZIP; 34401 bytes
 - Delivery SHA-256: 9e36221abe40eeccf5b1be84e206140c39b4b15a6aad8e7614746a83f7f85cd6
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0672.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0672&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-fixed-din-rail-45d9e57c69%3Aabb-8ad15ba08e8e08e29757/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 62d8c2c9ba0899137d39fd2a75707bcdf227f59167837d34610b1cfd0d5eda6c
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0672&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0672&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-fixed-din-rail-45d9e57c69%3Aabb-8ad15ba08e8e08e29757/download?source=1)
 - Delivery: converted; DXF; 79903 bytes
 - Delivery SHA-256: 193a1905623ecaf3cb33285ef41def1406bab3791e40aac9b4757e244ad80496
 

@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F0400
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0400&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-pluggable-prom-profile-double-4p-ts-26758a254c%3A62975e7a708cfb860e20/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t1-pluggable-prom-profile-double-4p-ts-26758a254c/62975e7a708cfb860e20)
 - Redistribution: unknown
 - Original SHA-256: 62975e7a708cfb860e20739a40649dbb4ffade58b85927023d5816f5591902c7
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:35:13Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0400&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-pluggable-prom-profile-double-4p-ts-26758a254c%3A62975e7a708cfb860e20/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0400&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-pluggable-prom-profile-double-4p-ts-26758a254c%3A62975e7a708cfb860e20/download?source=1)
 - Delivery: original; PDF; 147012 bytes
 - Delivery SHA-256: 62975e7a708cfb860e20739a40649dbb4ffade58b85927023d5816f5591902c7
 

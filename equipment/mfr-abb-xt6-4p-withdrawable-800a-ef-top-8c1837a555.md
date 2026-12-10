@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT6 4p Withdrawable 800A EF top.
 
 - Manufacturer drawing identity: XT6 4p Withdrawable 800A EF top ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1271&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1271&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH002065A1271; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 51.1 × 250 × 118.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH002065A1271; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-800a-ef-top-8c1837a555%3Aabb-5066e311842b11816f7e/download?source=1))
+- Source-model envelope: 51.1 × 250 × 118.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-800a-ef-top-8c1837a555%3Aabb-5066e311842b11816f7e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1271&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-800a-ef-top-8c1837a555%3Aabb-5066e311842b11816f7e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt6-4p-withdrawable-800a-ef-top-8c1837a555/abb-5066e311842b11816f7e)
 - Redistribution: unknown
 - Original SHA-256: 453ef987de4bfcb87cf2f52a58b04a599ad910e82b19b77bc1a5811aa41ffe6b
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1271&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-800a-ef-top-8c1837a555%3Aabb-5066e311842b11816f7e/download?source=1)
 - Delivery: source-bundle; ZIP; 189756 bytes
 - Delivery SHA-256: bfba174cb80ea90e6f1f2f754ade99119b0366aa55129ce85fa0fd29647f248c
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH002065A1271.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-800a-ef-top-8c1837a555%3Aabb-5066e311842b11816f7e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 453ef987de4bfcb87cf2f52a58b04a599ad910e82b19b77bc1a5811aa41ffe6b
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1271&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1271&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-800a-ef-top-8c1837a555%3Aabb-5066e311842b11816f7e/download?source=1)
 - Delivery: converted; DXF; 174934 bytes
 - Delivery SHA-256: 1b5b55217591759c177885a1f1a35a5c2123e97cf601c1e3c42e8b2eeb985297
 

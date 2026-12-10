@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.noark.au/shop/attachment/398)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-bd042c995108ee11a3e6b8e1%3Anative-a21a4ece48912d7c4dcddc3e-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-bd042c995108ee11a3e6b8e1/native-a21a4ece48912d7c4dcddc3e-zip)
 - Redistribution: unknown
 - Original SHA-256: a21a4ece48912d7c4dcddc3ee5fc9c2a2cf05eaf9a19fc9cf336d678807382a8
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NOARK
-- [Hosting evidence](https://www.noark.au/shop/attachment/398)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-bd042c995108ee11a3e6b8e1%3Anative-a21a4ece48912d7c4dcddc3e-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.noark.au/shop/attachment/398)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-bd042c995108ee11a3e6b8e1%3Anative-a21a4ece48912d7c4dcddc3e-zip/download?source=1)
 - Delivery: original; ZIP; 4921116 bytes
 - Delivery SHA-256: a21a4ece48912d7c4dcddc3ee5fc9c2a2cf05eaf9a19fc9cf336d678807382a8
 

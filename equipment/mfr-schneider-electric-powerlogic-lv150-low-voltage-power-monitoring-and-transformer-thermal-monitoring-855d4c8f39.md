@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic LV150: low voltage power mon
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic LV150: low voltage power monitoring and transformer thermal monitoring ([source](https://www.se.com/us/en/download/document/EMS59300_3D-CAD/))
-- Source document: EMS59300\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59300_2D-front.dxf&p_Doc_Ref=EMS59300_3D-CAD&p_enDocType=CAD))
-- Source document: EMS59300\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59300_3D-simplified.stp&p_Doc_Ref=EMS59300_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 145.9 × 139.9 mm ([source](https://download.se.com/files?p_File_Name=EMS59300_3D-simplified.stp&p_Doc_Ref=EMS59300_3D-CAD&p_enDocType=CAD))
+- Source document: EMS59300\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-lv150-low-voltage-power-monitoring-and-transformer-thermal-monitoring-855d4c8f39%3Ase-4f55460adace9dacdad8/download?source=1))
+- Source document: EMS59300\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-lv150-low-voltage-power-monitoring-and-transformer-thermal-monitoring-855d4c8f39%3Ase-fbd09da29e1703d6b377/download?source=1))
+- Source-model envelope: 45 × 145.9 × 139.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-lv150-low-voltage-power-monitoring-and-transformer-thermal-monitoring-855d4c8f39%3Ase-fbd09da29e1703d6b377/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EMS59300_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59300_2D-front.dxf&p_Doc_Ref=EMS59300_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-lv150-low-voltage-power-monitoring-and-transformer-thermal-monitoring-855d4c8f39%3Ase-4f55460adace9dacdad8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-lv150-low-voltage-power-monitoring-and-transformer-thermal-monitoring-855d4c8f39/se-4f55460adace9dacdad8)
 - Redistribution: unknown
 - Original SHA-256: cdd2e4bf46bfac0e6a25e26b95d0e298780f7ae436650b79b1217243a3207f40
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59300_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59300_2D-front.dxf&p_Doc_Ref=EMS59300_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-lv150-low-voltage-power-monitoring-and-transformer-thermal-monitoring-855d4c8f39%3Ase-4f55460adace9dacdad8/download?source=1)
 - Delivery: original; DXF; 83444 bytes
 - Delivery SHA-256: cdd2e4bf46bfac0e6a25e26b95d0e298780f7ae436650b79b1217243a3207f40
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59300_3D-simplified.stp&p_Doc_Ref=EMS59300_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-lv150-low-voltage-power-monitoring-and-transformer-thermal-monitoring-855d4c8f39%3Ase-fbd09da29e1703d6b377/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-lv150-low-voltage-power-monitoring-and-transformer-thermal-monitoring-855d4c8f39/se-fbd09da29e1703d6b377)
 - Redistribution: unknown
 - Original SHA-256: e50442f620ebb2e3cef1ed3a8f8604531c1f28d3f170706cb4ac1dba32048852
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59300_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59300_3D-simplified.stp&p_Doc_Ref=EMS59300_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-lv150-low-voltage-power-monitoring-and-transformer-thermal-monitoring-855d4c8f39%3Ase-fbd09da29e1703d6b377/download?source=1)
 - Delivery: source-bundle; ZIP; 188473 bytes
 - Delivery SHA-256: 7091be41500f9552e4c2cc2bf9755f6f95f971cc7c1cd2efe7a75995778c0159
 

@@ -771,6 +771,270 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-281193",
       "recordPath": "equipment/eaton-article-281193.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-281193.json"
+    },
+    {
+      "id": "panasonic-article-fc-5klr1hs",
+      "name": "FC-5KLR1HS — H2 KIBOU PH1（単相三線タイプ）〖5kW〗",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-5klr1hs",
+      "recordPath": "equipment/panasonic-article-fc-5klr1hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-5klr1hs.json"
+    },
+    {
+      "id": "panasonic-article-fc-70jd13k",
+      "name": "ENE-FARM FC-70JD13K standard-type fuel cell unit",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70jd13k",
+      "recordPath": "equipment/panasonic-article-fc-70jd13k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70jd13k.json"
+    },
+    {
+      "id": "panasonic-article-fc-70jd13l",
+      "name": "ENE-FARM FC-70JD13L standard-type fuel cell unit",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70jd13l",
+      "recordPath": "equipment/panasonic-article-fc-70jd13l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70jd13l.json"
+    },
+    {
+      "id": "panasonic-article-fc-70jd13r",
+      "name": "Ene-Farm FC-70JD13R — standard type",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70jd13r",
+      "recordPath": "equipment/panasonic-article-fc-70jd13r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70jd13r.json"
+    },
+    {
+      "id": "panasonic-article-fc-70jd13t",
+      "name": "Ene-Farm FC-70JD13T — standard type",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70jd13t",
+      "recordPath": "equipment/panasonic-article-fc-70jd13t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70jd13t.json"
+    },
+    {
+      "id": "panasonic-article-fc-70lr13h",
+      "name": "Panasonic Ene-Farm FC-70LR13H",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70lr13h",
+      "recordPath": "equipment/panasonic-article-fc-70lr13h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70lr13h.json"
+    },
+    {
+      "id": "panasonic-article-fc-70lr1ph",
+      "name": "Panasonic Ene-Farm FC-70LR1PH",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70lr1ph",
+      "recordPath": "equipment/panasonic-article-fc-70lr1ph.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70lr1ph.json"
+    },
+    {
+      "id": "panasonic-article-fc-70lr1ph-m",
+      "name": "Panasonic Ene-Farm FC-70LR1PH-M",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70lr1ph-m",
+      "recordPath": "equipment/panasonic-article-fc-70lr1ph-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70lr1ph-m.json"
+    },
+    {
+      "id": "panasonic-article-fc-70lr1pj-m",
+      "name": "Panasonic Ene-Farm FC-70LR1PJ-M",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70lr1pj-m",
+      "recordPath": "equipment/panasonic-article-fc-70lr1pj-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70lr1pj-m.json"
+    },
+    {
+      "id": "panasonic-article-fc-70lr7pj-m",
+      "name": "Panasonic Ene-Farm FC-70LR7PJ-M",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70lr7pj-m",
+      "recordPath": "equipment/panasonic-article-fc-70lr7pj-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70lr7pj-m.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr13k-1",
+      "name": "FC-70NR13K-1 — Panasonic residential fuel cell unit",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr13k-1",
+      "recordPath": "equipment/panasonic-article-fc-70nr13k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr13k-1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr13km1",
+      "name": "FC-70NR13KM1 — Panasonic residential fuel cell unit",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr13km1",
+      "recordPath": "equipment/panasonic-article-fc-70nr13km1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr13km1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr13q-1",
+      "name": "FC-70NR13Q-1 — Panasonic residential fuel cell unit",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr13q-1",
+      "recordPath": "equipment/panasonic-article-fc-70nr13q-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr13q-1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr13qm1",
+      "name": "FC-70NR13QM1 — Panasonic residential fuel cell unit",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr13qm1",
+      "recordPath": "equipment/panasonic-article-fc-70nr13qm1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr13qm1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr13r-1",
+      "name": "FC-70NR13R-1 — Panasonic residential fuel cell unit",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr13r-1",
+      "recordPath": "equipment/panasonic-article-fc-70nr13r-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr13r-1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr13rm1",
+      "name": "FC-70NR13RM1 — Panasonic residential fuel cell unit",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr13rm1",
+      "recordPath": "equipment/panasonic-article-fc-70nr13rm1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr13rm1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr13rw1",
+      "name": "Panasonic ENE-FARM FC-70NR13RW1",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr13rw1",
+      "recordPath": "equipment/panasonic-article-fc-70nr13rw1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr13rw1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr13s-1",
+      "name": "Panasonic ENE-FARM FC-70NR13S-1",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr13s-1",
+      "recordPath": "equipment/panasonic-article-fc-70nr13s-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr13s-1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr13sm1",
+      "name": "Panasonic ENE-FARM FC-70NR13SM1",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr13sm1",
+      "recordPath": "equipment/panasonic-article-fc-70nr13sm1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr13sm1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr13t-1",
+      "name": "Panasonic ENE-FARM FC-70NR13T-1",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr13t-1",
+      "recordPath": "equipment/panasonic-article-fc-70nr13t-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr13t-1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr13u-1",
+      "name": "Panasonic ENE-FARM FC-70NR13U-1",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr13u-1",
+      "recordPath": "equipment/panasonic-article-fc-70nr13u-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr13u-1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr1pz-1",
+      "name": "Panasonic ENE-FARM FC-70NR1PZ-1",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr1pz-1",
+      "recordPath": "equipment/panasonic-article-fc-70nr1pz-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr1pz-1.json"
+    },
+    {
+      "id": "panasonic-article-fc-70nr1pzm1",
+      "name": "Panasonic ENE-FARM FC-70NR1PZM1",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-70nr1pzm1",
+      "recordPath": "equipment/panasonic-article-fc-70nr1pzm1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-70nr1pzm1.json"
+    },
+    {
+      "id": "panasonic-article-fc-h99pgd1p",
+      "name": "FC-H99PGD1P — Pure Hydrogen Fuel Cell Generator “H2 KIBOU”",
+      "manufacturer": "Panasonic",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-h99pgd1p",
+      "recordPath": "equipment/panasonic-article-fc-h99pgd1p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-h99pgd1p.json"
     }
   ]
 }

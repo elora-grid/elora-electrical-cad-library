@@ -41,8 +41,8 @@ E2.2 3D Drawing Emax 2
 - Manufacturer configuration: E2.2 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E2.2 IV F IP30 PROTECTION FOR SWITCHGEAR ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named ingress-protection rating: IP30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0169; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 334 × 20 × 382 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0169; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-ip30-protection-for-switchgear-1b5f492c50%3Aabb-276a736e7ac3312cf5eb/download?source=1))
+- Source-model envelope: 334 × 20 × 382 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-ip30-protection-for-switchgear-1b5f492c50%3Aabb-276a736e7ac3312cf5eb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-ip30-protection-for-switchgear-1b5f492c50%3Aabb-276a736e7ac3312cf5eb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e2-2-iv-f-ip30-protection-for-switchgear-1b5f492c50/abb-276a736e7ac3312cf5eb)
 - Redistribution: unknown
 - Original SHA-256: 1818ed6e073d178e984f65b9661313fb2c0fad07d4e7b9eda39491f24c0dba15
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-ip30-protection-for-switchgear-1b5f492c50%3Aabb-276a736e7ac3312cf5eb/download?source=1)
 - Delivery: original; STEP; 126705 bytes
 - Delivery SHA-256: 1818ed6e073d178e984f65b9661313fb2c0fad07d4e7b9eda39491f24c0dba15
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0169.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-ip30-protection-for-switchgear-1b5f492c50%3Aabb-276a736e7ac3312cf5eb/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 1818ed6e073d178e984f65b9661313fb2c0fad07d4e7b9eda39491f24c0dba15
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0169&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-ip30-protection-for-switchgear-1b5f492c50%3Aabb-276a736e7ac3312cf5eb/download?source=1)
 - Delivery: converted; DXF; 42771 bytes
 - Delivery SHA-256: 6e2184562e05d4e9e701eaf9601e3429f87a51e810f4b3b6d07144f2d778fc10
 

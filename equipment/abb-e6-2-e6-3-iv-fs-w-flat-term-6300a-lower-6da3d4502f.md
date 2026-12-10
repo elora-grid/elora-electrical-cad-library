@@ -42,9 +42,9 @@ The supplied configuration is “E6.2/E6.3 IV FS W FLAT TERM 6300A LOWER”. Kee
 - Manufacturer reference: 1SDH001252R0456 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0456&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0456&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Model envelope: 1SDH001252R0456.stp: 962 × 98.4 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0456&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Manufacturer reference: 1SDH001252R0455 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0455&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0455&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Model envelope: 1SDH001252R0455.stp: 962 × 98.4 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0455&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Manufacturer reference: 1SDH001252R0455 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-w-flat-term-6300a-lower-6da3d4502f%3A1aa76ee8c11f472273fe/download?source=1))
+- Document revision: - ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-w-flat-term-6300a-lower-6da3d4502f%3A1aa76ee8c11f472273fe/download?source=1))
+- Model envelope: 1SDH001252R0455.stp: 962 × 98.4 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-w-flat-term-6300a-lower-6da3d4502f%3A1aa76ee8c11f472273fe/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001252R0455
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0455&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-w-flat-term-6300a-lower-6da3d4502f%3A1aa76ee8c11f472273fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e6-2-e6-3-iv-fs-w-flat-term-6300a-lower-6da3d4502f/1aa76ee8c11f472273fe)
 - Redistribution: unknown
 - Original SHA-256: 1aa76ee8c11f472273feaba6cb5364c81893c28208e3ec5f8a32ab301359bc05
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:58:17.582338Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0455&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-w-flat-term-6300a-lower-6da3d4502f%3A1aa76ee8c11f472273fe/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0455&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-w-flat-term-6300a-lower-6da3d4502f%3A1aa76ee8c11f472273fe/download?source=1)
 - Delivery: original; STEP; 3024151 bytes
 - Delivery SHA-256: 1aa76ee8c11f472273feaba6cb5364c81893c28208e3ec5f8a32ab301359bc05
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0455.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0455&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-w-flat-term-6300a-lower-6da3d4502f%3A1aa76ee8c11f472273fe/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 1aa76ee8c11f472273feaba6cb5364c81893c28208e3ec5f8a32ab301359bc05
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:58:17.582338Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0455&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-w-flat-term-6300a-lower-6da3d4502f%3A1aa76ee8c11f472273fe/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0455&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-w-flat-term-6300a-lower-6da3d4502f%3A1aa76ee8c11f472273fe/download?source=1)
 - Delivery: converted; DXF; 774344 bytes
 - Delivery SHA-256: 4f8d8276673690c0deba5dba4cd41f00f16ced4d1b37197b6f7eedc02c8f6ee3
 

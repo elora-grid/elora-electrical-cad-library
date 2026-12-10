@@ -40,15 +40,15 @@ The supplied configuration is “09LYF277\_24.11”. Keep those frame, mounting 
 - Source configurations grouped on this page: 09LYF277\_24.11; 09LYF277: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=J))
 - Manufacturer reference: 09LYF277\_24.11; 09LYF277 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=J))
 - Document revision: J ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=J))
-- Motor drawing designation (09LYF277): HORZ TENV 254-6TC VECTOR W/THRU SH ENC & COVER ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=J))
-- Manufacturer reference: 09LYF277 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=J))
-- Document revision: J ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=J))
-- Manufacturer reference: 09LYF277\_24.11; 09LYF277 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=J))
-- Document revision: J ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=J))
-- Manufacturer reference: 09LYF277\_24.11; 09LYF277 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=J))
-- Document revision: J ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=J))
-- Manufacturer reference: 09LYF277\_24.11; 09LYF277 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=J))
-- Document revision: J ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=J))
+- Motor drawing designation (09LYF277): HORZ TENV 254-6TC VECTOR W/THRU SH ENC & COVER ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aa44757f5f910c39d8130/download?source=1))
+- Manufacturer reference: 09LYF277 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aa44757f5f910c39d8130/download?source=1))
+- Document revision: J ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aa44757f5f910c39d8130/download?source=1))
+- Manufacturer reference: 09LYF277\_24.11; 09LYF277 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aefb5ea25e0a0f440aea8/download?source=1))
+- Document revision: J ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aefb5ea25e0a0f440aea8/download?source=1))
+- Manufacturer reference: 09LYF277\_24.11; 09LYF277 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Ad0ce3e0a899de3696fc9/download?source=1))
+- Document revision: J ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Ad0ce3e0a899de3696fc9/download?source=1))
+- Manufacturer reference: 09LYF277\_24.11; 09LYF277 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3A27f2e500445c5dc8edde/download?source=1))
+- Document revision: J ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3A27f2e500445c5dc8edde/download?source=1))
 
 ## What the equipment does
 
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 09LYF277
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=J)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aa44757f5f910c39d8130/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de/a44757f5f910c39d8130)
 - Redistribution: unknown
 - Original SHA-256: a44757f5f910c39d81307dba2964900b4d0e61a22075ce3b962299092e6db090
@@ -158,9 +158,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:38:00Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=J)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aa44757f5f910c39d8130/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=J)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aa44757f5f910c39d8130/download?source=1)
 - Delivery: original; PDF; 180796 bytes
 - Delivery SHA-256: a44757f5f910c39d81307dba2964900b4d0e61a22075ce3b962299092e6db090
 
@@ -168,7 +168,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 09LYF277\_24.11
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=J)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3A27f2e500445c5dc8edde/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de/27f2e500445c5dc8edde)
 - Redistribution: unknown
 - Original SHA-256: 27f2e500445c5dc8edde3ac47c4757c7aa1231c828ad7b9d1c5150c049fb9578
@@ -177,9 +177,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=J)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3A27f2e500445c5dc8edde/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=J)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3A27f2e500445c5dc8edde/download?source=1)
 - Delivery: original; STEP; 10482245 bytes
 - Delivery SHA-256: 27f2e500445c5dc8edde3ac47c4757c7aa1231c828ad7b9d1c5150c049fb9578
 
@@ -187,7 +187,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 09LYF277\_24.11
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=J)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aefb5ea25e0a0f440aea8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de/efb5ea25e0a0f440aea8)
 - Redistribution: unknown
 - Original SHA-256: efb5ea25e0a0f440aea87037019ad00a196f908b9341c6e9ce7cb5e82419af45
@@ -196,9 +196,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:44Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=J)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aefb5ea25e0a0f440aea8/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=J)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aefb5ea25e0a0f440aea8/download?source=1)
 - Delivery: original; SAT; 11742021 bytes
 - Delivery SHA-256: efb5ea25e0a0f440aea87037019ad00a196f908b9341c6e9ce7cb5e82419af45
 
@@ -206,7 +206,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 09LYF277\_24.11
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=J)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Ad0ce3e0a899de3696fc9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de/d0ce3e0a899de3696fc9)
 - Redistribution: unknown
 - Original SHA-256: d0ce3e0a899de3696fc969da5b2dbe4966acb548615a5b64fba7293d7d5f2698
@@ -215,9 +215,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:33Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=J)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Ad0ce3e0a899de3696fc9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=J)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Ad0ce3e0a899de3696fc9/download?source=1)
 - Delivery: original; SLDPRT; 3811247 bytes
 - Delivery SHA-256: d0ce3e0a899de3696fc969da5b2dbe4966acb548615a5b64fba7293d7d5f2698
 
@@ -225,7 +225,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 09LYF277\_24.11, revision J. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=J)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de%3Aofficial-dxf-705e898bfbee5bd004aa/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

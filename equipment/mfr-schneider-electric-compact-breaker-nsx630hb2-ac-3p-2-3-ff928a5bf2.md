@@ -39,9 +39,9 @@ Use the manufacturer configuration named ComPacT BREAKER NSX630HB2 AC 3P 2.3.
 
 - Manufacturer drawing identity: ComPacT BREAKER NSX630HB2 AC 3P 2.3 ([source](https://www.se.com/us/en/download/document/MCADPP0000079_3D_CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0000079_3D_CAD/))
-- Source document: MCADPP0000079\_3D\_CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000079_2D-front.dxf.dxf&p_Doc_Ref=MCADPP0000079_3D_CAD&p_enDocType=CAD))
-- Source document: MCADPP0000079\_3D\_CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000079_3D-simplified.stp.stp&p_Doc_Ref=MCADPP0000079_3D_CAD&p_enDocType=CAD))
-- Source-model envelope: 139.7 × 254.9 × 158.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0000079_3D-simplified.stp.stp&p_Doc_Ref=MCADPP0000079_3D_CAD&p_enDocType=CAD))
+- Source document: MCADPP0000079\_3D\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx630hb2-ac-3p-2-3-ff928a5bf2%3Ase-2a4b7a879e0ed46d28e5/download?source=1))
+- Source document: MCADPP0000079\_3D\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx630hb2-ac-3p-2-3-ff928a5bf2%3Ase-901ac3b5a583d0740a56/download?source=1))
+- Source-model envelope: 139.7 × 254.9 × 158.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx630hb2-ac-3p-2-3-ff928a5bf2%3Ase-901ac3b5a583d0740a56/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0000079_3D_CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000079_2D-front.dxf.dxf&p_Doc_Ref=MCADPP0000079_3D_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx630hb2-ac-3p-2-3-ff928a5bf2%3Ase-2a4b7a879e0ed46d28e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-breaker-nsx630hb2-ac-3p-2-3-ff928a5bf2/se-2a4b7a879e0ed46d28e5)
 - Redistribution: unknown
 - Original SHA-256: d8d1489016c89afcda24bb1c1dae38a570f5ba0d24fb9f37cb97e7294042c924
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000079_3D_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000079_2D-front.dxf.dxf&p_Doc_Ref=MCADPP0000079_3D_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx630hb2-ac-3p-2-3-ff928a5bf2%3Ase-2a4b7a879e0ed46d28e5/download?source=1)
 - Delivery: source-bundle; ZIP; 17321 bytes
 - Delivery SHA-256: de7db35a48cd264326d051696fbd2926a23b686c9f695f77b0b9764f02373504
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000079_3D-simplified.stp.stp&p_Doc_Ref=MCADPP0000079_3D_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx630hb2-ac-3p-2-3-ff928a5bf2%3Ase-901ac3b5a583d0740a56/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-breaker-nsx630hb2-ac-3p-2-3-ff928a5bf2/se-901ac3b5a583d0740a56)
 - Redistribution: unknown
 - Original SHA-256: cad12a86fd69e330c9ee6cd0745bf337d8bc37402629007ef2a7aea5f85c752d
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000079_3D_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000079_3D-simplified.stp.stp&p_Doc_Ref=MCADPP0000079_3D_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx630hb2-ac-3p-2-3-ff928a5bf2%3Ase-901ac3b5a583d0740a56/download?source=1)
 - Delivery: source-bundle; ZIP; 336533 bytes
 - Delivery SHA-256: 2741b5f649aa0b3f3f8c2ab2c25f57af6fcb8aae8d81adbee43c8d95abcd81bd
 

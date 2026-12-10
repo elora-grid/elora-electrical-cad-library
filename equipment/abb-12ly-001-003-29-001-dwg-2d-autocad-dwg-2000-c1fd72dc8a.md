@@ -41,16 +41,16 @@ The supplied configuration is “12LY-001-003\_29.001”. Keep those frame, moun
 - Source configurations grouped on this page: 12LY-001-003\_29.001; 12LY-001-003: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
 - Manufacturer reference: 12LY-001-003\_29.001; 12LY-001-003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
-- Motor drawing designation (12LY-001-003): HORZ TEFC 324-6TSC W/INTERNAL SH GND, 2.50 LEAD HOLE ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Drawing views (12LY-001-003.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 12LY-001-003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 12LY-001-003\_29.001; 12LY-001-003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 12LY-001-003\_29.001; 12LY-001-003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 12LY-001-003\_29.001; 12LY-001-003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
+- Motor drawing designation (12LY-001-003): HORZ TEFC 324-6TSC W/INTERNAL SH GND, 2.50 LEAD HOLE ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A47a7b7a04bdc5479b931/download?source=1))
+- Drawing views (12LY-001-003.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A47a7b7a04bdc5479b931/download?source=1))
+- Manufacturer reference: 12LY-001-003 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A47a7b7a04bdc5479b931/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A47a7b7a04bdc5479b931/download?source=1))
+- Manufacturer reference: 12LY-001-003\_29.001; 12LY-001-003 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3Afca80ad001ccdcb7edaa/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3Afca80ad001ccdcb7edaa/download?source=1))
+- Manufacturer reference: 12LY-001-003\_29.001; 12LY-001-003 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A808a4e3941e2c671d15c/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A808a4e3941e2c671d15c/download?source=1))
+- Manufacturer reference: 12LY-001-003\_29.001; 12LY-001-003 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A0266c2a75054c9082591/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A0266c2a75054c9082591/download?source=1))
 
 ## What the equipment does
 
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 12LY-001-003
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A47a7b7a04bdc5479b931/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a/47a7b7a04bdc5479b931)
 - Redistribution: unknown
 - Original SHA-256: 47a7b7a04bdc5479b931517bf1da65cd240ea52bed4709b7d109b88c35f31747
@@ -160,9 +160,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:38:51Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A47a7b7a04bdc5479b931/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A47a7b7a04bdc5479b931/download?source=1)
 - Delivery: original; PDF; 190843 bytes
 - Delivery SHA-256: 47a7b7a04bdc5479b931517bf1da65cd240ea52bed4709b7d109b88c35f31747
 
@@ -170,7 +170,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 12LY-001-003\_29.001
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A0266c2a75054c9082591/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a/0266c2a75054c9082591)
 - Redistribution: unknown
 - Original SHA-256: 0266c2a75054c908259138f16d278141727476c1687477caca901830f3d0d50f
@@ -179,9 +179,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:28:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A0266c2a75054c9082591/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A0266c2a75054c9082591/download?source=1)
 - Delivery: original; STEP; 25904272 bytes
 - Delivery SHA-256: 0266c2a75054c908259138f16d278141727476c1687477caca901830f3d0d50f
 
@@ -189,7 +189,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 12LY-001-003\_29.001
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3Afca80ad001ccdcb7edaa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a/fca80ad001ccdcb7edaa)
 - Redistribution: unknown
 - Original SHA-256: fca80ad001ccdcb7edaa6f24ca4c824cf4596c2bf2c5bdbc5f64c127c874cb80
@@ -198,9 +198,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:30:44Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3Afca80ad001ccdcb7edaa/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3Afca80ad001ccdcb7edaa/download?source=1)
 - Delivery: original; SAT; 27683041 bytes
 - Delivery SHA-256: fca80ad001ccdcb7edaa6f24ca4c824cf4596c2bf2c5bdbc5f64c127c874cb80
 
@@ -208,7 +208,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 12LY-001-003\_29.001
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A808a4e3941e2c671d15c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a/808a4e3941e2c671d15c)
 - Redistribution: unknown
 - Original SHA-256: 808a4e3941e2c671d15c75d3b4a34a78a6a8412d5e7977a4d48140e66d98233e
@@ -217,9 +217,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:10:25Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A808a4e3941e2c671d15c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3A808a4e3941e2c671d15c/download?source=1)
 - Delivery: original; SLDPRT; 8969837 bytes
 - Delivery SHA-256: 808a4e3941e2c671d15c75d3b4a34a78a6a8412d5e7977a4d48140e66d98233e
 
@@ -227,7 +227,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 12LY-001-003\_29.001, revision A. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a%3Aofficial-dxf-7e15efc619715ce65539/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

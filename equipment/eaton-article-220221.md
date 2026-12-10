@@ -2,7 +2,7 @@
 
 Eaton B3.0/3-PKZ4 — Three-phase busbar link, Circuit-breaker: 3, 165 mm, for PKZM4, Ue = 690 V, Iu = 128 A. Retained manufacturer CAD files and drawings for busbar design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-220221) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-220221.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-220221.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-220221) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-220221.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-220221.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-220221)
 
 - Category: Busbar & distribution
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 220221 ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
-- Manufacturer type: B3.0/3-PKZ4 ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
+- Manufacturer reference: 220221 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-220221))
+- Manufacturer type: B3.0/3-PKZ4 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-220221))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-220221))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use b3\_0\_3\_pkz4.stp to place the original solid geometry in your 3D assembly.
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-220221)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/b3_0_3_pkz4.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-220221%3Anative-37b8790524aca5e0388a1bd6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-220221/native-37b8790524aca5e0388a1bd6-step)
 - Redistribution: unknown
 - Original SHA-256: 37b8790524aca5e0388a1bd6e5c4b95942a6f248e847bc204e5c4c484ebb2b4b
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/b3_0_3_pkz4.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-220221%3Anative-37b8790524aca5e0388a1bd6-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/b3_0_3_pkz4.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-220221%3Anative-37b8790524aca5e0388a1bd6-step/download?source=1)
 - Delivery: source-bundle; ZIP; 30786 bytes
 - Delivery SHA-256: 72ec0f6c179a17d7b220a1dda9c79c0e933cd4a9efe24e4d19e32f9926f55e11
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-busbar-mcad-drawings-b3-0-3-pkz4.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-220221%3Anative-b021d038ccb9ba0e5e59b88e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-220221/native-b021d038ccb9ba0e5e59b88e-dwg)
 - Redistribution: unknown
 - Original SHA-256: b021d038ccb9ba0e5e59b88ed9860b9026b9ee0f15ebb79785775a04c74fd892
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-busbar-mcad-drawings-b3-0-3-pkz4.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-220221%3Anative-b021d038ccb9ba0e5e59b88e-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-busbar-mcad-drawings-b3-0-3-pkz4.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-220221%3Anative-b021d038ccb9ba0e5e59b88e-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 385793 bytes
 - Delivery SHA-256: 4867a3069f5d553b32f639a067712175157e3425fbdea13ea5e21f6e5bc6fb11
 
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-busbar-terminals-and-blocks-mcad-drawings-b3-pkz4.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-220221%3Anative-35b1932b12bb4a6ed123cba7-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-220221/native-35b1932b12bb4a6ed123cba7-dwg)
 - Redistribution: unknown
 - Original SHA-256: 35b1932b12bb4a6ed123cba723290479e146407114200639abc8acce180b427c
@@ -136,9 +136,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-busbar-terminals-and-blocks-mcad-drawings-b3-pkz4.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-220221%3Anative-35b1932b12bb4a6ed123cba7-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-busbar-terminals-and-blocks-mcad-drawings-b3-pkz4.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-220221%3Anative-35b1932b12bb4a6ed123cba7-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 371277 bytes
 - Delivery SHA-256: f503586cbaec68ca9ffb6d5f3777dee5095845c6dd5ca585773064a2d928f8ee
 

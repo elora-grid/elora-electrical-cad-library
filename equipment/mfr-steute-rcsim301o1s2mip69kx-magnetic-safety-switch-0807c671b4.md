@@ -37,7 +37,7 @@ Use the manufacturer configuration named RCSIM301O1S2MIP69KX Magnetic Safety Swi
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RCSIM301O1S2MIP69KX Magnetic Safety Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 103 × 36 × 41.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSIM301O1S2MIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 103 × 36 × 41.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsim301o1s2mip69kx-magnetic-safety-switch-0807c671b4%3Anhp-186041/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSIM301O1S2MIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsim301o1s2mip69kx-magnetic-safety-switch-0807c671b4%3Anhp-186041/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rcsim301o1s2mip69kx-magnetic-safety-switch-0807c671b4/nhp-186041)
 - Redistribution: unknown
 - Original SHA-256: f04ab6dcb2d2ff0cb75551b42dce361f5264afda83b0d9a750f8c2d3a1984af3
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:51.821190+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSIM301O1S2MIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsim301o1s2mip69kx-magnetic-safety-switch-0807c671b4%3Anhp-186041/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSIM301O1S2MIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsim301o1s2mip69kx-magnetic-safety-switch-0807c671b4%3Anhp-186041/download?source=1)
 - Delivery: original; ZIP; 115219 bytes
 - Delivery SHA-256: f04ab6dcb2d2ff0cb75551b42dce361f5264afda83b0d9a750f8c2d3a1984af3
 

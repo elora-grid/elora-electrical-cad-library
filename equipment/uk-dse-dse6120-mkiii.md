@@ -78,7 +78,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: CAD
 - Purpose: y Typical Wiring Diagram (CAD)
-- [Official source](https://www.deepseaelectronics.com/genset/auto-mains-utility-failure-control-modules/dse6120-mkiii/downloads/technical-drawing-cad/1350)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-dse-dse6120-mkiii%3Auk-dse-dse6120-mkiii-f091ba4b47c8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

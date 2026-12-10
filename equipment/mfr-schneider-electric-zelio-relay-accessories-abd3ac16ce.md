@@ -37,9 +37,9 @@ Use the manufacturer configuration named Zelio relay Accessories.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Zelio relay Accessories ([source](https://www.se.com/us/en/download/document/MCADID0001881_3D-CAD/))
-- Source document: MCADID0001881\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001881_2D-front.dxf&p_Doc_Ref=MCADID0001881_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001880\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001880_3D-simplified.stp&p_Doc_Ref=MCADID0001880_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 11.7 × 4.8 × 3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001880_3D-simplified.stp&p_Doc_Ref=MCADID0001880_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001881\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-accessories-abd3ac16ce%3Ase-6907a7b5cf12324b83d0/download?source=1))
+- Source document: MCADID0001880\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-accessories-abd3ac16ce%3Ase-bacc6295dd9105bc6215/download?source=1))
+- Source-model envelope: 11.7 × 4.8 × 3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-accessories-abd3ac16ce%3Ase-bacc6295dd9105bc6215/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001881_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001881_2D-front.dxf&p_Doc_Ref=MCADID0001881_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-accessories-abd3ac16ce%3Ase-6907a7b5cf12324b83d0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-relay-accessories-abd3ac16ce/se-6907a7b5cf12324b83d0)
 - Redistribution: unknown
 - Original SHA-256: 9f26483d8f83d44ac8cd51afb4b4399e3f3ca61bf1e52c86f6efc250ad79ced7
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001881_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001881_2D-front.dxf&p_Doc_Ref=MCADID0001881_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-accessories-abd3ac16ce%3Ase-6907a7b5cf12324b83d0/download?source=1)
 - Delivery: original; DXF; 12896 bytes
 - Delivery SHA-256: 9f26483d8f83d44ac8cd51afb4b4399e3f3ca61bf1e52c86f6efc250ad79ced7
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001880_3D-simplified.stp&p_Doc_Ref=MCADID0001880_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-accessories-abd3ac16ce%3Ase-bacc6295dd9105bc6215/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-relay-accessories-abd3ac16ce/se-bacc6295dd9105bc6215)
 - Redistribution: unknown
 - Original SHA-256: 80e5a1c46c00b56d2b8f8f3437abab0c8a7ebfb0bbe473f1f34ef07c738f956f
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001880_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001880_3D-simplified.stp&p_Doc_Ref=MCADID0001880_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-accessories-abd3ac16ce%3Ase-bacc6295dd9105bc6215/download?source=1)
 - Delivery: original; STEP; 36713 bytes
 - Delivery SHA-256: 80e5a1c46c00b56d2b8f8f3437abab0c8a7ebfb0bbe473f1f34ef07c738f956f
 

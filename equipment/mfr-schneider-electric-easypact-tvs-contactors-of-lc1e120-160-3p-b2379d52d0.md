@@ -40,9 +40,9 @@ EasyPact TVS contactors - CAD of LC1E120-160 3P - 3D CAD EN
 - Manufacturer configuration: EasyPact TVS contactors - CAD of LC1E120-160 3P - 3D CAD EN ([source](https://www.se.com/us/en/download/document/MCADPD0004490_3D-CAD/))
 - Manufacturer drawing identity: EasyPact TVS contactors of LC1E120-160 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004490_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004490_3D-CAD/))
-- Source document: MCADPD0004490\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004490_2D-front.dxf&p_Doc_Ref=MCADPD0004490_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004490\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004490_3D-simplified.stp&p_Doc_Ref=MCADPD0004490_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 120 × 158.9 × 132.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004490_3D-simplified.stp&p_Doc_Ref=MCADPD0004490_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004490\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e120-160-3p-b2379d52d0%3Ase-11e70ec7e6ec8dff3833/download?source=1))
+- Source document: MCADPD0004490\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e120-160-3p-b2379d52d0%3Ase-829d51cb532f5c5a1bd6/download?source=1))
+- Source-model envelope: 120 × 158.9 × 132.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e120-160-3p-b2379d52d0%3Ase-829d51cb532f5c5a1bd6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004490_3D-CAD/))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004490_2D-front.dxf&p_Doc_Ref=MCADPD0004490_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e120-160-3p-b2379d52d0%3Ase-11e70ec7e6ec8dff3833/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e120-160-3p-b2379d52d0/se-11e70ec7e6ec8dff3833)
 - Redistribution: unknown
 - Original SHA-256: f64df9634a03dfe0aecd261247b80723f750a9a8b98c697d26424a4a7eaadfa8
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004490_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004490_2D-front.dxf&p_Doc_Ref=MCADPD0004490_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e120-160-3p-b2379d52d0%3Ase-11e70ec7e6ec8dff3833/download?source=1)
 - Delivery: original; DXF; 49124 bytes
 - Delivery SHA-256: f64df9634a03dfe0aecd261247b80723f750a9a8b98c697d26424a4a7eaadfa8
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004490_3D-simplified.stp&p_Doc_Ref=MCADPD0004490_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e120-160-3p-b2379d52d0%3Ase-829d51cb532f5c5a1bd6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e120-160-3p-b2379d52d0/se-829d51cb532f5c5a1bd6)
 - Redistribution: unknown
 - Original SHA-256: 262af5e2f7af8c5601125c75b71946bb96799e8f7bbb55893986a27d9d7c9cbc
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004490_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004490_3D-simplified.stp&p_Doc_Ref=MCADPD0004490_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-tvs-contactors-of-lc1e120-160-3p-b2379d52d0%3Ase-829d51cb532f5c5a1bd6/download?source=1)
 - Delivery: source-bundle; ZIP; 263962 bytes
 - Delivery SHA-256: e55a4cd2c4b77a355dc1bb9402a947912e51b33401c2b114a1293f747d78fa3c
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named SpaceLogic IP-IO DI10 file.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SpaceLogic IP-IO DI10 file ([source](https://www.se.com/us/en/download/document/sxwipioaa10001-3d_CAD/))
-- Source document: sxwipioaa10001-3d\_CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=sxwipioaa10001-3d_CAD&p_enDocType=CAD))
-- Source-model envelope: 153 × 121.9 × 64 mm ([source](https://download.se.com/files?p_Doc_Ref=sxwipioaa10001-3d_CAD&p_enDocType=CAD))
+- Source document: sxwipioaa10001-3d\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-ip-io-di10-file-507fcdf469%3Ase-293b97af5cef9e07c7bf/download?source=1))
+- Source-model envelope: 153 × 121.9 × 64 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-ip-io-di10-file-507fcdf469%3Ase-293b97af5cef9e07c7bf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/sxwipioaa10001-3d_CAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=sxwipioaa10001-3d_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-ip-io-di10-file-507fcdf469%3Ase-293b97af5cef9e07c7bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-ip-io-di10-file-507fcdf469/se-293b97af5cef9e07c7bf)
 - Redistribution: unknown
 - Original SHA-256: 8ea961136f44bdcaff5b899dd8e6b658af2a5aeb44a94907f5d12b6cd4ce85fc
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/sxwipioaa10001-3d_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=sxwipioaa10001-3d_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-ip-io-di10-file-507fcdf469%3Ase-293b97af5cef9e07c7bf/download?source=1)
 - Delivery: source-bundle; ZIP; 681310 bytes
 - Delivery SHA-256: 33e6f6b1b43d97047a63c1b6494a2ea5ea5cbd79e95aa468b3bc8a2dac0bfb05
 

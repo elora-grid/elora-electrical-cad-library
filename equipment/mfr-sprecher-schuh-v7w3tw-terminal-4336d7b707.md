@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7W3TW-Terminal-DXF-3D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7w3tw-terminal-4336d7b707%3Anhp-193062/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-v7w3tw-terminal-4336d7b707/nhp-193062)
 - Redistribution: unknown
 - Original SHA-256: 13aecc473ed6dfed5fcc88e001d55ade714a9ccf14ad921549098b2daafab87c
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:46:47.444118+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7W3TW-Terminal-DXF-3D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7w3tw-terminal-4336d7b707%3Anhp-193062/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7W3TW-Terminal-DXF-3D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7w3tw-terminal-4336d7b707%3Anhp-193062/download?source=1)
 - Delivery: source-bundle; ZIP; 38871 bytes
 - Delivery SHA-256: de0ad8a908dc8b3cc55a0aa12f5f07f5d6a9bdbd3fa8a60e1a76d1eabbe2f6f0
 

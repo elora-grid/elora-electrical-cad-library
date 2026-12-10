@@ -34,7 +34,7 @@ Use the manufacturer configuration named Mini Contactor B6 500V.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mini Contactor B6 500V ([source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200432F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: GJL1200432F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200432F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: GJL1200432F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-b6-500v-c49dd5bcd5%3Aabb-d4c1aaab2270b3d67dfc/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200432F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-b6-500v-c49dd5bcd5%3Aabb-d4c1aaab2270b3d67dfc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mini-contactor-b6-500v-c49dd5bcd5/abb-d4c1aaab2270b3d67dfc)
 - Redistribution: unknown
 - Original SHA-256: ed469c1e58910f4f86c9c7d8d28d8b7fdedaf325dbacdaed0647760badeecf8a
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200432F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200432F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-b6-500v-c49dd5bcd5%3Aabb-d4c1aaab2270b3d67dfc/download?source=1)
 - Delivery: original; DXF; 299336 bytes
 - Delivery SHA-256: ed469c1e58910f4f86c9c7d8d28d8b7fdedaf325dbacdaed0647760badeecf8a
 

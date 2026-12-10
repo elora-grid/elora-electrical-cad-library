@@ -34,7 +34,7 @@ Use the manufacturer configuration named Simplified and detailed files for Schne
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Simplified and detailed files for Schneider StarCharge Fast and EVlink DC 720 dispenser 1 connector 5m cable range with cable management system ([source](https://www.se.com/us/en/download/document/SB116061_3D-simplified/))
-- Source document: SB116061\_3D-simplified; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB116061_2D-front.dxf&p_Doc_Ref=SB116061_3D-simplified&p_enDocType=CAD))
+- Source document: SB116061\_3D-simplified; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-simplified-and-detailed-files-for-schneider-starcharge-fast-and-evlink-dc-720-dispense-9c9d06beb0%3Ase-7ca7d16105bd925832a2/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB116061_2D-front.dxf&p_Doc_Ref=SB116061_3D-simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-simplified-and-detailed-files-for-schneider-starcharge-fast-and-evlink-dc-720-dispense-9c9d06beb0%3Ase-7ca7d16105bd925832a2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-simplified-and-detailed-files-for-schneider-starcharge-fast-and-evlink-dc-720-dispense-9c9d06beb0/se-7ca7d16105bd925832a2)
 - Redistribution: unknown
 - Original SHA-256: c8acf5af8e15e89c5de353c542759d183a677d045b82b27de121870a444fc2b6
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB116061_3D-simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB116061_2D-front.dxf&p_Doc_Ref=SB116061_3D-simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-simplified-and-detailed-files-for-schneider-starcharge-fast-and-evlink-dc-720-dispense-9c9d06beb0%3Ase-7ca7d16105bd925832a2/download?source=1)
 - Delivery: source-bundle; ZIP; 52392 bytes
 - Delivery SHA-256: 0b804acc70619c3c5658b9abf58aab0ed7cd70ad4d8c3698894439f9e2432df8
 

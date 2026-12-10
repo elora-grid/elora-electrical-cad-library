@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC103I-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc103i-fuse-holder-0fc2553fb1%3Anative-abaae6981d2d7734d5448c82-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-mersen-cmc103i-fuse-holder-0fc2553fb1/native-abaae6981d2d7734d5448c82-dwg)
 - Redistribution: unknown
 - Original SHA-256: abaae6981d2d7734d5448c82bead471f70f731e31ca755ff0d5df67a7cfd9ff3
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Mersen
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC103I-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc103i-fuse-holder-0fc2553fb1%3Anative-abaae6981d2d7734d5448c82-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC103I-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc103i-fuse-holder-0fc2553fb1%3Anative-abaae6981d2d7734d5448c82-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 180742 bytes
 - Delivery SHA-256: 7fbbe61e11fabaa3a2e11695faa2d72e454a075b585ecfe5954659dece9858f4
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC103I-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc103i-fuse-holder-0fc2553fb1%3Anative-79895000c4d818d323c4b70b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-mersen-cmc103i-fuse-holder-0fc2553fb1/native-79895000c4d818d323c4b70b-step)
 - Redistribution: unknown
 - Original SHA-256: 79895000c4d818d323c4b70bbf72bcba04656303b505a0136f288c57cf3c9368
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Mersen
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC103I-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc103i-fuse-holder-0fc2553fb1%3Anative-79895000c4d818d323c4b70b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-CMC103I-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-cmc103i-fuse-holder-0fc2553fb1%3Anative-79895000c4d818d323c4b70b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2010159 bytes
 - Delivery SHA-256: 995c1f6a93347e5b57b89c7eab38ff5f8cbdc2793590d07cd0bd1a747c4d572e
 

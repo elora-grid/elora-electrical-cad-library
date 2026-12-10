@@ -38,8 +38,8 @@ Use the manufacturer configuration named PB SEPARATORS E4.2/3 3200A UL W 3P.
 
 - Manufacturer drawing identity: PB SEPARATORS E4.2/3 3200A UL W 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002812A1003&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002812A1003&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH002812A1003; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002812A1003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 172 × 112.2 × 380 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002812A1003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH002812A1003; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-pb-separators-e4-2-3-3200a-ul-w-3p-c047e56eb5%3Aabb-2c28fca8d22496ae3569/download?source=1))
+- Source-model envelope: 172 × 112.2 × 380 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-pb-separators-e4-2-3-3200a-ul-w-3p-c047e56eb5%3Aabb-2c28fca8d22496ae3569/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002812A1003&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002812A1003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-pb-separators-e4-2-3-3200a-ul-w-3p-c047e56eb5%3Aabb-2c28fca8d22496ae3569/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-pb-separators-e4-2-3-3200a-ul-w-3p-c047e56eb5/abb-2c28fca8d22496ae3569)
 - Redistribution: unknown
 - Original SHA-256: 0aa7065a60a524116b569ec5f4413cf66df13edb0660f8709a6143d52e2b9930
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002812A1003&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002812A1003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-pb-separators-e4-2-3-3200a-ul-w-3p-c047e56eb5%3Aabb-2c28fca8d22496ae3569/download?source=1)
 - Delivery: original; STEP; 601429 bytes
 - Delivery SHA-256: 0aa7065a60a524116b569ec5f4413cf66df13edb0660f8709a6143d52e2b9930
 

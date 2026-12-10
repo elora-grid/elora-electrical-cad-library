@@ -2,7 +2,7 @@
 
 Eaton IZMX-CAS403-2000-SEC-1 — Cassette 2000A, IZMX403 m. control cable connection. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183944) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183944.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183944.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183944) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183944.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183944.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183944)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 183944 ([source](https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad_files_001.zip))
-- Manufacturer type: IZMX-CAS403-2000-SEC-1 ([source](https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad_files_001.zip))
+- Manufacturer reference: 183944 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183944))
+- Manufacturer type: IZMX-CAS403-2000-SEC-1 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183944))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183944))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-acb-renewal-part-acc-mcad-3d-models-izmx40-3p-cas.stp to place the ori
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/6918c34d-551f-49eb-9308-471c0a578463/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183944)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-acb-renewal-part-acc-mcad-3d-models-izmx40-3p-cas.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183944%3Anative-aad051cbb10c09551a6f14c6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-183944/native-aad051cbb10c09551a6f14c6-step)
 - Redistribution: unknown
 - Original SHA-256: aad051cbb10c09551a6f14c690abd1c376b8d0aa6e061fb87b931fcf4bb99b52
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-acb-renewal-part-acc-mcad-3d-models-izmx40-3p-cas.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183944%3Anative-aad051cbb10c09551a6f14c6-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-acb-renewal-part-acc-mcad-3d-models-izmx40-3p-cas.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183944%3Anative-aad051cbb10c09551a6f14c6-step/download?source=1)
 - Delivery: source-bundle; ZIP; 254796 bytes
 - Delivery SHA-256: 30d5da8d67491e177a26ec2ddc205642ad1bfa3faeff234524a08bab43d0e75d
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-acb-renewal-part-acc-mcad-drawings-izmx40-3p-cas.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183944%3Anative-29f1f121801a820243e34c96-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-183944/native-29f1f121801a820243e34c96-dwg)
 - Redistribution: unknown
 - Original SHA-256: 29f1f121801a820243e34c9651b94d4fbef821ff979b6e39a485c1e9020928b9
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-acb-renewal-part-acc-mcad-drawings-izmx40-3p-cas.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183944%3Anative-29f1f121801a820243e34c96-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-acb-renewal-part-acc-mcad-drawings-izmx40-3p-cas.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183944%3Anative-29f1f121801a820243e34c96-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 492315 bytes
 - Delivery SHA-256: d9b003f958d9fa7aebe66c4636a3e0e51663a8681a80ddb94ae3ae9ac8680747
 

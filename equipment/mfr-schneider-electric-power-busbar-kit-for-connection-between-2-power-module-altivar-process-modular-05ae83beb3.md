@@ -36,9 +36,9 @@ Use the manufacturer configuration named power busbar kit for connection between
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: power busbar kit for connection between 2 power module - Altivar Process Modular ([source](https://www.se.com/us/en/download/document/MCADID0005922_3D-CAD/))
-- Source document: MCADID0005922\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005922_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005922_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005922\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005922_3D-simplified.stp&p_Doc_Ref=MCADID0005922_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 135 × 5 × 295 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005922_3D-simplified.stp&p_Doc_Ref=MCADID0005922_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005922\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-between-2-power-module-altivar-process-modular-05ae83beb3%3Ase-b75787104509e0e96f38/download?source=1))
+- Source document: MCADID0005922\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-between-2-power-module-altivar-process-modular-05ae83beb3%3Ase-b6bab2f78d39a9582db7/download?source=1))
+- Source-model envelope: 135 × 5 × 295 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-between-2-power-module-altivar-process-modular-05ae83beb3%3Ase-b6bab2f78d39a9582db7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005922_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005922_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005922_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-between-2-power-module-altivar-process-modular-05ae83beb3%3Ase-b75787104509e0e96f38/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-busbar-kit-for-connection-between-2-power-module-altivar-process-modular-05ae83beb3/se-b75787104509e0e96f38)
 - Redistribution: unknown
 - Original SHA-256: f5bfb57d4a78e3b7511f85cfbee161712406f977014941612f7ebf5ee76d8acd
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005922_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005922_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005922_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-between-2-power-module-altivar-process-modular-05ae83beb3%3Ase-b75787104509e0e96f38/download?source=1)
 - Delivery: original; DXF; 13676 bytes
 - Delivery SHA-256: f5bfb57d4a78e3b7511f85cfbee161712406f977014941612f7ebf5ee76d8acd
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005922_3D-simplified.stp&p_Doc_Ref=MCADID0005922_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-between-2-power-module-altivar-process-modular-05ae83beb3%3Ase-b6bab2f78d39a9582db7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-busbar-kit-for-connection-between-2-power-module-altivar-process-modular-05ae83beb3/se-b6bab2f78d39a9582db7)
 - Redistribution: unknown
 - Original SHA-256: 16cf85c18d9338d7f1d32fd291acfa82eb6cd0e72152a57337a2b4eaccedf0f5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005922_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005922_3D-simplified.stp&p_Doc_Ref=MCADID0005922_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-connection-between-2-power-module-altivar-process-modular-05ae83beb3%3Ase-b6bab2f78d39a9582db7/download?source=1)
 - Delivery: original; STEP; 113797 bytes
 - Delivery SHA-256: 16cf85c18d9338d7f1d32fd291acfa82eb6cd0e72152a57337a2b4eaccedf0f5
 

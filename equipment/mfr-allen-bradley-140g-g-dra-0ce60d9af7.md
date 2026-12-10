@@ -36,7 +36,7 @@ Use the manufacturer configuration named 140G-G DRA.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 140G-G DRA ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 17.8 × 76.2 × 180 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-G-DRA-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 17.8 × 76.2 × 180 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-g-dra-0ce60d9af7%3Anhp-194837/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-G-DRA-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-g-dra-0ce60d9af7%3Anhp-194837/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-140g-g-dra-0ce60d9af7/nhp-194837)
 - Redistribution: unknown
 - Original SHA-256: 37e70d0e2366f11114eca1fdae039b8e411756b7256223abd2a0a7353ce88125
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:53:59.361070+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-G-DRA-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-g-dra-0ce60d9af7%3Anhp-194837/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-140G-G-DRA-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140g-g-dra-0ce60d9af7%3Anhp-194837/download?source=1)
 - Delivery: original; ZIP; 451598 bytes
 - Delivery SHA-256: 37e70d0e2366f11114eca1fdae039b8e411756b7256223abd2a0a7353ce88125
 

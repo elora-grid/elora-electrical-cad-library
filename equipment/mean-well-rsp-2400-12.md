@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 12V ([source](https://www.meanwell.com/Upload/PDF/RSP-2400/RSP-2400-SPEC.PDF#page=2))
-- Rated Current: 166.7A ([source](https://www.meanwell.com/Upload/PDF/RSP-2400/RSP-2400-SPEC.PDF#page=2))
-- Rated Power: 2000.4W ([source](https://www.meanwell.com/Upload/PDF/RSP-2400/RSP-2400-SPEC.PDF#page=2))
+- Dc Voltage: 12V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-2400-datasheet/download))
+- Rated Current: 166.7A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-2400-datasheet/download))
+- Rated Power: 2000.4W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-2400-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ RSP-2400-3D.zip is the original MEAN WELL archive. Its 2 indexed drawing/model m
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=RSP-2400. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/RSP-2400/RSP-2400-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-2400-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the RSP-2400 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/RSP-2400/RSP-2400-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-rsp-2400-12%3Afamily-cad-0d76c4b58b5b86fb/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0d76c4b58b5b86fb324754f89a543fa21fd9004389ea21c1e736e8b9749c0773

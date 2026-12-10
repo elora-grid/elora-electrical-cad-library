@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH001001R0313
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001001R0313&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-ms-dc-e-w-2500a-3200a-ul-config-a-b-5bc607d424%3Af44d711b469b0e88abda/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e4-2-ms-dc-e-w-2500a-3200a-ul-config-a-b-5bc607d424/f44d711b469b0e88abda)
 - Redistribution: unknown
 - Original SHA-256: f44d711b469b0e88abdaa7b0fc10accb9fd47aafc9899e82d9448c1f293b2112
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:50:29Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001001R0313&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-ms-dc-e-w-2500a-3200a-ul-config-a-b-5bc607d424%3Af44d711b469b0e88abda/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001001R0313&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-ms-dc-e-w-2500a-3200a-ul-config-a-b-5bc607d424%3Af44d711b469b0e88abda/download?source=1)
 - Delivery: original; PDF; 2523752 bytes
 - Delivery SHA-256: f44d711b469b0e88abdaa7b0fc10accb9fd47aafc9899e82d9448c1f293b2112
 

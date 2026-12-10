@@ -2,7 +2,7 @@
 
 Eaton T3-1-8200/EA/SVB-SW — Main switch, T3, 32 A, flush mounting, 1 contact unit(s), 1 pole, STOP function, black rotary handle and locking ring, Lockable in 0 (Off) position. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-068949) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-068949.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-068949.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-068949) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-068949.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-068949.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-068949)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 068949 ([source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip))
-- Manufacturer type: T3-1-8200/EA/SVB-SW ([source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip))
+- Manufacturer reference: 068949 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-068949))
+- Manufacturer type: T3-1-8200/EA/SVB-SW ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-068949))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-068949))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t3\_1\_ea.stp to place the original solid geometry in your 3D assembly. The 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a8fe53eb-352b-4df7-b3a1-62b84129f9aa/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-068949)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_1_ea.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-068949%3Anative-2c88326696e66cfe83cc1163-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-068949/native-2c88326696e66cfe83cc1163-step)
 - Redistribution: unknown
 - Original SHA-256: 2c88326696e66cfe83cc116378b1a998598cec6f15e9e0c0ebc7512a8f96de6a
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_1_ea.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-068949%3Anative-2c88326696e66cfe83cc1163-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_1_ea.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-068949%3Anative-2c88326696e66cfe83cc1163-step/download?source=1)
 - Delivery: source-bundle; ZIP; 473852 bytes
 - Delivery SHA-256: f4e4f97b58db525f07c7a12de9472b78aa8b27ecd012a97cc87f24c45221df02
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosed-rotary-disconnects-mcad-drawings-t3-1-ea.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-068949%3Anative-0c13523653d8419a70ea9ecb-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-068949/native-0c13523653d8419a70ea9ecb-dwg)
 - Redistribution: unknown
 - Original SHA-256: 0c13523653d8419a70ea9ecb75bb700425ce14d8abf311926847ec52cb48e4a4
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosed-rotary-disconnects-mcad-drawings-t3-1-ea.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-068949%3Anative-0c13523653d8419a70ea9ecb-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosed-rotary-disconnects-mcad-drawings-t3-1-ea.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-068949%3Anative-0c13523653d8419a70ea9ecb-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 120595 bytes
 - Delivery SHA-256: bdcce3f78be331b333876fc92cf83ac439282b9d6889559dc8a46ca866702b90
 

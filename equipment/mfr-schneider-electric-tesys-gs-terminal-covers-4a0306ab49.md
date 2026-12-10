@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - Terminal covers.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - Terminal covers ([source](https://www.se.com/us/en/download/document/MCADPD0003897_3D-CAD/))
-- Source document: MCADPD0003897\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003897_2D-front.dxf&p_Doc_Ref=MCADPD0003897_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003897\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003897_3D-simplified.stp&p_Doc_Ref=MCADPD0003897_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 88 × 144.7 × 159.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003897_3D-simplified.stp&p_Doc_Ref=MCADPD0003897_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003897\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-covers-4a0306ab49%3Ase-71f4c0c8f38aba954662/download?source=1))
+- Source document: MCADPD0003897\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-covers-4a0306ab49%3Ase-12cc5af7d859e6886f12/download?source=1))
+- Source-model envelope: 88 × 144.7 × 159.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-covers-4a0306ab49%3Ase-12cc5af7d859e6886f12/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003897_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003897_2D-front.dxf&p_Doc_Ref=MCADPD0003897_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-covers-4a0306ab49%3Ase-71f4c0c8f38aba954662/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-terminal-covers-4a0306ab49/se-71f4c0c8f38aba954662)
 - Redistribution: unknown
 - Original SHA-256: c850eb30ad4b7bb9ad8e19d2c098c1db2d89ec1bb003cae60de0696f1f8f9c09
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003897_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003897_2D-front.dxf&p_Doc_Ref=MCADPD0003897_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-covers-4a0306ab49%3Ase-71f4c0c8f38aba954662/download?source=1)
 - Delivery: original; DXF; 72998 bytes
 - Delivery SHA-256: c850eb30ad4b7bb9ad8e19d2c098c1db2d89ec1bb003cae60de0696f1f8f9c09
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003897_3D-simplified.stp&p_Doc_Ref=MCADPD0003897_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-covers-4a0306ab49%3Ase-12cc5af7d859e6886f12/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-terminal-covers-4a0306ab49/se-12cc5af7d859e6886f12)
 - Redistribution: unknown
 - Original SHA-256: c16c953bcebf27ce7cfb41168264782f2c1f9da24e717b39a64d7cf49da86830
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003897_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003897_3D-simplified.stp&p_Doc_Ref=MCADPD0003897_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-covers-4a0306ab49%3Ase-12cc5af7d859e6886f12/download?source=1)
 - Delivery: source-bundle; ZIP; 78545 bytes
 - Delivery SHA-256: aee87fd4555fd276a00cdc1275ab64f962d1c665791f45e59a43639759393562
 

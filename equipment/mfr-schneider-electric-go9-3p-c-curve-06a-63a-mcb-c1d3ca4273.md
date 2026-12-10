@@ -38,9 +38,9 @@ Use the manufacturer configuration named Go9 3P C curve 06A-63A MCB.
 
 - Manufacturer drawing identity: Go9 3P C curve 06A-63A MCB ([source](https://www.se.com/us/en/download/document/SB115475_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/SB115475_3D-CAD/))
-- Source document: SB115475\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115475_2D-front.dxf&p_Doc_Ref=SB115475_3D-CAD&p_enDocType=CAD))
-- Source document: SB115475\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115475_3D-simplified.stp&p_Doc_Ref=SB115475_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 53.1 × 84.5 × 76.4 mm ([source](https://download.se.com/files?p_File_Name=SB115475_3D-simplified.stp&p_Doc_Ref=SB115475_3D-CAD&p_enDocType=CAD))
+- Source document: SB115475\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-3p-c-curve-06a-63a-mcb-c1d3ca4273%3Ase-abe683087f23d8ee2078/download?source=1))
+- Source document: SB115475\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-3p-c-curve-06a-63a-mcb-c1d3ca4273%3Ase-b1a09a103adc55de0456/download?source=1))
+- Source-model envelope: 53.1 × 84.5 × 76.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-3p-c-curve-06a-63a-mcb-c1d3ca4273%3Ase-b1a09a103adc55de0456/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115475_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115475_2D-front.dxf&p_Doc_Ref=SB115475_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-3p-c-curve-06a-63a-mcb-c1d3ca4273%3Ase-abe683087f23d8ee2078/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-go9-3p-c-curve-06a-63a-mcb-c1d3ca4273/se-abe683087f23d8ee2078)
 - Redistribution: unknown
 - Original SHA-256: 64937d21f3fea5b1dd56584ecaa9a6c5ede90f6d857a8948de55ea63096d903d
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115475_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115475_2D-front.dxf&p_Doc_Ref=SB115475_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-3p-c-curve-06a-63a-mcb-c1d3ca4273%3Ase-abe683087f23d8ee2078/download?source=1)
 - Delivery: original; DXF; 37265 bytes
 - Delivery SHA-256: 64937d21f3fea5b1dd56584ecaa9a6c5ede90f6d857a8948de55ea63096d903d
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115475_3D-simplified.stp&p_Doc_Ref=SB115475_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-3p-c-curve-06a-63a-mcb-c1d3ca4273%3Ase-b1a09a103adc55de0456/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-go9-3p-c-curve-06a-63a-mcb-c1d3ca4273/se-b1a09a103adc55de0456)
 - Redistribution: unknown
 - Original SHA-256: a4d93381b18c3fb0e2a9618b0cbdedff5e09eea7ea731cee0e076e1d1c9e7862
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115475_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115475_3D-simplified.stp&p_Doc_Ref=SB115475_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-go9-3p-c-curve-06a-63a-mcb-c1d3ca4273%3Ase-b1a09a103adc55de0456/download?source=1)
 - Delivery: source-bundle; ZIP; 201733 bytes
 - Delivery SHA-256: e1de9db1a919cf93b02e7231a1b7e9cbe09bced915836ff568e2394684263251
 

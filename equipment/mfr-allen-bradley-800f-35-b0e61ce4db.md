@@ -36,7 +36,7 @@ Use the manufacturer configuration named 800F 35.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 800F 35 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 29.8 × 48.3 × 1.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-35-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 29.8 × 48.3 × 1.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-35-b0e61ce4db%3Anhp-192048/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-35-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-35-b0e61ce4db%3Anhp-192048/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800f-35-b0e61ce4db/nhp-192048)
 - Redistribution: unknown
 - Original SHA-256: f2a1fd77bae367e7bba0545f9939a99d73955d0a22551036c2994d410814e346
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:29:23.629125+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-35-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-35-b0e61ce4db%3Anhp-192048/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-35-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-35-b0e61ce4db%3Anhp-192048/download?source=1)
 - Delivery: original; ZIP; 5395 bytes
 - Delivery SHA-256: f2a1fd77bae367e7bba0545f9939a99d73955d0a22551036c2994d410814e346
 

@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: \[2D - 3D\] ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0094&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: T6 IV F ES HTC ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0094&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001291R0094 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0094&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 438 × 34.5 × 141 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0094&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SDH001291R0094 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-es-htc-5e245390f2%3Aabb-8f73733d5416fd34368c/download?source=1))
+- Source-model envelope: 438 × 34.5 × 141 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-es-htc-5e245390f2%3Aabb-8f73733d5416fd34368c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0094&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0094&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-es-htc-5e245390f2%3Aabb-8f73733d5416fd34368c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t6-iv-f-es-htc-5e245390f2/abb-8f73733d5416fd34368c)
 - Redistribution: unknown
 - Original SHA-256: be8967b6ba2fe0cb272aafd886f79ecbfd2cc58a235056526aeb562aa71974f6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0094&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0094&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-es-htc-5e245390f2%3Aabb-8f73733d5416fd34368c/download?source=1)
 - Delivery: original; ZIP; 85489 bytes
 - Delivery SHA-256: be8967b6ba2fe0cb272aafd886f79ecbfd2cc58a235056526aeb562aa71974f6
 

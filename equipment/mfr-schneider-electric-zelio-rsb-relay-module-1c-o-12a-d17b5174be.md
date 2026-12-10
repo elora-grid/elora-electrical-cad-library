@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001832_2D-front.dxf&p_Doc_Ref=MCADID0001832_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-1c-o-12a-d17b5174be%3Anative-9026a662874496193e0328ba-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-rsb-relay-module-1c-o-12a-d17b5174be/native-9026a662874496193e0328ba-dxf)
 - Redistribution: unknown
 - Original SHA-256: 9026a662874496193e0328bafd2f58dd5471e10a76797acb6ba279da914158d4
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001832_2D-front.dxf&p_Doc_Ref=MCADID0001832_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-1c-o-12a-d17b5174be%3Anative-9026a662874496193e0328ba-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001832_2D-front.dxf&p_Doc_Ref=MCADID0001832_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-1c-o-12a-d17b5174be%3Anative-9026a662874496193e0328ba-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 6742 bytes
 - Delivery SHA-256: 12bd2e31f91abb213df95a4cbfb0ac8c660fffc2c1ff90f080ee3392d0c7a88c
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001832_3D-simplified.stp&p_Doc_Ref=MCADID0001832_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-1c-o-12a-d17b5174be%3Anative-6ae132a7c217c6608272d2c2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-rsb-relay-module-1c-o-12a-d17b5174be/native-6ae132a7c217c6608272d2c2-step)
 - Redistribution: unknown
 - Original SHA-256: 6ae132a7c217c6608272d2c23459c044fcc21a4e8e0373741f19e4713a706847
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001832_3D-simplified.stp&p_Doc_Ref=MCADID0001832_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-1c-o-12a-d17b5174be%3Anative-6ae132a7c217c6608272d2c2-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001832_3D-simplified.stp&p_Doc_Ref=MCADID0001832_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-rsb-relay-module-1c-o-12a-d17b5174be%3Anative-6ae132a7c217c6608272d2c2-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1202381 bytes
 - Delivery SHA-256: 88eea7b57e2f73a0fbfbed5edf01031b7ae6e84cd5307195ca982113e5ddfcf6
 

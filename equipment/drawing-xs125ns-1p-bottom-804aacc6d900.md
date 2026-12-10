@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XS125NS-1p-bottom.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xs125ns-1p-bottom-804aacc6d900%3Acad-xs125ns-1p-bottom-dwg-f0265033845752/download?source=1)
 - Archive member: Tembreak 1/MCCB/XS125NS-1p-bottom.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xs125ns-1p-bottom-804aacc6d900/cad-xs125ns-1p-bottom-dwg-f0265033845752)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XS125NS-1p-front.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xs125ns-1p-bottom-804aacc6d900%3Acad-xs125ns-1p-bottom-dwg-f0265033845752/download?source=1)
 - Archive member: Tembreak 1/MCCB/XS125NS-1p-front.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xs125ns-1p-bottom-804aacc6d900/cad-xs125ns-1p-front-dwg-606d04f17efc4d)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XS125NS-1p-top.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xs125ns-1p-bottom-804aacc6d900%3Acad-xs125ns-1p-bottom-dwg-f0265033845752/download?source=1)
 - Archive member: Tembreak 1/MCCB/XS125NS-1p-top.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xs125ns-1p-bottom-804aacc6d900/cad-xs125ns-1p-top-dwg-5a2302562148ff)
 - Redistribution: unknown

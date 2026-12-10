@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: \[2D - 3D\] ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0033&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: T5 3 poles Withdrawable Plug-in fixed part (left connectors) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0033&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001291R0033 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0033&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 9.2 × 49 × 32.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0033&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SDH001291R0033 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t5-3-poles-withdrawable-plug-in-fixed-part-left-connectors-21a46ac326%3Aabb-8f8b159d73cc7edec702/download?source=1))
+- Source-model envelope: 9.2 × 49 × 32.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t5-3-poles-withdrawable-plug-in-fixed-part-left-connectors-21a46ac326%3Aabb-8f8b159d73cc7edec702/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0033&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0033&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t5-3-poles-withdrawable-plug-in-fixed-part-left-connectors-21a46ac326%3Aabb-8f8b159d73cc7edec702/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t5-3-poles-withdrawable-plug-in-fixed-part-left-connectors-21a46ac326/abb-8f8b159d73cc7edec702)
 - Redistribution: unknown
 - Original SHA-256: a02ada69ef2510fe16e2e28ea9b7e82174f0520297a2a859c10e16e9762489af
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0033&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0033&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t5-3-poles-withdrawable-plug-in-fixed-part-left-connectors-21a46ac326%3Aabb-8f8b159d73cc7edec702/download?source=1)
 - Delivery: original; ZIP; 7273 bytes
 - Delivery SHA-256: a02ada69ef2510fe16e2e28ea9b7e82174f0520297a2a859c10e16e9762489af
 

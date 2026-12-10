@@ -36,7 +36,7 @@ OS100GJ40, OS100GJ40P, dxf-file, 1SCC301856F0001
 
 - Manufacturer configuration: OS100GJ40, OS100GJ40P, dxf-file, 1SCC301856F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301856F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS100GJ40 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301856F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC301856F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301856F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC301856F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gj40-f3a9ce6282%3Aabb-4192784b8ea5c408f8cb/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301856F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gj40-f3a9ce6282%3Aabb-4192784b8ea5c408f8cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os100gj40-f3a9ce6282/abb-4192784b8ea5c408f8cb)
 - Redistribution: unknown
 - Original SHA-256: 39d4ae80e890c47e365380f58e8c892cb80fd06531f84fdef875a673e5801183
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301856F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301856F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gj40-f3a9ce6282%3Aabb-4192784b8ea5c408f8cb/download?source=1)
 - Delivery: original; DXF; 1937226 bytes
 - Delivery SHA-256: 39d4ae80e890c47e365380f58e8c892cb80fd06531f84fdef875a673e5801183
 

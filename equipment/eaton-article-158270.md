@@ -2,7 +2,7 @@
 
 Eaton BZMC3-A350 — Circuit-breaker, 3 p, 350A. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158270) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158270.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158270.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/707b0815-6d63-41f2-b81d-4b8b224a3bd0/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158270) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158270.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158270.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158270)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 158270 ([source](https://ecat.eaton.com/downloads/707b0815-6d63-41f2-b81d-4b8b224a3bd0/cad_files_001.zip))
-- Manufacturer type: BZMC3-A350 ([source](https://ecat.eaton.com/downloads/707b0815-6d63-41f2-b81d-4b8b224a3bd0/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/707b0815-6d63-41f2-b81d-4b8b224a3bd0/cad_files_001.zip))
+- Manufacturer reference: 158270 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158270))
+- Manufacturer type: BZMC3-A350 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158270))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158270))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use bzm3.stp to place the original solid geometry in your 3D assembly. The ZIP c
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/707b0815-6d63-41f2-b81d-4b8b224a3bd0/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/707b0815-6d63-41f2-b81d-4b8b224a3bd0/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158270)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/bzm3.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158270%3Anative-479ee098003a48e70f0d06de-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-158270/native-479ee098003a48e70f0d06de-step)
 - Redistribution: unknown
 - Original SHA-256: 479ee098003a48e70f0d06ded2e0a0e9abd32af5a21e1e736cee6d7d46ed4b7a
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/bzm3.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158270%3Anative-479ee098003a48e70f0d06de-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/bzm3.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158270%3Anative-479ee098003a48e70f0d06de-step/download?source=1)
 - Delivery: source-bundle; ZIP; 167380 bytes
 - Delivery SHA-256: 7b8b45e29f2148b1c7fe89fbb096d2a78aca851ac1a43f11fd067f49c48ea3d4
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-molded-case-switches-mcad-drawings-bzm3.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158270%3Anative-25210ba681c14582e3de538e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-158270/native-25210ba681c14582e3de538e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 25210ba681c14582e3de538e98ab82f1ba21bd1cd6d76985b838af95a9796849
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-molded-case-switches-mcad-drawings-bzm3.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158270%3Anative-25210ba681c14582e3de538e-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-molded-case-switches-mcad-drawings-bzm3.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158270%3Anative-25210ba681c14582e3de538e-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 392287 bytes
 - Delivery SHA-256: 825455ca59afa88aeb64a66da07a14e91433786251096781a1fb982fb22e7608
 

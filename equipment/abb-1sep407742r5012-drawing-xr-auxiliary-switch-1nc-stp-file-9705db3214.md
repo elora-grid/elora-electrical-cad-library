@@ -42,9 +42,9 @@ The supplied configuration is “1SEP407742R5012\_drawing\_XR Auxiliary switch 1
 - Manufacturer reference: 9AKK108468A1405 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1405&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1405&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 9AKK108468A1405.stp: 33.5 × 42.6 × 10 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1405&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 9AKK108468A1406 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1406&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1406&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 9AKK108468A1406.stp: 33.5 × 42.6 × 10 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1406&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 9AKK108468A1406 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sep407742r5012-drawing-xr-auxiliary-switch-1nc-stp-file-9705db3214%3A2ceca197d11427c49c7a/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sep407742r5012-drawing-xr-auxiliary-switch-1nc-stp-file-9705db3214%3A2ceca197d11427c49c7a/download?source=1))
+- Model envelope: 9AKK108468A1406.stp: 33.5 × 42.6 × 10 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sep407742r5012-drawing-xr-auxiliary-switch-1nc-stp-file-9705db3214%3A2ceca197d11427c49c7a/download?source=1))
 
 ## What the equipment does
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 9AKK108468A1406
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1406&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sep407742r5012-drawing-xr-auxiliary-switch-1nc-stp-file-9705db3214%3A2ceca197d11427c49c7a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-1sep407742r5012-drawing-xr-auxiliary-switch-1nc-stp-file-9705db3214/2ceca197d11427c49c7a)
 - Redistribution: unknown
 - Original SHA-256: 2ceca197d11427c49c7af1f71858876cd5f2cf1122a09725a17ac766198b4cf4
@@ -131,9 +131,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1406&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sep407742r5012-drawing-xr-auxiliary-switch-1nc-stp-file-9705db3214%3A2ceca197d11427c49c7a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1406&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sep407742r5012-drawing-xr-auxiliary-switch-1nc-stp-file-9705db3214%3A2ceca197d11427c49c7a/download?source=1)
 - Delivery: original; STEP; 3078583 bytes
 - Delivery SHA-256: 2ceca197d11427c49c7af1f71858876cd5f2cf1122a09725a17ac766198b4cf4
 

@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F2800.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2800.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-t2-pluggable-prom-high-profile-double-n3-ts-0ebffe19a8%3Ae100e345433f8091646e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t1-t2-pluggable-prom-high-profile-double-n3-ts-0ebffe19a8/e100e345433f8091646e)
 - Redistribution: unknown
 - Original SHA-256: e100e345433f8091646eb7229785e803b40e8fb2de6041e26626c7df02636bfa
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:37:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2800.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-t2-pluggable-prom-high-profile-double-n3-ts-0ebffe19a8%3Ae100e345433f8091646e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2800.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-t2-pluggable-prom-high-profile-double-n3-ts-0ebffe19a8%3Ae100e345433f8091646e/download?source=1)
 - Delivery: original; PDF; 167333 bytes
 - Delivery SHA-256: e100e345433f8091646eb7229785e803b40e8fb2de6041e26626c7df02636bfa
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named 4Pole low voltage MCCB series Isomax - 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 4Pole low voltage MCCB series Isomax - Fixed version spread extended front term. S7 ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-601840461; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-601840461; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4pole-low-voltage-mccb-series-isomax-fixed-version-spread-extended-front-term-s7-87e3424caf%3Aabb-e7ca7d272d3d2ca4ff6a/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4pole-low-voltage-mccb-series-isomax-fixed-version-spread-extended-front-term-s7-87e3424caf%3Aabb-e7ca7d272d3d2ca4ff6a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-4pole-low-voltage-mccb-series-isomax-fixed-version-spread-extended-front-term-s7-87e3424caf/abb-e7ca7d272d3d2ca4ff6a)
 - Redistribution: unknown
 - Original SHA-256: a7c9a00669abe8e485c21dbafabf36a30c69b204eb8c0ffb41d47dcf343f9110
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840461&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4pole-low-voltage-mccb-series-isomax-fixed-version-spread-extended-front-term-s7-87e3424caf%3Aabb-e7ca7d272d3d2ca4ff6a/download?source=1)
 - Delivery: source-bundle; ZIP; 49917 bytes
 - Delivery SHA-256: 0f2d624652b9430d06ea13162e2dd40c1affd50656d92dc7eb779e344bc3adc1
 

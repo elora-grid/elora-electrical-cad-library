@@ -2,7 +2,7 @@
 
 Eaton PKE65/AK — Circuit-breaker, Basic device with AK lockable rotary handle, Electronic, 65 A, Without overload releases. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158247) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158247.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158247.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158247) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158247.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-158247.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158247)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 158247 ([source](https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad_files_001.zip))
-- Manufacturer type: PKE65/AK ([source](https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad_files_001.zip))
+- Manufacturer reference: 158247 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158247))
+- Manufacturer type: PKE65/AK ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158247))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158247))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pke65\_ak.stp to place the original solid geometry in your 3D assembly. The 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/57634d3a-f25b-4653-8cd0-8dd8f4cb3e83/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158247)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke65_ak.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158247%3Anative-a015dd850e803e1db83331a2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-158247/native-a015dd850e803e1db83331a2-step)
 - Redistribution: unknown
 - Original SHA-256: a015dd850e803e1db83331a20860e52cc2362bd343b463398f82ad9efa0b9c12
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke65_ak.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158247%3Anative-a015dd850e803e1db83331a2-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke65_ak.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158247%3Anative-a015dd850e803e1db83331a2-step/download?source=1)
 - Delivery: source-bundle; ZIP; 552762 bytes
 - Delivery SHA-256: 22df188edfd540404bad78ea10a648d3b6b65f5b09b1722bce42c5454c6432d0
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pke65-ak.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158247%3Anative-a607f78a2a932bac373a8b5b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-158247/native-a607f78a2a932bac373a8b5b-dwg)
 - Redistribution: unknown
 - Original SHA-256: a607f78a2a932bac373a8b5bad06d14cd4af3119d6bdd04a9d227bda4e68c412
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pke65-ak.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158247%3Anative-a607f78a2a932bac373a8b5b-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pke65-ak.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-158247%3Anative-a607f78a2a932bac373a8b5b-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 487852 bytes
 - Delivery SHA-256: 1eff9a2f9d25f392e8c9306e1fb07d3e7745ca50a086588efdfd29bc6b9d5bc7
 

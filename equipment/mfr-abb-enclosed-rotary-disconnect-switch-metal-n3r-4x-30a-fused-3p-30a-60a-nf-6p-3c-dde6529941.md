@@ -36,8 +36,8 @@ Use the manufacturer configuration named Enclosed Rotary Disconnect Switch , Met
 
 - Manufacturer drawing identity: Enclosed Rotary Disconnect Switch , Metal, N3R/4X, 30A Fused 3P & 30A/60A NF 6P/3C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920110D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920110D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch))
-- Source document: 1SQC920110D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920110D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC920110D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920110D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC920110D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-metal-n3r-4x-30a-fused-3p-30a-60a-nf-6p-3c-dde6529941%3Aabb-84f9231703162b352313/download?source=1))
+- Source document: 1SQC920110D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-metal-n3r-4x-30a-fused-3p-30a-60a-nf-6p-3c-dde6529941%3Aabb-e771d6020162399871f3/download?source=1))
 
 ## What the equipment does
 
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920110D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-metal-n3r-4x-30a-fused-3p-30a-60a-nf-6p-3c-dde6529941%3Aabb-84f9231703162b352313/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-enclosed-rotary-disconnect-switch-metal-n3r-4x-30a-fused-3p-30a-60a-nf-6p-3c-dde6529941/abb-84f9231703162b352313)
 - Redistribution: unknown
 - Original SHA-256: 9fb63810eae108c4c2ef76dcdcfe3e42efc2ee1932784429de593cd854a19787
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920110D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920110D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-metal-n3r-4x-30a-fused-3p-30a-60a-nf-6p-3c-dde6529941%3Aabb-84f9231703162b352313/download?source=1)
 - Delivery: source-bundle; ZIP; 259650 bytes
 - Delivery SHA-256: b008829d147c12560f8ded368443eb539ecf9c9b15f764114174f5d31619e9c2
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920110D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-metal-n3r-4x-30a-fused-3p-30a-60a-nf-6p-3c-dde6529941%3Aabb-e771d6020162399871f3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-enclosed-rotary-disconnect-switch-metal-n3r-4x-30a-fused-3p-30a-60a-nf-6p-3c-dde6529941/abb-e771d6020162399871f3)
 - Redistribution: unknown
 - Original SHA-256: 9d1ea06370ec873fceafc4b8824c5b17ab50f6cdea33a22b0001786e752711c5
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920110D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920110D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-metal-n3r-4x-30a-fused-3p-30a-60a-nf-6p-3c-dde6529941%3Aabb-e771d6020162399871f3/download?source=1)
 - Delivery: original; PDF; 356426 bytes
 - Delivery SHA-256: 9d1ea06370ec873fceafc4b8824c5b17ab50f6cdea33a22b0001786e752711c5
 

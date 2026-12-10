@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5378&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-direct-feed-left-zlsp960-3bce926fec%3Anative-e0d1638b1dce76dd37398698-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-250a-system-direct-feed-left-zlsp960-3bce926fec/native-e0d1638b1dce76dd37398698-dxf)
 - Redistribution: unknown
 - Original SHA-256: e0d1638b1dce76dd373986981bafd33a368d4be38f322cbdfc2af14626096c4e
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5378&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-direct-feed-left-zlsp960-3bce926fec%3Anative-e0d1638b1dce76dd37398698-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5378&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-direct-feed-left-zlsp960-3bce926fec%3Anative-e0d1638b1dce76dd37398698-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 2677303 bytes
 - Delivery SHA-256: 87f5b8c46b6224905c07382fc4b3905f0b788d713f141e10755424b98bad30dd
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A5818&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-direct-feed-left-zlsp960-3bce926fec%3Anative-ece27e639c6e5e710498eed2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-250a-system-direct-feed-left-zlsp960-3bce926fec/native-ece27e639c6e5e710498eed2-step)
 - Redistribution: unknown
 - Original SHA-256: ece27e639c6e5e710498eed225fc6cf69b6c169c31b235d4ffe03219820408d1
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A5818&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-direct-feed-left-zlsp960-3bce926fec%3Anative-ece27e639c6e5e710498eed2-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A5818&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-direct-feed-left-zlsp960-3bce926fec%3Anative-ece27e639c6e5e710498eed2-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1544385 bytes
 - Delivery SHA-256: 8726b0f193a935657ecccdeecf524eeeb48b27f078cd96316779d8211ddc996f
 

@@ -38,10 +38,10 @@ This reference covers the connection or accessory named in “T6, 3/4 Pole withd
 
 - Manufacturer reference: D 2202 9000-031\_DWG; D 2202 9000-031\_PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Manufacturer reference: D 2202 9000-031\_PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Manufacturer reference: D 2202 9000-031\_DXF; D 2202 9000-031\_PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Manufacturer reference: D 2202 9000-031\_PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf%3Aa845004b1be84b2b3b01/download?source=1))
+- Document revision: - ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf%3Aa845004b1be84b2b3b01/download?source=1))
+- Manufacturer reference: D 2202 9000-031\_DXF; D 2202 9000-031\_PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf%3Ae31efcb086aae5b27926/download?source=1))
+- Document revision: - ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf%3Ae31efcb086aae5b27926/download?source=1))
 
 ## What the equipment does
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference D 2202 9000-031\_PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf%3Aa845004b1be84b2b3b01/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf/a845004b1be84b2b3b01)
 - Redistribution: unknown
 - Original SHA-256: a845004b1be84b2b3b01fbdb0c5d1111bf9fe0f559f8dba1b216db4e1a42bfa6
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:37:32Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf%3Aa845004b1be84b2b3b01/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf%3Aa845004b1be84b2b3b01/download?source=1)
 - Delivery: original; PDF; 168019 bytes
 - Delivery SHA-256: a845004b1be84b2b3b01fbdb0c5d1111bf9fe0f559f8dba1b216db4e1a42bfa6
 
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference D 2202 9000-031\_DXF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf%3Ae31efcb086aae5b27926/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e31efcb086aae5b279269c28a1276801d267dee2e9fdcfdf7abd308bd696c99c
@@ -141,6 +141,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: -
 - Retrieved: 2026-11-04T01:03:55Z
 - Rights review: Confidential drawing notice. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf%3Ae31efcb086aae5b27926/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

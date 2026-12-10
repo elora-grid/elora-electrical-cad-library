@@ -36,8 +36,8 @@ Use the manufacturer configuration named InLine XUBM00 DIN.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: InLine XUBM00 DIN ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2360&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK105152A2360 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2360&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 49 × 118.5 × 794 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2360&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK105152A2360 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-xubm00-din-12ff81ca21%3Aabb-73fd7b1bc41315905a15/download?source=1))
+- Source-model envelope: 49 × 118.5 × 794 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-xubm00-din-12ff81ca21%3Aabb-73fd7b1bc41315905a15/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2360&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2360&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-xubm00-din-12ff81ca21%3Aabb-73fd7b1bc41315905a15/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline-xubm00-din-12ff81ca21/abb-73fd7b1bc41315905a15)
 - Redistribution: unknown
 - Original SHA-256: 21665d05dd5df0a63011dc39d461d1ac9be89e96849eb8a4bb2a9688185d1d68
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2360&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2360&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-xubm00-din-12ff81ca21%3Aabb-73fd7b1bc41315905a15/download?source=1)
 - Delivery: original; IGES; 2679924 bytes
 - Delivery SHA-256: 21665d05dd5df0a63011dc39d461d1ac9be89e96849eb8a4bb2a9688185d1d68
 

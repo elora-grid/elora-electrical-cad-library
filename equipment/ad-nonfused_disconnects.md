@@ -79,7 +79,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/nonfused_disconnects.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-nonfused_disconnects%3Aad-nonfused_disconnects-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 264011e500bdd8f8e8cb3988f1c975a384570e7156971cab3ad21dd3e7203302

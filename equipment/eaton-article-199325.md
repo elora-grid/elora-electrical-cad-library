@@ -2,7 +2,7 @@
 
 Eaton NHI-E-11-PKZ0-PI — Standard auxiliary contact, NHI-E, 1 N/O, 1 NC, Can be fitted to the front, Push in terminals. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199325) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199325.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199325.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199325) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199325.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199325.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199325)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 199325 ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
-- Manufacturer type: NHI-E-11-PKZ0-PI ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
+- Manufacturer reference: 199325 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199325))
+- Manufacturer type: NHI-E-11-PKZ0-PI ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199325))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199325))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-contact-blocks-mcad-3d-models-nhi-e-2-pi.stp to place the original sol
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199325)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-nhi-e-2-pi.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199325%3Anative-0024ebde96a062a15b6180a9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199325/native-0024ebde96a062a15b6180a9-step)
 - Redistribution: unknown
 - Original SHA-256: 0024ebde96a062a15b6180a9f908fa142323650ff24539015ccb8749466f26c5
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-nhi-e-2-pi.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199325%3Anative-0024ebde96a062a15b6180a9-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-nhi-e-2-pi.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199325%3Anative-0024ebde96a062a15b6180a9-step/download?source=1)
 - Delivery: source-bundle; ZIP; 107818 bytes
 - Delivery SHA-256: ea0eec97e701a6b799923877bbc668281c1243d6f5101c89a96901ad3d5717e1
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-nhi-e-2-pi.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199325%3Anative-287644073f869f591c9122c7-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199325/native-287644073f869f591c9122c7-dwg)
 - Redistribution: unknown
 - Original SHA-256: 287644073f869f591c9122c79c31be9c54589201d6a48f0f3d904571dd3e0a72
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-nhi-e-2-pi.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199325%3Anative-287644073f869f591c9122c7-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-nhi-e-2-pi.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199325%3Anative-287644073f869f591c9122c7-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 431272 bytes
 - Delivery SHA-256: 0e8ca6a2b60c02b1f76dbc9e3ad80cb0f8e10df6e335df0954d6102c63a1104f
 

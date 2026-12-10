@@ -37,7 +37,7 @@ Use the manufacturer configuration named E12WR Limit Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: E12WR Limit Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 40 × 105.1 × 16.3 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-E12WR-Limit-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 40 × 105.1 × 16.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-e12wr-limit-switch-c98c5e8d76%3Anhp-185737/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-E12WR-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-e12wr-limit-switch-c98c5e8d76%3Anhp-185737/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-e12wr-limit-switch-c98c5e8d76/nhp-185737)
 - Redistribution: unknown
 - Original SHA-256: fda8b20d3cef21342fac2cf86b2ad3d5a3a200d4e1d4ffed2d53d2fac9452e8d
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:00.845465+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-E12WR-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-e12wr-limit-switch-c98c5e8d76%3Anhp-185737/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-E12WR-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-e12wr-limit-switch-c98c5e8d76%3Anhp-185737/download?source=1)
 - Delivery: original; ZIP; 35036 bytes
 - Delivery SHA-256: fda8b20d3cef21342fac2cf86b2ad3d5a3a200d4e1d4ffed2d53d2fac9452e8d
 

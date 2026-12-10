@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys G - L Rear Terminal Extension 3P 
 
 - Manufacturer drawing identity: TeSys G - L Rear Terminal Extension 3P G115-225 ([source](https://www.se.com/us/en/download/document/MCADPD0004256_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004256_3D-CAD/))
-- Source document: MCADPD0004256\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004256_2D-front.dxf&p_Doc_Ref=MCADPD0004256_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004256\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004256_3D-simplified.stp&p_Doc_Ref=MCADPD0004256_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 88 × 28 × 46 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004256_3D-simplified.stp&p_Doc_Ref=MCADPD0004256_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004256\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-rear-terminal-extension-3p-g115-225-b194579137%3Ase-5228292772947b04da83/download?source=1))
+- Source document: MCADPD0004256\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-rear-terminal-extension-3p-g115-225-b194579137%3Ase-728c456088c824772b96/download?source=1))
+- Source-model envelope: 88 × 28 × 46 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-rear-terminal-extension-3p-g115-225-b194579137%3Ase-728c456088c824772b96/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004256_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004256_2D-front.dxf&p_Doc_Ref=MCADPD0004256_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-rear-terminal-extension-3p-g115-225-b194579137%3Ase-5228292772947b04da83/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-l-rear-terminal-extension-3p-g115-225-b194579137/se-5228292772947b04da83)
 - Redistribution: unknown
 - Original SHA-256: 25fc76344c8f3d6469d6e6eec4eaf295cefeb8e0c6f384747af40a9da0f851a9
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004256_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004256_2D-front.dxf&p_Doc_Ref=MCADPD0004256_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-rear-terminal-extension-3p-g115-225-b194579137%3Ase-5228292772947b04da83/download?source=1)
 - Delivery: original; DXF; 14995 bytes
 - Delivery SHA-256: 25fc76344c8f3d6469d6e6eec4eaf295cefeb8e0c6f384747af40a9da0f851a9
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004256_3D-simplified.stp&p_Doc_Ref=MCADPD0004256_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-rear-terminal-extension-3p-g115-225-b194579137%3Ase-728c456088c824772b96/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-l-rear-terminal-extension-3p-g115-225-b194579137/se-728c456088c824772b96)
 - Redistribution: unknown
 - Original SHA-256: 59c9291540c74372ef910f4ba9c7fc9c4d6ce426ae03e584e615585d2f9e1c0a
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004256_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004256_3D-simplified.stp&p_Doc_Ref=MCADPD0004256_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-rear-terminal-extension-3p-g115-225-b194579137%3Ase-728c456088c824772b96/download?source=1)
 - Delivery: original; STEP; 72918 bytes
 - Delivery SHA-256: 59c9291540c74372ef910f4ba9c7fc9c4d6ce426ae03e584e615585d2f9e1c0a
 

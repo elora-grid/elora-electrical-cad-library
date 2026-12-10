@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LE - enclosed DOL starter - 18 A 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LE - enclosed DOL starter - 18 A 25 A 35 A - AC coil - no push button ([source](https://www.se.com/us/en/download/document/MCADPP0003396_3D-CAD/))
-- Source document: MCADPP0003396\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003396_2D-front.dxf&p_Doc_Ref=MCADPP0003396_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003396\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003396_3D-simplified.stp&p_Doc_Ref=MCADPP0003396_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 103 × 145 × 201 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003396_3D-simplified.stp&p_Doc_Ref=MCADPP0003396_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003396\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-35-a-ac-coil-no-push-button-066c4dd819%3Ase-6ecdacb12c9edbf73b02/download?source=1))
+- Source document: MCADPP0003396\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-35-a-ac-coil-no-push-button-066c4dd819%3Ase-fe6ce61275bdd189717a/download?source=1))
+- Source-model envelope: 103 × 145 × 201 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-35-a-ac-coil-no-push-button-066c4dd819%3Ase-fe6ce61275bdd189717a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003396_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003396_2D-front.dxf&p_Doc_Ref=MCADPP0003396_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-35-a-ac-coil-no-push-button-066c4dd819%3Ase-6ecdacb12c9edbf73b02/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-35-a-ac-coil-no-push-button-066c4dd819/se-6ecdacb12c9edbf73b02)
 - Redistribution: unknown
 - Original SHA-256: be93254b3a97c90fb86b095e5a088d399d3bcdbb4d48c646f11896748fdca675
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003396_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003396_2D-front.dxf&p_Doc_Ref=MCADPP0003396_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-35-a-ac-coil-no-push-button-066c4dd819%3Ase-6ecdacb12c9edbf73b02/download?source=1)
 - Delivery: original; DXF; 114370 bytes
 - Delivery SHA-256: be93254b3a97c90fb86b095e5a088d399d3bcdbb4d48c646f11896748fdca675
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003396_3D-simplified.stp&p_Doc_Ref=MCADPP0003396_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-35-a-ac-coil-no-push-button-066c4dd819%3Ase-fe6ce61275bdd189717a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-35-a-ac-coil-no-push-button-066c4dd819/se-fe6ce61275bdd189717a)
 - Redistribution: unknown
 - Original SHA-256: de136ae45be6d397c62acf30664b4189f6812fac34bcd49308164861984f5081
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003396_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003396_3D-simplified.stp&p_Doc_Ref=MCADPP0003396_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-35-a-ac-coil-no-push-button-066c4dd819%3Ase-fe6ce61275bdd189717a/download?source=1)
 - Delivery: source-bundle; ZIP; 457089 bytes
 - Delivery SHA-256: 934c2d3a80cb36b32a3f8651cca4ec4e13f65e8b699c93ab88d5f8a7bf2918f1
 

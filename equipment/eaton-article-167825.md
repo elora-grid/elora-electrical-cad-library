@@ -2,7 +2,7 @@
 
 Eaton MSC-DEA-32-M32-SP(24VDC) — DOL starter, Ir: 8 - 32 A, Connection to SmartWire-DT: yes, 24 V DC, DC Voltage. Retained manufacturer CAD files and drawings for automation design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167825) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167825.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167825.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167825) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167825.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167825.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167825)
 
 - Category: Automation & controls
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 167825 ([source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip))
-- Manufacturer type: MSC-DEA-32-M32-SP(24VDC) ([source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip))
+- Manufacturer reference: 167825 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167825))
+- Manufacturer type: MSC-DEA-32-M32-SP(24VDC) ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167825))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167825))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use msc\_de\_sp.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/64e2247d-4527-4fd8-bcb6-8e54e2e00c6c/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167825)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_de_sp.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167825%3Anative-e87f075f705a3284a93c6147-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-167825/native-e87f075f705a3284a93c6147-step)
 - Redistribution: unknown
 - Original SHA-256: e87f075f705a3284a93c6147d7c48b87406996728f5ee205b06d48c7278b7b05
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_de_sp.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167825%3Anative-e87f075f705a3284a93c6147-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_de_sp.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167825%3Anative-e87f075f705a3284a93c6147-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1630011 bytes
 - Delivery SHA-256: 2198eeb6b70919a8cda9355e4176217a5523ba734f46fecc28b51127be17c787
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-de-sp.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167825%3Anative-1c50ba95be9528c50a4f164e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-167825/native-1c50ba95be9528c50a4f164e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 1c50ba95be9528c50a4f164e2cfc6112c2ac602f2da8cc3163ee2b1a1b0b4fdd
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-de-sp.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167825%3Anative-1c50ba95be9528c50a4f164e-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-de-sp.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167825%3Anative-1c50ba95be9528c50a4f164e-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 562361 bytes
 - Delivery SHA-256: 3315d3e9d8d7d464f9181244ff191f2a84f991d88ce4958174a8ff6bd58c39f9
 

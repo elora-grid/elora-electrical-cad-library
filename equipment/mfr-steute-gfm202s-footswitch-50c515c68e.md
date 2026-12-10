@@ -36,7 +36,7 @@ Use the manufacturer configuration named GFM202S Footswitch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: GFM202S Footswitch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 70.6 × 70 × 221 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFM202S-Footswitch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 70.6 × 70 × 221 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfm202s-footswitch-50c515c68e%3Anhp-186012/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFM202S-Footswitch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfm202s-footswitch-50c515c68e%3Anhp-186012/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-gfm202s-footswitch-50c515c68e/nhp-186012)
 - Redistribution: unknown
 - Original SHA-256: 3cdc661a062ddb708579ad5ba956c7ba5b7005d39757e4daaf9df6f6ea5a540c
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:51:19.278459+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFM202S-Footswitch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfm202s-footswitch-50c515c68e%3Anhp-186012/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFM202S-Footswitch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfm202s-footswitch-50c515c68e%3Anhp-186012/download?source=1)
 - Delivery: original; ZIP; 366627 bytes
 - Delivery SHA-256: 3cdc661a062ddb708579ad5ba956c7ba5b7005d39757e4daaf9df6f6ea5a540c
 

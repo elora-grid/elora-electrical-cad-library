@@ -40,10 +40,10 @@ UL 2D FORMULA A1 3pole drawing
 
 - Manufacturer configuration: UL 2D FORMULA A1 3pole drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UL A1 3Pole Circuit Breaker ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: D 2201 9000-04.DWG ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: UL\_A1\_3POLE\_F.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A1_3POLE_F.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: D 2201 9000-04.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 76.2 × 100.6 × 130 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A1_3POLE_F.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: D 2201 9000-04.DWG ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-73ee7f68a32bdff3680c/download?source=1))
+- Source document: UL\_A1\_3POLE\_F.IGS ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-2786182d1de48ea0fa82/download?source=1))
+- Source document: D 2201 9000-04.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-699a22738b7c6e1624a6/download?source=1))
+- Source-model envelope: 76.2 × 100.6 × 130 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-2786182d1de48ea0fa82/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-73ee7f68a32bdff3680c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7/abb-73ee7f68a32bdff3680c)
 - Redistribution: unknown
 - Original SHA-256: a7bcfcd328a54613088b3efe2c60209128fa035d125e6606d672858aafd2435b
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-73ee7f68a32bdff3680c/download?source=1)
 - Delivery: original; DWG; 2289920 bytes
 - Delivery SHA-256: a7bcfcd328a54613088b3efe2c60209128fa035d125e6606d672858aafd2435b
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (D 2201 9000-04.DWG.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-73ee7f68a32bdff3680c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a7bcfcd328a54613088b3efe2c60209128fa035d125e6606d672858aafd2435b
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-73ee7f68a32bdff3680c/download?source=1)
 - Delivery: converted; DXF; 6305198 bytes
 - Delivery SHA-256: b82ce6f3dc7506eb0b69611a056860f1dcb5463e80c0ffa5811dab929280060e
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A1_3POLE_F.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-2786182d1de48ea0fa82/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7/abb-2786182d1de48ea0fa82)
 - Redistribution: unknown
 - Original SHA-256: bcf4b0cd3fd0278ec71bf594a56d3c7da1a7c5792048abc70b0f9b19b42fbc89
@@ -155,7 +155,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UL_A1_3POLE_F.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UL_A1_3POLE_F.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-2786182d1de48ea0fa82/download?source=1)
 - Delivery: original; IGES; 604017 bytes
 - Delivery SHA-256: bcf4b0cd3fd0278ec71bf594a56d3c7da1a7c5792048abc70b0f9b19b42fbc89
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-699a22738b7c6e1624a6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7/abb-699a22738b7c6e1624a6)
 - Redistribution: unknown
 - Original SHA-256: a81bc2f68e2d71fb1713b584ac3355fdd270768243dd492fc6b63b694a791846
@@ -174,7 +174,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202201%209000-04.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a1-3pole-circuit-breaker-5bfd653be7%3Aabb-699a22738b7c6e1624a6/download?source=1)
 - Delivery: original; PDF; 65788 bytes
 - Delivery SHA-256: a81bc2f68e2d71fb1713b584ac3355fdd270768243dd492fc6b63b694a791846
 

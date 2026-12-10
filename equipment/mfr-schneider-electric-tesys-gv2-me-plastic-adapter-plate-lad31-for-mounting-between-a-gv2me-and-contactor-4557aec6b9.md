@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV2-ME - Plastic adapter plate LA
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2-ME - Plastic adapter plate LAD31 for mounting between a GV2ME and contactor ([source](https://www.se.com/us/en/download/document/MCADPD0004331_3D-CAD/))
-- Source document: MCADPD0004331\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004331_2D-front.dxf&p_Doc_Ref=MCADPD0004331_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004331\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004331_3D-simplified.stp&p_Doc_Ref=MCADPD0004331_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 48 × 106 × 46 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004331_3D-simplified.stp&p_Doc_Ref=MCADPD0004331_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004331\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-plastic-adapter-plate-lad31-for-mounting-between-a-gv2me-and-contactor-4557aec6b9%3Ase-64059dbe8142b9eb43a0/download?source=1))
+- Source document: MCADPD0004331\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-plastic-adapter-plate-lad31-for-mounting-between-a-gv2me-and-contactor-4557aec6b9%3Ase-f30586f02621f6f9a450/download?source=1))
+- Source-model envelope: 48 × 106 × 46 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-plastic-adapter-plate-lad31-for-mounting-between-a-gv2me-and-contactor-4557aec6b9%3Ase-f30586f02621f6f9a450/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004331_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004331_2D-front.dxf&p_Doc_Ref=MCADPD0004331_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-plastic-adapter-plate-lad31-for-mounting-between-a-gv2me-and-contactor-4557aec6b9%3Ase-64059dbe8142b9eb43a0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-me-plastic-adapter-plate-lad31-for-mounting-between-a-gv2me-and-contactor-4557aec6b9/se-64059dbe8142b9eb43a0)
 - Redistribution: unknown
 - Original SHA-256: 6974fdad2615512c2b7584c276be24f0ab6cd51ec9d96d1f964a2c4c3f166acd
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004331_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004331_2D-front.dxf&p_Doc_Ref=MCADPD0004331_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-plastic-adapter-plate-lad31-for-mounting-between-a-gv2me-and-contactor-4557aec6b9%3Ase-64059dbe8142b9eb43a0/download?source=1)
 - Delivery: original; DXF; 18276 bytes
 - Delivery SHA-256: 6974fdad2615512c2b7584c276be24f0ab6cd51ec9d96d1f964a2c4c3f166acd
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004331_3D-simplified.stp&p_Doc_Ref=MCADPD0004331_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-plastic-adapter-plate-lad31-for-mounting-between-a-gv2me-and-contactor-4557aec6b9%3Ase-f30586f02621f6f9a450/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-me-plastic-adapter-plate-lad31-for-mounting-between-a-gv2me-and-contactor-4557aec6b9/se-f30586f02621f6f9a450)
 - Redistribution: unknown
 - Original SHA-256: cced1024649dca6669af1e2f7889a5375abd2dc05ce8483c91bc9a250f724064
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004331_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004331_3D-simplified.stp&p_Doc_Ref=MCADPD0004331_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-plastic-adapter-plate-lad31-for-mounting-between-a-gv2me-and-contactor-4557aec6b9%3Ase-f30586f02621f6f9a450/download?source=1)
 - Delivery: source-bundle; ZIP; 93360 bytes
 - Delivery SHA-256: 14dd0e8c1a682ad0d6abd7fe6e11173f96436acdd818efae12baa224d9dbd539
 

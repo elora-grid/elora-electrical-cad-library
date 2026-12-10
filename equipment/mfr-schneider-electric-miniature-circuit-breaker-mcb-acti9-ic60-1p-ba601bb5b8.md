@@ -38,9 +38,9 @@ Use the manufacturer configuration named Miniature circuit breaker (MCB), Acti9 
 
 - Manufacturer drawing identity: Miniature circuit breaker (MCB), Acti9 iC60, 1P ([source](https://www.se.com/us/en/download/document/MCADFD0000998_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADFD0000998_3D-CAD/))
-- Source document: MCADFD0000998\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0000998_2D-front.dxf&p_Doc_Ref=MCADFD0000998_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0000998\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0000998_3D-simplified.stp&p_Doc_Ref=MCADFD0000998_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.7 × 93.8 × 74.1 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0000998_3D-simplified.stp&p_Doc_Ref=MCADFD0000998_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0000998\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-circuit-breaker-mcb-acti9-ic60-1p-ba601bb5b8%3Ase-907a0752cce66fe2d674/download?source=1))
+- Source document: MCADFD0000998\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-circuit-breaker-mcb-acti9-ic60-1p-ba601bb5b8%3Ase-e7bde17e3a77c678d003/download?source=1))
+- Source-model envelope: 17.7 × 93.8 × 74.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-circuit-breaker-mcb-acti9-ic60-1p-ba601bb5b8%3Ase-e7bde17e3a77c678d003/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0000998_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0000998_2D-front.dxf&p_Doc_Ref=MCADFD0000998_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-circuit-breaker-mcb-acti9-ic60-1p-ba601bb5b8%3Ase-907a0752cce66fe2d674/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-miniature-circuit-breaker-mcb-acti9-ic60-1p-ba601bb5b8/se-907a0752cce66fe2d674)
 - Redistribution: unknown
 - Original SHA-256: fae726b358b7499093cf364971729e530fa5d150b8e04b0ee6cdb10c1b4b2f5f
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0000998_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0000998_2D-front.dxf&p_Doc_Ref=MCADFD0000998_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-circuit-breaker-mcb-acti9-ic60-1p-ba601bb5b8%3Ase-907a0752cce66fe2d674/download?source=1)
 - Delivery: original; DXF; 27723 bytes
 - Delivery SHA-256: fae726b358b7499093cf364971729e530fa5d150b8e04b0ee6cdb10c1b4b2f5f
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0000998_3D-simplified.stp&p_Doc_Ref=MCADFD0000998_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-circuit-breaker-mcb-acti9-ic60-1p-ba601bb5b8%3Ase-e7bde17e3a77c678d003/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-miniature-circuit-breaker-mcb-acti9-ic60-1p-ba601bb5b8/se-e7bde17e3a77c678d003)
 - Redistribution: unknown
 - Original SHA-256: d3d284b25b4b4a077d58ecd7ab5391dd2fe68715fb9c661b148e64eee3e27700
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0000998_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0000998_3D-simplified.stp&p_Doc_Ref=MCADFD0000998_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-circuit-breaker-mcb-acti9-ic60-1p-ba601bb5b8%3Ase-e7bde17e3a77c678d003/download?source=1)
 - Delivery: source-bundle; ZIP; 123598 bytes
 - Delivery SHA-256: ee856596618289ab968a661274745f8bad87e6e33574781ca347c96687d93325
 

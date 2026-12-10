@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4133&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622000r0001-zlbm00-3p-al-lh-cs-fa1ce18c6e%3Anative-113fbee921c4a56e1ed16fe1-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep622000r0001-zlbm00-3p-al-lh-cs-fa1ce18c6e/native-113fbee921c4a56e1ed16fe1-dxf)
 - Redistribution: unknown
 - Original SHA-256: 113fbee921c4a56e1ed16fe14da24c4612121577fcf1bb05c5b0d0e02efce89b
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4133&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622000r0001-zlbm00-3p-al-lh-cs-fa1ce18c6e%3Anative-113fbee921c4a56e1ed16fe1-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4133&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622000r0001-zlbm00-3p-al-lh-cs-fa1ce18c6e%3Anative-113fbee921c4a56e1ed16fe1-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 2647629 bytes
 - Delivery SHA-256: 0a43b245089840c55ede6b0c08c42a375c0384e7434cc477a464577bb4014dc4
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A1526&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622000r0001-zlbm00-3p-al-lh-cs-fa1ce18c6e%3Anative-9190e3491f2562735b1529b2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep622000r0001-zlbm00-3p-al-lh-cs-fa1ce18c6e/native-9190e3491f2562735b1529b2-step)
 - Redistribution: unknown
 - Original SHA-256: 9190e3491f2562735b1529b2d1d937907f57a55edf3d835d7c8ef5728e1b912e
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A1526&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622000r0001-zlbm00-3p-al-lh-cs-fa1ce18c6e%3Anative-9190e3491f2562735b1529b2-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A1526&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622000r0001-zlbm00-3p-al-lh-cs-fa1ce18c6e%3Anative-9190e3491f2562735b1529b2-step/download?source=1)
 - Delivery: source-bundle; ZIP; 7874321 bytes
 - Delivery SHA-256: 8f06e7d1e95403973d8dc2501cb7a22716d19875c6bc91f9868909527d882952
 

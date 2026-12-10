@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004429_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40aehe%3Anative-8d4f0badf1d5ab85db952ddb-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d40aehe/native-8d4f0badf1d5ab85db952ddb-zip)
 - Redistribution: unknown
 - Original SHA-256: 8d4f0badf1d5ab85db952ddb461e3f880ab9c3dbff111c9e69e8741a73b18afa
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.clipsal.com/products/industrial/tesys/contactor-tesys-deca-3p3-no-ac-3-ac-3e-0-to-440v-40a-48-to-130vac-dc-coil-everlink-lc1d40aehe?itemno=LC1D40AEHE)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004429_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40aehe%3Anative-8d4f0badf1d5ab85db952ddb-zip/download?source=1)
 - [Rights evidence](https://www.clipsal.com/products/industrial/tesys/contactor-tesys-deca-3p3-no-ac-3-ac-3e-0-to-440v-40a-48-to-130vac-dc-coil-everlink-lc1d40aehe?itemno=LC1D40AEHE)
 - Delivery: original; ZIP; 347041 bytes
 - Delivery SHA-256: 8d4f0badf1d5ab85db952ddb461e3f880ab9c3dbff111c9e69e8741a73b18afa

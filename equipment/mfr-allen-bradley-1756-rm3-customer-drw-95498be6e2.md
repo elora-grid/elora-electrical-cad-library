@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-RM3-CUSTOMER-DRW-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-rm3-customer-drw-95498be6e2%3Anhp-198665/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756-rm3-customer-drw-95498be6e2/nhp-198665)
 - Redistribution: unknown
 - Original SHA-256: eaee5d2bedb5bc52f6b1ed65820831b55a3cf3b003215fb8a146b27e7f624274
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:17:29.976073+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-RM3-CUSTOMER-DRW-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-rm3-customer-drw-95498be6e2%3Anhp-198665/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-RM3-CUSTOMER-DRW-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-rm3-customer-drw-95498be6e2%3Anhp-198665/download?source=1)
 - Delivery: source-bundle; ZIP; 311940 bytes
 - Delivery SHA-256: 67ebf921bbff58000e669f3c4423235330c389b8d4737ec354fefef5dd925771
 

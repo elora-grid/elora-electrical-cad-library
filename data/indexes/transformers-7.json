@@ -830,6 +830,512 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221522",
       "recordPath": "equipment/eaton-article-221522.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221522.json"
+    },
+    {
+      "id": "doble-engineering-article-003-probe",
+      "name": "003-PROBE — Precision Oil Temperature Probe – Standard Version",
+      "manufacturer": "Doble Engineering",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/doble-engineering-article-003-probe",
+      "recordPath": "equipment/doble-engineering-article-003-probe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/doble-engineering-article-003-probe.json"
+    },
+    {
+      "id": "maschinenfabrik-reinhausen-article-1016387500",
+      "name": "1016387500 — CEDASPE® VT80",
+      "manufacturer": "Maschinenfabrik Reinhausen",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/maschinenfabrik-reinhausen-article-1016387500",
+      "recordPath": "equipment/maschinenfabrik-reinhausen-article-1016387500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/maschinenfabrik-reinhausen-article-1016387500.json"
+    },
+    {
+      "id": "vaisala-article-mht410",
+      "name": "Moisture, Hydrogen and Temperature Transmitter MHT410",
+      "manufacturer": "Vaisala",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/vaisala-article-mht410",
+      "recordPath": "equipment/vaisala-article-mht410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/vaisala-article-mht410.json"
+    },
+    {
+      "id": "doble-engineering-article-004-stand",
+      "name": "004-STAND — Mounting Stand – C5/C9",
+      "manufacturer": "Doble Engineering",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/doble-engineering-article-004-stand",
+      "recordPath": "equipment/doble-engineering-article-004-stand.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/doble-engineering-article-004-stand.json"
+    },
+    {
+      "id": "huaming-article-chvt",
+      "name": "CHVT — Huaming oil-immersed vacuum on-load tap changer",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-chvt",
+      "recordPath": "equipment/huaming-article-chvt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-chvt.json"
+    },
+    {
+      "id": "maschinenfabrik-reinhausen-article-1016914701",
+      "name": "1016914701 — ECOTAP® VPD® Control",
+      "manufacturer": "Maschinenfabrik Reinhausen",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/maschinenfabrik-reinhausen-article-1016914701",
+      "recordPath": "equipment/maschinenfabrik-reinhausen-article-1016914701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/maschinenfabrik-reinhausen-article-1016914701.json"
+    },
+    {
+      "id": "huaming-article-cm",
+      "name": "CM — Huaming on-load tap changer",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-cm",
+      "recordPath": "equipment/huaming-article-cm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-cm.json"
+    },
+    {
+      "id": "maschinenfabrik-reinhausen-article-1017193900",
+      "name": "1017193900 — ECOSENSE® ACTIVE PART",
+      "manufacturer": "Maschinenfabrik Reinhausen",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/maschinenfabrik-reinhausen-article-1017193900",
+      "recordPath": "equipment/maschinenfabrik-reinhausen-article-1017193900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/maschinenfabrik-reinhausen-article-1017193900.json"
+    },
+    {
+      "id": "vaisala-article-mmpx",
+      "name": "MMPX — Moisture in oil probe MMP8",
+      "manufacturer": "Vaisala",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/vaisala-article-mmpx",
+      "recordPath": "equipment/vaisala-article-mmpx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/vaisala-article-mmpx.json"
+    },
+    {
+      "id": "huaming-article-cma7",
+      "name": "CMA7 — Huaming on-load tap-changer motor-drive unit",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-cma7",
+      "recordPath": "equipment/huaming-article-cma7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-cma7.json"
+    },
+    {
+      "id": "maschinenfabrik-reinhausen-article-1018224700",
+      "name": "1018224700 — ECOTRAC® SMART BREATHER",
+      "manufacturer": "Maschinenfabrik Reinhausen",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/maschinenfabrik-reinhausen-article-1018224700",
+      "recordPath": "equipment/maschinenfabrik-reinhausen-article-1018224700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/maschinenfabrik-reinhausen-article-1018224700.json"
+    },
+    {
+      "id": "vaisala-article-mmt143",
+      "name": "MMT143 moisture and temperature transmitter for oil",
+      "manufacturer": "Vaisala",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/vaisala-article-mmt143",
+      "recordPath": "equipment/vaisala-article-mmt143.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/vaisala-article-mmt143.json"
+    },
+    {
+      "id": "doble-engineering-article-kit-59rcg",
+      "name": "KIT-59RCG — Calibration gas bottle",
+      "manufacturer": "Doble Engineering",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/doble-engineering-article-kit-59rcg",
+      "recordPath": "equipment/doble-engineering-article-kit-59rcg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/doble-engineering-article-kit-59rcg.json"
+    },
+    {
+      "id": "huaming-article-cmd",
+      "name": "油中熄弧CMD OLTC",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-cmd",
+      "recordPath": "equipment/huaming-article-cmd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-cmd.json"
+    },
+    {
+      "id": "vaisala-article-mmt162",
+      "name": "Moisture and Temperature Transmitter for Oil MMT162",
+      "manufacturer": "Vaisala",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/vaisala-article-mmt162",
+      "recordPath": "equipment/vaisala-article-mmt162.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/vaisala-article-mmt162.json"
+    },
+    {
+      "id": "huaming-article-cv",
+      "name": "油中熄弧CV OLTC",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-cv",
+      "recordPath": "equipment/huaming-article-cv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-cv.json"
+    },
+    {
+      "id": "vaisala-article-mmt310",
+      "name": "Moisture and Temperature Meter Series MMT310",
+      "manufacturer": "Vaisala",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/vaisala-article-mmt310",
+      "recordPath": "equipment/vaisala-article-mmt310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/vaisala-article-mmt310.json"
+    },
+    {
+      "id": "doble-engineering-article-scal-0062",
+      "name": "SCAL-0062 — 4-20 mA Card – C5/C9",
+      "manufacturer": "Doble Engineering",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/doble-engineering-article-scal-0062",
+      "recordPath": "equipment/doble-engineering-article-scal-0062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/doble-engineering-article-scal-0062.json"
+    },
+    {
+      "id": "huaming-article-cvt",
+      "name": "CVT — Huaming dry-type vacuum on-load tap changer",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-cvt",
+      "recordPath": "equipment/huaming-article-cvt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-cvt.json"
+    },
+    {
+      "id": "maschinenfabrik-reinhausen-article-64401-06001s08o",
+      "name": "64401-06001S08O — MESSKO® MMK",
+      "manufacturer": "Maschinenfabrik Reinhausen",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/maschinenfabrik-reinhausen-article-64401-06001s08o",
+      "recordPath": "equipment/maschinenfabrik-reinhausen-article-64401-06001s08o.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/maschinenfabrik-reinhausen-article-64401-06001s08o.json"
+    },
+    {
+      "id": "vaisala-article-opt100",
+      "name": "Optimus™ DGA Monitor OPT100",
+      "manufacturer": "Vaisala",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/vaisala-article-opt100",
+      "recordPath": "equipment/vaisala-article-opt100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/vaisala-article-opt100.json"
+    },
+    {
+      "id": "doble-engineering-article-scal-0063",
+      "name": "SCAL-0063 — Relay card",
+      "manufacturer": "Doble Engineering",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/doble-engineering-article-scal-0063",
+      "recordPath": "equipment/doble-engineering-article-scal-0063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/doble-engineering-article-scal-0063.json"
+    },
+    {
+      "id": "huaming-article-cz",
+      "name": "CZ dry-type vacuum OLTC",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-cz",
+      "recordPath": "equipment/huaming-article-cz.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-cz.json"
+    },
+    {
+      "id": "maschinenfabrik-reinhausen-article-648-o2zbo11",
+      "name": "648-O2ZBO11 — MESSKO® MFLOC 2.0",
+      "manufacturer": "Maschinenfabrik Reinhausen",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/maschinenfabrik-reinhausen-article-648-o2zbo11",
+      "recordPath": "equipment/maschinenfabrik-reinhausen-article-648-o2zbo11.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/maschinenfabrik-reinhausen-article-648-o2zbo11.json"
+    },
+    {
+      "id": "huaming-article-et-sz5a",
+      "name": "ET-SZ5A — Huaming on-load tap changer position monitor",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-et-sz5a",
+      "recordPath": "equipment/huaming-article-et-sz5a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-et-sz5a.json"
+    },
+    {
+      "id": "maschinenfabrik-reinhausen-article-685-sm08ns2bpzo",
+      "name": "685-SM08NS2BPZO — MESSKO® MPREC®",
+      "manufacturer": "Maschinenfabrik Reinhausen",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/maschinenfabrik-reinhausen-article-685-sm08ns2bpzo",
+      "recordPath": "equipment/maschinenfabrik-reinhausen-article-685-sm08ns2bpzo.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/maschinenfabrik-reinhausen-article-685-sm08ns2bpzo.json"
+    },
+    {
+      "id": "huaming-article-et-sz6",
+      "name": "ET-SZ6 automatic controller",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-et-sz6",
+      "recordPath": "equipment/huaming-article-et-sz6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-et-sz6.json"
+    },
+    {
+      "id": "maschinenfabrik-reinhausen-article-mlog-050016nnn00000000",
+      "name": "MLOG-050016NNN00000000 — MESSKO® MLOG",
+      "manufacturer": "Maschinenfabrik Reinhausen",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/maschinenfabrik-reinhausen-article-mlog-050016nnn00000000",
+      "recordPath": "equipment/maschinenfabrik-reinhausen-article-mlog-050016nnn00000000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/maschinenfabrik-reinhausen-article-mlog-050016nnn00000000.json"
+    },
+    {
+      "id": "huaming-article-hmbk-10-hmbk-35",
+      "name": "HMBK-10 / HMBK-35 — Huaming on-load tap changer controller",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-hmbk-10-hmbk-35",
+      "recordPath": "equipment/huaming-article-hmbk-10-hmbk-35.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-hmbk-10-hmbk-35.json"
+    },
+    {
+      "id": "huaming-article-hmc-3c",
+      "name": "HMC-3C — Huaming on-load tap changer position indicator",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-hmc-3c",
+      "recordPath": "equipment/huaming-article-hmc-3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-hmc-3c.json"
+    },
+    {
+      "id": "huaming-article-hmjk-10z",
+      "name": "HMJK-10Z — Huaming automatic on-load tap changer controller",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-hmjk-10z",
+      "recordPath": "equipment/huaming-article-hmjk-10z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-hmjk-10z.json"
+    },
+    {
+      "id": "huaming-article-hmk8",
+      "name": "HMK8 — Huaming on-load tap changer controller",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-hmk8",
+      "recordPath": "equipment/huaming-article-hmk8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-hmk8.json"
+    },
+    {
+      "id": "huaming-article-hwdk",
+      "name": "HWDK — Huaming reactor-type vacuum on-load tap changer",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-hwdk",
+      "recordPath": "equipment/huaming-article-hwdk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-hwdk.json"
+    },
+    {
+      "id": "huaming-article-hwv",
+      "name": "HWV — Huaming vacuum on-load tap changer",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-hwv",
+      "recordPath": "equipment/huaming-article-hwv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-hwv.json"
+    },
+    {
+      "id": "huaming-article-sdzv",
+      "name": "SDZV — Huaming oil-immersed vacuum on-load tap changer",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-sdzv",
+      "recordPath": "equipment/huaming-article-sdzv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-sdzv.json"
+    },
+    {
+      "id": "huaming-article-shgv",
+      "name": "SHGV — Huaming gas-insulated vacuum on-load tap changer",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-shgv",
+      "recordPath": "equipment/huaming-article-shgv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-shgv.json"
+    },
+    {
+      "id": "huaming-article-shm-d",
+      "name": "SHM-D — Huaming tap changer motor drive unit",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-shm-d",
+      "recordPath": "equipment/huaming-article-shm-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-shm-d.json"
+    },
+    {
+      "id": "huaming-article-shm-iii",
+      "name": "SHM-III — Huaming on-load tap changer motor drive unit",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-shm-iii",
+      "recordPath": "equipment/huaming-article-shm-iii.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-shm-iii.json"
+    },
+    {
+      "id": "huaming-article-shm-k",
+      "name": "SHM-K — Huaming tap changer remote controller",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-shm-k",
+      "recordPath": "equipment/huaming-article-shm-k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-shm-k.json"
+    },
+    {
+      "id": "huaming-article-shm-kx",
+      "name": "SHM-KX — Huaming tap changer remote digital controller",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-shm-kx",
+      "recordPath": "equipment/huaming-article-shm-kx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-shm-kx.json"
+    },
+    {
+      "id": "huaming-article-shzv",
+      "name": "SHZV — Huaming oil-immersed vacuum on-load tap changer",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-shzv",
+      "recordPath": "equipment/huaming-article-shzv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-shzv.json"
+    },
+    {
+      "id": "huaming-article-sy-zz",
+      "name": "油中熄弧SY口ZZ OLTC",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-sy-zz",
+      "recordPath": "equipment/huaming-article-sy-zz.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-sy-zz.json"
+    },
+    {
+      "id": "huaming-article-vcm",
+      "name": "VCM — Huaming vacuum on-load tap changer",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-vcm",
+      "recordPath": "equipment/huaming-article-vcm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-vcm.json"
+    },
+    {
+      "id": "huaming-article-vcme",
+      "name": "VCME — Huaming oil-immersed vacuum on-load tap changer",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-vcme",
+      "recordPath": "equipment/huaming-article-vcme.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-vcme.json"
+    },
+    {
+      "id": "huaming-article-w-g-octc",
+      "name": "W口G OCTC — Huaming drum-type off-circuit tap changer",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-w-g-octc",
+      "recordPath": "equipment/huaming-article-w-g-octc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-w-g-octc.json"
+    },
+    {
+      "id": "huaming-article-zxjy-ii",
+      "name": "ZXJY-II — Huaming on-load tap changer oil filtration unit",
+      "manufacturer": "Huaming",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-zxjy-ii",
+      "recordPath": "equipment/huaming-article-zxjy-ii.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-zxjy-ii.json"
     }
   ]
 }

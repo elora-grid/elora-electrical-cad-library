@@ -36,9 +36,9 @@ Use the manufacturer configuration named Push-in terminal, Feed through, grey, 2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push-in terminal, Feed through, grey, 2pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010462_3D-CAD/))
-- Source document: MCADPE0010462\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010462_2D-front.dxf&p_Doc_Ref=MCADPE0010462_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010462\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010462_3D-simplified.stp&p_Doc_Ref=MCADPE0010462_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.2 × 48.6 × 35.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010462_3D-simplified.stp&p_Doc_Ref=MCADPE0010462_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010462\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-grey-2pts-2-5mm-98e57527d2%3Ase-9587bf994ec87df9b85e/download?source=1))
+- Source document: MCADPE0010462\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-grey-2pts-2-5mm-98e57527d2%3Ase-6eb166a2f02bc92687c8/download?source=1))
+- Source-model envelope: 5.2 × 48.6 × 35.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-grey-2pts-2-5mm-98e57527d2%3Ase-6eb166a2f02bc92687c8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010462_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010462_2D-front.dxf&p_Doc_Ref=MCADPE0010462_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-grey-2pts-2-5mm-98e57527d2%3Ase-9587bf994ec87df9b85e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-feed-through-grey-2pts-2-5mm-98e57527d2/se-9587bf994ec87df9b85e)
 - Redistribution: unknown
 - Original SHA-256: 46ecdefc835153c446ce68ab37946e729bff6c2aee5a8831a0fa2089603ad2f8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010462_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010462_2D-front.dxf&p_Doc_Ref=MCADPE0010462_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-grey-2pts-2-5mm-98e57527d2%3Ase-9587bf994ec87df9b85e/download?source=1)
 - Delivery: original; DXF; 49234 bytes
 - Delivery SHA-256: 46ecdefc835153c446ce68ab37946e729bff6c2aee5a8831a0fa2089603ad2f8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010462_3D-simplified.stp&p_Doc_Ref=MCADPE0010462_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-grey-2pts-2-5mm-98e57527d2%3Ase-6eb166a2f02bc92687c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-feed-through-grey-2pts-2-5mm-98e57527d2/se-6eb166a2f02bc92687c8)
 - Redistribution: unknown
 - Original SHA-256: 441e0e03727ab4a74e7c3c0521b854e694803dfa945b26afa68ee271788eadf3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010462_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010462_3D-simplified.stp&p_Doc_Ref=MCADPE0010462_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-grey-2pts-2-5mm-98e57527d2%3Ase-6eb166a2f02bc92687c8/download?source=1)
 - Delivery: source-bundle; ZIP; 143608 bytes
 - Delivery SHA-256: afc941fb2e4f3ee81d405ba629e92ac28866a1b997a128fc59f8ea658db7a039
 

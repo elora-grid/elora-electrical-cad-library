@@ -2,7 +2,7 @@
 
 Eaton DDC-400/2-SK — DC switch disconnector, 400 A, 2 pole, 2 N/O, 2 N/C, Without rotary handle and drive shaft, rear mounting. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3717d72ba478a4f3ca7a750b) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3717d72ba478a4f3ca7a750b.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3717d72ba478a4f3ca7a750b.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3717d72ba478a4f3ca7a750b) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3717d72ba478a4f3ca7a750b.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3717d72ba478a4f3ca7a750b.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3717d72ba478a4f3ca7a750b)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 6098944 ([source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip))
-- Manufacturer type: DDC-400/2-SK ([source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip))
+- Manufacturer reference: 6098944 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3717d72ba478a4f3ca7a750b))
+- Manufacturer type: DDC-400/2-SK ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3717d72ba478a4f3ca7a750b))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3717d72ba478a4f3ca7a750b))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-enclosed-rotary-disconnects-mcad-3d-models-ddc-250-400-630-2-sk.stp to
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3717d72ba478a4f3ca7a750b)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-enclosed-rotary-disconnects-mcad-3d-models-ddc-250-400-630-2-sk.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3717d72ba478a4f3ca7a750b%3Anative-59fcaf7811a6b2a973200112-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-3717d72ba478a4f3ca7a750b/native-59fcaf7811a6b2a973200112-step)
 - Redistribution: unknown
 - Original SHA-256: 59fcaf7811a6b2a97320011284236a19499f091c405dcebdf9dd2a96bf60813b
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-enclosed-rotary-disconnects-mcad-3d-models-ddc-250-400-630-2-sk.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3717d72ba478a4f3ca7a750b%3Anative-59fcaf7811a6b2a973200112-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-enclosed-rotary-disconnects-mcad-3d-models-ddc-250-400-630-2-sk.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3717d72ba478a4f3ca7a750b%3Anative-59fcaf7811a6b2a973200112-step/download?source=1)
 - Delivery: source-bundle; ZIP; 333205 bytes
 - Delivery SHA-256: a41d3ba06dabf6fe83511d417b32919899b345e970bbc877cae111632db10a7f
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/ddc_400_2_sk.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3717d72ba478a4f3ca7a750b%3Anative-7543b967717cf2454b63ccf2-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-3717d72ba478a4f3ca7a750b/native-7543b967717cf2454b63ccf2-dwg)
 - Redistribution: unknown
 - Original SHA-256: 7543b967717cf2454b63ccf23aff8d75edff28910269f0f19a78068a5b96ce6e
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/ddc_400_2_sk.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3717d72ba478a4f3ca7a750b%3Anative-7543b967717cf2454b63ccf2-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/ddc_400_2_sk.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3717d72ba478a4f3ca7a750b%3Anative-7543b967717cf2454b63ccf2-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 471790 bytes
 - Delivery SHA-256: 322a4b166280d61df28a8f9e7666cd99dbdb705282c6d356d75cd91fcbd98392
 

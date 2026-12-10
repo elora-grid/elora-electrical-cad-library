@@ -36,9 +36,9 @@ Use the manufacturer configuration named RIGHT-ANGLED CONNECTOR LC1F3200.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RIGHT-ANGLED CONNECTOR LC1F3200 ([source](https://www.se.com/us/en/download/document/LA9F3200_3D-CAD/))
-- Source document: LA9F3200\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LA9F3200_2D-front.dxf&p_Doc_Ref=LA9F3200_3D-CAD&p_enDocType=CAD))
-- Source document: LA9F3200\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LA9F3200_3D-simplified.stp&p_Doc_Ref=LA9F3200_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 110 × 125 × 70.1 mm ([source](https://download.se.com/files?p_File_Name=LA9F3200_3D-simplified.stp&p_Doc_Ref=LA9F3200_3D-CAD&p_enDocType=CAD))
+- Source document: LA9F3200\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-right-angled-connector-lc1f3200-1edcac8784%3Ase-3604bf157cd8f7a251df/download?source=1))
+- Source document: LA9F3200\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-right-angled-connector-lc1f3200-1edcac8784%3Ase-8e0b4691f28969b891d0/download?source=1))
+- Source-model envelope: 110 × 125 × 70.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-right-angled-connector-lc1f3200-1edcac8784%3Ase-8e0b4691f28969b891d0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LA9F3200_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9F3200_2D-front.dxf&p_Doc_Ref=LA9F3200_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-right-angled-connector-lc1f3200-1edcac8784%3Ase-3604bf157cd8f7a251df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-right-angled-connector-lc1f3200-1edcac8784/se-3604bf157cd8f7a251df)
 - Redistribution: unknown
 - Original SHA-256: 196be3bba03e1370d508b5a19b41151a63a8429e693830e451e0f693fce23161
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9F3200_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9F3200_2D-front.dxf&p_Doc_Ref=LA9F3200_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-right-angled-connector-lc1f3200-1edcac8784%3Ase-3604bf157cd8f7a251df/download?source=1)
 - Delivery: original; DXF; 14019 bytes
 - Delivery SHA-256: 196be3bba03e1370d508b5a19b41151a63a8429e693830e451e0f693fce23161
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9F3200_3D-simplified.stp&p_Doc_Ref=LA9F3200_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-right-angled-connector-lc1f3200-1edcac8784%3Ase-8e0b4691f28969b891d0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-right-angled-connector-lc1f3200-1edcac8784/se-8e0b4691f28969b891d0)
 - Redistribution: unknown
 - Original SHA-256: 23cf20d44fb13d80eead2dc9bf7f8041f82f7b1b92acf7b7381b4cddecefe93c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9F3200_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9F3200_3D-simplified.stp&p_Doc_Ref=LA9F3200_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-right-angled-connector-lc1f3200-1edcac8784%3Ase-8e0b4691f28969b891d0/download?source=1)
 - Delivery: original; STEP; 106979 bytes
 - Delivery SHA-256: 23cf20d44fb13d80eead2dc9bf7f8041f82f7b1b92acf7b7381b4cddecefe93c
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named Circuit breaker TeSys for control circu
 
 - Manufacturer drawing identity: Circuit breaker TeSys for control circuits - GB2-CB - 1P ([source](https://www.se.com/us/en/download/document/MCADPD0003768_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADPD0003768_3D-CAD/))
-- Source document: MCADPD0003768\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115831_2D-front.dxf&p_Doc_Ref=MCADPD0003768_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003768\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115831_3D-simplified.stp&p_Doc_Ref=MCADPD0003768_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 15.2 × 74 × 72.7 mm ([source](https://download.se.com/files?p_File_Name=SB115831_3D-simplified.stp&p_Doc_Ref=MCADPD0003768_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003768\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-for-control-circuits-gb2-cb-1p-faef9bccd7%3Ase-9a01cde6fb0d69565534/download?source=1))
+- Source document: MCADPD0003768\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-for-control-circuits-gb2-cb-1p-faef9bccd7%3Ase-0a89c0bdb04878492fdf/download?source=1))
+- Source-model envelope: 15.2 × 74 × 72.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-for-control-circuits-gb2-cb-1p-faef9bccd7%3Ase-0a89c0bdb04878492fdf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003768_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115831_2D-front.dxf&p_Doc_Ref=MCADPD0003768_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-for-control-circuits-gb2-cb-1p-faef9bccd7%3Ase-9a01cde6fb0d69565534/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-tesys-for-control-circuits-gb2-cb-1p-faef9bccd7/se-9a01cde6fb0d69565534)
 - Redistribution: unknown
 - Original SHA-256: d7cf27087b24b8c3e02728c0f5b1a9ee4f041cfac57ea3c27913fb060b5c1ea0
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003768_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115831_2D-front.dxf&p_Doc_Ref=MCADPD0003768_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-for-control-circuits-gb2-cb-1p-faef9bccd7%3Ase-9a01cde6fb0d69565534/download?source=1)
 - Delivery: original; DXF; 24822 bytes
 - Delivery SHA-256: d7cf27087b24b8c3e02728c0f5b1a9ee4f041cfac57ea3c27913fb060b5c1ea0
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115831_3D-simplified.stp&p_Doc_Ref=MCADPD0003768_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-for-control-circuits-gb2-cb-1p-faef9bccd7%3Ase-0a89c0bdb04878492fdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-tesys-for-control-circuits-gb2-cb-1p-faef9bccd7/se-0a89c0bdb04878492fdf)
 - Redistribution: unknown
 - Original SHA-256: 45854cc1e81d54205e3ff5b73c28ed419980f5d05cf41af115657bc0fcf318a5
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003768_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115831_3D-simplified.stp&p_Doc_Ref=MCADPD0003768_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-tesys-for-control-circuits-gb2-cb-1p-faef9bccd7%3Ase-0a89c0bdb04878492fdf/download?source=1)
 - Delivery: source-bundle; ZIP; 49540 bytes
 - Delivery SHA-256: e98c09ee10bebb381a2f9cf74295d3aa22eff4572e6b7d2eac2508fc6221de1f
 

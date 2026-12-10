@@ -41,23 +41,23 @@ The supplied configuration is “39LYE477\_21.69”. Keep those frame, mounting 
 - Source configurations grouped on this page: 39LYE477\_21.69; 39LYE477\_23.19; 39LYE477: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
 - Manufacturer reference: 39LYE477\_21.69; 39LYE477 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Drawing views (39LYE477.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE477\_23.19; 39LYE477 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE477 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE477\_21.69; 39LYE477 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE477\_21.69; 39LYE477 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE477\_23.19; 39LYE477 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE477\_23.19; 39LYE477 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE477\_21.69; 39LYE477 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 39LYE477\_23.19; 39LYE477 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
+- Drawing views (39LYE477.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A8930d2816dab69b21360/download?source=1))
+- Manufacturer reference: 39LYE477\_23.19; 39LYE477 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Ad53ec999d11f5c46b665/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Ad53ec999d11f5c46b665/download?source=1))
+- Manufacturer reference: 39LYE477 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A8930d2816dab69b21360/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A8930d2816dab69b21360/download?source=1))
+- Manufacturer reference: 39LYE477\_21.69; 39LYE477 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Af32684069a54b9d1eed4/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Af32684069a54b9d1eed4/download?source=1))
+- Manufacturer reference: 39LYE477\_21.69; 39LYE477 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Ac687b806158f34593061/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Ac687b806158f34593061/download?source=1))
+- Manufacturer reference: 39LYE477\_23.19; 39LYE477 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Aaf249583f108e36bedd1/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Aaf249583f108e36bedd1/download?source=1))
+- Manufacturer reference: 39LYE477\_23.19; 39LYE477 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A3150cde3016f8a564532/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A3150cde3016f8a564532/download?source=1))
+- Manufacturer reference: 39LYE477\_21.69; 39LYE477 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A52d385c4f36bb12ee817/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A52d385c4f36bb12ee817/download?source=1))
+- Manufacturer reference: 39LYE477\_23.19; 39LYE477 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A8574fc6f4a2ad1c184d7/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A8574fc6f4a2ad1c184d7/download?source=1))
 
 ## What the equipment does
 
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 39LYE477
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A8930d2816dab69b21360/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac/8930d2816dab69b21360)
 - Redistribution: unknown
 - Original SHA-256: 8930d2816dab69b21360b05aa1ee2eb05f8b5b4eba846f073e3bc9c04a739583
@@ -150,9 +150,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:36:21Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A8930d2816dab69b21360/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A8930d2816dab69b21360/download?source=1)
 - Delivery: original; PDF; 152393 bytes
 - Delivery SHA-256: 8930d2816dab69b21360b05aa1ee2eb05f8b5b4eba846f073e3bc9c04a739583
 
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 39LYE477\_21.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A52d385c4f36bb12ee817/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac/52d385c4f36bb12ee817)
 - Redistribution: unknown
 - Original SHA-256: 52d385c4f36bb12ee817be947922b2c957bd0a7cf47775a6ae1ce9964e247e8b
@@ -169,9 +169,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:23:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A52d385c4f36bb12ee817/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A52d385c4f36bb12ee817/download?source=1)
 - Delivery: original; STEP; 21013092 bytes
 - Delivery SHA-256: 52d385c4f36bb12ee817be947922b2c957bd0a7cf47775a6ae1ce9964e247e8b
 
@@ -179,7 +179,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 39LYE477\_23.19
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Ad53ec999d11f5c46b665/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac/d53ec999d11f5c46b665)
 - Redistribution: unknown
 - Original SHA-256: d53ec999d11f5c46b66525de04baa913ab663ea9b76861d21601a89055b54b12
@@ -188,9 +188,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Ad53ec999d11f5c46b665/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Ad53ec999d11f5c46b665/download?source=1)
 - Delivery: original; DXF; 4651935 bytes
 - Delivery SHA-256: d53ec999d11f5c46b66525de04baa913ab663ea9b76861d21601a89055b54b12
 
@@ -198,7 +198,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 39LYE477\_23.19
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A8574fc6f4a2ad1c184d7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac/8574fc6f4a2ad1c184d7)
 - Redistribution: unknown
 - Original SHA-256: 8574fc6f4a2ad1c184d799b92b46b64d7a1426f2bb145686a0a05d324eb00441
@@ -207,9 +207,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:24:04Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A8574fc6f4a2ad1c184d7/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A8574fc6f4a2ad1c184d7/download?source=1)
 - Delivery: original; STEP; 21173491 bytes
 - Delivery SHA-256: 8574fc6f4a2ad1c184d799b92b46b64d7a1426f2bb145686a0a05d324eb00441
 
@@ -217,7 +217,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 39LYE477\_21.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Af32684069a54b9d1eed4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac/f32684069a54b9d1eed4)
 - Redistribution: unknown
 - Original SHA-256: f32684069a54b9d1eed427ff01df87ae8fc66cff528ea83aa0e5af61fcecb9ef
@@ -226,9 +226,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:27:55Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Af32684069a54b9d1eed4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Af32684069a54b9d1eed4/download?source=1)
 - Delivery: original; SAT; 24145303 bytes
 - Delivery SHA-256: f32684069a54b9d1eed427ff01df87ae8fc66cff528ea83aa0e5af61fcecb9ef
 
@@ -236,7 +236,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 39LYE477\_21.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Ac687b806158f34593061/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac/c687b806158f34593061)
 - Redistribution: unknown
 - Original SHA-256: c687b806158f345930617fceb8bc572a63a155dcf914c681590d4ee4532c5233
@@ -245,9 +245,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:41Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Ac687b806158f34593061/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Ac687b806158f34593061/download?source=1)
 - Delivery: original; SLDPRT; 7724637 bytes
 - Delivery SHA-256: c687b806158f345930617fceb8bc572a63a155dcf914c681590d4ee4532c5233
 
@@ -255,7 +255,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 39LYE477\_23.19
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Aaf249583f108e36bedd1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac/af249583f108e36bedd1)
 - Redistribution: unknown
 - Original SHA-256: af249583f108e36bedd139f4e961ac64376831424aa9cbaeb520776ea622dbc7
@@ -264,9 +264,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:27:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Aaf249583f108e36bedd1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3Aaf249583f108e36bedd1/download?source=1)
 - Delivery: original; SAT; 24254041 bytes
 - Delivery SHA-256: af249583f108e36bedd139f4e961ac64376831424aa9cbaeb520776ea622dbc7
 
@@ -274,7 +274,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 39LYE477\_23.19
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A3150cde3016f8a564532/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac/3150cde3016f8a564532)
 - Redistribution: unknown
 - Original SHA-256: 3150cde3016f8a5645325fb09c501d4a8ab6f047ae42d9ca6bfbb980a4c28ef6
@@ -283,9 +283,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:43Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A3150cde3016f8a564532/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac%3A3150cde3016f8a564532/download?source=1)
 - Delivery: original; SLDPRT; 7729671 bytes
 - Delivery SHA-256: 3150cde3016f8a5645325fb09c501d4a8ab6f047ae42d9ca6bfbb980a4c28ef6
 

@@ -37,7 +37,7 @@ Use the manufacturer configuration named 569150 Distribution Block Jumper Link.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 569150 Distribution Block Jumper Link ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 38.9 × 71.6 × 22.7 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569150-Distribution-Block-Jumper-Link-STEP-3D-CAD-Block.step))
+- Source-model envelope: 38.9 × 71.6 × 22.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4%3Anhp-199219/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569150-Distribution-Block-Jumper-Link-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4%3Anhp-198928/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4/nhp-198928)
 - Redistribution: unknown
 - Original SHA-256: 89fefc5f7d98abd90da5544ffe17add89d3ce1f304c3b2a28fb459a9c4e9633d
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:24.145834+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569150-Distribution-Block-Jumper-Link-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4%3Anhp-198928/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569150-Distribution-Block-Jumper-Link-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4%3Anhp-198928/download?source=1)
 - Delivery: original; DWG; 47980 bytes
 - Delivery SHA-256: 89fefc5f7d98abd90da5544ffe17add89d3ce1f304c3b2a28fb459a9c4e9633d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (569150-Distribution-Block-Jumper-Link-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569150-Distribution-Block-Jumper-Link-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4%3Anhp-198928/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 89fefc5f7d98abd90da5544ffe17add89d3ce1f304c3b2a28fb459a9c4e9633d
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:24.145834+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569150-Distribution-Block-Jumper-Link-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4%3Anhp-198928/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569150-Distribution-Block-Jumper-Link-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4%3Anhp-198928/download?source=1)
 - Delivery: converted; DXF; 92508 bytes
 - Delivery SHA-256: 7a5d6d2b4a0635ead27047c0d5a49d4687f04983a77f2d3e715efe4e08ed85a7
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569150-Distribution-Block-Jumper-Link-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4%3Anhp-199219/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4/nhp-199219)
 - Redistribution: unknown
 - Original SHA-256: 8a23b86a6062b6d0a514318f7c9587d9b7f94380f5fae5f550c06688a8f0d9ef
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:09.538315+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569150-Distribution-Block-Jumper-Link-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4%3Anhp-199219/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569150-Distribution-Block-Jumper-Link-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569150-distribution-block-jumper-link-2352f448c4%3Anhp-199219/download?source=1)
 - Delivery: original; STEP; 99091 bytes
 - Delivery SHA-256: 8a23b86a6062b6d0a514318f7c9587d9b7f94380f5fae5f550c06688a8f0d9ef
 

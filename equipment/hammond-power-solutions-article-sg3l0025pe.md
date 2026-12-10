@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://engprd01.hammondpowersolutions.com/encl/pn/DH1-1-N3R/pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-sg3l0025pe%3Anative-5e1989110c4c9bb3d2ec19e4-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-sg3l0025pe/native-5e1989110c4c9bb3d2ec19e4-pdf)
 - Redistribution: unknown
 - Original SHA-256: 5e1989110c4c9bb3d2ec19e42db36b4037e99ba28592f1e4e2200cbc40cc658b
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://essentialparts.com/products/sg3l0025pe)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://engprd01.hammondpowersolutions.com/encl/pn/DH1-1-N3R/pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-sg3l0025pe%3Anative-5e1989110c4c9bb3d2ec19e4-pdf/download?source=1)
 - [Rights evidence](https://essentialparts.com/products/sg3l0025pe)
 - Delivery: original; PDF; 152255 bytes
 - Delivery SHA-256: 5e1989110c4c9bb3d2ec19e42db36b4037e99ba28592f1e4e2200cbc40cc658b

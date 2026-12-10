@@ -34,7 +34,7 @@ Use the manufacturer configuration named Contactor, EH1200.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor, EH1200 ([source](https://search.abb.com/library/Download.aspx?DocumentID=ASEA_53540914-34.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: ASEA\_53540914-35.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=ASEA_53540914-35.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: ASEA\_53540914-35.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-eh1200-5592239100%3Aabb-c3c27148abb41263ca38/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ASEA_53540914-35.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-eh1200-5592239100%3Aabb-c3c27148abb41263ca38/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-eh1200-5592239100/abb-c3c27148abb41263ca38)
 - Redistribution: unknown
 - Original SHA-256: c53880d865ca7b7bbed3b89f807e834c1f5567052a38f28e40b0a8e6cd6689ba
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ASEA_53540914-35.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ASEA_53540914-35.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-eh1200-5592239100%3Aabb-c3c27148abb41263ca38/download?source=1)
 - Delivery: original; PDF; 45580 bytes
 - Delivery SHA-256: c53880d865ca7b7bbed3b89f807e834c1f5567052a38f28e40b0a8e6cd6689ba
 

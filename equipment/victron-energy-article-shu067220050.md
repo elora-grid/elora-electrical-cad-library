@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-SmartShunt2000A50mV-IP65-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-shu067220050%3Anative-519c6d04ae32323b72685ad6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-shu067220050/native-519c6d04ae32323b72685ad6-step)
 - Redistribution: unknown
 - Original SHA-256: 519c6d04ae32323b72685ad6e954c11fe4a3727dc16e0c8554738d208949b66e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/battery-monitors/smart-battery-shunt)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/DimensionDrawing-SmartShunt2000A50mV-IP65-3D.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-shu067220050%3Anative-519c6d04ae32323b72685ad6-step/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/battery-monitors/smart-battery-shunt)
 - Delivery: original; STEP; 6993414 bytes
 - Delivery SHA-256: 519c6d04ae32323b72685ad6e954c11fe4a3727dc16e0c8554738d208949b66e
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-SmartShunt2000A50mV-IP65.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-shu067220050%3Anative-6f6f5d9779bb4cd49728a298-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-shu067220050/native-6f6f5d9779bb4cd49728a298-pdf)
 - Redistribution: unknown
 - Original SHA-256: 6f6f5d9779bb4cd49728a29811f4ff62a5ee4bbce16a40a3727373766f3daf92
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/battery-monitors/smart-battery-shunt)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/DimensionDrawing-SmartShunt2000A50mV-IP65.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-shu067220050%3Anative-6f6f5d9779bb4cd49728a298-pdf/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/battery-monitors/smart-battery-shunt)
 - Delivery: original; PDF; 497958 bytes
 - Delivery SHA-256: 6f6f5d9779bb4cd49728a29811f4ff62a5ee4bbce16a40a3727373766f3daf92

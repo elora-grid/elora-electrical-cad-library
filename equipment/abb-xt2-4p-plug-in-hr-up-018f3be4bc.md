@@ -42,9 +42,9 @@ The supplied configuration is “XT2 4p PLUG-IN HR UP”. Keep those frame, moun
 - Manufacturer reference: 1SDH001295R0331 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0331&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0331&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0331\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_HR\_SUP.stp: 105.7 × 96 × 16.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0331&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0373 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0373&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0373&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0373\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_HR\_SUP.stp: 105.7 × 96 × 16.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0373&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0373 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-hr-up-018f3be4bc%3Ac466b1670044f6fde55d/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-hr-up-018f3be4bc%3Ac466b1670044f6fde55d/download?source=1))
+- Model envelope: 1SDH001295R0373\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_HR\_SUP.stp: 105.7 × 96 × 16.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-hr-up-018f3be4bc%3Ac466b1670044f6fde55d/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0373
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0373&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-hr-up-018f3be4bc%3Ac466b1670044f6fde55d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-4p-plug-in-hr-up-018f3be4bc/c466b1670044f6fde55d)
 - Redistribution: unknown
 - Original SHA-256: c466b1670044f6fde55d064913d4c7dc6b5b82ed90126912ac5e7fcd86273f9e
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:24.899682Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0373&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-hr-up-018f3be4bc%3Ac466b1670044f6fde55d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0373&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-hr-up-018f3be4bc%3Ac466b1670044f6fde55d/download?source=1)
 - Delivery: original; STEP; 93992 bytes
 - Delivery SHA-256: c466b1670044f6fde55d064913d4c7dc6b5b82ed90126912ac5e7fcd86273f9e
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0373\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_HR\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0373&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-hr-up-018f3be4bc%3Ac466b1670044f6fde55d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c466b1670044f6fde55d064913d4c7dc6b5b82ed90126912ac5e7fcd86273f9e
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:24.899682Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0373&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-hr-up-018f3be4bc%3Ac466b1670044f6fde55d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0373&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-hr-up-018f3be4bc%3Ac466b1670044f6fde55d/download?source=1)
 - Delivery: converted; DXF; 49197 bytes
 - Delivery SHA-256: c135e2866d5228e5c58498ad0d1d8f4e7eff8d3740b09f51b6ad72ca3d0fa454
 

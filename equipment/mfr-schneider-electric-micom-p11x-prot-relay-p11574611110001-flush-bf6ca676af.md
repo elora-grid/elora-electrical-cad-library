@@ -36,9 +36,9 @@ Use the manufacturer configuration named MiCOM P11x Prot. Relay P11574611110001,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MiCOM P11x Prot. Relay P11574611110001, FLUSH ([source](https://www.se.com/us/en/download/document/REL10100_3D-CAD/))
-- Source document: REL10100\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL10100_2D-front.dxf&p_Doc_Ref=REL10100_3D-CAD&p_enDocType=CAD))
-- Source document: REL10100\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL10100_3D-simplified.stp&p_Doc_Ref=REL10100_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 160 × 183 × 110.3 mm ([source](https://download.se.com/files?p_File_Name=REL10100_3D-simplified.stp&p_Doc_Ref=REL10100_3D-CAD&p_enDocType=CAD))
+- Source document: REL10100\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-micom-p11x-prot-relay-p11574611110001-flush-bf6ca676af%3Ase-9b68ccffbbe4a628e53d/download?source=1))
+- Source document: REL10100\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-micom-p11x-prot-relay-p11574611110001-flush-bf6ca676af%3Ase-cf923def07561090532d/download?source=1))
+- Source-model envelope: 160 × 183 × 110.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-micom-p11x-prot-relay-p11574611110001-flush-bf6ca676af%3Ase-cf923def07561090532d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/REL10100_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL10100_2D-front.dxf&p_Doc_Ref=REL10100_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-micom-p11x-prot-relay-p11574611110001-flush-bf6ca676af%3Ase-9b68ccffbbe4a628e53d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-micom-p11x-prot-relay-p11574611110001-flush-bf6ca676af/se-9b68ccffbbe4a628e53d)
 - Redistribution: unknown
 - Original SHA-256: d5ad451c483b7ff561cff39d376377dd94b2af92819194422d81f0da166500dd
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL10100_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL10100_2D-front.dxf&p_Doc_Ref=REL10100_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-micom-p11x-prot-relay-p11574611110001-flush-bf6ca676af%3Ase-9b68ccffbbe4a628e53d/download?source=1)
 - Delivery: original; DXF; 21735 bytes
 - Delivery SHA-256: d5ad451c483b7ff561cff39d376377dd94b2af92819194422d81f0da166500dd
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL10100_3D-simplified.stp&p_Doc_Ref=REL10100_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-micom-p11x-prot-relay-p11574611110001-flush-bf6ca676af%3Ase-cf923def07561090532d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-micom-p11x-prot-relay-p11574611110001-flush-bf6ca676af/se-cf923def07561090532d)
 - Redistribution: unknown
 - Original SHA-256: 6fbfc8c0ee06e651aacc6e8a816220e43e8592142f7320a028998ded8fbed730
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL10100_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL10100_3D-simplified.stp&p_Doc_Ref=REL10100_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-micom-p11x-prot-relay-p11574611110001-flush-bf6ca676af%3Ase-cf923def07561090532d/download?source=1)
 - Delivery: source-bundle; ZIP; 263807 bytes
 - Delivery SHA-256: 37a7edd90d266f5526997dce151b1fc9b9fd9f8bb3e87051809610246ac9a742
 

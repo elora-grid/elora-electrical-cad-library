@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Allen-Bradley-OptixPanel-2800S-120DS-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-optixpanel-2800s-120ds-765f5de95b%3Anative-8ef755ec4e0ab0743fa78abe-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-optixpanel-2800s-120ds-765f5de95b/native-8ef755ec4e0ab0743fa78abe-zip)
 - Redistribution: unknown
 - Original SHA-256: 8ef755ec4e0ab0743fa78abe3d90ff1c37e3155a1ce59b8426f6daa15a9cead9
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Allen-Bradley-OptixPanel-2800S-120DS-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-optixpanel-2800s-120ds-765f5de95b%3Anative-8ef755ec4e0ab0743fa78abe-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Allen-Bradley-OptixPanel-2800S-120DS-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-optixpanel-2800s-120ds-765f5de95b%3Anative-8ef755ec4e0ab0743fa78abe-zip/download?source=1)
 - Delivery: original; ZIP; 7294799 bytes
 - Delivery SHA-256: 8ef755ec4e0ab0743fa78abe3d90ff1c37e3155a1ce59b8426f6daa15a9cead9
 

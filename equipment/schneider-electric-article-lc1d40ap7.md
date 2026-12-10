@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://docs.rs-online.com/25a4/0900766b8115913c.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40ap7%3Anative-4ef5be76500e80d7e062aa74-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d40ap7/native-4ef5be76500e80d7e062aa74-pdf)
 - Redistribution: unknown
 - Original SHA-256: 4ef5be76500e80d7e062aa74e4588ca8bb30aa3732052af1326490b4f6d00e2c
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/LC1D40AP7/tesys-d-contactor-3p3-no-ac3-440-v-40-a-230-v-ac-50-60-hz-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://docs.rs-online.com/25a4/0900766b8115913c.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d40ap7%3Anative-4ef5be76500e80d7e062aa74-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/LC1D40AP7/tesys-d-contactor-3p3-no-ac3-440-v-40-a-230-v-ac-50-60-hz-coil/)
 - Delivery: original; PDF; 9644147 bytes
 - Delivery SHA-256: 4ef5be76500e80d7e062aa74e4588ca8bb30aa3732052af1326490b4f6d00e2c

@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: \[2D - 3D\] ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0091&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: T6 IV F EF 630A LTC ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0091&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001291R0091 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0091&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 250 × 18.5 × 73 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0091&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SDH001291R0091 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-ef-630a-ltc-bbaee58000%3Aabb-461df66c6169522ca1d3/download?source=1))
+- Source-model envelope: 250 × 18.5 × 73 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-ef-630a-ltc-bbaee58000%3Aabb-461df66c6169522ca1d3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0091&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0091&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-ef-630a-ltc-bbaee58000%3Aabb-461df66c6169522ca1d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t6-iv-f-ef-630a-ltc-bbaee58000/abb-461df66c6169522ca1d3)
 - Redistribution: unknown
 - Original SHA-256: 96b58fa5e5a171bf3e359c91793ea24a278d2f44b7037796e2ee8fa680f51d11
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0091&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0091&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iv-f-ef-630a-ltc-bbaee58000%3Aabb-461df66c6169522ca1d3/download?source=1)
 - Delivery: original; ZIP; 28147 bytes
 - Delivery SHA-256: 96b58fa5e5a171bf3e359c91793ea24a278d2f44b7037796e2ee8fa680f51d11
 

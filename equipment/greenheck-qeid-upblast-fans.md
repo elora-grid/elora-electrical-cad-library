@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 3D CAD model
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-3d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-qeid-upblast-fans/greenheck-qeid-ub-3d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 68f43dd9edfe52d3356f1b506e0604935e01598a46d4bc8b7ea58647048fe9aa
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-3D.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-3d-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-3D.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-3d-dwg/download?source=1)
 - Delivery: original; DWG; 399008 bytes
 - Delivery SHA-256: 68f43dd9edfe52d3356f1b506e0604935e01598a46d4bc8b7ea58647048fe9aa
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (QEID-UB-3D.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-3d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 68f43dd9edfe52d3356f1b506e0604935e01598a46d4bc8b7ea58647048fe9aa
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-3D.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-3d-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-3D.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-3d-dwg/download?source=1)
 - Delivery: converted; DXF; 1135696 bytes
 - Delivery SHA-256: b41f5df114535ef18dbf5382381bd825f9cb29dac944e2ce407b1aec6a852745
 
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimension drawing
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-33-300.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-33-300-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-qeid-upblast-fans/greenheck-qeid-ub-33-300-dwg)
 - Redistribution: unknown
 - Original SHA-256: 24b53eaa0d8904d8c18f7069fd51f3942496d7ff5b9d19ea56cae04015764370
@@ -136,9 +136,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-33-300.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-33-300-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-33-300.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-33-300-dwg/download?source=1)
 - Delivery: original; DWG; 390166 bytes
 - Delivery SHA-256: 24b53eaa0d8904d8c18f7069fd51f3942496d7ff5b9d19ea56cae04015764370
 
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (QEID-UB-33-300.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-33-300.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-33-300-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 24b53eaa0d8904d8c18f7069fd51f3942496d7ff5b9d19ea56cae04015764370
@@ -155,9 +155,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-33-300.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-33-300-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10017/QEID-UB-33-300.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-33-300-dwg/download?source=1)
 - Delivery: converted; DXF; 204455 bytes
 - Delivery SHA-256: 7c9c2b2ed9e7d127891effff1b6197789930f118a85ea0b140217a926988fb5e
 
@@ -165,7 +165,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10017/QEID_UB_LOD200_AllSizes.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-lod200-allsizes-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-qeid-upblast-fans/greenheck-qeid-ub-lod200-allsizes-zip)
 - Redistribution: unknown
 - Original SHA-256: db5b18c75e1dd0587bd05a26ec592eca7f470564c0bf4790efceb621643ce109
@@ -174,9 +174,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10017/QEID_UB_LOD200_AllSizes.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-lod200-allsizes-zip/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10017/QEID_UB_LOD200_AllSizes.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qeid-upblast-fans%3Agreenheck-qeid-ub-lod200-allsizes-zip/download?source=1)
 - Delivery: original; ZIP; 1084704 bytes
 - Delivery SHA-256: db5b18c75e1dd0587bd05a26ec592eca7f470564c0bf4790efceb621643ce109
 

@@ -39,12 +39,12 @@ The supplied configuration is “1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_ki
 
 - Manufacturer reference: 9AKK107991A3496; 9AKK107991A3432; 9AKK107991A3495 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3496&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3496&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 9AKK107991A3494; 9AKK107991A3432; 9AKK107991A3495 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3494&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3494&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 9AKK107991A3432; 9AKK107991A3495 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3432&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3432&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 9AKK107991A3495; 9AKK107991A3432 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 9AKK107991A3494; 9AKK107991A3432; 9AKK107991A3495 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3A61af51d25671d9ff37b0/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3A61af51d25671d9ff37b0/download?source=1))
+- Manufacturer reference: 9AKK107991A3432; 9AKK107991A3495 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3Ae8c9d2e88c460afcc2e8/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3Ae8c9d2e88c460afcc2e8/download?source=1))
+- Manufacturer reference: 9AKK107991A3495; 9AKK107991A3432 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3Aec146788ac0f71c157d8/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3Aec146788ac0f71c157d8/download?source=1))
 
 ## What the equipment does
 
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 9AKK107991A3432
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3432&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3Ae8c9d2e88c460afcc2e8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e8c9d2e88c460afcc2e895bd325827620167b267316e81ece7452003ea5685c7
@@ -132,13 +132,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: A
 - Retrieved: 2026-11-04T00:48:38Z
 - Rights review: Copying or disclosure expressly prohibited. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3432&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3Ae8c9d2e88c460afcc2e8/download?source=1)
 
 ### 1seb622529\_asm.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 9AKK107991A3495
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3Aec146788ac0f71c157d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976/ec146788ac0f71c157d8)
 - Redistribution: unknown
 - Original SHA-256: ec146788ac0f71c157d83794171094f620eeeb4adb71752b6946efc00f86fee4
@@ -147,9 +147,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:19:25Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3Aec146788ac0f71c157d8/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3Aec146788ac0f71c157d8/download?source=1)
 - Delivery: original; STEP; 17754878 bytes
 - Delivery SHA-256: ec146788ac0f71c157d83794171094f620eeeb4adb71752b6946efc00f86fee4
 
@@ -157,7 +157,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 9AKK107991A3494
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3494&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3A61af51d25671d9ff37b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976/61af51d25671d9ff37b0)
 - Redistribution: unknown
 - Original SHA-256: 61af51d25671d9ff37b0a5f98e900c96779005b7239c48213d725495fa070b3a
@@ -166,9 +166,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:01:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3494&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3A61af51d25671d9ff37b0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3494&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976%3A61af51d25671d9ff37b0/download?source=1)
 - Delivery: original; IGS; 60781106 bytes
 - Delivery SHA-256: 61af51d25671d9ff37b0a5f98e900c96779005b7239c48213d725495fa070b3a
 

@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Socomec-Countis-P04-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-countis-p04-3e2958b906%3Anhp-177992/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-countis-p04-3e2958b906/nhp-177992)
 - Redistribution: unknown
 - Original SHA-256: d9543002550d6b7807e140f36da5ff2608710666025c8667c64b61596e75188e
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:59:16.307495+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Socomec-Countis-P04-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-countis-p04-3e2958b906%3Anhp-177992/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Socomec-Countis-P04-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-countis-p04-3e2958b906%3Anhp-177992/download?source=1)
 - Delivery: original; ZIP; 657623 bytes
 - Delivery SHA-256: d9543002550d6b7807e140f36da5ff2608710666025c8667c64b61596e75188e
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE 250A System Feeder component 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE 250A System Feeder component L1 ZLSP251 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A3191&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107492A3191; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A3191&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 87.2 × 57 × 36 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A3191&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107492A3191; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-feeder-component-l1-zlsp251-eba0692d1c%3Aabb-4f060670ff2596b82aa7/download?source=1))
+- Source-model envelope: 87.2 × 57 × 36 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-feeder-component-l1-zlsp251-eba0692d1c%3Aabb-4f060670ff2596b82aa7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A3191&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A3191&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-feeder-component-l1-zlsp251-eba0692d1c%3Aabb-4f060670ff2596b82aa7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-250a-system-feeder-component-l1-zlsp251-eba0692d1c/abb-4f060670ff2596b82aa7)
 - Redistribution: unknown
 - Original SHA-256: 8bc013d3ff402cc3e8995fdf727452045e2bb1a2ff812bc38d0fa273eed468a8
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A3191&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A3191&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-feeder-component-l1-zlsp251-eba0692d1c%3Aabb-4f060670ff2596b82aa7/download?source=1)
 - Delivery: original; STEP; 4395125 bytes
 - Delivery SHA-256: 8bc013d3ff402cc3e8995fdf727452045e2bb1a2ff812bc38d0fa273eed468a8
 

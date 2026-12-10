@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://americas.fujielectric.com/files/SKH4A.DXF)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-fe709b8cdf686b7896f15b6e%3Anative-82c8e3339fee7f057cd8acc3-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-fe709b8cdf686b7896f15b6e/native-82c8e3339fee7f057cd8acc3-dxf)
 - Redistribution: unknown
 - Original SHA-256: 82c8e3339fee7f057cd8acc3e745b250cbe343627262b3d34929c92c4e02241e
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/files/SKH4A.DXF)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-fe709b8cdf686b7896f15b6e%3Anative-82c8e3339fee7f057cd8acc3-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/files/SKH4A.DXF)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-fe709b8cdf686b7896f15b6e%3Anative-82c8e3339fee7f057cd8acc3-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 20257 bytes
 - Delivery SHA-256: b802aea0080153342bfa4793eda4426b994936661771738af02c7110d4235784
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named HANDLE RED-YELLOW NEMA 1 3R 12 COMPACT.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: HANDLE RED-YELLOW NEMA 1 3R 12 COMPACT ([source](https://www.se.com/us/en/download/document/MCADPD0004627_3D-CAD/))
-- Source document: MCADPD0004627\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004627_2D-front.dxf&p_Doc_Ref=MCADPD0004627_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004627\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004627_3D-simplified.stp&p_Doc_Ref=MCADPD0004627_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 71 × 51.5 × 88 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004627_3D-simplified.stp&p_Doc_Ref=MCADPD0004627_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004627\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-handle-red-yellow-nema-1-3r-12-compact-d7d8ae17e7%3Ase-2acfce0130924f138f56/download?source=1))
+- Source document: MCADPD0004627\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-handle-red-yellow-nema-1-3r-12-compact-d7d8ae17e7%3Ase-9690289016a4bb747a5a/download?source=1))
+- Source-model envelope: 71 × 51.5 × 88 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-handle-red-yellow-nema-1-3r-12-compact-d7d8ae17e7%3Ase-9690289016a4bb747a5a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004627_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004627_2D-front.dxf&p_Doc_Ref=MCADPD0004627_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-handle-red-yellow-nema-1-3r-12-compact-d7d8ae17e7%3Ase-2acfce0130924f138f56/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-handle-red-yellow-nema-1-3r-12-compact-d7d8ae17e7/se-2acfce0130924f138f56)
 - Redistribution: unknown
 - Original SHA-256: b5b0ea2f40ad8c1f74c7a2d4d0da76f6891a4126056f26af31d0a097601ad71f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004627_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004627_2D-front.dxf&p_Doc_Ref=MCADPD0004627_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-handle-red-yellow-nema-1-3r-12-compact-d7d8ae17e7%3Ase-2acfce0130924f138f56/download?source=1)
 - Delivery: original; DXF; 27961 bytes
 - Delivery SHA-256: b5b0ea2f40ad8c1f74c7a2d4d0da76f6891a4126056f26af31d0a097601ad71f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004627_3D-simplified.stp&p_Doc_Ref=MCADPD0004627_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-handle-red-yellow-nema-1-3r-12-compact-d7d8ae17e7%3Ase-9690289016a4bb747a5a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-handle-red-yellow-nema-1-3r-12-compact-d7d8ae17e7/se-9690289016a4bb747a5a)
 - Redistribution: unknown
 - Original SHA-256: f8ba98f3dd2558ae2138194f0e68c0903f263f1cab12e420a4eb199b92e01017
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004627_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004627_3D-simplified.stp&p_Doc_Ref=MCADPD0004627_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-handle-red-yellow-nema-1-3r-12-compact-d7d8ae17e7%3Ase-9690289016a4bb747a5a/download?source=1)
 - Delivery: source-bundle; ZIP; 55338 bytes
 - Delivery SHA-256: 326170fd562280a4c00572d9805304556fe8237e55f1b862a200bbd62dbc8e0b
 

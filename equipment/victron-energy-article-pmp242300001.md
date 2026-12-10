@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-Quattro-Inverter-12V-24V-48V-3000VA-%28step%29.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp242300001%3Anative-8d3edbcc84da5ad63121e5b8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-pmp242300001/native-8d3edbcc84da5ad63121e5b8-step)
 - Redistribution: unknown
 - Original SHA-256: 8d3edbcc84da5ad63121e5b8d5607907f0b389dff3c83a3d7fda1da9ee58878e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/multiplus-12v-24v-48v-800va-3kva)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/MultiPlus-Quattro-Inverter-12V-24V-48V-3000VA-%28step%29.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp242300001%3Anative-8d3edbcc84da5ad63121e5b8-step/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/multiplus-12v-24v-48v-800va-3kva)
 - Delivery: original; STEP; 2518678 bytes
 - Delivery SHA-256: 8d3edbcc84da5ad63121e5b8d5607907f0b389dff3c83a3d7fda1da9ee58878e
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-Quattro-Inverter-12V-24V-48V-3000VA.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp242300001%3Anative-0fdd952fcab2aafb16f7237c-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-pmp242300001/native-0fdd952fcab2aafb16f7237c-pdf)
 - Redistribution: unknown
 - Original SHA-256: 0fdd952fcab2aafb16f7237c9686de6a7b0ea544013885597b20539a75b851a4
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/multiplus-12v-24v-48v-800va-3kva)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/MultiPlus-Quattro-Inverter-12V-24V-48V-3000VA.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp242300001%3Anative-0fdd952fcab2aafb16f7237c-pdf/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/multiplus-12v-24v-48v-800va-3kva)
 - Delivery: original; PDF; 722075 bytes
 - Delivery SHA-256: 0fdd952fcab2aafb16f7237c9686de6a7b0ea544013885597b20539a75b851a4

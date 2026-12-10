@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/drucktaste_ohne_tastenplatte.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-dr-x%3Anative-4aabacbb7ee0165dc02e3f72-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-dr-x/native-4aabacbb7ee0165dc02e3f72-step)
 - Redistribution: unknown
 - Original SHA-256: 4aabacbb7ee0165dc02e3f725a9b1676e5d8c3ce0fbf24f99cf47eb57da8812e
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.216625.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/drucktaste_ohne_tastenplatte.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-dr-x%3Anative-4aabacbb7ee0165dc02e3f72-step/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.216625.html)
 - Delivery: original; STEP; 141687 bytes
 - Delivery SHA-256: 4aabacbb7ee0165dc02e3f725a9b1676e5d8c3ce0fbf24f99cf47eb57da8812e
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/drucktaste_ohne_tastenplatte.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-dr-x%3Anative-7857276c7813aef9050f2939-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-dr-x/native-7857276c7813aef9050f2939-dwg)
 - Redistribution: unknown
 - Original SHA-256: 7857276c7813aef9050f2939347479dc7adc7c4eebd7472b306a1b0b01a08ebf
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.216625.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/drucktaste_ohne_tastenplatte.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-dr-x%3Anative-7857276c7813aef9050f2939-dwg/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.216625.html)
 - Delivery: original; DWG; 525222 bytes
 - Delivery SHA-256: 7857276c7813aef9050f2939347479dc7adc7c4eebd7472b306a1b0b01a08ebf
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216625.edz)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-dr-x%3Anative-cf7fab3f1fb5596d752af1ba-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-dr-x/native-cf7fab3f1fb5596d752af1ba-edz)
 - Redistribution: unknown
 - Original SHA-256: cf7fab3f1fb5596d752af1ba02a65dcedfb7ed7862760ca3cdc086d0745848e9
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.216625.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216625.edz)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-dr-x%3Anative-cf7fab3f1fb5596d752af1ba-edz/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.216625.html)
 - Delivery: original; EDZ; 139888 bytes
 - Delivery SHA-256: cf7fab3f1fb5596d752af1ba02a65dcedfb7ed7862760ca3cdc086d0745848e9

@@ -39,10 +39,10 @@ The supplied configuration is “35LYR457: Dimension Sheet”. Keep those frame,
 - Source configurations grouped on this page: 35LYR457: Dimension Sheet; 35LYR457 (510-520) ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Manufacturer reference: 35LYR457 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 35LYR457 (510-520); 35LYR457 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 35LYR457 (510-520); 35LYR457 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
+- Manufacturer reference: 35LYR457 (510-520); 35LYR457 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3Ac5bff7a0ad7ef17ef8c5/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3Ac5bff7a0ad7ef17ef8c5/download?source=1))
+- Manufacturer reference: 35LYR457 (510-520); 35LYR457 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3A878e03c1c64b4337f89f/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3A878e03c1c64b4337f89f/download?source=1))
 
 ## What the equipment does
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 35LYR457 (510-520)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3Ac5bff7a0ad7ef17ef8c5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyr457-dimension-sheet-04dab9747b/c5bff7a0ad7ef17ef8c5)
 - Redistribution: unknown
 - Original SHA-256: c5bff7a0ad7ef17ef8c54e3bab3a72018b85a4fa4ff9c79a9da5e1108c3caf73
@@ -130,9 +130,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:10:56Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3Ac5bff7a0ad7ef17ef8c5/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3Ac5bff7a0ad7ef17ef8c5/download?source=1)
 - Delivery: original; IGS; 9557674 bytes
 - Delivery SHA-256: c5bff7a0ad7ef17ef8c54e3bab3a72018b85a4fa4ff9c79a9da5e1108c3caf73
 
@@ -140,7 +140,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 35LYR457 (510-520)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3A75d2f550b182595cfdbf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyr457-dimension-sheet-04dab9747b/75d2f550b182595cfdbf)
 - Redistribution: unknown
 - Original SHA-256: 75d2f550b182595cfdbf0eb2f4f9444bf252e72cedc20601590a7965db18ca22
@@ -149,9 +149,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:11Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3A75d2f550b182595cfdbf/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3A75d2f550b182595cfdbf/download?source=1)
 - Delivery: original; STEP; 4781321 bytes
 - Delivery SHA-256: 75d2f550b182595cfdbf0eb2f4f9444bf252e72cedc20601590a7965db18ca22
 
@@ -159,7 +159,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LYR457 (510-520)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3A878e03c1c64b4337f89f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyr457-dimension-sheet-04dab9747b/878e03c1c64b4337f89f)
 - Redistribution: unknown
 - Original SHA-256: 878e03c1c64b4337f89ffe83b9aefa0ce15db2fb9d42adf97e8364e2ed7509f7
@@ -168,9 +168,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:02:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3A878e03c1c64b4337f89f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyr457-dimension-sheet-04dab9747b%3A878e03c1c64b4337f89f/download?source=1)
 - Delivery: original; SLDPRT; 1775616 bytes
 - Delivery SHA-256: 878e03c1c64b4337f89ffe83b9aefa0ce15db2fb9d42adf97e8364e2ed7509f7
 

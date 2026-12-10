@@ -36,9 +36,9 @@ Use the manufacturer configuration named Compact NSX - 1X 9 WIRE MOVING CONNECTO
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Compact NSX - 1X 9 WIRE MOVING CONNECTOR FOR BREAKER ([source](https://www.se.com/us/en/download/document/MCADPD0004140_3D-CAD/))
-- Source document: MCADPD0004140\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004140_2D-front.dxf&p_Doc_Ref=MCADPD0004140_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004140\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004140_3D-simplified.stp&p_Doc_Ref=MCADPD0004140_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 31 × 52.1 × 30.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004140_3D-simplified.stp&p_Doc_Ref=MCADPD0004140_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004140\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-1x-9-wire-moving-connector-for-breaker-a99a23c429%3Ase-d244169ac905e3acd81b/download?source=1))
+- Source document: MCADPD0004140\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-1x-9-wire-moving-connector-for-breaker-a99a23c429%3Ase-1e0a878c2740083cdefd/download?source=1))
+- Source-model envelope: 31 × 52.1 × 30.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-1x-9-wire-moving-connector-for-breaker-a99a23c429%3Ase-1e0a878c2740083cdefd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004140_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004140_2D-front.dxf&p_Doc_Ref=MCADPD0004140_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-1x-9-wire-moving-connector-for-breaker-a99a23c429%3Ase-d244169ac905e3acd81b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-1x-9-wire-moving-connector-for-breaker-a99a23c429/se-d244169ac905e3acd81b)
 - Redistribution: unknown
 - Original SHA-256: d3c41d61181ae3615a383f15e215822f1655d301edf19193b0ae7f47bbe5651d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004140_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004140_2D-front.dxf&p_Doc_Ref=MCADPD0004140_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-1x-9-wire-moving-connector-for-breaker-a99a23c429%3Ase-d244169ac905e3acd81b/download?source=1)
 - Delivery: original; DXF; 50073 bytes
 - Delivery SHA-256: d3c41d61181ae3615a383f15e215822f1655d301edf19193b0ae7f47bbe5651d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004140_3D-simplified.stp&p_Doc_Ref=MCADPD0004140_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-1x-9-wire-moving-connector-for-breaker-a99a23c429%3Ase-1e0a878c2740083cdefd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-1x-9-wire-moving-connector-for-breaker-a99a23c429/se-1e0a878c2740083cdefd)
 - Redistribution: unknown
 - Original SHA-256: fef72268ad8950bf8f67b907598486c52fa476458f03017d8731c0ddb29b524f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004140_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004140_3D-simplified.stp&p_Doc_Ref=MCADPD0004140_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-1x-9-wire-moving-connector-for-breaker-a99a23c429%3Ase-1e0a878c2740083cdefd/download?source=1)
 - Delivery: source-bundle; ZIP; 104670 bytes
 - Delivery SHA-256: 038b25efad98551df702e467d804e78f2435adbfd192e40af09d4f2037fe7c22
 

@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10006/QEI_LOD200_AllSizes.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qei-fans%3Agreenheck-qei-lod200-allsizes-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-qei-fans/greenheck-qei-lod200-allsizes-zip)
 - Redistribution: unknown
 - Original SHA-256: 7397ee0661d0feedbf2edfa66a7bdefddc7836087ab6e853e943252fde00f478
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimensional CAD
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10011/QEI-Inline-12-100.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qei-fans%3Agreenheck-qei-inline-12-100-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-qei-fans/greenheck-qei-inline-12-100-dwg)
 - Redistribution: unknown
 - Original SHA-256: 1acc5c21e8d9f9606b4e780bf7762e9d2d4d221a26fe246a190e9123d67c5b57
@@ -138,7 +138,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (QEI-Inline-12-100.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10011/QEI-Inline-12-100.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-qei-fans%3Agreenheck-qei-inline-12-100-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 1acc5c21e8d9f9606b4e780bf7762e9d2d4d221a26fe246a190e9123d67c5b57

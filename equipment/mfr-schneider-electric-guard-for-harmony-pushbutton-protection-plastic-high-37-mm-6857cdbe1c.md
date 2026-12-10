@@ -36,9 +36,9 @@ Use the manufacturer configuration named Guard for harmony pushbutton protection
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Guard for harmony pushbutton protection plastic high 37 mm ([source](https://www.se.com/us/en/download/document/MCADID0002870_3D-CAD/))
-- Source document: MCADID0002870\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002870_2D-front.dxf&p_Doc_Ref=MCADID0002870_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002870\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002870_3D-simplified.stp&p_Doc_Ref=MCADID0002870_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 43.7 × 37.1 × 43.6 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002870_3D-simplified.stp&p_Doc_Ref=MCADID0002870_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002870\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-guard-for-harmony-pushbutton-protection-plastic-high-37-mm-6857cdbe1c%3Ase-e7db655af33039cfd74f/download?source=1))
+- Source document: MCADID0002870\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-guard-for-harmony-pushbutton-protection-plastic-high-37-mm-6857cdbe1c%3Ase-898d940d3972011e1d86/download?source=1))
+- Source-model envelope: 43.7 × 37.1 × 43.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-guard-for-harmony-pushbutton-protection-plastic-high-37-mm-6857cdbe1c%3Ase-898d940d3972011e1d86/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002870_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002870_2D-front.dxf&p_Doc_Ref=MCADID0002870_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-guard-for-harmony-pushbutton-protection-plastic-high-37-mm-6857cdbe1c%3Ase-e7db655af33039cfd74f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-guard-for-harmony-pushbutton-protection-plastic-high-37-mm-6857cdbe1c/se-e7db655af33039cfd74f)
 - Redistribution: unknown
 - Original SHA-256: 35fa294bce2a18e148f04d9f4e1251bfe3c7643e00676f252589296e37bb331b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002870_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002870_2D-front.dxf&p_Doc_Ref=MCADID0002870_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-guard-for-harmony-pushbutton-protection-plastic-high-37-mm-6857cdbe1c%3Ase-e7db655af33039cfd74f/download?source=1)
 - Delivery: original; DXF; 53818 bytes
 - Delivery SHA-256: 35fa294bce2a18e148f04d9f4e1251bfe3c7643e00676f252589296e37bb331b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002870_3D-simplified.stp&p_Doc_Ref=MCADID0002870_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-guard-for-harmony-pushbutton-protection-plastic-high-37-mm-6857cdbe1c%3Ase-898d940d3972011e1d86/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-guard-for-harmony-pushbutton-protection-plastic-high-37-mm-6857cdbe1c/se-898d940d3972011e1d86)
 - Redistribution: unknown
 - Original SHA-256: 9a6226a50b6e44e354c42f10c87c12da75bf979114c13eedd840fae0f0fbcb76
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002870_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002870_3D-simplified.stp&p_Doc_Ref=MCADID0002870_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-guard-for-harmony-pushbutton-protection-plastic-high-37-mm-6857cdbe1c%3Ase-898d940d3972011e1d86/download?source=1)
 - Delivery: source-bundle; ZIP; 333997 bytes
 - Delivery SHA-256: a75fd72d0534d7c2dce2b099eea94d6d2efb49d9f0e5af173caeb9705b4166a0
 

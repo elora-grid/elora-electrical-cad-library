@@ -38,8 +38,8 @@ Thermal overload relay 25-65A EN
 
 - Manufacturer configuration: Thermal overload relay 25-65A EN ([source](https://www.se.com/us/en/download/document/DPER325_CAD/))
 - Manufacturer drawing identity: Thermal overload relay 25-65A ([source](https://www.se.com/us/en/download/document/DPER325_CAD/))
-- Source document: DPER325\_CAD; revision 01 ([source](https://download.se.com/files?p_Doc_Ref=DPER325_CAD&p_enDocType=CAD))
-- Source-model envelope: 54.9 × 86.4 × 115.7 mm ([source](https://download.se.com/files?p_Doc_Ref=DPER325_CAD&p_enDocType=CAD))
+- Source document: DPER325\_CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-25-65a-1913e7eb40%3Ase-cb2a28a0f3ec493b862f/download?source=1))
+- Source-model envelope: 54.9 × 86.4 × 115.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-25-65a-1913e7eb40%3Ase-cb2a28a0f3ec493b862f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/DPER325_CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=DPER325_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-25-65a-1913e7eb40%3Ase-cb2a28a0f3ec493b862f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-thermal-overload-relay-25-65a-1913e7eb40/se-cb2a28a0f3ec493b862f)
 - Redistribution: unknown
 - Original SHA-256: 72aedc4598d180ea9053f2444727df188356657d8af6597185366fe3cea8a232
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/DPER325_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=DPER325_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-25-65a-1913e7eb40%3Ase-cb2a28a0f3ec493b862f/download?source=1)
 - Delivery: source-bundle; ZIP; 283758 bytes
 - Delivery SHA-256: 16ebc3b7cf871de161db77cc8a2408b18ec95a4ba593c13fe7497505a5b0975b
 

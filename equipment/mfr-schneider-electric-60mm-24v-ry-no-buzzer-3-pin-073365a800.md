@@ -36,9 +36,9 @@ Use the manufacturer configuration named 60mm,24V,RY,No Buzzer,3 pin.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 60mm,24V,RY,No Buzzer,3 pin ([source](https://www.se.com/us/en/download/document/XV6_C5_2_LENS_3DCAD/))
-- Source document: XV6\_C5\_2\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV6_C5_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C5_2_LENS_3DCAD&p_enDocType=CAD))
-- Source document: XV6\_C5\_2\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV6_C5_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C5_2_LENS_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 60 × 194.1 × 60.3 mm ([source](https://download.se.com/files?p_File_Name=XV6_C5_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C5_2_LENS_3DCAD&p_enDocType=CAD))
+- Source document: XV6\_C5\_2\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-no-buzzer-3-pin-073365a800%3Ase-a39d890840ca7b046f8a/download?source=1))
+- Source document: XV6\_C5\_2\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-no-buzzer-3-pin-073365a800%3Ase-e2e11ed2f545f2a7903f/download?source=1))
+- Source-model envelope: 60 × 194.1 × 60.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-no-buzzer-3-pin-073365a800%3Ase-e2e11ed2f545f2a7903f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XV6_C5_2_LENS_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C5_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C5_2_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-no-buzzer-3-pin-073365a800%3Ase-a39d890840ca7b046f8a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-ry-no-buzzer-3-pin-073365a800/se-a39d890840ca7b046f8a)
 - Redistribution: unknown
 - Original SHA-256: 7e04332d557ad15753dc63ef7302d979620d1f1f3c8b05d2a62fdb5e3a078062
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV6_C5_2_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C5_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C5_2_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-no-buzzer-3-pin-073365a800%3Ase-a39d890840ca7b046f8a/download?source=1)
 - Delivery: source-bundle; ZIP; 174685 bytes
 - Delivery SHA-256: 9833f28239a2692579b81533f37867aac126d44744bb898bc8acbbcee7f06aa5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C5_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C5_2_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-no-buzzer-3-pin-073365a800%3Ase-e2e11ed2f545f2a7903f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-ry-no-buzzer-3-pin-073365a800/se-e2e11ed2f545f2a7903f)
 - Redistribution: unknown
 - Original SHA-256: 122dae62b3e89304aa86cb501c506df546d37953c04f941915518e4afae24893
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV6_C5_2_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C5_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C5_2_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-no-buzzer-3-pin-073365a800%3Ase-e2e11ed2f545f2a7903f/download?source=1)
 - Delivery: source-bundle; ZIP; 943612 bytes
 - Delivery SHA-256: f6195b37696bea0caf714e2434e08a1cb53cc7c48b3cee47f84fc4ba24081b1a
 

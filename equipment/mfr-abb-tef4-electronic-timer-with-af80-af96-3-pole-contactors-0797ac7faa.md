@@ -36,7 +36,7 @@ Dimension Drawing
 
 - Manufacturer configuration: Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505129D3501&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: TEF4 electronic timer with AF80...AF96 3-pole contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505129D3501&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505129D3501 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505129D3501&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB505129D3501 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-tef4-electronic-timer-with-af80-af96-3-pole-contactors-0797ac7faa%3Aabb-c266c4416540862198cb/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505129D3501&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-tef4-electronic-timer-with-af80-af96-3-pole-contactors-0797ac7faa%3Aabb-c266c4416540862198cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-tef4-electronic-timer-with-af80-af96-3-pole-contactors-0797ac7faa/abb-c266c4416540862198cb)
 - Redistribution: unknown
 - Original SHA-256: d11f321fa6a40bc02bb5f3f4264d1794764091d26a3aaf0df84a870b9dd0f2d3
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505129D3501&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505129D3501&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-tef4-electronic-timer-with-af80-af96-3-pole-contactors-0797ac7faa%3Aabb-c266c4416540862198cb/download?source=1)
 - Delivery: original; PDF; 195290 bytes
 - Delivery SHA-256: d11f321fa6a40bc02bb5f3f4264d1794764091d26a3aaf0df84a870b9dd0f2d3
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named Contactor, AF400, AF460.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor, AF400, AF460 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-59.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-59.PDF; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-59.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 53540919-59.PDF; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af400-af460-12a7395ba8%3Aabb-29821cf7679e5c4c9f37/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-59.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af400-af460-12a7395ba8%3Aabb-29821cf7679e5c4c9f37/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-af400-af460-12a7395ba8/abb-29821cf7679e5c4c9f37)
 - Redistribution: unknown
 - Original SHA-256: 4fd7418fa5f9ecc66687e054efb83630bc42bf3efefd107e66cabf178f5d2c58
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-59.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-59.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af400-af460-12a7395ba8%3Aabb-29821cf7679e5c4c9f37/download?source=1)
 - Delivery: original; PDF; 103154 bytes
 - Delivery SHA-256: 4fd7418fa5f9ecc66687e054efb83630bc42bf3efefd107e66cabf178f5d2c58
 

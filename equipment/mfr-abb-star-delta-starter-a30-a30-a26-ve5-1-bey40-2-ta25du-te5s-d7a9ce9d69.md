@@ -35,8 +35,8 @@ Use the manufacturer configuration named Star-Delta Starter: A30/A30/A26 + VE5-1
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Star-Delta Starter: A30/A30/A26 + VE5-1 + BEY40-2 + TA25DU + TE5S ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307953.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307953.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307953.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307953.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307953.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307953.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a30-a30-a26-ve5-1-bey40-2-ta25du-te5s-d7a9ce9d69%3Aabb-70dbb3de9145fe043835/download?source=1))
+- Source document: FPTE307953.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a30-a30-a26-ve5-1-bey40-2-ta25du-te5s-d7a9ce9d69%3Aabb-f3da346e734647490a3a/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307953.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a30-a30-a26-ve5-1-bey40-2-ta25du-te5s-d7a9ce9d69%3Aabb-70dbb3de9145fe043835/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-star-delta-starter-a30-a30-a26-ve5-1-bey40-2-ta25du-te5s-d7a9ce9d69/abb-70dbb3de9145fe043835)
 - Redistribution: unknown
 - Original SHA-256: 4cf2c7a13c089eac90b0d7216b45c44611801db36d06eb86fb49be7222fa6201
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307953.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307953.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a30-a30-a26-ve5-1-bey40-2-ta25du-te5s-d7a9ce9d69%3Aabb-70dbb3de9145fe043835/download?source=1)
 - Delivery: source-bundle; ZIP; 215197 bytes
 - Delivery SHA-256: bcc63f2c5cad8d6785c573d44f23bb2d003de5e6019e1e8f1411536a36ddeb0a
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307953.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a30-a30-a26-ve5-1-bey40-2-ta25du-te5s-d7a9ce9d69%3Aabb-f3da346e734647490a3a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-star-delta-starter-a30-a30-a26-ve5-1-bey40-2-ta25du-te5s-d7a9ce9d69/abb-f3da346e734647490a3a)
 - Redistribution: unknown
 - Original SHA-256: 2aad0be6a46b503daad192171b72979b90ceb3c315dfc2789571aa076a529d53
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307953.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307953.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a30-a30-a26-ve5-1-bey40-2-ta25du-te5s-d7a9ce9d69%3Aabb-f3da346e734647490a3a/download?source=1)
 - Delivery: original; PDF; 227434 bytes
 - Delivery SHA-256: 2aad0be6a46b503daad192171b72979b90ceb3c315dfc2789571aa076a529d53
 

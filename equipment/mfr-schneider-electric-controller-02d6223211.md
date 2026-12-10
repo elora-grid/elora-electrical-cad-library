@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=xkbe_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-02d6223211%3Anative-2225ad6ec8ac9f0d680e7557-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-controller-02d6223211/native-2225ad6ec8ac9f0d680e7557-step)
 - Redistribution: unknown
 - Original SHA-256: 2225ad6ec8ac9f0d680e755747ebd02d59f8fe1defa9bc87e5699770cb031362
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=xkbe_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-02d6223211%3Anative-2225ad6ec8ac9f0d680e7557-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=xkbe_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-02d6223211%3Anative-2225ad6ec8ac9f0d680e7557-step/download?source=1)
 - Delivery: source-bundle; ZIP; 983359 bytes
 - Delivery SHA-256: c11aec52516f17640ae1bff1bb352f5c981ba6e44b93802449ad5846ba10473f
 

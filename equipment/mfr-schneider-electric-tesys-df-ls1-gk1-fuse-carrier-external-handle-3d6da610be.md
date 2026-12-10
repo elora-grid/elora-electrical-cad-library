@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys DF, LS1/GK1 - Fuse carrier extern
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys DF, LS1/GK1 - Fuse carrier external handle ([source](https://www.se.com/us/en/download/document/MCADPD0003782_3D-CAD/))
-- Source document: MCADPD0003782\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003782_2D-front.dxf&p_Doc_Ref=MCADPD0003782_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003782\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003782_3D-simplified.stp&p_Doc_Ref=MCADPD0003782_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 70.4 × 145.4 × 216.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003782_3D-simplified.stp&p_Doc_Ref=MCADPD0003782_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003782\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-fuse-carrier-external-handle-3d6da610be%3Ase-88b4d397c06cdc9c5197/download?source=1))
+- Source document: MCADPD0003782\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-fuse-carrier-external-handle-3d6da610be%3Ase-2e7ab1fb8f99b2992fbb/download?source=1))
+- Source-model envelope: 70.4 × 145.4 × 216.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-fuse-carrier-external-handle-3d6da610be%3Ase-2e7ab1fb8f99b2992fbb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003782_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003782_2D-front.dxf&p_Doc_Ref=MCADPD0003782_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-fuse-carrier-external-handle-3d6da610be%3Ase-88b4d397c06cdc9c5197/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-df-ls1-gk1-fuse-carrier-external-handle-3d6da610be/se-88b4d397c06cdc9c5197)
 - Redistribution: unknown
 - Original SHA-256: 5da9359149fb19570a794d8acbc5b19dbb486df5702330c9d5ed26ce24282a30
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003782_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003782_2D-front.dxf&p_Doc_Ref=MCADPD0003782_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-fuse-carrier-external-handle-3d6da610be%3Ase-88b4d397c06cdc9c5197/download?source=1)
 - Delivery: original; DXF; 79507 bytes
 - Delivery SHA-256: 5da9359149fb19570a794d8acbc5b19dbb486df5702330c9d5ed26ce24282a30
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003782_3D-simplified.stp&p_Doc_Ref=MCADPD0003782_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-fuse-carrier-external-handle-3d6da610be%3Ase-2e7ab1fb8f99b2992fbb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-df-ls1-gk1-fuse-carrier-external-handle-3d6da610be/se-2e7ab1fb8f99b2992fbb)
 - Redistribution: unknown
 - Original SHA-256: 6eaf41beea17a737a9f0552447ea8b3604c18678d5eeafb8f55c065b718dbcb7
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003782_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003782_3D-simplified.stp&p_Doc_Ref=MCADPD0003782_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-df-ls1-gk1-fuse-carrier-external-handle-3d6da610be%3Ase-2e7ab1fb8f99b2992fbb/download?source=1)
 - Delivery: source-bundle; ZIP; 89211 bytes
 - Delivery SHA-256: 62cfbf4e8049bae619c633ad590a2376a0958038c0309960902cb30ad64070ec
 

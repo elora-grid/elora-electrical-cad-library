@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001773_2D-front.dxf&p_Doc_Ref=MCADID0001773_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-voltage-control-relay-380-480vac-2-c-o-f3386dd191%3Anative-79e72ef08db736b88a4803bd-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-three-phase-voltage-control-relay-380-480vac-2-c-o-f3386dd191/native-79e72ef08db736b88a4803bd-dxf)
 - Redistribution: unknown
 - Original SHA-256: 79e72ef08db736b88a4803bd9aa036c435cffc3aac068082ee4f435a30b8af04
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001773_2D-front.dxf&p_Doc_Ref=MCADID0001773_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-voltage-control-relay-380-480vac-2-c-o-f3386dd191%3Anative-79e72ef08db736b88a4803bd-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001773_2D-front.dxf&p_Doc_Ref=MCADID0001773_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-voltage-control-relay-380-480vac-2-c-o-f3386dd191%3Anative-79e72ef08db736b88a4803bd-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 6278 bytes
 - Delivery SHA-256: 1c5f48b2af6f42fe8d78e916a6fd93fc0a68842acef806036dc692648885f70b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001773_3D-CAD.stp&p_Doc_Ref=MCADID0001773_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-voltage-control-relay-380-480vac-2-c-o-f3386dd191%3Anative-a82088cd8124d0677b2be789-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-three-phase-voltage-control-relay-380-480vac-2-c-o-f3386dd191/native-a82088cd8124d0677b2be789-step)
 - Redistribution: unknown
 - Original SHA-256: a82088cd8124d0677b2be789378531bedfbbaf01afcd942d6bfea6d864956973
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001773_3D-CAD.stp&p_Doc_Ref=MCADID0001773_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-voltage-control-relay-380-480vac-2-c-o-f3386dd191%3Anative-a82088cd8124d0677b2be789-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001773_3D-CAD.stp&p_Doc_Ref=MCADID0001773_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-voltage-control-relay-380-480vac-2-c-o-f3386dd191%3Anative-a82088cd8124d0677b2be789-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1614095 bytes
 - Delivery SHA-256: 7d67d54187736a7bf00c8c9b1201b69cb593e04ec1ffccdd379b06779875305d
 

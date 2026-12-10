@@ -2,7 +2,7 @@
 
 Eaton NZM2-160-XKC — Box terminal, 3p, up to 160 A. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262240) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-262240.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-262240.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262240) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-262240.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-262240.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262240)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 262240 ([source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip))
-- Manufacturer type: NZM2-160-XKC ([source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip))
+- Manufacturer reference: 262240 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262240))
+- Manufacturer type: NZM2-160-XKC ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262240))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262240))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-mccb-terminals-mcad-3d-models-nzm2-xkc.stp to place the original solid
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262240)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-mccb-terminals-mcad-3d-models-nzm2-xkc.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262240%3Anative-f71ca0707422d323b1decb48-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-262240/native-f71ca0707422d323b1decb48-step)
 - Redistribution: unknown
 - Original SHA-256: f71ca0707422d323b1decb48b67135c1485518032ab3e7d71961b4f25f87ab09
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-mccb-terminals-mcad-3d-models-nzm2-xkc.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262240%3Anative-f71ca0707422d323b1decb48-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-mccb-terminals-mcad-3d-models-nzm2-xkc.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262240%3Anative-f71ca0707422d323b1decb48-step/download?source=1)
 - Delivery: source-bundle; ZIP; 23106 bytes
 - Delivery SHA-256: c873ba0c19f33dea48fe4c1dc67fb2bd79b35e00cb35a91b2ca9651457c2f1f8
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-mccb-terminals-mcad-drawings-nzm2-xkc.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262240%3Anative-53add16afb464163ad8b6696-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-262240/native-53add16afb464163ad8b6696-dwg)
 - Redistribution: unknown
 - Original SHA-256: 53add16afb464163ad8b669646bb886de5b84b15b8f94c049df6d8bd21293eff
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-mccb-terminals-mcad-drawings-nzm2-xkc.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262240%3Anative-53add16afb464163ad8b6696-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-mccb-terminals-mcad-drawings-nzm2-xkc.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-262240%3Anative-53add16afb464163ad8b6696-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 374538 bytes
 - Delivery SHA-256: 4ce41bccfdbb9ae8999a1a1df6ef468cd2dd58481943bad1d7122368da79438f
 

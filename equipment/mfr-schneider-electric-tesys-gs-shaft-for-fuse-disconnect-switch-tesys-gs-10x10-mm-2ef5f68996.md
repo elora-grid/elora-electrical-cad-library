@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - Shaft for fuse disconnect sw
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - Shaft for fuse disconnect switch TeSys GS, 10x10 mm ([source](https://www.se.com/us/en/download/document/MCADPD0003852_3D-CAD/))
-- Source document: MCADPD0003852\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003852_2D-front.dxf&p_Doc_Ref=MCADPD0003852_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003852\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003852_3D-simplified.stp&p_Doc_Ref=MCADPD0003852_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 77.7 × 78.3 × 11.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003852_3D-simplified.stp&p_Doc_Ref=MCADPD0003852_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003852\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-for-fuse-disconnect-switch-tesys-gs-10x10-mm-2ef5f68996%3Ase-f51b49eda832b3aaadea/download?source=1))
+- Source document: MCADPD0003852\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-for-fuse-disconnect-switch-tesys-gs-10x10-mm-2ef5f68996%3Ase-a8fd10bd5b429eabdae0/download?source=1))
+- Source-model envelope: 77.7 × 78.3 × 11.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-for-fuse-disconnect-switch-tesys-gs-10x10-mm-2ef5f68996%3Ase-a8fd10bd5b429eabdae0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003852_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003852_2D-front.dxf&p_Doc_Ref=MCADPD0003852_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-for-fuse-disconnect-switch-tesys-gs-10x10-mm-2ef5f68996%3Ase-f51b49eda832b3aaadea/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-shaft-for-fuse-disconnect-switch-tesys-gs-10x10-mm-2ef5f68996/se-f51b49eda832b3aaadea)
 - Redistribution: unknown
 - Original SHA-256: 93ec6e634678e0f795945bc599536ac2329285542f5a3a88361a8e0341d74399
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003852_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003852_2D-front.dxf&p_Doc_Ref=MCADPD0003852_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-for-fuse-disconnect-switch-tesys-gs-10x10-mm-2ef5f68996%3Ase-f51b49eda832b3aaadea/download?source=1)
 - Delivery: original; DXF; 18173 bytes
 - Delivery SHA-256: 93ec6e634678e0f795945bc599536ac2329285542f5a3a88361a8e0341d74399
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003852_3D-simplified.stp&p_Doc_Ref=MCADPD0003852_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-for-fuse-disconnect-switch-tesys-gs-10x10-mm-2ef5f68996%3Ase-a8fd10bd5b429eabdae0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-shaft-for-fuse-disconnect-switch-tesys-gs-10x10-mm-2ef5f68996/se-a8fd10bd5b429eabdae0)
 - Redistribution: unknown
 - Original SHA-256: a6291d3ba2a4047f663b1d0fd1aa5ce1c9e3221ae248e0ef7cb508ea0ca7e666
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003852_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003852_3D-simplified.stp&p_Doc_Ref=MCADPD0003852_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-shaft-for-fuse-disconnect-switch-tesys-gs-10x10-mm-2ef5f68996%3Ase-a8fd10bd5b429eabdae0/download?source=1)
 - Delivery: source-bundle; ZIP; 32060 bytes
 - Delivery SHA-256: defe189ec143fefc72ac3a38c8b36457a05ed6a67dd580581bf42384b1841e40
 

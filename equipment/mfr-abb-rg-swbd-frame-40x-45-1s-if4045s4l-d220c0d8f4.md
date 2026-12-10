@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088084D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-45-1s-if4045s4l-d220c0d8f4%3Anative-d34aa8e438e32f093de86a8d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-40x-45-1s-if4045s4l-d220c0d8f4/native-d34aa8e438e32f093de86a8d-step)
 - Redistribution: unknown
 - Original SHA-256: d34aa8e438e32f093de86a8db0d803158bf89eb6ef2b05612627c532992c0702
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088084D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-45-1s-if4045s4l-d220c0d8f4%3Anative-d34aa8e438e32f093de86a8d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088084D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-45-1s-if4045s4l-d220c0d8f4%3Anative-d34aa8e438e32f093de86a8d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 816660 bytes
 - Delivery SHA-256: 7c22bdec770c9012dc4d8eaa8ac3b50195fb2ed13b724448b44fd0127654aa30
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named WIRING NEMA SIZE 3,4 W/D.C. COIL (55-19
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING NEMA SIZE 3,4 W/D.C. COIL (55-190144S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913558D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913558D0201; revision H ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913558D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H))
+- Source document: 1SQC913558D0201; revision H ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-190144s1-dfcf6c0814%3Aabb-2de8c6424dfb15cc7bd7/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913558D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-190144s1-dfcf6c0814%3Aabb-2de8c6424dfb15cc7bd7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-190144s1-dfcf6c0814/abb-2de8c6424dfb15cc7bd7)
 - Redistribution: unknown
 - Original SHA-256: 76d1da9a743d961d2f9d375b3e53776f77c361ca39b64dd01760da34a248ad9c
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913558D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913558D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-190144s1-dfcf6c0814%3Aabb-2de8c6424dfb15cc7bd7/download?source=1)
 - Delivery: original; PDF; 902465 bytes
 - Delivery SHA-256: 76d1da9a743d961d2f9d375b3e53776f77c361ca39b64dd01760da34a248ad9c
 

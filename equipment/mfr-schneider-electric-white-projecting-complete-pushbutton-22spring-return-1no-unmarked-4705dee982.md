@@ -36,9 +36,9 @@ Use the manufacturer configuration named White projecting complete pushbutton Ø
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: White projecting complete pushbutton Ø22Spring return 1NO "unmarked" ([source](https://www.se.com/us/en/download/document/MCADID0002118_3D-CAD/))
-- Source document: MCADID0002118\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002118_2D-front.dxf&p_Doc_Ref=MCADID0002118_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002118\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002118_3D-simplified.stp&p_Doc_Ref=MCADID0002118_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 45.5 × 55.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002118_3D-simplified.stp&p_Doc_Ref=MCADID0002118_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002118\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-projecting-complete-pushbutton-22spring-return-1no-unmarked-4705dee982%3Ase-b938a3b9fa5f413a849f/download?source=1))
+- Source document: MCADID0002118\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-projecting-complete-pushbutton-22spring-return-1no-unmarked-4705dee982%3Ase-0cab301283ce913fccb7/download?source=1))
+- Source-model envelope: 29.9 × 45.5 × 55.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-projecting-complete-pushbutton-22spring-return-1no-unmarked-4705dee982%3Ase-0cab301283ce913fccb7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002118_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002118_2D-front.dxf&p_Doc_Ref=MCADID0002118_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-projecting-complete-pushbutton-22spring-return-1no-unmarked-4705dee982%3Ase-b938a3b9fa5f413a849f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-white-projecting-complete-pushbutton-22spring-return-1no-unmarked-4705dee982/se-b938a3b9fa5f413a849f)
 - Redistribution: unknown
 - Original SHA-256: 3023a0a795d8e3dc94c987f70040ef799a885d70b78967e629f6b39d65c40b76
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002118_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002118_2D-front.dxf&p_Doc_Ref=MCADID0002118_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-projecting-complete-pushbutton-22spring-return-1no-unmarked-4705dee982%3Ase-b938a3b9fa5f413a849f/download?source=1)
 - Delivery: original; DXF; 29176 bytes
 - Delivery SHA-256: 3023a0a795d8e3dc94c987f70040ef799a885d70b78967e629f6b39d65c40b76
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002118_3D-simplified.stp&p_Doc_Ref=MCADID0002118_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-projecting-complete-pushbutton-22spring-return-1no-unmarked-4705dee982%3Ase-0cab301283ce913fccb7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-white-projecting-complete-pushbutton-22spring-return-1no-unmarked-4705dee982/se-0cab301283ce913fccb7)
 - Redistribution: unknown
 - Original SHA-256: de749278a83c46ba1d1a78ad8089ae9469e066b1b7c20dad42c17ecb42f0f6d8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002118_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002118_3D-simplified.stp&p_Doc_Ref=MCADID0002118_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-white-projecting-complete-pushbutton-22spring-return-1no-unmarked-4705dee982%3Ase-0cab301283ce913fccb7/download?source=1)
 - Delivery: source-bundle; ZIP; 93070 bytes
 - Delivery SHA-256: f1ff15df910d38715016af595cff9a8e803ff1fae79c8a8f573e9ddfcf48727b
 

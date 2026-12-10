@@ -36,8 +36,8 @@ Use the manufacturer configuration named Busbar PS 3/18/16 BP.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Busbar PS 3/18/16 BP ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8875&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108467A8875; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8875&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 310.2 × 15.5 × 46 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8875&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108467A8875; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-busbar-ps-3-18-16-bp-b3aa350058%3Aabb-ca0ee8d91c579e462b2a/download?source=1))
+- Source-model envelope: 310.2 × 15.5 × 46 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-busbar-ps-3-18-16-bp-b3aa350058%3Aabb-ca0ee8d91c579e462b2a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8875&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8875&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-busbar-ps-3-18-16-bp-b3aa350058%3Aabb-ca0ee8d91c579e462b2a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-busbar-ps-3-18-16-bp-b3aa350058/abb-ca0ee8d91c579e462b2a)
 - Redistribution: unknown
 - Original SHA-256: 18e5efd3bdad20b3de7a00e4527aaa8f7b5bb04ba1346ce3c9a44398f1c1fb3d
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8875&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8875&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-busbar-ps-3-18-16-bp-b3aa350058%3Aabb-ca0ee8d91c579e462b2a/download?source=1)
 - Delivery: source-bundle; ZIP; 249510 bytes
 - Delivery SHA-256: 443c921435d22734e96cfc8effb61138ecd5e204dc28239f1cb5979bba8354ae
 

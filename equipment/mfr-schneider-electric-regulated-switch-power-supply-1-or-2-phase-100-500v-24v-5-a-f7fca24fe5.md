@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://download.se.com/files?p_File_Name=PHASEO_RPS1-2P_2D-front.DXF&p_Doc_Ref=PHASEO_RPS1-2P_3D-simpl&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-regulated-switch-power-supply-1-or-2-phase-100-500v-24v-5-a-f7fca24fe5%3Anative-e7fe5ba1129a5ec2ecd704a8-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-regulated-switch-power-supply-1-or-2-phase-100-500v-24v-5-a-f7fca24fe5/native-e7fe5ba1129a5ec2ecd704a8-dwg)
 - Redistribution: unknown
 - Original SHA-256: e7fe5ba1129a5ec2ecd704a8c374518d6c96755f01a4a79271a1859a9558fd79
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=PHASEO_RPS1-2P_2D-front.DXF&p_Doc_Ref=PHASEO_RPS1-2P_3D-simpl&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-regulated-switch-power-supply-1-or-2-phase-100-500v-24v-5-a-f7fca24fe5%3Anative-e7fe5ba1129a5ec2ecd704a8-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PHASEO_RPS1-2P_2D-front.DXF&p_Doc_Ref=PHASEO_RPS1-2P_3D-simpl&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-regulated-switch-power-supply-1-or-2-phase-100-500v-24v-5-a-f7fca24fe5%3Anative-e7fe5ba1129a5ec2ecd704a8-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 83189 bytes
 - Delivery SHA-256: c9630f6703c70d5b1f0fe767df21266c1f95e28da5ec37cc63a9dcbd6663d78d
 

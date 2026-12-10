@@ -41,8 +41,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Manufacturer configuration: 4P CONTACTOR 125A AC-1 24VDC COIL cad EN ([source](https://www.se.com/us/en/download/document/LP1D80004BD_CAD/))
 - Manufacturer drawing identity: 4P CONTACTOR 125A AC-1 24VDC COIL ([source](https://www.se.com/us/en/download/document/LP1D80004BD_CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/LP1D80004BD_CAD/))
-- Source document: LP1D80004BD\_CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=LP1D80004BD_CAD&p_enDocType=CAD))
-- Source-model envelope: 95.6 × 127.3 × 178.2 mm ([source](https://download.se.com/files?p_Doc_Ref=LP1D80004BD_CAD&p_enDocType=CAD))
+- Source document: LP1D80004BD\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-contactor-125a-ac-1-24vdc-coil-1442156d76%3Ase-d61dd458271b28b77239/download?source=1))
+- Source-model envelope: 95.6 × 127.3 × 178.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-contactor-125a-ac-1-24vdc-coil-1442156d76%3Ase-d61dd458271b28b77239/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LP1D80004BD_CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=LP1D80004BD_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-contactor-125a-ac-1-24vdc-coil-1442156d76%3Ase-d61dd458271b28b77239/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-4p-contactor-125a-ac-1-24vdc-coil-1442156d76/se-d61dd458271b28b77239)
 - Redistribution: unknown
 - Original SHA-256: f0370e0d1ddded0a38d950ec1ad6cde046952cd7eeb8043b32f9495e5cbccafe
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LP1D80004BD_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LP1D80004BD_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-contactor-125a-ac-1-24vdc-coil-1442156d76%3Ase-d61dd458271b28b77239/download?source=1)
 - Delivery: source-bundle; ZIP; 529985 bytes
 - Delivery SHA-256: b93d675550c45ae9fe6014a1395a2fe29b8fa5c279965345b002208cfdc84e38
 

@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-04ADS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-04ADS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-04DA.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-04DA.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -185,7 +185,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-06DAS-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-06DAS-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -207,7 +207,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-06DAS-2.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-06DAS-2.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -229,7 +229,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08AD.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08AD.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -251,7 +251,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08DA-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08DA-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -273,7 +273,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08DA-2.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08DA-2.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -295,7 +295,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08NAS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08NAS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -317,7 +317,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08ND3S.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08ND3S.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -339,7 +339,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08RTD.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08RTD.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -361,7 +361,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08TAS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08TAS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -383,7 +383,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08TD1S.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08TD1S.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -405,7 +405,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08TD2S.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08TD2S.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -427,7 +427,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08THM.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08THM.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -449,7 +449,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08TRS-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08TRS-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -471,7 +471,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-08TRS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-08TRS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -493,7 +493,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-16AD-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-16AD-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -515,7 +515,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-16AD-2.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-16AD-2.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -537,7 +537,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-16DA-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-16DA-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -559,7 +559,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-16DA-2.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-16DA-2.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -581,7 +581,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-16NA.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-16NA.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -603,7 +603,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-16ND3.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-16ND3.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -625,7 +625,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-16SIM.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-16SIM.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -647,7 +647,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-16TA.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-16TA.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -669,7 +669,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-16TD1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-16TD1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -691,7 +691,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-16TD2.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-16TD2.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -713,7 +713,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-16TR.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-16TR.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -735,7 +735,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-8AD4DA-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-8AD4DA-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -757,7 +757,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P3-8AD4DA-2.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p3000pac.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p3-04ads-8e084cc72e91%3Acad-p3-04ads-dwg-6ea7673a5de23e/download?source=1)
 - Archive member: PLC Families/P3000/P3-8AD4DA-2.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -34,7 +34,7 @@ Use the manufacturer configuration named Reversing Starter, BEM 185 / BES 185.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Reversing Starter, BEM 185 / BES 185 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-28.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-28.PDF; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-28.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 53540919-28.PDF; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem-185-bes-185-f7b28851bb%3Aabb-948514552cf48f57eb58/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-28.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem-185-bes-185-f7b28851bb%3Aabb-948514552cf48f57eb58/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-reversing-starter-bem-185-bes-185-f7b28851bb/abb-948514552cf48f57eb58)
 - Redistribution: unknown
 - Original SHA-256: 2836c4a42a1e70626fa0de0c796b3a1ffc90b5d4adf35cd2158c5fddd6ae8a64
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-28.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-28.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem-185-bes-185-f7b28851bb%3Aabb-948514552cf48f57eb58/download?source=1)
 - Delivery: original; PDF; 104962 bytes
 - Delivery SHA-256: 2836c4a42a1e70626fa0de0c796b3a1ffc90b5d4adf35cd2158c5fddd6ae8a64
 

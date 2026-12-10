@@ -38,8 +38,8 @@ Use the manufacturer configuration named Sim D2 F terminal 3P TOP.
 
 - Manufacturer drawing identity: Sim D2 F terminal 3P TOP ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001255A1001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001255A1001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2TFH001255A1001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001255A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 67 × 36.5 × 15 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001255A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2TFH001255A1001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sim-d2-f-terminal-3p-top-4952bce35e%3Aabb-748865df3e8d4f0fa204/download?source=1))
+- Source-model envelope: 67 × 36.5 × 15 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sim-d2-f-terminal-3p-top-4952bce35e%3Aabb-748865df3e8d4f0fa204/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001255A1001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001255A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sim-d2-f-terminal-3p-top-4952bce35e%3Aabb-748865df3e8d4f0fa204/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-sim-d2-f-terminal-3p-top-4952bce35e/abb-748865df3e8d4f0fa204)
 - Redistribution: unknown
 - Original SHA-256: a7b1aeb90662deb7cac6fd05fbdb5734726b53e21762890f0a4e0ee58a11faa4
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001255A1001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001255A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sim-d2-f-terminal-3p-top-4952bce35e%3Aabb-748865df3e8d4f0fa204/download?source=1)
 - Delivery: source-bundle; ZIP; 188769 bytes
 - Delivery SHA-256: a68e9ae0fdb6853111dd74581e8f04556c785d26366e55fd57c554be64526ecb
 

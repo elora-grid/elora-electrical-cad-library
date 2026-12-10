@@ -38,9 +38,9 @@ Use the manufacturer configuration named Electronic VAR control - 300 A 380..480
 
 - Manufacturer drawing identity: Electronic VAR control - 300 A 380..480 V AC - IP00 enclosure ([source](https://www.se.com/us/en/download/document/EVCP300D5IP00_3D-CAD/))
 - Named ingress-protection rating: IP00 ([source](https://www.se.com/us/en/download/document/EVCP300D5IP00_3D-CAD/))
-- Source document: EVCP300D5IP00\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EVCP300D5IP00_2D-front.dxf&p_Doc_Ref=EVCP300D5IP00_3D-CAD&p_enDocType=CAD))
-- Source document: EVCP300D5IP00\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EVCP300D5IP00_3D-simplified.stp&p_Doc_Ref=EVCP300D5IP00_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 581.2 × 1560.8 × 460.4 mm ([source](https://download.se.com/files?p_File_Name=EVCP300D5IP00_3D-simplified.stp&p_Doc_Ref=EVCP300D5IP00_3D-CAD&p_enDocType=CAD))
+- Source document: EVCP300D5IP00\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electronic-var-control-300-a-380-480-v-ac-ip00-enclosure-2173733c00%3Ase-3dcd8bd983cddbc45e9e/download?source=1))
+- Source document: EVCP300D5IP00\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electronic-var-control-300-a-380-480-v-ac-ip00-enclosure-2173733c00%3Ase-6f0eef1182772c3700e7/download?source=1))
+- Source-model envelope: 581.2 × 1560.8 × 460.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electronic-var-control-300-a-380-480-v-ac-ip00-enclosure-2173733c00%3Ase-6f0eef1182772c3700e7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EVCP300D5IP00_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EVCP300D5IP00_2D-front.dxf&p_Doc_Ref=EVCP300D5IP00_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electronic-var-control-300-a-380-480-v-ac-ip00-enclosure-2173733c00%3Ase-3dcd8bd983cddbc45e9e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electronic-var-control-300-a-380-480-v-ac-ip00-enclosure-2173733c00/se-3dcd8bd983cddbc45e9e)
 - Redistribution: unknown
 - Original SHA-256: f18c31428a083edafb304fc70cd96a7a25c10900adc3993fa451bdafe0d9111e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EVCP300D5IP00_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EVCP300D5IP00_2D-front.dxf&p_Doc_Ref=EVCP300D5IP00_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electronic-var-control-300-a-380-480-v-ac-ip00-enclosure-2173733c00%3Ase-3dcd8bd983cddbc45e9e/download?source=1)
 - Delivery: source-bundle; ZIP; 14082 bytes
 - Delivery SHA-256: 9277314c35345820ec2074a1b9f30c9e36bebd147d5e45ddc1bfe6ed6e897885
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EVCP300D5IP00_3D-simplified.stp&p_Doc_Ref=EVCP300D5IP00_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electronic-var-control-300-a-380-480-v-ac-ip00-enclosure-2173733c00%3Ase-6f0eef1182772c3700e7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electronic-var-control-300-a-380-480-v-ac-ip00-enclosure-2173733c00/se-6f0eef1182772c3700e7)
 - Redistribution: unknown
 - Original SHA-256: 419f8165919a17055905e830be79e16d9df20a811e5d08a3da083ccc3d08ed4e
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EVCP300D5IP00_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EVCP300D5IP00_3D-simplified.stp&p_Doc_Ref=EVCP300D5IP00_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electronic-var-control-300-a-380-480-v-ac-ip00-enclosure-2173733c00%3Ase-6f0eef1182772c3700e7/download?source=1)
 - Delivery: source-bundle; ZIP; 238415 bytes
 - Delivery SHA-256: 4e57ea60693cbb4e4150351725f16fbe1152926b4b45ea38001fa3b1e3f189b7
 

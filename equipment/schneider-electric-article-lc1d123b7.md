@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Archive_Name=LC1D123B7_CAD.zip&p_Doc_Ref=LC1D123B7_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d123b7%3Anative-f31fcdd7282389bca6c7185e-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d123b7/native-f31fcdd7282389bca6c7185e-zip)
 - Redistribution: unknown
 - Original SHA-256: f31fcdd7282389bca6c7185e4d93eb0f05c26baa2df804ea92055916c6f4ea46
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/il/en/product/LC1D123B7/tesys-d-contactor-3p3-no-ac3-440-v-12-a-24-v-ac-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Archive_Name=LC1D123B7_CAD.zip&p_Doc_Ref=LC1D123B7_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d123b7%3Anative-f31fcdd7282389bca6c7185e-zip/download?source=1)
 - [Rights evidence](https://www.se.com/il/en/product/LC1D123B7/tesys-d-contactor-3p3-no-ac3-440-v-12-a-24-v-ac-coil/)
 - Delivery: original; ZIP; 382572 bytes
 - Delivery SHA-256: f31fcdd7282389bca6c7185e4d93eb0f05c26baa2df804ea92055916c6f4ea46
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D123B7_2DSalesDrawing&p_File_Name=LC1D123B7_2D+Sales+Drawing.pdf&p_enDocType=Technical+Drawing)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d123b7%3Anative-906dabde89f1131816939b14-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d123b7/native-906dabde89f1131816939b14-pdf)
 - Redistribution: unknown
 - Original SHA-256: 906dabde89f1131816939b14403e5345969e8078e6382127454ef5f883ee8ab6
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/il/en/product/LC1D123B7/tesys-d-contactor-3p3-no-ac3-440-v-12-a-24-v-ac-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D123B7_2DSalesDrawing&p_File_Name=LC1D123B7_2D+Sales+Drawing.pdf&p_enDocType=Technical+Drawing)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d123b7%3Anative-906dabde89f1131816939b14-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/il/en/product/LC1D123B7/tesys-d-contactor-3p3-no-ac3-440-v-12-a-24-v-ac-coil/)
 - Delivery: original; PDF; 72513 bytes
 - Delivery SHA-256: 906dabde89f1131816939b14403e5345969e8078e6382127454ef5f883ee8ab6

@@ -2,7 +2,7 @@
 
 Eaton P3-100/Z/N — On-Off switch, P3, 100 A, rear mounting, 3 pole + N, with black thumb grip and front plate. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-038878) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-038878.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-038878.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-038878) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-038878.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-038878.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-038878)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 038878 ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
-- Manufacturer type: P3-100/Z/N ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
+- Manufacturer reference: 038878 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-038878))
+- Manufacturer type: P3-100/Z/N ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-038878))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-038878))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-erd-mcad-3d-models-p3-z-n.stp to place the original solid geometry in 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-038878)
 
 ## Choosing a file
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p3-z-n.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-038878%3Anative-6872e26ba8a3529899c813dd-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-038878/native-6872e26ba8a3529899c813dd-step)
 - Redistribution: unknown
 - Original SHA-256: 6872e26ba8a3529899c813ddb8aeb6b1220d25d8c71722beaa793747712ec102
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p3-z-n.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-038878%3Anative-6872e26ba8a3529899c813dd-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p3-z-n.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-038878%3Anative-6872e26ba8a3529899c813dd-step/download?source=1)
 - Delivery: source-bundle; ZIP; 168831 bytes
 - Delivery SHA-256: 0a1b7d740b3780f6d5ceb7c0b7a50ea74e79cf886de841a81703ca7b5d897aa8
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p1-z-n.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-038878%3Anative-36b6d1ee945fb7e9527aa5ac-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-038878/native-36b6d1ee945fb7e9527aa5ac-dwg)
 - Redistribution: unknown
 - Original SHA-256: 36b6d1ee945fb7e9527aa5ac9d4b7125bb31bdfd2fb373d1f08080632afa071e
@@ -124,9 +124,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p1-z-n.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-038878%3Anative-36b6d1ee945fb7e9527aa5ac-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p1-z-n.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-038878%3Anative-36b6d1ee945fb7e9527aa5ac-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 458284 bytes
 - Delivery SHA-256: 9f4439a440546b3dee1753d32642bb68f01529b9c79942d9dbbe7eebae770d6f
 
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p3-z-n.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-038878%3Anative-c888fc2bb309fb85ea72fc6c-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-038878/native-c888fc2bb309fb85ea72fc6c-dwg)
 - Redistribution: unknown
 - Original SHA-256: c888fc2bb309fb85ea72fc6ce3d121f3b8468d5f31503811f27be4636321436a
@@ -143,9 +143,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p3-z-n.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-038878%3Anative-c888fc2bb309fb85ea72fc6c-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p3-z-n.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-038878%3Anative-c888fc2bb309fb85ea72fc6c-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 433756 bytes
 - Delivery SHA-256: d750d06ef3d62373dbf77d95a7efed721a453f1cb716d83b4105a7ff4c8a7cba
 

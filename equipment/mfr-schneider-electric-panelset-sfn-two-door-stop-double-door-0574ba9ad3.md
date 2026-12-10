@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN Two door stop double door.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN Two door stop double door ([source](https://www.se.com/us/en/download/document/NSYTDSSFN2D_3D-CAD/))
-- Source document: NSYTDSSFN2D\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYTDSSFN2D_2D-front.dxf&p_Doc_Ref=NSYTDSSFN2D_3D-CAD&p_enDocType=CAD))
-- Source document: NSYTDSSFN2D\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYTDSSFN2D_3D-simplified.stp&p_Doc_Ref=NSYTDSSFN2D_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 88.5 × 159.6 × 40 mm ([source](https://download.se.com/files?p_File_Name=NSYTDSSFN2D_3D-simplified.stp&p_Doc_Ref=NSYTDSSFN2D_3D-CAD&p_enDocType=CAD))
+- Source document: NSYTDSSFN2D\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-two-door-stop-double-door-0574ba9ad3%3Ase-647d7163b5656777a1f8/download?source=1))
+- Source document: NSYTDSSFN2D\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-two-door-stop-double-door-0574ba9ad3%3Ase-e793dba455b09a22ee45/download?source=1))
+- Source-model envelope: 88.5 × 159.6 × 40 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-two-door-stop-double-door-0574ba9ad3%3Ase-e793dba455b09a22ee45/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYTDSSFN2D_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYTDSSFN2D_2D-front.dxf&p_Doc_Ref=NSYTDSSFN2D_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-two-door-stop-double-door-0574ba9ad3%3Ase-647d7163b5656777a1f8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-two-door-stop-double-door-0574ba9ad3/se-647d7163b5656777a1f8)
 - Redistribution: unknown
 - Original SHA-256: 2a383300645363bd5e3ca8b46b1647cea9cee248b47c58ca978741ddddd69eac
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYTDSSFN2D_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYTDSSFN2D_2D-front.dxf&p_Doc_Ref=NSYTDSSFN2D_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-two-door-stop-double-door-0574ba9ad3%3Ase-647d7163b5656777a1f8/download?source=1)
 - Delivery: original; DXF; 31331 bytes
 - Delivery SHA-256: 2a383300645363bd5e3ca8b46b1647cea9cee248b47c58ca978741ddddd69eac
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYTDSSFN2D_3D-simplified.stp&p_Doc_Ref=NSYTDSSFN2D_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-two-door-stop-double-door-0574ba9ad3%3Ase-e793dba455b09a22ee45/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-two-door-stop-double-door-0574ba9ad3/se-e793dba455b09a22ee45)
 - Redistribution: unknown
 - Original SHA-256: 226c816617d604b5396771c84ada12dd96538a33de13f2a269324849bf7f25a9
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYTDSSFN2D_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYTDSSFN2D_3D-simplified.stp&p_Doc_Ref=NSYTDSSFN2D_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-two-door-stop-double-door-0574ba9ad3%3Ase-e793dba455b09a22ee45/download?source=1)
 - Delivery: source-bundle; ZIP; 58741 bytes
 - Delivery SHA-256: 713a7926d7dba1ebfc4216f611d1b917cbd261e3642bf5dee6f9761786b73ef5
 

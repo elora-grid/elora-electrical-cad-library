@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN106250P_2D-front.dxf&p_Doc_Ref=NSYCRN106250P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn106250p-crn-1000x600x250-one-pl-door-w-ch-258f8af6a1%3Anative-c6d53dea7fc128b8715fa0ab-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-nsycrn106250p-crn-1000x600x250-one-pl-door-w-ch-258f8af6a1/native-c6d53dea7fc128b8715fa0ab-dxf)
 - Redistribution: unknown
 - Original SHA-256: c6d53dea7fc128b8715fa0abf3f3c77a03688ab092ecbe93467f3979693f70ed
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYCRN106250P_2D-front.dxf&p_Doc_Ref=NSYCRN106250P_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn106250p-crn-1000x600x250-one-pl-door-w-ch-258f8af6a1%3Anative-c6d53dea7fc128b8715fa0ab-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN106250P_2D-front.dxf&p_Doc_Ref=NSYCRN106250P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn106250p-crn-1000x600x250-one-pl-door-w-ch-258f8af6a1%3Anative-c6d53dea7fc128b8715fa0ab-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 6643 bytes
 - Delivery SHA-256: 5afbba35dd19bb7a6fdaedb9e3be688d5641bbda7c7197dd6d965f1e2f55fadb
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN106250P_3D-Simplified.stp&p_Doc_Ref=NSYCRN106250P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn106250p-crn-1000x600x250-one-pl-door-w-ch-258f8af6a1%3Anative-aa32b4e40d5fe1686e66cfc9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-nsycrn106250p-crn-1000x600x250-one-pl-door-w-ch-258f8af6a1/native-aa32b4e40d5fe1686e66cfc9-step)
 - Redistribution: unknown
 - Original SHA-256: aa32b4e40d5fe1686e66cfc9d2739a74c1025acf8c2a8221caff32ecc617eac9
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYCRN106250P_3D-Simplified.stp&p_Doc_Ref=NSYCRN106250P_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn106250p-crn-1000x600x250-one-pl-door-w-ch-258f8af6a1%3Anative-aa32b4e40d5fe1686e66cfc9-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN106250P_3D-Simplified.stp&p_Doc_Ref=NSYCRN106250P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn106250p-crn-1000x600x250-one-pl-door-w-ch-258f8af6a1%3Anative-aa32b4e40d5fe1686e66cfc9-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1115599 bytes
 - Delivery SHA-256: 81e5248c4c4057aff1be6c50735cd5b5a3230f0aafdfbebde1d07b24ca8ca604
 

@@ -37,7 +37,7 @@ Use the manufacturer configuration named ZS73SR1O1SVD Belt Alignment Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ZS73SR1O1SVD Belt Alignment Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 106 × 205 × 140 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ZS73SR1O1SVD-Belt-Alignment-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 106 × 205 × 140 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-zs73sr1o1svd-belt-alignment-switch-a9884a6ac3%3Anhp-186095/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ZS73SR1O1SVD-Belt-Alignment-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-zs73sr1o1svd-belt-alignment-switch-a9884a6ac3%3Anhp-186095/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-zs73sr1o1svd-belt-alignment-switch-a9884a6ac3/nhp-186095)
 - Redistribution: unknown
 - Original SHA-256: 5865a9c2ff8dcb652fb96aaecaf431caf968e6182b565a47d72d4b01daff349f
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:52:58.869027+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ZS73SR1O1SVD-Belt-Alignment-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-zs73sr1o1svd-belt-alignment-switch-a9884a6ac3%3Anhp-186095/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ZS73SR1O1SVD-Belt-Alignment-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-zs73sr1o1svd-belt-alignment-switch-a9884a6ac3%3Anhp-186095/download?source=1)
 - Delivery: original; ZIP; 423812 bytes
 - Delivery SHA-256: 5865a9c2ff8dcb652fb96aaecaf431caf968e6182b565a47d72d4b01daff349f
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named UK600 - UK600 cabinet.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: UK600 - UK600 cabinet ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000002D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CPC000002D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000002D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CPC000002D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uk600-uk600-cabinet-d3c8b2e20a%3Aabb-e73461bdd5e4621875c6/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000002D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uk600-uk600-cabinet-d3c8b2e20a%3Aabb-e73461bdd5e4621875c6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uk600-uk600-cabinet-d3c8b2e20a/abb-e73461bdd5e4621875c6)
 - Redistribution: unknown
 - Original SHA-256: 9841072c07db17c1ad6284c7471d7dceffac09f64cbf369d80d3f514986ab03a
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000002D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000002D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uk600-uk600-cabinet-d3c8b2e20a%3Aabb-e73461bdd5e4621875c6/download?source=1)
 - Delivery: source-bundle; ZIP; 129823 bytes
 - Delivery SHA-256: 6cb3705ae074984837eb6467c7ec3cd34ddbde74449bf6423eca7e5c46fa03e7
 

@@ -35,8 +35,8 @@ Use the manufacturer configuration named Mini Contactor Accessories CA6.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mini Contactor Accessories CA6 ([source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200404F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: GJL1200404F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200404F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: GJL1200443F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200443F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: GJL1200404F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-accessories-ca6-8ab336673e%3Aabb-df2775dea8151d50fa47/download?source=1))
+- Source document: GJL1200443F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-accessories-ca6-8ab336673e%3Aabb-fb0bb01ac5c92c344e55/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200404F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-accessories-ca6-8ab336673e%3Aabb-df2775dea8151d50fa47/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mini-contactor-accessories-ca6-8ab336673e/abb-df2775dea8151d50fa47)
 - Redistribution: unknown
 - Original SHA-256: 9a8d7bf4571569bad0f7b0f71f78b0f49d4811f98206933790601331797617a9
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200404F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200404F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-accessories-ca6-8ab336673e%3Aabb-df2775dea8151d50fa47/download?source=1)
 - Delivery: source-bundle; ZIP; 14306 bytes
 - Delivery SHA-256: c835756ccf3b61c516db0c081d667b5e820164cf230b78df18a8635971cd4b59
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200443F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-accessories-ca6-8ab336673e%3Aabb-fb0bb01ac5c92c344e55/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mini-contactor-accessories-ca6-8ab336673e/abb-fb0bb01ac5c92c344e55)
 - Redistribution: unknown
 - Original SHA-256: 69a35c2661fe622117d8139dd40d9800a703615254a9936120498c95f858f188
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200443F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200443F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-contactor-accessories-ca6-8ab336673e%3Aabb-fb0bb01ac5c92c344e55/download?source=1)
 - Delivery: original; PDF; 63003 bytes
 - Delivery SHA-256: 69a35c2661fe622117d8139dd40d9800a703615254a9936120498c95f858f188
 

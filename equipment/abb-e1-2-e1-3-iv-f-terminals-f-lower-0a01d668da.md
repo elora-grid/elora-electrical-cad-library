@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “E1.2/E1.3 IV F TER
 - Manufacturer reference: 1SDH001252R0052 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0052\_1PA\_001\_00\_E1.2\_IV\_F\_TERMINALS\_F\_LOWER.stp: 268.5 × 57.8 × 45 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001336R0052 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001336R0052\_1PA\_001\_00\_E1.2\_IV\_F\_TERMINALS\_F\_LOWER\_UL.stp: 268.5 × 57.8 × 45 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001336R0052 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-f-terminals-f-lower-0a01d668da%3A62e95e5185d785220fb4/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-f-terminals-f-lower-0a01d668da%3A62e95e5185d785220fb4/download?source=1))
+- Model envelope: 1SDH001336R0052\_1PA\_001\_00\_E1.2\_IV\_F\_TERMINALS\_F\_LOWER\_UL.stp: 268.5 × 57.8 × 45 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-f-terminals-f-lower-0a01d668da%3A62e95e5185d785220fb4/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001336R0052
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-f-terminals-f-lower-0a01d668da%3A62e95e5185d785220fb4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e1-2-e1-3-iv-f-terminals-f-lower-0a01d668da/62e95e5185d785220fb4)
 - Redistribution: unknown
 - Original SHA-256: 62e95e5185d785220fb4dc05b0591e3bbb45c5dbd8eb5527eed2a9e4cc6a6153
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:52:42.973889Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-f-terminals-f-lower-0a01d668da%3A62e95e5185d785220fb4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-f-terminals-f-lower-0a01d668da%3A62e95e5185d785220fb4/download?source=1)
 - Delivery: original; STEP; 557158 bytes
 - Delivery SHA-256: 62e95e5185d785220fb4dc05b0591e3bbb45c5dbd8eb5527eed2a9e4cc6a6153
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0052\_1PA\_001\_00\_E1.2\_IV\_F\_TERMINALS\_F\_LOWER\_UL.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-f-terminals-f-lower-0a01d668da%3A62e95e5185d785220fb4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 62e95e5185d785220fb4dc05b0591e3bbb45c5dbd8eb5527eed2a9e4cc6a6153
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:52:42.973889Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-f-terminals-f-lower-0a01d668da%3A62e95e5185d785220fb4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0052&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-f-terminals-f-lower-0a01d668da%3A62e95e5185d785220fb4/download?source=1)
 - Delivery: converted; DXF; 108721 bytes
 - Delivery SHA-256: e00a0e342988b8b24e11ef991adf62c2e94a31fb5df6d770a612e2707a54619b
 

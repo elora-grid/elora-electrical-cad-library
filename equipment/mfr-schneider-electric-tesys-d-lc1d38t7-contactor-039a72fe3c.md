@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys D - LC1D38T7 CONTACTOR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - LC1D38T7 CONTACTOR ([source](https://www.se.com/us/en/download/document/LC1D38T7_3D-CAD/))
-- Source document: LC1D38T7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1D38T7_2D-front.dxf&p_Doc_Ref=LC1D38T7_3D-CAD&p_enDocType=CAD))
-- Source document: LC1D38T7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1D38T7_3D-simplified.stp&p_Doc_Ref=LC1D38T7_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 84.8 × 91.7 mm ([source](https://download.se.com/files?p_File_Name=LC1D38T7_3D-simplified.stp&p_Doc_Ref=LC1D38T7_3D-CAD&p_enDocType=CAD))
+- Source document: LC1D38T7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc1d38t7-contactor-039a72fe3c%3Ase-e14040ac4e434de4acfb/download?source=1))
+- Source document: LC1D38T7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc1d38t7-contactor-039a72fe3c%3Ase-d1f2f6f940bc91f061fa/download?source=1))
+- Source-model envelope: 44.8 × 84.8 × 91.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc1d38t7-contactor-039a72fe3c%3Ase-d1f2f6f940bc91f061fa/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D38T7_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D38T7_2D-front.dxf&p_Doc_Ref=LC1D38T7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc1d38t7-contactor-039a72fe3c%3Ase-e14040ac4e434de4acfb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-lc1d38t7-contactor-039a72fe3c/se-e14040ac4e434de4acfb)
 - Redistribution: unknown
 - Original SHA-256: fcc6990d02a6c139d2525b0f898b1983e978c2295da9dcef024623d8dbfbbf7c
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D38T7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D38T7_2D-front.dxf&p_Doc_Ref=LC1D38T7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc1d38t7-contactor-039a72fe3c%3Ase-e14040ac4e434de4acfb/download?source=1)
 - Delivery: original; DXF; 45010 bytes
 - Delivery SHA-256: fcc6990d02a6c139d2525b0f898b1983e978c2295da9dcef024623d8dbfbbf7c
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D38T7_3D-simplified.stp&p_Doc_Ref=LC1D38T7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc1d38t7-contactor-039a72fe3c%3Ase-d1f2f6f940bc91f061fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-lc1d38t7-contactor-039a72fe3c/se-d1f2f6f940bc91f061fa)
 - Redistribution: unknown
 - Original SHA-256: cd9d3773cc43b627963130f52c210349fd710eb9eb22095bc528eacb2b24fc1e
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D38T7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D38T7_3D-simplified.stp&p_Doc_Ref=LC1D38T7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc1d38t7-contactor-039a72fe3c%3Ase-d1f2f6f940bc91f061fa/download?source=1)
 - Delivery: source-bundle; ZIP; 148356 bytes
 - Delivery SHA-256: ef3ffe646ee2f0a1b1a6978f6b7b4e90d44b9a35f95677c3806875ff74c0b69d
 

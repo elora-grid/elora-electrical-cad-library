@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://media.distributordatasolutions.com/schneider2/2020q3/documents/7fce36625d06fe350107e806be6fa37ba261fe01.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d096b7%3Anative-87e1d6ff10aa3bb86170fe6f-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d096b7/native-87e1d6ff10aa3bb86170fe6f-pdf)
 - Redistribution: unknown
 - Original SHA-256: 87e1d6ff10aa3bb86170fe6f919c74dad4874a3698a0b3ca26220ee7410912bf
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LC1D096B7/iec-contactor-tesys-deca-nonreversing-9a-5hp-at-480vac-3-phase-3-pole-3-no-24vac-50-60hz-coil-open-style/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider2/2020q3/documents/7fce36625d06fe350107e806be6fa37ba261fe01.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d096b7%3Anative-87e1d6ff10aa3bb86170fe6f-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LC1D096B7/iec-contactor-tesys-deca-nonreversing-9a-5hp-at-480vac-3-phase-3-pole-3-no-24vac-50-60hz-coil-open-style/)
 - Delivery: original; PDF; 27564 bytes
 - Delivery SHA-256: 87e1d6ff10aa3bb86170fe6f919c74dad4874a3698a0b3ca26220ee7410912bf

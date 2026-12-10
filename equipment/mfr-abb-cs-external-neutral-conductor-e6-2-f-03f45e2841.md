@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0305&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: CS EXTERNAL NEUTRAL CONDUCTOR E6.2/f ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0305&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0305; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0305&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 214.7 × 162 × 123.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0305&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0305; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cs-external-neutral-conductor-e6-2-f-03f45e2841%3Aabb-78d8b98353388f04f258/download?source=1))
+- Source-model envelope: 214.7 × 162 × 123.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cs-external-neutral-conductor-e6-2-f-03f45e2841%3Aabb-78d8b98353388f04f258/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0305&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0305&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cs-external-neutral-conductor-e6-2-f-03f45e2841%3Aabb-78d8b98353388f04f258/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cs-external-neutral-conductor-e6-2-f-03f45e2841/abb-78d8b98353388f04f258)
 - Redistribution: unknown
 - Original SHA-256: 4debf07f3fc2f169eb67908a5cce27c7112315b2ef188389121b17a4f519a069
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0305&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0305&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cs-external-neutral-conductor-e6-2-f-03f45e2841%3Aabb-78d8b98353388f04f258/download?source=1)
 - Delivery: source-bundle; ZIP; 675965 bytes
 - Delivery SHA-256: 9c6e948b8e2289758d3dbcf3cf634eb02a45b708dd1eabba461ea1cdfeaf36a1
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0305.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0305&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cs-external-neutral-conductor-e6-2-f-03f45e2841%3Aabb-78d8b98353388f04f258/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 4debf07f3fc2f169eb67908a5cce27c7112315b2ef188389121b17a4f519a069
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0305&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0305&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cs-external-neutral-conductor-e6-2-f-03f45e2841%3Aabb-78d8b98353388f04f258/download?source=1)
 - Delivery: converted; DXF; 497202 bytes
 - Delivery SHA-256: 2ccf0c8b7e7fc1cae67c667e08c603f25965c69159566c01854c1b11daee5a5e
 

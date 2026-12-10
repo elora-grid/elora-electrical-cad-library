@@ -35,8 +35,8 @@ Use the manufacturer configuration named Contactor and MCCB, BEA 460H/S6.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor and MCCB, BEA 460H/S6 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-69.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-69.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-69.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: 53540919-69.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-69.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-69.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-460h-s6-166fba9e3b%3Aabb-15787050a0f1aeed330c/download?source=1))
+- Source document: 53540919-69.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-460h-s6-166fba9e3b%3Aabb-8b849f37d88e78f11da4/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-69.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-460h-s6-166fba9e3b%3Aabb-15787050a0f1aeed330c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-mccb-bea-460h-s6-166fba9e3b/abb-15787050a0f1aeed330c)
 - Redistribution: unknown
 - Original SHA-256: 431d8b1d7dff78f4f44f96beb496fc895e48957baa57154bff68ff371d55027a
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-69.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-69.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-460h-s6-166fba9e3b%3Aabb-15787050a0f1aeed330c/download?source=1)
 - Delivery: source-bundle; ZIP; 142660 bytes
 - Delivery SHA-256: baea77c67f83817b22ce9e5166567a9a4a3a8ddcd609b8defcf7f5a7a9c79437
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-69.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-460h-s6-166fba9e3b%3Aabb-8b849f37d88e78f11da4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-mccb-bea-460h-s6-166fba9e3b/abb-8b849f37d88e78f11da4)
 - Redistribution: unknown
 - Original SHA-256: 49286d70ed0db62662b1b8c1913210d3ca0ca9c12eaeb8af615032ed3489feae
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-69.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-69.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-460h-s6-166fba9e3b%3Aabb-8b849f37d88e78f11da4/download?source=1)
 - Delivery: original; PDF; 100700 bytes
 - Delivery SHA-256: 49286d70ed0db62662b1b8c1913210d3ca0ca9c12eaeb8af615032ed3489feae
 

@@ -37,7 +37,7 @@ Switch-fuse OS200B13
 
 - Manufacturer configuration: Switch-fuse OS200B13 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311568F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS200B13 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311568F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311568F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311568F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC311568F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b13-14ff71aa72%3Aabb-a5d0591ecf8790fe6a23/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311568F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b13-14ff71aa72%3Aabb-a5d0591ecf8790fe6a23/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200b13-14ff71aa72/abb-a5d0591ecf8790fe6a23)
 - Redistribution: unknown
 - Original SHA-256: d5cb22b075a9a9a970ebf285dd4d02ff6e31c90db8688a359cbb28e1d5b5ed0b
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311568F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311568F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200b13-14ff71aa72%3Aabb-a5d0591ecf8790fe6a23/download?source=1)
 - Delivery: original; DXF; 1629222 bytes
 - Delivery SHA-256: d5cb22b075a9a9a970ebf285dd4d02ff6e31c90db8688a359cbb28e1d5b5ed0b
 

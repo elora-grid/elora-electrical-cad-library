@@ -34,7 +34,7 @@ Use the manufacturer configuration named BACnet IP Controller FBVi-2U4-4T.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BACnet IP Controller FBVi-2U4-4T ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3765&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A3766; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3766&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A3766; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-fbvi-2u4-4t-f173b78d00%3Aabb-3c106af4e67ffdcdd156/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3766&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-fbvi-2u4-4t-f173b78d00%3Aabb-3c106af4e67ffdcdd156/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bacnet-ip-controller-fbvi-2u4-4t-f173b78d00/abb-3c106af4e67ffdcdd156)
 - Redistribution: unknown
 - Original SHA-256: 3d53d63f5b10640f74d963bcf3bf0684cbc399a33bf7e300705d8ab5a726d3df
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3766&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3766&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-fbvi-2u4-4t-f173b78d00%3Aabb-3c106af4e67ffdcdd156/download?source=1)
 - Delivery: source-bundle; ZIP; 287208 bytes
 - Delivery SHA-256: 1d3121c86d1d01bf4d66dd58f931c00f366681531c23f4b4d803edf7e14e4758
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108471A3766.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3766&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-fbvi-2u4-4t-f173b78d00%3Aabb-3c106af4e67ffdcdd156/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3d53d63f5b10640f74d963bcf3bf0684cbc399a33bf7e300705d8ab5a726d3df
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3766&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3766&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-fbvi-2u4-4t-f173b78d00%3Aabb-3c106af4e67ffdcdd156/download?source=1)
 - Delivery: converted; DXF; 451239 bytes
 - Delivery SHA-256: 89bb3a7b3b934aff33413a513c08324640c88328474f7b018eb9b222e8b4d2b0
 

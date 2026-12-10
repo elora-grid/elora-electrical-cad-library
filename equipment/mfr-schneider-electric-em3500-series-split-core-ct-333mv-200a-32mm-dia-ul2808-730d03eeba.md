@@ -37,9 +37,9 @@ Use the manufacturer configuration named EM3500 series Split core CT 333mV 200A 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EM3500 series Split core CT 333mV 200A 32mm Dia UL2808 ([source](https://www.se.com/us/en/download/document/METSECTLV1020U_3D-CAD/))
-- Source document: METSECTLV1020U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTLV1020U_2D-front.dxf&p_Doc_Ref=METSECTLV1020U_3D-CAD&p_enDocType=CAD))
-- Source document: METSECTLV1020U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTLV1020U_3D-simplified.stp&p_Doc_Ref=METSECTLV1020U_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 62.4 × 107.4 × 37.1 mm ([source](https://download.se.com/files?p_File_Name=METSECTLV1020U_3D-simplified.stp&p_Doc_Ref=METSECTLV1020U_3D-CAD&p_enDocType=CAD))
+- Source document: METSECTLV1020U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-333mv-200a-32mm-dia-ul2808-730d03eeba%3Ase-bc23bbf69bfdf6b1390b/download?source=1))
+- Source document: METSECTLV1020U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-333mv-200a-32mm-dia-ul2808-730d03eeba%3Ase-66f9544dd87f7115ba28/download?source=1))
+- Source-model envelope: 62.4 × 107.4 × 37.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-333mv-200a-32mm-dia-ul2808-730d03eeba%3Ase-66f9544dd87f7115ba28/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSECTLV1020U_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTLV1020U_2D-front.dxf&p_Doc_Ref=METSECTLV1020U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-333mv-200a-32mm-dia-ul2808-730d03eeba%3Ase-bc23bbf69bfdf6b1390b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3500-series-split-core-ct-333mv-200a-32mm-dia-ul2808-730d03eeba/se-bc23bbf69bfdf6b1390b)
 - Redistribution: unknown
 - Original SHA-256: 4b53f9019e34fade7cb5d450c420a2725936e34ba3b8a03f67192ed3dc71adb6
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTLV1020U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTLV1020U_2D-front.dxf&p_Doc_Ref=METSECTLV1020U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-333mv-200a-32mm-dia-ul2808-730d03eeba%3Ase-bc23bbf69bfdf6b1390b/download?source=1)
 - Delivery: original; DXF; 34352 bytes
 - Delivery SHA-256: 4b53f9019e34fade7cb5d450c420a2725936e34ba3b8a03f67192ed3dc71adb6
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTLV1020U_3D-simplified.stp&p_Doc_Ref=METSECTLV1020U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-333mv-200a-32mm-dia-ul2808-730d03eeba%3Ase-66f9544dd87f7115ba28/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3500-series-split-core-ct-333mv-200a-32mm-dia-ul2808-730d03eeba/se-66f9544dd87f7115ba28)
 - Redistribution: unknown
 - Original SHA-256: d731a696719e18fd17253b2f43330c692e3444f84685bf9944da9c51f44ec565
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTLV1020U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTLV1020U_3D-simplified.stp&p_Doc_Ref=METSECTLV1020U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3500-series-split-core-ct-333mv-200a-32mm-dia-ul2808-730d03eeba%3Ase-66f9544dd87f7115ba28/download?source=1)
 - Delivery: source-bundle; ZIP; 119813 bytes
 - Delivery SHA-256: 128fdaff8cd132068b1fb16684d146a655b8277a7e903f60533e8e8d78afc595
 

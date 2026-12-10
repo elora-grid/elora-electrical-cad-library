@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys F contactor - 4P (4 NO) - AC-1 - 
 
 - Manufacturer drawing identity: TeSys F contactor - 4P (4 NO) - AC-1 - \<= 440 V 1000 A ([source](https://www.se.com/us/en/download/document/MCADPP0003387_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPP0003387_3D-CAD/))
-- Source document: MCADPP0003387\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003387_2D-front.dxf&p_Doc_Ref=MCADPP0003387_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003387\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003387_3D-simplified.stp&p_Doc_Ref=MCADPP0003387_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 389 × 254.5 × 304 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003387_3D-simplified.stp&p_Doc_Ref=MCADPP0003387_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003387\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-4p-4-no-ac-1-440-v-1000-a-3104743b5a%3Ase-7711014e8e1ef2d09f98/download?source=1))
+- Source document: MCADPP0003387\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-4p-4-no-ac-1-440-v-1000-a-3104743b5a%3Ase-43dc9690222158959252/download?source=1))
+- Source-model envelope: 389 × 254.5 × 304 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-4p-4-no-ac-1-440-v-1000-a-3104743b5a%3Ase-43dc9690222158959252/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003387_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003387_2D-front.dxf&p_Doc_Ref=MCADPP0003387_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-4p-4-no-ac-1-440-v-1000-a-3104743b5a%3Ase-7711014e8e1ef2d09f98/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-contactor-4p-4-no-ac-1-440-v-1000-a-3104743b5a/se-7711014e8e1ef2d09f98)
 - Redistribution: unknown
 - Original SHA-256: f9f551478ceafb8c56245096446df0044780d4983ad16888d26080e5c2808c8d
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003387_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003387_2D-front.dxf&p_Doc_Ref=MCADPP0003387_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-4p-4-no-ac-1-440-v-1000-a-3104743b5a%3Ase-7711014e8e1ef2d09f98/download?source=1)
 - Delivery: original; DXF; 28770 bytes
 - Delivery SHA-256: f9f551478ceafb8c56245096446df0044780d4983ad16888d26080e5c2808c8d
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003387_3D-simplified.stp&p_Doc_Ref=MCADPP0003387_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-4p-4-no-ac-1-440-v-1000-a-3104743b5a%3Ase-43dc9690222158959252/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-contactor-4p-4-no-ac-1-440-v-1000-a-3104743b5a/se-43dc9690222158959252)
 - Redistribution: unknown
 - Original SHA-256: 3832294c8601652278bc0bfcd9952a6ecfb06ad21d3cdd868b69c6eabc826165
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003387_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003387_3D-simplified.stp&p_Doc_Ref=MCADPP0003387_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-4p-4-no-ac-1-440-v-1000-a-3104743b5a%3Ase-43dc9690222158959252/download?source=1)
 - Delivery: source-bundle; ZIP; 99875 bytes
 - Delivery SHA-256: 12a804b015b313dfa8e4379a2ff9436a067c6d829b1e0beb8dc0afbbd7616c2a
 

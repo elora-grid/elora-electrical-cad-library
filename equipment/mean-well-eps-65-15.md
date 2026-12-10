@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 15V ([source](https://www.meanwell.com/Upload/PDF/EPS-65/EPS-65-SPEC.PDF#page=1))
-- Rated Current: 4.34A ([source](https://www.meanwell.com/Upload/PDF/EPS-65/EPS-65-SPEC.PDF#page=1))
-- Rated Power: 65.1W ([source](https://www.meanwell.com/Upload/PDF/EPS-65/EPS-65-SPEC.PDF#page=1))
+- Dc Voltage: 15V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-65-datasheet/download))
+- Rated Current: 4.34A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-65-datasheet/download))
+- Rated Power: 65.1W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-65-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ EPS-65-3D.zip is the original MEAN WELL archive. Open EPS-65.stp inside it to pl
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=EPS-65. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/EPS-65/EPS-65-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-eps-65-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the EPS-65 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/EPS-65/EPS-65-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-eps-65-15%3Afamily-cad-105b22da1fc4e814/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 105b22da1fc4e814e6f36813b00a49e2de6d5760778f58478e498413a1c485a9

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912934D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvr-309-w-o-cpt-55-539956-751a9fdd71%3Anative-b341fc51e23217555bd558d4-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvr-309-w-o-cpt-55-539956-751a9fdd71/native-b341fc51e23217555bd558d4-dwg)
 - Redistribution: unknown
 - Original SHA-256: b341fc51e23217555bd558d493c06c2a36145156e478c9c200d140a0449599b6
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912934D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvr-309-w-o-cpt-55-539956-751a9fdd71%3Anative-b341fc51e23217555bd558d4-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912934D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvr-309-w-o-cpt-55-539956-751a9fdd71%3Anative-b341fc51e23217555bd558d4-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 331148 bytes
 - Delivery SHA-256: 02ba6ba4e9e01b90e62f43d08ee41c47a54d813ea1851c52ddd8338de979bf35
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912934D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvr-309-w-o-cpt-55-539956-751a9fdd71%3Anative-b13199b1bd911f2a4eb713d0-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvr-309-w-o-cpt-55-539956-751a9fdd71/native-b13199b1bd911f2a4eb713d0-pdf)
 - Redistribution: unknown
 - Original SHA-256: b13199b1bd911f2a4eb713d0870af2f75026fedbe06f0c444d09c91515a61ee9
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912934D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvr-309-w-o-cpt-55-539956-751a9fdd71%3Anative-b13199b1bd911f2a4eb713d0-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912934D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvr-309-w-o-cpt-55-539956-751a9fdd71%3Anative-b13199b1bd911f2a4eb713d0-pdf/download?source=1)
 - Delivery: original; PDF; 131902 bytes
 - Delivery SHA-256: b13199b1bd911f2a4eb713d0870af2f75026fedbe06f0c444d09c91515a61ee9
 

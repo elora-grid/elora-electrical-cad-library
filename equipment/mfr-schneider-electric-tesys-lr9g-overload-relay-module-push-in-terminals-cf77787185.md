@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LR9G - Overload relay module PUSH
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LR9G - Overload relay module PUSH-IN terminals ([source](https://www.se.com/us/en/download/document/MCADPD0004312_3D-CAD/))
-- Source document: MCADPD0004312\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004312_2D-front.dxf&p_Doc_Ref=MCADPD0004312_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004312\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004312_3D-simplified.stp&p_Doc_Ref=MCADPD0004312_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 25.6 × 15 × 36.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004312_3D-simplified.stp&p_Doc_Ref=MCADPD0004312_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004312\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-overload-relay-module-push-in-terminals-cf77787185%3Ase-67c731ff07c193f31330/download?source=1))
+- Source document: MCADPD0004312\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-overload-relay-module-push-in-terminals-cf77787185%3Ase-1d2567c20ad793bb5089/download?source=1))
+- Source-model envelope: 25.6 × 15 × 36.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-overload-relay-module-push-in-terminals-cf77787185%3Ase-1d2567c20ad793bb5089/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004312_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004312_2D-front.dxf&p_Doc_Ref=MCADPD0004312_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-overload-relay-module-push-in-terminals-cf77787185%3Ase-67c731ff07c193f31330/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9g-overload-relay-module-push-in-terminals-cf77787185/se-67c731ff07c193f31330)
 - Redistribution: unknown
 - Original SHA-256: 8477433bd0fca81bba17fca46a9794a814e7565384948a601399d9345464e3d6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004312_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004312_2D-front.dxf&p_Doc_Ref=MCADPD0004312_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-overload-relay-module-push-in-terminals-cf77787185%3Ase-67c731ff07c193f31330/download?source=1)
 - Delivery: original; DXF; 26924 bytes
 - Delivery SHA-256: 8477433bd0fca81bba17fca46a9794a814e7565384948a601399d9345464e3d6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004312_3D-simplified.stp&p_Doc_Ref=MCADPD0004312_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-overload-relay-module-push-in-terminals-cf77787185%3Ase-1d2567c20ad793bb5089/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9g-overload-relay-module-push-in-terminals-cf77787185/se-1d2567c20ad793bb5089)
 - Redistribution: unknown
 - Original SHA-256: f7a04b86e823049e90d64a0fb1754553c3d5512888548b7afc4969ab05ca63b5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004312_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004312_3D-simplified.stp&p_Doc_Ref=MCADPD0004312_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9g-overload-relay-module-push-in-terminals-cf77787185%3Ase-1d2567c20ad793bb5089/download?source=1)
 - Delivery: source-bundle; ZIP; 190071 bytes
 - Delivery SHA-256: 26554de2beb8f112104b8b274c0cfe6154b2f37fcdf02414d504a75ab23e07d6
 

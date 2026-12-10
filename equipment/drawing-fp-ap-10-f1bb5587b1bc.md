@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_AP\_10.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Abdeckung_geschlossen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-ap-10-f1bb5587b1bc%3Areviewed-6b777dff38aa3597b537/download?source=1)
 - Archive member: ENYSTAR\_Abdeckung\_geschlossen/FP\_AP\_10.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_AP\_10.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-ap-10-f1bb5587b1bc%3Areviewed-4027ada925c82c020191/download?source=1)
 - Archive member: ENYSTAR\_Abdeckung\_geschlossen.zip!/ENYSTAR\_Abdeckung\_geschlossen/FP\_AP\_10.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

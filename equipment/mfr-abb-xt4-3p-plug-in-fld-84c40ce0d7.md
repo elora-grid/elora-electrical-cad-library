@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT4 3p PLUG-IN FLD.
 
 - Manufacturer drawing identity: XT4 3p PLUG-IN FLD ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0600&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0600&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0600; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0600&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 90 × 46 × 97.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0600&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0600; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-fld-84c40ce0d7%3Aabb-6cedd553d5ba020cff45/download?source=1))
+- Source-model envelope: 90 × 46 × 97.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-fld-84c40ce0d7%3Aabb-6cedd553d5ba020cff45/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0600&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0600&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-fld-84c40ce0d7%3Aabb-6cedd553d5ba020cff45/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt4-3p-plug-in-fld-84c40ce0d7/abb-6cedd553d5ba020cff45)
 - Redistribution: unknown
 - Original SHA-256: 83aae300672ad2f65c18fd219295b0caa5b93411e23c88676d8a1f5ad5a17a0d
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0600&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0600&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-fld-84c40ce0d7%3Aabb-6cedd553d5ba020cff45/download?source=1)
 - Delivery: source-bundle; ZIP; 24763 bytes
 - Delivery SHA-256: 669b8a5400a72e94194b8ef63af024444c689663d45cf51dbd6c2bcd9cdb1fc1
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0600.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0600&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-fld-84c40ce0d7%3Aabb-6cedd553d5ba020cff45/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 83aae300672ad2f65c18fd219295b0caa5b93411e23c88676d8a1f5ad5a17a0d
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0600&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0600&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-plug-in-fld-84c40ce0d7%3Aabb-6cedd553d5ba020cff45/download?source=1)
 - Delivery: converted; DXF; 59344 bytes
 - Delivery SHA-256: 1c78cd8fa8b91c43528a9d0b785b40bde424132d72d62ed96c64a400e3e03268
 

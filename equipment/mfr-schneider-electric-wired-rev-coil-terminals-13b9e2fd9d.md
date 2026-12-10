@@ -36,9 +36,9 @@ Use the manufacturer configuration named WIRED REV COIL TERMINALS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRED REV COIL TERMINALS ([source](https://www.se.com/us/en/download/document/SB115113_3D-CAD/))
-- Source document: SB115113\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115113_2D-front.dxf&p_Doc_Ref=SB115113_3D-CAD&p_enDocType=CAD))
-- Source document: SB115113\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115113_3D-simplified.stp&p_Doc_Ref=SB115113_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 113 × 48.3 mm ([source](https://download.se.com/files?p_File_Name=SB115113_3D-simplified.stp&p_Doc_Ref=SB115113_3D-CAD&p_enDocType=CAD))
+- Source document: SB115113\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wired-rev-coil-terminals-13b9e2fd9d%3Ase-8f7c9eae17d3fd921d83/download?source=1))
+- Source document: SB115113\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wired-rev-coil-terminals-13b9e2fd9d%3Ase-2be1f7471906326f2a3f/download?source=1))
+- Source-model envelope: 44.8 × 113 × 48.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wired-rev-coil-terminals-13b9e2fd9d%3Ase-2be1f7471906326f2a3f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115113_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115113_2D-front.dxf&p_Doc_Ref=SB115113_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wired-rev-coil-terminals-13b9e2fd9d%3Ase-8f7c9eae17d3fd921d83/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-wired-rev-coil-terminals-13b9e2fd9d/se-8f7c9eae17d3fd921d83)
 - Redistribution: unknown
 - Original SHA-256: 184ab31ac4f805cdf45a6c5266ce9d7bd6d3f833c0b0bae350d4502f09789671
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115113_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115113_2D-front.dxf&p_Doc_Ref=SB115113_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wired-rev-coil-terminals-13b9e2fd9d%3Ase-8f7c9eae17d3fd921d83/download?source=1)
 - Delivery: original; DXF; 33721 bytes
 - Delivery SHA-256: 184ab31ac4f805cdf45a6c5266ce9d7bd6d3f833c0b0bae350d4502f09789671
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115113_3D-simplified.stp&p_Doc_Ref=SB115113_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wired-rev-coil-terminals-13b9e2fd9d%3Ase-2be1f7471906326f2a3f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-wired-rev-coil-terminals-13b9e2fd9d/se-2be1f7471906326f2a3f)
 - Redistribution: unknown
 - Original SHA-256: 3f8d687f2a3e1baf256ccbd0291e542f46961923a5aa1a2ed65d7964b1043f65
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115113_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115113_3D-simplified.stp&p_Doc_Ref=SB115113_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wired-rev-coil-terminals-13b9e2fd9d%3Ase-2be1f7471906326f2a3f/download?source=1)
 - Delivery: source-bundle; ZIP; 121377 bytes
 - Delivery SHA-256: 9306f7cffd53d68aa65547f7d4f75e9a48b3a101c3244b16034bd21ee3362982
 

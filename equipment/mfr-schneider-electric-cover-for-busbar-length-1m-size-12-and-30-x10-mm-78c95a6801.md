@@ -36,9 +36,9 @@ Use the manufacturer configuration named Cover for busbar length - 1m - size 12 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Cover for busbar length - 1m - size 12 and 30 x10 mm² ([source](https://www.se.com/us/en/download/document/MCADPE0011829_3D-CAD/))
-- Source document: MCADPE0011829\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011829_2D-front.dxf&p_Doc_Ref=MCADPE0011829_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0011829\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011829_3D-simplified.stp&p_Doc_Ref=MCADPE0011829_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 13.8 × 36 × 1000 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0011829_3D-simplified.stp&p_Doc_Ref=MCADPE0011829_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0011829\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-for-busbar-length-1m-size-12-and-30-x10-mm-78c95a6801%3Ase-91b67d3ec39efc26d47a/download?source=1))
+- Source document: MCADPE0011829\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-for-busbar-length-1m-size-12-and-30-x10-mm-78c95a6801%3Ase-d67bd79933f80882760b/download?source=1))
+- Source-model envelope: 13.8 × 36 × 1000 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-for-busbar-length-1m-size-12-and-30-x10-mm-78c95a6801%3Ase-d67bd79933f80882760b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0011829_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011829_2D-front.dxf&p_Doc_Ref=MCADPE0011829_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-for-busbar-length-1m-size-12-and-30-x10-mm-78c95a6801%3Ase-91b67d3ec39efc26d47a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-cover-for-busbar-length-1m-size-12-and-30-x10-mm-78c95a6801/se-91b67d3ec39efc26d47a)
 - Redistribution: unknown
 - Original SHA-256: a34c61a1e825097185709e4cce9ee50721172c8a4accdd1b257ea42edbaddc39
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011829_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011829_2D-front.dxf&p_Doc_Ref=MCADPE0011829_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-for-busbar-length-1m-size-12-and-30-x10-mm-78c95a6801%3Ase-91b67d3ec39efc26d47a/download?source=1)
 - Delivery: original; DXF; 17303 bytes
 - Delivery SHA-256: a34c61a1e825097185709e4cce9ee50721172c8a4accdd1b257ea42edbaddc39
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011829_3D-simplified.stp&p_Doc_Ref=MCADPE0011829_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-for-busbar-length-1m-size-12-and-30-x10-mm-78c95a6801%3Ase-d67bd79933f80882760b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-cover-for-busbar-length-1m-size-12-and-30-x10-mm-78c95a6801/se-d67bd79933f80882760b)
 - Redistribution: unknown
 - Original SHA-256: 2384bb631bc82650b1c3ca7bceddaf00a2a01d010ebe2618c4451c1abaecea34
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011829_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011829_3D-simplified.stp&p_Doc_Ref=MCADPE0011829_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-cover-for-busbar-length-1m-size-12-and-30-x10-mm-78c95a6801%3Ase-d67bd79933f80882760b/download?source=1)
 - Delivery: original; STEP; 49774 bytes
 - Delivery SHA-256: 2384bb631bc82650b1c3ca7bceddaf00a2a01d010ebe2618c4451c1abaecea34
 

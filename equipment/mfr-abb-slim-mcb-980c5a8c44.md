@@ -34,7 +34,7 @@ Use the manufacturer configuration named slim MCB.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: slim MCB ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9029&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108470A9029; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9029&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108470A9029; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-slim-mcb-980c5a8c44%3Aabb-5d6169db4b96f7f6a454/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9029&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-slim-mcb-980c5a8c44%3Aabb-5d6169db4b96f7f6a454/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-slim-mcb-980c5a8c44/abb-5d6169db4b96f7f6a454)
 - Redistribution: unknown
 - Original SHA-256: ea55d86234273e70ac1a370d53319dea797151da9e24fb710af4b00a11854b61
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9029&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A9029&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-slim-mcb-980c5a8c44%3Aabb-5d6169db4b96f7f6a454/download?source=1)
 - Delivery: original; PDF; 95902 bytes
 - Delivery SHA-256: ea55d86234273e70ac1a370d53319dea797151da9e24fb710af4b00a11854b61
 

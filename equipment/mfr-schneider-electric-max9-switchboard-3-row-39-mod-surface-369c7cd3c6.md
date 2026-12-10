@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB313S_2D-front.dxf&p_Doc_Ref=MX9SB313S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-39-mod-surface-369c7cd3c6%3Anative-0d7dcffc348dc9c7a99a9249-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-3-row-39-mod-surface-369c7cd3c6/native-0d7dcffc348dc9c7a99a9249-dxf)
 - Redistribution: unknown
 - Original SHA-256: 0d7dcffc348dc9c7a99a9249aad09101abe37701644eab8c5dac57661f323a04
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB313S_2D-front.dxf&p_Doc_Ref=MX9SB313S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-39-mod-surface-369c7cd3c6%3Anative-0d7dcffc348dc9c7a99a9249-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB313S_2D-front.dxf&p_Doc_Ref=MX9SB313S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-39-mod-surface-369c7cd3c6%3Anative-0d7dcffc348dc9c7a99a9249-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 7698 bytes
 - Delivery SHA-256: 852dbe4b98f5934043ae23d48cd26edadfcad6279044150c4c67eb1490893e06
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB313S_3D-simplified.stp&p_Doc_Ref=MX9SB313S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-39-mod-surface-369c7cd3c6%3Anative-feab8ee6e7820b2c8a21b148-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-3-row-39-mod-surface-369c7cd3c6/native-feab8ee6e7820b2c8a21b148-step)
 - Redistribution: unknown
 - Original SHA-256: feab8ee6e7820b2c8a21b14865085ddafcc0796e5e427f8843122436fad7ab64
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB313S_3D-simplified.stp&p_Doc_Ref=MX9SB313S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-39-mod-surface-369c7cd3c6%3Anative-feab8ee6e7820b2c8a21b148-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB313S_3D-simplified.stp&p_Doc_Ref=MX9SB313S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-39-mod-surface-369c7cd3c6%3Anative-feab8ee6e7820b2c8a21b148-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1697445 bytes
 - Delivery SHA-256: fdb47e650811a3da6f1e7df9687a602a7ef73f0843be8282a8e3c61e5756fd69
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/RapidTest-2D-DWG-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-rapidtest-00df8d5fe6%3Anhp-37623/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-rapid-test-rapidtest-00df8d5fe6/nhp-37623)
 - Redistribution: unknown
 - Original SHA-256: aaa9c29a87220821b18641ab596d0f0d57f002fa725915a7afc2d1e72b965d9e
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:51:47.152505+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/RapidTest-2D-DWG-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-rapidtest-00df8d5fe6%3Anhp-37623/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/RapidTest-2D-DWG-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-rapid-test-rapidtest-00df8d5fe6%3Anhp-37623/download?source=1)
 - Delivery: original; ZIP; 382773 bytes
 - Delivery SHA-256: aaa9c29a87220821b18641ab596d0f0d57f002fa725915a7afc2d1e72b965d9e
 

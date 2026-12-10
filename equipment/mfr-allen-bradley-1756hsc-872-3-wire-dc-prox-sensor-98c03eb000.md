@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756HSC-872-3-WIRE-DC-PROX-SENSOR-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756hsc-872-3-wire-dc-prox-sensor-98c03eb000%3Anhp-198576/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756hsc-872-3-wire-dc-prox-sensor-98c03eb000/nhp-198576)
 - Redistribution: unknown
 - Original SHA-256: 705fa4e61989e10805fb19fd49de0b9006f5b255fa5776f69615b899c4f6846a
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:06.041248+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756HSC-872-3-WIRE-DC-PROX-SENSOR-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756hsc-872-3-wire-dc-prox-sensor-98c03eb000%3Anhp-198576/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756HSC-872-3-WIRE-DC-PROX-SENSOR-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756hsc-872-3-wire-dc-prox-sensor-98c03eb000%3Anhp-198576/download?source=1)
 - Delivery: original; DWG; 140686 bytes
 - Delivery SHA-256: 705fa4e61989e10805fb19fd49de0b9006f5b255fa5776f69615b899c4f6846a
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1756HSC-872-3-WIRE-DC-PROX-SENSOR-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756HSC-872-3-WIRE-DC-PROX-SENSOR-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756hsc-872-3-wire-dc-prox-sensor-98c03eb000%3Anhp-198576/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 705fa4e61989e10805fb19fd49de0b9006f5b255fa5776f69615b899c4f6846a
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:06.041248+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756HSC-872-3-WIRE-DC-PROX-SENSOR-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756hsc-872-3-wire-dc-prox-sensor-98c03eb000%3Anhp-198576/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756HSC-872-3-WIRE-DC-PROX-SENSOR-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756hsc-872-3-wire-dc-prox-sensor-98c03eb000%3Anhp-198576/download?source=1)
 - Delivery: converted; DXF; 337893 bytes
 - Delivery SHA-256: 4e2ea10c500b6a1f8602b3b023f379ef43830f645dfc895c83f0d6ca4988f24f
 

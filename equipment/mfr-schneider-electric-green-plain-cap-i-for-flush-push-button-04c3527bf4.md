@@ -36,8 +36,8 @@ Use the manufacturer configuration named green plain cap I for flush push button
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: green plain cap I for flush push button ([source](https://www.se.com/us/en/download/document/zbaf331_shell_3DCAD/))
-- Source document: zbaf331\_shell\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=zbaf331_shell_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 97.1 × 181.6 × 97.1 mm ([source](https://download.se.com/files?p_Doc_Ref=zbaf331_shell_3DCAD&p_enDocType=CAD))
+- Source document: zbaf331\_shell\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-plain-cap-i-for-flush-push-button-04c3527bf4%3Ase-0c0fd237953b5558e413/download?source=1))
+- Source-model envelope: 97.1 × 181.6 × 97.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-plain-cap-i-for-flush-push-button-04c3527bf4%3Ase-0c0fd237953b5558e413/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zbaf331_shell_3DCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=zbaf331_shell_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-plain-cap-i-for-flush-push-button-04c3527bf4%3Ase-0c0fd237953b5558e413/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-green-plain-cap-i-for-flush-push-button-04c3527bf4/se-0c0fd237953b5558e413)
 - Redistribution: unknown
 - Original SHA-256: 0d829388031523c0dff4d12b4550e15860aa474c33dcda8f69c34af2dbae2b1a
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbaf331_shell_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=zbaf331_shell_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-plain-cap-i-for-flush-push-button-04c3527bf4%3Ase-0c0fd237953b5558e413/download?source=1)
 - Delivery: source-bundle; ZIP; 468558 bytes
 - Delivery SHA-256: e8aaa5cfa809f5d8b17d9f1bb866716dce8a303fdc7263dc1fea0c968f4c2977
 

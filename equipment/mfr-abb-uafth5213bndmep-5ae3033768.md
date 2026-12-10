@@ -36,7 +36,7 @@ UAFTH5213BNDMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UAFTH5213BNDMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH5213BNDMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UAFTH5213BNDMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH5213BNDMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UAFTH5213BNDMEP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH5213BNDMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: UAFTH5213BNDMEP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uafth5213bndmep-5ae3033768%3Aabb-09eb5d9c156467e38dcf/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH5213BNDMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uafth5213bndmep-5ae3033768%3Aabb-09eb5d9c156467e38dcf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uafth5213bndmep-5ae3033768/abb-09eb5d9c156467e38dcf)
 - Redistribution: unknown
 - Original SHA-256: 1c5721ced4125831c443bd4d25b08073c9fcdcd5cedafe6bbcf77fb6982c0178
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH5213BNDMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH5213BNDMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uafth5213bndmep-5ae3033768%3Aabb-09eb5d9c156467e38dcf/download?source=1)
 - Delivery: original; PDF; 152013 bytes
 - Delivery SHA-256: 1c5721ced4125831c443bd4d25b08073c9fcdcd5cedafe6bbcf77fb6982c0178
 

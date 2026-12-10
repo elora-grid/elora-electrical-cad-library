@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LUTM - parallel wiring module - f
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LUTM - parallel wiring module - for motor starter TeSys U ([source](https://www.se.com/us/en/download/document/MCADPD0004724_3D-CAD/))
-- Source document: MCADPD0004724\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004724_2D-front.dxf&p_Doc_Ref=MCADPD0004724_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004724\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004724_3D-simplified.stp&p_Doc_Ref=MCADPD0004724_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 21.6 × 84.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004724_3D-simplified.stp&p_Doc_Ref=MCADPD0004724_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004724\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lutm-parallel-wiring-module-for-motor-starter-tesys-u-a3846a0661%3Ase-18323acfc8364c0d3b25/download?source=1))
+- Source document: MCADPD0004724\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lutm-parallel-wiring-module-for-motor-starter-tesys-u-a3846a0661%3Ase-be101dbbf356bbf61568/download?source=1))
+- Source-model envelope: 45 × 21.6 × 84.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lutm-parallel-wiring-module-for-motor-starter-tesys-u-a3846a0661%3Ase-be101dbbf356bbf61568/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004724_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004724_2D-front.dxf&p_Doc_Ref=MCADPD0004724_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lutm-parallel-wiring-module-for-motor-starter-tesys-u-a3846a0661%3Ase-18323acfc8364c0d3b25/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lutm-parallel-wiring-module-for-motor-starter-tesys-u-a3846a0661/se-18323acfc8364c0d3b25)
 - Redistribution: unknown
 - Original SHA-256: bdb7787bebb95e13e62411812486d8e6020a002a9984ee3d6677449a877679c9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004724_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004724_2D-front.dxf&p_Doc_Ref=MCADPD0004724_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lutm-parallel-wiring-module-for-motor-starter-tesys-u-a3846a0661%3Ase-18323acfc8364c0d3b25/download?source=1)
 - Delivery: original; DXF; 16471 bytes
 - Delivery SHA-256: bdb7787bebb95e13e62411812486d8e6020a002a9984ee3d6677449a877679c9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004724_3D-simplified.stp&p_Doc_Ref=MCADPD0004724_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lutm-parallel-wiring-module-for-motor-starter-tesys-u-a3846a0661%3Ase-be101dbbf356bbf61568/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lutm-parallel-wiring-module-for-motor-starter-tesys-u-a3846a0661/se-be101dbbf356bbf61568)
 - Redistribution: unknown
 - Original SHA-256: b8fd88464c46942fd8d1702ae7afd457b2a9d4a94bcb279f3e7cd001f4637d0a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004724_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004724_3D-simplified.stp&p_Doc_Ref=MCADPD0004724_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lutm-parallel-wiring-module-for-motor-starter-tesys-u-a3846a0661%3Ase-be101dbbf356bbf61568/download?source=1)
 - Delivery: original; STEP; 83017 bytes
 - Delivery SHA-256: b8fd88464c46942fd8d1702ae7afd457b2a9d4a94bcb279f3e7cd001f4637d0a
 

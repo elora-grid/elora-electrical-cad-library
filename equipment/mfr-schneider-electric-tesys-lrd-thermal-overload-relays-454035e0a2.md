@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LRD thermal overload relays.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LRD thermal overload relays ([source](https://www.se.com/us/en/download/document/LRD3322C_3D-CAD/))
-- Source document: MCADPD0004676\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004676_2D-front.dxf&p_Doc_Ref=MCADPD0004676_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004676\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004676_3D-simplified.stp&p_Doc_Ref=MCADPD0004676_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 72.5 × 93 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004676_3D-simplified.stp&p_Doc_Ref=MCADPD0004676_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004676\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lrd-thermal-overload-relays-454035e0a2%3Ase-4a2b522285cf7485f721/download?source=1))
+- Source document: MCADPD0004676\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lrd-thermal-overload-relays-454035e0a2%3Ase-4b9760524ca0a0324d85/download?source=1))
+- Source-model envelope: 45 × 72.5 × 93 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lrd-thermal-overload-relays-454035e0a2%3Ase-4b9760524ca0a0324d85/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LRD3322C_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004676_2D-front.dxf&p_Doc_Ref=MCADPD0004676_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lrd-thermal-overload-relays-454035e0a2%3Ase-4a2b522285cf7485f721/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lrd-thermal-overload-relays-454035e0a2/se-4a2b522285cf7485f721)
 - Redistribution: unknown
 - Original SHA-256: 0ab747d24c621d85e30c398b2470307d2348f84b1b5e983b6c1794bcff30868b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004676_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004676_2D-front.dxf&p_Doc_Ref=MCADPD0004676_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lrd-thermal-overload-relays-454035e0a2%3Ase-4a2b522285cf7485f721/download?source=1)
 - Delivery: original; DXF; 14251 bytes
 - Delivery SHA-256: 0ab747d24c621d85e30c398b2470307d2348f84b1b5e983b6c1794bcff30868b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004676_3D-simplified.stp&p_Doc_Ref=MCADPD0004676_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lrd-thermal-overload-relays-454035e0a2%3Ase-4b9760524ca0a0324d85/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lrd-thermal-overload-relays-454035e0a2/se-4b9760524ca0a0324d85)
 - Redistribution: unknown
 - Original SHA-256: 2545ed87a8d5d9e44fa0358b695da350b8c443b396dd76dc40d754f9ae8990d9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004676_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004676_3D-simplified.stp&p_Doc_Ref=MCADPD0004676_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lrd-thermal-overload-relays-454035e0a2%3Ase-4b9760524ca0a0324d85/download?source=1)
 - Delivery: source-bundle; ZIP; 38527 bytes
 - Delivery SHA-256: 890eb30d6e7dc3fd20a000a1b5a62bb15287fb13eda3e7f92039abbc152fdd54
 

@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference wsk-3d-pdfs.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/xt3fh5f0/wsk-3d-pdfs.zip?rnd=133631028554600000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-wsk-bc3743b2c5%3Ab63a58fd1bb3efe77f92/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b63a58fd1bb3efe77f927ad463c68d4a46f90d00c9ed310dfebbe56c15208116
@@ -96,14 +96,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:06Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/xt3fh5f0/wsk-3d-pdfs.zip?rnd=133631028554600000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-wsk-bc3743b2c5%3Ab63a58fd1bb3efe77f92/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### wsk-3d-step-files.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference wsk-3d-step-files.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/00idf3qx/wsk-3d-step-files.zip?rnd=133631029605230000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-wsk-bc3743b2c5%3Ad6910ffa2138b55ed2c5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d6910ffa2138b55ed2c5c83bd2b30355c68d70472c6ee22a868309884658b488
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:12Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/00idf3qx/wsk-3d-step-files.zip?rnd=133631029605230000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-wsk-bc3743b2c5%3Ad6910ffa2138b55ed2c5/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

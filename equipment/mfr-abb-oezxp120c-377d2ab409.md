@@ -38,8 +38,8 @@ OEZXP120C.stp 1SCA022338R5360
 
 - Manufacturer configuration: OEZXP120C.stp 1SCA022338R5360 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP120C.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXP120C ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP120C.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXP120C.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP120C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 69.5 × 253 × 181 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP120C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXP120C.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp120c-377d2ab409%3Aabb-20d63da326be1eac8cf6/download?source=1))
+- Source-model envelope: 69.5 × 253 × 181 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp120c-377d2ab409%3Aabb-20d63da326be1eac8cf6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP120C.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP120C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp120c-377d2ab409%3Aabb-20d63da326be1eac8cf6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxp120c-377d2ab409/abb-20d63da326be1eac8cf6)
 - Redistribution: unknown
 - Original SHA-256: 9c10d9c286926fd37d380b925a314985e4820a11778b020f1f560dcc59d3fec1
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP120C.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP120C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp120c-377d2ab409%3Aabb-20d63da326be1eac8cf6/download?source=1)
 - Delivery: source-bundle; ZIP; 280241 bytes
 - Delivery SHA-256: 468f0741a4fe9598c68090e6b789f6899e1341e17ab7c97712f9af3590c80482
 

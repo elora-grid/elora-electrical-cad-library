@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-FE4L12.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-fe4l12-aeb9e5b72e10%3Acad-dn-fe4l12-dwg-3f1f4bb4cf8fdc/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Circuit Protection Terminal Blocks/DN-FE4L12.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-FE4L24.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-fe4l12-aeb9e5b72e10%3Acad-dn-fe4l12-dwg-3f1f4bb4cf8fdc/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Circuit Protection Terminal Blocks/DN-FE4L24.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

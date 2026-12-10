@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=xb4bs8446-3dCAD_2D-front.DXF&p_Doc_Ref=XB4BS8446-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-emergency-stop-metal-1945afb91b%3Anative-91a6f7fa606a4884d1c3a6e6-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb4-emergency-stop-metal-1945afb91b/native-91a6f7fa606a4884d1c3a6e6-dxf)
 - Redistribution: unknown
 - Original SHA-256: 91a6f7fa606a4884d1c3a6e6196389bf0df8b192bebeb4e0f72e348f4ae42902
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=xb4bs8446-3dCAD_2D-front.DXF&p_Doc_Ref=XB4BS8446-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-emergency-stop-metal-1945afb91b%3Anative-91a6f7fa606a4884d1c3a6e6-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xb4bs8446-3dCAD_2D-front.DXF&p_Doc_Ref=XB4BS8446-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-emergency-stop-metal-1945afb91b%3Anative-91a6f7fa606a4884d1c3a6e6-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 11539 bytes
 - Delivery SHA-256: 2c26e807a4d2a176255002fc960bb9860e275ed1ee9190b741465a7774cc7d0e
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=xb4bs8446-3dCAD.stp&p_Doc_Ref=XB4BS8446-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-emergency-stop-metal-1945afb91b%3Anative-12f99d29e2643ce1e1bebf0b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb4-emergency-stop-metal-1945afb91b/native-12f99d29e2643ce1e1bebf0b-step)
 - Redistribution: unknown
 - Original SHA-256: 12f99d29e2643ce1e1bebf0beeaa32d34b468194afaaa1c7231bcf486f4a586d
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=xb4bs8446-3dCAD.stp&p_Doc_Ref=XB4BS8446-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-emergency-stop-metal-1945afb91b%3Anative-12f99d29e2643ce1e1bebf0b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xb4bs8446-3dCAD.stp&p_Doc_Ref=XB4BS8446-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-emergency-stop-metal-1945afb91b%3Anative-12f99d29e2643ce1e1bebf0b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2135300 bytes
 - Delivery SHA-256: 36dbcdac16237112c3592e3789642e92124e1d20850c1ec5f04778c8af91f5f2
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named 4-polig XT2 4pol Abdeckung Nacharbeit.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 4-polig XT2 4pol Abdeckung Nacharbeit ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9998&LanguageCode=de&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A9998; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9998&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 9AKK108469A9998; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-polig-xt2-4pol-abdeckung-nacharbeit-557b6d8f9a%3Aabb-93c3ef8a98c6952bb3e6/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9998&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-polig-xt2-4pol-abdeckung-nacharbeit-557b6d8f9a%3Aabb-93c3ef8a98c6952bb3e6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-4-polig-xt2-4pol-abdeckung-nacharbeit-557b6d8f9a/abb-93c3ef8a98c6952bb3e6)
 - Redistribution: unknown
 - Original SHA-256: 572c6413b10850800342f7c6b7631f3102d3c791f6fea2f639a84b45fafb964d
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9998&LanguageCode=de&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9998&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-polig-xt2-4pol-abdeckung-nacharbeit-557b6d8f9a%3Aabb-93c3ef8a98c6952bb3e6/download?source=1)
 - Delivery: original; PDF; 126442 bytes
 - Delivery SHA-256: 572c6413b10850800342f7c6b7631f3102d3c791f6fea2f639a84b45fafb964d
 

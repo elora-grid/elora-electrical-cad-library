@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains T1-0510G.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-t1-0510g-3c567bc6dbb7%3Acad-t1-0510g-dwg-aa492150e2e492/download?source=1)
 - Archive member: Enclosures and Wiring/Wire Duct/T1 Series/T1-0510G.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains T1-0510G-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-t1-0510g-3c567bc6dbb7%3Acad-t1-0510g-dwg-aa492150e2e492/download?source=1)
 - Archive member: Enclosures and Wiring/Wire Duct/T1 Series/T1-0510G-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

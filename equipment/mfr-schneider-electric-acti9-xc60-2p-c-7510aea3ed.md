@@ -38,9 +38,9 @@ Use the manufacturer configuration named Acti9 xC60 2P C.
 
 - Manufacturer drawing identity: Acti9 xC60 2P C ([source](https://www.se.com/us/en/download/document/SB116039_3D-CAD/))
 - Named pole configuration: 2P ([source](https://www.se.com/us/en/download/document/SB116039_3D-CAD/))
-- Source document: SB116039\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB116039_2D-front.dxf&p_Doc_Ref=SB116039_3D-CAD&p_enDocType=CAD))
-- Source document: SB116039\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB116039_3D-simplified.stp&p_Doc_Ref=SB116039_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 52.6 × 100.6 × 73.7 mm ([source](https://download.se.com/files?p_File_Name=SB116039_3D-simplified.stp&p_Doc_Ref=SB116039_3D-CAD&p_enDocType=CAD))
+- Source document: SB116039\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-xc60-2p-c-7510aea3ed%3Ase-f83efe78747e5fb0b5cd/download?source=1))
+- Source document: SB116039\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-xc60-2p-c-7510aea3ed%3Ase-5b3ed440d4874c2b6d9c/download?source=1))
+- Source-model envelope: 52.6 × 100.6 × 73.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-xc60-2p-c-7510aea3ed%3Ase-5b3ed440d4874c2b6d9c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB116039_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB116039_2D-front.dxf&p_Doc_Ref=SB116039_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-xc60-2p-c-7510aea3ed%3Ase-f83efe78747e5fb0b5cd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-xc60-2p-c-7510aea3ed/se-f83efe78747e5fb0b5cd)
 - Redistribution: unknown
 - Original SHA-256: a1f2484119bb06777b2f69e3f2180896a7cce607f4f3479065ba1189e99418d0
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB116039_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB116039_2D-front.dxf&p_Doc_Ref=SB116039_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-xc60-2p-c-7510aea3ed%3Ase-f83efe78747e5fb0b5cd/download?source=1)
 - Delivery: original; DXF; 36436 bytes
 - Delivery SHA-256: a1f2484119bb06777b2f69e3f2180896a7cce607f4f3479065ba1189e99418d0
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB116039_3D-simplified.stp&p_Doc_Ref=SB116039_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-xc60-2p-c-7510aea3ed%3Ase-5b3ed440d4874c2b6d9c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-xc60-2p-c-7510aea3ed/se-5b3ed440d4874c2b6d9c)
 - Redistribution: unknown
 - Original SHA-256: 9a6824dbcd68bb6e39d7429d7688c2f9864723c68cd089e9c385301096abf055
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB116039_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB116039_3D-simplified.stp&p_Doc_Ref=SB116039_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-xc60-2p-c-7510aea3ed%3Ase-5b3ed440d4874c2b6d9c/download?source=1)
 - Delivery: source-bundle; ZIP; 172950 bytes
 - Delivery SHA-256: f7575ffa7c07c3ea14023e32ed94b0beffb152df64efb5452767f02675a3bc65
 

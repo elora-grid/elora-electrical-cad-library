@@ -37,9 +37,9 @@ Use the manufacturer configuration named Harmony, Socket equipped with LED and p
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony, Socket equipped with LED and protection circuit, for RSL1 relays, spring terminals ([source](https://www.se.com/us/en/download/document/RSLZRA3-3dCAD/))
-- Source document: RSLZRA4-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=rslzra4-3dCAD_2D-front.DXF&p_Doc_Ref=RSLZRA4-3dCAD&p_enDocType=CAD))
-- Source document: RSLZRA3-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RSLZRA3-3dCAD.stp&p_Doc_Ref=RSLZRA3-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 103 × 6.2 × 78.6 mm ([source](https://download.se.com/files?p_File_Name=RSLZRA3-3dCAD.stp&p_Doc_Ref=RSLZRA3-3dCAD&p_enDocType=CAD))
+- Source document: RSLZRA4-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-socket-equipped-with-led-and-protection-circuit-for-rsl1-relays-spring-termina-94be28116b%3Ase-c1f7b678a4a160df45eb/download?source=1))
+- Source document: RSLZRA3-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-socket-equipped-with-led-and-protection-circuit-for-rsl1-relays-spring-termina-94be28116b%3Ase-25c7ad1368f48a390c19/download?source=1))
+- Source-model envelope: 103 × 6.2 × 78.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-socket-equipped-with-led-and-protection-circuit-for-rsl1-relays-spring-termina-94be28116b%3Ase-25c7ad1368f48a390c19/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RSLZRA3-3dCAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=rslzra4-3dCAD_2D-front.DXF&p_Doc_Ref=RSLZRA4-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-socket-equipped-with-led-and-protection-circuit-for-rsl1-relays-spring-termina-94be28116b%3Ase-c1f7b678a4a160df45eb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-socket-equipped-with-led-and-protection-circuit-for-rsl1-relays-spring-termina-94be28116b/se-c1f7b678a4a160df45eb)
 - Redistribution: unknown
 - Original SHA-256: 9ff8dabae356581b508554412411c7edcd911a7cfbc9bd6534f2388158bec469
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RSLZRA4-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=rslzra4-3dCAD_2D-front.DXF&p_Doc_Ref=RSLZRA4-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-socket-equipped-with-led-and-protection-circuit-for-rsl1-relays-spring-termina-94be28116b%3Ase-c1f7b678a4a160df45eb/download?source=1)
 - Delivery: original; DXF; 124367 bytes
 - Delivery SHA-256: 9ff8dabae356581b508554412411c7edcd911a7cfbc9bd6534f2388158bec469
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=RSLZRA3-3dCAD.stp&p_Doc_Ref=RSLZRA3-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-socket-equipped-with-led-and-protection-circuit-for-rsl1-relays-spring-termina-94be28116b%3Ase-25c7ad1368f48a390c19/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-socket-equipped-with-led-and-protection-circuit-for-rsl1-relays-spring-termina-94be28116b/se-25c7ad1368f48a390c19)
 - Redistribution: unknown
 - Original SHA-256: 42b180c4f7deeb5ad326d97a2987f1e4112f181e00be182b35cadc90d44ef88a
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RSLZRA3-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RSLZRA3-3dCAD.stp&p_Doc_Ref=RSLZRA3-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-socket-equipped-with-led-and-protection-circuit-for-rsl1-relays-spring-termina-94be28116b%3Ase-25c7ad1368f48a390c19/download?source=1)
 - Delivery: source-bundle; ZIP; 156376 bytes
 - Delivery SHA-256: caa15c3d6e0a237d079d569fbdbfd288ff61222c4412e16f14fb483e83722098
 

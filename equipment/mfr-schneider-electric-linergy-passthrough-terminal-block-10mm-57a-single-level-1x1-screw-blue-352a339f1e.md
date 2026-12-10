@@ -36,9 +36,9 @@ Use the manufacturer configuration named Linergy passthrough terminal block - 10
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Linergy passthrough terminal block - 10mm² 57A single-level 1x1 screw - blue ([source](https://www.se.com/us/en/download/document/MCADPE0010557_3D-CAD/))
-- Source document: MCADPE0010557\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010557_2D-front.dxf&p_Doc_Ref=MCADPE0010557_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010557\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010557_3D-simplified.stp&p_Doc_Ref=MCADPE0010557_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 10.2 × 47 × 47.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010557_3D-simplified.stp&p_Doc_Ref=MCADPE0010557_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010557\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-10mm-57a-single-level-1x1-screw-blue-352a339f1e%3Ase-9eee15ca3f473743856a/download?source=1))
+- Source document: MCADPE0010557\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-10mm-57a-single-level-1x1-screw-blue-352a339f1e%3Ase-d0c9288b860a832fe5f5/download?source=1))
+- Source-model envelope: 10.2 × 47 × 47.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-10mm-57a-single-level-1x1-screw-blue-352a339f1e%3Ase-d0c9288b860a832fe5f5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010557_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010557_2D-front.dxf&p_Doc_Ref=MCADPE0010557_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-10mm-57a-single-level-1x1-screw-blue-352a339f1e%3Ase-9eee15ca3f473743856a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-passthrough-terminal-block-10mm-57a-single-level-1x1-screw-blue-352a339f1e/se-9eee15ca3f473743856a)
 - Redistribution: unknown
 - Original SHA-256: 68da5517be8952e1a8910ee48c58d9828de55ca4ce8feff34e426ef020977fed
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010557_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010557_2D-front.dxf&p_Doc_Ref=MCADPE0010557_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-10mm-57a-single-level-1x1-screw-blue-352a339f1e%3Ase-9eee15ca3f473743856a/download?source=1)
 - Delivery: original; DXF; 16347 bytes
 - Delivery SHA-256: 68da5517be8952e1a8910ee48c58d9828de55ca4ce8feff34e426ef020977fed
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010557_3D-simplified.stp&p_Doc_Ref=MCADPE0010557_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-10mm-57a-single-level-1x1-screw-blue-352a339f1e%3Ase-d0c9288b860a832fe5f5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-passthrough-terminal-block-10mm-57a-single-level-1x1-screw-blue-352a339f1e/se-d0c9288b860a832fe5f5)
 - Redistribution: unknown
 - Original SHA-256: 9e4ae525cb12b5239fe5b1a8ae04528fa7a0810eb926887b604e4b1a61974a7d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010557_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010557_3D-simplified.stp&p_Doc_Ref=MCADPE0010557_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-10mm-57a-single-level-1x1-screw-blue-352a339f1e%3Ase-d0c9288b860a832fe5f5/download?source=1)
 - Delivery: source-bundle; ZIP; 42019 bytes
 - Delivery SHA-256: 2a565efb3fa6cd180f137acd3ae54c78d5f3fd921a32e654679c00506c906015
 

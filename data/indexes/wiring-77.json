@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "wiring",
+  "page": 77,
+  "entries": [
+    {
+      "id": "ls-cable-system-article-g5kbtp-50cb-1cz-t5z-z",
+      "name": "Spec G5KBTP-50CB-1CZ-T5Z-Z",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-g5kbtp-50cb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-g5kbtp-50cb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-g5kbtp-50cb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10543074",
+      "name": "10543074 — RHEYFLEX 500V -H- JZ 7G0,75 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543074",
+      "recordPath": "equipment/nexans-article-10543074.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543074.json"
+    },
+    {
+      "id": "polycab-article-bspc00380",
+      "name": "BSPC00380 — Polycab BS 6724 SC AWA LSZH 0.6/1kV AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bspc00380",
+      "recordPath": "equipment/polycab-article-bspc00380.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bspc00380.json"
+    },
+    {
+      "id": "prysmian-article-280600",
+      "name": "280600 — FREP® Cable - SPEC 4310",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-280600",
+      "recordPath": "equipment/prysmian-article-280600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-280600.json"
+    },
+    {
+      "id": "southwire-article-622218",
+      "name": "622218 — Substation Control SPEC 85009",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622218",
+      "recordPath": "equipment/southwire-article-622218.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622218.json"
+    },
+    {
+      "id": "ls-cable-system-article-c6np-03cb-03cge-zzz-z",
+      "name": "Spec C6NP-03CB-03CGE-ZZZ-Z",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-c6np-03cb-03cge-zzz-z",
+      "recordPath": "equipment/ls-cable-system-article-c6np-03cb-03cge-zzz-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-c6np-03cb-03cge-zzz-z.json"
+    },
+    {
+      "id": "nexans-article-10543075",
+      "name": "10543075 — RHEYFLEX 500V -H- JZ 12G0,75 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543075",
+      "recordPath": "equipment/nexans-article-10543075.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543075.json"
+    },
+    {
+      "id": "polycab-article-bspc00381",
+      "name": "bspc00381 — Polycab BS 6724 MC SWA LSZH 0.6/1kV AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bspc00381",
+      "recordPath": "equipment/polycab-article-bspc00381.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bspc00381.json"
+    },
+    {
+      "id": "prysmian-article-280980",
+      "name": "280980 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-280980",
+      "recordPath": "equipment/prysmian-article-280980.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-280980.json"
+    },
+    {
+      "id": "southwire-article-622219",
+      "name": "622219 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622219",
+      "recordPath": "equipment/southwire-article-622219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622219.json"
+    },
+    {
+      "id": "ls-cable-system-article-c6np-50cb-04cge-1az-q",
+      "name": "Spec C6NP-50CB-04CGE-1AZ-Q",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-c6np-50cb-04cge-1az-q",
+      "recordPath": "equipment/ls-cable-system-article-c6np-50cb-04cge-1az-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-c6np-50cb-04cge-1az-q.json"
+    },
+    {
+      "id": "nexans-article-10543076",
+      "name": "10543076 — RHEYFLEX 500V -H- JZ 18G0,75 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543076",
+      "recordPath": "equipment/nexans-article-10543076.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543076.json"
+    },
+    {
+      "id": "polycab-article-bspc00385",
+      "name": "bspc00385 — Polycab BS 5467 SC 0.6/1kV AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bspc00385",
+      "recordPath": "equipment/polycab-article-bspc00385.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bspc00385.json"
+    },
+    {
+      "id": "prysmian-article-301870",
+      "name": "301870 — FREP® Cable - SPEC 4300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-301870",
+      "recordPath": "equipment/prysmian-article-301870.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-301870.json"
+    },
+    {
+      "id": "southwire-article-622458",
+      "name": "622458 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622458",
+      "recordPath": "equipment/southwire-article-622458.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622458.json"
+    },
+    {
+      "id": "ls-cable-system-article-c6np-60cb-03cge-zzz-z",
+      "name": "C6NP-60CB-03CGE-ZZZ-Z — PVC/Nylon/PVC, 600V, Type TC-ER, LV Power",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-c6np-60cb-03cge-zzz-z",
+      "recordPath": "equipment/ls-cable-system-article-c6np-60cb-03cge-zzz-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-c6np-60cb-03cge-zzz-z.json"
+    },
+    {
+      "id": "nexans-article-10543078",
+      "name": "10543078 — RHEYFLEX 500V -H- OZ 2x1 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543078",
+      "recordPath": "equipment/nexans-article-10543078.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543078.json"
+    },
+    {
+      "id": "prysmian-article-305320",
+      "name": "305320 — FREP® Cable - SPEC 4300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-305320",
+      "recordPath": "equipment/prysmian-article-305320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-305320.json"
+    },
+    {
+      "id": "southwire-article-622943",
+      "name": "622943 — Substation Control SPEC 85025",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622943",
+      "recordPath": "equipment/southwire-article-622943.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622943.json"
+    },
+    {
+      "id": "ls-cable-system-article-c6xp-35cb-03cge-1aa-q",
+      "name": "C6XP-35CB-03CGE-1AA-Q — XLPE/AIA/PVC, 600V Power, Type MC, Silicone- and PFAS-Free",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-c6xp-35cb-03cge-1aa-q",
+      "recordPath": "equipment/ls-cable-system-article-c6xp-35cb-03cge-1aa-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-c6xp-35cb-03cge-1aa-q.json"
+    },
+    {
+      "id": "nexans-article-10543079",
+      "name": "10543079 — RHEYFLEX 500V -H- JZ 3G1 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543079",
+      "recordPath": "equipment/nexans-article-10543079.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543079.json"
+    },
+    {
+      "id": "prysmian-article-305330",
+      "name": "305330 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-305330",
+      "recordPath": "equipment/prysmian-article-305330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-305330.json"
+    },
+    {
+      "id": "southwire-article-622946",
+      "name": "622946 — Substation Control SPEC 85025",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622946",
+      "recordPath": "equipment/southwire-article-622946.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622946.json"
+    },
+    {
+      "id": "ls-cable-system-article-c6xp-60cb-03cge-zzz-z",
+      "name": "C6XP-60CB-03CGE-ZZZ-Z — XLPE/PVC, 600V Power, Type TC-ER",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-c6xp-60cb-03cge-zzz-z",
+      "recordPath": "equipment/ls-cable-system-article-c6xp-60cb-03cge-zzz-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-c6xp-60cb-03cge-zzz-z.json"
+    },
+    {
+      "id": "nexans-article-10543080",
+      "name": "10543080 — RHEYFLEX 500V -H- JZ 4G1 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543080",
+      "recordPath": "equipment/nexans-article-10543080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543080.json"
+    },
+    {
+      "id": "prysmian-article-305340",
+      "name": "305340 — FREP® Cable - SPEC 4300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-305340",
+      "recordPath": "equipment/prysmian-article-305340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-305340.json"
+    },
+    {
+      "id": "southwire-article-622948",
+      "name": "622948 — Substation Control SPEC 85025",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622948",
+      "recordPath": "equipment/southwire-article-622948.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622948.json"
+    },
+    {
+      "id": "ls-cable-system-article-s6x-01cb-xx",
+      "name": "S6X-01CB-XX — CU/XLPE (XHHW-2), 600V, Single Copper Conductor—Silicone Free",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-s6x-01cb-xx",
+      "recordPath": "equipment/ls-cable-system-article-s6x-01cb-xx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-s6x-01cb-xx.json"
+    },
+    {
+      "id": "nexans-article-10543081",
+      "name": "10543081 — RHEYFLEX 500V -H- JZ 5G1 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543081",
+      "recordPath": "equipment/nexans-article-10543081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543081.json"
+    },
+    {
+      "id": "polycab-article-icpc00279",
+      "name": "icpc00279 — Polycab LV Cu IEC 60502-1 0.6/1kV SC UA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00279",
+      "recordPath": "equipment/polycab-article-icpc00279.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00279.json"
+    },
+    {
+      "id": "prysmian-article-305360",
+      "name": "305360 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-305360",
+      "recordPath": "equipment/prysmian-article-305360.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-305360.json"
+    },
+    {
+      "id": "southwire-article-622950",
+      "name": "622950 — Substation Control SPEC 85025",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622950",
+      "recordPath": "equipment/southwire-article-622950.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622950.json"
+    },
+    {
+      "id": "ls-cable-system-article-s6x-1acb-xx",
+      "name": "S6X-1ACB-XX — XLPE (XHHW-2) 600V, Silicone-Free",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-s6x-1acb-xx",
+      "recordPath": "equipment/ls-cable-system-article-s6x-1acb-xx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-s6x-1acb-xx.json"
+    },
+    {
+      "id": "nexans-article-10543082",
+      "name": "10543082 — RHEYFLEX 500V -H- JZ 7G1 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543082",
+      "recordPath": "equipment/nexans-article-10543082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543082.json"
+    },
+    {
+      "id": "polycab-article-icpc00280",
+      "name": "icpc00280 — Polycab LV AL IEC 60502-1 0.6/1kV MC-2 SFA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00280",
+      "recordPath": "equipment/polycab-article-icpc00280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00280.json"
+    },
+    {
+      "id": "prysmian-article-307690",
+      "name": "307690 — FREP® Cable - SPEC 4300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-307690",
+      "recordPath": "equipment/prysmian-article-307690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-307690.json"
+    },
+    {
+      "id": "southwire-article-622953",
+      "name": "622953 — SPEC 85025 — Multi-Conductor CU 600 V FR-XLPE LCT Shielded Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622953",
+      "recordPath": "equipment/southwire-article-622953.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622953.json"
+    },
+    {
+      "id": "ls-cable-system-article-s6x-30cb-xx",
+      "name": "S6X-30CB-XX — CU/XLPE (XHHW-2), 600V — Single Copper Conductor, Silicone Free",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-s6x-30cb-xx",
+      "recordPath": "equipment/ls-cable-system-article-s6x-30cb-xx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-s6x-30cb-xx.json"
+    },
+    {
+      "id": "nexans-article-10543083",
+      "name": "10543083 — RHEYFLEX 500V -H- OZ 2x1,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543083",
+      "recordPath": "equipment/nexans-article-10543083.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543083.json"
+    },
+    {
+      "id": "polycab-article-icpc00281",
+      "name": "icpc00281 — Polycab LV AL IEC 60502-1 0.6/1kV MC-2 SWA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00281",
+      "recordPath": "equipment/polycab-article-icpc00281.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00281.json"
+    },
+    {
+      "id": "prysmian-article-311900",
+      "name": "311900 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-311900",
+      "recordPath": "equipment/prysmian-article-311900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-311900.json"
+    },
+    {
+      "id": "southwire-article-622984",
+      "name": "622984 — SPEC 85025 — Multi-Conductor CU 600 V FR-XLPE LCT Shielded Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622984",
+      "recordPath": "equipment/southwire-article-622984.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622984.json"
+    },
+    {
+      "id": "ls-cable-system-article-s6x-60cb-xx",
+      "name": "S6X-60CB-XX — CU/XLPE (XHHW-2), 600V — Single Copper Conductor, Silicone Free",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-s6x-60cb-xx",
+      "recordPath": "equipment/ls-cable-system-article-s6x-60cb-xx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-s6x-60cb-xx.json"
+    },
+    {
+      "id": "nexans-article-10543084",
+      "name": "10543084 — RHEYFLEX 500V -H- JZ 3G1,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543084",
+      "recordPath": "equipment/nexans-article-10543084.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543084.json"
+    },
+    {
+      "id": "polycab-article-icpc00282",
+      "name": "icpc00282 — Polycab LV AL IEC 60502-1 0.6/1kV MC-2 UA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00282",
+      "recordPath": "equipment/polycab-article-icpc00282.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00282.json"
+    },
+    {
+      "id": "prysmian-article-311910",
+      "name": "311910 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-311910",
+      "recordPath": "equipment/prysmian-article-311910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-311910.json"
+    },
+    {
+      "id": "southwire-article-622994",
+      "name": "622994 — Substation Control SPEC 85025",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622994",
+      "recordPath": "equipment/southwire-article-622994.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622994.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mkv-4a6f01ca01",
+      "name": "E9MKV-4A6F01CA01 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mkv-4a6f01ca01",
+      "recordPath": "equipment/ls-cable-system-article-e9mkv-4a6f01ca01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mkv-4a6f01ca01.json"
+    },
+    {
+      "id": "nexans-article-10543085",
+      "name": "10543085 — RHEYFLEX 500V -H- JZ 4G1,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543085",
+      "recordPath": "equipment/nexans-article-10543085.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543085.json"
+    },
+    {
+      "id": "prysmian-article-318050",
+      "name": "318050 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-318050",
+      "recordPath": "equipment/prysmian-article-318050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-318050.json"
+    },
+    {
+      "id": "southwire-article-622996",
+      "name": "622996 — Substation Control SPEC 85025",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-622996",
+      "recordPath": "equipment/southwire-article-622996.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-622996.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mkv-b23f01ca00",
+      "name": "E9MKV-B23F01CA00 — TR-XLPE/CN/LLDPE, Type MV-90, Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mkv-b23f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mkv-b23f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mkv-b23f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543086",
+      "name": "10543086 — RHEYFLEX 500V -H- JZ 5G1,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543086",
+      "recordPath": "equipment/nexans-article-10543086.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543086.json"
+    },
+    {
+      "id": "polycab-article-icpc00284",
+      "name": "icpc00284 — Polycab LV Cu IEC 60502-1 0.6/1kV MC-2 SWA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00284",
+      "recordPath": "equipment/polycab-article-icpc00284.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00284.json"
+    },
+    {
+      "id": "prysmian-article-321720",
+      "name": "321720 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-321720",
+      "recordPath": "equipment/prysmian-article-321720.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-321720.json"
+    },
+    {
+      "id": "southwire-article-623533",
+      "name": "623533 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-623533",
+      "recordPath": "equipment/southwire-article-623533.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-623533.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mkw-b56f01ca00",
+      "name": "E9MKW-B56F01CA00 – Single Conductor Aluminum (filled), Concentric Neutral",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mkw-b56f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mkw-b56f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mkw-b56f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543087",
+      "name": "10543087 — RHEYFLEX 500V -H- JZ 7G1,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543087",
+      "recordPath": "equipment/nexans-article-10543087.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543087.json"
+    },
+    {
+      "id": "prysmian-article-326640",
+      "name": "326640 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-326640",
+      "recordPath": "equipment/prysmian-article-326640.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-326640.json"
+    },
+    {
+      "id": "southwire-article-623535",
+      "name": "623535 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-623535",
+      "recordPath": "equipment/southwire-article-623535.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-623535.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mkw-b86f01ca00",
+      "name": "E9MKW-B86F01CA00 — LS Cable & System medium-voltage underground power distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mkw-b86f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mkw-b86f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mkw-b86f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543088",
+      "name": "10543088 — RHEYFLEX 500V -H- JZ 3G2,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543088",
+      "recordPath": "equipment/nexans-article-10543088.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543088.json"
+    },
+    {
+      "id": "polycab-article-icpc00286",
+      "name": "icpc00286 — Polycab LV AL IEC 60502-1 0.6/1kV MC-3.5 SFA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00286",
+      "recordPath": "equipment/polycab-article-icpc00286.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00286.json"
+    },
+    {
+      "id": "prysmian-article-326650",
+      "name": "326650 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-326650",
+      "recordPath": "equipment/prysmian-article-326650.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-326650.json"
+    },
+    {
+      "id": "southwire-article-624095",
+      "name": "624095 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-624095",
+      "recordPath": "equipment/southwire-article-624095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-624095.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mkx-a66f01ca00",
+      "name": "E9MKX-A66F01CA00 — LS Cable & System medium-voltage underground power distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mkx-a66f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mkx-a66f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mkx-a66f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543089",
+      "name": "10543089 — RHEYFLEX 500V -H- JZ 5G2,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543089",
+      "recordPath": "equipment/nexans-article-10543089.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543089.json"
+    },
+    {
+      "id": "polycab-article-icpc00288",
+      "name": "icpc00288 — Polycab LV AL IEC 60502-1 0.6/1kV MC-3.5 UA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00288",
+      "recordPath": "equipment/polycab-article-icpc00288.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00288.json"
+    },
+    {
+      "id": "prysmian-article-326660",
+      "name": "326660 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-326660",
+      "recordPath": "equipment/prysmian-article-326660.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-326660.json"
+    },
+    {
+      "id": "southwire-article-624096",
+      "name": "624096 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-624096",
+      "recordPath": "equipment/southwire-article-624096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-624096.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mkx-b53f01ca00",
+      "name": "E9MKx-B53F01CA00 — TR-XLPE/CN/LLDPE, Type Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mkx-b53f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mkx-b53f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mkx-b53f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543658",
+      "name": "10543658 — RHEYFLEX 500V -CH- 12G0,75 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543658",
+      "recordPath": "equipment/nexans-article-10543658.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543658.json"
+    },
+    {
+      "id": "polycab-article-icpc00289",
+      "name": "ICPC00289 — Polycab LV Cu IEC 60502-1 0.6/1kV MC-3.5 SFA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00289",
+      "recordPath": "equipment/polycab-article-icpc00289.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00289.json"
+    },
+    {
+      "id": "prysmian-article-326670",
+      "name": "326670 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-326670",
+      "recordPath": "equipment/prysmian-article-326670.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-326670.json"
+    },
+    {
+      "id": "southwire-article-624097",
+      "name": "624097 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-624097",
+      "recordPath": "equipment/southwire-article-624097.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-624097.json"
+    },
+    {
+      "id": "nexans-article-10543659",
+      "name": "10543659 — RHEYFLEX 500V -CH- 18G0,75 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543659",
+      "recordPath": "equipment/nexans-article-10543659.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543659.json"
+    },
+    {
+      "id": "polycab-article-icpc00290",
+      "name": "icpc00290 — Polycab LV Cu IEC 60502-1 0.6/1kV MC-3.5 SWA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00290",
+      "recordPath": "equipment/polycab-article-icpc00290.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00290.json"
+    },
+    {
+      "id": "prysmian-article-330800",
+      "name": "330800 — FREP® Cable - SPEC 4310",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-330800",
+      "recordPath": "equipment/prysmian-article-330800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-330800.json"
+    },
+    {
+      "id": "southwire-article-624176",
+      "name": "624176 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-624176",
+      "recordPath": "equipment/southwire-article-624176.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-624176.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mky-b23f01ca00",
+      "name": "E9MKy-B23F01CA00 — TR-XLPE/CN/LLDPE, Type Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mky-b23f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mky-b23f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mky-b23f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543670",
+      "name": "10543670 — RHEYFLEX 500V -CH- 25G0,75 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543670",
+      "recordPath": "equipment/nexans-article-10543670.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543670.json"
+    },
+    {
+      "id": "polycab-article-icpc00291",
+      "name": "icpc00291 — Polycab LV Cu IEC 60502-1 0.6/1kV MC-3.5 UA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00291",
+      "recordPath": "equipment/polycab-article-icpc00291.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00291.json"
+    },
+    {
+      "id": "prysmian-article-330990",
+      "name": "330990 — FREP® Cable - SPEC 4310",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-330990",
+      "recordPath": "equipment/prysmian-article-330990.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-330990.json"
+    },
+    {
+      "id": "southwire-article-624177",
+      "name": "624177 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-624177",
+      "recordPath": "equipment/southwire-article-624177.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-624177.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mkz-b86f01ca00",
+      "name": "E9MKZ-B86F01CA00 - Single Conductor Aluminum (filled), Concentric Neutral",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mkz-b86f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mkz-b86f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mkz-b86f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543671",
+      "name": "10543671 — RHEYFLEX 500V -CH- 4G1 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543671",
+      "recordPath": "equipment/nexans-article-10543671.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543671.json"
+    },
+    {
+      "id": "polycab-article-icpc00293",
+      "name": "ICPC00293 — Polycab LV AL IEC 60502-1 0.6/1kV MC-3 SWA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00293",
+      "recordPath": "equipment/polycab-article-icpc00293.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00293.json"
+    },
+    {
+      "id": "prysmian-article-347080",
+      "name": "347080 — FREP® Cable - SPEC 4300",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-347080",
+      "recordPath": "equipment/prysmian-article-347080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-347080.json"
+    },
+    {
+      "id": "southwire-article-625291",
+      "name": "625291 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-625291",
+      "recordPath": "equipment/southwire-article-625291.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-625291.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpg-b55b01ca20",
+      "name": "E9MPG-B55B01CA20 — EPR/CN/LLDPE, Type MV-90, Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpg-b55b01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mpg-b55b01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpg-b55b01ca20.json"
+    },
+    {
+      "id": "nexans-article-10543672",
+      "name": "10543672 — RHEYFLEX 500V -CH- 12G1 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543672",
+      "recordPath": "equipment/nexans-article-10543672.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543672.json"
+    },
+    {
+      "id": "polycab-article-icpc00294",
+      "name": "ICPC00294 — Polycab LV AL IEC 60502-1 0.6/1kV MC-3 UA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00294",
+      "recordPath": "equipment/polycab-article-icpc00294.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00294.json"
+    },
+    {
+      "id": "prysmian-article-347140",
+      "name": "347140 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-347140",
+      "recordPath": "equipment/prysmian-article-347140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-347140.json"
+    },
+    {
+      "id": "southwire-article-625781",
+      "name": "625781 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-625781",
+      "recordPath": "equipment/southwire-article-625781.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-625781.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpj-b56f01ca00",
+      "name": "E9MPJ-B56F01CA00 — Series E9MP Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpj-b56f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mpj-b56f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpj-b56f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543673",
+      "name": "10543673 — RHEYFLEX 500V -CH- 2x1,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543673",
+      "recordPath": "equipment/nexans-article-10543673.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543673.json"
+    },
+    {
+      "id": "polycab-article-icpc00296",
+      "name": "icpc00296 — Polycab LV Cu IEC 60502-1 0.6/1kV MC-3 SWA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00296",
+      "recordPath": "equipment/polycab-article-icpc00296.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00296.json"
+    },
+    {
+      "id": "prysmian-article-354800",
+      "name": "354800 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-354800",
+      "recordPath": "equipment/prysmian-article-354800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-354800.json"
+    },
+    {
+      "id": "southwire-article-625807",
+      "name": "625807 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-625807",
+      "recordPath": "equipment/southwire-article-625807.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-625807.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpm-1a1t01ca00",
+      "name": "E9MPM-1A1T01CA00 — Silicone Free EPR/CN/LLDPE, Type Primary UD (Copper Compact Unfilled)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpm-1a1t01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mpm-1a1t01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpm-1a1t01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543674",
+      "name": "10543674 — RHEYFLEX 500V -CH- 3G2,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543674",
+      "recordPath": "equipment/nexans-article-10543674.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543674.json"
+    },
+    {
+      "id": "polycab-article-icpc00299",
+      "name": "ICPC00299 — Polycab LV AL IEC 60502-1 0.6/1kV MC-4 SWA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00299",
+      "recordPath": "equipment/polycab-article-icpc00299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00299.json"
+    },
+    {
+      "id": "prysmian-article-354810",
+      "name": "354810 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-354810",
+      "recordPath": "equipment/prysmian-article-354810.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-354810.json"
+    },
+    {
+      "id": "southwire-article-625815",
+      "name": "625815 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-625815",
+      "recordPath": "equipment/southwire-article-625815.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-625815.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpm-1a3f01ca00",
+      "name": "E9MPM-1A3F01CA00 — EPR/CN/LLDPE, Type MV-90, Primary UD, 35kV 100%, 345-MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpm-1a3f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mpm-1a3f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpm-1a3f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543675",
+      "name": "10543675 — RHEYFLEX 500V -CH- 4G2,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543675",
+      "recordPath": "equipment/nexans-article-10543675.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543675.json"
+    },
+    {
+      "id": "polycab-article-icpc00300",
+      "name": "icpc00300 — Polycab LV AL IEC 60502-1 0.6/1kV MC-4 UA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00300",
+      "recordPath": "equipment/polycab-article-icpc00300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00300.json"
+    },
+    {
+      "id": "prysmian-article-354820",
+      "name": "354820 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-354820",
+      "recordPath": "equipment/prysmian-article-354820.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-354820.json"
+    },
+    {
+      "id": "southwire-article-625819",
+      "name": "625819 — Substation Control SPEC 85009",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-625819",
+      "recordPath": "equipment/southwire-article-625819.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-625819.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpm-1a5b01ca21",
+      "name": "E9MPM-1A5B01CA21 — EPR/CN/LLDPE, Type MV-90, Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpm-1a5b01ca21",
+      "recordPath": "equipment/ls-cable-system-article-e9mpm-1a5b01ca21.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpm-1a5b01ca21.json"
+    },
+    {
+      "id": "nexans-article-10543676",
+      "name": "10543676 — RHEYFLEX 500V -CH- 4G4 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543676",
+      "recordPath": "equipment/nexans-article-10543676.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543676.json"
+    },
+    {
+      "id": "polycab-article-icpc00302",
+      "name": "icpc00302 — Polycab LV Cu IEC 60502-1 0.6/1kV MC-4 SWA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00302",
+      "recordPath": "equipment/polycab-article-icpc00302.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00302.json"
+    },
+    {
+      "id": "prysmian-article-354830",
+      "name": "354830 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-354830",
+      "recordPath": "equipment/prysmian-article-354830.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-354830.json"
+    },
+    {
+      "id": "southwire-article-625824",
+      "name": "625824 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-625824",
+      "recordPath": "equipment/southwire-article-625824.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-625824.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpm-1a6f01ca00",
+      "name": "E9MPM-1A6F01CA00 — EPR/CN/LLDPE, Type MV-90, Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpm-1a6f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mpm-1a6f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpm-1a6f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543677",
+      "name": "10543677 — RHEYFLEX 500V -CH- 4G10 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543677",
+      "recordPath": "equipment/nexans-article-10543677.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543677.json"
+    },
+    {
+      "id": "polycab-article-ispc00002",
+      "name": "ispc00002 — Polycab LV IS-7098-I 2C 2XWY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00002",
+      "recordPath": "equipment/polycab-article-ispc00002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00002.json"
+    },
+    {
+      "id": "prysmian-article-367120",
+      "name": "367120 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367120",
+      "recordPath": "equipment/prysmian-article-367120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367120.json"
+    },
+    {
+      "id": "southwire-article-625828",
+      "name": "625828 — Multi-Conductor CU 600 V FR-XLPE Thermoset CPE-TS Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-625828",
+      "recordPath": "equipment/southwire-article-625828.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-625828.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpm-1a6f01ca20",
+      "name": "E9MPM-1A6F01CA20 — EPR/CN/LLDPE, Type MV-90, Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpm-1a6f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mpm-1a6f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpm-1a6f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10543678",
+      "name": "10543678 — RHEYFLEX 500V -H- JZ 2x0,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543678",
+      "recordPath": "equipment/nexans-article-10543678.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543678.json"
+    },
+    {
+      "id": "polycab-article-ispc00003",
+      "name": "ispc00003 — Polycab LV IS-7098-I 2C A2XFY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00003",
+      "recordPath": "equipment/polycab-article-ispc00003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00003.json"
+    },
+    {
+      "id": "prysmian-article-367130",
+      "name": "367130 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367130",
+      "recordPath": "equipment/prysmian-article-367130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367130.json"
+    },
+    {
+      "id": "southwire-article-625833",
+      "name": "625833 — SPEC 85009",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-625833",
+      "recordPath": "equipment/southwire-article-625833.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-625833.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpt-1a1t01ca00",
+      "name": "E9MPT-1A1T01CA00 — EPR/CN/LLDPE, Type Primary UD (Copper Compact Unfilled)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpt-1a1t01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mpt-1a1t01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpt-1a1t01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543679",
+      "name": "10543679 — RHEYFLEX 500V -H- JZ 12G1 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543679",
+      "recordPath": "equipment/nexans-article-10543679.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543679.json"
+    },
+    {
+      "id": "polycab-article-ispc00004",
+      "name": "ispc00004 — Polycab LV IS-7098-I 2C A2XWY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00004",
+      "recordPath": "equipment/polycab-article-ispc00004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00004.json"
+    },
+    {
+      "id": "prysmian-article-367140",
+      "name": "367140 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367140",
+      "recordPath": "equipment/prysmian-article-367140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367140.json"
+    },
+    {
+      "id": "southwire-article-625838",
+      "name": "625838 — SPEC 85009",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-625838",
+      "recordPath": "equipment/southwire-article-625838.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-625838.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpt-1a5b01ca20",
+      "name": "E9MPT-1A5B01CA20 — EPR/CN/LLDPE, Type MV-90, Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpt-1a5b01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mpt-1a5b01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpt-1a5b01ca20.json"
+    },
+    {
+      "id": "nexans-article-10543680",
+      "name": "10543680 — RHEYFLEX 500V -H- JZ 18G1 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543680",
+      "recordPath": "equipment/nexans-article-10543680.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543680.json"
+    },
+    {
+      "id": "polycab-article-ispc00005",
+      "name": "ispc00005 — Polycab LV IS-7098-I 3.5C 2XFY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00005",
+      "recordPath": "equipment/polycab-article-ispc00005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00005.json"
+    },
+    {
+      "id": "prysmian-article-367150",
+      "name": "367150 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367150",
+      "recordPath": "equipment/prysmian-article-367150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367150.json"
+    },
+    {
+      "id": "southwire-article-625934",
+      "name": "Substation Control SPEC 85009 — 625934",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-625934",
+      "recordPath": "equipment/southwire-article-625934.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-625934.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpt-4a1b01ca00",
+      "name": "E9MPT-4A1B01CA00 — Series E9MP2 Cable Specification",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpt-4a1b01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mpt-4a1b01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpt-4a1b01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543681",
+      "name": "10543681 — RHEYFLEX 500V -H- JZ 12G1,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543681",
+      "recordPath": "equipment/nexans-article-10543681.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543681.json"
+    },
+    {
+      "id": "polycab-article-ispc00007",
+      "name": "ispc00007 — Polycab LV IS-7098-I 3.5C A2XFY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00007",
+      "recordPath": "equipment/polycab-article-ispc00007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00007.json"
+    },
+    {
+      "id": "prysmian-article-367160",
+      "name": "367160 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367160",
+      "recordPath": "equipment/prysmian-article-367160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367160.json"
+    },
+    {
+      "id": "southwire-article-626270",
+      "name": "626270 — SPEC 85025",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-626270",
+      "recordPath": "equipment/southwire-article-626270.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-626270.json"
+    },
+    {
+      "id": "nexans-article-10543682",
+      "name": "10543682 — RHEYFLEX 500V -H- JZ 25G1,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543682",
+      "recordPath": "equipment/nexans-article-10543682.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543682.json"
+    },
+    {
+      "id": "polycab-article-ispc00008",
+      "name": "ispc00008 — Polycab LV IS-7098-I 3.5C A2XWY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00008",
+      "recordPath": "equipment/polycab-article-ispc00008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00008.json"
+    },
+    {
+      "id": "prysmian-article-367170",
+      "name": "367170 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367170",
+      "recordPath": "equipment/prysmian-article-367170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367170.json"
+    },
+    {
+      "id": "southwire-article-628424",
+      "name": "628424 — SPEC 85005",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-628424",
+      "recordPath": "equipment/southwire-article-628424.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-628424.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpt-a35t01ca00",
+      "name": "E9MPT-A35T01CA00 — EPR/CN/LLDPE, Type Primary UD (Copper Compact Filled)",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpt-a35t01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mpt-a35t01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpt-a35t01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543683",
+      "name": "10543683 — RHEYFLEX 500V -H- JZ 4G2,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543683",
+      "recordPath": "equipment/nexans-article-10543683.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543683.json"
+    },
+    {
+      "id": "polycab-article-ispc00009",
+      "name": "ispc00009 — Polycab LV IS-7098-I 3C 2XFY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00009",
+      "recordPath": "equipment/polycab-article-ispc00009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00009.json"
+    },
+    {
+      "id": "prysmian-article-367180",
+      "name": "367180 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367180",
+      "recordPath": "equipment/prysmian-article-367180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367180.json"
+    },
+    {
+      "id": "southwire-article-628428",
+      "name": "628428 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-628428",
+      "recordPath": "equipment/southwire-article-628428.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-628428.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpt-a35t01ca01",
+      "name": "E9MPT-A35T01CA01 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpt-a35t01ca01",
+      "recordPath": "equipment/ls-cable-system-article-e9mpt-a35t01ca01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpt-a35t01ca01.json"
+    },
+    {
+      "id": "nexans-article-10543684",
+      "name": "10543684 — RHEYFLEX 500V -H- JZ 7G2,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543684",
+      "recordPath": "equipment/nexans-article-10543684.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543684.json"
+    },
+    {
+      "id": "polycab-article-ispc00010",
+      "name": "ispc00010 — Polycab LV IS-7098-I 3C 2XWY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00010",
+      "recordPath": "equipment/polycab-article-ispc00010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00010.json"
+    },
+    {
+      "id": "prysmian-article-367190",
+      "name": "367190 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367190",
+      "recordPath": "equipment/prysmian-article-367190.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367190.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpt-a65b01ca00",
+      "name": "E9MPT-A65B01CA00 — EPR/CN/LLDPE, Primary UD, 35kV 100%, 345-mils",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpt-a65b01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mpt-a65b01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpt-a65b01ca00.json"
+    },
+    {
+      "id": "nexans-article-10543685",
+      "name": "10543685 — RHEYFLEX 500V -H- JZ 4G4 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543685",
+      "recordPath": "equipment/nexans-article-10543685.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543685.json"
+    },
+    {
+      "id": "polycab-article-ispc00013",
+      "name": "ispc00013 — Polycab LV IS-7098-I 4C 2XFY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00013",
+      "recordPath": "equipment/polycab-article-ispc00013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00013.json"
+    },
+    {
+      "id": "prysmian-article-367200",
+      "name": "367200 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367200",
+      "recordPath": "equipment/prysmian-article-367200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367200.json"
+    },
+    {
+      "id": "southwire-article-660713",
+      "name": "660713 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-660713",
+      "recordPath": "equipment/southwire-article-660713.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-660713.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpt-a65b01ca20",
+      "name": "E9MPT-A65B01CA20 — EPR/CN/LLDPE, Primary UD, 35kV 100%, 345-mils",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpt-a65b01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mpt-a65b01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpt-a65b01ca20.json"
+    },
+    {
+      "id": "nexans-article-10543686",
+      "name": "10543686 — RHEYFLEX 500V -H- JZ 4G6 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10543686",
+      "recordPath": "equipment/nexans-article-10543686.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10543686.json"
+    },
+    {
+      "id": "polycab-article-ispc00014",
+      "name": "ispc00014 — Polycab LV IS-7098-I 4C 2XWY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00014",
+      "recordPath": "equipment/polycab-article-ispc00014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00014.json"
+    },
+    {
+      "id": "prysmian-article-367210",
+      "name": "367210 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367210",
+      "recordPath": "equipment/prysmian-article-367210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367210.json"
+    },
+    {
+      "id": "southwire-article-661676",
+      "name": "661676 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-661676",
+      "recordPath": "equipment/southwire-article-661676.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-661676.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpt-b25b01ca20",
+      "name": "E9MPT-B25B01CA20 — EPR/CN/LLDPE, Type MV-90, Primary UD, 35kV 100%, 345-MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpt-b25b01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mpt-b25b01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpt-b25b01ca20.json"
+    },
+    {
+      "id": "nexans-article-10544654",
+      "name": "10544654 — RHEYFLEX 500V -CH- 5G2,5 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10544654",
+      "recordPath": "equipment/nexans-article-10544654.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10544654.json"
+    },
+    {
+      "id": "polycab-article-ispc00016",
+      "name": "ispc00016 — Polycab LV IS-7098-I 4C A2XWY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00016",
+      "recordPath": "equipment/polycab-article-ispc00016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00016.json"
+    },
+    {
+      "id": "prysmian-article-367220",
+      "name": "367220 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367220",
+      "recordPath": "equipment/prysmian-article-367220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367220.json"
+    },
+    {
+      "id": "southwire-article-661859",
+      "name": "661859 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-661859",
+      "recordPath": "equipment/southwire-article-661859.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-661859.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpt-b51b01ca00",
+      "name": "E9MPT-B51B01CA00 — EPR/CN/LLDPE, Type MV-90, Primary UD, 35kV 100%, 345MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpt-b51b01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mpt-b51b01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpt-b51b01ca00.json"
+    },
+    {
+      "id": "nexans-article-10544655",
+      "name": "10544655 — RHEYFLEX 500V -CH- 4G6 - UTGÅTT",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10544655",
+      "recordPath": "equipment/nexans-article-10544655.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10544655.json"
+    },
+    {
+      "id": "polycab-article-ispc00017",
+      "name": "ispc00017 — Polycab LV IS-7098-I 1C-2XFaY-2XWaY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00017",
+      "recordPath": "equipment/polycab-article-ispc00017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00017.json"
+    },
+    {
+      "id": "prysmian-article-367230",
+      "name": "367230 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367230",
+      "recordPath": "equipment/prysmian-article-367230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367230.json"
+    },
+    {
+      "id": "southwire-article-661863",
+      "name": "661863 — Multi-Conductor CU 600 V FR-XLPE LCT Shielded Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-661863",
+      "recordPath": "equipment/southwire-article-661863.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-661863.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mpt-b55b01ca00",
+      "name": "E9MPT-B55B01CA00 — EPR/CN/LLDPE, Type MV-90, Primary UD, 35kV 100%, 345-MILS",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mpt-b55b01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mpt-b55b01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mpt-b55b01ca00.json"
+    },
+    {
+      "id": "nexans-article-10022127",
+      "name": "10022127 — TFXP 1kV 4G25A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10022127",
+      "recordPath": "equipment/nexans-article-10022127.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10022127.json"
+    },
+    {
+      "id": "polycab-article-ispc00021",
+      "name": "ispc00021 — Polycab LV IS-7098-I 2C-2XY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00021",
+      "recordPath": "equipment/polycab-article-ispc00021.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00021.json"
+    },
+    {
+      "id": "prysmian-article-367240",
+      "name": "367240 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367240",
+      "recordPath": "equipment/prysmian-article-367240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367240.json"
+    },
+    {
+      "id": "southwire-article-661864",
+      "name": "661864 — SPEC 85025",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-661864",
+      "recordPath": "equipment/southwire-article-661864.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-661864.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mrt-a66f01cabc",
+      "name": "E9MRT-A66F01CABC — TRXLPE/CN/LLDPE, Type MV-90, Primary URD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mrt-a66f01cabc",
+      "recordPath": "equipment/ls-cable-system-article-e9mrt-a66f01cabc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mrt-a66f01cabc.json"
+    },
+    {
+      "id": "nexans-article-10022128",
+      "name": "10022128 — TFXP 1kV 4G50A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10022128",
+      "recordPath": "equipment/nexans-article-10022128.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10022128.json"
+    },
+    {
+      "id": "polycab-article-ispc00022",
+      "name": "ispc00022 — Polycab LV IS-7098-I 2C-A2XY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00022",
+      "recordPath": "equipment/polycab-article-ispc00022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00022.json"
+    },
+    {
+      "id": "prysmian-article-367260",
+      "name": "367260 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367260",
+      "recordPath": "equipment/prysmian-article-367260.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367260.json"
+    },
+    {
+      "id": "southwire-article-662067",
+      "name": "662067 — SPEC 85009",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662067",
+      "recordPath": "equipment/southwire-article-662067.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662067.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-4a6f01ca00",
+      "name": "E9MWG-4A6F01CA00 — TR-XLPE/CN/XLPE, Type MV-105, Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-4a6f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-4a6f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-4a6f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10022129",
+      "name": "10022129 — TFXP 1kV 4G95A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10022129",
+      "recordPath": "equipment/nexans-article-10022129.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10022129.json"
+    },
+    {
+      "id": "polycab-article-ispc00024",
+      "name": "ISPC00024 — Polycab LV IS-7098-I 3.5C-A2XY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00024",
+      "recordPath": "equipment/polycab-article-ispc00024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00024.json"
+    },
+    {
+      "id": "prysmian-article-367270",
+      "name": "367270 — FREP® Cable - SPEC 4325",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-367270",
+      "recordPath": "equipment/prysmian-article-367270.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-367270.json"
+    },
+    {
+      "id": "southwire-article-662185",
+      "name": "Southwire SPEC 85027 — Stock #662185",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662185",
+      "recordPath": "equipment/southwire-article-662185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662185.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-4a6f01ca20",
+      "name": "E9MWG-4A6F01CA20 — LS Cable & System medium-voltage underground distribution power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-4a6f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-4a6f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-4a6f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10022130",
+      "name": "10022130 — TFXP 1kV 4G150A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10022130",
+      "recordPath": "equipment/nexans-article-10022130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10022130.json"
+    },
+    {
+      "id": "polycab-article-ispc00025",
+      "name": "ispc00025 — Polycab LV IS-7098-I 3C-2XY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00025",
+      "recordPath": "equipment/polycab-article-ispc00025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00025.json"
+    },
+    {
+      "id": "prysmian-article-382880",
+      "name": "382880 — FREP® Cable - SPEC 4310",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-382880",
+      "recordPath": "equipment/prysmian-article-382880.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-382880.json"
+    },
+    {
+      "id": "southwire-article-662216",
+      "name": "Southwire SPEC 85025 — Stock #662216",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662216",
+      "recordPath": "equipment/southwire-article-662216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662216.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-a66f01ca00",
+      "name": "E9MWG-A66F01CA00 — TR-XLPE/CN/XLPE, Type MV-105, Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-a66f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-a66f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-a66f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10022131",
+      "name": "10022131 — TFXP 1kV 4G240A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10022131",
+      "recordPath": "equipment/nexans-article-10022131.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10022131.json"
+    },
+    {
+      "id": "polycab-article-ispc00027",
+      "name": "ispc00027 — Polycab LV IS-7098-I 4C-2XY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00027",
+      "recordPath": "equipment/polycab-article-ispc00027.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00027.json"
+    },
+    {
+      "id": "prysmian-article-383930",
+      "name": "383930 — FREP® Cable - SPEC 4310",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-383930",
+      "recordPath": "equipment/prysmian-article-383930.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-383930.json"
+    },
+    {
+      "id": "southwire-article-662217",
+      "name": "662217 — Substation Control SPEC 85025",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662217",
+      "recordPath": "equipment/southwire-article-662217.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662217.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-b26f01ca00",
+      "name": "E9MWG-B26F01CA00 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-b26f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-b26f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-b26f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10041864",
+      "name": "10041864 — FX SPESIAL 1x25 mm²Cu",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10041864",
+      "recordPath": "equipment/nexans-article-10041864.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10041864.json"
+    },
+    {
+      "id": "polycab-article-ispc00028",
+      "name": "ispc00028 — Polycab LV IS-7098-I 4C-A2XY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00028",
+      "recordPath": "equipment/polycab-article-ispc00028.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00028.json"
+    },
+    {
+      "id": "prysmian-article-383940",
+      "name": "383940 — FREP® Cable - SPEC 4310",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-383940",
+      "recordPath": "equipment/prysmian-article-383940.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-383940.json"
+    },
+    {
+      "id": "southwire-article-662622",
+      "name": "662622 — Multi-Conductor CU 600 V FR-XLPE Shielded Drain Wire PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662622",
+      "recordPath": "equipment/southwire-article-662622.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662622.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-b56f01ca00",
+      "name": "E9MWG-B56F01CA00 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-b56f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-b56f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-b56f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10074228",
+      "name": "10074228 — BLL 24 kV 1x 62 FeAl",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10074228",
+      "recordPath": "equipment/nexans-article-10074228.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10074228.json"
+    },
+    {
+      "id": "polycab-article-55359",
+      "name": "55359 — Polycab EHV Cu PB 66kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-55359",
+      "recordPath": "equipment/polycab-article-55359.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-55359.json"
+    },
+    {
+      "id": "prysmian-article-383950",
+      "name": "383950 — FREP® Cable - SPEC 4310",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-383950",
+      "recordPath": "equipment/prysmian-article-383950.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-383950.json"
+    },
+    {
+      "id": "southwire-article-662624",
+      "name": "662624 — Multi-Conductor CU 600 V FR-XLPE Shielded Drain Wire PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662624",
+      "recordPath": "equipment/southwire-article-662624.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662624.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-b56f01ca21",
+      "name": "E9MWG-B56F01CA21 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-b56f01ca21",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-b56f01ca21.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-b56f01ca21.json"
+    },
+    {
+      "id": "nexans-article-10085874",
+      "name": "10085874 — BLL 24 kV 1x 99 FeAl",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10085874",
+      "recordPath": "equipment/nexans-article-10085874.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10085874.json"
+    },
+    {
+      "id": "polycab-article-55373",
+      "name": "55373 — Polycab EHV AL CS+PB 66kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-55373",
+      "recordPath": "equipment/polycab-article-55373.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-55373.json"
+    },
+    {
+      "id": "prysmian-article-383970",
+      "name": "383970 — FREP® Cable - SPEC 4310",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-383970",
+      "recordPath": "equipment/prysmian-article-383970.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-383970.json"
+    },
+    {
+      "id": "southwire-article-662629",
+      "name": "662629 — Multi-Conductor CU 600 V FR-XLPE Shielded Drain Wire PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662629",
+      "recordPath": "equipment/southwire-article-662629.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662629.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-b85b01ca20",
+      "name": "E9MWG-B85B01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-b85b01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-b85b01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-b85b01ca20.json"
+    },
+    {
+      "id": "nexans-article-10097563",
+      "name": "10097563 — BLL 24 kV 1x159 AlMgSi",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10097563",
+      "recordPath": "equipment/nexans-article-10097563.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10097563.json"
+    },
+    {
+      "id": "polycab-article-55381",
+      "name": "55381 — Polycab EHV AL Al COR 66kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-55381",
+      "recordPath": "equipment/polycab-article-55381.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-55381.json"
+    },
+    {
+      "id": "prysmian-article-385350",
+      "name": "385350 — FREP® Cable - SPEC 4310",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-385350",
+      "recordPath": "equipment/prysmian-article-385350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-385350.json"
+    },
+    {
+      "id": "southwire-article-662633",
+      "name": "662633 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662633",
+      "recordPath": "equipment/southwire-article-662633.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662633.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-b86f01ca00",
+      "name": "E9MWG-B86F01CA00 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-b86f01ca00",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-b86f01ca00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-b86f01ca00.json"
+    },
+    {
+      "id": "nexans-article-10097615",
+      "name": "10097615 — BLL 24 kV 1x241 AlMgSi",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10097615",
+      "recordPath": "equipment/nexans-article-10097615.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10097615.json"
+    },
+    {
+      "id": "polycab-article-55389",
+      "name": "55389 — Polycab EHV AL PB 66kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-55389",
+      "recordPath": "equipment/polycab-article-55389.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-55389.json"
+    },
+    {
+      "id": "prysmian-article-385370",
+      "name": "385370 — FREP® Cable - SPEC 4310",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-385370",
+      "recordPath": "equipment/prysmian-article-385370.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-385370.json"
+    },
+    {
+      "id": "southwire-article-662638",
+      "name": "662638 — Multi-Conductor CU 600 V FR-XLPE Shielded Drain Wire PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662638",
+      "recordPath": "equipment/southwire-article-662638.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662638.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-b86f01ca20",
+      "name": "E9MWG-B86F01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-b86f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-b86f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-b86f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10133034",
+      "name": "10133034 — TFXP-O 1kV 4G95mm²A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10133034",
+      "recordPath": "equipment/nexans-article-10133034.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10133034.json"
+    },
+    {
+      "id": "polycab-article-iceh00322",
+      "name": "ICEH00322 — Polycab EHV Cu CS+PAL 132kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00322",
+      "recordPath": "equipment/polycab-article-iceh00322.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00322.json"
+    },
+    {
+      "id": "prysmian-article-219580",
+      "name": "219580 — VNTC® Cable - SPEC 4750",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-219580",
+      "recordPath": "equipment/prysmian-article-219580.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-219580.json"
+    },
+    {
+      "id": "southwire-article-662652",
+      "name": "662652 — SPEC 85027 Multi-Conductor CU 600 V FR-XLPE Shielded Drain Wire PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662652",
+      "recordPath": "equipment/southwire-article-662652.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662652.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-b86f01ca20-1",
+      "name": "E9MWG-B86F01CA20-1 — Series E9MW2 — Type MV-105 Primary UD",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-b86f01ca20-1",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-b86f01ca20-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-b86f01ca20-1.json"
+    },
+    {
+      "id": "nexans-article-10133035",
+      "name": "10133035 — TFXP-O 1kV 4G150mm²A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10133035",
+      "recordPath": "equipment/nexans-article-10133035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10133035.json"
+    },
+    {
+      "id": "polycab-article-iceh00326",
+      "name": "ICEH00326 — Polycab EHV Cu CS+PB 132kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00326",
+      "recordPath": "equipment/polycab-article-iceh00326.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00326.json"
+    },
+    {
+      "id": "prysmian-article-219610",
+      "name": "219610 — VNTC® Cable - SPEC 4750",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-219610",
+      "recordPath": "equipment/prysmian-article-219610.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-219610.json"
+    },
+    {
+      "id": "southwire-article-662655",
+      "name": "662655 — SPEC 85027 Multi-Conductor CU 600 V FR-XLPE Shielded Drain Wire PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662655",
+      "recordPath": "equipment/southwire-article-662655.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662655.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-b86f01ca21",
+      "name": "E9MWG-B86F01CA21 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-b86f01ca21",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-b86f01ca21.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-b86f01ca21.json"
+    },
+    {
+      "id": "nexans-article-10133036",
+      "name": "10133036 — TFXP-O 1kV 4G240mm²A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10133036",
+      "recordPath": "equipment/nexans-article-10133036.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10133036.json"
+    },
+    {
+      "id": "polycab-article-iceh00334",
+      "name": "ICEH00334 — Polycab EHV Cu PB 132kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00334",
+      "recordPath": "equipment/polycab-article-iceh00334.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00334.json"
+    },
+    {
+      "id": "prysmian-article-219630",
+      "name": "219630 — VNTC® Cable - SPEC 4750",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-219630",
+      "recordPath": "equipment/prysmian-article-219630.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-219630.json"
+    },
+    {
+      "id": "southwire-article-662657",
+      "name": "662657 — Multi-Conductor CU 600 V FR-XLPE Shielded Drain Wire PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-662657",
+      "recordPath": "equipment/southwire-article-662657.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-662657.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-b86f01ca21-1",
+      "name": "E9MWG-B86F01CA21-1 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-b86f01ca21-1",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-b86f01ca21-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-b86f01ca21-1.json"
+    },
+    {
+      "id": "nexans-article-10147869",
+      "name": "10147869 — TFXP-O 1kV 4G25mm²A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10147869",
+      "recordPath": "equipment/nexans-article-10147869.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10147869.json"
+    },
+    {
+      "id": "polycab-article-iceh00337",
+      "name": "ICEH00337 — Polycab EHV AL CS+PAL 132kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00337",
+      "recordPath": "equipment/polycab-article-iceh00337.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00337.json"
+    },
+    {
+      "id": "prysmian-article-221560",
+      "name": "221560 — VNTC® Cable - SPEC 4750",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-221560",
+      "recordPath": "equipment/prysmian-article-221560.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-221560.json"
+    },
+    {
+      "id": "southwire-article-664329",
+      "name": "664329 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-664329",
+      "recordPath": "equipment/southwire-article-664329.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-664329.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwg-c26f01ca21",
+      "name": "E9MWG-C26F01CA21 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwg-c26f01ca21",
+      "recordPath": "equipment/ls-cable-system-article-e9mwg-c26f01ca21.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwg-c26f01ca21.json"
+    },
+    {
+      "id": "nexans-article-10147871",
+      "name": "10147871 — TFXP-O 1kV 4G50mm²A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10147871",
+      "recordPath": "equipment/nexans-article-10147871.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10147871.json"
+    },
+    {
+      "id": "polycab-article-iceh00341",
+      "name": "ICEH00341 — Polycab EHV AL CS+PB 132kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00341",
+      "recordPath": "equipment/polycab-article-iceh00341.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00341.json"
+    },
+    {
+      "id": "prysmian-article-222490",
+      "name": "222490 — VNTC® Cable - SPEC 4750",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-222490",
+      "recordPath": "equipment/prysmian-article-222490.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-222490.json"
+    },
+    {
+      "id": "southwire-article-664353",
+      "name": "664353 — Multi-Conductor CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-664353",
+      "recordPath": "equipment/southwire-article-664353.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-664353.json"
+    },
+    {
+      "id": "ls-cable-system-article-e9mwj-4a6f01ca20",
+      "name": "E9MWJ-4A6F01CA20 — LS Cable & System medium-voltage underground distribution cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-e9mwj-4a6f01ca20",
+      "recordPath": "equipment/ls-cable-system-article-e9mwj-4a6f01ca20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-e9mwj-4a6f01ca20.json"
+    },
+    {
+      "id": "nexans-article-10255006",
+      "name": "10255006 — AXQ / TXXI 1kV 1x 95mm²A",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10255006",
+      "recordPath": "equipment/nexans-article-10255006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10255006.json"
+    },
+    {
+      "id": "polycab-article-iceh00345",
+      "name": "ICEH00345 — Polycab EHV AL Al COR 132kV",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iceh00345",
+      "recordPath": "equipment/polycab-article-iceh00345.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iceh00345.json"
+    }
+  ]
+}

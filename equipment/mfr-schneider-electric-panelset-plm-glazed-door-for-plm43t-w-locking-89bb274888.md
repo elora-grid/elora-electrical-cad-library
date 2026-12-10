@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT PLM Glazed door for PLM43T w/ 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT PLM Glazed door for PLM43T w/ locking ([source](https://www.se.com/us/en/download/document/NSYDPLM43TG_3D-CAD/))
-- Source document: NSYDPLM43TG\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM43TG_2D-front.dxf&p_Doc_Ref=NSYDPLM43TG_3D-CAD&p_enDocType=CAD))
-- Source document: NSYDPLM43TG\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM43TG_3D-simplified.stp&p_Doc_Ref=NSYDPLM43TG_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 328 × 415 × 47.7 mm ([source](https://download.se.com/files?p_File_Name=NSYDPLM43TG_3D-simplified.stp&p_Doc_Ref=NSYDPLM43TG_3D-CAD&p_enDocType=CAD))
+- Source document: NSYDPLM43TG\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-glazed-door-for-plm43t-w-locking-89bb274888%3Ase-a6f65033b879520d47bf/download?source=1))
+- Source document: NSYDPLM43TG\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-glazed-door-for-plm43t-w-locking-89bb274888%3Ase-2920ce3691ee40468fec/download?source=1))
+- Source-model envelope: 328 × 415 × 47.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-glazed-door-for-plm43t-w-locking-89bb274888%3Ase-2920ce3691ee40468fec/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYDPLM43TG_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM43TG_2D-front.dxf&p_Doc_Ref=NSYDPLM43TG_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-glazed-door-for-plm43t-w-locking-89bb274888%3Ase-a6f65033b879520d47bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-glazed-door-for-plm43t-w-locking-89bb274888/se-a6f65033b879520d47bf)
 - Redistribution: unknown
 - Original SHA-256: fb0339313b6ddf9b70da35430d02ec315f37b0e4a92889e5aca8a1e72a228901
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM43TG_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM43TG_2D-front.dxf&p_Doc_Ref=NSYDPLM43TG_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-glazed-door-for-plm43t-w-locking-89bb274888%3Ase-a6f65033b879520d47bf/download?source=1)
 - Delivery: original; DXF; 23983 bytes
 - Delivery SHA-256: fb0339313b6ddf9b70da35430d02ec315f37b0e4a92889e5aca8a1e72a228901
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM43TG_3D-simplified.stp&p_Doc_Ref=NSYDPLM43TG_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-glazed-door-for-plm43t-w-locking-89bb274888%3Ase-2920ce3691ee40468fec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-glazed-door-for-plm43t-w-locking-89bb274888/se-2920ce3691ee40468fec)
 - Redistribution: unknown
 - Original SHA-256: e14d35a433cf5f3082728ae84df7feb80850621cd7735e03d75fe33f5b82be42
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM43TG_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM43TG_3D-simplified.stp&p_Doc_Ref=NSYDPLM43TG_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-glazed-door-for-plm43t-w-locking-89bb274888%3Ase-2920ce3691ee40468fec/download?source=1)
 - Delivery: source-bundle; ZIP; 88197 bytes
 - Delivery SHA-256: b74d168d6012250fdff15c7ac7036d5626f6d06ac8b52420c2b6315f3e33fac9
 

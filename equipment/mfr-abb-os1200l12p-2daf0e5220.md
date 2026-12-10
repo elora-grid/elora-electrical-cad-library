@@ -37,7 +37,7 @@ OS1200L12P, dxf-file, 1SCC318434F0201.dxf
 
 - Manufacturer configuration: OS1200L12P, dxf-file, 1SCC318434F0201.dxf ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318434F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS1200L12P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318434F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318434F0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318434F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318434F0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l12p-2daf0e5220%3Aabb-eea039231e197b21b98b/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318434F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l12p-2daf0e5220%3Aabb-eea039231e197b21b98b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os1200l12p-2daf0e5220/abb-eea039231e197b21b98b)
 - Redistribution: unknown
 - Original SHA-256: e153787a932c482e4736c1d0165d9901b6fb6510f26551bcc1b348df08552eea
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318434F0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318434F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l12p-2daf0e5220%3Aabb-eea039231e197b21b98b/download?source=1)
 - Delivery: source-bundle; ZIP; 893923 bytes
 - Delivery SHA-256: 9c2998421cfc17d1c3ae4b619eeaa5740e37c78cf3e72ab86e61f3022a6e3781
 

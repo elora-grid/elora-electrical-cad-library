@@ -38,9 +38,9 @@ Use the manufacturer configuration named Multi 9 RCCB 4P 40A 30/300mA Residual C
 
 - Manufacturer drawing identity: Multi 9 RCCB 4P 40A 30/300mA Residual Current Circuit Breaker ([source](https://www.se.com/us/en/download/document/MCADFD0002517_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADFD0002517_3D-CAD/))
-- Source document: MCADFD0002517\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002517_2D-front.dxf&p_Doc_Ref=MCADFD0002517_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002517\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002517_3D-simplified.stp&p_Doc_Ref=MCADFD0002517_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 72 × 88.5 × 74.5 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002517_3D-simplified.stp&p_Doc_Ref=MCADFD0002517_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002517\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-rccb-4p-40a-30-300ma-residual-current-circuit-breaker-9f41729798%3Ase-bf82a0a13fddaf2cafe3/download?source=1))
+- Source document: MCADFD0002517\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-rccb-4p-40a-30-300ma-residual-current-circuit-breaker-9f41729798%3Ase-2c7ad70d6a87ee49afa4/download?source=1))
+- Source-model envelope: 72 × 88.5 × 74.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-rccb-4p-40a-30-300ma-residual-current-circuit-breaker-9f41729798%3Ase-2c7ad70d6a87ee49afa4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002517_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002517_2D-front.dxf&p_Doc_Ref=MCADFD0002517_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-rccb-4p-40a-30-300ma-residual-current-circuit-breaker-9f41729798%3Ase-bf82a0a13fddaf2cafe3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-rccb-4p-40a-30-300ma-residual-current-circuit-breaker-9f41729798/se-bf82a0a13fddaf2cafe3)
 - Redistribution: unknown
 - Original SHA-256: 6204d0606320baf1ca08d931421703dc0113d4afebcbedf1f72fe04e31e78851
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002517_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002517_2D-front.dxf&p_Doc_Ref=MCADFD0002517_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-rccb-4p-40a-30-300ma-residual-current-circuit-breaker-9f41729798%3Ase-bf82a0a13fddaf2cafe3/download?source=1)
 - Delivery: original; DXF; 47299 bytes
 - Delivery SHA-256: 6204d0606320baf1ca08d931421703dc0113d4afebcbedf1f72fe04e31e78851
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002517_3D-simplified.stp&p_Doc_Ref=MCADFD0002517_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-rccb-4p-40a-30-300ma-residual-current-circuit-breaker-9f41729798%3Ase-2c7ad70d6a87ee49afa4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-rccb-4p-40a-30-300ma-residual-current-circuit-breaker-9f41729798/se-2c7ad70d6a87ee49afa4)
 - Redistribution: unknown
 - Original SHA-256: 09fa812ef545e511f06a87db7ebf27cdeec21347f78cc7cb098c446dbc12a90d
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002517_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002517_3D-simplified.stp&p_Doc_Ref=MCADFD0002517_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-rccb-4p-40a-30-300ma-residual-current-circuit-breaker-9f41729798%3Ase-2c7ad70d6a87ee49afa4/download?source=1)
 - Delivery: source-bundle; ZIP; 164894 bytes
 - Delivery SHA-256: d05fd8637af494a8deef6b3534aa4ccb0ae92ac72aa997d4dfb4afdbfc569f40
 

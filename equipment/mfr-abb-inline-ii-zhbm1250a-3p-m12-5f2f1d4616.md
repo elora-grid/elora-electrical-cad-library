@@ -38,8 +38,8 @@ Use the manufacturer configuration named Inline II ZHBM1250A-3P-M12.
 
 - Manufacturer drawing identity: Inline II ZHBM1250A-3P-M12 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SEP620025R3000&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SEP620025R3000&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SEP620025R3000; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SEP620025R3000&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 199 × 252.9 × 746.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SEP620025R3000&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SEP620025R3000; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-zhbm1250a-3p-m12-5f2f1d4616%3Aabb-42ef7c1a510c4c2238dd/download?source=1))
+- Source-model envelope: 199 × 252.9 × 746.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-zhbm1250a-3p-m12-5f2f1d4616%3Aabb-42ef7c1a510c4c2238dd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SEP620025R3000&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SEP620025R3000&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-zhbm1250a-3p-m12-5f2f1d4616%3Aabb-42ef7c1a510c4c2238dd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline-ii-zhbm1250a-3p-m12-5f2f1d4616/abb-42ef7c1a510c4c2238dd)
 - Redistribution: unknown
 - Original SHA-256: cd43b52f3cf73e85b326751a368c5a9d1693976d7599da20395cb50d95695d67
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SEP620025R3000&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SEP620025R3000&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-zhbm1250a-3p-m12-5f2f1d4616%3Aabb-42ef7c1a510c4c2238dd/download?source=1)
 - Delivery: source-bundle; ZIP; 278525 bytes
 - Delivery SHA-256: 1e01ee4a65e2e639a0e018122d27a9408253f386810215413dd31c57e4a528b4
 

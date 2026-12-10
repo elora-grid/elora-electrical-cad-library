@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys T - Motor controller LTMR TeSys T
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys T - Motor controller LTMR TeSys T - 24 V DC 8 A for Profibus DP ([source](https://www.se.com/us/en/download/document/MCADPD0004698_3D-CAD/))
-- Source document: MCADPD0004698\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004698_2D-front.dxf&p_Doc_Ref=MCADPD0004698_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004698\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004698_3D-simplified.stp&p_Doc_Ref=MCADPD0004698_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90 × 60.4 × 122.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004698_3D-simplified.stp&p_Doc_Ref=MCADPD0004698_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004698\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-motor-controller-ltmr-tesys-t-24-v-dc-8-a-for-profibus-dp-09ed766af3%3Ase-fa88ecca55db5f1aa43e/download?source=1))
+- Source document: MCADPD0004698\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-motor-controller-ltmr-tesys-t-24-v-dc-8-a-for-profibus-dp-09ed766af3%3Ase-857dd8660ce9be059fd6/download?source=1))
+- Source-model envelope: 90 × 60.4 × 122.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-motor-controller-ltmr-tesys-t-24-v-dc-8-a-for-profibus-dp-09ed766af3%3Ase-857dd8660ce9be059fd6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004698_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004698_2D-front.dxf&p_Doc_Ref=MCADPD0004698_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-motor-controller-ltmr-tesys-t-24-v-dc-8-a-for-profibus-dp-09ed766af3%3Ase-fa88ecca55db5f1aa43e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-t-motor-controller-ltmr-tesys-t-24-v-dc-8-a-for-profibus-dp-09ed766af3/se-fa88ecca55db5f1aa43e)
 - Redistribution: unknown
 - Original SHA-256: cbe043b6c5aa82b58bf2316b500bb66b844e9ab4eb5abc686b8161900aaf982e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004698_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004698_2D-front.dxf&p_Doc_Ref=MCADPD0004698_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-motor-controller-ltmr-tesys-t-24-v-dc-8-a-for-profibus-dp-09ed766af3%3Ase-fa88ecca55db5f1aa43e/download?source=1)
 - Delivery: original; DXF; 25242 bytes
 - Delivery SHA-256: cbe043b6c5aa82b58bf2316b500bb66b844e9ab4eb5abc686b8161900aaf982e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004698_3D-simplified.stp&p_Doc_Ref=MCADPD0004698_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-motor-controller-ltmr-tesys-t-24-v-dc-8-a-for-profibus-dp-09ed766af3%3Ase-857dd8660ce9be059fd6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-t-motor-controller-ltmr-tesys-t-24-v-dc-8-a-for-profibus-dp-09ed766af3/se-857dd8660ce9be059fd6)
 - Redistribution: unknown
 - Original SHA-256: 76eb4403cf35f4434d7b28c763dd36ca33a71da26ffab8efc6719be0e2c07667
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004698_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004698_3D-simplified.stp&p_Doc_Ref=MCADPD0004698_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-motor-controller-ltmr-tesys-t-24-v-dc-8-a-for-profibus-dp-09ed766af3%3Ase-857dd8660ce9be059fd6/download?source=1)
 - Delivery: source-bundle; ZIP; 227117 bytes
 - Delivery SHA-256: 194148d45390ee5c74733cc4645f691401933c34c3b408e7f8c05a07b0818f12
 

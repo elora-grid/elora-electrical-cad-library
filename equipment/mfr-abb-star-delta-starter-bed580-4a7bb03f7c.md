@@ -34,7 +34,7 @@ Use the manufacturer configuration named Star-Delta Starter, BED580.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Star-Delta Starter, BED580 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-49.DXF&LanguageCode=en&DocumentPartId=1&Action=Launch))
-- Source document: 53540919-49.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-49.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-49.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed580-4a7bb03f7c%3Aabb-c548343b972d4a7c40cb/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-49.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed580-4a7bb03f7c%3Aabb-c548343b972d4a7c40cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-star-delta-starter-bed580-4a7bb03f7c/abb-c548343b972d4a7c40cb)
 - Redistribution: unknown
 - Original SHA-256: d5ba39e9d9baf8ad3be17d1d3eb48967a420bfd27deb13d149956933c9a315f8
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-49.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-49.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-bed580-4a7bb03f7c%3Aabb-c548343b972d4a7c40cb/download?source=1)
 - Delivery: original; PDF; 43234 bytes
 - Delivery SHA-256: d5ba39e9d9baf8ad3be17d1d3eb48967a420bfd27deb13d149956933c9a315f8
 

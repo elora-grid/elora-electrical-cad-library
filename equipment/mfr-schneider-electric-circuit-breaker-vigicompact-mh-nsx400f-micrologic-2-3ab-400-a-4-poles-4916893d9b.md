@@ -36,9 +36,9 @@ Use the manufacturer configuration named circuit breaker VigiComPact MH NSX400F 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: circuit breaker VigiComPact MH NSX400F - Micrologic 2.3AB - 400 A - 4 poles ([source](https://www.se.com/us/en/download/document/MCADPP0000761_3D-CAD/))
-- Source document: MCADPP0000761\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000761_2D-front.dxf&p_Doc_Ref=MCADPP0000761_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0000761\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000761_3D-simplified.stp&p_Doc_Ref=MCADPP0000761_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 185 × 355 × 161.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0000761_3D-simplified.stp&p_Doc_Ref=MCADPP0000761_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0000761\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-vigicompact-mh-nsx400f-micrologic-2-3ab-400-a-4-poles-4916893d9b%3Ase-f964fc39272b2206a610/download?source=1))
+- Source document: MCADPP0000761\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-vigicompact-mh-nsx400f-micrologic-2-3ab-400-a-4-poles-4916893d9b%3Ase-0e976ca0e0219a2c71cf/download?source=1))
+- Source-model envelope: 185 × 355 × 161.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-vigicompact-mh-nsx400f-micrologic-2-3ab-400-a-4-poles-4916893d9b%3Ase-0e976ca0e0219a2c71cf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0000761_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000761_2D-front.dxf&p_Doc_Ref=MCADPP0000761_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-vigicompact-mh-nsx400f-micrologic-2-3ab-400-a-4-poles-4916893d9b%3Ase-f964fc39272b2206a610/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-vigicompact-mh-nsx400f-micrologic-2-3ab-400-a-4-poles-4916893d9b/se-f964fc39272b2206a610)
 - Redistribution: unknown
 - Original SHA-256: 2e638c34098c60202b786a7885dd8b2c2d7667b98805396224eec21a68cccd26
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000761_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000761_2D-front.dxf&p_Doc_Ref=MCADPP0000761_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-vigicompact-mh-nsx400f-micrologic-2-3ab-400-a-4-poles-4916893d9b%3Ase-f964fc39272b2206a610/download?source=1)
 - Delivery: original; DXF; 33670 bytes
 - Delivery SHA-256: 2e638c34098c60202b786a7885dd8b2c2d7667b98805396224eec21a68cccd26
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000761_3D-simplified.stp&p_Doc_Ref=MCADPP0000761_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-vigicompact-mh-nsx400f-micrologic-2-3ab-400-a-4-poles-4916893d9b%3Ase-0e976ca0e0219a2c71cf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-vigicompact-mh-nsx400f-micrologic-2-3ab-400-a-4-poles-4916893d9b/se-0e976ca0e0219a2c71cf)
 - Redistribution: unknown
 - Original SHA-256: 865d6f615c57e1f8ed7e9ebfdf6fe4e4c23b86951c45e0bb16710bd8497427c3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000761_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000761_3D-simplified.stp&p_Doc_Ref=MCADPP0000761_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-vigicompact-mh-nsx400f-micrologic-2-3ab-400-a-4-poles-4916893d9b%3Ase-0e976ca0e0219a2c71cf/download?source=1)
 - Delivery: source-bundle; ZIP; 59806 bytes
 - Delivery SHA-256: 711a354893b782364d663405d1f79d3ed1acc5c54098c0e21b970b66c67b7aa9
 

@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/SENATOR-440P-MSL-Limit-Switch-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-senator-440p-msl-limit-switch-e0e3fbda6d%3Anhp-189149/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-senator-440p-msl-limit-switch-e0e3fbda6d/nhp-189149)
 - Redistribution: unknown
 - Original SHA-256: 541a0f70f5345204f37d303e0db570a3e599a080d7aaddecab40d7d7ab5e6e4b
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:40:17.066490+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/SENATOR-440P-MSL-Limit-Switch-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-senator-440p-msl-limit-switch-e0e3fbda6d%3Anhp-189149/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/SENATOR-440P-MSL-Limit-Switch-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-senator-440p-msl-limit-switch-e0e3fbda6d%3Anhp-189149/download?source=1)
 - Delivery: source-bundle; ZIP; 60725 bytes
 - Delivery SHA-256: 16a468bed46382f2586674bf8d9814864568357d0678d9cf94bbcb25825adc3e
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SENATOR-440P-MSL-Limit-Switch-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/SENATOR-440P-MSL-Limit-Switch-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-senator-440p-msl-limit-switch-e0e3fbda6d%3Anhp-189149/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 541a0f70f5345204f37d303e0db570a3e599a080d7aaddecab40d7d7ab5e6e4b
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:40:17.066490+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/SENATOR-440P-MSL-Limit-Switch-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-senator-440p-msl-limit-switch-e0e3fbda6d%3Anhp-189149/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/SENATOR-440P-MSL-Limit-Switch-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-senator-440p-msl-limit-switch-e0e3fbda6d%3Anhp-189149/download?source=1)
 - Delivery: converted; DXF; 305410 bytes
 - Delivery SHA-256: 45619b9a729e9a244eabbdd0e7853de2c94c637120ea4519127ee0cea87318b0
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Reduction Bridge, for screw terminals, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Reduction Bridge, for screw terminals, 2pts, 6mm² -\> 2,5/4mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010429_3D-CAD/))
-- Source document: MCADPE0010429\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010429_2D-front.dxf&p_Doc_Ref=MCADPE0010429_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010429\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010429_3D-simplified.stp&p_Doc_Ref=MCADPE0010429_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 14.4 × 24.6 × 3 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010429_3D-simplified.stp&p_Doc_Ref=MCADPE0010429_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010429\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-screw-terminals-2pts-6mm-2-5-4mm-fb491be6bc%3Ase-10578e514dedfb6d7e1f/download?source=1))
+- Source document: MCADPE0010429\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-screw-terminals-2pts-6mm-2-5-4mm-fb491be6bc%3Ase-bf111c631f339f1a980b/download?source=1))
+- Source-model envelope: 14.4 × 24.6 × 3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-screw-terminals-2pts-6mm-2-5-4mm-fb491be6bc%3Ase-bf111c631f339f1a980b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010429_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010429_2D-front.dxf&p_Doc_Ref=MCADPE0010429_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-screw-terminals-2pts-6mm-2-5-4mm-fb491be6bc%3Ase-10578e514dedfb6d7e1f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reduction-bridge-for-screw-terminals-2pts-6mm-2-5-4mm-fb491be6bc/se-10578e514dedfb6d7e1f)
 - Redistribution: unknown
 - Original SHA-256: 32940b8553884c5f3ff9c60dfb43d7c09aacbf54e0fe2dd1505d7240ead9afb5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010429_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010429_2D-front.dxf&p_Doc_Ref=MCADPE0010429_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-screw-terminals-2pts-6mm-2-5-4mm-fb491be6bc%3Ase-10578e514dedfb6d7e1f/download?source=1)
 - Delivery: original; DXF; 15659 bytes
 - Delivery SHA-256: 32940b8553884c5f3ff9c60dfb43d7c09aacbf54e0fe2dd1505d7240ead9afb5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010429_3D-simplified.stp&p_Doc_Ref=MCADPE0010429_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-screw-terminals-2pts-6mm-2-5-4mm-fb491be6bc%3Ase-bf111c631f339f1a980b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reduction-bridge-for-screw-terminals-2pts-6mm-2-5-4mm-fb491be6bc/se-bf111c631f339f1a980b)
 - Redistribution: unknown
 - Original SHA-256: af86aaf44c31d70f05c46c44af7a2ff9e781a6f48e8ef7b748a412c6c7ed4a05
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010429_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010429_3D-simplified.stp&p_Doc_Ref=MCADPE0010429_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-screw-terminals-2pts-6mm-2-5-4mm-fb491be6bc%3Ase-bf111c631f339f1a980b/download?source=1)
 - Delivery: original; STEP; 41602 bytes
 - Delivery SHA-256: af86aaf44c31d70f05c46c44af7a2ff9e781a6f48e8ef7b748a412c6c7ed4a05
 

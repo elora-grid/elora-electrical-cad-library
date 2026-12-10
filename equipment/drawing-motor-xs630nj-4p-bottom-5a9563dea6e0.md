@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS630NJ-4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs630nj-4p-bottom-5a9563dea6e0%3Acad-motor-xs630nj-4p-bottom-dwg-cf9a429cb19f48/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS630NJ-4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs630nj-4p-bottom-5a9563dea6e0/cad-motor-xs630nj-4p-bottom-dwg-cf9a429cb19f48)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS630NJ-4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs630nj-4p-bottom-5a9563dea6e0%3Acad-motor-xs630nj-4p-bottom-dwg-cf9a429cb19f48/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS630NJ-4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs630nj-4p-bottom-5a9563dea6e0/cad-motor-xs630nj-4p-front-dwg-1e6060512f691e)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS630NJ-4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs630nj-4p-bottom-5a9563dea6e0%3Acad-motor-xs630nj-4p-bottom-dwg-cf9a429cb19f48/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS630NJ-4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs630nj-4p-bottom-5a9563dea6e0/cad-motor-xs630nj-4p-top-dwg-c80a6ca41b36e8)
 - Redistribution: unknown

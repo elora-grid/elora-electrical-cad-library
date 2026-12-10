@@ -34,7 +34,7 @@ Use the manufacturer configuration named Compact ATS 21D.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Compact ATS 21D ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A5976&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107045A5976; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A5976&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107045A5976; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-compact-ats-21d-3797d6cc7c%3Aabb-846ff8dc9d877b0588ff/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A5976&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-compact-ats-21d-3797d6cc7c%3Aabb-846ff8dc9d877b0588ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-compact-ats-21d-3797d6cc7c/abb-846ff8dc9d877b0588ff)
 - Redistribution: unknown
 - Original SHA-256: 65518c6f64736c4904f8024581eb3b8368d790b40afc9305c66e40e5ed88037d
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A5976&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A5976&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-compact-ats-21d-3797d6cc7c%3Aabb-846ff8dc9d877b0588ff/download?source=1)
 - Delivery: original; DWG; 380768 bytes
 - Delivery SHA-256: 65518c6f64736c4904f8024581eb3b8368d790b40afc9305c66e40e5ed88037d
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK107045A5976.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A5976&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-compact-ats-21d-3797d6cc7c%3Aabb-846ff8dc9d877b0588ff/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 65518c6f64736c4904f8024581eb3b8368d790b40afc9305c66e40e5ed88037d
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A5976&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A5976&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-compact-ats-21d-3797d6cc7c%3Aabb-846ff8dc9d877b0588ff/download?source=1)
 - Delivery: converted; DXF; 1721799 bytes
 - Delivery SHA-256: 9f5948668f54e1936832da10ddd578366b58c4c3efb96f560cc8f8f5896e4a6b
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named Wiring , FVNR 2 Poles (55-540133).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Wiring , FVNR 2 Poles (55-540133) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913098D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC913098D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913098D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC913098D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-2-poles-55-540133-899cfa6782%3Aabb-020a88d26bae0c553143/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913098D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-2-poles-55-540133-899cfa6782%3Aabb-020a88d26bae0c553143/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-2-poles-55-540133-899cfa6782/abb-020a88d26bae0c553143)
 - Redistribution: unknown
 - Original SHA-256: 0d32a906f31afffad478108fd9184a38e9704eaffbc4af636bd92638bf0f61cc
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913098D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913098D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-2-poles-55-540133-899cfa6782%3Aabb-020a88d26bae0c553143/download?source=1)
 - Delivery: original; PDF; 116824 bytes
 - Delivery SHA-256: 0d32a906f31afffad478108fd9184a38e9704eaffbc4af636bd92638bf0f61cc
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named BACnet IP Controller CBXi-8R8.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BACnet IP Controller CBXi-8R8 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3738&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A3738; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3738&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A3738; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-cbxi-8r8-9f1e0b9116%3Aabb-abe3f38b9ce0e250bbf5/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3738&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-cbxi-8r8-9f1e0b9116%3Aabb-abe3f38b9ce0e250bbf5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bacnet-ip-controller-cbxi-8r8-9f1e0b9116/abb-abe3f38b9ce0e250bbf5)
 - Redistribution: unknown
 - Original SHA-256: a91e77a33fc0546d8a7ae753ae5ecc3112f801b053f76e156a90931d04625528
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3738&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3738&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-cbxi-8r8-9f1e0b9116%3Aabb-abe3f38b9ce0e250bbf5/download?source=1)
 - Delivery: original; DWG; 262190 bytes
 - Delivery SHA-256: a91e77a33fc0546d8a7ae753ae5ecc3112f801b053f76e156a90931d04625528
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108471A3738.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3738&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-cbxi-8r8-9f1e0b9116%3Aabb-abe3f38b9ce0e250bbf5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a91e77a33fc0546d8a7ae753ae5ecc3112f801b053f76e156a90931d04625528
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3738&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3738&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-ip-controller-cbxi-8r8-9f1e0b9116%3Aabb-abe3f38b9ce0e250bbf5/download?source=1)
 - Delivery: converted; DXF; 452553 bytes
 - Delivery SHA-256: cf897dd064852ab7062e4e933eef62751cbcdc175f9d8da9966558bb370de3ae
 

@@ -34,8 +34,8 @@ Use the manufacturer configuration named WIRING NEMA SIZE 2(55-151332S1).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING NEMA SIZE 2(55-151332S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC913533D0201; revision H ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H))
-- Source document: 1SQC913533D0201; revision H ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H))
+- Source document: 1SQC913533D0201; revision H ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-55-151332s1-aaf2bea63d%3Aabb-c79504ef1f418cefb7e2/download?source=1))
+- Source document: 1SQC913533D0201; revision H ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-55-151332s1-aaf2bea63d%3Aabb-9b3e199ddef601fbb068/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-55-151332s1-aaf2bea63d%3Aabb-c79504ef1f418cefb7e2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-2-55-151332s1-aaf2bea63d/abb-c79504ef1f418cefb7e2)
 - Redistribution: unknown
 - Original SHA-256: 2684cec74f43d41765624020d0af24a2808724e3f73ffce35f758ebef8efb227
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-55-151332s1-aaf2bea63d%3Aabb-c79504ef1f418cefb7e2/download?source=1)
 - Delivery: original; DWG; 270967 bytes
 - Delivery SHA-256: 2684cec74f43d41765624020d0af24a2808724e3f73ffce35f758ebef8efb227
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913533D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-55-151332s1-aaf2bea63d%3Aabb-c79504ef1f418cefb7e2/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2684cec74f43d41765624020d0af24a2808724e3f73ffce35f758ebef8efb227
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-55-151332s1-aaf2bea63d%3Aabb-c79504ef1f418cefb7e2/download?source=1)
 - Delivery: converted; DXF; 858091 bytes
 - Delivery SHA-256: 031b5867d1fba268f072dc2a2f006621acd76610fae14a64138dc19d186ad39a
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-55-151332s1-aaf2bea63d%3Aabb-9b3e199ddef601fbb068/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-2-55-151332s1-aaf2bea63d/abb-9b3e199ddef601fbb068)
 - Redistribution: unknown
 - Original SHA-256: a255e3b13ea20e642737f23a905691b248660ad19946dca0e9e564db8ea78b89
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913533D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-55-151332s1-aaf2bea63d%3Aabb-9b3e199ddef601fbb068/download?source=1)
 - Delivery: original; PDF; 126112 bytes
 - Delivery SHA-256: a255e3b13ea20e642737f23a905691b248660ad19946dca0e9e564db8ea78b89
 

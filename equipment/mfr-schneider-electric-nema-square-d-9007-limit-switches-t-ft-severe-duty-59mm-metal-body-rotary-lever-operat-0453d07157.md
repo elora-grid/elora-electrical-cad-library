@@ -36,9 +36,9 @@ Use the manufacturer configuration named NEMA Square D 9007 Limit Switches, T/FT
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NEMA Square D 9007 Limit Switches, T/FT Severe Duty 59mm Metal Body, Rotary lever operated, 9007FT, rotary, seq style B, 0.5" NPT ([source](https://www.se.com/us/en/download/document/MCADID0003082_3D-CAD/))
-- Source document: MCADID0003082\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0003082_2D-front.dxf&p_Doc_Ref=MCADID0003082_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0003082\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0003082_3D-simplified.stp&p_Doc_Ref=MCADID0003082_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 57.1 × 62.7 × 118.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0003082_3D-simplified.stp&p_Doc_Ref=MCADID0003082_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0003082\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-t-ft-severe-duty-59mm-metal-body-rotary-lever-operat-0453d07157%3Ase-66b3b4ebf7374827e560/download?source=1))
+- Source document: MCADID0003082\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-t-ft-severe-duty-59mm-metal-body-rotary-lever-operat-0453d07157%3Ase-ec1bd124b448397628c9/download?source=1))
+- Source-model envelope: 57.1 × 62.7 × 118.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-t-ft-severe-duty-59mm-metal-body-rotary-lever-operat-0453d07157%3Ase-ec1bd124b448397628c9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0003082_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0003082_2D-front.dxf&p_Doc_Ref=MCADID0003082_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-t-ft-severe-duty-59mm-metal-body-rotary-lever-operat-0453d07157%3Ase-66b3b4ebf7374827e560/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nema-square-d-9007-limit-switches-t-ft-severe-duty-59mm-metal-body-rotary-lever-operat-0453d07157/se-66b3b4ebf7374827e560)
 - Redistribution: unknown
 - Original SHA-256: 586260aa948dd5fe7bdee92be0d6a03c3372653c122d9f8b37f100e1efdb6c9d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0003082_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0003082_2D-front.dxf&p_Doc_Ref=MCADID0003082_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-t-ft-severe-duty-59mm-metal-body-rotary-lever-operat-0453d07157%3Ase-66b3b4ebf7374827e560/download?source=1)
 - Delivery: original; DXF; 20208 bytes
 - Delivery SHA-256: 586260aa948dd5fe7bdee92be0d6a03c3372653c122d9f8b37f100e1efdb6c9d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0003082_3D-simplified.stp&p_Doc_Ref=MCADID0003082_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-t-ft-severe-duty-59mm-metal-body-rotary-lever-operat-0453d07157%3Ase-ec1bd124b448397628c9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nema-square-d-9007-limit-switches-t-ft-severe-duty-59mm-metal-body-rotary-lever-operat-0453d07157/se-ec1bd124b448397628c9)
 - Redistribution: unknown
 - Original SHA-256: 6f449c790719ac3baeaf4e94594b6aeff7b96a24132c27b8527d1715c6a5e488
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0003082_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0003082_3D-simplified.stp&p_Doc_Ref=MCADID0003082_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-t-ft-severe-duty-59mm-metal-body-rotary-lever-operat-0453d07157%3Ase-ec1bd124b448397628c9/download?source=1)
 - Delivery: source-bundle; ZIP; 47617 bytes
 - Delivery SHA-256: 7113a7bcbdfabaca857437419da2086bbf7b64ff2c5f146fb14abd0110158e79
 

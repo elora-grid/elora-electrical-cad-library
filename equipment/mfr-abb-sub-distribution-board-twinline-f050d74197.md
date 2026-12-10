@@ -36,7 +36,7 @@ Pełen zakres widoków obudów z nowej serii TwinLine. Obudowy naścienne, wolno
 
 - Manufacturer configuration: Pełen zakres widoków obudów z nowej serii TwinLine. Obudowy naścienne, wolnostojące ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7754&LanguageCode=pl&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: Sub Distribution Board TwinLine ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7754&LanguageCode=pl&DocumentPartId=&Action=Launch))
-- Source document: 9AKK105713A7754 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7754&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK105713A7754 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sub-distribution-board-twinline-f050d74197%3Aabb-af819ab33f25a85b3f03/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7754&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sub-distribution-board-twinline-f050d74197%3Aabb-af819ab33f25a85b3f03/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-sub-distribution-board-twinline-f050d74197/abb-af819ab33f25a85b3f03)
 - Redistribution: unknown
 - Original SHA-256: 18c6f3a56642ee4c0da5baffa5654b21ce4f3290ceffbd6030f6a5347dc691e3
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7754&LanguageCode=pl&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7754&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sub-distribution-board-twinline-f050d74197%3Aabb-af819ab33f25a85b3f03/download?source=1)
 - Delivery: source-bundle; ZIP; 171453 bytes
 - Delivery SHA-256: 337d364540ac79482bd17634710605686d2ec42cf8e1472f91a85ae9d5775353
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK105713A7754.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7754&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sub-distribution-board-twinline-f050d74197%3Aabb-af819ab33f25a85b3f03/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 18c6f3a56642ee4c0da5baffa5654b21ce4f3290ceffbd6030f6a5347dc691e3
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7754&LanguageCode=pl&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7754&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sub-distribution-board-twinline-f050d74197%3Aabb-af819ab33f25a85b3f03/download?source=1)
 - Delivery: converted; DXF; 2209767 bytes
 - Delivery SHA-256: fa12621b4ed04d53bb44ee4034972e7cca6ffa0adb0c297feddf0fb0dc2c1cb9
 

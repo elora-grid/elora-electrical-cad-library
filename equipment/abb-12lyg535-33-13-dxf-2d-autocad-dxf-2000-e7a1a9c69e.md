@@ -40,15 +40,15 @@ The supplied configuration is “12LYG535\_33.13”. Keep those frame, mounting 
 - Source configurations grouped on this page: 12LYG535\_33.13; 12LYG535: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 12LYG535\_33.13; 12LYG535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Motor drawing designation (12LYG535): HORZ TEFC 324-6T VECTOR W/HS35 ENC & CVR ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 12LYG535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 12LYG535\_33.13; 12LYG535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 12LYG535\_33.13; 12LYG535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 12LYG535\_33.13; 12LYG535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
+- Motor drawing designation (12LYG535): HORZ TEFC 324-6T VECTOR W/HS35 ENC & CVR ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3Aeae1b3400c0413f60fc1/download?source=1))
+- Manufacturer reference: 12LYG535 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3Aeae1b3400c0413f60fc1/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3Aeae1b3400c0413f60fc1/download?source=1))
+- Manufacturer reference: 12LYG535\_33.13; 12LYG535 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3A65db7c036cd0aa5a6ee2/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3A65db7c036cd0aa5a6ee2/download?source=1))
+- Manufacturer reference: 12LYG535\_33.13; 12LYG535 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3A582a9f7c5c9990fabef6/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3A582a9f7c5c9990fabef6/download?source=1))
+- Manufacturer reference: 12LYG535\_33.13; 12LYG535 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3Ac8737f5626723eb6b006/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3Ac8737f5626723eb6b006/download?source=1))
 
 ## What the equipment does
 
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 12LYG535
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3Aeae1b3400c0413f60fc1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e/eae1b3400c0413f60fc1)
 - Redistribution: unknown
 - Original SHA-256: eae1b3400c0413f60fc169397ff8c7fba1824c2013ec46ffa0b1be0f04c3ce51
@@ -137,9 +137,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:40:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3Aeae1b3400c0413f60fc1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3Aeae1b3400c0413f60fc1/download?source=1)
 - Delivery: original; PDF; 218751 bytes
 - Delivery SHA-256: eae1b3400c0413f60fc169397ff8c7fba1824c2013ec46ffa0b1be0f04c3ce51
 
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 12LYG535\_33.13
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3Ac8737f5626723eb6b006/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e/c8737f5626723eb6b006)
 - Redistribution: unknown
 - Original SHA-256: c8737f5626723eb6b0064cb0a8e97965dcb0a046b00b3ff9fe3db5525abc03f4
@@ -156,9 +156,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:18:34Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3Ac8737f5626723eb6b006/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3Ac8737f5626723eb6b006/download?source=1)
 - Delivery: original; STEP; 16527202 bytes
 - Delivery SHA-256: c8737f5626723eb6b0064cb0a8e97965dcb0a046b00b3ff9fe3db5525abc03f4
 
@@ -166,7 +166,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 12LYG535\_33.13
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3A65db7c036cd0aa5a6ee2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e/65db7c036cd0aa5a6ee2)
 - Redistribution: unknown
 - Original SHA-256: 65db7c036cd0aa5a6ee249b1bbc3dc083a3bc57f6ee1ad5535d5d2af5df7f292
@@ -175,9 +175,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:17:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3A65db7c036cd0aa5a6ee2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3A65db7c036cd0aa5a6ee2/download?source=1)
 - Delivery: original; SAT; 15806929 bytes
 - Delivery SHA-256: 65db7c036cd0aa5a6ee249b1bbc3dc083a3bc57f6ee1ad5535d5d2af5df7f292
 
@@ -185,7 +185,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 12LYG535\_33.13
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3A582a9f7c5c9990fabef6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e/582a9f7c5c9990fabef6)
 - Redistribution: unknown
 - Original SHA-256: 582a9f7c5c9990fabef6a75c108be8b2e7d26834f2b0cf34eb4d9bec451cbf5c
@@ -194,9 +194,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:08Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3A582a9f7c5c9990fabef6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e%3A582a9f7c5c9990fabef6/download?source=1)
 - Delivery: original; SLDPRT; 6458368 bytes
 - Delivery SHA-256: 582a9f7c5c9990fabef6a75c108be8b2e7d26834f2b0cf34eb4d9bec451cbf5c
 

@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/MDR-100/MDR-100-SPEC.PDF#page=1))
-- Rated Current: 2A ([source](https://www.meanwell.com/Upload/PDF/MDR-100/MDR-100-SPEC.PDF#page=1))
-- Rated Power: 96W ([source](https://www.meanwell.com/Upload/PDF/MDR-100/MDR-100-SPEC.PDF#page=1))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-mdr-100-datasheet/download))
+- Rated Current: 2A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-mdr-100-datasheet/download))
+- Rated Power: 96W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-mdr-100-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ MDR-100-3D.zip is the original MEAN WELL archive. Open mdr-100.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=MDR-100. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/MDR-100/MDR-100-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-mdr-100-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the MDR-100 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/MDR-100/MDR-100-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-mdr-100-48%3Afamily-cad-eb9fa731a692f2f3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: eb9fa731a692f2f31e8eb34bea8ea7ed7a2243f2edc910f34a5d05e7848229b2

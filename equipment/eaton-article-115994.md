@@ -2,7 +2,7 @@
 
 Eaton M22-SWD-I6-LP01 — Card, SmartWire-DT, for enclosure with 6 mounting locations. Retained manufacturer CAD files and drawings for enclosures design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115994) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115994.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115994.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115994) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115994.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115994.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115994)
 
 - Category: Enclosures & hardware
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 115994 ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
-- Manufacturer type: M22-SWD-I6-LP01 ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
+- Manufacturer reference: 115994 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115994))
+- Manufacturer type: M22-SWD-I6-LP01 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115994))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115994))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use leiterplatte\_gr6.stp to place the original solid geometry in your 3D assemb
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115994)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/leiterplatte_gr6.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115994%3Anative-ea96143d1147750bb2123467-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-115994/native-ea96143d1147750bb2123467-step)
 - Redistribution: unknown
 - Original SHA-256: ea96143d1147750bb212346731fae89069a56bfb0251311a0e0b2aa95181ef3b
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/leiterplatte_gr6.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115994%3Anative-ea96143d1147750bb2123467-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/leiterplatte_gr6.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115994%3Anative-ea96143d1147750bb2123467-step/download?source=1)
 - Delivery: source-bundle; ZIP; 261084 bytes
 - Delivery SHA-256: 7b34d1bdff500c57fb6d93fee02075bb9cca6b2f4c49039f835112420ed74492
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-leiterplatte-gr6.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115994%3Anative-15a2e1ff993b19e21677a9a4-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-115994/native-15a2e1ff993b19e21677a9a4-dwg)
 - Redistribution: unknown
 - Original SHA-256: 15a2e1ff993b19e21677a9a46546021c937c15f810f9f4575c7dc61aeef12e33
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-leiterplatte-gr6.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115994%3Anative-15a2e1ff993b19e21677a9a4-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-leiterplatte-gr6.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115994%3Anative-15a2e1ff993b19e21677a9a4-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 637465 bytes
 - Delivery SHA-256: b5aee894d6380012f7477e9f4ff765535f845acdd9da8153b74700669b04b1a5
 

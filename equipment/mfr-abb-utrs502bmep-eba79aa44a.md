@@ -36,7 +36,7 @@ UTRS502BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTRS502BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS502BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTRS502BMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS502BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTRS502BMEP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS502BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: UTRS502BMEP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs502bmep-eba79aa44a%3Aabb-d86dc226dd8e14503c6d/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS502BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs502bmep-eba79aa44a%3Aabb-d86dc226dd8e14503c6d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-utrs502bmep-eba79aa44a/abb-d86dc226dd8e14503c6d)
 - Redistribution: unknown
 - Original SHA-256: 3764263480b3f859cc2b136cd62ec2a7da65c079eeabeaf35e71c05ec378a415
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS502BMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS502BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs502bmep-eba79aa44a%3Aabb-d86dc226dd8e14503c6d/download?source=1)
 - Delivery: original; PDF; 127865 bytes
 - Delivery SHA-256: 3764263480b3f859cc2b136cd62ec2a7da65c079eeabeaf35e71c05ec378a415
 

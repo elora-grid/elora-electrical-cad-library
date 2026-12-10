@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 42V ([source](https://www.meanwell.com/Upload/PDF/HLG-480H/HLG-480H-SPEC.PDF#page=2))
-- Rated Current: 11.4A ([source](https://www.meanwell.com/Upload/PDF/HLG-480H/HLG-480H-SPEC.PDF#page=2))
-- Rated Power: 478.8W ([source](https://www.meanwell.com/Upload/PDF/HLG-480H/HLG-480H-SPEC.PDF#page=2))
+- Dc Voltage: 42V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-480h-datasheet/download))
+- Rated Current: 11.4A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-480h-datasheet/download))
+- Rated Power: 478.8W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-480h-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HLG-480H-3D.zip is the original MEAN WELL archive. Its 3 indexed drawing/model m
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HLG-480H. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HLG-480H/HLG-480H-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-480h-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HLG-480H family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HLG-480H/HLG-480H-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hlg-480h-42%3Afamily-cad-ae3bf22b1e7396d6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ae3bf22b1e7396d66ba83bb1283395b1976952a8bf2078a5362cccba5470f06b

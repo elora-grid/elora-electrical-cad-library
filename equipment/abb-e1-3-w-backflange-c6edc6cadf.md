@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1235
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1235&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-3-w-backflange-c6edc6cadf%3A5025e2da532a015b041c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e1-3-w-backflange-c6edc6cadf/5025e2da532a015b041c)
 - Redistribution: unknown
 - Original SHA-256: 5025e2da532a015b041cc794eec8651434822e6cd605078c45b3eafba0a51469
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:54:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1235&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-3-w-backflange-c6edc6cadf%3A5025e2da532a015b041c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1235&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-3-w-backflange-c6edc6cadf%3A5025e2da532a015b041c/download?source=1)
 - Delivery: original; PDF; 4823586 bytes
 - Delivery SHA-256: 5025e2da532a015b041cc794eec8651434822e6cd605078c45b3eafba0a51469
 

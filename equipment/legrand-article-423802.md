@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://assets.legrand.com/pim/DOCUMENT/cm222600_0400a0400b.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-423802%3Anative-d5ab03110df04ab187ac67a0-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-423802/native-d5ab03110df04ab187ac67a0-pdf)
 - Redistribution: unknown
 - Original SHA-256: d5ab03110df04ab187ac67a04c8cfeafa3393dd2665f35c928113229dec70071
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/commande-rotative-deportee-standard-pour-disjoncteur-magnetique-seul-dpx3250-hp-gris)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/DOCUMENT/cm222600_0400a0400b.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-423802%3Anative-d5ab03110df04ab187ac67a0-pdf/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/commande-rotative-deportee-standard-pour-disjoncteur-magnetique-seul-dpx3250-hp-gris)
 - Delivery: original; PDF; 856826 bytes
 - Delivery SHA-256: d5ab03110df04ab187ac67a04c8cfeafa3393dd2665f35c928113229dec70071

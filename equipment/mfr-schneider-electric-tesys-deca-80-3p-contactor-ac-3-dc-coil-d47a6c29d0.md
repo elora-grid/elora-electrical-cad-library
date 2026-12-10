@@ -41,8 +41,8 @@ TeSys Deca 80 -3P contactor AC-3 DC Coil EN
 - Manufacturer configuration: TeSys Deca 80 -3P contactor AC-3 DC Coil EN ([source](https://www.se.com/us/en/download/document/LC1D80BD-CAD/))
 - Manufacturer drawing identity: TeSys Deca 80 -3P contactor AC-3 DC Coil ([source](https://www.se.com/us/en/download/document/LC1D80BD-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1D80BD-CAD/))
-- Source document: LC1D80BD-CAD; revision 03 ([source](https://download.se.com/files?p_Doc_Ref=LC1D80BD-CAD&p_enDocType=CAD))
-- Source-model envelope: 84.5 × 126.5 × 181.9 mm ([source](https://download.se.com/files?p_Doc_Ref=LC1D80BD-CAD&p_enDocType=CAD))
+- Source document: LC1D80BD-CAD; revision 03 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-80-3p-contactor-ac-3-dc-coil-d47a6c29d0%3Ase-637f9d3cefaecd1852d5/download?source=1))
+- Source-model envelope: 84.5 × 126.5 × 181.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-80-3p-contactor-ac-3-dc-coil-d47a6c29d0%3Ase-637f9d3cefaecd1852d5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D80BD-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D80BD-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-80-3p-contactor-ac-3-dc-coil-d47a6c29d0%3Ase-637f9d3cefaecd1852d5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-80-3p-contactor-ac-3-dc-coil-d47a6c29d0/se-637f9d3cefaecd1852d5)
 - Redistribution: unknown
 - Original SHA-256: 5618edf9f3a63e0bb9f76ffaff968a198648b4262724d1b4639f396312b068ed
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D80BD-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D80BD-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-80-3p-contactor-ac-3-dc-coil-d47a6c29d0%3Ase-637f9d3cefaecd1852d5/download?source=1)
 - Delivery: source-bundle; ZIP; 415974 bytes
 - Delivery SHA-256: ec1c8035f7c490a634aa6bd9f8a91942fba83d2bc1c89022bef1e6cc1362783d
 

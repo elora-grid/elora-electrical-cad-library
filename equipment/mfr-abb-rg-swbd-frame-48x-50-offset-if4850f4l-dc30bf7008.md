@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088055D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-50-offset-if4850f4l-dc30bf7008%3Anative-f5c09ef054b94452e4004a2e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-48x-50-offset-if4850f4l-dc30bf7008/native-f5c09ef054b94452e4004a2e-step)
 - Redistribution: unknown
 - Original SHA-256: f5c09ef054b94452e4004a2eee24c635e79216b2b14a8b7846604a03a0c1afbb
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088055D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-50-offset-if4850f4l-dc30bf7008%3Anative-f5c09ef054b94452e4004a2e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088055D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-50-offset-if4850f4l-dc30bf7008%3Anative-f5c09ef054b94452e4004a2e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 949725 bytes
 - Delivery SHA-256: 6d581b30ac77e374f49b6952af3549018c957a3dbc26fce485b881f01c8bc6a9
 

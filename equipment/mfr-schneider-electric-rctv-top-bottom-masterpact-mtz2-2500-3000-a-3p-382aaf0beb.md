@@ -40,8 +40,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Manufacturer configuration: .STP FILE FOR: RCTV\_2500-3000A-3P\_top-bot ([source](https://www.se.com/us/en/download/document/RCTV_2500-3000A-3P_top-bot/))
 - Manufacturer drawing identity: RCTV TOP\_BOTTOM MASTERPACT MTZ2 2500-3000 A 3P ([source](https://www.se.com/us/en/download/document/RCTV_2500-3000A-3P_top-bot/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/RCTV_2500-3000A-3P_top-bot/))
-- Source document: RCTV\_2500-3000A-3P\_top-bot; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=RCTV_2500-3000A-3P_top-bot&p_enDocType=CAD))
-- Source-model envelope: 294 × 76.2 × 130.4 mm ([source](https://download.se.com/files?p_Doc_Ref=RCTV_2500-3000A-3P_top-bot&p_enDocType=CAD))
+- Source document: RCTV\_2500-3000A-3P\_top-bot; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rctv-top-bottom-masterpact-mtz2-2500-3000-a-3p-382aaf0beb%3Ase-1a2044c2bc82653da768/download?source=1))
+- Source-model envelope: 294 × 76.2 × 130.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rctv-top-bottom-masterpact-mtz2-2500-3000-a-3p-382aaf0beb%3Ase-1a2044c2bc82653da768/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RCTV_2500-3000A-3P_top-bot/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=RCTV_2500-3000A-3P_top-bot&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rctv-top-bottom-masterpact-mtz2-2500-3000-a-3p-382aaf0beb%3Ase-1a2044c2bc82653da768/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-rctv-top-bottom-masterpact-mtz2-2500-3000-a-3p-382aaf0beb/se-1a2044c2bc82653da768)
 - Redistribution: unknown
 - Original SHA-256: 26320486942e0ee2b00d362dc11b4938755c894c521917eacde4dd0d128b3be1
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RCTV_2500-3000A-3P_top-bot/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=RCTV_2500-3000A-3P_top-bot&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rctv-top-bottom-masterpact-mtz2-2500-3000-a-3p-382aaf0beb%3Ase-1a2044c2bc82653da768/download?source=1)
 - Delivery: source-bundle; ZIP; 50755 bytes
 - Delivery SHA-256: 6547a9a6020bd02ddb2a211fafb88cd0cfa0d9229f1fc784ff5610930e2e29e1
 

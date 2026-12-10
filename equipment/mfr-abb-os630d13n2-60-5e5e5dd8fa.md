@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS630D13N2-60.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os630d13n2-60-5e5e5dd8fa%3Anative-a7e72177042454c20e8bc00f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os630d13n2-60-5e5e5dd8fa/native-a7e72177042454c20e8bc00f-step)
 - Redistribution: unknown
 - Original SHA-256: a7e72177042454c20e8bc00f90d0e033b060feeec4cd1b4dcefed60cee71fbb2
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS630D13N2-60.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os630d13n2-60-5e5e5dd8fa%3Anative-a7e72177042454c20e8bc00f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS630D13N2-60.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os630d13n2-60-5e5e5dd8fa%3Anative-a7e72177042454c20e8bc00f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1057381 bytes
 - Delivery SHA-256: 88ba057af355506e4d11a65594c4b32173265c2c8d40c3a59aaca075cf20ccb2
 

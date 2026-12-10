@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=W199AMX-64-SchneiderElectricMagnecraft-3D.stp&p_Doc_Ref=199AMX-13_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-199amx13%3Anative-9ab4e07e2a199a26d937343e-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9ab4e07e2a199a26d937343edb62ecd626a9bef4bce127ed0664d371c0c8cbad
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=W199AMX-64-SchneiderElectricMagnecraft-3D.stp&p_Doc_Ref=199AMX-13_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-199amx13%3Anative-9ab4e07e2a199a26d937343e-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=W199AMX-64-SchneiderElectricMagnecraft-2DFrontView.dxf&p_Doc_Ref=199AMX-13_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-199amx13%3Anative-bb821d23c3951e368f6d298d-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: bb821d23c3951e368f6d298d8cbb45604e902ed1adb8d4fe553ac1b9459f660a
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=W199AMX-64-SchneiderElectricMagnecraft-2DFrontView.dxf&p_Doc_Ref=199AMX-13_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-199amx13%3Anative-bb821d23c3951e368f6d298d-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

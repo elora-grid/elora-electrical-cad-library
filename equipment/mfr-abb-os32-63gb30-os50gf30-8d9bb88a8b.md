@@ -37,7 +37,7 @@ OS32GB30, OS32GB30P, OS63GB30, OS63GB30P, OS50GF30, OS50GF30P, dxf-file, 1SCC301
 
 - Manufacturer configuration: OS32GB30, OS32GB30P, OS63GB30, OS63GB30P, OS50GF30, OS50GF30P, dxf-file, 1SCC301782F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301782F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS32...63GB30, OS50GF30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301782F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC301782F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301782F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC301782F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gb30-os50gf30-8d9bb88a8b%3Aabb-2a0100ec00a832974072/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301782F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gb30-os50gf30-8d9bb88a8b%3Aabb-2a0100ec00a832974072/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os32-63gb30-os50gf30-8d9bb88a8b/abb-2a0100ec00a832974072)
 - Redistribution: unknown
 - Original SHA-256: 9349a91d6a66d03fa7b126b695c8960d3c633083da4ec84c0060201f96882887
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301782F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301782F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gb30-os50gf30-8d9bb88a8b%3Aabb-2a0100ec00a832974072/download?source=1)
 - Delivery: source-bundle; ZIP; 374421 bytes
 - Delivery SHA-256: 167b9931089edc545ccefefbe04b41108f3ee355b8a8b6e5208dd5940ab480c7
 

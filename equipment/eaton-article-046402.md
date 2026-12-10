@@ -2,7 +2,7 @@
 
 Eaton TM-6-8271/E — Step switch, 10 A, Flush mounting, 6 contact unit(s), Contacts: 12, Maintained, 1-4, Design: 8271. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046402) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-046402.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-046402.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046402) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-046402.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-046402.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046402)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 046402 ([source](https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad_files_001.zip))
-- Manufacturer type: TM-6-8271/E ([source](https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad_files_001.zip))
+- Manufacturer reference: 046402 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046402))
+- Manufacturer type: TM-6-8271/E ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046402))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046402))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use tm6\_e.stp to place the original solid geometry in your 3D assembly. The ZIP
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046402)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm6_e.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-046402%3Anative-008618eb579bdfa7d02d4c9a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-046402/native-008618eb579bdfa7d02d4c9a-step)
 - Redistribution: unknown
 - Original SHA-256: 008618eb579bdfa7d02d4c9aa3844ed37e1e6f439a40e8701e556ae8af59477a
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm6_e.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-046402%3Anative-008618eb579bdfa7d02d4c9a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm6_e.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-046402%3Anative-008618eb579bdfa7d02d4c9a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 318641 bytes
 - Delivery SHA-256: 4c52c7be12c3d0ecfab92e3d015bada61807363c85df6d6030fba09b874f1a04
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm6-e.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-046402%3Anative-5b82659ac12da82cef1d57a4-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-046402/native-5b82659ac12da82cef1d57a4-dwg)
 - Redistribution: unknown
 - Original SHA-256: 5b82659ac12da82cef1d57a48a6e3f1bf04ddd531b48928ab0af606d8bda7294
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm6-e.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-046402%3Anative-5b82659ac12da82cef1d57a4-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm6-e.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-046402%3Anative-5b82659ac12da82cef1d57a4-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1808408 bytes
 - Delivery SHA-256: 7d9cae61682977ca4411f134601ecb4e85426769ab438d7493269d59d989b481
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Push-in terminal, Feed through, blue, 3
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push-in terminal, Feed through, blue, 3pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010470_3D-CAD/))
-- Source document: MCADPE0010470\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010470_2D-front.dxf&p_Doc_Ref=MCADPE0010470_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010470\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010470_3D-simplified.stp&p_Doc_Ref=MCADPE0010470_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.2 × 60.4 × 35.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010470_3D-simplified.stp&p_Doc_Ref=MCADPE0010470_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010470\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-blue-3pts-2-5mm-ec0cb6857e%3Ase-8bb03a9d24705758a5eb/download?source=1))
+- Source document: MCADPE0010470\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-blue-3pts-2-5mm-ec0cb6857e%3Ase-c4671d2501640e246a8b/download?source=1))
+- Source-model envelope: 5.2 × 60.4 × 35.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-blue-3pts-2-5mm-ec0cb6857e%3Ase-c4671d2501640e246a8b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010470_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010470_2D-front.dxf&p_Doc_Ref=MCADPE0010470_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-blue-3pts-2-5mm-ec0cb6857e%3Ase-8bb03a9d24705758a5eb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-feed-through-blue-3pts-2-5mm-ec0cb6857e/se-8bb03a9d24705758a5eb)
 - Redistribution: unknown
 - Original SHA-256: 0fcc1657954c779ab59a256ebbb73401e3db2c54eafefc871b5b457e2bb2641b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010470_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010470_2D-front.dxf&p_Doc_Ref=MCADPE0010470_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-blue-3pts-2-5mm-ec0cb6857e%3Ase-8bb03a9d24705758a5eb/download?source=1)
 - Delivery: original; DXF; 59820 bytes
 - Delivery SHA-256: 0fcc1657954c779ab59a256ebbb73401e3db2c54eafefc871b5b457e2bb2641b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010470_3D-simplified.stp&p_Doc_Ref=MCADPE0010470_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-blue-3pts-2-5mm-ec0cb6857e%3Ase-c4671d2501640e246a8b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-feed-through-blue-3pts-2-5mm-ec0cb6857e/se-c4671d2501640e246a8b)
 - Redistribution: unknown
 - Original SHA-256: 8f9be0a189fb54a7ad05347dd01e5f8ab84f1e53a59d3e7d71e2e962a4d55372
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010470_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010470_3D-simplified.stp&p_Doc_Ref=MCADPE0010470_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-feed-through-blue-3pts-2-5mm-ec0cb6857e%3Ase-c4671d2501640e246a8b/download?source=1)
 - Delivery: source-bundle; ZIP; 174221 bytes
 - Delivery SHA-256: 5fc939495586a03d46abae020a904cb6e59d7d8a64e4f5f988f80fedf22dcf17
 

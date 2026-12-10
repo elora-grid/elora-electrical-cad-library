@@ -34,7 +34,7 @@ Use the manufacturer configuration named CT/S 2.1.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT/S 2.1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0901&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108464A0901; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0901&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108464A0901; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct-s-2-1-35bd1f1210%3Aabb-8a5da99287ba507dca08/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0901&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct-s-2-1-35bd1f1210%3Aabb-8a5da99287ba507dca08/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ct-s-2-1-35bd1f1210/abb-8a5da99287ba507dca08)
 - Redistribution: unknown
 - Original SHA-256: f0767340ea5573789d66aea22cecb0220624261e10c4424364a023db6a8120f2
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0901&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0901&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct-s-2-1-35bd1f1210%3Aabb-8a5da99287ba507dca08/download?source=1)
 - Delivery: original; DWG; 858317 bytes
 - Delivery SHA-256: f0767340ea5573789d66aea22cecb0220624261e10c4424364a023db6a8120f2
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108464A0901.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0901&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct-s-2-1-35bd1f1210%3Aabb-8a5da99287ba507dca08/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f0767340ea5573789d66aea22cecb0220624261e10c4424364a023db6a8120f2
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0901&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0901&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ct-s-2-1-35bd1f1210%3Aabb-8a5da99287ba507dca08/download?source=1)
 - Delivery: converted; DXF; 128875 bytes
 - Delivery SHA-256: 5b8a97085e601dcd540d91d691b764f428c3410e4621225289ada16cbeb27fd3
 

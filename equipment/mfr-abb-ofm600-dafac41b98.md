@@ -38,8 +38,8 @@ OFM240, OFM600, 1SCA022579R1340, 1SCA022579R1260, stp-file, ELECTRONIC FUSE MONI
 
 - Manufacturer configuration: OFM240, OFM600, 1SCA022579R1340, 1SCA022579R1260, stp-file, ELECTRONIC FUSE MONITOR ([source](https://search.abb.com/library/Download.aspx?DocumentID=OFM600.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OFM600 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OFM600.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OFM600.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OFM600.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 65 × 104 × 33.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OFM600.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OFM600.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofm600-dafac41b98%3Aabb-dc90ce604a52ea2f4e70/download?source=1))
+- Source-model envelope: 65 × 104 × 33.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofm600-dafac41b98%3Aabb-dc90ce604a52ea2f4e70/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OFM600.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OFM600.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofm600-dafac41b98%3Aabb-dc90ce604a52ea2f4e70/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ofm600-dafac41b98/abb-dc90ce604a52ea2f4e70)
 - Redistribution: unknown
 - Original SHA-256: b63bdc2b6b87e8e818009930e29741ffb7510d593d59a479686ce593521c2c94
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OFM600.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OFM600.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ofm600-dafac41b98%3Aabb-dc90ce604a52ea2f4e70/download?source=1)
 - Delivery: source-bundle; ZIP; 171865 bytes
 - Delivery SHA-256: 9883ac36145bbfedc054d1c1e2029b9ef6dd18a13de6892ca89428e5b16823bd
 

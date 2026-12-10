@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7WTF3-Terminal-DXF-3D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7wtf3-terminal-e99e850727%3Anative-362ed5f6a9544372dd5296a3-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-v7wtf3-terminal-e99e850727/native-362ed5f6a9544372dd5296a3-dwg)
 - Redistribution: unknown
 - Original SHA-256: 362ed5f6a9544372dd5296a335242b351e800e29f1a3b6f0a567a0b6805dddca
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Sprecher + Schuh
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7WTF3-Terminal-DXF-3D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7wtf3-terminal-e99e850727%3Anative-362ed5f6a9544372dd5296a3-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7WTF3-Terminal-DXF-3D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7wtf3-terminal-e99e850727%3Anative-362ed5f6a9544372dd5296a3-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 46112 bytes
 - Delivery SHA-256: 63b5cadcca24894f21810c565cf34093f98ad35b6af74de45e59e12a8372a719
 

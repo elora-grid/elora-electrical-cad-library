@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2118M12_CAD2D-MECHANICAL_FRONT?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2118m12%3Anative-771a79038ba83c4503aeb051-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xckp2118m12/native-771a79038ba83c4503aeb051-dwg)
 - Redistribution: unknown
 - Original SHA-256: 771a79038ba83c4503aeb051ebca62e2d59c2d9bf786be4c0fd5b9b49eb8ea74
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCKP2118M12)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2118M12_CAD2D-MECHANICAL_FRONT?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2118m12%3Anative-771a79038ba83c4503aeb051-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCKP2118M12)
 - Delivery: original; DWG; 23464 bytes
 - Delivery SHA-256: 771a79038ba83c4503aeb051ebca62e2d59c2d9bf786be4c0fd5b9b49eb8ea74
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2118M12_CAD2D-MECHANICAL_SIDE?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2118m12%3Anative-729fdc4a905cc1dce99049a2-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xckp2118m12/native-729fdc4a905cc1dce99049a2-dwg)
 - Redistribution: unknown
 - Original SHA-256: 729fdc4a905cc1dce99049a2a6e66baa40f60d1d901511aa0e3d498051413798
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCKP2118M12)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2118M12_CAD2D-MECHANICAL_SIDE?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2118m12%3Anative-729fdc4a905cc1dce99049a2-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCKP2118M12)
 - Delivery: original; DWG; 20447 bytes
 - Delivery SHA-256: 729fdc4a905cc1dce99049a2a6e66baa40f60d1d901511aa0e3d498051413798

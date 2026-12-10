@@ -39,8 +39,8 @@ OT630E12C, OT630E12CP, OT800E12C, OT800E12CP, transfer switch, transfer switches
 
 - Manufacturer configuration: OT630E12C, OT630E12CP, OT800E12C, OT800E12CP, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT630-800E12C ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT630-800E12C.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 250 × 281 × 311 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT630-800E12C.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot630-800e12c-e2d30df67d%3Aabb-b1caad457ea00d25eb3e/download?source=1))
+- Source-model envelope: 250 × 281 × 311 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot630-800e12c-e2d30df67d%3Aabb-b1caad457ea00d25eb3e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot630-800e12c-e2d30df67d%3Aabb-b1caad457ea00d25eb3e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot630-800e12c-e2d30df67d/abb-b1caad457ea00d25eb3e)
 - Redistribution: unknown
 - Original SHA-256: cbe4a9bca3d47d34ed8c2c526caec37a6325b0c3851ba7cab41cf52d12873db1
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot630-800e12c-e2d30df67d%3Aabb-b1caad457ea00d25eb3e/download?source=1)
 - Delivery: source-bundle; ZIP; 235714 bytes
 - Delivery SHA-256: 29d485392a1589b8cd33d218b72ffbf2160f42bcab54df2e5876b3d9611b2a31
 

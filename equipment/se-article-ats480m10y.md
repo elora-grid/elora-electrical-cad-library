@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ATS480_F_3D-simpl.stp&p_Doc_Ref=ATS480_Size_F_CADs)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ats480m10y%3Anative-4001c98c8cc81e9287796187-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4001c98c8cc81e92877961873e08733980394b8e0e416658210855f6e13b3a31
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ATS480_F_3D-simpl.stp&p_Doc_Ref=ATS480_Size_F_CADs)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ats480m10y%3Anative-4001c98c8cc81e9287796187-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ats480_sF_2DFront.dxf&p_Doc_Ref=ATS480_Size_F_CADs)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ats480m10y%3Anative-33447f138e86030d8c57474d-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 33447f138e86030d8c57474dc592e6975e4a3ecd2c53a7a49b5b69a9b5e6d8d2
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ats480_sF_2DFront.dxf&p_Doc_Ref=ATS480_Size_F_CADs)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ats480m10y%3Anative-33447f138e86030d8c57474d-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

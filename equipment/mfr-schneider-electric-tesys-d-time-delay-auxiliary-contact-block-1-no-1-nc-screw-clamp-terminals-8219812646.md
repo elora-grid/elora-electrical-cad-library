@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - time delay auxiliary contact 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - time delay auxiliary contact block - 1 NO + 1 NC screw clamp terminals ([source](https://www.se.com/us/en/download/document/MCADPD0004379_3D-CAD/))
-- Source document: MCADPD0004379\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004379_2D-front.dxf&p_Doc_Ref=MCADPD0004379_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004379\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004379_3D-simplified.stp&p_Doc_Ref=MCADPD0004379_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 47.5 × 58.7 × 44.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004379_3D-simplified.stp&p_Doc_Ref=MCADPD0004379_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004379\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-time-delay-auxiliary-contact-block-1-no-1-nc-screw-clamp-terminals-8219812646%3Ase-44fe00d61e461162b5b5/download?source=1))
+- Source document: MCADPD0004379\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-time-delay-auxiliary-contact-block-1-no-1-nc-screw-clamp-terminals-8219812646%3Ase-577e5b07bffdddc41df2/download?source=1))
+- Source-model envelope: 47.5 × 58.7 × 44.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-time-delay-auxiliary-contact-block-1-no-1-nc-screw-clamp-terminals-8219812646%3Ase-577e5b07bffdddc41df2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004379_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004379_2D-front.dxf&p_Doc_Ref=MCADPD0004379_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-time-delay-auxiliary-contact-block-1-no-1-nc-screw-clamp-terminals-8219812646%3Ase-44fe00d61e461162b5b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-time-delay-auxiliary-contact-block-1-no-1-nc-screw-clamp-terminals-8219812646/se-44fe00d61e461162b5b5)
 - Redistribution: unknown
 - Original SHA-256: 011e7837ee441e933b1b448d0b4e66bb0cb79460479cdb43fec2dff37248b2f3
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004379_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004379_2D-front.dxf&p_Doc_Ref=MCADPD0004379_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-time-delay-auxiliary-contact-block-1-no-1-nc-screw-clamp-terminals-8219812646%3Ase-44fe00d61e461162b5b5/download?source=1)
 - Delivery: original; DXF; 15032 bytes
 - Delivery SHA-256: 011e7837ee441e933b1b448d0b4e66bb0cb79460479cdb43fec2dff37248b2f3
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004379_3D-simplified.stp&p_Doc_Ref=MCADPD0004379_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-time-delay-auxiliary-contact-block-1-no-1-nc-screw-clamp-terminals-8219812646%3Ase-577e5b07bffdddc41df2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-time-delay-auxiliary-contact-block-1-no-1-nc-screw-clamp-terminals-8219812646/se-577e5b07bffdddc41df2)
 - Redistribution: unknown
 - Original SHA-256: 04eed9152a6aaa9d8b01daa59f02a5af5bdd3725a7f8675df5c57060bf265c01
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004379_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004379_3D-simplified.stp&p_Doc_Ref=MCADPD0004379_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-time-delay-auxiliary-contact-block-1-no-1-nc-screw-clamp-terminals-8219812646%3Ase-577e5b07bffdddc41df2/download?source=1)
 - Delivery: source-bundle; ZIP; 40989 bytes
 - Delivery SHA-256: dca538d6d10a145cdfd062424b67f7d1eeda2718eb0d76841d502f762289c389
 

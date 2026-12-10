@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SD-CON.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/nonfused_disconnects.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sd-con-d2ba89af68bc%3Acad-sd-con-dwg-389d056e0e4a65/download?source=1)
 - Archive member: Power Products/Non-fused Disconnects/SD-CON.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

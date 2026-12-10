@@ -36,9 +36,9 @@ Use the manufacturer configuration named Explosive atmosphere - pushbutton with 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Explosive atmosphere - pushbutton with boot ([source](https://www.se.com/us/en/download/document/MCADID0002119_3D-CAD/))
-- Source document: MCADID0002119\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002119_2D-front.dxf&p_Doc_Ref=MCADID0002119_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002119\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002119_3D-simplified.stp&p_Doc_Ref=MCADID0002119_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 46.3 × 75.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002119_3D-simplified.stp&p_Doc_Ref=MCADID0002119_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002119\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-with-boot-0ba77437d1%3Ase-1496155e4a85e02f07b8/download?source=1))
+- Source document: MCADID0002119\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-with-boot-0ba77437d1%3Ase-a2e70cbd7858bd58e3d0/download?source=1))
+- Source-model envelope: 29.9 × 46.3 × 75.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-with-boot-0ba77437d1%3Ase-a2e70cbd7858bd58e3d0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002119_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002119_2D-front.dxf&p_Doc_Ref=MCADID0002119_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-with-boot-0ba77437d1%3Ase-1496155e4a85e02f07b8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-pushbutton-with-boot-0ba77437d1/se-1496155e4a85e02f07b8)
 - Redistribution: unknown
 - Original SHA-256: f4ffb9b6c289c3ccf317f42ba4d282a329c2f4138c39d4c57fae74a6f437c8d5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002119_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002119_2D-front.dxf&p_Doc_Ref=MCADID0002119_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-with-boot-0ba77437d1%3Ase-1496155e4a85e02f07b8/download?source=1)
 - Delivery: original; DXF; 38353 bytes
 - Delivery SHA-256: f4ffb9b6c289c3ccf317f42ba4d282a329c2f4138c39d4c57fae74a6f437c8d5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002119_3D-simplified.stp&p_Doc_Ref=MCADID0002119_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-with-boot-0ba77437d1%3Ase-a2e70cbd7858bd58e3d0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-explosive-atmosphere-pushbutton-with-boot-0ba77437d1/se-a2e70cbd7858bd58e3d0)
 - Redistribution: unknown
 - Original SHA-256: ec9160fd36d8932f8842e0aab777163847bad8cecac9d48a05fb6208c058fa8a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002119_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002119_3D-simplified.stp&p_Doc_Ref=MCADID0002119_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-explosive-atmosphere-pushbutton-with-boot-0ba77437d1%3Ase-a2e70cbd7858bd58e3d0/download?source=1)
 - Delivery: source-bundle; ZIP; 180693 bytes
 - Delivery SHA-256: 8bafd63e8c5dcfbdfad3982389d350985128813cc1cb41fa85e5ec03fcd18c72
 

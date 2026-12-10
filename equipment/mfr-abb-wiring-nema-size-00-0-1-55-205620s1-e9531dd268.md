@@ -34,7 +34,7 @@ Use the manufacturer configuration named WIRING NEMA SIZE 00, 0 & 1(55-205620S1)
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING NEMA SIZE 00, 0 & 1(55-205620S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913568D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913568D0201; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913568D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=E))
+- Source document: 1SQC913568D0201; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-205620s1-e9531dd268%3Aabb-e438e406e85da12b7a64/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913568D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-205620s1-e9531dd268%3Aabb-e438e406e85da12b7a64/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-00-0-1-55-205620s1-e9531dd268/abb-e438e406e85da12b7a64)
 - Redistribution: unknown
 - Original SHA-256: 652a2dab48b359a057b3c9c3bc5e3d5598afcad059c2b1c53f1feaed83a68de2
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913568D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913568D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-205620s1-e9531dd268%3Aabb-e438e406e85da12b7a64/download?source=1)
 - Delivery: original; PDF; 196899 bytes
 - Delivery SHA-256: 652a2dab48b359a057b3c9c3bc5e3d5598afcad059c2b1c53f1feaed83a68de2
 

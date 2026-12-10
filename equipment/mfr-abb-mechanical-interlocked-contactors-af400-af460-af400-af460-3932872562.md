@@ -35,8 +35,8 @@ Use the manufacturer configuration named Mechanical Interlocked Contactors, AF40
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mechanical Interlocked Contactors, AF400/AF460 - AF400/AF460 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-11.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540923-11.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-11.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: 53540923-11.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-11.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540923-11.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-af400-af460-af400-af460-3932872562%3Aabb-94b436dd3a9869462cf0/download?source=1))
+- Source document: 53540923-11.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-af400-af460-af400-af460-3932872562%3Aabb-36b1b6bb18e91189934d/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-11.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-af400-af460-af400-af460-3932872562%3Aabb-94b436dd3a9869462cf0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mechanical-interlocked-contactors-af400-af460-af400-af460-3932872562/abb-94b436dd3a9869462cf0)
 - Redistribution: unknown
 - Original SHA-256: 3eeb516d9459cb40f484fb5e7d3c58ba38f2375a0fab70817508eab726780d98
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540923-11.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540923-11.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-af400-af460-af400-af460-3932872562%3Aabb-94b436dd3a9869462cf0/download?source=1)
 - Delivery: source-bundle; ZIP; 331393 bytes
 - Delivery SHA-256: f97d6c6d0a6185aac7f20c2ab4570bb9787916561c150ba7f13022bb8a86a44d
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540923-11.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-af400-af460-af400-af460-3932872562%3Aabb-36b1b6bb18e91189934d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mechanical-interlocked-contactors-af400-af460-af400-af460-3932872562/abb-36b1b6bb18e91189934d)
 - Redistribution: unknown
 - Original SHA-256: 86d7712c90b90747193661fb2a3096a806d1c9d711482cd0b07c6e29e9bf23fe
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540923-11.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540923-11.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mechanical-interlocked-contactors-af400-af460-af400-af460-3932872562%3Aabb-36b1b6bb18e91189934d/download?source=1)
 - Delivery: original; PDF; 40101 bytes
 - Delivery SHA-256: 86d7712c90b90747193661fb2a3096a806d1c9d711482cd0b07c6e29e9bf23fe
 

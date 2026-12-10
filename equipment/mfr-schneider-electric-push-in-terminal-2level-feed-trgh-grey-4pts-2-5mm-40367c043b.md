@@ -36,9 +36,9 @@ Use the manufacturer configuration named Push-in terminal, 2Level, Feed-trgh gre
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push-in terminal, 2Level, Feed-trgh grey, 4pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010475_3D-CAD/))
-- Source document: MCADPE0010475\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010475_2D-front.dxf&p_Doc_Ref=MCADPE0010475_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010475\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010475_3D-simplified.stp&p_Doc_Ref=MCADPE0010475_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.2 × 79.9 × 53 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010475_3D-simplified.stp&p_Doc_Ref=MCADPE0010475_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010475\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-2level-feed-trgh-grey-4pts-2-5mm-40367c043b%3Ase-83a8f60ff9d4b6dafd46/download?source=1))
+- Source document: MCADPE0010475\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-2level-feed-trgh-grey-4pts-2-5mm-40367c043b%3Ase-be80f93070c08723e679/download?source=1))
+- Source-model envelope: 5.2 × 79.9 × 53 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-2level-feed-trgh-grey-4pts-2-5mm-40367c043b%3Ase-be80f93070c08723e679/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010475_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010475_2D-front.dxf&p_Doc_Ref=MCADPE0010475_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-2level-feed-trgh-grey-4pts-2-5mm-40367c043b%3Ase-83a8f60ff9d4b6dafd46/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-2level-feed-trgh-grey-4pts-2-5mm-40367c043b/se-83a8f60ff9d4b6dafd46)
 - Redistribution: unknown
 - Original SHA-256: 2359e939140bce8f10907877cb35b59ee48893433e1a737972d3ec0bd05b468d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010475_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010475_2D-front.dxf&p_Doc_Ref=MCADPE0010475_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-2level-feed-trgh-grey-4pts-2-5mm-40367c043b%3Ase-83a8f60ff9d4b6dafd46/download?source=1)
 - Delivery: original; DXF; 105067 bytes
 - Delivery SHA-256: 2359e939140bce8f10907877cb35b59ee48893433e1a737972d3ec0bd05b468d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010475_3D-simplified.stp&p_Doc_Ref=MCADPE0010475_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-2level-feed-trgh-grey-4pts-2-5mm-40367c043b%3Ase-be80f93070c08723e679/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-2level-feed-trgh-grey-4pts-2-5mm-40367c043b/se-be80f93070c08723e679)
 - Redistribution: unknown
 - Original SHA-256: 1696ad15aaa2bf2549ec4909d7f2a5ae387b2d40e2dd409f722786ce8c16119a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010475_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010475_3D-simplified.stp&p_Doc_Ref=MCADPE0010475_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-2level-feed-trgh-grey-4pts-2-5mm-40367c043b%3Ase-be80f93070c08723e679/download?source=1)
 - Delivery: source-bundle; ZIP; 204357 bytes
 - Delivery SHA-256: 085e98adb7cc30097b33ee7d6e3ac8219b4a6668e53c64f0db39cefd2e1780b0
 

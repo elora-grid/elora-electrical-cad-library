@@ -37,7 +37,7 @@ ISCC311724F0001, OS630DS30K, OS800DS30K, OS630BS30K, OS800BS30K, OS600JS30K, OS8
 
 - Manufacturer configuration: ISCC311724F0001, OS630DS30K, OS800DS30K, OS630BS30K, OS800BS30K, OS600JS30K, OS800LS30K, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311724F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS630DS30K OS800DS30K OS630BS30K OS800BS30K OS600JS30K OS800LS30K ([source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311724F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: ISCC311724F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311724F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: ISCC311724F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os630ds30k-os800ds30k-os630bs30k-os800bs30k-os600js30k-os800ls30k-aacabab0cb%3Aabb-abe7a21919d33ada9b82/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311724F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os630ds30k-os800ds30k-os630bs30k-os800bs30k-os600js30k-os800ls30k-aacabab0cb%3Aabb-abe7a21919d33ada9b82/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os630ds30k-os800ds30k-os630bs30k-os800bs30k-os600js30k-os800ls30k-aacabab0cb/abb-abe7a21919d33ada9b82)
 - Redistribution: unknown
 - Original SHA-256: c3890ca9388066f5474dfe24dbcb3f6a492727d5ba9ab33283e2f2009e0c12f9
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311724F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ISCC311724F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os630ds30k-os800ds30k-os630bs30k-os800bs30k-os600js30k-os800ls30k-aacabab0cb%3Aabb-abe7a21919d33ada9b82/download?source=1)
 - Delivery: source-bundle; ZIP; 765602 bytes
 - Delivery SHA-256: 339a03bc1aa19a199e5bc5d20b3c51fa6a1c881c4e81598c7e118fa109f76477
 

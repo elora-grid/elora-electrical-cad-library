@@ -35,7 +35,7 @@ Use the manufacturer configuration named Load Break Switch 194E E100 TN.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Load Break Switch 194E E100 TN ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 65.6 × 90 × 25.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-194E-E100-TN-STP-3D-CAD-Block.zip))
+- Source-model envelope: 65.6 × 90 × 25.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-194e-e100-tn-3a150ce7ab%3Anhp-198440/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-194E-E100-TN-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-194e-e100-tn-3a150ce7ab%3Anhp-198301/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-load-break-switch-194e-e100-tn-3a150ce7ab/nhp-198301)
 - Redistribution: unknown
 - Original SHA-256: 19a40bb726e5fb506768aa86f664b9405c7187e6a18c806401b955ea9d3eb3a2
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:40.003162+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-194E-E100-TN-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-194e-e100-tn-3a150ce7ab%3Anhp-198301/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-194E-E100-TN-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-194e-e100-tn-3a150ce7ab%3Anhp-198301/download?source=1)
 - Delivery: original; DXF; 591818 bytes
 - Delivery SHA-256: 19a40bb726e5fb506768aa86f664b9405c7187e6a18c806401b955ea9d3eb3a2
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-194E-E100-TN-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-194e-e100-tn-3a150ce7ab%3Anhp-198440/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-load-break-switch-194e-e100-tn-3a150ce7ab/nhp-198440)
 - Redistribution: unknown
 - Original SHA-256: 81c2d8d2706c983565f4a6348fea877669625cec60652a4471bf51e0c3d92396
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:10.003788+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-194E-E100-TN-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-194e-e100-tn-3a150ce7ab%3Anhp-198440/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-194E-E100-TN-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-194e-e100-tn-3a150ce7ab%3Anhp-198440/download?source=1)
 - Delivery: original; ZIP; 21548 bytes
 - Delivery SHA-256: 81c2d8d2706c983565f4a6348fea877669625cec60652a4471bf51e0c3d92396
 

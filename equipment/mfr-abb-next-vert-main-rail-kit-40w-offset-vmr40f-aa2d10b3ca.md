@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900810D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT VERT MAIN RAIL KIT 40W OFFSET - VMR40F ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900810D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900810D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900810D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 939.8 × 298.4 × 21.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900810D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900810D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-rail-kit-40w-offset-vmr40f-aa2d10b3ca%3Aabb-427335bafaa6be25a206/download?source=1))
+- Source-model envelope: 939.8 × 298.4 × 21.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-rail-kit-40w-offset-vmr40f-aa2d10b3ca%3Aabb-427335bafaa6be25a206/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900810D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900810D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-rail-kit-40w-offset-vmr40f-aa2d10b3ca%3Aabb-427335bafaa6be25a206/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-vert-main-rail-kit-40w-offset-vmr40f-aa2d10b3ca/abb-427335bafaa6be25a206)
 - Redistribution: unknown
 - Original SHA-256: d28ec1edb2a4ad9f8e7dd522bd1ece5e0fee4eebdc81f3cbbe1eb600eec55260
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900810D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900810D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-rail-kit-40w-offset-vmr40f-aa2d10b3ca%3Aabb-427335bafaa6be25a206/download?source=1)
 - Delivery: original; ZIP; 55575 bytes
 - Delivery SHA-256: d28ec1edb2a4ad9f8e7dd522bd1ece5e0fee4eebdc81f3cbbe1eb600eec55260
 

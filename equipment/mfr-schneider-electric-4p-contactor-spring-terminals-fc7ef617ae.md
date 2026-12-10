@@ -38,9 +38,9 @@ Use the manufacturer configuration named 4P contactor - spring terminals.
 
 - Manufacturer drawing identity: 4P contactor - spring terminals ([source](https://www.se.com/us/en/download/document/MCADPP0003706_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPP0003706_3D-CAD/))
-- Source document: MCADPP0003706\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003706_2D-front.dxf&p_Doc_Ref=MCADPP0003706_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003706\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003706_3D-simplified.stp&p_Doc_Ref=MCADPP0003706_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 84.8 × 92.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003706_3D-simplified.stp&p_Doc_Ref=MCADPP0003706_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003706\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-contactor-spring-terminals-fc7ef617ae%3Ase-551131c936173e7d296d/download?source=1))
+- Source document: MCADPP0003706\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-contactor-spring-terminals-fc7ef617ae%3Ase-f753bdb026dc5ef74f9e/download?source=1))
+- Source-model envelope: 44.8 × 84.8 × 92.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-contactor-spring-terminals-fc7ef617ae%3Ase-f753bdb026dc5ef74f9e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003706_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003706_2D-front.dxf&p_Doc_Ref=MCADPP0003706_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-contactor-spring-terminals-fc7ef617ae%3Ase-551131c936173e7d296d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-4p-contactor-spring-terminals-fc7ef617ae/se-551131c936173e7d296d)
 - Redistribution: unknown
 - Original SHA-256: a08479d90520bd1b817a9b08186db50e78ea1d4186818774633d3ccac50c31c7
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003706_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003706_2D-front.dxf&p_Doc_Ref=MCADPP0003706_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-contactor-spring-terminals-fc7ef617ae%3Ase-551131c936173e7d296d/download?source=1)
 - Delivery: original; DXF; 57399 bytes
 - Delivery SHA-256: a08479d90520bd1b817a9b08186db50e78ea1d4186818774633d3ccac50c31c7
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003706_3D-simplified.stp&p_Doc_Ref=MCADPP0003706_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-contactor-spring-terminals-fc7ef617ae%3Ase-f753bdb026dc5ef74f9e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-4p-contactor-spring-terminals-fc7ef617ae/se-f753bdb026dc5ef74f9e)
 - Redistribution: unknown
 - Original SHA-256: 99c0db9ee26ba4c73d149dd8e4ccc099985e8883e5d5a7282eecede3c06887b2
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003706_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003706_3D-simplified.stp&p_Doc_Ref=MCADPP0003706_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-contactor-spring-terminals-fc7ef617ae%3Ase-f753bdb026dc5ef74f9e/download?source=1)
 - Delivery: source-bundle; ZIP; 132864 bytes
 - Delivery SHA-256: 88b1ea229d3c9655ef2cfeae17f4908865ac9ff3bc0458cac87d71c17fc5e865
 

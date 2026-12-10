@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P2-04DA-1.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p2000.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p2-04da-1-4644e2f2c55e%3Acad-p2-04da-1-dwg-e2ccc3dd18df64/download?source=1)
 - Archive member: PLC Families/P2000/P2-04DA-1.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

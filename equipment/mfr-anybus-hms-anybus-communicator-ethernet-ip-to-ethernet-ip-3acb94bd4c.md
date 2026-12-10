@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/HMS-Anybus-Communicator-EtherNetIP-to-EtherNetIP-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c%3Anative-6936e4c0281947ed20a29f2d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c/native-6936e4c0281947ed20a29f2d-step)
 - Redistribution: unknown
 - Original SHA-256: 6936e4c0281947ed20a29f2ddc78c60978795eedb42915337f35165879976380
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Anybus
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/HMS-Anybus-Communicator-EtherNetIP-to-EtherNetIP-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c%3Anative-6936e4c0281947ed20a29f2d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/HMS-Anybus-Communicator-EtherNetIP-to-EtherNetIP-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c%3Anative-6936e4c0281947ed20a29f2d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 5269860 bytes
 - Delivery SHA-256: d7cbbf703719037490d4ae5152c58d926ddb44c032ba08dbafefe10dcaae24f0
 

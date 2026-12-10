@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_FM\_15.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Flansche.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-fm-15-5210c3a60cd8%3Areviewed-e0bbbdf23d08aa33c52a/download?source=1)
 - Archive member: Mi\_Flansche/Mi\_FM\_15.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_FM\_15.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-fm-15-5210c3a60cd8%3Areviewed-bf7c4b00257793b44176/download?source=1)
 - Archive member: Mi\_Flansche.zip!/Mi\_Flansche/Mi\_FM\_15.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

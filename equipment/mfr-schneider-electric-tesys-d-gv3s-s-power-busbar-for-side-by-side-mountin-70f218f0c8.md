@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - GV3S S POWER BUSBAR FOR SIDE 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - GV3S S POWER BUSBAR FOR SIDE BY SIDE MOUNTIN ([source](https://www.se.com/us/en/download/document/GV3S_3D-CAD/))
-- Source document: GV3S\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV3S_2D-front.dxf&p_Doc_Ref=GV3S_3D-CAD&p_enDocType=CAD))
-- Source document: GV3S\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV3S_3D-simplified.stp&p_Doc_Ref=GV3S_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 121.8 × 124.9 × 67.1 mm ([source](https://download.se.com/files?p_File_Name=GV3S_3D-simplified.stp&p_Doc_Ref=GV3S_3D-CAD&p_enDocType=CAD))
+- Source document: GV3S\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-gv3s-s-power-busbar-for-side-by-side-mountin-70f218f0c8%3Ase-4a14553cdc8639eff511/download?source=1))
+- Source document: GV3S\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-gv3s-s-power-busbar-for-side-by-side-mountin-70f218f0c8%3Ase-0ba734db9c453246d5a0/download?source=1))
+- Source-model envelope: 121.8 × 124.9 × 67.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-gv3s-s-power-busbar-for-side-by-side-mountin-70f218f0c8%3Ase-0ba734db9c453246d5a0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GV3S_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV3S_2D-front.dxf&p_Doc_Ref=GV3S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-gv3s-s-power-busbar-for-side-by-side-mountin-70f218f0c8%3Ase-4a14553cdc8639eff511/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-gv3s-s-power-busbar-for-side-by-side-mountin-70f218f0c8/se-4a14553cdc8639eff511)
 - Redistribution: unknown
 - Original SHA-256: 9788f98c81f2b1383fa75705995d555730a542215a9229bcd89f1e1bfe010be3
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV3S_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV3S_2D-front.dxf&p_Doc_Ref=GV3S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-gv3s-s-power-busbar-for-side-by-side-mountin-70f218f0c8%3Ase-4a14553cdc8639eff511/download?source=1)
 - Delivery: original; DXF; 42103 bytes
 - Delivery SHA-256: 9788f98c81f2b1383fa75705995d555730a542215a9229bcd89f1e1bfe010be3
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV3S_3D-simplified.stp&p_Doc_Ref=GV3S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-gv3s-s-power-busbar-for-side-by-side-mountin-70f218f0c8%3Ase-0ba734db9c453246d5a0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-gv3s-s-power-busbar-for-side-by-side-mountin-70f218f0c8/se-0ba734db9c453246d5a0)
 - Redistribution: unknown
 - Original SHA-256: 21f619579cafd5fb1e7e564459aeeb99e40c6141e4d0c314d33937dfc88bf533
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV3S_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV3S_3D-simplified.stp&p_Doc_Ref=GV3S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-gv3s-s-power-busbar-for-side-by-side-mountin-70f218f0c8%3Ase-0ba734db9c453246d5a0/download?source=1)
 - Delivery: source-bundle; ZIP; 129438 bytes
 - Delivery SHA-256: 20f57efc5e97740e450221d7a71105539cc70344ff062570ebc3b631ecc1e2d6
 

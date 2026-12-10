@@ -36,9 +36,9 @@ Use the manufacturer configuration named Ethernet to serial line gateway, 1-port
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Ethernet to serial line gateway, 1-port ([source](https://www.se.com/us/en/download/document/MCADDE0000139_3D-CAD/))
-- Source document: MCADDE0000139\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000139_2D-front.dxf&p_Doc_Ref=MCADDE0000139_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000139\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000139_3D-simplified.stp&p_Doc_Ref=MCADDE0000139_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 72 × 85.3 × 65.8 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000139_3D-simplified.stp&p_Doc_Ref=MCADDE0000139_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000139\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ethernet-to-serial-line-gateway-1-port-bc3b25b277%3Ase-d550f75c585200b915f5/download?source=1))
+- Source document: MCADDE0000139\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ethernet-to-serial-line-gateway-1-port-bc3b25b277%3Ase-121b3fa7c401a2896167/download?source=1))
+- Source-model envelope: 72 × 85.3 × 65.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ethernet-to-serial-line-gateway-1-port-bc3b25b277%3Ase-121b3fa7c401a2896167/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000139_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000139_2D-front.dxf&p_Doc_Ref=MCADDE0000139_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ethernet-to-serial-line-gateway-1-port-bc3b25b277%3Ase-d550f75c585200b915f5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ethernet-to-serial-line-gateway-1-port-bc3b25b277/se-d550f75c585200b915f5)
 - Redistribution: unknown
 - Original SHA-256: 713be94c01add6d9845dcdcc6db24a2db9e00c0404d803628739c8452b03ae12
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000139_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000139_2D-front.dxf&p_Doc_Ref=MCADDE0000139_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ethernet-to-serial-line-gateway-1-port-bc3b25b277%3Ase-d550f75c585200b915f5/download?source=1)
 - Delivery: original; DXF; 16248 bytes
 - Delivery SHA-256: 713be94c01add6d9845dcdcc6db24a2db9e00c0404d803628739c8452b03ae12
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000139_3D-simplified.stp&p_Doc_Ref=MCADDE0000139_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ethernet-to-serial-line-gateway-1-port-bc3b25b277%3Ase-121b3fa7c401a2896167/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ethernet-to-serial-line-gateway-1-port-bc3b25b277/se-121b3fa7c401a2896167)
 - Redistribution: unknown
 - Original SHA-256: 59be1f291ecbed27bebd370687be08e6e96070260410d47bae4e1b676101eacd
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000139_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000139_3D-simplified.stp&p_Doc_Ref=MCADDE0000139_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ethernet-to-serial-line-gateway-1-port-bc3b25b277%3Ase-121b3fa7c401a2896167/download?source=1)
 - Delivery: source-bundle; ZIP; 84324 bytes
 - Delivery SHA-256: d4cbd6db4ef669fcb48f3545e5fb37dc61534a487af30a45e525fbc06d61b407
 

@@ -37,9 +37,9 @@ Use the manufacturer configuration named STS80 - Floor - Ball screw 200 - Bellow
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: STS80 - Floor - Ball screw 200 - Bellow 200 - User I/O cable ([source](https://www.se.com/us/en/download/document/MCADID0001287_3D-CAD/))
-- Source document: MCADID0001287\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001287_2D-front.dxf&p_Doc_Ref=MCADID0001287_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001287\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001287_3D-simplified.stp&p_Doc_Ref=MCADID0001287_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 1565.1 × 1599.7 × 968 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001287_3D-simplified.stp&p_Doc_Ref=MCADID0001287_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001287\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-floor-ball-screw-200-bellow-200-user-i-o-cable-8783747274%3Ase-ac2e6086d3756e12f6ff/download?source=1))
+- Source document: MCADID0001287\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-floor-ball-screw-200-bellow-200-user-i-o-cable-8783747274%3Ase-43f795a6f54190a3f1d4/download?source=1))
+- Source-model envelope: 1565.1 × 1599.7 × 968 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-floor-ball-screw-200-bellow-200-user-i-o-cable-8783747274%3Ase-43f795a6f54190a3f1d4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001287_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001287_2D-front.dxf&p_Doc_Ref=MCADID0001287_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-floor-ball-screw-200-bellow-200-user-i-o-cable-8783747274%3Ase-ac2e6086d3756e12f6ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sts80-floor-ball-screw-200-bellow-200-user-i-o-cable-8783747274/se-ac2e6086d3756e12f6ff)
 - Redistribution: unknown
 - Original SHA-256: 2108e5f73e40f2fb47205ab552e38ebda686da5ed888a00a0b0c734d6c46cc3a
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001287_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001287_2D-front.dxf&p_Doc_Ref=MCADID0001287_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-floor-ball-screw-200-bellow-200-user-i-o-cable-8783747274%3Ase-ac2e6086d3756e12f6ff/download?source=1)
 - Delivery: original; DXF; 111434 bytes
 - Delivery SHA-256: 2108e5f73e40f2fb47205ab552e38ebda686da5ed888a00a0b0c734d6c46cc3a
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001287_3D-simplified.stp&p_Doc_Ref=MCADID0001287_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-floor-ball-screw-200-bellow-200-user-i-o-cable-8783747274%3Ase-43f795a6f54190a3f1d4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sts80-floor-ball-screw-200-bellow-200-user-i-o-cable-8783747274/se-43f795a6f54190a3f1d4)
 - Redistribution: unknown
 - Original SHA-256: c8d4935991c62ddc8f54bff3ef726d61b1c7536f2b7138a2f673068388ace186
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001287_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001287_3D-simplified.stp&p_Doc_Ref=MCADID0001287_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts80-floor-ball-screw-200-bellow-200-user-i-o-cable-8783747274%3Ase-43f795a6f54190a3f1d4/download?source=1)
 - Delivery: source-bundle; ZIP; 314456 bytes
 - Delivery SHA-256: 38bb6372bff6f665eabd75df88e567ce2f4e921726a19604ab4f4e36dd496e83
 

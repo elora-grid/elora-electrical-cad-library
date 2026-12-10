@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/mx/mwdownloads/download/link/id/1143/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-uzs24-100%3Anative-c083c0220a22b4a8477c87ad-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-uzs24-100/native-c083c0220a22b4a8477c87ad-zip)
 - Redistribution: unknown
 - Original SHA-256: c083c0220a22b4a8477c87ad2868939807a177787500a6c6e04b546f4ad355ef
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/mx/uzs24-100.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/mx/mwdownloads/download/link/id/1143/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-uzs24-100%3Anative-c083c0220a22b4a8477c87ad-zip/download?source=1)
 - [Rights evidence](https://products.pulspower.com/mx/uzs24-100.html)
 - Delivery: original; ZIP; 91699 bytes
 - Delivery SHA-256: c083c0220a22b4a8477c87ad2868939807a177787500a6c6e04b546f4ad355ef
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/mx/mwdownloads/download/link/id/653/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-uzs24-100%3Anative-f2633faf1e35939400eeaf37-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-uzs24-100/native-f2633faf1e35939400eeaf37-dxf)
 - Redistribution: unknown
 - Original SHA-256: f2633faf1e35939400eeaf37cd9f069fb19373cbb49d1cd0f816c893e9f8f218
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/mx/uzs24-100.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/mx/mwdownloads/download/link/id/653/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-uzs24-100%3Anative-f2633faf1e35939400eeaf37-dxf/download?source=1)
 - [Rights evidence](https://products.pulspower.com/mx/uzs24-100.html)
 - Delivery: original; DXF; 285571 bytes
 - Delivery SHA-256: f2633faf1e35939400eeaf37cd9f069fb19373cbb49d1cd0f816c893e9f8f218
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/mx/mwdownloads/download/link/id/912/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-uzs24-100%3Anative-b6eebea5f86076b470d44d0b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-uzs24-100/native-b6eebea5f86076b470d44d0b-dwg)
 - Redistribution: unknown
 - Original SHA-256: b6eebea5f86076b470d44d0b2989a1bf72f5f4152df581e1fda312ebb8a464ff
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/mx/uzs24-100.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/mx/mwdownloads/download/link/id/912/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-uzs24-100%3Anative-b6eebea5f86076b470d44d0b-dwg/download?source=1)
 - [Rights evidence](https://products.pulspower.com/mx/uzs24-100.html)
 - Delivery: original; DWG; 115257 bytes
 - Delivery SHA-256: b6eebea5f86076b470d44d0b2989a1bf72f5f4152df581e1fda312ebb8a464ff

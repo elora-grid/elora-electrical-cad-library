@@ -36,9 +36,9 @@ Use the manufacturer configuration named Power Meter.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Power Meter ([source](https://www.se.com/us/en/download/document/SB115970_3D-CAD/))
-- Source document: MCADDE0000272\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000272_2D-front.dxf&p_Doc_Ref=MCADDE0000272_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000272\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000272_3D-simplified.stp&p_Doc_Ref=MCADDE0000272_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 96.1 × 95.4 × 71 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000272_3D-simplified.stp&p_Doc_Ref=MCADDE0000272_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000272\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-75d5ffe9c5%3Ase-bb49360d593f410a2c2e/download?source=1))
+- Source document: MCADDE0000272\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-75d5ffe9c5%3Ase-c0357392d0f90a811358/download?source=1))
+- Source-model envelope: 96.1 × 95.4 × 71 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-75d5ffe9c5%3Ase-c0357392d0f90a811358/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115970_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000272_2D-front.dxf&p_Doc_Ref=MCADDE0000272_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-75d5ffe9c5%3Ase-bb49360d593f410a2c2e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-meter-75d5ffe9c5/se-bb49360d593f410a2c2e)
 - Redistribution: unknown
 - Original SHA-256: 9d72a365628cd68217b160a27b2608b86939a9a5cc1bb079e1e509d9ad278aea
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000272_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000272_2D-front.dxf&p_Doc_Ref=MCADDE0000272_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-75d5ffe9c5%3Ase-bb49360d593f410a2c2e/download?source=1)
 - Delivery: original; DXF; 17875 bytes
 - Delivery SHA-256: 9d72a365628cd68217b160a27b2608b86939a9a5cc1bb079e1e509d9ad278aea
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000272_3D-simplified.stp&p_Doc_Ref=MCADDE0000272_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-75d5ffe9c5%3Ase-c0357392d0f90a811358/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-meter-75d5ffe9c5/se-c0357392d0f90a811358)
 - Redistribution: unknown
 - Original SHA-256: 8f9c00193fad643a049f4c5571d3e612eb491eac1ba46ec76184878a66523d7b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000272_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000272_3D-simplified.stp&p_Doc_Ref=MCADDE0000272_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-meter-75d5ffe9c5%3Ase-c0357392d0f90a811358/download?source=1)
 - Delivery: source-bundle; ZIP; 72701 bytes
 - Delivery SHA-256: c9f64bda9a23790c0a16fda9ea37cffc3e18a113d86c98af2ca626ed8e407f96
 

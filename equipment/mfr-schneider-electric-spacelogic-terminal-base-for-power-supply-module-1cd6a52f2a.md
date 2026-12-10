@@ -36,9 +36,9 @@ Use the manufacturer configuration named SpaceLogic Terminal base for power supp
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SpaceLogic Terminal base for power supply module ([source](https://www.se.com/us/en/download/document/SXWTBPSW110002_3D-CAD/))
-- Source document: SXWTBPSW110002\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWTBPSW110002_2D-front.dxf&p_Doc_Ref=SXWTBPSW110002_3D-CAD&p_enDocType=CAD))
-- Source document: SXWTBPSW110002\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWTBPSW110002_3D-simplified.stp&p_Doc_Ref=SXWTBPSW110002_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 99.3 × 117.3 × 41.9 mm ([source](https://download.se.com/files?p_File_Name=SXWTBPSW110002_3D-simplified.stp&p_Doc_Ref=SXWTBPSW110002_3D-CAD&p_enDocType=CAD))
+- Source document: SXWTBPSW110002\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-terminal-base-for-power-supply-module-1cd6a52f2a%3Ase-c79cca8b3ba8cdce0e3e/download?source=1))
+- Source document: SXWTBPSW110002\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-terminal-base-for-power-supply-module-1cd6a52f2a%3Ase-7205da138e42dc5b7667/download?source=1))
+- Source-model envelope: 99.3 × 117.3 × 41.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-terminal-base-for-power-supply-module-1cd6a52f2a%3Ase-7205da138e42dc5b7667/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SXWTBPSW110002_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWTBPSW110002_2D-front.dxf&p_Doc_Ref=SXWTBPSW110002_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-terminal-base-for-power-supply-module-1cd6a52f2a%3Ase-c79cca8b3ba8cdce0e3e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-terminal-base-for-power-supply-module-1cd6a52f2a/se-c79cca8b3ba8cdce0e3e)
 - Redistribution: unknown
 - Original SHA-256: 0707d69e0a55731e9cb122ac77a69fdff9e82dc64051983234cec6c77b200a67
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWTBPSW110002_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWTBPSW110002_2D-front.dxf&p_Doc_Ref=SXWTBPSW110002_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-terminal-base-for-power-supply-module-1cd6a52f2a%3Ase-c79cca8b3ba8cdce0e3e/download?source=1)
 - Delivery: original; DXF; 116030 bytes
 - Delivery SHA-256: 0707d69e0a55731e9cb122ac77a69fdff9e82dc64051983234cec6c77b200a67
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWTBPSW110002_3D-simplified.stp&p_Doc_Ref=SXWTBPSW110002_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-terminal-base-for-power-supply-module-1cd6a52f2a%3Ase-7205da138e42dc5b7667/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-terminal-base-for-power-supply-module-1cd6a52f2a/se-7205da138e42dc5b7667)
 - Redistribution: unknown
 - Original SHA-256: 75f88efb1efc70e1db80ea95f191fed39316f27888eb4c1c1371fa7857a3b51c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWTBPSW110002_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWTBPSW110002_3D-simplified.stp&p_Doc_Ref=SXWTBPSW110002_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-terminal-base-for-power-supply-module-1cd6a52f2a%3Ase-7205da138e42dc5b7667/download?source=1)
 - Delivery: source-bundle; ZIP; 407390 bytes
 - Delivery SHA-256: d4cec9688192f52c1c232e1c843e2dcc0bf56bb06410d601fa7fb60c75cf8034
 

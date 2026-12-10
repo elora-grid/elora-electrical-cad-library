@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LR97D - Electronic over current r
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LR97D - Electronic over current relay ([source](https://www.se.com/us/en/download/document/MCADPD0004662_3D-CAD/))
-- Source document: MCADPD0004662\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004662_2D-front.dxf&p_Doc_Ref=MCADPD0004662_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004662\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004662_3D-simplified.stp&p_Doc_Ref=MCADPD0004662_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 65 × 71 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004662_3D-simplified.stp&p_Doc_Ref=MCADPD0004662_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004662\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr97d-electronic-over-current-relay-29eded6601%3Ase-ee939d3714d54de83c4b/download?source=1))
+- Source document: MCADPD0004662\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr97d-electronic-over-current-relay-29eded6601%3Ase-4fe420af9dfeb9fa5d54/download?source=1))
+- Source-model envelope: 45 × 65 × 71 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr97d-electronic-over-current-relay-29eded6601%3Ase-4fe420af9dfeb9fa5d54/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004662_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004662_2D-front.dxf&p_Doc_Ref=MCADPD0004662_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr97d-electronic-over-current-relay-29eded6601%3Ase-ee939d3714d54de83c4b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr97d-electronic-over-current-relay-29eded6601/se-ee939d3714d54de83c4b)
 - Redistribution: unknown
 - Original SHA-256: 0e3fd4f1710f346098b435e2ea7ab4d0d855e216c2639ab71cbcb3b8b21bb256
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004662_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004662_2D-front.dxf&p_Doc_Ref=MCADPD0004662_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr97d-electronic-over-current-relay-29eded6601%3Ase-ee939d3714d54de83c4b/download?source=1)
 - Delivery: original; DXF; 25297 bytes
 - Delivery SHA-256: 0e3fd4f1710f346098b435e2ea7ab4d0d855e216c2639ab71cbcb3b8b21bb256
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004662_3D-simplified.stp&p_Doc_Ref=MCADPD0004662_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr97d-electronic-over-current-relay-29eded6601%3Ase-4fe420af9dfeb9fa5d54/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr97d-electronic-over-current-relay-29eded6601/se-4fe420af9dfeb9fa5d54)
 - Redistribution: unknown
 - Original SHA-256: 10afdae697734791b832ff9e38a32458c174cb769595a4600048a8e00a73679d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004662_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004662_3D-simplified.stp&p_Doc_Ref=MCADPD0004662_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr97d-electronic-over-current-relay-29eded6601%3Ase-4fe420af9dfeb9fa5d54/download?source=1)
 - Delivery: source-bundle; ZIP; 108078 bytes
 - Delivery SHA-256: 6491e61f9f312474bdff1180427457b98c711842c4b7fe8ff7f18a8286003a72
 

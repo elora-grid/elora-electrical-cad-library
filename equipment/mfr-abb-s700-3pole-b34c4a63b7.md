@@ -38,8 +38,8 @@ CAD Data MCB Sel. S703 IGES
 
 - Manufacturer configuration: CAD Data MCB Sel. S703 IGES ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0057&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: S700 3pole ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0057&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CDX405000C0057 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0057&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 145 × 89.2 × 104.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0057&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 2CDX405000C0057 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-3pole-b34c4a63b7%3Aabb-cc43fd2172f68ab67aeb/download?source=1))
+- Source-model envelope: 145 × 89.2 × 104.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-3pole-b34c4a63b7%3Aabb-cc43fd2172f68ab67aeb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0057&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0057&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-3pole-b34c4a63b7%3Aabb-cc43fd2172f68ab67aeb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s700-3pole-b34c4a63b7/abb-cc43fd2172f68ab67aeb)
 - Redistribution: unknown
 - Original SHA-256: 63f0765a3dbd735047c59c7ffbc0c2ed84395fc05c31fc7c81526e4c9ef88cfb
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0057&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0057&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-3pole-b34c4a63b7%3Aabb-cc43fd2172f68ab67aeb/download?source=1)
 - Delivery: source-bundle; ZIP; 510677 bytes
 - Delivery SHA-256: cc6adfc7ec852cc1003e820509b6d2aab9c03bf6e2918e9c3746034485db86a4
 

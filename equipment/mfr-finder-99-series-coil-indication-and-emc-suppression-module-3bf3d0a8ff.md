@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-99-Series-Coil-Indication-and-EMC-Suppression-Module-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-99-series-coil-indication-and-emc-suppression-module-3bf3d0a8ff%3Anative-7eb0509f3a25fcf9206e047e-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-99-series-coil-indication-and-emc-suppression-module-3bf3d0a8ff/native-7eb0509f3a25fcf9206e047e-zip)
 - Redistribution: unknown
 - Original SHA-256: 7eb0509f3a25fcf9206e047e955144f22a464123ee388176c3e9e8a58d305f8e
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-99-Series-Coil-Indication-and-EMC-Suppression-Module-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-99-series-coil-indication-and-emc-suppression-module-3bf3d0a8ff%3Anative-7eb0509f3a25fcf9206e047e-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-99-Series-Coil-Indication-and-EMC-Suppression-Module-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-99-series-coil-indication-and-emc-suppression-module-3bf3d0a8ff%3Anative-7eb0509f3a25fcf9206e047e-zip/download?source=1)
 - Delivery: original; ZIP; 758784 bytes
 - Delivery SHA-256: 7eb0509f3a25fcf9206e047e955144f22a464123ee388176c3e9e8a58d305f8e
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-99-Series-Coil-Indication-and-EMC-Suppression-Module-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-99-series-coil-indication-and-emc-suppression-module-3bf3d0a8ff%3Anative-1c70d6fe4ddc5e1df99abd13-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-99-series-coil-indication-and-emc-suppression-module-3bf3d0a8ff/native-1c70d6fe4ddc5e1df99abd13-zip)
 - Redistribution: unknown
 - Original SHA-256: 1c70d6fe4ddc5e1df99abd1346feb18ce9a1369df016f3f39700f352953235f7
@@ -120,9 +120,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-99-Series-Coil-Indication-and-EMC-Suppression-Module-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-99-series-coil-indication-and-emc-suppression-module-3bf3d0a8ff%3Anative-1c70d6fe4ddc5e1df99abd13-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-99-Series-Coil-Indication-and-EMC-Suppression-Module-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-99-series-coil-indication-and-emc-suppression-module-3bf3d0a8ff%3Anative-1c70d6fe4ddc5e1df99abd13-zip/download?source=1)
 - Delivery: original; ZIP; 998883 bytes
 - Delivery SHA-256: 1c70d6fe4ddc5e1df99abd1346feb18ce9a1369df016f3f39700f352953235f7
 

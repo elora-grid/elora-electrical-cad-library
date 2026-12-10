@@ -37,7 +37,7 @@ Use the manufacturer configuration named NHP MD6MS Mainswitch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NHP MD6MS Mainswitch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 85.5 × 76.3 × 17.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6MS-Mainswitch-3D-CAD-Block.zip))
+- Source-model envelope: 85.5 × 76.3 × 17.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ms-mainswitch-761cdde45a%3Anhp-156030/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6MS-Mainswitch-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ms-mainswitch-761cdde45a%3Anhp-157730/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6ms-mainswitch-761cdde45a/nhp-157730)
 - Redistribution: unknown
 - Original SHA-256: 57e8d497d2ec40194e72a736ebcf4dacb2b86a01b5a72154b635352b31818786
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:48:23.090103+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6MS-Mainswitch-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ms-mainswitch-761cdde45a%3Anhp-157730/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6MS-Mainswitch-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ms-mainswitch-761cdde45a%3Anhp-157730/download?source=1)
 - Delivery: original; ZIP; 291100 bytes
 - Delivery SHA-256: 57e8d497d2ec40194e72a736ebcf4dacb2b86a01b5a72154b635352b31818786
 
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6MS-Mainswitch-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ms-mainswitch-761cdde45a%3Anhp-156030/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6ms-mainswitch-761cdde45a/nhp-156030)
 - Redistribution: unknown
 - Original SHA-256: 98491e91e5669231e253d92b4564c1a6fc9e4b94c4b4f85a3aadcec8305a0cbc
@@ -136,9 +136,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:18:49.877969+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6MS-Mainswitch-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ms-mainswitch-761cdde45a%3Anhp-156030/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6MS-Mainswitch-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ms-mainswitch-761cdde45a%3Anhp-156030/download?source=1)
 - Delivery: original; ZIP; 1968568 bytes
 - Delivery SHA-256: 98491e91e5669231e253d92b4564c1a6fc9e4b94c4b4f85a3aadcec8305a0cbc
 

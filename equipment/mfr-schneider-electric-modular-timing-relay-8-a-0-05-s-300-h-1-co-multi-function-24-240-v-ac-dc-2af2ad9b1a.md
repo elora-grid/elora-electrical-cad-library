@@ -37,9 +37,9 @@ Use the manufacturer configuration named Modular timing relay, 8 A, 0.05 s…300
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular timing relay, 8 A, 0.05 s…300 h, 1 CO, multi-function, 24...240 V AC/DC ([source](https://www.se.com/us/en/download/document/re22r1mymr-3d/))
-- Source document: re22r1mymr-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RE22R1MYMR_2D-front.dxf&p_Doc_Ref=re22r1mymr-3d&p_enDocType=CAD))
-- Source document: re22r1mymr-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RE22R1MYMR.stp&p_Doc_Ref=re22r1mymr-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://download.se.com/files?p_File_Name=RE22R1MYMR.stp&p_Doc_Ref=re22r1mymr-3d&p_enDocType=CAD))
+- Source document: re22r1mymr-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-multi-function-24-240-v-ac-dc-2af2ad9b1a%3Ase-4c49b9f57fd37a409b05/download?source=1))
+- Source document: re22r1mymr-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-multi-function-24-240-v-ac-dc-2af2ad9b1a%3Ase-f73daa9e383a0d82a604/download?source=1))
+- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-multi-function-24-240-v-ac-dc-2af2ad9b1a%3Ase-f73daa9e383a0d82a604/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/re22r1mymr-3d/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=RE22R1MYMR_2D-front.dxf&p_Doc_Ref=re22r1mymr-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-multi-function-24-240-v-ac-dc-2af2ad9b1a%3Ase-4c49b9f57fd37a409b05/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-multi-function-24-240-v-ac-dc-2af2ad9b1a/se-4c49b9f57fd37a409b05)
 - Redistribution: unknown
 - Original SHA-256: 6ea0b388445e5656fe402101484ab550389d9d9d9f6a51ca82644f6387c35677
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/re22r1mymr-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RE22R1MYMR_2D-front.dxf&p_Doc_Ref=re22r1mymr-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-multi-function-24-240-v-ac-dc-2af2ad9b1a%3Ase-4c49b9f57fd37a409b05/download?source=1)
 - Delivery: original; DXF; 117084 bytes
 - Delivery SHA-256: 6ea0b388445e5656fe402101484ab550389d9d9d9f6a51ca82644f6387c35677
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=RE22R1MYMR.stp&p_Doc_Ref=re22r1mymr-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-multi-function-24-240-v-ac-dc-2af2ad9b1a%3Ase-f73daa9e383a0d82a604/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-multi-function-24-240-v-ac-dc-2af2ad9b1a/se-f73daa9e383a0d82a604)
 - Redistribution: unknown
 - Original SHA-256: a85a4c82c8f05e5c94cc732b534866e4e98cd67e8c39d504e5b763f49f001e65
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/re22r1mymr-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RE22R1MYMR.stp&p_Doc_Ref=re22r1mymr-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-multi-function-24-240-v-ac-dc-2af2ad9b1a%3Ase-f73daa9e383a0d82a604/download?source=1)
 - Delivery: source-bundle; ZIP; 105139 bytes
 - Delivery SHA-256: 93cb49f4cda1b3d1b03f72d2398d830d11d6ada8360a996d0b791b9163fe58c1
 

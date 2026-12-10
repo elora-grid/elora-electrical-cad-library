@@ -36,8 +36,8 @@ Use the manufacturer configuration named Harmony, Solid state relay, 125 A, pane
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony, Solid state relay, 125 A, panel mount, zero voltage switching, input 90…280 V AC, output 48…660 V AC ([source](https://www.se.com/us/en/download/document/SSP1A4125M7-3dCAD/))
-- Source document: SSP1A4125M7-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=SSP1A4125M7-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://download.se.com/files?p_Doc_Ref=SSP1A4125M7-3dCAD&p_enDocType=CAD))
+- Source document: SSP1A4125M7-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-125-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-o-739191a7d0%3Ase-cc820d43f1ed19c68799/download?source=1))
+- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-125-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-o-739191a7d0%3Ase-cc820d43f1ed19c68799/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SSP1A4125M7-3dCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=SSP1A4125M7-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-125-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-o-739191a7d0%3Ase-cc820d43f1ed19c68799/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-125-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-o-739191a7d0/se-cc820d43f1ed19c68799)
 - Redistribution: unknown
 - Original SHA-256: e8cc776708ba74631cb6dac400e7a8fd80cfcf669493d1068927897d0c2595da
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1A4125M7-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SSP1A4125M7-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-125-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-o-739191a7d0%3Ase-cc820d43f1ed19c68799/download?source=1)
 - Delivery: source-bundle; ZIP; 835751 bytes
 - Delivery SHA-256: 680d24701a19afb2ededfb1d53abc085beaa276c2a84a1805de7b32c1f388171
 

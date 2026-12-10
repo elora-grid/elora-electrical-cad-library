@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB318S_2D-front.dxf&p_Doc_Ref=MX9SB318S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-54-mod-surface-74712b4c5b%3Anative-f18d0d69d7a6ed7c9db3075a-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-3-row-54-mod-surface-74712b4c5b/native-f18d0d69d7a6ed7c9db3075a-dxf)
 - Redistribution: unknown
 - Original SHA-256: f18d0d69d7a6ed7c9db3075adc53673b7da79a200b4fd7fd50da28f17ff1eecb
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB318S_2D-front.dxf&p_Doc_Ref=MX9SB318S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-54-mod-surface-74712b4c5b%3Anative-f18d0d69d7a6ed7c9db3075a-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB318S_2D-front.dxf&p_Doc_Ref=MX9SB318S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-54-mod-surface-74712b4c5b%3Anative-f18d0d69d7a6ed7c9db3075a-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 7643 bytes
 - Delivery SHA-256: d4b66ab4a3b8b9c01fbc8375a9db323c8187046c1e68aba50dc059aede89ce98
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB318S_3D-simplified.stp&p_Doc_Ref=MX9SB318S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-54-mod-surface-74712b4c5b%3Anative-f8d3fa7538d8539afbc2e3a5-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-3-row-54-mod-surface-74712b4c5b/native-f8d3fa7538d8539afbc2e3a5-step)
 - Redistribution: unknown
 - Original SHA-256: f8d3fa7538d8539afbc2e3a5f7c93fbe9b1d7345e8441af78dfb458b2f96299c
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB318S_3D-simplified.stp&p_Doc_Ref=MX9SB318S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-54-mod-surface-74712b4c5b%3Anative-f8d3fa7538d8539afbc2e3a5-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB318S_3D-simplified.stp&p_Doc_Ref=MX9SB318S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-3-row-54-mod-surface-74712b4c5b%3Anative-f8d3fa7538d8539afbc2e3a5-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1736031 bytes
 - Delivery SHA-256: e6bcda15a194f1050e26e7da8e8445a5304b2c75efc8ee4230c6c8640d3194ec
 

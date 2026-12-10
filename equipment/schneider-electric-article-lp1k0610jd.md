@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://docs.rs-online.com/308f/A700000013018113.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lp1k0610jd%3Anative-cf3915472f655f76dc8f4d6f-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lp1k0610jd/native-cf3915472f655f76dc8f4d6f-pdf)
 - Redistribution: unknown
 - Original SHA-256: cf3915472f655f76dc8f4d6f101897fadd715d6ed4236fc33c13adc1e5e312c5
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LP1K0610JD/contactor-tesys-k-3p-ac3-lt-or-eq-to-440v-6a-1-no-aux-12vdc-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://docs.rs-online.com/308f/A700000013018113.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lp1k0610jd%3Anative-cf3915472f655f76dc8f4d6f-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LP1K0610JD/contactor-tesys-k-3p-ac3-lt-or-eq-to-440v-6a-1-no-aux-12vdc-coil/)
 - Delivery: original; PDF; 13878 bytes
 - Delivery SHA-256: cf3915472f655f76dc8f4d6f101897fadd715d6ed4236fc33c13adc1e5e312c5

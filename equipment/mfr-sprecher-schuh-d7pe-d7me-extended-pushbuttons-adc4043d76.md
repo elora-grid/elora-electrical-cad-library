@@ -37,7 +37,7 @@ Use the manufacturer configuration named D7PE/D7ME Extended Pushbuttons.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: D7PE/D7ME Extended Pushbuttons ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 29.3 × 29.6 × 36 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PE-D7ME-Extended-Pushbuttons-STP-3D-CAD-Block.stp))
+- Source-model envelope: 29.3 × 29.6 × 36 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pe-d7me-extended-pushbuttons-adc4043d76%3Anhp-192408/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PE-D7ME-Extended-Pushbuttons-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pe-d7me-extended-pushbuttons-adc4043d76%3Anhp-192408/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7pe-d7me-extended-pushbuttons-adc4043d76/nhp-192408)
 - Redistribution: unknown
 - Original SHA-256: df37082d2fb8e953bdd8497353feba32afc2e29ff87ec60f5632c02b5fae62fd
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:02:01.781722+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PE-D7ME-Extended-Pushbuttons-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pe-d7me-extended-pushbuttons-adc4043d76%3Anhp-192408/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PE-D7ME-Extended-Pushbuttons-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pe-d7me-extended-pushbuttons-adc4043d76%3Anhp-192408/download?source=1)
 - Delivery: source-bundle; ZIP; 134231 bytes
 - Delivery SHA-256: 420b3afccb852594a42bb2940cb3f124266b839a212f9341b131cdf555cab7fd
 

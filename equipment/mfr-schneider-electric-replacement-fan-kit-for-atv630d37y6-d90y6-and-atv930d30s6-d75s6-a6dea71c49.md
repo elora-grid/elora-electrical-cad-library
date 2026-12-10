@@ -37,9 +37,9 @@ Use the manufacturer configuration named Replacement fan kit for ATV630D37Y6…D
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Replacement fan kit for ATV630D37Y6…D90Y6 and ATV930D30S6…D75S6 ([source](https://www.se.com/us/en/download/document/MCADID0002049_3D-CAD/))
-- Source document: MCADID0002049\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002049_2D-front.dxf&p_Doc_Ref=MCADID0002049_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002049\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002049_3D-simplified.stp&p_Doc_Ref=MCADID0002049_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 273 × 38 × 153.2 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002049_3D-simplified.stp&p_Doc_Ref=MCADID0002049_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002049\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-replacement-fan-kit-for-atv630d37y6-d90y6-and-atv930d30s6-d75s6-a6dea71c49%3Ase-edc1d00ba23267db9ffc/download?source=1))
+- Source document: MCADID0002049\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-replacement-fan-kit-for-atv630d37y6-d90y6-and-atv930d30s6-d75s6-a6dea71c49%3Ase-ccd942db49ad2e187592/download?source=1))
+- Source-model envelope: 273 × 38 × 153.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-replacement-fan-kit-for-atv630d37y6-d90y6-and-atv930d30s6-d75s6-a6dea71c49%3Ase-ccd942db49ad2e187592/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002049_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002049_2D-front.dxf&p_Doc_Ref=MCADID0002049_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-replacement-fan-kit-for-atv630d37y6-d90y6-and-atv930d30s6-d75s6-a6dea71c49%3Ase-edc1d00ba23267db9ffc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-replacement-fan-kit-for-atv630d37y6-d90y6-and-atv930d30s6-d75s6-a6dea71c49/se-edc1d00ba23267db9ffc)
 - Redistribution: unknown
 - Original SHA-256: 0c9c15f0fdc15d9cb55f82039526a85277ecb4ea225368cef22502657282f90e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002049_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002049_2D-front.dxf&p_Doc_Ref=MCADID0002049_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-replacement-fan-kit-for-atv630d37y6-d90y6-and-atv930d30s6-d75s6-a6dea71c49%3Ase-edc1d00ba23267db9ffc/download?source=1)
 - Delivery: original; DXF; 55516 bytes
 - Delivery SHA-256: 0c9c15f0fdc15d9cb55f82039526a85277ecb4ea225368cef22502657282f90e
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002049_3D-simplified.stp&p_Doc_Ref=MCADID0002049_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-replacement-fan-kit-for-atv630d37y6-d90y6-and-atv930d30s6-d75s6-a6dea71c49%3Ase-ccd942db49ad2e187592/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-replacement-fan-kit-for-atv630d37y6-d90y6-and-atv930d30s6-d75s6-a6dea71c49/se-ccd942db49ad2e187592)
 - Redistribution: unknown
 - Original SHA-256: 7d5da0c682eb81c7f81b79fc276c756ae491478626a27ed7ee5cb4eb294f9ec8
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002049_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002049_3D-simplified.stp&p_Doc_Ref=MCADID0002049_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-replacement-fan-kit-for-atv630d37y6-d90y6-and-atv930d30s6-d75s6-a6dea71c49%3Ase-ccd942db49ad2e187592/download?source=1)
 - Delivery: source-bundle; ZIP; 474896 bytes
 - Delivery SHA-256: b21eabc5423b8e4f1c0a8595eb3f970dd4051856add36569e16593441c7f3799
 

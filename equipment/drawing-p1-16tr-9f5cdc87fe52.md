@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P1-16TR.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p1000.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p1-16tr-9f5cdc87fe52%3Acad-p1-16tr-dwg-c29d0e84ad24e2/download?source=1)
 - Archive member: PLC Families/P1000/P1-16TR.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

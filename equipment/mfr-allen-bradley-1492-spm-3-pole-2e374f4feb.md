@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1492 SPM 3 Pole.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1492 SPM 3 Pole ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 88 × 74.6 × 52.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-Pole-STP-3D-CAD-Block.zip))
+- Source-model envelope: 88 × 74.6 × 52.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb%3Anhp-197537/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-POLE-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb%3Anhp-197543/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb/nhp-197543)
 - Redistribution: unknown
 - Original SHA-256: d1da7a6568b6d38392ef90ea94dec6ce3a3667e79073ef51ae37848c432b8365
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:05:18.121033+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-POLE-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb%3Anhp-197543/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-POLE-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb%3Anhp-197543/download?source=1)
 - Delivery: original; DWG; 944311 bytes
 - Delivery SHA-256: d1da7a6568b6d38392ef90ea94dec6ce3a3667e79073ef51ae37848c432b8365
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1492-SPM-3-POLE-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-POLE-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb%3Anhp-197543/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d1da7a6568b6d38392ef90ea94dec6ce3a3667e79073ef51ae37848c432b8365
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:05:18.121033+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-POLE-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb%3Anhp-197543/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-POLE-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb%3Anhp-197543/download?source=1)
 - Delivery: converted; DXF; 4031095 bytes
 - Delivery SHA-256: ef2c43a7ea59b43f0503069eebe171891d80d37a2151763e87c2490982a85cc3
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-Pole-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb%3Anhp-197537/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb/nhp-197537)
 - Redistribution: unknown
 - Original SHA-256: 126b136bcb77f3fcbb64b7bf418432a07e4dce294ae7e4e95198eb35914df081
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:24:36.307488+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-Pole-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb%3Anhp-197537/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-Pole-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-2e374f4feb%3Anhp-197537/download?source=1)
 - Delivery: original; ZIP; 2721510 bytes
 - Delivery SHA-256: 126b136bcb77f3fcbb64b7bf418432a07e4dce294ae7e4e95198eb35914df081
 

@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1319
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1319&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-withdrtawable-terminals-vr-ul-9c6591aa14%3A5780a95f95f21e4a9420/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e6-3-withdrtawable-terminals-vr-ul-9c6591aa14/5780a95f95f21e4a9420)
 - Redistribution: unknown
 - Original SHA-256: 5780a95f95f21e4a94209809a78486f863ec091c50c6fce8a936eccf9e7d7053
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:54:15Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1319&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-withdrtawable-terminals-vr-ul-9c6591aa14%3A5780a95f95f21e4a9420/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1319&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-withdrtawable-terminals-vr-ul-9c6591aa14%3A5780a95f95f21e4a9420/download?source=1)
 - Delivery: original; PDF; 4511048 bytes
 - Delivery SHA-256: 5780a95f95f21e4a94209809a78486f863ec091c50c6fce8a936eccf9e7d7053
 

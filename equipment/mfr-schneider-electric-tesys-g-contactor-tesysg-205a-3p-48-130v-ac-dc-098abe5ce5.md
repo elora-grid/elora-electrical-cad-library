@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004528_2D-front.dxf&p_Doc_Ref=MCADPD0004528_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-205a-3p-48-130v-ac-dc-098abe5ce5%3Anative-8ad00407cd1908d2396ab744-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-contactor-tesysg-205a-3p-48-130v-ac-dc-098abe5ce5/native-8ad00407cd1908d2396ab744-dxf)
 - Redistribution: unknown
 - Original SHA-256: 8ad00407cd1908d2396ab74464a41a57fcd287599bc5c7a1af1b920d5e0873ab
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004528_2D-front.dxf&p_Doc_Ref=MCADPD0004528_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-205a-3p-48-130v-ac-dc-098abe5ce5%3Anative-8ad00407cd1908d2396ab744-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004528_2D-front.dxf&p_Doc_Ref=MCADPD0004528_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-205a-3p-48-130v-ac-dc-098abe5ce5%3Anative-8ad00407cd1908d2396ab744-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 33511 bytes
 - Delivery SHA-256: 8251b4b97d426932966a35d21784fc5f82b930dc29f3f93e2756ff6c2a89ea26
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004528_3D-simplified.stp&p_Doc_Ref=MCADPD0004528_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-205a-3p-48-130v-ac-dc-098abe5ce5%3Anative-41067266887080f5cb965a39-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-contactor-tesysg-205a-3p-48-130v-ac-dc-098abe5ce5/native-41067266887080f5cb965a39-step)
 - Redistribution: unknown
 - Original SHA-256: 41067266887080f5cb965a390a60815c9e8aaef06b544668db62dab757a5f2af
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004528_3D-simplified.stp&p_Doc_Ref=MCADPD0004528_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-205a-3p-48-130v-ac-dc-098abe5ce5%3Anative-41067266887080f5cb965a39-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004528_3D-simplified.stp&p_Doc_Ref=MCADPD0004528_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg-205a-3p-48-130v-ac-dc-098abe5ce5%3Anative-41067266887080f5cb965a39-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1028321 bytes
 - Delivery SHA-256: 88948c07292efc4d07b6ad1b1567de00a042ffaaa1b892f4ce6f5d56946bb91d
 

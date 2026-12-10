@@ -39,8 +39,8 @@ OTLK201510P32.stp OT63ETMM3AE 1SCA022742R1080 OT63ETMM3TE 1SCA022734R6280
 
 - Manufacturer configuration: OTLK201510P32.stp OT63ETMM3AE 1SCA022742R1080 OT63ETMM3TE 1SCA022734R6280 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510P32.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTLK201510P32 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510P32.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTLK201510P32.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510P32.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 165 × 250 × 157.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510P32.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTLK201510P32.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk201510p32-7a9372fc8b%3Aabb-4c0e6f853d5e3d8e674e/download?source=1))
+- Source-model envelope: 165 × 250 × 157.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk201510p32-7a9372fc8b%3Aabb-4c0e6f853d5e3d8e674e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510P32.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510P32.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk201510p32-7a9372fc8b%3Aabb-4c0e6f853d5e3d8e674e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otlk201510p32-7a9372fc8b/abb-4c0e6f853d5e3d8e674e)
 - Redistribution: unknown
 - Original SHA-256: 3c1be8fedafa1c1a31f8b76cf35d6c153f6dd26ae616465db940b829da1c6e7f
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510P32.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510P32.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk201510p32-7a9372fc8b%3Aabb-4c0e6f853d5e3d8e674e/download?source=1)
 - Delivery: original; STEP; 2393002 bytes
 - Delivery SHA-256: 3c1be8fedafa1c1a31f8b76cf35d6c153f6dd26ae616465db940b829da1c6e7f
 

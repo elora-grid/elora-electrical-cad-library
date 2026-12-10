@@ -40,13 +40,13 @@ The supplied configuration is “40LYE295\_25.69”. Keep those frame, mounting 
 - Source configurations grouped on this page: 40LYE295\_25.69; 40LYE295: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 40LYE295\_25.69; 40LYE295 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Drawing views (40LYE295.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 40LYE295 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 40LYE295\_25.69; 40LYE295 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 40LYE295\_25.69; 40LYE295 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
+- Drawing views (40LYE295.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A5848f887de951e01ae31/download?source=1))
+- Manufacturer reference: 40LYE295 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A5848f887de951e01ae31/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A5848f887de951e01ae31/download?source=1))
+- Manufacturer reference: 40LYE295\_25.69; 40LYE295 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A7f88f3fe38bd8330075a/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A7f88f3fe38bd8330075a/download?source=1))
+- Manufacturer reference: 40LYE295\_25.69; 40LYE295 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A84428886f7ee0ee38a69/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A84428886f7ee0ee38a69/download?source=1))
 
 ## What the equipment does
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 40LYE295
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A5848f887de951e01ae31/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9/5848f887de951e01ae31)
 - Redistribution: unknown
 - Original SHA-256: 5848f887de951e01ae31a5f78c2f5e33f1474fda59256f2175fe66a4303d0458
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:32Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A5848f887de951e01ae31/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A5848f887de951e01ae31/download?source=1)
 - Delivery: original; PDF; 133496 bytes
 - Delivery SHA-256: 5848f887de951e01ae31a5f78c2f5e33f1474fda59256f2175fe66a4303d0458
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 40LYE295\_25.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A7f88f3fe38bd8330075a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9/7f88f3fe38bd8330075a)
 - Redistribution: unknown
 - Original SHA-256: 7f88f3fe38bd8330075a85f762f5a3d057606b91112c795ede877e74aa38e61f
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:12:35Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A7f88f3fe38bd8330075a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A7f88f3fe38bd8330075a/download?source=1)
 - Delivery: original; SAT; 11146325 bytes
 - Delivery SHA-256: 7f88f3fe38bd8330075a85f762f5a3d057606b91112c795ede877e74aa38e61f
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 40LYE295\_25.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A84428886f7ee0ee38a69/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9/84428886f7ee0ee38a69)
 - Redistribution: unknown
 - Original SHA-256: 84428886f7ee0ee38a69cee6d2de35166060fc9e3417c209d41c88d061be5441
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:07:57Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A84428886f7ee0ee38a69/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9%3A84428886f7ee0ee38a69/download?source=1)
 - Delivery: original; SLDPRT; 5715968 bytes
 - Delivery SHA-256: 84428886f7ee0ee38a69cee6d2de35166060fc9e3417c209d41c88d061be5441
 

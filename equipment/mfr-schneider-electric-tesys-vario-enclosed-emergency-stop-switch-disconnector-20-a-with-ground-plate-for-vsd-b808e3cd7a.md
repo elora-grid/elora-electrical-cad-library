@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys VARIO - enclosed emergency stop s
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys VARIO - enclosed emergency stop switch disconnector - 20 A with ground plate for VSD application ([source](https://www.se.com/us/en/download/document/MCADPD0005323_3D-CAD/))
-- Source document: MCADPD0005323\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005323_2D-front.dxf&p_Doc_Ref=MCADPD0005323_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005323\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005323_3D-simplified.stp&p_Doc_Ref=MCADPD0005323_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 93 × 129.1 × 147.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005323_3D-simplified.stp&p_Doc_Ref=MCADPD0005323_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005323\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-enclosed-emergency-stop-switch-disconnector-20-a-with-ground-plate-for-vsd-b808e3cd7a%3Ase-779783fbd7f264e87291/download?source=1))
+- Source document: MCADPD0005323\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-enclosed-emergency-stop-switch-disconnector-20-a-with-ground-plate-for-vsd-b808e3cd7a%3Ase-1e624321376b416df597/download?source=1))
+- Source-model envelope: 93 × 129.1 × 147.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-enclosed-emergency-stop-switch-disconnector-20-a-with-ground-plate-for-vsd-b808e3cd7a%3Ase-1e624321376b416df597/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005323_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005323_2D-front.dxf&p_Doc_Ref=MCADPD0005323_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-enclosed-emergency-stop-switch-disconnector-20-a-with-ground-plate-for-vsd-b808e3cd7a%3Ase-779783fbd7f264e87291/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-vario-enclosed-emergency-stop-switch-disconnector-20-a-with-ground-plate-for-vsd-b808e3cd7a/se-779783fbd7f264e87291)
 - Redistribution: unknown
 - Original SHA-256: c653197736bf6a03bdaf6b8f7efaa192df01246e88bf34a02decc3af03f762bf
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005323_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005323_2D-front.dxf&p_Doc_Ref=MCADPD0005323_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-enclosed-emergency-stop-switch-disconnector-20-a-with-ground-plate-for-vsd-b808e3cd7a%3Ase-779783fbd7f264e87291/download?source=1)
 - Delivery: original; DXF; 56945 bytes
 - Delivery SHA-256: c653197736bf6a03bdaf6b8f7efaa192df01246e88bf34a02decc3af03f762bf
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005323_3D-simplified.stp&p_Doc_Ref=MCADPD0005323_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-enclosed-emergency-stop-switch-disconnector-20-a-with-ground-plate-for-vsd-b808e3cd7a%3Ase-1e624321376b416df597/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-vario-enclosed-emergency-stop-switch-disconnector-20-a-with-ground-plate-for-vsd-b808e3cd7a/se-1e624321376b416df597)
 - Redistribution: unknown
 - Original SHA-256: 3f7246fab3549fdd8c66cc5c7f0f024334a8d666f98fce51b10bd2469cc38fcb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005323_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005323_3D-simplified.stp&p_Doc_Ref=MCADPD0005323_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-enclosed-emergency-stop-switch-disconnector-20-a-with-ground-plate-for-vsd-b808e3cd7a%3Ase-1e624321376b416df597/download?source=1)
 - Delivery: source-bundle; ZIP; 325858 bytes
 - Delivery SHA-256: bf82440498b047ba2109dccbb5450cb2bf9513eb726d586c5a6d5702bcd62fdd
 

@@ -36,7 +36,7 @@ Use the manufacturer configuration named SMISSLINE MCB 4P S401NP.
 
 - Manufacturer drawing identity: SMISSLINE MCB 4P S401NP ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_S401NP_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4P ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_S401NP_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_S401NP\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_S401NP_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_S401NP\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-4p-s401np-4d26953b02%3Aabb-042b562b831c3f804670/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_S401NP_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-4p-s401np-4d26953b02%3Aabb-042b562b831c3f804670/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-mcb-4p-s401np-4d26953b02/abb-042b562b831c3f804670)
 - Redistribution: unknown
 - Original SHA-256: 892c5a10c7b2b25073748fe01eb4f30c0a6b081ad746828e01b17f0fd38d29db
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_S401NP_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_S401NP_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-4p-s401np-4d26953b02%3Aabb-042b562b831c3f804670/download?source=1)
 - Delivery: original; DXF; 1239690 bytes
 - Delivery SHA-256: 892c5a10c7b2b25073748fe01eb4f30c0a6b081ad746828e01b17f0fd38d29db
 

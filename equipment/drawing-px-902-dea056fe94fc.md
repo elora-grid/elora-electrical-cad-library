@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-902.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-902-dea056fe94fc%3Acad-px-902-dwg-cf6178e40bb0ff/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-902.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

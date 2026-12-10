@@ -2,7 +2,7 @@
 
 Eaton 170M5695 — n/a. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-66aaa41244432bf6a6431da8) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-66aaa41244432bf6a6431da8.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-66aaa41244432bf6a6431da8.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/2b699bd7-49b0-4ee0-b7c7-e989e24f7a93/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-66aaa41244432bf6a6431da8) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-66aaa41244432bf6a6431da8.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-66aaa41244432bf6a6431da8.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-66aaa41244432bf6a6431da8)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -33,8 +33,8 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170M5695 ([source](https://ecat.eaton.com/downloads/2b699bd7-49b0-4ee0-b7c7-e989e24f7a93/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/2b699bd7-49b0-4ee0-b7c7-e989e24f7a93/cad_files_001.zip))
+- Manufacturer reference: 170M5695 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-66aaa41244432bf6a6431da8))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-66aaa41244432bf6a6431da8))
 
 ## What the equipment does
 
@@ -58,7 +58,7 @@ Use eaton-hs-square-body-fuses-mcad-3d-models-u0634.stp to place the original so
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/2b699bd7-49b0-4ee0-b7c7-e989e24f7a93/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/2b699bd7-49b0-4ee0-b7c7-e989e24f7a93/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-66aaa41244432bf6a6431da8)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-u0634.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-66aaa41244432bf6a6431da8%3Anative-c23078e97883ee8a8c7df96b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-66aaa41244432bf6a6431da8/native-c23078e97883ee8a8c7df96b-step)
 - Redistribution: unknown
 - Original SHA-256: c23078e97883ee8a8c7df96baab4a8ef7d16cc373eb025f9ff5fddcfb6543c88
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-u0634.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-66aaa41244432bf6a6431da8%3Anative-c23078e97883ee8a8c7df96b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-u0634.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-66aaa41244432bf6a6431da8%3Anative-c23078e97883ee8a8c7df96b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 135331 bytes
 - Delivery SHA-256: 69d72095e664dec16fa5f257cbe797bcd44f702109b3b0fdfd11c156efb565f7
 

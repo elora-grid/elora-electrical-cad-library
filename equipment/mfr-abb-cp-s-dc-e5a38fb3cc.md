@@ -34,7 +34,7 @@ Use the manufacturer configuration named CP-S.DC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CP-S.DC ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC271004V0021&LanguageCode=en&DocumentPartId=_DC&Action=Launch))
-- Source document: 2CDC271004V0021; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC271004V0021&LanguageCode=en&DocumentPartId=_DC&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CDC271004V0021; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-s-dc-e5a38fb3cc%3Aabb-8d57686aefb11293250e/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC271004V0021&LanguageCode=en&DocumentPartId=_DC&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-s-dc-e5a38fb3cc%3Aabb-8d57686aefb11293250e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cp-s-dc-e5a38fb3cc/abb-8d57686aefb11293250e)
 - Redistribution: unknown
 - Original SHA-256: 07788dd472939d43db33afcbdc7990ca9a75a3a9f6987c8de1a5710b8b45006f
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC271004V0021&LanguageCode=en&DocumentPartId=_DC&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC271004V0021&LanguageCode=en&DocumentPartId=_DC&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-s-dc-e5a38fb3cc%3Aabb-8d57686aefb11293250e/download?source=1)
 - Delivery: original; SVG; 43448 bytes
 - Delivery SHA-256: 07788dd472939d43db33afcbdc7990ca9a75a3a9f6987c8de1a5710b8b45006f
 

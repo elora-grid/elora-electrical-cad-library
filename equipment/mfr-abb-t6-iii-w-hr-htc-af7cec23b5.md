@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: \[2D - 3D\] ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0080&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: T6 III W HR HTC ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0080&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001291R0080 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0080&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 180 × 45 × 10 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0080&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SDH001291R0080 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iii-w-hr-htc-af7cec23b5%3Aabb-a8425bade7639cbce7d2/download?source=1))
+- Source-model envelope: 180 × 45 × 10 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iii-w-hr-htc-af7cec23b5%3Aabb-a8425bade7639cbce7d2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0080&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0080&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iii-w-hr-htc-af7cec23b5%3Aabb-a8425bade7639cbce7d2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t6-iii-w-hr-htc-af7cec23b5/abb-a8425bade7639cbce7d2)
 - Redistribution: unknown
 - Original SHA-256: fbc8430b05512cb0d7c746b11cc7f402158ddda0d15241dde2ed458f19368595
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0080&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0080&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t6-iii-w-hr-htc-af7cec23b5%3Aabb-a8425bade7639cbce7d2/download?source=1)
 - Delivery: original; ZIP; 6618 bytes
 - Delivery SHA-256: fbc8430b05512cb0d7c746b11cc7f402158ddda0d15241dde2ed458f19368595
 

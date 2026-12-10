@@ -38,8 +38,8 @@ OEZXP340.stp 1SCA022277R3320
 
 - Manufacturer configuration: OEZXP340.stp 1SCA022277R3320 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP340.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXP340 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP340.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXP340.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP340.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 403.5 × 331 × 62 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP340.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXP340.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp340-f701bc5994%3Aabb-5219025a38049ab1f72b/download?source=1))
+- Source-model envelope: 403.5 × 331 × 62 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp340-f701bc5994%3Aabb-5219025a38049ab1f72b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP340.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP340.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp340-f701bc5994%3Aabb-5219025a38049ab1f72b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxp340-f701bc5994/abb-5219025a38049ab1f72b)
 - Redistribution: unknown
 - Original SHA-256: 4e761f9729f8dcd9560a746f3fdaa070069602597454ad2a32845af2f5033f74
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP340.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP340.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp340-f701bc5994%3Aabb-5219025a38049ab1f72b/download?source=1)
 - Delivery: original; STEP; 1210765 bytes
 - Delivery SHA-256: 4e761f9729f8dcd9560a746f3fdaa070069602597454ad2a32845af2f5033f74
 

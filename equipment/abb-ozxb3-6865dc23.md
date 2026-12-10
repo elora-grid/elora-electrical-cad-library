@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer 2D drawing for OZXB3; ABB document S00184.PDF, revision -
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=S00184.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ozxb3-6865dc23%3Adrawing-be5a1750/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ozxb3-6865dc23/drawing-be5a1750)
 - Redistribution: unknown
 - Original SHA-256: 55a1552999f4a94000e541bbbcde383f8adcac1890a5c86e574a0b7393da2323
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OZXB3.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: The released public source has the exact same normalized equipment title as the STEP model. The complete source and decoded drawing notices were checked; no explicit reproduction prohibition was identified. Copyright remains with ABB; no redistribution licence is asserted.
 - [Rights evidence](https://library.abb.com/)
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=S00184.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ozxb3-6865dc23%3Adrawing-be5a1750/download?source=1)
 - Delivery: original; PDF; 22558 bytes
 - Delivery SHA-256: 55a1552999f4a94000e541bbbcde383f8adcac1890a5c86e574a0b7393da2323
 

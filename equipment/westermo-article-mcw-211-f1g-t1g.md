@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.westermo.com/-/media/Files/Dimensional-drawings/westermo_dd_mcw-211-f1g-t1g.pdf?hash=CF3F224E1478CEE7BAE7BC0B1E95FD17&rev=7fb9e3d617e6444d950f63d38875db6d)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/westermo-article-mcw-211-f1g-t1g%3Anative-00887cf37791f7e29ce1bda8-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/westermo-article-mcw-211-f1g-t1g/native-00887cf37791f7e29ce1bda8-pdf)
 - Redistribution: unknown
 - Original SHA-256: 00887cf37791f7e29ce1bda85d6a7ee8dd7da60af1a60f95565d95b98f7579c0
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Westermo
 - [Hosting evidence](https://www.westermo.com/products/converters/ethernet-media-converters/mcw-211-f1g-t1g)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.westermo.com/-/media/Files/Dimensional-drawings/westermo_dd_mcw-211-f1g-t1g.pdf?hash=CF3F224E1478CEE7BAE7BC0B1E95FD17&rev=7fb9e3d617e6444d950f63d38875db6d)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/westermo-article-mcw-211-f1g-t1g%3Anative-00887cf37791f7e29ce1bda8-pdf/download?source=1)
 - [Rights evidence](https://www.westermo.com/products/converters/ethernet-media-converters/mcw-211-f1g-t1g)
 - Delivery: original; PDF; 304292 bytes
 - Delivery SHA-256: 00887cf37791f7e29ce1bda85d6a7ee8dd7da60af1a60f95565d95b98f7579c0

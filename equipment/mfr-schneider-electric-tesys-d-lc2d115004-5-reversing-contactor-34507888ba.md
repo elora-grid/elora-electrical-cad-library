@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys D - LC2D115004.5 REVERSING CONTAC
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - LC2D115004.5 REVERSING CONTACTOR ([source](https://www.se.com/us/en/download/document/LC2D115004M5_3D-CAD/))
-- Source document: LC2D115004M5\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC2D115004M5_2D-front.dxf&p_Doc_Ref=LC2D115004M5_3D-CAD&p_enDocType=CAD))
-- Source document: LC2D115004M5\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC2D115004M5_3D-simplified.stp&p_Doc_Ref=LC2D115004M5_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 334 × 227.1 × 132 mm ([source](https://download.se.com/files?p_File_Name=LC2D115004M5_3D-simplified.stp&p_Doc_Ref=LC2D115004M5_3D-CAD&p_enDocType=CAD))
+- Source document: LC2D115004M5\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc2d115004-5-reversing-contactor-34507888ba%3Ase-328e5b27ce2ce5f6b320/download?source=1))
+- Source document: LC2D115004M5\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc2d115004-5-reversing-contactor-34507888ba%3Ase-dd74964d0164d44de2f7/download?source=1))
+- Source-model envelope: 334 × 227.1 × 132 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc2d115004-5-reversing-contactor-34507888ba%3Ase-dd74964d0164d44de2f7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC2D115004M5_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC2D115004M5_2D-front.dxf&p_Doc_Ref=LC2D115004M5_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc2d115004-5-reversing-contactor-34507888ba%3Ase-328e5b27ce2ce5f6b320/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-lc2d115004-5-reversing-contactor-34507888ba/se-328e5b27ce2ce5f6b320)
 - Redistribution: unknown
 - Original SHA-256: 55ea78c0c1339884c69b0a2c25c37320d144a2b23b52e79a042071b60d5c9ae0
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC2D115004M5_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC2D115004M5_2D-front.dxf&p_Doc_Ref=LC2D115004M5_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc2d115004-5-reversing-contactor-34507888ba%3Ase-328e5b27ce2ce5f6b320/download?source=1)
 - Delivery: original; DXF; 97887 bytes
 - Delivery SHA-256: 55ea78c0c1339884c69b0a2c25c37320d144a2b23b52e79a042071b60d5c9ae0
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC2D115004M5_3D-simplified.stp&p_Doc_Ref=LC2D115004M5_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc2d115004-5-reversing-contactor-34507888ba%3Ase-dd74964d0164d44de2f7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-lc2d115004-5-reversing-contactor-34507888ba/se-dd74964d0164d44de2f7)
 - Redistribution: unknown
 - Original SHA-256: 90f0bf45d367f92daf1a99ebf18c03f32ca1374d1fbdb640125261ea08634408
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC2D115004M5_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC2D115004M5_3D-simplified.stp&p_Doc_Ref=LC2D115004M5_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-lc2d115004-5-reversing-contactor-34507888ba%3Ase-dd74964d0164d44de2f7/download?source=1)
 - Delivery: source-bundle; ZIP; 168339 bytes
 - Delivery SHA-256: dfa6b7cb19df90e933d7434e247a9622f65622aedba582d4700ec3233d46c8e9
 

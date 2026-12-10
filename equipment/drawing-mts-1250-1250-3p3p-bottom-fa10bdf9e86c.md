@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-1250\_1250-3P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-1250-1250-3p3p-bottom-fa10bdf9e86c%3Acad-mts-1250-1250-3p3p-bottom-dwg-a558c56f3603f9/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-1250\_1250-3P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-1250-1250-3p3p-bottom-fa10bdf9e86c/cad-mts-1250-1250-3p3p-bottom-dwg-a558c56f3603f9)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-1250\_1250-3P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-1250-1250-3p3p-bottom-fa10bdf9e86c%3Acad-mts-1250-1250-3p3p-bottom-dwg-a558c56f3603f9/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-1250\_1250-3P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-1250-1250-3p3p-bottom-fa10bdf9e86c/cad-mts-1250-1250-3p3p-front-dwg-936346e4ee070e)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-1250\_1250-3P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-1250-1250-3p3p-bottom-fa10bdf9e86c%3Acad-mts-1250-1250-3p3p-bottom-dwg-a558c56f3603f9/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-1250\_1250-3P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-1250-1250-3p3p-bottom-fa10bdf9e86c/cad-mts-1250-1250-3p3p-top-dwg-c83f59c1f0593c)
 - Redistribution: unknown

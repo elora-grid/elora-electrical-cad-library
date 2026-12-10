@@ -2,7 +2,7 @@
 
 Eaton NH FUSE 800A 440V GG/GL SIZE 3 — Fuse-link, LV, 800 A, AC 440 V, NH3, gL/gG, IEC, dual indicator, live gripping lugs. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f703420494fa1bc8c23634f8) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-f703420494fa1bc8c23634f8.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-f703420494fa1bc8c23634f8.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f703420494fa1bc8c23634f8) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-f703420494fa1bc8c23634f8.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-f703420494fa1bc8c23634f8.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f703420494fa1bc8c23634f8)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 800NHG3B ([source](https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad_files_001.zip))
-- Manufacturer type: NH FUSE 800A 440V GG/GL SIZE 3 ([source](https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad_files_001.zip))
+- Manufacturer reference: 800NHG3B ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f703420494fa1bc8c23634f8))
+- Manufacturer type: NH FUSE 800A 440V GG/GL SIZE 3 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f703420494fa1bc8c23634f8))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f703420494fa1bc8c23634f8))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-iec-lv-fuses-mcad-3d-models-800a-nh-3b.stp to place the original solid
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/af342784-ada0-403a-947a-00fbc732bd6b/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f703420494fa1bc8c23634f8)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-800a-nh-3b.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-f703420494fa1bc8c23634f8%3Anative-cf45a73e79c3a0dae2b5fee3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-f703420494fa1bc8c23634f8/native-cf45a73e79c3a0dae2b5fee3-step)
 - Redistribution: unknown
 - Original SHA-256: cf45a73e79c3a0dae2b5fee360284072e9d1da6c3b7ce67d78d51e807dee64a7
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-800a-nh-3b.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-f703420494fa1bc8c23634f8%3Anative-cf45a73e79c3a0dae2b5fee3-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-800a-nh-3b.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-f703420494fa1bc8c23634f8%3Anative-cf45a73e79c3a0dae2b5fee3-step/download?source=1)
 - Delivery: source-bundle; ZIP; 301707 bytes
 - Delivery SHA-256: cd4d21650e13eb3d299502785472221fd99b5b7896de696565d27d632f321eb7
 

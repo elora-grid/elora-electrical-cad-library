@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D mechanical model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PSP_480Sxx/PSP_480Sxx.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psp-480sxx%3Aaltech-psp-480sxx-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-psp-480sxx/altech-psp-480sxx-step)
 - Redistribution: unknown
 - Original SHA-256: 451612f7be94ccdbd5bcf1ffd0d0fd633be9ba10b4e119455ff2e6b042afa640
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech Corporation
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PSP_480Sxx/PSP_480Sxx.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psp-480sxx%3Aaltech-psp-480sxx-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PSP_480Sxx/PSP_480Sxx.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psp-480sxx%3Aaltech-psp-480sxx-step/download?source=1)
 - Delivery: original; STEP; 12666535 bytes
 - Delivery SHA-256: 451612f7be94ccdbd5bcf1ffd0d0fd633be9ba10b4e119455ff2e6b042afa640
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PSP_480Sxx/PSP_480Sxx_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psp-480sxx%3Aaltech-psp-480sxx-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 43d0239babccaa7501f3ca1480ff69c780377d4b5a7a45744b0654dabc68f49a
@@ -115,13 +115,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PSP\_480Sxx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PSP_480Sxx/PSP_480Sxx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psp-480sxx%3Aaltech-psp-480sxx-dxf/download?source=1)
 
 ### PSP\_480Sxx\_D.dxf
 
 - Format: DXF
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PSP_480Sxx/PSP_480Sxx_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psp-480sxx%3Aaltech-psp-480sxx-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9e6a0cf0b81c4d739e8903ff6535a11369730a5480bdcf0dce2d9f295e6fcae9
@@ -130,6 +130,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PSP\_480Sxx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PSP_480Sxx/PSP_480Sxx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psp-480sxx%3Aaltech-psp-480sxx-dxf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

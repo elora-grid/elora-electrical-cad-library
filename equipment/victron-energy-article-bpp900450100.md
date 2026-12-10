@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing_CerboGX-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-bpp900450100%3Anative-d1854c9b5e384426863ec1d1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-bpp900450100/native-d1854c9b5e384426863ec1d1-step)
 - Redistribution: unknown
 - Original SHA-256: d1854c9b5e384426863ec1d1aa3b61c820c2ce0f23d447bc55d8b58ccea39ab5
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/DimensionDrawing_CerboGX-3D.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-bpp900450100%3Anative-d1854c9b5e384426863ec1d1-step/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - Delivery: original; STEP; 52974206 bytes
 - Delivery SHA-256: d1854c9b5e384426863ec1d1aa3b61c820c2ce0f23d447bc55d8b58ccea39ab5
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing_CerboGX.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-bpp900450100%3Anative-491b9d7a197350289ed6ce96-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-bpp900450100/native-491b9d7a197350289ed6ce96-pdf)
 - Redistribution: unknown
 - Original SHA-256: 491b9d7a197350289ed6ce964f53d8c988561949075f1042f6c5d35abe7b96f1
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/DimensionDrawing_CerboGX.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-bpp900450100%3Anative-491b9d7a197350289ed6ce96-pdf/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - Delivery: original; PDF; 717547 bytes
 - Delivery SHA-256: 491b9d7a197350289ed6ce964f53d8c988561949075f1042f6c5d35abe7b96f1

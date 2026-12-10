@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerPact - CIRCUIT BREAKER MECHANICAL 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerPact - CIRCUIT BREAKER MECHANICAL LUG KIT ([source](https://www.se.com/us/en/download/document/MCADPP0003212_3D-CAD/))
-- Source document: MCADPP0003212\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003212_2D-front.dxf&p_Doc_Ref=MCADPP0003212_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003212\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003212_3D-simplified.stp&p_Doc_Ref=MCADPP0003212_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 59.5 × 81.5 × 30 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003212_3D-simplified.stp&p_Doc_Ref=MCADPP0003212_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003212\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-circuit-breaker-mechanical-lug-kit-11bd43a847%3Ase-596e1eebd967195e65d7/download?source=1))
+- Source document: MCADPP0003212\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-circuit-breaker-mechanical-lug-kit-11bd43a847%3Ase-399e58f2390c2f763e9f/download?source=1))
+- Source-model envelope: 59.5 × 81.5 × 30 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-circuit-breaker-mechanical-lug-kit-11bd43a847%3Ase-399e58f2390c2f763e9f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003212_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003212_2D-front.dxf&p_Doc_Ref=MCADPP0003212_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-circuit-breaker-mechanical-lug-kit-11bd43a847%3Ase-596e1eebd967195e65d7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-circuit-breaker-mechanical-lug-kit-11bd43a847/se-596e1eebd967195e65d7)
 - Redistribution: unknown
 - Original SHA-256: 20c4994074d211296139226fba7f60e297779e7c3a6ce082e56c3378a26ce7c8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003212_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003212_2D-front.dxf&p_Doc_Ref=MCADPP0003212_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-circuit-breaker-mechanical-lug-kit-11bd43a847%3Ase-596e1eebd967195e65d7/download?source=1)
 - Delivery: original; DXF; 20316 bytes
 - Delivery SHA-256: 20c4994074d211296139226fba7f60e297779e7c3a6ce082e56c3378a26ce7c8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003212_3D-simplified.stp&p_Doc_Ref=MCADPP0003212_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-circuit-breaker-mechanical-lug-kit-11bd43a847%3Ase-399e58f2390c2f763e9f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-circuit-breaker-mechanical-lug-kit-11bd43a847/se-399e58f2390c2f763e9f)
 - Redistribution: unknown
 - Original SHA-256: 9b4c9e217cac703fdf73c1d4441282c354153fc2d145f7095df6538ad5bffc7c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003212_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003212_3D-simplified.stp&p_Doc_Ref=MCADPP0003212_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-circuit-breaker-mechanical-lug-kit-11bd43a847%3Ase-399e58f2390c2f763e9f/download?source=1)
 - Delivery: source-bundle; ZIP; 404573 bytes
 - Delivery SHA-256: d32801a38525478b44134ce9a2fedb5d025e883539973739ca4e855b191d3abe
 

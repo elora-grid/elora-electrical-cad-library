@@ -37,7 +37,7 @@ Use the manufacturer configuration named D7PH/D7MH Knob Lever Selector Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: D7PH/D7MH Knob Lever Selector Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 30.8 × 37.7 × 49.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PH-D7MH-Knob-Lever-Selector-Switch-STP-3D-CAD-Block.stp))
+- Source-model envelope: 30.8 × 37.7 × 49.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7ph-d7mh-knob-lever-selector-switch-9afc9bcf6c%3Anhp-192462/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PH-D7MH-Knob-Lever-Selector-Switch-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7ph-d7mh-knob-lever-selector-switch-9afc9bcf6c%3Anhp-192462/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7ph-d7mh-knob-lever-selector-switch-9afc9bcf6c/nhp-192462)
 - Redistribution: unknown
 - Original SHA-256: f58a26d8178e46624b44961058f27ce5df32140c28d8649b5ea777327225c48b
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:07:02.850778+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PH-D7MH-Knob-Lever-Selector-Switch-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7ph-d7mh-knob-lever-selector-switch-9afc9bcf6c%3Anhp-192462/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PH-D7MH-Knob-Lever-Selector-Switch-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7ph-d7mh-knob-lever-selector-switch-9afc9bcf6c%3Anhp-192462/download?source=1)
 - Delivery: source-bundle; ZIP; 277336 bytes
 - Delivery SHA-256: 8d75fe1f554d91ea9aed09017116b74198f8fc412122ad1aa7ac492ab661eadb
 

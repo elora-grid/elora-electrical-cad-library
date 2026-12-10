@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT4 4p WITHDRAWABLE FLANGE FLD.
 
 - Manufacturer drawing identity: XT4 4p WITHDRAWABLE FLANGE FLD ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0774&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0774&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0774; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0774&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 134.5 × 7.5 × 114.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0774&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0774; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-withdrawable-flange-fld-706c0715cf%3Aabb-e82d5389fce9c8a62564/download?source=1))
+- Source-model envelope: 134.5 × 7.5 × 114.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-withdrawable-flange-fld-706c0715cf%3Aabb-e82d5389fce9c8a62564/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0774&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0774&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-withdrawable-flange-fld-706c0715cf%3Aabb-e82d5389fce9c8a62564/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt4-4p-withdrawable-flange-fld-706c0715cf/abb-e82d5389fce9c8a62564)
 - Redistribution: unknown
 - Original SHA-256: 9431f17829dd8ee9fac946639f22e52b7a1bdf0273e50854e3a66c4adc76b339
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0774&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0774&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-withdrawable-flange-fld-706c0715cf%3Aabb-e82d5389fce9c8a62564/download?source=1)
 - Delivery: original; STEP; 43415 bytes
 - Delivery SHA-256: 9431f17829dd8ee9fac946639f22e52b7a1bdf0273e50854e3a66c4adc76b339
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0774.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0774&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-withdrawable-flange-fld-706c0715cf%3Aabb-e82d5389fce9c8a62564/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 9431f17829dd8ee9fac946639f22e52b7a1bdf0273e50854e3a66c4adc76b339
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0774&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0774&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-withdrawable-flange-fld-706c0715cf%3Aabb-e82d5389fce9c8a62564/download?source=1)
 - Delivery: converted; DXF; 36930 bytes
 - Delivery SHA-256: b2336b866eae25efa81300d774868c43a051dfef11a8daa6b2918c04f6235317
 

@@ -36,7 +36,7 @@ Use the manufacturer configuration named 800F 1MM Simplified.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 800F 1MM Simplified ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 99 × 80.6 × 85 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-1MM-Simplified-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 99 × 80.6 × 85 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-1mm-simplified-ba311f1cef%3Anhp-192033/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-1MM-Simplified-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-1mm-simplified-ba311f1cef%3Anhp-192033/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800f-1mm-simplified-ba311f1cef/nhp-192033)
 - Redistribution: unknown
 - Original SHA-256: d8faa405a12a2f76ed866d7f62b00ea69741699ddd7b2e9885a33bd82d1c045a
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:14.194342+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-1MM-Simplified-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-1mm-simplified-ba311f1cef%3Anhp-192033/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-1MM-Simplified-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-1mm-simplified-ba311f1cef%3Anhp-192033/download?source=1)
 - Delivery: original; ZIP; 103378 bytes
 - Delivery SHA-256: d8faa405a12a2f76ed866d7f62b00ea69741699ddd7b2e9885a33bd82d1c045a
 

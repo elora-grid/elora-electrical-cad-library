@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003595_3D-CAD_?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsa502%3Anative-2cd99d1c05c44b99389aa821-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsa502/native-2cd99d1c05c44b99389aa821-step)
 - Redistribution: unknown
 - Original SHA-256: 2cd99d1c05c44b99389aa82190d3e1ed3cd64cd80386150b0308f38e89cefb14
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSA502)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003595_3D-CAD_?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsa502%3Anative-2cd99d1c05c44b99389aa821-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSA502)
 - Delivery: original; STEP; 776098 bytes
 - Delivery SHA-256: 2cd99d1c05c44b99389aa82190d3e1ed3cd64cd80386150b0308f38e89cefb14
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003595_3D-CAD__4?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsa502%3Anative-8619d47f7e04c26427e0256b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsa502/native-8619d47f7e04c26427e0256b-dwg)
 - Redistribution: unknown
 - Original SHA-256: 8619d47f7e04c26427e0256b5404fb02db5e326cdeb897c7ff0a7b3bdfd3a761
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSA502)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003595_3D-CAD__4?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsa502%3Anative-8619d47f7e04c26427e0256b-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCSA502)
 - Delivery: original; DWG; 20601 bytes
 - Delivery SHA-256: 8619d47f7e04c26427e0256b5404fb02db5e326cdeb897c7ff0a7b3bdfd3a761

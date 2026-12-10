@@ -37,9 +37,9 @@ Use the manufacturer configuration named M340 FCN connector.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: M340 FCN connector ([source](https://www.se.com/us/en/download/document/MCADID0004878_3D-CAD/))
-- Source document: MCADID0004878\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0004878_2D-front.dxf&p_Doc_Ref=MCADID0004878_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0004878\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0004878_3D-simplified.stp&p_Doc_Ref=MCADID0004878_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 42.8 × 71.6 × 12.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0004878_3D-simplified.stp&p_Doc_Ref=MCADID0004878_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0004878\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m340-fcn-connector-21551e6225%3Ase-c275bb6bcac0b9718cd2/download?source=1))
+- Source document: MCADID0004878\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m340-fcn-connector-21551e6225%3Ase-654b76ca1797cf9c4d39/download?source=1))
+- Source-model envelope: 42.8 × 71.6 × 12.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m340-fcn-connector-21551e6225%3Ase-654b76ca1797cf9c4d39/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0004878_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0004878_2D-front.dxf&p_Doc_Ref=MCADID0004878_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m340-fcn-connector-21551e6225%3Ase-c275bb6bcac0b9718cd2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-m340-fcn-connector-21551e6225/se-c275bb6bcac0b9718cd2)
 - Redistribution: unknown
 - Original SHA-256: d3692aba8d0784d9350aeaf3763a15b488eb2b0d60fbfc047e1ec728895886e4
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0004878_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0004878_2D-front.dxf&p_Doc_Ref=MCADID0004878_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m340-fcn-connector-21551e6225%3Ase-c275bb6bcac0b9718cd2/download?source=1)
 - Delivery: source-bundle; ZIP; 78385 bytes
 - Delivery SHA-256: b9b9a5f6c7fb4f72a735101e9688adbb69047fb991092064b377d5be7aa8a0a8
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0004878_3D-simplified.stp&p_Doc_Ref=MCADID0004878_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m340-fcn-connector-21551e6225%3Ase-654b76ca1797cf9c4d39/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-m340-fcn-connector-21551e6225/se-654b76ca1797cf9c4d39)
 - Redistribution: unknown
 - Original SHA-256: 5ffa9d78dda9cea7300cc1f173fb2ae5b062ec0623654bef3081bc30be4bf918
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0004878_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0004878_3D-simplified.stp&p_Doc_Ref=MCADID0004878_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-m340-fcn-connector-21551e6225%3Ase-654b76ca1797cf9c4d39/download?source=1)
 - Delivery: source-bundle; ZIP; 375203 bytes
 - Delivery SHA-256: 0b135fada491d465fa1b526cbd3c1b59a2f96aac120162ffd7a1eeb7dd1f1450
 

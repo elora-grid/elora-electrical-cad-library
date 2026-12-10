@@ -36,9 +36,9 @@ Use the manufacturer configuration named Harmony XB4, Single contact block, silv
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony XB4, Single contact block, silver alloy, screw clamp terminal, 1 NC with monitoring ([source](https://www.se.com/us/en/download/document/ZBE302-3dCAD/))
-- Source document: ZBE302-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zbe302-3dCAD_2D-front.DXF&p_Doc_Ref=ZBE302-3dCAD&p_enDocType=CAD))
-- Source document: ZBE302-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zbe302-3dCAD.stp&p_Doc_Ref=ZBE302-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 13.8 × 41.4 × 31.4 mm ([source](https://download.se.com/files?p_File_Name=zbe302-3dCAD.stp&p_Doc_Ref=ZBE302-3dCAD&p_enDocType=CAD))
+- Source document: ZBE302-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-single-contact-block-silver-alloy-screw-clamp-terminal-1-nc-with-monitorin-9151132c06%3Ase-7d5d531134860d1e11e5/download?source=1))
+- Source document: ZBE302-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-single-contact-block-silver-alloy-screw-clamp-terminal-1-nc-with-monitorin-9151132c06%3Ase-1d2388d5782131cccf85/download?source=1))
+- Source-model envelope: 13.8 × 41.4 × 31.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-single-contact-block-silver-alloy-screw-clamp-terminal-1-nc-with-monitorin-9151132c06%3Ase-1d2388d5782131cccf85/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZBE302-3dCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=zbe302-3dCAD_2D-front.DXF&p_Doc_Ref=ZBE302-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-single-contact-block-silver-alloy-screw-clamp-terminal-1-nc-with-monitorin-9151132c06%3Ase-7d5d531134860d1e11e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb4-single-contact-block-silver-alloy-screw-clamp-terminal-1-nc-with-monitorin-9151132c06/se-7d5d531134860d1e11e5)
 - Redistribution: unknown
 - Original SHA-256: 30e5966e98cb4af8add5842721ba009012f4f3f4fce62cc1b97f2048eba70d87
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZBE302-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zbe302-3dCAD_2D-front.DXF&p_Doc_Ref=ZBE302-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-single-contact-block-silver-alloy-screw-clamp-terminal-1-nc-with-monitorin-9151132c06%3Ase-7d5d531134860d1e11e5/download?source=1)
 - Delivery: original; DXF; 127983 bytes
 - Delivery SHA-256: 30e5966e98cb4af8add5842721ba009012f4f3f4fce62cc1b97f2048eba70d87
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=zbe302-3dCAD.stp&p_Doc_Ref=ZBE302-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-single-contact-block-silver-alloy-screw-clamp-terminal-1-nc-with-monitorin-9151132c06%3Ase-1d2388d5782131cccf85/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xb4-single-contact-block-silver-alloy-screw-clamp-terminal-1-nc-with-monitorin-9151132c06/se-1d2388d5782131cccf85)
 - Redistribution: unknown
 - Original SHA-256: 35e610ec941092a293ca47a5b9d51f1c9653dec4628ac70c1402c95cfebaa8c3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZBE302-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zbe302-3dCAD.stp&p_Doc_Ref=ZBE302-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xb4-single-contact-block-silver-alloy-screw-clamp-terminal-1-nc-with-monitorin-9151132c06%3Ase-1d2388d5782131cccf85/download?source=1)
 - Delivery: source-bundle; ZIP; 445319 bytes
 - Delivery SHA-256: b85585d7683bb768a5609f3d6f8918e30f76f30b90a56212159f7ef11dc53cb0
 

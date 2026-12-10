@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000230_2D-front.dxf&p_Doc_Ref=MCADDE0000230_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5340-meter-ethernet-up-to-31st-h-4e0a5d32db%3Anative-6d7092eb09e5ad680b1af8c9-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5340-meter-ethernet-up-to-31st-h-4e0a5d32db/native-6d7092eb09e5ad680b1af8c9-dxf)
 - Redistribution: unknown
 - Original SHA-256: 6d7092eb09e5ad680b1af8c93b4af8dfc412ce0cc663bdeb62b75c082f353b5f
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000230_2D-front.dxf&p_Doc_Ref=MCADDE0000230_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5340-meter-ethernet-up-to-31st-h-4e0a5d32db%3Anative-6d7092eb09e5ad680b1af8c9-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000230_2D-front.dxf&p_Doc_Ref=MCADDE0000230_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5340-meter-ethernet-up-to-31st-h-4e0a5d32db%3Anative-6d7092eb09e5ad680b1af8c9-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 52062 bytes
 - Delivery SHA-256: 9a74311c67da8517e7a5f5dbbc38a3a899c368aff98511db1ba26d062797549d
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000230_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000230_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5340-meter-ethernet-up-to-31st-h-4e0a5d32db%3Anative-6c8b39427d408983b72423d0-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5340-meter-ethernet-up-to-31st-h-4e0a5d32db/native-6c8b39427d408983b72423d0-step)
 - Redistribution: unknown
 - Original SHA-256: 6c8b39427d408983b72423d067d1e1d50f56c6c60627d2590b2970586fe99a5b
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000230_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000230_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5340-meter-ethernet-up-to-31st-h-4e0a5d32db%3Anative-6c8b39427d408983b72423d0-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000230_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000230_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5340-meter-ethernet-up-to-31st-h-4e0a5d32db%3Anative-6c8b39427d408983b72423d0-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1375674 bytes
 - Delivery SHA-256: 51962fd428ebb23c81e8614d7949a3c71fc4c504cb978b7d33f8db7d8e78b3ec
 

@@ -36,7 +36,7 @@ UFLO w/ Comm Term Bd (2101059-002) to Dataradio T-96SR/Johnson Radio w/ Modem 40
 
 - Manufacturer configuration: UFLO w/ Comm Term Bd (2101059-002) to Dataradio T-96SR/Johnson Radio w/ Modem 4016/1046/4096 (RS-232) ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102913&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: User - 2102913 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102913&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UD/2102913; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102913&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UD/2102913; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2102913-303f397fbb%3Aabb-c30773d23795fa11c41f/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102913&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2102913-303f397fbb%3Aabb-c30773d23795fa11c41f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-user-2102913-303f397fbb/abb-c30773d23795fa11c41f)
 - Redistribution: unknown
 - Original SHA-256: 3037f639bb575703211f121d1b052412861684bfa428defd0ac0f90849de3c47
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102913&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102913&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-user-2102913-303f397fbb%3Aabb-c30773d23795fa11c41f/download?source=1)
 - Delivery: original; PDF; 86967 bytes
 - Delivery SHA-256: 3037f639bb575703211f121d1b052412861684bfa428defd0ac0f90849de3c47
 

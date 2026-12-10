@@ -37,7 +37,7 @@ Use the manufacturer configuration named RCSI561O1SL5MIP69KX Magnetic Safety Swi
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RCSI561O1SL5MIP69KX Magnetic Safety Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 96.5 × 40 × 16 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSI561O1SL5MIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 96.5 × 40 × 16 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsi561o1sl5mip69kx-magnetic-safety-switch-436330e56d%3Anhp-186038/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSI561O1SL5MIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsi561o1sl5mip69kx-magnetic-safety-switch-436330e56d%3Anhp-186038/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rcsi561o1sl5mip69kx-magnetic-safety-switch-436330e56d/nhp-186038)
 - Redistribution: unknown
 - Original SHA-256: 145b0ab266f24e449cd883d27ab74bacb1369323dbae67159fff8978dd3d0ca4
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:11.394299+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSI561O1SL5MIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsi561o1sl5mip69kx-magnetic-safety-switch-436330e56d%3Anhp-186038/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSI561O1SL5MIP69KX-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsi561o1sl5mip69kx-magnetic-safety-switch-436330e56d%3Anhp-186038/download?source=1)
 - Delivery: original; ZIP; 58068 bytes
 - Delivery SHA-256: 145b0ab266f24e449cd883d27ab74bacb1369323dbae67159fff8978dd3d0ca4
 

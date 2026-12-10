@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-750-Frame-9-800mm-IP54-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-750-frame-9-800mm-ip54-4854a1bf66%3Anative-b51e0d5298c414f362a4b025-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-powerflex-750-frame-9-800mm-ip54-4854a1bf66/native-b51e0d5298c414f362a4b025-dxf)
 - Redistribution: unknown
 - Original SHA-256: b51e0d5298c414f362a4b02516408cce71a56d8b104fb60b9390d19c637407cf
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-750-Frame-9-800mm-IP54-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-750-frame-9-800mm-ip54-4854a1bf66%3Anative-b51e0d5298c414f362a4b025-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-750-Frame-9-800mm-IP54-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-750-frame-9-800mm-ip54-4854a1bf66%3Anative-b51e0d5298c414f362a4b025-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 2485381 bytes
 - Delivery SHA-256: 09f31920fc69048af2206c2cd507f85be39fcb2af025589e120ae3de3221dedf
 

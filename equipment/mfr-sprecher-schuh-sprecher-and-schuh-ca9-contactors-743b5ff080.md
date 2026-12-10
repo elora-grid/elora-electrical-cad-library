@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Sprecher-and-Schuh-CA9-Contactors-2D-DWG-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-sprecher-and-schuh-ca9-contactors-743b5ff080%3Anative-27ae0cba4be5e010ba08ceb1-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-sprecher-and-schuh-ca9-contactors-743b5ff080/native-27ae0cba4be5e010ba08ceb1-zip)
 - Redistribution: unknown
 - Original SHA-256: 27ae0cba4be5e010ba08ceb12e654c74096e1002f8b7eb334d5b1f24d12f255e
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Sprecher + Schuh
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Sprecher-and-Schuh-CA9-Contactors-2D-DWG-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-sprecher-and-schuh-ca9-contactors-743b5ff080%3Anative-27ae0cba4be5e010ba08ceb1-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Sprecher-and-Schuh-CA9-Contactors-2D-DWG-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-sprecher-and-schuh-ca9-contactors-743b5ff080%3Anative-27ae0cba4be5e010ba08ceb1-zip/download?source=1)
 - Delivery: original; ZIP; 793035 bytes
 - Delivery SHA-256: 27ae0cba4be5e010ba08ceb12e654c74096e1002f8b7eb334d5b1f24d12f255e
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Sprecher-and-Schuh-CA9-Contactors-3D-STP-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-sprecher-and-schuh-ca9-contactors-743b5ff080%3Anative-0102c97f1b108f086c469209-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-sprecher-and-schuh-ca9-contactors-743b5ff080/native-0102c97f1b108f086c469209-zip)
 - Redistribution: unknown
 - Original SHA-256: 0102c97f1b108f086c469209e0519e92ba0acecdf0469467981c8841caeb64ac
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Sprecher + Schuh
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Sprecher-and-Schuh-CA9-Contactors-3D-STP-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-sprecher-and-schuh-ca9-contactors-743b5ff080%3Anative-0102c97f1b108f086c469209-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Sprecher-and-Schuh-CA9-Contactors-3D-STP-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-sprecher-and-schuh-ca9-contactors-743b5ff080%3Anative-0102c97f1b108f086c469209-zip/download?source=1)
 - Delivery: original; ZIP; 7279283 bytes
 - Delivery SHA-256: 0102c97f1b108f086c469209e0519e92ba0acecdf0469467981c8841caeb64ac
 

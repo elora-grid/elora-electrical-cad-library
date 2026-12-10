@@ -2,7 +2,7 @@
 
 Eaton 170M6899 — n/a. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8c163aaf88e8b79f623e283a) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-8c163aaf88e8b79f623e283a.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-8c163aaf88e8b79f623e283a.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/64f227d1-acf4-41dd-ad3c-79c0036cbc49/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8c163aaf88e8b79f623e283a) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-8c163aaf88e8b79f623e283a.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-8c163aaf88e8b79f623e283a.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8c163aaf88e8b79f623e283a)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -33,8 +33,8 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170M6899 ([source](https://ecat.eaton.com/downloads/64f227d1-acf4-41dd-ad3c-79c0036cbc49/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/64f227d1-acf4-41dd-ad3c-79c0036cbc49/cad_files_001.zip))
+- Manufacturer reference: 170M6899 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8c163aaf88e8b79f623e283a))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8c163aaf88e8b79f623e283a))
 
 ## What the equipment does
 
@@ -58,7 +58,7 @@ Use eaton-hs-sq-body-fuses-mcad-3d-models-600v-660v-23bkx-55.stp to place the or
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/64f227d1-acf4-41dd-ad3c-79c0036cbc49/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/64f227d1-acf4-41dd-ad3c-79c0036cbc49/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8c163aaf88e8b79f623e283a)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-hs-sq-body-fuses-mcad-3d-models-600v-660v-23bkx-55.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-8c163aaf88e8b79f623e283a%3Anative-6ba69eb8ca598aba5bcd9ca0-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-8c163aaf88e8b79f623e283a/native-6ba69eb8ca598aba5bcd9ca0-step)
 - Redistribution: unknown
 - Original SHA-256: 6ba69eb8ca598aba5bcd9ca091284ca4a3f0182ffa1f56b5e95d3987d902244c
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-hs-sq-body-fuses-mcad-3d-models-600v-660v-23bkx-55.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-8c163aaf88e8b79f623e283a%3Anative-6ba69eb8ca598aba5bcd9ca0-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-hs-sq-body-fuses-mcad-3d-models-600v-660v-23bkx-55.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-8c163aaf88e8b79f623e283a%3Anative-6ba69eb8ca598aba5bcd9ca0-step/download?source=1)
 - Delivery: source-bundle; ZIP; 91823 bytes
 - Delivery SHA-256: 3b2a576af7b6ba28e142694551d376a7fd45bf6b5bf8e76f957f07cae54685a6
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-hs-sq-body-fuses-mcad-drawings-600v-660v-23bkx-55.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-8c163aaf88e8b79f623e283a%3Anative-75d3be64f903fc0d64e544f3-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-8c163aaf88e8b79f623e283a/native-75d3be64f903fc0d64e544f3-dwg)
 - Redistribution: unknown
 - Original SHA-256: 75d3be64f903fc0d64e544f3f6f9a7d74edb293dfedd8674682371a7d50d688c
@@ -115,9 +115,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-hs-sq-body-fuses-mcad-drawings-600v-660v-23bkx-55.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-8c163aaf88e8b79f623e283a%3Anative-75d3be64f903fc0d64e544f3-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-hs-sq-body-fuses-mcad-drawings-600v-660v-23bkx-55.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-8c163aaf88e8b79f623e283a%3Anative-75d3be64f903fc0d64e544f3-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 465710 bytes
 - Delivery SHA-256: 7741da40c6d6a52a6319858be3ba8a55f554d9ee4e2c20f68413e1dfdc229a0d
 

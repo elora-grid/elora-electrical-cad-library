@@ -2,7 +2,7 @@
 
 Eaton DILM150-XSL — Secondary terminal wire kit, star-delta, DILM115-150. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101487) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101487.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101487.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101487) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101487.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101487.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101487)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 101487 ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Manufacturer type: DILM150-XSL ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
+- Manufacturer reference: 101487 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101487))
+- Manufacturer type: DILM150-XSL ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101487))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101487))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dilm150\_xsl.stp to place the original solid geometry in your 3D assembly. T
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101487)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dilm150_xsl.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101487%3Anative-82a6dc1e314f4568280a494b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-101487/native-82a6dc1e314f4568280a494b-step)
 - Redistribution: unknown
 - Original SHA-256: 82a6dc1e314f4568280a494b19517b5fed4534010af5dba69e7ac6ab32decd24
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dilm150_xsl.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101487%3Anative-82a6dc1e314f4568280a494b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dilm150_xsl.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101487%3Anative-82a6dc1e314f4568280a494b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 97701 bytes
 - Delivery SHA-256: d56dd45593fc6266a0f4124180d6227995b61aaaa433aaf3b8f0e2756861b50d
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-dilm150-xsl.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101487%3Anative-51655aad36144a22101d8f9b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-101487/native-51655aad36144a22101d8f9b-dwg)
 - Redistribution: unknown
 - Original SHA-256: 51655aad36144a22101d8f9b90de49cb9ce5c92a12d3c6b79f29e418b8f5b2be
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-dilm150-xsl.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101487%3Anative-51655aad36144a22101d8f9b-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-dilm150-xsl.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101487%3Anative-51655aad36144a22101d8f9b-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 475988 bytes
 - Delivery SHA-256: 010364f2c3c7e26e26dc4e682d352e0e389e6e9e9987e625bcc2ffe0619b5dee
 

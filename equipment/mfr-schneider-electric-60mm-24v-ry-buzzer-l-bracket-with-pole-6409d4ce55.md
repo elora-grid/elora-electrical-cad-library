@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C2_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C2_2_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-6409d4ce55%3Anative-c577fe471ee887e55942ca42-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-6409d4ce55/native-c577fe471ee887e55942ca42-dxf)
 - Redistribution: unknown
 - Original SHA-256: c577fe471ee887e55942ca423fe7011bd258db7f61233de5afc5697b48c88bd9
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C2_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C2_2_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-6409d4ce55%3Anative-c577fe471ee887e55942ca42-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C2_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C2_2_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-6409d4ce55%3Anative-c577fe471ee887e55942ca42-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 223619 bytes
 - Delivery SHA-256: 12d33589c171d44f11f245762fa93c2f538173d9a4fc93385e93ac6aa43c0e9d
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C2_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C2_2_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-6409d4ce55%3Anative-e9e995390ba7e846d2dc100a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-6409d4ce55/native-e9e995390ba7e846d2dc100a-step)
 - Redistribution: unknown
 - Original SHA-256: e9e995390ba7e846d2dc100af42f348b4b68b5ea6f23489036142c791ba691ef
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C2_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C2_2_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-6409d4ce55%3Anative-e9e995390ba7e846d2dc100a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C2_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C2_2_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-6409d4ce55%3Anative-e9e995390ba7e846d2dc100a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1187470 bytes
 - Delivery SHA-256: 802420f9b28a272349b14149723619db778575e238cf7043c9379e725b810eb3
 

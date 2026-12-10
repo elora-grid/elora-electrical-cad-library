@@ -37,8 +37,8 @@ Use the manufacturer configuration named Control station, plastic, dark grey, 1 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control station, plastic, dark grey, 1 green flush push button marked START, Ø22, spring return, 1 NO, UL/CSA certified ([source](https://www.se.com/us/en/download/document/XALD101H29H7-3d/))
-- Source document: XALD101H29H7-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XALD101H29H7-3d&p_enDocType=CAD))
-- Source-model envelope: 68 × 68 × 65.2 mm ([source](https://download.se.com/files?p_Doc_Ref=XALD101H29H7-3d&p_enDocType=CAD))
+- Source document: XALD101H29H7-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-push-button-marked-start-22-spring-ret-1bb94c844f%3Ase-bb2f9f93d17d25f49a2a/download?source=1))
+- Source-model envelope: 68 × 68 × 65.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-push-button-marked-start-22-spring-ret-1bb94c844f%3Ase-bb2f9f93d17d25f49a2a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALD101H29H7-3d/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XALD101H29H7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-push-button-marked-start-22-spring-ret-1bb94c844f%3Ase-bb2f9f93d17d25f49a2a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-push-button-marked-start-22-spring-ret-1bb94c844f/se-bb2f9f93d17d25f49a2a)
 - Redistribution: unknown
 - Original SHA-256: d54eafcf3e3ca801adf07a2dd14b5d25b0416d668cd5a52f867fdfe78621af70
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD101H29H7-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XALD101H29H7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-push-button-marked-start-22-spring-ret-1bb94c844f%3Ase-bb2f9f93d17d25f49a2a/download?source=1)
 - Delivery: source-bundle; ZIP; 564065 bytes
 - Delivery SHA-256: cc2709f90cbd4dd91c08f7989a06419e351c5de584e971a9225562fb3767a904
 

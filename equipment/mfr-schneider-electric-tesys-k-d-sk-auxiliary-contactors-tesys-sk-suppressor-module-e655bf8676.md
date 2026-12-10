@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys k, d, SK (auxiliary contactors) -
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys k, d, SK (auxiliary contactors) - TeSys SK - suppressor module ([source](https://www.se.com/us/en/download/document/MCADPD0004198_3D-CAD/))
-- Source document: MCADPD0004198\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004198_2D-front.dxf&p_Doc_Ref=MCADPD0004198_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004198\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004198_3D-simplified.stp&p_Doc_Ref=MCADPD0004198_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 23.1 × 13.4 × 7.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004198_3D-simplified.stp&p_Doc_Ref=MCADPD0004198_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004198\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-tesys-sk-suppressor-module-e655bf8676%3Ase-17046657763f8bbb43ff/download?source=1))
+- Source document: MCADPD0004198\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-tesys-sk-suppressor-module-e655bf8676%3Ase-f54f80cc9a6a5a8b7bfd/download?source=1))
+- Source-model envelope: 23.1 × 13.4 × 7.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-tesys-sk-suppressor-module-e655bf8676%3Ase-f54f80cc9a6a5a8b7bfd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004198_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004198_2D-front.dxf&p_Doc_Ref=MCADPD0004198_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-tesys-sk-suppressor-module-e655bf8676%3Ase-17046657763f8bbb43ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-tesys-sk-suppressor-module-e655bf8676/se-17046657763f8bbb43ff)
 - Redistribution: unknown
 - Original SHA-256: 790177a168035360b0abd1af974073175a6f7189eaff40bc08e68560001860f2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004198_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004198_2D-front.dxf&p_Doc_Ref=MCADPD0004198_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-tesys-sk-suppressor-module-e655bf8676%3Ase-17046657763f8bbb43ff/download?source=1)
 - Delivery: original; DXF; 16517 bytes
 - Delivery SHA-256: 790177a168035360b0abd1af974073175a6f7189eaff40bc08e68560001860f2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004198_3D-simplified.stp&p_Doc_Ref=MCADPD0004198_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-tesys-sk-suppressor-module-e655bf8676%3Ase-f54f80cc9a6a5a8b7bfd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-tesys-sk-suppressor-module-e655bf8676/se-f54f80cc9a6a5a8b7bfd)
 - Redistribution: unknown
 - Original SHA-256: dc551bb21fa627761a15a57f41d1778c48b693cf0750dd640a5c9ae35d2d3ca9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004198_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004198_3D-simplified.stp&p_Doc_Ref=MCADPD0004198_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-tesys-sk-suppressor-module-e655bf8676%3Ase-f54f80cc9a6a5a8b7bfd/download?source=1)
 - Delivery: original; STEP; 52100 bytes
 - Delivery SHA-256: dc551bb21fa627761a15a57f41d1778c48b693cf0750dd640a5c9ae35d2d3ca9
 

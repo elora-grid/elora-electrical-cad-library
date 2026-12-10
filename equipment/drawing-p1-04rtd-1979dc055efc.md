@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P1-04RTD.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p1000.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p1-04rtd-1979dc055efc%3Acad-p1-04rtd-dwg-710abd78e82098/download?source=1)
 - Archive member: PLC Families/P1000/P1-04RTD.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

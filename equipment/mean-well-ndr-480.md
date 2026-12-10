@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer 3D mechanical STEP archive
-- [Official source](https://www.meanwell.com.cn/upload/pdf/NDR-480/NDR-480-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-ndr-480%3Amean-well-ndr-480-3d-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-ndr-480/mean-well-ndr-480-3d-zip)
 - Redistribution: unknown
 - Original SHA-256: 90b9faed2436f21f4e4eca69ec7f0a8535630087cf729c133c2f0817f1ad1144
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: MEAN WELL
-- [Hosting evidence](https://www.meanwell.com.cn/upload/pdf/NDR-480/NDR-480-3D.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-ndr-480%3Amean-well-ndr-480-3d-zip/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://www.meanwell.com.cn/upload/pdf/NDR-480/NDR-480-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-ndr-480%3Amean-well-ndr-480-3d-zip/download?source=1)
 - Delivery: original; ZIP; 1057816 bytes
 - Delivery SHA-256: 90b9faed2436f21f4e4eca69ec7f0a8535630087cf729c133c2f0817f1ad1144
 

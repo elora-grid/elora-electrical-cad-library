@@ -38,9 +38,9 @@ Use the manufacturer configuration named bottom inlet air duct, Altivar process 
 
 - Manufacturer drawing identity: bottom inlet air duct, Altivar process Modular, LH/regen power module, IP54 cabinet ([source](https://www.se.com/us/en/download/document/MCADID0005939_3D-CAD/))
 - Named ingress-protection rating: IP54 ([source](https://www.se.com/us/en/download/document/MCADID0005939_3D-CAD/))
-- Source document: MCADID0005939\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005939_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005939_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005939\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005939_3D-simplified.stp&p_Doc_Ref=MCADID0005939_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 624.4 × 889 × 29.1 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005939_3D-simplified.stp&p_Doc_Ref=MCADID0005939_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005939\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-inlet-air-duct-altivar-process-modular-lh-regen-power-module-ip54-cabinet-25481f562a%3Ase-9a379f0603c0d85275be/download?source=1))
+- Source document: MCADID0005939\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-inlet-air-duct-altivar-process-modular-lh-regen-power-module-ip54-cabinet-25481f562a%3Ase-bbf3e72c335b4484f575/download?source=1))
+- Source-model envelope: 624.4 × 889 × 29.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-inlet-air-duct-altivar-process-modular-lh-regen-power-module-ip54-cabinet-25481f562a%3Ase-bbf3e72c335b4484f575/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005939_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005939_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005939_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-inlet-air-duct-altivar-process-modular-lh-regen-power-module-ip54-cabinet-25481f562a%3Ase-9a379f0603c0d85275be/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bottom-inlet-air-duct-altivar-process-modular-lh-regen-power-module-ip54-cabinet-25481f562a/se-9a379f0603c0d85275be)
 - Redistribution: unknown
 - Original SHA-256: 2290a60262abc1a73125b79225557a64c45192051ee3c864b3fad6b83b2a606f
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005939_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005939_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005939_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-inlet-air-duct-altivar-process-modular-lh-regen-power-module-ip54-cabinet-25481f562a%3Ase-9a379f0603c0d85275be/download?source=1)
 - Delivery: original; DXF; 29191 bytes
 - Delivery SHA-256: 2290a60262abc1a73125b79225557a64c45192051ee3c864b3fad6b83b2a606f
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005939_3D-simplified.stp&p_Doc_Ref=MCADID0005939_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-inlet-air-duct-altivar-process-modular-lh-regen-power-module-ip54-cabinet-25481f562a%3Ase-bbf3e72c335b4484f575/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bottom-inlet-air-duct-altivar-process-modular-lh-regen-power-module-ip54-cabinet-25481f562a/se-bbf3e72c335b4484f575)
 - Redistribution: unknown
 - Original SHA-256: e56d4d8bcc91361b7652fbe5a3f27044adfde0aef837b72eba4880f6743d9583
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005939_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005939_3D-simplified.stp&p_Doc_Ref=MCADID0005939_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bottom-inlet-air-duct-altivar-process-modular-lh-regen-power-module-ip54-cabinet-25481f562a%3Ase-bbf3e72c335b4484f575/download?source=1)
 - Delivery: source-bundle; ZIP; 67184 bytes
 - Delivery SHA-256: 2d7dfd95b155997abd32621cf015d87e84d1fb61996561a9955bb6bf18845c5e
 

@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference FPTS307901.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307901.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-reversing-starter-with-vm5-1-interlock-unit-protected-by-thermal-overload-re-b4b0664096%3A213fdbf085fc13bb43df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-wiring-diagram-reversing-starter-with-vm5-1-interlock-unit-protected-by-thermal-overload-re-b4b0664096/213fdbf085fc13bb43df)
 - Redistribution: unknown
 - Original SHA-256: 213fdbf085fc13bb43df2ac1775320ecb08c835a7a2d1a1fdfb58ca4efcaa9b0
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:30:20Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307901.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-reversing-starter-with-vm5-1-interlock-unit-protected-by-thermal-overload-re-b4b0664096%3A213fdbf085fc13bb43df/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307901.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-reversing-starter-with-vm5-1-interlock-unit-protected-by-thermal-overload-re-b4b0664096%3A213fdbf085fc13bb43df/download?source=1)
 - Delivery: original; PDF; 111860 bytes
 - Delivery SHA-256: 213fdbf085fc13bb43df2ac1775320ecb08c835a7a2d1a1fdfb58ca4efcaa9b0
 

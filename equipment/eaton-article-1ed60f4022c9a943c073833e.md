@@ -2,7 +2,7 @@
 
 Eaton SAFECLIP 20A FRONT CONNECTED WHITE — Fuse-holder, LV, 20 A, AC 550 V, BS88/E1, 1P, BS, front connected, white. Manufacturer CAD files for switchgear equipment selection and layout, identified by article SC20HWH.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1ed60f4022c9a943c073833e) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-1ed60f4022c9a943c073833e.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-1ed60f4022c9a943c073833e.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1ed60f4022c9a943c073833e) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-1ed60f4022c9a943c073833e.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-1ed60f4022c9a943c073833e.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-1ed60f4022c9a943c073833e%3Anative-07fb0961252a1cab28c1a193-step/download?source=1)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: SC20HWH ([source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip))
-- Manufacturer type: SAFECLIP 20A FRONT CONNECTED WHITE ([source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip))
+- Manufacturer reference: SC20HWH ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-1ed60f4022c9a943c073833e%3Anative-07fb0961252a1cab28c1a193-step/download?source=1))
+- Manufacturer type: SAFECLIP 20A FRONT CONNECTED WHITE ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-1ed60f4022c9a943c073833e%3Anative-07fb0961252a1cab28c1a193-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-1ed60f4022c9a943c073833e%3Anative-07fb0961252a1cab28c1a193-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-iec-lv-fuse-holders-mcad-3d-models-sc20h.stp to place the original sol
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-1ed60f4022c9a943c073833e%3Anative-07fb0961252a1cab28c1a193-step/download?source=1)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-1ed60f4022c9a943c073833e%3Anative-07fb0961252a1cab28c1a193-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-1ed60f4022c9a943c073833e/native-07fb0961252a1cab28c1a193-step)
 - Redistribution: unknown
 - Original SHA-256: 07fb0961252a1cab28c1a193147d0fc99867f2476ead954f6f46321082178173
@@ -97,10 +97,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1ed60f4022c9a943c073833e)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/1c89b5f6-8cc3-4701-8236-f695240d52c1/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-1ed60f4022c9a943c073833e%3Anative-07fb0961252a1cab28c1a193-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1ed60f4022c9a943c073833e)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 1377704 bytes
 - Delivery SHA-256: e3856ea336eb7a7868a72ef3176fc4aedb8fb34099d7d2ea4123bffe4cbf69b6

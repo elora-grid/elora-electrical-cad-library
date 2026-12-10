@@ -2,7 +2,7 @@
 
 Eaton T3-11-8358/E — On-Off switch, T3, 32 A, flush mounting, 11 contact unit(s), 22-pole, with black thumb grip and front plate. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-003906) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-003906.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-003906.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-003906) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-003906.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-003906.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-003906)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 003906 ([source](https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad_files_001.zip))
-- Manufacturer type: T3-11-8358/E ([source](https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad_files_001.zip))
+- Manufacturer reference: 003906 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-003906))
+- Manufacturer type: T3-11-8358/E ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-003906))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-003906))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t3\_11\_e.stp to place the original solid geometry in your 3D assembly. The 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/b748c8d5-8dab-4e42-92ab-c5ded79abb7f/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-003906)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_11_e.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-003906%3Anative-11104f77f392d30a464fea69-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-003906/native-11104f77f392d30a464fea69-step)
 - Redistribution: unknown
 - Original SHA-256: 11104f77f392d30a464fea69deb943c1d486bd93c7eeb15c482a0fed4ff89e2a
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_11_e.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-003906%3Anative-11104f77f392d30a464fea69-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_11_e.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-003906%3Anative-11104f77f392d30a464fea69-step/download?source=1)
 - Delivery: source-bundle; ZIP; 418401 bytes
 - Delivery SHA-256: c59dbaf7a04fe8c8e1ae9cbd83055f48b6c53478bbf62a930b335cad7094ae7f
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-modular-i-o-system-digital-mcad-drawings-t3-11-e.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-003906%3Anative-f99e39494ddb5e5bdad3bfac-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-003906/native-f99e39494ddb5e5bdad3bfac-dwg)
 - Redistribution: unknown
 - Original SHA-256: f99e39494ddb5e5bdad3bfacc8ae2bd7abd8473a3bb39eef8cadb7eca69f04ca
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-modular-i-o-system-digital-mcad-drawings-t3-11-e.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-003906%3Anative-f99e39494ddb5e5bdad3bfac-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-modular-i-o-system-digital-mcad-drawings-t3-11-e.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-003906%3Anative-f99e39494ddb5e5bdad3bfac-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 212184 bytes
 - Delivery SHA-256: 300223785b9ccf97363e49710e47addcbfa6e8f06633fb64c465f8926f992e75
 

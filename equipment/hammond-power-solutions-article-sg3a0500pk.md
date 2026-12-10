@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://engprd01.hammondpowersolutions.com/info/en/pn/SG3A0500PK)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-sg3a0500pk%3Anative-fb0b7700d3acd885014a0bd3-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-sg3a0500pk/native-fb0b7700d3acd885014a0bd3-pdf)
 - Redistribution: unknown
 - Original SHA-256: fb0b7700d3acd885014a0bd34175abb9dd11e51eac8679e6e0eafb2d19701717
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://americas.hammondpowersolutions.com/en/products/low-voltage-distribution/general-purpose-transformers)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://engprd01.hammondpowersolutions.com/info/en/pn/SG3A0500PK)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-sg3a0500pk%3Anative-fb0b7700d3acd885014a0bd3-pdf/download?source=1)
 - [Rights evidence](https://americas.hammondpowersolutions.com/en/products/low-voltage-distribution/general-purpose-transformers)
 - Delivery: original; PDF; 882886 bytes
 - Delivery SHA-256: fb0b7700d3acd885014a0bd34175abb9dd11e51eac8679e6e0eafb2d19701717

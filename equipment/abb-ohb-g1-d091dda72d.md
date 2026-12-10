@@ -43,9 +43,9 @@ The supplied configuration is “OHB-G1”. Keep those frame, mounting and acces
 - Manufacturer reference: OHB\_G1\_SR.STP ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHB_G1_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHB_G1_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OHB\_G1\_SR.stp: 18.3 × 11.7 × 28.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHB_G1_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: OHR\_G1\_SR.STP ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHR_G1_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHR_G1_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: OHR\_G1\_SR.stp: 18.3 × 11.7 × 28.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHR_G1_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: OHR\_G1\_SR.STP ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ohb-g1-d091dda72d%3A34e8fbf829889c44e7a0/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ohb-g1-d091dda72d%3A34e8fbf829889c44e7a0/download?source=1))
+- Model envelope: OHR\_G1\_SR.stp: 18.3 × 11.7 × 28.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ohb-g1-d091dda72d%3A34e8fbf829889c44e7a0/download?source=1))
 
 ## What the equipment does
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OHR\_G1\_SR.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OHR_G1_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ohb-g1-d091dda72d%3A34e8fbf829889c44e7a0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ohb-g1-d091dda72d/34e8fbf829889c44e7a0)
 - Redistribution: unknown
 - Original SHA-256: 34e8fbf829889c44e7a094fecb712f03a73ed4a3d408e32928ac1388d6cf1196
@@ -132,9 +132,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:22:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OHR_G1_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ohb-g1-d091dda72d%3A34e8fbf829889c44e7a0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OHR_G1_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ohb-g1-d091dda72d%3A34e8fbf829889c44e7a0/download?source=1)
 - Delivery: original; STEP; 6413301 bytes
 - Delivery SHA-256: 34e8fbf829889c44e7a094fecb712f03a73ed4a3d408e32928ac1388d6cf1196
 

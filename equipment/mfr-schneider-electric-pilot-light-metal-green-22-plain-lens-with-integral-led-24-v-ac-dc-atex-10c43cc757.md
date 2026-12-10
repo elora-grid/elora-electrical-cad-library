@@ -36,8 +36,8 @@ Use the manufacturer configuration named Pilot light, metal, green, Ø22, plain 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Pilot light, metal, green, Ø22, plain lens with integral LED, 24 V AC/DC, ATEX ([source](https://www.se.com/us/en/download/document/XB4BVB3EX-3d/))
-- Source document: XB4BVB3EX-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XB4BVB3EX-3d&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 45.5 × 54.4 mm ([source](https://download.se.com/files?p_Doc_Ref=XB4BVB3EX-3d&p_enDocType=CAD))
+- Source document: XB4BVB3EX-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-metal-green-22-plain-lens-with-integral-led-24-v-ac-dc-atex-10c43cc757%3Ase-c602ae463089e1fb1ee2/download?source=1))
+- Source-model envelope: 29.9 × 45.5 × 54.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-metal-green-22-plain-lens-with-integral-led-24-v-ac-dc-atex-10c43cc757%3Ase-c602ae463089e1fb1ee2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB4BVB3EX-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB4BVB3EX-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-metal-green-22-plain-lens-with-integral-led-24-v-ac-dc-atex-10c43cc757%3Ase-c602ae463089e1fb1ee2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pilot-light-metal-green-22-plain-lens-with-integral-led-24-v-ac-dc-atex-10c43cc757/se-c602ae463089e1fb1ee2)
 - Redistribution: unknown
 - Original SHA-256: 5747f87ec4fed7017803a9d27662d6d934f5790664d8394dc55eec91f05182d7
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB4BVB3EX-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB4BVB3EX-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-metal-green-22-plain-lens-with-integral-led-24-v-ac-dc-atex-10c43cc757%3Ase-c602ae463089e1fb1ee2/download?source=1)
 - Delivery: source-bundle; ZIP; 58195 bytes
 - Delivery SHA-256: 1282aede683adb950746446d1d1c95d7000988aa4836f285b64f78d15c3dd0d7
 

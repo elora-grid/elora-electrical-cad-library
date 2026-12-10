@@ -39,8 +39,8 @@ E4.2 3D Drawing Emax 2
 
 - Manufacturer configuration: E4.2 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E4.2 III W 4000A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0185; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 433 × 391 × 425 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0185; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-iii-w-4000a-43b4f4c95b%3Aabb-7d9aab75818829a1d755/download?source=1))
+- Source-model envelope: 433 × 391 × 425 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-iii-w-4000a-43b4f4c95b%3Aabb-7d9aab75818829a1d755/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-iii-w-4000a-43b4f4c95b%3Aabb-7d9aab75818829a1d755/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e4-2-iii-w-4000a-43b4f4c95b/abb-7d9aab75818829a1d755)
 - Redistribution: unknown
 - Original SHA-256: f27fd3c94d7792a7008eda9f4b058604a10ec2efc60a2240f3b2311339f59c5d
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-iii-w-4000a-43b4f4c95b%3Aabb-7d9aab75818829a1d755/download?source=1)
 - Delivery: original; STEP; 3605233 bytes
 - Delivery SHA-256: f27fd3c94d7792a7008eda9f4b058604a10ec2efc60a2240f3b2311339f59c5d
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0185.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-iii-w-4000a-43b4f4c95b%3Aabb-7d9aab75818829a1d755/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f27fd3c94d7792a7008eda9f4b058604a10ec2efc60a2240f3b2311339f59c5d
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e4-2-iii-w-4000a-43b4f4c95b%3Aabb-7d9aab75818829a1d755/download?source=1)
 - Delivery: converted; DXF; 422596 bytes
 - Delivery SHA-256: aefc47ec60331ec4c275baa7e3fb85ac6e9df4b1022f941e11cabc73ecc9de5e
 

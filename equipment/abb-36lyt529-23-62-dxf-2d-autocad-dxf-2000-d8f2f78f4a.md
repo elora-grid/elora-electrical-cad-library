@@ -40,15 +40,15 @@ The supplied configuration is “36LYT529\_23.62”. Keep those frame, mounting 
 - Source configurations grouped on this page: 36LYT529\_23.62; 36LYT529: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
 - Manufacturer reference: 36LYT529\_23.62; 36LYT529 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
-- Motor drawing designation (36LYT529): VERT D112D B5 TEFC B ODE MOUNT DRV INT SH GND ECS ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT529 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT529\_23.62; 36LYT529 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT529\_23.62; 36LYT529 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=SAT&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=SAT&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT529\_23.62; 36LYT529 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
+- Motor drawing designation (36LYT529): VERT D112D B5 TEFC B ODE MOUNT DRV INT SH GND ECS ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3A8f08de88382204607f4c/download?source=1))
+- Manufacturer reference: 36LYT529 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3A8f08de88382204607f4c/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3A8f08de88382204607f4c/download?source=1))
+- Manufacturer reference: 36LYT529\_23.62; 36LYT529 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Aad0bff1993c4aed7243b/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Aad0bff1993c4aed7243b/download?source=1))
+- Manufacturer reference: 36LYT529\_23.62; 36LYT529 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Adfdf548fec718934b88f/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Adfdf548fec718934b88f/download?source=1))
+- Manufacturer reference: 36LYT529\_23.62; 36LYT529 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3A6d922f69f1d0e1f1ef64/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3A6d922f69f1d0e1f1ef64/download?source=1))
 
 ## What the equipment does
 
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 36LYT529
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3A8f08de88382204607f4c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a/8f08de88382204607f4c)
 - Redistribution: unknown
 - Original SHA-256: 8f08de88382204607f4c44969242570b51bc71adb33529212fe3f387b7d4a1af
@@ -138,9 +138,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:29:46Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3A8f08de88382204607f4c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3A8f08de88382204607f4c/download?source=1)
 - Delivery: original; PDF; 109396 bytes
 - Delivery SHA-256: 8f08de88382204607f4c44969242570b51bc71adb33529212fe3f387b7d4a1af
 
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYT529\_23.62
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Abb4b4e05d9884ee26d77/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a/bb4b4e05d9884ee26d77)
 - Redistribution: unknown
 - Original SHA-256: bb4b4e05d9884ee26d77d6c3d48d5d96bbb86669a2df82bbe7afe1c8b4d39d07
@@ -157,9 +157,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:39Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Abb4b4e05d9884ee26d77/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Abb4b4e05d9884ee26d77/download?source=1)
 - Delivery: original; STEP; 11056110 bytes
 - Delivery SHA-256: bb4b4e05d9884ee26d77d6c3d48d5d96bbb86669a2df82bbe7afe1c8b4d39d07
 
@@ -167,7 +167,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 36LYT529\_23.62
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Aad0bff1993c4aed7243b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a/ad0bff1993c4aed7243b)
 - Redistribution: unknown
 - Original SHA-256: ad0bff1993c4aed7243bc0ce1ab2db9c411bc9d2bd032bd61eeb368b7e050bfa
@@ -176,9 +176,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:26:56Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Aad0bff1993c4aed7243b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Aad0bff1993c4aed7243b/download?source=1)
 - Delivery: original; IGS; 23439536 bytes
 - Delivery SHA-256: ad0bff1993c4aed7243bc0ce1ab2db9c411bc9d2bd032bd61eeb368b7e050bfa
 
@@ -186,7 +186,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYT529\_23.62
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=SAT&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Adfdf548fec718934b88f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a/dfdf548fec718934b88f)
 - Redistribution: unknown
 - Original SHA-256: dfdf548fec718934b88f70f0946f849bb845e262e6275c9fcf882e2e07563f76
@@ -195,9 +195,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:13:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=SAT&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Adfdf548fec718934b88f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=SAT&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3Adfdf548fec718934b88f/download?source=1)
 - Delivery: original; SAT; 12275663 bytes
 - Delivery SHA-256: dfdf548fec718934b88f70f0946f849bb845e262e6275c9fcf882e2e07563f76
 
@@ -205,7 +205,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYT529\_23.62
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3A6d922f69f1d0e1f1ef64/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a/6d922f69f1d0e1f1ef64)
 - Redistribution: unknown
 - Original SHA-256: 6d922f69f1d0e1f1ef642c4bfc29ea976fd80ca544714af269dcc49681edeaab
@@ -214,9 +214,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:10:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3A6d922f69f1d0e1f1ef64/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a%3A6d922f69f1d0e1f1ef64/download?source=1)
 - Delivery: original; SLDPRT; 9108431 bytes
 - Delivery SHA-256: 6d922f69f1d0e1f1ef642c4bfc29ea976fd80ca544714af269dcc49681edeaab
 

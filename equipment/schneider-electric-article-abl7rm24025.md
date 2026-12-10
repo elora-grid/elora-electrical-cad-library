@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=ABL7RM24025_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl7rm24025%3Anative-af0dfbb3fb6587c81eb2ff64-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl7rm24025/native-af0dfbb3fb6587c81eb2ff64-zip)
 - Redistribution: unknown
 - Original SHA-256: af0dfbb3fb6587c81eb2ff643041ebf3129ea27e05c1cc0a3c2c07d06ec90155
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ABL7RM24025/regulated-switch-power-supply-modicon-power-supply-with-auto-reset-1-or-2-phase-100-240v-ac-24v-2-5a/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ABL7RM24025_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl7rm24025%3Anative-af0dfbb3fb6587c81eb2ff64-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ABL7RM24025/regulated-switch-power-supply-modicon-power-supply-with-auto-reset-1-or-2-phase-100-240v-ac-24v-2-5a/)
 - Delivery: original; ZIP; 41681 bytes
 - Delivery SHA-256: af0dfbb3fb6587c81eb2ff643041ebf3129ea27e05c1cc0a3c2c07d06ec90155
@@ -139,7 +139,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=ABL7RM24025_2D_Drwng)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl7rm24025%3Anative-181b99815263340e06561972-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl7rm24025/native-181b99815263340e06561972-pdf)
 - Redistribution: unknown
 - Original SHA-256: 181b99815263340e0656197240dae305fba6a2d73797b05d0ab888a3d5a0af4d
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ABL7RM24025/regulated-switch-power-supply-modicon-power-supply-with-auto-reset-1-or-2-phase-100-240v-ac-24v-2-5a/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ABL7RM24025_2D_Drwng)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl7rm24025%3Anative-181b99815263340e06561972-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ABL7RM24025/regulated-switch-power-supply-modicon-power-supply-with-auto-reset-1-or-2-phase-100-240v-ac-24v-2-5a/)
 - Delivery: original; PDF; 13047 bytes
 - Delivery SHA-256: 181b99815263340e0656197240dae305fba6a2d73797b05d0ab888a3d5a0af4d

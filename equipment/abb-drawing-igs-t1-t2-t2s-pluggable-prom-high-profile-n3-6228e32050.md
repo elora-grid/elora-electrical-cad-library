@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F2000.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-t2s-pluggable-prom-high-profile-n3-6228e32050%3Aced4aa149176bf213970/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-igs-t1-t2-t2s-pluggable-prom-high-profile-n3-6228e32050/ced4aa149176bf213970)
 - Redistribution: unknown
 - Original SHA-256: ced4aa149176bf213970a3f898c12bc1236fdfc507d44866765e3ae1802a656d
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-t2s-pluggable-prom-high-profile-n3-6228e32050%3Aced4aa149176bf213970/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-t2s-pluggable-prom-high-profile-n3-6228e32050%3Aced4aa149176bf213970/download?source=1)
 - Delivery: original; PDF; 138336 bytes
 - Delivery SHA-256: ced4aa149176bf213970a3f898c12bc1236fdfc507d44866765e3ae1802a656d
 

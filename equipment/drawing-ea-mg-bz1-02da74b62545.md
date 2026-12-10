@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA-MG-BZ1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore_micro.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea-mg-bz1-02da74b62545%3Acad-ea-mg-bz1-dwg-14bea433634a26/download?source=1)
 - Archive member: Operator Interface/Cmore Micro Graphic/EA-MG-BZ1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://media.distributordatasolutions.com/schneider2/2020q4/documents/5c958d4c01dd6e8b14491857e0553f2daf33d541.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d256bd%3Anative-ea90e7f7125e83d062e68ca6-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d256bd/native-ea90e7f7125e83d062e68ca6-pdf)
 - Redistribution: unknown
 - Original SHA-256: ea90e7f7125e83d062e68ca6677f823a3aecc76bd33139c86fe45a2c24870472
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://shop.se.com/pro/ae/en/product/lc1d256bd-contactor-tesys-deca-3p-3no-ac-3-ac-3e-440v-25a-24v-dc-coil-lugs-ring-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider2/2020q4/documents/5c958d4c01dd6e8b14491857e0553f2daf33d541.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d256bd%3Anative-ea90e7f7125e83d062e68ca6-pdf/download?source=1)
 - [Rights evidence](https://shop.se.com/pro/ae/en/product/lc1d256bd-contactor-tesys-deca-3p-3no-ac-3-ac-3e-440v-25a-24v-dc-coil-lugs-ring-terminals/)
 - Delivery: original; PDF; 26957 bytes
 - Delivery SHA-256: ea90e7f7125e83d062e68ca6677f823a3aecc76bd33139c86fe45a2c24870472

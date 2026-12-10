@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-116-146-nolug-bd4c654237%3Anhp-185561/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-ca9-116-146-nolug-bd4c654237/nhp-185561)
 - Redistribution: unknown
 - Original SHA-256: 2a52bedfe3da6f2c150c810818d70920dcb3fb1e6e2f103c43664e57f3e30681
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:03:09.759160+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-116-146-nolug-bd4c654237%3Anhp-185561/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-116-146-nolug-bd4c654237%3Anhp-185561/download?source=1)
 - Delivery: source-bundle; ZIP; 553582 bytes
 - Delivery SHA-256: 288bdbc184f39b659aa856c3e116136d7b79f6d268fad0c0d7e7c2853db8a197
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-116-146-nolug-bd4c654237%3Anhp-185561/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2a52bedfe3da6f2c150c810818d70920dcb3fb1e6e2f103c43664e57f3e30681
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:03:09.759160+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-116-146-nolug-bd4c654237%3Anhp-185561/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-116-146-nolug-bd4c654237%3Anhp-185561/download?source=1)
 - Delivery: converted; DXF; 4969831 bytes
 - Delivery SHA-256: 72e6486688a6c55b28f038a0d9791e7d9f3106747d0bf748cffb2e0306a1116e
 

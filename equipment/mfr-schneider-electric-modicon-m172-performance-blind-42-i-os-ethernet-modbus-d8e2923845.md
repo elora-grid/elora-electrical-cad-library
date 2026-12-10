@@ -36,9 +36,9 @@ Use the manufacturer configuration named Modicon M172 Performance Blind 42 I/Os,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modicon M172 Performance Blind 42 I/Os, Ethernet, Modbus ([source](https://www.se.com/us/en/download/document/MCADID0001970_3D-CAD/))
-- Source document: MCADID0001970\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001970_2D-front.dxf&p_Doc_Ref=MCADID0001970_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001970\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001970_3D-simplified.stp&p_Doc_Ref=MCADID0001970_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 110.4 × 59.7 × 143.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001970_3D-simplified.stp&p_Doc_Ref=MCADID0001970_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001970\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-blind-42-i-os-ethernet-modbus-d8e2923845%3Ase-d35b30e497d101a77c6a/download?source=1))
+- Source document: MCADID0001970\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-blind-42-i-os-ethernet-modbus-d8e2923845%3Ase-22fd870ae21d4dc64941/download?source=1))
+- Source-model envelope: 110.4 × 59.7 × 143.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-blind-42-i-os-ethernet-modbus-d8e2923845%3Ase-22fd870ae21d4dc64941/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001970_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001970_2D-front.dxf&p_Doc_Ref=MCADID0001970_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-blind-42-i-os-ethernet-modbus-d8e2923845%3Ase-d35b30e497d101a77c6a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modicon-m172-performance-blind-42-i-os-ethernet-modbus-d8e2923845/se-d35b30e497d101a77c6a)
 - Redistribution: unknown
 - Original SHA-256: 4a6b42111919cb508a611d3115b1c46c26c02eff877b3819ff17a86feb8bd1c1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001970_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001970_2D-front.dxf&p_Doc_Ref=MCADID0001970_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-blind-42-i-os-ethernet-modbus-d8e2923845%3Ase-d35b30e497d101a77c6a/download?source=1)
 - Delivery: original; DXF; 29752 bytes
 - Delivery SHA-256: 4a6b42111919cb508a611d3115b1c46c26c02eff877b3819ff17a86feb8bd1c1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001970_3D-simplified.stp&p_Doc_Ref=MCADID0001970_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-blind-42-i-os-ethernet-modbus-d8e2923845%3Ase-22fd870ae21d4dc64941/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modicon-m172-performance-blind-42-i-os-ethernet-modbus-d8e2923845/se-22fd870ae21d4dc64941)
 - Redistribution: unknown
 - Original SHA-256: a6eccbad1ac86a0ec3426b37c0ba002134b1837cf9b4c42f119c03e9db3ba169
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001970_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001970_3D-simplified.stp&p_Doc_Ref=MCADID0001970_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-blind-42-i-os-ethernet-modbus-d8e2923845%3Ase-22fd870ae21d4dc64941/download?source=1)
 - Delivery: source-bundle; ZIP; 604751 bytes
 - Delivery SHA-256: 52bef847db36a06b7ba2afe94b43418333b1939900a03b575af5c06645c89e74
 

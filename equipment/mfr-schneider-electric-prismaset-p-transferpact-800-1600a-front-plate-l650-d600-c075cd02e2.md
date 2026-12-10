@@ -36,9 +36,9 @@ Use the manufacturer configuration named PrismaSeT P-TransferPacT 800-1600A Fron
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PrismaSeT P-TransferPacT 800-1600A Front Plate L650 D600 ([source](https://www.se.com/us/en/download/document/LVS03219_3D-CAD/))
-- Source document: LVS03219\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVS03219_2D-front.dxf&p_Doc_Ref=LVS03219_3D-CAD&p_enDocType=CAD))
-- Source document: LVS03219\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVS03219_3D-simplified.stp&p_Doc_Ref=LVS03219_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 499.8 × 449 × 24.2 mm ([source](https://download.se.com/files?p_File_Name=LVS03219_3D-simplified.stp&p_Doc_Ref=LVS03219_3D-CAD&p_enDocType=CAD))
+- Source document: LVS03219\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-800-1600a-front-plate-l650-d600-c075cd02e2%3Ase-2fffc49a97da078e0c31/download?source=1))
+- Source document: LVS03219\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-800-1600a-front-plate-l650-d600-c075cd02e2%3Ase-d971df6a1f78b15d760a/download?source=1))
+- Source-model envelope: 499.8 × 449 × 24.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-800-1600a-front-plate-l650-d600-c075cd02e2%3Ase-d971df6a1f78b15d760a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LVS03219_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVS03219_2D-front.dxf&p_Doc_Ref=LVS03219_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-800-1600a-front-plate-l650-d600-c075cd02e2%3Ase-2fffc49a97da078e0c31/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-prismaset-p-transferpact-800-1600a-front-plate-l650-d600-c075cd02e2/se-2fffc49a97da078e0c31)
 - Redistribution: unknown
 - Original SHA-256: d25caf7898fec2ee8c4e1c728ab664aeef3a1df1c4074f0d94069df91581fd3e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVS03219_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVS03219_2D-front.dxf&p_Doc_Ref=LVS03219_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-800-1600a-front-plate-l650-d600-c075cd02e2%3Ase-2fffc49a97da078e0c31/download?source=1)
 - Delivery: original; DXF; 25548 bytes
 - Delivery SHA-256: d25caf7898fec2ee8c4e1c728ab664aeef3a1df1c4074f0d94069df91581fd3e
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVS03219_3D-simplified.stp&p_Doc_Ref=LVS03219_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-800-1600a-front-plate-l650-d600-c075cd02e2%3Ase-d971df6a1f78b15d760a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-prismaset-p-transferpact-800-1600a-front-plate-l650-d600-c075cd02e2/se-d971df6a1f78b15d760a)
 - Redistribution: unknown
 - Original SHA-256: ba885b9bcf04725b907ae96ea2a36612a143bc0046d3dc6dea0ef432f2eafb32
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVS03219_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVS03219_3D-simplified.stp&p_Doc_Ref=LVS03219_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-prismaset-p-transferpact-800-1600a-front-plate-l650-d600-c075cd02e2%3Ase-d971df6a1f78b15d760a/download?source=1)
 - Delivery: source-bundle; ZIP; 98166 bytes
 - Delivery SHA-256: f89b9977f03b78c536addcb5498cfafc92272c0a5934b01e0769e09dc66125dd
 

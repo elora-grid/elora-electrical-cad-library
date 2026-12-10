@@ -36,8 +36,8 @@ Use the manufacturer configuration named Connector set CMS-820.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Connector set CMS-820 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3053&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK10103A3053 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3053&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 9.2 × 14.4 × 9.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3053&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK10103A3053 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-connector-set-cms-820-c8acce3453%3Aabb-536bc94ea4f16d8ac463/download?source=1))
+- Source-model envelope: 9.2 × 14.4 × 9.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-connector-set-cms-820-c8acce3453%3Aabb-536bc94ea4f16d8ac463/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3053&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3053&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-connector-set-cms-820-c8acce3453%3Aabb-536bc94ea4f16d8ac463/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-connector-set-cms-820-c8acce3453/abb-536bc94ea4f16d8ac463)
 - Redistribution: unknown
 - Original SHA-256: 5709ed7f7bf56120a9d24425f335927cac4c0843da45689ea7ccc5a4951f788d
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3053&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3053&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-connector-set-cms-820-c8acce3453%3Aabb-536bc94ea4f16d8ac463/download?source=1)
 - Delivery: original; STEP; 1789753 bytes
 - Delivery SHA-256: 5709ed7f7bf56120a9d24425f335927cac4c0843da45689ea7ccc5a4951f788d
 

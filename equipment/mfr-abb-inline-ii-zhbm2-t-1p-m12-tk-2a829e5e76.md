@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5704&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-zhbm2-t-1p-m12-tk-2a829e5e76%3Anative-0684fb257eb93064872994f8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline-ii-zhbm2-t-1p-m12-tk-2a829e5e76/native-0684fb257eb93064872994f8-step)
 - Redistribution: unknown
 - Original SHA-256: 0684fb257eb93064872994f8bf93dd3b15c24d25f9c71a7f6f238de66597703e
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5704&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-zhbm2-t-1p-m12-tk-2a829e5e76%3Anative-0684fb257eb93064872994f8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5704&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-zhbm2-t-1p-m12-tk-2a829e5e76%3Anative-0684fb257eb93064872994f8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 4125804 bytes
 - Delivery SHA-256: 7c915ea05f8d2818f010c28302536c0420eee0933c7e326e225769f156b0a96b
 

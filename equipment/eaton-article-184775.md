@@ -2,7 +2,7 @@
 
 Eaton EMR6-RC690 — Insulation monitoring relays, 0 - 690 V AC, 0 - 1000 V DC. Retained manufacturer CAD files and drawings for protection design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184775) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184775.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184775.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184775) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184775.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184775.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184775)
 
 - Category: Protection & metering
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 184775 ([source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip))
-- Manufacturer type: EMR6-RC690 ([source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip))
+- Manufacturer reference: 184775 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184775))
+- Manufacturer type: EMR6-RC690 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184775))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184775))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use emr6\_rc690.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184775)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/emr6_rc690.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184775%3Anative-747cbccc1be4f0dbdefb60de-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-184775/native-747cbccc1be4f0dbdefb60de-step)
 - Redistribution: unknown
 - Original SHA-256: 747cbccc1be4f0dbdefb60de6f4a2f02b9dd0b8f1c062a1f77f05afc3c4d3093
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/emr6_rc690.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184775%3Anative-747cbccc1be4f0dbdefb60de-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/emr6_rc690.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184775%3Anative-747cbccc1be4f0dbdefb60de-step/download?source=1)
 - Delivery: source-bundle; ZIP; 247820 bytes
 - Delivery SHA-256: 3c1f64a8ceeef6d5b11f9777d04e64948979008a66dc2467571c3bbb520c9ea0
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-monitoring-relays-mcad-drawings-emr6-rc690.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184775%3Anative-557b6a6066bf29e6f7dabc33-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-184775/native-557b6a6066bf29e6f7dabc33-dwg)
 - Redistribution: unknown
 - Original SHA-256: 557b6a6066bf29e6f7dabc3372c88d96563cfbb04eafb88769bb79b84f126d22
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-monitoring-relays-mcad-drawings-emr6-rc690.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184775%3Anative-557b6a6066bf29e6f7dabc33-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-monitoring-relays-mcad-drawings-emr6-rc690.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184775%3Anative-557b6a6066bf29e6f7dabc33-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 419642 bytes
 - Delivery SHA-256: 155d1202a889af0ed73a466a304cc085fd02138956a43b3ea253c29fbac95922
 

@@ -40,15 +40,15 @@ The supplied configuration is “06LYH929\_17.85”. Keep those frame, mounting 
 - Source configurations grouped on this page: 06LYH929\_17.85; 06LYH929: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 06LYH929\_17.85; 06LYH929 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Motor drawing designation (06LYH929): STD HORZ 182-4TC TENV V\*S MASTER VECTOR W/ BEI HS35 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 06LYH929 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 06LYH929\_17.85; 06LYH929 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 06LYH929\_17.85; 06LYH929 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 06LYH929\_17.85; 06LYH929 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
+- Motor drawing designation (06LYH929): STD HORZ 182-4TC TENV V\*S MASTER VECTOR W/ BEI HS35 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aaa72e94a4c3254e96e08/download?source=1))
+- Manufacturer reference: 06LYH929 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aaa72e94a4c3254e96e08/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aaa72e94a4c3254e96e08/download?source=1))
+- Manufacturer reference: 06LYH929\_17.85; 06LYH929 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Ac5c6911822058af130a5/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Ac5c6911822058af130a5/download?source=1))
+- Manufacturer reference: 06LYH929\_17.85; 06LYH929 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Af634013b55302b3f46fa/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Af634013b55302b3f46fa/download?source=1))
+- Manufacturer reference: 06LYH929\_17.85; 06LYH929 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aaa57d77a675a43b6a75d/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aaa57d77a675a43b6a75d/download?source=1))
 
 ## What the equipment does
 
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 06LYH929
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aaa72e94a4c3254e96e08/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb/aa72e94a4c3254e96e08)
 - Redistribution: unknown
 - Original SHA-256: aa72e94a4c3254e96e08e56373f1055f8b6e1e31840acd750fdff94bd4bac962
@@ -159,9 +159,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:06Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aaa72e94a4c3254e96e08/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aaa72e94a4c3254e96e08/download?source=1)
 - Delivery: original; PDF; 140720 bytes
 - Delivery SHA-256: aa72e94a4c3254e96e08e56373f1055f8b6e1e31840acd750fdff94bd4bac962
 
@@ -169,7 +169,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 06LYH929\_17.85
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3A39c596f3a8fdb0b89ab5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb/39c596f3a8fdb0b89ab5)
 - Redistribution: unknown
 - Original SHA-256: 39c596f3a8fdb0b89ab5a03bc9fcd3c27719730a6d61bd6dd8a88950d8a1ef6d
@@ -178,9 +178,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:57Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3A39c596f3a8fdb0b89ab5/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3A39c596f3a8fdb0b89ab5/download?source=1)
 - Delivery: original; STEP; 6702018 bytes
 - Delivery SHA-256: 39c596f3a8fdb0b89ab5a03bc9fcd3c27719730a6d61bd6dd8a88950d8a1ef6d
 
@@ -188,7 +188,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 06LYH929\_17.85
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Ac5c6911822058af130a5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb/c5c6911822058af130a5)
 - Redistribution: unknown
 - Original SHA-256: c5c6911822058af130a5beac2807c115cd8aa76df053fa18bfbfce5444135644
@@ -197,9 +197,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:33Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Ac5c6911822058af130a5/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Ac5c6911822058af130a5/download?source=1)
 - Delivery: original; IGS; 14940154 bytes
 - Delivery SHA-256: c5c6911822058af130a5beac2807c115cd8aa76df053fa18bfbfce5444135644
 
@@ -207,7 +207,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 06LYH929\_17.85
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Af634013b55302b3f46fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb/f634013b55302b3f46fa)
 - Redistribution: unknown
 - Original SHA-256: f634013b55302b3f46fa27d9e528f7f3af736bbeb249eff263d4ca787b0076b9
@@ -216,9 +216,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:34Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Af634013b55302b3f46fa/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Af634013b55302b3f46fa/download?source=1)
 - Delivery: original; SAT; 6836250 bytes
 - Delivery SHA-256: f634013b55302b3f46fa27d9e528f7f3af736bbeb249eff263d4ca787b0076b9
 
@@ -226,7 +226,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 06LYH929\_17.85
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aaa57d77a675a43b6a75d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb/aa57d77a675a43b6a75d)
 - Redistribution: unknown
 - Original SHA-256: aa57d77a675a43b6a75d890f557a4b55dd9b31248336dc7875814640e77f897e
@@ -235,9 +235,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:34Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aaa57d77a675a43b6a75d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aaa57d77a675a43b6a75d/download?source=1)
 - Delivery: original; SLDPRT; 3415552 bytes
 - Delivery SHA-256: aa57d77a675a43b6a75d890f557a4b55dd9b31248336dc7875814640e77f897e
 
@@ -245,7 +245,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 06LYH929\_17.85, revision C. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH929_17.85&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh929-17-85-dwg-2d-autocad-dwg-2000-360a13d1bb%3Aofficial-dxf-7670e3f9448f3b5938dc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P1-4ADL2DAL-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p1000.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p1-4adl2dal-1-fbafd06f335d%3Acad-p1-4adl2dal-1-dwg-56a3a49f8e59d3/download?source=1)
 - Archive member: PLC Families/P1000/P1-4ADL2DAL-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -34,7 +34,7 @@ Use the manufacturer configuration named EVlink Pro AC T2S RDC-DD 6mA Eichrecht 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EVlink Pro AC T2S RDC-DD 6mA Eichrecht Energy Meter - 2DD ([source](https://www.se.com/us/en/download/document/EVB3I22N40M_2D-Views/))
-- Source document: EVB3I22N40M\_2D-Views; revision 1.1 ([source](https://download.se.com/files?p_File_Name=evb3i22n40m_2d-left.dxf&p_Doc_Ref=EVB3I22N40M_2D-Views&p_enDocType=CAD))
+- Source document: EVB3I22N40M\_2D-Views; revision 1.1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2s-rdc-dd-6ma-eichrecht-energy-meter-2dd-6d3d31de1b%3Ase-3079dc28a18a6dde6c87/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=evb3i22n40m_2d-left.dxf&p_Doc_Ref=EVB3I22N40M_2D-Views&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2s-rdc-dd-6ma-eichrecht-energy-meter-2dd-6d3d31de1b%3Ase-3079dc28a18a6dde6c87/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-evlink-pro-ac-t2s-rdc-dd-6ma-eichrecht-energy-meter-2dd-6d3d31de1b/se-3079dc28a18a6dde6c87)
 - Redistribution: unknown
 - Original SHA-256: f42029df5a30543e75e5e0d5257b3789a215f3e5b36ab5a3661705270b1dfb8e
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EVB3I22N40M_2D-Views/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=evb3i22n40m_2d-left.dxf&p_Doc_Ref=EVB3I22N40M_2D-Views&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-evlink-pro-ac-t2s-rdc-dd-6ma-eichrecht-energy-meter-2dd-6d3d31de1b%3Ase-3079dc28a18a6dde6c87/download?source=1)
 - Delivery: source-bundle; ZIP; 27745 bytes
 - Delivery SHA-256: 0f7fc6d1c43a3139cd8be43fd2ea81da6b8c5bf8608c1644cc51d98b0205a696
 

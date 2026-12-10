@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer 3D mechanical STEP archive
-- [Official source](https://www.meanwell.com.cn/upload/pdf/EDR-75/EDR-75-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-edr-75%3Amean-well-edr-75-3d-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-edr-75/mean-well-edr-75-3d-zip)
 - Redistribution: unknown
 - Original SHA-256: d7c089da3fc8ba2269b7ddee62e4cf9c1d001bf8653a347117554e5130661bf8
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: MEAN WELL
-- [Hosting evidence](https://www.meanwell.com.cn/upload/pdf/EDR-75/EDR-75-3D.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-edr-75%3Amean-well-edr-75-3d-zip/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://www.meanwell.com.cn/upload/pdf/EDR-75/EDR-75-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-edr-75%3Amean-well-edr-75-3d-zip/download?source=1)
 - Delivery: original; ZIP; 343414 bytes
 - Delivery SHA-256: d7c089da3fc8ba2269b7ddee62e4cf9c1d001bf8653a347117554e5130661bf8
 

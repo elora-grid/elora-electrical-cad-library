@@ -38,9 +38,9 @@ Use the manufacturer configuration named Comb busbar 1P 100A 12 modules.
 
 - Manufacturer drawing identity: Comb busbar 1P 100A 12 modules ([source](https://www.se.com/us/en/download/document/MCADFD0001816_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADFD0001816_3D-CAD/))
-- Source document: MCADFD0001816\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0001816_2D-front.dxf&p_Doc_Ref=MCADFD0001816_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0001816\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0001816_3D-simplified.stp&p_Doc_Ref=MCADFD0001816_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 4.6 × 29.7 × 210 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0001816_3D-simplified.stp&p_Doc_Ref=MCADFD0001816_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0001816\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-busbar-1p-100a-12-modules-607ece0eb3%3Ase-01e65515ddf29ad4d185/download?source=1))
+- Source document: MCADFD0001816\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-busbar-1p-100a-12-modules-607ece0eb3%3Ase-05158f8d8b9c1b80cf91/download?source=1))
+- Source-model envelope: 4.6 × 29.7 × 210 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-busbar-1p-100a-12-modules-607ece0eb3%3Ase-05158f8d8b9c1b80cf91/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0001816_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0001816_2D-front.dxf&p_Doc_Ref=MCADFD0001816_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-busbar-1p-100a-12-modules-607ece0eb3%3Ase-01e65515ddf29ad4d185/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-comb-busbar-1p-100a-12-modules-607ece0eb3/se-01e65515ddf29ad4d185)
 - Redistribution: unknown
 - Original SHA-256: 200128c0c129aea1bb31a235b6c331ecb55bc7a2f06f424e6914c5dd6d1e983b
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0001816_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0001816_2D-front.dxf&p_Doc_Ref=MCADFD0001816_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-busbar-1p-100a-12-modules-607ece0eb3%3Ase-01e65515ddf29ad4d185/download?source=1)
 - Delivery: original; DXF; 13268 bytes
 - Delivery SHA-256: 200128c0c129aea1bb31a235b6c331ecb55bc7a2f06f424e6914c5dd6d1e983b
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0001816_3D-simplified.stp&p_Doc_Ref=MCADFD0001816_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-busbar-1p-100a-12-modules-607ece0eb3%3Ase-05158f8d8b9c1b80cf91/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-comb-busbar-1p-100a-12-modules-607ece0eb3/se-05158f8d8b9c1b80cf91)
 - Redistribution: unknown
 - Original SHA-256: a1a532f613499052c7e5bde0a3be1fc8625ebe2652636aed8111d704b8012060
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0001816_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0001816_3D-simplified.stp&p_Doc_Ref=MCADFD0001816_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-busbar-1p-100a-12-modules-607ece0eb3%3Ase-05158f8d8b9c1b80cf91/download?source=1)
 - Delivery: original; STEP; 71362 bytes
 - Delivery SHA-256: a1a532f613499052c7e5bde0a3be1fc8625ebe2652636aed8111d704b8012060
 

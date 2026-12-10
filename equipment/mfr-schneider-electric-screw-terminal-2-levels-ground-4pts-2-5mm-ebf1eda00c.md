@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, 2 Levels, ground, 4pts,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, 2 Levels, ground, 4pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010579_3D-CAD/))
-- Source document: MCADPE0010579\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010579_2D-front.dxf&p_Doc_Ref=MCADPE0010579_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010579\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010579_3D-simplified.stp&p_Doc_Ref=MCADPE0010579_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 7.7 × 69.9 × 64.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010579_3D-simplified.stp&p_Doc_Ref=MCADPE0010579_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010579\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-2-levels-ground-4pts-2-5mm-ebf1eda00c%3Ase-cea5e771e730c1cbb57e/download?source=1))
+- Source document: MCADPE0010579\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-2-levels-ground-4pts-2-5mm-ebf1eda00c%3Ase-dcd519ed9a065688b379/download?source=1))
+- Source-model envelope: 7.7 × 69.9 × 64.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-2-levels-ground-4pts-2-5mm-ebf1eda00c%3Ase-dcd519ed9a065688b379/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010579_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010579_2D-front.dxf&p_Doc_Ref=MCADPE0010579_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-2-levels-ground-4pts-2-5mm-ebf1eda00c%3Ase-cea5e771e730c1cbb57e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-2-levels-ground-4pts-2-5mm-ebf1eda00c/se-cea5e771e730c1cbb57e)
 - Redistribution: unknown
 - Original SHA-256: 626140d048097353deabfaed2bc69f0ab112a6935891133fcb503ad7c5aa398b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010579_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010579_2D-front.dxf&p_Doc_Ref=MCADPE0010579_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-2-levels-ground-4pts-2-5mm-ebf1eda00c%3Ase-cea5e771e730c1cbb57e/download?source=1)
 - Delivery: original; DXF; 47688 bytes
 - Delivery SHA-256: 626140d048097353deabfaed2bc69f0ab112a6935891133fcb503ad7c5aa398b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010579_3D-simplified.stp&p_Doc_Ref=MCADPE0010579_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-2-levels-ground-4pts-2-5mm-ebf1eda00c%3Ase-dcd519ed9a065688b379/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-2-levels-ground-4pts-2-5mm-ebf1eda00c/se-dcd519ed9a065688b379)
 - Redistribution: unknown
 - Original SHA-256: 11a6c8d2c00f1aa7f55baf00117350825082320ea6406ca91d7859c22be529b6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010579_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010579_3D-simplified.stp&p_Doc_Ref=MCADPE0010579_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-2-levels-ground-4pts-2-5mm-ebf1eda00c%3Ase-dcd519ed9a065688b379/download?source=1)
 - Delivery: source-bundle; ZIP; 168532 bytes
 - Delivery SHA-256: 969d8c089144480a7f60936ab0b9c744ea6e5d1369341f2471f16883d90f9c09
 

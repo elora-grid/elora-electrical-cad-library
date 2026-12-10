@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN252150P_2D-front.dxf&p_Doc_Ref=NSYCRN252150P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn252150p-crn-250x200x150-one-pl-door-w-ch-0b0e888ded%3Anative-5fbcaca1158169bfff02c7d7-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-nsycrn252150p-crn-250x200x150-one-pl-door-w-ch-0b0e888ded/native-5fbcaca1158169bfff02c7d7-dxf)
 - Redistribution: unknown
 - Original SHA-256: 5fbcaca1158169bfff02c7d71b355b55d494063583c756b392eeca26fda00fce
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYCRN252150P_2D-front.dxf&p_Doc_Ref=NSYCRN252150P_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn252150p-crn-250x200x150-one-pl-door-w-ch-0b0e888ded%3Anative-5fbcaca1158169bfff02c7d7-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN252150P_2D-front.dxf&p_Doc_Ref=NSYCRN252150P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn252150p-crn-250x200x150-one-pl-door-w-ch-0b0e888ded%3Anative-5fbcaca1158169bfff02c7d7-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 29999 bytes
 - Delivery SHA-256: 21dcc950b9bfc9be5c2b15c747d0c31853b8064bbea5f02cbae8c5b9b77b8707
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN252150P_3D-Simplified.stp&p_Doc_Ref=NSYCRN252150P_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn252150p-crn-250x200x150-one-pl-door-w-ch-0b0e888ded%3Anative-d32b4736a351344e01e7c902-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-nsycrn252150p-crn-250x200x150-one-pl-door-w-ch-0b0e888ded/native-d32b4736a351344e01e7c902-step)
 - Redistribution: unknown
 - Original SHA-256: d32b4736a351344e01e7c9025db45087057bc907fa74ef414f0e8db620d74d9c
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYCRN252150P_3D-Simplified.stp&p_Doc_Ref=NSYCRN252150P_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn252150p-crn-250x200x150-one-pl-door-w-ch-0b0e888ded%3Anative-d32b4736a351344e01e7c902-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN252150P_3D-Simplified.stp&p_Doc_Ref=NSYCRN252150P_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn252150p-crn-250x200x150-one-pl-door-w-ch-0b0e888ded%3Anative-d32b4736a351344e01e7c902-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1071915 bytes
 - Delivery SHA-256: 90fdf49876395eae79d299debed2b56807f0f7c743e5580968f040bf9c223e56
 

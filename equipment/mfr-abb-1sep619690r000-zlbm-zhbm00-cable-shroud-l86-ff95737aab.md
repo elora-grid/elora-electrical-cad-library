@@ -36,8 +36,8 @@ Use the manufacturer configuration named 1SEP619690R000 - ZLBM/ZHBM00 Cable shro
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1SEP619690R000 - ZLBM/ZHBM00 Cable shroud L86 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5472&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107991A5472; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5472&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 90.6 × 48.7 × 123 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5472&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107991A5472; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619690r000-zlbm-zhbm00-cable-shroud-l86-ff95737aab%3Aabb-92f48972a3ab25eebb66/download?source=1))
+- Source-model envelope: 90.6 × 48.7 × 123 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619690r000-zlbm-zhbm00-cable-shroud-l86-ff95737aab%3Aabb-92f48972a3ab25eebb66/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5472&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5472&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619690r000-zlbm-zhbm00-cable-shroud-l86-ff95737aab%3Aabb-92f48972a3ab25eebb66/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep619690r000-zlbm-zhbm00-cable-shroud-l86-ff95737aab/abb-92f48972a3ab25eebb66)
 - Redistribution: unknown
 - Original SHA-256: b895766d22e885b271ac105d78431a7e971f3e0ab686c2732b6159a6563de0f4
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5472&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5472&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619690r000-zlbm-zhbm00-cable-shroud-l86-ff95737aab%3Aabb-92f48972a3ab25eebb66/download?source=1)
 - Delivery: source-bundle; ZIP; 243102 bytes
 - Delivery SHA-256: 4b8fce782e555ac78b2f08899ab281c2f2eb50ec5e19bd8caedbd2874709a80a
 

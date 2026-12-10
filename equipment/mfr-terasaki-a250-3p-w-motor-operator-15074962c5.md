@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-3P-W-Motor-Operator-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-3p-w-motor-operator-15074962c5%3Anhp-183201/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-a250-3p-w-motor-operator-15074962c5/nhp-183201)
 - Redistribution: unknown
 - Original SHA-256: e52cd2415cb171ac154856205bb257b3ce2a5370c19484af26b441b78cf5d347
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T07:53:52.889047+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-3P-W-Motor-Operator-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-3p-w-motor-operator-15074962c5%3Anhp-183201/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-3P-W-Motor-Operator-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-3p-w-motor-operator-15074962c5%3Anhp-183201/download?source=1)
 - Delivery: source-bundle; ZIP; 252586 bytes
 - Delivery SHA-256: 6eac905e598ba867def7b0e9d894c3a4c0258cc6bfa185bd60dc7eaed95c4abd
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Terasaki-A250-3P-W-Motor-Operator-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-3P-W-Motor-Operator-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-3p-w-motor-operator-15074962c5%3Anhp-183201/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: e52cd2415cb171ac154856205bb257b3ce2a5370c19484af26b441b78cf5d347
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T07:53:52.889047+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-3P-W-Motor-Operator-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-3p-w-motor-operator-15074962c5%3Anhp-183201/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-A250-3P-W-Motor-Operator-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-a250-3p-w-motor-operator-15074962c5%3Anhp-183201/download?source=1)
 - Delivery: converted; DXF; 1279689 bytes
 - Delivery SHA-256: 6c7b204fea611e4c0fe9215b00d55282339d199179460a622bbb20f31c3caa2a
 

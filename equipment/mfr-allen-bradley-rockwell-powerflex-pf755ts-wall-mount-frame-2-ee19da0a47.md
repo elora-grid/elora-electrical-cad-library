@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-Wall-Mount-Frame-2-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-2-ee19da0a47%3Anative-e53b5a6940a2c4c99712bab3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-2-ee19da0a47/native-e53b5a6940a2c4c99712bab3-step)
 - Redistribution: unknown
 - Original SHA-256: e53b5a6940a2c4c99712bab34ca55326fb52ca62f5277ea9192804aba508bc78
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-Wall-Mount-Frame-2-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-2-ee19da0a47%3Anative-e53b5a6940a2c4c99712bab3-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-Wall-Mount-Frame-2-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-2-ee19da0a47%3Anative-e53b5a6940a2c4c99712bab3-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2156555 bytes
 - Delivery SHA-256: 0a44e45efc574cac9e1c340090b84d50b4b913136dbe90db71ea656a8a2ccbdb
 

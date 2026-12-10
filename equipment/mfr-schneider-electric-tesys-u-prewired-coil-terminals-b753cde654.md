@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys U - PREWIRED COIL TERMINALS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys U - PREWIRED COIL TERMINALS ([source](https://www.se.com/us/en/download/document/MCADPD0004703_3D-CAD/))
-- Source document: MCADPD0004703\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004703_2D-front.dxf&p_Doc_Ref=MCADPD0004703_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004703\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004703_3D-simplified.stp&p_Doc_Ref=MCADPD0004703_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 46.7 × 73 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004703_3D-simplified.stp&p_Doc_Ref=MCADPD0004703_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004703\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-prewired-coil-terminals-b753cde654%3Ase-218035dfb5c80b183f22/download?source=1))
+- Source document: MCADPD0004703\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-prewired-coil-terminals-b753cde654%3Ase-368651ed559b74a6c551/download?source=1))
+- Source-model envelope: 44.8 × 46.7 × 73 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-prewired-coil-terminals-b753cde654%3Ase-368651ed559b74a6c551/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004703_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004703_2D-front.dxf&p_Doc_Ref=MCADPD0004703_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-prewired-coil-terminals-b753cde654%3Ase-218035dfb5c80b183f22/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-prewired-coil-terminals-b753cde654/se-218035dfb5c80b183f22)
 - Redistribution: unknown
 - Original SHA-256: 567388a39107c96732db7728e65cd482eb04cd9f4d11544cbe34c62d7bce3e5f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004703_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004703_2D-front.dxf&p_Doc_Ref=MCADPD0004703_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-prewired-coil-terminals-b753cde654%3Ase-218035dfb5c80b183f22/download?source=1)
 - Delivery: original; DXF; 26535 bytes
 - Delivery SHA-256: 567388a39107c96732db7728e65cd482eb04cd9f4d11544cbe34c62d7bce3e5f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004703_3D-simplified.stp&p_Doc_Ref=MCADPD0004703_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-prewired-coil-terminals-b753cde654%3Ase-368651ed559b74a6c551/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-prewired-coil-terminals-b753cde654/se-368651ed559b74a6c551)
 - Redistribution: unknown
 - Original SHA-256: d286150319564e8dc5c096362abd48f0652ec5f2a0e55dab7fc25e43238ad141
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004703_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004703_3D-simplified.stp&p_Doc_Ref=MCADPD0004703_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-prewired-coil-terminals-b753cde654%3Ase-368651ed559b74a6c551/download?source=1)
 - Delivery: source-bundle; ZIP; 109306 bytes
 - Delivery SHA-256: 48f40a8c7f0ffbbcf25463a2a04adab60092206acb8dbf2d05dc02fe5147a5e6
 

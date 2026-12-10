@@ -36,7 +36,7 @@ Use the manufacturer configuration named RFANTSW915 Wireless Magnetic Antenna.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RFANTSW915 Wireless Magnetic Antenna ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 128.8 × 223.9 × 129.1 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFANTSW915-Wireless-Magnetic-Antenna-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 128.8 × 223.9 × 129.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfantsw915-wireless-magnetic-antenna-4cb6018421%3Anhp-186060/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFANTSW915-Wireless-Magnetic-Antenna-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfantsw915-wireless-magnetic-antenna-4cb6018421%3Anhp-186060/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rfantsw915-wireless-magnetic-antenna-4cb6018421/nhp-186060)
 - Redistribution: unknown
 - Original SHA-256: a0d80412e6e26dccdaaffae3eee708aeb4c41c70cad51d1bb8c2d50412a12e62
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:58:22.647899+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFANTSW915-Wireless-Magnetic-Antenna-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfantsw915-wireless-magnetic-antenna-4cb6018421%3Anhp-186060/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFANTSW915-Wireless-Magnetic-Antenna-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfantsw915-wireless-magnetic-antenna-4cb6018421%3Anhp-186060/download?source=1)
 - Delivery: original; ZIP; 619815 bytes
 - Delivery SHA-256: a0d80412e6e26dccdaaffae3eee708aeb4c41c70cad51d1bb8c2d50412a12e62
 

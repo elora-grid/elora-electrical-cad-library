@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV2 / GV3 - auxiliary contact - s
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2 / GV3 - auxiliary contact - spring terminals ([source](https://www.se.com/us/en/download/document/MCADPD0004088_3D-CAD/))
-- Source document: MCADPD0004088\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004088_2D-front.dxf&p_Doc_Ref=MCADPD0004088_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004088\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004088_3D-simplified.stp&p_Doc_Ref=MCADPD0004088_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 31.4 × 14.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004088_3D-simplified.stp&p_Doc_Ref=MCADPD0004088_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004088\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-spring-terminals-49dba947df%3Ase-f6af83e58bbf9fbc2879/download?source=1))
+- Source document: MCADPD0004088\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-spring-terminals-49dba947df%3Ase-84226816bcde95e91670/download?source=1))
+- Source-model envelope: 44.5 × 31.4 × 14.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-spring-terminals-49dba947df%3Ase-84226816bcde95e91670/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004088_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004088_2D-front.dxf&p_Doc_Ref=MCADPD0004088_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-spring-terminals-49dba947df%3Ase-f6af83e58bbf9fbc2879/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-spring-terminals-49dba947df/se-f6af83e58bbf9fbc2879)
 - Redistribution: unknown
 - Original SHA-256: 099a1012d3b784b6bfb997beffa2f04c1f0611d9cb518463294be0c6818b8f8c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004088_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004088_2D-front.dxf&p_Doc_Ref=MCADPD0004088_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-spring-terminals-49dba947df%3Ase-f6af83e58bbf9fbc2879/download?source=1)
 - Delivery: original; DXF; 25914 bytes
 - Delivery SHA-256: 099a1012d3b784b6bfb997beffa2f04c1f0611d9cb518463294be0c6818b8f8c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004088_3D-simplified.stp&p_Doc_Ref=MCADPD0004088_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-spring-terminals-49dba947df%3Ase-84226816bcde95e91670/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-spring-terminals-49dba947df/se-84226816bcde95e91670)
 - Redistribution: unknown
 - Original SHA-256: 108ac58664cde72105e3f8f0b309f81237bc81bfe6be5838291bc054c8efa6cb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004088_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004088_3D-simplified.stp&p_Doc_Ref=MCADPD0004088_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-spring-terminals-49dba947df%3Ase-84226816bcde95e91670/download?source=1)
 - Delivery: source-bundle; ZIP; 62951 bytes
 - Delivery SHA-256: f27cb57b841d198e31d98e1f3397768a2d46b21c72acf2ff3c14c872aa131c8a
 

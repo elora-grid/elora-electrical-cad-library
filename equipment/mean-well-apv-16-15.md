@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 15V ([source](https://www.meanwell.com/Upload/PDF/APV-16/APV-16-SPEC.PDF#page=1))
-- Rated Current: 1A ([source](https://www.meanwell.com/Upload/PDF/APV-16/APV-16-SPEC.PDF#page=1))
-- Rated Power: 15W ([source](https://www.meanwell.com/Upload/PDF/APV-16/APV-16-SPEC.PDF#page=1))
+- Dc Voltage: 15V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-apv-16-datasheet/download))
+- Rated Current: 1A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-apv-16-datasheet/download))
+- Rated Power: 15W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-apv-16-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ APV-16-3D.zip is the original MEAN WELL archive. Open APV-16.stp inside it to pl
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=APV-16. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/APV-16/APV-16-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-apv-16-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the APV-16 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/APV-16/APV-16-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-apv-16-15%3Afamily-cad-822bd5851065f0a7/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 822bd5851065f0a7fff18d1dc29c98a56eec749ae38e3de07ae7988febf1940a

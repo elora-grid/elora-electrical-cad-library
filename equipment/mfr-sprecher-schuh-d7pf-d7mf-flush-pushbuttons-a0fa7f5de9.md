@@ -37,7 +37,7 @@ Use the manufacturer configuration named D7PF/D7MF Flush Pushbuttons.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: D7PF/D7MF Flush Pushbuttons ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 29.3 × 29.6 × 32 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PF-D7MF-Flush-Pushbuttons-STP-3D-CAD-Block.stp))
+- Source-model envelope: 29.3 × 29.6 × 32 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9%3Anhp-192410/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PF-D7MF-Flush-Pushbuttons-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9%3Anhp-192407/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9/nhp-192407)
 - Redistribution: unknown
 - Original SHA-256: 72bbc2bba598ac53cc109211ab5118cece6c3a974d71d5eef2bc0fe1c6c4b6f6
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:45:16.872323+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PF-D7MF-Flush-Pushbuttons-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9%3Anhp-192407/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PF-D7MF-Flush-Pushbuttons-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9%3Anhp-192407/download?source=1)
 - Delivery: original; DWG; 18018 bytes
 - Delivery SHA-256: 72bbc2bba598ac53cc109211ab5118cece6c3a974d71d5eef2bc0fe1c6c4b6f6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Sprecher-Schuh-D7PF-D7MF-Flush-Pushbuttons-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PF-D7MF-Flush-Pushbuttons-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9%3Anhp-192407/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 72bbc2bba598ac53cc109211ab5118cece6c3a974d71d5eef2bc0fe1c6c4b6f6
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:45:16.872323+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PF-D7MF-Flush-Pushbuttons-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9%3Anhp-192407/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PF-D7MF-Flush-Pushbuttons-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9%3Anhp-192407/download?source=1)
 - Delivery: converted; DXF; 67804 bytes
 - Delivery SHA-256: 46d28ba4d8acddce86add3d4f203d802862dc6423700305b4ee0b05119d3c74b
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PF-D7MF-Flush-Pushbuttons-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9%3Anhp-192410/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9/nhp-192410)
 - Redistribution: unknown
 - Original SHA-256: 16887589942f3ea90a97c83528e5023114ccfd177ce8b52ecc1a619624945aac
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:06:07.611328+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PF-D7MF-Flush-Pushbuttons-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9%3Anhp-192410/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PF-D7MF-Flush-Pushbuttons-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pf-d7mf-flush-pushbuttons-a0fa7f5de9%3Anhp-192410/download?source=1)
 - Delivery: source-bundle; ZIP; 208135 bytes
 - Delivery SHA-256: 046a324226253ca83f9d1575a68fef20827287543aee280cef9ebe0b4686ca39
 

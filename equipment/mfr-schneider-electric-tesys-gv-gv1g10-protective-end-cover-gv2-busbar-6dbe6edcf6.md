@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV - GV1G10 PROTECTIVE END COVER 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV - GV1G10 PROTECTIVE END COVER GV2 BUSBAR ([source](https://www.se.com/us/en/download/document/GV1G10_3D-CAD/))
-- Source document: GV1G10\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV1G10_2D-front.dxf&p_Doc_Ref=GV1G10_3D-CAD&p_enDocType=CAD))
-- Source document: GV1G10\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV1G10_3D-simplified.stp&p_Doc_Ref=GV1G10_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44 × 24.4 × 12.3 mm ([source](https://download.se.com/files?p_File_Name=GV1G10_3D-simplified.stp&p_Doc_Ref=GV1G10_3D-CAD&p_enDocType=CAD))
+- Source document: GV1G10\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1g10-protective-end-cover-gv2-busbar-6dbe6edcf6%3Ase-45053ca96e94da45b1a5/download?source=1))
+- Source document: GV1G10\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1g10-protective-end-cover-gv2-busbar-6dbe6edcf6%3Ase-581862ce4828ec8a110d/download?source=1))
+- Source-model envelope: 44 × 24.4 × 12.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1g10-protective-end-cover-gv2-busbar-6dbe6edcf6%3Ase-581862ce4828ec8a110d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GV1G10_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV1G10_2D-front.dxf&p_Doc_Ref=GV1G10_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1g10-protective-end-cover-gv2-busbar-6dbe6edcf6%3Ase-45053ca96e94da45b1a5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv-gv1g10-protective-end-cover-gv2-busbar-6dbe6edcf6/se-45053ca96e94da45b1a5)
 - Redistribution: unknown
 - Original SHA-256: d3507fa1269d2505fcc7ad7bd6192703c875ff40e1cb029b89304da681664c1c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV1G10_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV1G10_2D-front.dxf&p_Doc_Ref=GV1G10_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1g10-protective-end-cover-gv2-busbar-6dbe6edcf6%3Ase-45053ca96e94da45b1a5/download?source=1)
 - Delivery: original; DXF; 14242 bytes
 - Delivery SHA-256: d3507fa1269d2505fcc7ad7bd6192703c875ff40e1cb029b89304da681664c1c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV1G10_3D-simplified.stp&p_Doc_Ref=GV1G10_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1g10-protective-end-cover-gv2-busbar-6dbe6edcf6%3Ase-581862ce4828ec8a110d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv-gv1g10-protective-end-cover-gv2-busbar-6dbe6edcf6/se-581862ce4828ec8a110d)
 - Redistribution: unknown
 - Original SHA-256: cc1612f3c1d4f315f4bb94f7d8e5fa0553b7a1eca0174e1d16dff062f198c6ca
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV1G10_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV1G10_3D-simplified.stp&p_Doc_Ref=GV1G10_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv-gv1g10-protective-end-cover-gv2-busbar-6dbe6edcf6%3Ase-581862ce4828ec8a110d/download?source=1)
 - Delivery: original; STEP; 66801 bytes
 - Delivery SHA-256: cc1612f3c1d4f315f4bb94f7d8e5fa0553b7a1eca0174e1d16dff062f198c6ca
 

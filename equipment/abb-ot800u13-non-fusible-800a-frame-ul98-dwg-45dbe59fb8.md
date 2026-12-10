@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference D 2501 8004-016PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208004-016PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot800u13-non-fusible-800a-frame-ul98-dwg-45dbe59fb8%3A91165a6aaf3ab9a6f8f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot800u13-non-fusible-800a-frame-ul98-dwg-45dbe59fb8/91165a6aaf3ab9a6f8f6)
 - Redistribution: unknown
 - Original SHA-256: 91165a6aaf3ab9a6f8f6b5c3a1e2919fb0701584e3367d83f1e2d8a73001be99
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:26:49Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208004-016PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot800u13-non-fusible-800a-frame-ul98-dwg-45dbe59fb8%3A91165a6aaf3ab9a6f8f6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208004-016PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot800u13-non-fusible-800a-frame-ul98-dwg-45dbe59fb8%3A91165a6aaf3ab9a6f8f6/download?source=1)
 - Delivery: original; PDF; 74068 bytes
 - Delivery SHA-256: 91165a6aaf3ab9a6f8f6b5c3a1e2919fb0701584e3367d83f1e2d8a73001be99
 

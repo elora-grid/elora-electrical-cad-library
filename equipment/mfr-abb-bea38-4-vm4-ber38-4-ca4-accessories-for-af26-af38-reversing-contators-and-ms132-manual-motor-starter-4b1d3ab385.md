@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505058D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea38-4-vm4-ber38-4-ca4-accessories-for-af26-af38-reversing-contators-and-ms132-manual-motor-starter-4b1d3ab385%3Anative-ffcb021e7139b5e5c5ac8646-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bea38-4-vm4-ber38-4-ca4-accessories-for-af26-af38-reversing-contators-and-ms132-manual-motor-starter-4b1d3ab385/native-ffcb021e7139b5e5c5ac8646-dxf)
 - Redistribution: unknown
 - Original SHA-256: ffcb021e7139b5e5c5ac8646109f42964ca21f1e1f8680208f48e05fba316097
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505058D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea38-4-vm4-ber38-4-ca4-accessories-for-af26-af38-reversing-contators-and-ms132-manual-motor-starter-4b1d3ab385%3Anative-ffcb021e7139b5e5c5ac8646-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505058D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea38-4-vm4-ber38-4-ca4-accessories-for-af26-af38-reversing-contators-and-ms132-manual-motor-starter-4b1d3ab385%3Anative-ffcb021e7139b5e5c5ac8646-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 4033391 bytes
 - Delivery SHA-256: c6fac68c360eb3289e9d7aceedba5ca40c641f215d68699508e03923197fa5cc
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505058D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea38-4-vm4-ber38-4-ca4-accessories-for-af26-af38-reversing-contators-and-ms132-manual-motor-starter-4b1d3ab385%3Anative-cbd25a52e5ff0da5fc6aa7eb-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bea38-4-vm4-ber38-4-ca4-accessories-for-af26-af38-reversing-contators-and-ms132-manual-motor-starter-4b1d3ab385/native-cbd25a52e5ff0da5fc6aa7eb-pdf)
 - Redistribution: unknown
 - Original SHA-256: cbd25a52e5ff0da5fc6aa7eb955da6bf25764b8e553720915a5cb05e967497be
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505058D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea38-4-vm4-ber38-4-ca4-accessories-for-af26-af38-reversing-contators-and-ms132-manual-motor-starter-4b1d3ab385%3Anative-cbd25a52e5ff0da5fc6aa7eb-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505058D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea38-4-vm4-ber38-4-ca4-accessories-for-af26-af38-reversing-contators-and-ms132-manual-motor-starter-4b1d3ab385%3Anative-cbd25a52e5ff0da5fc6aa7eb-pdf/download?source=1)
 - Delivery: original; PDF; 110859 bytes
 - Delivery SHA-256: cbd25a52e5ff0da5fc6aa7eb955da6bf25764b8e553720915a5cb05e967497be
 

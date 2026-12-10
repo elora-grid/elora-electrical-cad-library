@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/3doutline_iges/drf480_out_iges.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-drf480-24-1-hl%3Anative-4fe8799606e0bbae2e802d92-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/tdk-lambda-article-drf480-24-1-hl/native-4fe8799606e0bbae2e802d92-zip)
 - Redistribution: unknown
 - Original SHA-256: 4fe8799606e0bbae2e802d92497406a98d3b0db44a328397f40ff7b90d96c818
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: TDK-Lambda
 - [Hosting evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DRF480-24-1%2FHL)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/3doutline_iges/drf480_out_iges.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-drf480-24-1-hl%3Anative-4fe8799606e0bbae2e802d92-zip/download?source=1)
 - [Rights evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DRF480-24-1%2FHL)
 - Delivery: original; ZIP; 3924614 bytes
 - Delivery SHA-256: 4fe8799606e0bbae2e802d92497406a98d3b0db44a328397f40ff7b90d96c818
@@ -139,7 +139,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/2doutline_dxf/drf480_out_dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-drf480-24-1-hl%3Anative-86a9cf430e5da00c017205e5-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/tdk-lambda-article-drf480-24-1-hl/native-86a9cf430e5da00c017205e5-zip)
 - Redistribution: unknown
 - Original SHA-256: 86a9cf430e5da00c017205e522b7f6b24662b82482129f22ebfb6616f64f0e24
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: TDK-Lambda
 - [Hosting evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DRF480-24-1%2FHL)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/2doutline_dxf/drf480_out_dxf.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-drf480-24-1-hl%3Anative-86a9cf430e5da00c017205e5-zip/download?source=1)
 - [Rights evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DRF480-24-1%2FHL)
 - Delivery: original; ZIP; 698085 bytes
 - Delivery SHA-256: 86a9cf430e5da00c017205e522b7f6b24662b82482129f22ebfb6616f64f0e24

@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.deepseaelectronics.com/genset/manual-auto-start-control-modules/dseg7400/downloads/3d-models/1607)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dseg7400%3Anative-fa7dd99dc9336327253760af-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/deep-sea-electronics-article-dseg7400/native-fa7dd99dc9336327253760af-step)
 - Redistribution: unknown
 - Original SHA-256: fa7dd99dc9336327253760afec2e4a301f27f1b951ec78fabf74bddcb5388c0b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Deep Sea Electronics
 - [Hosting evidence](https://www.deepseaelectronics.com/genset/manual-auto-start-control-modules/dseg7400)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.deepseaelectronics.com/genset/manual-auto-start-control-modules/dseg7400/downloads/3d-models/1607)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dseg7400%3Anative-fa7dd99dc9336327253760af-step/download?source=1)
 - [Rights evidence](https://www.deepseaelectronics.com/genset/manual-auto-start-control-modules/dseg7400)
 - Delivery: original; STEP; 16238118 bytes
 - Delivery SHA-256: fa7dd99dc9336327253760afec2e4a301f27f1b951ec78fabf74bddcb5388c0b

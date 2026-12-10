@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA9-RHMI.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea9-rhmi-180b3c1a8fb3%3Acad-ea9-rhmi-dwg-280336497f11a4/download?source=1)
 - Archive member: Operator Interface/Cmore/EA9-RHMI.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

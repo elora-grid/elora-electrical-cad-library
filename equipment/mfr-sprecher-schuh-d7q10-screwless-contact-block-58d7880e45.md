@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7Q10-Screwless-Contact-Block-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7q10-screwless-contact-block-58d7880e45%3Anative-c89414a10f9263c5a811fcc9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7q10-screwless-contact-block-58d7880e45/native-c89414a10f9263c5a811fcc9-step)
 - Redistribution: unknown
 - Original SHA-256: c89414a10f9263c5a811fcc998a7a211d0ea35a7a2adf2eeb54be8d48d27bdbe
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Sprecher + Schuh
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7Q10-Screwless-Contact-Block-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7q10-screwless-contact-block-58d7880e45%3Anative-c89414a10f9263c5a811fcc9-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7Q10-Screwless-Contact-Block-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7q10-screwless-contact-block-58d7880e45%3Anative-c89414a10f9263c5a811fcc9-step/download?source=1)
 - Delivery: source-bundle; ZIP; 98763 bytes
 - Delivery SHA-256: 456db5666de8e9a16c5098742fe6135294d05f8ff421c2cbad2cc3aa949fee15
 

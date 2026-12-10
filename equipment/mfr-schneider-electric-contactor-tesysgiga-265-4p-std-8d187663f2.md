@@ -38,9 +38,9 @@ Use the manufacturer configuration named Contactor TeSysGiga - 265 4P STD.
 
 - Manufacturer drawing identity: Contactor TeSysGiga - 265 4P STD ([source](https://www.se.com/us/en/download/document/LC1G3304EHEN-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/LC1G3304EHEN-CAD/))
-- Source document: LC1G3304EHEN-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=LC1G3304KUEN_2D-front.dxf&p_Doc_Ref=LC1G3304EHEN-CAD&p_enDocType=CAD))
-- Source document: LC1G3304EHEN-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=FR5_3P_KCM_simplified_00.stp&p_Doc_Ref=LC1G3304EHEN-CAD&p_enDocType=CAD))
-- Source-model envelope: 105.7 × 59.5 × 90.4 mm ([source](https://download.se.com/files?p_File_Name=FR5_3P_KCM_simplified_00.stp&p_Doc_Ref=LC1G3304EHEN-CAD&p_enDocType=CAD))
+- Source document: LC1G3304EHEN-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-4p-std-8d187663f2%3Ase-093b6df1a4da2462a307/download?source=1))
+- Source document: LC1G3304EHEN-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-4p-std-8d187663f2%3Ase-e32b3661f98c882e76cb/download?source=1))
+- Source-model envelope: 105.7 × 59.5 × 90.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-4p-std-8d187663f2%3Ase-e32b3661f98c882e76cb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1G3304EHEN-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1G3304KUEN_2D-front.dxf&p_Doc_Ref=LC1G3304EHEN-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-4p-std-8d187663f2%3Ase-093b6df1a4da2462a307/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-265-4p-std-8d187663f2/se-093b6df1a4da2462a307)
 - Redistribution: unknown
 - Original SHA-256: 0c76ee2e15cad823d15c106fb6fa35d16393255282bf9bd1ffa13fdb0fa44a4e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1G3304EHEN-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1G3304KUEN_2D-front.dxf&p_Doc_Ref=LC1G3304EHEN-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-4p-std-8d187663f2%3Ase-093b6df1a4da2462a307/download?source=1)
 - Delivery: source-bundle; ZIP; 69846 bytes
 - Delivery SHA-256: 54a60d4b2a8e33d3ea155d2dbadee08e0b73206c80046b4c27a5bff9467d3b52
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=FR5_3P_KCM_simplified_00.stp&p_Doc_Ref=LC1G3304EHEN-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-4p-std-8d187663f2%3Ase-e32b3661f98c882e76cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-tesysgiga-265-4p-std-8d187663f2/se-e32b3661f98c882e76cb)
 - Redistribution: unknown
 - Original SHA-256: bdd7c3592553b062d87e51ae7436d32ff16b8765222e202770b65d310794873e
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1G3304EHEN-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=FR5_3P_KCM_simplified_00.stp&p_Doc_Ref=LC1G3304EHEN-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-tesysgiga-265-4p-std-8d187663f2%3Ase-e32b3661f98c882e76cb/download?source=1)
 - Delivery: source-bundle; ZIP; 277595 bytes
 - Delivery SHA-256: 260978419972c61d68ef676a47bb254448a31f5a0cda8fe03567fe193f76f511
 

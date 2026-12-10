@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C10_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C10_4_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-wall-mount-2838d0d368%3Anative-8a6f3c690846fee74d233024-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-rygb-buzzer-wall-mount-2838d0d368/native-8a6f3c690846fee74d233024-dxf)
 - Redistribution: unknown
 - Original SHA-256: 8a6f3c690846fee74d2330243c8011fe1701be416be56e8d4033215189d02ce0
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C10_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C10_4_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-wall-mount-2838d0d368%3Anative-8a6f3c690846fee74d233024-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C10_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C10_4_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-wall-mount-2838d0d368%3Anative-8a6f3c690846fee74d233024-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 361617 bytes
 - Delivery SHA-256: 2d4de4b06a58b1409dc0d1d2e3c99424e4e9d3f6e1ef04940a1a6041ea683b00
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C10_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C10_4_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-wall-mount-2838d0d368%3Anative-2eec777bdf6c06f32b37c810-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-rygb-buzzer-wall-mount-2838d0d368/native-2eec777bdf6c06f32b37c810-step)
 - Redistribution: unknown
 - Original SHA-256: 2eec777bdf6c06f32b37c810d789a1c58236e2810148b73d8fb39f7d06aba7f3
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C10_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C10_4_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-wall-mount-2838d0d368%3Anative-2eec777bdf6c06f32b37c810-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C10_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C10_4_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-rygb-buzzer-wall-mount-2838d0d368%3Anative-2eec777bdf6c06f32b37c810-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1670391 bytes
 - Delivery SHA-256: 6e84c2070d0268918d6af0fb1f79174f86e3672e2b0e607fe5c3fee1f1571af4
 

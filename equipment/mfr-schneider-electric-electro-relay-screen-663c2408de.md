@@ -36,9 +36,9 @@ Use the manufacturer configuration named Electro relay screen.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Electro relay screen ([source](https://www.se.com/us/en/download/document/LTMTCUF_3D-CAD/))
-- Source document: LTMTCUF\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LTMTCUF_2D-front.dxf&p_Doc_Ref=LTMTCUF_3D-CAD&p_enDocType=CAD))
-- Source document: LTMTCUF\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LTMTCUF_3D-simplified.stp&p_Doc_Ref=LTMTCUF_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 120.1 × 69.5 × 53.8 mm ([source](https://download.se.com/files?p_File_Name=LTMTCUF_3D-simplified.stp&p_Doc_Ref=LTMTCUF_3D-CAD&p_enDocType=CAD))
+- Source document: LTMTCUF\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-screen-663c2408de%3Ase-133e4a1a0da4fe30281d/download?source=1))
+- Source document: LTMTCUF\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-screen-663c2408de%3Ase-427cbd34ebc3856341ae/download?source=1))
+- Source-model envelope: 120.1 × 69.5 × 53.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-screen-663c2408de%3Ase-427cbd34ebc3856341ae/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LTMTCUF_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LTMTCUF_2D-front.dxf&p_Doc_Ref=LTMTCUF_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-screen-663c2408de%3Ase-133e4a1a0da4fe30281d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-screen-663c2408de/se-133e4a1a0da4fe30281d)
 - Redistribution: unknown
 - Original SHA-256: 2b174449b77e7b2b5a0b0d7a5988fc404c6be1e181672b270f8da675e9755f52
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LTMTCUF_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LTMTCUF_2D-front.dxf&p_Doc_Ref=LTMTCUF_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-screen-663c2408de%3Ase-133e4a1a0da4fe30281d/download?source=1)
 - Delivery: original; DXF; 25578 bytes
 - Delivery SHA-256: 2b174449b77e7b2b5a0b0d7a5988fc404c6be1e181672b270f8da675e9755f52
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LTMTCUF_3D-simplified.stp&p_Doc_Ref=LTMTCUF_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-screen-663c2408de%3Ase-427cbd34ebc3856341ae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-screen-663c2408de/se-427cbd34ebc3856341ae)
 - Redistribution: unknown
 - Original SHA-256: d440c8522056a22246abd9cd3944dcb85fa6a933b76e32c4da3e5144d4a5dc3d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LTMTCUF_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LTMTCUF_3D-simplified.stp&p_Doc_Ref=LTMTCUF_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-screen-663c2408de%3Ase-427cbd34ebc3856341ae/download?source=1)
 - Delivery: source-bundle; ZIP; 125325 bytes
 - Delivery SHA-256: b365ab3beaae5483ff1e236fdbd51db23e2590ed94e5c1f02326a75475b94e7c
 

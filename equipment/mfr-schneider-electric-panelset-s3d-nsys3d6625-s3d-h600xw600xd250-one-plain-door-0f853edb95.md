@@ -37,9 +37,9 @@ Use the manufacturer configuration named PanelSeT S3D - NSYS3D6625 - S3D H600xW6
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT S3D - NSYS3D6625 - S3D H600xW600xD250 one plain door ([source](https://www.se.com/us/en/download/document/NSYS3D6625_3D-CAD/))
-- Source document: NSYS3D6625\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D6625_2D-front.dxf&p_Doc_Ref=NSYS3D6625_3D-CAD&p_enDocType=CAD))
-- Source document: NSYS3D6625\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D6625_3D-Simplified.stp&p_Doc_Ref=NSYS3D6625_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 600 × 600.5 × 259.2 mm ([source](https://download.se.com/files?p_Doc_Ref=NSYS3D6625_3D-CAD&p_enDocType=CAD&p_Archive_Name=NSYS3D6625_3D-CAD.zip))
+- Source document: NSYS3D6625\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6625-s3d-h600xw600xd250-one-plain-door-0f853edb95%3Ase-abc4771b91c957167ea1/download?source=1))
+- Source document: NSYS3D6625\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6625-s3d-h600xw600xd250-one-plain-door-0f853edb95%3Ase-bfeed6b3855652dd6147/download?source=1))
+- Source-model envelope: 600 × 600.5 × 259.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6625-s3d-h600xw600xd250-one-plain-door-0f853edb95%3Ase-bfeed6b3855652dd6147/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYS3D6625_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D6625_2D-front.dxf&p_Doc_Ref=NSYS3D6625_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6625-s3d-h600xw600xd250-one-plain-door-0f853edb95%3Ase-abc4771b91c957167ea1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d6625-s3d-h600xw600xd250-one-plain-door-0f853edb95/se-abc4771b91c957167ea1)
 - Redistribution: unknown
 - Original SHA-256: 3e185a5ff6a75e16a796944c71cf6d637269c5b7ac3832120cfe477e09bdbf83
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D6625_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D6625_2D-front.dxf&p_Doc_Ref=NSYS3D6625_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6625-s3d-h600xw600xd250-one-plain-door-0f853edb95%3Ase-abc4771b91c957167ea1/download?source=1)
 - Delivery: source-bundle; ZIP; 34498 bytes
 - Delivery SHA-256: e6fe0e3c917bc3176bef780813eab5e511fb143a539a7b0ddc91418e71f09429
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D6625_3D-Simplified.stp&p_Doc_Ref=NSYS3D6625_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6625-s3d-h600xw600xd250-one-plain-door-0f853edb95%3Ase-bfeed6b3855652dd6147/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d6625-s3d-h600xw600xd250-one-plain-door-0f853edb95/se-bfeed6b3855652dd6147)
 - Redistribution: unknown
 - Original SHA-256: a811df7a8da45808f6df75cb75bfc99cb9386b4bba92d5d9ee9504a051914eda
@@ -131,8 +131,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D6625_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D6625_3D-Simplified.stp&p_Doc_Ref=NSYS3D6625_3D-CAD&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=NSYS3D6625_3D-CAD&p_enDocType=CAD&p_Archive_Name=NSYS3D6625_3D-CAD.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6625-s3d-h600xw600xd250-one-plain-door-0f853edb95%3Ase-bfeed6b3855652dd6147/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6625-s3d-h600xw600xd250-one-plain-door-0f853edb95%3Ase-bfeed6b3855652dd6147/download?source=1)
 - Delivery: source-bundle; ZIP; 978793 bytes
 - Delivery SHA-256: 0219ff75e6496ee6e09ab37a7a3eb79af19adce6fb8220bacabf10abd0c3ac8f
 

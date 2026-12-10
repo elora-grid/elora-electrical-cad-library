@@ -36,7 +36,7 @@ Use the manufacturer configuration named 700SN10.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 700SN10 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 44 × 81.8 × 47.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-700SN10-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 44 × 81.8 × 47.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-700sn10-54a90e0169%3Anhp-208513/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-700SN10-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-700sn10-54a90e0169%3Anhp-208512/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-700sn10-54a90e0169/nhp-208512)
 - Redistribution: unknown
 - Original SHA-256: d3936ebc51cd80ecc8300e270a40a12a882f40c79b9b667bbe5229f4e9bb1c06
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:10.925244+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-700SN10-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-700sn10-54a90e0169%3Anhp-208512/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-700SN10-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-700sn10-54a90e0169%3Anhp-208512/download?source=1)
 - Delivery: original; DXF; 57909 bytes
 - Delivery SHA-256: d3936ebc51cd80ecc8300e270a40a12a882f40c79b9b667bbe5229f4e9bb1c06
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-700SN10-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-700sn10-54a90e0169%3Anhp-208513/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-700sn10-54a90e0169/nhp-208513)
 - Redistribution: unknown
 - Original SHA-256: fc50139a1fc0b8f3a1a36b8a99f58721f1da2ea1e4c01a51ccb026eabe15427c
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:15.207744+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-700SN10-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-700sn10-54a90e0169%3Anhp-208513/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-700SN10-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-700sn10-54a90e0169%3Anhp-208513/download?source=1)
 - Delivery: original; ZIP; 59936 bytes
 - Delivery SHA-256: fc50139a1fc0b8f3a1a36b8a99f58721f1da2ea1e4c01a51ccb026eabe15427c
 

@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-4PLUG.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-4plug-038e5cfd5d24%3Acad-dn-4plug-dwg-c18e04dc9d12f6/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Plug-In Terminal Blocks/DN-4PLUG.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-4PLUGMN.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-4plug-038e5cfd5d24%3Acad-dn-4plug-dwg-c18e04dc9d12f6/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Plug-In Terminal Blocks/DN-4PLUGMN.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

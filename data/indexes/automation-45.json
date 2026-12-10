@@ -1,0 +1,2877 @@
+{
+  "schemaVersion": 1,
+  "category": "automation",
+  "page": 45,
+  "entries": [
+    {
+      "id": "mitsubishi-electric-article-rh-3frh5512c-q",
+      "name": "RH-3FRH5512C-Q — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frh5512c-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frh5512c-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frh5512c-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frh5512c-r",
+      "name": "RH-3FRH5512C-R — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frh5512c-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frh5512c-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frh5512c-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frh5515-d",
+      "name": "RH-3FRH5515-D — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frh5515-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frh5515-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frh5515-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frh5515-q",
+      "name": "RH-3FRH5515-Q — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frh5515-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frh5515-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frh5515-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frh5515-r",
+      "name": "RH-3FRH5515-R — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frh5515-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frh5515-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frh5515-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3520c-d",
+      "name": "RH-6FRH3520C-D — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3520c-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3520c-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3520c-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3520c-q",
+      "name": "RH-6FRH3520C-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3520c-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3520c-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3520c-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3520c-r",
+      "name": "RH-6FRH3520C-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3520c-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3520c-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3520c-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3520-d",
+      "name": "RH-6FRH3520-D — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3520-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3520-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3520-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3520m-d",
+      "name": "RH-6FRH3520M-D — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3520m-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3520m-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3520m-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3520m-q",
+      "name": "RH-6FRH3520M-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3520m-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3520m-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3520m-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3520m-r",
+      "name": "RH-6FRH3520M-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3520m-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3520m-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3520m-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3520-q",
+      "name": "RH-6FRH3520-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3520-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3520-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3520-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3534m-d",
+      "name": "RH-6FRH3534M-D — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3534m-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3534m-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3534m-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3520-r",
+      "name": "RH-6FRH3520-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3520-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3520-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3520-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3534c-q",
+      "name": "RH-6FRH3534C-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3534c-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3534c-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3534c-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3534c-r",
+      "name": "RH-6FRH3534C-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3534c-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3534c-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3534c-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3534m-q",
+      "name": "RH-6FRH3534M-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3534m-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3534m-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3534m-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3534m-r",
+      "name": "RH-6FRH3534M-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3534m-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3534m-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3534m-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3534-q",
+      "name": "RH-6FRH3534-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3534-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3534-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3534-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4520c-d",
+      "name": "RH-6FRH4520C-D — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4520c-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4520c-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4520c-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4520c-q",
+      "name": "RH-6FRH4520C-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4520c-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4520c-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4520c-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh3534-r",
+      "name": "RH-6FRH3534-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh3534-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh3534-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh3534-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4520c-r",
+      "name": "RH-6FRH4520C-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4520c-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4520c-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4520c-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4520-d",
+      "name": "RH-6FRH4520-D — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4520-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4520-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4520-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4520m-q",
+      "name": "RH-6FRH4520M-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4520m-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4520m-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4520m-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4520m-r",
+      "name": "RH-6FRH4520M-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4520m-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4520m-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4520m-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4520-q",
+      "name": "RH-6FRH4520-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4520-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4520-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4520-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4534m-q",
+      "name": "RH-6FRH4534M-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4534m-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4534m-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4534m-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4520-r",
+      "name": "RH-6FRH4520-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4520-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4520-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4520-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4534m-r",
+      "name": "RH-6FRH4534M-R — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4534m-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4534m-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4534m-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4534c-q",
+      "name": "RH-6FRH4534C-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4534c-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4534c-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4534c-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4534c-r",
+      "name": "RH-6FRH4534C-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4534c-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4534c-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4534c-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4534-q",
+      "name": "RH-6FRH4534-Q — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4534-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4534-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4534-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh4534-r",
+      "name": "RH-6FRH4534-R — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh4534-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh4534-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh4534-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5520c-q",
+      "name": "RH-6FRH5520C-Q — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5520c-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5520c-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5520c-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5520-d",
+      "name": "MELFA RH-6FRH5520-D",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5520-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5520-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5520-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5520c-r",
+      "name": "RH-6FRH5520C-R — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5520c-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5520c-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5520c-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5520m-d",
+      "name": "MELFA RH-6FRH5520M-D",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5520m-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5520m-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5520m-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5520m-q",
+      "name": "MELFA RH-6FRH5520M-Q",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5520m-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5520m-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5520m-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5534c-d",
+      "name": "MELFA RH-6FRH5534C-D",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5534c-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5534c-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5534c-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5534c-q",
+      "name": "MELFA RH-6FRH5534C-Q",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5534c-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5534c-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5534c-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5520m-r",
+      "name": "MELFA RH-6FRH5520M-R",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5520m-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5520m-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5520m-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5520-q",
+      "name": "MELFA RH-6FRH5520-Q",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5520-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5520-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5520-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5520-r",
+      "name": "MELFA RH-6FRH5520-R",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5520-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5520-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5520-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5534m-q",
+      "name": "RH-6FRH5534M-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5534m-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5534m-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5534m-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5534m-r",
+      "name": "RH-6FRH5534M-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5534m-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5534m-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5534m-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5534-d",
+      "name": "RH-6FRH5534-D — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5534-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5534-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5534-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5534c-r",
+      "name": "RH-6FRH5534C-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5534c-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5534c-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5534c-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5534-q",
+      "name": "RH-6FRH5534-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5534-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5534-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5534-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6frh5534-r",
+      "name": "RH-6FRH5534-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6frh5534-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6frh5534-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6frh5534-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frc-d",
+      "name": "RV-13FRC-D — Mitsubishi Electric six-axis articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frc-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frc-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frc-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frc-q",
+      "name": "RV-13FRC-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frc-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frc-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frc-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-d",
+      "name": "RV-13FR-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-d-sh01",
+      "name": "RV-13FR-D-SH01 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-d-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-d-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-d-sh01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-d-sh02",
+      "name": "RV-13FR-D-SH02 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-d-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-d-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-d-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frlc-d",
+      "name": "RV-13FRLC-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frlc-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frlc-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frlc-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frlc-r",
+      "name": "RV-13FRLC-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frlc-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frlc-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frlc-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-d",
+      "name": "RV-13FRL-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-d-sh03",
+      "name": "RV-13FR-D-SH03 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-d-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-d-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-d-sh03.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-d-sh02",
+      "name": "RV-13FRL-D-SH02 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-d-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-d-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-d-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-d-sh04",
+      "name": "RV-13FR-D-SH04 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-d-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-d-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-d-sh04.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-d-sh05",
+      "name": "RV-13FR-D-SH05 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-d-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-d-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-d-sh05.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-d-sh05",
+      "name": "RV-13FRL-D-SH05 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-d-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-d-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-d-sh05.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frlm-d",
+      "name": "RV-13FRLM-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frlm-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frlm-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frlm-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frlm-q",
+      "name": "RV-13FRLM-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frlm-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frlm-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frlm-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-d-sh01",
+      "name": "RV-13FRL-D-SH01 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-d-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-d-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-d-sh01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-d-sh03",
+      "name": "RV-13FRL-D-SH03 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-d-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-d-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-d-sh03.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-d-sh04",
+      "name": "RV-13FRL-D-SH04 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-d-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-d-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-d-sh04.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-q-sh01",
+      "name": "RV-13FRL-Q-SH01 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-q-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-q-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-q-sh01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-q-sh02",
+      "name": "RV-13FRL-Q-SH02 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-q-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-q-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-q-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frlm-r",
+      "name": "RV-13FRLM-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frlm-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frlm-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frlm-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-q-sh03",
+      "name": "RV-13FRL-Q-SH03 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-q-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-q-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-q-sh03.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-q-sh05",
+      "name": "RV-13FRL-Q-SH05 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-q-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-q-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-q-sh05.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-r-sh02",
+      "name": "RV-13FRL-R-SH02 — Mitsubishi Electric six-axis articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-r-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-r-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-r-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-r-sh01",
+      "name": "RV-13FRL-R-SH01 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-r-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-r-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-r-sh01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-r-sh03",
+      "name": "RV-13FRL-R-SH03 — Mitsubishi Electric six-axis articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-r-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-r-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-r-sh03.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-r-sh04",
+      "name": "RV-13FRL-R-SH04 — Mitsubishi Electric six-axis articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-r-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-r-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-r-sh04.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-r-sh05",
+      "name": "RV-13FRL-R-SH05 — Mitsubishi Electric six-axis articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-r-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-r-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-r-sh05.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frm-d",
+      "name": "RV-13FRM-D — Mitsubishi Electric six-axis articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frm-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frm-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frm-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frm-q",
+      "name": "RV-13FRM-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frm-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frm-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frm-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-q",
+      "name": "RV-13FR-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-q-sh01",
+      "name": "RV-13FR-Q-SH01 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-q-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-q-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-q-sh01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-q-sh02",
+      "name": "RV-13FR-Q-SH02 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-q-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-q-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-q-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-q-sh03",
+      "name": "RV-13FR-Q-SH03 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-q-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-q-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-q-sh03.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-q-sh04",
+      "name": "RV-13FR-Q-SH04 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-q-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-q-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-q-sh04.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-q-sh05",
+      "name": "RV-13FR-Q-SH05 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-q-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-q-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-q-sh05.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-r-sh02",
+      "name": "RV-13FR-R-SH02 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-r-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-r-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-r-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-r-sh03",
+      "name": "RV-13FR-R-SH03 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-r-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-r-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-r-sh03.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-r-sh04",
+      "name": "RV-13FR-R-SH04 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-r-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-r-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-r-sh04.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-r-sh05",
+      "name": "RV-13FR-R-SH05 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-r-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-r-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-r-sh05.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20frc-d",
+      "name": "RV-20FRC-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20frc-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20frc-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20frc-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20frc-q",
+      "name": "RV-20FRC-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20frc-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20frc-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20frc-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20frc-r",
+      "name": "RV-20FRC-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20frc-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20frc-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20frc-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-d",
+      "name": "RV-20FR-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-d-sh01",
+      "name": "RV-20FR-D-SH01 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-d-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-d-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-d-sh01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-d-sh02",
+      "name": "RV-20FR-D-SH02 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-d-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-d-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-d-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-d-sh03",
+      "name": "RV-20FR-D-SH03 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-d-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-d-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-d-sh03.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-d-sh04",
+      "name": "RV-20FR-D-SH04 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-d-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-d-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-d-sh04.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-d-sh05",
+      "name": "RV-20FR-D-SH05 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-d-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-d-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-d-sh05.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20frm-d",
+      "name": "RV-20FRM-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20frm-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20frm-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20frm-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20frm-q",
+      "name": "RV-20FRM-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20frm-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20frm-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20frm-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20frm-r",
+      "name": "RV-20FRM-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20frm-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20frm-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20frm-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-q",
+      "name": "RV-20FR-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-q-sh02",
+      "name": "RV-20FR-Q-SH02 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-q-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-q-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-q-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-q-sh03",
+      "name": "RV-20FR-Q-SH03 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-q-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-q-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-q-sh03.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-q-sh01",
+      "name": "RV-20FR-Q-SH01 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-q-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-q-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-q-sh01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-q-sh04",
+      "name": "RV-20FR-Q-SH04 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-q-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-q-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-q-sh04.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-q-sh05",
+      "name": "RV-20FR-Q-SH05 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-q-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-q-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-q-sh05.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-r",
+      "name": "RV-20FR-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-r-sh01",
+      "name": "RV-20FR-R-SH01 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-r-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-r-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-r-sh01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-r-sh02",
+      "name": "RV-20FR-R-SH02 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-r-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-r-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-r-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-r-sh03",
+      "name": "RV-20FR-R-SH03 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-r-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-r-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-r-sh03.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-r-sh04",
+      "name": "RV-20FR-R-SH04 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-r-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-r-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-r-sh04.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-20fr-r-sh05",
+      "name": "RV-20FR-R-SH05 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-20fr-r-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-20fr-r-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-20fr-r-sh05.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-q",
+      "name": "RV-13FRL-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-35frm-q",
+      "name": "RV-35FRM-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-35frm-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-35frm-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-35frm-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-35frm-r",
+      "name": "RV-35FRM-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-35frm-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-35frm-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-35frm-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-35fr-q",
+      "name": "RV-35FR-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-35fr-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-35fr-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-35fr-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-35fr-r",
+      "name": "RV-35FR-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-35fr-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-35fr-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-35fr-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-50fr-d",
+      "name": "RV-50FR-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-50fr-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-50fr-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-50fr-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-50frm-d",
+      "name": "RV-50FRM-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-50frm-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-50frm-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-50frm-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-50frm-q",
+      "name": "RV-50FRM-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-50frm-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-50frm-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-50frm-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-50frm-r",
+      "name": "RV-50FRM-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-50frm-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-50frm-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-50frm-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-50fr-q",
+      "name": "RV-50FR-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-50fr-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-50fr-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-50fr-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-50fr-r",
+      "name": "RV-50FR-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-50fr-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-50fr-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-50fr-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-80fr-d",
+      "name": "RV-80FR-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-80fr-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-80fr-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-80fr-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-80frm-d",
+      "name": "RV-80FRM-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-80frm-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-80frm-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-80frm-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-80frm-q",
+      "name": "RV-80FRM-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-80frm-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-80frm-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-80frm-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-r",
+      "name": "RV-13FRL-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-35frm-d",
+      "name": "RV-35FRM-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-35frm-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-35frm-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-35frm-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-35fr-d",
+      "name": "RV-35FR-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-35fr-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-35fr-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-35fr-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr3512c-d",
+      "name": "RH-3FRHR3512C-D — Mitsubishi Electric ceiling-mounted SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr3512c-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr3512c-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr3512c-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-80frm-r",
+      "name": "RV-80FRM-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-80frm-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-80frm-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-80frm-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-80fr-q",
+      "name": "RV-80FR-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-80fr-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-80fr-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-80fr-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr3512w-d",
+      "name": "RH-3FRHR3512W-D — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr3512w-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr3512w-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr3512w-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-80fr-r",
+      "name": "RV-80FR-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-80fr-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-80fr-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-80fr-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr3512w-r",
+      "name": "RH-3FRHR3512W-R — Mitsubishi Electric horizontal articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr3512w-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr3512w-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr3512w-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr3512c-q",
+      "name": "RH-3FRHR3512C-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr3512c-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr3512c-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr3512c-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr3512c-r",
+      "name": "RH-3FRHR3512C-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr3512c-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr3512c-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr3512c-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr3512w-q",
+      "name": "RH-3FRHR3512W-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr3512w-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr3512w-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr3512w-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-d-sh",
+      "name": "RV-13FR-D-SH — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-d-sh",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-d-sh.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-d-sh.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13frl-r-sh",
+      "name": "RV-13FRL-R-SH — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-r-sh",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13frl-r-sh.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-r-sh.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-q-sh",
+      "name": "RV-13FR-Q-SH — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-q-sh",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-q-sh.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-q-sh.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-13fr-r-sh",
+      "name": "RV-13FR-R-SH — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13fr-r-sh",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-13fr-r-sh.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13fr-r-sh.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-12frh-q",
+      "name": "RH-12FRH-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-12frh-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-12frh-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-12frh-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-20frh-d",
+      "name": "RH-20FRH-D — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-20frh-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-20frh-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-20frh-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-20frh-q",
+      "name": "RH-20FRH-Q — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-20frh-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-20frh-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-20frh-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-20frh-r",
+      "name": "RH-20FRH-R — Mitsubishi Electric SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-20frh-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-20frh-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-20frh-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr-d",
+      "name": "RH-3FRHR-D — Mitsubishi Electric Ceiling-mounted SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr-q",
+      "name": "RH-3FRHR-Q — Mitsubishi Electric Ceiling-mounted SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr-r",
+      "name": "RH-3FRHR-R — Mitsubishi Electric Ceiling-mounted SCARA industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr3515-d",
+      "name": "RH-3FRHR3515-D — Mitsubishi Electric horizontal articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr3515-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr3515-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr3515-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr3515-q",
+      "name": "RH-3FRHR3515-Q — Mitsubishi Electric horizontal articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr3515-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr3515-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr3515-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3frhr3515-r",
+      "name": "RH-3FRHR3515-R — Mitsubishi Electric horizontal articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3frhr3515-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3frhr3515-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3frhr3515-r.json"
+    },
+    {
+      "id": "emerson-article-r431003360",
+      "name": "AVENTICS 3/2-directional valve, Series A-Pilotair R431003360",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r431003360",
+      "recordPath": "equipment/emerson-article-r431003360.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r431003360.json"
+    },
+    {
+      "id": "norgren-article-rm-8021-m-100",
+      "name": "RM/8021/M/100 — ISO roundline double acting cylinder, 20mm diameter, 100mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-8021-m-100",
+      "recordPath": "equipment/norgren-article-rm-8021-m-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-8021-m-100.json"
+    },
+    {
+      "id": "airtac-article-2ksa-series",
+      "name": "2KSA Series (Direct-acting and normally opened) Fluid control valve (2/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-2ksa-series",
+      "recordPath": "equipment/airtac-article-2ksa-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-2ksa-series.json"
+    },
+    {
+      "id": "ckd-article-abp2-hp1",
+      "name": "ABP2-HP1 — High Durability Components HP Series Air booster",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-abp2-hp1",
+      "recordPath": "equipment/ckd-article-abp2-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-abp2-hp1.json"
+    },
+    {
+      "id": "emerson-article-r431003427",
+      "name": "AVENTICS™ 3/2-directional valve, Series A-Pilotair® R431003427",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r431003427",
+      "recordPath": "equipment/emerson-article-r431003427.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r431003427.json"
+    },
+    {
+      "id": "norgren-article-rm-28010-m-10",
+      "name": "RM/28010/M/10 — ISO roundline single acting cylinder, 10mm diameter, 10mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-28010-m-10",
+      "recordPath": "equipment/norgren-article-rm-28010-m-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-28010-m-10.json"
+    },
+    {
+      "id": "airtac-article-2kwa-series",
+      "name": "2KWA Series (Internally piloted and normally opened) Fluid control valve (2/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-2kwa-series",
+      "recordPath": "equipment/airtac-article-2kwa-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-2kwa-series.json"
+    },
+    {
+      "id": "camozzi-article-bpa-100-r1",
+      "name": "BPA-100-R1 PRESSURE MULTIPLIER",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-bpa-100-r1",
+      "recordPath": "equipment/camozzi-article-bpa-100-r1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-bpa-100-r1.json"
+    },
+    {
+      "id": "ckd-article-bnpl",
+      "name": "BNPL — Large Flow Pulse Blow Valve",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-bnpl",
+      "recordPath": "equipment/ckd-article-bnpl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-bnpl.json"
+    },
+    {
+      "id": "norgren-article-rm-28010-m-25",
+      "name": "RM/28010/M/25 — ISO roundline single acting cylinder, 10mm diameter, 25mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-28010-m-25",
+      "recordPath": "equipment/norgren-article-rm-28010-m-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-28010-m-25.json"
+    },
+    {
+      "id": "smc-article-d-mh2",
+      "name": "IO-Link Compatible 2-in-1 Auto Switch/Setup Tool – D-MH2",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-d-mh2",
+      "recordPath": "equipment/smc-article-d-mh2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-d-mh2.json"
+    },
+    {
+      "id": "ckd-article-cmk2-hp1",
+      "name": "CMK2-HP1 — High Durability Components HP Series Small bore size cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-cmk2-hp1",
+      "recordPath": "equipment/ckd-article-cmk2-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-cmk2-hp1.json"
+    },
+    {
+      "id": "emerson-article-r431003430",
+      "name": "AVENTICS 3/2-directional valve, Series A-Pilotair R431003430",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r431003430",
+      "recordPath": "equipment/emerson-article-r431003430.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r431003430.json"
+    },
+    {
+      "id": "norgren-article-rm-28010-m-50",
+      "name": "RM/28010/M/50 — Norgren single-acting pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-28010-m-50",
+      "recordPath": "equipment/norgren-article-rm-28010-m-50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-28010-m-50.json"
+    },
+    {
+      "id": "smc-article-d-mp",
+      "name": "Actuator Position Sensor – D-MP",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-d-mp",
+      "recordPath": "equipment/smc-article-d-mp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-d-mp.json"
+    },
+    {
+      "id": "airtac-article-2sa-series",
+      "name": "2SA Series (Direct-acting and normally closed) Fluid control valve (2/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-2sa-series",
+      "recordPath": "equipment/airtac-article-2sa-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-2sa-series.json"
+    },
+    {
+      "id": "ckd-article-dsc",
+      "name": "DSC — Speed controller with dial",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-dsc",
+      "recordPath": "equipment/ckd-article-dsc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-dsc.json"
+    },
+    {
+      "id": "emerson-article-r431004510",
+      "name": "AVENTICS™ 3/2-directional valve, Series A-Pilotair® R431004510",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r431004510",
+      "recordPath": "equipment/emerson-article-r431004510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r431004510.json"
+    },
+    {
+      "id": "norgren-article-rm-28016-m-50",
+      "name": "RM/28016/M/50 — ISO roundline single acting cylinder, 16mm diameter, 50mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-28016-m-50",
+      "recordPath": "equipment/norgren-article-rm-28016-m-50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-28016-m-50.json"
+    },
+    {
+      "id": "airtac-article-2v-series",
+      "name": "2V Series Fluid Control Valve (2/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-2v-series",
+      "recordPath": "equipment/airtac-article-2v-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-2v-series.json"
+    },
+    {
+      "id": "ckd-article-lcg-hp1",
+      "name": "LCG-HP1 — High Durability Components HP Series Linear slide cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lcg-hp1",
+      "recordPath": "equipment/ckd-article-lcg-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lcg-hp1.json"
+    },
+    {
+      "id": "emerson-article-r431004511",
+      "name": "AVENTICS™ 3/2-directional valve, Series A-Pilotair® R431004511",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r431004511",
+      "recordPath": "equipment/emerson-article-r431004511.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r431004511.json"
+    },
+    {
+      "id": "norgren-article-rm-28020-m-10",
+      "name": "RM/28020/M/10 — ISO roundline single acting cylinder, 20mm diameter, 10mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-28020-m-10",
+      "recordPath": "equipment/norgren-article-rm-28020-m-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-28020-m-10.json"
+    },
+    {
+      "id": "airtac-article-2wa-series",
+      "name": "2WA Series (Internally piloted and normally closed) Fluid Control Valve (2/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-2wa-series",
+      "recordPath": "equipment/airtac-article-2wa-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-2wa-series.json"
+    },
+    {
+      "id": "ckd-article-lcr-hp1",
+      "name": "LCR-HP1 — High Durability Components HP Series Linear slide cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lcr-hp1",
+      "recordPath": "equipment/ckd-article-lcr-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lcr-hp1.json"
+    },
+    {
+      "id": "emerson-article-r431004512",
+      "name": "AVENTICS™ 3/2-directional valve, Series A-Pilotair® R431004512",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r431004512",
+      "recordPath": "equipment/emerson-article-r431004512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r431004512.json"
+    },
+    {
+      "id": "norgren-article-rm-28020-m-25",
+      "name": "RM/28020/M/25 — ISO roundline single acting cylinder, 20mm diameter, 25mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-28020-m-25",
+      "recordPath": "equipment/norgren-article-rm-28020-m-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-28020-m-25.json"
+    },
+    {
+      "id": "smc-article-ip200",
+      "name": "IP200, Positioner",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ip200",
+      "recordPath": "equipment/smc-article-ip200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ip200.json"
+    },
+    {
+      "id": "airtac-article-3a100-series",
+      "name": "3A100 Series Air Valve (3/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-3a100-series",
+      "recordPath": "equipment/airtac-article-3a100-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-3a100-series.json"
+    },
+    {
+      "id": "emerson-article-r431004513",
+      "name": "AVENTICS™ 3/2-directional valve, Series A-Pilotair® R431004513",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r431004513",
+      "recordPath": "equipment/emerson-article-r431004513.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r431004513.json"
+    },
+    {
+      "id": "norgren-article-rm-28020-m-50",
+      "name": "RM/28020/M/50 — ISO roundline single acting cylinder, 20mm diameter, 50mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-28020-m-50",
+      "recordPath": "equipment/norgren-article-rm-28020-m-50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-28020-m-50.json"
+    },
+    {
+      "id": "smc-article-ip5000",
+      "name": "IP5000, Pneumatic-Pneumatic Positioner, Lever Type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ip5000",
+      "recordPath": "equipment/smc-article-ip5000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ip5000.json"
+    },
+    {
+      "id": "airtac-article-3a200-series",
+      "name": "3A200 Series Air Valve (3/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-3a200-series",
+      "recordPath": "equipment/airtac-article-3a200-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-3a200-series.json"
+    },
+    {
+      "id": "ckd-article-lsh-hp1",
+      "name": "LSH-HP1 — Linear slide hand",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lsh-hp1",
+      "recordPath": "equipment/ckd-article-lsh-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lsh-hp1.json"
+    },
+    {
+      "id": "emerson-article-r431004537",
+      "name": "AVENTICS™ 3/2-directional valve, Series A-Pilotair® R431004537",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r431004537",
+      "recordPath": "equipment/emerson-article-r431004537.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r431004537.json"
+    },
+    {
+      "id": "norgren-article-rm-28025-m-10",
+      "name": "RM/28025/M/10 — ISO roundline single acting cylinder, 25mm diameter, 10mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-28025-m-10",
+      "recordPath": "equipment/norgren-article-rm-28025-m-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-28025-m-10.json"
+    },
+    {
+      "id": "smc-article-ip5100",
+      "name": "IP5100, Pneumatic-Pneumatic Positioner, Rotary Type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ip5100",
+      "recordPath": "equipment/smc-article-ip5100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ip5100.json"
+    },
+    {
+      "id": "airtac-article-3a300-series",
+      "name": "3A300 Series Air Valve (3/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-3a300-series",
+      "recordPath": "equipment/airtac-article-3a300-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-3a300-series.json"
+    },
+    {
+      "id": "ckd-article-lshm-hp2",
+      "name": "LSHM-HP2 — High Durability Components HP Series Linear slide hand with Length measuring function",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-lshm-hp2",
+      "recordPath": "equipment/ckd-article-lshm-hp2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-lshm-hp2.json"
+    },
+    {
+      "id": "emerson-article-r431004540",
+      "name": "AVENTICS™ 3/2-directional valve, Series A-Pilotair® R431004540",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-r431004540",
+      "recordPath": "equipment/emerson-article-r431004540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-r431004540.json"
+    },
+    {
+      "id": "norgren-article-rm-28025-m-25",
+      "name": "RM/28025/M/25 — ISO roundline single acting cylinder, 25mm diameter, 25mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-28025-m-25",
+      "recordPath": "equipment/norgren-article-rm-28025-m-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-28025-m-25.json"
+    },
+    {
+      "id": "smc-article-ip8000",
+      "name": "IP8000, Electro-Pneumatic Positioner with Lever Type Feedback",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ip8000",
+      "recordPath": "equipment/smc-article-ip8000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ip8000.json"
+    },
+    {
+      "id": "airtac-article-3a-manifold-valve",
+      "name": "3A-manifold Valve — Airtac pneumatic valve manifold",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-3a-manifold-valve",
+      "recordPath": "equipment/airtac-article-3a-manifold-valve.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-3a-manifold-valve.json"
+    },
+    {
+      "id": "ckd-article-mdc2",
+      "name": "MDC2 — Small direct mounting cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-mdc2",
+      "recordPath": "equipment/ckd-article-mdc2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-mdc2.json"
+    },
+    {
+      "id": "norgren-article-rm-28025-m-50",
+      "name": "RM/28025/M/50 — ISO roundline single acting cylinder, 25mm diameter, 50mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-28025-m-50",
+      "recordPath": "equipment/norgren-article-rm-28025-m-50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-28025-m-50.json"
+    },
+    {
+      "id": "smc-article-ip8000-x14",
+      "name": "IP8000-X14, Electro-Pneumatic Positioner with Lever Type Feedback (ATEX)",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ip8000-x14",
+      "recordPath": "equipment/smc-article-ip8000-x14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ip8000-x14.json"
+    },
+    {
+      "id": "airtac-article-3l-series",
+      "name": "3L Series Push-pull Valve (3/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-3l-series",
+      "recordPath": "equipment/airtac-article-3l-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-3l-series.json"
+    },
+    {
+      "id": "ckd-article-mdc2-hp1",
+      "name": "MDC2-HP1 — High Durability Components HP Series Compact direct mounting cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-mdc2-hp1",
+      "recordPath": "equipment/ckd-article-mdc2-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-mdc2-hp1.json"
+    },
+    {
+      "id": "emerson-article-7471305476",
+      "name": "AVENTICS™ Tie rod cylinder, CNOMO NFE 49-001, Series C12P 7471305476",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7471305476",
+      "recordPath": "equipment/emerson-article-7471305476.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7471305476.json"
+    },
+    {
+      "id": "norgren-article-rm-8010-m-10",
+      "name": "RM/8010/M/10 — ISO roundline double acting cylinder, 10mm diameter, 10mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-8010-m-10",
+      "recordPath": "equipment/norgren-article-rm-8010-m-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-8010-m-10.json"
+    },
+    {
+      "id": "smc-article-ip8001",
+      "name": "IP8001, Smart Positioner, Lever type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ip8001",
+      "recordPath": "equipment/smc-article-ip8001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ip8001.json"
+    },
+    {
+      "id": "airtac-article-4a100-series",
+      "name": "4A100 Series Air Valve (5/2 way, 5/3 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-4a100-series",
+      "recordPath": "equipment/airtac-article-4a100-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-4a100-series.json"
+    },
+    {
+      "id": "ckd-article-msd",
+      "name": "MSD — Small compact cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-msd",
+      "recordPath": "equipment/ckd-article-msd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-msd.json"
+    },
+    {
+      "id": "emerson-article-7471310083",
+      "name": "AVENTICS Tie rod cylinder, CNOMO NFE 49-001, Series C12P 7471310083",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7471310083",
+      "recordPath": "equipment/emerson-article-7471310083.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7471310083.json"
+    },
+    {
+      "id": "norgren-article-rm-8010-m-100",
+      "name": "RM/8010/M/100 — ISO roundline double acting cylinder, 10mm diameter, 100mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-8010-m-100",
+      "recordPath": "equipment/norgren-article-rm-8010-m-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-8010-m-100.json"
+    },
+    {
+      "id": "smc-article-ip8100",
+      "name": "IP8100, Electro-Pneumatic Positioner, Rotary type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ip8100",
+      "recordPath": "equipment/smc-article-ip8100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ip8100.json"
+    },
+    {
+      "id": "airtac-article-4a200-series",
+      "name": "4A200 Series Air Valve (5/2 way, 5/3 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-4a200-series",
+      "recordPath": "equipment/airtac-article-4a200-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-4a200-series.json"
+    },
+    {
+      "id": "ckd-article-msd-hp1",
+      "name": "MSD-HP1 — High Durability Components HP Small compact cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-msd-hp1",
+      "recordPath": "equipment/ckd-article-msd-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-msd-hp1.json"
+    },
+    {
+      "id": "emerson-article-7471310407",
+      "name": "AVENTICS™ Tie rod cylinder, CNOMO NFE 49-001, Series C12P 7471310407",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7471310407",
+      "recordPath": "equipment/emerson-article-7471310407.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7471310407.json"
+    },
+    {
+      "id": "norgren-article-rm-8010-m-25",
+      "name": "RM/8010/M/25 — ISO roundline double acting cylinder, 10mm diameter, 25mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-8010-m-25",
+      "recordPath": "equipment/norgren-article-rm-8010-m-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-8010-m-25.json"
+    },
+    {
+      "id": "smc-article-ip8100-x14",
+      "name": "IP8100-X14, Electro-Pneumatic Positioner, Rotary type (ATEX)",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ip8100-x14",
+      "recordPath": "equipment/smc-article-ip8100-x14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ip8100-x14.json"
+    },
+    {
+      "id": "airtac-article-4a300-series",
+      "name": "4A300 Series Air Valve (5/2 way, 5/3 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-4a300-series",
+      "recordPath": "equipment/airtac-article-4a300-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-4a300-series.json"
+    },
+    {
+      "id": "emerson-article-7471311603",
+      "name": "AVENTICS™ Tie rod cylinder, CNOMO NFE 49-001, Series C12P 7471311603",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7471311603",
+      "recordPath": "equipment/emerson-article-7471311603.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7471311603.json"
+    },
+    {
+      "id": "norgren-article-rm-8010-m-40",
+      "name": "RM/8010/M/40 — ISO roundline double acting cylinder, 10mm diameter, 40mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-8010-m-40",
+      "recordPath": "equipment/norgren-article-rm-8010-m-40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-8010-m-40.json"
+    },
+    {
+      "id": "smc-article-ip8101",
+      "name": "IP8101, Smart Positioner, Rotary type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ip8101",
+      "recordPath": "equipment/smc-article-ip8101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ip8101.json"
+    },
+    {
+      "id": "airtac-article-4a400-series",
+      "name": "4A400 Series Air Valve (5/2 way, 5/3 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-4a400-series",
+      "recordPath": "equipment/airtac-article-4a400-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-4a400-series.json"
+    },
+    {
+      "id": "emerson-article-7471311782",
+      "name": "AVENTICS™ Tie rod cylinder, CNOMO NFE 49-001, Series C12P 7471311782",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7471311782",
+      "recordPath": "equipment/emerson-article-7471311782.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7471311782.json"
+    },
+    {
+      "id": "norgren-article-rm-8010-m-50",
+      "name": "RM/8010/M/50 — ISO roundline double acting cylinder, 10mm diameter, 50mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-8010-m-50",
+      "recordPath": "equipment/norgren-article-rm-8010-m-50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-8010-m-50.json"
+    },
+    {
+      "id": "smc-article-ip8101-x419",
+      "name": "IP8101-X419, Smart Positioner",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ip8101-x419",
+      "recordPath": "equipment/smc-article-ip8101-x419.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ip8101-x419.json"
+    },
+    {
+      "id": "airtac-article-4a-manifold-valve",
+      "name": "4A-manifold Valve — Airtac pneumatic directional valve manifold",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-4a-manifold-valve",
+      "recordPath": "equipment/airtac-article-4a-manifold-valve.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-4a-manifold-valve.json"
+    },
+    {
+      "id": "ckd-article-pps2",
+      "name": "PPS2 — Electronic pressure switch (pressure switch)",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-pps2",
+      "recordPath": "equipment/ckd-article-pps2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-pps2.json"
+    },
+    {
+      "id": "emerson-article-7471312499",
+      "name": "AVENTICS Tie rod cylinder, CNOMO NFE 49-001, Series C12P 7471312499",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7471312499",
+      "recordPath": "equipment/emerson-article-7471312499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7471312499.json"
+    },
+    {
+      "id": "norgren-article-rm-8010-m-80",
+      "name": "RM/8010/M/80 — ISO roundline double acting cylinder, 10mm diameter, 80mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-8010-m-80",
+      "recordPath": "equipment/norgren-article-rm-8010-m-80.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-8010-m-80.json"
+    },
+    {
+      "id": "smc-article-is10",
+      "name": "IS10, Pressure Switch, Reed Switch Type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-is10",
+      "recordPath": "equipment/smc-article-is10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-is10.json"
+    },
+    {
+      "id": "airtac-article-4f-series",
+      "name": "4F Series Foot Pedal Valve (5/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-4f-series",
+      "recordPath": "equipment/airtac-article-4f-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-4f-series.json"
+    },
+    {
+      "id": "ckd-article-qel",
+      "name": "QEL — Quick exhaust valve with push-in fitting",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-qel",
+      "recordPath": "equipment/ckd-article-qel.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-qel.json"
+    },
+    {
+      "id": "emerson-article-7471312799",
+      "name": "AVENTICS™ Tie rod cylinder, CNOMO NFE 49-001, Series C12P 7471312799",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7471312799",
+      "recordPath": "equipment/emerson-article-7471312799.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7471312799.json"
+    },
+    {
+      "id": "norgren-article-rm-8012-m-10",
+      "name": "RM/8012/M/10 — ISO roundline double acting cylinder, 12mm diameter, 10mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-8012-m-10",
+      "recordPath": "equipment/norgren-article-rm-8012-m-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-8012-m-10.json"
+    },
+    {
+      "id": "smc-article-is3000",
+      "name": "IS3000, Pressure Switch",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-is3000",
+      "recordPath": "equipment/smc-article-is3000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-is3000.json"
+    },
+    {
+      "id": "airtac-article-4h-series",
+      "name": "4H Series Hand Lever Valve (5/2 way, 5/3 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-4h-series",
+      "recordPath": "equipment/airtac-article-4h-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-4h-series.json"
+    },
+    {
+      "id": "ckd-article-scm-hp1",
+      "name": "SCM-HP1 — High Durability Components HP Series Round shaped cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-hp1",
+      "recordPath": "equipment/ckd-article-scm-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-hp1.json"
+    },
+    {
+      "id": "emerson-article-7471313096",
+      "name": "AVENTICS™ Tie rod cylinder, CNOMO NFE 49-001, Series C12P 7471313096",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7471313096",
+      "recordPath": "equipment/emerson-article-7471313096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7471313096.json"
+    },
+    {
+      "id": "norgren-article-rm-8012-m-100",
+      "name": "RM/8012/M/100 — ISO roundline double acting cylinder, 12mm diameter, 100mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-8012-m-100",
+      "recordPath": "equipment/norgren-article-rm-8012-m-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-8012-m-100.json"
+    },
+    {
+      "id": "airtac-article-4l-series",
+      "name": "4L Series Push-pull Valve (5/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-4l-series",
+      "recordPath": "equipment/airtac-article-4l-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-4l-series.json"
+    },
+    {
+      "id": "ckd-article-scpd3-hp1",
+      "name": "SCPD3-HP1 — High Durability Components HP Series Pencil shaped cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scpd3-hp1",
+      "recordPath": "equipment/ckd-article-scpd3-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scpd3-hp1.json"
+    },
+    {
+      "id": "emerson-article-7471313232",
+      "name": "AVENTICS™ Tie rod cylinder, CNOMO NFE 49-001, Series C12P 7471313232",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7471313232",
+      "recordPath": "equipment/emerson-article-7471313232.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7471313232.json"
+    },
+    {
+      "id": "norgren-article-rm-8012-m-25",
+      "name": "RM/8012/M/25 — ISO roundline double acting cylinder, 12mm diameter, 25mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-8012-m-25",
+      "recordPath": "equipment/norgren-article-rm-8012-m-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-8012-m-25.json"
+    },
+    {
+      "id": "smc-article-ise1",
+      "name": "ISE1, Compact Pressure Switch, Positive Pressure, For ZM Vacuum System",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ise1",
+      "recordPath": "equipment/smc-article-ise1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ise1.json"
+    },
+    {
+      "id": "airtac-article-4sa-series",
+      "name": "4SA Series Air valve(5/2 way,5/3 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-4sa-series",
+      "recordPath": "equipment/airtac-article-4sa-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-4sa-series.json"
+    },
+    {
+      "id": "ckd-article-smg",
+      "name": "SMG — Compact cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-smg",
+      "recordPath": "equipment/ckd-article-smg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-smg.json"
+    },
+    {
+      "id": "emerson-article-7471313425",
+      "name": "AVENTICS™ Tie rod cylinder, CNOMO NFE 49-001, Series C12P 7471313425",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7471313425",
+      "recordPath": "equipment/emerson-article-7471313425.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7471313425.json"
+    },
+    {
+      "id": "norgren-article-rm-8012-m-40",
+      "name": "RM/8012/M/40 — ISO roundline double acting cylinder, 12mm diameter, 40mm stroke",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-rm-8012-m-40",
+      "recordPath": "equipment/norgren-article-rm-8012-m-40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-rm-8012-m-40.json"
+    },
+    {
+      "id": "smc-article-ise10",
+      "name": "ISE10, Digital Pressure Switch, Positive Pressure",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ise10",
+      "recordPath": "equipment/smc-article-ise10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ise10.json"
+    },
+    {
+      "id": "airtac-article-4sta-series",
+      "name": "4STA Series Air valve(3/2 way)",
+      "manufacturer": "Airtac",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/airtac-article-4sta-series",
+      "recordPath": "equipment/airtac-article-4sta-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/airtac-article-4sta-series.json"
+    },
+    {
+      "id": "ckd-article-smg-hp1",
+      "name": "SMG-HP1 — High Durability Components HP Series Compact cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-smg-hp1",
+      "recordPath": "equipment/ckd-article-smg-hp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-smg-hp1.json"
+    }
+  ]
+}

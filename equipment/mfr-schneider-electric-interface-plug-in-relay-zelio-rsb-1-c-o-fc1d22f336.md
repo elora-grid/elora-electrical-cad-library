@@ -36,9 +36,9 @@ Use the manufacturer configuration named Interface plug-in relay - Zelio RSB - 1
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Interface plug-in relay - Zelio RSB - 1 C/O ([source](https://www.se.com/us/en/download/document/MCADID0001831_3D-CAD/))
-- Source document: MCADID0001831\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001831_2D-front.dxf&p_Doc_Ref=MCADID0001831_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001831\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001831_3D-simplified.stp&p_Doc_Ref=MCADID0001831_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 12.5 × 29 × 19.6 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001831_3D-simplified.stp&p_Doc_Ref=MCADID0001831_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001831\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-zelio-rsb-1-c-o-fc1d22f336%3Ase-878f16384676b8dcce39/download?source=1))
+- Source document: MCADID0001831\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-zelio-rsb-1-c-o-fc1d22f336%3Ase-6268d2393aea91b20418/download?source=1))
+- Source-model envelope: 12.5 × 29 × 19.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-zelio-rsb-1-c-o-fc1d22f336%3Ase-6268d2393aea91b20418/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001831_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001831_2D-front.dxf&p_Doc_Ref=MCADID0001831_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-zelio-rsb-1-c-o-fc1d22f336%3Ase-878f16384676b8dcce39/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-interface-plug-in-relay-zelio-rsb-1-c-o-fc1d22f336/se-878f16384676b8dcce39)
 - Redistribution: unknown
 - Original SHA-256: 9197a18696e7e4a053ea8a37f8930295ab896ebe6ae981e8464e900633143404
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001831_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001831_2D-front.dxf&p_Doc_Ref=MCADID0001831_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-zelio-rsb-1-c-o-fc1d22f336%3Ase-878f16384676b8dcce39/download?source=1)
 - Delivery: original; DXF; 14272 bytes
 - Delivery SHA-256: 9197a18696e7e4a053ea8a37f8930295ab896ebe6ae981e8464e900633143404
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001831_3D-simplified.stp&p_Doc_Ref=MCADID0001831_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-zelio-rsb-1-c-o-fc1d22f336%3Ase-6268d2393aea91b20418/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-interface-plug-in-relay-zelio-rsb-1-c-o-fc1d22f336/se-6268d2393aea91b20418)
 - Redistribution: unknown
 - Original SHA-256: b4b870a2ce66109b39a32478059ad6177283d68967b6878299addd5e604851e1
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001831_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001831_3D-simplified.stp&p_Doc_Ref=MCADID0001831_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-zelio-rsb-1-c-o-fc1d22f336%3Ase-6268d2393aea91b20418/download?source=1)
 - Delivery: original; STEP; 34088 bytes
 - Delivery SHA-256: b4b870a2ce66109b39a32478059ad6177283d68967b6878299addd5e604851e1
 

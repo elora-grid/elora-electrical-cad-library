@@ -37,9 +37,9 @@ Use the manufacturer configuration named 8910DP/DPA - CAD\_8910DPA72R.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 8910DP/DPA - CAD\_8910DPA72R ([source](https://www.se.com/us/en/download/document/MCADPP0003051_3D-CAD/))
-- Source document: MCADPP0003051\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003051_2D-front.dxf&p_Doc_Ref=MCADPP0003051_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003051\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003051_3D-simplified.stp&p_Doc_Ref=MCADPP0003051_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 65 × 93.4 × 104.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003051_3D-simplified.stp&p_Doc_Ref=MCADPP0003051_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003051\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-8910dp-dpa-cad-8910dpa72r-895785f64a%3Ase-2e3014749b73ac08f0b1/download?source=1))
+- Source document: MCADPP0003051\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-8910dp-dpa-cad-8910dpa72r-895785f64a%3Ase-b737cb622b08d2e66f98/download?source=1))
+- Source-model envelope: 65 × 93.4 × 104.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-8910dp-dpa-cad-8910dpa72r-895785f64a%3Ase-b737cb622b08d2e66f98/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003051_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003051_2D-front.dxf&p_Doc_Ref=MCADPP0003051_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-8910dp-dpa-cad-8910dpa72r-895785f64a%3Ase-2e3014749b73ac08f0b1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-8910dp-dpa-cad-8910dpa72r-895785f64a/se-2e3014749b73ac08f0b1)
 - Redistribution: unknown
 - Original SHA-256: 7b72e5bb79b4b88d5aa921256b205652424bf1a6b2d47c787f6bf5d087aeae1c
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003051_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003051_2D-front.dxf&p_Doc_Ref=MCADPP0003051_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-8910dp-dpa-cad-8910dpa72r-895785f64a%3Ase-2e3014749b73ac08f0b1/download?source=1)
 - Delivery: original; DXF; 66158 bytes
 - Delivery SHA-256: 7b72e5bb79b4b88d5aa921256b205652424bf1a6b2d47c787f6bf5d087aeae1c
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003051_3D-simplified.stp&p_Doc_Ref=MCADPP0003051_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-8910dp-dpa-cad-8910dpa72r-895785f64a%3Ase-b737cb622b08d2e66f98/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-8910dp-dpa-cad-8910dpa72r-895785f64a/se-b737cb622b08d2e66f98)
 - Redistribution: unknown
 - Original SHA-256: 1b825affce0ed1eaffe46422561cbe651e6a45da0cd0f56cc089b690959bab9b
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003051_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003051_3D-simplified.stp&p_Doc_Ref=MCADPP0003051_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-8910dp-dpa-cad-8910dpa72r-895785f64a%3Ase-b737cb622b08d2e66f98/download?source=1)
 - Delivery: source-bundle; ZIP; 378760 bytes
 - Delivery SHA-256: c9dda0dd835eb5b5463d85d84411eb0b19dbee90ca7ead9d998d243121a61b9c
 

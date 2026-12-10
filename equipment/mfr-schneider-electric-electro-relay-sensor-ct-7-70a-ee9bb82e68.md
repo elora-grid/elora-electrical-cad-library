@@ -36,9 +36,9 @@ Use the manufacturer configuration named Electro relay sensor CT 7-70A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Electro relay sensor CT 7-70A ([source](https://www.se.com/us/en/download/document/LTMTCT70L_3D-CAD/))
-- Source document: LTMTCT70L\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LTMTCT70L_2D-front.dxf&p_Doc_Ref=LTMTCT70L_3D-CAD&p_enDocType=CAD))
-- Source document: LTMTCT70L\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LTMTCT70L_3D-simplified.stp&p_Doc_Ref=LTMTCT70L_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 55 × 126.2 × 59.8 mm ([source](https://download.se.com/files?p_File_Name=LTMTCT70L_3D-simplified.stp&p_Doc_Ref=LTMTCT70L_3D-CAD&p_enDocType=CAD))
+- Source document: LTMTCT70L\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-7-70a-ee9bb82e68%3Ase-69c642c6c3f4c307c4b5/download?source=1))
+- Source document: LTMTCT70L\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-7-70a-ee9bb82e68%3Ase-82fb5625d7f76e58fb17/download?source=1))
+- Source-model envelope: 55 × 126.2 × 59.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-7-70a-ee9bb82e68%3Ase-82fb5625d7f76e58fb17/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LTMTCT70L_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LTMTCT70L_2D-front.dxf&p_Doc_Ref=LTMTCT70L_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-7-70a-ee9bb82e68%3Ase-69c642c6c3f4c307c4b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ct-7-70a-ee9bb82e68/se-69c642c6c3f4c307c4b5)
 - Redistribution: unknown
 - Original SHA-256: 9bed624761c35a9ea76e7e7b848a1d6fb17ccd401081e9f8bdd3c51c20ec974d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LTMTCT70L_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LTMTCT70L_2D-front.dxf&p_Doc_Ref=LTMTCT70L_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-7-70a-ee9bb82e68%3Ase-69c642c6c3f4c307c4b5/download?source=1)
 - Delivery: original; DXF; 19186 bytes
 - Delivery SHA-256: 9bed624761c35a9ea76e7e7b848a1d6fb17ccd401081e9f8bdd3c51c20ec974d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LTMTCT70L_3D-simplified.stp&p_Doc_Ref=LTMTCT70L_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-7-70a-ee9bb82e68%3Ase-82fb5625d7f76e58fb17/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ct-7-70a-ee9bb82e68/se-82fb5625d7f76e58fb17)
 - Redistribution: unknown
 - Original SHA-256: dc4252eca2619efb0f618fad8a097ec7ea6a1c45c14f8e6af283185db8bbed2a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LTMTCT70L_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LTMTCT70L_3D-simplified.stp&p_Doc_Ref=LTMTCT70L_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-7-70a-ee9bb82e68%3Ase-82fb5625d7f76e58fb17/download?source=1)
 - Delivery: source-bundle; ZIP; 125049 bytes
 - Delivery SHA-256: 2b7beb839e991f9b3fd8e728488a7c85ca0a5162459bde0bd81ec55d78352956
 

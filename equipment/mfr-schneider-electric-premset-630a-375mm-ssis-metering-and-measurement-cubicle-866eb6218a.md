@@ -36,9 +36,9 @@ Use the manufacturer configuration named Premset 630A/375mm SSIS metering and me
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Premset 630A/375mm SSIS metering and measurement cubicle ([source](https://www.se.com/us/en/download/document/MCADPS0000070_3D-CAD/))
-- Source document: MCADPS0000070\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadps0000070_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADPS0000070_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPS0000070\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPS0000070_3D-simplified.stp&p_Doc_Ref=MCADPS0000070_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 471.5 × 2053.5 × 1185 mm ([source](https://download.se.com/files?p_File_Name=MCADPS0000070_3D-simplified.stp&p_Doc_Ref=MCADPS0000070_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPS0000070\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-premset-630a-375mm-ssis-metering-and-measurement-cubicle-866eb6218a%3Ase-e147835686ca8af70a10/download?source=1))
+- Source document: MCADPS0000070\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-premset-630a-375mm-ssis-metering-and-measurement-cubicle-866eb6218a%3Ase-f2507f2aca9dde608300/download?source=1))
+- Source-model envelope: 471.5 × 2053.5 × 1185 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-premset-630a-375mm-ssis-metering-and-measurement-cubicle-866eb6218a%3Ase-f2507f2aca9dde608300/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPS0000070_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadps0000070_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADPS0000070_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-premset-630a-375mm-ssis-metering-and-measurement-cubicle-866eb6218a%3Ase-e147835686ca8af70a10/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-premset-630a-375mm-ssis-metering-and-measurement-cubicle-866eb6218a/se-e147835686ca8af70a10)
 - Redistribution: unknown
 - Original SHA-256: f98250057e92501bdfe58658c4740f8590f2b4f6a5ae24a6af1648e4cedbada6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPS0000070_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadps0000070_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADPS0000070_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-premset-630a-375mm-ssis-metering-and-measurement-cubicle-866eb6218a%3Ase-e147835686ca8af70a10/download?source=1)
 - Delivery: original; DXF; 42341 bytes
 - Delivery SHA-256: f98250057e92501bdfe58658c4740f8590f2b4f6a5ae24a6af1648e4cedbada6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPS0000070_3D-simplified.stp&p_Doc_Ref=MCADPS0000070_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-premset-630a-375mm-ssis-metering-and-measurement-cubicle-866eb6218a%3Ase-f2507f2aca9dde608300/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-premset-630a-375mm-ssis-metering-and-measurement-cubicle-866eb6218a/se-f2507f2aca9dde608300)
 - Redistribution: unknown
 - Original SHA-256: fe0e943a59d7fd0a734266a6f0f6b83ab9d8d83a8474ddab884e46e94382fe06
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPS0000070_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPS0000070_3D-simplified.stp&p_Doc_Ref=MCADPS0000070_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-premset-630a-375mm-ssis-metering-and-measurement-cubicle-866eb6218a%3Ase-f2507f2aca9dde608300/download?source=1)
 - Delivery: source-bundle; ZIP; 478006 bytes
 - Delivery SHA-256: fc05dce649858b2e8890554aced273562b4e99f1670940f13291a08ca86c868f
 

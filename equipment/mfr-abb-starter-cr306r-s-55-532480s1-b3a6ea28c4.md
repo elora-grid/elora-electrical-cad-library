@@ -34,7 +34,7 @@ Use the manufacturer configuration named STARTER CR306R&S(55-532480S1).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: STARTER CR306R&S(55-532480S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913509D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913509D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913509D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC913509D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-starter-cr306r-s-55-532480s1-b3a6ea28c4%3Aabb-9b8977c187594e643681/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913509D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-starter-cr306r-s-55-532480s1-b3a6ea28c4%3Aabb-9b8977c187594e643681/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-starter-cr306r-s-55-532480s1-b3a6ea28c4/abb-9b8977c187594e643681)
 - Redistribution: unknown
 - Original SHA-256: eec151f1d966e4854b01e154fceab74c7ec504867d0605b289990f2c1bc01b11
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913509D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913509D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-starter-cr306r-s-55-532480s1-b3a6ea28c4%3Aabb-9b8977c187594e643681/download?source=1)
 - Delivery: original; PDF; 727950 bytes
 - Delivery SHA-256: eec151f1d966e4854b01e154fceab74c7ec504867d0605b289990f2c1bc01b11
 

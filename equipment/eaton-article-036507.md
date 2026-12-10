@@ -2,7 +2,7 @@
 
 Eaton P1-25/Z/N/HI11 — On-Off switch, P1, 25 A, rear mounting, 3 pole + N, 1 N/O, 1 N/C, with black thumb grip and front plate. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036507) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-036507.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-036507.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036507) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-036507.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-036507.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036507)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 036507 ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
-- Manufacturer type: P1-25/Z/N/HI11 ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
+- Manufacturer reference: 036507 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036507))
+- Manufacturer type: P1-25/Z/N/HI11 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036507))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036507))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-erd-mcad-3d-models-p1-z-n-hi11.stp to place the original solid geometr
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036507)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p1-z-n-hi11.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-036507%3Anative-4ee6c8358a7d9dce979434eb-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-036507/native-4ee6c8358a7d9dce979434eb-step)
 - Redistribution: unknown
 - Original SHA-256: 4ee6c8358a7d9dce979434eb011f41361b2ff8a98d304688dc9941caf5433c34
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p1-z-n-hi11.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-036507%3Anative-4ee6c8358a7d9dce979434eb-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p1-z-n-hi11.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-036507%3Anative-4ee6c8358a7d9dce979434eb-step/download?source=1)
 - Delivery: source-bundle; ZIP; 220340 bytes
 - Delivery SHA-256: 7812bd1fcf18ab6966beacdc2ac28f6e28439fa6d9bf9472b8c7b31eb2dc0d39
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p1-z-n-hi11.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-036507%3Anative-53b40945cdbb0b2a79b03688-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-036507/native-53b40945cdbb0b2a79b03688-dwg)
 - Redistribution: unknown
 - Original SHA-256: 53b40945cdbb0b2a79b03688b017327b8d514bf19928c040d87ffe72d8d9a811
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p1-z-n-hi11.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-036507%3Anative-53b40945cdbb0b2a79b03688-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p1-z-n-hi11.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-036507%3Anative-53b40945cdbb0b2a79b03688-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 446482 bytes
 - Delivery SHA-256: 3d9057a25cc7de33bfa684430dfefcafbcfd3903ef4e1af5838209cdbd3ea94d
 

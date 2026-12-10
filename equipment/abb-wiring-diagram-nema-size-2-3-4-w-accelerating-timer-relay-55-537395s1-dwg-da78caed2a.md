@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SQC913892D0201
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913892D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-size-2-3-4-w-accelerating-timer-relay-55-537395s1-dwg-da78caed2a%3A29cb53269f11df6dc171/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-wiring-diagram-nema-size-2-3-4-w-accelerating-timer-relay-55-537395s1-dwg-da78caed2a/29cb53269f11df6dc171)
 - Redistribution: unknown
 - Original SHA-256: 29cb53269f11df6dc17135bc92049b20225a6f297cec0e4117ea59bebff97b9d
@@ -141,9 +141,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:35:14Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913892D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-size-2-3-4-w-accelerating-timer-relay-55-537395s1-dwg-da78caed2a%3A29cb53269f11df6dc171/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913892D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-size-2-3-4-w-accelerating-timer-relay-55-537395s1-dwg-da78caed2a%3A29cb53269f11df6dc171/download?source=1)
 - Delivery: original; PDF; 151936 bytes
 - Delivery SHA-256: 29cb53269f11df6dc17135bc92049b20225a6f297cec0e4117ea59bebff97b9d
 

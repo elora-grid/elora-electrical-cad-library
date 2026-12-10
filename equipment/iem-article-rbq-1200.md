@@ -1,0 +1,87 @@
+# IEM — Rotabloc RBQ 1200
+
+IEM Rotabloc RBQ 1200. Rotary power conditioner and UPS with a low-speed, air-cooled steel flywheel. Manufacturer datasheet for flywheel rotary UPS selection and layout, identified by part number RBQ 1200.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/iem-article-rbq-1200) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-1200.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-1200.json) · [Official manufacturer source](https://www.iemps.com/technology/rbq)
+
+- Category: Power quality & drives
+- Entry type: product
+- Part number: RBQ 1200
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-12-08
+
+Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: Rotabloc RBQ 1200
+- Manufacturer: IEM
+- Resource type: Product
+- Part number: RBQ 1200
+- Manufacturer reference: RBQ 1200
+- Frequency: 60 Hz
+- Rated apparent power: 1200 kVA
+- Rated active power: 960 kW
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 0
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-12-08
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: RBQ 1200 ([source](https://www.iemps.com/technology/rbq))
+- Frequency: 60 Hz ([source](https://www.iemps.com/technology/rbq))
+- Rated apparent power: 1200 kVA ([source](https://www.iemps.com/technology/rbq))
+- Rated active power: 960 kW ([source](https://www.iemps.com/technology/rbq))
+- Available files: PDF ([source](https://www.iemps.com/technology/rbq))
+
+## What the equipment does
+
+A UPS uses stored energy or another designed supply arrangement to keep selected loads powered when the normal supply is interrupted.
+
+IEM Rotabloc RBQ 1200. Rotary power conditioner and UPS with a low-speed, air-cooled steel flywheel. Manufacturer datasheet for flywheel rotary UPS selection and layout, identified by part number RBQ 1200.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- Match IEM RBQ 1200 and the exact source filename shown above.
+- The source was checked on 2026-12-08. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Rotabloc RBQ 1200?
+
+0 inspected originals for IEM Rotabloc RBQ 1200: .
+
+### Where did these IEM files come from?
+
+IEM supplied the original files through https://www.iemps.com/technology/rbq. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [IEM official source](https://www.iemps.com/technology/rbq)
+
+## Choosing a file
+
+## Equipment references and drawing guides
+
+- [Variable-frequency drive](https://eloragrid.ai/objects/ga-variable-frequency-drive)
+- [AC line reactor](https://eloragrid.ai/objects/ga-ac-line-reactor)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/iem-article-rbq-1200)
+
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+No individual file listed. Browse the official source or Request CAD on the equipment page.
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

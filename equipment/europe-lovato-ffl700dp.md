@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dwg drawings
-- [Official source](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C2D%20Drawings%5C2d_FFL700DP.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-ffl700dp%3Aeurope-lovato-ffl700dp-ea6c0ed76860/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/europe-lovato-ffl700dp/europe-lovato-ffl700dp-ea6c0ed76860)
 - Redistribution: unknown
 - Original SHA-256: f66711c44be48748e5bee7a59251ad0551d23f23957a928c478260c1262c858e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (2d\_FFL700DP.dwg).
-- [Official source](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C2D%20Drawings%5C2d_FFL700DP.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-ffl700dp%3Aeurope-lovato-ffl700dp-ea6c0ed76860/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f66711c44be48748e5bee7a59251ad0551d23f23957a928c478260c1262c858e
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STP
 - Purpose: 3D step drawings
-- [Official source](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_FFL700DP.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-ffl700dp%3Aeurope-lovato-ffl700dp-2372a5b3075c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/europe-lovato-ffl700dp/europe-lovato-ffl700dp-2372a5b3075c)
 - Redistribution: unknown
 - Original SHA-256: 0631b4ccb7632d91357a911823e711c4b91375fde852af96eb3f7e2fe9c5a7c8
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: 3MF
 - Purpose: mesh converted from 3d\_FFL700DP.stp.
-- [Official source](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_FFL700DP.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-ffl700dp%3Aeurope-lovato-ffl700dp-2372a5b3075c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0631b4ccb7632d91357a911823e711c4b91375fde852af96eb3f7e2fe9c5a7c8
@@ -171,7 +171,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: brep solid converted from 3d\_FFL700DP.stp.
-- [Official source](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_FFL700DP.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-ffl700dp%3Aeurope-lovato-ffl700dp-2372a5b3075c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0631b4ccb7632d91357a911823e711c4b91375fde852af96eb3f7e2fe9c5a7c8
@@ -191,7 +191,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STL
 - Purpose: mesh converted from 3d\_FFL700DP.stp.
-- [Official source](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_FFL700DP.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-ffl700dp%3Aeurope-lovato-ffl700dp-2372a5b3075c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0631b4ccb7632d91357a911823e711c4b91375fde852af96eb3f7e2fe9c5a7c8

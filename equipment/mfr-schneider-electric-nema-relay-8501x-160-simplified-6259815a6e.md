@@ -36,9 +36,9 @@ Use the manufacturer configuration named NEMA Relay 8501X 160 Simplified.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NEMA Relay 8501X 160 Simplified ([source](https://www.se.com/us/en/download/document/NEMA_Relay_8501X_160_3D-CAD/))
-- Source document: NEMA\_Relay\_8501X\_160\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NEMA_Relay_8501X_160_2D-front.dxf&p_Doc_Ref=NEMA_Relay_8501X_160_3D-CAD&p_enDocType=CAD))
-- Source document: NEMA\_Relay\_8501X\_160\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NEMA_Relay_8501X_160_3D-simplified.stp&p_Doc_Ref=NEMA_Relay_8501X_160_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 56.6 × 90.6 × 160.8 mm ([source](https://download.se.com/files?p_File_Name=NEMA_Relay_8501X_160_3D-simplified.stp&p_Doc_Ref=NEMA_Relay_8501X_160_3D-CAD&p_enDocType=CAD))
+- Source document: NEMA\_Relay\_8501X\_160\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-relay-8501x-160-simplified-6259815a6e%3Ase-d9a279e9e3fdef67d206/download?source=1))
+- Source document: NEMA\_Relay\_8501X\_160\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-relay-8501x-160-simplified-6259815a6e%3Ase-429907ffc67bc30e23a3/download?source=1))
+- Source-model envelope: 56.6 × 90.6 × 160.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-relay-8501x-160-simplified-6259815a6e%3Ase-429907ffc67bc30e23a3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NEMA_Relay_8501X_160_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NEMA_Relay_8501X_160_2D-front.dxf&p_Doc_Ref=NEMA_Relay_8501X_160_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-relay-8501x-160-simplified-6259815a6e%3Ase-d9a279e9e3fdef67d206/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nema-relay-8501x-160-simplified-6259815a6e/se-d9a279e9e3fdef67d206)
 - Redistribution: unknown
 - Original SHA-256: d73861b7a80b002a0acd9b3c72c6d5718fd43c2f02b5593e20183c3f79388d88
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NEMA_Relay_8501X_160_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NEMA_Relay_8501X_160_2D-front.dxf&p_Doc_Ref=NEMA_Relay_8501X_160_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-relay-8501x-160-simplified-6259815a6e%3Ase-d9a279e9e3fdef67d206/download?source=1)
 - Delivery: source-bundle; ZIP; 39913 bytes
 - Delivery SHA-256: d75913625e790fb3ff94dcbad5f22c1fcbf756c8b5026936bd74e4f8dd921bf1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NEMA_Relay_8501X_160_3D-simplified.stp&p_Doc_Ref=NEMA_Relay_8501X_160_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-relay-8501x-160-simplified-6259815a6e%3Ase-429907ffc67bc30e23a3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nema-relay-8501x-160-simplified-6259815a6e/se-429907ffc67bc30e23a3)
 - Redistribution: unknown
 - Original SHA-256: 503934b2a619ad1875ab652dc06ac3efc493fcc73ecd8c36d4058a174dc3b973
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NEMA_Relay_8501X_160_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NEMA_Relay_8501X_160_3D-simplified.stp&p_Doc_Ref=NEMA_Relay_8501X_160_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-relay-8501x-160-simplified-6259815a6e%3Ase-429907ffc67bc30e23a3/download?source=1)
 - Delivery: source-bundle; ZIP; 651654 bytes
 - Delivery SHA-256: 7e99db424b9671388915768f4f8122309293e799a349e4a1d412c4a15d6e1061
 

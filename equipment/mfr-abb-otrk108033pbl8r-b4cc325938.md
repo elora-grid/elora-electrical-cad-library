@@ -39,8 +39,8 @@ OTRK108033PBL8R.stp, OT630ESUR3TZ, 1SCA102336R1001, OT630ESUR6TZ, 1SCA102322R100
 
 - Manufacturer configuration: OTRK108033PBL8R.stp, OT630ESUR3TZ, 1SCA102336R1001, OT630ESUR6TZ, 1SCA102322R1001, OT800ESUR3TZ, 1SCA102324R1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTRK108033PBL8R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTRK108033PBL8R ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTRK108033PBL8R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTRK108033PBL8R.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTRK108033PBL8R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 830 × 384.8 × 1104.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTRK108033PBL8R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTRK108033PBL8R.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otrk108033pbl8r-b4cc325938%3Aabb-309912fe15758813207b/download?source=1))
+- Source-model envelope: 830 × 384.8 × 1104.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otrk108033pbl8r-b4cc325938%3Aabb-309912fe15758813207b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTRK108033PBL8R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTRK108033PBL8R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otrk108033pbl8r-b4cc325938%3Aabb-309912fe15758813207b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otrk108033pbl8r-b4cc325938/abb-309912fe15758813207b)
 - Redistribution: unknown
 - Original SHA-256: cc575da96c05820284fa15e9150e0da54e5c8eaff5cc6923d9e21dc6d88ca0cd
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTRK108033PBL8R.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTRK108033PBL8R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otrk108033pbl8r-b4cc325938%3Aabb-309912fe15758813207b/download?source=1)
 - Delivery: source-bundle; ZIP; 593432 bytes
 - Delivery SHA-256: 7acff6c67f71c38209eb6747c1a83262a7578679b9876c732ee938677d431dcd
 

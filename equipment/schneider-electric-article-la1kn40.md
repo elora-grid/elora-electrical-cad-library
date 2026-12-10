@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004172_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la1kn40%3Anative-036bb410dc347d1da21eac91-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-la1kn40/native-036bb410dc347d1da21eac91-zip)
 - Redistribution: unknown
 - Original SHA-256: 036bb410dc347d1da21eac91e18f4e289bbaf6fd7401ada311d40d9b764289ba
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LA1KN40/auxiliary-contact-block-tesys-k-4no-front-mounting-screw-clamp-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004172_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la1kn40%3Anative-036bb410dc347d1da21eac91-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LA1KN40/auxiliary-contact-block-tesys-k-4no-front-mounting-screw-clamp-terminals/)
 - Delivery: original; ZIP; 377069 bytes
 - Delivery SHA-256: 036bb410dc347d1da21eac91e18f4e289bbaf6fd7401ada311d40d9b764289ba
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=LA1KN40_2DSalesDrawing)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la1kn40%3Anative-896176c06f212d8f81669c7a-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-la1kn40/native-896176c06f212d8f81669c7a-pdf)
 - Redistribution: unknown
 - Original SHA-256: 896176c06f212d8f81669c7a317a8cb178295e2a4023c46602da410f05f8105a
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LA1KN40/auxiliary-contact-block-tesys-k-4no-front-mounting-screw-clamp-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LA1KN40_2DSalesDrawing)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la1kn40%3Anative-896176c06f212d8f81669c7a-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LA1KN40/auxiliary-contact-block-tesys-k-4no-front-mounting-screw-clamp-terminals/)
 - Delivery: original; PDF; 11987 bytes
 - Delivery SHA-256: 896176c06f212d8f81669c7a317a8cb178295e2a4023c46602da410f05f8105a

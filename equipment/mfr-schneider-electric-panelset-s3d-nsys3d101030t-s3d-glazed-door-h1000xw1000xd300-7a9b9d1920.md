@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D101030T_2D-front.dxf&p_Doc_Ref=NSYS3D101030T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d101030t-s3d-glazed-door-h1000xw1000xd300-7a9b9d1920%3Anative-c2ce5583767e6ef3731dc7dd-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d101030t-s3d-glazed-door-h1000xw1000xd300-7a9b9d1920/native-c2ce5583767e6ef3731dc7dd-dxf)
 - Redistribution: unknown
 - Original SHA-256: c2ce5583767e6ef3731dc7dd4b70b18ab59284a9b2452e463423501ebb4e596f
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D101030T_2D-front.dxf&p_Doc_Ref=NSYS3D101030T_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d101030t-s3d-glazed-door-h1000xw1000xd300-7a9b9d1920%3Anative-c2ce5583767e6ef3731dc7dd-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D101030T_2D-front.dxf&p_Doc_Ref=NSYS3D101030T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d101030t-s3d-glazed-door-h1000xw1000xd300-7a9b9d1920%3Anative-c2ce5583767e6ef3731dc7dd-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 35967 bytes
 - Delivery SHA-256: b564b6bb82be18f8d115db238b0a2586d77d1aa9ca7aa5488730d7258ef5317e
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D101030T_3D-Simplified.stp&p_Doc_Ref=NSYS3D101030T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d101030t-s3d-glazed-door-h1000xw1000xd300-7a9b9d1920%3Anative-538dbd207ceba62236674523-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d101030t-s3d-glazed-door-h1000xw1000xd300-7a9b9d1920/native-538dbd207ceba62236674523-step)
 - Redistribution: unknown
 - Original SHA-256: 538dbd207ceba62236674523336818e2d550815cee26ab7e3596c6a78184277d
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D101030T_3D-Simplified.stp&p_Doc_Ref=NSYS3D101030T_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d101030t-s3d-glazed-door-h1000xw1000xd300-7a9b9d1920%3Anative-538dbd207ceba62236674523-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D101030T_3D-Simplified.stp&p_Doc_Ref=NSYS3D101030T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d101030t-s3d-glazed-door-h1000xw1000xd300-7a9b9d1920%3Anative-538dbd207ceba62236674523-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1043109 bytes
 - Delivery SHA-256: 040c5fdfbc6f9069f15221b7da0e9098856cde6554f3815778875fc2dcfeeebf
 

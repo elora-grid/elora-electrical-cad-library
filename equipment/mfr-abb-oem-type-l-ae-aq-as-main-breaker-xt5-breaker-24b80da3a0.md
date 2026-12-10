@@ -36,7 +36,7 @@ OEM AEL / AQL / ASL panel interior with XT5 main breaker PDF drawing
 
 - Manufacturer configuration: OEM AEL / AQL / ASL panel interior with XT5 main breaker PDF drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173019D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEM Type L - AE, AQ & AS, MAIN BREAKER - XT5 BREAKER ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173019D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC173019D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173019D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC173019D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-type-l-ae-aq-as-main-breaker-xt5-breaker-24b80da3a0%3Aabb-2213a948f6c057044be2/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173019D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-type-l-ae-aq-as-main-breaker-xt5-breaker-24b80da3a0%3Aabb-2213a948f6c057044be2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oem-type-l-ae-aq-as-main-breaker-xt5-breaker-24b80da3a0/abb-2213a948f6c057044be2)
 - Redistribution: unknown
 - Original SHA-256: ef4a7805c75f236fca1e326c3cf75f1921c6f841911ae89709cf16bcdd79fd5e
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173019D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173019D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-type-l-ae-aq-as-main-breaker-xt5-breaker-24b80da3a0%3Aabb-2213a948f6c057044be2/download?source=1)
 - Delivery: original; PDF; 1855936 bytes
 - Delivery SHA-256: ef4a7805c75f236fca1e326c3cf75f1921c6f841911ae89709cf16bcdd79fd5e
 

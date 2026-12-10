@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.danfoss.com/drawings/266912/ID362147797478-0101.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-132f0020%3Anative-0f1d8c8719db7a61dffebb1e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/danfoss-article-132f0020/native-0f1d8c8719db7a61dffebb1e-step)
 - Redistribution: unknown
 - Original SHA-256: 0f1d8c8719db7a61dffebb1e0117a94a9ed67dded39f54c8a06ce72393ff702d
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Danfoss
 - [Hosting evidence](https://store.danfoss.com/en/Drives/Low-voltage-drives/VLT%C2%AE-Micro-Drive-FC-51/FC-051P1K5T4E20H3BXCXXXSXXX/p/132F0020)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.danfoss.com/drawings/266912/ID362147797478-0101.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-132f0020%3Anative-0f1d8c8719db7a61dffebb1e-step/download?source=1)
 - [Rights evidence](https://store.danfoss.com/en/Drives/Low-voltage-drives/VLT%C2%AE-Micro-Drive-FC-51/FC-051P1K5T4E20H3BXCXXXSXXX/p/132F0020)
 - Delivery: original; STEP; 8535635 bytes
 - Delivery SHA-256: 0f1d8c8719db7a61dffebb1e0117a94a9ed67dded39f54c8a06ce72393ff702d
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.danfoss.com/drawings/266920/ID362147797466-0101.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-132f0020%3Anative-9e9411ccb267cb069aff8a89-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/danfoss-article-132f0020/native-9e9411ccb267cb069aff8a89-dxf)
 - Redistribution: unknown
 - Original SHA-256: 9e9411ccb267cb069aff8a897db4cc8a5f77fecfce98fa8fa516aa8eff6f9bdb
@@ -139,7 +139,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Danfoss
 - [Hosting evidence](https://store.danfoss.com/en/Drives/Low-voltage-drives/VLT%C2%AE-Micro-Drive-FC-51/FC-051P1K5T4E20H3BXCXXXSXXX/p/132F0020)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.danfoss.com/drawings/266920/ID362147797466-0101.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-132f0020%3Anative-9e9411ccb267cb069aff8a89-dxf/download?source=1)
 - [Rights evidence](https://store.danfoss.com/en/Drives/Low-voltage-drives/VLT%C2%AE-Micro-Drive-FC-51/FC-051P1K5T4E20H3BXCXXXSXXX/p/132F0020)
 - Delivery: original; DXF; 17232784 bytes
 - Delivery SHA-256: 9e9411ccb267cb069aff8a897db4cc8a5f77fecfce98fa8fa516aa8eff6f9bdb

@@ -36,7 +36,7 @@ Use the manufacturer configuration named EEX14RSTA0IS HAE Operator.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EEX14RSTA0IS HAE Operator ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 30 × 116.2 × 28.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEX14RSTA0IS-HAE-Operator-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 30 × 116.2 × 28.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eex14rsta0is-hae-operator-ba77be55c8%3Anhp-185777/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEX14RSTA0IS-HAE-Operator-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eex14rsta0is-hae-operator-ba77be55c8%3Anhp-185777/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-eex14rsta0is-hae-operator-ba77be55c8/nhp-185777)
 - Redistribution: unknown
 - Original SHA-256: 76931a285ddcd4971d5789c558b069708a229f3cdc1fc630d3d17419152f44a5
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:23.626334+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEX14RSTA0IS-HAE-Operator-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eex14rsta0is-hae-operator-ba77be55c8%3Anhp-185777/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEX14RSTA0IS-HAE-Operator-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eex14rsta0is-hae-operator-ba77be55c8%3Anhp-185777/download?source=1)
 - Delivery: original; ZIP; 49149 bytes
 - Delivery SHA-256: 76931a285ddcd4971d5789c558b069708a229f3cdc1fc630d3d17419152f44a5
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted selector switch Ø30.5 2 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted selector switch Ø30.5 2 pos stay put 1NO screw clamp ([source](https://www.se.com/us/en/download/document/MCADID0002140_3D-CAD/))
-- Source document: MCADID0002140\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002140_2D-front.dxf&p_Doc_Ref=MCADID0002140_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002140\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002140_3D-simplified.stp&p_Doc_Ref=MCADID0002140_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35.9 × 69.7 × 53.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002140_3D-simplified.stp&p_Doc_Ref=MCADID0002140_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002140\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-stay-put-1no-screw-clamp-c1057df471%3Ase-c645ee767e5ceb062df1/download?source=1))
+- Source document: MCADID0002140\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-stay-put-1no-screw-clamp-c1057df471%3Ase-362f6c3ece41979e1811/download?source=1))
+- Source-model envelope: 35.9 × 69.7 × 53.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-stay-put-1no-screw-clamp-c1057df471%3Ase-362f6c3ece41979e1811/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002140_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002140_2D-front.dxf&p_Doc_Ref=MCADID0002140_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-stay-put-1no-screw-clamp-c1057df471%3Ase-c645ee767e5ceb062df1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-stay-put-1no-screw-clamp-c1057df471/se-c645ee767e5ceb062df1)
 - Redistribution: unknown
 - Original SHA-256: 12e587cbb5f1d032355e2824c22b5183133030b296b948a71f60570062573f7d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002140_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002140_2D-front.dxf&p_Doc_Ref=MCADID0002140_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-stay-put-1no-screw-clamp-c1057df471%3Ase-c645ee767e5ceb062df1/download?source=1)
 - Delivery: original; DXF; 113878 bytes
 - Delivery SHA-256: 12e587cbb5f1d032355e2824c22b5183133030b296b948a71f60570062573f7d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002140_3D-simplified.stp&p_Doc_Ref=MCADID0002140_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-stay-put-1no-screw-clamp-c1057df471%3Ase-362f6c3ece41979e1811/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-stay-put-1no-screw-clamp-c1057df471/se-362f6c3ece41979e1811)
 - Redistribution: unknown
 - Original SHA-256: 030b785619a6795b527da87156c585e156bd18a19e5450989b896961a027e19c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002140_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002140_3D-simplified.stp&p_Doc_Ref=MCADID0002140_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-2-pos-stay-put-1no-screw-clamp-c1057df471%3Ase-362f6c3ece41979e1811/download?source=1)
 - Delivery: source-bundle; ZIP; 450293 bytes
 - Delivery SHA-256: f2d47f1fdcb0c98cc0b56a0db68fe643c779760b946a413468b2fecc33d92354
 

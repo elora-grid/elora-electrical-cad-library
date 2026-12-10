@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755TL-TR-Frame-7-Type-12-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-7-type-12-2423698f71%3Anative-e035a540ed277d133f150e65-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-powerflex-755tl-tr-frame-7-type-12-2423698f71/native-e035a540ed277d133f150e65-dxf)
 - Redistribution: unknown
 - Original SHA-256: e035a540ed277d133f150e654c8f2ce376448c6b3fcf74c08c3488eb5c75f0c1
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755TL-TR-Frame-7-Type-12-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-7-type-12-2423698f71%3Anative-e035a540ed277d133f150e65-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755TL-TR-Frame-7-Type-12-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-7-type-12-2423698f71%3Anative-e035a540ed277d133f150e65-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 1118437 bytes
 - Delivery SHA-256: af8f058dac072bd4e671b7c19cf9cd5c252cc58e11ac74020bc094d8703c0e4b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TL-TR-Frame-7-TYPE-12-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-7-type-12-2423698f71%3Anative-e604c0af08e509d8e603c5aa-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-powerflex-755tl-tr-frame-7-type-12-2423698f71/native-e604c0af08e509d8e603c5aa-zip)
 - Redistribution: unknown
 - Original SHA-256: e604c0af08e509d8e603c5aafa23f1ccd18b39fd97df3730742fa8a6b55fbc5a
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TL-TR-Frame-7-TYPE-12-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-7-type-12-2423698f71%3Anative-e604c0af08e509d8e603c5aa-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TL-TR-Frame-7-TYPE-12-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-7-type-12-2423698f71%3Anative-e604c0af08e509d8e603c5aa-zip/download?source=1)
 - Delivery: original; ZIP; 63108917 bytes
 - Delivery SHA-256: e604c0af08e509d8e603c5aafa23f1ccd18b39fd97df3730742fa8a6b55fbc5a
 

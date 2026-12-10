@@ -42,15 +42,15 @@ Use the 2050 STP column on PDF page 14. The download is the complete catalogue, 
 
 ## Source-linked technical facts
 
-- Height (in): 182 ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf#page=14))
-- Top BCD (in): 5 ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf#page=14))
-- Bottom BCD (in): 7 ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf#page=14))
-- Leakage Distance (in): 557 ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf#page=14))
-- Max Shed Diameter (in): 10.3 ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf#page=14))
-- Diameter Dt (in): 6.2 ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf#page=14))
-- Diameter Db (in): 8.7 ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf#page=14))
-- Cantilever Strength, Upright, Pounds: 1200 ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf#page=14))
-- Impulse Withstand, kV: 2050 ([source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf#page=14))
+- Height (in): 182 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1))
+- Top BCD (in): 5 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1))
+- Bottom BCD (in): 7 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1))
+- Leakage Distance (in): 557 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1))
+- Max Shed Diameter (in): 10.3 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1))
+- Diameter Dt (in): 6.2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1))
+- Diameter Db (in): 8.7 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1))
+- Cantilever Strength, Upright, Pounds: 1200 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1))
+- Impulse Withstand, kV: 2050 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1))
 
 ## What the equipment does
 
@@ -74,7 +74,7 @@ Use PPC\_ANSI\_Solid-Core\_US-Letter-updated-LQ.pdf to read the original sheet, 
 
 PPC Insulators supplied the original files through https://ppcinsulators.com/download-area/. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [PPC Insulators official source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf#page=14)
+- [PPC Insulators official source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1)
 
 ## Choosing a file
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer catalogue with 2050 STP data and outline references on PDF page 14
-- [Official source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/ppc-insulators-2050-stp/catalogue)
 - Redistribution: unknown
 - Original SHA-256: f9dc78cfecc4bbcbac11bd5d9256580b01f684540dd703298c52f7816d12b3b3
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://ppcinsulators.com/download-area/)
 - Rights review: Current manufacturer download listing and the complete catalogue text were inspected. No explicit reproduction prohibition was identified in this catalogue. Copyright remains with the named manufacturer; no redistribution licence is asserted.
 - [Rights evidence](https://ppcinsulators.com/download-area/)
-- [Rights evidence](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-2050-stp%3Acatalogue/download?source=1)
 - Delivery: original; PDF; 1954453 bytes
 - Delivery SHA-256: f9dc78cfecc4bbcbac11bd5d9256580b01f684540dd703298c52f7816d12b3b3
 

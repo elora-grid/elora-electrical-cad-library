@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-140MT-C3E-Motor-Protection-CB-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140mt-c3e-motor-protection-cb-cdc2c9b9bf%3Anhp-207212/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-140mt-c3e-motor-protection-cb-cdc2c9b9bf/nhp-207212)
 - Redistribution: unknown
 - Original SHA-256: 0e305c9f52c508ccf8f1d7bc24cbaf1fb72f79c0e017c2c2f1251ba275892738
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:07:49.981908+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-140MT-C3E-Motor-Protection-CB-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140mt-c3e-motor-protection-cb-cdc2c9b9bf%3Anhp-207212/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-140MT-C3E-Motor-Protection-CB-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140mt-c3e-motor-protection-cb-cdc2c9b9bf%3Anhp-207212/download?source=1)
 - Delivery: original; DWG; 2142023 bytes
 - Delivery SHA-256: 0e305c9f52c508ccf8f1d7bc24cbaf1fb72f79c0e017c2c2f1251ba275892738
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-140MT-C3E-Motor-Protection-CB-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-140MT-C3E-Motor-Protection-CB-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140mt-c3e-motor-protection-cb-cdc2c9b9bf%3Anhp-207212/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0e305c9f52c508ccf8f1d7bc24cbaf1fb72f79c0e017c2c2f1251ba275892738
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:07:49.981908+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-140MT-C3E-Motor-Protection-CB-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140mt-c3e-motor-protection-cb-cdc2c9b9bf%3Anhp-207212/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-140MT-C3E-Motor-Protection-CB-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-140mt-c3e-motor-protection-cb-cdc2c9b9bf%3Anhp-207212/download?source=1)
 - Delivery: converted; DXF; 9092954 bytes
 - Delivery SHA-256: a488db3211c8ece09a771a65b93ad3cb80a9dc977a68a0b4f74dc6ff03929133
 

@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PR-D7MR-Reset-Pushbuttons-DXF-3D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pr-d7mr-reset-pushbuttons-66ac962fe7%3Anhp-192415/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7pr-d7mr-reset-pushbuttons-66ac962fe7/nhp-192415)
 - Redistribution: unknown
 - Original SHA-256: b43d78073239af993e6e5da331df8d3e3f40a034719e5c4f16a0935322815566
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:39:18.533494+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PR-D7MR-Reset-Pushbuttons-DXF-3D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pr-d7mr-reset-pushbuttons-66ac962fe7%3Anhp-192415/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PR-D7MR-Reset-Pushbuttons-DXF-3D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pr-d7mr-reset-pushbuttons-66ac962fe7%3Anhp-192415/download?source=1)
 - Delivery: original; DXF; 120658 bytes
 - Delivery SHA-256: b43d78073239af993e6e5da331df8d3e3f40a034719e5c4f16a0935322815566
 

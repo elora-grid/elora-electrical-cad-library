@@ -2,7 +2,7 @@
 
 Eaton M22-SWD-NOP — Universal module, SmartWire-DT, front mount. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-147637) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-147637.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-147637.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-147637) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-147637.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-147637.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-147637)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 147637 ([source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip))
-- Manufacturer type: M22-SWD-NOP ([source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip))
+- Manufacturer reference: 147637 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-147637))
+- Manufacturer type: M22-SWD-NOP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-147637))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-147637))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use m22\_swd\_nop.stp to place the original solid geometry in your 3D assembly. 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-147637)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/m22_swd_nop.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-147637%3Anative-e35a9d8884863f404b278338-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-147637/native-e35a9d8884863f404b278338-step)
 - Redistribution: unknown
 - Original SHA-256: e35a9d8884863f404b27833873a8580bb91ff7036863cb8100cbe08db2646971
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/m22_swd_nop.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-147637%3Anative-e35a9d8884863f404b278338-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/m22_swd_nop.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-147637%3Anative-e35a9d8884863f404b278338-step/download?source=1)
 - Delivery: source-bundle; ZIP; 65581 bytes
 - Delivery SHA-256: a74089f4e3e38d81a230051bff58c9977f202ad5b3516a91870b747923ddba8d
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-m22-swd-nop.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-147637%3Anative-1972a77aa8cd5a1ad31e8acb-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-147637/native-1972a77aa8cd5a1ad31e8acb-dwg)
 - Redistribution: unknown
 - Original SHA-256: 1972a77aa8cd5a1ad31e8acb60b145d90da7c14a7273c14b47487e1695ffe7db
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-m22-swd-nop.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-147637%3Anative-1972a77aa8cd5a1ad31e8acb-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-m22-swd-nop.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-147637%3Anative-1972a77aa8cd5a1ad31e8acb-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 302080 bytes
 - Delivery SHA-256: 24eac31f739730f92dd67ead68ae4e3f2af1f4d1df33fbeb08527a260c96922f
 

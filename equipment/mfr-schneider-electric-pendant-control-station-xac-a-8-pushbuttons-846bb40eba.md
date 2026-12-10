@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002086_2D-front.dxf&p_Doc_Ref=MCADID0002086_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-8-pushbuttons-846bb40eba%3Anative-9dbf30e2392fafc5c28323f9-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pendant-control-station-xac-a-8-pushbuttons-846bb40eba/native-9dbf30e2392fafc5c28323f9-dxf)
 - Redistribution: unknown
 - Original SHA-256: 9dbf30e2392fafc5c28323f918139dcadd6ff800fba64f1a125ee03e0ea0204c
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002086_2D-front.dxf&p_Doc_Ref=MCADID0002086_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-8-pushbuttons-846bb40eba%3Anative-9dbf30e2392fafc5c28323f9-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002086_2D-front.dxf&p_Doc_Ref=MCADID0002086_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-8-pushbuttons-846bb40eba%3Anative-9dbf30e2392fafc5c28323f9-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 30770 bytes
 - Delivery SHA-256: aea27f9269caf946b6bc285560fb777f098055b71e381229e0511fe5b982258d
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002086_3D-simplified.stp&p_Doc_Ref=MCADID0002086_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-8-pushbuttons-846bb40eba%3Anative-3b0d406587730e0ec73ee427-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pendant-control-station-xac-a-8-pushbuttons-846bb40eba/native-3b0d406587730e0ec73ee427-step)
 - Redistribution: unknown
 - Original SHA-256: 3b0d406587730e0ec73ee4276f0ef34d1f00824d392c2beb1e7657bf5cf4b7b5
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002086_3D-simplified.stp&p_Doc_Ref=MCADID0002086_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-8-pushbuttons-846bb40eba%3Anative-3b0d406587730e0ec73ee427-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002086_3D-simplified.stp&p_Doc_Ref=MCADID0002086_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-xac-a-8-pushbuttons-846bb40eba%3Anative-3b0d406587730e0ec73ee427-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1196405 bytes
 - Delivery SHA-256: bab59edb33035fd310aa5dc728f987616059c647e4e5aa7cc131d675cd6689de
 

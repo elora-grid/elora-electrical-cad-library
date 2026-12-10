@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 3GZF500020-612
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-612&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-7cb0718e88%3Aa851b528d8559acb9571/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-7cb0718e88/a851b528d8559acb9571)
 - Redistribution: unknown
 - Original SHA-256: a851b528d8559acb95718fa7b9d321f303f2f6513eaa0d118f3ff5b68b6edee0
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:47:21Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-612&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-7cb0718e88%3Aa851b528d8559acb9571/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-612&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-7cb0718e88%3Aa851b528d8559acb9571/download?source=1)
 - Delivery: original; PDF; 980815 bytes
 - Delivery SHA-256: a851b528d8559acb95718fa7b9d321f303f2f6513eaa0d118f3ff5b68b6edee0
 

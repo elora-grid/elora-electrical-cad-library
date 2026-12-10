@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZP 19 asm.STEP; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/465/ZP%2019.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zp-19-asm-a2bbc7f7066c%3Areviewed-744139ea998b6e6b41c7/download?source=1)
 - Archive member: ZP 19 asm.STEP
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-zp-19-asm-a2bbc7f7066c/reviewed-744139ea998b6e6b41c7)
 - Redistribution: unknown
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZP19.dwg; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/130/zp_2d.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zp-19-asm-a2bbc7f7066c%3Areviewed-5d7e3344b5d6a0496c7f/download?source=1)
 - Archive member: ZP19.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-zp-19-asm-a2bbc7f7066c/reviewed-5d7e3344b5d6a0496c7f)
 - Redistribution: unknown

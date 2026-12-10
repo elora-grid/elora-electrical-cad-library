@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004609_2D-front.dxf&p_Doc_Ref=MCADPD0004609_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-lgl36400-82bfeae49b%3Anative-f71272d4c170f3bc9fa88c78-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-lgl36400-82bfeae49b/native-f71272d4c170f3bc9fa88c78-dxf)
 - Redistribution: unknown
 - Original SHA-256: f71272d4c170f3bc9fa88c786191f63d4c1b1333f215328bec005a181a445d75
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004609_2D-front.dxf&p_Doc_Ref=MCADPD0004609_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-lgl36400-82bfeae49b%3Anative-f71272d4c170f3bc9fa88c78-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004609_2D-front.dxf&p_Doc_Ref=MCADPD0004609_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-lgl36400-82bfeae49b%3Anative-f71272d4c170f3bc9fa88c78-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 8331 bytes
 - Delivery SHA-256: 9a453913ac1de5e2869e9ae356179de9f3dc689f435feaea53812ae1fb41507e
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004609_3D-simplified.stp&p_Doc_Ref=MCADPD0004609_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-lgl36400-82bfeae49b%3Anative-128f5c4226549b10b4ef8555-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-lgl36400-82bfeae49b/native-128f5c4226549b10b4ef8555-step)
 - Redistribution: unknown
 - Original SHA-256: 128f5c4226549b10b4ef8555ea7b444783e1fa995e49c8234b3841a3e92696a4
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004609_3D-simplified.stp&p_Doc_Ref=MCADPD0004609_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-lgl36400-82bfeae49b%3Anative-128f5c4226549b10b4ef8555-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004609_3D-simplified.stp&p_Doc_Ref=MCADPD0004609_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-l-frame-molded-case-circuit-breakers-lgl36400-82bfeae49b%3Anative-128f5c4226549b10b4ef8555-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3399859 bytes
 - Delivery SHA-256: 3261f28f65f58c0453a48d96f9da996a0ee7d67bd63a8c814adb47fcafe7e0bf
 

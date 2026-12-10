@@ -35,8 +35,8 @@ Use the manufacturer configuration named 270A7255P1-PUMP PANEL (CR340, 341), STD
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 270A7255P1-PUMP PANEL (CR340, 341), STD WIDTH, NEMA SIZE 5, FUSIBLE/BREAKER ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912037D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC912037D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912037D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
-- Source document: 1SQC912037D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912037D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC912037D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7255p1-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-c0bbd4a846%3Aabb-a5664e31bb9d3a308b17/download?source=1))
+- Source document: 1SQC912037D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7255p1-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-c0bbd4a846%3Aabb-d9b0c7dc77b54dfa1fb0/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912037D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7255p1-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-c0bbd4a846%3Aabb-a5664e31bb9d3a308b17/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-270a7255p1-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-c0bbd4a846/abb-a5664e31bb9d3a308b17)
 - Redistribution: unknown
 - Original SHA-256: 95c9193506399d817d46ba6d0113ff395cc8d67872b6a96274113a4ca22f0439
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912037D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912037D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7255p1-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-c0bbd4a846%3Aabb-a5664e31bb9d3a308b17/download?source=1)
 - Delivery: source-bundle; ZIP; 67956 bytes
 - Delivery SHA-256: faa410f276a7f8b3ac31726b8380d07e8e5b9ca26488a5079cb1ad54a13699b8
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912037D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7255p1-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-c0bbd4a846%3Aabb-d9b0c7dc77b54dfa1fb0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-270a7255p1-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-c0bbd4a846/abb-d9b0c7dc77b54dfa1fb0)
 - Redistribution: unknown
 - Original SHA-256: 5f4587f314bfc9ab848091490da4a745ff1ed53ae2542e5989837c33977bf071
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912037D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912037D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7255p1-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-c0bbd4a846%3Aabb-d9b0c7dc77b54dfa1fb0/download?source=1)
 - Delivery: original; PDF; 114202 bytes
 - Delivery SHA-256: 5f4587f314bfc9ab848091490da4a745ff1ed53ae2542e5989837c33977bf071
 

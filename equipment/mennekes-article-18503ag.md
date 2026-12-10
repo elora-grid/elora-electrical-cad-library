@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.mennekes.de/fileadmin/products_media/downloads/cad-daten/stp/18503ag_stp.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-18503ag%3Anative-f67101bdf16c5e51438d0d29-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-18503ag/native-f67101bdf16c5e51438d0d29-zip)
 - Redistribution: unknown
 - Original SHA-256: f67101bdf16c5e51438d0d297ae15e3b39a881ef71cd5cc6f813aad2f4786518
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MENNEKES
 - [Hosting evidence](https://www.mennekes.de/industry/produkt-details/18503AG/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.mennekes.de/fileadmin/products_media/downloads/cad-daten/stp/18503ag_stp.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-18503ag%3Anative-f67101bdf16c5e51438d0d29-zip/download?source=1)
 - [Rights evidence](https://www.mennekes.de/industry/produkt-details/18503AG/)
 - Delivery: original; ZIP; 43711 bytes
 - Delivery SHA-256: f67101bdf16c5e51438d0d297ae15e3b39a881ef71cd5cc6f813aad2f4786518

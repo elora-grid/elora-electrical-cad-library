@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB4BC42_NEW_2024&p_File_Name=XB4BC42.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb4bc42%3Anative-7453692a16739cfe67349a17-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb4bc42/native-7453692a16739cfe67349a17-step)
 - Redistribution: unknown
 - Original SHA-256: 7453692a16739cfe67349a1711b8ec8bfe9f28d8dc6a32a88a08c0f480a9a1ea
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/XB4BC42/push-button-harmony-xb4-red-metal-22mm-spring-return-1nc-unmarked/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB4BC42_NEW_2024&p_File_Name=XB4BC42.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb4bc42%3Anative-7453692a16739cfe67349a17-step/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/XB4BC42/push-button-harmony-xb4-red-metal-22mm-spring-return-1nc-unmarked/)
 - Delivery: original; STEP; 3372168 bytes
 - Delivery SHA-256: 7453692a16739cfe67349a1711b8ec8bfe9f28d8dc6a32a88a08c0f480a9a1ea
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB4BC42_NEW_2024&p_File_Name=XB4BC42_2D-back.DWG&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb4bc42%3Anative-c1bba5156147440caf3df227-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb4bc42/native-c1bba5156147440caf3df227-dwg)
 - Redistribution: unknown
 - Original SHA-256: c1bba5156147440caf3df227efa2dbf004e90144e02110e35d5064e6befc6234
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/XB4BC42/push-button-harmony-xb4-red-metal-22mm-spring-return-1nc-unmarked/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB4BC42_NEW_2024&p_File_Name=XB4BC42_2D-back.DWG&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb4bc42%3Anative-c1bba5156147440caf3df227-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/XB4BC42/push-button-harmony-xb4-red-metal-22mm-spring-return-1nc-unmarked/)
 - Delivery: original; DWG; 71054 bytes
 - Delivery SHA-256: c1bba5156147440caf3df227efa2dbf004e90144e02110e35d5064e6befc6234

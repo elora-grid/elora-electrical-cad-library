@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800020F3500
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F3500&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-pv-ts-u-96d4bcaec6%3Accbc9e5ffbe4b1d155ab/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t2-pluggable-prom-profile-pv-ts-u-96d4bcaec6/ccbc9e5ffbe4b1d155ab)
 - Redistribution: unknown
 - Original SHA-256: ccbc9e5ffbe4b1d155ab8b3ed4ac83dcc46f5fa04fb639a5d298adf8ab113009
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:38:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F3500&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-pv-ts-u-96d4bcaec6%3Accbc9e5ffbe4b1d155ab/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F3500&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-pv-ts-u-96d4bcaec6%3Accbc9e5ffbe4b1d155ab/download?source=1)
 - Delivery: original; PDF; 184058 bytes
 - Delivery SHA-256: ccbc9e5ffbe4b1d155ab8b3ed4ac83dcc46f5fa04fb639a5d298adf8ab113009
 

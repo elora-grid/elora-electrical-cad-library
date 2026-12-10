@@ -38,9 +38,9 @@ Use the manufacturer configuration named Compact NSX DC / DC PV - 1 CONNECTIONS 
 
 - Manufacturer drawing identity: Compact NSX DC / DC PV - 1 CONNECTIONS ADAPTER 3P FOR PLUG IN BAS ([source](https://www.se.com/us/en/download/document/MCADPD0004751_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004751_3D-CAD/))
-- Source document: MCADPD0004751\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004751_2D-front.dxf&p_Doc_Ref=MCADPD0004751_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004751\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004751_3D-simplified.stp&p_Doc_Ref=MCADPD0004751_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 104.7 × 25 × 64 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004751_3D-simplified.stp&p_Doc_Ref=MCADPD0004751_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004751\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-connections-adapter-3p-for-plug-in-bas-23f1974dd2%3Ase-55b81a9f078b5ddc2765/download?source=1))
+- Source document: MCADPD0004751\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-connections-adapter-3p-for-plug-in-bas-23f1974dd2%3Ase-2280aeef862006073495/download?source=1))
+- Source-model envelope: 104.7 × 25 × 64 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-connections-adapter-3p-for-plug-in-bas-23f1974dd2%3Ase-2280aeef862006073495/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004751_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004751_2D-front.dxf&p_Doc_Ref=MCADPD0004751_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-connections-adapter-3p-for-plug-in-bas-23f1974dd2%3Ase-55b81a9f078b5ddc2765/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-connections-adapter-3p-for-plug-in-bas-23f1974dd2/se-55b81a9f078b5ddc2765)
 - Redistribution: unknown
 - Original SHA-256: 36de573961d1dd38e689ace1f1baf6af2edc698c1b4b9564cd9fd810e5dea2c7
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004751_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004751_2D-front.dxf&p_Doc_Ref=MCADPD0004751_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-connections-adapter-3p-for-plug-in-bas-23f1974dd2%3Ase-55b81a9f078b5ddc2765/download?source=1)
 - Delivery: original; DXF; 26158 bytes
 - Delivery SHA-256: 36de573961d1dd38e689ace1f1baf6af2edc698c1b4b9564cd9fd810e5dea2c7
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004751_3D-simplified.stp&p_Doc_Ref=MCADPD0004751_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-connections-adapter-3p-for-plug-in-bas-23f1974dd2%3Ase-2280aeef862006073495/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-connections-adapter-3p-for-plug-in-bas-23f1974dd2/se-2280aeef862006073495)
 - Redistribution: unknown
 - Original SHA-256: 4c2e143ac887eb609963ca0b5ca905e7912a8090787c2f6faa324cda204bdc3f
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004751_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004751_3D-simplified.stp&p_Doc_Ref=MCADPD0004751_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-connections-adapter-3p-for-plug-in-bas-23f1974dd2%3Ase-2280aeef862006073495/download?source=1)
 - Delivery: source-bundle; ZIP; 110308 bytes
 - Delivery SHA-256: 838c8de0194fb5624b7c46eae09614e368bbd6c04290a7930e32ef984d58f86b
 

@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-2000\_2000-3P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-2000-2000-3p3p-bottom-28215f6eff50%3Acad-bts-2000-2000-3p3p-bottom-dwg-5a0279782eb0a1/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-2000\_2000-3P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-2000-2000-3p3p-bottom-28215f6eff50/cad-bts-2000-2000-3p3p-bottom-dwg-5a0279782eb0a1)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-2000\_2000-3P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-2000-2000-3p3p-bottom-28215f6eff50%3Acad-bts-2000-2000-3p3p-bottom-dwg-5a0279782eb0a1/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-2000\_2000-3P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-2000-2000-3p3p-bottom-28215f6eff50/cad-bts-2000-2000-3p3p-front-dwg-c3b3b1f374f00a)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-2000\_2000-3P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-2000-2000-3p3p-bottom-28215f6eff50%3Acad-bts-2000-2000-3p3p-bottom-dwg-5a0279782eb0a1/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-2000\_2000-3P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-2000-2000-3p3p-bottom-28215f6eff50/cad-bts-2000-2000-3p3p-top-dwg-418f0662cc7c10)
 - Redistribution: unknown

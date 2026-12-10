@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D8630_2D-front.dxf&p_Doc_Ref=NSYS3D8630_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8630-s3d-h800xw600xd300-one-plain-door-4ff0ab3fa7%3Anative-fb3068864d081097c8b30cb2-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d8630-s3d-h800xw600xd300-one-plain-door-4ff0ab3fa7/native-fb3068864d081097c8b30cb2-dxf)
 - Redistribution: unknown
 - Original SHA-256: fb3068864d081097c8b30cb2236c5dc6d5017771df0c7fc46d27d4cee8ed6fd8
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D8630_2D-front.dxf&p_Doc_Ref=NSYS3D8630_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8630-s3d-h800xw600xd300-one-plain-door-4ff0ab3fa7%3Anative-fb3068864d081097c8b30cb2-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D8630_2D-front.dxf&p_Doc_Ref=NSYS3D8630_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8630-s3d-h800xw600xd300-one-plain-door-4ff0ab3fa7%3Anative-fb3068864d081097c8b30cb2-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 31910 bytes
 - Delivery SHA-256: 4f4eb7ce5962f5d61d375007f19873ccc132c6d80d2de900894b75fce2029e78
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D8630_3D-Simplified.stp&p_Doc_Ref=NSYS3D8630_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8630-s3d-h800xw600xd300-one-plain-door-4ff0ab3fa7%3Anative-b1904eeea8eddaa704326334-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d8630-s3d-h800xw600xd300-one-plain-door-4ff0ab3fa7/native-b1904eeea8eddaa704326334-step)
 - Redistribution: unknown
 - Original SHA-256: b1904eeea8eddaa704326334bc2c3fe86cf584ede455bbbfc61d747014c12b7a
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D8630_3D-Simplified.stp&p_Doc_Ref=NSYS3D8630_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8630-s3d-h800xw600xd300-one-plain-door-4ff0ab3fa7%3Anative-b1904eeea8eddaa704326334-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D8630_3D-Simplified.stp&p_Doc_Ref=NSYS3D8630_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d8630-s3d-h800xw600xd300-one-plain-door-4ff0ab3fa7%3Anative-b1904eeea8eddaa704326334-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1080505 bytes
 - Delivery SHA-256: 32602ba1d14ccfe4e7ce9e0903ecfc884e8993f1837951292eda88e78917e65c
 

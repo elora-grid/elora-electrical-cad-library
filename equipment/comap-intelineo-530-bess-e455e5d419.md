@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference gtc 1.0.2 en.pdf
-- [Official source](https://www.comap-control.com/getmedia/e2724159-c8d6-43d7-bff2-838ee9cd7aa5/gtc%201.0.2%20en.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/comap-intelineo-530-bess-e455e5d419%3A1b911649830565c3882f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1b911649830565c3882f993ceddfb7661db90e1032525905b13e9cb862cea71f
@@ -94,6 +94,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:34Z
 - Rights review: Copying expressly disallowed. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://www.comap-control.com/getmedia/e2724159-c8d6-43d7-bff2-838ee9cd7aa5/gtc%201.0.2%20en.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/comap-intelineo-530-bess-e455e5d419%3A1b911649830565c3882f/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

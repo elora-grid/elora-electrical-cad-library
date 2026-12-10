@@ -36,9 +36,9 @@ Use the manufacturer configuration named mounting plate LA9Z 1x3P 63A - 108x260x
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: mounting plate LA9Z 1x3P 63A - 108x260x63mm for LD1, LD4LD ([source](https://www.se.com/us/en/download/document/MCADPE0009235_3D-CAD/))
-- Source document: MCADPE0009235\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0009235_2D-front.dxf&p_Doc_Ref=MCADPE0009235_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0009235\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0009235_3D-simplified.stp&p_Doc_Ref=MCADPE0009235_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 108 × 168 × 260.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0009235_3D-simplified.stp&p_Doc_Ref=MCADPE0009235_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0009235\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-108x260x63mm-for-ld1-ld4ld-9d0795113c%3Ase-86e5fcf78907a775488e/download?source=1))
+- Source document: MCADPE0009235\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-108x260x63mm-for-ld1-ld4ld-9d0795113c%3Ase-b19b26c379d3ca3893f5/download?source=1))
+- Source-model envelope: 108 × 168 × 260.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-108x260x63mm-for-ld1-ld4ld-9d0795113c%3Ase-b19b26c379d3ca3893f5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0009235_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0009235_2D-front.dxf&p_Doc_Ref=MCADPE0009235_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-108x260x63mm-for-ld1-ld4ld-9d0795113c%3Ase-86e5fcf78907a775488e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-108x260x63mm-for-ld1-ld4ld-9d0795113c/se-86e5fcf78907a775488e)
 - Redistribution: unknown
 - Original SHA-256: 90aeaca0e87afad5f78c41ea8e4e9f5d5073612726387bb7bd0dcd1e4b495040
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0009235_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0009235_2D-front.dxf&p_Doc_Ref=MCADPE0009235_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-108x260x63mm-for-ld1-ld4ld-9d0795113c%3Ase-86e5fcf78907a775488e/download?source=1)
 - Delivery: original; DXF; 20256 bytes
 - Delivery SHA-256: 90aeaca0e87afad5f78c41ea8e4e9f5d5073612726387bb7bd0dcd1e4b495040
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0009235_3D-simplified.stp&p_Doc_Ref=MCADPE0009235_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-108x260x63mm-for-ld1-ld4ld-9d0795113c%3Ase-b19b26c379d3ca3893f5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-108x260x63mm-for-ld1-ld4ld-9d0795113c/se-b19b26c379d3ca3893f5)
 - Redistribution: unknown
 - Original SHA-256: cd64565048e12db3dcef470bd87ed79944c0e76147d8ff7297ac7dbf8f655dae
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0009235_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0009235_3D-simplified.stp&p_Doc_Ref=MCADPE0009235_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-108x260x63mm-for-ld1-ld4ld-9d0795113c%3Ase-b19b26c379d3ca3893f5/download?source=1)
 - Delivery: source-bundle; ZIP; 134944 bytes
 - Delivery SHA-256: fc5b00ac4714a30674a9345d2ace4b9abc212095a50ac7efc2a18785e2fac7cc
 

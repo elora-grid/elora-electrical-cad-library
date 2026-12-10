@@ -36,9 +36,9 @@ Use the manufacturer configuration named NO SCREW TERMINAL CONTACT.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NO SCREW TERMINAL CONTACT ([source](https://www.se.com/us/en/download/document/ZBE101_3DCAD/))
-- Source document: ZBE101\_3DCAD; revision 1.2 ([source](https://download.se.com/files?p_File_Name=zbe101_201_front.dxf&p_Doc_Ref=ZBE101_3DCAD&p_enDocType=CAD))
-- Source document: ZBE101\_3DCAD; revision 1.2 ([source](https://download.se.com/files?p_File_Name=ZBE101_3DCAD.stp&p_Doc_Ref=ZBE101_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 32 × 28.3 × 9.8 mm ([source](https://download.se.com/files?p_File_Name=ZBE101_3DCAD.stp&p_Doc_Ref=ZBE101_3DCAD&p_enDocType=CAD))
+- Source document: ZBE101\_3DCAD; revision 1.2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-no-screw-terminal-contact-2e3651557e%3Ase-e7678f54e2bee6777792/download?source=1))
+- Source document: ZBE101\_3DCAD; revision 1.2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-no-screw-terminal-contact-2e3651557e%3Ase-2268210f6a0cac3870cb/download?source=1))
+- Source-model envelope: 32 × 28.3 × 9.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-no-screw-terminal-contact-2e3651557e%3Ase-2268210f6a0cac3870cb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZBE101_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=zbe101_201_front.dxf&p_Doc_Ref=ZBE101_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-no-screw-terminal-contact-2e3651557e%3Ase-e7678f54e2bee6777792/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-no-screw-terminal-contact-2e3651557e/se-e7678f54e2bee6777792)
 - Redistribution: unknown
 - Original SHA-256: a7eac8effaccdca13b542e2e80ce6120192d8bec9d2bf9a281f96c4bf41eb7d1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZBE101_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zbe101_201_front.dxf&p_Doc_Ref=ZBE101_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-no-screw-terminal-contact-2e3651557e%3Ase-e7678f54e2bee6777792/download?source=1)
 - Delivery: original; DXF; 109634 bytes
 - Delivery SHA-256: a7eac8effaccdca13b542e2e80ce6120192d8bec9d2bf9a281f96c4bf41eb7d1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=ZBE101_3DCAD.stp&p_Doc_Ref=ZBE101_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-no-screw-terminal-contact-2e3651557e%3Ase-2268210f6a0cac3870cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-no-screw-terminal-contact-2e3651557e/se-2268210f6a0cac3870cb)
 - Redistribution: unknown
 - Original SHA-256: b0fa5deb6e66ea97b26e8294ba970ce8b74b2439614f71a14224b51870680ab3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZBE101_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ZBE101_3DCAD.stp&p_Doc_Ref=ZBE101_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-no-screw-terminal-contact-2e3651557e%3Ase-2268210f6a0cac3870cb/download?source=1)
 - Delivery: source-bundle; ZIP; 576413 bytes
 - Delivery SHA-256: 6f74dc7306118895701cbeafb0eb35520e6efd1f5de03a0c09cb37935da1b116
 

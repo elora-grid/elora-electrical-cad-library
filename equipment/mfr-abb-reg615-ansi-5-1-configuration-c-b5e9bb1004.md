@@ -35,8 +35,8 @@ Use the manufacturer configuration named REG615 ANSI 5.1 configuration C.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: REG615 ANSI 5.1 configuration C ([source](https://search.abb.com/library/Download.aspx?DocumentID=2RCA036567_REG615_C&LanguageCode=en&DocumentPartId=dwg&Action=Launch))
-- Source document: 2RCA036567\_REG615\_C; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2RCA036567_REG615_C&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=A))
-- Source document: 9AKK108469A3642; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3642&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A))
+- Source document: 2RCA036567\_REG615\_C; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reg615-ansi-5-1-configuration-c-b5e9bb1004%3Aabb-0957a35dd713cf38d88a/download?source=1))
+- Source document: 9AKK108469A3642; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reg615-ansi-5-1-configuration-c-b5e9bb1004%3Aabb-1778f955aa424f4d903d/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RCA036567_REG615_C&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reg615-ansi-5-1-configuration-c-b5e9bb1004%3Aabb-0957a35dd713cf38d88a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-reg615-ansi-5-1-configuration-c-b5e9bb1004/abb-0957a35dd713cf38d88a)
 - Redistribution: unknown
 - Original SHA-256: ac998c91949137ef608db0e7074e7fe0d6f5e46d94ee3737a72fbad1de688ee8
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RCA036567_REG615_C&LanguageCode=en&DocumentPartId=dwg&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RCA036567_REG615_C&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reg615-ansi-5-1-configuration-c-b5e9bb1004%3Aabb-0957a35dd713cf38d88a/download?source=1)
 - Delivery: original; DWG; 148431 bytes
 - Delivery SHA-256: ac998c91949137ef608db0e7074e7fe0d6f5e46d94ee3737a72fbad1de688ee8
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (2RCA036567\_REG615\_C.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RCA036567_REG615_C&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reg615-ansi-5-1-configuration-c-b5e9bb1004%3Aabb-0957a35dd713cf38d88a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ac998c91949137ef608db0e7074e7fe0d6f5e46d94ee3737a72fbad1de688ee8
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RCA036567_REG615_C&LanguageCode=en&DocumentPartId=dwg&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RCA036567_REG615_C&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reg615-ansi-5-1-configuration-c-b5e9bb1004%3Aabb-0957a35dd713cf38d88a/download?source=1)
 - Delivery: converted; DXF; 611967 bytes
 - Delivery SHA-256: 8cb03a81431b66332561f2c47dadb12c3e43bde8d5458ae6c15f392852532984
 
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3642&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reg615-ansi-5-1-configuration-c-b5e9bb1004%3Aabb-1778f955aa424f4d903d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-reg615-ansi-5-1-configuration-c-b5e9bb1004/abb-1778f955aa424f4d903d)
 - Redistribution: unknown
 - Original SHA-256: 037f9f8796d7f853e602f74feb6b67e2850724c55146595f104947344aa7a343
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3642&LanguageCode=en&DocumentPartId=pdf&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3642&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reg615-ansi-5-1-configuration-c-b5e9bb1004%3Aabb-1778f955aa424f4d903d/download?source=1)
 - Delivery: original; PDF; 15282 bytes
 - Delivery SHA-256: 037f9f8796d7f853e602f74feb6b67e2850724c55146595f104947344aa7a343
 

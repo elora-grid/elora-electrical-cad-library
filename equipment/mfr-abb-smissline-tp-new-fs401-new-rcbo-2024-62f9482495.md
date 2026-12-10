@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE TP new FS401 new RCBO 2024.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP new FS401 new RCBO 2024 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3656&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A3656; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3656&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A3656; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-new-fs401-new-rcbo-2024-62f9482495%3Aabb-ef109db716a34055b055/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3656&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-new-fs401-new-rcbo-2024-62f9482495%3Aabb-ef109db716a34055b055/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-new-fs401-new-rcbo-2024-62f9482495/abb-ef109db716a34055b055)
 - Redistribution: unknown
 - Original SHA-256: 87ad8df14ed4b90f942d88ad14d1958f5cf39c5bd75e2c30f81cdb26952107a0
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3656&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3656&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-new-fs401-new-rcbo-2024-62f9482495%3Aabb-ef109db716a34055b055/download?source=1)
 - Delivery: original; DXF; 996186 bytes
 - Delivery SHA-256: 87ad8df14ed4b90f942d88ad14d1958f5cf39c5bd75e2c30f81cdb26952107a0
 

@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DK\_02xx.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/HENSEL_ENYCASE_DK_KF_Gehaeuse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dk-02xx-a2d01f62fc05%3Areviewed-4708ef8987b14eca31d8/download?source=1)
 - Archive member: ENYCASE\_DK\_Gehäuse/DK\_02xx.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

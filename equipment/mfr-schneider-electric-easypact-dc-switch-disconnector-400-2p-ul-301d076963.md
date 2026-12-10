@@ -40,9 +40,9 @@ EasyPact DC Switch Disconnector 400 2P UL EN
 - Manufacturer configuration: EasyPact DC Switch Disconnector 400 2P UL EN ([source](https://www.se.com/us/en/download/document/EDS40B1N_3D-CAD/))
 - Manufacturer drawing identity: EasyPact DC Switch Disconnector 400 2P UL ([source](https://www.se.com/us/en/download/document/EDS40B1N_3D-CAD/))
 - Named pole configuration: 2P ([source](https://www.se.com/us/en/download/document/EDS40B1N_3D-CAD/))
-- Source document: EDS40B1N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EDS40B1N_2D-front.dxf&p_Doc_Ref=EDS40B1N_3D-CAD&p_enDocType=CAD))
-- Source document: EDS40B1N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=eds40b1n_3d-simplified.stp&p_Doc_Ref=EDS40B1N_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 285.6 × 114.5 × 142 mm ([source](https://download.se.com/files?p_File_Name=eds40b1n_3d-simplified.stp&p_Doc_Ref=EDS40B1N_3D-CAD&p_enDocType=CAD))
+- Source document: EDS40B1N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-400-2p-ul-301d076963%3Ase-3602312cbe1671f4443b/download?source=1))
+- Source document: EDS40B1N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-400-2p-ul-301d076963%3Ase-2cd8ccca282f0c0c0dc1/download?source=1))
+- Source-model envelope: 285.6 × 114.5 × 142 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-400-2p-ul-301d076963%3Ase-2cd8ccca282f0c0c0dc1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EDS40B1N_3D-CAD/))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EDS40B1N_2D-front.dxf&p_Doc_Ref=EDS40B1N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-400-2p-ul-301d076963%3Ase-3602312cbe1671f4443b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-dc-switch-disconnector-400-2p-ul-301d076963/se-3602312cbe1671f4443b)
 - Redistribution: unknown
 - Original SHA-256: 9697d9d534fc33d40200ebcadba73c0b3423045a6bf1a19166134737cafdd2fd
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EDS40B1N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EDS40B1N_2D-front.dxf&p_Doc_Ref=EDS40B1N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-400-2p-ul-301d076963%3Ase-3602312cbe1671f4443b/download?source=1)
 - Delivery: original; DXF; 39732 bytes
 - Delivery SHA-256: 9697d9d534fc33d40200ebcadba73c0b3423045a6bf1a19166134737cafdd2fd
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=eds40b1n_3d-simplified.stp&p_Doc_Ref=EDS40B1N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-400-2p-ul-301d076963%3Ase-2cd8ccca282f0c0c0dc1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-dc-switch-disconnector-400-2p-ul-301d076963/se-2cd8ccca282f0c0c0dc1)
 - Redistribution: unknown
 - Original SHA-256: 6b49ae2da8b3e5548fe9b2f17a6a5ed1e7ca056eb3d758a0a3748bec9e64e3ad
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EDS40B1N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=eds40b1n_3d-simplified.stp&p_Doc_Ref=EDS40B1N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-dc-switch-disconnector-400-2p-ul-301d076963%3Ase-2cd8ccca282f0c0c0dc1/download?source=1)
 - Delivery: source-bundle; ZIP; 360504 bytes
 - Delivery SHA-256: e9d4999d24be6a36837d35b75d743beef988883001843d2d1ad20565f34d7adf
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912189D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-190161-fbf018e5a4%3Anative-decce34a6101a8185507b0c8-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-190161-fbf018e5a4/native-decce34a6101a8185507b0c8-pdf)
 - Redistribution: unknown
 - Original SHA-256: decce34a6101a8185507b0c84d37bc8042391930004a30b9e0399f21d2d1333b
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912189D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-190161-fbf018e5a4%3Anative-decce34a6101a8185507b0c8-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912189D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-190161-fbf018e5a4%3Anative-decce34a6101a8185507b0c8-pdf/download?source=1)
 - Delivery: original; PDF; 455851 bytes
 - Delivery SHA-256: decce34a6101a8185507b0c84d37bc8042391930004a30b9e0399f21d2d1333b
 

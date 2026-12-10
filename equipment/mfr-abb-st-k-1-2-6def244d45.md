@@ -35,7 +35,7 @@ ST/K 1.2 Electromotor Valve Drive CAD .dwg
 
 - Manufacturer configuration: ST/K 1.2 Electromotor Valve Drive CAD .dwg ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0813&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=sv&LanguageCode=zh&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: ST/K 1.2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0813&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=sv&LanguageCode=zh&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108464A0813; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0813&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=sv&LanguageCode=zh&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108464A0813; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-st-k-1-2-6def244d45%3Aabb-ce1ee6a0b302cefe0f52/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0813&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=sv&LanguageCode=zh&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-st-k-1-2-6def244d45%3Aabb-ce1ee6a0b302cefe0f52/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-st-k-1-2-6def244d45/abb-ce1ee6a0b302cefe0f52)
 - Redistribution: unknown
 - Original SHA-256: 6f0a46864bcf0d8bb2ab8a6a076dd176ef3d0c6548abbc78d9d19e5f4faa324a
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0813&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=sv&LanguageCode=zh&DocumentPartId=dxf&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0813&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=sv&LanguageCode=zh&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-st-k-1-2-6def244d45%3Aabb-ce1ee6a0b302cefe0f52/download?source=1)
 - Delivery: original; DXF; 91322 bytes
 - Delivery SHA-256: 6f0a46864bcf0d8bb2ab8a6a076dd176ef3d0c6548abbc78d9d19e5f4faa324a
 

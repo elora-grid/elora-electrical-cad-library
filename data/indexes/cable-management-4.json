@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "category": "cable-management",
+  "page": 4,
+  "entries": [
+    {
+      "id": "pfisterer-article-239-003-188",
+      "name": "239 003 188 — Link Box LB.B.X.7.2.S3.E1.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-188",
+      "recordPath": "equipment/pfisterer-article-239-003-188.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-188.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-189",
+      "name": "239 003 189 — Link Box LB.B.X.7.2.S3.E1.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-189",
+      "recordPath": "equipment/pfisterer-article-239-003-189.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-189.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-190",
+      "name": "239 003 190 — Link Box LB.B.X.7.2.S3.E1.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-190",
+      "recordPath": "equipment/pfisterer-article-239-003-190.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-190.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-191",
+      "name": "239 003 191 — Link Box LB.B.X.7.2.S3.E1.070a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-191",
+      "recordPath": "equipment/pfisterer-article-239-003-191.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-191.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-215",
+      "name": "239 003 215 — Link Box LB.B.X.4.2.S3.E1.105a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-215",
+      "recordPath": "equipment/pfisterer-article-239-003-215.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-215.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-216",
+      "name": "239 003 216 — Link Box LB.B.X.4.2.S3.E1.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-216",
+      "recordPath": "equipment/pfisterer-article-239-003-216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-216.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-218",
+      "name": "239 003 218 — Link Box LB.B.X.4.2.S3.E1.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-218",
+      "recordPath": "equipment/pfisterer-article-239-003-218.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-218.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-217",
+      "name": "239 003 217 — Link Box LB.B.X.4.2.S3.E1.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-217",
+      "recordPath": "equipment/pfisterer-article-239-003-217.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-217.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-219",
+      "name": "239 003 219 — Link Box LB.B.X.4.2.S3.E1.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-219",
+      "recordPath": "equipment/pfisterer-article-239-003-219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-219.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-220",
+      "name": "239 003 220 — Link Box LB.B.X.4.2.S3.E1.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-220",
+      "recordPath": "equipment/pfisterer-article-239-003-220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-220.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-221",
+      "name": "239 003 221 — Link Box LB.B.X.4.2.S3.E1.070a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-221",
+      "recordPath": "equipment/pfisterer-article-239-003-221.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-221.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-223",
+      "name": "239 003 223 — Link Box LB.B.X.4.2.S3.E1.090a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-223",
+      "recordPath": "equipment/pfisterer-article-239-003-223.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-223.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-235",
+      "name": "239 003 235 — Link Box LB.B.X.3.2.S3.E1.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-235",
+      "recordPath": "equipment/pfisterer-article-239-003-235.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-235.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-237",
+      "name": "239 003 237 — Link Box LB.B.X.3.2.S3.E1.070a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-237",
+      "recordPath": "equipment/pfisterer-article-239-003-237.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-237.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-238",
+      "name": "239 003 238 — Link Box LB.B.X.3.2.S3.E1.070a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-238",
+      "recordPath": "equipment/pfisterer-article-239-003-238.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-238.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-236",
+      "name": "239 003 236 — Link Box LB.B.X.3.2.S3.E1.060a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-236",
+      "recordPath": "equipment/pfisterer-article-239-003-236.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-236.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-239",
+      "name": "239 003 239 — Link Box LB.B.X.3.2.S3.E1.070a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-239",
+      "recordPath": "equipment/pfisterer-article-239-003-239.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-239.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-240",
+      "name": "239 003 240 — Link Box LB.B.X.3.2.S3.E1.090a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-240",
+      "recordPath": "equipment/pfisterer-article-239-003-240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-240.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-241",
+      "name": "239 003 241 — Link Box LB.B.X.3.2.S3.E1.090a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-241",
+      "recordPath": "equipment/pfisterer-article-239-003-241.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-241.json"
+    },
+    {
+      "id": "pfisterer-article-239-003-242",
+      "name": "239 003 242 — Link Box LB.B.X.3.2.S3.E1.090a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-003-242",
+      "recordPath": "equipment/pfisterer-article-239-003-242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-003-242.json"
+    },
+    {
+      "id": "pfisterer-article-827-165-001",
+      "name": "827 165 001 — Chain for suspending the assembly lever and hole bar size 3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-165-001",
+      "recordPath": "equipment/pfisterer-article-827-165-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-165-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-166-001",
+      "name": "827 166 001 — Hole Bar for suspending the assembly lever Size 3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-166-001",
+      "recordPath": "equipment/pfisterer-article-827-166-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-166-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-167-001",
+      "name": "827 167 001 — Assembly Lever Size 3",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-167-001",
+      "recordPath": "equipment/pfisterer-article-827-167-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-167-001.json"
+    },
+    {
+      "id": "pfisterer-article-827-174-002",
+      "name": "827 174 002 — Plug-In Type Assembly Socket, Size 2",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-174-002",
+      "recordPath": "equipment/pfisterer-article-827-174-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-174-002.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-142",
+      "name": "239 004 142 — LinkBox W.X.8.1.S3.E1.0000.M25.M25.a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-142",
+      "recordPath": "equipment/pfisterer-article-239-004-142.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-142.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-148",
+      "name": "239 004 148 — Link Box W.Y.7.1.S1.E1.050a.M50.M50.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-148",
+      "recordPath": "equipment/pfisterer-article-239-004-148.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-148.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-168",
+      "name": "239 004 168 — LinkBox W.X.7.1.S3.E0.050a.M40.000.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-168",
+      "recordPath": "equipment/pfisterer-article-239-004-168.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-168.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-143",
+      "name": "239 004 143 — LinkBox W.X.7.1.S3.E1.030a.M40.M40.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-143",
+      "recordPath": "equipment/pfisterer-article-239-004-143.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-143.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-164",
+      "name": "239 004 164 — LinkBox W.Y.7.1.S3.E0.012a.M40.000.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-164",
+      "recordPath": "equipment/pfisterer-article-239-004-164.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-164.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-175",
+      "name": "239 004 175 — LinkBox B.X.7.1.S3.E1.090a.M63.M63.f",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-175",
+      "recordPath": "equipment/pfisterer-article-239-004-175.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-175.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-172",
+      "name": "239 004 172 — LinkBox W.Y.7.1.S3.E0.012a.M50.000.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-172",
+      "recordPath": "equipment/pfisterer-article-239-004-172.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-172.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-177",
+      "name": "239 004 177 — Link Box B.X.8.1.S6.E1.0000.M40.M40.d",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-177",
+      "recordPath": "equipment/pfisterer-article-239-004-177.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-177.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-186",
+      "name": "239 004 186 — Link Box B.X.3.2.S3.E1.040a.M70.M40.e",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-186",
+      "recordPath": "equipment/pfisterer-article-239-004-186.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-186.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-191",
+      "name": "239 004 191 — Link Box B.X.4.2.S3.E1.040a.M68.M63.d",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-191",
+      "recordPath": "equipment/pfisterer-article-239-004-191.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-191.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-187",
+      "name": "239 004 187 — Link Box B.X.8.2.S3.E1.0000.M70.M40.e",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-187",
+      "recordPath": "equipment/pfisterer-article-239-004-187.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-187.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-192",
+      "name": "239 004 192 — Link Box B.X.3.2.S3.E1.040a.M68.M63.d",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-192",
+      "recordPath": "equipment/pfisterer-article-239-004-192.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-192.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-196",
+      "name": "239 004 196 — Link Box W.X.7.1.S1.E1.040a.M40.M40.c",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-196",
+      "recordPath": "equipment/pfisterer-article-239-004-196.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-196.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-197",
+      "name": "239 004 197 — Link Box B.X.8.1.S6.E1.0000.M50.M50.f",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-197",
+      "recordPath": "equipment/pfisterer-article-239-004-197.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-197.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-198",
+      "name": "239 004 198 — Link Box W.X.7.1.S1.E1.030a.M40.M40.c",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-198",
+      "recordPath": "equipment/pfisterer-article-239-004-198.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-198.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-212",
+      "name": "239 004 212 — Link Box B.X.3.1.S6.E1.030a.M40.M40.d",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-212",
+      "recordPath": "equipment/pfisterer-article-239-004-212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-212.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-214",
+      "name": "239 004 214 — Link Box W.X.7.1.S1.E1.050a.M63.M63.c",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-214",
+      "recordPath": "equipment/pfisterer-article-239-004-214.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-214.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-216",
+      "name": "239 004 216 — Link Box W.Y.7.1.S3.E0.012a.M40.000.c",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-216",
+      "recordPath": "equipment/pfisterer-article-239-004-216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-216.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-223",
+      "name": "239 004 223 — Link Box W.X.7.1.S1.E1.040a.M50.M50.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-223",
+      "recordPath": "equipment/pfisterer-article-239-004-223.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-223.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-227",
+      "name": "239 004 227 — Link Box W.X.7.1.S1.E0.120a.M50.000.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-227",
+      "recordPath": "equipment/pfisterer-article-239-004-227.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-227.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-226",
+      "name": "239 004 226 — Link Box W.X.7.1.S1.E0.025a.M50.000.g",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-226",
+      "recordPath": "equipment/pfisterer-article-239-004-226.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-226.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-228",
+      "name": "239 004 228 — Link Box B.X.3.1.S6.E0.060a.M40.000.b",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-228",
+      "recordPath": "equipment/pfisterer-article-239-004-228.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-228.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-246",
+      "name": "239 004 246 — Link Box B.Y.8.2.S3.E1.0000.M68.M50.e",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-246",
+      "recordPath": "equipment/pfisterer-article-239-004-246.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-246.json"
+    },
+    {
+      "id": "pfisterer-article-239-004-247",
+      "name": "239 004 247 — Link Box B.Y.3.2.S3.E1.120a.M68.M50.e",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-004-247",
+      "recordPath": "equipment/pfisterer-article-239-004-247.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-004-247.json"
+    },
+    {
+      "id": "obo-bettermann-article-2331924",
+      "name": "2331924 — Cable tie, black, UV and weather-resistant",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-2331924",
+      "recordPath": "equipment/obo-bettermann-article-2331924.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-2331924.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403098",
+      "name": "5403098 — Stand - TrayFix set 16 L",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403098",
+      "recordPath": "equipment/obo-bettermann-article-5403098.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403098.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403099",
+      "name": "5403099 — Stand – TrayFix set 16 S",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403099",
+      "recordPath": "equipment/obo-bettermann-article-5403099.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403099.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403101",
+      "name": "5403101 — Stand – TrayFix set 10 L",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403101",
+      "recordPath": "equipment/obo-bettermann-article-5403101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403101.json"
+    },
+    {
+      "id": "obo-bettermann-article-5403102",
+      "name": "5403102 — Stand – TrayFix set 10 S",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403102",
+      "recordPath": "equipment/obo-bettermann-article-5403102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403102.json"
+    }
+  ]
+}

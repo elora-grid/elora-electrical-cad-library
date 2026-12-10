@@ -36,9 +36,9 @@ Use the manufacturer configuration named Sounder 24VDC, Voice, USB, MP3/WAV.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Sounder 24VDC, Voice, USB, MP3/WAV ([source](https://www.se.com/us/en/download/document/XVB7C9V_3DCAD/))
-- Source document: XVB7C9V\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XVB7C9V_2D-front.dxf&p_Doc_Ref=XVB7C9V_3DCAD&p_enDocType=CAD))
-- Source document: XVB7C9V\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XVB7C9V_3D-simplified.stp&p_Doc_Ref=XVB7C9V_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 70 × 101 × 70.3 mm ([source](https://download.se.com/files?p_File_Name=XVB7C9V_3D-simplified.stp&p_Doc_Ref=XVB7C9V_3DCAD&p_enDocType=CAD))
+- Source document: XVB7C9V\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vdc-voice-usb-mp3-wav-efbc320ddc%3Ase-c2062d0f0903bfba5db7/download?source=1))
+- Source document: XVB7C9V\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vdc-voice-usb-mp3-wav-efbc320ddc%3Ase-a95323ec43e4ceedd056/download?source=1))
+- Source-model envelope: 70 × 101 × 70.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vdc-voice-usb-mp3-wav-efbc320ddc%3Ase-a95323ec43e4ceedd056/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XVB7C9V_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XVB7C9V_2D-front.dxf&p_Doc_Ref=XVB7C9V_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vdc-voice-usb-mp3-wav-efbc320ddc%3Ase-c2062d0f0903bfba5db7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sounder-24vdc-voice-usb-mp3-wav-efbc320ddc/se-c2062d0f0903bfba5db7)
 - Redistribution: unknown
 - Original SHA-256: 3609b208f2401c0c72adc45bec1dfbfb95b838414c6ec258c50a96e12cde705f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XVB7C9V_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XVB7C9V_2D-front.dxf&p_Doc_Ref=XVB7C9V_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vdc-voice-usb-mp3-wav-efbc320ddc%3Ase-c2062d0f0903bfba5db7/download?source=1)
 - Delivery: source-bundle; ZIP; 37088 bytes
 - Delivery SHA-256: 3ee927281e4839b805b2bf443797a354273770b4a6cb8c1cfab7224aefaf23f3
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XVB7C9V_3D-simplified.stp&p_Doc_Ref=XVB7C9V_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vdc-voice-usb-mp3-wav-efbc320ddc%3Ase-a95323ec43e4ceedd056/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sounder-24vdc-voice-usb-mp3-wav-efbc320ddc/se-a95323ec43e4ceedd056)
 - Redistribution: unknown
 - Original SHA-256: 8bd4d8cf02ca196929c243477d1ef01e9c01116537245b2a8ca65d237adc0e59
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XVB7C9V_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XVB7C9V_3D-simplified.stp&p_Doc_Ref=XVB7C9V_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vdc-voice-usb-mp3-wav-efbc320ddc%3Ase-a95323ec43e4ceedd056/download?source=1)
 - Delivery: source-bundle; ZIP; 417505 bytes
 - Delivery SHA-256: d4ccbbaf1ee811fafdb26eb309a13d21550a22a9eb240bfcc01e41cd33167d29
 

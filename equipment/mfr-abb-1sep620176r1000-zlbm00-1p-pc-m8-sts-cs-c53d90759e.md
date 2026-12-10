@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep620176r1000-zlbm00-1p-pc-m8-sts-cs-c53d90759e%3Anative-e2f8e1ca09f2641ccb5fb6e9-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep620176r1000-zlbm00-1p-pc-m8-sts-cs-c53d90759e/native-e2f8e1ca09f2641ccb5fb6e9-dxf)
 - Redistribution: unknown
 - Original SHA-256: e2f8e1ca09f2641ccb5fb6e995e96e61dcf101b7a241d2bb032ae675f140f992
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep620176r1000-zlbm00-1p-pc-m8-sts-cs-c53d90759e%3Anative-e2f8e1ca09f2641ccb5fb6e9-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep620176r1000-zlbm00-1p-pc-m8-sts-cs-c53d90759e%3Anative-e2f8e1ca09f2641ccb5fb6e9-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 2435129 bytes
 - Delivery SHA-256: 7b4896524b411ffb542249d77e0e85e29c52e114c92b61e127e4fb543a1ee580
 

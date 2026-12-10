@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://americas.fujielectric.com/files/BW100EAGU-2P.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-eed8f27f04e3c62b23bbc7e3%3Anative-814dd3fabda4c4d5c03674a0-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-eed8f27f04e3c62b23bbc7e3/native-814dd3fabda4c4d5c03674a0-dxf)
 - Redistribution: unknown
 - Original SHA-256: 814dd3fabda4c4d5c03674a0c3ffb3c23cca9b32466bde30bccb470461c116e4
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/files/BW100EAGU-2P.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-eed8f27f04e3c62b23bbc7e3%3Anative-814dd3fabda4c4d5c03674a0-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/files/BW100EAGU-2P.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-eed8f27f04e3c62b23bbc7e3%3Anative-814dd3fabda4c4d5c03674a0-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 22009 bytes
 - Delivery SHA-256: 84ef409fc9ca0dc57c54f06e1485c4b55510156714be5bafd92dcf2850da7358
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://americas.fujielectric.com/files/BW100EAGU-2P%20%28STEP%29.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-eed8f27f04e3c62b23bbc7e3%3Anative-cac1a4b9189f49f63cc087ab-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-eed8f27f04e3c62b23bbc7e3/native-cac1a4b9189f49f63cc087ab-zip)
 - Redistribution: unknown
 - Original SHA-256: cac1a4b9189f49f63cc087ab7d5a4098f0341c76be3fa39de92fc1fe65ed2dca
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/files/BW100EAGU-2P%20%28STEP%29.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-eed8f27f04e3c62b23bbc7e3%3Anative-cac1a4b9189f49f63cc087ab-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/files/BW100EAGU-2P%20%28STEP%29.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-eed8f27f04e3c62b23bbc7e3%3Anative-cac1a4b9189f49f63cc087ab-zip/download?source=1)
 - Delivery: original; ZIP; 131024 bytes
 - Delivery SHA-256: cac1a4b9189f49f63cc087ab7d5a4098f0341c76be3fa39de92fc1fe65ed2dca
 

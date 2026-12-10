@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D101030_2D-front.dxf&p_Doc_Ref=NSYS3D101030_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-1f51e2a82e%3Anative-72d6941f6eaf07b89ae7b76f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-1f51e2a82e/native-72d6941f6eaf07b89ae7b76f-dxf)
 - Redistribution: unknown
 - Original SHA-256: 72d6941f6eaf07b89ae7b76ff34c81a3d9b7d3ee4519fa4dae4b90ff9bc0f654
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D101030_2D-front.dxf&p_Doc_Ref=NSYS3D101030_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-1f51e2a82e%3Anative-72d6941f6eaf07b89ae7b76f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D101030_2D-front.dxf&p_Doc_Ref=NSYS3D101030_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-1f51e2a82e%3Anative-72d6941f6eaf07b89ae7b76f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 32626 bytes
 - Delivery SHA-256: 8d29e9dffabd6cebdd7e4f99219100086940a37babd01e28fac353f9dcde52e7
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D101030_3D-Simplified.stp&p_Doc_Ref=NSYS3D101030_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-1f51e2a82e%3Anative-2fc6a22fff015b85dc1bc56d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-1f51e2a82e/native-2fc6a22fff015b85dc1bc56d-step)
 - Redistribution: unknown
 - Original SHA-256: 2fc6a22fff015b85dc1bc56df86b019e7cad1b8a0d20cecd12718bb99782a17f
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYS3D101030_3D-Simplified.stp&p_Doc_Ref=NSYS3D101030_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-1f51e2a82e%3Anative-2fc6a22fff015b85dc1bc56d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D101030_3D-Simplified.stp&p_Doc_Ref=NSYS3D101030_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-h1000xw1000xd300-plain-door-1f51e2a82e%3Anative-2fc6a22fff015b85dc1bc56d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1084451 bytes
 - Delivery SHA-256: 82fbeded8669a2d53669950b328bc0b730dec26dcfe97d53c562cf93d7206237
 

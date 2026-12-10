@@ -37,7 +37,7 @@ OT800U04C, OT800U04CP, OT1200U04C, OT1200U04CP, dxf-file, transfer switch, trans
 
 - Manufacturer configuration: OT800U04C, OT800U04CP, OT1200U04C, OT1200U04CP, dxf-file, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301423F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT800 1200U04C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301423F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC301423F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301423F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC301423F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot800-1200u04c-f7c5a6adca%3Aabb-e884323c82f302c5a5b1/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301423F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot800-1200u04c-f7c5a6adca%3Aabb-e884323c82f302c5a5b1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot800-1200u04c-f7c5a6adca/abb-e884323c82f302c5a5b1)
 - Redistribution: unknown
 - Original SHA-256: 662ac5d97eed4501df457cc2aca8a6081e676a2bf45bfe69768378a4a9d9cfc6
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301423F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301423F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot800-1200u04c-f7c5a6adca%3Aabb-e884323c82f302c5a5b1/download?source=1)
 - Delivery: source-bundle; ZIP; 689342 bytes
 - Delivery SHA-256: ee43cf81fbd30da603490fbeb4b5f0e7f54e2bb2abf09abf2cca6dda5d5ff691
 

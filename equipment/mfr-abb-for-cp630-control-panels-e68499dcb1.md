@@ -36,8 +36,8 @@ Use the manufacturer configuration named for CP630 control panels.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: for CP630 control panels ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059103M0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3ADR059103M0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059103M0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 187.2 × 147.2 × 49.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059103M0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 3ADR059103M0201 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-cp630-control-panels-e68499dcb1%3Aabb-cb8b4d1cb9bc14358317/download?source=1))
+- Source-model envelope: 187.2 × 147.2 × 49.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-cp630-control-panels-e68499dcb1%3Aabb-cb8b4d1cb9bc14358317/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059103M0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059103M0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-cp630-control-panels-e68499dcb1%3Aabb-cb8b4d1cb9bc14358317/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-cp630-control-panels-e68499dcb1/abb-cb8b4d1cb9bc14358317)
 - Redistribution: unknown
 - Original SHA-256: bcb50e1b80f9b60e9ee93d1cc1d341e835461abcb197721829b44395bea9e04c
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059103M0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059103M0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-cp630-control-panels-e68499dcb1%3Aabb-cb8b4d1cb9bc14358317/download?source=1)
 - Delivery: original; ZIP; 2524343 bytes
 - Delivery SHA-256: bcb50e1b80f9b60e9ee93d1cc1d341e835461abcb197721829b44395bea9e04c
 

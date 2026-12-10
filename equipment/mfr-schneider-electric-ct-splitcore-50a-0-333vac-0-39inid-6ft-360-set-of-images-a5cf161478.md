@@ -36,9 +36,9 @@ Use the manufacturer configuration named CT, SplitCore, 50A:0.333VAC, 0.39inID, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT, SplitCore, 50A:0.333VAC, 0.39inID, 6ft - 360 Set of Images ([source](https://www.se.com/us/en/download/document/LVCT00050S_3D-CAD/))
-- Source document: LVCT00050S\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVCT00050S_2D-front.dxf&p_Doc_Ref=LVCT00050S_3D-CAD&p_enDocType=CAD))
-- Source document: LVCT00050S\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVCT00050S_3D-simplified.stp&p_Doc_Ref=LVCT00050S_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.9 × 39.6 × 67.9 mm ([source](https://download.se.com/files?p_File_Name=LVCT00050S_3D-simplified.stp&p_Doc_Ref=LVCT00050S_3D-CAD&p_enDocType=CAD))
+- Source document: LVCT00050S\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-splitcore-50a-0-333vac-0-39inid-6ft-360-set-of-images-a5cf161478%3Ase-bf64b952f361b4121080/download?source=1))
+- Source document: LVCT00050S\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-splitcore-50a-0-333vac-0-39inid-6ft-360-set-of-images-a5cf161478%3Ase-d813b0f3d7bff36371c2/download?source=1))
+- Source-model envelope: 28.9 × 39.6 × 67.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-splitcore-50a-0-333vac-0-39inid-6ft-360-set-of-images-a5cf161478%3Ase-d813b0f3d7bff36371c2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LVCT00050S_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVCT00050S_2D-front.dxf&p_Doc_Ref=LVCT00050S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-splitcore-50a-0-333vac-0-39inid-6ft-360-set-of-images-a5cf161478%3Ase-bf64b952f361b4121080/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-splitcore-50a-0-333vac-0-39inid-6ft-360-set-of-images-a5cf161478/se-bf64b952f361b4121080)
 - Redistribution: unknown
 - Original SHA-256: d367793ce86c520e9256a245bcee98ac79c94ade526ee89a9cdfcd07f5e01499
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVCT00050S_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVCT00050S_2D-front.dxf&p_Doc_Ref=LVCT00050S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-splitcore-50a-0-333vac-0-39inid-6ft-360-set-of-images-a5cf161478%3Ase-bf64b952f361b4121080/download?source=1)
 - Delivery: original; DXF; 41787 bytes
 - Delivery SHA-256: d367793ce86c520e9256a245bcee98ac79c94ade526ee89a9cdfcd07f5e01499
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVCT00050S_3D-simplified.stp&p_Doc_Ref=LVCT00050S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-splitcore-50a-0-333vac-0-39inid-6ft-360-set-of-images-a5cf161478%3Ase-d813b0f3d7bff36371c2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-splitcore-50a-0-333vac-0-39inid-6ft-360-set-of-images-a5cf161478/se-d813b0f3d7bff36371c2)
 - Redistribution: unknown
 - Original SHA-256: 06b9d5641b6349269f7a7aba4ed8dc5ed08f5316535e49a2b02e72c5b2f5ac43
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVCT00050S_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVCT00050S_3D-simplified.stp&p_Doc_Ref=LVCT00050S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-splitcore-50a-0-333vac-0-39inid-6ft-360-set-of-images-a5cf161478%3Ase-d813b0f3d7bff36371c2/download?source=1)
 - Delivery: source-bundle; ZIP; 100484 bytes
 - Delivery SHA-256: ce13369a7d1c340d754aa4782da0388722c000d7a93417aa394cfe81d8e938db
 

@@ -37,9 +37,9 @@ Use the manufacturer configuration named PM810 Meter unit only without display.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM810 Meter unit only without display ([source](https://www.se.com/us/en/download/document/MCADDE0000202_3D-CAD/))
-- Source document: MCADDE0000202\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000202_2D-front.dxf&p_Doc_Ref=MCADDE0000202_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000202\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000202_3D-simplified.stp&p_Doc_Ref=MCADDE0000202_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90.6 × 111.3 × 77.1 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000202_3D-simplified.stp&p_Doc_Ref=MCADDE0000202_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000202\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm810-meter-unit-only-without-display-e6610e533f%3Ase-5382766726561fdc576d/download?source=1))
+- Source document: MCADDE0000202\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm810-meter-unit-only-without-display-e6610e533f%3Ase-f9dec619e878c79595c7/download?source=1))
+- Source-model envelope: 90.6 × 111.3 × 77.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm810-meter-unit-only-without-display-e6610e533f%3Ase-f9dec619e878c79595c7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000202_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000202_2D-front.dxf&p_Doc_Ref=MCADDE0000202_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm810-meter-unit-only-without-display-e6610e533f%3Ase-5382766726561fdc576d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm810-meter-unit-only-without-display-e6610e533f/se-5382766726561fdc576d)
 - Redistribution: unknown
 - Original SHA-256: 8d6cd92dcbc85900655c677d39ede2b373c226599e9b2330fb7a0c648bf24c35
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000202_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000202_2D-front.dxf&p_Doc_Ref=MCADDE0000202_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm810-meter-unit-only-without-display-e6610e533f%3Ase-5382766726561fdc576d/download?source=1)
 - Delivery: original; DXF; 32451 bytes
 - Delivery SHA-256: 8d6cd92dcbc85900655c677d39ede2b373c226599e9b2330fb7a0c648bf24c35
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000202_3D-simplified.stp&p_Doc_Ref=MCADDE0000202_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm810-meter-unit-only-without-display-e6610e533f%3Ase-f9dec619e878c79595c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm810-meter-unit-only-without-display-e6610e533f/se-f9dec619e878c79595c7)
 - Redistribution: unknown
 - Original SHA-256: 31b071bbc66734b5aa80c4923aa4a8dc657c539df9ab22eadc7843e11af873e5
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000202_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000202_3D-simplified.stp&p_Doc_Ref=MCADDE0000202_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm810-meter-unit-only-without-display-e6610e533f%3Ase-f9dec619e878c79595c7/download?source=1)
 - Delivery: source-bundle; ZIP; 164841 bytes
 - Delivery SHA-256: 23475b046af956cba9dc14913328d8465e975f3fa20c8dc750a022b5742a2ec7
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000347765&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ip21-r9-assembly-eacc05a7fc%3Anative-3c41c2de4472b0a20d02c10b-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs580-01-ip21-r9-assembly-eacc05a7fc/native-3c41c2de4472b0a20d02c10b-zip)
 - Redistribution: unknown
 - Original SHA-256: 3c41c2de4472b0a20d02c10b8973fee02927b35cc0a746ea54c7b9c8368b452b
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000347765&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ip21-r9-assembly-eacc05a7fc%3Anative-3c41c2de4472b0a20d02c10b-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000347765&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ip21-r9-assembly-eacc05a7fc%3Anative-3c41c2de4472b0a20d02c10b-zip/download?source=1)
 - Delivery: original; ZIP; 13020243 bytes
 - Delivery SHA-256: 3c41c2de4472b0a20d02c10b8973fee02927b35cc0a746ea54c7b9c8368b452b
 

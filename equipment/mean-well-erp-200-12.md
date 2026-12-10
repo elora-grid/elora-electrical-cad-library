@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 12V ([source](https://www.meanwell.com/Upload/PDF/ERP-200/ERP-200-SPEC.PDF#page=2))
-- Rated Current: 16.8A ([source](https://www.meanwell.com/Upload/PDF/ERP-200/ERP-200-SPEC.PDF#page=2))
-- Rated Power: 200.4W ([source](https://www.meanwell.com/Upload/PDF/ERP-200/ERP-200-SPEC.PDF#page=2))
+- Dc Voltage: 12V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-erp-200-datasheet/download))
+- Rated Current: 16.8A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-erp-200-datasheet/download))
+- Rated Power: 200.4W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-erp-200-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ ERP-200-3D.zip is the original MEAN WELL archive. Open ERP-200.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=ERP-200. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/ERP-200/ERP-200-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-erp-200-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the ERP-200 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/ERP-200/ERP-200-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-erp-200-12%3Afamily-cad-c3ff079e1174da3b/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c3ff079e1174da3ba4f47027ff6472dd57319570011b0a6dbefb6eab912e7cf9

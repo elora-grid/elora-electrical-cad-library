@@ -34,7 +34,7 @@ Use the manufacturer configuration named ReliaMod , Meter Module, RMS212312HHBR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ReliaMod , Meter Module, RMS212312HHBR ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0208&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1TQC1333E0208; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0208&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1TQC1333E0208; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliamod-meter-module-rms212312hhbr-18ef92074a%3Aabb-00122332519b9c816867/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0208&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliamod-meter-module-rms212312hhbr-18ef92074a%3Aabb-00122332519b9c816867/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-reliamod-meter-module-rms212312hhbr-18ef92074a/abb-00122332519b9c816867)
 - Redistribution: unknown
 - Original SHA-256: 2f6a5e2ad59b7e9d6b2cf8a2f830e12935330d15f5a5833fde9ac72d3dae7825
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0208&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0208&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliamod-meter-module-rms212312hhbr-18ef92074a%3Aabb-00122332519b9c816867/download?source=1)
 - Delivery: original; PDF; 3022663 bytes
 - Delivery SHA-256: 2f6a5e2ad59b7e9d6b2cf8a2f830e12935330d15f5a5833fde9ac72d3dae7825
 

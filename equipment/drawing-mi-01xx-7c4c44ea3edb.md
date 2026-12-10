@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_01xx.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Gehaeuse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-01xx-7c4c44ea3edb%3Areviewed-daccdb69fb43b18fa3e6/download?source=1)
 - Archive member: Mi\_01xx.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_01xx.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-01xx-7c4c44ea3edb%3Areviewed-ab650348c8fec7aa1984/download?source=1)
 - Archive member: Mi\_Gehaeuse.zip!/Mi\_01xx.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

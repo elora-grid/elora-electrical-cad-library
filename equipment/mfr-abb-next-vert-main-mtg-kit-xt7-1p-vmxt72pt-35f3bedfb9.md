@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900807D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt7-1p-vmxt72pt-35f3bedfb9%3Anative-9ec68886610274b0d7d87d39-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-vert-main-mtg-kit-xt7-1p-vmxt72pt-35f3bedfb9/native-9ec68886610274b0d7d87d39-zip)
 - Redistribution: unknown
 - Original SHA-256: 9ec68886610274b0d7d87d39d872146eb8057992456514a4b4c4934bd39b0273
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900807D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt7-1p-vmxt72pt-35f3bedfb9%3Anative-9ec68886610274b0d7d87d39-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900807D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt7-1p-vmxt72pt-35f3bedfb9%3Anative-9ec68886610274b0d7d87d39-zip/download?source=1)
 - Delivery: original; ZIP; 346882 bytes
 - Delivery SHA-256: 9ec68886610274b0d7d87d39d872146eb8057992456514a4b4c4934bd39b0273
 

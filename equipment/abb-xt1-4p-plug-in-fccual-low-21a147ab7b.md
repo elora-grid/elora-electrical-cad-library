@@ -42,9 +42,9 @@ The supplied configuration is “XT1 4p PLUG-IN FCCuAl LOW”. Keep those frame,
 - Manufacturer reference: 1SDH001295R0120 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0120&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0120&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0120\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_FCCuAl\_INF.stp: 90.5 × 28.2 × 15 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0120&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0121 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0121&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0121&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0121\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_FCCuAl\_SUP.stp: 90.5 × 28.2 × 15 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0121&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0121 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-fccual-low-21a147ab7b%3A4bf23b20cdceb6be7f04/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-fccual-low-21a147ab7b%3A4bf23b20cdceb6be7f04/download?source=1))
+- Model envelope: 1SDH001295R0121\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_FCCuAl\_SUP.stp: 90.5 × 28.2 × 15 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-fccual-low-21a147ab7b%3A4bf23b20cdceb6be7f04/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0121
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0121&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-fccual-low-21a147ab7b%3A4bf23b20cdceb6be7f04/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt1-4p-plug-in-fccual-low-21a147ab7b/4bf23b20cdceb6be7f04)
 - Redistribution: unknown
 - Original SHA-256: 4bf23b20cdceb6be7f04c505eae61986fe7f92d7422daf5677c1f450a8422bc9
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:49:16.344985Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0121&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-fccual-low-21a147ab7b%3A4bf23b20cdceb6be7f04/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0121&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-fccual-low-21a147ab7b%3A4bf23b20cdceb6be7f04/download?source=1)
 - Delivery: original; STEP; 226987 bytes
 - Delivery SHA-256: 4bf23b20cdceb6be7f04c505eae61986fe7f92d7422daf5677c1f450a8422bc9
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0121\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_FCCuAl\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0121&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-fccual-low-21a147ab7b%3A4bf23b20cdceb6be7f04/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 4bf23b20cdceb6be7f04c505eae61986fe7f92d7422daf5677c1f450a8422bc9
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:49:16.344985Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0121&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-fccual-low-21a147ab7b%3A4bf23b20cdceb6be7f04/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0121&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-fccual-low-21a147ab7b%3A4bf23b20cdceb6be7f04/download?source=1)
 - Delivery: converted; DXF; 71269 bytes
 - Delivery SHA-256: d9c320622e600746ec4fe660b546af5f5bfeb45f5d85d292ac69403186179700
 

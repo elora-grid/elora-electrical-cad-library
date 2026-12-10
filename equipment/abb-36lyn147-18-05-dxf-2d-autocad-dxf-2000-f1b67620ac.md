@@ -43,23 +43,23 @@ The supplied configuration is “36LYN147\_18.05”. Keep those frame, mounting 
 - Source configurations grouped on this page: 36LYN147\_18.05; 36LYN147\_16.55; 36LYN147: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 36LYN147\_18.05; 36LYN147 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Model envelope: 36LYN147\_18.05.step: 458.4 × 270.3 × 288.3 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Motor drawing designation (36LYN147): HORZ FACE MTD 182-4TC TEFC 36M W/INT SH GND (AEGIS) ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Drawing views (36LYN147.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 36LYN147\_16.55; 36LYN147 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 36LYN147\_18.05; 36LYN147 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 36LYN147 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 36LYN147\_18.05; 36LYN147 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 36LYN147\_18.05; 36LYN147 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 36LYN147\_16.55; 36LYN147 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 36LYN147\_16.55; 36LYN147 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
+- Model envelope: 36LYN147\_18.05.step: 458.4 × 270.3 × 288.3 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3A0830aaef62d92d096ad9/download?source=1))
+- Motor drawing designation (36LYN147): HORZ FACE MTD 182-4TC TEFC 36M W/INT SH GND (AEGIS) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ae706410750ce3dc59483/download?source=1))
+- Drawing views (36LYN147.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ae706410750ce3dc59483/download?source=1))
+- Manufacturer reference: 36LYN147\_16.55; 36LYN147 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ab016c1cc5b5daf82f82b/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ab016c1cc5b5daf82f82b/download?source=1))
+- Manufacturer reference: 36LYN147\_18.05; 36LYN147 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3A0830aaef62d92d096ad9/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3A0830aaef62d92d096ad9/download?source=1))
+- Manufacturer reference: 36LYN147 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ae706410750ce3dc59483/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ae706410750ce3dc59483/download?source=1))
+- Manufacturer reference: 36LYN147\_18.05; 36LYN147 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3A7b2db2b03496108c1e93/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3A7b2db2b03496108c1e93/download?source=1))
+- Manufacturer reference: 36LYN147\_18.05; 36LYN147 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ace2847977c2585f34ab5/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ace2847977c2585f34ab5/download?source=1))
+- Manufacturer reference: 36LYN147\_16.55; 36LYN147 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ab6b260cf6b8bd1fffd03/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ab6b260cf6b8bd1fffd03/download?source=1))
+- Manufacturer reference: 36LYN147\_16.55; 36LYN147 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Aee15438285e123b1f93f/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Aee15438285e123b1f93f/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 36LYN147
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ae706410750ce3dc59483/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac/e706410750ce3dc59483)
 - Redistribution: unknown
 - Original SHA-256: e706410750ce3dc59483866e94686d745adac9ec6049a060252c5f16b0fc2439
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:29:38Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ae706410750ce3dc59483/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ae706410750ce3dc59483/download?source=1)
 - Delivery: original; PDF; 102676 bytes
 - Delivery SHA-256: e706410750ce3dc59483866e94686d745adac9ec6049a060252c5f16b0fc2439
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYN147\_18.05
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3A0830aaef62d92d096ad9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac/0830aaef62d92d096ad9)
 - Redistribution: unknown
 - Original SHA-256: 0830aaef62d92d096ad91153cfd04a893dbc957b91be105463f4690aef754a63
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:07:20Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3A0830aaef62d92d096ad9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3A0830aaef62d92d096ad9/download?source=1)
 - Delivery: original; STEP; 5055963 bytes
 - Delivery SHA-256: 0830aaef62d92d096ad91153cfd04a893dbc957b91be105463f4690aef754a63
 
@@ -180,7 +180,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 36LYN147\_16.55
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ab016c1cc5b5daf82f82b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac/b016c1cc5b5daf82f82b)
 - Redistribution: unknown
 - Original SHA-256: b016c1cc5b5daf82f82bb41a7daa0b0423ab3a30237604d741351f43459cc745
@@ -189,9 +189,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:00:08Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ab016c1cc5b5daf82f82b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ab016c1cc5b5daf82f82b/download?source=1)
 - Delivery: original; DXF; 794319 bytes
 - Delivery SHA-256: b016c1cc5b5daf82f82bb41a7daa0b0423ab3a30237604d741351f43459cc745
 
@@ -199,7 +199,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYN147\_18.05
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3A7b2db2b03496108c1e93/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac/7b2db2b03496108c1e93)
 - Redistribution: unknown
 - Original SHA-256: 7b2db2b03496108c1e939d1955adf1207b5b34767c006139509fdbe052e73752
@@ -208,9 +208,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:44Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3A7b2db2b03496108c1e93/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3A7b2db2b03496108c1e93/download?source=1)
 - Delivery: original; SAT; 4631518 bytes
 - Delivery SHA-256: 7b2db2b03496108c1e939d1955adf1207b5b34767c006139509fdbe052e73752
 
@@ -218,7 +218,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYN147\_18.05
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ace2847977c2585f34ab5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac/ce2847977c2585f34ab5)
 - Redistribution: unknown
 - Original SHA-256: ce2847977c2585f34ab594f47237b086641b3b26fe079c2a35fec9eddf643100
@@ -227,9 +227,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:02:00Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ace2847977c2585f34ab5/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_18.05&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ace2847977c2585f34ab5/download?source=1)
 - Delivery: original; SLDPRT; 1509701 bytes
 - Delivery SHA-256: ce2847977c2585f34ab594f47237b086641b3b26fe079c2a35fec9eddf643100
 
@@ -237,7 +237,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 36LYN147\_16.55
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ab6b260cf6b8bd1fffd03/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac/b6b260cf6b8bd1fffd03)
 - Redistribution: unknown
 - Original SHA-256: b6b260cf6b8bd1fffd0359babcdc58b82c80c26156765e2a797ca394e9216d9e
@@ -246,9 +246,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:13:54Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ab6b260cf6b8bd1fffd03/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Ab6b260cf6b8bd1fffd03/download?source=1)
 - Delivery: original; IGS; 12464410 bytes
 - Delivery SHA-256: b6b260cf6b8bd1fffd0359babcdc58b82c80c26156765e2a797ca394e9216d9e
 
@@ -256,7 +256,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYN147\_16.55
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Aee15438285e123b1f93f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac/ee15438285e123b1f93f)
 - Redistribution: unknown
 - Original SHA-256: ee15438285e123b1f93fb83b2280893670a3c6f3f7bf0ec93c7d71392159e782
@@ -265,9 +265,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Aee15438285e123b1f93f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYN147_16.55&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyn147-18-05-dxf-2d-autocad-dxf-2000-f1b67620ac%3Aee15438285e123b1f93f/download?source=1)
 - Delivery: original; SAT; 4474126 bytes
 - Delivery SHA-256: ee15438285e123b1f93fb83b2280893670a3c6f3f7bf0ec93c7d71392159e782
 

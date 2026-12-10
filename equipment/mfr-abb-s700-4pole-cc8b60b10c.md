@@ -38,8 +38,8 @@ CAD Data MCB Sel. S704 IGES
 
 - Manufacturer configuration: CAD Data MCB Sel. S704 IGES ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0058&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: S700 4pole ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0058&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CDX405000C0058 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0058&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 145 × 89.2 × 139.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0058&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 2CDX405000C0058 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-4pole-cc8b60b10c%3Aabb-987900e336ff27b85531/download?source=1))
+- Source-model envelope: 145 × 89.2 × 139.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-4pole-cc8b60b10c%3Aabb-987900e336ff27b85531/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0058&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0058&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-4pole-cc8b60b10c%3Aabb-987900e336ff27b85531/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s700-4pole-cc8b60b10c/abb-987900e336ff27b85531)
 - Redistribution: unknown
 - Original SHA-256: 03bffd0d2851c9fa9b5f89b1eb45ebb300ae72efa2d9b575b254fb94279c9bfa
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0058&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0058&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s700-4pole-cc8b60b10c%3Aabb-987900e336ff27b85531/download?source=1)
 - Delivery: original; STEP; 3345920 bytes
 - Delivery SHA-256: 03bffd0d2851c9fa9b5f89b1eb45ebb300ae72efa2d9b575b254fb94279c9bfa
 

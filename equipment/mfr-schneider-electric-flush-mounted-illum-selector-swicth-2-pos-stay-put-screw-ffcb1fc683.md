@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted illum selector swicth 2 p
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted illum selector swicth 2 pos stay put screw ([source](https://www.se.com/us/en/download/document/MCADID0002192_3D-CAD/))
-- Source document: MCADID0002192\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002192_2D-front.dxf&p_Doc_Ref=MCADID0002192_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002192\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002192_3D-simplified.stp&p_Doc_Ref=MCADID0002192_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 41.2 × 69.1 × 35.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002192_3D-simplified.stp&p_Doc_Ref=MCADID0002192_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002192\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-swicth-2-pos-stay-put-screw-ffcb1fc683%3Ase-ba15a722c54ede7a5dc1/download?source=1))
+- Source document: MCADID0002192\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-swicth-2-pos-stay-put-screw-ffcb1fc683%3Ase-4d4b5df4df22e769f73d/download?source=1))
+- Source-model envelope: 41.2 × 69.1 × 35.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-swicth-2-pos-stay-put-screw-ffcb1fc683%3Ase-4d4b5df4df22e769f73d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002192_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002192_2D-front.dxf&p_Doc_Ref=MCADID0002192_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-swicth-2-pos-stay-put-screw-ffcb1fc683%3Ase-ba15a722c54ede7a5dc1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-illum-selector-swicth-2-pos-stay-put-screw-ffcb1fc683/se-ba15a722c54ede7a5dc1)
 - Redistribution: unknown
 - Original SHA-256: 0def140a652e38e7689c8dc4e4a5b9d5b73b6b2c5e7e881ff0819b2ad35f0734
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002192_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002192_2D-front.dxf&p_Doc_Ref=MCADID0002192_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-swicth-2-pos-stay-put-screw-ffcb1fc683%3Ase-ba15a722c54ede7a5dc1/download?source=1)
 - Delivery: original; DXF; 45118 bytes
 - Delivery SHA-256: 0def140a652e38e7689c8dc4e4a5b9d5b73b6b2c5e7e881ff0819b2ad35f0734
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002192_3D-simplified.stp&p_Doc_Ref=MCADID0002192_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-swicth-2-pos-stay-put-screw-ffcb1fc683%3Ase-4d4b5df4df22e769f73d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-illum-selector-swicth-2-pos-stay-put-screw-ffcb1fc683/se-4d4b5df4df22e769f73d)
 - Redistribution: unknown
 - Original SHA-256: 660842026f976d5cd60cb2329b8ca06df35d73f628100e210b73b4fa1328aae1
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002192_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002192_3D-simplified.stp&p_Doc_Ref=MCADID0002192_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-swicth-2-pos-stay-put-screw-ffcb1fc683%3Ase-4d4b5df4df22e769f73d/download?source=1)
 - Delivery: source-bundle; ZIP; 252520 bytes
 - Delivery SHA-256: 7b6beaa16c61ce1793f7b3764324f188d1714180a0027e2f571f53e3e761966a
 

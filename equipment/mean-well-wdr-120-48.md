@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/WDR-120/WDR-120-SPEC.PDF#page=1))
-- Rated Current: 2.5A ([source](https://www.meanwell.com/Upload/PDF/WDR-120/WDR-120-SPEC.PDF#page=1))
-- Rated Power: 120W ([source](https://www.meanwell.com/Upload/PDF/WDR-120/WDR-120-SPEC.PDF#page=1))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-wdr-120-datasheet/download))
+- Rated Current: 2.5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-wdr-120-datasheet/download))
+- Rated Power: 120W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-wdr-120-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ WDR-120-3D.zip is the original MEAN WELL archive. Open WDR-120-3D.stp inside it 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=WDR-120. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/WDR-120/WDR-120-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-wdr-120-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the WDR-120 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/WDR-120/WDR-120-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-wdr-120-48%3Afamily-cad-f80e175619933ab5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f80e175619933ab51f8c5fbbad412d33eeb48c757dd50e634aa2249457c1d522

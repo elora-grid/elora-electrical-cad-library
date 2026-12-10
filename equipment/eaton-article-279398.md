@@ -2,7 +2,7 @@
 
 Eaton NZM3-XTVDV-0 — Door coupling rotary handle, black, handle+switch, size 3. Retained manufacturer CAD files and drawings for enclosures design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279398) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-279398.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-279398.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279398) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-279398.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-279398.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279398)
 
 - Category: Enclosures & hardware
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 279398 ([source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip))
-- Manufacturer type: NZM3-XTVDV-0 ([source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip))
+- Manufacturer reference: 279398 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279398))
+- Manufacturer type: NZM3-XTVDV-0 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279398))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279398))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-handle-mechanisms-mcad-3d-models-nzm3-xtvd-0-na.stp to place the origi
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279398)
 
 ## Choosing a file
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm3-xtvd-0-na.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279398%3Anative-5d6a013cf2d67bb52f639c99-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-279398/native-5d6a013cf2d67bb52f639c99-step)
 - Redistribution: unknown
 - Original SHA-256: 5d6a013cf2d67bb52f639c99d325be5955ae21d8a10c60e9455592022c0c918c
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm3-xtvd-0-na.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279398%3Anative-5d6a013cf2d67bb52f639c99-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm3-xtvd-0-na.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279398%3Anative-5d6a013cf2d67bb52f639c99-step/download?source=1)
 - Delivery: source-bundle; ZIP; 90342 bytes
 - Delivery SHA-256: 8d4605c185e8b6d0fd2bfb8b56154f0ac7d1fffe8a5e9f62b6812590ab2de590
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xtvd-0.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279398%3Anative-db54f9681a86de024238eef6-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-279398/native-db54f9681a86de024238eef6-dwg)
 - Redistribution: unknown
 - Original SHA-256: db54f9681a86de024238eef63910b94baa8cc74e220be236a9762e80af37e153
@@ -124,9 +124,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xtvd-0.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279398%3Anative-db54f9681a86de024238eef6-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xtvd-0.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279398%3Anative-db54f9681a86de024238eef6-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 437331 bytes
 - Delivery SHA-256: fb7f84ded4ebe973fa473fb3bd30bedd27562782c35b799f58c9ebee3f4df5ed
 
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xtvd-0-na.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279398%3Anative-942b65a74eed3a1cf24dc65e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-279398/native-942b65a74eed3a1cf24dc65e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 942b65a74eed3a1cf24dc65e7ca85303fa532d9235149f3a7e919600c9b62248
@@ -143,9 +143,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xtvd-0-na.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279398%3Anative-942b65a74eed3a1cf24dc65e-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xtvd-0-na.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-279398%3Anative-942b65a74eed3a1cf24dc65e-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 443437 bytes
 - Delivery SHA-256: 7f69e3edec6f32a4f55272da62b08d7a8563d92730663b5725b7df39dad76e5f
 

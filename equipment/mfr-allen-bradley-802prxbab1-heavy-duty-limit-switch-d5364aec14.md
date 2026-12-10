@@ -36,7 +36,7 @@ Use the manufacturer configuration named 802PRXBAB1 Heavy Duty Limit Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 802PRXBAB1 Heavy Duty Limit Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 117 × 42 × 41 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/802PRXBAB1-Heavy-Duty-Limit-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 117 × 42 × 41 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802prxbab1-heavy-duty-limit-switch-d5364aec14%3Anhp-189097/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/802PRXBAB1-Heavy-Duty-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802prxbab1-heavy-duty-limit-switch-d5364aec14%3Anhp-189097/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-802prxbab1-heavy-duty-limit-switch-d5364aec14/nhp-189097)
 - Redistribution: unknown
 - Original SHA-256: 0cc6e6f08ec9b09aba387c2078b38e0a3694e5c4a3e2d67335d7e7e5dfcd1db3
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:09.948780+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/802PRXBAB1-Heavy-Duty-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802prxbab1-heavy-duty-limit-switch-d5364aec14%3Anhp-189097/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/802PRXBAB1-Heavy-Duty-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802prxbab1-heavy-duty-limit-switch-d5364aec14%3Anhp-189097/download?source=1)
 - Delivery: original; ZIP; 43803 bytes
 - Delivery SHA-256: 0cc6e6f08ec9b09aba387c2078b38e0a3694e5c4a3e2d67335d7e7e5dfcd1db3
 

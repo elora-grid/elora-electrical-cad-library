@@ -36,8 +36,8 @@ Keep the terminal-box side, mounting code and accessories stated in “M3BJ 315M
 
 - Manufacturer reference: 3GZF500731-310 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-310&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-310&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 3GZF500731-310 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-310&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-310&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 3GZF500731-310 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-315ml-4-12-b3-with-terminal-box-750-3e2521c96c%3A57a1f6bd98d8f7ff1b7e/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-315ml-4-12-b3-with-terminal-box-750-3e2521c96c%3A57a1f6bd98d8f7ff1b7e/download?source=1))
 
 ## What the equipment does
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference 3GZF500731-310
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-310&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-315ml-4-12-b3-with-terminal-box-750-3e2521c96c%3A57a1f6bd98d8f7ff1b7e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-m3bj-315ml-4-12-b3-with-terminal-box-750-3e2521c96c/57a1f6bd98d8f7ff1b7e)
 - Redistribution: unknown
 - Original SHA-256: 57a1f6bd98d8f7ff1b7e98c84934af9667ace5555b6afa2d2b604476fccc1fb4
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:58:41Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-310&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-315ml-4-12-b3-with-terminal-box-750-3e2521c96c%3A57a1f6bd98d8f7ff1b7e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500731-310&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bj-315ml-4-12-b3-with-terminal-box-750-3e2521c96c%3A57a1f6bd98d8f7ff1b7e/download?source=1)
 - Delivery: original; ZIP; 431361 bytes
 - Delivery SHA-256: 57a1f6bd98d8f7ff1b7e98c84934af9667ace5555b6afa2d2b604476fccc1fb4
 

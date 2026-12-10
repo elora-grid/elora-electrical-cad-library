@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_FG\_222.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Flansche.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-fg-222-0f48824dc8f6%3Areviewed-67c934dd7ff4583fc73a/download?source=1)
 - Archive member: ENYSTAR\_Flansche/FP\_FG\_222.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_FG\_222.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-fg-222-0f48824dc8f6%3Areviewed-f8e3dadab448b89f3d53/download?source=1)
 - Archive member: ENYSTAR\_Flansche.zip!/ENYSTAR\_Flansche/FP\_FG\_222.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

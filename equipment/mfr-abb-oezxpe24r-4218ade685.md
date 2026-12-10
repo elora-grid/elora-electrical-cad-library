@@ -38,8 +38,8 @@ OEZXPE24R.stp 1SCA022399R0470
 
 - Manufacturer configuration: OEZXPE24R.stp 1SCA022399R0470 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE24R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXPE24R ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE24R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXPE24R.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE24R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 403.5 × 231.1 × 61.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE24R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXPE24R.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe24r-4218ade685%3Aabb-14413e5df7afbd1e6ff6/download?source=1))
+- Source-model envelope: 403.5 × 231.1 × 61.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe24r-4218ade685%3Aabb-14413e5df7afbd1e6ff6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE24R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE24R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe24r-4218ade685%3Aabb-14413e5df7afbd1e6ff6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxpe24r-4218ade685/abb-14413e5df7afbd1e6ff6)
 - Redistribution: unknown
 - Original SHA-256: ceec0a622125a91a9733cb3947aa1f805f0f21872d248cafe9a0b2132160ff35
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE24R.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE24R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe24r-4218ade685%3Aabb-14413e5df7afbd1e6ff6/download?source=1)
 - Delivery: source-bundle; ZIP; 333778 bytes
 - Delivery SHA-256: 0967f3baeecb6167db56d31a5da016ba0cd6795a4ed0f38a4f87342b60b5b062
 

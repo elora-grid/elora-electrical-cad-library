@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB7NW34B2-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-illuminated-push-button-plastic-red-22-integral-led-spring-return-24-v-ac-d-3f0b83c2de%3Anative-d913a731e14c9541ddc9d1b5-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-monolithic-illuminated-push-button-plastic-red-22-integral-led-spring-return-24-v-ac-d-3f0b83c2de/native-d913a731e14c9541ddc9d1b5-step)
 - Redistribution: unknown
 - Original SHA-256: d913a731e14c9541ddc9d1b50aa513cc70346d63630e6967b9492a6f85154c38
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=XB7NW34B2-3d&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-illuminated-push-button-plastic-red-22-integral-led-spring-return-24-v-ac-d-3f0b83c2de%3Anative-d913a731e14c9541ddc9d1b5-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB7NW34B2-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-illuminated-push-button-plastic-red-22-integral-led-spring-return-24-v-ac-d-3f0b83c2de%3Anative-d913a731e14c9541ddc9d1b5-step/download?source=1)
 - Delivery: source-bundle; ZIP; 181808 bytes
 - Delivery SHA-256: 478eb83e03f76022e5eb254f26540ac70bc30221e3dcf2eac9eb82d16f67d828
 

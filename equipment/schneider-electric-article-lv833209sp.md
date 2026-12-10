@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0002702_3D-simplified.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv833209sp%3Anative-64b643db5543ccb7a87982a9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv833209sp/native-64b643db5543ccb7a87982a9-step)
 - Redistribution: unknown
 - Original SHA-256: 64b643db5543ccb7a87982a99566cf0e665db4ea51df8d5ae63941a57ab3fd8a
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LV833209SP/mechanical-interlocking-masterpact-mtz-1-set-of-2-interlocking-cables-2-5m-spare-part/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0002702_3D-simplified.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv833209sp%3Anative-64b643db5543ccb7a87982a9-step/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LV833209SP/mechanical-interlocking-masterpact-mtz-1-set-of-2-interlocking-cables-2-5m-spare-part/)
 - Delivery: original; STEP; 152607 bytes
 - Delivery SHA-256: 64b643db5543ccb7a87982a99566cf0e665db4ea51df8d5ae63941a57ab3fd8a

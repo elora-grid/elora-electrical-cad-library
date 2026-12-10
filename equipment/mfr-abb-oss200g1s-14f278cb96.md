@@ -38,8 +38,8 @@ OSS200G1S.stp, OSS200G1S, 1SCA022732R0130
 
 - Manufacturer configuration: OSS200G1S.stp, OSS200G1S, 1SCA022732R0130 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSS200G1S ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSS200G1S.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 51.8 × 74.7 × 43 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OSS200G1S.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss200g1s-14f278cb96%3Aabb-44a33b86df8258735299/download?source=1))
+- Source-model envelope: 51.8 × 74.7 × 43 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss200g1s-14f278cb96%3Aabb-44a33b86df8258735299/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss200g1s-14f278cb96%3Aabb-44a33b86df8258735299/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oss200g1s-14f278cb96/abb-44a33b86df8258735299)
 - Redistribution: unknown
 - Original SHA-256: 4b2ee152bbccf6600bf571b655882e32c98c61b111b909f7b1c85950791ba2f0
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss200g1s-14f278cb96%3Aabb-44a33b86df8258735299/download?source=1)
 - Delivery: source-bundle; ZIP; 76308 bytes
 - Delivery SHA-256: 68437d2554aa0fa647dcf362f3003b71984d9f67b65b48852588dbcd0a1bcf89
 

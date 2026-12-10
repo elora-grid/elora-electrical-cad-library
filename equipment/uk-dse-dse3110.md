@@ -78,7 +78,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: CAD
 - Purpose: y Typical Wiring Diagram (CAD)
-- [Official source](https://www.deepseaelectronics.com/genset/manual-auto-start-control-modules/dse3110/downloads/technical-drawing-cad/363)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-dse-dse3110%3Auk-dse-dse3110-f8b5f57e5fcb/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

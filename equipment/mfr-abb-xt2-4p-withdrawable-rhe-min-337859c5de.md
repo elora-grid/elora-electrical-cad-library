@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT2 4p WITHDRAWABLE RHE MIN.
 
 - Manufacturer drawing identity: XT2 4p WITHDRAWABLE RHE MIN ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0397&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0397&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0397; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0397&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 71 × 136.3 × 75.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0397&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0397; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-rhe-min-337859c5de%3Aabb-78f0b56f28c74f1871c0/download?source=1))
+- Source-model envelope: 71 × 136.3 × 75.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-rhe-min-337859c5de%3Aabb-78f0b56f28c74f1871c0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0397&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0397&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-rhe-min-337859c5de%3Aabb-78f0b56f28c74f1871c0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt2-4p-withdrawable-rhe-min-337859c5de/abb-78f0b56f28c74f1871c0)
 - Redistribution: unknown
 - Original SHA-256: e5c650c65bab22c4267e4e931cd61c0d8143236a3da245bc6246e34eef8ae119
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0397&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0397&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-rhe-min-337859c5de%3Aabb-78f0b56f28c74f1871c0/download?source=1)
 - Delivery: source-bundle; ZIP; 33794 bytes
 - Delivery SHA-256: f564c667a9e2c4fd20900da68eacd3c616c132a5048c3234b0a599a1f4552b00
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0397.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0397&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-rhe-min-337859c5de%3Aabb-78f0b56f28c74f1871c0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: e5c650c65bab22c4267e4e931cd61c0d8143236a3da245bc6246e34eef8ae119
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0397&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0397&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-rhe-min-337859c5de%3Aabb-78f0b56f28c74f1871c0/download?source=1)
 - Delivery: converted; DXF; 94292 bytes
 - Delivery SHA-256: aaf6e33848dce01f5ae685c2c152ea7818ad5f01e77e4d1cf616c904d8e94fd0
 

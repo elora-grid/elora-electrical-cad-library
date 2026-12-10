@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 55V ([source](https://www.meanwell.com/Upload/PDF/HEP-2300/HEP-2300-SPEC.PDF#page=2))
-- Rated Current: 48A ([source](https://www.meanwell.com/Upload/PDF/HEP-2300/HEP-2300-SPEC.PDF#page=2))
-- Rated Power: 2304W ([source](https://www.meanwell.com/Upload/PDF/HEP-2300/HEP-2300-SPEC.PDF#page=2))
+- Dc Voltage: 55V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-2300-datasheet/download))
+- Rated Current: 48A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-2300-datasheet/download))
+- Rated Power: 2304W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-2300-datasheet/download))
 
 ## What the equipment does
 
@@ -57,7 +57,7 @@ MEAN WELL HEP-2300-55 power supply: 55V DC output, 48A rated current and 2304W r
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HEP-2300. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HEP-2300/HEP-2300-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-2300-datasheet/download)
 
 ## Choosing a file
 

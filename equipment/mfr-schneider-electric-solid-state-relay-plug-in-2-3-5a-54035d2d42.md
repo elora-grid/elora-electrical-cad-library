@@ -36,9 +36,9 @@ Use the manufacturer configuration named Solid state relay,Plug-in, 2/3.5A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Solid state relay,Plug-in, 2/3.5A ([source](https://www.se.com/us/en/download/document/MCADID0002061_3D-CAD/))
-- Source document: MCADID0002061\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002061_2D-front.dxf&p_Doc_Ref=MCADID0002061_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002061\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002061_3D-simplified.stp&p_Doc_Ref=MCADID0002061_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5 × 28 × 18.8 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002061_3D-simplified.stp&p_Doc_Ref=MCADID0002061_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002061\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-plug-in-2-3-5a-54035d2d42%3Ase-9400d9b5f0a78806c398/download?source=1))
+- Source document: MCADID0002061\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-plug-in-2-3-5a-54035d2d42%3Ase-020ada3a7b592e599b0a/download?source=1))
+- Source-model envelope: 5 × 28 × 18.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-plug-in-2-3-5a-54035d2d42%3Ase-020ada3a7b592e599b0a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002061_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002061_2D-front.dxf&p_Doc_Ref=MCADID0002061_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-plug-in-2-3-5a-54035d2d42%3Ase-9400d9b5f0a78806c398/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-plug-in-2-3-5a-54035d2d42/se-9400d9b5f0a78806c398)
 - Redistribution: unknown
 - Original SHA-256: 8408402006030b44bccf833d46806b2ff0b77a6cbd791e865d05176eb0b665fa
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002061_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002061_2D-front.dxf&p_Doc_Ref=MCADID0002061_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-plug-in-2-3-5a-54035d2d42%3Ase-9400d9b5f0a78806c398/download?source=1)
 - Delivery: original; DXF; 12932 bytes
 - Delivery SHA-256: 8408402006030b44bccf833d46806b2ff0b77a6cbd791e865d05176eb0b665fa
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002061_3D-simplified.stp&p_Doc_Ref=MCADID0002061_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-plug-in-2-3-5a-54035d2d42%3Ase-020ada3a7b592e599b0a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-plug-in-2-3-5a-54035d2d42/se-020ada3a7b592e599b0a)
 - Redistribution: unknown
 - Original SHA-256: 6de3e13c2d061acefa01998de4eab0321f843068df886390fbdd40d13314a7cd
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002061_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002061_3D-simplified.stp&p_Doc_Ref=MCADID0002061_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-plug-in-2-3-5a-54035d2d42%3Ase-020ada3a7b592e599b0a/download?source=1)
 - Delivery: original; STEP; 33670 bytes
 - Delivery SHA-256: 6de3e13c2d061acefa01998de4eab0321f843068df886390fbdd40d13314a7cd
 

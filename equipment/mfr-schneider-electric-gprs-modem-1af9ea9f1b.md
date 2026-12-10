@@ -36,9 +36,9 @@ Use the manufacturer configuration named GPRS Modem.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: GPRS Modem ([source](https://www.se.com/us/en/download/document/MCADDE0000133_3D-CAD/))
-- Source document: MCADDE0000133\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000133_2D-front.dxf&p_Doc_Ref=MCADDE0000133_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000133\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000133_3D-simplified.stp&p_Doc_Ref=MCADDE0000133_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 77.5 × 53.7 × 15 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000133_3D-simplified.stp&p_Doc_Ref=MCADDE0000133_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000133\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gprs-modem-1af9ea9f1b%3Ase-4103f681778ab52cd41b/download?source=1))
+- Source document: MCADDE0000133\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gprs-modem-1af9ea9f1b%3Ase-19e1b938b6de9f5469ac/download?source=1))
+- Source-model envelope: 77.5 × 53.7 × 15 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gprs-modem-1af9ea9f1b%3Ase-19e1b938b6de9f5469ac/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000133_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000133_2D-front.dxf&p_Doc_Ref=MCADDE0000133_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gprs-modem-1af9ea9f1b%3Ase-4103f681778ab52cd41b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-gprs-modem-1af9ea9f1b/se-4103f681778ab52cd41b)
 - Redistribution: unknown
 - Original SHA-256: 70fe6d8d4cdc4486239bad018adbb0502bd470cc9257fc7dcee1fe5ca9134272
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000133_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000133_2D-front.dxf&p_Doc_Ref=MCADDE0000133_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gprs-modem-1af9ea9f1b%3Ase-4103f681778ab52cd41b/download?source=1)
 - Delivery: original; DXF; 22579 bytes
 - Delivery SHA-256: 70fe6d8d4cdc4486239bad018adbb0502bd470cc9257fc7dcee1fe5ca9134272
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000133_3D-simplified.stp&p_Doc_Ref=MCADDE0000133_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gprs-modem-1af9ea9f1b%3Ase-19e1b938b6de9f5469ac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-gprs-modem-1af9ea9f1b/se-19e1b938b6de9f5469ac)
 - Redistribution: unknown
 - Original SHA-256: 2f58f5f3c8c9a7384b9fd96f505038249aca0288c4b065ec23cdc212ef5aeb3c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000133_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000133_3D-simplified.stp&p_Doc_Ref=MCADDE0000133_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gprs-modem-1af9ea9f1b%3Ase-19e1b938b6de9f5469ac/download?source=1)
 - Delivery: original; STEP; 126684 bytes
 - Delivery SHA-256: 2f58f5f3c8c9a7384b9fd96f505038249aca0288c4b065ec23cdc212ef5aeb3c
 

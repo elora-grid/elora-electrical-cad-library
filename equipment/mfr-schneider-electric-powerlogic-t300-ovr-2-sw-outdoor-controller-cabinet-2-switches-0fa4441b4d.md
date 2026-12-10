@@ -34,7 +34,7 @@ Use the manufacturer configuration named PowerLogic T300-OVR-2 SW: outdoor contr
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic T300-OVR-2 SW: outdoor controller cabinet 2 switches ([source](https://www.se.com/us/en/download/document/EMS59471_3D-CAD/))
-- Source document: EMS59471\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59471_2D-front.dxf&p_Doc_Ref=EMS59471_3D-CAD&p_enDocType=CAD))
+- Source document: EMS59471\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-ovr-2-sw-outdoor-controller-cabinet-2-switches-0fa4441b4d%3Ase-e8fd14799ed2477284ce/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59471_2D-front.dxf&p_Doc_Ref=EMS59471_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-ovr-2-sw-outdoor-controller-cabinet-2-switches-0fa4441b4d%3Ase-e8fd14799ed2477284ce/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-t300-ovr-2-sw-outdoor-controller-cabinet-2-switches-0fa4441b4d/se-e8fd14799ed2477284ce)
 - Redistribution: unknown
 - Original SHA-256: dd03073c64e71f5a645ee5dd1099abd49519523733c75a814dddf20f5826bff6
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59471_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59471_2D-front.dxf&p_Doc_Ref=EMS59471_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-ovr-2-sw-outdoor-controller-cabinet-2-switches-0fa4441b4d%3Ase-e8fd14799ed2477284ce/download?source=1)
 - Delivery: original; DXF; 34377 bytes
 - Delivery SHA-256: dd03073c64e71f5a645ee5dd1099abd49519523733c75a814dddf20f5826bff6
 

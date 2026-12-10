@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic- ION9 mouting adapter for Qu
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic- ION9 mouting adapter for Quality Meter and Remote Display back to back ([source](https://www.se.com/us/en/download/document/MCADDE0000176_3D-CAD/))
-- Source document: MCADDE0000176\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000176_2D-front.dxf&p_Doc_Ref=MCADDE0000176_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000176\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000176_3D-simplified.stp&p_Doc_Ref=MCADDE0000176_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 159.8 × 162.6 × 38.8 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000176_3D-simplified.stp&p_Doc_Ref=MCADDE0000176_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000176\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion9-mouting-adapter-for-quality-meter-and-remote-display-back-to-back-7d061b3376%3Ase-6af604a71eb94396954e/download?source=1))
+- Source document: MCADDE0000176\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion9-mouting-adapter-for-quality-meter-and-remote-display-back-to-back-7d061b3376%3Ase-91cd940222295bb82414/download?source=1))
+- Source-model envelope: 159.8 × 162.6 × 38.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion9-mouting-adapter-for-quality-meter-and-remote-display-back-to-back-7d061b3376%3Ase-91cd940222295bb82414/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000176_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000176_2D-front.dxf&p_Doc_Ref=MCADDE0000176_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion9-mouting-adapter-for-quality-meter-and-remote-display-back-to-back-7d061b3376%3Ase-6af604a71eb94396954e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-ion9-mouting-adapter-for-quality-meter-and-remote-display-back-to-back-7d061b3376/se-6af604a71eb94396954e)
 - Redistribution: unknown
 - Original SHA-256: 794b221261739841f425ca6cfc75122576632a5cf805ce670cccca390af5d3f9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000176_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000176_2D-front.dxf&p_Doc_Ref=MCADDE0000176_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion9-mouting-adapter-for-quality-meter-and-remote-display-back-to-back-7d061b3376%3Ase-6af604a71eb94396954e/download?source=1)
 - Delivery: source-bundle; ZIP; 34130 bytes
 - Delivery SHA-256: 978c1f25572d40a575620a4d73dbd2e08e2fa172b7b1964d2e3fce8b23844ff7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000176_3D-simplified.stp&p_Doc_Ref=MCADDE0000176_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion9-mouting-adapter-for-quality-meter-and-remote-display-back-to-back-7d061b3376%3Ase-91cd940222295bb82414/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-ion9-mouting-adapter-for-quality-meter-and-remote-display-back-to-back-7d061b3376/se-91cd940222295bb82414)
 - Redistribution: unknown
 - Original SHA-256: d3b5310001e712e51078dac117c69c2b00b110d053c48e7529596f6294f5da3b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000176_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000176_3D-simplified.stp&p_Doc_Ref=MCADDE0000176_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion9-mouting-adapter-for-quality-meter-and-remote-display-back-to-back-7d061b3376%3Ase-91cd940222295bb82414/download?source=1)
 - Delivery: source-bundle; ZIP; 611076 bytes
 - Delivery SHA-256: c96eccc048b60e5d931c507a6b192645e52ec166bc289259f11638da940d9315
 

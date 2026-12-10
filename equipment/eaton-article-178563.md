@@ -2,7 +2,7 @@
 
 Eaton M22-WJS4-2P — Joystick, with 2 operating points per operating direction, with metal shaft, 4 positions, Bezel: titanium, momentary. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-178563) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-178563.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-178563.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-178563) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-178563.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-178563.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-178563)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 178563 ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
-- Manufacturer type: M22-WJS4-2P ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
+- Manufacturer reference: 178563 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-178563))
+- Manufacturer type: M22-WJS4-2P ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-178563))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-178563))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use joystick\_4\_fach.stp to place the original solid geometry in your 3D assemb
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-178563)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/joystick_4_fach.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-178563%3Anative-d83b5dd5e695d243834c0a50-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-178563/native-d83b5dd5e695d243834c0a50-step)
 - Redistribution: unknown
 - Original SHA-256: d83b5dd5e695d243834c0a50f208cdab95a16939856aa8c46afbfe7c7d94e1b3
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/joystick_4_fach.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-178563%3Anative-d83b5dd5e695d243834c0a50-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/joystick_4_fach.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-178563%3Anative-d83b5dd5e695d243834c0a50-step/download?source=1)
 - Delivery: source-bundle; ZIP; 22161 bytes
 - Delivery SHA-256: 50c1983fb14d916fc1f9b55d925c9749690cce085613550a66c55cdfbe207bfd
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/joystick_4_fach.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-178563%3Anative-e704d74a2bca1a7a44dd934b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-178563/native-e704d74a2bca1a7a44dd934b-dwg)
 - Redistribution: unknown
 - Original SHA-256: e704d74a2bca1a7a44dd934be88ff3f6694aa050a201a5295e79f28ca82b204f
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/joystick_4_fach.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-178563%3Anative-e704d74a2bca1a7a44dd934b-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/joystick_4_fach.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-178563%3Anative-e704d74a2bca1a7a44dd934b-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 304204 bytes
 - Delivery SHA-256: 1dac76970dbf9c855adaeb3d9b2b846b58cc09ac955c2a2dce801f6f18df675d
 

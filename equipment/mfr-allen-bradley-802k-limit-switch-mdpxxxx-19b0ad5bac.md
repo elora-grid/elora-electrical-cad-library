@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-802K-Limit-Switch-MDPxxxx-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802k-limit-switch-mdpxxxx-19b0ad5bac%3Anhp-207442/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-802k-limit-switch-mdpxxxx-19b0ad5bac/nhp-207442)
 - Redistribution: unknown
 - Original SHA-256: e89237b16d6ed263d44f5501ee46c027bf031398dd3092b8996528e2817b1a18
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:39:20.469767+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-802K-Limit-Switch-MDPxxxx-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802k-limit-switch-mdpxxxx-19b0ad5bac%3Anhp-207442/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-802K-Limit-Switch-MDPxxxx-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802k-limit-switch-mdpxxxx-19b0ad5bac%3Anhp-207442/download?source=1)
 - Delivery: original; DWG; 122016 bytes
 - Delivery SHA-256: e89237b16d6ed263d44f5501ee46c027bf031398dd3092b8996528e2817b1a18
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-802K-Limit-Switch-MDPxxxx-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-802K-Limit-Switch-MDPxxxx-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802k-limit-switch-mdpxxxx-19b0ad5bac%3Anhp-207442/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: e89237b16d6ed263d44f5501ee46c027bf031398dd3092b8996528e2817b1a18
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:39:20.469767+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-802K-Limit-Switch-MDPxxxx-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802k-limit-switch-mdpxxxx-19b0ad5bac%3Anhp-207442/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-802K-Limit-Switch-MDPxxxx-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802k-limit-switch-mdpxxxx-19b0ad5bac%3Anhp-207442/download?source=1)
 - Delivery: converted; DXF; 348124 bytes
 - Delivery SHA-256: 7186a092f935dee0294abd8d6c3a2d085bf76a2438fad1e7dbb58e1083c06af9
 

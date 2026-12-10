@@ -40,9 +40,9 @@ CONTACTOR 3P AC3 440V 80A COIL 24VDC RAI EN
 - Manufacturer configuration: CONTACTOR 3P AC3 440V 80A COIL 24VDC RAI EN ([source](https://www.se.com/us/en/download/document/LC1D806BWS207-CAD/))
 - Manufacturer drawing identity: CONTACTOR 3P AC3 440V 80A COIL 24VDC RAI ([source](https://www.se.com/us/en/download/document/LC1D806BWS207-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1D806BWS207-CAD/))
-- Source document: LC1D806BWS207-CAD; revision 00 ([source](https://download.se.com/files?p_File_Name=LC1D806BWS207_2D-front.dxf&p_Doc_Ref=LC1D806BWS207-CAD&p_enDocType=CAD))
-- Source document: LC1D806BWS207-CAD; revision 00 ([source](https://download.se.com/files?p_File_Name=LC1D806BWS207_3D-simplified.stp&p_Doc_Ref=LC1D806BWS207-CAD&p_enDocType=CAD))
-- Source-model envelope: 85 × 126.7 × 180.9 mm ([source](https://download.se.com/files?p_File_Name=LC1D806BWS207_3D-simplified.stp&p_Doc_Ref=LC1D806BWS207-CAD&p_enDocType=CAD))
+- Source document: LC1D806BWS207-CAD; revision 00 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-3p-ac3-440v-80a-coil-24vdc-rai-9fca621484%3Ase-c7db5cf369a889040b61/download?source=1))
+- Source document: LC1D806BWS207-CAD; revision 00 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-3p-ac3-440v-80a-coil-24vdc-rai-9fca621484%3Ase-2af050337a37a4990a75/download?source=1))
+- Source-model envelope: 85 × 126.7 × 180.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-3p-ac3-440v-80a-coil-24vdc-rai-9fca621484%3Ase-2af050337a37a4990a75/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D806BWS207-CAD/))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D806BWS207_2D-front.dxf&p_Doc_Ref=LC1D806BWS207-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-3p-ac3-440v-80a-coil-24vdc-rai-9fca621484%3Ase-c7db5cf369a889040b61/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-3p-ac3-440v-80a-coil-24vdc-rai-9fca621484/se-c7db5cf369a889040b61)
 - Redistribution: unknown
 - Original SHA-256: c931ece4c8960dc8f1be08c8ee76176df1054513a3ceb7bc867780eb6a8c5889
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D806BWS207-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D806BWS207_2D-front.dxf&p_Doc_Ref=LC1D806BWS207-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-3p-ac3-440v-80a-coil-24vdc-rai-9fca621484%3Ase-c7db5cf369a889040b61/download?source=1)
 - Delivery: original; DXF; 98128 bytes
 - Delivery SHA-256: c931ece4c8960dc8f1be08c8ee76176df1054513a3ceb7bc867780eb6a8c5889
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D806BWS207_3D-simplified.stp&p_Doc_Ref=LC1D806BWS207-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-3p-ac3-440v-80a-coil-24vdc-rai-9fca621484%3Ase-2af050337a37a4990a75/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-3p-ac3-440v-80a-coil-24vdc-rai-9fca621484/se-2af050337a37a4990a75)
 - Redistribution: unknown
 - Original SHA-256: 8739d921a48d9522b2ccf5167423a25c4198ce05d26bbe281417b55e4f713967
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D806BWS207-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D806BWS207_3D-simplified.stp&p_Doc_Ref=LC1D806BWS207-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-3p-ac3-440v-80a-coil-24vdc-rai-9fca621484%3Ase-2af050337a37a4990a75/download?source=1)
 - Delivery: source-bundle; ZIP; 460111 bytes
 - Delivery SHA-256: fff6fda87cf26f519c1a3d5486d4c66191a9f0c6460af8f51e19d20c023257ed
 

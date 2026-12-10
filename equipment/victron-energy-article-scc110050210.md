@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.victronenergy.com/upload/documents/BS-SS-MPPT-100-50-150-35-150-45-%28step%29.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-scc110050210%3Anative-9a21fa3a1dfd0ae6a31f170e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-scc110050210/native-9a21fa3a1dfd0ae6a31f170e-step)
 - Redistribution: unknown
 - Original SHA-256: 9a21fa3a1dfd0ae6a31f170ec7e49551e4139c8780f150bf31ef41d2521e7d73
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/solar-charge-controllers/smartsolar-100-30-100-50)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/BS-SS-MPPT-100-50-150-35-150-45-%28step%29.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-scc110050210%3Anative-9a21fa3a1dfd0ae6a31f170e-step/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/solar-charge-controllers/smartsolar-100-30-100-50)
 - Delivery: original; STEP; 8947465 bytes
 - Delivery SHA-256: 9a21fa3a1dfd0ae6a31f170ec7e49551e4139c8780f150bf31ef41d2521e7d73
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.victronenergy.com/upload/documents/BS-SS-MPPT-100-50-150-35-150-45.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-scc110050210%3Anative-223bfabd07d6f214bb3bc7fc-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-scc110050210/native-223bfabd07d6f214bb3bc7fc-pdf)
 - Redistribution: unknown
 - Original SHA-256: 223bfabd07d6f214bb3bc7fc61cc2bb4f7585602fe092d7bd91216f94de3878c
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/solar-charge-controllers/smartsolar-100-30-100-50)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/BS-SS-MPPT-100-50-150-35-150-45.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-scc110050210%3Anative-223bfabd07d6f214bb3bc7fc-pdf/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/solar-charge-controllers/smartsolar-100-30-100-50)
 - Delivery: original; PDF; 758076 bytes
 - Delivery SHA-256: 223bfabd07d6f214bb3bc7fc61cc2bb4f7585602fe092d7bd91216f94de3878c

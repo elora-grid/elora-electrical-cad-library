@@ -2,7 +2,7 @@
 
 Eaton AK-PKZ0 — Rotary handle, lockable. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-030851) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-030851.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-030851.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-030851) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-030851.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-030851.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-030851)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 030851 ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
-- Manufacturer type: AK-PKZ0 ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
+- Manufacturer reference: 030851 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-030851))
+- Manufacturer type: AK-PKZ0 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-030851))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-030851))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use ak\_pkz0.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-030851)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/ak_pkz0.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-030851%3Anative-47160798e1245f733410e036-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-030851/native-47160798e1245f733410e036-step)
 - Redistribution: unknown
 - Original SHA-256: 47160798e1245f733410e0367afe696420d8d664fd36540268b504c46b0ee051
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/ak_pkz0.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-030851%3Anative-47160798e1245f733410e036-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/ak_pkz0.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-030851%3Anative-47160798e1245f733410e036-step/download?source=1)
 - Delivery: source-bundle; ZIP; 17700 bytes
 - Delivery SHA-256: 7de6bdba4924ba82cd1813e2a5f625f8861d10fcdbfa4e29f771e69a7a6d4fc7
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-ak-pkz0.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-030851%3Anative-ada82d240fb015506bfb3e34-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-030851/native-ada82d240fb015506bfb3e34-dwg)
 - Redistribution: unknown
 - Original SHA-256: ada82d240fb015506bfb3e344e167e1ed764e2188d55cf596b5a9c21d307a1a2
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-ak-pkz0.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-030851%3Anative-ada82d240fb015506bfb3e34-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-ak-pkz0.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-030851%3Anative-ada82d240fb015506bfb3e34-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 430144 bytes
 - Delivery SHA-256: f9299e06f8eaf06ffc7677f1ebde6abf5aa5a70991e23c33a8291458dd15bcb5
 

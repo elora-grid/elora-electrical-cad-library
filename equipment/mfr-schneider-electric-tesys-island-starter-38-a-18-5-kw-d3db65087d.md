@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys island Starter 38 A / 18,5 kW.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys island Starter 38 A / 18,5 kW ([source](https://www.se.com/us/en/download/document/MCADPD0005290_3D-CAD/))
-- Source document: MCADPD0005290\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005290_2D-front.dxf&p_Doc_Ref=MCADPD0005290_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005290\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005290_3D-simplified.stp&p_Doc_Ref=MCADPD0005290_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 52.6 × 121.6 × 114.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005290_3D-simplified.stp&p_Doc_Ref=MCADPD0005290_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005290\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-starter-38-a-18-5-kw-d3db65087d%3Ase-acc802fc58225a605ada/download?source=1))
+- Source document: MCADPD0005290\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-starter-38-a-18-5-kw-d3db65087d%3Ase-5866f442409e6643e558/download?source=1))
+- Source-model envelope: 52.6 × 121.6 × 114.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-starter-38-a-18-5-kw-d3db65087d%3Ase-5866f442409e6643e558/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005290_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005290_2D-front.dxf&p_Doc_Ref=MCADPD0005290_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-starter-38-a-18-5-kw-d3db65087d%3Ase-acc802fc58225a605ada/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-island-starter-38-a-18-5-kw-d3db65087d/se-acc802fc58225a605ada)
 - Redistribution: unknown
 - Original SHA-256: 42107d34852c5c4ed8bb129727307ce233010af1b43d7835997b80173d4dc046
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005290_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005290_2D-front.dxf&p_Doc_Ref=MCADPD0005290_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-starter-38-a-18-5-kw-d3db65087d%3Ase-acc802fc58225a605ada/download?source=1)
 - Delivery: original; DXF; 53034 bytes
 - Delivery SHA-256: 42107d34852c5c4ed8bb129727307ce233010af1b43d7835997b80173d4dc046
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005290_3D-simplified.stp&p_Doc_Ref=MCADPD0005290_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-starter-38-a-18-5-kw-d3db65087d%3Ase-5866f442409e6643e558/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-island-starter-38-a-18-5-kw-d3db65087d/se-5866f442409e6643e558)
 - Redistribution: unknown
 - Original SHA-256: af1d384db9b982a328308aae029e40ff04b2098fc7e27693a3bb71c3c7e036de
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005290_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005290_3D-simplified.stp&p_Doc_Ref=MCADPD0005290_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-starter-38-a-18-5-kw-d3db65087d%3Ase-5866f442409e6643e558/download?source=1)
 - Delivery: source-bundle; ZIP; 146403 bytes
 - Delivery SHA-256: e0a9f2d93683ef79aecef39e9dc9f6efddd97ff96209bc2b394bf4495e6204fc
 

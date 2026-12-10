@@ -39,8 +39,8 @@ igs-file, OS200JS30, 1SCA022871R3910, FUSIBLE DISCONNECT SWITCH
 
 - Manufacturer configuration: igs-file, OS200JS30, 1SCA022871R3910, FUSIBLE DISCONNECT SWITCH ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS200JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS200JS30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS200JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS200JS30.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS200JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 218 × 143.8 × 207.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS200JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS200JS30.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200js30-bad2c9e7ae%3Aabb-1966f678f27258357d72/download?source=1))
+- Source-model envelope: 218 × 143.8 × 207.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200js30-bad2c9e7ae%3Aabb-1966f678f27258357d72/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS200JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS200JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200js30-bad2c9e7ae%3Aabb-1966f678f27258357d72/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200js30-bad2c9e7ae/abb-1966f678f27258357d72)
 - Redistribution: unknown
 - Original SHA-256: 6c971a21d7e9c7cc4ada07a22ef8ad64ea7411886e5f0012c262a7334e01c7fb
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS200JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS200JS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200js30-bad2c9e7ae%3Aabb-1966f678f27258357d72/download?source=1)
 - Delivery: source-bundle; ZIP; 690731 bytes
 - Delivery SHA-256: f2e45d6f54bcd58ccd7c84fc0447eee7af491a9f2589eb8af747626779b67d04
 

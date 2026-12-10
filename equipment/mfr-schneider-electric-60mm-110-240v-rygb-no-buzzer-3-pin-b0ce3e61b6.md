@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C8_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C8_4_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-3-pin-b0ce3e61b6%3Anative-daab4d2b748f7fef18ad8d30-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-3-pin-b0ce3e61b6/native-daab4d2b748f7fef18ad8d30-dxf)
 - Redistribution: unknown
 - Original SHA-256: daab4d2b748f7fef18ad8d30b5c1d5658e746ae9ce604c6f44a8aad2ce8ffbef
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C8_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C8_4_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-3-pin-b0ce3e61b6%3Anative-daab4d2b748f7fef18ad8d30-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C8_4_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C8_4_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-3-pin-b0ce3e61b6%3Anative-daab4d2b748f7fef18ad8d30-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 251224 bytes
 - Delivery SHA-256: a7513c8dbed49ef2ce36bcbd8ab1b006332cb849c1ebd53165880a65d67163ee
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C8_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C8_4_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-3-pin-b0ce3e61b6%3Anative-c840425526e95e8cd7b1959c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-3-pin-b0ce3e61b6/native-c840425526e95e8cd7b1959c-step)
 - Redistribution: unknown
 - Original SHA-256: c840425526e95e8cd7b1959ccab850d28dc070dcba3a1072abdaf8f2392bca54
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C8_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C8_4_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-3-pin-b0ce3e61b6%3Anative-c840425526e95e8cd7b1959c-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C8_4_LENS_3DCAD.stp&p_Doc_Ref=XV6_C8_4_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-3-pin-b0ce3e61b6%3Anative-c840425526e95e8cd7b1959c-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1568832 bytes
 - Delivery SHA-256: 18601f7997dbdf729f89ea88f80b5f189dd039c74ed55b73bede4cf9204d9390
 

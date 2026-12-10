@@ -36,9 +36,9 @@ Use the manufacturer configuration named SPRING TERMINAL, FEED THROUGH, 2 POINTS
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SPRING TERMINAL, FEED THROUGH, 2 POINTS ([source](https://www.se.com/us/en/download/document/MCADPE0010536_3D-CAD/))
-- Source document: MCADPE0010536\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010536_2D-front.dxf&p_Doc_Ref=MCADPE0010536_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010536\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010536_3D-simplified.stp&p_Doc_Ref=MCADPE0010536_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 100 × 16 × 58 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010536_3D-simplified.stp&p_Doc_Ref=MCADPE0010536_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010536\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-2-points-3f4b0ff01a%3Ase-92f1ec394196e5102a57/download?source=1))
+- Source document: MCADPE0010536\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-2-points-3f4b0ff01a%3Ase-d9ee19e8b31f1f950a7c/download?source=1))
+- Source-model envelope: 100 × 16 × 58 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-2-points-3f4b0ff01a%3Ase-d9ee19e8b31f1f950a7c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010536_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010536_2D-front.dxf&p_Doc_Ref=MCADPE0010536_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-2-points-3f4b0ff01a%3Ase-92f1ec394196e5102a57/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-feed-through-2-points-3f4b0ff01a/se-92f1ec394196e5102a57)
 - Redistribution: unknown
 - Original SHA-256: 670e7091dd4772ebae84690970b29a6be9a38bed7bb4df13b43a502340fb9c6e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010536_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010536_2D-front.dxf&p_Doc_Ref=MCADPE0010536_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-2-points-3f4b0ff01a%3Ase-92f1ec394196e5102a57/download?source=1)
 - Delivery: original; DXF; 19231 bytes
 - Delivery SHA-256: 670e7091dd4772ebae84690970b29a6be9a38bed7bb4df13b43a502340fb9c6e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010536_3D-simplified.stp&p_Doc_Ref=MCADPE0010536_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-2-points-3f4b0ff01a%3Ase-d9ee19e8b31f1f950a7c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-feed-through-2-points-3f4b0ff01a/se-d9ee19e8b31f1f950a7c)
 - Redistribution: unknown
 - Original SHA-256: f37e5c2ddf6fb8930af158b0d921371ca58cd3cbb50977624f63e155aac8b4f5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010536_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010536_3D-simplified.stp&p_Doc_Ref=MCADPE0010536_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-2-points-3f4b0ff01a%3Ase-d9ee19e8b31f1f950a7c/download?source=1)
 - Delivery: source-bundle; ZIP; 63860 bytes
 - Delivery SHA-256: 8263ab445f3a9265c5c31a9e2899c773ea598b7431aab18e3f975badd2e1a51c
 

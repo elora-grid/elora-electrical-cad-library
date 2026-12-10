@@ -37,8 +37,8 @@ Dimensions, Drilling plan
 
 - Manufacturer configuration: Dimensions, Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307867&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: (T)AL26 contactor with CA5 4-pole aux. contact block ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307867&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307867.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307867.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307867; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307867&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: FPTE307867.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactor-with-ca5-4-pole-aux-contact-block-a4f2d4c98e%3Aabb-c22603beaec118fcaa91/download?source=1))
+- Source document: FPTE307867; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactor-with-ca5-4-pole-aux-contact-block-a4f2d4c98e%3Aabb-fe89983e095d36ae5f9b/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307867.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactor-with-ca5-4-pole-aux-contact-block-a4f2d4c98e%3Aabb-c22603beaec118fcaa91/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-al26-contactor-with-ca5-4-pole-aux-contact-block-a4f2d4c98e/abb-c22603beaec118fcaa91)
 - Redistribution: unknown
 - Original SHA-256: a7504c28f711c9b1ce1ba1e7d8af64b303a0c086496cf9851bbab404d5424fc2
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307867.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307867.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactor-with-ca5-4-pole-aux-contact-block-a4f2d4c98e%3Aabb-c22603beaec118fcaa91/download?source=1)
 - Delivery: source-bundle; ZIP; 283959 bytes
 - Delivery SHA-256: 91b3ce2af98d65dc4ea3f1a452df3645a0865a3eaca62f8b7f90e5fc5c7ce6c5
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307867&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactor-with-ca5-4-pole-aux-contact-block-a4f2d4c98e%3Aabb-fe89983e095d36ae5f9b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-al26-contactor-with-ca5-4-pole-aux-contact-block-a4f2d4c98e/abb-fe89983e095d36ae5f9b)
 - Redistribution: unknown
 - Original SHA-256: 4d209acb645cf9a3badcf090909752b34bf63cb5e70d23d88ed7f9f63aa9a7e1
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307867&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307867&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al26-contactor-with-ca5-4-pole-aux-contact-block-a4f2d4c98e%3Aabb-fe89983e095d36ae5f9b/download?source=1)
 - Delivery: original; PDF; 111986 bytes
 - Delivery SHA-256: 4d209acb645cf9a3badcf090909752b34bf63cb5e70d23d88ed7f9f63aa9a7e1
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named Push button, Harmony XB5, grey plastic,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push button, Harmony XB5, grey plastic, flush, red, 22mm, spring return, unmarked, 1 NC, compact push in terminals ([source](https://www.se.com/us/en/download/document/XB5AAx25_3DCAD/))
-- Source document: XB5AAx25\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XB5AAx25_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 41.2 × 43 mm ([source](https://download.se.com/files?p_Doc_Ref=XB5AAx25_3DCAD&p_enDocType=CAD))
+- Source document: XB5AAx25\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-harmony-xb5-grey-plastic-flush-red-22mm-spring-return-unmarked-1-nc-compac-6e131e39a9%3Ase-6fcb77f2ea4d90db9284/download?source=1))
+- Source-model envelope: 29.9 × 41.2 × 43 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-harmony-xb5-grey-plastic-flush-red-22mm-spring-return-unmarked-1-nc-compac-6e131e39a9%3Ase-6fcb77f2ea4d90db9284/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB5AAx25_3DCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB5AAx25_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-harmony-xb5-grey-plastic-flush-red-22mm-spring-return-unmarked-1-nc-compac-6e131e39a9%3Ase-6fcb77f2ea4d90db9284/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-harmony-xb5-grey-plastic-flush-red-22mm-spring-return-unmarked-1-nc-compac-6e131e39a9/se-6fcb77f2ea4d90db9284)
 - Redistribution: unknown
 - Original SHA-256: 742372db225bd349f6676e98ff326845c4d75c77c4b5f9d67e4d3fa935043c53
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB5AAx25_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB5AAx25_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-harmony-xb5-grey-plastic-flush-red-22mm-spring-return-unmarked-1-nc-compac-6e131e39a9%3Ase-6fcb77f2ea4d90db9284/download?source=1)
 - Delivery: source-bundle; ZIP; 380939 bytes
 - Delivery SHA-256: 4fc0adb96339274e8debeddbba57ab7f9c0d607a506d9a64a128dac9b43ad965
 

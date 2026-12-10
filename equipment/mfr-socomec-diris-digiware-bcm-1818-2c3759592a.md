@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Socomec-Diris-Digiware-BCM-1818-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-bcm-1818-2c3759592a%3Anative-9d957430ce481a27ddc1e7b4-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-digiware-bcm-1818-2c3759592a/native-9d957430ce481a27ddc1e7b4-zip)
 - Redistribution: unknown
 - Original SHA-256: 9d957430ce481a27ddc1e7b4ddaf4930f63400365250638656469e2ee7556d61
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Socomec
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Socomec-Diris-Digiware-BCM-1818-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-bcm-1818-2c3759592a%3Anative-9d957430ce481a27ddc1e7b4-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Socomec-Diris-Digiware-BCM-1818-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-bcm-1818-2c3759592a%3Anative-9d957430ce481a27ddc1e7b4-zip/download?source=1)
 - Delivery: original; ZIP; 593101 bytes
 - Delivery SHA-256: 9d957430ce481a27ddc1e7b4ddaf4930f63400365250638656469e2ee7556d61
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-Digiware-BCM-1818-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-bcm-1818-2c3759592a%3Anative-21307f84f737d09a6f40b1c5-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-digiware-bcm-1818-2c3759592a/native-21307f84f737d09a6f40b1c5-step)
 - Redistribution: unknown
 - Original SHA-256: 21307f84f737d09a6f40b1c584fba14543a75969b73e41b88431cd49c2b29277
@@ -124,9 +124,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Socomec
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-Digiware-BCM-1818-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-bcm-1818-2c3759592a%3Anative-21307f84f737d09a6f40b1c5-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/Socomec-Diris-Digiware-BCM-1818-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-bcm-1818-2c3759592a%3Anative-21307f84f737d09a6f40b1c5-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1244100 bytes
 - Delivery SHA-256: eb538fd691875a879b060deed64dd0568f3be1cb25c75b46edea621277bca87e
 

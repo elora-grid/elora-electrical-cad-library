@@ -36,7 +36,7 @@ Use the manufacturer configuration named S3X 3p Withdrawable Rear terminals.
 
 - Manufacturer drawing identity: S3X 3p Withdrawable Rear terminals ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032241&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032241&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-605032241; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032241&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-605032241; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3x-3p-withdrawable-rear-terminals-223fc8139e%3Aabb-5703ab110c631797f463/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032241&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3x-3p-withdrawable-rear-terminals-223fc8139e%3Aabb-5703ab110c631797f463/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s3x-3p-withdrawable-rear-terminals-223fc8139e/abb-5703ab110c631797f463)
 - Redistribution: unknown
 - Original SHA-256: 8021a57513261e5c847cd79665245c32a04efc3b85af9c9d7610a9e372cfceca
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032241&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032241&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3x-3p-withdrawable-rear-terminals-223fc8139e%3Aabb-5703ab110c631797f463/download?source=1)
 - Delivery: source-bundle; ZIP; 46944 bytes
 - Delivery SHA-256: e477f49a1ca5889c76f010a7a21cb577ca37daea4159bd703f8c01f38a4529bf
 

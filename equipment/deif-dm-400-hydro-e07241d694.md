@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference delomatic-400-hydro-data-sheet-4921240453-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/31hl43dw/delomatic-400-hydro-data-sheet-4921240453-uk.pdf?rnd=133862597694130000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-delomatic-400-hydro-data-sheet-4921240453-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 05bc30a378c9edccd4fe514413534b451648b4ad25ff64971d25bd699b21d4fa
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:54Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/31hl43dw/delomatic-400-hydro-data-sheet-4921240453-uk.pdf?rnd=133862597694130000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-delomatic-400-hydro-data-sheet-4921240453-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

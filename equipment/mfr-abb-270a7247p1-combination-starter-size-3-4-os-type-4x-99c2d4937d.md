@@ -34,8 +34,8 @@ Use the manufacturer configuration named 270A7247P1 - COMBINATION STARTER SIZE 3
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 270A7247P1 - COMBINATION STARTER SIZE 3-4 OS TYPE 4X ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC912029D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Source document: 1SQC912029D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC912029D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7247p1-combination-starter-size-3-4-os-type-4x-99c2d4937d%3Aabb-e08f187e223a48e93589/download?source=1))
+- Source document: 1SQC912029D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7247p1-combination-starter-size-3-4-os-type-4x-99c2d4937d%3Aabb-e200267765498fe67322/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7247p1-combination-starter-size-3-4-os-type-4x-99c2d4937d%3Aabb-e08f187e223a48e93589/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-270a7247p1-combination-starter-size-3-4-os-type-4x-99c2d4937d/abb-e08f187e223a48e93589)
 - Redistribution: unknown
 - Original SHA-256: 77d27d65377de3c63737bb5fd9fabf478aebb97ca665d40232e0375cd0758e93
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7247p1-combination-starter-size-3-4-os-type-4x-99c2d4937d%3Aabb-e08f187e223a48e93589/download?source=1)
 - Delivery: source-bundle; ZIP; 164028 bytes
 - Delivery SHA-256: 2bf323ea70c4ede4c75910dabc7069b8a88c1f696614d96b4bef4635a52a2aec
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC912029D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7247p1-combination-starter-size-3-4-os-type-4x-99c2d4937d%3Aabb-e08f187e223a48e93589/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 77d27d65377de3c63737bb5fd9fabf478aebb97ca665d40232e0375cd0758e93
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7247p1-combination-starter-size-3-4-os-type-4x-99c2d4937d%3Aabb-e08f187e223a48e93589/download?source=1)
 - Delivery: converted; DXF; 836074 bytes
 - Delivery SHA-256: a08df2f2f739942ede62cc119fbdfcc4e267a813946e662be5243df3d032d9f3
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7247p1-combination-starter-size-3-4-os-type-4x-99c2d4937d%3Aabb-e200267765498fe67322/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-270a7247p1-combination-starter-size-3-4-os-type-4x-99c2d4937d/abb-e200267765498fe67322)
 - Redistribution: unknown
 - Original SHA-256: a21240e5836a44035bfa59f9f901bb6806cd8af013f5e0c341b340a4225249ef
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912029D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7247p1-combination-starter-size-3-4-os-type-4x-99c2d4937d%3Aabb-e200267765498fe67322/download?source=1)
 - Delivery: original; PDF; 684485 bytes
 - Delivery SHA-256: a21240e5836a44035bfa59f9f901bb6806cd8af013f5e0c341b340a4225249ef
 

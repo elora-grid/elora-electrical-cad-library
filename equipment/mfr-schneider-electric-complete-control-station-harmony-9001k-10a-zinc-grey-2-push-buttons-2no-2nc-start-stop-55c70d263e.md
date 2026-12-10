@@ -36,9 +36,9 @@ Use the manufacturer configuration named Complete control station, Harmony 9001K
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Complete control station, Harmony 9001K, 10A, zinc, grey, 2 push buttons 2NO + 2NC START STOP, NEMA 3 4 13 ([source](https://www.se.com/us/en/download/document/9001KYK21_3DCAD/))
-- Source document: 9001KYK21\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001KYK21_2D-front.dwg.DXF&p_Doc_Ref=9001KYK21_3DCAD&p_enDocType=CAD))
-- Source document: 9001KYK21\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001KYK21.STEP&p_Doc_Ref=9001KYK21_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 145.5 × 91.5 × 91.5 mm ([source](https://download.se.com/files?p_File_Name=9001KYK21.STEP&p_Doc_Ref=9001KYK21_3DCAD&p_enDocType=CAD))
+- Source document: 9001KYK21\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-2-push-buttons-2no-2nc-start-stop-55c70d263e%3Ase-309509cdaeea1423e011/download?source=1))
+- Source document: 9001KYK21\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-2-push-buttons-2no-2nc-start-stop-55c70d263e%3Ase-ac16a3a583065cd55e2a/download?source=1))
+- Source-model envelope: 145.5 × 91.5 × 91.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-2-push-buttons-2no-2nc-start-stop-55c70d263e%3Ase-ac16a3a583065cd55e2a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001KYK21_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001KYK21_2D-front.dwg.DXF&p_Doc_Ref=9001KYK21_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-2-push-buttons-2no-2nc-start-stop-55c70d263e%3Ase-309509cdaeea1423e011/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-2-push-buttons-2no-2nc-start-stop-55c70d263e/se-309509cdaeea1423e011)
 - Redistribution: unknown
 - Original SHA-256: fce8c106a59c08328541e97bbf944e8ba479d305d57ff249428359f90c730169
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001KYK21_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KYK21_2D-front.dwg.DXF&p_Doc_Ref=9001KYK21_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-2-push-buttons-2no-2nc-start-stop-55c70d263e%3Ase-309509cdaeea1423e011/download?source=1)
 - Delivery: original; DXF; 123588 bytes
 - Delivery SHA-256: fce8c106a59c08328541e97bbf944e8ba479d305d57ff249428359f90c730169
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001KYK21.STEP&p_Doc_Ref=9001KYK21_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-2-push-buttons-2no-2nc-start-stop-55c70d263e%3Ase-ac16a3a583065cd55e2a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-2-push-buttons-2no-2nc-start-stop-55c70d263e/se-ac16a3a583065cd55e2a)
 - Redistribution: unknown
 - Original SHA-256: a1b534594a734696492dd1f6dc763b43961efb758f0a4f4b912f8f4d5d27f3c4
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001KYK21_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KYK21.STEP&p_Doc_Ref=9001KYK21_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-2-push-buttons-2no-2nc-start-stop-55c70d263e%3Ase-ac16a3a583065cd55e2a/download?source=1)
 - Delivery: source-bundle; ZIP; 215857 bytes
 - Delivery SHA-256: 20b26c6df03f2e14c871f4c0712195f3b5f06af33935b274fc90d6bd8fb105ff
 

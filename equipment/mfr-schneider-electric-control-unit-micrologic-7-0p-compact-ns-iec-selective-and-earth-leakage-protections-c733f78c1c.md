@@ -36,8 +36,8 @@ Use the manufacturer configuration named Control unit MicroLogic 7.0P, ComPacT N
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control unit MicroLogic 7.0P, ComPacT NS, IEC, selective and earth-leakage protections ([source](https://www.se.com/us/en/download/document/35065-3D_CAD/))
-- Source document: 35065-3D\_CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=35065-3D_CAD&p_enDocType=CAD))
-- Source-model envelope: 58.2 × 199.6 × 72.5 mm ([source](https://download.se.com/files?p_Doc_Ref=35065-3D_CAD&p_enDocType=CAD))
+- Source document: 35065-3D\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-unit-micrologic-7-0p-compact-ns-iec-selective-and-earth-leakage-protections-c733f78c1c%3Ase-e11fcea46d184523254b/download?source=1))
+- Source-model envelope: 58.2 × 199.6 × 72.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-unit-micrologic-7-0p-compact-ns-iec-selective-and-earth-leakage-protections-c733f78c1c%3Ase-e11fcea46d184523254b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/35065-3D_CAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=35065-3D_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-unit-micrologic-7-0p-compact-ns-iec-selective-and-earth-leakage-protections-c733f78c1c%3Ase-e11fcea46d184523254b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-unit-micrologic-7-0p-compact-ns-iec-selective-and-earth-leakage-protections-c733f78c1c/se-e11fcea46d184523254b)
 - Redistribution: unknown
 - Original SHA-256: 91a31a0515917b6ec7f22c23545a33a2e8db753f472564b4f79aec25b4135abc
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/35065-3D_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=35065-3D_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-unit-micrologic-7-0p-compact-ns-iec-selective-and-earth-leakage-protections-c733f78c1c%3Ase-e11fcea46d184523254b/download?source=1)
 - Delivery: source-bundle; ZIP; 311202 bytes
 - Delivery SHA-256: b7e57205d87fa2b2aba0a3886e187988c1f67faaa148aa2efef50e26096a527c
 

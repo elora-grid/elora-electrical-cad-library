@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse8003-mkii/downloads/3d-models/1270)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dse8003-mkii%3Anative-b9fe56e1fc4d09afeae1a29c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/deep-sea-electronics-article-dse8003-mkii/native-b9fe56e1fc4d09afeae1a29c-step)
 - Redistribution: unknown
 - Original SHA-256: b9fe56e1fc4d09afeae1a29c3fb561bcea20ef05e67ab293dadf987de32d18e9
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Deep Sea Electronics
 - [Hosting evidence](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse8003-mkii)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse8003-mkii/downloads/3d-models/1270)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dse8003-mkii%3Anative-b9fe56e1fc4d09afeae1a29c-step/download?source=1)
 - [Rights evidence](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse8003-mkii)
 - Delivery: original; STEP; 9425714 bytes
 - Delivery SHA-256: b9fe56e1fc4d09afeae1a29c3fb561bcea20ef05e67ab293dadf987de32d18e9

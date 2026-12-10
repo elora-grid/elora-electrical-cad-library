@@ -36,7 +36,7 @@ Use the manufacturer configuration named 553440 Busbar Connectors.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 553440 Busbar Connectors ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 13.7 × 39.5 × 31 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553440-Busbar-Connectors-STEP-3D-CAD-Block.step))
+- Source-model envelope: 13.7 × 39.5 × 31 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50%3Anhp-199194/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50%3Anhp-198881/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50/nhp-198881)
 - Redistribution: unknown
 - Original SHA-256: 3e516f805b2dc88e3a2521dc2885fef8e99a24277c0e101d2c086e8c85083318
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:13.934647+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50%3Anhp-198881/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50%3Anhp-198881/download?source=1)
 - Delivery: original; DWG; 59516 bytes
 - Delivery SHA-256: 3e516f805b2dc88e3a2521dc2885fef8e99a24277c0e101d2c086e8c85083318
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50%3Anhp-198881/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3e516f805b2dc88e3a2521dc2885fef8e99a24277c0e101d2c086e8c85083318
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:33:13.934647+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50%3Anhp-198881/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50%3Anhp-198881/download?source=1)
 - Delivery: converted; DXF; 138750 bytes
 - Delivery SHA-256: 1cd96928fe4cc8ac055f13cc0f36a31671a54aea2f527a1d55032dd85b2046ea
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553440-Busbar-Connectors-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50%3Anhp-199194/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50/nhp-199194)
 - Redistribution: unknown
 - Original SHA-256: e3794677db4b4fd6868f8dfdece1d8ced3519eb3d535a9be614f7342e7ffd5df
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:52:03.012402+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553440-Busbar-Connectors-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50%3Anhp-199194/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553440-Busbar-Connectors-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50%3Anhp-199194/download?source=1)
 - Delivery: source-bundle; ZIP; 66780 bytes
 - Delivery SHA-256: 314964347c559a1b83cbdfdfff3b686e1de6501d4e28f10f9c6ad65f270ae5d9
 

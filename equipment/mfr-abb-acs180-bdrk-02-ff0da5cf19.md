@@ -35,7 +35,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 2D drawing of BDRK-02, the accessory kit for ACS180 R2 DIN-rail installation ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A3343&LanguageCode=en&DocumentPartId=1&Action=Launch))
 - Manufacturer drawing identity: ACS180 BDRK-02 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A3343&LanguageCode=en&DocumentPartId=1&Action=Launch))
-- Source document: 9AKK108470A3343; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A3343&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108470A3343; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs180-bdrk-02-ff0da5cf19%3Aabb-7fd193e8de88b933da5b/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A3343&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs180-bdrk-02-ff0da5cf19%3Aabb-7fd193e8de88b933da5b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs180-bdrk-02-ff0da5cf19/abb-7fd193e8de88b933da5b)
 - Redistribution: unknown
 - Original SHA-256: 08f49b597c3bd83183e283a39b69eec4c1fe2237e03ec3fb49d4bf628c840168
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A3343&LanguageCode=en&DocumentPartId=1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A3343&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs180-bdrk-02-ff0da5cf19%3Aabb-7fd193e8de88b933da5b/download?source=1)
 - Delivery: source-bundle; ZIP; 117567 bytes
 - Delivery SHA-256: 612b7a2fc4546f47ff0af554a84930f3184a9da681a409eaaf131645852fdab8
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys - 3P Everlink terminal.
 
 - Manufacturer drawing identity: TeSys - 3P Everlink terminal ([source](https://www.se.com/us/en/download/document/MCADPD0004357_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004357_3D-CAD/))
-- Source document: MCADPD0004357\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004357_2D-front.dxf&p_Doc_Ref=MCADPD0004357_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004357\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004357_3D-simplified.stp&p_Doc_Ref=MCADPD0004357_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54.8 × 24.7 × 65 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004357_3D-simplified.stp&p_Doc_Ref=MCADPD0004357_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004357\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-3p-everlink-terminal-98fb67fccd%3Ase-a54ed638bcfc50c25052/download?source=1))
+- Source document: MCADPD0004357\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-3p-everlink-terminal-98fb67fccd%3Ase-f0305d068abeaf59d449/download?source=1))
+- Source-model envelope: 54.8 × 24.7 × 65 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-3p-everlink-terminal-98fb67fccd%3Ase-f0305d068abeaf59d449/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004357_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004357_2D-front.dxf&p_Doc_Ref=MCADPD0004357_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-3p-everlink-terminal-98fb67fccd%3Ase-a54ed638bcfc50c25052/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-3p-everlink-terminal-98fb67fccd/se-a54ed638bcfc50c25052)
 - Redistribution: unknown
 - Original SHA-256: 64a766cef77b0c6d415b6cd6e51389eef60de7cd98c74c273df97609bcc14c31
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004357_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004357_2D-front.dxf&p_Doc_Ref=MCADPD0004357_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-3p-everlink-terminal-98fb67fccd%3Ase-a54ed638bcfc50c25052/download?source=1)
 - Delivery: original; DXF; 27135 bytes
 - Delivery SHA-256: 64a766cef77b0c6d415b6cd6e51389eef60de7cd98c74c273df97609bcc14c31
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004357_3D-simplified.stp&p_Doc_Ref=MCADPD0004357_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-3p-everlink-terminal-98fb67fccd%3Ase-f0305d068abeaf59d449/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-3p-everlink-terminal-98fb67fccd/se-f0305d068abeaf59d449)
 - Redistribution: unknown
 - Original SHA-256: 6d7b71392eef2710273c1a70a08e4821dbb46b72952dc65b306283b4a7842f50
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004357_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004357_3D-simplified.stp&p_Doc_Ref=MCADPD0004357_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-3p-everlink-terminal-98fb67fccd%3Ase-f0305d068abeaf59d449/download?source=1)
 - Delivery: source-bundle; ZIP; 74752 bytes
 - Delivery SHA-256: 373967ed54e3e19539a0e6c71731910ac1a2cdb6e9918c0fdc2b64fec8439cd2
 

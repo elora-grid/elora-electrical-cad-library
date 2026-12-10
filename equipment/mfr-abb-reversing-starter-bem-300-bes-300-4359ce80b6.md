@@ -35,8 +35,8 @@ Use the manufacturer configuration named Reversing Starter, BEM 300 / BES 300.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Reversing Starter, BEM 300 / BES 300 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-29.DXF&LanguageCode=en&DocumentPartId=1&Action=Launch))
-- Source document: 53540919-29.DXF; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-29.DXF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=A))
-- Source document: 53540919-29.PDF; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-29.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=A))
+- Source document: 53540919-29.DXF; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem-300-bes-300-4359ce80b6%3Aabb-aa4bcb8ac1da52e9c107/download?source=1))
+- Source document: 53540919-29.PDF; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem-300-bes-300-4359ce80b6%3Aabb-d2bafac109c8389aaeeb/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-29.DXF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem-300-bes-300-4359ce80b6%3Aabb-aa4bcb8ac1da52e9c107/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-reversing-starter-bem-300-bes-300-4359ce80b6/abb-aa4bcb8ac1da52e9c107)
 - Redistribution: unknown
 - Original SHA-256: 797a49070ab7f77dd6ae148218c46f8d28613ad2bdec5db24aff6f4588764fed
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-29.DXF&LanguageCode=en&DocumentPartId=2&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-29.DXF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem-300-bes-300-4359ce80b6%3Aabb-aa4bcb8ac1da52e9c107/download?source=1)
 - Delivery: source-bundle; ZIP; 359398 bytes
 - Delivery SHA-256: f8f077d4a8222b59879790a34fbd467b27adc5fc9bed5cf3e401d89790637d1e
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-29.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem-300-bes-300-4359ce80b6%3Aabb-d2bafac109c8389aaeeb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-reversing-starter-bem-300-bes-300-4359ce80b6/abb-d2bafac109c8389aaeeb)
 - Redistribution: unknown
 - Original SHA-256: c19db7654a205c2a5c179743800d0ed6b8cc244868491e3784791d29b1a7f78d
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-29.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-29.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem-300-bes-300-4359ce80b6%3Aabb-d2bafac109c8389aaeeb/download?source=1)
 - Delivery: original; PDF; 37186 bytes
 - Delivery SHA-256: c19db7654a205c2a5c179743800d0ed6b8cc244868491e3784791d29b1a7f78d
 

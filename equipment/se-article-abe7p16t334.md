@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ABE7P16T334_3D-Simplified.stp&p_Doc_Ref=ABE7P16T334_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-abe7p16t334%3Anative-cbc0b06a7a4faa2e55e9eca1-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: cbc0b06a7a4faa2e55e9eca1411c1ab7a53abcde8614bf26c29a228ce44ec2b8
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ABE7P16T334_3D-Simplified.stp&p_Doc_Ref=ABE7P16T334_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-abe7p16t334%3Anative-cbc0b06a7a4faa2e55e9eca1-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ABE7P16T334_2D-front.dxf&p_Doc_Ref=ABE7P16T334_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-abe7p16t334%3Anative-234f9c501115ee0fc5b618e1-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 234f9c501115ee0fc5b618e1fc58048418d0b315ca8b8ee778bc0b4e0644749e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ABE7P16T334_2D-front.dxf&p_Doc_Ref=ABE7P16T334_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-abe7p16t334%3Anative-234f9c501115ee0fc5b618e1-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

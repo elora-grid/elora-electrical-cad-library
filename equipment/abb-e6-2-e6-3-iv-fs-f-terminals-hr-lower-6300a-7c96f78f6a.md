@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “E6.2/E6.3 IV FS F 
 - Manufacturer reference: 1SDH001252R0257 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0257&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0257&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0257\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_6300A.stp: 962 × 61 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0257&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001252R0259 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001252R0259\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_6300A.stp: 962 × 61 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001252R0259 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-6300a-7c96f78f6a%3A58347e58ef1c498529e4/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-6300a-7c96f78f6a%3A58347e58ef1c498529e4/download?source=1))
+- Model envelope: 1SDH001252R0259\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_6300A.stp: 962 × 61 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-6300a-7c96f78f6a%3A58347e58ef1c498529e4/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001252R0259
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-6300a-7c96f78f6a%3A58347e58ef1c498529e4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-6300a-7c96f78f6a/58347e58ef1c498529e4)
 - Redistribution: unknown
 - Original SHA-256: 58347e58ef1c498529e41cd4c45234f81794bfb3ed9ade1226b7e6914daa0d21
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:57:32.546641Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-6300a-7c96f78f6a%3A58347e58ef1c498529e4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-6300a-7c96f78f6a%3A58347e58ef1c498529e4/download?source=1)
 - Delivery: original; STEP; 2308295 bytes
 - Delivery SHA-256: 58347e58ef1c498529e41cd4c45234f81794bfb3ed9ade1226b7e6914daa0d21
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0259\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_6300A.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-6300a-7c96f78f6a%3A58347e58ef1c498529e4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 58347e58ef1c498529e41cd4c45234f81794bfb3ed9ade1226b7e6914daa0d21
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:57:32.546641Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-6300a-7c96f78f6a%3A58347e58ef1c498529e4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0259&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-6300a-7c96f78f6a%3A58347e58ef1c498529e4/download?source=1)
 - Delivery: converted; DXF; 504502 bytes
 - Delivery SHA-256: 92373f847429a393d9f6f45e8a3d5c21179f062acc7793c47241e5e43e8a8a7f
 

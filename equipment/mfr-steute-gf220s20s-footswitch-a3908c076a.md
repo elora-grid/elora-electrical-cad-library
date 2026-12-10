@@ -37,7 +37,7 @@ Use the manufacturer configuration named GF220S20S Footswitch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: GF220S20S Footswitch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 192.7 × 68.1 × 224.3 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GF220S20S-Footswitch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 192.7 × 68.1 × 224.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gf220s20s-footswitch-a3908c076a%3Anhp-186010/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GF220S20S-Footswitch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gf220s20s-footswitch-a3908c076a%3Anhp-186010/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-gf220s20s-footswitch-a3908c076a/nhp-186010)
 - Redistribution: unknown
 - Original SHA-256: 20d7e7cf190bc9ae18f4107ecf01ce394cd6fc65be3f9fbcd1540a245a21fb7c
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:05:34.124096+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GF220S20S-Footswitch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gf220s20s-footswitch-a3908c076a%3Anhp-186010/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GF220S20S-Footswitch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gf220s20s-footswitch-a3908c076a%3Anhp-186010/download?source=1)
 - Delivery: original; ZIP; 972337 bytes
 - Delivery SHA-256: 20d7e7cf190bc9ae18f4107ecf01ce394cd6fc65be3f9fbcd1540a245a21fb7c
 

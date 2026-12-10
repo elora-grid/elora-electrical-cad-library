@@ -36,7 +36,7 @@ UTRS101BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTRS101BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTRS101BMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTRS101BMEP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: UTRS101BMEP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs101bmep-daddc746af%3Aabb-cc9aad74b7c28b8f67ce/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs101bmep-daddc746af%3Aabb-cc9aad74b7c28b8f67ce/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-utrs101bmep-daddc746af/abb-cc9aad74b7c28b8f67ce)
 - Redistribution: unknown
 - Original SHA-256: 0f3d40647c8b7610ede1626d2148456638994a6c4efe6ce5e43d834d3628eebd
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs101bmep-daddc746af%3Aabb-cc9aad74b7c28b8f67ce/download?source=1)
 - Delivery: original; PDF; 168614 bytes
 - Delivery SHA-256: 0f3d40647c8b7610ede1626d2148456638994a6c4efe6ce5e43d834d3628eebd
 

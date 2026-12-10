@@ -36,9 +36,9 @@ Use the manufacturer configuration named Vamp Arc Flash Detection A125 Arc flash
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Vamp Arc Flash Detection A125 Arc flash device ([source](https://www.se.com/us/en/download/document/REL52900_3D-CAD/))
-- Source document: REL52900\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL52900_2D-front.dxf&p_Doc_Ref=REL52900_3D-CAD&p_enDocType=CAD))
-- Source document: REL52900\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL52900_3D-simplified.stp&p_Doc_Ref=REL52900_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 81.3 × 135.8 × 126.2 mm ([source](https://download.se.com/files?p_File_Name=REL52900_3D-simplified.stp&p_Doc_Ref=REL52900_3D-CAD&p_enDocType=CAD))
+- Source document: REL52900\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a125-arc-flash-device-15afbc51d8%3Ase-5cce5aa2d1eb1fac1530/download?source=1))
+- Source document: REL52900\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a125-arc-flash-device-15afbc51d8%3Ase-77f395b02e558896eb55/download?source=1))
+- Source-model envelope: 81.3 × 135.8 × 126.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a125-arc-flash-device-15afbc51d8%3Ase-77f395b02e558896eb55/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/REL52900_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL52900_2D-front.dxf&p_Doc_Ref=REL52900_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a125-arc-flash-device-15afbc51d8%3Ase-5cce5aa2d1eb1fac1530/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vamp-arc-flash-detection-a125-arc-flash-device-15afbc51d8/se-5cce5aa2d1eb1fac1530)
 - Redistribution: unknown
 - Original SHA-256: 41119039b6af74afaca65ead243e2a8bce5d488ab4b80b9012c371680f9e7ba9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL52900_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL52900_2D-front.dxf&p_Doc_Ref=REL52900_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a125-arc-flash-device-15afbc51d8%3Ase-5cce5aa2d1eb1fac1530/download?source=1)
 - Delivery: original; DXF; 41777 bytes
 - Delivery SHA-256: 41119039b6af74afaca65ead243e2a8bce5d488ab4b80b9012c371680f9e7ba9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL52900_3D-simplified.stp&p_Doc_Ref=REL52900_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a125-arc-flash-device-15afbc51d8%3Ase-77f395b02e558896eb55/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vamp-arc-flash-detection-a125-arc-flash-device-15afbc51d8/se-77f395b02e558896eb55)
 - Redistribution: unknown
 - Original SHA-256: 33a8fd770ada4a6a1b13d9552bddaa94300236c120283a1450188b9ee07e411d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL52900_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL52900_3D-simplified.stp&p_Doc_Ref=REL52900_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vamp-arc-flash-detection-a125-arc-flash-device-15afbc51d8%3Ase-77f395b02e558896eb55/download?source=1)
 - Delivery: source-bundle; ZIP; 411327 bytes
 - Delivery SHA-256: 1315d3ca7ce3db4b53c21ab81ae977365c23db68fc7424980bab0792e8846990
 

@@ -35,10 +35,10 @@ The manufacturer lists this file as “CSV 245kV 6-Cycle 120" Phase Spacing Outl
 
 ## Source-linked technical facts
 
-- Voltage shown in drawing title: 242 kV ([source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/68420a0ed4566f17e0ec0896_CSV%20245kV%206-Cycle%20120in%20Phase%20Spacing%20Outline%20Drawing.pdf))
-- Drawing status: Proposal outline — not for construction ([source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/68420a0ed4566f17e0ec0896_CSV%20245kV%206-Cycle%20120in%20Phase%20Spacing%20Outline%20Drawing.pdf))
+- Voltage shown in drawing title: 242 kV ([source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-242-kv-120-inch-phase-spacing%3Aproposal-outline/download?source=1))
+- Drawing status: Proposal outline — not for construction ([source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-242-kv-120-inch-phase-spacing%3Aproposal-outline/download?source=1))
 - Cycle version in manufacturer listing: 6-cycle ([source](https://www.southernstatesllc.com/document-category/all-documents))
-- Phase spacing shown: 120 in. ([source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/68420a0ed4566f17e0ec0896_CSV%20245kV%206-Cycle%20120in%20Phase%20Spacing%20Outline%20Drawing.pdf))
+- Phase spacing shown: 120 in. ([source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-242-kv-120-inch-phase-spacing%3Aproposal-outline/download?source=1))
 
 ## What the equipment does
 
@@ -62,7 +62,7 @@ Use 68420a0ed4566f17e0ec0896\_CSV 245kV 6-Cycle 120in Phase Spacing Outline Draw
 
 Southern States supplied the original files through https://www.southernstatesllc.com/document-category/all-documents. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Southern States official source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/68420a0ed4566f17e0ec0896_CSV%20245kV%206-Cycle%20120in%20Phase%20Spacing%20Outline%20Drawing.pdf)
+- [Southern States official source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-242-kv-120-inch-phase-spacing%3Aproposal-outline/download?source=1)
 
 ## Choosing a file
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: CSV 242 kV 120-inch phase spacing proposal outline. Not for construction. The manufacturer lists this file as “CSV 245kV 6-Cycle 120" Phase Spacing Outline Drawing”; the actual drawing title reads 242 kV.
-- [Official source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/68420a0ed4566f17e0ec0896_CSV%20245kV%206-Cycle%20120in%20Phase%20Spacing%20Outline%20Drawing.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-242-kv-120-inch-phase-spacing%3Aproposal-outline/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 53c2077f89e1fe9cb87c78191af62a79a215e696b0b27970922eed607a1dc8a0
@@ -100,6 +100,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Southern States website terms section 3.2 restrict republication without written permission. This entry retains source links and an email drawing request. No original or derived preview is hosted.
 - [Rights evidence](https://www.southernstatesllc.com/document-category/all-documents)
 - [Rights evidence](https://www.southernstatesllc.com/legal/terms)
-- [Rights evidence](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/68420a0ed4566f17e0ec0896_CSV%20245kV%206-Cycle%20120in%20Phase%20Spacing%20Outline%20Drawing.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-242-kv-120-inch-phase-spacing%3Aproposal-outline/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

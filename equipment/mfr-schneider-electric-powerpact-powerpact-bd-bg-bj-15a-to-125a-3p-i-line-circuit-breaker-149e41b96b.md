@@ -39,9 +39,9 @@ Use the manufacturer configuration named PowerPact - PowerPact BD/BG/BJ 15A to 1
 
 - Manufacturer drawing identity: PowerPact - PowerPact BD/BG/BJ 15A to 125A 3P I-Line circuit breaker ([source](https://www.se.com/us/en/download/document/MCADPP0003269_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0003269_3D-CAD/))
-- Source document: MCADPP0003269\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003269_2D-front.dxf&p_Doc_Ref=MCADPP0003269_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003269\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003269_3D-simplified.stp&p_Doc_Ref=MCADPP0003269_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 248 × 138.9 × 114.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003269_3D-simplified.stp&p_Doc_Ref=MCADPP0003269_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003269\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-15a-to-125a-3p-i-line-circuit-breaker-149e41b96b%3Ase-d917176bba534a5fb7dc/download?source=1))
+- Source document: MCADPP0003269\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-15a-to-125a-3p-i-line-circuit-breaker-149e41b96b%3Ase-2e35f9371d1e4266ecc1/download?source=1))
+- Source-model envelope: 248 × 138.9 × 114.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-15a-to-125a-3p-i-line-circuit-breaker-149e41b96b%3Ase-2e35f9371d1e4266ecc1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003269_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003269_2D-front.dxf&p_Doc_Ref=MCADPP0003269_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-15a-to-125a-3p-i-line-circuit-breaker-149e41b96b%3Ase-d917176bba534a5fb7dc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-15a-to-125a-3p-i-line-circuit-breaker-149e41b96b/se-d917176bba534a5fb7dc)
 - Redistribution: unknown
 - Original SHA-256: 679f63c0ac83d92c6155538032379b59cd9bb3483ad227b1d824a3165c49f01b
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003269_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003269_2D-front.dxf&p_Doc_Ref=MCADPP0003269_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-15a-to-125a-3p-i-line-circuit-breaker-149e41b96b%3Ase-d917176bba534a5fb7dc/download?source=1)
 - Delivery: original; DXF; 38948 bytes
 - Delivery SHA-256: 679f63c0ac83d92c6155538032379b59cd9bb3483ad227b1d824a3165c49f01b
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003269_3D-simplified.stp&p_Doc_Ref=MCADPP0003269_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-15a-to-125a-3p-i-line-circuit-breaker-149e41b96b%3Ase-2e35f9371d1e4266ecc1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-15a-to-125a-3p-i-line-circuit-breaker-149e41b96b/se-2e35f9371d1e4266ecc1)
 - Redistribution: unknown
 - Original SHA-256: 514e0913985847d487bd5bdee7d9305848d29d916617ddbd8456581eddecf511
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003269_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003269_3D-simplified.stp&p_Doc_Ref=MCADPP0003269_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-15a-to-125a-3p-i-line-circuit-breaker-149e41b96b%3Ase-2e35f9371d1e4266ecc1/download?source=1)
 - Delivery: source-bundle; ZIP; 159794 bytes
 - Delivery SHA-256: 248b93dbee4971adb41f4ea3ccc8b64a191f4af2cbb3007d7c768698b0aed7b7
 

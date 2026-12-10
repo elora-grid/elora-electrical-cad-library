@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE NT402.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE NT402 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_NT40263_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_NT40263\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_NT40263_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_NT40263\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-nt402-161205bb06%3Aabb-d34e4cf783e9c51755d7/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_NT40263_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-nt402-161205bb06%3Aabb-d34e4cf783e9c51755d7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-nt402-161205bb06/abb-d34e4cf783e9c51755d7)
 - Redistribution: unknown
 - Original SHA-256: 139e4a2c3f3ac954773ae6d38dade2cf63e213c67de6d79af608b552acf37ce0
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_NT40263_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_NT40263_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-nt402-161205bb06%3Aabb-d34e4cf783e9c51755d7/download?source=1)
 - Delivery: source-bundle; ZIP; 57790 bytes
 - Delivery SHA-256: f345dfa93283131dae6029f7746cc3667cb81b1eae1b434d1a0ccd25844794cc
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Power busbar kit, for 2 distant power m
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Power busbar kit, for 2 distant power modules, APM, 2 kg ([source](https://www.se.com/us/en/download/document/MCADID0005910_3D-CAD/))
-- Source document: MCADID0005910\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005910_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005910_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005910\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005910_3D-simplified.stp&p_Doc_Ref=MCADID0005910_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 242.5 × 4 × 305 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005910_3D-simplified.stp&p_Doc_Ref=MCADID0005910_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005910\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-apm-2-kg-f83e11a0f7%3Ase-3d2215f4b5f1e628d8d2/download?source=1))
+- Source document: MCADID0005910\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-apm-2-kg-f83e11a0f7%3Ase-c3695d6ea0b8ec913866/download?source=1))
+- Source-model envelope: 242.5 × 4 × 305 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-apm-2-kg-f83e11a0f7%3Ase-c3695d6ea0b8ec913866/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005910_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005910_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005910_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-apm-2-kg-f83e11a0f7%3Ase-3d2215f4b5f1e628d8d2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-apm-2-kg-f83e11a0f7/se-3d2215f4b5f1e628d8d2)
 - Redistribution: unknown
 - Original SHA-256: b977f0c06d208ca37c2d4a573630ca655ea2583a193f4b652a83b8d47297663b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005910_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005910_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005910_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-apm-2-kg-f83e11a0f7%3Ase-3d2215f4b5f1e628d8d2/download?source=1)
 - Delivery: original; DXF; 13238 bytes
 - Delivery SHA-256: b977f0c06d208ca37c2d4a573630ca655ea2583a193f4b652a83b8d47297663b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005910_3D-simplified.stp&p_Doc_Ref=MCADID0005910_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-apm-2-kg-f83e11a0f7%3Ase-c3695d6ea0b8ec913866/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-apm-2-kg-f83e11a0f7/se-c3695d6ea0b8ec913866)
 - Redistribution: unknown
 - Original SHA-256: b5aebd6e6af2845d327246f9aa8970a069062e0655751d1b7d51ccb22de5fb70
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005910_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005910_3D-simplified.stp&p_Doc_Ref=MCADID0005910_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-apm-2-kg-f83e11a0f7%3Ase-c3695d6ea0b8ec913866/download?source=1)
 - Delivery: source-bundle; ZIP; 25059 bytes
 - Delivery SHA-256: 5fedebcaabd2ef3e9f9bd2f34a7efc3cf2012dc1cada4c97ab2a2dfab4f3fe42
 

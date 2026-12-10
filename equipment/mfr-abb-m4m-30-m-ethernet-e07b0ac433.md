@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A9738&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m4m-30-m-ethernet-e07b0ac433%3Anative-9bf9886639d3bcd5491b5e4e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-m4m-30-m-ethernet-e07b0ac433/native-9bf9886639d3bcd5491b5e4e-step)
 - Redistribution: unknown
 - Original SHA-256: 9bf9886639d3bcd5491b5e4e988e4428712587a8614337be2d2a85eb1c7ce1c1
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A9738&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m4m-30-m-ethernet-e07b0ac433%3Anative-9bf9886639d3bcd5491b5e4e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A9738&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m4m-30-m-ethernet-e07b0ac433%3Anative-9bf9886639d3bcd5491b5e4e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 8591877 bytes
 - Delivery SHA-256: e3a8ad0e9a7a167a2eebf4048624b4aa33d6e685adb3a041f7a6c0b7a13eb8f6
 

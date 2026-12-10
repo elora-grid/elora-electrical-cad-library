@@ -38,8 +38,8 @@ E1.2 3D Drawing Emax 2 UL
 
 - Manufacturer configuration: E1.2 3D Drawing Emax 2 UL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E1.2 III F WALL FIXING F EF FcCuAl ES - UL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001336R0021; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 270 × 3 × 350 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001336R0021; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1))
+- Source-model envelope: 270 × 3 × 350 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f/abb-f17b9228dffb2af53b89)
 - Redistribution: unknown
 - Original SHA-256: a1955eea4be545833b6b5bd0e8ba5a149851845f2931816e16f3ce18b1368e99
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1)
 - Delivery: original; STEP; 23106 bytes
 - Delivery SHA-256: a1955eea4be545833b6b5bd0e8ba5a149851845f2931816e16f3ce18b1368e99
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0021.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a1955eea4be545833b6b5bd0e8ba5a149851845f2931816e16f3ce18b1368e99
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1)
 - Delivery: converted; DXF; 29637 bytes
 - Delivery SHA-256: 33a776c5f8ac3708fc4395e9483d2646404668b38fc879db913e6c0849ff1b66
 
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: 3MF
 - Purpose: mesh converted from 1SDH001336R0021.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a1955eea4be545833b6b5bd0e8ba5a149851845f2931816e16f3ce18b1368e99
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1)
 - Delivery: converted; 3MF; 30436 bytes
 - Delivery SHA-256: 5093202adb98aa5cc8d3af5ccc5f7f1fb738ab363432780a6c220c61bb26c565
 
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: brep solid converted from 1SDH001336R0021.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a1955eea4be545833b6b5bd0e8ba5a149851845f2931816e16f3ce18b1368e99
@@ -171,7 +171,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1)
 - Delivery: converted; IGES; 49653 bytes
 - Delivery SHA-256: d85899ea944dcda21c85197dc45d60094c49a73ed613069e2cbdb89de6e97862
 
@@ -179,7 +179,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STL
 - Purpose: mesh converted from 1SDH001336R0021.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a1955eea4be545833b6b5bd0e8ba5a149851845f2931816e16f3ce18b1368e99
@@ -190,7 +190,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0021&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iii-f-wall-fixing-f-ef-fccual-es-ul-720b81e11f%3Aabb-f17b9228dffb2af53b89/download?source=1)
 - Delivery: converted; STL; 102284 bytes
 - Delivery SHA-256: dfab50e96c34660bd418792e05b05ce9c8f1d113b32ae5de9e4230eca0927798
 

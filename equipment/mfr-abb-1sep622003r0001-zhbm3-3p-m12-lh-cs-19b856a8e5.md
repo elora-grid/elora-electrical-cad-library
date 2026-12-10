@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4136&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622003r0001-zhbm3-3p-m12-lh-cs-19b856a8e5%3Anative-1c3a7ca1fb3101580609eb91-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep622003r0001-zhbm3-3p-m12-lh-cs-19b856a8e5/native-1c3a7ca1fb3101580609eb91-dxf)
 - Redistribution: unknown
 - Original SHA-256: 1c3a7ca1fb3101580609eb917583aeaecc8a2e5a1f5cbed137f9f8635ef2ef47
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4136&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622003r0001-zhbm3-3p-m12-lh-cs-19b856a8e5%3Anative-1c3a7ca1fb3101580609eb91-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4136&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622003r0001-zhbm3-3p-m12-lh-cs-19b856a8e5%3Anative-1c3a7ca1fb3101580609eb91-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 3197597 bytes
 - Delivery SHA-256: 0c1eba6638b45653973558d4fe73f0fc139866a4984f955f8c95b4cf7670d990
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A1517&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622003r0001-zhbm3-3p-m12-lh-cs-19b856a8e5%3Anative-6f93cfda568839a7ef6c6698-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep622003r0001-zhbm3-3p-m12-lh-cs-19b856a8e5/native-6f93cfda568839a7ef6c6698-step)
 - Redistribution: unknown
 - Original SHA-256: 6f93cfda568839a7ef6c66980e4f21c4fc64c264b6a5d0820fc1762490d56920
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A1517&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622003r0001-zhbm3-3p-m12-lh-cs-19b856a8e5%3Anative-6f93cfda568839a7ef6c6698-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A1517&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622003r0001-zhbm3-3p-m12-lh-cs-19b856a8e5%3Anative-6f93cfda568839a7ef6c6698-step/download?source=1)
 - Delivery: source-bundle; ZIP; 16324824 bytes
 - Delivery SHA-256: 3b2035199ae8851d02409c273f8e3899c3e0df6b135585b6b52b61b58907f31a
 

@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-2500\_2500-4P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-2500-2500-4p3p-bottom-3aa4d0e83973%3Acad-mts-2500-2500-4p3p-bottom-dwg-c3733ca8abc35e/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-2500\_2500-4P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-2500-2500-4p3p-bottom-3aa4d0e83973/cad-mts-2500-2500-4p3p-bottom-dwg-c3733ca8abc35e)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-2500\_2500-4P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-2500-2500-4p3p-bottom-3aa4d0e83973%3Acad-mts-2500-2500-4p3p-bottom-dwg-c3733ca8abc35e/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-2500\_2500-4P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-2500-2500-4p3p-bottom-3aa4d0e83973/cad-mts-2500-2500-4p3p-front-dwg-1b18fb3af99231)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-2500\_2500-4P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-2500-2500-4p3p-bottom-3aa4d0e83973%3Acad-mts-2500-2500-4p3p-bottom-dwg-c3733ca8abc35e/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-2500\_2500-4P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-2500-2500-4p3p-bottom-3aa4d0e83973/cad-mts-2500-2500-4p3p-top-dwg-4b308bef7b85bb)
 - Redistribution: unknown

@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS630CJ-3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs630cj-3p-bottom-67c30a815074%3Acad-motor-xs630cj-3p-bottom-dwg-03b74e30e9df36/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS630CJ-3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs630cj-3p-bottom-67c30a815074/cad-motor-xs630cj-3p-bottom-dwg-03b74e30e9df36)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS630CJ-3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs630cj-3p-bottom-67c30a815074%3Acad-motor-xs630cj-3p-bottom-dwg-03b74e30e9df36/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS630CJ-3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs630cj-3p-bottom-67c30a815074/cad-motor-xs630cj-3p-front-dwg-c7f69e3babcadb)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS630CJ-3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs630cj-3p-bottom-67c30a815074%3Acad-motor-xs630cj-3p-bottom-dwg-03b74e30e9df36/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS630CJ-3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs630cj-3p-bottom-67c30a815074/cad-motor-xs630cj-3p-top-dwg-aea71d07dfe922)
 - Redistribution: unknown

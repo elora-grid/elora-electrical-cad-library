@@ -36,7 +36,7 @@ Use the manufacturer configuration named ACS580-01, ACH580-01, ACQ580-01 IP55, R
 
 - Manufacturer drawing identity: ACS580-01, ACH580-01, ACQ580-01 IP55, R2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000370943&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named ingress-protection rating: IP55 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000370943&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AXD50000017649 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD50000017649&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-))
+- Source document: 3AXD50000017649 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ach580-01-acq580-01-ip55-r2-8f8ba9aa5f%3Aabb-7f3569a851facf58b999/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD50000017649&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ach580-01-acq580-01-ip55-r2-8f8ba9aa5f%3Aabb-7f3569a851facf58b999/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs580-01-ach580-01-acq580-01-ip55-r2-8f8ba9aa5f/abb-7f3569a851facf58b999)
 - Redistribution: unknown
 - Original SHA-256: 118f604990714da75a07533703d5dcd1b3abd2a110df6497f6a664317815c5e4
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD50000017649&LanguageCode=en&DocumentPartId=1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD50000017649&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs580-01-ach580-01-acq580-01-ip55-r2-8f8ba9aa5f%3Aabb-7f3569a851facf58b999/download?source=1)
 - Delivery: original; ZIP; 1044897 bytes
 - Delivery SHA-256: 118f604990714da75a07533703d5dcd1b3abd2a110df6497f6a664317815c5e4
 

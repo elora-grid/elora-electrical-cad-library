@@ -36,8 +36,8 @@ Use the manufacturer configuration named InLine00 v switch kit.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: InLine00 v switch kit ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2369&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK105152A2369 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2369&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 48 × 54 × 90 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2369&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK105152A2369 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-v-switch-kit-7468631f3c%3Aabb-692ee9d00a6a9edbf962/download?source=1))
+- Source-model envelope: 48 × 54 × 90 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-v-switch-kit-7468631f3c%3Aabb-692ee9d00a6a9edbf962/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2369&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2369&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-v-switch-kit-7468631f3c%3Aabb-692ee9d00a6a9edbf962/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline00-v-switch-kit-7468631f3c/abb-692ee9d00a6a9edbf962)
 - Redistribution: unknown
 - Original SHA-256: d0a92fafc7a6aa7d0a109ffa944b16f04f6a09ddff35c53b7817a2de4a645d26
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2369&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2369&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-v-switch-kit-7468631f3c%3Aabb-692ee9d00a6a9edbf962/download?source=1)
 - Delivery: source-bundle; ZIP; 295890 bytes
 - Delivery SHA-256: bb68a5bcac509905e4e3bfa9e9ee5f6427ba102b896fa2bb75923444f5de1b5a
 

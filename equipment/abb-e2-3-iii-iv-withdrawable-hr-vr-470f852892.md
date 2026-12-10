@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1102
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1102&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-iii-iv-withdrawable-hr-vr-470f852892%3Ad1cb5bbf875d25914c7f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e2-3-iii-iv-withdrawable-hr-vr-470f852892/d1cb5bbf875d25914c7f)
 - Redistribution: unknown
 - Original SHA-256: d1cb5bbf875d25914c7f2223f82e5460ac34bdd4a0bd72fbb1a975a2398f65e4
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:55:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1102&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-iii-iv-withdrawable-hr-vr-470f852892%3Ad1cb5bbf875d25914c7f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1102&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-3-iii-iv-withdrawable-hr-vr-470f852892%3Ad1cb5bbf875d25914c7f/download?source=1)
 - Delivery: original; PDF; 7667693 bytes
 - Delivery SHA-256: d1cb5bbf875d25914c7f2223f82e5460ac34bdd4a0bd72fbb1a975a2398f65e4
 

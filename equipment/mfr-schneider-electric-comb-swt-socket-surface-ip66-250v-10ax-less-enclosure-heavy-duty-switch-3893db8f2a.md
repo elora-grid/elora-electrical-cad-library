@@ -38,8 +38,8 @@ Use the manufacturer configuration named COMB SWT SOCKET SURFACE IP66 250V 10AX 
 
 - Manufacturer drawing identity: COMB SWT SOCKET SURFACE IP66 250V 10AX LESS ENCLOSURE (HEAVY DUTY SWITCH) ([source](https://www.se.com/us/en/download/document/PDLP56CV310LEGY_3D-CAD/))
 - Named ingress-protection rating: IP66 ([source](https://www.se.com/us/en/download/document/PDLP56CV310LEGY_3D-CAD/))
-- Source document: PDLP56CV310LEGY\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=PDLP56CV310LEGY_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 96 × 57.7 × 192.5 mm ([source](https://download.se.com/files?p_Doc_Ref=PDLP56CV310LEGY_3D-CAD&p_enDocType=CAD))
+- Source document: PDLP56CV310LEGY\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-swt-socket-surface-ip66-250v-10ax-less-enclosure-heavy-duty-switch-3893db8f2a%3Ase-b59a2b8ce00544653793/download?source=1))
+- Source-model envelope: 96 × 57.7 × 192.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-swt-socket-surface-ip66-250v-10ax-less-enclosure-heavy-duty-switch-3893db8f2a%3Ase-b59a2b8ce00544653793/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/PDLP56CV310LEGY_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=PDLP56CV310LEGY_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-swt-socket-surface-ip66-250v-10ax-less-enclosure-heavy-duty-switch-3893db8f2a%3Ase-b59a2b8ce00544653793/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-comb-swt-socket-surface-ip66-250v-10ax-less-enclosure-heavy-duty-switch-3893db8f2a/se-b59a2b8ce00544653793)
 - Redistribution: unknown
 - Original SHA-256: 7b41c85284e0f7dc7e4a56ed8339db2eabfcbe95e08eff6450f0ab99b5418831
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PDLP56CV310LEGY_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=PDLP56CV310LEGY_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-comb-swt-socket-surface-ip66-250v-10ax-less-enclosure-heavy-duty-switch-3893db8f2a%3Ase-b59a2b8ce00544653793/download?source=1)
 - Delivery: source-bundle; ZIP; 308732 bytes
 - Delivery SHA-256: d2dd0cbdd088a74c9313279c42bf7cea8d898f68a1546ba906021497308bba3d
 

@@ -36,7 +36,7 @@ Use the manufacturer configuration named 4300 WIRELESS ROUTER.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 4300 WIRELESS ROUTER ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 46.4 × 146.2 × 134.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-WIRELESS-ROUTER-STP-3D-CAD-Block.zip))
+- Source-model envelope: 46.4 × 146.2 × 134.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-wireless-router-e756e927db%3Anhp-204310/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-WIRELESS-ROUTER-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-wireless-router-e756e927db%3Anhp-204308/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-4300-wireless-router-e756e927db/nhp-204308)
 - Redistribution: unknown
 - Original SHA-256: cd0f5574cfa697eb33eca1e3f39cf648f0fc4cd5d65d0bbf3f9618757297bcbb
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:02:16.526315+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-WIRELESS-ROUTER-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-wireless-router-e756e927db%3Anhp-204308/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-WIRELESS-ROUTER-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-wireless-router-e756e927db%3Anhp-204308/download?source=1)
 - Delivery: source-bundle; ZIP; 84034 bytes
 - Delivery SHA-256: 332a7d403909a5856fb836626d1d3f5334959b574f5245d591e5064d2654cd51
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-WIRELESS-ROUTER-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-wireless-router-e756e927db%3Anhp-204310/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-4300-wireless-router-e756e927db/nhp-204310)
 - Redistribution: unknown
 - Original SHA-256: 5a7dc51c364ade4175f033ac5031fcda7a99642e98af4d5ab9579ca9c7160de0
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:25:16.237685+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-WIRELESS-ROUTER-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-wireless-router-e756e927db%3Anhp-204310/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-WIRELESS-ROUTER-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-wireless-router-e756e927db%3Anhp-204310/download?source=1)
 - Delivery: original; ZIP; 2822919 bytes
 - Delivery SHA-256: 5a7dc51c364ade4175f033ac5031fcda7a99642e98af4d5ab9579ca9c7160de0
 

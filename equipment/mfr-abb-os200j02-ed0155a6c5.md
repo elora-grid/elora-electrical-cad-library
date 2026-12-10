@@ -40,9 +40,9 @@ Fusible disconnect switch OS200J02
 
 - Manufacturer configuration: Fusible disconnect switch OS200J02 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311551F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS200J02 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311551F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311551F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311551F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: OS200J02.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS200J02.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 217.6 × 133 × 132.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS200J02.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC311551F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j02-ed0155a6c5%3Aabb-c270fbd45e931412408d/download?source=1))
+- Source document: OS200J02.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j02-ed0155a6c5%3Aabb-958624a7812b34929b65/download?source=1))
+- Source-model envelope: 217.6 × 133 × 132.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j02-ed0155a6c5%3Aabb-958624a7812b34929b65/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311551F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311551F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j02-ed0155a6c5%3Aabb-c270fbd45e931412408d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200j02-ed0155a6c5/abb-c270fbd45e931412408d)
 - Redistribution: unknown
 - Original SHA-256: 508eb6ccffddbc830d338e5bd9ab196ca23a3e4ba8bbff99ab0d421876ba4c9c
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311551F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311551F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j02-ed0155a6c5%3Aabb-c270fbd45e931412408d/download?source=1)
 - Delivery: original; DXF; 1571687 bytes
 - Delivery SHA-256: 508eb6ccffddbc830d338e5bd9ab196ca23a3e4ba8bbff99ab0d421876ba4c9c
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS200J02.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j02-ed0155a6c5%3Aabb-958624a7812b34929b65/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200j02-ed0155a6c5/abb-958624a7812b34929b65)
 - Redistribution: unknown
 - Original SHA-256: 3c12ea8a06808aab2c8148af3c5d9aaf14cf6b44b958ebb09bb902eeab64704c
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS200J02.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS200J02.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j02-ed0155a6c5%3Aabb-958624a7812b34929b65/download?source=1)
 - Delivery: original; STEP; 2916807 bytes
 - Delivery SHA-256: 3c12ea8a06808aab2c8148af3c5d9aaf14cf6b44b958ebb09bb902eeab64704c
 

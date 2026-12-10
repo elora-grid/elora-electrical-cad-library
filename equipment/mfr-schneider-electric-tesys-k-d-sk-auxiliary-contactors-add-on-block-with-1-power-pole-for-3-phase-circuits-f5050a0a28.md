@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys k, d, SK (auxiliary contactors) -
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys k, d, SK (auxiliary contactors) - Add-on block with 1 power pole (for 3-phase circuits) ([source](https://www.se.com/us/en/download/document/MCADPD0004188_3D-CAD/))
-- Source document: MCADPD0004188\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004188_2D-front.dxf&p_Doc_Ref=MCADPD0004188_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004188\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004188_3D-simplified.stp&p_Doc_Ref=MCADPD0004188_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 27 × 55 × 84.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004188_3D-simplified.stp&p_Doc_Ref=MCADPD0004188_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004188\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-add-on-block-with-1-power-pole-for-3-phase-circuits-f5050a0a28%3Ase-821e1f50116fcec3f4e4/download?source=1))
+- Source document: MCADPD0004188\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-add-on-block-with-1-power-pole-for-3-phase-circuits-f5050a0a28%3Ase-f884718907571148fc69/download?source=1))
+- Source-model envelope: 27 × 55 × 84.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-add-on-block-with-1-power-pole-for-3-phase-circuits-f5050a0a28%3Ase-f884718907571148fc69/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004188_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004188_2D-front.dxf&p_Doc_Ref=MCADPD0004188_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-add-on-block-with-1-power-pole-for-3-phase-circuits-f5050a0a28%3Ase-821e1f50116fcec3f4e4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-add-on-block-with-1-power-pole-for-3-phase-circuits-f5050a0a28/se-821e1f50116fcec3f4e4)
 - Redistribution: unknown
 - Original SHA-256: 71e87d12b1853da84f14d4ae722f9fcc875a4016e8cbe9f22399d18818adf0ef
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004188_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004188_2D-front.dxf&p_Doc_Ref=MCADPD0004188_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-add-on-block-with-1-power-pole-for-3-phase-circuits-f5050a0a28%3Ase-821e1f50116fcec3f4e4/download?source=1)
 - Delivery: original; DXF; 23359 bytes
 - Delivery SHA-256: 71e87d12b1853da84f14d4ae722f9fcc875a4016e8cbe9f22399d18818adf0ef
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004188_3D-simplified.stp&p_Doc_Ref=MCADPD0004188_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-add-on-block-with-1-power-pole-for-3-phase-circuits-f5050a0a28%3Ase-f884718907571148fc69/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-add-on-block-with-1-power-pole-for-3-phase-circuits-f5050a0a28/se-f884718907571148fc69)
 - Redistribution: unknown
 - Original SHA-256: cdd8ad10f69b4f6fcafb82ee22910a0e6a95a15b40bfcf25613a72308e03af14
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004188_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004188_3D-simplified.stp&p_Doc_Ref=MCADPD0004188_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-add-on-block-with-1-power-pole-for-3-phase-circuits-f5050a0a28%3Ase-f884718907571148fc69/download?source=1)
 - Delivery: source-bundle; ZIP; 101095 bytes
 - Delivery SHA-256: f3cf5675aa208ab0602fb1af99c10b9ed4b12e471524bd796c6a00480e11ecb5
 

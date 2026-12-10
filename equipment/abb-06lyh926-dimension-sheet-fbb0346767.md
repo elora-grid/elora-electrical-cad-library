@@ -41,10 +41,10 @@ The supplied configuration is “06LYH926: Dimension Sheet”. Keep those frame,
 - Manufacturer reference: 06LYH926 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Motor drawing designation (06LYH926): STD HORZ 182-4TC TEFC V\*S MASTER INVERTER ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 06LYH926\_20.23; 06LYH926 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 06LYH926\_20.23; 06LYH926 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
+- Manufacturer reference: 06LYH926\_20.23; 06LYH926 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3A20b81caaf9c8abd0933d/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3A20b81caaf9c8abd0933d/download?source=1))
+- Manufacturer reference: 06LYH926\_20.23; 06LYH926 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3A4411e9e913bf6392ee97/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3A4411e9e913bf6392ee97/download?source=1))
 
 ## What the equipment does
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 06LYH926\_20.23
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3A20b81caaf9c8abd0933d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh926-dimension-sheet-fbb0346767/20b81caaf9c8abd0933d)
 - Redistribution: unknown
 - Original SHA-256: 20b81caaf9c8abd0933d59cdb154b0798b8c89314b317d05008a03510a7f6fd1
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:26Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3A20b81caaf9c8abd0933d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3A20b81caaf9c8abd0933d/download?source=1)
 - Delivery: original; IGS; 23524898 bytes
 - Delivery SHA-256: 20b81caaf9c8abd0933d59cdb154b0798b8c89314b317d05008a03510a7f6fd1
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 06LYH926\_20.23
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3Af8a969d8f4f8772ad50d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh926-dimension-sheet-fbb0346767/f8a969d8f4f8772ad50d)
 - Redistribution: unknown
 - Original SHA-256: f8a969d8f4f8772ad50d724cf003c8c0692b9aa1ad468736db629d67836de1c0
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:28Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3Af8a969d8f4f8772ad50d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3Af8a969d8f4f8772ad50d/download?source=1)
 - Delivery: original; STEP; 11764667 bytes
 - Delivery SHA-256: f8a969d8f4f8772ad50d724cf003c8c0692b9aa1ad468736db629d67836de1c0
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (06LYH926\_20.23.step).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3Af8a969d8f4f8772ad50d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f8a969d8f4f8772ad50d724cf003c8c0692b9aa1ad468736db629d67836de1c0
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:28Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3Af8a969d8f4f8772ad50d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3Af8a969d8f4f8772ad50d/download?source=1)
 - Delivery: converted; DXF; 1183821 bytes
 - Delivery SHA-256: 074883b7f5777f26514aba042d84f95891277fcbd07a57efc0d93da0e1aa407b
 
@@ -182,7 +182,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 06LYH926\_20.23
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3A4411e9e913bf6392ee97/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-06lyh926-dimension-sheet-fbb0346767/4411e9e913bf6392ee97)
 - Redistribution: unknown
 - Original SHA-256: 4411e9e913bf6392ee970ddb95d57357c43cbef0ad2af7606f046c5fc56fc52b
@@ -191,9 +191,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:24Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3A4411e9e913bf6392ee97/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3A4411e9e913bf6392ee97/download?source=1)
 - Delivery: original; SLDPRT; 6315520 bytes
 - Delivery SHA-256: 4411e9e913bf6392ee970ddb95d57357c43cbef0ad2af7606f046c5fc56fc52b
 
@@ -201,7 +201,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 06LYH926\_20.23, revision D. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH926_20.23&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-06lyh926-dimension-sheet-fbb0346767%3Aofficial-dxf-62bb72913f78c0c8de44/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference SMISSLINE TP OVR 404\_3D
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP%20OVR%20404_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-2d-file-smissline-tp-ovr-404-93522154f8%3Ae925c9e30d11d372678f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-2d-file-smissline-tp-ovr-404-93522154f8/e925c9e30d11d372678f)
 - Redistribution: unknown
 - Original SHA-256: e925c9e30d11d372678fe72405c2aff249926935e1092be21261f2b37a955b8a
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:08Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP%20OVR%20404_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-2d-file-smissline-tp-ovr-404-93522154f8%3Ae925c9e30d11d372678f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP%20OVR%20404_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-2d-file-smissline-tp-ovr-404-93522154f8%3Ae925c9e30d11d372678f/download?source=1)
 - Delivery: original; STEP; 770355 bytes
 - Delivery SHA-256: e925c9e30d11d372678fe72405c2aff249926935e1092be21261f2b37a955b8a
 

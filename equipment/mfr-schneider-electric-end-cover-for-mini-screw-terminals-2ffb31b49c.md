@@ -36,9 +36,9 @@ Use the manufacturer configuration named End Cover for mini screw terminals.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: End Cover for mini screw terminals ([source](https://www.se.com/us/en/download/document/MCADPE0010343_3D-CAD/))
-- Source document: MCADPE0010343\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010343_2D-front.dxf&p_Doc_Ref=MCADPE0010343_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010343\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010343_3D-simplified.stp&p_Doc_Ref=MCADPE0010343_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2.2 × 29.9 × 28.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010343_3D-simplified.stp&p_Doc_Ref=MCADPE0010343_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010343\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-mini-screw-terminals-2ffb31b49c%3Ase-b7faa53422d146ec38c7/download?source=1))
+- Source document: MCADPE0010343\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-mini-screw-terminals-2ffb31b49c%3Ase-156061583d4377b4d2f7/download?source=1))
+- Source-model envelope: 2.2 × 29.9 × 28.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-mini-screw-terminals-2ffb31b49c%3Ase-156061583d4377b4d2f7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010343_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010343_2D-front.dxf&p_Doc_Ref=MCADPE0010343_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-mini-screw-terminals-2ffb31b49c%3Ase-b7faa53422d146ec38c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-cover-for-mini-screw-terminals-2ffb31b49c/se-b7faa53422d146ec38c7)
 - Redistribution: unknown
 - Original SHA-256: e83bac30002cbc3daddd12f3c10acca8ec43d7011dd5ff6d81e19094387608d3
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010343_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010343_2D-front.dxf&p_Doc_Ref=MCADPE0010343_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-mini-screw-terminals-2ffb31b49c%3Ase-b7faa53422d146ec38c7/download?source=1)
 - Delivery: original; DXF; 13901 bytes
 - Delivery SHA-256: e83bac30002cbc3daddd12f3c10acca8ec43d7011dd5ff6d81e19094387608d3
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010343_3D-simplified.stp&p_Doc_Ref=MCADPE0010343_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-mini-screw-terminals-2ffb31b49c%3Ase-156061583d4377b4d2f7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-cover-for-mini-screw-terminals-2ffb31b49c/se-156061583d4377b4d2f7)
 - Redistribution: unknown
 - Original SHA-256: 90d1c37b8a9fa5d6ceda27f9ef2c7fbcc46b10d70a276af94493071b7b2a5374
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010343_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010343_3D-simplified.stp&p_Doc_Ref=MCADPE0010343_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-for-mini-screw-terminals-2ffb31b49c%3Ase-156061583d4377b4d2f7/download?source=1)
 - Delivery: original; STEP; 31532 bytes
 - Delivery SHA-256: 90d1c37b8a9fa5d6ceda27f9ef2c7fbcc46b10d70a276af94493071b7b2a5374
 

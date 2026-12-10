@@ -37,7 +37,7 @@ SpaceLogic Modbus Glass Touch Panel, Combo Bedside Panel with 9 buttons & Thermo
 
 - Manufacturer configuration: SpaceLogic Modbus Glass Touch Panel, Combo Bedside Panel with 9 buttons & Thermostat with 7 buttons ([source](https://www.se.com/us/en/download/document/SLGM09BT07_CAD/))
 - Manufacturer drawing identity: SLGM09BT07 file ([source](https://www.se.com/us/en/download/document/SLGM09BT07_CAD/))
-- Source document: SLGM09BT07\_CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=SLGM09BT07_CAD&p_enDocType=CAD))
+- Source document: SLGM09BT07\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm09bt07-file-2c710e76b3%3Ase-b8656cc840b401b43241/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=SLGM09BT07_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm09bt07-file-2c710e76b3%3Ase-b8656cc840b401b43241/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-slgm09bt07-file-2c710e76b3/se-b8656cc840b401b43241)
 - Redistribution: unknown
 - Original SHA-256: fe8cb3e7489a24b0dcc8cefb0b7f5db05ceda97723316076289dd6a0515cb1f3
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SLGM09BT07_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SLGM09BT07_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm09bt07-file-2c710e76b3%3Ase-b8656cc840b401b43241/download?source=1)
 - Delivery: original; DWG; 832507 bytes
 - Delivery SHA-256: fe8cb3e7489a24b0dcc8cefb0b7f5db05ceda97723316076289dd6a0515cb1f3
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SLGM09BT07.dwg).
-- [Official source](https://download.se.com/files?p_Doc_Ref=SLGM09BT07_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm09bt07-file-2c710e76b3%3Ase-b8656cc840b401b43241/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fe8cb3e7489a24b0dcc8cefb0b7f5db05ceda97723316076289dd6a0515cb1f3
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SLGM09BT07_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SLGM09BT07_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm09bt07-file-2c710e76b3%3Ase-b8656cc840b401b43241/download?source=1)
 - Delivery: converted; DXF; 3755367 bytes
 - Delivery SHA-256: d37cdf4c25ce2c0c8ab1821aa92ca695f89c45c6bc531a670b7ff8accc3aeb52
 

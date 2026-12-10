@@ -34,7 +34,7 @@ Use the manufacturer configuration named Connection CP-S.3 24/5.0.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Connection CP-S.3 24/5.0 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC272014F0B04&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CDC272014F0B04; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC272014F0B04&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CDC272014F0B04; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-connection-cp-s-3-24-5-0-861c6993e7%3Aabb-30d51d2efaa8886a5114/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC272014F0B04&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-connection-cp-s-3-24-5-0-861c6993e7%3Aabb-30d51d2efaa8886a5114/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-connection-cp-s-3-24-5-0-861c6993e7/abb-30d51d2efaa8886a5114)
 - Redistribution: unknown
 - Original SHA-256: 02198a810b459205d295d4e0b20d3241e4d1d15ed046f3f1854ad31bf527aa8a
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC272014F0B04&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC272014F0B04&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-connection-cp-s-3-24-5-0-861c6993e7%3Aabb-30d51d2efaa8886a5114/download?source=1)
 - Delivery: original; SVG; 7687 bytes
 - Delivery SHA-256: 02198a810b459205d295d4e0b20d3241e4d1d15ed046f3f1854ad31bf527aa8a
 

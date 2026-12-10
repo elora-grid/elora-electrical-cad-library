@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P2-08DAL-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p2000.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p2-08dal-1-e7485a5b4711%3Acad-p2-08dal-1-dwg-47f35d53149aba/download?source=1)
 - Archive member: PLC Families/P2000/P2-08DAL-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

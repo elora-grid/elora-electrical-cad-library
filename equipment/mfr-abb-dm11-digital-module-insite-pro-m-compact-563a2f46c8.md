@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5109&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dm11-digital-module-insite-pro-m-compact-563a2f46c8%3Anative-e800a8deb8a8f54cbbe8625f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-dm11-digital-module-insite-pro-m-compact-563a2f46c8/native-e800a8deb8a8f54cbbe8625f-step)
 - Redistribution: unknown
 - Original SHA-256: e800a8deb8a8f54cbbe8625f71a995d07cc0d1739a3fd020fd5175ec3b6ebb15
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5109&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dm11-digital-module-insite-pro-m-compact-563a2f46c8%3Anative-e800a8deb8a8f54cbbe8625f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5109&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dm11-digital-module-insite-pro-m-compact-563a2f46c8%3Anative-e800a8deb8a8f54cbbe8625f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 4320425 bytes
 - Delivery SHA-256: 58095671f2415fc95c0723bf52d8a205f539ea97c9f774b02f1f77f75e40b4cb
 

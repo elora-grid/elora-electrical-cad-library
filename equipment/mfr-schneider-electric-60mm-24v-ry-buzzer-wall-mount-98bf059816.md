@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C7_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C7_2_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816%3Anative-bd95250254e4d565024c2be2-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816/native-bd95250254e4d565024c2be2-dxf)
 - Redistribution: unknown
 - Original SHA-256: bd95250254e4d565024c2be2da5641566235255bec2a460e45b22d238d92a05f
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C7_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C7_2_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816%3Anative-bd95250254e4d565024c2be2-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C7_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C7_2_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816%3Anative-bd95250254e4d565024c2be2-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 258859 bytes
 - Delivery SHA-256: 708cd58f2f1bd846bb1de465cfce695c4cbe88abe69c0cc897e0138a417edef5
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C7_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C7_2_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816%3Anative-d8566c55c4ff6664a361b700-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816/native-d8566c55c4ff6664a361b700-step)
 - Redistribution: unknown
 - Original SHA-256: d8566c55c4ff6664a361b70084651026c06b0c140d73d45dc69ad278ba7aba72
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C7_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C7_2_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816%3Anative-d8566c55c4ff6664a361b700-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C7_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C7_2_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816%3Anative-d8566c55c4ff6664a361b700-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1229427 bytes
 - Delivery SHA-256: d45b63d36993ef5f4f277eb87ef8c7ef4a9829f483fa52759a2b0f9d63878497
 

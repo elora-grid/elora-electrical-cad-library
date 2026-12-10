@@ -2,7 +2,7 @@
 
 Eaton M22-KC01SMC10 — Self-monitoring contact elements, Screw terminals, Base fixing, 1 N/O, 1 NC, 24 V 3 A. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121473) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-121473.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-121473.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121473) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-121473.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-121473.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121473)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 121473 ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
-- Manufacturer type: M22-KC01SMC10 ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
+- Manufacturer reference: 121473 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121473))
+- Manufacturer type: M22-KC01SMC10 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121473))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121473))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use kontaktelement\_safety\_boden.stp to place the original solid geometry in yo
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121473)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/kontaktelement_safety_boden.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121473%3Anative-178e5e2ce69789d789361416-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-121473/native-178e5e2ce69789d789361416-step)
 - Redistribution: unknown
 - Original SHA-256: 178e5e2ce69789d7893614169cf91dbcf099f179854a66364a174b255661fcfb
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/kontaktelement_safety_boden.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121473%3Anative-178e5e2ce69789d789361416-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/kontaktelement_safety_boden.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121473%3Anative-178e5e2ce69789d789361416-step/download?source=1)
 - Delivery: source-bundle; ZIP; 121068 bytes
 - Delivery SHA-256: 6ec3c1049d0883031fc572588822321cb917660643319beec722cc276adeea26
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-safety-boden.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121473%3Anative-1587fd518beef76f20f4739c-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-121473/native-1587fd518beef76f20f4739c-dwg)
 - Redistribution: unknown
 - Original SHA-256: 1587fd518beef76f20f4739c8b26d3ddc782b11e52ba69d23cac0609df071996
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-safety-boden.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121473%3Anative-1587fd518beef76f20f4739c-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-safety-boden.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-121473%3Anative-1587fd518beef76f20f4739c-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 401868 bytes
 - Delivery SHA-256: 4062c2f5847973b16ad5585400a742256511f1172448a3462b41649c584559f0
 

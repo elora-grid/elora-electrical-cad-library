@@ -36,9 +36,9 @@ Use the manufacturer configuration named Single contact block, 1 NO.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Single contact block, 1 NO ([source](https://www.se.com/us/en/download/document/zb2be101-3d/))
-- Source document: zb2be101-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zb2be101-3d_2D-front.DXF&p_Doc_Ref=zb2be101-3d&p_enDocType=CAD))
-- Source document: zb2be101-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zb2be101-3d.stp&p_Doc_Ref=zb2be101-3d&p_enDocType=CAD))
-- Source-model envelope: 14.8 × 29.2 × 28.9 mm ([source](https://download.se.com/files?p_File_Name=zb2be101-3d.stp&p_Doc_Ref=zb2be101-3d&p_enDocType=CAD))
+- Source document: zb2be101-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-1-no-d050c393cb%3Ase-7a9720e366d47ed20ac7/download?source=1))
+- Source document: zb2be101-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-1-no-d050c393cb%3Ase-4e2936caaceae3193936/download?source=1))
+- Source-model envelope: 14.8 × 29.2 × 28.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-1-no-d050c393cb%3Ase-4e2936caaceae3193936/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zb2be101-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=zb2be101-3d_2D-front.DXF&p_Doc_Ref=zb2be101-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-1-no-d050c393cb%3Ase-7a9720e366d47ed20ac7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-single-contact-block-1-no-d050c393cb/se-7a9720e366d47ed20ac7)
 - Redistribution: unknown
 - Original SHA-256: 4bd9e4a41c3ba7b5ea392061cadeb4d972035bad9da4a7bfe9b2dc9172c54645
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zb2be101-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zb2be101-3d_2D-front.DXF&p_Doc_Ref=zb2be101-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-1-no-d050c393cb%3Ase-7a9720e366d47ed20ac7/download?source=1)
 - Delivery: original; DXF; 118732 bytes
 - Delivery SHA-256: 4bd9e4a41c3ba7b5ea392061cadeb4d972035bad9da4a7bfe9b2dc9172c54645
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=zb2be101-3d.stp&p_Doc_Ref=zb2be101-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-1-no-d050c393cb%3Ase-4e2936caaceae3193936/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-single-contact-block-1-no-d050c393cb/se-4e2936caaceae3193936)
 - Redistribution: unknown
 - Original SHA-256: 0440b0e4dc4e4ebdb51f00bd1b948479c2733b378a6422f5f12bcf9f1e4735b4
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zb2be101-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zb2be101-3d.stp&p_Doc_Ref=zb2be101-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-1-no-d050c393cb%3Ase-4e2936caaceae3193936/download?source=1)
 - Delivery: source-bundle; ZIP; 490587 bytes
 - Delivery SHA-256: d615ef5f6a5de2adab3db82957539213cb8b4060e29864e5393039e0becea095
 

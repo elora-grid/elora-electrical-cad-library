@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains E22DB1B20X11C.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/22mm_nonmetal_pilot.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-e22db1b20x11c-553e7d8afdf4%3Acad-e22db1b20x11c-dwg-c162d0ac85b877/download?source=1)
 - Archive member: Pushbuttons Switches Indicators/22mm Non-metal/Eaton Cutler-Hammer E22 Series/E22DB1B20X11C.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

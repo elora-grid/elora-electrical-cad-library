@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U40C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u40c-0e4e6542d2%3Anative-d997be0ccefdc523d0f63a32-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot200u40c-0e4e6542d2/native-d997be0ccefdc523d0f63a32-step)
 - Redistribution: unknown
 - Original SHA-256: d997be0ccefdc523d0f63a327ccf912272185995567648ab78b11c3dcad481bd
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT200U40C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u40c-0e4e6542d2%3Anative-d997be0ccefdc523d0f63a32-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT200U40C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u40c-0e4e6542d2%3Anative-d997be0ccefdc523d0f63a32-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1908884 bytes
 - Delivery SHA-256: c462879db04f42e5a88e5beb925e50a86285578de66fdbd68e219a2bf0232e69
 

@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/can.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-2420-hc/b1c11fee826d40b0465eae3dd58a15a336be2d7c/kicad/can.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-2420-hc%3Aopen-hardware-mppt-2420-hc-5c306ffea0d4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-2420-hc/open-hardware-mppt-2420-hc-5c306ffea0d4)
 - Redistribution: permitted
 - Original SHA-256: c40ed024add1d3535d6df852c679aeb2d518d787b8223fb9d47aa3e168ca6822
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/dcdc.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-2420-hc/b1c11fee826d40b0465eae3dd58a15a336be2d7c/kicad/dcdc.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-2420-hc%3Aopen-hardware-mppt-2420-hc-b236b35031c4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-2420-hc/open-hardware-mppt-2420-hc-b236b35031c4)
 - Redistribution: permitted
 - Original SHA-256: 5f000cc1a1131124ad35f1d5b5ff41e2bcc099ba33b33b563e2d942b867c4979
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/load-switch.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-2420-hc/b1c11fee826d40b0465eae3dd58a15a336be2d7c/kicad/load-switch.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-2420-hc%3Aopen-hardware-mppt-2420-hc-5adbb09d74db/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-2420-hc/open-hardware-mppt-2420-hc-5adbb09d74db)
 - Redistribution: permitted
 - Original SHA-256: 844914b5bf6fc07f337708de7896cdbf907e1c307adcbb8c88de982892b07a08
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/mcu.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-2420-hc/b1c11fee826d40b0465eae3dd58a15a336be2d7c/kicad/mcu.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-2420-hc%3Aopen-hardware-mppt-2420-hc-d6af4796e003/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-2420-hc/open-hardware-mppt-2420-hc-d6af4796e003)
 - Redistribution: permitted
 - Original SHA-256: 1de72a98cfcf771f2f7e4b346c40f11559e4f500cddb894d176c1902cde2cecd
@@ -170,7 +170,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: KICAD_PCB
 - Purpose: kicad/mppt-2420-hc.kicad\_pcb
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-2420-hc/b1c11fee826d40b0465eae3dd58a15a336be2d7c/kicad/mppt-2420-hc.kicad_pcb)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-2420-hc%3Aopen-hardware-mppt-2420-hc-256454578649/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-2420-hc/open-hardware-mppt-2420-hc-256454578649)
 - Redistribution: permitted
 - Original SHA-256: 9cc787c4bf72e3a620f9054a10706196fd90bd5cfd4e7b544694c52b9341b28b
@@ -190,7 +190,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/mppt-2420-hc.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-2420-hc/b1c11fee826d40b0465eae3dd58a15a336be2d7c/kicad/mppt-2420-hc.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-2420-hc%3Aopen-hardware-mppt-2420-hc-ae97acdf91fb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-2420-hc/open-hardware-mppt-2420-hc-ae97acdf91fb)
 - Redistribution: permitted
 - Original SHA-256: f54196d9cd0a261dd52e2807dd7a487f0914d275616f33ea044a0f583a99b333
@@ -210,7 +210,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/power-supply.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-2420-hc/b1c11fee826d40b0465eae3dd58a15a336be2d7c/kicad/power-supply.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-2420-hc%3Aopen-hardware-mppt-2420-hc-2571fea48e0e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-2420-hc/open-hardware-mppt-2420-hc-2571fea48e0e)
 - Redistribution: permitted
 - Original SHA-256: 81c2c851c5735c8918c4e3bcf9efbddd30c0f9e5ee50865ce961edc17b728658

@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/gs_durapulse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-gs_durapulse%3Aad-gs_durapulse-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: bab65575c25677bed58e5d10ed54bf32fd38aa9dd8a586d18f7ea488a9bac31a

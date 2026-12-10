@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=9001KS11FBH13_2D-front.dwg.DXF&p_Doc_Ref=9001KS11FBH13_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-position-stay-put-1-chang-52b1f1672b%3Anative-44c018a4958517fc976ff21d-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-position-stay-put-1-chang-52b1f1672b/native-44c018a4958517fc976ff21d-dxf)
 - Redistribution: unknown
 - Original SHA-256: 44c018a4958517fc976ff21d5bbee9671d515e6d9a47b52181fdb1ee84053871
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=9001KS11FBH13_2D-front.dwg.DXF&p_Doc_Ref=9001KS11FBH13_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-position-stay-put-1-chang-52b1f1672b%3Anative-44c018a4958517fc976ff21d-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KS11FBH13_2D-front.dwg.DXF&p_Doc_Ref=9001KS11FBH13_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-position-stay-put-1-chang-52b1f1672b%3Anative-44c018a4958517fc976ff21d-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 81094 bytes
 - Delivery SHA-256: 2152fc0b52029d6b58da4a1582ff43b6958a127b920e604df590664a53ece372
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=9001KS11FBH13.STEP&p_Doc_Ref=9001KS11FBH13_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-position-stay-put-1-chang-52b1f1672b%3Anative-626f1e1aace4761c0d045512-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-position-stay-put-1-chang-52b1f1672b/native-626f1e1aace4761c0d045512-step)
 - Redistribution: unknown
 - Original SHA-256: 626f1e1aace4761c0d045512c3f5a82908aad4a4f365bffd17c40989e6cd9925
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=9001KS11FBH13.STEP&p_Doc_Ref=9001KS11FBH13_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-position-stay-put-1-chang-52b1f1672b%3Anative-626f1e1aace4761c0d045512-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KS11FBH13.STEP&p_Doc_Ref=9001KS11FBH13_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-harmony-9001k-metal-long-handle-black-30mm-2-position-stay-put-1-chang-52b1f1672b%3Anative-626f1e1aace4761c0d045512-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1207420 bytes
 - Delivery SHA-256: 25a3baf0584da7b4328cc4c6591806763253f4a0067251206069742885b4e8a5
 

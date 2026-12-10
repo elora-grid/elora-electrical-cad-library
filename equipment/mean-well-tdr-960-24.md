@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/TDR-960/TDR-960-SPEC.PDF#page=1))
-- Rated Current: 40A ([source](https://www.meanwell.com/Upload/PDF/TDR-960/TDR-960-SPEC.PDF#page=1))
-- Rated Power: 960W ([source](https://www.meanwell.com/Upload/PDF/TDR-960/TDR-960-SPEC.PDF#page=1))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-tdr-960-datasheet/download))
+- Rated Current: 40A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-tdr-960-datasheet/download))
+- Rated Power: 960W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-tdr-960-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ TDR-960-3D.zip is the original MEAN WELL archive. Open TDR-960.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=TDR-960. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/TDR-960/TDR-960-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-tdr-960-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the TDR-960 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/TDR-960/TDR-960-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-tdr-960-24%3Afamily-cad-f805778ac1514f8d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f805778ac1514f8d09c93cea9f711f602a17f247640a008cc8e7f047d05492e0

@@ -35,8 +35,8 @@ Use the manufacturer configuration named Contactor and Switch Fuse, BEF 750/OESA
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor and Switch Fuse, BEF 750/OESA800 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-66.DXF&LanguageCode=en&DocumentPartId=2&Action=Launch))
-- Source document: 53540919-66.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-66.DXF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-))
-- Source document: 53540919-66.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-66.PDF&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-66.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-switch-fuse-bef-750-oesa800-34ca13e35e%3Aabb-0600d16fa98c5426b945/download?source=1))
+- Source document: 53540919-66.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-switch-fuse-bef-750-oesa800-34ca13e35e%3Aabb-ce25825388f381146a1c/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-66.DXF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-switch-fuse-bef-750-oesa800-34ca13e35e%3Aabb-0600d16fa98c5426b945/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-switch-fuse-bef-750-oesa800-34ca13e35e/abb-0600d16fa98c5426b945)
 - Redistribution: unknown
 - Original SHA-256: fbf64e033eed3d029a4fcc38ab3fc0a3d9d2be5749963e00c79f1eb4e11bd428
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-66.DXF&LanguageCode=en&DocumentPartId=2&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-66.DXF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-switch-fuse-bef-750-oesa800-34ca13e35e%3Aabb-0600d16fa98c5426b945/download?source=1)
 - Delivery: source-bundle; ZIP; 492339 bytes
 - Delivery SHA-256: a0aa51e88b39c7394b783f0eed50a331b0bd0ea58d3ab79223e5fea5227367c1
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-66.PDF&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-switch-fuse-bef-750-oesa800-34ca13e35e%3Aabb-ce25825388f381146a1c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-switch-fuse-bef-750-oesa800-34ca13e35e/abb-ce25825388f381146a1c)
 - Redistribution: unknown
 - Original SHA-256: e7b294024991eac6ba41d1dbd3747757021514cdb1532c9c1c555524abea650c
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-66.PDF&LanguageCode=en&DocumentPartId=1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-66.PDF&LanguageCode=en&DocumentPartId=1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-switch-fuse-bef-750-oesa800-34ca13e35e%3Aabb-ce25825388f381146a1c/download?source=1)
 - Delivery: original; PDF; 122438 bytes
 - Delivery SHA-256: e7b294024991eac6ba41d1dbd3747757021514cdb1532c9c1c555524abea650c
 

@@ -36,7 +36,7 @@ Use the manufacturer configuration named V7EA35H Terminal.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: V7EA35H Terminal ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 9 × 49.9 × 28.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7EA35H-Terminal-STP-3D-CAD-Block.stp))
+- Source-model envelope: 9 × 49.9 × 28.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318%3Anhp-193047/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7EA35H-Terminal-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318%3Anhp-193046/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318/nhp-193046)
 - Redistribution: unknown
 - Original SHA-256: 89141bcda5da3549f6318fe7e8f001f3792b6f3ffcad626c977f2a7b0f028cbf
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:45:57.249223+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7EA35H-Terminal-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318%3Anhp-193046/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7EA35H-Terminal-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318%3Anhp-193046/download?source=1)
 - Delivery: source-bundle; ZIP; 94038 bytes
 - Delivery SHA-256: 5b82b5002e8dbaa8ddce1e1b62df0781327c38ca39004ed81bfdc42824b99184
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Sprecher-Schuh-V7EA35H-Terminal-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7EA35H-Terminal-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318%3Anhp-193046/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 89141bcda5da3549f6318fe7e8f001f3792b6f3ffcad626c977f2a7b0f028cbf
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:45:57.249223+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7EA35H-Terminal-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318%3Anhp-193046/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7EA35H-Terminal-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318%3Anhp-193046/download?source=1)
 - Delivery: converted; DXF; 376152 bytes
 - Delivery SHA-256: da137a5e76610041c0b4315c3dfdaf9f33012e08678af8bc366314dd82cc604a
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7EA35H-Terminal-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318%3Anhp-193047/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318/nhp-193047)
 - Redistribution: unknown
 - Original SHA-256: b8cb7551f56af6a009a707a5d1bc8a4d9e5634a5415d4d856a50004e0b9eaf23
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:45:25.334637+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7EA35H-Terminal-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318%3Anhp-193047/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-V7EA35H-Terminal-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-v7ea35h-terminal-1b753bc318%3Anhp-193047/download?source=1)
 - Delivery: original; STEP; 68171 bytes
 - Delivery SHA-256: b8cb7551f56af6a009a707a5d1bc8a4d9e5634a5415d4d856a50004e0b9eaf23
 

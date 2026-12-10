@@ -37,9 +37,9 @@ Use the manufacturer configuration named SMISSLINE 250A System bolt on incoming 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE 250A System bolt on incoming additional socket ZLSP935-8PE ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2992&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107991A2996; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2996&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: 9AKK107991A2992; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2992&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 143.6 × 62.5 × 62.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2992&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107991A2996; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-bolt-on-incoming-additional-socket-zlsp935-8pe-9d9371a0a3%3Aabb-4f6f26de9193d9cd35f6/download?source=1))
+- Source document: 9AKK107991A2992; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-bolt-on-incoming-additional-socket-zlsp935-8pe-9d9371a0a3%3Aabb-f03ee44ed03994051dde/download?source=1))
+- Source-model envelope: 143.6 × 62.5 × 62.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-bolt-on-incoming-additional-socket-zlsp935-8pe-9d9371a0a3%3Aabb-f03ee44ed03994051dde/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2992&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2996&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-bolt-on-incoming-additional-socket-zlsp935-8pe-9d9371a0a3%3Aabb-4f6f26de9193d9cd35f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-250a-system-bolt-on-incoming-additional-socket-zlsp935-8pe-9d9371a0a3/abb-4f6f26de9193d9cd35f6)
 - Redistribution: unknown
 - Original SHA-256: 638a54da790ee256e12d92abb35f8ca5579852dc79ca9cbd74eaf78a8bdac7e7
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2996&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2996&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-bolt-on-incoming-additional-socket-zlsp935-8pe-9d9371a0a3%3Aabb-4f6f26de9193d9cd35f6/download?source=1)
 - Delivery: source-bundle; ZIP; 27153 bytes
 - Delivery SHA-256: f88cb268828a669c0fd0753dc18e7b53d3cc59ca2194f0d02761ae7a625c0c68
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2992&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-bolt-on-incoming-additional-socket-zlsp935-8pe-9d9371a0a3%3Aabb-f03ee44ed03994051dde/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-250a-system-bolt-on-incoming-additional-socket-zlsp935-8pe-9d9371a0a3/abb-f03ee44ed03994051dde)
 - Redistribution: unknown
 - Original SHA-256: 545e835a2cd142d068c4e4cf988addab2dae752f2c842db61d45df31c39369d4
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2992&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2992&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-bolt-on-incoming-additional-socket-zlsp935-8pe-9d9371a0a3%3Aabb-f03ee44ed03994051dde/download?source=1)
 - Delivery: original; STEP; 873678 bytes
 - Delivery SHA-256: 545e835a2cd142d068c4e4cf988addab2dae752f2c842db61d45df31c39369d4
 

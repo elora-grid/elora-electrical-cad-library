@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTM4000E4M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm4000e4m-1343eb7d36%3Anative-4347c0eb496f43d522925a79-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm4000e4m-1343eb7d36/native-4347c0eb496f43d522925a79-step)
 - Redistribution: unknown
 - Original SHA-256: 4347c0eb496f43d522925a79711d87604ec3cbe6a693ae3accea9e40cb695a1a
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM4000E4M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm4000e4m-1343eb7d36%3Anative-4347c0eb496f43d522925a79-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM4000E4M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm4000e4m-1343eb7d36%3Anative-4347c0eb496f43d522925a79-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1714099 bytes
 - Delivery SHA-256: 98f727eb06e621a13027c0067dd04dd09e22c2c12f3bcfdb65cf9750bdbd7cae
 

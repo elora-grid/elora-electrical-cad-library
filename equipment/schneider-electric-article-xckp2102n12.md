@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2102N12_CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2102n12%3Anative-2fd2f452835cc4a384d288f8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xckp2102n12/native-2fd2f452835cc4a384d288f8-step)
 - Redistribution: unknown
 - Original SHA-256: 2fd2f452835cc4a384d288f883a75111555b6ca70ca5f5d46720fe6b4493923d
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/us/en/product/reference/XCKP2102N12)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2102N12_CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2102n12%3Anative-2fd2f452835cc4a384d288f8-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/us/en/product/reference/XCKP2102N12)
 - Delivery: original; STEP; 181598 bytes
 - Delivery SHA-256: 2fd2f452835cc4a384d288f883a75111555b6ca70ca5f5d46720fe6b4493923d
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2102N12_CAD_4?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2102n12%3Anative-edf31465b251ce29877dbc1c-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xckp2102n12/native-edf31465b251ce29877dbc1c-dxf)
 - Redistribution: unknown
 - Original SHA-256: edf31465b251ce29877dbc1c7c649dd37a3a02a92666591c47a96ddec34aed46
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/us/en/product/reference/XCKP2102N12)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2102N12_CAD_4?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2102n12%3Anative-edf31465b251ce29877dbc1c-dxf/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/us/en/product/reference/XCKP2102N12)
 - Delivery: original; DXF; 52009 bytes
 - Delivery SHA-256: edf31465b251ce29877dbc1c7c649dd37a3a02a92666591c47a96ddec34aed46

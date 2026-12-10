@@ -2,7 +2,7 @@
 
 Eaton NZM2-XHBR — Main switch assembly kit, handle red, size 2. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266633) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266633.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266633.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/bb33aa33-77ff-43ac-83f9-b35d903bd185/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266633) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266633.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266633.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266633)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 266633 ([source](https://ecat.eaton.com/downloads/bb33aa33-77ff-43ac-83f9-b35d903bd185/cad_files_001.zip))
-- Manufacturer type: NZM2-XHBR ([source](https://ecat.eaton.com/downloads/bb33aa33-77ff-43ac-83f9-b35d903bd185/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/bb33aa33-77ff-43ac-83f9-b35d903bd185/cad_files_001.zip))
+- Manufacturer reference: 266633 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266633))
+- Manufacturer type: NZM2-XHBR ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266633))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266633))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-handle-mechanisms-mcad-3d-models-nzm2-xhb.stp to place the original so
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/bb33aa33-77ff-43ac-83f9-b35d903bd185/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/bb33aa33-77ff-43ac-83f9-b35d903bd185/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266633)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm2-xhb.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266633%3Anative-e8a243cd6d206d50f1a23ae8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-266633/native-e8a243cd6d206d50f1a23ae8-step)
 - Redistribution: unknown
 - Original SHA-256: e8a243cd6d206d50f1a23ae8e44cae813595e2d1f4941c7194e0ec24e3b653b1
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm2-xhb.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266633%3Anative-e8a243cd6d206d50f1a23ae8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm2-xhb.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266633%3Anative-e8a243cd6d206d50f1a23ae8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 126190 bytes
 - Delivery SHA-256: 9b2c831fe551e93244c5b551688390b93b901738e51d4161123a17b23c4f64d8
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm2-xhb.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266633%3Anative-04e8cf6f008b025b5c523318-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-266633/native-04e8cf6f008b025b5c523318-dwg)
 - Redistribution: unknown
 - Original SHA-256: 04e8cf6f008b025b5c523318cd79929499ffd0eb7ca94f07f9954d24b2b8f39f
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm2-xhb.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266633%3Anative-04e8cf6f008b025b5c523318-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm2-xhb.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266633%3Anative-04e8cf6f008b025b5c523318-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 439946 bytes
 - Delivery SHA-256: f6737769bdbcc8390c17f61fa5c5c54a4669f6d8e34b02389e5399e9019180e3
 

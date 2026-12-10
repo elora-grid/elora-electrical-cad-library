@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted selector sw. long handle 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted selector sw. long handle 3 pos 2 pos return to center 2NO screw ([source](https://www.se.com/us/en/download/document/MCADID0002191_3D-CAD/))
-- Source document: MCADID0002191\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002191_2D-front.dxf&p_Doc_Ref=MCADID0002191_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002191\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002191_3D-simplified.stp&p_Doc_Ref=MCADID0002191_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 46.8 × 69.5 × 36.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002191_3D-simplified.stp&p_Doc_Ref=MCADID0002191_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002191\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-long-handle-3-pos-2-pos-return-to-center-2no-screw-03a4d116e3%3Ase-1543b3a45c0d6dcde591/download?source=1))
+- Source document: MCADID0002191\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-long-handle-3-pos-2-pos-return-to-center-2no-screw-03a4d116e3%3Ase-92f3dc336c6b28c5dc88/download?source=1))
+- Source-model envelope: 46.8 × 69.5 × 36.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-long-handle-3-pos-2-pos-return-to-center-2no-screw-03a4d116e3%3Ase-92f3dc336c6b28c5dc88/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002191_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002191_2D-front.dxf&p_Doc_Ref=MCADID0002191_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-long-handle-3-pos-2-pos-return-to-center-2no-screw-03a4d116e3%3Ase-1543b3a45c0d6dcde591/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-sw-long-handle-3-pos-2-pos-return-to-center-2no-screw-03a4d116e3/se-1543b3a45c0d6dcde591)
 - Redistribution: unknown
 - Original SHA-256: 0660616d2eb647716f2a58fdde7a12be2e02a60ea1be0e10f36ceeeb03df96af
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002191_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002191_2D-front.dxf&p_Doc_Ref=MCADID0002191_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-long-handle-3-pos-2-pos-return-to-center-2no-screw-03a4d116e3%3Ase-1543b3a45c0d6dcde591/download?source=1)
 - Delivery: original; DXF; 82045 bytes
 - Delivery SHA-256: 0660616d2eb647716f2a58fdde7a12be2e02a60ea1be0e10f36ceeeb03df96af
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002191_3D-simplified.stp&p_Doc_Ref=MCADID0002191_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-long-handle-3-pos-2-pos-return-to-center-2no-screw-03a4d116e3%3Ase-92f3dc336c6b28c5dc88/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-sw-long-handle-3-pos-2-pos-return-to-center-2no-screw-03a4d116e3/se-92f3dc336c6b28c5dc88)
 - Redistribution: unknown
 - Original SHA-256: 20d36faf7ffe67048197a6d4b3a3b1546fcc4f09f25988931b59ec7fc6d4456f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002191_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002191_3D-simplified.stp&p_Doc_Ref=MCADID0002191_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-long-handle-3-pos-2-pos-return-to-center-2no-screw-03a4d116e3%3Ase-92f3dc336c6b28c5dc88/download?source=1)
 - Delivery: source-bundle; ZIP; 332712 bytes
 - Delivery SHA-256: 07c03212ef5ac420548fe1c3ea190bd4facf265f4c137a9bc44ef79296657b5f
 

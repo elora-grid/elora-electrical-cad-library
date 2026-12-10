@@ -233,3 +233,8 @@
 - [Eaton: M22-I12 — Surface mounting enclosure, 12 mounting locations](eaton-article-222688.md)
 - [Eaton: SWD4-SML8-20 — Switch cabinet bushing, SmartWire-DT, flat to round cable, plug](eaton-article-121381.md)
 - [Eaton: SWD4-SFL8-20 — Switch cabinet bushing, SmartWire-DT, flat to round cable, socket](eaton-article-121380.md)
+- [A.N. Wallis: EPP 001 W — Heavy Duty Earth Inspection Housings](a-n-wallis-article-epp-001-w.md)
+- [A.N. Wallis: EPP 002 W — Heavy Duty Earth Inspection Housings](a-n-wallis-article-epp-002-w.md)
+- [A.N. Wallis: EPP 100 W — Heavy Duty Earth Inspection Housings](a-n-wallis-article-epp-100-w.md)
+- [A.N. Wallis: EPP 200 W — Heavy Duty Earth Inspection Housings](a-n-wallis-article-epp-200-w.md)
+- [A.N. Wallis: Light Duty Earth Inspection Housings — ERH 21](a-n-wallis-article-erh-21.md)

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Altistart 22 soft start - soft stop uni
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Altistart 22 soft start - soft stop unit - Remote display terminal ([source](https://www.se.com/us/en/download/document/MCADID0001646_3D-CAD/))
-- Source document: MCADID0001646\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001646_2D-front.dxf&p_Doc_Ref=MCADID0001646_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001646\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001646_3D-simplified.stp&p_Doc_Ref=MCADID0001646_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 50.8 × 23.1 × 72.8 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001646_3D-simplified.stp&p_Doc_Ref=MCADID0001646_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001646\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altistart-22-soft-start-soft-stop-unit-remote-display-terminal-d2130b2fb7%3Ase-6c98eac278b74ee2f554/download?source=1))
+- Source document: MCADID0001646\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altistart-22-soft-start-soft-stop-unit-remote-display-terminal-d2130b2fb7%3Ase-62dbdfb9a4d638ea3c93/download?source=1))
+- Source-model envelope: 50.8 × 23.1 × 72.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altistart-22-soft-start-soft-stop-unit-remote-display-terminal-d2130b2fb7%3Ase-62dbdfb9a4d638ea3c93/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001646_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001646_2D-front.dxf&p_Doc_Ref=MCADID0001646_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altistart-22-soft-start-soft-stop-unit-remote-display-terminal-d2130b2fb7%3Ase-6c98eac278b74ee2f554/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-altistart-22-soft-start-soft-stop-unit-remote-display-terminal-d2130b2fb7/se-6c98eac278b74ee2f554)
 - Redistribution: unknown
 - Original SHA-256: ddbf36de5302ce4dd13647d4955070a6fab02750e5cffbd4683ffb9ddf017a84
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001646_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001646_2D-front.dxf&p_Doc_Ref=MCADID0001646_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altistart-22-soft-start-soft-stop-unit-remote-display-terminal-d2130b2fb7%3Ase-6c98eac278b74ee2f554/download?source=1)
 - Delivery: original; DXF; 30686 bytes
 - Delivery SHA-256: ddbf36de5302ce4dd13647d4955070a6fab02750e5cffbd4683ffb9ddf017a84
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001646_3D-simplified.stp&p_Doc_Ref=MCADID0001646_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altistart-22-soft-start-soft-stop-unit-remote-display-terminal-d2130b2fb7%3Ase-62dbdfb9a4d638ea3c93/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-altistart-22-soft-start-soft-stop-unit-remote-display-terminal-d2130b2fb7/se-62dbdfb9a4d638ea3c93)
 - Redistribution: unknown
 - Original SHA-256: 08d12a468ad7472677330e72308cf5b2c59db12c0314299c9317c3912b7d5c05
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001646_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001646_3D-simplified.stp&p_Doc_Ref=MCADID0001646_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altistart-22-soft-start-soft-stop-unit-remote-display-terminal-d2130b2fb7%3Ase-62dbdfb9a4d638ea3c93/download?source=1)
 - Delivery: source-bundle; ZIP; 58044 bytes
 - Delivery SHA-256: 0fcd60ae5d8bbeeb902e57408d550b6ed45b39b7e9622964a16063667672cb32
 

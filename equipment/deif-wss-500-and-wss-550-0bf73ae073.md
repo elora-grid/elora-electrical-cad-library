@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference wss-550-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/4qaheukm/wss-550-2d-cad-drawing.dwg?rnd=133838293162230000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-500-and-wss-550-0bf73ae073%3Ad4be9a68420534a24215/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d4be9a68420534a2421521e478f5aa01f9cba883c2648e31ef81557578fc4f16
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:06Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/4qaheukm/wss-550-2d-cad-drawing.dwg?rnd=133838293162230000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-500-and-wss-550-0bf73ae073%3Ad4be9a68420534a24215/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### wss-550-2d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference wss-550-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/odskbnr4/wss-550-2d-pdf.pdf?rnd=133838290690200000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-500-and-wss-550-0bf73ae073%3A199c0de6430909491292/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 199c0de64309094912927165f592dbb06d856ecf1b19a361da5c9aa6659699da
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:07Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/odskbnr4/wss-550-2d-pdf.pdf?rnd=133838290690200000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-500-and-wss-550-0bf73ae073%3A199c0de6430909491292/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### wss-550-3d-step-files.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference wss-550-3d-step-files.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/3opbl4bf/wss-550-3d-step-files.stp?rnd=133957406013170000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-500-and-wss-550-0bf73ae073%3Ac6368789989ed892a31e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c6368789989ed892a31eaa93358c32ca2aed0861ea717c86b87e40ee948d108f
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:28Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/3opbl4bf/wss-550-3d-step-files.stp?rnd=133957406013170000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-500-and-wss-550-0bf73ae073%3Ac6368789989ed892a31e/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### wss-550-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference wss-550-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/dvnlz03t/wss-550-3d-pdf.pdf?rnd=133838291996300000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-500-and-wss-550-0bf73ae073%3Aa0f875253d7c76897550/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a0f875253d7c76897550a61e2365b8952d769ae8e6caa8f6db34e5298cd24dc5
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:54:38Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/dvnlz03t/wss-550-3d-pdf.pdf?rnd=133838291996300000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-wss-500-and-wss-550-0bf73ae073%3Aa0f875253d7c76897550/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains WAL3ASS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-wal3ass-a076664a7da9%3Acad-wal3ass-dwg-3baed8215a6f75/download?source=1)
 - Archive member: Enclosures and Wiring/Enclosure Accessories/WAL3ASS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains WAL3BSS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-wal3ass-a076664a7da9%3Acad-wal3ass-dwg-3baed8215a6f75/download?source=1)
 - Archive member: Enclosures and Wiring/Enclosure Accessories/WAL3BSS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains WAL3CSS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-wal3ass-a076664a7da9%3Acad-wal3ass-dwg-3baed8215a6f75/download?source=1)
 - Archive member: Enclosures and Wiring/Enclosure Accessories/WAL3CSS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -157,7 +157,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains WAL3DSS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-wal3ass-a076664a7da9%3Acad-wal3ass-dwg-3baed8215a6f75/download?source=1)
 - Archive member: Enclosures and Wiring/Enclosure Accessories/WAL3DSS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

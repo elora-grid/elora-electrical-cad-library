@@ -39,8 +39,8 @@ OTLK251611SBB.stp OTL36T3BLU1 1SCA128746R1001
 
 - Manufacturer configuration: OTLK251611SBB.stp OTL36T3BLU1 1SCA128746R1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK251611SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTLK251611SBB ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK251611SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTLK251611SBB.STP; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK251611SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Source-model envelope: 150 × 137 × 258 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK251611SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
+- Source document: OTLK251611SBB.STP; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk251611sbb-5a150d6225%3Aabb-eee2086ef0fdda0c3c5b/download?source=1))
+- Source-model envelope: 150 × 137 × 258 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk251611sbb-5a150d6225%3Aabb-eee2086ef0fdda0c3c5b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK251611SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK251611SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk251611sbb-5a150d6225%3Aabb-eee2086ef0fdda0c3c5b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otlk251611sbb-5a150d6225/abb-eee2086ef0fdda0c3c5b)
 - Redistribution: unknown
 - Original SHA-256: 1d60f756fe159fa47288f9c5260530a98786c342e7147c132f4555d9868beb6d
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTLK251611SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTLK251611SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk251611sbb-5a150d6225%3Aabb-eee2086ef0fdda0c3c5b/download?source=1)
 - Delivery: source-bundle; ZIP; 525550 bytes
 - Delivery SHA-256: a7db1fbb786d020f998ee03e9e7e64bcd784cde11c7eb779b311a590a988b651
 

@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://default.assets-hunzicker-prod.roccommercecloud.com/assets%2F4fb6712725e32891434805c4b92f928c/Schneider_Electric_LC1D50AG7_Full_Engineering_Drawing.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50ag7%3Anative-4f31eabce492683104c5488d-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d50ag7/native-4f31eabce492683104c5488d-pdf)
 - Redistribution: unknown
 - Original SHA-256: 4f31eabce492683104c5488dcacc98ede38db464bf37b28a3992f482290d5098
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LC1D50AG7/contactor-tesys-deca-3p3-no-ac3-ac3e-400v-50a-120v-ac-60hz-coil-screw-clamp-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://default.assets-hunzicker-prod.roccommercecloud.com/assets%2F4fb6712725e32891434805c4b92f928c/Schneider_Electric_LC1D50AG7_Full_Engineering_Drawing.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50ag7%3Anative-4f31eabce492683104c5488d-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LC1D50AG7/contactor-tesys-deca-3p3-no-ac3-ac3e-400v-50a-120v-ac-60hz-coil-screw-clamp-terminals/)
 - Delivery: original; PDF; 26697 bytes
 - Delivery SHA-256: 4f31eabce492683104c5488dcacc98ede38db464bf37b28a3992f482290d5098

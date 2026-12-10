@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Deckel-DK-01xx.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/HENSEL_ENYCASE_DK_KF_Deckel.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-deckel-dk-01xx-5211dd34f673%3Areviewed-18255af2373c8702a454/download?source=1)
 - Archive member: ENYCASE\_DK\_Deckel/Deckel-DK-01xx.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

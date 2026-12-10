@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE 250A System ZLSP906 socket.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE 250A System ZLSP906 socket ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20ZLSP906&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SOCKET ZLSP906; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20ZLSP906&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 111.4 × 115.2 × 51.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20ZLSP906&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SOCKET ZLSP906; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-zlsp906-socket-47824d960c%3Aabb-3e45fb896c6da333691c/download?source=1))
+- Source-model envelope: 111.4 × 115.2 × 51.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-zlsp906-socket-47824d960c%3Aabb-3e45fb896c6da333691c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20ZLSP906&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20ZLSP906&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-zlsp906-socket-47824d960c%3Aabb-3e45fb896c6da333691c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-250a-system-zlsp906-socket-47824d960c/abb-3e45fb896c6da333691c)
 - Redistribution: unknown
 - Original SHA-256: d4818a1192eda68706c778ad8b7b0077d075955d0b8d98f6117fbd7a2fdfdfce
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20ZLSP906&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20ZLSP906&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-zlsp906-socket-47824d960c%3Aabb-3e45fb896c6da333691c/download?source=1)
 - Delivery: source-bundle; ZIP; 352354 bytes
 - Delivery SHA-256: e19998cac54322446c500dc8a4d756b5c7341dfe0b39ace7f515e7a651502b8d
 

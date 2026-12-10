@@ -36,9 +36,9 @@ Use the manufacturer configuration named Barrier, PrismaSeT P, Form 2 side parti
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Barrier, PrismaSeT P, Form 2 side partition for 2 tier fuse W650 ([source](https://www.se.com/us/en/download/document/LVS03350_3D-CAD/))
-- Source document: LVS03350\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVS03350_2D-front.dxf&p_Doc_Ref=LVS03350_3D-CAD&p_enDocType=CAD))
-- Source document: LVS03350\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVS03350_3D-simplified.stp&p_Doc_Ref=LVS03350_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 366 × 1902 × 32.8 mm ([source](https://download.se.com/files?p_File_Name=LVS03350_3D-simplified.stp&p_Doc_Ref=LVS03350_3D-CAD&p_enDocType=CAD))
+- Source document: LVS03350\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-prismaset-p-form-2-side-partition-for-2-tier-fuse-w650-c00f32bfdd%3Ase-fb18c8f040bf8364871f/download?source=1))
+- Source document: LVS03350\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-prismaset-p-form-2-side-partition-for-2-tier-fuse-w650-c00f32bfdd%3Ase-810e92ebe37f251397cf/download?source=1))
+- Source-model envelope: 366 × 1902 × 32.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-prismaset-p-form-2-side-partition-for-2-tier-fuse-w650-c00f32bfdd%3Ase-810e92ebe37f251397cf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LVS03350_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVS03350_2D-front.dxf&p_Doc_Ref=LVS03350_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-prismaset-p-form-2-side-partition-for-2-tier-fuse-w650-c00f32bfdd%3Ase-fb18c8f040bf8364871f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-barrier-prismaset-p-form-2-side-partition-for-2-tier-fuse-w650-c00f32bfdd/se-fb18c8f040bf8364871f)
 - Redistribution: unknown
 - Original SHA-256: 5d4c761c38dfaa95ba5b8fae384676d0cbd83be158201aa8ccc5441684fb1c07
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVS03350_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVS03350_2D-front.dxf&p_Doc_Ref=LVS03350_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-prismaset-p-form-2-side-partition-for-2-tier-fuse-w650-c00f32bfdd%3Ase-fb18c8f040bf8364871f/download?source=1)
 - Delivery: source-bundle; ZIP; 11476 bytes
 - Delivery SHA-256: 75260f61639b8ac4eb1b86942172132867a423c2882c30276cbee022708e4d0b
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVS03350_3D-simplified.stp&p_Doc_Ref=LVS03350_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-prismaset-p-form-2-side-partition-for-2-tier-fuse-w650-c00f32bfdd%3Ase-810e92ebe37f251397cf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-barrier-prismaset-p-form-2-side-partition-for-2-tier-fuse-w650-c00f32bfdd/se-810e92ebe37f251397cf)
 - Redistribution: unknown
 - Original SHA-256: 4e62d94e9d8ddc3080c5e32ae59fdca8a739400ce27f765350a6d3894e839954
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVS03350_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVS03350_3D-simplified.stp&p_Doc_Ref=LVS03350_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-barrier-prismaset-p-form-2-side-partition-for-2-tier-fuse-w650-c00f32bfdd%3Ase-810e92ebe37f251397cf/download?source=1)
 - Delivery: source-bundle; ZIP; 440681 bytes
 - Delivery SHA-256: 346f076cd4221100a2d9bb3bf20cb6471508a40f76cf0882b526e0418eba4aa3
 

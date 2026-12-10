@@ -36,7 +36,7 @@ Use the manufacturer configuration named 553200 Busbar Clamp.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 553200 Busbar Clamp ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 56 × 37.2 × 56 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553200-Busbar-Clamp-STEP-3D-CAD-Block.step))
+- Source-model envelope: 56 × 37.2 × 56 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423%3Anhp-199189/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553200-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423%3Anhp-198847/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423/nhp-198847)
 - Redistribution: unknown
 - Original SHA-256: 04838cb5d2a63c5136e9a4b6a4fb5d19119dc0758c7758b218b4c7506d91a4e1
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:08.544563+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553200-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423%3Anhp-198847/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553200-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423%3Anhp-198847/download?source=1)
 - Delivery: original; DWG; 42563 bytes
 - Delivery SHA-256: 04838cb5d2a63c5136e9a4b6a4fb5d19119dc0758c7758b218b4c7506d91a4e1
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (553200-Busbar-Clamp-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553200-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423%3Anhp-198847/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 04838cb5d2a63c5136e9a4b6a4fb5d19119dc0758c7758b218b4c7506d91a4e1
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:08.544563+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553200-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423%3Anhp-198847/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553200-Busbar-Clamp-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423%3Anhp-198847/download?source=1)
 - Delivery: converted; DXF; 72468 bytes
 - Delivery SHA-256: c65607f7f344634df21d15df7f955c8dc9cd1753eb719621a1408087bcbd3a9e
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553200-Busbar-Clamp-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423%3Anhp-199189/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423/nhp-199189)
 - Redistribution: unknown
 - Original SHA-256: 19c0a3d3bd4c613cb4bd6a6010f1d86a03270e7a433e32ba731fc79a68f33abe
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:52:57.822842+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553200-Busbar-Clamp-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423%3Anhp-199189/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/553200-Busbar-Clamp-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-553200-busbar-clamp-61ec6dd423%3Anhp-199189/download?source=1)
 - Delivery: source-bundle; ZIP; 70640 bytes
 - Delivery SHA-256: 0e6ff17e6b7e58238c4dee349064822bb7febaecde993c38419de1abb4f3d0d0
 

@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-EKSS20104316-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20104316-2212a08924%3Anative-d219a34cdb00011313ca69ce-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-ekss20104316-2212a08924/native-d219a34cdb00011313ca69ce-dxf)
 - Redistribution: unknown
 - Original SHA-256: d219a34cdb00011313ca69cecafdc530beaa3005eb51ba07b0d142ca73964436
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: nVent HOFFMAN
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-EKSS20104316-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20104316-2212a08924%3Anative-d219a34cdb00011313ca69ce-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-EKSS20104316-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20104316-2212a08924%3Anative-d219a34cdb00011313ca69ce-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 314028 bytes
 - Delivery SHA-256: 51c260dbc1ffff1c421040c309b2a14c6e22d1c5c41640937d088adeb807dd00
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-EKSS20104316-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20104316-2212a08924%3Anative-dbb622b77aaedb193885be50-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-ekss20104316-2212a08924/native-dbb622b77aaedb193885be50-step)
 - Redistribution: unknown
 - Original SHA-256: dbb622b77aaedb193885be501be4f226f6128ce01aa188a38219c1a5f0f67fae
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: nVent HOFFMAN
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-EKSS20104316-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20104316-2212a08924%3Anative-dbb622b77aaedb193885be50-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-EKSS20104316-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20104316-2212a08924%3Anative-dbb622b77aaedb193885be50-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1199709 bytes
 - Delivery SHA-256: 72b5ae233bfa06591e252259d27c8a12026fc424069ea2ae6e6f3805f1b37ff6
 

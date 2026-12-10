@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-Frame-B-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-frame-b-631f9201b6%3Anative-5a4291be7c86882e81171a05-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-rockwell-powerflex-frame-b-631f9201b6/native-5a4291be7c86882e81171a05-step)
 - Redistribution: unknown
 - Original SHA-256: 5a4291be7c86882e81171a05434fd6429cb2f9499f487bcdfcf04d06c20e0b7d
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-Frame-B-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-frame-b-631f9201b6%3Anative-5a4291be7c86882e81171a05-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-Frame-B-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-frame-b-631f9201b6%3Anative-5a4291be7c86882e81171a05-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1055034 bytes
 - Delivery SHA-256: 8c48a9862e59f60e1c05d6d8889f8eca12eed4891d1b3c31e1c1b1a4b4622f51
 

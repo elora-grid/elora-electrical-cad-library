@@ -37,7 +37,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC340011F001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340011F001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT1000B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340011F001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC340011F001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340011F001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC340011F001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot1000b-ed94efbae4%3Aabb-c8973fbb2a34d886e8f6/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340011F001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot1000b-ed94efbae4%3Aabb-c8973fbb2a34d886e8f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot1000b-ed94efbae4/abb-c8973fbb2a34d886e8f6)
 - Redistribution: unknown
 - Original SHA-256: e506e3a877198a7a8f23b57878e0a07c1f8f72517f9cd1e795da392ceb0e0411
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340011F001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340011F001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot1000b-ed94efbae4%3Aabb-c8973fbb2a34d886e8f6/download?source=1)
 - Delivery: original; DXF; 325917 bytes
 - Delivery SHA-256: e506e3a877198a7a8f23b57878e0a07c1f8f72517f9cd1e795da392ceb0e0411
 

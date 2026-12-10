@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, Knife Disconnect, 2Leve
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, Knife Disconnect, 2Level, 4pts, 4mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010599_3D-CAD/))
-- Source document: MCADPE0010599\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010599_2D-front.dxf&p_Doc_Ref=MCADPE0010599_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010599\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010599_3D-simplified.stp&p_Doc_Ref=MCADPE0010599_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 8.7 × 71.4 × 69.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010599_3D-simplified.stp&p_Doc_Ref=MCADPE0010599_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010599\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2level-4pts-4mm-eefb401ccd%3Ase-dc39859d22526b3608df/download?source=1))
+- Source document: MCADPE0010599\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2level-4pts-4mm-eefb401ccd%3Ase-abf356bfe9541ccc8589/download?source=1))
+- Source-model envelope: 8.7 × 71.4 × 69.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2level-4pts-4mm-eefb401ccd%3Ase-abf356bfe9541ccc8589/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010599_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010599_2D-front.dxf&p_Doc_Ref=MCADPE0010599_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2level-4pts-4mm-eefb401ccd%3Ase-dc39859d22526b3608df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-knife-disconnect-2level-4pts-4mm-eefb401ccd/se-dc39859d22526b3608df)
 - Redistribution: unknown
 - Original SHA-256: 12d3bcabcde3a3f62896eac0a3a1684ad56e525b70668b8a77b054dd78036c8e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010599_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010599_2D-front.dxf&p_Doc_Ref=MCADPE0010599_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2level-4pts-4mm-eefb401ccd%3Ase-dc39859d22526b3608df/download?source=1)
 - Delivery: original; DXF; 79814 bytes
 - Delivery SHA-256: 12d3bcabcde3a3f62896eac0a3a1684ad56e525b70668b8a77b054dd78036c8e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010599_3D-simplified.stp&p_Doc_Ref=MCADPE0010599_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2level-4pts-4mm-eefb401ccd%3Ase-abf356bfe9541ccc8589/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-knife-disconnect-2level-4pts-4mm-eefb401ccd/se-abf356bfe9541ccc8589)
 - Redistribution: unknown
 - Original SHA-256: c9e69a437335eb58be2793b501c8c892664fba9fb72fb07c9abfdef271577a24
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010599_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010599_3D-simplified.stp&p_Doc_Ref=MCADPE0010599_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2level-4pts-4mm-eefb401ccd%3Ase-abf356bfe9541ccc8589/download?source=1)
 - Delivery: source-bundle; ZIP; 109533 bytes
 - Delivery SHA-256: bb11a012c12f7743fc261b79d844c598c5e841edbb8d54c9fc2fcfe1244ad0b9
 

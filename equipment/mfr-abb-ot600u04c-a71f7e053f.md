@@ -39,9 +39,9 @@ OT600U04C, OT600U04CP, dxf-file, transfer switch, transfer switches
 
 - Manufacturer configuration: OT600U04C, OT600U04CP, dxf-file, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301375F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT600U04C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301375F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC301375F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301375F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: OT600U04\_C.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U04_C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 509 × 281 × 376 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U04_C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC301375F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u04c-a71f7e053f%3Aabb-1711725ec9563a89f54a/download?source=1))
+- Source document: OT600U04\_C.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u04c-a71f7e053f%3Aabb-c22e920a610979f99413/download?source=1))
+- Source-model envelope: 509 × 281 × 376 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u04c-a71f7e053f%3Aabb-c22e920a610979f99413/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301375F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301375F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u04c-a71f7e053f%3Aabb-1711725ec9563a89f54a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot600u04c-a71f7e053f/abb-1711725ec9563a89f54a)
 - Redistribution: unknown
 - Original SHA-256: a524290eebf77cb5220b08de62eb52820fb117bac494a239bf89ca09c4123401
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301375F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301375F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u04c-a71f7e053f%3Aabb-1711725ec9563a89f54a/download?source=1)
 - Delivery: source-bundle; ZIP; 598013 bytes
 - Delivery SHA-256: d8ffbb2f4243f163ae4a6d49474d4c426a0a2e2e8e9a1b832792a24b94f65824
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U04_C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u04c-a71f7e053f%3Aabb-c22e920a610979f99413/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot600u04c-a71f7e053f/abb-c22e920a610979f99413)
 - Redistribution: unknown
 - Original SHA-256: 97e054e71429d04ef3205fcbe731b1732d6f3f078b13b0081b5cbf5a1ee11332
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT600U04_C.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT600U04_C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u04c-a71f7e053f%3Aabb-c22e920a610979f99413/download?source=1)
 - Delivery: source-bundle; ZIP; 138694 bytes
 - Delivery SHA-256: 8379c57c2b273ff2aec6ff85e50539c8e4754f2bd29b92bdea894da6f3b3a1f7
 

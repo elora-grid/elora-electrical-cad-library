@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1317
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1317&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-fixed-four-pole-full-size-terminals-hr-vr-5000a-ul-4c533ec350%3A8110b65ca83835f401b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e6-3-fixed-four-pole-full-size-terminals-hr-vr-5000a-ul-4c533ec350/8110b65ca83835f401b7)
 - Redistribution: unknown
 - Original SHA-256: 8110b65ca83835f401b77f957fc25727589220d61a9e4a11ff71a7051e500608
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:54:56Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1317&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-fixed-four-pole-full-size-terminals-hr-vr-5000a-ul-4c533ec350%3A8110b65ca83835f401b7/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1317&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-fixed-four-pole-full-size-terminals-hr-vr-5000a-ul-4c533ec350%3A8110b65ca83835f401b7/download?source=1)
 - Delivery: original; PDF; 7085091 bytes
 - Delivery SHA-256: 8110b65ca83835f401b77f957fc25727589220d61a9e4a11ff71a7051e500608
 

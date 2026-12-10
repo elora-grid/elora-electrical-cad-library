@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains C2-08AR-4VC.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/click.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-c2-08ar-4vc-6cccf4a4ce74%3Acad-c2-08ar-4vc-dwg-8be8945fe19d86/download?source=1)
 - Archive member: PLC Families/CLICK/C2-08AR-4VC.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

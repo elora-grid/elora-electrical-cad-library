@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys G - L Side Terminal Extension 3P 
 
 - Manufacturer drawing identity: TeSys G - L Side Terminal Extension 3P G265-500 ([source](https://www.se.com/us/en/download/document/MCADPD0004251_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004251_3D-CAD/))
-- Source document: MCADPD0004251\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004251_2D-front.dxf&p_Doc_Ref=MCADPD0004251_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004251\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004251_3D-simplified.stp&p_Doc_Ref=MCADPD0004251_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 120 × 56 × 71 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004251_3D-simplified.stp&p_Doc_Ref=MCADPD0004251_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004251\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-side-terminal-extension-3p-g265-500-d0c2ec538d%3Ase-f9183f40a9e0657fc05f/download?source=1))
+- Source document: MCADPD0004251\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-side-terminal-extension-3p-g265-500-d0c2ec538d%3Ase-7efc5721e08f7182d9cf/download?source=1))
+- Source-model envelope: 120 × 56 × 71 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-side-terminal-extension-3p-g265-500-d0c2ec538d%3Ase-7efc5721e08f7182d9cf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004251_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004251_2D-front.dxf&p_Doc_Ref=MCADPD0004251_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-side-terminal-extension-3p-g265-500-d0c2ec538d%3Ase-f9183f40a9e0657fc05f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-l-side-terminal-extension-3p-g265-500-d0c2ec538d/se-f9183f40a9e0657fc05f)
 - Redistribution: unknown
 - Original SHA-256: 5d801c884bb1fcb140ef66e006cf227c9fc9beef2ff23c59ffa36b2e77dfe43e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004251_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004251_2D-front.dxf&p_Doc_Ref=MCADPD0004251_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-side-terminal-extension-3p-g265-500-d0c2ec538d%3Ase-f9183f40a9e0657fc05f/download?source=1)
 - Delivery: original; DXF; 15020 bytes
 - Delivery SHA-256: 5d801c884bb1fcb140ef66e006cf227c9fc9beef2ff23c59ffa36b2e77dfe43e
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004251_3D-simplified.stp&p_Doc_Ref=MCADPD0004251_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-side-terminal-extension-3p-g265-500-d0c2ec538d%3Ase-7efc5721e08f7182d9cf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-l-side-terminal-extension-3p-g265-500-d0c2ec538d/se-7efc5721e08f7182d9cf)
 - Redistribution: unknown
 - Original SHA-256: 8fcb003432e85c323954d5a0b650a689971da297324344308b88d5bb96d0915b
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004251_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004251_3D-simplified.stp&p_Doc_Ref=MCADPD0004251_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-l-side-terminal-extension-3p-g265-500-d0c2ec538d%3Ase-7efc5721e08f7182d9cf/download?source=1)
 - Delivery: original; STEP; 82111 bytes
 - Delivery SHA-256: 8fcb003432e85c323954d5a0b650a689971da297324344308b88d5bb96d0915b
 

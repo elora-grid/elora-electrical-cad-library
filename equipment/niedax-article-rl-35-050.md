@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.elektrotresen.de/media/files_public/5e88a92b749d813f089abe6e5b5e6e5e/10041180099_2.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-rl-35-050%3Anative-5ddd47d4506b66645715d02d-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/niedax-article-rl-35-050/native-5ddd47d4506b66645715d02d-pdf)
 - Redistribution: unknown
 - Original SHA-256: 5ddd47d4506b66645715d02d64ed46b922b397d9bc83e18215cae99e3c66434f
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Niedax
 - [Hosting evidence](https://www.niedax.nl/product/160101/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.elektrotresen.de/media/files_public/5e88a92b749d813f089abe6e5b5e6e5e/10041180099_2.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-rl-35-050%3Anative-5ddd47d4506b66645715d02d-pdf/download?source=1)
 - [Rights evidence](https://www.niedax.nl/product/160101/)
 - Delivery: original; PDF; 1638995 bytes
 - Delivery SHA-256: 5ddd47d4506b66645715d02d64ed46b922b397d9bc83e18215cae99e3c66434f

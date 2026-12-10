@@ -37,8 +37,8 @@ Use the manufacturer configuration named OS250DS30.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OS250DS30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS250DS30.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 194.4 × 157.1 × 248 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS250DS30.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds30-4632ae3e9b%3Aabb-1a1487a0d228ac34a4ca/download?source=1))
+- Source-model envelope: 194.4 × 157.1 × 248 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds30-4632ae3e9b%3Aabb-1a1487a0d228ac34a4ca/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds30-4632ae3e9b%3Aabb-1a1487a0d228ac34a4ca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os250ds30-4632ae3e9b/abb-1a1487a0d228ac34a4ca)
 - Redistribution: unknown
 - Original SHA-256: 9cdcaf5ae2ef31c8987d242c29a6fcb7d129ceed7de5b27aae78df1903694def
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS250DS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds30-4632ae3e9b%3Aabb-1a1487a0d228ac34a4ca/download?source=1)
 - Delivery: source-bundle; ZIP; 316617 bytes
 - Delivery SHA-256: ebc70c5c5614b2a46b0aa8d06b9e703c489d1e4087f8a1aa40fb4d17d146e5bd
 

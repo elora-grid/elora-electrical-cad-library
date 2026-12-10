@@ -37,7 +37,7 @@ Use the manufacturer configuration named D7PG/D7MG Guarded Pushbuttons.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: D7PG/D7MG Guarded Pushbuttons ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 29.3 × 29.6 × 36 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PG-D7MG-Guarded-Pushbuttons-STP-3D-CAD-Block.stp))
+- Source-model envelope: 29.3 × 29.6 × 36 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pg-d7mg-guarded-pushbuttons-c5b8288a1b%3Anhp-192412/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PG-D7MG-Guarded-Pushbuttons-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pg-d7mg-guarded-pushbuttons-c5b8288a1b%3Anhp-192412/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7pg-d7mg-guarded-pushbuttons-c5b8288a1b/nhp-192412)
 - Redistribution: unknown
 - Original SHA-256: d9aca5a70691c64ee83d6fe9d031d653357451bbd1c3e3418e536f11079077e0
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:06:02.934039+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PG-D7MG-Guarded-Pushbuttons-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pg-d7mg-guarded-pushbuttons-c5b8288a1b%3Anhp-192412/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PG-D7MG-Guarded-Pushbuttons-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pg-d7mg-guarded-pushbuttons-c5b8288a1b%3Anhp-192412/download?source=1)
 - Delivery: source-bundle; ZIP; 208099 bytes
 - Delivery SHA-256: 2cc1f3f74c38932a1b96d3ee88bd6e224e7fc5986051a44daf896f426bda739b
 

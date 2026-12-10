@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SQC912738D0201
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912738D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-contactor-w-o-cpt-55-53-8b7e4f25d1%3Aef77f0e842d77d7ba62f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-contactor-w-o-cpt-55-53-8b7e4f25d1/ef77f0e842d77d7ba62f)
 - Redistribution: unknown
 - Original SHA-256: ef77f0e842d77d7ba62f61964130ef003fc6728fff77057e6e670c856f6d8fba
@@ -141,9 +141,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:40:15Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912738D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-contactor-w-o-cpt-55-53-8b7e4f25d1%3Aef77f0e842d77d7ba62f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912738D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-contactor-w-o-cpt-55-53-8b7e4f25d1%3Aef77f0e842d77d7ba62f/download?source=1)
 - Delivery: original; PDF; 221336 bytes
 - Delivery SHA-256: ef77f0e842d77d7ba62f61964130ef003fc6728fff77057e6e670c856f6d8fba
 

@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains GS11N-10P2.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/gs_durapulse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-gs11n-10p2-a67e9c4ae4e7%3Acad-gs11n-10p2-dwg-f7a8c7eb011757/download?source=1)
 - Archive member: GS11N-10P2.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

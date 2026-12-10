@@ -2,7 +2,7 @@
 
 Eaton DC1-34018FB-A6SCE1 — Variable frequency drive, 400 V AC, 3-phase, 18 A, 7.5 kW, IP66/NEMA 4X, Radio interference suppression filter, Brake chopper, Local controls, FS3. Retained manufacturer CAD files and drawings for power quality design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185763) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-185763.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-185763.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185763) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-185763.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-185763.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185763)
 
 - Category: Power quality & drives
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 185763 ([source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip))
-- Manufacturer type: DC1-34018FB-A6SCE1 ([source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip))
+- Manufacturer reference: 185763 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185763))
+- Manufacturer type: DC1-34018FB-A6SCE1 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185763))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185763))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dc1\_fs3\_ip66.stp to place the original solid geometry in your 3D assembly.
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/c3e58e2b-68ca-40fe-9cc0-097971a847ed/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185763)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dc1_fs3_ip66.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185763%3Anative-c5cab384821e3f3a2568c472-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-185763/native-c5cab384821e3f3a2568c472-step)
 - Redistribution: unknown
 - Original SHA-256: c5cab384821e3f3a2568c47248149fcf8f633f7131d8be54f30a8cbfe8101e84
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dc1_fs3_ip66.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185763%3Anative-c5cab384821e3f3a2568c472-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dc1_fs3_ip66.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185763%3Anative-c5cab384821e3f3a2568c472-step/download?source=1)
 - Delivery: source-bundle; ZIP; 144096 bytes
 - Delivery SHA-256: a9508b602c1398bd7d7712549b715e3857a1fb11e13d532bb604c30dd0cc527f
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-micro-compact-drives-mcad-drawings-dc1-fs3-ip66.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185763%3Anative-551999f6144ba55c314334ed-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-185763/native-551999f6144ba55c314334ed-dwg)
 - Redistribution: unknown
 - Original SHA-256: 551999f6144ba55c314334edd4de6833d3b8d02d4e505bfa3621708bc3df2f80
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-micro-compact-drives-mcad-drawings-dc1-fs3-ip66.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185763%3Anative-551999f6144ba55c314334ed-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-micro-compact-drives-mcad-drawings-dc1-fs3-ip66.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185763%3Anative-551999f6144ba55c314334ed-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1313497 bytes
 - Delivery SHA-256: b5093d8efd531e9ee39fa25cde1d6a8cec09dc0c1311ad81ffa0ed74db0798b3
 

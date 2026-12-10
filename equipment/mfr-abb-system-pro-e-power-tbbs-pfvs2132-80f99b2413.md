@@ -38,8 +38,8 @@ SEG.BUS.VER.FRONT.H200+INT.UP. W300 - 3D DRAWING
 
 - Manufacturer configuration: SEG.BUS.VER.FRONT.H200+INT.UP. W300 - 3D DRAWING ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001723&LanguageCode=en&DocumentPartId=1STQ008561A0000&Action=Launch))
 - Manufacturer drawing identity: System pro E power TBBS - PFVS2132 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001723&LanguageCode=en&DocumentPartId=1STQ008561A0000&Action=Launch))
-- Source document: 1STD001723; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001723&LanguageCode=en&DocumentPartId=1STQ008561A0000&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 318 × 197 × 17.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001723&LanguageCode=en&DocumentPartId=1STQ008561A0000&Action=Launch&DocumentRevisionId=A))
+- Source document: 1STD001723; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-pfvs2132-80f99b2413%3Aabb-ef9b9cb79f74e8816531/download?source=1))
+- Source-model envelope: 318 × 197 × 17.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-pfvs2132-80f99b2413%3Aabb-ef9b9cb79f74e8816531/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001723&LanguageCode=en&DocumentPartId=1STQ008561A0000&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001723&LanguageCode=en&DocumentPartId=1STQ008561A0000&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-pfvs2132-80f99b2413%3Aabb-ef9b9cb79f74e8816531/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-system-pro-e-power-tbbs-pfvs2132-80f99b2413/abb-ef9b9cb79f74e8816531)
 - Redistribution: unknown
 - Original SHA-256: 9bb96b0d5b3fa1da751ff82ad7a62d8719a81d15753350e58f3708226850ca26
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001723&LanguageCode=en&DocumentPartId=1STQ008561A0000&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD001723&LanguageCode=en&DocumentPartId=1STQ008561A0000&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-pfvs2132-80f99b2413%3Aabb-ef9b9cb79f74e8816531/download?source=1)
 - Delivery: source-bundle; ZIP; 35598 bytes
 - Delivery SHA-256: 4c8e6e16d1f189f4c56925b691916f5550f9928a27618e628c0ebfb8a14291ee
 

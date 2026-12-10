@@ -37,8 +37,8 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307665.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A30, A40 + CA5 1pole ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307665.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307665.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307665.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307665.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307665.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307665.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-ca5-1pole-16ed85d071%3Aabb-02176beec1416a45bf89/download?source=1))
+- Source document: FPTE307665.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-ca5-1pole-16ed85d071%3Aabb-3b33606b86cb19754ad2/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307665.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-ca5-1pole-16ed85d071%3Aabb-02176beec1416a45bf89/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a30-a40-ca5-1pole-16ed85d071/abb-02176beec1416a45bf89)
 - Redistribution: unknown
 - Original SHA-256: cfc662dc88da46b5e11ef317e9d796d1fecb6766594548eb19be415ffd6f5b00
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307665.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307665.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-ca5-1pole-16ed85d071%3Aabb-02176beec1416a45bf89/download?source=1)
 - Delivery: source-bundle; ZIP; 130428 bytes
 - Delivery SHA-256: 5857ef850f256c5ea4fe0b549bfbe6ad408d7705ea51cfd9cef492a4ced10a94
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307665.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-ca5-1pole-16ed85d071%3Aabb-3b33606b86cb19754ad2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a30-a40-ca5-1pole-16ed85d071/abb-3b33606b86cb19754ad2)
 - Redistribution: unknown
 - Original SHA-256: fe811c4d1dc6663c41ec4ab4074cf7eb06def2d5ac2bc44951e838bca97f7bfb
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307665.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307665.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a30-a40-ca5-1pole-16ed85d071%3Aabb-3b33606b86cb19754ad2/download?source=1)
 - Delivery: original; PDF; 105183 bytes
 - Delivery SHA-256: fe811c4d1dc6663c41ec4ab4074cf7eb06def2d5ac2bc44951e838bca97f7bfb
 

@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800020F2500.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-3l-u-7a3009a678%3A8958c109f49e29962d2f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t2-pluggable-prom-profile-3l-u-7a3009a678/8958c109f49e29962d2f)
 - Redistribution: unknown
 - Original SHA-256: 8958c109f49e29962d2fad3f1b395f9818a4e5ddb4fcd90b81f1a689c7a5ac96
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:30:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-3l-u-7a3009a678%3A8958c109f49e29962d2f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-3l-u-7a3009a678%3A8958c109f49e29962d2f/download?source=1)
 - Delivery: original; PDF; 119280 bytes
 - Delivery SHA-256: 8958c109f49e29962d2fad3f1b395f9818a4e5ddb4fcd90b81f1a689c7a5ac96
 

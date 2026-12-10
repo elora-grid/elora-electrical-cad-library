@@ -36,9 +36,9 @@ Use the manufacturer configuration named Linergy Device Feeders - 3 TAP-OFFS BUS
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Linergy Device Feeders - 3 TAP-OFFS BUSBAR GV2 63A 54MM PITCH ([source](https://www.se.com/us/en/download/document/MCADPD0003983_3D-CAD/))
-- Source document: MCADPD0003983\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003983_2D-front.dxf&p_Doc_Ref=MCADPD0003983_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003983\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003983_3D-simplified.stp&p_Doc_Ref=MCADPD0003983_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 152 × 30.5 × 10.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003983_3D-simplified.stp&p_Doc_Ref=MCADPD0003983_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003983\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-device-feeders-3-tap-offs-busbar-gv2-63a-54mm-pitch-89840d42e6%3Ase-988a935f11b60e16e395/download?source=1))
+- Source document: MCADPD0003983\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-device-feeders-3-tap-offs-busbar-gv2-63a-54mm-pitch-89840d42e6%3Ase-cec73be6065a21364367/download?source=1))
+- Source-model envelope: 152 × 30.5 × 10.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-device-feeders-3-tap-offs-busbar-gv2-63a-54mm-pitch-89840d42e6%3Ase-cec73be6065a21364367/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003983_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003983_2D-front.dxf&p_Doc_Ref=MCADPD0003983_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-device-feeders-3-tap-offs-busbar-gv2-63a-54mm-pitch-89840d42e6%3Ase-988a935f11b60e16e395/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-device-feeders-3-tap-offs-busbar-gv2-63a-54mm-pitch-89840d42e6/se-988a935f11b60e16e395)
 - Redistribution: unknown
 - Original SHA-256: e52697a8b555c3ad32d5a635a2d75965297ddd5d98908998362d4f8452a20c42
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003983_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003983_2D-front.dxf&p_Doc_Ref=MCADPD0003983_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-device-feeders-3-tap-offs-busbar-gv2-63a-54mm-pitch-89840d42e6%3Ase-988a935f11b60e16e395/download?source=1)
 - Delivery: original; DXF; 34765 bytes
 - Delivery SHA-256: e52697a8b555c3ad32d5a635a2d75965297ddd5d98908998362d4f8452a20c42
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003983_3D-simplified.stp&p_Doc_Ref=MCADPD0003983_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-device-feeders-3-tap-offs-busbar-gv2-63a-54mm-pitch-89840d42e6%3Ase-cec73be6065a21364367/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-device-feeders-3-tap-offs-busbar-gv2-63a-54mm-pitch-89840d42e6/se-cec73be6065a21364367)
 - Redistribution: unknown
 - Original SHA-256: 649edfb7559043f47d63fe8a2e02ae313cb3286937155d3db702a6a61b1e6e92
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003983_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003983_3D-simplified.stp&p_Doc_Ref=MCADPD0003983_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-device-feeders-3-tap-offs-busbar-gv2-63a-54mm-pitch-89840d42e6%3Ase-cec73be6065a21364367/download?source=1)
 - Delivery: source-bundle; ZIP; 54315 bytes
 - Delivery SHA-256: 487a08c6585cdab9b245377eeb6d3f42a41e89f1439f2f674ab3393a71503722
 

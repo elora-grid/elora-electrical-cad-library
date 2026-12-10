@@ -36,7 +36,7 @@ Use the manufacturer configuration named NHP DTM10 MCBs.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NHP DTM10 MCBs ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 85 × 74.4 × 17.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTM10-MCBs-3D-CAD-Block.zip))
+- Source-model envelope: 85 × 74.4 × 17.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtm10-mcbs-7aa0090847%3Anhp-169223/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTM10-MCBs-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtm10-mcbs-7aa0090847%3Anhp-167944/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtm10-mcbs-7aa0090847/nhp-167944)
 - Redistribution: unknown
 - Original SHA-256: 23c1169b0c3227aa831e41f895fc83854ecbda8c319118e838e21641c0fd73c7
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:07:25.673086+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTM10-MCBs-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtm10-mcbs-7aa0090847%3Anhp-167944/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTM10-MCBs-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtm10-mcbs-7aa0090847%3Anhp-167944/download?source=1)
 - Delivery: original; ZIP; 1007864 bytes
 - Delivery SHA-256: 23c1169b0c3227aa831e41f895fc83854ecbda8c319118e838e21641c0fd73c7
 
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTM10-MCBs-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtm10-mcbs-7aa0090847%3Anhp-169223/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtm10-mcbs-7aa0090847/nhp-169223)
 - Redistribution: unknown
 - Original SHA-256: 02a597931fd6f70983311b821161f95460867cdac0870f32e4d1a48cb4f5bbdf
@@ -136,9 +136,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:19:47.825806+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTM10-MCBs-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtm10-mcbs-7aa0090847%3Anhp-169223/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTM10-MCBs-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtm10-mcbs-7aa0090847%3Anhp-169223/download?source=1)
 - Delivery: original; ZIP; 2123621 bytes
 - Delivery SHA-256: 02a597931fd6f70983311b821161f95460867cdac0870f32e4d1a48cb4f5bbdf
 

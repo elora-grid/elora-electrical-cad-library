@@ -36,9 +36,9 @@ Use the manufacturer configuration named PUSH BUTTON OPERATOR 30MM T-KX.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PUSH BUTTON OPERATOR 30MM T-KX ([source](https://www.se.com/us/en/download/document/9001kxrg137_3DCAD/))
-- Source document: 9001kxrg137\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001kxrg137_2D-front.DXF&p_Doc_Ref=9001kxrg137_3DCAD&p_enDocType=CAD))
-- Source document: 9001kxrg137\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001kxrg137_3DCAD.stp&p_Doc_Ref=9001kxrg137_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 54.1 × 41.1 × 98.7 mm ([source](https://download.se.com/files?p_File_Name=9001kxrg137_3DCAD.stp&p_Doc_Ref=9001kxrg137_3DCAD&p_enDocType=CAD))
+- Source document: 9001kxrg137\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-operator-30mm-t-kx-17b0f53742%3Ase-2568a5e9733ec5b415b0/download?source=1))
+- Source document: 9001kxrg137\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-operator-30mm-t-kx-17b0f53742%3Ase-ce11542f55b3e21cfa03/download?source=1))
+- Source-model envelope: 54.1 × 41.1 × 98.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-operator-30mm-t-kx-17b0f53742%3Ase-ce11542f55b3e21cfa03/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001kxrg137_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001kxrg137_2D-front.DXF&p_Doc_Ref=9001kxrg137_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-operator-30mm-t-kx-17b0f53742%3Ase-2568a5e9733ec5b415b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-operator-30mm-t-kx-17b0f53742/se-2568a5e9733ec5b415b0)
 - Redistribution: unknown
 - Original SHA-256: 9ed1f3d59846e3084dbb9050386f7c0925773a4bd34822111d1ed4f6afc70090
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001kxrg137_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001kxrg137_2D-front.DXF&p_Doc_Ref=9001kxrg137_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-operator-30mm-t-kx-17b0f53742%3Ase-2568a5e9733ec5b415b0/download?source=1)
 - Delivery: original; DXF; 115004 bytes
 - Delivery SHA-256: 9ed1f3d59846e3084dbb9050386f7c0925773a4bd34822111d1ed4f6afc70090
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001kxrg137_3DCAD.stp&p_Doc_Ref=9001kxrg137_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-operator-30mm-t-kx-17b0f53742%3Ase-ce11542f55b3e21cfa03/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-operator-30mm-t-kx-17b0f53742/se-ce11542f55b3e21cfa03)
 - Redistribution: unknown
 - Original SHA-256: 500fcc4faf14e9ffa896e86a29ac74038b5eceac16f975c7d4171d71e3eb0623
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001kxrg137_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001kxrg137_3DCAD.stp&p_Doc_Ref=9001kxrg137_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-operator-30mm-t-kx-17b0f53742%3Ase-ce11542f55b3e21cfa03/download?source=1)
 - Delivery: source-bundle; ZIP; 341410 bytes
 - Delivery SHA-256: 58034acc3b4ac26d77a1eb306f475f13271d05c78823382dd311fcd84803f746
 

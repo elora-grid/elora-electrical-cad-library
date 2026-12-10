@@ -37,7 +37,7 @@ Use the manufacturer configuration named STM2952O2SA Solenoid Interlock Safety S
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: STM2952O2SA Solenoid Interlock Safety Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 68.5 × 137 × 32 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-STM2952O2SA-Solenoid-Interlock-Safety-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 68.5 × 137 × 32 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-stm2952o2sa-solenoid-interlock-safety-switch-8638135cdc%3Anhp-186085/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-STM2952O2SA-Solenoid-Interlock-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-stm2952o2sa-solenoid-interlock-safety-switch-8638135cdc%3Anhp-186085/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-stm2952o2sa-solenoid-interlock-safety-switch-8638135cdc/nhp-186085)
 - Redistribution: unknown
 - Original SHA-256: b9d1c65396ec11a9dbd819ba9a127214e7991cb6c0c0c82ebf78199d3f3010a1
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:01:45.478528+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-STM2952O2SA-Solenoid-Interlock-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-stm2952o2sa-solenoid-interlock-safety-switch-8638135cdc%3Anhp-186085/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-STM2952O2SA-Solenoid-Interlock-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-stm2952o2sa-solenoid-interlock-safety-switch-8638135cdc%3Anhp-186085/download?source=1)
 - Delivery: original; ZIP; 769211 bytes
 - Delivery SHA-256: b9d1c65396ec11a9dbd819ba9a127214e7991cb6c0c0c82ebf78199d3f3010a1
 

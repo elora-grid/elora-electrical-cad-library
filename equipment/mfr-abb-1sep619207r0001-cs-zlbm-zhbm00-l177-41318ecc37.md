@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SEP619207R0001\_CS-ZLBM/ZHBM00-L177\_2d\_dimension,Accessories InLine II,Inline II ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7456&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: 1SEP619207R0001 CS-ZLBM/ZHBM00-L177 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7456&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A7457; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7457&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A7457; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619207r0001-cs-zlbm-zhbm00-l177-41318ecc37%3Aabb-02e4aa2c899de62d3a99/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7457&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619207r0001-cs-zlbm-zhbm00-l177-41318ecc37%3Aabb-02e4aa2c899de62d3a99/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep619207r0001-cs-zlbm-zhbm00-l177-41318ecc37/abb-02e4aa2c899de62d3a99)
 - Redistribution: unknown
 - Original SHA-256: 7a6c92d32bef9a76c6084c0d7df08e08b65b6fc3500b3c310dcaff358b118bf9
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7457&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7457&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619207r0001-cs-zlbm-zhbm00-l177-41318ecc37%3Aabb-02e4aa2c899de62d3a99/download?source=1)
 - Delivery: source-bundle; ZIP; 905551 bytes
 - Delivery SHA-256: da65faf2bba1df699fde886390ba2e889166cf0ab9273c369e0ed83682cdd0a5
 

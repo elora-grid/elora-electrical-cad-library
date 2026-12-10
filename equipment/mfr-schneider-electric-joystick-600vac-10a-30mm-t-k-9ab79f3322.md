@@ -37,9 +37,9 @@ Use the manufacturer configuration named JOYSTICK 600VAC 10A 30MM T-K.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: JOYSTICK 600VAC 10A 30MM T-K ([source](https://www.se.com/us/en/download/document/9001K34H2_3DCAD/))
-- Source document: 9001k31h8\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001K31H8_2D-front.dwg.DXF&p_Doc_Ref=9001k31h8_3DCAD&p_enDocType=CAD))
-- Source document: 9001K33H8\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001K33H8.STEP&p_Doc_Ref=9001K33H8_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 41.1 × 50.4 × 151.4 mm ([source](https://download.se.com/files?p_File_Name=9001K33H8.STEP&p_Doc_Ref=9001K33H8_3DCAD&p_enDocType=CAD))
+- Source document: 9001k31h8\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-600vac-10a-30mm-t-k-9ab79f3322%3Ase-39453b93c1a1ca8c1a88/download?source=1))
+- Source document: 9001K33H8\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-600vac-10a-30mm-t-k-9ab79f3322%3Ase-d775b5185640ec56cece/download?source=1))
+- Source-model envelope: 41.1 × 50.4 × 151.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-600vac-10a-30mm-t-k-9ab79f3322%3Ase-d775b5185640ec56cece/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001K34H2_3DCAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001K31H8_2D-front.dwg.DXF&p_Doc_Ref=9001k31h8_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-600vac-10a-30mm-t-k-9ab79f3322%3Ase-39453b93c1a1ca8c1a88/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-joystick-600vac-10a-30mm-t-k-9ab79f3322/se-39453b93c1a1ca8c1a88)
 - Redistribution: unknown
 - Original SHA-256: 448e72254b4dcd5a57813364a1f0cc8e182f1d7e5de92b67fc0d1d5d6e23a921
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001k31h8_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001K31H8_2D-front.dwg.DXF&p_Doc_Ref=9001k31h8_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-600vac-10a-30mm-t-k-9ab79f3322%3Ase-39453b93c1a1ca8c1a88/download?source=1)
 - Delivery: original; DXF; 101516 bytes
 - Delivery SHA-256: 448e72254b4dcd5a57813364a1f0cc8e182f1d7e5de92b67fc0d1d5d6e23a921
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001K33H8.STEP&p_Doc_Ref=9001K33H8_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-600vac-10a-30mm-t-k-9ab79f3322%3Ase-d775b5185640ec56cece/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-joystick-600vac-10a-30mm-t-k-9ab79f3322/se-d775b5185640ec56cece)
 - Redistribution: unknown
 - Original SHA-256: bb1083a38cf3792d14b98c36ccaae3b7a8f31d309000b4eb4519c2bd81d54054
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001K33H8_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001K33H8.STEP&p_Doc_Ref=9001K33H8_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-600vac-10a-30mm-t-k-9ab79f3322%3Ase-d775b5185640ec56cece/download?source=1)
 - Delivery: source-bundle; ZIP; 163495 bytes
 - Delivery SHA-256: 96be905816d6a7d8cab7be392d8612f55695f682a8aae44c4d714a80dc42a6ce
 

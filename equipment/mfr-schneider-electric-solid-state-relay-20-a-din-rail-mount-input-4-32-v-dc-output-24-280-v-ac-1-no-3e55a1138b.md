@@ -36,8 +36,8 @@ Use the manufacturer configuration named Solid state relay, 20 A, DIN rail mount
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Solid state relay, 20 A, DIN rail mount, input 4…32 V DC, output 24…280 V AC, 1 NO ([source](https://www.se.com/us/en/download/document/SSM1A120BD-3d/))
-- Source document: SSM1A120BD-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=SSM1A120BD-3d&p_enDocType=CAD))
-- Source-model envelope: 98.8 × 99 × 22.4 mm ([source](https://download.se.com/files?p_Doc_Ref=SSM1A120BD-3d&p_enDocType=CAD))
+- Source document: SSM1A120BD-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-20-a-din-rail-mount-input-4-32-v-dc-output-24-280-v-ac-1-no-3e55a1138b%3Ase-970a9190748142eb85c1/download?source=1))
+- Source-model envelope: 98.8 × 99 × 22.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-20-a-din-rail-mount-input-4-32-v-dc-output-24-280-v-ac-1-no-3e55a1138b%3Ase-970a9190748142eb85c1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SSM1A120BD-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=SSM1A120BD-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-20-a-din-rail-mount-input-4-32-v-dc-output-24-280-v-ac-1-no-3e55a1138b%3Ase-970a9190748142eb85c1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-20-a-din-rail-mount-input-4-32-v-dc-output-24-280-v-ac-1-no-3e55a1138b/se-970a9190748142eb85c1)
 - Redistribution: unknown
 - Original SHA-256: 9765a12f33df895a791d130cf4788f37b12eccd753bf14f176d75178e018a94b
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSM1A120BD-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SSM1A120BD-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-20-a-din-rail-mount-input-4-32-v-dc-output-24-280-v-ac-1-no-3e55a1138b%3Ase-970a9190748142eb85c1/download?source=1)
 - Delivery: source-bundle; ZIP; 80703 bytes
 - Delivery SHA-256: 128334ed66c200b483dd3fc3ea4ec0934450eb1ac8682cfe6e13c548322799ad
 

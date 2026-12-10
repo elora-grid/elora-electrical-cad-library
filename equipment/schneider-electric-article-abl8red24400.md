@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=ABL8RED24400_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8red24400%3Anative-10efb2c4a682b124986c2280-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl8red24400/native-10efb2c4a682b124986c2280-zip)
 - Redistribution: unknown
 - Original SHA-256: 10efb2c4a682b124986c228036563bf893ccb9836d1dd56aa80b0deffe8c0127
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ABL8RED24400/redundancy-module-phaseo-abl7-abl8-40a-for-regulated-smps)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ABL8RED24400_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8red24400%3Anative-10efb2c4a682b124986c2280-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ABL8RED24400/redundancy-module-phaseo-abl7-abl8-40a-for-regulated-smps)
 - Delivery: original; ZIP; 507591 bytes
 - Delivery SHA-256: 10efb2c4a682b124986c228036563bf893ccb9836d1dd56aa80b0deffe8c0127
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=ABL8RED24400_2D_Drwng)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8red24400%3Anative-6100e1ae34269eff12d7bc16-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-abl8red24400/native-6100e1ae34269eff12d7bc16-pdf)
 - Redistribution: unknown
 - Original SHA-256: 6100e1ae34269eff12d7bc164031b4da6a284393a66bef6443537c036c135d46
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ABL8RED24400/redundancy-module-phaseo-abl7-abl8-40a-for-regulated-smps)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ABL8RED24400_2D_Drwng)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-abl8red24400%3Anative-6100e1ae34269eff12d7bc16-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ABL8RED24400/redundancy-module-phaseo-abl7-abl8-40a-for-regulated-smps)
 - Delivery: original; PDF; 19266 bytes
 - Delivery SHA-256: 6100e1ae34269eff12d7bc164031b4da6a284393a66bef6443537c036c135d46

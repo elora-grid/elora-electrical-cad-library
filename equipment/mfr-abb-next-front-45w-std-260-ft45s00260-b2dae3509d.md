@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900310D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT Front 45W STD 260 - FT45S00260 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900310D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900310D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900310D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 1127.9 × 656.3 × 37.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900310D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900310D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-std-260-ft45s00260-b2dae3509d%3Aabb-8a57fd39d39f25ce027d/download?source=1))
+- Source-model envelope: 1127.9 × 656.3 × 37.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-std-260-ft45s00260-b2dae3509d%3Aabb-8a57fd39d39f25ce027d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900310D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900310D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-std-260-ft45s00260-b2dae3509d%3Aabb-8a57fd39d39f25ce027d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-front-45w-std-260-ft45s00260-b2dae3509d/abb-8a57fd39d39f25ce027d)
 - Redistribution: unknown
 - Original SHA-256: 9d30b83df6babd2506d4a928429bedf8606cad029f77be3d851f11ad34898a46
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900310D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900310D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-std-260-ft45s00260-b2dae3509d%3Aabb-8a57fd39d39f25ce027d/download?source=1)
 - Delivery: original; ZIP; 259147 bytes
 - Delivery SHA-256: 9d30b83df6babd2506d4a928429bedf8606cad029f77be3d851f11ad34898a46
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000198_2D-front.dxf&p_Doc_Ref=MCADDE0000198_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-transducer-3cf7838a61%3Anative-0ef6c497b06f89232bf41c77-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm8000-transducer-3cf7838a61/native-0ef6c497b06f89232bf41c77-dxf)
 - Redistribution: unknown
 - Original SHA-256: 0ef6c497b06f89232bf41c7740cf09e7cfde300631fa01371e840aa29276c25f
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000198_2D-front.dxf&p_Doc_Ref=MCADDE0000198_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-transducer-3cf7838a61%3Anative-0ef6c497b06f89232bf41c77-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000198_2D-front.dxf&p_Doc_Ref=MCADDE0000198_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-transducer-3cf7838a61%3Anative-0ef6c497b06f89232bf41c77-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 587741 bytes
 - Delivery SHA-256: 8d7802da08bf5b890e7715367bba0e95250a88065581f5f0846be1b2a499809b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000198_3D-simplified.stp&p_Doc_Ref=MCADDE0000198_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-transducer-3cf7838a61%3Anative-9c112f56007ab7b78e62f513-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm8000-transducer-3cf7838a61/native-9c112f56007ab7b78e62f513-step)
 - Redistribution: unknown
 - Original SHA-256: 9c112f56007ab7b78e62f513e25ca36d7de498670b7cba4ecabf3a5cf3db4cb8
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000198_3D-simplified.stp&p_Doc_Ref=MCADDE0000198_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-transducer-3cf7838a61%3Anative-9c112f56007ab7b78e62f513-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000198_3D-simplified.stp&p_Doc_Ref=MCADDE0000198_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-transducer-3cf7838a61%3Anative-9c112f56007ab7b78e62f513-step/download?source=1)
 - Delivery: source-bundle; ZIP; 15214942 bytes
 - Delivery SHA-256: 2e8148dd013b9d8f0c8fad28599568d0a9a8219d2f4b2de0fd0e07f1ce3bbb15
 

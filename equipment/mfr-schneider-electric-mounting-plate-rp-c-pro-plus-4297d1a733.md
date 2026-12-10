@@ -36,9 +36,9 @@ Use the manufacturer configuration named Mounting Plate RP-C Pro Plus.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mounting Plate RP-C Pro Plus ([source](https://www.se.com/us/en/download/document/SXWRCMPK510001_3D-CAD/))
-- Source document: SXWRCMPK510001\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWRCMPK510001_2D-front.dxf&p_Doc_Ref=SXWRCMPK510001_3D-CAD&p_enDocType=CAD))
-- Source document: SXWRCMPK510001\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SXWRCMPK510001_3D-simplified.stp&p_Doc_Ref=SXWRCMPK510001_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 320 × 268.3 × 17.8 mm ([source](https://download.se.com/files?p_File_Name=SXWRCMPK510001_3D-simplified.stp&p_Doc_Ref=SXWRCMPK510001_3D-CAD&p_enDocType=CAD))
+- Source document: SXWRCMPK510001\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-pro-plus-4297d1a733%3Ase-39471f29081852c5708d/download?source=1))
+- Source document: SXWRCMPK510001\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-pro-plus-4297d1a733%3Ase-e7720f88e06806c7b66a/download?source=1))
+- Source-model envelope: 320 × 268.3 × 17.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-pro-plus-4297d1a733%3Ase-e7720f88e06806c7b66a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SXWRCMPK510001_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWRCMPK510001_2D-front.dxf&p_Doc_Ref=SXWRCMPK510001_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-pro-plus-4297d1a733%3Ase-39471f29081852c5708d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-rp-c-pro-plus-4297d1a733/se-39471f29081852c5708d)
 - Redistribution: unknown
 - Original SHA-256: 2adf75b677420af8ac5953b4eeeb0e33c0c2cb445338e39fec4496952978d6db
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWRCMPK510001_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWRCMPK510001_2D-front.dxf&p_Doc_Ref=SXWRCMPK510001_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-pro-plus-4297d1a733%3Ase-39471f29081852c5708d/download?source=1)
 - Delivery: original; DXF; 113892 bytes
 - Delivery SHA-256: 2adf75b677420af8ac5953b4eeeb0e33c0c2cb445338e39fec4496952978d6db
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SXWRCMPK510001_3D-simplified.stp&p_Doc_Ref=SXWRCMPK510001_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-pro-plus-4297d1a733%3Ase-e7720f88e06806c7b66a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-rp-c-pro-plus-4297d1a733/se-e7720f88e06806c7b66a)
 - Redistribution: unknown
 - Original SHA-256: 17d9f72d29fe0510bde7ab516f7f8694b80f06eba5c076b4344c9767fbd1352f
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SXWRCMPK510001_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SXWRCMPK510001_3D-simplified.stp&p_Doc_Ref=SXWRCMPK510001_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-rp-c-pro-plus-4297d1a733%3Ase-e7720f88e06806c7b66a/download?source=1)
 - Delivery: source-bundle; ZIP; 195088 bytes
 - Delivery SHA-256: 5496b89f88958e750e7cfa943947f33900f8b5d591680b16ed138376e37ce74b
 

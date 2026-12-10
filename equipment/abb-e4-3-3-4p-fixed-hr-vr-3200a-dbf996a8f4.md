@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1200
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1200&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-3-3-4p-fixed-hr-vr-3200a-dbf996a8f4%3A691d5299dbbc3cea974f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e4-3-3-4p-fixed-hr-vr-3200a-dbf996a8f4/691d5299dbbc3cea974f)
 - Redistribution: unknown
 - Original SHA-256: 691d5299dbbc3cea974f87966d3b6e6872928d893a2dbef4aa078cf831620771
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:54:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1200&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-3-3-4p-fixed-hr-vr-3200a-dbf996a8f4%3A691d5299dbbc3cea974f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1200&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-3-3-4p-fixed-hr-vr-3200a-dbf996a8f4%3A691d5299dbbc3cea974f/download?source=1)
 - Delivery: original; PDF; 6369777 bytes
 - Delivery SHA-256: 691d5299dbbc3cea974f87966d3b6e6872928d893a2dbef4aa078cf831620771
 

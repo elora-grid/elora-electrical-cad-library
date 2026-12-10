@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV2 - GV2LE circuit breaker.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2 - GV2LE circuit breaker ([source](https://www.se.com/us/en/download/document/MCADPD0003994_3D-CAD/))
-- Source document: MCADPD0003994\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003994_2D-front.dxf&p_Doc_Ref=MCADPD0003994_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003994\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003994_3D-simplified.stp&p_Doc_Ref=MCADPD0003994_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 151.3 × 74.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003994_3D-simplified.stp&p_Doc_Ref=MCADPD0003994_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003994\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2le-circuit-breaker-5d6fd0f2b8%3Ase-2cf67dd2d12e94ec0916/download?source=1))
+- Source document: MCADPD0003994\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2le-circuit-breaker-5d6fd0f2b8%3Ase-767a6b9cb338356ce214/download?source=1))
+- Source-model envelope: 45 × 151.3 × 74.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2le-circuit-breaker-5d6fd0f2b8%3Ase-767a6b9cb338356ce214/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003994_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003994_2D-front.dxf&p_Doc_Ref=MCADPD0003994_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2le-circuit-breaker-5d6fd0f2b8%3Ase-2cf67dd2d12e94ec0916/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-gv2le-circuit-breaker-5d6fd0f2b8/se-2cf67dd2d12e94ec0916)
 - Redistribution: unknown
 - Original SHA-256: cbe52172cf8042016ade78ce8c24e9e25e3d5c99dcff418ea0f7e9d857b508f5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003994_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003994_2D-front.dxf&p_Doc_Ref=MCADPD0003994_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2le-circuit-breaker-5d6fd0f2b8%3Ase-2cf67dd2d12e94ec0916/download?source=1)
 - Delivery: original; DXF; 74377 bytes
 - Delivery SHA-256: cbe52172cf8042016ade78ce8c24e9e25e3d5c99dcff418ea0f7e9d857b508f5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003994_3D-simplified.stp&p_Doc_Ref=MCADPD0003994_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2le-circuit-breaker-5d6fd0f2b8%3Ase-767a6b9cb338356ce214/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-gv2le-circuit-breaker-5d6fd0f2b8/se-767a6b9cb338356ce214)
 - Redistribution: unknown
 - Original SHA-256: 00f92c2ffe616e12ab7f7bdc0efcdfd2c575d30f9d82c1e6f318f17b96208eef
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003994_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003994_3D-simplified.stp&p_Doc_Ref=MCADPD0003994_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2le-circuit-breaker-5d6fd0f2b8%3Ase-767a6b9cb338356ce214/download?source=1)
 - Delivery: source-bundle; ZIP; 272348 bytes
 - Delivery SHA-256: 3ff82f9f75f305b175390da6218cf6941600276441e6a345826603bf6a830877
 

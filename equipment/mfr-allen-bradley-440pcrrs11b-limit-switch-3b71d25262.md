@@ -36,7 +36,7 @@ Use the manufacturer configuration named 440PCRRS11B Limit Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 440PCRRS11B Limit Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 40 × 118 × 43 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/440PCRRS11B-Limit-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 40 × 118 × 43 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pcrrs11b-limit-switch-3b71d25262%3Anhp-189049/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/440PCRRS11B-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pcrrs11b-limit-switch-3b71d25262%3Anhp-189049/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-440pcrrs11b-limit-switch-3b71d25262/nhp-189049)
 - Redistribution: unknown
 - Original SHA-256: 7f3a49192b1a84a58fa203cd0ffc2af97c9e5d4824ed53730da660cdbe84a1eb
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:10.230303+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/440PCRRS11B-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pcrrs11b-limit-switch-3b71d25262%3Anhp-189049/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/440PCRRS11B-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440pcrrs11b-limit-switch-3b71d25262%3Anhp-189049/download?source=1)
 - Delivery: original; ZIP; 99807 bytes
 - Delivery SHA-256: 7f3a49192b1a84a58fa203cd0ffc2af97c9e5d4824ed53730da660cdbe84a1eb
 

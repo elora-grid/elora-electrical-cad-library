@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XACB9222-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-head-plastic-black-booted-operating-travel-16-mm-40-70-c-020223b668%3Anative-52b5e071b3376006b0d13278-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-push-button-head-plastic-black-booted-operating-travel-16-mm-40-70-c-020223b668/native-52b5e071b3376006b0d13278-step)
 - Redistribution: unknown
 - Original SHA-256: 52b5e071b3376006b0d132787fa9c5b037709ea5bd6af1dc679a8ee5f50da62d
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=XACB9222-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-head-plastic-black-booted-operating-travel-16-mm-40-70-c-020223b668%3Anative-52b5e071b3376006b0d13278-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XACB9222-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-push-button-head-plastic-black-booted-operating-travel-16-mm-40-70-c-020223b668%3Anative-52b5e071b3376006b0d13278-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1239362 bytes
 - Delivery SHA-256: a0cbdb7c545243ab7045b4793e5a5cb5ee2f2a817709426502eaa4616d906456
 

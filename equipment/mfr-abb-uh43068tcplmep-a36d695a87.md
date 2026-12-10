@@ -36,7 +36,7 @@ UH43068TCPLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UH43068TCPLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UH43068TCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UH43068TCPLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UH43068TCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UH43068TCPLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UH43068TCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UH43068TCPLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uh43068tcplmep-a36d695a87%3Aabb-c25973791f7c3cd212ef/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UH43068TCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uh43068tcplmep-a36d695a87%3Aabb-c25973791f7c3cd212ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uh43068tcplmep-a36d695a87/abb-c25973791f7c3cd212ef)
 - Redistribution: unknown
 - Original SHA-256: 99bfaae0bf0a18986fa4fd5eb07fc89119dcb6a00dfa7cf7c5cce89ca50a2272
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UH43068TCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UH43068TCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uh43068tcplmep-a36d695a87%3Aabb-c25973791f7c3cd212ef/download?source=1)
 - Delivery: original; PDF; 134483 bytes
 - Delivery SHA-256: 99bfaae0bf0a18986fa4fd5eb07fc89119dcb6a00dfa7cf7c5cce89ca50a2272
 

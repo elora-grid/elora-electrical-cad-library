@@ -37,7 +37,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC318105F0001, OS315DS04, OS315DS04P, OS400DS04, OS400DS04P, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318105F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS315 400DS04 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318105F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318105F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318105F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318105F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400ds04-4f6dd74be1%3Aabb-d42ceb55a2591e9da7c6/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318105F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400ds04-4f6dd74be1%3Aabb-d42ceb55a2591e9da7c6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os315-400ds04-4f6dd74be1/abb-d42ceb55a2591e9da7c6)
 - Redistribution: unknown
 - Original SHA-256: 8981a8b6938921ef5902d4c853f9df42a549ae79357af0169ae3cac80b5ed106
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318105F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318105F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400ds04-4f6dd74be1%3Aabb-d42ceb55a2591e9da7c6/download?source=1)
 - Delivery: original; DXF; 4080238 bytes
 - Delivery SHA-256: 8981a8b6938921ef5902d4c853f9df42a549ae79357af0169ae3cac80b5ed106
 

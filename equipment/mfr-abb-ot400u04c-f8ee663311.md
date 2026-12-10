@@ -39,9 +39,9 @@ Manual transfer switch OT400U04C, transfer switch, transfer switches, 1SCC301365
 
 - Manufacturer configuration: Manual transfer switch OT400U04C, transfer switch, transfer switches, 1SCC301365F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301365F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT400U04C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301365F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC301365F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301365F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: OT400U04C.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U04C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 220 × 202.5 × 305 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U04C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC301365F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot400u04c-f8ee663311%3Aabb-85cb0b2977b6290f7b80/download?source=1))
+- Source document: OT400U04C.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot400u04c-f8ee663311%3Aabb-7fc55e5f4b399a08a438/download?source=1))
+- Source-model envelope: 220 × 202.5 × 305 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot400u04c-f8ee663311%3Aabb-7fc55e5f4b399a08a438/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301365F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301365F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot400u04c-f8ee663311%3Aabb-85cb0b2977b6290f7b80/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot400u04c-f8ee663311/abb-85cb0b2977b6290f7b80)
 - Redistribution: unknown
 - Original SHA-256: d9c667f5786d71ad6d96ac1521fd67f0ea2805386b84fb55fac6e1d8e4f67d8a
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301365F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301365F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot400u04c-f8ee663311%3Aabb-85cb0b2977b6290f7b80/download?source=1)
 - Delivery: original; DXF; 2426860 bytes
 - Delivery SHA-256: d9c667f5786d71ad6d96ac1521fd67f0ea2805386b84fb55fac6e1d8e4f67d8a
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U04C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot400u04c-f8ee663311%3Aabb-7fc55e5f4b399a08a438/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot400u04c-f8ee663311/abb-7fc55e5f4b399a08a438)
 - Redistribution: unknown
 - Original SHA-256: a989c30627b26ff362d90a9411634786b4934e40ab189966118668d769defba6
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT400U04C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT400U04C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot400u04c-f8ee663311%3Aabb-7fc55e5f4b399a08a438/download?source=1)
 - Delivery: source-bundle; ZIP; 235796 bytes
 - Delivery SHA-256: 7ca4d7213269d7d2c31c87002efd9ca9bcc879503a009669aaad67a6b5833acb
 

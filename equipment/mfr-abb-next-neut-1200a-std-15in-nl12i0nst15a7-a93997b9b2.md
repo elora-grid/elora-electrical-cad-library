@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900787D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT NEUT 1200A STD 15IN - NL12I0NST15A7 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900787D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900787D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900787D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 403.7 × 148.5 × 228.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900787D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900787D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-1200a-std-15in-nl12i0nst15a7-a93997b9b2%3Aabb-18c7af9f40f3f2b1bbfa/download?source=1))
+- Source-model envelope: 403.7 × 148.5 × 228.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-1200a-std-15in-nl12i0nst15a7-a93997b9b2%3Aabb-18c7af9f40f3f2b1bbfa/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900787D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900787D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-1200a-std-15in-nl12i0nst15a7-a93997b9b2%3Aabb-18c7af9f40f3f2b1bbfa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-neut-1200a-std-15in-nl12i0nst15a7-a93997b9b2/abb-18c7af9f40f3f2b1bbfa)
 - Redistribution: unknown
 - Original SHA-256: 4873f073babe63f86c76350287401a78ddb0c358cc8961dcd5454f709be87583
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900787D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900787D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-1200a-std-15in-nl12i0nst15a7-a93997b9b2%3Aabb-18c7af9f40f3f2b1bbfa/download?source=1)
 - Delivery: original; ZIP; 632856 bytes
 - Delivery SHA-256: 4873f073babe63f86c76350287401a78ddb0c358cc8961dcd5454f709be87583
 

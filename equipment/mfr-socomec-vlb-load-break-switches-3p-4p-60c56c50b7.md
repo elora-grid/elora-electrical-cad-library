@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-VLB-Load-Break-Switches-3P-4P-2D-DWG-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-vlb-load-break-switches-3p-4p-60c56c50b7%3Anhp-37632/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-vlb-load-break-switches-3p-4p-60c56c50b7/nhp-37632)
 - Redistribution: unknown
 - Original SHA-256: 0f5db75255042bfcf9ce1b3deb6245397f067112c3f40b8546882bf57c835132
@@ -102,9 +102,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:05:17.551019+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-VLB-Load-Break-Switches-3P-4P-2D-DWG-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-vlb-load-break-switches-3p-4p-60c56c50b7%3Anhp-37632/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Socomec-VLB-Load-Break-Switches-3P-4P-2D-DWG-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-vlb-load-break-switches-3p-4p-60c56c50b7%3Anhp-37632/download?source=1)
 - Delivery: original; ZIP; 941478 bytes
 - Delivery SHA-256: 0f5db75255042bfcf9ce1b3deb6245397f067112c3f40b8546882bf57c835132
 

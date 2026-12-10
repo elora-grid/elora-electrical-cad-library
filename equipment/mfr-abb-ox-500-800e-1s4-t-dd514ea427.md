@@ -38,8 +38,8 @@ Automatic Transfer Switches TruONE, OX\_500-800E\_1S4\_T\_, stp-file, 3D
 
 - Manufacturer configuration: Automatic Transfer Switches TruONE, OX\_500-800E\_1S4\_T\_, stp-file, 3D ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_500-800E_1S4_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OX 500-800E 1S4 T ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_500-800E_1S4_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OX\_500-800E\_1S4\_T\_.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_500-800E_1S4_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 382 × 312.5 × 210 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_500-800E_1S4_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OX\_500-800E\_1S4\_T\_.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-500-800e-1s4-t-dd514ea427%3Aabb-ec9d6320d8e8ff9b0763/download?source=1))
+- Source-model envelope: 382 × 312.5 × 210 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-500-800e-1s4-t-dd514ea427%3Aabb-ec9d6320d8e8ff9b0763/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_500-800E_1S4_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OX_500-800E_1S4_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-500-800e-1s4-t-dd514ea427%3Aabb-ec9d6320d8e8ff9b0763/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ox-500-800e-1s4-t-dd514ea427/abb-ec9d6320d8e8ff9b0763)
 - Redistribution: unknown
 - Original SHA-256: 64b7923361613e366f1801736a219ab78d4ef463b1e8d54718e6d88c5ad08e27
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_500-800E_1S4_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_500-800E_1S4_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-500-800e-1s4-t-dd514ea427%3Aabb-ec9d6320d8e8ff9b0763/download?source=1)
 - Delivery: source-bundle; ZIP; 593934 bytes
 - Delivery SHA-256: 297c345ce99509e775630e0fbeda4a24a916e055b208b9afad98ef4fed910754
 

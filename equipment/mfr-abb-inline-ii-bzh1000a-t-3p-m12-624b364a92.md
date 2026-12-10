@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5714&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-bzh1000a-t-3p-m12-624b364a92%3Anative-04d25424407bfa95154395aa-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline-ii-bzh1000a-t-3p-m12-624b364a92/native-04d25424407bfa95154395aa-step)
 - Redistribution: unknown
 - Original SHA-256: 04d25424407bfa95154395aa6f5364f788681a26cd9c7b12ba7b9af8b135294a
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5714&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-bzh1000a-t-3p-m12-624b364a92%3Anative-04d25424407bfa95154395aa-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5714&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-bzh1000a-t-3p-m12-624b364a92%3Anative-04d25424407bfa95154395aa-step/download?source=1)
 - Delivery: source-bundle; ZIP; 4325196 bytes
 - Delivery SHA-256: a2d0c8f8171ac30ba31b14f4f522231d94694053462deb0e2113a863b5831dd9
 

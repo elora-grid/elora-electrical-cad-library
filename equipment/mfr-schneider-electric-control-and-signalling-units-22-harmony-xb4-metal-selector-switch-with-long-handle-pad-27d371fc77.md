@@ -37,9 +37,9 @@ Use the manufacturer configuration named Control and signalling units Ø 22, Har
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control and signalling units Ø 22, Harmony® XB4 metal, Selector switch with long handle, Padlockable, Head only ([source](https://www.se.com/us/en/download/document/MCADID0002406_3D-CAD/))
-- Source document: MCADID0002405\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002405_2D-front.dxf&p_Doc_Ref=MCADID0002405_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002406\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002406_3D-simplified.stp&p_Doc_Ref=MCADID0002406_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 43.4 × 46.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002406_3D-simplified.stp&p_Doc_Ref=MCADID0002406_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002405\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb4-metal-selector-switch-with-long-handle-pad-27d371fc77%3Ase-b25bdfdb7f5983d531dc/download?source=1))
+- Source document: MCADID0002406\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb4-metal-selector-switch-with-long-handle-pad-27d371fc77%3Ase-7e362895e8f984044303/download?source=1))
+- Source-model envelope: 28.5 × 43.4 × 46.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb4-metal-selector-switch-with-long-handle-pad-27d371fc77%3Ase-7e362895e8f984044303/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002406_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002405_2D-front.dxf&p_Doc_Ref=MCADID0002405_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb4-metal-selector-switch-with-long-handle-pad-27d371fc77%3Ase-b25bdfdb7f5983d531dc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb4-metal-selector-switch-with-long-handle-pad-27d371fc77/se-b25bdfdb7f5983d531dc)
 - Redistribution: unknown
 - Original SHA-256: ba98be6ad5770f3cbce002cec8eb6f3408616a9774d82b0dbfb638ead2b88e18
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002405_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002405_2D-front.dxf&p_Doc_Ref=MCADID0002405_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb4-metal-selector-switch-with-long-handle-pad-27d371fc77%3Ase-b25bdfdb7f5983d531dc/download?source=1)
 - Delivery: original; DXF; 51771 bytes
 - Delivery SHA-256: ba98be6ad5770f3cbce002cec8eb6f3408616a9774d82b0dbfb638ead2b88e18
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002406_3D-simplified.stp&p_Doc_Ref=MCADID0002406_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb4-metal-selector-switch-with-long-handle-pad-27d371fc77%3Ase-7e362895e8f984044303/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb4-metal-selector-switch-with-long-handle-pad-27d371fc77/se-7e362895e8f984044303)
 - Redistribution: unknown
 - Original SHA-256: 909da726667544bd47fde5bf9ef8828e6ef3c8d632b57f301ad2ad612e4b86df
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002406_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002406_3D-simplified.stp&p_Doc_Ref=MCADID0002406_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb4-metal-selector-switch-with-long-handle-pad-27d371fc77%3Ase-7e362895e8f984044303/download?source=1)
 - Delivery: source-bundle; ZIP; 172415 bytes
 - Delivery SHA-256: 1def9d6806fc3d4b75e412f4bf2a92386cc1ea05a291f5e608d3e51fb34432db
 

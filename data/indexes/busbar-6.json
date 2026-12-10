@@ -1025,6 +1025,1149 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201907r1103",
       "recordPath": "equipment/abb-article-1sam201907r1103.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201907r1103.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04200",
+      "name": "LVS04200 — EARTH BAR 35²/40 CLAMPS L450 LINERGY TB",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04200",
+      "recordPath": "equipment/schneider-electric-article-lvs04200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04200.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04201",
+      "name": "LVS04201 — Bar, Linergy TB, 12x3mm Dir.Earth Bar 35², L330mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04201",
+      "recordPath": "equipment/schneider-electric-article-lvs04201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04201.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04202",
+      "name": "LVS04202 — 2 EARTH BAR 35²/20 CLAMP L200 LINERGY TB",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04202",
+      "recordPath": "equipment/schneider-electric-article-lvs04202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04202.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04512",
+      "name": "LVS04512 — PE V.BAR W.HOLES 25X5 L1675 LINERGY TB",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04512",
+      "recordPath": "equipment/schneider-electric-article-lvs04512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04512.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015014",
+      "name": "5015014 — Equipotential busbar, simple version",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015014",
+      "recordPath": "equipment/obo-bettermann-article-5015014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015014.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015065",
+      "name": "5015065 — Equipotential busbar 1809 for concealed mounting",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015065",
+      "recordPath": "equipment/obo-bettermann-article-5015065.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015065.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015075",
+      "name": "5015075 — Equipotential busbar OBO EcoLine",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015075",
+      "recordPath": "equipment/obo-bettermann-article-5015075.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015075.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015073",
+      "name": "5015073 — Equipotential busbar with plastic base plate",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015073",
+      "recordPath": "equipment/obo-bettermann-article-5015073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015073.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015545",
+      "name": "5015545 — Equipotential busbar 1804 for concealed mounting",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015545",
+      "recordPath": "equipment/obo-bettermann-article-5015545.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015545.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015553",
+      "name": "5015553 — Equipotential busbar for bathrooms",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015553",
+      "recordPath": "equipment/obo-bettermann-article-5015553.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015553.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015081",
+      "name": "5015081 — Equipotential busbar with metal base plate",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015081",
+      "recordPath": "equipment/obo-bettermann-article-5015081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015081.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015502",
+      "name": "5015502 — Equipotential busbar for small systems",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015502",
+      "recordPath": "equipment/obo-bettermann-article-5015502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015502.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015557",
+      "name": "5015557 — Equipotential busbar 1804 for surface mounting",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015557",
+      "recordPath": "equipment/obo-bettermann-article-5015557.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015557.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-002",
+      "name": "EBC 002 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-002",
+      "recordPath": "equipment/a-n-wallis-article-ebc-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-002.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-003",
+      "name": "EBC 003 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-003",
+      "recordPath": "equipment/a-n-wallis-article-ebc-003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-003.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-004",
+      "name": "Earth Bars — EBC 004",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-004",
+      "recordPath": "equipment/a-n-wallis-article-ebc-004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-004.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-006",
+      "name": "Earth Bars — EBC 006",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-006",
+      "recordPath": "equipment/a-n-wallis-article-ebc-006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-006.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-008",
+      "name": "Earth Bars — EBC 008",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-008",
+      "recordPath": "equipment/a-n-wallis-article-ebc-008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-008.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-009",
+      "name": "Earth Bars — EBC 009",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-009",
+      "recordPath": "equipment/a-n-wallis-article-ebc-009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-009.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-010",
+      "name": "EBC 010 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-010",
+      "recordPath": "equipment/a-n-wallis-article-ebc-010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-010.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-012",
+      "name": "EBC 012 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-012",
+      "recordPath": "equipment/a-n-wallis-article-ebc-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-012.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-014",
+      "name": "EBC 014 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-014",
+      "recordPath": "equipment/a-n-wallis-article-ebc-014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-014.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-016",
+      "name": "EBC 016 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-016",
+      "recordPath": "equipment/a-n-wallis-article-ebc-016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-016.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-018",
+      "name": "EBC 018 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-018",
+      "recordPath": "equipment/a-n-wallis-article-ebc-018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-018.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-020",
+      "name": "EBC 020 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-020",
+      "recordPath": "equipment/a-n-wallis-article-ebc-020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-020.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-022",
+      "name": "EBC 022 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-022",
+      "recordPath": "equipment/a-n-wallis-article-ebc-022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-022.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015057",
+      "name": "5015057 — Equipotential busbar, solid version",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015057",
+      "recordPath": "equipment/obo-bettermann-article-5015057.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015057.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-024",
+      "name": "EBC 024 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-024",
+      "recordPath": "equipment/a-n-wallis-article-ebc-024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-024.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015105",
+      "name": "5015105 — Equipotential busbar for outside installation, metal base plate",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015105",
+      "recordPath": "equipment/obo-bettermann-article-5015105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015105.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-026",
+      "name": "EBC 026 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-026",
+      "recordPath": "equipment/a-n-wallis-article-ebc-026.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-026.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-028",
+      "name": "EBC 028 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-028",
+      "recordPath": "equipment/a-n-wallis-article-ebc-028.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-028.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-030",
+      "name": "EBC 030 — Earth Bars",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-030",
+      "recordPath": "equipment/a-n-wallis-article-ebc-030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-030.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015832",
+      "name": "5015832 — Equipotential busbar BigBar for industrial applications",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015832",
+      "recordPath": "equipment/obo-bettermann-article-5015832.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015832.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015265",
+      "name": "5015265 — Equipotential busbar for EX zone 1/21, 2/22",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015265",
+      "recordPath": "equipment/obo-bettermann-article-5015265.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015265.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015856",
+      "name": "5015856 — Potentialausgleichsschiene BigBar für Industriebereich",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015856",
+      "recordPath": "equipment/obo-bettermann-article-5015856.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015856.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015650",
+      "name": "5015650 — Equipotential busbar for indoors, VDE-tested",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015650",
+      "recordPath": "equipment/obo-bettermann-article-5015650.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015650.json"
+    },
+    {
+      "id": "obo-bettermann-article-5015111",
+      "name": "5015111 — Equipotential busbar for outside installation",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5015111",
+      "recordPath": "equipment/obo-bettermann-article-5015111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5015111.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-37",
+      "name": "EBC 37 — Inspection Housing Earth Bars (for Heavy Duty Earth Inspection Housings)",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-37",
+      "recordPath": "equipment/a-n-wallis-article-ebc-37.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-37.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-104t",
+      "name": "EBC 104T — Tinned Earth Bars with Single Disconnecting Link",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-104t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-104t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-104t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-106",
+      "name": "EBC 106 — Earth Bars with Single Disconnecting Link",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-106",
+      "recordPath": "equipment/a-n-wallis-article-ebc-106.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-106.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-106t",
+      "name": "EBC 106T — Tinned Earth Bars with Single Disconnecting Link",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-106t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-106t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-106t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-108",
+      "name": "EBC 108 — Earth Bars with Single Disconnecting Link",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-108",
+      "recordPath": "equipment/a-n-wallis-article-ebc-108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-108.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-108t",
+      "name": "EBC 108T — Tinned Earth Bars with Single Disconnecting Link",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-108t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-108t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-108t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-110t",
+      "name": "Tinned Earth Bar with Single Disconnecting Link — EBC 110T",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-110t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-110t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-110t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-112",
+      "name": "Earth Bar with Single Disconnecting Link — EBC 112",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-112",
+      "recordPath": "equipment/a-n-wallis-article-ebc-112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-112.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-112t",
+      "name": "EBC 112T — Tinned Earth Bars with Single Disconnecting Link",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-112t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-112t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-112t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-114",
+      "name": "EBC 114 — Earth Bars with Single Disconnecting Link",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-114",
+      "recordPath": "equipment/a-n-wallis-article-ebc-114.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-114.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-114t",
+      "name": "EBC 114T — Tinned Earth Bars with Single Disconnecting Link",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-114t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-114t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-114t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-116",
+      "name": "EBC 116 — Earth Bars with Single Disconnecting Link",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-116",
+      "recordPath": "equipment/a-n-wallis-article-ebc-116.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-116.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-118",
+      "name": "EBC 118 — Earth Bars with Single Disconnecting Link",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-118",
+      "recordPath": "equipment/a-n-wallis-article-ebc-118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-118.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-202",
+      "name": "EBC 202 — Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-202",
+      "recordPath": "equipment/a-n-wallis-article-ebc-202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-202.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-202t",
+      "name": "EBC 202T — Tinned Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-202t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-202t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-202t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-203",
+      "name": "EBC 203 — Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-203",
+      "recordPath": "equipment/a-n-wallis-article-ebc-203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-203.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-203t",
+      "name": "EBC 203T — Tinned Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-203t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-203t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-203t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-204",
+      "name": "EBC 204 — Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-204",
+      "recordPath": "equipment/a-n-wallis-article-ebc-204.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-204.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-204t",
+      "name": "EBC 204T — Tinned Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-204t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-204t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-204t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-206",
+      "name": "EBC 206 — Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-206",
+      "recordPath": "equipment/a-n-wallis-article-ebc-206.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-206.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-206t",
+      "name": "EBC 206T — Tinned Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-206t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-206t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-206t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-208",
+      "name": "EBC 208 — Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-208",
+      "recordPath": "equipment/a-n-wallis-article-ebc-208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-208.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-208t",
+      "name": "EBC 208T — Tinned Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-208t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-208t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-208t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-209t",
+      "name": "Tinned Earth Bars with Double Disconnecting Links (EBC 209T)",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-209t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-209t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-209t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-210",
+      "name": "Earth Bars with Double Disconnecting Links (EBC 210)",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-210",
+      "recordPath": "equipment/a-n-wallis-article-ebc-210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-210.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-210t",
+      "name": "EBC 210T — Tinned Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-210t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-210t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-210t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-212",
+      "name": "EBC 212 — Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-212",
+      "recordPath": "equipment/a-n-wallis-article-ebc-212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-212.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-212t",
+      "name": "EBC 212T — Tinned Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-212t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-212t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-212t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-214",
+      "name": "Earth Bars with Double Disconnecting Links — EBC 214",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-214",
+      "recordPath": "equipment/a-n-wallis-article-ebc-214.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-214.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-214t",
+      "name": "Tinned Earth Bars with Double Disconnecting Links — EBC 214T",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-214t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-214t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-214t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-216",
+      "name": "Earth Bars with Double Disconnecting Links — EBC 216",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-216",
+      "recordPath": "equipment/a-n-wallis-article-ebc-216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-216.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-220t",
+      "name": "Tinned Earth Bars with Double Disconnecting Links — EBC 220T",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-220t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-220t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-220t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-222",
+      "name": "EBC 222 — Earth Bars with Double Disconnecting Links",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-222",
+      "recordPath": "equipment/a-n-wallis-article-ebc-222.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-222.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-222t",
+      "name": "Tinned Earth Bars with Double Disconnecting Links — EBC 222T",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-222t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-222t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-222t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-224",
+      "name": "Earth Bar with Double Disconnecting Links, EBC 224",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-224",
+      "recordPath": "equipment/a-n-wallis-article-ebc-224.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-224.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-224t",
+      "name": "Tinned Earth Bar with Double Disconnecting Links, EBC 224T",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-224t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-224t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-224t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-226",
+      "name": "Earth Bar with Double Disconnecting Links, EBC 226",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-226",
+      "recordPath": "equipment/a-n-wallis-article-ebc-226.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-226.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-226t",
+      "name": "Tinned Earth Bar with Double Disconnecting Links, EBC 226T",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-226t",
+      "recordPath": "equipment/a-n-wallis-article-ebc-226t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-226t.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-228",
+      "name": "Earth Bar with Double Disconnecting Links, EBC 228",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-228",
+      "recordPath": "equipment/a-n-wallis-article-ebc-228.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-228.json"
+    },
+    {
+      "id": "a-n-wallis-article-ebc-230",
+      "name": "Earth Bar with Double Disconnecting Links, EBC 230",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-ebc-230",
+      "recordPath": "equipment/a-n-wallis-article-ebc-230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-ebc-230.json"
+    },
+    {
+      "id": "dehn-article-472023",
+      "name": "472023 — ES 2X2 ASB11 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472023",
+      "recordPath": "equipment/dehn-article-472023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472023.json"
+    },
+    {
+      "id": "dehn-article-472024",
+      "name": "472024 — ES 2X4 ASB11 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472024",
+      "recordPath": "equipment/dehn-article-472024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472024.json"
+    },
+    {
+      "id": "dehn-article-472109",
+      "name": "472109 — ES 2X2 ASB11 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472109",
+      "recordPath": "equipment/dehn-article-472109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472109.json"
+    },
+    {
+      "id": "dehn-article-472119",
+      "name": "472119 — ES 2X3 ASB11 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472119",
+      "recordPath": "equipment/dehn-article-472119.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472119.json"
+    },
+    {
+      "id": "dehn-article-472129",
+      "name": "472129 — ES 2X4 ASB11 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472129",
+      "recordPath": "equipment/dehn-article-472129.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472129.json"
+    },
+    {
+      "id": "dehn-article-472139",
+      "name": "472139 — ES 2X6 ASB11 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472139",
+      "recordPath": "equipment/dehn-article-472139.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472139.json"
+    },
+    {
+      "id": "dehn-article-472309",
+      "name": "472309 — ES 4AP 11X11 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472309",
+      "recordPath": "equipment/dehn-article-472309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472309.json"
+    },
+    {
+      "id": "dehn-article-472319",
+      "name": "472319 — ES 6AP 11X11 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472319",
+      "recordPath": "equipment/dehn-article-472319.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472319.json"
+    },
+    {
+      "id": "dehn-article-472021",
+      "name": "472021 — ES 2X6 ASB11 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472021",
+      "recordPath": "equipment/dehn-article-472021.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472021.json"
+    },
+    {
+      "id": "dehn-article-472329",
+      "name": "472329 — ES 8AP 11X11 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472329",
+      "recordPath": "equipment/dehn-article-472329.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472329.json"
+    },
+    {
+      "id": "dehn-article-472339",
+      "name": "472339 — ES 10AP 11X11 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472339",
+      "recordPath": "equipment/dehn-article-472339.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472339.json"
+    },
+    {
+      "id": "dehn-article-472349",
+      "name": "472349 — ES 12AP 11X11 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472349",
+      "recordPath": "equipment/dehn-article-472349.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472349.json"
+    },
+    {
+      "id": "dehn-article-472022",
+      "name": "472022 — ES 2X3 ASB11 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-472022",
+      "recordPath": "equipment/dehn-article-472022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-472022.json"
+    },
+    {
+      "id": "dehn-article-563010",
+      "name": "563010 — PAS AH RK 7X25 2X8.10 1XFL30",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563010",
+      "recordPath": "equipment/dehn-article-563010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563010.json"
+    },
+    {
+      "id": "dehn-article-563014",
+      "name": "563014 — SB PAS RK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563014",
+      "recordPath": "equipment/dehn-article-563014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563014.json"
+    },
+    {
+      "id": "dehn-article-563015",
+      "name": "563015 — AH PAS RK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563015",
+      "recordPath": "equipment/dehn-article-563015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563015.json"
+    },
+    {
+      "id": "dehn-article-563016",
+      "name": "563016 — KS 198 PAS",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563016",
+      "recordPath": "equipment/dehn-article-563016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563016.json"
+    },
+    {
+      "id": "dehn-article-563017",
+      "name": "563017 — KS 398 PAS",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563017",
+      "recordPath": "equipment/dehn-article-563017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563017.json"
+    },
+    {
+      "id": "dehn-article-563018",
+      "name": "563018 — KS 798 PAS",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563018",
+      "recordPath": "equipment/dehn-article-563018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563018.json"
+    },
+    {
+      "id": "dehn-article-563020",
+      "name": "563020 — PAS AH RK 5X25 3X8.10 1XFL30",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563020",
+      "recordPath": "equipment/dehn-article-563020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563020.json"
+    },
+    {
+      "id": "dehn-article-563030",
+      "name": "563030 — PAS AH RK 13X25 1X8.10",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563030",
+      "recordPath": "equipment/dehn-article-563030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563030.json"
+    },
+    {
+      "id": "dehn-article-563050",
+      "name": "563050 — PAS 9AK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563050",
+      "recordPath": "equipment/dehn-article-563050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563050.json"
+    },
+    {
+      "id": "dehn-article-563105",
+      "name": "563105 — PAS 6RK OH",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563105",
+      "recordPath": "equipment/dehn-article-563105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563105.json"
+    },
+    {
+      "id": "dehn-article-563040",
+      "name": "563040 — PAS AH RK 7X25 2X8.10 1XFL40",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563040",
+      "recordPath": "equipment/dehn-article-563040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563040.json"
+    },
+    {
+      "id": "dehn-article-563200",
+      "name": "563200 — PAS 11AK",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563200",
+      "recordPath": "equipment/dehn-article-563200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563200.json"
+    },
+    {
+      "id": "dehn-article-563201",
+      "name": "563201 — PAS 11AK UV",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563201",
+      "recordPath": "equipment/dehn-article-563201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563201.json"
     }
   ]
 }

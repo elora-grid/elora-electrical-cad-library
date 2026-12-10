@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ABLU_48V_20A_Univ_3D_simpl.stp&p_Doc_Ref=ABLU3A48200_3D-Simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ablu3a48200%3Anative-5bdb68ac26df2c7fd1b6ee20-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5bdb68ac26df2c7fd1b6ee20a579ff0e7d8bf5fee1125c31ce2296376bc34668
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ABLU_48V_20A_Univ_3D_simpl.stp&p_Doc_Ref=ABLU3A48200_3D-Simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ablu3a48200%3Anative-5bdb68ac26df2c7fd1b6ee20-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ablu_48v_20a_univ_2d_back.dxf&p_Doc_Ref=ABLU3A48200_3D-Simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ablu3a48200%3Anative-cdd06071cf71789b1df025d8-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: cdd06071cf71789b1df025d8df52a3304e458a48c0656a7447370c34be3dffc1
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ablu_48v_20a_univ_2d_back.dxf&p_Doc_Ref=ABLU3A48200_3D-Simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ablu3a48200%3Anative-cdd06071cf71789b1df025d8-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

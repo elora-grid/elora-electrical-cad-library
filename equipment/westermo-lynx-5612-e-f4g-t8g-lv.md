@@ -79,7 +79,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Substation communication switch installation/mounting geometry
-- [Official source](https://www.westermo.com/-/media/Files/Dimension-CAD/westermo_cad_lynx-5612.DWG?hash=151800E785835C4F3EACAEB2ED6E7111&rev=e357290302bf4a08a40057072bd4d065)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/westermo-lynx-5612-e-f4g-t8g-lv%3Awestermo-westermo-cad-lynx-5612-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d81394d3e2f67cac99af0257af89c90edb2359f36c91ee5c393dfe8907c66d44

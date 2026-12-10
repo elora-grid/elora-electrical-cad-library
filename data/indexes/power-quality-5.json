@@ -2294,6 +2294,138 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b48058c8ced1e371675236e6",
       "recordPath": "equipment/eaton-article-b48058c8ced1e371675236e6.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b48058c8ced1e371675236e6.json"
+    },
+    {
+      "id": "iem-article-rbq-1200",
+      "name": "Rotabloc RBQ 1200",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbq-1200",
+      "recordPath": "equipment/iem-article-rbq-1200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-1200.json"
+    },
+    {
+      "id": "iem-article-rbq-1300",
+      "name": "Rotabloc RBQ 1300",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbq-1300",
+      "recordPath": "equipment/iem-article-rbq-1300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-1300.json"
+    },
+    {
+      "id": "iem-article-rbq-1600",
+      "name": "Rotabloc RBQ 1600",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbq-1600",
+      "recordPath": "equipment/iem-article-rbq-1600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-1600.json"
+    },
+    {
+      "id": "iem-article-rbq-1900",
+      "name": "Rotabloc RBQ 1900",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbq-1900",
+      "recordPath": "equipment/iem-article-rbq-1900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-1900.json"
+    },
+    {
+      "id": "iem-article-rbq-2400d",
+      "name": "Rotabloc RBQ 2400D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbq-2400d",
+      "recordPath": "equipment/iem-article-rbq-2400d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-2400d.json"
+    },
+    {
+      "id": "iem-article-rbq-2600d",
+      "name": "Rotabloc® RBQ 2600D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbq-2600d",
+      "recordPath": "equipment/iem-article-rbq-2600d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-2600d.json"
+    },
+    {
+      "id": "iem-article-rbq-2750d",
+      "name": "Rotabloc® RBQ 2750D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbq-2750d",
+      "recordPath": "equipment/iem-article-rbq-2750d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-2750d.json"
+    },
+    {
+      "id": "iem-article-rbq-3200d",
+      "name": "Rotabloc® RBQ 3200D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbq-3200d",
+      "recordPath": "equipment/iem-article-rbq-3200d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-3200d.json"
+    },
+    {
+      "id": "iem-article-rbq-3300d",
+      "name": "Rotabloc® RBQ 3300D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbq-3300d",
+      "recordPath": "equipment/iem-article-rbq-3300d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-3300d.json"
+    },
+    {
+      "id": "iem-article-rbq-3800d",
+      "name": "Rotabloc® RBQ 3800D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbq-3800d",
+      "recordPath": "equipment/iem-article-rbq-3800d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbq-3800d.json"
+    },
+    {
+      "id": "iem-article-rbt-500hp",
+      "name": "Rotabloc® RBT 500HP",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-500hp",
+      "recordPath": "equipment/iem-article-rbt-500hp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-500hp.json"
+    },
+    {
+      "id": "iem-article-rbt-600",
+      "name": "Rotabloc® RBT 600",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-600",
+      "recordPath": "equipment/iem-article-rbt-600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-600.json"
     }
   ]
 }

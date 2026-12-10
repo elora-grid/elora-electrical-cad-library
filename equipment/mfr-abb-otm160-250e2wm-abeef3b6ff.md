@@ -39,8 +39,8 @@ MOTORIZED SWITCH, OTM200E2WM230V, 1SCA121187R1001, OTM250E2WM230V, 1SCA121188R10
 
 - Manufacturer configuration: MOTORIZED SWITCH, OTM200E2WM230V, 1SCA121187R1001, OTM250E2WM230V, 1SCA121188R1001, STP-FILE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E2WM.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTM160-250E2WM ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E2WM.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTM160-250E2WM.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E2WM.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 170 × 197.8 × 277 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E2WM.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTM160-250E2WM.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm160-250e2wm-abeef3b6ff%3Aabb-a0be2cd7daede9b142a5/download?source=1))
+- Source-model envelope: 170 × 197.8 × 277 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm160-250e2wm-abeef3b6ff%3Aabb-a0be2cd7daede9b142a5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E2WM.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E2WM.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm160-250e2wm-abeef3b6ff%3Aabb-a0be2cd7daede9b142a5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm160-250e2wm-abeef3b6ff/abb-a0be2cd7daede9b142a5)
 - Redistribution: unknown
 - Original SHA-256: c6cd77b2af6af56c2c301ead44ffd6beea64324fc8a059db65e453a05b04a51d
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E2WM.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM160-250E2WM.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm160-250e2wm-abeef3b6ff%3Aabb-a0be2cd7daede9b142a5/download?source=1)
 - Delivery: original; STEP; 1477771 bytes
 - Delivery SHA-256: c6cd77b2af6af56c2c301ead44ffd6beea64324fc8a059db65e453a05b04a51d
 

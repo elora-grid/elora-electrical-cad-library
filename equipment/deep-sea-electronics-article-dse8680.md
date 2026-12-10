@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.deepseaelectronics.com/genset/load-sharing-synchronising-control-modules/dse8680/downloads/3d-models/1264)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dse8680%3Anative-bfd76ef90932708930bd31a6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/deep-sea-electronics-article-dse8680/native-bfd76ef90932708930bd31a6-step)
 - Redistribution: unknown
 - Original SHA-256: bfd76ef90932708930bd31a645b25294c267763a3cd9b56dee3b8ad09333cd92
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Deep Sea Electronics
 - [Hosting evidence](https://www.deepseaelectronics.com/genset/load-sharing-synchronising-control-modules/dse8680)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.deepseaelectronics.com/genset/load-sharing-synchronising-control-modules/dse8680/downloads/3d-models/1264)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dse8680%3Anative-bfd76ef90932708930bd31a6-step/download?source=1)
 - [Rights evidence](https://www.deepseaelectronics.com/genset/load-sharing-synchronising-control-modules/dse8680)
 - Delivery: original; STEP; 7292193 bytes
 - Delivery SHA-256: bfd76ef90932708930bd31a645b25294c267763a3cd9b56dee3b8ad09333cd92

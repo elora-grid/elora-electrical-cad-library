@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains CFS-3PCC30.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cfsdisconnects.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-cfs-3pcc30-61af63c54dac%3Acad-cfs-3pcc30-dwg-d3a3133825580c/download?source=1)
 - Archive member: Power Products/Gladiator CFS Series Disconnects/CFS-3PCC30.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

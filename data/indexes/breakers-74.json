@@ -314,6 +314,83 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-225-35",
       "recordPath": "equipment/legrand-article-4-225-35.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-225-35.json"
+    },
+    {
+      "id": "schneider-electric-article-a9n61650",
+      "name": "A9N61650 — C60PV-DC - 2P - 10A - 800 V - B curve",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-a9n61650",
+      "recordPath": "equipment/schneider-electric-article-a9n61650.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-a9n61650.json"
+    },
+    {
+      "id": "schneider-electric-article-a9n61651",
+      "name": "A9N61651 — C60PV-DC - 2P - 16A - 800 V - B curve",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-a9n61651",
+      "recordPath": "equipment/schneider-electric-article-a9n61651.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-a9n61651.json"
+    },
+    {
+      "id": "schneider-electric-article-a9n61652",
+      "name": "A9N61652 — C60PV-DC - 2P - 20A - 800 V - B curve",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-a9n61652",
+      "recordPath": "equipment/schneider-electric-article-a9n61652.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-a9n61652.json"
+    },
+    {
+      "id": "schneider-electric-article-a9n61657",
+      "name": "A9N61657 — C60PV-DC, 2P, 8A, 800 V, curba B",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-a9n61657",
+      "recordPath": "equipment/schneider-electric-article-a9n61657.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-a9n61657.json"
+    },
+    {
+      "id": "schneider-electric-article-a9n61658",
+      "name": "A9N61658 — C60PV-DC - 2P - 13A - 800 V - B curve",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-a9n61658",
+      "recordPath": "equipment/schneider-electric-article-a9n61658.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-a9n61658.json"
+    },
+    {
+      "id": "schneider-electric-article-a9n61659",
+      "name": "A9N61659 — Interruptor Termomágnetico Fotovoltaico Acti9 C60PV-DC - 2P - 15A - 800 V - Curva B",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-a9n61659",
+      "recordPath": "equipment/schneider-electric-article-a9n61659.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-a9n61659.json"
+    },
+    {
+      "id": "schneider-electric-article-a9n61660",
+      "name": "A9N61660 — C60PV-DC - 2P - 25A - 800 V - B curve",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-a9n61660",
+      "recordPath": "equipment/schneider-electric-article-a9n61660.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-a9n61660.json"
     }
   ]
 }

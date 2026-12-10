@@ -37,9 +37,9 @@ Use the manufacturer configuration named 9001K2107 Pilot Light.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 9001K2107 Pilot Light ([source](https://www.se.com/us/en/download/document/9001k2107_3DCAD/))
-- Source document: 9001k2107\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001k2107_2D-front.DXF&p_Doc_Ref=9001k2107_3DCAD&p_enDocType=CAD))
-- Source document: 9001k2107\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001k2107_3DCAD.stp&p_Doc_Ref=9001k2107_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 43.7 × 48.6 × 83.5 mm ([source](https://download.se.com/files?p_File_Name=9001k2107_3DCAD.stp&p_Doc_Ref=9001k2107_3DCAD&p_enDocType=CAD))
+- Source document: 9001k2107\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001k2107-pilot-light-72412d0f3d%3Ase-933aa417868b520d6456/download?source=1))
+- Source document: 9001k2107\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001k2107-pilot-light-72412d0f3d%3Ase-79a41f76b387125dc138/download?source=1))
+- Source-model envelope: 43.7 × 48.6 × 83.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001k2107-pilot-light-72412d0f3d%3Ase-79a41f76b387125dc138/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001k2107_3DCAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001k2107_2D-front.DXF&p_Doc_Ref=9001k2107_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001k2107-pilot-light-72412d0f3d%3Ase-933aa417868b520d6456/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-9001k2107-pilot-light-72412d0f3d/se-933aa417868b520d6456)
 - Redistribution: unknown
 - Original SHA-256: d02c1c7d9f1123ca34afc048985f1f6842fd21692e68d1a2ff40016da034eacc
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001k2107_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001k2107_2D-front.DXF&p_Doc_Ref=9001k2107_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001k2107-pilot-light-72412d0f3d%3Ase-933aa417868b520d6456/download?source=1)
 - Delivery: original; DXF; 125706 bytes
 - Delivery SHA-256: d02c1c7d9f1123ca34afc048985f1f6842fd21692e68d1a2ff40016da034eacc
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001k2107_3DCAD.stp&p_Doc_Ref=9001k2107_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001k2107-pilot-light-72412d0f3d%3Ase-79a41f76b387125dc138/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-9001k2107-pilot-light-72412d0f3d/se-79a41f76b387125dc138)
 - Redistribution: unknown
 - Original SHA-256: c8b45b85b3bc2811d918365f362929764c84092c50cf043b37c29ac89d9a2bc3
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001k2107_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001k2107_3DCAD.stp&p_Doc_Ref=9001k2107_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001k2107-pilot-light-72412d0f3d%3Ase-79a41f76b387125dc138/download?source=1)
 - Delivery: source-bundle; ZIP; 118470 bytes
 - Delivery SHA-256: 09554740a1848caa4d8bf461971a1ef07031046da708f4587f6340d07d166832
 

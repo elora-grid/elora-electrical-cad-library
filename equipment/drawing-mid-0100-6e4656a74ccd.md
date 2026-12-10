@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MiD\_0100.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Deckel.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mid-0100-6e4656a74ccd%3Areviewed-d92653a0981795529c1b/download?source=1)
 - Archive member: Mi\_Deckel/MiD\_0100.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MiD\_0100.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mid-0100-6e4656a74ccd%3Areviewed-a2fc216ce7bce72c92f2/download?source=1)
 - Archive member: Mi\_Deckel.zip!/Mi\_Deckel/MiD\_0100.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -35,7 +35,7 @@ Use the manufacturer configuration named Load Break Switch 10007866721.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Load Break Switch 10007866721 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 144 × 111.3 × 114.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-10007866721-STP-3D-CAD-Block.zip))
+- Source-model envelope: 144 × 111.3 × 114.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-10007866721-f13ce293f1%3Anhp-198479/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-10007866721-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-10007866721-f13ce293f1%3Anhp-198479/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-load-break-switch-10007866721-f13ce293f1/nhp-198479)
 - Redistribution: unknown
 - Original SHA-256: ce4f14b73894b986a7f9d65a2a62196a8cf0d68e1108bad925b6991d966403a0
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:18:55.900900+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-10007866721-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-10007866721-f13ce293f1%3Anhp-198479/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-Load-Break-Switch-10007866721-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-load-break-switch-10007866721-f13ce293f1%3Anhp-198479/download?source=1)
 - Delivery: original; ZIP; 1986700 bytes
 - Delivery SHA-256: ce4f14b73894b986a7f9d65a2a62196a8cf0d68e1108bad925b6991d966403a0
 

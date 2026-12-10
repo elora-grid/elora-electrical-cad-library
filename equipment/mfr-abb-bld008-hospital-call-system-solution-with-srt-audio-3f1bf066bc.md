@@ -36,7 +36,7 @@ Tipico impianto chiamata ospedaliera con prodotti Clinos
 
 - Manufacturer configuration: Tipico impianto chiamata ospedaliera con prodotti Clinos ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8922&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: BLD008 Hospital call system solution with SRT audio ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8922&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A8922; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8922&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 9AKK108471A8922; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld008-hospital-call-system-solution-with-srt-audio-3f1bf066bc%3Aabb-7fcecb5721338f122b4d/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8922&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld008-hospital-call-system-solution-with-srt-audio-3f1bf066bc%3Aabb-7fcecb5721338f122b4d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bld008-hospital-call-system-solution-with-srt-audio-3f1bf066bc/abb-7fcecb5721338f122b4d)
 - Redistribution: unknown
 - Original SHA-256: 4962f51b21c7c4ee2f427dbbb8460f1cd2a11e6fa4f0ba277a7387d700f1a128
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8922&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8922&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld008-hospital-call-system-solution-with-srt-audio-3f1bf066bc%3Aabb-7fcecb5721338f122b4d/download?source=1)
 - Delivery: original; DWG; 1224341 bytes
 - Delivery SHA-256: 4962f51b21c7c4ee2f427dbbb8460f1cd2a11e6fa4f0ba277a7387d700f1a128
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108471A8922.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8922&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld008-hospital-call-system-solution-with-srt-audio-3f1bf066bc%3Aabb-7fcecb5721338f122b4d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 4962f51b21c7c4ee2f427dbbb8460f1cd2a11e6fa4f0ba277a7387d700f1a128
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8922&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8922&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld008-hospital-call-system-solution-with-srt-audio-3f1bf066bc%3Aabb-7fcecb5721338f122b4d/download?source=1)
 - Delivery: converted; DXF; 6076014 bytes
 - Delivery SHA-256: e9f1baa2609303f82e7c8978f27c62a206fce173f97c74f2b175b8013219007c
 

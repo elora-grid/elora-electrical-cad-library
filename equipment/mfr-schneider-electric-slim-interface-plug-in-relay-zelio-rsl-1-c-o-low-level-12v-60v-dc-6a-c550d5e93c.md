@@ -36,9 +36,9 @@ Use the manufacturer configuration named Slim interface plug-in relay - Zelio RS
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Slim interface plug-in relay - Zelio RSL - 1 C/O low level 12V/60V DC - 6A ([source](https://www.se.com/us/en/download/document/MCADID0001845_3D-CAD/))
-- Source document: MCADID0001845\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001845_2D-front.dxf&p_Doc_Ref=MCADID0001845_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001845\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001845_3D-simplified.stp&p_Doc_Ref=MCADID0001845_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5 × 28 × 18.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001845_3D-simplified.stp&p_Doc_Ref=MCADID0001845_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001845\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slim-interface-plug-in-relay-zelio-rsl-1-c-o-low-level-12v-60v-dc-6a-c550d5e93c%3Ase-0ca894f1d3bb52a1001b/download?source=1))
+- Source document: MCADID0001845\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slim-interface-plug-in-relay-zelio-rsl-1-c-o-low-level-12v-60v-dc-6a-c550d5e93c%3Ase-53eea74ff1c37dfe2d8a/download?source=1))
+- Source-model envelope: 5 × 28 × 18.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slim-interface-plug-in-relay-zelio-rsl-1-c-o-low-level-12v-60v-dc-6a-c550d5e93c%3Ase-53eea74ff1c37dfe2d8a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001845_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001845_2D-front.dxf&p_Doc_Ref=MCADID0001845_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slim-interface-plug-in-relay-zelio-rsl-1-c-o-low-level-12v-60v-dc-6a-c550d5e93c%3Ase-0ca894f1d3bb52a1001b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-slim-interface-plug-in-relay-zelio-rsl-1-c-o-low-level-12v-60v-dc-6a-c550d5e93c/se-0ca894f1d3bb52a1001b)
 - Redistribution: unknown
 - Original SHA-256: 20b802b708cdbddbdd7c9543d65d8dd740eaa24558776537ae4344e592673c45
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001845_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001845_2D-front.dxf&p_Doc_Ref=MCADID0001845_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slim-interface-plug-in-relay-zelio-rsl-1-c-o-low-level-12v-60v-dc-6a-c550d5e93c%3Ase-0ca894f1d3bb52a1001b/download?source=1)
 - Delivery: original; DXF; 17062 bytes
 - Delivery SHA-256: 20b802b708cdbddbdd7c9543d65d8dd740eaa24558776537ae4344e592673c45
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001845_3D-simplified.stp&p_Doc_Ref=MCADID0001845_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slim-interface-plug-in-relay-zelio-rsl-1-c-o-low-level-12v-60v-dc-6a-c550d5e93c%3Ase-53eea74ff1c37dfe2d8a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-slim-interface-plug-in-relay-zelio-rsl-1-c-o-low-level-12v-60v-dc-6a-c550d5e93c/se-53eea74ff1c37dfe2d8a)
 - Redistribution: unknown
 - Original SHA-256: e3b97c75bf5a3a3ccf782a68ba3836493021978954db80781847a0fa17bd9e0a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001845_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001845_3D-simplified.stp&p_Doc_Ref=MCADID0001845_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slim-interface-plug-in-relay-zelio-rsl-1-c-o-low-level-12v-60v-dc-6a-c550d5e93c%3Ase-53eea74ff1c37dfe2d8a/download?source=1)
 - Delivery: original; STEP; 40536 bytes
 - Delivery SHA-256: e3b97c75bf5a3a3ccf782a68ba3836493021978954db80781847a0fa17bd9e0a
 

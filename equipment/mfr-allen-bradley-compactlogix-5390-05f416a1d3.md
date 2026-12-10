@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-CompactLogix-5390-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-compactlogix-5390-05f416a1d3%3Anative-1fcb03fe7fd9026d5974ca8f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-compactlogix-5390-05f416a1d3/native-1fcb03fe7fd9026d5974ca8f-dxf)
 - Redistribution: unknown
 - Original SHA-256: 1fcb03fe7fd9026d5974ca8f5fddb8e03dd14c33ac5e8d94848d58a047fc7981
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-CompactLogix-5390-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-compactlogix-5390-05f416a1d3%3Anative-1fcb03fe7fd9026d5974ca8f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-CompactLogix-5390-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-compactlogix-5390-05f416a1d3%3Anative-1fcb03fe7fd9026d5974ca8f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 18129 bytes
 - Delivery SHA-256: 812d08dc584cd31e72b2e81fad5f7942021b90429abf1e1d8177c89b03d913f0
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-CompactLogix-5390-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-compactlogix-5390-05f416a1d3%3Anative-94a54a93ec62899d95c61106-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-compactlogix-5390-05f416a1d3/native-94a54a93ec62899d95c61106-zip)
 - Redistribution: unknown
 - Original SHA-256: 94a54a93ec62899d95c611063baf873440277a9c789b09c7905e7415bebffe1a
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-CompactLogix-5390-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-compactlogix-5390-05f416a1d3%3Anative-94a54a93ec62899d95c61106-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-CompactLogix-5390-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-compactlogix-5390-05f416a1d3%3Anative-94a54a93ec62899d95c61106-zip/download?source=1)
 - Delivery: original; ZIP; 9906481 bytes
 - Delivery SHA-256: 94a54a93ec62899d95c611063baf873440277a9c789b09c7905e7415bebffe1a
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - Black/Grey handle for fuse d
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - Black/Grey handle for fuse disconnect switch TeSys GS, NFC or DIN standard or BS fuses ([source](https://www.se.com/us/en/download/document/MCADPD0003864_3D-CAD/))
-- Source document: MCADPD0003864\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003864_2D-front.dxf&p_Doc_Ref=MCADPD0003864_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003864\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003864_3D-simplified.stp&p_Doc_Ref=MCADPD0003864_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 77 × 59 × 250 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003864_3D-simplified.stp&p_Doc_Ref=MCADPD0003864_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003864\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-black-grey-handle-for-fuse-disconnect-switch-tesys-gs-nfc-or-din-standard-or-59ade24675%3Ase-91fd21a8dbb6f5c2fd2b/download?source=1))
+- Source document: MCADPD0003864\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-black-grey-handle-for-fuse-disconnect-switch-tesys-gs-nfc-or-din-standard-or-59ade24675%3Ase-a3917ad53b83241124dd/download?source=1))
+- Source-model envelope: 77 × 59 × 250 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-black-grey-handle-for-fuse-disconnect-switch-tesys-gs-nfc-or-din-standard-or-59ade24675%3Ase-a3917ad53b83241124dd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003864_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003864_2D-front.dxf&p_Doc_Ref=MCADPD0003864_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-black-grey-handle-for-fuse-disconnect-switch-tesys-gs-nfc-or-din-standard-or-59ade24675%3Ase-91fd21a8dbb6f5c2fd2b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-black-grey-handle-for-fuse-disconnect-switch-tesys-gs-nfc-or-din-standard-or-59ade24675/se-91fd21a8dbb6f5c2fd2b)
 - Redistribution: unknown
 - Original SHA-256: 0fde6461c7fbb2651c30fd0718b35209cb8804793eda821e3b813d467adb259f
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003864_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003864_2D-front.dxf&p_Doc_Ref=MCADPD0003864_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-black-grey-handle-for-fuse-disconnect-switch-tesys-gs-nfc-or-din-standard-or-59ade24675%3Ase-91fd21a8dbb6f5c2fd2b/download?source=1)
 - Delivery: original; DXF; 19196 bytes
 - Delivery SHA-256: 0fde6461c7fbb2651c30fd0718b35209cb8804793eda821e3b813d467adb259f
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003864_3D-simplified.stp&p_Doc_Ref=MCADPD0003864_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-black-grey-handle-for-fuse-disconnect-switch-tesys-gs-nfc-or-din-standard-or-59ade24675%3Ase-a3917ad53b83241124dd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-black-grey-handle-for-fuse-disconnect-switch-tesys-gs-nfc-or-din-standard-or-59ade24675/se-a3917ad53b83241124dd)
 - Redistribution: unknown
 - Original SHA-256: 112978dab1254ee271377f75a7371762c5a54e9efda63c6460c1dab9fa326ea3
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003864_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003864_3D-simplified.stp&p_Doc_Ref=MCADPD0003864_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-black-grey-handle-for-fuse-disconnect-switch-tesys-gs-nfc-or-din-standard-or-59ade24675%3Ase-a3917ad53b83241124dd/download?source=1)
 - Delivery: source-bundle; ZIP; 111956 bytes
 - Delivery SHA-256: d3e68cdf096259c56137690d327a48ccf6d4a3313d7798d2a0a534361163a95a
 

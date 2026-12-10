@@ -36,9 +36,9 @@ Use the manufacturer configuration named Three Phase Volt meter with Frequency.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Three Phase Volt meter with Frequency ([source](https://www.se.com/us/en/download/document/METSEDM3102C5N_3D-CAD/))
-- Source document: METSEDM3102C5N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEDM3102C5N_2D-front.dxf&p_Doc_Ref=METSEDM3102C5N_3D-CAD&p_enDocType=CAD))
-- Source document: METSEDM3102C5N\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEDM3102C5N_3D-simplified.stp&p_Doc_Ref=METSEDM3102C5N_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 99.4 × 96 × 46.9 mm ([source](https://download.se.com/files?p_File_Name=METSEDM3102C5N_3D-simplified.stp&p_Doc_Ref=METSEDM3102C5N_3D-CAD&p_enDocType=CAD))
+- Source document: METSEDM3102C5N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-volt-meter-with-frequency-2561a01eb3%3Ase-691e4f338f8ba058766e/download?source=1))
+- Source document: METSEDM3102C5N\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-volt-meter-with-frequency-2561a01eb3%3Ase-efe585e70ab5139a212c/download?source=1))
+- Source-model envelope: 99.4 × 96 × 46.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-volt-meter-with-frequency-2561a01eb3%3Ase-efe585e70ab5139a212c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEDM3102C5N_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEDM3102C5N_2D-front.dxf&p_Doc_Ref=METSEDM3102C5N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-volt-meter-with-frequency-2561a01eb3%3Ase-691e4f338f8ba058766e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-three-phase-volt-meter-with-frequency-2561a01eb3/se-691e4f338f8ba058766e)
 - Redistribution: unknown
 - Original SHA-256: 46e2d6881ae8093e83c057560b09dbdbac120175adf7dd7dfdbe70833420758a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEDM3102C5N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEDM3102C5N_2D-front.dxf&p_Doc_Ref=METSEDM3102C5N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-volt-meter-with-frequency-2561a01eb3%3Ase-691e4f338f8ba058766e/download?source=1)
 - Delivery: original; DXF; 37473 bytes
 - Delivery SHA-256: 46e2d6881ae8093e83c057560b09dbdbac120175adf7dd7dfdbe70833420758a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEDM3102C5N_3D-simplified.stp&p_Doc_Ref=METSEDM3102C5N_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-volt-meter-with-frequency-2561a01eb3%3Ase-efe585e70ab5139a212c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-three-phase-volt-meter-with-frequency-2561a01eb3/se-efe585e70ab5139a212c)
 - Redistribution: unknown
 - Original SHA-256: dc149e3319f7d75579b5106d253eb8fc587d51d20ad99416f86448b0192c4fb7
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEDM3102C5N_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEDM3102C5N_3D-simplified.stp&p_Doc_Ref=METSEDM3102C5N_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-volt-meter-with-frequency-2561a01eb3%3Ase-efe585e70ab5139a212c/download?source=1)
 - Delivery: source-bundle; ZIP; 195669 bytes
 - Delivery SHA-256: 0b2b168a7dee18ff588a79be6db9fb5824bdf6a86972588e294b269566d8d2a3
 

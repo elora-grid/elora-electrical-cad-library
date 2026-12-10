@@ -34,7 +34,7 @@ Use the manufacturer configuration named 3-polig XT2 Montageplatte Schalter.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 3-polig XT2 Montageplatte Schalter ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9983&LanguageCode=de&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A9983; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9983&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A9983; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-polig-xt2-montageplatte-schalter-9fc5c238b4%3Aabb-60b76fe5ea26ac48a301/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9983&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-polig-xt2-montageplatte-schalter-9fc5c238b4%3Aabb-60b76fe5ea26ac48a301/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-3-polig-xt2-montageplatte-schalter-9fc5c238b4/abb-60b76fe5ea26ac48a301)
 - Redistribution: unknown
 - Original SHA-256: 8281c57c813c4db3d21963658949964f2e18f4475455232110d0c3708702601d
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9983&LanguageCode=de&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A9983&LanguageCode=de&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-polig-xt2-montageplatte-schalter-9fc5c238b4%3Aabb-60b76fe5ea26ac48a301/download?source=1)
 - Delivery: original; PDF; 133865 bytes
 - Delivery SHA-256: 8281c57c813c4db3d21963658949964f2e18f4475455232110d0c3708702601d
 

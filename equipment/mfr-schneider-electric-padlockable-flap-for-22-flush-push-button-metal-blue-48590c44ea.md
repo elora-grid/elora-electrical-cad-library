@@ -36,9 +36,9 @@ Use the manufacturer configuration named Padlockable flap for Ø22 flush push bu
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Padlockable flap for Ø22 flush push button, metal, blue ([source](https://www.se.com/us/en/download/document/ZB4BZ66-3d/))
-- Source document: ZB4BZ66-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ZB4BZ66-3d_2D-front.DXF&p_Doc_Ref=ZB4BZ66-3d&p_enDocType=CAD))
-- Source document: ZB4BZ66-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ZB4BZ66-3d.stp&p_Doc_Ref=ZB4BZ66-3d&p_enDocType=CAD))
-- Source-model envelope: 43.2 × 47 × 47.6 mm ([source](https://download.se.com/files?p_File_Name=ZB4BZ66-3d.stp&p_Doc_Ref=ZB4BZ66-3d&p_enDocType=CAD))
+- Source document: ZB4BZ66-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlockable-flap-for-22-flush-push-button-metal-blue-48590c44ea%3Ase-8f2718790d517c0d41d5/download?source=1))
+- Source document: ZB4BZ66-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlockable-flap-for-22-flush-push-button-metal-blue-48590c44ea%3Ase-8b98844e32cfeedf21d8/download?source=1))
+- Source-model envelope: 43.2 × 47 × 47.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlockable-flap-for-22-flush-push-button-metal-blue-48590c44ea%3Ase-8b98844e32cfeedf21d8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZB4BZ66-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ZB4BZ66-3d_2D-front.DXF&p_Doc_Ref=ZB4BZ66-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlockable-flap-for-22-flush-push-button-metal-blue-48590c44ea%3Ase-8f2718790d517c0d41d5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-padlockable-flap-for-22-flush-push-button-metal-blue-48590c44ea/se-8f2718790d517c0d41d5)
 - Redistribution: unknown
 - Original SHA-256: 1da594389644323ef2ca6c1b8f7be592441dca182803ee7f0b89abb7292a4fe1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB4BZ66-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ZB4BZ66-3d_2D-front.DXF&p_Doc_Ref=ZB4BZ66-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlockable-flap-for-22-flush-push-button-metal-blue-48590c44ea%3Ase-8f2718790d517c0d41d5/download?source=1)
 - Delivery: original; DXF; 123873 bytes
 - Delivery SHA-256: 1da594389644323ef2ca6c1b8f7be592441dca182803ee7f0b89abb7292a4fe1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=ZB4BZ66-3d.stp&p_Doc_Ref=ZB4BZ66-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlockable-flap-for-22-flush-push-button-metal-blue-48590c44ea%3Ase-8b98844e32cfeedf21d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-padlockable-flap-for-22-flush-push-button-metal-blue-48590c44ea/se-8b98844e32cfeedf21d8)
 - Redistribution: unknown
 - Original SHA-256: 8924954deb1152f2637859e62f559b2616ed7a937c281dc9de0b2e8ab0040b38
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB4BZ66-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ZB4BZ66-3d.stp&p_Doc_Ref=ZB4BZ66-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-padlockable-flap-for-22-flush-push-button-metal-blue-48590c44ea%3Ase-8b98844e32cfeedf21d8/download?source=1)
 - Delivery: source-bundle; ZIP; 84430 bytes
 - Delivery SHA-256: 1809a45ca18d33814909afa9e797d1ff82fa3eaed23b99a2ef8e6ab7b9a04fec
 

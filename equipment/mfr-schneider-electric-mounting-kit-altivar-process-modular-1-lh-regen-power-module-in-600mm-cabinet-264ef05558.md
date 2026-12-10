@@ -36,9 +36,9 @@ Use the manufacturer configuration named mounting kit, Altivar Process Modular, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: mounting kit, Altivar Process Modular, 1 LH/regen power module in 600mm cabinet ([source](https://www.se.com/us/en/download/document/MCADID0005963_3D-CAD/))
-- Source document: MCADID0005963\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005963_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005963_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005963\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005963_3D-simplified.stp&p_Doc_Ref=MCADID0005963_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 588 × 871 × 285 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005963_3D-simplified.stp&p_Doc_Ref=MCADID0005963_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005963\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-lh-regen-power-module-in-600mm-cabinet-264ef05558%3Ase-922ef86ad6295cd4e1ac/download?source=1))
+- Source document: MCADID0005963\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-lh-regen-power-module-in-600mm-cabinet-264ef05558%3Ase-427596e0216dbdab70f1/download?source=1))
+- Source-model envelope: 588 × 871 × 285 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-lh-regen-power-module-in-600mm-cabinet-264ef05558%3Ase-427596e0216dbdab70f1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005963_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005963_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005963_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-lh-regen-power-module-in-600mm-cabinet-264ef05558%3Ase-922ef86ad6295cd4e1ac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-lh-regen-power-module-in-600mm-cabinet-264ef05558/se-922ef86ad6295cd4e1ac)
 - Redistribution: unknown
 - Original SHA-256: d7a184d205471f287bdfd74a46417aeef0ab90f3b9364571f6084eba7f75132e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005963_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005963_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005963_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-lh-regen-power-module-in-600mm-cabinet-264ef05558%3Ase-922ef86ad6295cd4e1ac/download?source=1)
 - Delivery: original; DXF; 30387 bytes
 - Delivery SHA-256: d7a184d205471f287bdfd74a46417aeef0ab90f3b9364571f6084eba7f75132e
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005963_3D-simplified.stp&p_Doc_Ref=MCADID0005963_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-lh-regen-power-module-in-600mm-cabinet-264ef05558%3Ase-427596e0216dbdab70f1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-lh-regen-power-module-in-600mm-cabinet-264ef05558/se-427596e0216dbdab70f1)
 - Redistribution: unknown
 - Original SHA-256: 4ef1a400eed17516059d73da99a6b6f936fbaceb28f992be2bbb069b02887685
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005963_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005963_3D-simplified.stp&p_Doc_Ref=MCADID0005963_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-lh-regen-power-module-in-600mm-cabinet-264ef05558%3Ase-427596e0216dbdab70f1/download?source=1)
 - Delivery: source-bundle; ZIP; 112002 bytes
 - Delivery SHA-256: b9c4651e800491bbe3c4e6263e472370077df92c13d27760d20f422c3bd99122
 

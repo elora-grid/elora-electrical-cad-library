@@ -36,9 +36,9 @@ Use the manufacturer configuration named NFC Control 3-phases Multifunction Moni
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NFC Control 3-phases Multifunction Monitoring Relay with Alarm Combination ([source](https://www.se.com/us/en/download/document/MCADID0001782_3D-CAD/))
-- Source document: MCADID0001782\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001782_2D-front.dxf&p_Doc_Ref=MCADID0001782_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001782\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001782_3D-simplified.stp&p_Doc_Ref=MCADID0001782_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 99 × 90.1 × 23 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001782_3D-simplified.stp&p_Doc_Ref=MCADID0001782_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001782\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nfc-control-3-phases-multifunction-monitoring-relay-with-alarm-combination-5b470149f3%3Ase-5817148258ecafd8e4b2/download?source=1))
+- Source document: MCADID0001782\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nfc-control-3-phases-multifunction-monitoring-relay-with-alarm-combination-5b470149f3%3Ase-fc094cc84eac900585f5/download?source=1))
+- Source-model envelope: 99 × 90.1 × 23 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nfc-control-3-phases-multifunction-monitoring-relay-with-alarm-combination-5b470149f3%3Ase-fc094cc84eac900585f5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001782_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001782_2D-front.dxf&p_Doc_Ref=MCADID0001782_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nfc-control-3-phases-multifunction-monitoring-relay-with-alarm-combination-5b470149f3%3Ase-5817148258ecafd8e4b2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nfc-control-3-phases-multifunction-monitoring-relay-with-alarm-combination-5b470149f3/se-5817148258ecafd8e4b2)
 - Redistribution: unknown
 - Original SHA-256: b5649d621c47f2e0f4286f72fd5894c2e4993d4e396368c0731ab9a6516c2696
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001782_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001782_2D-front.dxf&p_Doc_Ref=MCADID0001782_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nfc-control-3-phases-multifunction-monitoring-relay-with-alarm-combination-5b470149f3%3Ase-5817148258ecafd8e4b2/download?source=1)
 - Delivery: original; DXF; 22629 bytes
 - Delivery SHA-256: b5649d621c47f2e0f4286f72fd5894c2e4993d4e396368c0731ab9a6516c2696
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001782_3D-simplified.stp&p_Doc_Ref=MCADID0001782_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nfc-control-3-phases-multifunction-monitoring-relay-with-alarm-combination-5b470149f3%3Ase-fc094cc84eac900585f5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nfc-control-3-phases-multifunction-monitoring-relay-with-alarm-combination-5b470149f3/se-fc094cc84eac900585f5)
 - Redistribution: unknown
 - Original SHA-256: 8f58b099f964a75fbd5146aa046b00cdb235bb359da45a0bfa356de535977dd5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001782_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001782_3D-simplified.stp&p_Doc_Ref=MCADID0001782_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nfc-control-3-phases-multifunction-monitoring-relay-with-alarm-combination-5b470149f3%3Ase-fc094cc84eac900585f5/download?source=1)
 - Delivery: source-bundle; ZIP; 241425 bytes
 - Delivery SHA-256: 353d6282fa1797b32edbf1bab6b458b05545eb5df9118a1d5de7abb79c8c2a13
 

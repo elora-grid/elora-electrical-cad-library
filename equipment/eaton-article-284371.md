@@ -2,7 +2,7 @@
 
 Eaton NZM1-XSR-R-0 — Main switch assembly kit, side, right, red, 0mm. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-284371) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-284371.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-284371.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-284371) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-284371.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-284371.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-284371)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 284371 ([source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip))
-- Manufacturer type: NZM1-XSR-R-0 ([source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip))
+- Manufacturer reference: 284371 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-284371))
+- Manufacturer type: NZM1-XSR-R-0 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-284371))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-284371))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-handle-mechanisms-mcad-3d-models-nzm1-xsr-r.stp to place the original 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a6e9e6e6-a022-46bc-ac14-9f590433f9d6/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-284371)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm1-xsr-r.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-284371%3Anative-525b17e5e0334989d21c66e1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-284371/native-525b17e5e0334989d21c66e1-step)
 - Redistribution: unknown
 - Original SHA-256: 525b17e5e0334989d21c66e12a362c8d976081d6140223189cef7b4f1879df9b
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm1-xsr-r.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-284371%3Anative-525b17e5e0334989d21c66e1-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm1-xsr-r.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-284371%3Anative-525b17e5e0334989d21c66e1-step/download?source=1)
 - Delivery: source-bundle; ZIP; 82127 bytes
 - Delivery SHA-256: 58732b1826a42f44a451a46a7b942daff326d784707adf63d7fd152f3abea8e5
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm1-xsr-r.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-284371%3Anative-67c5b3d8fd608534068f075c-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-284371/native-67c5b3d8fd608534068f075c-dwg)
 - Redistribution: unknown
 - Original SHA-256: 67c5b3d8fd608534068f075c65ede63cada77cec9c4dfcf228f2d9147afb23ec
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm1-xsr-r.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-284371%3Anative-67c5b3d8fd608534068f075c-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm1-xsr-r.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-284371%3Anative-67c5b3d8fd608534068f075c-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 479760 bytes
 - Delivery SHA-256: 8685befb41cc05b1930900e3a8d5db8e1960d83298f379a7c3e7dcd74aeb2cd8
 

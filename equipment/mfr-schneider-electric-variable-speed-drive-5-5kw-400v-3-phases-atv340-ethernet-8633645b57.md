@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005925_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005925_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-5-5kw-400v-3-phases-atv340-ethernet-8633645b57%3Anative-f9ddc03026bc49e4b2035522-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-5-5kw-400v-3-phases-atv340-ethernet-8633645b57/native-f9ddc03026bc49e4b2035522-dxf)
 - Redistribution: unknown
 - Original SHA-256: f9ddc03026bc49e4b2035522607f634d94f6a25e1c53d4383822308746cc21d7
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=mcadid0005925_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005925_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-5-5kw-400v-3-phases-atv340-ethernet-8633645b57%3Anative-f9ddc03026bc49e4b2035522-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005925_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005925_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-5-5kw-400v-3-phases-atv340-ethernet-8633645b57%3Anative-f9ddc03026bc49e4b2035522-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 9997 bytes
 - Delivery SHA-256: 6cde7b98f4d9df15e2e422f91c19caa210d74bf4087c6da6541e591bdb0f83e7
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005925_3D-simplified.stp&p_Doc_Ref=MCADID0005925_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-5-5kw-400v-3-phases-atv340-ethernet-8633645b57%3Anative-1f098b3459abf942c31cd023-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-5-5kw-400v-3-phases-atv340-ethernet-8633645b57/native-1f098b3459abf942c31cd023-step)
 - Redistribution: unknown
 - Original SHA-256: 1f098b3459abf942c31cd02305312f978241ebf1902de5e38cd36ab69e157805
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0005925_3D-simplified.stp&p_Doc_Ref=MCADID0005925_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-5-5kw-400v-3-phases-atv340-ethernet-8633645b57%3Anative-1f098b3459abf942c31cd023-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005925_3D-simplified.stp&p_Doc_Ref=MCADID0005925_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-5-5kw-400v-3-phases-atv340-ethernet-8633645b57%3Anative-1f098b3459abf942c31cd023-step/download?source=1)
 - Delivery: source-bundle; ZIP; 958125 bytes
 - Delivery SHA-256: bf3f9cdd7734cc132a8d431ff64cf522326440889f1b41d023bd68805f52b336
 

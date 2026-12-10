@@ -36,7 +36,7 @@ Use the manufacturer configuration named 440J-N21TNPM.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 440J-N21TNPM ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 46 × 58 × 263.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-440J-N21TNPM-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 46 × 58 × 263.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440j-n21tnpm-2c05770e61%3Anhp-207677/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-440J-N21TNPM-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440j-n21tnpm-2c05770e61%3Anhp-207682/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-440j-n21tnpm-2c05770e61/nhp-207682)
 - Redistribution: unknown
 - Original SHA-256: d23ef732cebc91bee779318d856f4eff0a12f0bbadc9b5dbbdabe6ba7b085d8f
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:26:54.872643+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-440J-N21TNPM-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440j-n21tnpm-2c05770e61%3Anhp-207682/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-440J-N21TNPM-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440j-n21tnpm-2c05770e61%3Anhp-207682/download?source=1)
 - Delivery: source-bundle; ZIP; 297986 bytes
 - Delivery SHA-256: eb18263f78fe2bf0243e3a72fec657dbdb027cf9e2ca7da2b43da22eaee1e729
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-440J-N21TNPM-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440j-n21tnpm-2c05770e61%3Anhp-207677/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-440j-n21tnpm-2c05770e61/nhp-207677)
 - Redistribution: unknown
 - Original SHA-256: 120c8c35e4764de0d0044c57d3e21cd6f8673949b2932ba63f32b197cd65daed
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:08:26.833294+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-440J-N21TNPM-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440j-n21tnpm-2c05770e61%3Anhp-207677/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-440J-N21TNPM-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-440j-n21tnpm-2c05770e61%3Anhp-207677/download?source=1)
 - Delivery: original; ZIP; 1077016 bytes
 - Delivery SHA-256: 120c8c35e4764de0d0044c57d3e21cd6f8673949b2932ba63f32b197cd65daed
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LC1DGKP7_2D-front.dxf&p_Doc_Ref=LC1DGKP7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-30kvar-coil-230v-50-60hz-a3ae855a41%3Anative-f6ae7f7fb36473958b9b6acb-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-30kvar-coil-230v-50-60hz-a3ae855a41/native-f6ae7f7fb36473958b9b6acb-dxf)
 - Redistribution: unknown
 - Original SHA-256: f6ae7f7fb36473958b9b6acb8a2ce4da6a3fa2c9adc46abbba9c07914ae6852c
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LC1DGKP7_2D-front.dxf&p_Doc_Ref=LC1DGKP7_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-30kvar-coil-230v-50-60hz-a3ae855a41%3Anative-f6ae7f7fb36473958b9b6acb-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1DGKP7_2D-front.dxf&p_Doc_Ref=LC1DGKP7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-30kvar-coil-230v-50-60hz-a3ae855a41%3Anative-f6ae7f7fb36473958b9b6acb-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 75117 bytes
 - Delivery SHA-256: 7487d794842b8249e8ca1fe4e0d9b595dcfd0227c27e6fc453dc2feb67a42792
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LC1DGKP7_3D-simplified.stp&p_Doc_Ref=LC1DGKP7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-30kvar-coil-230v-50-60hz-a3ae855a41%3Anative-7f4cea7bb0f2f3f3e983d269-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-30kvar-coil-230v-50-60hz-a3ae855a41/native-7f4cea7bb0f2f3f3e983d269-step)
 - Redistribution: unknown
 - Original SHA-256: 7f4cea7bb0f2f3f3e983d269123b5443a1016382c1e905e21c57c4402d568ace
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LC1DGKP7_3D-simplified.stp&p_Doc_Ref=LC1DGKP7_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-30kvar-coil-230v-50-60hz-a3ae855a41%3Anative-7f4cea7bb0f2f3f3e983d269-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1DGKP7_3D-simplified.stp&p_Doc_Ref=LC1DGKP7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-30kvar-coil-230v-50-60hz-a3ae855a41%3Anative-7f4cea7bb0f2f3f3e983d269-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1039806 bytes
 - Delivery SHA-256: 6ab01cc3a7120c8980e3a38246007b79bc8c294e8246d43831759c3c05942ad0
 

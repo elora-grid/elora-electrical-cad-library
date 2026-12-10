@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D mechanical model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_RDN/PS_RDN.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-rdn%3Aaltech-ps-rdn-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-ps-rdn/altech-ps-rdn-step)
 - Redistribution: unknown
 - Original SHA-256: d9b9255cf65ab25edd3c68c793d3a91e6e7fdcd158bc04178acd713ea26167f5
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech Corporation
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_RDN/PS_RDN.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-rdn%3Aaltech-ps-rdn-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_RDN/PS_RDN.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-rdn%3Aaltech-ps-rdn-step/download?source=1)
 - Delivery: original; STEP; 5070728 bytes
 - Delivery SHA-256: d9b9255cf65ab25edd3c68c793d3a91e6e7fdcd158bc04178acd713ea26167f5
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_RDN/PS_RDN_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-rdn%3Aaltech-ps-rdn-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b1e02607ca3cf15bf5346ebf5acc7ce43e68873a30fdf824fca56d1880e6dfa4
@@ -115,13 +115,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PS\_RDN DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_RDN/PS_RDN_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-rdn%3Aaltech-ps-rdn-dxf/download?source=1)
 
 ### PS\_RDN\_D.dxf
 
 - Format: DXF
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_RDN/PS_RDN_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-rdn%3Aaltech-ps-rdn-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7f1422c0e0549e3f637b2f1e9a6a445e18387fd2e44b85e89a7d196d4f425ae0
@@ -130,6 +130,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PS\_RDN DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_RDN/PS_RDN_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-rdn%3Aaltech-ps-rdn-dxf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

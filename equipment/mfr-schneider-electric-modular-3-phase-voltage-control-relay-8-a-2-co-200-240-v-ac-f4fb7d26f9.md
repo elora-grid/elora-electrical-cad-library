@@ -36,8 +36,8 @@ Use the manufacturer configuration named Modular 3-phase voltage control relay, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular 3-phase voltage control relay, 8 A, 2 CO, 200…240 V AC ([source](https://www.se.com/us/en/download/document/rm22tr31-3d/))
-- Source document: rm22tr31-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=rm22tr31-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 95.4 × 79.5 mm ([source](https://download.se.com/files?p_Doc_Ref=rm22tr31-3d&p_enDocType=CAD))
+- Source document: rm22tr31-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-voltage-control-relay-8-a-2-co-200-240-v-ac-f4fb7d26f9%3Ase-cc935ef50e1f9795a13b/download?source=1))
+- Source-model envelope: 22.9 × 95.4 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-voltage-control-relay-8-a-2-co-200-240-v-ac-f4fb7d26f9%3Ase-cc935ef50e1f9795a13b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/rm22tr31-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=rm22tr31-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-voltage-control-relay-8-a-2-co-200-240-v-ac-f4fb7d26f9%3Ase-cc935ef50e1f9795a13b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-3-phase-voltage-control-relay-8-a-2-co-200-240-v-ac-f4fb7d26f9/se-cc935ef50e1f9795a13b)
 - Redistribution: unknown
 - Original SHA-256: 980eec20949b20dd56e2544dc2cc792386f5581f17c45c3b380b075414b72bdf
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rm22tr31-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=rm22tr31-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-voltage-control-relay-8-a-2-co-200-240-v-ac-f4fb7d26f9%3Ase-cc935ef50e1f9795a13b/download?source=1)
 - Delivery: source-bundle; ZIP; 513017 bytes
 - Delivery SHA-256: 283b58841a515d05ab107268496558398bad1d9f9bff36cf6d6cf0ba2001ba22
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-II-12V-3000VA-2x120V-(UL).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-multiplus-ii-2x-120v%3Avictron-energy-multiplus-ii-12v-3000va-2x120v-ul-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-multiplus-ii-2x-120v/victron-energy-multiplus-ii-12v-3000va-2x120v-ul-step)
 - Redistribution: unknown
 - Original SHA-256: 2b5d4c8e3e2082434c61187e84a5ab97c07d795fc3389b21294c2a8114c7aaab
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-multiplus-ii-2x-120v)
 - Delivery: original; STEP; 21439552 bytes
 - Delivery SHA-256: 2b5d4c8e3e2082434c61187e84a5ab97c07d795fc3389b21294c2a8114c7aaab
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-II-12V-3000VA-2x120V-(step).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-multiplus-ii-2x-120v%3Avictron-energy-multiplus-ii-12v-3000va-2x120v-step-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-multiplus-ii-2x-120v/victron-energy-multiplus-ii-12v-3000va-2x120v-step-step)
 - Redistribution: unknown
 - Original SHA-256: dd51bb1987f0c7482b273087c3b784eee650b41d66e220f764d846ec6195c8a4
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-multiplus-ii-2x-120v)
 - Delivery: original; STEP; 15581222 bytes
 - Delivery SHA-256: dd51bb1987f0c7482b273087c3b784eee650b41d66e220f764d846ec6195c8a4
 
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-II-24V-3000VA-2x120V-(UL).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-multiplus-ii-2x-120v%3Avictron-energy-multiplus-ii-24v-3000va-2x120v-ul-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-multiplus-ii-2x-120v/victron-energy-multiplus-ii-24v-3000va-2x120v-ul-step)
 - Redistribution: unknown
 - Original SHA-256: 09cf0398987419e09e6506a1b4e6c7dbede70401c8dcf0c683440b2e5d0d5984
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-multiplus-ii-2x-120v)
 - Delivery: original; STEP; 20789779 bytes
 - Delivery SHA-256: 09cf0398987419e09e6506a1b4e6c7dbede70401c8dcf0c683440b2e5d0d5984
 
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-II-24V-3000VA-2x120V-(step).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-multiplus-ii-2x-120v%3Avictron-energy-multiplus-ii-24v-3000va-2x120v-step-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-multiplus-ii-2x-120v/victron-energy-multiplus-ii-24v-3000va-2x120v-step-step)
 - Redistribution: unknown
 - Original SHA-256: ce0bef955a3714aa6330fca6934f1f3fa11a2bf1a79c5bd948be23525c9a10dc
@@ -165,7 +165,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-multiplus-ii-2x-120v)
 - Delivery: original; STEP; 15020629 bytes
 - Delivery SHA-256: ce0bef955a3714aa6330fca6934f1f3fa11a2bf1a79c5bd948be23525c9a10dc
 

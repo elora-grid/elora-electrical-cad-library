@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXRCSIM305M-HAE-Magnetic-Sensor-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexrcsim305m-hae-magnetic-sensor-697e68968d%3Anative-ea34337aa31be506d5520ded-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-eexrcsim305m-hae-magnetic-sensor-697e68968d/native-ea34337aa31be506d5520ded-zip)
 - Redistribution: unknown
 - Original SHA-256: ea34337aa31be506d5520ded181e5ec4e493ae04f02b728e5df4d972372488e9
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Steute
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXRCSIM305M-HAE-Magnetic-Sensor-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexrcsim305m-hae-magnetic-sensor-697e68968d%3Anative-ea34337aa31be506d5520ded-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXRCSIM305M-HAE-Magnetic-Sensor-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexrcsim305m-hae-magnetic-sensor-697e68968d%3Anative-ea34337aa31be506d5520ded-zip/download?source=1)
 - Delivery: original; ZIP; 196737 bytes
 - Delivery SHA-256: ea34337aa31be506d5520ded181e5ec4e493ae04f02b728e5df4d972372488e9
 

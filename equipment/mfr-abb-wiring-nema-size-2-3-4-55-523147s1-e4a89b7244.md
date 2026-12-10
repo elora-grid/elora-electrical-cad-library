@@ -34,7 +34,7 @@ Use the manufacturer configuration named WIRING NEMA SIZE 2,3 & 4(55-523147S1).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING NEMA SIZE 2,3 & 4(55-523147S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913657D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913657D0201; revision H ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913657D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H))
+- Source document: 1SQC913657D0201; revision H ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-3-4-55-523147s1-e4a89b7244%3Aabb-d1b6de98bc08ed66c2a0/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913657D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-3-4-55-523147s1-e4a89b7244%3Aabb-d1b6de98bc08ed66c2a0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-2-3-4-55-523147s1-e4a89b7244/abb-d1b6de98bc08ed66c2a0)
 - Redistribution: unknown
 - Original SHA-256: 61dec8f0c8c5befe6503aaba2a53b4d2ffb7fb1b0c0c0dbcf3be07423bfcc032
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913657D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913657D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-2-3-4-55-523147s1-e4a89b7244%3Aabb-d1b6de98bc08ed66c2a0/download?source=1)
 - Delivery: original; PDF; 727695 bytes
 - Delivery SHA-256: 61dec8f0c8c5befe6503aaba2a53b4d2ffb7fb1b0c0c0dbcf3be07423bfcc032
 

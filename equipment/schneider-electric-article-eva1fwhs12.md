@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=EVA1FWHS12_3D-Simplified)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-eva1fwhs12%3Anative-ccc8b7c61e2e3041ea881ced-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-eva1fwhs12/native-ccc8b7c61e2e3041ea881ced-step)
 - Redistribution: unknown
 - Original SHA-256: ccc8b7c61e2e3041ea881cedfa5cc7a54fa649bafe31a513fd35f1aea0831899
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/cable-holder-installed-on-side-of-metal-kit-enclosure-eva1fwhs12?itemno=EVA1FWHS12)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVA1FWHS12_3D-Simplified)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-eva1fwhs12%3Anative-ccc8b7c61e2e3041ea881ced-step/download?source=1)
 - [Rights evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/cable-holder-installed-on-side-of-metal-kit-enclosure-eva1fwhs12?itemno=EVA1FWHS12)
 - Delivery: original; STEP; 212624 bytes
 - Delivery SHA-256: ccc8b7c61e2e3041ea881cedfa5cc7a54fa649bafe31a513fd35f1aea0831899

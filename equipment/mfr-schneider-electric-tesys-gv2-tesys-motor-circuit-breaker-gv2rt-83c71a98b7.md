@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys GV2 - TeSys motor circuit breaker
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2 - TeSys motor circuit breaker GV2RT ([source](https://www.se.com/us/en/download/document/MCADPD0004009_3D-CAD/))
-- Source document: MCADPD0004009\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004009_2D-front.dxf&p_Doc_Ref=MCADPD0004009_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004009\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004009_3D-simplified.stp&p_Doc_Ref=MCADPD0004009_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 89.1 × 74.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004009_3D-simplified.stp&p_Doc_Ref=MCADPD0004009_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004009\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-motor-circuit-breaker-gv2rt-83c71a98b7%3Ase-2b8ff4bf4dc89cf36ced/download?source=1))
+- Source document: MCADPD0004009\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-motor-circuit-breaker-gv2rt-83c71a98b7%3Ase-0645466202cea511ad32/download?source=1))
+- Source-model envelope: 44.5 × 89.1 × 74.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-motor-circuit-breaker-gv2rt-83c71a98b7%3Ase-0645466202cea511ad32/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004009_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004009_2D-front.dxf&p_Doc_Ref=MCADPD0004009_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-motor-circuit-breaker-gv2rt-83c71a98b7%3Ase-2b8ff4bf4dc89cf36ced/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-tesys-motor-circuit-breaker-gv2rt-83c71a98b7/se-2b8ff4bf4dc89cf36ced)
 - Redistribution: unknown
 - Original SHA-256: d6aea97da3379ba8bd8bfc7023c7b33e94e0037713293270c534cccc0c94da26
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004009_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004009_2D-front.dxf&p_Doc_Ref=MCADPD0004009_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-motor-circuit-breaker-gv2rt-83c71a98b7%3Ase-2b8ff4bf4dc89cf36ced/download?source=1)
 - Delivery: original; DXF; 55607 bytes
 - Delivery SHA-256: d6aea97da3379ba8bd8bfc7023c7b33e94e0037713293270c534cccc0c94da26
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004009_3D-simplified.stp&p_Doc_Ref=MCADPD0004009_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-motor-circuit-breaker-gv2rt-83c71a98b7%3Ase-0645466202cea511ad32/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-tesys-motor-circuit-breaker-gv2rt-83c71a98b7/se-0645466202cea511ad32)
 - Redistribution: unknown
 - Original SHA-256: 924a748765459c1fb523038ac01e00f30a21c91b8c0ae49f571315425585c88b
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004009_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004009_3D-simplified.stp&p_Doc_Ref=MCADPD0004009_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-tesys-motor-circuit-breaker-gv2rt-83c71a98b7%3Ase-0645466202cea511ad32/download?source=1)
 - Delivery: source-bundle; ZIP; 129402 bytes
 - Delivery SHA-256: 680ff6cf060d88afb9236abfde4f34cd6b52e776d676b8e308b65a8bd25f76fc
 

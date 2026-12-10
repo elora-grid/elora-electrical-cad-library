@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OTDC250-400UFSV02\_STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-400UFSV02_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc250-400ufs02-otdc250-400ufsv02-igs-file-72041ce7a3%3A6f84695af49b9c5169cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-otdc250-400ufs02-otdc250-400ufsv02-igs-file-72041ce7a3/6f84695af49b9c5169cb)
 - Redistribution: unknown
 - Original SHA-256: 6f84695af49b9c5169cbe0841d3c5e9e82272246b1f4811396d07d11ee7a706c
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:27:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-400UFSV02_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc250-400ufs02-otdc250-400ufsv02-igs-file-72041ce7a3%3A6f84695af49b9c5169cb/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-400UFSV02_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc250-400ufs02-otdc250-400ufsv02-igs-file-72041ce7a3%3A6f84695af49b9c5169cb/download?source=1)
 - Delivery: original; STEP; 12197473 bytes
 - Delivery SHA-256: 6f84695af49b9c5169cbe0841d3c5e9e82272246b1f4811396d07d11ee7a706c
 

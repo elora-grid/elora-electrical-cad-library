@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-5-Flange-Mount-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-5-flange-mount-eede8e93ba%3Anative-da8130ba7751b5a5729bc69c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-5-flange-mount-eede8e93ba/native-da8130ba7751b5a5729bc69c-step)
 - Redistribution: unknown
 - Original SHA-256: da8130ba7751b5a5729bc69c81eafca82d3a35c6464b351cae488cd264a7853c
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-5-Flange-Mount-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-5-flange-mount-eede8e93ba%3Anative-da8130ba7751b5a5729bc69c-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-5-Flange-Mount-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-5-flange-mount-eede8e93ba%3Anative-da8130ba7751b5a5729bc69c-step/download?source=1)
 - Delivery: source-bundle; ZIP; 19940563 bytes
 - Delivery SHA-256: dc11bd826997515110242a33660420fb19bc353c23af9e9081da41119a6fb8fd
 

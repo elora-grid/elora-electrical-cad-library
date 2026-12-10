@@ -37,9 +37,9 @@ Use the manufacturer configuration named 9001KXRC136 Push Button.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 9001KXRC136 Push Button ([source](https://www.se.com/us/en/download/document/9001kxrc136_3DCAD/))
-- Source document: 9001kxrc136\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001kxrc136_2D-front.DXF&p_Doc_Ref=9001kxrc136_3DCAD&p_enDocType=CAD))
-- Source document: 9001kxrc136\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001kxrc136_3DCAD.stp&p_Doc_Ref=9001kxrc136_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 41.1 × 50.4 × 72 mm ([source](https://download.se.com/files?p_File_Name=9001kxrc136_3DCAD.stp&p_Doc_Ref=9001kxrc136_3DCAD&p_enDocType=CAD))
+- Source document: 9001kxrc136\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001kxrc136-push-button-72d0e6557f%3Ase-0801be6ce7dec956e4fb/download?source=1))
+- Source document: 9001kxrc136\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001kxrc136-push-button-72d0e6557f%3Ase-b091454f7a08d1a5e7bf/download?source=1))
+- Source-model envelope: 41.1 × 50.4 × 72 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001kxrc136-push-button-72d0e6557f%3Ase-b091454f7a08d1a5e7bf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001kxrc136_3DCAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001kxrc136_2D-front.DXF&p_Doc_Ref=9001kxrc136_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001kxrc136-push-button-72d0e6557f%3Ase-0801be6ce7dec956e4fb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-9001kxrc136-push-button-72d0e6557f/se-0801be6ce7dec956e4fb)
 - Redistribution: unknown
 - Original SHA-256: 61c2686b0b9579c2b22a68febef029da6e4f6fdfeec50a7d90a27be3f885b3cc
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001kxrc136_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001kxrc136_2D-front.DXF&p_Doc_Ref=9001kxrc136_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001kxrc136-push-button-72d0e6557f%3Ase-0801be6ce7dec956e4fb/download?source=1)
 - Delivery: original; DXF; 118861 bytes
 - Delivery SHA-256: 61c2686b0b9579c2b22a68febef029da6e4f6fdfeec50a7d90a27be3f885b3cc
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001kxrc136_3DCAD.stp&p_Doc_Ref=9001kxrc136_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001kxrc136-push-button-72d0e6557f%3Ase-b091454f7a08d1a5e7bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-9001kxrc136-push-button-72d0e6557f/se-b091454f7a08d1a5e7bf)
 - Redistribution: unknown
 - Original SHA-256: e1e5090b188645139cead1fea8e39799c9ca1e5976f16a46926fd1ade344cbe9
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001kxrc136_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001kxrc136_3DCAD.stp&p_Doc_Ref=9001kxrc136_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001kxrc136-push-button-72d0e6557f%3Ase-b091454f7a08d1a5e7bf/download?source=1)
 - Delivery: source-bundle; ZIP; 185228 bytes
 - Delivery SHA-256: a25cec7eeef36980a5f5256fdf30407f00065aa1fb956c2e3da510fd0c481de0
 

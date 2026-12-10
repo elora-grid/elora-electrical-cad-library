@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS932_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-ms116-132-adapter-zms93x-e4e6a33d76%3Anative-2f8472f5d2fc9c6818102e97-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-ms116-132-adapter-zms93x-e4e6a33d76/native-2f8472f5d2fc9c6818102e97-dxf)
 - Redistribution: unknown
 - Original SHA-256: 2f8472f5d2fc9c6818102e9770fbd0b60a797e52c80ea65bef019794ad152186
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS932_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-ms116-132-adapter-zms93x-e4e6a33d76%3Anative-2f8472f5d2fc9c6818102e97-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS932_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-ms116-132-adapter-zms93x-e4e6a33d76%3Anative-2f8472f5d2fc9c6818102e97-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 63641 bytes
 - Delivery SHA-256: edc337cbe3005500ff00ca08cae120bde3666f36cb1f3f3904d96db7988448e6
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20MS116_132%20ADAPTER%20ZMS93X&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-ms116-132-adapter-zms93x-e4e6a33d76%3Anative-efc7a1bc4ef40a5d027065f0-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-ms116-132-adapter-zms93x-e4e6a33d76/native-efc7a1bc4ef40a5d027065f0-step)
 - Redistribution: unknown
 - Original SHA-256: efc7a1bc4ef40a5d027065f09519251309d50837b5539a1a7afeafbbd5a96126
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20MS116_132%20ADAPTER%20ZMS93X&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-ms116-132-adapter-zms93x-e4e6a33d76%3Anative-efc7a1bc4ef40a5d027065f0-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20MS116_132%20ADAPTER%20ZMS93X&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-ms116-132-adapter-zms93x-e4e6a33d76%3Anative-efc7a1bc4ef40a5d027065f0-step/download?source=1)
 - Delivery: source-bundle; ZIP; 4633052 bytes
 - Delivery SHA-256: dc1d870537da9cfacf9e0358cad8b901c07443c05bbf6310dbad96f1641f3181
 

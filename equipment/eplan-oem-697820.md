@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://image.schrack.com/caddrawing_expanded/c_besd0800--_e.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eplan-oem-697820%3Anative-720b8e545b719e5c8cb0288c-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eplan-oem-697820/native-720b8e545b719e5c8cb0288c-dwg)
 - Redistribution: unknown
 - Original SHA-256: 720b8e545b719e5c8cb0288c702ffc170ae826136a0a14eb59b5d31e45c1288b
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schrack
-- [Hosting evidence](https://image.schrack.com/caddrawing_expanded/c_besd0800--_e.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eplan-oem-697820%3Anative-720b8e545b719e5c8cb0288c-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://image.schrack.com/caddrawing_expanded/c_besd0800--_e.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eplan-oem-697820%3Anative-720b8e545b719e5c8cb0288c-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 15615 bytes
 - Delivery SHA-256: 46ba5d3586b4ec637bfa2091d3ec02b5cca6a0d1672434d5b907b7651875f93f
 

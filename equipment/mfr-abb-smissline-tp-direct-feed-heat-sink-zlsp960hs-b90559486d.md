@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A1149&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-direct-feed-heat-sink-zlsp960hs-b90559486d%3Anative-7c4ec4f1b13621cfbcc9be00-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-direct-feed-heat-sink-zlsp960hs-b90559486d/native-7c4ec4f1b13621cfbcc9be00-dxf)
 - Redistribution: unknown
 - Original SHA-256: 7c4ec4f1b13621cfbcc9be005e95536c8ba700c8702978c41083cf0599ec48bf
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A1149&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-direct-feed-heat-sink-zlsp960hs-b90559486d%3Anative-7c4ec4f1b13621cfbcc9be00-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A1149&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-direct-feed-heat-sink-zlsp960hs-b90559486d%3Anative-7c4ec4f1b13621cfbcc9be00-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 108894 bytes
 - Delivery SHA-256: 5f9c7e612f8b7c0f32755ae97331c35f0fe5186937da113429d2e83d478a3fdf
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A1148&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-direct-feed-heat-sink-zlsp960hs-b90559486d%3Anative-23797841f40e3d72477f059e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-direct-feed-heat-sink-zlsp960hs-b90559486d/native-23797841f40e3d72477f059e-step)
 - Redistribution: unknown
 - Original SHA-256: 23797841f40e3d72477f059e8bb86b31e47a644a9635969c863a614ed124ce33
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A1148&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-direct-feed-heat-sink-zlsp960hs-b90559486d%3Anative-23797841f40e3d72477f059e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A1148&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-direct-feed-heat-sink-zlsp960hs-b90559486d%3Anative-23797841f40e3d72477f059e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2825965 bytes
 - Delivery SHA-256: 0da2ec5a475d509ea883ebd94383aafbfeb3fa5edc31ffd20e8a1ca8b34e42de
 

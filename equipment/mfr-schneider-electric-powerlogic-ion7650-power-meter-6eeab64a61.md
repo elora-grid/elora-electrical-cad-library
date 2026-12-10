@@ -36,9 +36,9 @@ Use the manufacturer configuration named POWERLOGIC ION7650 POWER METER.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: POWERLOGIC ION7650 POWER METER ([source](https://www.se.com/us/en/download/document/MCADDE0000159_3D-CAD/))
-- Source document: MCADDE0000159\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000159_2D-front.dxf&p_Doc_Ref=MCADDE0000159_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000159\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000159_3D-simplified.stp&p_Doc_Ref=MCADDE0000159_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 216.3 × 183.4 × 170.1 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000159_3D-simplified.stp&p_Doc_Ref=MCADDE0000159_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000159\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion7650-power-meter-6eeab64a61%3Ase-a42426c46872c092e617/download?source=1))
+- Source document: MCADDE0000159\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion7650-power-meter-6eeab64a61%3Ase-345e6e90fe80502bf8d7/download?source=1))
+- Source-model envelope: 216.3 × 183.4 × 170.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion7650-power-meter-6eeab64a61%3Ase-345e6e90fe80502bf8d7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000159_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000159_2D-front.dxf&p_Doc_Ref=MCADDE0000159_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion7650-power-meter-6eeab64a61%3Ase-a42426c46872c092e617/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-ion7650-power-meter-6eeab64a61/se-a42426c46872c092e617)
 - Redistribution: unknown
 - Original SHA-256: 56c83da8d987eac8d0389c2b9f9a11c3408b4545d71ed8a86b33f51cff6fab77
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000159_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000159_2D-front.dxf&p_Doc_Ref=MCADDE0000159_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion7650-power-meter-6eeab64a61%3Ase-a42426c46872c092e617/download?source=1)
 - Delivery: original; DXF; 63753 bytes
 - Delivery SHA-256: 56c83da8d987eac8d0389c2b9f9a11c3408b4545d71ed8a86b33f51cff6fab77
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000159_3D-simplified.stp&p_Doc_Ref=MCADDE0000159_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion7650-power-meter-6eeab64a61%3Ase-345e6e90fe80502bf8d7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-ion7650-power-meter-6eeab64a61/se-345e6e90fe80502bf8d7)
 - Redistribution: unknown
 - Original SHA-256: eb371822081a0fde40ca95e1290a8e6f125cd3a4b6c2e5e3f36ff23a908f906a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000159_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000159_3D-simplified.stp&p_Doc_Ref=MCADDE0000159_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ion7650-power-meter-6eeab64a61%3Ase-345e6e90fe80502bf8d7/download?source=1)
 - Delivery: source-bundle; ZIP; 604374 bytes
 - Delivery SHA-256: b714d8767c3d5fa01c51756594a09ad1311ed8696a3eec5812ff98dc54377b98
 

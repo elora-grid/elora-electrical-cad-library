@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105408A7195&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ach550-acs550-acs350-acs150-acs55-and-options-product-data-usa-8d057cd6d5%3Anative-a847560d821e09cfbae02b05-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ach550-acs550-acs350-acs150-acs55-and-options-product-data-usa-8d057cd6d5/native-a847560d821e09cfbae02b05-zip)
 - Redistribution: unknown
 - Original SHA-256: a847560d821e09cfbae02b052d466f56b4ae7d44322c62204490fbdec7c21817
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105408A7195&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ach550-acs550-acs350-acs150-acs55-and-options-product-data-usa-8d057cd6d5%3Anative-a847560d821e09cfbae02b05-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105408A7195&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ach550-acs550-acs350-acs150-acs55-and-options-product-data-usa-8d057cd6d5%3Anative-a847560d821e09cfbae02b05-zip/download?source=1)
 - Delivery: original; ZIP; 14503450 bytes
 - Delivery SHA-256: a847560d821e09cfbae02b052d466f56b4ae7d44322c62204490fbdec7c21817
 

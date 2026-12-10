@@ -39,8 +39,8 @@ OTLK302013SBB.stp OTL75A3B 1SCA022555R7580
 
 - Manufacturer configuration: OTLK302013SBB.stp OTL75A3B 1SCA022555R7580 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK302013SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTLK302013SBB ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK302013SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTLK302013SBB.STP; revision F ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK302013SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Source-model envelope: 200 × 300 × 182.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK302013SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
+- Source document: OTLK302013SBB.STP; revision F ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk302013sbb-70b3bcd083%3Aabb-01b6a0009fcaf631bbe6/download?source=1))
+- Source-model envelope: 200 × 300 × 182.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk302013sbb-70b3bcd083%3Aabb-01b6a0009fcaf631bbe6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK302013SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK302013SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk302013sbb-70b3bcd083%3Aabb-01b6a0009fcaf631bbe6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otlk302013sbb-70b3bcd083/abb-01b6a0009fcaf631bbe6)
 - Redistribution: unknown
 - Original SHA-256: 6eb3fbc750a163665b2c00fe2b49bef2de06feec67bcb1e84a17a2b3757da080
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTLK302013SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTLK302013SBB.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk302013sbb-70b3bcd083%3Aabb-01b6a0009fcaf631bbe6/download?source=1)
 - Delivery: source-bundle; ZIP; 616053 bytes
 - Delivery SHA-256: b0a3339dd742ee2a59eda3eaf3750a04bf41d889a839c9de6c9549bb32287ffc
 

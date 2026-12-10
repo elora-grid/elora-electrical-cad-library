@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307799.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a45-a50-a75-ca5-1pole-219db3baf2%3Anative-01effec6671fbf51abc6bc45-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-contactors-a45-a50-a75-ca5-1pole-219db3baf2/native-01effec6671fbf51abc6bc45-dxf)
 - Redistribution: unknown
 - Original SHA-256: 01effec6671fbf51abc6bc4551c60e9b90c4e112eff86adc6b934d5e49d13864
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307799.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a45-a50-a75-ca5-1pole-219db3baf2%3Anative-01effec6671fbf51abc6bc45-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307799.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a45-a50-a75-ca5-1pole-219db3baf2%3Anative-01effec6671fbf51abc6bc45-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 113987 bytes
 - Delivery SHA-256: f61eebbac953d6f7dbbde8748dd101022a528cc8457bfce408958daca867a5aa
 

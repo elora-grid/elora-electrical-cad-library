@@ -2,7 +2,7 @@
 
 Eaton FBHMV-125/4/1 — Residual-current circuit breaker trip block for AZ, 125A, 4p, 1000mA, type AC. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170256) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170256.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170256.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/f562e080-15cd-456d-8f32-70cdb48232fc/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170256) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170256.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170256.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170256)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170256 ([source](https://ecat.eaton.com/downloads/f562e080-15cd-456d-8f32-70cdb48232fc/cad_files_001.zip))
-- Manufacturer type: FBHMV-125/4/1 ([source](https://ecat.eaton.com/downloads/f562e080-15cd-456d-8f32-70cdb48232fc/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/f562e080-15cd-456d-8f32-70cdb48232fc/cad_files_001.zip))
+- Manufacturer reference: 170256 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170256))
+- Manufacturer type: FBHMV-125/4/1 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170256))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170256))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-fbhmv\_4p-3d-model.stp to place the original solid geometry in your 3D
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/f562e080-15cd-456d-8f32-70cdb48232fc/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/f562e080-15cd-456d-8f32-70cdb48232fc/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170256)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-fbhmv_4p-3d-model.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170256%3Anative-4a28c919736c5970789a3e77-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-170256/native-4a28c919736c5970789a3e77-step)
 - Redistribution: unknown
 - Original SHA-256: 4a28c919736c5970789a3e77ec26d362cc64d0d7df5e8a6acba86271800e9e01
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-fbhmv_4p-3d-model.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170256%3Anative-4a28c919736c5970789a3e77-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/eaton-fbhmv_4p-3d-model.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170256%3Anative-4a28c919736c5970789a3e77-step/download?source=1)
 - Delivery: source-bundle; ZIP; 35680 bytes
 - Delivery SHA-256: bf832506c130a6fd43efa9a92bfe8e735ae8022e4a1f677da667698c783bdac6
 

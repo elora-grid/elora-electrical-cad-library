@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH125NJ-3p-bottom.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh125nj-3p-bottom-a07fd75f9f0f%3Acad-xh125nj-3p-bottom-dwg-8a38dea3edef37/download?source=1)
 - Archive member: Tembreak 1/MCCB/XH125NJ-3p-bottom.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh125nj-3p-bottom-a07fd75f9f0f/cad-xh125nj-3p-bottom-dwg-8a38dea3edef37)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH125NJ-3p-front.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh125nj-3p-bottom-a07fd75f9f0f%3Acad-xh125nj-3p-bottom-dwg-8a38dea3edef37/download?source=1)
 - Archive member: Tembreak 1/MCCB/XH125NJ-3p-front.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh125nj-3p-bottom-a07fd75f9f0f/cad-xh125nj-3p-front-dwg-94945107ec7477)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH125NJ-3p-top.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh125nj-3p-bottom-a07fd75f9f0f%3Acad-xh125nj-3p-bottom-dwg-8a38dea3edef37/download?source=1)
 - Archive member: Tembreak 1/MCCB/XH125NJ-3p-top.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh125nj-3p-bottom-a07fd75f9f0f/cad-xh125nj-3p-top-dwg-f2c2253dd12aba)
 - Redistribution: unknown

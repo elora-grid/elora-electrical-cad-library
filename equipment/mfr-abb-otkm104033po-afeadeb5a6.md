@@ -38,8 +38,8 @@ OTKM104033PO.stp, OT400DLAA4C, 1SCA022292R6680
 
 - Manufacturer configuration: OTKM104033PO.stp, OT400DLAA4C, 1SCA022292R6680 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM104033PO.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTKM104033PO ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM104033PO.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTKM104033PO.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM104033PO.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 400 × 797 × 375.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM104033PO.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTKM104033PO.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm104033po-afeadeb5a6%3Aabb-ceaa5eb514d8d93b9594/download?source=1))
+- Source-model envelope: 400 × 797 × 375.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm104033po-afeadeb5a6%3Aabb-ceaa5eb514d8d93b9594/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM104033PO.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM104033PO.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm104033po-afeadeb5a6%3Aabb-ceaa5eb514d8d93b9594/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otkm104033po-afeadeb5a6/abb-ceaa5eb514d8d93b9594)
 - Redistribution: unknown
 - Original SHA-256: 510c0c4fc5414e26c4edbf0e84c0c5df4bbfc8e7073bc4d6b66ad006b3adc01e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTKM104033PO.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTKM104033PO.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm104033po-afeadeb5a6%3Aabb-ceaa5eb514d8d93b9594/download?source=1)
 - Delivery: original; STEP; 2248184 bytes
 - Delivery SHA-256: 510c0c4fc5414e26c4edbf0e84c0c5df4bbfc8e7073bc4d6b66ad006b3adc01e
 

@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OTDC315-500F33\_STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC315-500F33_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc315-500f33-otdc315-500fv33-igs-file-b78fc941eb%3A3e61455bc91f3564c9a8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-otdc315-500f33-otdc315-500fv33-igs-file-b78fc941eb/3e61455bc91f3564c9a8)
 - Redistribution: unknown
 - Original SHA-256: 3e61455bc91f3564c9a84d540725475fbd5ff0a54245b12b14dc2f348e292b0b
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:16Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDC315-500F33_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc315-500f33-otdc315-500fv33-igs-file-b78fc941eb%3A3e61455bc91f3564c9a8/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDC315-500F33_STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdc315-500f33-otdc315-500fv33-igs-file-b78fc941eb%3A3e61455bc91f3564c9a8/download?source=1)
 - Delivery: original; STEP; 36020044 bytes
 - Delivery SHA-256: 3e61455bc91f3564c9a84d540725475fbd5ff0a54245b12b14dc2f348e292b0b
 

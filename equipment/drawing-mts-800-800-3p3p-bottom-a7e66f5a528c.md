@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-800\_800-3P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-800-800-3p3p-bottom-a7e66f5a528c%3Acad-mts-800-800-3p3p-bottom-dwg-6b38af3d9e8afb/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-800\_800-3P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-800-800-3p3p-bottom-a7e66f5a528c/cad-mts-800-800-3p3p-bottom-dwg-6b38af3d9e8afb)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-800\_800-3P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-800-800-3p3p-bottom-a7e66f5a528c%3Acad-mts-800-800-3p3p-bottom-dwg-6b38af3d9e8afb/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-800\_800-3P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-800-800-3p3p-bottom-a7e66f5a528c/cad-mts-800-800-3p3p-front-dwg-ee747151acaa81)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-800\_800-3P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-800-800-3p3p-bottom-a7e66f5a528c%3Acad-mts-800-800-3p3p-bottom-dwg-6b38af3d9e8afb/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-800\_800-3P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-800-800-3p3p-bottom-a7e66f5a528c/cad-mts-800-800-3p3p-top-dwg-967ec1833e4f61)
 - Redistribution: unknown

@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=xb5av5b1-3d&p_File_Name=xb5av5b1-3d.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5av5b1%3Anative-14d43c0d4c7233dfae6109aa-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb5av5b1/native-14d43c0d4c7233dfae6109aa-step)
 - Redistribution: unknown
 - Original SHA-256: 14d43c0d4c7233dfae6109aa1ff041005d8657e74d32eccca39d49ea28246009
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/XB5AV5B1/pilot-light-harmony-xb5-grey-plastic-white-22mm-universal-led-plain-lens-400v-ac/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=xb5av5b1-3d&p_File_Name=xb5av5b1-3d.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5av5b1%3Anative-14d43c0d4c7233dfae6109aa-step/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/XB5AV5B1/pilot-light-harmony-xb5-grey-plastic-white-22mm-universal-led-plain-lens-400v-ac/)
 - Delivery: original; STEP; 3077392 bytes
 - Delivery SHA-256: 14d43c0d4c7233dfae6109aa1ff041005d8657e74d32eccca39d49ea28246009

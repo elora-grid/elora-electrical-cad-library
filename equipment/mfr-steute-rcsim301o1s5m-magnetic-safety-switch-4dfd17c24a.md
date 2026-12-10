@@ -37,7 +37,7 @@ Use the manufacturer configuration named RCSIM301O1S5M Magnetic Safety Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RCSIM301O1S5M Magnetic Safety Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 103 × 36 × 41.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSIM301O1S5M-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 103 × 36 × 41.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsim301o1s5m-magnetic-safety-switch-4dfd17c24a%3Anhp-186042/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSIM301O1S5M-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsim301o1s5m-magnetic-safety-switch-4dfd17c24a%3Anhp-186042/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rcsim301o1s5m-magnetic-safety-switch-4dfd17c24a/nhp-186042)
 - Redistribution: unknown
 - Original SHA-256: 45221268e6909b3ad47f32bbe0762ebae713eedad1a4cab5fc46d281db433b91
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:30:15.477189+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSIM301O1S5M-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsim301o1s5m-magnetic-safety-switch-4dfd17c24a%3Anhp-186042/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RCSIM301O1S5M-Magnetic-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rcsim301o1s5m-magnetic-safety-switch-4dfd17c24a%3Anhp-186042/download?source=1)
 - Delivery: original; ZIP; 26053 bytes
 - Delivery SHA-256: 45221268e6909b3ad47f32bbe0762ebae713eedad1a4cab5fc46d281db433b91
 

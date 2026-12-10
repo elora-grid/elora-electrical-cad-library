@@ -38,9 +38,9 @@ Use the manufacturer configuration named Masterpact MTZ - 95 mm pitch spreader s
 
 - Manufacturer drawing identity: Masterpact MTZ - 95 mm pitch spreader set flat connection - for Masterpact MTZ1 - 3P ([source](https://www.se.com/us/en/download/document/MCADPD0005063_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0005063_3D-CAD/))
-- Source document: MCADPD0005063\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005063_2D-front.dxf&p_Doc_Ref=MCADPD0005063_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005063\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005063_3D-simplified.stp&p_Doc_Ref=MCADPD0005063_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 267 × 15 × 82 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005063_3D-simplified.stp&p_Doc_Ref=MCADPD0005063_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005063\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-95-mm-pitch-spreader-set-flat-connection-for-masterpact-mtz1-3p-8c31d392ea%3Ase-16ca9e93db82b66d57b9/download?source=1))
+- Source document: MCADPD0005063\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-95-mm-pitch-spreader-set-flat-connection-for-masterpact-mtz1-3p-8c31d392ea%3Ase-b281014762693f484331/download?source=1))
+- Source-model envelope: 267 × 15 × 82 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-95-mm-pitch-spreader-set-flat-connection-for-masterpact-mtz1-3p-8c31d392ea%3Ase-b281014762693f484331/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005063_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005063_2D-front.dxf&p_Doc_Ref=MCADPD0005063_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-95-mm-pitch-spreader-set-flat-connection-for-masterpact-mtz1-3p-8c31d392ea%3Ase-16ca9e93db82b66d57b9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-95-mm-pitch-spreader-set-flat-connection-for-masterpact-mtz1-3p-8c31d392ea/se-16ca9e93db82b66d57b9)
 - Redistribution: unknown
 - Original SHA-256: dd464541832d919e011cc4e789c5abae2dbf2ba346a84c716c4098dd9bb810ee
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005063_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005063_2D-front.dxf&p_Doc_Ref=MCADPD0005063_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-95-mm-pitch-spreader-set-flat-connection-for-masterpact-mtz1-3p-8c31d392ea%3Ase-16ca9e93db82b66d57b9/download?source=1)
 - Delivery: original; DXF; 14736 bytes
 - Delivery SHA-256: dd464541832d919e011cc4e789c5abae2dbf2ba346a84c716c4098dd9bb810ee
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005063_3D-simplified.stp&p_Doc_Ref=MCADPD0005063_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-95-mm-pitch-spreader-set-flat-connection-for-masterpact-mtz1-3p-8c31d392ea%3Ase-b281014762693f484331/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-95-mm-pitch-spreader-set-flat-connection-for-masterpact-mtz1-3p-8c31d392ea/se-b281014762693f484331)
 - Redistribution: unknown
 - Original SHA-256: 5a173dba1904723bfef20a585241b2f5906999dbbcbeb0aff26e14288651d5e0
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005063_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005063_3D-simplified.stp&p_Doc_Ref=MCADPD0005063_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-95-mm-pitch-spreader-set-flat-connection-for-masterpact-mtz1-3p-8c31d392ea%3Ase-b281014762693f484331/download?source=1)
 - Delivery: original; STEP; 107890 bytes
 - Delivery SHA-256: 5a173dba1904723bfef20a585241b2f5906999dbbcbeb0aff26e14288651d5e0
 

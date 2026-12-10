@@ -34,7 +34,7 @@ Use the manufacturer configuration named D2 ES terminal.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: D2 ES terminal ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001226A1001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2TFH001226A1001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001226A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2TFH001226A1001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-d2-es-terminal-292195f182%3Aabb-6fe9feb08e0311d54e27/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001226A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-d2-es-terminal-292195f182%3Aabb-6fe9feb08e0311d54e27/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-d2-es-terminal-292195f182/abb-6fe9feb08e0311d54e27)
 - Redistribution: unknown
 - Original SHA-256: b64c091c5eac70e4a068f170189b525214436a96731486fa0ceecf1e06d7ac6f
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001226A1001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001226A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-d2-es-terminal-292195f182%3Aabb-6fe9feb08e0311d54e27/download?source=1)
 - Delivery: original; PDF; 434170 bytes
 - Delivery SHA-256: b64c091c5eac70e4a068f170189b525214436a96731486fa0ceecf1e06d7ac6f
 

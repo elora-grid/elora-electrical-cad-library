@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088058D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-55-offset-if4855f4u-25fa6fb450%3Anative-91ece7703ace0609dd5a2bbf-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-48x-55-offset-if4855f4u-25fa6fb450/native-91ece7703ace0609dd5a2bbf-step)
 - Redistribution: unknown
 - Original SHA-256: 91ece7703ace0609dd5a2bbf744f731728f64969c7c71ba96be24d5cc09a6c49
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088058D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-55-offset-if4855f4u-25fa6fb450%3Anative-91ece7703ace0609dd5a2bbf-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088058D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-55-offset-if4855f4u-25fa6fb450%3Anative-91ece7703ace0609dd5a2bbf-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1163094 bytes
 - Delivery SHA-256: 608db9d9cf4e36be01bf93f9f8bf413570d7d348ce716567b427e096af14a273
 

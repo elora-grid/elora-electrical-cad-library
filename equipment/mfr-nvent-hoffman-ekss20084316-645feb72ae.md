@@ -36,7 +36,7 @@ Use the manufacturer configuration named EKSS20084316.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EKSS20084316 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 800 × 2000 × 437 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-EKSS20084316-3D-CAD-Block.stp))
+- Source-model envelope: 800 × 2000 × 437 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20084316-645feb72ae%3Anhp-204848/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-EKSS20084316-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20084316-645feb72ae%3Anhp-178880/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-ekss20084316-645feb72ae/nhp-178880)
 - Redistribution: unknown
 - Original SHA-256: fcf0c277d82591681c9c5a3be9cab6fa7884ca0d12d8bc1e7683d0ad55b20e85
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:24:12.778692+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-EKSS20084316-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20084316-645feb72ae%3Anhp-178880/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-EKSS20084316-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20084316-645feb72ae%3Anhp-178880/download?source=1)
 - Delivery: original; DXF; 2672712 bytes
 - Delivery SHA-256: fcf0c277d82591681c9c5a3be9cab6fa7884ca0d12d8bc1e7683d0ad55b20e85
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-EKSS20084316-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20084316-645feb72ae%3Anhp-204848/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-ekss20084316-645feb72ae/nhp-204848)
 - Redistribution: unknown
 - Original SHA-256: 896540fc74ea9099484631117de527e90914777a27cd3226bf18385d4a9b7e34
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:24:13.067651+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-EKSS20084316-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20084316-645feb72ae%3Anhp-204848/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-EKSS20084316-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-ekss20084316-645feb72ae%3Anhp-204848/download?source=1)
 - Delivery: original; STEP; 2672824 bytes
 - Delivery SHA-256: 896540fc74ea9099484631117de527e90914777a27cd3226bf18385d4a9b7e34
 

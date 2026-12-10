@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://nxf-pdf.fr/FT/FT03509%20ELEMENT%20MTCE%20105X300%20EZ.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-mtce-105-300-v%3Anative-05f4776d13a7b447df4f8535-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/niedax-article-mtce-105-300-v/native-05f4776d13a7b447df4f8535-pdf)
 - Redistribution: unknown
 - Original SHA-256: 05f4776d13a7b447df4f8535681104f822fa2d7cda58912fbfd6e1a4e9feaf4b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Niedax
 - [Hosting evidence](https://niedaxfrance.fr/en/product/mesh-tray/cito-automatic-mesh-tray/connecting-units/mtce-adjust-bend-105x300-ez)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://nxf-pdf.fr/FT/FT03509%20ELEMENT%20MTCE%20105X300%20EZ.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-mtce-105-300-v%3Anative-05f4776d13a7b447df4f8535-pdf/download?source=1)
 - [Rights evidence](https://niedaxfrance.fr/en/product/mesh-tray/cito-automatic-mesh-tray/connecting-units/mtce-adjust-bend-105x300-ez)
 - Delivery: original; PDF; 411686 bytes
 - Delivery SHA-256: 05f4776d13a7b447df4f8535681104f822fa2d7cda58912fbfd6e1a4e9feaf4b

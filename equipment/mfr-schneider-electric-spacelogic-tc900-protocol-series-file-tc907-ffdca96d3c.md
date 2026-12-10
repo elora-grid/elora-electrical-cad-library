@@ -36,7 +36,7 @@ CAD file for the TC907 Protocol Series thermostat, DXF format
 
 - Manufacturer configuration: CAD file for the TC907 Protocol Series thermostat, DXF format ([source](https://www.se.com/us/en/download/document/TC907_Prot_CAD/))
 - Manufacturer drawing identity: SpaceLogic TC900 Protocol Series – File, TC907 ([source](https://www.se.com/us/en/download/document/TC907_Prot_CAD/))
-- Source document: TC907\_Prot\_CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=TC907_Prot_CAD&p_enDocType=CAD))
+- Source document: TC907\_Prot\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-tc900-protocol-series-file-tc907-ffdca96d3c%3Ase-ca745aff14f73c6639af/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=TC907_Prot_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-tc900-protocol-series-file-tc907-ffdca96d3c%3Ase-ca745aff14f73c6639af/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-tc900-protocol-series-file-tc907-ffdca96d3c/se-ca745aff14f73c6639af)
 - Redistribution: unknown
 - Original SHA-256: 589f39109c8bb6ab541f7810e6c2d50ce95a0940067916a91f506fd4eb8f857d
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/TC907_Prot_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=TC907_Prot_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-tc900-protocol-series-file-tc907-ffdca96d3c%3Ase-ca745aff14f73c6639af/download?source=1)
 - Delivery: source-bundle; ZIP; 194744 bytes
 - Delivery SHA-256: c5beb554a2f49da7612444493e5cd0e0395486a5f7a2dc4bdb83b9682e8a79a9
 

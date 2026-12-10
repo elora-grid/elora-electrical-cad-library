@@ -42,24 +42,24 @@ The supplied configuration is “35LYT995\_13.84”. Keep those frame, mounting 
 - Source configurations grouped on this page: 35LYT995\_13.84; 35LYT995\_14.84; 35LYT995: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H))
 - Manufacturer reference: 35LYT995\_13.84; 35LYT995 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H))
 - Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H))
-- Model envelope: 35LYT995\_13.84.step: 351.4 × 179 × 233.1 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 35LYT995\_14.84; 35LYT995 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H))
-- Model envelope: 35LYT995\_14.84.step: 376.8 × 179 × 233.1 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 35LYT995\_13.84; 35LYT995 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 35LYT995\_14.84; 35LYT995 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 35LYT995 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 35LYT995\_13.84; 35LYT995 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 35LYT995\_13.84; 35LYT995 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 35LYT995\_14.84; 35LYT995 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H))
-- Manufacturer reference: 35LYT995\_14.84; 35LYT995 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H))
-- Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H))
+- Model envelope: 35LYT995\_13.84.step: 351.4 × 179 × 233.1 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Ab2d50d434fccc2a26a05/download?source=1))
+- Manufacturer reference: 35LYT995\_14.84; 35LYT995 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A9efdf4d00fa391356d15/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A9efdf4d00fa391356d15/download?source=1))
+- Model envelope: 35LYT995\_14.84.step: 376.8 × 179 × 233.1 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Afa6e3e3667fc0628e57a/download?source=1))
+- Manufacturer reference: 35LYT995\_13.84; 35LYT995 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Ab2d50d434fccc2a26a05/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Ab2d50d434fccc2a26a05/download?source=1))
+- Manufacturer reference: 35LYT995\_14.84; 35LYT995 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Afa6e3e3667fc0628e57a/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Afa6e3e3667fc0628e57a/download?source=1))
+- Manufacturer reference: 35LYT995 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A6075c8269c256e3c5887/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A6075c8269c256e3c5887/download?source=1))
+- Manufacturer reference: 35LYT995\_13.84; 35LYT995 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A8ec7dc843e39eea480c6/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A8ec7dc843e39eea480c6/download?source=1))
+- Manufacturer reference: 35LYT995\_13.84; 35LYT995 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A806055a4d00fe1309c5e/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A806055a4d00fe1309c5e/download?source=1))
+- Manufacturer reference: 35LYT995\_14.84; 35LYT995 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A395f3bcf36ab2c6a1ccd/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A395f3bcf36ab2c6a1ccd/download?source=1))
+- Manufacturer reference: 35LYT995\_14.84; 35LYT995 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Ac43d6c9ba8e58dd548c4/download?source=1))
+- Document revision: H ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Ac43d6c9ba8e58dd548c4/download?source=1))
 
 ## What the equipment does
 
@@ -166,7 +166,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 35LYT995
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A6075c8269c256e3c5887/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9/6075c8269c256e3c5887)
 - Redistribution: unknown
 - Original SHA-256: 6075c8269c256e3c5887290405cff352f7175ffdb163cd99b4e5d8ab7bb2f4c1
@@ -175,9 +175,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:29:25Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A6075c8269c256e3c5887/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A6075c8269c256e3c5887/download?source=1)
 - Delivery: original; PDF; 109195 bytes
 - Delivery SHA-256: 6075c8269c256e3c5887290405cff352f7175ffdb163cd99b4e5d8ab7bb2f4c1
 
@@ -185,7 +185,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 35LYT995\_13.84
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Ab2d50d434fccc2a26a05/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9/b2d50d434fccc2a26a05)
 - Redistribution: unknown
 - Original SHA-256: b2d50d434fccc2a26a054e8afa139a7d680df9376a2ca646b8579576d34c42ac
@@ -194,9 +194,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:13Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Ab2d50d434fccc2a26a05/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Ab2d50d434fccc2a26a05/download?source=1)
 - Delivery: original; STEP; 2109847 bytes
 - Delivery SHA-256: b2d50d434fccc2a26a054e8afa139a7d680df9376a2ca646b8579576d34c42ac
 
@@ -204,7 +204,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 35LYT995\_14.84
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A9efdf4d00fa391356d15/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9/9efdf4d00fa391356d15)
 - Redistribution: unknown
 - Original SHA-256: 9efdf4d00fa391356d156ee30759874cd263771d3592db714131ab1744e8bcad
@@ -213,9 +213,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:59:25Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A9efdf4d00fa391356d15/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A9efdf4d00fa391356d15/download?source=1)
 - Delivery: original; DWG; 555446 bytes
 - Delivery SHA-256: 9efdf4d00fa391356d156ee30759874cd263771d3592db714131ab1744e8bcad
 
@@ -223,7 +223,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (35LYT995\_14.84.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A9efdf4d00fa391356d15/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9/9efdf4d00fa391356d15-dxf)
 - Redistribution: unknown
 - Original SHA-256: 9efdf4d00fa391356d156ee30759874cd263771d3592db714131ab1744e8bcad
@@ -232,9 +232,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:59:25Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A9efdf4d00fa391356d15/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A9efdf4d00fa391356d15/download?source=1)
 - Delivery: converted; DXF; 970250 bytes
 - Delivery SHA-256: e9d9c86d04a882fbecf2ffb6859ba4cbc3b9b89e15e09cfbb7fc03b8fedc93ae
 
@@ -242,7 +242,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 35LYT995\_14.84
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Afa6e3e3667fc0628e57a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9/fa6e3e3667fc0628e57a)
 - Redistribution: unknown
 - Original SHA-256: fa6e3e3667fc0628e57a8308447f1ba368780df30afb8f691a1ce8b80490b00d
@@ -251,9 +251,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:13Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Afa6e3e3667fc0628e57a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Afa6e3e3667fc0628e57a/download?source=1)
 - Delivery: original; STEP; 2109710 bytes
 - Delivery SHA-256: fa6e3e3667fc0628e57a8308447f1ba368780df30afb8f691a1ce8b80490b00d
 
@@ -261,7 +261,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 35LYT995\_13.84
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A8ec7dc843e39eea480c6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9/8ec7dc843e39eea480c6)
 - Redistribution: unknown
 - Original SHA-256: 8ec7dc843e39eea480c6ebd4f2194555377e23c9c256ec0cb5b83ace5cdab1c1
@@ -270,9 +270,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A8ec7dc843e39eea480c6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A8ec7dc843e39eea480c6/download?source=1)
 - Delivery: original; SAT; 2570228 bytes
 - Delivery SHA-256: 8ec7dc843e39eea480c6ebd4f2194555377e23c9c256ec0cb5b83ace5cdab1c1
 
@@ -280,7 +280,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LYT995\_13.84
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A806055a4d00fe1309c5e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9/806055a4d00fe1309c5e)
 - Redistribution: unknown
 - Original SHA-256: 806055a4d00fe1309c5ee7fefcd6e48320279e3a4630611aa867aad34d090252
@@ -289,9 +289,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:00:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A806055a4d00fe1309c5e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A806055a4d00fe1309c5e/download?source=1)
 - Delivery: original; SLDPRT; 875260 bytes
 - Delivery SHA-256: 806055a4d00fe1309c5ee7fefcd6e48320279e3a4630611aa867aad34d090252
 
@@ -299,7 +299,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 35LYT995\_14.84
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A395f3bcf36ab2c6a1ccd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9/395f3bcf36ab2c6a1ccd)
 - Redistribution: unknown
 - Original SHA-256: 395f3bcf36ab2c6a1ccd7dcce168387ef401d56a66215ab80929d89160645f32
@@ -308,9 +308,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A395f3bcf36ab2c6a1ccd/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3A395f3bcf36ab2c6a1ccd/download?source=1)
 - Delivery: original; SAT; 2573098 bytes
 - Delivery SHA-256: 395f3bcf36ab2c6a1ccd7dcce168387ef401d56a66215ab80929d89160645f32
 
@@ -318,7 +318,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LYT995\_14.84
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Ac43d6c9ba8e58dd548c4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9/c43d6c9ba8e58dd548c4)
 - Redistribution: unknown
 - Original SHA-256: c43d6c9ba8e58dd548c4406164b13e14a1038358ac30be29b810863294681bd7
@@ -327,9 +327,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:00:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Ac43d6c9ba8e58dd548c4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Ac43d6c9ba8e58dd548c4/download?source=1)
 - Delivery: original; SLDPRT; 869610 bytes
 - Delivery SHA-256: c43d6c9ba8e58dd548c4406164b13e14a1038358ac30be29b810863294681bd7
 
@@ -337,7 +337,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 35LYT995\_13.84, revision H. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Aofficial-dxf-b00c466dd077908e6caf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired
@@ -349,7 +349,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 35LYT995\_14.84, revision H. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=H)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9%3Aofficial-dxf-5013236b78a5873c65b6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

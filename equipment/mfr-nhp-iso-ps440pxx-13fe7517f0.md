@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS440Pxx-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps440pxx-13fe7517f0%3Anative-360e9c263a0ab6fd90c9a6e0-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ps440pxx-13fe7517f0/native-360e9c263a0ab6fd90c9a6e0-dwg)
 - Redistribution: unknown
 - Original SHA-256: 360e9c263a0ab6fd90c9a6e0ec675b4f14fe5eb97a9ba8dc8b4a13353bda57f7
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS440Pxx-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps440pxx-13fe7517f0%3Anative-360e9c263a0ab6fd90c9a6e0-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS440Pxx-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps440pxx-13fe7517f0%3Anative-360e9c263a0ab6fd90c9a6e0-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1122471 bytes
 - Delivery SHA-256: 6a1b6b262a76dd09045f11de2d63f8f1e51438ca398c31f558516538b279bce7
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS440Pxx-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps440pxx-13fe7517f0%3Anative-36eb00399cc24ff94e7ce1d9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ps440pxx-13fe7517f0/native-36eb00399cc24ff94e7ce1d9-step)
 - Redistribution: unknown
 - Original SHA-256: 36eb00399cc24ff94e7ce1d96c47e4cc64199ee8948d95ef897b52d28cf3418c
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS440Pxx-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps440pxx-13fe7517f0%3Anative-36eb00399cc24ff94e7ce1d9-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-PS440Pxx-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ps440pxx-13fe7517f0%3Anative-36eb00399cc24ff94e7ce1d9-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2769827 bytes
 - Delivery SHA-256: 063acb20fbc7850ba6f96b806a09c8ce7807eebae13b33b0b6cc4882d750e89f
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB113306_2D-front.dxf&p_Doc_Ref=SB113306_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-ic65-rcbo-2p-c-10-40a-30ma-a-rcbo-ac0356039c%3Anative-63695b12f1fa3a3c2ef23c44-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-ic65-rcbo-2p-c-10-40a-30ma-a-rcbo-ac0356039c/native-63695b12f1fa3a3c2ef23c44-dxf)
 - Redistribution: unknown
 - Original SHA-256: 63695b12f1fa3a3c2ef23c442bbb469f84d24e0e3515b50e38eefdb0efc1b944
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=SB113306_2D-front.dxf&p_Doc_Ref=SB113306_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-ic65-rcbo-2p-c-10-40a-30ma-a-rcbo-ac0356039c%3Anative-63695b12f1fa3a3c2ef23c44-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB113306_2D-front.dxf&p_Doc_Ref=SB113306_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-ic65-rcbo-2p-c-10-40a-30ma-a-rcbo-ac0356039c%3Anative-63695b12f1fa3a3c2ef23c44-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 62362 bytes
 - Delivery SHA-256: 0c13fc4d5a7b9e4b6d92e6a09b10d73e205819b12d1ca88889964dc8db9edd2e
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB113306_3D-simplified.stp&p_Doc_Ref=SB113306_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-ic65-rcbo-2p-c-10-40a-30ma-a-rcbo-ac0356039c%3Anative-5b173ce601d0b446f400ffbd-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-ic65-rcbo-2p-c-10-40a-30ma-a-rcbo-ac0356039c/native-5b173ce601d0b446f400ffbd-step)
 - Redistribution: unknown
 - Original SHA-256: 5b173ce601d0b446f400ffbd1aa560f7f67300a1fe1298e21e9c50e99ad6ce12
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=SB113306_3D-simplified.stp&p_Doc_Ref=SB113306_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-ic65-rcbo-2p-c-10-40a-30ma-a-rcbo-ac0356039c%3Anative-5b173ce601d0b446f400ffbd-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB113306_3D-simplified.stp&p_Doc_Ref=SB113306_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-ic65-rcbo-2p-c-10-40a-30ma-a-rcbo-ac0356039c%3Anative-5b173ce601d0b446f400ffbd-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1821480 bytes
 - Delivery SHA-256: d24eada41c96b910df71db2da06bec8fd43517c1653d92cc58a60b0bf2f58edf
 

@@ -36,7 +36,7 @@ UNRRS213AEUSMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UNRRS213AEUSMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UNRRS213AEUSMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UNRRS213AEUSMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UNRRS213AEUSMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UNRRS213AEUSMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UNRRS213AEUSMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UNRRS213AEUSMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-unrrs213aeusmep-516ee1445c%3Aabb-baf788d571bbf02def1b/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UNRRS213AEUSMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-unrrs213aeusmep-516ee1445c%3Aabb-baf788d571bbf02def1b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-unrrs213aeusmep-516ee1445c/abb-baf788d571bbf02def1b)
 - Redistribution: unknown
 - Original SHA-256: 1f99b8169a321a937f8f5fd40d5d5fd6571702bb31f2a353d8c6399b3cdf381e
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UNRRS213AEUSMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UNRRS213AEUSMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-unrrs213aeusmep-516ee1445c%3Aabb-baf788d571bbf02def1b/download?source=1)
 - Delivery: original; PDF; 53287 bytes
 - Delivery SHA-256: 1f99b8169a321a937f8f5fd40d5d5fd6571702bb31f2a353d8c6399b3cdf381e
 

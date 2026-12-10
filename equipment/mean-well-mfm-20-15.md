@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 15V ([source](https://www.meanwell.com/Upload/PDF/MFM-20/MFM-20-SPEC.PDF#page=2))
-- Rated Current: 1.4A ([source](https://www.meanwell.com/Upload/PDF/MFM-20/MFM-20-SPEC.PDF#page=2))
-- Rated Power: 21W ([source](https://www.meanwell.com/Upload/PDF/MFM-20/MFM-20-SPEC.PDF#page=2))
+- Dc Voltage: 15V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-mfm-20-datasheet/download))
+- Rated Current: 1.4A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-mfm-20-datasheet/download))
+- Rated Power: 21W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-mfm-20-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ MFM-20-3D.zip is the original MEAN WELL archive. Open MFM-20.stp inside it to pl
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=MFM-20. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/MFM-20/MFM-20-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-mfm-20-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the MFM-20 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/MFM-20/MFM-20-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-mfm-20-15%3Afamily-cad-8a9e4466ba1c4532/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 8a9e4466ba1c453230c890a22eb4eeccf3782f80ba85d5385119ed1c269611b4

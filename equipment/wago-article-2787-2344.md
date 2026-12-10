@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://cdn.automationdirect.com/static/drawings/3d/step/2787-2344.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/wago-article-2787-2344%3Anative-6d198455258cd77e21424907-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/wago-article-2787-2344/native-6d198455258cd77e21424907-step)
 - Redistribution: unknown
 - Original SHA-256: 6d198455258cd77e21424907d32cdcafaccfe201c7cfa534d42fc2e2876881c1
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: WAGO
 - [Hosting evidence](https://www.wago.com/global/power-supply-modules/power-supply/p/2787-2344)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://cdn.automationdirect.com/static/drawings/3d/step/2787-2344.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/wago-article-2787-2344%3Anative-6d198455258cd77e21424907-step/download?source=1)
 - [Rights evidence](https://www.wago.com/global/power-supply-modules/power-supply/p/2787-2344)
 - Delivery: original; STEP; 1921720 bytes
 - Delivery SHA-256: 6d198455258cd77e21424907d32cdcafaccfe201c7cfa534d42fc2e2876881c1
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://cdn.automationdirect.com/static/drawings/2d/2787-2344.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/wago-article-2787-2344%3Anative-1da1da6087e759cc261617b5-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/wago-article-2787-2344/native-1da1da6087e759cc261617b5-zip)
 - Redistribution: unknown
 - Original SHA-256: 1da1da6087e759cc261617b540911f7025da6805c3781094ba5611ebbf079d19
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: WAGO
 - [Hosting evidence](https://www.wago.com/global/power-supply-modules/power-supply/p/2787-2344)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://cdn.automationdirect.com/static/drawings/2d/2787-2344.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/wago-article-2787-2344%3Anative-1da1da6087e759cc261617b5-zip/download?source=1)
 - [Rights evidence](https://www.wago.com/global/power-supply-modules/power-supply/p/2787-2344)
 - Delivery: original; ZIP; 103075 bytes
 - Delivery SHA-256: 1da1da6087e759cc261617b540911f7025da6805c3781094ba5611ebbf079d19

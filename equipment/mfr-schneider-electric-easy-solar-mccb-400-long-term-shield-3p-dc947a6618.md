@@ -38,9 +38,9 @@ Use the manufacturer configuration named Easy Solar MCCB 400 LONG TERM SHIELD 3P
 
 - Manufacturer drawing identity: Easy Solar MCCB 400 LONG TERM SHIELD 3P ([source](https://www.se.com/us/en/download/document/SOL40LTSHD_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/SOL40LTSHD_3D-CAD/))
-- Source document: SOL40LTSHD\_3D-CAD; revision 1.1 ([source](https://download.se.com/files?p_File_Name=SOL40LTSHD_2D-front.dxf&p_Doc_Ref=SOL40LTSHD_3D-CAD&p_enDocType=CAD))
-- Source document: SOL40LTSHD\_3D-CAD; revision 1.1 ([source](https://download.se.com/files?p_File_Name=SOL40LTSHD_3D-simplified.stp&p_Doc_Ref=SOL40LTSHD_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 122.8 × 144.7 × 118.8 mm ([source](https://download.se.com/files?p_File_Name=SOL40LTSHD_3D-simplified.stp&p_Doc_Ref=SOL40LTSHD_3D-CAD&p_enDocType=CAD))
+- Source document: SOL40LTSHD\_3D-CAD; revision 1.1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-long-term-shield-3p-dc947a6618%3Ase-1ec38759661fa519200e/download?source=1))
+- Source document: SOL40LTSHD\_3D-CAD; revision 1.1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-long-term-shield-3p-dc947a6618%3Ase-720849b3d988fa3fbb79/download?source=1))
+- Source-model envelope: 122.8 × 144.7 × 118.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-long-term-shield-3p-dc947a6618%3Ase-720849b3d988fa3fbb79/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SOL40LTSHD_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SOL40LTSHD_2D-front.dxf&p_Doc_Ref=SOL40LTSHD_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-long-term-shield-3p-dc947a6618%3Ase-1ec38759661fa519200e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easy-solar-mccb-400-long-term-shield-3p-dc947a6618/se-1ec38759661fa519200e)
 - Redistribution: unknown
 - Original SHA-256: 04f546a96479a1dc7b46e3fae60b58404c2bf9ecb7504b54fec9bc5f13f5da9a
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SOL40LTSHD_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SOL40LTSHD_2D-front.dxf&p_Doc_Ref=SOL40LTSHD_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-long-term-shield-3p-dc947a6618%3Ase-1ec38759661fa519200e/download?source=1)
 - Delivery: original; DXF; 46289 bytes
 - Delivery SHA-256: 04f546a96479a1dc7b46e3fae60b58404c2bf9ecb7504b54fec9bc5f13f5da9a
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SOL40LTSHD_3D-simplified.stp&p_Doc_Ref=SOL40LTSHD_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-long-term-shield-3p-dc947a6618%3Ase-720849b3d988fa3fbb79/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easy-solar-mccb-400-long-term-shield-3p-dc947a6618/se-720849b3d988fa3fbb79)
 - Redistribution: unknown
 - Original SHA-256: 9b29580e6177fc4b84841d2ee3f5cb188f218e8cb24f26add084fc752e3d922d
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SOL40LTSHD_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SOL40LTSHD_3D-simplified.stp&p_Doc_Ref=SOL40LTSHD_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-long-term-shield-3p-dc947a6618%3Ase-720849b3d988fa3fbb79/download?source=1)
 - Delivery: source-bundle; ZIP; 369682 bytes
 - Delivery SHA-256: c00f79520055c4cd299e3c80c9633f3c9ea7b2f088b16c7955172f12a5f822f9
 

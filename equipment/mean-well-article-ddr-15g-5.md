@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.meanwell.com/upload/pdf/DDR-15/DDR-15-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-ddr-15g-5%3Anative-46eb9c26840bdc034e1b48da-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-article-ddr-15g-5/native-46eb9c26840bdc034e1b48da-zip)
 - Redistribution: unknown
 - Original SHA-256: 46eb9c26840bdc034e1b48daf97fb0a116c224d0ca37c64621a2b35ce1544af2
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MEAN WELL
 - [Hosting evidence](https://www.meanwell.com/webapp/product/search.aspx?prod=DDR-15)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.meanwell.com/upload/pdf/DDR-15/DDR-15-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-ddr-15g-5%3Anative-46eb9c26840bdc034e1b48da-zip/download?source=1)
 - [Rights evidence](https://www.meanwell.com/webapp/product/search.aspx?prod=DDR-15)
 - Delivery: original; ZIP; 381843 bytes
 - Delivery SHA-256: 46eb9c26840bdc034e1b48daf97fb0a116c224d0ca37c64621a2b35ce1544af2

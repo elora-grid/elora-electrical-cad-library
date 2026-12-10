@@ -36,8 +36,8 @@ Use the manufacturer configuration named oezxr159.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: oezxr159 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR159.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXR159.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR159.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 86 × 87.3 × 59.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR159.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXR159.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxr159-55d11d495e%3Aabb-3fbd860b52a4e7e56dc9/download?source=1))
+- Source-model envelope: 86 × 87.3 × 59.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxr159-55d11d495e%3Aabb-3fbd860b52a4e7e56dc9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR159.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR159.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxr159-55d11d495e%3Aabb-3fbd860b52a4e7e56dc9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxr159-55d11d495e/abb-3fbd860b52a4e7e56dc9)
 - Redistribution: unknown
 - Original SHA-256: dbf41d53e898163d2a52d154c1250038dfc6148bf282021aa845c25797eef05a
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR159.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXR159.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxr159-55d11d495e%3Aabb-3fbd860b52a4e7e56dc9/download?source=1)
 - Delivery: source-bundle; ZIP; 248844 bytes
 - Delivery SHA-256: c4e051f3da1f28025b53bff318b6f430683e8dec64688513caf508e9df668b25
 

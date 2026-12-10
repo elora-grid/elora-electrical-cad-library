@@ -39,9 +39,9 @@ Manual change-over switch OT200U22C
 
 - Manufacturer configuration: Manual change-over switch OT200U22C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307593F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT200U22C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307593F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC307593F0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307593F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OT200U22C.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 170 × 237 × 161 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC307593F0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u22c-68692cea40%3Aabb-e6d49e556afe59dc424b/download?source=1))
+- Source document: OT200U22C.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u22c-68692cea40%3Aabb-c71e94a78601bb151d36/download?source=1))
+- Source-model envelope: 170 × 237 × 161 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u22c-68692cea40%3Aabb-c71e94a78601bb151d36/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307593F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307593F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u22c-68692cea40%3Aabb-e6d49e556afe59dc424b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot200u22c-68692cea40/abb-e6d49e556afe59dc424b)
 - Redistribution: unknown
 - Original SHA-256: fbf6eda47a138689747e14639f943727e08011658b5a88c4c9176fb1224cdf80
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307593F0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307593F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u22c-68692cea40%3Aabb-e6d49e556afe59dc424b/download?source=1)
 - Delivery: original; DXF; 1092618 bytes
 - Delivery SHA-256: fbf6eda47a138689747e14639f943727e08011658b5a88c4c9176fb1224cdf80
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u22c-68692cea40%3Aabb-c71e94a78601bb151d36/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot200u22c-68692cea40/abb-c71e94a78601bb151d36)
 - Redistribution: unknown
 - Original SHA-256: 67acff112289713abca9dff9a9d9b2e7eb6c81393bab90bfd9985d674a618496
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT200U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT200U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u22c-68692cea40%3Aabb-c71e94a78601bb151d36/download?source=1)
 - Delivery: source-bundle; ZIP; 314710 bytes
 - Delivery SHA-256: 338443fea869dc49be4cacf2b25b8fcfebbaed39149704feaca44d2d8ad1e8c6
 

@@ -39,9 +39,9 @@ OS100GJ22, OS100GJ22P, dxf-file, 1SCC301852F0001
 
 - Manufacturer configuration: OS100GJ22, OS100GJ22P, dxf-file, 1SCC301852F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301852F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS100GJ22 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301852F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC301852F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301852F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OS100GJ22.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100GJ22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 220 × 104.5 × 202 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS100GJ22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC301852F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gj22-491a0dacda%3Aabb-0fb7f843ce6b42c92dc9/download?source=1))
+- Source document: OS100GJ22.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gj22-491a0dacda%3Aabb-289a4231562ccad5d281/download?source=1))
+- Source-model envelope: 220 × 104.5 × 202 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gj22-491a0dacda%3Aabb-289a4231562ccad5d281/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301852F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301852F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gj22-491a0dacda%3Aabb-0fb7f843ce6b42c92dc9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os100gj22-491a0dacda/abb-0fb7f843ce6b42c92dc9)
 - Redistribution: unknown
 - Original SHA-256: 16b566c1ea222cf4be1b01d183c36c2129774133e8f33bcbabbdd153f3b7f836
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301852F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301852F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gj22-491a0dacda%3Aabb-0fb7f843ce6b42c92dc9/download?source=1)
 - Delivery: source-bundle; ZIP; 305555 bytes
 - Delivery SHA-256: f33627243311e4d798b35ede031c43ef5a0db8edcdeccf39faed5077c7d97891
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS100GJ22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gj22-491a0dacda%3Aabb-289a4231562ccad5d281/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os100gj22-491a0dacda/abb-289a4231562ccad5d281)
 - Redistribution: unknown
 - Original SHA-256: 4fb3a4a021fa2904940a6c9433eebb696ae3b76d43f442ed38183d83d9d98474
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS100GJ22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS100GJ22.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100gj22-491a0dacda%3Aabb-289a4231562ccad5d281/download?source=1)
 - Delivery: source-bundle; ZIP; 473421 bytes
 - Delivery SHA-256: 8dd3ae13f486383f2745e030e75dfa1bdf7382033bbcbb9d548bbc26d8bbd863
 

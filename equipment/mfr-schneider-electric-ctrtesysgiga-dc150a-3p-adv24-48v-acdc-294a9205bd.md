@@ -38,9 +38,9 @@ Use the manufacturer configuration named CTRTeSysGiga DC150A 3P Adv24-48V ACDC.
 
 - Manufacturer drawing identity: CTRTeSysGiga DC150A 3P Adv24-48V ACDC ([source](https://www.se.com/us/en/download/document/LC1G150DCBEEA_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1G150DCBEEA_3D-CAD/))
-- Source document: LC1G150DCBEEA\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1G150DCBEEA_2D-front.dxf&p_Doc_Ref=LC1G150DCBEEA_3D-CAD&p_enDocType=CAD))
-- Source document: LC1G150DCBEEA\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1G150DCBEEA_3D-simplified.stp&p_Doc_Ref=LC1G150DCBEEA_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 107.7 × 193 × 192.8 mm ([source](https://download.se.com/files?p_File_Name=LC1G150DCBEEA_3D-simplified.stp&p_Doc_Ref=LC1G150DCBEEA_3D-CAD&p_enDocType=CAD))
+- Source document: LC1G150DCBEEA\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ctrtesysgiga-dc150a-3p-adv24-48v-acdc-294a9205bd%3Ase-98cf29782bd358b899b7/download?source=1))
+- Source document: LC1G150DCBEEA\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ctrtesysgiga-dc150a-3p-adv24-48v-acdc-294a9205bd%3Ase-18c80727ba9db932e7f5/download?source=1))
+- Source-model envelope: 107.7 × 193 × 192.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ctrtesysgiga-dc150a-3p-adv24-48v-acdc-294a9205bd%3Ase-18c80727ba9db932e7f5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1G150DCBEEA_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1G150DCBEEA_2D-front.dxf&p_Doc_Ref=LC1G150DCBEEA_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ctrtesysgiga-dc150a-3p-adv24-48v-acdc-294a9205bd%3Ase-98cf29782bd358b899b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ctrtesysgiga-dc150a-3p-adv24-48v-acdc-294a9205bd/se-98cf29782bd358b899b7)
 - Redistribution: unknown
 - Original SHA-256: d819105b26f3ff416b204b047e6c650cfbc80e8b18188fd5922ab24b1bde47b0
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1G150DCBEEA_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1G150DCBEEA_2D-front.dxf&p_Doc_Ref=LC1G150DCBEEA_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ctrtesysgiga-dc150a-3p-adv24-48v-acdc-294a9205bd%3Ase-98cf29782bd358b899b7/download?source=1)
 - Delivery: source-bundle; ZIP; 16611 bytes
 - Delivery SHA-256: c9b621f37da7dfe17aac11a5ffe812e03eb018e3b496daed269968630270a39b
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1G150DCBEEA_3D-simplified.stp&p_Doc_Ref=LC1G150DCBEEA_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ctrtesysgiga-dc150a-3p-adv24-48v-acdc-294a9205bd%3Ase-18c80727ba9db932e7f5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ctrtesysgiga-dc150a-3p-adv24-48v-acdc-294a9205bd/se-18c80727ba9db932e7f5)
 - Redistribution: unknown
 - Original SHA-256: 62a2eafd7f83724fec937f8cd5df19b1d88b2703837e5a444a2ba8b3721aabd9
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1G150DCBEEA_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1G150DCBEEA_3D-simplified.stp&p_Doc_Ref=LC1G150DCBEEA_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ctrtesysgiga-dc150a-3p-adv24-48v-acdc-294a9205bd%3Ase-18c80727ba9db932e7f5/download?source=1)
 - Delivery: source-bundle; ZIP; 722098 bytes
 - Delivery SHA-256: 77e108864987ce1a37c7659e8974379cfdb9d01f8b27bcefc5491cc4144b4f33
 

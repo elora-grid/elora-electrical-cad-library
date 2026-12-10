@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_GAX7400.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/lovato-order-af5c7475f0ecdf1e8f5c654c%3Anative-2e5565212ec35de663c29077-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/lovato-order-af5c7475f0ecdf1e8f5c654c/native-2e5565212ec35de663c29077-step)
 - Redistribution: unknown
 - Original SHA-256: 2e5565212ec35de663c2907795ac4cd330f833c57cf7d1214d11d683252605a1
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: LOVATO Electric
-- [Hosting evidence](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_GAX7400.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/lovato-order-af5c7475f0ecdf1e8f5c654c%3Anative-2e5565212ec35de663c29077-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_GAX7400.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/lovato-order-af5c7475f0ecdf1e8f5c654c%3Anative-2e5565212ec35de663c29077-step/download?source=1)
 - Delivery: source-bundle; ZIP; 7529 bytes
 - Delivery SHA-256: 768898aeadf8aee882b8f01ed4b9d669778934cb76b9fb243ef32f6b1a833d79
 

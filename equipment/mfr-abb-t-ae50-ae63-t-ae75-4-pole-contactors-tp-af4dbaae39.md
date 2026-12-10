@@ -37,8 +37,8 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307687.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: (T)AE50, AE63, (T)AE75 4-pole contactors + TP ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307687.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307687.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307687.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307687.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307687.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307687.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-ae50-ae63-t-ae75-4-pole-contactors-tp-af4dbaae39%3Aabb-af8b1bb4eb5f927a0957/download?source=1))
+- Source document: FPTE307687.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-ae50-ae63-t-ae75-4-pole-contactors-tp-af4dbaae39%3Aabb-08c76248923d6dba0883/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307687.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-ae50-ae63-t-ae75-4-pole-contactors-tp-af4dbaae39%3Aabb-af8b1bb4eb5f927a0957/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-ae50-ae63-t-ae75-4-pole-contactors-tp-af4dbaae39/abb-af8b1bb4eb5f927a0957)
 - Redistribution: unknown
 - Original SHA-256: c3b62367b2faf2efe38fae84f9dab229c6c98f192226e32407c73af9f0b78a3a
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307687.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307687.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-ae50-ae63-t-ae75-4-pole-contactors-tp-af4dbaae39%3Aabb-af8b1bb4eb5f927a0957/download?source=1)
 - Delivery: source-bundle; ZIP; 63932 bytes
 - Delivery SHA-256: 9feff6941ac072087f033efa726cd2d0463c945e6011db97048d8b89f5c34063
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307687.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-ae50-ae63-t-ae75-4-pole-contactors-tp-af4dbaae39%3Aabb-08c76248923d6dba0883/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-ae50-ae63-t-ae75-4-pole-contactors-tp-af4dbaae39/abb-08c76248923d6dba0883)
 - Redistribution: unknown
 - Original SHA-256: 8da4013f4a1669160f17771179f2444a0f3b527fb066b1424791cf9f67e14f32
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307687.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307687.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-ae50-ae63-t-ae75-4-pole-contactors-tp-af4dbaae39%3Aabb-08c76248923d6dba0883/download?source=1)
 - Delivery: original; PDF; 113423 bytes
 - Delivery SHA-256: 8da4013f4a1669160f17771179f2444a0f3b527fb066b1424791cf9f67e14f32
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named METAL RING FOR 30MM NEMA HOLE.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: METAL RING FOR 30MM NEMA HOLE ([source](https://www.se.com/us/en/download/document/zb4fbz014_3DCAD/))
-- Source document: zb4fbz014\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zb4fbz014_2D-front.DXF&p_Doc_Ref=zb4fbz014_3DCAD&p_enDocType=CAD))
-- Source document: zb4fbz014\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zb4fbz014_3DCAD.stp&p_Doc_Ref=zb4fbz014_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 44 × 4.4 × 44 mm ([source](https://download.se.com/files?p_File_Name=zb4fbz014_3DCAD.stp&p_Doc_Ref=zb4fbz014_3DCAD&p_enDocType=CAD))
+- Source document: zb4fbz014\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-ring-for-30mm-nema-hole-5c172184cf%3Ase-af01e475cc1f24082739/download?source=1))
+- Source document: zb4fbz014\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-ring-for-30mm-nema-hole-5c172184cf%3Ase-efc3916d9a9b2c78d133/download?source=1))
+- Source-model envelope: 44 × 4.4 × 44 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-ring-for-30mm-nema-hole-5c172184cf%3Ase-efc3916d9a9b2c78d133/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zb4fbz014_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=zb4fbz014_2D-front.DXF&p_Doc_Ref=zb4fbz014_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-ring-for-30mm-nema-hole-5c172184cf%3Ase-af01e475cc1f24082739/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-metal-ring-for-30mm-nema-hole-5c172184cf/se-af01e475cc1f24082739)
 - Redistribution: unknown
 - Original SHA-256: 578c8dd7d0f4f9a3ef7e978a4fbacf675f29be007b36847589640fd06e210ec6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zb4fbz014_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zb4fbz014_2D-front.DXF&p_Doc_Ref=zb4fbz014_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-ring-for-30mm-nema-hole-5c172184cf%3Ase-af01e475cc1f24082739/download?source=1)
 - Delivery: original; DXF; 109166 bytes
 - Delivery SHA-256: 578c8dd7d0f4f9a3ef7e978a4fbacf675f29be007b36847589640fd06e210ec6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=zb4fbz014_3DCAD.stp&p_Doc_Ref=zb4fbz014_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-ring-for-30mm-nema-hole-5c172184cf%3Ase-efc3916d9a9b2c78d133/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-metal-ring-for-30mm-nema-hole-5c172184cf/se-efc3916d9a9b2c78d133)
 - Redistribution: unknown
 - Original SHA-256: e37351e11fcb41e64561e313c65b9d54a74747a38d27390e2c99e541821ce343
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zb4fbz014_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zb4fbz014_3DCAD.stp&p_Doc_Ref=zb4fbz014_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-ring-for-30mm-nema-hole-5c172184cf%3Ase-efc3916d9a9b2c78d133/download?source=1)
 - Delivery: original; STEP; 66727 bytes
 - Delivery SHA-256: e37351e11fcb41e64561e313c65b9d54a74747a38d27390e2c99e541821ce343
 

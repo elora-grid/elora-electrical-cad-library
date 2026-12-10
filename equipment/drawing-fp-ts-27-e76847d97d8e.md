@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_TS\_27.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-ts-27-e76847d97d8e%3Areviewed-e283f482903d9320360a/download?source=1)
 - Archive member: ENYSTAR\_Tragschienen.zip!/ENYSTAR\_Tragschienen/FP\_TS\_27.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_TS\_27.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Tragschienen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-ts-27-e76847d97d8e%3Areviewed-2c4a8d3c56d7415416ac/download?source=1)
 - Archive member: ENYSTAR\_Tragschienen/FP\_TS\_27.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

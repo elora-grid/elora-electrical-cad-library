@@ -2,7 +2,7 @@
 
 Eaton SPCT2-335/1 — Plug-in surge arresters, 1p, 335VAC, 20 kA. Retained manufacturer CAD files and drawings for transformers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167598) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167598.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167598.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167598) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167598.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167598.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167598)
 
 - Category: Transformers & earthing
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 167598 ([source](https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad_files_001.zip))
-- Manufacturer type: SPCT2-335/1 ([source](https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad_files_001.zip))
+- Manufacturer reference: 167598 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167598))
+- Manufacturer type: SPCT2-335/1 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167598))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167598))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-t2-arrestor-mcad-3d-models-sp-1p.stp to place the original solid geome
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a9ca5314-229b-4e97-a826-c9827678b377/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167598)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-t2-arrestor-mcad-3d-models-sp-1p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167598%3Anative-c07076f55e13eaeee4ff0a51-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-167598/native-c07076f55e13eaeee4ff0a51-step)
 - Redistribution: unknown
 - Original SHA-256: c07076f55e13eaeee4ff0a5198aec6098fb061b864c00e2ba4239c32108c6f37
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-t2-arrestor-mcad-3d-models-sp-1p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167598%3Anative-c07076f55e13eaeee4ff0a51-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-t2-arrestor-mcad-3d-models-sp-1p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167598%3Anative-c07076f55e13eaeee4ff0a51-step/download?source=1)
 - Delivery: source-bundle; ZIP; 39941 bytes
 - Delivery SHA-256: d37435fa07b9116aa3432813f4614eac595a7811f7a56c587c624357b8deb3b9
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-t2-arrestor-mcad-drawings-sp-1p.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167598%3Anative-6056484a88a8e0a7a1a8b781-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-167598/native-6056484a88a8e0a7a1a8b781-dwg)
 - Redistribution: unknown
 - Original SHA-256: 6056484a88a8e0a7a1a8b78108e986e9d6ddcac36fe1b7295e29890113d49be1
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-t2-arrestor-mcad-drawings-sp-1p.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167598%3Anative-6056484a88a8e0a7a1a8b781-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-t2-arrestor-mcad-drawings-sp-1p.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167598%3Anative-6056484a88a8e0a7a1a8b781-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 434155 bytes
 - Delivery SHA-256: c76ce7cb12215873650e2f4b60b0e62fc4bf9882264be50cb479cf5e2b258cd2
 

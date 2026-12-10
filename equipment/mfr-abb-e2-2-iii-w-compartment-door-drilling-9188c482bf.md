@@ -38,8 +38,8 @@ E2.2 3D Drawing Emax 2
 
 - Manufacturer configuration: E2.2 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0105&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E2.2 III W COMPARTMENT DOOR DRILLING ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0105&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0105; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0105&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 406 × 2 × 474 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0105&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0105; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iii-w-compartment-door-drilling-9188c482bf%3Aabb-f24762782714bd3cd7b8/download?source=1))
+- Source-model envelope: 406 × 2 × 474 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iii-w-compartment-door-drilling-9188c482bf%3Aabb-f24762782714bd3cd7b8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0105&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0105&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iii-w-compartment-door-drilling-9188c482bf%3Aabb-f24762782714bd3cd7b8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e2-2-iii-w-compartment-door-drilling-9188c482bf/abb-f24762782714bd3cd7b8)
 - Redistribution: unknown
 - Original SHA-256: 58dbb155ac446fe967020829017750a7c89afb784362d1bf1a027af835bc72a3
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0105&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0105&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iii-w-compartment-door-drilling-9188c482bf%3Aabb-f24762782714bd3cd7b8/download?source=1)
 - Delivery: original; STEP; 43010 bytes
 - Delivery SHA-256: 58dbb155ac446fe967020829017750a7c89afb784362d1bf1a027af835bc72a3
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0105.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0105&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iii-w-compartment-door-drilling-9188c482bf%3Aabb-f24762782714bd3cd7b8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 58dbb155ac446fe967020829017750a7c89afb784362d1bf1a027af835bc72a3
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0105&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0105&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iii-w-compartment-door-drilling-9188c482bf%3Aabb-f24762782714bd3cd7b8/download?source=1)
 - Delivery: converted; DXF; 32646 bytes
 - Delivery SHA-256: 95a4ea39365410107d428550829d4b525c6e30b941313956c7d363cd06694f37
 

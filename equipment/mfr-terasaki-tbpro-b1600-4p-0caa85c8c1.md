@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/Terasaki-TBPRO-B1600-4P-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-tbpro-b1600-4p-0caa85c8c1%3Anhp-155808/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-tbpro-b1600-4p-0caa85c8c1/nhp-155808)
 - Redistribution: unknown
 - Original SHA-256: c74f00a8f6c02a619a1aaf563b0888bef3e48e0bd9dbc3c290e3df1e29f02a84
@@ -102,9 +102,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:38:49.117382+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/Terasaki-TBPRO-B1600-4P-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-tbpro-b1600-4p-0caa85c8c1%3Anhp-155808/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/Terasaki-TBPRO-B1600-4P-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-tbpro-b1600-4p-0caa85c8c1%3Anhp-155808/download?source=1)
 - Delivery: original; ZIP; 111623 bytes
 - Delivery SHA-256: c74f00a8f6c02a619a1aaf563b0888bef3e48e0bd9dbc3c290e3df1e29f02a84
 

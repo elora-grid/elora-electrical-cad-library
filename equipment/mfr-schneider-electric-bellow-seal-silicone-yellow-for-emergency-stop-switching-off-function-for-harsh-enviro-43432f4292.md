@@ -36,9 +36,9 @@ Use the manufacturer configuration named Bellow seal, silicone, yellow, for emer
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Bellow seal, silicone, yellow, for emergency stop/switching off function, for harsh environments ([source](https://www.se.com/us/en/download/document/zbz58-3d/))
-- Source document: zbz58-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zbz58-3d_2D-front.DXF&p_Doc_Ref=zbz58-3d&p_enDocType=CAD))
-- Source document: zbz58-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zbz58-3d.stp&p_Doc_Ref=zbz58-3d&p_enDocType=CAD))
-- Source-model envelope: 37.1 × 32.7 × 36.5 mm ([source](https://download.se.com/files?p_File_Name=zbz58-3d.stp&p_Doc_Ref=zbz58-3d&p_enDocType=CAD))
+- Source document: zbz58-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bellow-seal-silicone-yellow-for-emergency-stop-switching-off-function-for-harsh-enviro-43432f4292%3Ase-eac5b5acea8914934ba1/download?source=1))
+- Source document: zbz58-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bellow-seal-silicone-yellow-for-emergency-stop-switching-off-function-for-harsh-enviro-43432f4292%3Ase-746bfa8d97d5fe0579fa/download?source=1))
+- Source-model envelope: 37.1 × 32.7 × 36.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bellow-seal-silicone-yellow-for-emergency-stop-switching-off-function-for-harsh-enviro-43432f4292%3Ase-746bfa8d97d5fe0579fa/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zbz58-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=zbz58-3d_2D-front.DXF&p_Doc_Ref=zbz58-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bellow-seal-silicone-yellow-for-emergency-stop-switching-off-function-for-harsh-enviro-43432f4292%3Ase-eac5b5acea8914934ba1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bellow-seal-silicone-yellow-for-emergency-stop-switching-off-function-for-harsh-enviro-43432f4292/se-eac5b5acea8914934ba1)
 - Redistribution: unknown
 - Original SHA-256: a1398ebfacd18c98e7c62d13fb43d006ed5814a365f59ffabddbde4e4ed66353
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbz58-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zbz58-3d_2D-front.DXF&p_Doc_Ref=zbz58-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bellow-seal-silicone-yellow-for-emergency-stop-switching-off-function-for-harsh-enviro-43432f4292%3Ase-eac5b5acea8914934ba1/download?source=1)
 - Delivery: original; DXF; 105369 bytes
 - Delivery SHA-256: a1398ebfacd18c98e7c62d13fb43d006ed5814a365f59ffabddbde4e4ed66353
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=zbz58-3d.stp&p_Doc_Ref=zbz58-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bellow-seal-silicone-yellow-for-emergency-stop-switching-off-function-for-harsh-enviro-43432f4292%3Ase-746bfa8d97d5fe0579fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bellow-seal-silicone-yellow-for-emergency-stop-switching-off-function-for-harsh-enviro-43432f4292/se-746bfa8d97d5fe0579fa)
 - Redistribution: unknown
 - Original SHA-256: 79ed764df1f08da6b94f34957d027d12dc73cbfd2d5d2ffeebda7d6c7671a7ff
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbz58-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zbz58-3d.stp&p_Doc_Ref=zbz58-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bellow-seal-silicone-yellow-for-emergency-stop-switching-off-function-for-harsh-enviro-43432f4292%3Ase-746bfa8d97d5fe0579fa/download?source=1)
 - Delivery: source-bundle; ZIP; 32163 bytes
 - Delivery SHA-256: 4a5955f44229a70272933c697fd27e21efb34f5b0439473c3aef5bd1e6621805
 

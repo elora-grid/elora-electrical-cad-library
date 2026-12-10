@@ -41,16 +41,16 @@ The supplied configuration is “05LYE535\_19.02”. Keep those frame, mounting 
 - Source configurations grouped on this page: 05LYE535\_19.02; 05LYE535: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 05LYE535\_19.02; 05LYE535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- Model envelope: 05LYE535\_19.02.step: 484.6 × 190.1 × 263.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
-- Motor drawing designation (05LYE535): STD HORZ 143-5TC TEBC 05M STD "BA" INV/VEC (THRU-SHAFT ENC) ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 05LYE535\_19.02; 05LYE535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 05LYE535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 05LYE535\_19.02; 05LYE535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 05LYE535\_19.02; 05LYE535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
+- Model envelope: 05LYE535\_19.02.step: 484.6 × 190.1 × 263.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3A3b67234bc077ee77a737/download?source=1))
+- Motor drawing designation (05LYE535): STD HORZ 143-5TC TEBC 05M STD "BA" INV/VEC (THRU-SHAFT ENC) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3Af90bf9b08047352ab7f6/download?source=1))
+- Manufacturer reference: 05LYE535\_19.02; 05LYE535 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3A3b67234bc077ee77a737/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3A3b67234bc077ee77a737/download?source=1))
+- Manufacturer reference: 05LYE535 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3Af90bf9b08047352ab7f6/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3Af90bf9b08047352ab7f6/download?source=1))
+- Manufacturer reference: 05LYE535\_19.02; 05LYE535 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3A6c0da53ed5bc8e04987a/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3A6c0da53ed5bc8e04987a/download?source=1))
+- Manufacturer reference: 05LYE535\_19.02; 05LYE535 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3Ae0da6a84999817c02744/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3Ae0da6a84999817c02744/download?source=1))
 
 ## What the equipment does
 
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 05LYE535
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3Af90bf9b08047352ab7f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da/f90bf9b08047352ab7f6)
 - Redistribution: unknown
 - Original SHA-256: f90bf9b08047352ab7f613bdc7d04f3af1439f8e2bdfe2784322e23d791685c3
@@ -139,9 +139,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:37:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3Af90bf9b08047352ab7f6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3Af90bf9b08047352ab7f6/download?source=1)
 - Delivery: original; PDF; 166284 bytes
 - Delivery SHA-256: f90bf9b08047352ab7f613bdc7d04f3af1439f8e2bdfe2784322e23d791685c3
 
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 05LYE535\_19.02
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3A3b67234bc077ee77a737/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da/3b67234bc077ee77a737)
 - Redistribution: unknown
 - Original SHA-256: 3b67234bc077ee77a737e70b604333deacb8646374048283af288a5ea3924c11
@@ -158,9 +158,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3A3b67234bc077ee77a737/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3A3b67234bc077ee77a737/download?source=1)
 - Delivery: original; STEP; 4623673 bytes
 - Delivery SHA-256: 3b67234bc077ee77a737e70b604333deacb8646374048283af288a5ea3924c11
 
@@ -168,7 +168,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 05LYE535\_19.02
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3A6c0da53ed5bc8e04987a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da/6c0da53ed5bc8e04987a)
 - Redistribution: unknown
 - Original SHA-256: 6c0da53ed5bc8e04987a6133965972c4e8e154718c77388af8f0578f952800ca
@@ -177,9 +177,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:04Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3A6c0da53ed5bc8e04987a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3A6c0da53ed5bc8e04987a/download?source=1)
 - Delivery: original; SAT; 6520947 bytes
 - Delivery SHA-256: 6c0da53ed5bc8e04987a6133965972c4e8e154718c77388af8f0578f952800ca
 
@@ -187,7 +187,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 05LYE535\_19.02
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3Ae0da6a84999817c02744/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da/e0da6a84999817c02744)
 - Redistribution: unknown
 - Original SHA-256: e0da6a84999817c02744ffb57ac938d899c1138dcf7cb3a9a207524284a46794
@@ -196,9 +196,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3Ae0da6a84999817c02744/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da%3Ae0da6a84999817c02744/download?source=1)
 - Delivery: original; SLDPRT; 2434560 bytes
 - Delivery SHA-256: e0da6a84999817c02744ffb57ac938d899c1138dcf7cb3a9a207524284a46794
 

@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/802B-SSAHXSX-Limit-Switch-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802b-ssahxsx-limit-switch-e34b67e74c%3Anhp-189138/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-802b-ssahxsx-limit-switch-e34b67e74c/nhp-189138)
 - Redistribution: unknown
 - Original SHA-256: 227521a37a12716adc64e5d562053aa95064efb0dbe191962eff10b8f117bc84
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:10.330286+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/802B-SSAHXSX-Limit-Switch-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802b-ssahxsx-limit-switch-e34b67e74c%3Anhp-189138/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/802B-SSAHXSX-Limit-Switch-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-802b-ssahxsx-limit-switch-e34b67e74c%3Anhp-189138/download?source=1)
 - Delivery: original; DXF; 146578 bytes
 - Delivery SHA-256: 227521a37a12716adc64e5d562053aa95064efb0dbe191962eff10b8f117bc84
 

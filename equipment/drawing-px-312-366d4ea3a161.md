@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-312.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-312-366d4ea3a161%3Acad-px-312-dwg-8217032ce53674/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-312.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-322-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-312-366d4ea3a161%3Acad-px-312-dwg-8217032ce53674/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-322-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-332-J.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-312-366d4ea3a161%3Acad-px-312-dwg-8217032ce53674/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-332-J.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -165,7 +165,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-332-K.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-312-366d4ea3a161%3Acad-px-312-dwg-8217032ce53674/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-332-K.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -187,7 +187,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-334-J.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-312-366d4ea3a161%3Acad-px-312-dwg-8217032ce53674/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-334-J.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -209,7 +209,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-334-K.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-312-366d4ea3a161%3Acad-px-312-dwg-8217032ce53674/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-334-K.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -231,7 +231,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-402.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-312-366d4ea3a161%3Acad-px-312-dwg-8217032ce53674/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-402.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -253,7 +253,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains PX-412.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-px-312-366d4ea3a161%3Acad-px-312-dwg-8217032ce53674/download?source=1)
 - Archive member: Other PLC Products/Protos X IO/PX-412.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -34,7 +34,7 @@ Use the manufacturer configuration named 3AFV3503203A Main dimensions DO1400A-S2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 3AFV3503203A Main dimensions DO1400A-S2300-LV ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A3021&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107680A3021; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A3021&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107680A3021; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3afv3503203a-main-dimensions-do1400a-s2300-lv-a721b15650%3Aabb-848cccdd450c46dc8802/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A3021&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3afv3503203a-main-dimensions-do1400a-s2300-lv-a721b15650%3Aabb-848cccdd450c46dc8802/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-3afv3503203a-main-dimensions-do1400a-s2300-lv-a721b15650/abb-848cccdd450c46dc8802)
 - Redistribution: unknown
 - Original SHA-256: 8a9d6a5431b946a472b1d043f72383ec417a4d8dd51ba7f6b21699f80782b328
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A3021&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A3021&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3afv3503203a-main-dimensions-do1400a-s2300-lv-a721b15650%3Aabb-848cccdd450c46dc8802/download?source=1)
 - Delivery: original; PDF; 519763 bytes
 - Delivery SHA-256: 8a9d6a5431b946a472b1d043f72383ec417a4d8dd51ba7f6b21699f80782b328
 

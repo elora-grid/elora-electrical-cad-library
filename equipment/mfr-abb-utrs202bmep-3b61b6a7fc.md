@@ -36,7 +36,7 @@ UTRS202BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTRS202BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS202BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTRS202BMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS202BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTRS202BMEP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS202BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: UTRS202BMEP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs202bmep-3b61b6a7fc%3Aabb-4d6bd59ff8ba11068756/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS202BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs202bmep-3b61b6a7fc%3Aabb-4d6bd59ff8ba11068756/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-utrs202bmep-3b61b6a7fc/abb-4d6bd59ff8ba11068756)
 - Redistribution: unknown
 - Original SHA-256: 5b246edc78897fbcdf7da022b7b59869202de16836d5faf435e4133aafe88262
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS202BMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS202BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs202bmep-3b61b6a7fc%3Aabb-4d6bd59ff8ba11068756/download?source=1)
 - Delivery: original; PDF; 163203 bytes
 - Delivery SHA-256: 5b246edc78897fbcdf7da022b7b59869202de16836d5faf435e4133aafe88262
 

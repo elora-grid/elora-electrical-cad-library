@@ -36,9 +36,9 @@ Use the manufacturer configuration named End caps for comb busbar UL489 Cuttable
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: End caps for comb busbar UL489 Cuttable ([source](https://www.se.com/us/en/download/document/MCADFD0002524_3D-CAD/))
-- Source document: MCADFD0002524\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002524_2D-front.dxf&p_Doc_Ref=MCADFD0002524_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002524\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002524_3D-simplified.stp&p_Doc_Ref=MCADFD0002524_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 220 × 330 × 100 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002524_3D-simplified.stp&p_Doc_Ref=MCADFD0002524_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002524\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-caps-for-comb-busbar-ul489-cuttable-87dfa7a11e%3Ase-26e96669aec845fdb422/download?source=1))
+- Source document: MCADFD0002524\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-caps-for-comb-busbar-ul489-cuttable-87dfa7a11e%3Ase-bf799d07e3df75d83e27/download?source=1))
+- Source-model envelope: 220 × 330 × 100 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-caps-for-comb-busbar-ul489-cuttable-87dfa7a11e%3Ase-bf799d07e3df75d83e27/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002524_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002524_2D-front.dxf&p_Doc_Ref=MCADFD0002524_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-caps-for-comb-busbar-ul489-cuttable-87dfa7a11e%3Ase-26e96669aec845fdb422/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-caps-for-comb-busbar-ul489-cuttable-87dfa7a11e/se-26e96669aec845fdb422)
 - Redistribution: unknown
 - Original SHA-256: ce25af4e479d35b88d3c2671dc10a61cdfa97fdbc5302fad857a82f644e6fa83
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002524_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002524_2D-front.dxf&p_Doc_Ref=MCADFD0002524_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-caps-for-comb-busbar-ul489-cuttable-87dfa7a11e%3Ase-26e96669aec845fdb422/download?source=1)
 - Delivery: original; DXF; 14330 bytes
 - Delivery SHA-256: ce25af4e479d35b88d3c2671dc10a61cdfa97fdbc5302fad857a82f644e6fa83
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002524_3D-simplified.stp&p_Doc_Ref=MCADFD0002524_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-caps-for-comb-busbar-ul489-cuttable-87dfa7a11e%3Ase-bf799d07e3df75d83e27/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-caps-for-comb-busbar-ul489-cuttable-87dfa7a11e/se-bf799d07e3df75d83e27)
 - Redistribution: unknown
 - Original SHA-256: 2b6d35c81f0606202ff0f7ae8770998f7e63aebda4ef8581331a7d518d725389
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002524_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002524_3D-simplified.stp&p_Doc_Ref=MCADFD0002524_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-caps-for-comb-busbar-ul489-cuttable-87dfa7a11e%3Ase-bf799d07e3df75d83e27/download?source=1)
 - Delivery: original; STEP; 95222 bytes
 - Delivery SHA-256: 2b6d35c81f0606202ff0f7ae8770998f7e63aebda4ef8581331a7d518d725389
 

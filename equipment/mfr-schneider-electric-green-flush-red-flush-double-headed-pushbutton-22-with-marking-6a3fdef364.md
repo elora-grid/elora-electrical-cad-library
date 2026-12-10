@@ -36,9 +36,9 @@ Use the manufacturer configuration named green flush/red flush double-headed pus
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: green flush/red flush double-headed pushbutton Ø22 with marking ([source](https://www.se.com/us/en/download/document/MCADID0002368_3D-CAD/))
-- Source document: MCADID0002368\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002368_2D-front.dxf&p_Doc_Ref=MCADID0002368_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002368\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002368_3D-simplified.stp&p_Doc_Ref=MCADID0002368_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.4 × 49.4 × 34.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002368_3D-simplified.stp&p_Doc_Ref=MCADID0002368_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002368\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-red-flush-double-headed-pushbutton-22-with-marking-6a3fdef364%3Ase-62f981b69d1b99adb8bd/download?source=1))
+- Source document: MCADID0002368\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-red-flush-double-headed-pushbutton-22-with-marking-6a3fdef364%3Ase-942688f0b519a3d79915/download?source=1))
+- Source-model envelope: 29.4 × 49.4 × 34.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-red-flush-double-headed-pushbutton-22-with-marking-6a3fdef364%3Ase-942688f0b519a3d79915/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002368_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002368_2D-front.dxf&p_Doc_Ref=MCADID0002368_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-red-flush-double-headed-pushbutton-22-with-marking-6a3fdef364%3Ase-62f981b69d1b99adb8bd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-green-flush-red-flush-double-headed-pushbutton-22-with-marking-6a3fdef364/se-62f981b69d1b99adb8bd)
 - Redistribution: unknown
 - Original SHA-256: 49f148ffe2594b8b1551cbc35ec7b1ac086b581ba7b37fe767db34039d4b2fbb
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002368_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002368_2D-front.dxf&p_Doc_Ref=MCADID0002368_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-red-flush-double-headed-pushbutton-22-with-marking-6a3fdef364%3Ase-62f981b69d1b99adb8bd/download?source=1)
 - Delivery: original; DXF; 40027 bytes
 - Delivery SHA-256: 49f148ffe2594b8b1551cbc35ec7b1ac086b581ba7b37fe767db34039d4b2fbb
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002368_3D-simplified.stp&p_Doc_Ref=MCADID0002368_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-red-flush-double-headed-pushbutton-22-with-marking-6a3fdef364%3Ase-942688f0b519a3d79915/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-green-flush-red-flush-double-headed-pushbutton-22-with-marking-6a3fdef364/se-942688f0b519a3d79915)
 - Redistribution: unknown
 - Original SHA-256: 498149dad704bd1781b7bcb71066ca114e8a1d6dd78abfae5efa5fb31fc9f350
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002368_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002368_3D-simplified.stp&p_Doc_Ref=MCADID0002368_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-flush-red-flush-double-headed-pushbutton-22-with-marking-6a3fdef364%3Ase-942688f0b519a3d79915/download?source=1)
 - Delivery: source-bundle; ZIP; 72519 bytes
 - Delivery SHA-256: 3faf8ccfaf16c677039fe6ed083ecaf406b3cf57c90be8bcb418a3cb6800b28e
 

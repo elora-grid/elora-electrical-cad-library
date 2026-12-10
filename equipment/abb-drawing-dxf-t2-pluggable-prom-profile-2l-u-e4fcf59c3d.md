@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800020F2300.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2300.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-2l-u-e4fcf59c3d%3Ad51c5b3623656ee3ea3f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t2-pluggable-prom-profile-2l-u-e4fcf59c3d/d51c5b3623656ee3ea3f)
 - Redistribution: unknown
 - Original SHA-256: d51c5b3623656ee3ea3f9875baec2e218f7245fc280b463df28300021ae5e40c
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2300.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-2l-u-e4fcf59c3d%3Ad51c5b3623656ee3ea3f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2300.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-2l-u-e4fcf59c3d%3Ad51c5b3623656ee3ea3f/download?source=1)
 - Delivery: original; PDF; 99185 bytes
 - Delivery SHA-256: d51c5b3623656ee3ea3f9875baec2e218f7245fc280b463df28300021ae5e40c
 

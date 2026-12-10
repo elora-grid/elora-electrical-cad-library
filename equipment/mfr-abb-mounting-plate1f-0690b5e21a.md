@@ -34,7 +34,7 @@ Use the manufacturer configuration named mounting plate1f.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: mounting plate1f ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E0728&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch))
-- Source document: 2CKA000097E0728; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E0728&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CKA000097E0728; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate1f-0690b5e21a%3Aabb-f37514d7c2dae05d9c03/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E0728&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate1f-0690b5e21a%3Aabb-f37514d7c2dae05d9c03/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mounting-plate1f-0690b5e21a/abb-f37514d7c2dae05d9c03)
 - Redistribution: unknown
 - Original SHA-256: b574b1e9ef7a4f8ccc1587d047cf6034606ead4a2b56576352a1d16aa7f42711
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E0728&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CKA000097E0728&LanguageCode=de&LanguageCode=en&DocumentPartId=SVG&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate1f-0690b5e21a%3Aabb-f37514d7c2dae05d9c03/download?source=1)
 - Delivery: original; SVG; 28670 bytes
 - Delivery SHA-256: b574b1e9ef7a4f8ccc1587d047cf6034606ead4a2b56576352a1d16aa7f42711
 

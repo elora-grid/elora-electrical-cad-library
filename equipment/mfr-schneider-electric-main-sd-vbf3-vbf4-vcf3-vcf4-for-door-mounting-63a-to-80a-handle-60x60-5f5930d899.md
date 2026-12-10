@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003702_2D-front.dxf&p_Doc_Ref=MCADPP0003702_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-sd-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-handle-60x60-5f5930d899%3Anative-1c66a07b213bb6a896be2805-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-sd-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-handle-60x60-5f5930d899/native-1c66a07b213bb6a896be2805-dxf)
 - Redistribution: unknown
 - Original SHA-256: 1c66a07b213bb6a896be2805285b68542e8669017bbc95329e1aaa66ce0507f5
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPP0003702_2D-front.dxf&p_Doc_Ref=MCADPP0003702_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-sd-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-handle-60x60-5f5930d899%3Anative-1c66a07b213bb6a896be2805-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003702_2D-front.dxf&p_Doc_Ref=MCADPP0003702_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-sd-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-handle-60x60-5f5930d899%3Anative-1c66a07b213bb6a896be2805-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 68498 bytes
 - Delivery SHA-256: 114a8d1b5284b28aa3cb93c3e445dbdf9032f8ca0c898ca56f7c8a70a8849883
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003702_3D-simplified.stp&p_Doc_Ref=MCADPP0003702_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-sd-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-handle-60x60-5f5930d899%3Anative-9b9c808e85bbcabf5ce1e206-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-sd-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-handle-60x60-5f5930d899/native-9b9c808e85bbcabf5ce1e206-step)
 - Redistribution: unknown
 - Original SHA-256: 9b9c808e85bbcabf5ce1e2062340af418fec086711bbd07a4927759e6ff96a5b
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPP0003702_3D-simplified.stp&p_Doc_Ref=MCADPP0003702_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-sd-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-handle-60x60-5f5930d899%3Anative-9b9c808e85bbcabf5ce1e206-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003702_3D-simplified.stp&p_Doc_Ref=MCADPP0003702_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-sd-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-handle-60x60-5f5930d899%3Anative-9b9c808e85bbcabf5ce1e206-step/download?source=1)
 - Delivery: source-bundle; ZIP; 5029433 bytes
 - Delivery SHA-256: 56f4b8180551d4754e3b738b59617ef6aa4a86aceb50fbbd8fbc53b4243c28fc
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Mini-VARIO - terminal shroud - fo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Mini-VARIO - terminal shroud - for VN12, VN20 ([source](https://www.se.com/us/en/download/document/MCADPD0005440_3D-CAD/))
-- Source document: MCADPD0005440\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005440_2D-front.dxf&p_Doc_Ref=MCADPD0005440_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005440\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005440_3D-simplified.stp&p_Doc_Ref=MCADPD0005440_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 30 × 34.7 × 17.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005440_3D-simplified.stp&p_Doc_Ref=MCADPD0005440_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005440\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-vn12-vn20-ff393b033e%3Ase-2baa9618196eeb3c4885/download?source=1))
+- Source document: MCADPD0005440\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-vn12-vn20-ff393b033e%3Ase-839b361c9a2dbf562e39/download?source=1))
+- Source-model envelope: 30 × 34.7 × 17.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-vn12-vn20-ff393b033e%3Ase-839b361c9a2dbf562e39/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005440_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005440_2D-front.dxf&p_Doc_Ref=MCADPD0005440_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-vn12-vn20-ff393b033e%3Ase-2baa9618196eeb3c4885/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-vn12-vn20-ff393b033e/se-2baa9618196eeb3c4885)
 - Redistribution: unknown
 - Original SHA-256: 5ce52d4a15f01cff61bb915a83127f2a2af02702b7e5b4c56c173a18d885e225
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005440_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005440_2D-front.dxf&p_Doc_Ref=MCADPD0005440_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-vn12-vn20-ff393b033e%3Ase-2baa9618196eeb3c4885/download?source=1)
 - Delivery: original; DXF; 22719 bytes
 - Delivery SHA-256: 5ce52d4a15f01cff61bb915a83127f2a2af02702b7e5b4c56c173a18d885e225
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005440_3D-simplified.stp&p_Doc_Ref=MCADPD0005440_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-vn12-vn20-ff393b033e%3Ase-839b361c9a2dbf562e39/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-vn12-vn20-ff393b033e/se-839b361c9a2dbf562e39)
 - Redistribution: unknown
 - Original SHA-256: 69c6234f70258547e87b57d9a6c86c22851471bd16b2a5e3998af277ea6a470c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005440_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005440_3D-simplified.stp&p_Doc_Ref=MCADPD0005440_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-terminal-shroud-for-vn12-vn20-ff393b033e%3Ase-839b361c9a2dbf562e39/download?source=1)
 - Delivery: source-bundle; ZIP; 32706 bytes
 - Delivery SHA-256: 8245194a262c898c1e7300b61b4005fa11476d8d1365bc0dd90fe32b86c6a0a2
 

@@ -37,9 +37,9 @@ Use the manufacturer configuration named Screw Terminal Block.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw Terminal Block ([source](https://www.se.com/us/en/download/document/NTSXTB12210H_CAD_2024/))
-- Source document: NTSXTB02030H\_CAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ntsxtb02030h_2D-front.dxf&p_Doc_Ref=NTSXTB02030H_CAD_2024&p_enDocType=CAD))
-- Source document: NTSXTB02230H\_CAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NTSXTB02230H_simplified.stp&p_Doc_Ref=NTSXTB02230H_CAD_2024&p_enDocType=CAD))
-- Source-model envelope: 14.1 × 27.5 × 30.5 mm ([source](https://download.se.com/files?p_File_Name=NTSXTB02230H_simplified.stp&p_Doc_Ref=NTSXTB02230H_CAD_2024&p_enDocType=CAD))
+- Source document: NTSXTB02030H\_CAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-block-c010f30dea%3Ase-08b23b6687345be5e4d6/download?source=1))
+- Source document: NTSXTB02230H\_CAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-block-c010f30dea%3Ase-dca45bf487102448b5d3/download?source=1))
+- Source-model envelope: 14.1 × 27.5 × 30.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-block-c010f30dea%3Ase-dca45bf487102448b5d3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NTSXTB12210H_CAD_2024/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ntsxtb02030h_2D-front.dxf&p_Doc_Ref=NTSXTB02030H_CAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-block-c010f30dea%3Ase-08b23b6687345be5e4d6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-block-c010f30dea/se-08b23b6687345be5e4d6)
 - Redistribution: unknown
 - Original SHA-256: a59a9d8940aad0cf4f8c8f0a6c2060749b9c9a8fdeb66d9a17a231bb3094098a
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NTSXTB02030H_CAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ntsxtb02030h_2D-front.dxf&p_Doc_Ref=NTSXTB02030H_CAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-block-c010f30dea%3Ase-08b23b6687345be5e4d6/download?source=1)
 - Delivery: original; DXF; 27296 bytes
 - Delivery SHA-256: a59a9d8940aad0cf4f8c8f0a6c2060749b9c9a8fdeb66d9a17a231bb3094098a
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NTSXTB02230H_simplified.stp&p_Doc_Ref=NTSXTB02230H_CAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-block-c010f30dea%3Ase-dca45bf487102448b5d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-block-c010f30dea/se-dca45bf487102448b5d3)
 - Redistribution: unknown
 - Original SHA-256: fb3cd61ebe72246c4fb51c7e0d2af79e063255ccc885dc86b119ef439a763b8b
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NTSXTB02230H_CAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NTSXTB02230H_simplified.stp&p_Doc_Ref=NTSXTB02230H_CAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-block-c010f30dea%3Ase-dca45bf487102448b5d3/download?source=1)
 - Delivery: source-bundle; ZIP; 136083 bytes
 - Delivery SHA-256: 7edf7ac8dd4f2db0761f147bab2164a86f615371daaef7a34918ddcf4343d0c9
 

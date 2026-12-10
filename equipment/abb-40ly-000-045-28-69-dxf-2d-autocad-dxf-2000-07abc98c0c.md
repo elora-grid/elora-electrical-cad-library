@@ -41,21 +41,21 @@ The supplied configuration is “40LY-000-045\_28.69”. Keep those frame, mount
 - Source configurations grouped on this page: 40LY-000-045\_28.69; 40LY-000-045: Dimension Sheet; 40LY-000-045\_27.69 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
 - Manufacturer reference: 40LY-000-045\_28.69; 40LY-000-045 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
-- Drawing views (40LY-000-045.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 40LY-000-045 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 40LY-000-045\_27.69; 40LY-000-045 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 40LY-000-045\_27.69; 40LY-000-045 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 40LY-000-045\_28.69; 40LY-000-045 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 40LY-000-045\_28.69; 40LY-000-045 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 40LY-000-045\_28.69; 40LY-000-045 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 40LY-000-045\_27.69; 40LY-000-045 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
+- Drawing views (40LY-000-045.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A770f344e8830614e9581/download?source=1))
+- Manufacturer reference: 40LY-000-045 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A770f344e8830614e9581/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A770f344e8830614e9581/download?source=1))
+- Manufacturer reference: 40LY-000-045\_27.69; 40LY-000-045 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Ab328cf65fea31f3c864e/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Ab328cf65fea31f3c864e/download?source=1))
+- Manufacturer reference: 40LY-000-045\_27.69; 40LY-000-045 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A33998a1f29fca469bf38/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A33998a1f29fca469bf38/download?source=1))
+- Manufacturer reference: 40LY-000-045\_28.69; 40LY-000-045 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Af183fc8dce452baa4fbe/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Af183fc8dce452baa4fbe/download?source=1))
+- Manufacturer reference: 40LY-000-045\_28.69; 40LY-000-045 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A2944f48f2afe714f64e5/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A2944f48f2afe714f64e5/download?source=1))
+- Manufacturer reference: 40LY-000-045\_28.69; 40LY-000-045 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Aed277e9203ce06e6b68c/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Aed277e9203ce06e6b68c/download?source=1))
+- Manufacturer reference: 40LY-000-045\_27.69; 40LY-000-045 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A3cc06fdf238d978fe2da/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A3cc06fdf238d978fe2da/download?source=1))
 
 ## What the equipment does
 
@@ -139,7 +139,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 40LY-000-045
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A770f344e8830614e9581/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c/770f344e8830614e9581)
 - Redistribution: unknown
 - Original SHA-256: 770f344e8830614e958178c3b03c27f3d21bae5e532d21f9e76b125806e0b091
@@ -148,9 +148,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A770f344e8830614e9581/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A770f344e8830614e9581/download?source=1)
 - Delivery: original; PDF; 133499 bytes
 - Delivery SHA-256: 770f344e8830614e958178c3b03c27f3d21bae5e532d21f9e76b125806e0b091
 
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 40LY-000-045\_28.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A191faef69228d32a5123/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c/191faef69228d32a5123)
 - Redistribution: unknown
 - Original SHA-256: 191faef69228d32a512378262564010742a73905b96a2dbd0d7e51d423aad2e9
@@ -167,9 +167,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:41Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A191faef69228d32a5123/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A191faef69228d32a5123/download?source=1)
 - Delivery: original; STEP; 10793645 bytes
 - Delivery SHA-256: 191faef69228d32a512378262564010742a73905b96a2dbd0d7e51d423aad2e9
 
@@ -177,7 +177,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 40LY-000-045\_27.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Ab328cf65fea31f3c864e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c/b328cf65fea31f3c864e)
 - Redistribution: unknown
 - Original SHA-256: b328cf65fea31f3c864e1eb08b0e386e8ec1c39c77306b3bf2ba0ec26695915d
@@ -186,9 +186,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:14:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Ab328cf65fea31f3c864e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Ab328cf65fea31f3c864e/download?source=1)
 - Delivery: original; SAT; 13154838 bytes
 - Delivery SHA-256: b328cf65fea31f3c864e1eb08b0e386e8ec1c39c77306b3bf2ba0ec26695915d
 
@@ -196,7 +196,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 40LY-000-045\_27.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A3cc06fdf238d978fe2da/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c/3cc06fdf238d978fe2da)
 - Redistribution: unknown
 - Original SHA-256: 3cc06fdf238d978fe2daab85e16fe39db942260686d0d5173beba01ba03ea753
@@ -205,9 +205,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:12:07Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A3cc06fdf238d978fe2da/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A3cc06fdf238d978fe2da/download?source=1)
 - Delivery: original; STEP; 10803575 bytes
 - Delivery SHA-256: 3cc06fdf238d978fe2daab85e16fe39db942260686d0d5173beba01ba03ea753
 
@@ -215,7 +215,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 40LY-000-045\_27.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A33998a1f29fca469bf38/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c/33998a1f29fca469bf38)
 - Redistribution: unknown
 - Original SHA-256: 33998a1f29fca469bf38b4e2272d43e1b398ac62bae01e9640c2b25060af9dba
@@ -224,9 +224,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:05:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A33998a1f29fca469bf38/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A33998a1f29fca469bf38/download?source=1)
 - Delivery: original; SLDPRT; 3905359 bytes
 - Delivery SHA-256: 33998a1f29fca469bf38b4e2272d43e1b398ac62bae01e9640c2b25060af9dba
 
@@ -234,7 +234,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 40LY-000-045\_28.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Af183fc8dce452baa4fbe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c/f183fc8dce452baa4fbe)
 - Redistribution: unknown
 - Original SHA-256: f183fc8dce452baa4fbee979cfdc74203090038f8e524fa4544d62ff2d1e77f9
@@ -243,9 +243,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:23:39Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Af183fc8dce452baa4fbe/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Af183fc8dce452baa4fbe/download?source=1)
 - Delivery: original; IGS; 20951082 bytes
 - Delivery SHA-256: f183fc8dce452baa4fbee979cfdc74203090038f8e524fa4544d62ff2d1e77f9
 
@@ -253,7 +253,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 40LY-000-045\_28.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A2944f48f2afe714f64e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c/2944f48f2afe714f64e5)
 - Redistribution: unknown
 - Original SHA-256: 2944f48f2afe714f64e587ff4dddb7c69c32d2c8cc2bf1156d5ad58442a6fe9d
@@ -262,9 +262,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:14:37Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A2944f48f2afe714f64e5/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3A2944f48f2afe714f64e5/download?source=1)
 - Delivery: original; SAT; 13135563 bytes
 - Delivery SHA-256: 2944f48f2afe714f64e587ff4dddb7c69c32d2c8cc2bf1156d5ad58442a6fe9d
 
@@ -272,7 +272,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 40LY-000-045\_28.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Aed277e9203ce06e6b68c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c/ed277e9203ce06e6b68c)
 - Redistribution: unknown
 - Original SHA-256: ed277e9203ce06e6b68c3eb55b74d12783ff105adeaa258db21180404fe9e407
@@ -281,9 +281,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:05:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Aed277e9203ce06e6b68c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c%3Aed277e9203ce06e6b68c/download?source=1)
 - Delivery: original; SLDPRT; 3916983 bytes
 - Delivery SHA-256: ed277e9203ce06e6b68c3eb55b74d12783ff105adeaa258db21180404fe9e407
 

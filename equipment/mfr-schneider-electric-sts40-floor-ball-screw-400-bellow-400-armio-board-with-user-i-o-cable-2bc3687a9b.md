@@ -37,9 +37,9 @@ Use the manufacturer configuration named STS40 - Floor - Ball screw 400 - Bellow
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: STS40 - Floor - Ball screw 400 - Bellow 400 - ARMIO Board with user I/O cable ([source](https://www.se.com/us/en/download/document/MCADID0001269_3D-CAD/))
-- Source document: MCADID0001269\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001269_2D-front.dxf&p_Doc_Ref=MCADID0001269_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001269\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001269_3D-simplified.stp&p_Doc_Ref=MCADID0001269_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 698 × 799.8 × 1233.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001269_3D-simplified.stp&p_Doc_Ref=MCADID0001269_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001269\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts40-floor-ball-screw-400-bellow-400-armio-board-with-user-i-o-cable-2bc3687a9b%3Ase-c38d783192ba4de39cb1/download?source=1))
+- Source document: MCADID0001269\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts40-floor-ball-screw-400-bellow-400-armio-board-with-user-i-o-cable-2bc3687a9b%3Ase-fa7a10ae930e4f1065d3/download?source=1))
+- Source-model envelope: 698 × 799.8 × 1233.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts40-floor-ball-screw-400-bellow-400-armio-board-with-user-i-o-cable-2bc3687a9b%3Ase-fa7a10ae930e4f1065d3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001269_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001269_2D-front.dxf&p_Doc_Ref=MCADID0001269_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts40-floor-ball-screw-400-bellow-400-armio-board-with-user-i-o-cable-2bc3687a9b%3Ase-c38d783192ba4de39cb1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sts40-floor-ball-screw-400-bellow-400-armio-board-with-user-i-o-cable-2bc3687a9b/se-c38d783192ba4de39cb1)
 - Redistribution: unknown
 - Original SHA-256: 35b4108123880b910efcbbfbee6376227edb7f9ec81da473e69cf87657eac188
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001269_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001269_2D-front.dxf&p_Doc_Ref=MCADID0001269_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts40-floor-ball-screw-400-bellow-400-armio-board-with-user-i-o-cable-2bc3687a9b%3Ase-c38d783192ba4de39cb1/download?source=1)
 - Delivery: original; DXF; 105787 bytes
 - Delivery SHA-256: 35b4108123880b910efcbbfbee6376227edb7f9ec81da473e69cf87657eac188
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001269_3D-simplified.stp&p_Doc_Ref=MCADID0001269_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts40-floor-ball-screw-400-bellow-400-armio-board-with-user-i-o-cable-2bc3687a9b%3Ase-fa7a10ae930e4f1065d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sts40-floor-ball-screw-400-bellow-400-armio-board-with-user-i-o-cable-2bc3687a9b/se-fa7a10ae930e4f1065d3)
 - Redistribution: unknown
 - Original SHA-256: a95bfee56c473d749005348113857741ad96f895899e6b24adcf3ba90d247388
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001269_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001269_3D-simplified.stp&p_Doc_Ref=MCADID0001269_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sts40-floor-ball-screw-400-bellow-400-armio-board-with-user-i-o-cable-2bc3687a9b%3Ase-fa7a10ae930e4f1065d3/download?source=1)
 - Delivery: source-bundle; ZIP; 301594 bytes
 - Delivery SHA-256: cb1941a3481ab44a9ccf39320c35a06598e357f0f1881297eddc5dbbf6ffe3fc
 

@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 36V ([source](https://www.meanwell.com/Upload/PDF/UHP-750/UHP-750-SPEC.PDF#page=2))
-- Rated Current: 20.9A ([source](https://www.meanwell.com/Upload/PDF/UHP-750/UHP-750-SPEC.PDF#page=2))
-- Rated Power: 752.4W ([source](https://www.meanwell.com/Upload/PDF/UHP-750/UHP-750-SPEC.PDF#page=2))
+- Dc Voltage: 36V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-uhp-750-datasheet/download))
+- Rated Current: 20.9A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-uhp-750-datasheet/download))
+- Rated Power: 752.4W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-uhp-750-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ UHP-750-3D.zip is the original MEAN WELL archive. Open UHP-750.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=UHP-750. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/UHP-750/UHP-750-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-uhp-750-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the UHP-750 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/UHP-750/UHP-750-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-uhp-750-36%3Afamily-cad-4fc781305eb05640/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 4fc781305eb05640924cb749f1fd71265c3ef281b7d44cdac7c62cd510f1ec1a

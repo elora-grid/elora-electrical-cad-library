@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10019/USF_LOD200_AllFiles.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-usf-fans%3Agreenheck-usf-lod200-allfiles-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-usf-fans/greenheck-usf-lod200-allfiles-zip)
 - Redistribution: unknown
 - Original SHA-256: 9a369a9b1691190744fd214e2b2ebabd5212b2e1af54bac435e95355f0530d32
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: 3D CAD geometry
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10019/USF_3DCAD_AllFiles.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-usf-fans%3Agreenheck-usf-3dcad-allfiles-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-usf-fans/greenheck-usf-3dcad-allfiles-zip)
 - Redistribution: unknown
 - Original SHA-256: 04127038e17b660c522edc63e33de644b6cd4a1af963e82b652e564923ac472f
@@ -166,7 +166,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimensional CAD
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10011/USF-04-1-B2-Arr10-3.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-usf-fans%3Agreenheck-usf-04-1-b2-arr10-3-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-usf-fans/greenheck-usf-04-1-b2-arr10-3-dwg)
 - Redistribution: unknown
 - Original SHA-256: e03d147d3b15e4d30deb22e72c1495085662f8179d25cd06f795ea92a312cc9e
@@ -186,7 +186,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (USF-04-1-B2-Arr10-3.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10011/USF-04-1-B2-Arr10-3.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-usf-fans%3Agreenheck-usf-04-1-b2-arr10-3-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: e03d147d3b15e4d30deb22e72c1495085662f8179d25cd06f795ea92a312cc9e

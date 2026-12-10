@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-750-357129-6-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-750-357129-6-c0e34cc99b%3Anative-c1cfe32f0c84e70ff129a815-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-powerflex-750-357129-6-c0e34cc99b/native-c1cfe32f0c84e70ff129a815-zip)
 - Redistribution: unknown
 - Original SHA-256: c1cfe32f0c84e70ff129a8158603192f1838c16441c1e2998dab2b2fed332adc
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-750-357129-6-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-750-357129-6-c0e34cc99b%3Anative-c1cfe32f0c84e70ff129a815-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-750-357129-6-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-750-357129-6-c0e34cc99b%3Anative-c1cfe32f0c84e70ff129a815-zip/download?source=1)
 - Delivery: original; ZIP; 10005444 bytes
 - Delivery SHA-256: c1cfe32f0c84e70ff129a8158603192f1838c16441c1e2998dab2b2fed332adc
 

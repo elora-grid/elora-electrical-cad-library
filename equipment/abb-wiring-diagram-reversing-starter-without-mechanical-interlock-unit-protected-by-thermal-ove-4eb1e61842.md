@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference FPTS307896.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307896.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-reversing-starter-without-mechanical-interlock-unit-protected-by-thermal-ove-4eb1e61842%3A45c7aab7f9b87e154583/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-wiring-diagram-reversing-starter-without-mechanical-interlock-unit-protected-by-thermal-ove-4eb1e61842/45c7aab7f9b87e154583)
 - Redistribution: unknown
 - Original SHA-256: 45c7aab7f9b87e15458379c9e74c0dea206191377ae2a07ad0f20706afe6243a
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:30:21Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307896.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-reversing-starter-without-mechanical-interlock-unit-protected-by-thermal-ove-4eb1e61842%3A45c7aab7f9b87e154583/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307896.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-reversing-starter-without-mechanical-interlock-unit-protected-by-thermal-ove-4eb1e61842%3A45c7aab7f9b87e154583/download?source=1)
 - Delivery: original; PDF; 112571 bytes
 - Delivery SHA-256: 45c7aab7f9b87e15458379c9e74c0dea206191377ae2a07ad0f20706afe6243a
 

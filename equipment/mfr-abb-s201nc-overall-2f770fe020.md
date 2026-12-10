@@ -34,7 +34,7 @@ Use the manufacturer configuration named S201NC overall.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: S201NC overall ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4078&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A4078; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4078&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A4078; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s201nc-overall-2f770fe020%3Aabb-18c57d458b55c5547b76/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4078&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s201nc-overall-2f770fe020%3Aabb-18c57d458b55c5547b76/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s201nc-overall-2f770fe020/abb-18c57d458b55c5547b76)
 - Redistribution: unknown
 - Original SHA-256: f9c5c31281ea5db9c08ca49ec8b9cb3f15742cb94504851b94f5f171ca54c01d
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4078&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4078&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s201nc-overall-2f770fe020%3Aabb-18c57d458b55c5547b76/download?source=1)
 - Delivery: original; PDF; 62267 bytes
 - Delivery SHA-256: f9c5c31281ea5db9c08ca49ec8b9cb3f15742cb94504851b94f5f171ca54c01d
 

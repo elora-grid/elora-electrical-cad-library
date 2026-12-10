@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT PLM Door for PLM108 w/ locking
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT PLM Door for PLM108 w/ locking system ([source](https://www.se.com/us/en/download/document/NSYDPLM108G_3D-CAD/))
-- Source document: NSYDPLM108G\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM108G_2D-front.dxf&p_Doc_Ref=NSYDPLM108G_3D-CAD&p_enDocType=CAD))
-- Source document: NSYDPLM108G\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM108G_3D-simplified.stp&p_Doc_Ref=NSYDPLM108G_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 850 × 1034 × 39.5 mm ([source](https://download.se.com/files?p_File_Name=NSYDPLM108G_3D-simplified.stp&p_Doc_Ref=NSYDPLM108G_3D-CAD&p_enDocType=CAD))
+- Source document: NSYDPLM108G\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm108-w-locking-system-aae148dd12%3Ase-2ae4f92074ea9363913b/download?source=1))
+- Source document: NSYDPLM108G\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm108-w-locking-system-aae148dd12%3Ase-bab7bb6cdce313eb98c9/download?source=1))
+- Source-model envelope: 850 × 1034 × 39.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm108-w-locking-system-aae148dd12%3Ase-bab7bb6cdce313eb98c9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYDPLM108G_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM108G_2D-front.dxf&p_Doc_Ref=NSYDPLM108G_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm108-w-locking-system-aae148dd12%3Ase-2ae4f92074ea9363913b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-door-for-plm108-w-locking-system-aae148dd12/se-2ae4f92074ea9363913b)
 - Redistribution: unknown
 - Original SHA-256: 5c6d20ff7a37abc5ccf90fb3622eb2face8f5f94b5e4e950ea72c816b110c3c1
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM108G_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM108G_2D-front.dxf&p_Doc_Ref=NSYDPLM108G_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm108-w-locking-system-aae148dd12%3Ase-2ae4f92074ea9363913b/download?source=1)
 - Delivery: original; DXF; 41170 bytes
 - Delivery SHA-256: 5c6d20ff7a37abc5ccf90fb3622eb2face8f5f94b5e4e950ea72c816b110c3c1
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM108G_3D-simplified.stp&p_Doc_Ref=NSYDPLM108G_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm108-w-locking-system-aae148dd12%3Ase-bab7bb6cdce313eb98c9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-door-for-plm108-w-locking-system-aae148dd12/se-bab7bb6cdce313eb98c9)
 - Redistribution: unknown
 - Original SHA-256: ac96479ba4e66e81f3dce8a37cd8bbd773f96fe34dde06b75874b53c13da8d30
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM108G_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM108G_3D-simplified.stp&p_Doc_Ref=NSYDPLM108G_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-door-for-plm108-w-locking-system-aae148dd12%3Ase-bab7bb6cdce313eb98c9/download?source=1)
 - Delivery: source-bundle; ZIP; 137295 bytes
 - Delivery SHA-256: d8ffd131234974b2aa108499d1fa18c93cab7815c752cfe63464994263186dbf
 

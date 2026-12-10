@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/129/zag_2d.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-ca83e9b77630/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-ca83e9b77630)
 - Redistribution: unknown
 - Original SHA-256: ad22ab2953f8d13dda67b44f4826aab67545a9808d69f21a5096e453357512aa
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/245/Zag%201.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-2b7d7d3f7ee8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-2b7d7d3f7ee8)
 - Redistribution: unknown
 - Original SHA-256: b3bd7ab3687988b36212e5f7fecae19ef4a81c713c7f2db3086c614aa1ca83cb
@@ -172,7 +172,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/246/Zag%202.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-2edeaef5c240/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-2edeaef5c240)
 - Redistribution: unknown
 - Original SHA-256: fbcc8ea1695c6787bfcf5d3e50e65ad97a805937c299f6f2bf6cb194e30208d9
@@ -199,7 +199,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/247/Zag%203.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-37243a3ef0f3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-37243a3ef0f3)
 - Redistribution: unknown
 - Original SHA-256: 7a56bb27b6ea736e58a4423fe24fda776004da15177838b4b4a11f80e361ba64
@@ -226,7 +226,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/248/Zag%204.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-f212335df363/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-f212335df363)
 - Redistribution: unknown
 - Original SHA-256: c90374d2bb06e3c02425aef6e27ce750dde9e76580fdaf3f15faa9db7724c83a
@@ -253,7 +253,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/249/Zag%205.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-bb15bca03208/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-bb15bca03208)
 - Redistribution: unknown
 - Original SHA-256: 1bb18045512f7fc4bb5f0294240b3f5c37ddfc67080512ac3a5481c5b3c3eaf4
@@ -280,7 +280,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/250/Zag%206.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-ae930620e500/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-ae930620e500)
 - Redistribution: unknown
 - Original SHA-256: 63fd162a6e1b31502960dde629f59c20c7b7e4a990e8b587f7878fb05d13f8f2
@@ -307,7 +307,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/251/Zag%207.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-98bd1a81cf7c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-98bd1a81cf7c)
 - Redistribution: unknown
 - Original SHA-256: 096dca112b6e634055b9549560e2f52d97193175a4615880d183ea3b1561679b
@@ -334,7 +334,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/252/Zag%208.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-4d94f524051f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-4d94f524051f)
 - Redistribution: unknown
 - Original SHA-256: 587c079a349472c4e01136844efaee6214ef09fa66db318e8def1eb96a170f6a
@@ -361,7 +361,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/253/Zag%209.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-fbede183c66c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-fbede183c66c)
 - Redistribution: unknown
 - Original SHA-256: a840b23b5b8bcd75c37bba7481a586d205026345f4869fb01c69f709bcf3ec84
@@ -388,7 +388,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/255/Zag%209-9.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-f0aad4e02be1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-f0aad4e02be1)
 - Redistribution: unknown
 - Original SHA-256: 61167a0b67932933d420b6fa1ad9d1b920911884faee5f4b1d000c323d7a91e0
@@ -415,7 +415,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/258/Zag%2010-9.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-bbbdbdef2afe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-bbbdbdef2afe)
 - Redistribution: unknown
 - Original SHA-256: 16ff6ad79c6752d05a69272378cbfa5e9546aecc4258b68ea61dd8dcfbfea8cb
@@ -442,7 +442,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/259/Zag%2011.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-29ce94551aea/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-29ce94551aea)
 - Redistribution: unknown
 - Original SHA-256: 1ef717cb121de15002d5fec5d60ade93c8e4468caa6d73f375a0926fb404ba86
@@ -469,7 +469,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/262/Zag%2012.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-0a20e96dabf4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-0a20e96dabf4)
 - Redistribution: unknown
 - Original SHA-256: 8e6a980d9555fd93936a0b454fc7b02ce320f1fe1e16213a1fba80d4fb03dfbb
@@ -496,7 +496,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/263/Zag%2013.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-691f049cad2a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-691f049cad2a)
 - Redistribution: unknown
 - Original SHA-256: 8766714a81bce40ed62d849dc6c19c7ae4e8664ff9aeecb84ffc98b9061c5af2
@@ -523,7 +523,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZAG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/264/Zag%2014.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zag%3Auk-abtech-zag-260bf49c2d46/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zag/uk-abtech-zag-260bf49c2d46)
 - Redistribution: unknown
 - Original SHA-256: b932b0e4b9055114c86384e1a7ce4d26e19766b3607a544f3819c373b04600a6

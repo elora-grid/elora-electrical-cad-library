@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XACA217_2D-front.dxf&p_Doc_Ref=XACA217-3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-booted-push-buttons-1059e3b3f3%3Anative-b015516679636b9d95151cf0-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-booted-push-buttons-1059e3b3f3/native-b015516679636b9d95151cf0-dxf)
 - Redistribution: unknown
 - Original SHA-256: b015516679636b9d95151cf0c6d7d292c6b306d11a5eacd679e308d4c60f0373
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XACA217_2D-front.dxf&p_Doc_Ref=XACA217-3D&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-booted-push-buttons-1059e3b3f3%3Anative-b015516679636b9d95151cf0-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XACA217_2D-front.dxf&p_Doc_Ref=XACA217-3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-booted-push-buttons-1059e3b3f3%3Anative-b015516679636b9d95151cf0-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 88552 bytes
 - Delivery SHA-256: 2e43f992d1c9b1084d1b3a43ee96c676ad30f4ac0f752cc43940d08053c5f753
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XACA215-3D.stp&p_Doc_Ref=XACA215-3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-booted-push-buttons-1059e3b3f3%3Anative-451ac82f6476928c9f23753b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-booted-push-buttons-1059e3b3f3/native-451ac82f6476928c9f23753b-step)
 - Redistribution: unknown
 - Original SHA-256: 451ac82f6476928c9f23753b3cfb9a87087f38b113e4811d91566dc159d4e139
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XACA215-3D.stp&p_Doc_Ref=XACA215-3D&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-booted-push-buttons-1059e3b3f3%3Anative-451ac82f6476928c9f23753b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XACA215-3D.stp&p_Doc_Ref=XACA215-3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-booted-push-buttons-1059e3b3f3%3Anative-451ac82f6476928c9f23753b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1463646 bytes
 - Delivery SHA-256: b6e05fefa7190302ba9dab28879d85ae693cffd2d4aef3e1162847f926378f99
 

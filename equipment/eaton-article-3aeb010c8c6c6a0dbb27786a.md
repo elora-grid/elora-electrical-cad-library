@@ -2,7 +2,7 @@
 
 Eaton 170M5439 — Fuse-link, high speed, 280 A, AC 1250 V, size 2, 61 x 77 x 81 mm, aR, IEC, UL, single indicator. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3aeb010c8c6c6a0dbb27786a) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3aeb010c8c6c6a0dbb27786a.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3aeb010c8c6c6a0dbb27786a.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/f1a364f6-6548-4084-9640-9685890c742d/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3aeb010c8c6c6a0dbb27786a) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3aeb010c8c6c6a0dbb27786a.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-3aeb010c8c6c6a0dbb27786a.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3aeb010c8c6c6a0dbb27786a)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -33,8 +33,8 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170M5439 ([source](https://ecat.eaton.com/downloads/f1a364f6-6548-4084-9640-9685890c742d/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/f1a364f6-6548-4084-9640-9685890c742d/cad_files_001.zip))
+- Manufacturer reference: 170M5439 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3aeb010c8c6c6a0dbb27786a))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3aeb010c8c6c6a0dbb27786a))
 
 ## What the equipment does
 
@@ -58,7 +58,7 @@ Use eaton-hs-square-body-fuses-mcad-3d-models-170m5439.stp to place the original
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/f1a364f6-6548-4084-9640-9685890c742d/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/f1a364f6-6548-4084-9640-9685890c742d/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3aeb010c8c6c6a0dbb27786a)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-170m5439.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3aeb010c8c6c6a0dbb27786a%3Anative-31cc60135316630e0188378a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-3aeb010c8c6c6a0dbb27786a/native-31cc60135316630e0188378a-step)
 - Redistribution: unknown
 - Original SHA-256: 31cc60135316630e0188378ac901aac9c0b4111bee4f9bdcf475ff2e6c8e1fc4
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-170m5439.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3aeb010c8c6c6a0dbb27786a%3Anative-31cc60135316630e0188378a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-170m5439.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-3aeb010c8c6c6a0dbb27786a%3Anative-31cc60135316630e0188378a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 576023 bytes
 - Delivery SHA-256: abc17c0dbae006d3b13e3aba6b0572c31f412e85babc851256bb9f5c156bec47
 

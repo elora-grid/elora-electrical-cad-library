@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Terasaki product family CAD (STP)
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10027/Tembreak-1-MCCB-XS2000-XS2500-XS3200-3D-CAD-Blocks-STP-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/nhp-terasaki-tembreak1%3Anhp-terasaki-tembreak1-0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/nhp-terasaki-tembreak1/nhp-terasaki-tembreak1-0)
 - Redistribution: unknown
 - Original SHA-256: 8346db7f31a47b3534a7b2cdfa5260f9e7087e848d41f1e49d6b0fb01f820803
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Terasaki product family CAD (DWG)
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/nhp-terasaki-tembreak1%3Anhp-terasaki-tembreak1-1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/nhp-terasaki-tembreak1/nhp-terasaki-tembreak1-1)
 - Redistribution: unknown
 - Original SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6

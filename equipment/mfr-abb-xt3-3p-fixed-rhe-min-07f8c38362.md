@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT3 3p FIXED RHE MIN.
 
 - Manufacturer drawing identity: XT3 3p FIXED RHE MIN ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0440; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 71 × 136.3 × 75.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0440; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-fixed-rhe-min-07f8c38362%3Aabb-c1c8511b4d23a64cc5ea/download?source=1))
+- Source-model envelope: 71 × 136.3 × 75.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-fixed-rhe-min-07f8c38362%3Aabb-c1c8511b4d23a64cc5ea/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-fixed-rhe-min-07f8c38362%3Aabb-c1c8511b4d23a64cc5ea/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt3-3p-fixed-rhe-min-07f8c38362/abb-c1c8511b4d23a64cc5ea)
 - Redistribution: unknown
 - Original SHA-256: 84b04f5d808ce63e6ba9d3f4fe782b1ea6581e6c24f253c97e60a538e0c5abfd
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-fixed-rhe-min-07f8c38362%3Aabb-c1c8511b4d23a64cc5ea/download?source=1)
 - Delivery: source-bundle; ZIP; 33042 bytes
 - Delivery SHA-256: b05e7e2b63b4d9a6af0c60fa9399cb344d909d722b02d4debc316ca591e69bf5
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0440.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-fixed-rhe-min-07f8c38362%3Aabb-c1c8511b4d23a64cc5ea/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 84b04f5d808ce63e6ba9d3f4fe782b1ea6581e6c24f253c97e60a538e0c5abfd
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt3-3p-fixed-rhe-min-07f8c38362%3Aabb-c1c8511b4d23a64cc5ea/download?source=1)
 - Delivery: converted; DXF; 88432 bytes
 - Delivery SHA-256: 9ef0257012d90313b0a61e9fcfc5df176904eb346013c0a02dfe44583ec22f40
 

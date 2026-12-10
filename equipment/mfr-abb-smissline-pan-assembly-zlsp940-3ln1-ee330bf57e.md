@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE Pan Assembly ZLSP940-3LN1.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE Pan Assembly ZLSP940-3LN1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CCC451316Z0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CCC451316Z0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CCC451316Z0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CCC451316Z0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-pan-assembly-zlsp940-3ln1-ee330bf57e%3Aabb-e39f3f6a53fa5a638db0/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CCC451316Z0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-pan-assembly-zlsp940-3ln1-ee330bf57e%3Aabb-e39f3f6a53fa5a638db0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-pan-assembly-zlsp940-3ln1-ee330bf57e/abb-e39f3f6a53fa5a638db0)
 - Redistribution: unknown
 - Original SHA-256: 92b626ec02b909099d63f843dd3783be979bd3ed564d3d4e7a2524f705b4f765
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CCC451316Z0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CCC451316Z0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-pan-assembly-zlsp940-3ln1-ee330bf57e%3Aabb-e39f3f6a53fa5a638db0/download?source=1)
 - Delivery: source-bundle; ZIP; 1837647 bytes
 - Delivery SHA-256: fe4031d4fe90d00da09cd394711f6a52a3f1ab522bcc2bee6bb09551d1e29f8b
 

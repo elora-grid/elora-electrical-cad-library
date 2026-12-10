@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900052D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT Barrier Post 30W Center - BP30C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900052D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900052D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900052D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 685.8 × 54.9 × 227.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900052D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900052D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-barrier-post-30w-center-bp30c-fd171877c1%3Aabb-5e02924c7188b53b1a40/download?source=1))
+- Source-model envelope: 685.8 × 54.9 × 227.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-barrier-post-30w-center-bp30c-fd171877c1%3Aabb-5e02924c7188b53b1a40/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900052D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900052D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-barrier-post-30w-center-bp30c-fd171877c1%3Aabb-5e02924c7188b53b1a40/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-barrier-post-30w-center-bp30c-fd171877c1/abb-5e02924c7188b53b1a40)
 - Redistribution: unknown
 - Original SHA-256: 2ef73a4d0c16da4bf5307b1fae82394eaa6918a35d3fe82c15a9b021ff8ac585
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900052D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900052D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-barrier-post-30w-center-bp30c-fd171877c1%3Aabb-5e02924c7188b53b1a40/download?source=1)
 - Delivery: original; ZIP; 268393 bytes
 - Delivery SHA-256: 2ef73a4d0c16da4bf5307b1fae82394eaa6918a35d3fe82c15a9b021ff8ac585
 

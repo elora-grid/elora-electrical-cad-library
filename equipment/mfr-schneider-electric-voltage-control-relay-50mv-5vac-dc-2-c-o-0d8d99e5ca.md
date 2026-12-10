@@ -36,9 +36,9 @@ Use the manufacturer configuration named Voltage control relay 50mV…5Vac/dc, 2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Voltage control relay 50mV…5Vac/dc, 2 C/O ([source](https://www.se.com/us/en/download/document/MCADID0001775_3D-CAD/))
-- Source document: MCADID0001775\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001775_2D-front.dxf&p_Doc_Ref=MCADID0001775_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001775\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001775_3D-simplified.stp&p_Doc_Ref=MCADID0001775_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 80 × 92.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001775_3D-simplified.stp&p_Doc_Ref=MCADID0001775_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001775\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-voltage-control-relay-50mv-5vac-dc-2-c-o-0d8d99e5ca%3Ase-11bee53d204c60ecfc89/download?source=1))
+- Source document: MCADID0001775\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-voltage-control-relay-50mv-5vac-dc-2-c-o-0d8d99e5ca%3Ase-6fd82193539ed3320561/download?source=1))
+- Source-model envelope: 22.9 × 80 × 92.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-voltage-control-relay-50mv-5vac-dc-2-c-o-0d8d99e5ca%3Ase-6fd82193539ed3320561/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001775_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001775_2D-front.dxf&p_Doc_Ref=MCADID0001775_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-voltage-control-relay-50mv-5vac-dc-2-c-o-0d8d99e5ca%3Ase-11bee53d204c60ecfc89/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-voltage-control-relay-50mv-5vac-dc-2-c-o-0d8d99e5ca/se-11bee53d204c60ecfc89)
 - Redistribution: unknown
 - Original SHA-256: c6598a6a9bcdd263d01cb6ac8272a3abe311088efff5fa82e52d483acb74dd73
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001775_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001775_2D-front.dxf&p_Doc_Ref=MCADID0001775_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-voltage-control-relay-50mv-5vac-dc-2-c-o-0d8d99e5ca%3Ase-11bee53d204c60ecfc89/download?source=1)
 - Delivery: original; DXF; 57727 bytes
 - Delivery SHA-256: c6598a6a9bcdd263d01cb6ac8272a3abe311088efff5fa82e52d483acb74dd73
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001775_3D-simplified.stp&p_Doc_Ref=MCADID0001775_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-voltage-control-relay-50mv-5vac-dc-2-c-o-0d8d99e5ca%3Ase-6fd82193539ed3320561/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-voltage-control-relay-50mv-5vac-dc-2-c-o-0d8d99e5ca/se-6fd82193539ed3320561)
 - Redistribution: unknown
 - Original SHA-256: a4e924e2fdaf97ea5147a6b0b46815b4ffddac4412b46e100fa44d7c18a39557
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001775_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001775_3D-simplified.stp&p_Doc_Ref=MCADID0001775_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-voltage-control-relay-50mv-5vac-dc-2-c-o-0d8d99e5ca%3Ase-6fd82193539ed3320561/download?source=1)
 - Delivery: source-bundle; ZIP; 109407 bytes
 - Delivery SHA-256: 2434679425e1bd7e761810514a25126271a331dfa120a178ff08f5909647521f
 

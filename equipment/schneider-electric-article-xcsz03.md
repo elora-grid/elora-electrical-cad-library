@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003700_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsz03%3Anative-ccc55e15e2c8f2511d25ea34-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsz03/native-ccc55e15e2c8f2511d25ea34-step)
 - Redistribution: unknown
 - Original SHA-256: ccc55e15e2c8f2511d25ea343a0917b5b7f1c1c18ef1261b45cc69ea78efa2cf
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSZ03)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003700_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsz03%3Anative-ccc55e15e2c8f2511d25ea34-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSZ03)
 - Delivery: original; STEP; 175955 bytes
 - Delivery SHA-256: ccc55e15e2c8f2511d25ea343a0917b5b7f1c1c18ef1261b45cc69ea78efa2cf
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003700_3D-CAD_12?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsz03%3Anative-440733911192d6c0366e948d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsz03/native-440733911192d6c0366e948d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 440733911192d6c0366e948d50e83464e481269ff15ae01ee3e0beb11ee503b5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSZ03)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003700_3D-CAD_12?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsz03%3Anative-440733911192d6c0366e948d-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/us/en/product/reference/XCSZ03)
 - Delivery: original; DWG; 19869 bytes
 - Delivery SHA-256: 440733911192d6c0366e948d50e83464e481269ff15ae01ee3e0beb11ee503b5

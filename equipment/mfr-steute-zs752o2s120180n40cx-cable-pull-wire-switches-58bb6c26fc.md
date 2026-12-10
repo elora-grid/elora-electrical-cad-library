@@ -37,7 +37,7 @@ Use the manufacturer configuration named ZS752O2S120180N40CX Cable Pull Wire Swi
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ZS752O2S120180N40CX Cable Pull Wire Switches ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 168.8 × 72 × 166.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ZS752O2S120180N40CX-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 168.8 × 72 × 166.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-zs752o2s120180n40cx-cable-pull-wire-switches-58bb6c26fc%3Anhp-186099/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ZS752O2S120180N40CX-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-zs752o2s120180n40cx-cable-pull-wire-switches-58bb6c26fc%3Anhp-186099/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-zs752o2s120180n40cx-cable-pull-wire-switches-58bb6c26fc/nhp-186099)
 - Redistribution: unknown
 - Original SHA-256: ab5009fe68ffa636dfbd19cec6472bd8e08aaf8827f3cf590a2af4a08780dbf1
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:48:19.401370+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ZS752O2S120180N40CX-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-zs752o2s120180n40cx-cable-pull-wire-switches-58bb6c26fc%3Anhp-186099/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-ZS752O2S120180N40CX-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-zs752o2s120180n40cx-cable-pull-wire-switches-58bb6c26fc%3Anhp-186099/download?source=1)
 - Delivery: original; ZIP; 283671 bytes
 - Delivery SHA-256: ab5009fe68ffa636dfbd19cec6472bd8e08aaf8827f3cf590a2af4a08780dbf1
 

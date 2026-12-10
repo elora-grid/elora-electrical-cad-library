@@ -35,10 +35,10 @@ The manufacturer listing identifies the 3-cycle version.
 
 ## Source-linked technical facts
 
-- Voltage shown in drawing title: 121–145 kV ([source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209a56980bdcdbb882eb3_CSV%20121kV-145kV%203-Cycle%2084in%20Phase%20Spacing%20Outline%20Drawing.pdf))
-- Drawing status: Proposal outline — not for construction ([source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209a56980bdcdbb882eb3_CSV%20121kV-145kV%203-Cycle%2084in%20Phase%20Spacing%20Outline%20Drawing.pdf))
+- Voltage shown in drawing title: 121–145 kV ([source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-121-145-kv-84-inch-phase-spacing%3Aproposal-outline/download?source=1))
+- Drawing status: Proposal outline — not for construction ([source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-121-145-kv-84-inch-phase-spacing%3Aproposal-outline/download?source=1))
 - Cycle version in manufacturer listing: 3-cycle ([source](https://www.southernstatesllc.com/document-category/all-documents))
-- Phase spacing shown: 84 in. ([source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209a56980bdcdbb882eb3_CSV%20121kV-145kV%203-Cycle%2084in%20Phase%20Spacing%20Outline%20Drawing.pdf))
+- Phase spacing shown: 84 in. ([source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-121-145-kv-84-inch-phase-spacing%3Aproposal-outline/download?source=1))
 
 ## What the equipment does
 
@@ -62,7 +62,7 @@ Use 684209a56980bdcdbb882eb3\_CSV 121kV-145kV 3-Cycle 84in Phase Spacing Outline
 
 Southern States supplied the original files through https://www.southernstatesllc.com/document-category/all-documents. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Southern States official source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209a56980bdcdbb882eb3_CSV%20121kV-145kV%203-Cycle%2084in%20Phase%20Spacing%20Outline%20Drawing.pdf)
+- [Southern States official source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-121-145-kv-84-inch-phase-spacing%3Aproposal-outline/download?source=1)
 
 ## Choosing a file
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: CSV 121–145 kV 84-inch phase spacing proposal outline. Not for construction. The manufacturer listing identifies the 3-cycle version.
-- [Official source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209a56980bdcdbb882eb3_CSV%20121kV-145kV%203-Cycle%2084in%20Phase%20Spacing%20Outline%20Drawing.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-121-145-kv-84-inch-phase-spacing%3Aproposal-outline/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d01de8754772b432c62971c3e7687d3c584fb676895687eb8d00ba553545809c
@@ -100,6 +100,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Southern States website terms section 3.2 restrict republication without written permission. This entry retains source links and an email drawing request. No original or derived preview is hosted.
 - [Rights evidence](https://www.southernstatesllc.com/document-category/all-documents)
 - [Rights evidence](https://www.southernstatesllc.com/legal/terms)
-- [Rights evidence](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209a56980bdcdbb882eb3_CSV%20121kV-145kV%203-Cycle%2084in%20Phase%20Spacing%20Outline%20Drawing.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/southern-states-csv-121-145-kv-84-inch-phase-spacing%3Aproposal-outline/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

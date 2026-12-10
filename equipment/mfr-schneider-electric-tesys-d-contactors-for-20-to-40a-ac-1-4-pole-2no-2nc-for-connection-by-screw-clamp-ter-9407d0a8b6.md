@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D contactors for 20 to 40A AC-1 -
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D contactors for 20 to 40A AC-1 - 4 pole 2NO/2NC - For connection by screw clamp terminals and lugs - A.C. supply ([source](https://www.se.com/us/en/download/document/MCADPP0003711_3D-CAD/))
-- Source document: MCADPP0003711\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003711_2D-front.dxf&p_Doc_Ref=MCADPP0003711_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003711\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003711_3D-simplified.stp&p_Doc_Ref=MCADPP0003711_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 84.8 × 92.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003711_3D-simplified.stp&p_Doc_Ref=MCADPP0003711_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003711\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactors-for-20-to-40a-ac-1-4-pole-2no-2nc-for-connection-by-screw-clamp-ter-9407d0a8b6%3Ase-acf10c8dd9b60e9b4036/download?source=1))
+- Source document: MCADPP0003711\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactors-for-20-to-40a-ac-1-4-pole-2no-2nc-for-connection-by-screw-clamp-ter-9407d0a8b6%3Ase-c119886b42601229a0a2/download?source=1))
+- Source-model envelope: 44.8 × 84.8 × 92.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactors-for-20-to-40a-ac-1-4-pole-2no-2nc-for-connection-by-screw-clamp-ter-9407d0a8b6%3Ase-c119886b42601229a0a2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003711_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003711_2D-front.dxf&p_Doc_Ref=MCADPP0003711_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactors-for-20-to-40a-ac-1-4-pole-2no-2nc-for-connection-by-screw-clamp-ter-9407d0a8b6%3Ase-acf10c8dd9b60e9b4036/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactors-for-20-to-40a-ac-1-4-pole-2no-2nc-for-connection-by-screw-clamp-ter-9407d0a8b6/se-acf10c8dd9b60e9b4036)
 - Redistribution: unknown
 - Original SHA-256: 0ee53bf4a5c3f6ddc69b664c5f2e4e35a7b4d572b3b1fae0d355c27b320c2937
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003711_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003711_2D-front.dxf&p_Doc_Ref=MCADPP0003711_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactors-for-20-to-40a-ac-1-4-pole-2no-2nc-for-connection-by-screw-clamp-ter-9407d0a8b6%3Ase-acf10c8dd9b60e9b4036/download?source=1)
 - Delivery: original; DXF; 45601 bytes
 - Delivery SHA-256: 0ee53bf4a5c3f6ddc69b664c5f2e4e35a7b4d572b3b1fae0d355c27b320c2937
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003711_3D-simplified.stp&p_Doc_Ref=MCADPP0003711_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactors-for-20-to-40a-ac-1-4-pole-2no-2nc-for-connection-by-screw-clamp-ter-9407d0a8b6%3Ase-c119886b42601229a0a2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactors-for-20-to-40a-ac-1-4-pole-2no-2nc-for-connection-by-screw-clamp-ter-9407d0a8b6/se-c119886b42601229a0a2)
 - Redistribution: unknown
 - Original SHA-256: 6de0e9c9d66a3ed268ffdb8ad8aa75a92789737134a69bc0197e3f60eab49975
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003711_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003711_3D-simplified.stp&p_Doc_Ref=MCADPP0003711_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactors-for-20-to-40a-ac-1-4-pole-2no-2nc-for-connection-by-screw-clamp-ter-9407d0a8b6%3Ase-c119886b42601229a0a2/download?source=1)
 - Delivery: source-bundle; ZIP; 137798 bytes
 - Delivery SHA-256: 47eec5b7189ee4440eea6176184638a8674f9af96cffd0c8aea3ef095d778a60
 

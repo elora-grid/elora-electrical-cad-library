@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN Ventilated single door 220
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN Ventilated single door 2200x800 ([source](https://www.se.com/us/en/download/document/NSYPCVDN228_3D-CAD/))
-- Source document: NSYPCVDN228\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYPCVDN228_2D-front.dxf&p_Doc_Ref=NSYPCVDN228_3D-CAD&p_enDocType=CAD))
-- Source document: NSYPCVDN228\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYPCVDN228_3D-simplified.stp&p_Doc_Ref=NSYPCVDN228_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 772 × 2182 × 82.4 mm ([source](https://download.se.com/files?p_File_Name=NSYPCVDN228_3D-simplified.stp&p_Doc_Ref=NSYPCVDN228_3D-CAD&p_enDocType=CAD))
+- Source document: NSYPCVDN228\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-ventilated-single-door-2200x800-8b3904ccaa%3Ase-efbdd0256b1c231c6689/download?source=1))
+- Source document: NSYPCVDN228\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-ventilated-single-door-2200x800-8b3904ccaa%3Ase-3b6ba986d52d17c8e45c/download?source=1))
+- Source-model envelope: 772 × 2182 × 82.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-ventilated-single-door-2200x800-8b3904ccaa%3Ase-3b6ba986d52d17c8e45c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYPCVDN228_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYPCVDN228_2D-front.dxf&p_Doc_Ref=NSYPCVDN228_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-ventilated-single-door-2200x800-8b3904ccaa%3Ase-efbdd0256b1c231c6689/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-ventilated-single-door-2200x800-8b3904ccaa/se-efbdd0256b1c231c6689)
 - Redistribution: unknown
 - Original SHA-256: a2562b7864ea1b3eca548ced32729f5d5ca93a614a2ae07fc4adbcb40dd56f7b
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYPCVDN228_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYPCVDN228_2D-front.dxf&p_Doc_Ref=NSYPCVDN228_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-ventilated-single-door-2200x800-8b3904ccaa%3Ase-efbdd0256b1c231c6689/download?source=1)
 - Delivery: original; DXF; 73463 bytes
 - Delivery SHA-256: a2562b7864ea1b3eca548ced32729f5d5ca93a614a2ae07fc4adbcb40dd56f7b
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYPCVDN228_3D-simplified.stp&p_Doc_Ref=NSYPCVDN228_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-ventilated-single-door-2200x800-8b3904ccaa%3Ase-3b6ba986d52d17c8e45c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-ventilated-single-door-2200x800-8b3904ccaa/se-3b6ba986d52d17c8e45c)
 - Redistribution: unknown
 - Original SHA-256: 2e7ba83a9826b4292d7b48618e4d8c3a88ce4f11005b4f86d8b4659f8561a984
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYPCVDN228_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYPCVDN228_3D-simplified.stp&p_Doc_Ref=NSYPCVDN228_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-ventilated-single-door-2200x800-8b3904ccaa%3Ase-3b6ba986d52d17c8e45c/download?source=1)
 - Delivery: source-bundle; ZIP; 460379 bytes
 - Delivery SHA-256: 4095f1036a13b8c017bcdd78dd623e5f943498eb2b790eb301768e666da59bd7
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Harmony, Control station key operated, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony, Control station key operated, flush mounting, key switch selector, 3 positions, spring return, 1 NO, marked UP ARROW - O - DOWN ARROW ([source](https://www.se.com/us/en/download/document/XAPS14431N-3dCAD/))
-- Source document: XAPS14431N-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xaps14431n-3dCAD_2D-front.DXF&p_Doc_Ref=XAPS14431N-3dCAD&p_enDocType=CAD))
-- Source document: XAPS14431N-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xaps14431n-3dCAD.stp&p_Doc_Ref=XAPS14431N-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 100 × 100 × 58 mm ([source](https://download.se.com/files?p_Doc_Ref=XAPS14431N-3dCAD&p_enDocType=CAD&p_Archive_Name=XAPS14431N-3dCAD.zip))
+- Source document: XAPS14431N-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-control-station-key-operated-flush-mounting-key-switch-selector-3-positions-sp-ac6944cf0f%3Ase-eef19874d1e4f3b4317e/download?source=1))
+- Source document: XAPS14431N-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-control-station-key-operated-flush-mounting-key-switch-selector-3-positions-sp-ac6944cf0f%3Ase-5fbf2ba6ed4f9829badd/download?source=1))
+- Source-model envelope: 100 × 100 × 58 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-control-station-key-operated-flush-mounting-key-switch-selector-3-positions-sp-ac6944cf0f%3Ase-5fbf2ba6ed4f9829badd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XAPS14431N-3dCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xaps14431n-3dCAD_2D-front.DXF&p_Doc_Ref=XAPS14431N-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-control-station-key-operated-flush-mounting-key-switch-selector-3-positions-sp-ac6944cf0f%3Ase-eef19874d1e4f3b4317e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-control-station-key-operated-flush-mounting-key-switch-selector-3-positions-sp-ac6944cf0f/se-eef19874d1e4f3b4317e)
 - Redistribution: unknown
 - Original SHA-256: e6de8620e94d7474b3aeedcd53f8cce18dd7358f6e564ed1f34c099637255240
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XAPS14431N-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xaps14431n-3dCAD_2D-front.DXF&p_Doc_Ref=XAPS14431N-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-control-station-key-operated-flush-mounting-key-switch-selector-3-positions-sp-ac6944cf0f%3Ase-eef19874d1e4f3b4317e/download?source=1)
 - Delivery: original; DXF; 107976 bytes
 - Delivery SHA-256: e6de8620e94d7474b3aeedcd53f8cce18dd7358f6e564ed1f34c099637255240
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=xaps14431n-3dCAD.stp&p_Doc_Ref=XAPS14431N-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-control-station-key-operated-flush-mounting-key-switch-selector-3-positions-sp-ac6944cf0f%3Ase-5fbf2ba6ed4f9829badd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-control-station-key-operated-flush-mounting-key-switch-selector-3-positions-sp-ac6944cf0f/se-5fbf2ba6ed4f9829badd)
 - Redistribution: unknown
 - Original SHA-256: 3d604975d5bc2c112ade46c6b01bd404cca8fbd8bbbc9f5c615cf3c22048e515
@@ -129,8 +129,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XAPS14431N-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xaps14431n-3dCAD.stp&p_Doc_Ref=XAPS14431N-3dCAD&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XAPS14431N-3dCAD&p_enDocType=CAD&p_Archive_Name=XAPS14431N-3dCAD.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-control-station-key-operated-flush-mounting-key-switch-selector-3-positions-sp-ac6944cf0f%3Ase-5fbf2ba6ed4f9829badd/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-control-station-key-operated-flush-mounting-key-switch-selector-3-positions-sp-ac6944cf0f%3Ase-5fbf2ba6ed4f9829badd/download?source=1)
 - Delivery: source-bundle; ZIP; 826875 bytes
 - Delivery SHA-256: f1814aaf1e60bb2099ecdff1c258697d92f1947928ecd0626df4d072f71274e9
 

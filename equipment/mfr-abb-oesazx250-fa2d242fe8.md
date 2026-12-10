@@ -36,7 +36,7 @@ Auxiliary contacts
 
 - Manufacturer configuration: Auxiliary contacts ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390018F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OESAZX250 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390018F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC390018F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390018F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC390018F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oesazx250-fa2d242fe8%3Aabb-69db798865b0a4c863e6/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390018F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oesazx250-fa2d242fe8%3Aabb-69db798865b0a4c863e6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oesazx250-fa2d242fe8/abb-69db798865b0a4c863e6)
 - Redistribution: unknown
 - Original SHA-256: 4a7f185123ede7ffb8da7c40a4f61900d790079ad32f8f05105c802083b081f4
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390018F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390018F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oesazx250-fa2d242fe8%3Aabb-69db798865b0a4c863e6/download?source=1)
 - Delivery: original; DXF; 29382 bytes
 - Delivery SHA-256: 4a7f185123ede7ffb8da7c40a4f61900d790079ad32f8f05105c802083b081f4
 

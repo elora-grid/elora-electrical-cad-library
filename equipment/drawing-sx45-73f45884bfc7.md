@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SX45.dwg; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/128/sx_2d.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sx45-73f45884bfc7%3Areviewed-48936eac0c74ed49969c/download?source=1)
 - Archive member: SX45.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-sx45-73f45884bfc7/reviewed-48936eac0c74ed49969c)
 - Redistribution: unknown
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SX45.STEP; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/226/SX45.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sx45-73f45884bfc7%3Areviewed-5a81c2eb46b6279e093f/download?source=1)
 - Archive member: SX45.STEP
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-sx45-73f45884bfc7/reviewed-5a81c2eb46b6279e093f)
 - Redistribution: unknown

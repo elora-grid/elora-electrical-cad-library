@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys T - Current transformer TeSys T L
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys T - Current transformer TeSys T LT6CT ([source](https://www.se.com/us/en/download/document/MCADPD0004689_3D-CAD/))
-- Source document: MCADPD0004689\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004689_2D-front.dxf&p_Doc_Ref=MCADPD0004689_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004689\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004689_3D-simplified.stp&p_Doc_Ref=MCADPD0004689_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 95 × 107.2 × 26.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004689_3D-simplified.stp&p_Doc_Ref=MCADPD0004689_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004689\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-current-transformer-tesys-t-lt6ct-d8bca49733%3Ase-c9c4805706ef359e19f4/download?source=1))
+- Source document: MCADPD0004689\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-current-transformer-tesys-t-lt6ct-d8bca49733%3Ase-7912190f4b791c1318a2/download?source=1))
+- Source-model envelope: 95 × 107.2 × 26.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-current-transformer-tesys-t-lt6ct-d8bca49733%3Ase-7912190f4b791c1318a2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004689_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004689_2D-front.dxf&p_Doc_Ref=MCADPD0004689_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-current-transformer-tesys-t-lt6ct-d8bca49733%3Ase-c9c4805706ef359e19f4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-t-current-transformer-tesys-t-lt6ct-d8bca49733/se-c9c4805706ef359e19f4)
 - Redistribution: unknown
 - Original SHA-256: fda24bafbf41b3d80c1b9bf559342dcfcf8e5f74a9a8f9d93ba5e808cf405401
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004689_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004689_2D-front.dxf&p_Doc_Ref=MCADPD0004689_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-current-transformer-tesys-t-lt6ct-d8bca49733%3Ase-c9c4805706ef359e19f4/download?source=1)
 - Delivery: original; DXF; 24787 bytes
 - Delivery SHA-256: fda24bafbf41b3d80c1b9bf559342dcfcf8e5f74a9a8f9d93ba5e808cf405401
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004689_3D-simplified.stp&p_Doc_Ref=MCADPD0004689_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-current-transformer-tesys-t-lt6ct-d8bca49733%3Ase-7912190f4b791c1318a2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-t-current-transformer-tesys-t-lt6ct-d8bca49733/se-7912190f4b791c1318a2)
 - Redistribution: unknown
 - Original SHA-256: 82e90dfaecf96dfd799acea63bb2c1ac8df6f1b869123bd7aa408304cbd152bf
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004689_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004689_3D-simplified.stp&p_Doc_Ref=MCADPD0004689_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-t-current-transformer-tesys-t-lt6ct-d8bca49733%3Ase-7912190f4b791c1318a2/download?source=1)
 - Delivery: source-bundle; ZIP; 49142 bytes
 - Delivery SHA-256: 7d68cc276bd150f42d34792c061083e262bca2f1a11cf31a3f99d9cb629d50ec
 

@@ -37,9 +37,9 @@ Use the manufacturer configuration named EM3570, LVDC only, no external power su
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EM3570, LVDC only, no external power supply ([source](https://www.se.com/us/en/download/document/METSEEM3570X_3D-CAD/))
-- Source document: METSEEM3570X\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEEM3570X_2D-front.dxf&p_Doc_Ref=METSEEM3570X_3D-CAD&p_enDocType=CAD))
-- Source document: METSEEM3570X\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEEM3570X_3D-simplified.stp&p_Doc_Ref=METSEEM3570X_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90 × 94.9 × 70 mm ([source](https://download.se.com/files?p_File_Name=METSEEM3570X_3D-simplified.stp&p_Doc_Ref=METSEEM3570X_3D-CAD&p_enDocType=CAD))
+- Source document: METSEEM3570X\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-lvdc-only-no-external-power-supply-36aee57f51%3Ase-31f4946c3d828794f293/download?source=1))
+- Source document: METSEEM3570X\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-lvdc-only-no-external-power-supply-36aee57f51%3Ase-554c06858aa2f9988ecc/download?source=1))
+- Source-model envelope: 90 × 94.9 × 70 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-lvdc-only-no-external-power-supply-36aee57f51%3Ase-554c06858aa2f9988ecc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEEM3570X_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEEM3570X_2D-front.dxf&p_Doc_Ref=METSEEM3570X_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-lvdc-only-no-external-power-supply-36aee57f51%3Ase-31f4946c3d828794f293/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3570-lvdc-only-no-external-power-supply-36aee57f51/se-31f4946c3d828794f293)
 - Redistribution: unknown
 - Original SHA-256: f449dd2179ead0ad6a0cbe9320498f3dd03e0dd0d1ddc9caada76b5b46cf60ee
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEEM3570X_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEEM3570X_2D-front.dxf&p_Doc_Ref=METSEEM3570X_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-lvdc-only-no-external-power-supply-36aee57f51%3Ase-31f4946c3d828794f293/download?source=1)
 - Delivery: original; DXF; 35899 bytes
 - Delivery SHA-256: f449dd2179ead0ad6a0cbe9320498f3dd03e0dd0d1ddc9caada76b5b46cf60ee
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEEM3570X_3D-simplified.stp&p_Doc_Ref=METSEEM3570X_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-lvdc-only-no-external-power-supply-36aee57f51%3Ase-554c06858aa2f9988ecc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-em3570-lvdc-only-no-external-power-supply-36aee57f51/se-554c06858aa2f9988ecc)
 - Redistribution: unknown
 - Original SHA-256: 4274aed49cf2a1c5ca27005d71a2570fd58bf54b8d62ef6fa3ce2da0a89e35e5
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEEM3570X_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEEM3570X_3D-simplified.stp&p_Doc_Ref=METSEEM3570X_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-em3570-lvdc-only-no-external-power-supply-36aee57f51%3Ase-554c06858aa2f9988ecc/download?source=1)
 - Delivery: source-bundle; ZIP; 280763 bytes
 - Delivery SHA-256: 0682bdf6ff3a16736ec8540b3f29a47b057a5f6a3f373fb91b618fa778409efe
 

@@ -37,7 +37,7 @@ Fusible disconnect switch OS200J03N3
 
 - Manufacturer configuration: Fusible disconnect switch OS200J03N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311638F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS200J03N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311638F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311638F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311638F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC311638F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j03n3-3dbdc9baad%3Aabb-87632cea9267ab06610b/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311638F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j03n3-3dbdc9baad%3Aabb-87632cea9267ab06610b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200j03n3-3dbdc9baad/abb-87632cea9267ab06610b)
 - Redistribution: unknown
 - Original SHA-256: ecadf823d20449f80ad9e4e08d3266bc034b94cb8b01f46956292c918aacd10a
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311638F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311638F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200j03n3-3dbdc9baad%3Aabb-87632cea9267ab06610b/download?source=1)
 - Delivery: original; DXF; 2181572 bytes
 - Delivery SHA-256: ecadf823d20449f80ad9e4e08d3266bc034b94cb8b01f46956292c918aacd10a
 

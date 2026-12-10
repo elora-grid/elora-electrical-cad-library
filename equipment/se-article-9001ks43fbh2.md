@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KS43FBH2.STEP&p_Doc_Ref=9001KS43FBH2_3DCAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001ks43fbh2%3Anative-22f140d674895ac611d5db5a-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 22f140d674895ac611d5db5af31a75e538177f21bbc906afca201f70101aa917
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KS43FBH2.STEP&p_Doc_Ref=9001KS43FBH2_3DCAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001ks43fbh2%3Anative-22f140d674895ac611d5db5a-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KS43FBH2_2D-front.dwg.DXF&p_Doc_Ref=9001KS43FBH2_3DCAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001ks43fbh2%3Anative-fde728e27737f705f4f056ae-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: fde728e27737f705f4f056ae6bf05e94cd192ccaafd51acfa83fa912439a8e65
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=9001KS43FBH2_2D-front.dwg.DXF&p_Doc_Ref=9001KS43FBH2_3DCAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-9001ks43fbh2%3Anative-fde728e27737f705f4f056ae-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

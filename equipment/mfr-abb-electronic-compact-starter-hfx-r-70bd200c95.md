@@ -36,7 +36,7 @@ HF9-R
 
 - Manufacturer configuration: HF9-R ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAT100402F0001&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: Electronic Compact Starter HFx-R ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAT100402F0001&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SAT100402F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAT100402F0001&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SAT100402F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-electronic-compact-starter-hfx-r-70bd200c95%3Aabb-65273fb293fe9ab6f09f/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SAT100402F0001&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-electronic-compact-starter-hfx-r-70bd200c95%3Aabb-65273fb293fe9ab6f09f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-electronic-compact-starter-hfx-r-70bd200c95/abb-65273fb293fe9ab6f09f)
 - Redistribution: unknown
 - Original SHA-256: 1e738c9b6f4f6ada58c74dc9b4216a5c174bb489c89a83b96184ac89d3648bbf
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAT100402F0001&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAT100402F0001&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-electronic-compact-starter-hfx-r-70bd200c95%3Aabb-65273fb293fe9ab6f09f/download?source=1)
 - Delivery: original; PDF; 36731 bytes
 - Delivery SHA-256: 1e738c9b6f4f6ada58c74dc9b4216a5c174bb489c89a83b96184ac89d3648bbf
 

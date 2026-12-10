@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spacial SM - NSYSDCR10 - 2 door cross r
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spacial SM - NSYSDCR10 - 2 door cross rails for door 1000 ([source](https://www.se.com/us/en/download/document/NSYSDCR10_3D-CAD/))
-- Source document: NSYSDCR10\_3D-CAD; revision V1 ([source](https://download.se.com/files?p_File_Name=NSYSDCR10_2D-front.dxf&p_Doc_Ref=NSYSDCR10_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSDCR10\_3D-CAD; revision V1 ([source](https://download.se.com/files?p_File_Name=NSYSDCR10_3D-Simplified.stp&p_Doc_Ref=NSYSDCR10_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 864 × 18 × 25.3 mm ([source](https://download.se.com/files?p_File_Name=NSYSDCR10_3D-Simplified.stp&p_Doc_Ref=NSYSDCR10_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSDCR10\_3D-CAD; revision V1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr10-2-door-cross-rails-for-door-1000-579237f404%3Ase-87dc22f7c046f79393d8/download?source=1))
+- Source document: NSYSDCR10\_3D-CAD; revision V1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr10-2-door-cross-rails-for-door-1000-579237f404%3Ase-bc59cb22c9daa63afd76/download?source=1))
+- Source-model envelope: 864 × 18 × 25.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr10-2-door-cross-rails-for-door-1000-579237f404%3Ase-bc59cb22c9daa63afd76/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSDCR10_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSDCR10_2D-front.dxf&p_Doc_Ref=NSYSDCR10_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr10-2-door-cross-rails-for-door-1000-579237f404%3Ase-87dc22f7c046f79393d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacial-sm-nsysdcr10-2-door-cross-rails-for-door-1000-579237f404/se-87dc22f7c046f79393d8)
 - Redistribution: unknown
 - Original SHA-256: b7a352c98c41e78b1426d55552c1d5e7951d3a22bab40c7ec23a8fb8c75942cb
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSDCR10_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSDCR10_2D-front.dxf&p_Doc_Ref=NSYSDCR10_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr10-2-door-cross-rails-for-door-1000-579237f404%3Ase-87dc22f7c046f79393d8/download?source=1)
 - Delivery: original; DXF; 31315 bytes
 - Delivery SHA-256: b7a352c98c41e78b1426d55552c1d5e7951d3a22bab40c7ec23a8fb8c75942cb
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSDCR10_3D-Simplified.stp&p_Doc_Ref=NSYSDCR10_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr10-2-door-cross-rails-for-door-1000-579237f404%3Ase-bc59cb22c9daa63afd76/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacial-sm-nsysdcr10-2-door-cross-rails-for-door-1000-579237f404/se-bc59cb22c9daa63afd76)
 - Redistribution: unknown
 - Original SHA-256: 7a7af2f927b1146cc040e5b14ec179ce75dd2f562b68b6d46a08d51802f6c871
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSDCR10_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSDCR10_3D-Simplified.stp&p_Doc_Ref=NSYSDCR10_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-nsysdcr10-2-door-cross-rails-for-door-1000-579237f404%3Ase-bc59cb22c9daa63afd76/download?source=1)
 - Delivery: source-bundle; ZIP; 133698 bytes
 - Delivery SHA-256: 4bd0754bd6e38a28f8b25f940fef23846f8964ab9736fdcce0c5390e6d30c8ea
 

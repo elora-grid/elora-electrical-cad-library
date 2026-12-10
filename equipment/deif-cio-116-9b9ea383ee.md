@@ -38,7 +38,7 @@ Manufacturer reference cio-116-2d-cad-drawing.dwg; cio-116-2d-pdf.pdf; cio-116-3
 
 - Manufacturer reference: cio-116-2d-cad-drawing.dwg; cio-116-2d-pdf.pdf; cio-116-3d-step-file.stp; cio-116-3d-pdf.pdf ([source](https://www.deif.com/documentation/cio-116/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
-- Model envelope: cio-116-3d-step-file.stp: 125.4 × 60.9 × 111 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/npdnvblx/cio-116-3d-step-file.stp?rnd=133628332960730000&v=9))
+- Model envelope: cio-116-3d-step-file.stp: 125.4 × 60.9 × 111 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-116-9b9ea383ee%3A177040002e720be312c3/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference cio-116-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/hkfpgypf/cio-116-2d-cad-drawing.dwg?rnd=133638789578030000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-116-9b9ea383ee%3A9b5833256a938aba2d91/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9b5833256a938aba2d91ab33d21e4775018264938c40d8375c8680e90ef50241
@@ -100,14 +100,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:40Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/hkfpgypf/cio-116-2d-cad-drawing.dwg?rnd=133638789578030000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-116-9b9ea383ee%3A9b5833256a938aba2d91/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### cio-116-2d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference cio-116-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/gttlac31/cio-116-2d-pdf.pdf?rnd=133638771483930000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-116-9b9ea383ee%3A67d6e3db04317642a019/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 67d6e3db04317642a019c5d5d81c42453999ea8c838fb7b71b185f5fc70c2526
@@ -115,14 +115,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:42Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/gttlac31/cio-116-2d-pdf.pdf?rnd=133638771483930000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-116-9b9ea383ee%3A67d6e3db04317642a019/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### cio-116-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference cio-116-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/npdnvblx/cio-116-3d-step-file.stp?rnd=133628332960730000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-116-9b9ea383ee%3A177040002e720be312c3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 177040002e720be312c3397082c343a6cc59fb531f57e9094ff3b348e0c073e4
@@ -130,14 +130,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:20Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/npdnvblx/cio-116-3d-step-file.stp?rnd=133628332960730000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-116-9b9ea383ee%3A177040002e720be312c3/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### cio-116-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference cio-116-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/44nahnsn/cio-116-3d-pdf.pdf?rnd=133638779777930000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-116-9b9ea383ee%3Aa8b20986e442b4ecc58b/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a8b20986e442b4ecc58b4375d66be77d409a196d21d1693b959c288acb1ac534
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:21Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/44nahnsn/cio-116-3d-pdf.pdf?rnd=133638779777930000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-116-9b9ea383ee%3Aa8b20986e442b4ecc58b/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

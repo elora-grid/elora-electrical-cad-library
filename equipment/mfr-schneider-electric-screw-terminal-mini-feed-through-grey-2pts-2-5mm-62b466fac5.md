@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, Mini, Feed through, gre
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, Mini, Feed through, grey, 2pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010567_3D-CAD/))
-- Source document: MCADPE0010567\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010567_2D-front.dxf&p_Doc_Ref=MCADPE0010567_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010567\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010567_3D-simplified.stp&p_Doc_Ref=MCADPE0010567_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.2 × 29.9 × 33.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010567_3D-simplified.stp&p_Doc_Ref=MCADPE0010567_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010567\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-feed-through-grey-2pts-2-5mm-62b466fac5%3Ase-fdc6cbd9db5cfd756896/download?source=1))
+- Source document: MCADPE0010567\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-feed-through-grey-2pts-2-5mm-62b466fac5%3Ase-48e0e5bccd7268d0e017/download?source=1))
+- Source-model envelope: 5.2 × 29.9 × 33.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-feed-through-grey-2pts-2-5mm-62b466fac5%3Ase-48e0e5bccd7268d0e017/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010567_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010567_2D-front.dxf&p_Doc_Ref=MCADPE0010567_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-feed-through-grey-2pts-2-5mm-62b466fac5%3Ase-fdc6cbd9db5cfd756896/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-mini-feed-through-grey-2pts-2-5mm-62b466fac5/se-fdc6cbd9db5cfd756896)
 - Redistribution: unknown
 - Original SHA-256: 43cb508ce56a3becf3ffbafaab6a8726d0e68c225cc8abb28e1e8a76ab8ec024
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010567_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010567_2D-front.dxf&p_Doc_Ref=MCADPE0010567_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-feed-through-grey-2pts-2-5mm-62b466fac5%3Ase-fdc6cbd9db5cfd756896/download?source=1)
 - Delivery: original; DXF; 26251 bytes
 - Delivery SHA-256: 43cb508ce56a3becf3ffbafaab6a8726d0e68c225cc8abb28e1e8a76ab8ec024
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010567_3D-simplified.stp&p_Doc_Ref=MCADPE0010567_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-feed-through-grey-2pts-2-5mm-62b466fac5%3Ase-48e0e5bccd7268d0e017/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-mini-feed-through-grey-2pts-2-5mm-62b466fac5/se-48e0e5bccd7268d0e017)
 - Redistribution: unknown
 - Original SHA-256: 04968f73ed00c7b37b6b50969775abbca7251ffd5d261125cbe3d4272d01c3ce
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010567_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010567_3D-simplified.stp&p_Doc_Ref=MCADPE0010567_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-feed-through-grey-2pts-2-5mm-62b466fac5%3Ase-48e0e5bccd7268d0e017/download?source=1)
 - Delivery: source-bundle; ZIP; 112294 bytes
 - Delivery SHA-256: 695a5225076471d4ccc39624fcaa30e6d84688bc1302c6e6918374971667e4d3
 

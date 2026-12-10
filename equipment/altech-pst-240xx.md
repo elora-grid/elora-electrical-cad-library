@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D mechanical model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_240xx/PST_240xx.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-240xx%3Aaltech-pst-240xx-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-pst-240xx/altech-pst-240xx-step)
 - Redistribution: unknown
 - Original SHA-256: 5fadb97bad10563283d3b9310bd935c9ac0a67906ebde141798a5d082d5a8338
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech Corporation
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_240xx/PST_240xx.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-240xx%3Aaltech-pst-240xx-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_240xx/PST_240xx.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-240xx%3Aaltech-pst-240xx-step/download?source=1)
 - Delivery: original; STEP; 7349941 bytes
 - Delivery SHA-256: 5fadb97bad10563283d3b9310bd935c9ac0a67906ebde141798a5d082d5a8338
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_240xx/PST_240xx_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-240xx%3Aaltech-pst-240xx-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c6b3d5d1a0ab1bf2bc4d8bb16f0a785d26596ccebdd8c26e0b820b574341341c
@@ -115,13 +115,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PST\_240xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_240xx/PST_240xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-240xx%3Aaltech-pst-240xx-dxf/download?source=1)
 
 ### PST\_240xx\_D.dxf
 
 - Format: DXF
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_240xx/PST_240xx_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-240xx%3Aaltech-pst-240xx-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1a791aebd24a59abf290f18dd745320333cb56bcbfe36489f865a455c3a62672
@@ -130,6 +130,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PST\_240xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/PS_Industrial/PST_240xx/PST_240xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-pst-240xx%3Aaltech-pst-240xx-dxf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

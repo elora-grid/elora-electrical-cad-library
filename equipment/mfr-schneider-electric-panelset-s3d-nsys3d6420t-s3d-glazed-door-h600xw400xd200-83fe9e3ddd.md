@@ -37,9 +37,9 @@ Use the manufacturer configuration named PanelSeT S3D - NSYS3D6420T - S3D glazed
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT S3D - NSYS3D6420T - S3D glazed door.H600xW400xD200 ([source](https://www.se.com/us/en/download/document/NSYS3D6420T_3D-CAD/))
-- Source document: NSYS3D6420T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D6420T_2D-front.dxf&p_Doc_Ref=NSYS3D6420T_3D-CAD&p_enDocType=CAD))
-- Source document: NSYS3D6420T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D6420T_3D-Simplified.stp&p_Doc_Ref=NSYS3D6420T_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 400 × 603.8 × 209 mm ([source](https://download.se.com/files?p_Doc_Ref=NSYS3D6420T_3D-CAD&p_enDocType=CAD&p_Archive_Name=NSYS3D6420T_3D-CAD.zip))
+- Source document: NSYS3D6420T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6420t-s3d-glazed-door-h600xw400xd200-83fe9e3ddd%3Ase-cdaf9a6da83baea204f9/download?source=1))
+- Source document: NSYS3D6420T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6420t-s3d-glazed-door-h600xw400xd200-83fe9e3ddd%3Ase-ddc8877113f2804f9f99/download?source=1))
+- Source-model envelope: 400 × 603.8 × 209 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6420t-s3d-glazed-door-h600xw400xd200-83fe9e3ddd%3Ase-ddc8877113f2804f9f99/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYS3D6420T_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D6420T_2D-front.dxf&p_Doc_Ref=NSYS3D6420T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6420t-s3d-glazed-door-h600xw400xd200-83fe9e3ddd%3Ase-cdaf9a6da83baea204f9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d6420t-s3d-glazed-door-h600xw400xd200-83fe9e3ddd/se-cdaf9a6da83baea204f9)
 - Redistribution: unknown
 - Original SHA-256: dc0938a2a5fb51f45176f7831bb88ed63bc9bad6b6557e3f99ab2ea5d2ce805d
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D6420T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D6420T_2D-front.dxf&p_Doc_Ref=NSYS3D6420T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6420t-s3d-glazed-door-h600xw400xd200-83fe9e3ddd%3Ase-cdaf9a6da83baea204f9/download?source=1)
 - Delivery: source-bundle; ZIP; 35707 bytes
 - Delivery SHA-256: cb6f2be0c44102448a6e72eb525d0a7734a6f8c5a3e780b6da4eaf153a07399d
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D6420T_3D-Simplified.stp&p_Doc_Ref=NSYS3D6420T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6420t-s3d-glazed-door-h600xw400xd200-83fe9e3ddd%3Ase-ddc8877113f2804f9f99/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d6420t-s3d-glazed-door-h600xw400xd200-83fe9e3ddd/se-ddc8877113f2804f9f99)
 - Redistribution: unknown
 - Original SHA-256: 401d6498f7cd7cb8c41eca6bddeb33121a45578e0aa818431ce08d35cefc243a
@@ -131,8 +131,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D6420T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D6420T_3D-Simplified.stp&p_Doc_Ref=NSYS3D6420T_3D-CAD&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=NSYS3D6420T_3D-CAD&p_enDocType=CAD&p_Archive_Name=NSYS3D6420T_3D-CAD.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6420t-s3d-glazed-door-h600xw400xd200-83fe9e3ddd%3Ase-ddc8877113f2804f9f99/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d6420t-s3d-glazed-door-h600xw400xd200-83fe9e3ddd%3Ase-ddc8877113f2804f9f99/download?source=1)
 - Delivery: source-bundle; ZIP; 969298 bytes
 - Delivery SHA-256: 9de70bc01dc4c40e3653033de3e75d873fd48f7711b88740425c4ef2861376fd
 

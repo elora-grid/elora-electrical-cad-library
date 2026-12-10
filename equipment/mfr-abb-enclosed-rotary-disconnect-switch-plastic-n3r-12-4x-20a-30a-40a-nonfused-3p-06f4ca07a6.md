@@ -36,8 +36,8 @@ Use the manufacturer configuration named Enclosed Rotary Disconnect Switch , Pla
 
 - Manufacturer drawing identity: Enclosed Rotary Disconnect Switch , Plastic, N3R/12/4X, 20A/30A/40A NonFused 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920111D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920111D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch))
-- Source document: 1SQC920111D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920111D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC920111D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920111D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC920111D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-20a-30a-40a-nonfused-3p-06f4ca07a6%3Aabb-ada37e8802e1164097e3/download?source=1))
+- Source document: 1SQC920111D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-20a-30a-40a-nonfused-3p-06f4ca07a6%3Aabb-ecaea1646f6ed0396cf1/download?source=1))
 
 ## What the equipment does
 
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920111D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-20a-30a-40a-nonfused-3p-06f4ca07a6%3Aabb-ada37e8802e1164097e3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-20a-30a-40a-nonfused-3p-06f4ca07a6/abb-ada37e8802e1164097e3)
 - Redistribution: unknown
 - Original SHA-256: 5a2cb19767a9e5e347b97529ed228fe39c754f45b8cccc91a615e7ef4c41e9ae
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920111D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920111D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-20a-30a-40a-nonfused-3p-06f4ca07a6%3Aabb-ada37e8802e1164097e3/download?source=1)
 - Delivery: source-bundle; ZIP; 216647 bytes
 - Delivery SHA-256: 11aba4fbd3869b4054f9ff1fd5086e636d3cc135018450b84b627b3ce80f03da
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920111D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-20a-30a-40a-nonfused-3p-06f4ca07a6%3Aabb-ecaea1646f6ed0396cf1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-20a-30a-40a-nonfused-3p-06f4ca07a6/abb-ecaea1646f6ed0396cf1)
 - Redistribution: unknown
 - Original SHA-256: 2ca0eb39a387143d080c1b01d0cf71ae37a9e458390182fa975aa3f4230edec9
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920111D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920111D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-20a-30a-40a-nonfused-3p-06f4ca07a6%3Aabb-ecaea1646f6ed0396cf1/download?source=1)
 - Delivery: original; PDF; 348489 bytes
 - Delivery SHA-256: 2ca0eb39a387143d080c1b01d0cf71ae37a9e458390182fa975aa3f4230edec9
 

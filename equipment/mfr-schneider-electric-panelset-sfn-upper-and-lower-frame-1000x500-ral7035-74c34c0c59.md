@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN Upper and lower frame 1000
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN Upper and lower frame 1000x500 RAL7035 ([source](https://www.se.com/us/en/download/document/NSYSFNC105_3D-CAD/))
-- Source document: NSYSFNC105\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFNC105_2D-front.dxf&p_Doc_Ref=NSYSFNC105_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFNC105\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFNC105_3D-simplified.stp&p_Doc_Ref=NSYSFNC105_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 1000 × 301 × 500 mm ([source](https://download.se.com/files?p_File_Name=NSYSFNC105_3D-simplified.stp&p_Doc_Ref=NSYSFNC105_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSFNC105\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-1000x500-ral7035-74c34c0c59%3Ase-f115c2ec90fe0c97f9ef/download?source=1))
+- Source document: NSYSFNC105\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-1000x500-ral7035-74c34c0c59%3Ase-a8b48acb5f84f2f6a2e1/download?source=1))
+- Source-model envelope: 1000 × 301 × 500 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-1000x500-ral7035-74c34c0c59%3Ase-a8b48acb5f84f2f6a2e1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFNC105_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFNC105_2D-front.dxf&p_Doc_Ref=NSYSFNC105_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-1000x500-ral7035-74c34c0c59%3Ase-f115c2ec90fe0c97f9ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-1000x500-ral7035-74c34c0c59/se-f115c2ec90fe0c97f9ef)
 - Redistribution: unknown
 - Original SHA-256: 375539c2c5dd8348e1213ebef01ffb7fb9048b8d405432f8c2f3ddab85eb227f
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFNC105_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFNC105_2D-front.dxf&p_Doc_Ref=NSYSFNC105_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-1000x500-ral7035-74c34c0c59%3Ase-f115c2ec90fe0c97f9ef/download?source=1)
 - Delivery: original; DXF; 55881 bytes
 - Delivery SHA-256: 375539c2c5dd8348e1213ebef01ffb7fb9048b8d405432f8c2f3ddab85eb227f
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFNC105_3D-simplified.stp&p_Doc_Ref=NSYSFNC105_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-1000x500-ral7035-74c34c0c59%3Ase-a8b48acb5f84f2f6a2e1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-1000x500-ral7035-74c34c0c59/se-a8b48acb5f84f2f6a2e1)
 - Redistribution: unknown
 - Original SHA-256: b864dc5f2b4b82f1a05adf75bb44a53e825303a69f51d5cd96bc8e2057eedc2a
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFNC105_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFNC105_3D-simplified.stp&p_Doc_Ref=NSYSFNC105_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-1000x500-ral7035-74c34c0c59%3Ase-a8b48acb5f84f2f6a2e1/download?source=1)
 - Delivery: source-bundle; ZIP; 581642 bytes
 - Delivery SHA-256: 749da0e706cd141ed1fe7f11701b166abfd03bfdb3b235d451b302c7a86b82f1
 

@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Industrial engine exhaust silencer dimensional CAD
-- [Official source](https://miratechcorp.com/document_library2/Silencers_Accessories/Drawings/Silencer_Sales_Drawings/S-Series/SU-Series/SUI-Series/DWG/SUIGE0-18PF-2-0000005F_SD_1.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/miratech-suige0-18pf-2-0000005f-industrial-engine-exhaust-silencer%3Amiratech-suige0-18pf-2-0000005f-sd-1-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/miratech-suige0-18pf-2-0000005f-industrial-engine-exhaust-silencer/miratech-suige0-18pf-2-0000005f-sd-1-dwg)
 - Redistribution: unknown
 - Original SHA-256: 080548bd55dcef9a412cc28d01567e269ab64ddb61d30ac2324458c28ca0fa75
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SUIGE0-18PF-2-0000005F\_SD\_1.DWG).
-- [Official source](https://miratechcorp.com/document_library2/Silencers_Accessories/Drawings/Silencer_Sales_Drawings/S-Series/SU-Series/SUI-Series/DWG/SUIGE0-18PF-2-0000005F_SD_1.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/miratech-suige0-18pf-2-0000005f-industrial-engine-exhaust-silencer%3Amiratech-suige0-18pf-2-0000005f-sd-1-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 080548bd55dcef9a412cc28d01567e269ab64ddb61d30ac2324458c28ca0fa75

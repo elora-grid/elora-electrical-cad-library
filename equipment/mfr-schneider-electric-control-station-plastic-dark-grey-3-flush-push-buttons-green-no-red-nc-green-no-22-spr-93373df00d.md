@@ -36,9 +36,9 @@ Use the manufacturer configuration named Control station, plastic, dark grey, 3 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control station, plastic, dark grey, 3 flush push buttons, green NO, red NC, green NO, Ø22 , spring return, marking on legend holder, UL/CSA certified ([source](https://www.se.com/us/en/download/document/xald321h29h7-3d/))
-- Source document: xald321h29h7-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xald321h29h7-3d_2D-front.DXF&p_Doc_Ref=xald321h29h7-3d&p_enDocType=CAD))
-- Source document: xald321h29h7-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xald321h29h7-3d.stp&p_Doc_Ref=xald321h29h7-3d&p_enDocType=CAD))
-- Source-model envelope: 68 × 136 × 65 mm ([source](https://download.se.com/files?p_File_Name=xald321h29h7-3d.stp&p_Doc_Ref=xald321h29h7-3d&p_enDocType=CAD))
+- Source document: xald321h29h7-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-3-flush-push-buttons-green-no-red-nc-green-no-22-spr-93373df00d%3Ase-01c1222a2b27d35ede62/download?source=1))
+- Source document: xald321h29h7-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-3-flush-push-buttons-green-no-red-nc-green-no-22-spr-93373df00d%3Ase-7276471deb101cda38e3/download?source=1))
+- Source-model envelope: 68 × 136 × 65 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-3-flush-push-buttons-green-no-red-nc-green-no-22-spr-93373df00d%3Ase-7276471deb101cda38e3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/xald321h29h7-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xald321h29h7-3d_2D-front.DXF&p_Doc_Ref=xald321h29h7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-3-flush-push-buttons-green-no-red-nc-green-no-22-spr-93373df00d%3Ase-01c1222a2b27d35ede62/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-dark-grey-3-flush-push-buttons-green-no-red-nc-green-no-22-spr-93373df00d/se-01c1222a2b27d35ede62)
 - Redistribution: unknown
 - Original SHA-256: 8d2c5a839d9a3fc7ff0a77774a9fa382a377cdcec7877865b380c3e98545a5d0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xald321h29h7-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xald321h29h7-3d_2D-front.DXF&p_Doc_Ref=xald321h29h7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-3-flush-push-buttons-green-no-red-nc-green-no-22-spr-93373df00d%3Ase-01c1222a2b27d35ede62/download?source=1)
 - Delivery: source-bundle; ZIP; 25079 bytes
 - Delivery SHA-256: b5d2fbc09a44e7fbf6f87e867ec226eaeed90e303e3677cc5226bb99050ae04c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=xald321h29h7-3d.stp&p_Doc_Ref=xald321h29h7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-3-flush-push-buttons-green-no-red-nc-green-no-22-spr-93373df00d%3Ase-7276471deb101cda38e3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-dark-grey-3-flush-push-buttons-green-no-red-nc-green-no-22-spr-93373df00d/se-7276471deb101cda38e3)
 - Redistribution: unknown
 - Original SHA-256: c1fba29aa213622e9c9d166e7b0f0142d4f2fae552de8d0325c5ee02cfa202ee
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xald321h29h7-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xald321h29h7-3d.stp&p_Doc_Ref=xald321h29h7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-3-flush-push-buttons-green-no-red-nc-green-no-22-spr-93373df00d%3Ase-7276471deb101cda38e3/download?source=1)
 - Delivery: source-bundle; ZIP; 549365 bytes
 - Delivery SHA-256: 7da2afeb2479237e72eb60be5d0f4910c5235cb7d22cc8b31916f0ee65622678
 

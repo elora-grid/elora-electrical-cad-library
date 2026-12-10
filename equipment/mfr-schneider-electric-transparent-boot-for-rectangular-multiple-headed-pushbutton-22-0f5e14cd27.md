@@ -36,9 +36,9 @@ Use the manufacturer configuration named Transparent boot for rectangular multip
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Transparent boot for rectangular multiple-headed pushbutton Ø22 ([source](https://www.se.com/us/en/download/document/MCADID0002807_3D-CAD/))
-- Source document: MCADID0002806\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002806_2D-front.dxf&p_Doc_Ref=MCADID0002806_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002806\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002806_3D-simplified.stp&p_Doc_Ref=MCADID0002806_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 53.8 × 14.4 × 34 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002806_3D-simplified.stp&p_Doc_Ref=MCADID0002806_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002806\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transparent-boot-for-rectangular-multiple-headed-pushbutton-22-0f5e14cd27%3Ase-bb8832051e81bf60994a/download?source=1))
+- Source document: MCADID0002806\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transparent-boot-for-rectangular-multiple-headed-pushbutton-22-0f5e14cd27%3Ase-11d0579c77770a6cd116/download?source=1))
+- Source-model envelope: 53.8 × 14.4 × 34 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transparent-boot-for-rectangular-multiple-headed-pushbutton-22-0f5e14cd27%3Ase-11d0579c77770a6cd116/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002807_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002806_2D-front.dxf&p_Doc_Ref=MCADID0002806_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transparent-boot-for-rectangular-multiple-headed-pushbutton-22-0f5e14cd27%3Ase-bb8832051e81bf60994a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-transparent-boot-for-rectangular-multiple-headed-pushbutton-22-0f5e14cd27/se-bb8832051e81bf60994a)
 - Redistribution: unknown
 - Original SHA-256: 0484fda404314f3c712f7b8fd747ad638f650100b63e5ef61e6ab653a94ca1c5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002806_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002806_2D-front.dxf&p_Doc_Ref=MCADID0002806_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transparent-boot-for-rectangular-multiple-headed-pushbutton-22-0f5e14cd27%3Ase-bb8832051e81bf60994a/download?source=1)
 - Delivery: original; DXF; 20670 bytes
 - Delivery SHA-256: 0484fda404314f3c712f7b8fd747ad638f650100b63e5ef61e6ab653a94ca1c5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002806_3D-simplified.stp&p_Doc_Ref=MCADID0002806_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transparent-boot-for-rectangular-multiple-headed-pushbutton-22-0f5e14cd27%3Ase-11d0579c77770a6cd116/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-transparent-boot-for-rectangular-multiple-headed-pushbutton-22-0f5e14cd27/se-11d0579c77770a6cd116)
 - Redistribution: unknown
 - Original SHA-256: 49af80a79a344e46dcf4517a1554c51c4208538950b49a52830c6841cef276a9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002806_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002806_3D-simplified.stp&p_Doc_Ref=MCADID0002806_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-transparent-boot-for-rectangular-multiple-headed-pushbutton-22-0f5e14cd27%3Ase-11d0579c77770a6cd116/download?source=1)
 - Delivery: source-bundle; ZIP; 29624 bytes
 - Delivery SHA-256: d746123e1bde2121a28eb43e2aa38518ffc276e43f3925ae59f8aa152ca38231
 

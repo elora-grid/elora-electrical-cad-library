@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003595_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsa801%3Anative-2cd99d1c05c44b99389aa821-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsa801/native-2cd99d1c05c44b99389aa821-step)
 - Redistribution: unknown
 - Original SHA-256: 2cd99d1c05c44b99389aa82190d3e1ed3cd64cd80386150b0308f38e89cefb14
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.telemecaniquesensors.com/dk/en/product/reference/XCSA801)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003595_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsa801%3Anative-2cd99d1c05c44b99389aa821-step/download?source=1)
 - [Rights evidence](https://www.telemecaniquesensors.com/dk/en/product/reference/XCSA801)
 - Delivery: original; STEP; 776098 bytes
 - Delivery SHA-256: 2cd99d1c05c44b99389aa82190d3e1ed3cd64cd80386150b0308f38e89cefb14
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCSA501-TO-801_CAD2D-MECHANICAL_SIDE_2?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsa801%3Anative-aa941ba54bd8b363a1fec9c5-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcsa801/native-aa941ba54bd8b363a1fec9c5-dxf)
 - Redistribution: unknown
 - Original SHA-256: aa941ba54bd8b363a1fec9c5753e04c05858f635f670143065d2d5ee359ca6ed
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.telemecaniquesensors.com/dk/en/product/reference/XCSA801)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCSA501-TO-801_CAD2D-MECHANICAL_SIDE_2?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcsa801%3Anative-aa941ba54bd8b363a1fec9c5-dxf/download?source=1)
 - [Rights evidence](https://www.telemecaniquesensors.com/dk/en/product/reference/XCSA801)
 - Delivery: original; DXF; 58159 bytes
 - Delivery SHA-256: aa941ba54bd8b363a1fec9c5753e04c05858f635f670143065d2d5ee359ca6ed

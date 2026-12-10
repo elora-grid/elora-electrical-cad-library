@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 2D drawing for QO403L100S ([source](https://www.se.com/us/en/download/document/PWFDS-SYRS-0226/))
 - Manufacturer drawing identity: : QO Load Center 100A 3 Phase 3 Spaces 3 Circuits NEMA 1 ([source](https://www.se.com/us/en/download/document/PWFDS-SYRS-0226/))
-- Source document: PWFDS-SYRS-0226; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PWFDS-SYRS-0226.dxf&p_Doc_Ref=PWFDS-SYRS-0226&p_enDocType=CAD))
+- Source document: PWFDS-SYRS-0226; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qo-load-center-100a-3-phase-3-spaces-3-circuits-nema-1-04d0b80960%3Ase-76a4402030a5aece8e85/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=PWFDS-SYRS-0226.dxf&p_Doc_Ref=PWFDS-SYRS-0226&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qo-load-center-100a-3-phase-3-spaces-3-circuits-nema-1-04d0b80960%3Ase-76a4402030a5aece8e85/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-qo-load-center-100a-3-phase-3-spaces-3-circuits-nema-1-04d0b80960/se-76a4402030a5aece8e85)
 - Redistribution: unknown
 - Original SHA-256: ca64aa2944f528e060343a4e11c0bd852ff96bce840dee80ef48492ec3ef65ad
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PWFDS-SYRS-0226/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PWFDS-SYRS-0226.dxf&p_Doc_Ref=PWFDS-SYRS-0226&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qo-load-center-100a-3-phase-3-spaces-3-circuits-nema-1-04d0b80960%3Ase-76a4402030a5aece8e85/download?source=1)
 - Delivery: source-bundle; ZIP; 560354 bytes
 - Delivery SHA-256: 5eedf06b42ba7c88d4d12596b43232b53117e3fc254c28b498eeb44f19bbbf45
 

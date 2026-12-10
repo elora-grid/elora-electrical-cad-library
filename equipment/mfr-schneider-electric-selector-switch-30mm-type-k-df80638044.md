@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005631_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005631_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-30mm-type-k-df80638044%3Anative-e0ef25368cd4c0d01173eb8f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-30mm-type-k-df80638044/native-e0ef25368cd4c0d01173eb8f-dxf)
 - Redistribution: unknown
 - Original SHA-256: e0ef25368cd4c0d01173eb8fd2f8bd00aedb248520be16109335ad2273c9f856
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=mcadid0005631_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005631_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-30mm-type-k-df80638044%3Anative-e0ef25368cd4c0d01173eb8f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005631_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005631_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-30mm-type-k-df80638044%3Anative-e0ef25368cd4c0d01173eb8f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 37813 bytes
 - Delivery SHA-256: e2c753d17aa320f4b857c4d14eaf700f08ce51d0eb8dac92c5a0d7bd57b3d63b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005631_3D-simplified.stp&p_Doc_Ref=MCADID0005631_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-30mm-type-k-df80638044%3Anative-f0b9119a0c9f70c64c8edfb4-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-30mm-type-k-df80638044/native-f0b9119a0c9f70c64c8edfb4-step)
 - Redistribution: unknown
 - Original SHA-256: f0b9119a0c9f70c64c8edfb4d3f085c7d543f716d30927fb855ef6d0a5d8e270
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0005631_3D-simplified.stp&p_Doc_Ref=MCADID0005631_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-30mm-type-k-df80638044%3Anative-f0b9119a0c9f70c64c8edfb4-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005631_3D-simplified.stp&p_Doc_Ref=MCADID0005631_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-30mm-type-k-df80638044%3Anative-f0b9119a0c9f70c64c8edfb4-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2250935 bytes
 - Delivery SHA-256: 4bb7acbd5435a47b25ca29ec85387af9e0c258b6f6840fc3aa1af762144fbad2
 

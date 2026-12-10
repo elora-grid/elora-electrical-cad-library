@@ -2676,6 +2676,314 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-dups40",
       "recordPath": "equipment/mean-well-article-dups40.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-dups40.json"
+    },
+    {
+      "id": "iem-article-rbt-1000",
+      "name": "Rotabloc® RBT 1000",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-1000",
+      "recordPath": "equipment/iem-article-rbt-1000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-1000.json"
+    },
+    {
+      "id": "iem-article-rbt-1100",
+      "name": "Rotabloc® RBT 1100",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-1100",
+      "recordPath": "equipment/iem-article-rbt-1100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-1100.json"
+    },
+    {
+      "id": "iem-article-rbt-1200d",
+      "name": "Rotabloc® RBT 1200D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-1200d",
+      "recordPath": "equipment/iem-article-rbt-1200d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-1200d.json"
+    },
+    {
+      "id": "iem-article-rbt-1250d",
+      "name": "Rotabloc® RBT 1250D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-1250d",
+      "recordPath": "equipment/iem-article-rbt-1250d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-1250d.json"
+    },
+    {
+      "id": "iem-article-rbt-1600d",
+      "name": "Rotabloc® RBT 1600D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-1600d",
+      "recordPath": "equipment/iem-article-rbt-1600d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-1600d.json"
+    },
+    {
+      "id": "iem-article-rbt-1750d",
+      "name": "Rotabloc® RBT 1750D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-1750d",
+      "recordPath": "equipment/iem-article-rbt-1750d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-1750d.json"
+    },
+    {
+      "id": "iem-article-rbt-2000d",
+      "name": "Rotabloc® RBT 2000D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-2000d",
+      "recordPath": "equipment/iem-article-rbt-2000d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-2000d.json"
+    },
+    {
+      "id": "iem-article-rbt-2200d",
+      "name": "Rotabloc® RBT 2200D",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-2200d",
+      "recordPath": "equipment/iem-article-rbt-2200d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-2200d.json"
+    },
+    {
+      "id": "iem-article-rbt-400",
+      "name": "Rotabloc® RBT 400",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-400",
+      "recordPath": "equipment/iem-article-rbt-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-400.json"
+    },
+    {
+      "id": "iem-article-rbt-500",
+      "name": "Rotabloc® RBT 500",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-500",
+      "recordPath": "equipment/iem-article-rbt-500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-500.json"
+    },
+    {
+      "id": "iem-article-rbt-630",
+      "name": "Rotabloc RBT 630",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-630",
+      "recordPath": "equipment/iem-article-rbt-630.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-630.json"
+    },
+    {
+      "id": "iem-article-rbt-800",
+      "name": "Rotabloc RBT 800",
+      "manufacturer": "IEM",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-800",
+      "recordPath": "equipment/iem-article-rbt-800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-800.json"
+    },
+    {
+      "id": "murata-article-mwdces-191-c",
+      "name": "MWDCES-191-C — Murata rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwdces-191-c",
+      "recordPath": "equipment/murata-article-mwdces-191-c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwdces-191-c.json"
+    },
+    {
+      "id": "murata-article-mwoces-191-m-b",
+      "name": "MWOCES-191-M-B — Murata rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwoces-191-m-b",
+      "recordPath": "equipment/murata-article-mwoces-191-m-b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwoces-191-m-b.json"
+    },
+    {
+      "id": "murata-article-mwoces-191-p-c",
+      "name": "MWOCES-191-P-C — Murata rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwoces-191-p-c",
+      "recordPath": "equipment/murata-article-mwoces-191-p-c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwoces-191-p-c.json"
+    },
+    {
+      "id": "murata-article-mwoces-191-p-d",
+      "name": "MWOCES-191-P-D — Murata rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwoces-191-p-d",
+      "recordPath": "equipment/murata-article-mwoces-191-p-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwoces-191-p-d.json"
+    },
+    {
+      "id": "murata-article-mwoces-192-a",
+      "name": "MWOCES-192-A — Murata rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwoces-192-a",
+      "recordPath": "equipment/murata-article-mwoces-192-a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwoces-192-a.json"
+    },
+    {
+      "id": "murata-article-mwoces-192-m",
+      "name": "MWOCES-192-M — Murata rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwoces-192-m",
+      "recordPath": "equipment/murata-article-mwoces-192-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwoces-192-m.json"
+    },
+    {
+      "id": "murata-article-mwoces-211-f",
+      "name": "MWOCES-211-F — Murata rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwoces-211-f",
+      "recordPath": "equipment/murata-article-mwoces-211-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwoces-211-f.json"
+    },
+    {
+      "id": "murata-article-mwoces-211-g",
+      "name": "MWOCES-211-G — Murata rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwoces-211-g",
+      "recordPath": "equipment/murata-article-mwoces-211-g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwoces-211-g.json"
+    },
+    {
+      "id": "murata-article-mwoces-211-p-c",
+      "name": "MWOCES-211-P-C — Murata rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwoces-211-p-c",
+      "recordPath": "equipment/murata-article-mwoces-211-p-c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwoces-211-p-c.json"
+    },
+    {
+      "id": "murata-article-mwoces-211-p-c-s",
+      "name": "MWOCES-211-P-C-S — Murata rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwoces-211-p-c-s",
+      "recordPath": "equipment/murata-article-mwoces-211-p-c-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwoces-211-p-c-s.json"
+    },
+    {
+      "id": "murata-article-mwoces-211-p-d",
+      "name": "MWOCES-211-P-D — Murata rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwoces-211-p-d",
+      "recordPath": "equipment/murata-article-mwoces-211-p-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwoces-211-p-d.json"
+    },
+    {
+      "id": "murata-article-mwoces-213-p-c-l",
+      "name": "MWOCES-213-P-C-L — Murata immersion-cooled rack power shelf",
+      "manufacturer": "Murata",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/murata-article-mwoces-213-p-c-l",
+      "recordPath": "equipment/murata-article-mwoces-213-p-c-l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/murata-article-mwoces-213-p-c-l.json"
+    },
+    {
+      "id": "cyberpower-article-pdu13401",
+      "name": "PDU13401 — CyberPower basic rack power distribution unit",
+      "manufacturer": "CyberPower",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/cyberpower-article-pdu13401",
+      "recordPath": "equipment/cyberpower-article-pdu13401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/cyberpower-article-pdu13401.json"
+    },
+    {
+      "id": "delta-electronics-article-ad-208-50b",
+      "name": "ViFlow Series Metered Rack PDU AD-208/50B",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-ad-208-50b",
+      "recordPath": "equipment/delta-electronics-article-ad-208-50b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-ad-208-50b.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-104",
+      "name": "DK 7979.104 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-104",
+      "recordPath": "equipment/rittal-article-dk-7979-104.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-104.json"
+    },
+    {
+      "id": "schneider-electric-article-ap7921b",
+      "name": "AP7921B — APC NetShelter Switched Rack PDU, 1U, 1PH, 3.7kW 230V 16A or 3.3kW 208V 16A, 8 C13 outlets, C20 cord",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap7921b",
+      "recordPath": "equipment/schneider-electric-article-ap7921b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap7921b.json"
     }
   ]
 }

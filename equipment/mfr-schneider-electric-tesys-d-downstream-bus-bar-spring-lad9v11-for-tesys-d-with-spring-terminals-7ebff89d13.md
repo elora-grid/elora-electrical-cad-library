@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - Downstream Bus bar spring LAD
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - Downstream Bus bar spring LAD9V11 for TeSys D, with spring terminals ([source](https://www.se.com/us/en/download/document/MCADPD0004365_3D-CAD/))
-- Source document: MCADPD0004365\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004365_2D-front.dxf&p_Doc_Ref=MCADPD0004365_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004365\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004365_3D-simplified.stp&p_Doc_Ref=MCADPD0004365_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.6 × 28.8 × 76 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004365_3D-simplified.stp&p_Doc_Ref=MCADPD0004365_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004365\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-downstream-bus-bar-spring-lad9v11-for-tesys-d-with-spring-terminals-7ebff89d13%3Ase-db98f5e9ad427a23a6bd/download?source=1))
+- Source document: MCADPD0004365\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-downstream-bus-bar-spring-lad9v11-for-tesys-d-with-spring-terminals-7ebff89d13%3Ase-330c52fd5344a79a919d/download?source=1))
+- Source-model envelope: 17.6 × 28.8 × 76 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-downstream-bus-bar-spring-lad9v11-for-tesys-d-with-spring-terminals-7ebff89d13%3Ase-330c52fd5344a79a919d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004365_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004365_2D-front.dxf&p_Doc_Ref=MCADPD0004365_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-downstream-bus-bar-spring-lad9v11-for-tesys-d-with-spring-terminals-7ebff89d13%3Ase-db98f5e9ad427a23a6bd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-downstream-bus-bar-spring-lad9v11-for-tesys-d-with-spring-terminals-7ebff89d13/se-db98f5e9ad427a23a6bd)
 - Redistribution: unknown
 - Original SHA-256: 426749722df7522af86b654e34ccfbc6474547cae054b8607a3b53361e6579bf
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004365_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004365_2D-front.dxf&p_Doc_Ref=MCADPD0004365_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-downstream-bus-bar-spring-lad9v11-for-tesys-d-with-spring-terminals-7ebff89d13%3Ase-db98f5e9ad427a23a6bd/download?source=1)
 - Delivery: original; DXF; 15358 bytes
 - Delivery SHA-256: 426749722df7522af86b654e34ccfbc6474547cae054b8607a3b53361e6579bf
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004365_3D-simplified.stp&p_Doc_Ref=MCADPD0004365_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-downstream-bus-bar-spring-lad9v11-for-tesys-d-with-spring-terminals-7ebff89d13%3Ase-330c52fd5344a79a919d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-downstream-bus-bar-spring-lad9v11-for-tesys-d-with-spring-terminals-7ebff89d13/se-330c52fd5344a79a919d)
 - Redistribution: unknown
 - Original SHA-256: 8a9c1708aa211570002cd52cd5aea6439aeaac924858e8c699fc4cab09dd281d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004365_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004365_3D-simplified.stp&p_Doc_Ref=MCADPD0004365_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-downstream-bus-bar-spring-lad9v11-for-tesys-d-with-spring-terminals-7ebff89d13%3Ase-330c52fd5344a79a919d/download?source=1)
 - Delivery: source-bundle; ZIP; 56351 bytes
 - Delivery SHA-256: f5ee7e0a0dd2ff1e60066bb952c4bb280aef928b54d88a22111f7ad4db73b2e2
 

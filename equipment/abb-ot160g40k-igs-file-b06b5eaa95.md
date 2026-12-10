@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT160G40K.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT160G40K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot160g40k-igs-file-b06b5eaa95%3Ac45f5cab967c561771e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot160g40k-igs-file-b06b5eaa95/c45f5cab967c561771e9)
 - Redistribution: unknown
 - Original SHA-256: c45f5cab967c561771e9ec031db307fcec548e54fffbb1114762ed3935206842
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:20Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT160G40K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot160g40k-igs-file-b06b5eaa95%3Ac45f5cab967c561771e9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT160G40K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot160g40k-igs-file-b06b5eaa95%3Ac45f5cab967c561771e9/download?source=1)
 - Delivery: original; STEP; 12613965 bytes
 - Delivery SHA-256: c45f5cab967c561771e9ec031db307fcec548e54fffbb1114762ed3935206842
 

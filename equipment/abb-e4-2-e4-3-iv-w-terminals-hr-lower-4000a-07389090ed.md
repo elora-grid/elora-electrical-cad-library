@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “E4.2/E4.3 IV W TER
 - Manufacturer reference: 1SDH001252R0216 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0216&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0216&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0216\_1PA\_001\_00\_E4.2\_IV\_W\_TERMINALS\_HR\_LOWER\_4000A.stp: 458 × 70.5 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0216&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001252R0218 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0218&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0218&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001252R0218\_1PA\_001\_00\_E4.2\_IV\_W\_TERMINALS\_HR\_UPPER\_4000A.stp: 458 × 70.5 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0218&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001252R0218 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-w-terminals-hr-lower-4000a-07389090ed%3A990c3734a2a251db6811/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-w-terminals-hr-lower-4000a-07389090ed%3A990c3734a2a251db6811/download?source=1))
+- Model envelope: 1SDH001252R0218\_1PA\_001\_00\_E4.2\_IV\_W\_TERMINALS\_HR\_UPPER\_4000A.stp: 458 × 70.5 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-w-terminals-hr-lower-4000a-07389090ed%3A990c3734a2a251db6811/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001252R0218
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0218&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-w-terminals-hr-lower-4000a-07389090ed%3A990c3734a2a251db6811/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e4-2-e4-3-iv-w-terminals-hr-lower-4000a-07389090ed/990c3734a2a251db6811)
 - Redistribution: unknown
 - Original SHA-256: 990c3734a2a251db6811d2e4820081c3041862933af57273f7adfe9fb71811d1
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:54:15.792867Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0218&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-w-terminals-hr-lower-4000a-07389090ed%3A990c3734a2a251db6811/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0218&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-w-terminals-hr-lower-4000a-07389090ed%3A990c3734a2a251db6811/download?source=1)
 - Delivery: original; STEP; 1010877 bytes
 - Delivery SHA-256: 990c3734a2a251db6811d2e4820081c3041862933af57273f7adfe9fb71811d1
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0218\_1PA\_001\_00\_E4.2\_IV\_W\_TERMINALS\_HR\_UPPER\_4000A.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0218&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-w-terminals-hr-lower-4000a-07389090ed%3A990c3734a2a251db6811/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 990c3734a2a251db6811d2e4820081c3041862933af57273f7adfe9fb71811d1
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:54:15.792867Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0218&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-w-terminals-hr-lower-4000a-07389090ed%3A990c3734a2a251db6811/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0218&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-2-e4-3-iv-w-terminals-hr-lower-4000a-07389090ed%3A990c3734a2a251db6811/download?source=1)
 - Delivery: converted; DXF; 341943 bytes
 - Delivery SHA-256: b7e318e1f7e8486e13079ba5415b6d4a30fb769e31be2ebfcca060b9e76b309a
 

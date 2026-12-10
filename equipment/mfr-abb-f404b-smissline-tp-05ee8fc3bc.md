@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A0176&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-f404b-smissline-tp-05ee8fc3bc%3Anative-0890a8cc366744e825db1281-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-f404b-smissline-tp-05ee8fc3bc/native-0890a8cc366744e825db1281-step)
 - Redistribution: unknown
 - Original SHA-256: 0890a8cc366744e825db12812197d52a38788b2caf80ba7caf40ba9e2ec8b3f7
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A0176&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-f404b-smissline-tp-05ee8fc3bc%3Anative-0890a8cc366744e825db1281-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A0176&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-f404b-smissline-tp-05ee8fc3bc%3Anative-0890a8cc366744e825db1281-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1815811 bytes
 - Delivery SHA-256: 3cd345ed65acb8ae759328a4480199e5c93e0720d51e47fae64d6524fd0e9dcb
 

@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Official STEP drawing: Dimension-Drawing-Distributor-(M10)-3D.STEP
-- [Official source](https://www.victronenergy.com/upload/documents/Dimension-Drawing-Distributor-(M10)-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dimension-drawing-distributor-m10-3d-dbfcf2ec4bbc%3Acad-dimension-drawing-distributor-m10-3d-step-be6dd96859a0eb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-dimension-drawing-distributor-m10-3d-dbfcf2ec4bbc/cad-dimension-drawing-distributor-m10-3d-step-be6dd96859a0eb)
 - Redistribution: unknown
 - Original SHA-256: 40597c9e7da8bad6e51e8608a3dc8b838b637f5046f1bc12fddfe0ba275eef51
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/drawing-dimension-drawing-distributor-m10-3d-dbfcf2ec4bbc)
 - Delivery: original; STEP; 12721792 bytes
 - Delivery SHA-256: 40597c9e7da8bad6e51e8608a3dc8b838b637f5046f1bc12fddfe0ba275eef51
 

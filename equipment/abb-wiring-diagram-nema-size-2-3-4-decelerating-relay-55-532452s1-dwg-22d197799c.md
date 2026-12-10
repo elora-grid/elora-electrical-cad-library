@@ -37,7 +37,7 @@ This is an electrical connection reference. Use a separate equipment outline for
 
 - Manufacturer reference: 1SQC913687D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913687D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=K))
 - Document revision: K ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913687D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=K))
-- Drawing views (1SQC913687D0201.pdf, page 1): front view, rear view ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913687D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=K))
+- Drawing views (1SQC913687D0201.pdf, page 1): front view, rear view ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-size-2-3-4-decelerating-relay-55-532452s1-dwg-22d197799c%3A10545772dab2be1a4258/download?source=1))
 
 ## What the equipment does
 
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SQC913687D0201
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913687D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=K)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-size-2-3-4-decelerating-relay-55-532452s1-dwg-22d197799c%3A10545772dab2be1a4258/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-wiring-diagram-nema-size-2-3-4-decelerating-relay-55-532452s1-dwg-22d197799c/10545772dab2be1a4258)
 - Redistribution: unknown
 - Original SHA-256: 10545772dab2be1a4258dda4c9a33369bb6a36555dbf63ee38e1310c6035e9b7
@@ -143,9 +143,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:28:00Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913687D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=K)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-size-2-3-4-decelerating-relay-55-532452s1-dwg-22d197799c%3A10545772dab2be1a4258/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913687D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=K)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-size-2-3-4-decelerating-relay-55-532452s1-dwg-22d197799c%3A10545772dab2be1a4258/download?source=1)
 - Delivery: original; PDF; 93267 bytes
 - Delivery SHA-256: 10545772dab2be1a4258dda4c9a33369bb6a36555dbf63ee38e1310c6035e9b7
 

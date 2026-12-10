@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800020F2800.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2800.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t2-pluggable-prom-profile-3n-ts-u-c6d434863f%3Adcc7922649d3cb877384/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-igs-t2-pluggable-prom-profile-3n-ts-u-c6d434863f/dcc7922649d3cb877384)
 - Redistribution: unknown
 - Original SHA-256: dcc7922649d3cb8773842398840ab1af13e63a19af7c3b6415fad6eb91764d85
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:40:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2800.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t2-pluggable-prom-profile-3n-ts-u-c6d434863f%3Adcc7922649d3cb877384/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2800.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t2-pluggable-prom-profile-3n-ts-u-c6d434863f%3Adcc7922649d3cb877384/download?source=1)
 - Delivery: original; PDF; 229177 bytes
 - Delivery SHA-256: dcc7922649d3cb8773842398840ab1af13e63a19af7c3b6415fad6eb91764d85
 

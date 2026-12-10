@@ -36,9 +36,9 @@ Use the manufacturer configuration named mounting plate LA9Z 1x3P 32A - 45x200x6
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: mounting plate LA9Z 1x3P 32A - 45x200x63mm for GV2ME+LC1D ([source](https://www.se.com/us/en/download/document/MCADPE0010895_3D-CAD/))
-- Source document: MCADPE0010895\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010895_2D-front.dxf&p_Doc_Ref=MCADPE0010895_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010895\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010895_3D-simplified.stp&p_Doc_Ref=MCADPE0010895_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 154 × 200 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010895_3D-simplified.stp&p_Doc_Ref=MCADPE0010895_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010895\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-32a-45x200x63mm-for-gv2me-lc1d-19ae865c75%3Ase-6d6c23501b4c8ffafc83/download?source=1))
+- Source document: MCADPE0010895\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-32a-45x200x63mm-for-gv2me-lc1d-19ae865c75%3Ase-14087a0e17f8ff8c32a2/download?source=1))
+- Source-model envelope: 45 × 154 × 200 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-32a-45x200x63mm-for-gv2me-lc1d-19ae865c75%3Ase-14087a0e17f8ff8c32a2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010895_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010895_2D-front.dxf&p_Doc_Ref=MCADPE0010895_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-32a-45x200x63mm-for-gv2me-lc1d-19ae865c75%3Ase-6d6c23501b4c8ffafc83/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-la9z-1x3p-32a-45x200x63mm-for-gv2me-lc1d-19ae865c75/se-6d6c23501b4c8ffafc83)
 - Redistribution: unknown
 - Original SHA-256: f9851abce69cb6934715d06217bd137939d6018b3f108bfd9d9848d3c37b557f
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010895_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010895_2D-front.dxf&p_Doc_Ref=MCADPE0010895_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-32a-45x200x63mm-for-gv2me-lc1d-19ae865c75%3Ase-6d6c23501b4c8ffafc83/download?source=1)
 - Delivery: original; DXF; 21991 bytes
 - Delivery SHA-256: f9851abce69cb6934715d06217bd137939d6018b3f108bfd9d9848d3c37b557f
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010895_3D-simplified.stp&p_Doc_Ref=MCADPE0010895_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-32a-45x200x63mm-for-gv2me-lc1d-19ae865c75%3Ase-14087a0e17f8ff8c32a2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-la9z-1x3p-32a-45x200x63mm-for-gv2me-lc1d-19ae865c75/se-14087a0e17f8ff8c32a2)
 - Redistribution: unknown
 - Original SHA-256: 95147daa538211914dee8d73ea36f32f9b9a19fcba79fb1cc82f276d3391abf0
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010895_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010895_3D-simplified.stp&p_Doc_Ref=MCADPE0010895_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-32a-45x200x63mm-for-gv2me-lc1d-19ae865c75%3Ase-14087a0e17f8ff8c32a2/download?source=1)
 - Delivery: source-bundle; ZIP; 83385 bytes
 - Delivery SHA-256: f49c0f0b170c3826a491c51b3cfb5e2e50b3cd5d16764c25f57dbb89833f4a9b
 

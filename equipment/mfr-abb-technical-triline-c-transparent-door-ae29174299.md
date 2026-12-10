@@ -34,7 +34,7 @@ Use the manufacturer configuration named Technical - TriLine C - Transparent Doo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Technical - TriLine C - Transparent Door ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000041D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CPC000041D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000041D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CPC000041D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-triline-c-transparent-door-ae29174299%3Aabb-5a80708394a9297935e1/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000041D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-triline-c-transparent-door-ae29174299%3Aabb-5a80708394a9297935e1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-technical-triline-c-transparent-door-ae29174299/abb-5a80708394a9297935e1)
 - Redistribution: unknown
 - Original SHA-256: 4f3c6bc171ab5fb3204b7084150597338b4e2b98137cd421a56e170eb84d2b06
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000041D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000041D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-triline-c-transparent-door-ae29174299%3Aabb-5a80708394a9297935e1/download?source=1)
 - Delivery: source-bundle; ZIP; 26492 bytes
 - Delivery SHA-256: b8d9b3b8f619f9b289975ae968b60b0c2bf8e479abc092b7b6547613a2722ede
 

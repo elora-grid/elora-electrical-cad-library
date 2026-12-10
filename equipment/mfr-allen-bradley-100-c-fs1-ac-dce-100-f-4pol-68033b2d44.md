@@ -36,7 +36,7 @@ Use the manufacturer configuration named 100-C FS1 AC DCE 100-F 4POL.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 100-C FS1 AC DCE 100-F 4POL ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 44.8 × 80.7 × 136 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-AC-DCE-100-F-4POL-STP-3D-CAD-Block.zip))
+- Source-model envelope: 44.8 × 80.7 × 136 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ac-dce-100-f-4pol-68033b2d44%3Anhp-197718/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-AC-DCE-100-F-4POL-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ac-dce-100-f-4pol-68033b2d44%3Anhp-197764/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-c-fs1-ac-dce-100-f-4pol-68033b2d44/nhp-197764)
 - Redistribution: unknown
 - Original SHA-256: 2918961bf2d016ff4e9da6b416d6234b986fd078381e02fa9c862ce477d8e796
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:42:33.835761+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-AC-DCE-100-F-4POL-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ac-dce-100-f-4pol-68033b2d44%3Anhp-197764/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-AC-DCE-100-F-4POL-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ac-dce-100-f-4pol-68033b2d44%3Anhp-197764/download?source=1)
 - Delivery: source-bundle; ZIP; 25937 bytes
 - Delivery SHA-256: ef768d99b1bfcd58bfeaffb7220ab486a6d82bb0b0dd7097ce909e995159227c
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-AC-DCE-100-F-4POL-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ac-dce-100-f-4pol-68033b2d44%3Anhp-197718/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-c-fs1-ac-dce-100-f-4pol-68033b2d44/nhp-197718)
 - Redistribution: unknown
 - Original SHA-256: f008c7fde2d7f43c0cca5a9b45a948ec3964a758d3416b5782af239a6dc9842c
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:39:21.920660+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-AC-DCE-100-F-4POL-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ac-dce-100-f-4pol-68033b2d44%3Anhp-197718/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-AC-DCE-100-F-4POL-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ac-dce-100-f-4pol-68033b2d44%3Anhp-197718/download?source=1)
 - Delivery: original; ZIP; 125516 bytes
 - Delivery SHA-256: f008c7fde2d7f43c0cca5a9b45a948ec3964a758d3416b5782af239a6dc9842c
 

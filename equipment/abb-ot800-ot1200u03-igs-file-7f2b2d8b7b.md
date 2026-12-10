@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT800-1200U03.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT800-1200U03.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot800-ot1200u03-igs-file-7f2b2d8b7b%3A57d9689239ea9cf203e8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot800-ot1200u03-igs-file-7f2b2d8b7b/57d9689239ea9cf203e8)
 - Redistribution: unknown
 - Original SHA-256: 57d9689239ea9cf203e8008451f6b9f32504261fdb65f385f986d699cb51a25d
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT800-1200U03.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot800-ot1200u03-igs-file-7f2b2d8b7b%3A57d9689239ea9cf203e8/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT800-1200U03.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot800-ot1200u03-igs-file-7f2b2d8b7b%3A57d9689239ea9cf203e8/download?source=1)
 - Delivery: original; STEP; 11586254 bytes
 - Delivery SHA-256: 57d9689239ea9cf203e8008451f6b9f32504261fdb65f385f986d699cb51a25d
 

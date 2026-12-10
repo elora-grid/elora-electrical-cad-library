@@ -36,7 +36,7 @@ Use the manufacturer configuration named 5094 IF4IHS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 5094 IF4IHS ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 93.6 × 87.1 × 53.7 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-5094-IF4IHS-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 93.6 × 87.1 × 53.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-if4ihs-7ac1cfd147%3Anhp-205323/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-IF4IHS-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-if4ihs-7ac1cfd147%3Anhp-206250/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-5094-if4ihs-7ac1cfd147/nhp-206250)
 - Redistribution: unknown
 - Original SHA-256: 2fd6ade867258a87df0cb5011c5585db810f5547ce3a17a88266f8001b3773b0
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:28:02.433611+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-IF4IHS-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-if4ihs-7ac1cfd147%3Anhp-206250/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-IF4IHS-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-if4ihs-7ac1cfd147%3Anhp-206250/download?source=1)
 - Delivery: original; DXF; 3294125 bytes
 - Delivery SHA-256: 2fd6ade867258a87df0cb5011c5585db810f5547ce3a17a88266f8001b3773b0
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-5094-IF4IHS-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-if4ihs-7ac1cfd147%3Anhp-205323/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-5094-if4ihs-7ac1cfd147/nhp-205323)
 - Redistribution: unknown
 - Original SHA-256: c2f33c30849c308b29ef00ad296a351880cd1e49ce49576e130d37e5561c0d4e
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:16:15.786003+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-5094-IF4IHS-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-if4ihs-7ac1cfd147%3Anhp-205323/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-5094-IF4IHS-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-if4ihs-7ac1cfd147%3Anhp-205323/download?source=1)
 - Delivery: original; ZIP; 1727024 bytes
 - Delivery SHA-256: c2f33c30849c308b29ef00ad296a351880cd1e49ce49576e130d37e5561c0d4e
 

@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://americas.fujielectric.com/files/BRSSCE1G.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-88a40bc671dfae806c2b66d0%3Anative-14f1122eb8f0ee0f6ee63103-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-88a40bc671dfae806c2b66d0/native-14f1122eb8f0ee0f6ee63103-zip)
 - Redistribution: unknown
 - Original SHA-256: 14f1122eb8f0ee0f6ee63103e560fb1aa7ba35dc68c4ca3653b99a5c474b8386
@@ -93,9 +93,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/files/BRSSCE1G.DXF.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-88a40bc671dfae806c2b66d0%3Anative-14f1122eb8f0ee0f6ee63103-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/files/BRSSCE1G.DXF.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-88a40bc671dfae806c2b66d0%3Anative-14f1122eb8f0ee0f6ee63103-zip/download?source=1)
 - Delivery: original; ZIP; 44523 bytes
 - Delivery SHA-256: 14f1122eb8f0ee0f6ee63103e560fb1aa7ba35dc68c4ca3653b99a5c474b8386
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://americas.fujielectric.com/files/BRSSCE1GF.DXF.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-88a40bc671dfae806c2b66d0%3Anative-53b269a9c81962a3b3ee6df1-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-88a40bc671dfae806c2b66d0/native-53b269a9c81962a3b3ee6df1-zip)
 - Redistribution: unknown
 - Original SHA-256: 53b269a9c81962a3b3ee6df1ca38a0633f7a09c21318363ef4f4116c73a06222
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/files/BRSSCE1GF.DXF.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-88a40bc671dfae806c2b66d0%3Anative-53b269a9c81962a3b3ee6df1-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/files/BRSSCE1GF.DXF.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-88a40bc671dfae806c2b66d0%3Anative-53b269a9c81962a3b3ee6df1-zip/download?source=1)
 - Delivery: original; ZIP; 94485 bytes
 - Delivery SHA-256: 53b269a9c81962a3b3ee6df1ca38a0633f7a09c21318363ef4f4116c73a06222
 

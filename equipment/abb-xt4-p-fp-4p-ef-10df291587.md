@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 9AKK108471A5268
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5268&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt4-p-fp-4p-ef-10df291587%3A288adc336ab9047883a4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt4-p-fp-4p-ef-10df291587/288adc336ab9047883a4)
 - Redistribution: unknown
 - Original SHA-256: 288adc336ab9047883a4b2b049172a5c14e6ec57bda5031cf4ed8a44501805db
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:42:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5268&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt4-p-fp-4p-ef-10df291587%3A288adc336ab9047883a4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5268&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt4-p-fp-4p-ef-10df291587%3A288adc336ab9047883a4/download?source=1)
 - Delivery: original; PDF; 315531 bytes
 - Delivery SHA-256: 288adc336ab9047883a4b2b049172a5c14e6ec57bda5031cf4ed8a44501805db
 

@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P160-Terminal-Cover-Flush-3P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p160-terminal-cover-flush-3p-3b752ab113%3Anhp-183171/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-p160-terminal-cover-flush-3p-3b752ab113/nhp-183171)
 - Redistribution: unknown
 - Original SHA-256: 9c821bf76bf09dcc09cad09aae304f15556bee5c871099cc38993d14a83eb52f
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:40:11.415639+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P160-Terminal-Cover-Flush-3P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p160-terminal-cover-flush-3p-3b752ab113%3Anhp-183171/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P160-Terminal-Cover-Flush-3P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p160-terminal-cover-flush-3p-3b752ab113%3Anhp-183171/download?source=1)
 - Delivery: original; DWG; 130720 bytes
 - Delivery SHA-256: 9c821bf76bf09dcc09cad09aae304f15556bee5c871099cc38993d14a83eb52f
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Terasaki-P160-Terminal-Cover-Flush-3P-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P160-Terminal-Cover-Flush-3P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p160-terminal-cover-flush-3p-3b752ab113%3Anhp-183171/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 9c821bf76bf09dcc09cad09aae304f15556bee5c871099cc38993d14a83eb52f
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:40:11.415639+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P160-Terminal-Cover-Flush-3P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p160-terminal-cover-flush-3p-3b752ab113%3Anhp-183171/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P160-Terminal-Cover-Flush-3P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p160-terminal-cover-flush-3p-3b752ab113%3Anhp-183171/download?source=1)
 - Delivery: converted; DXF; 646218 bytes
 - Delivery SHA-256: 69c569967880f9cbdb6317c6112784190226f24031827e1e1aa47e06ffc7067f
 

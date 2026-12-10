@@ -36,9 +36,9 @@ Use the manufacturer configuration named Compact NSX - 6 INTERPHASE BARRIERS INV
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Compact NSX - 6 INTERPHASE BARRIERS INV INS NSX400 63 ([source](https://www.se.com/us/en/download/document/MCADPD0004141_3D-CAD/))
-- Source document: MCADPD0004141\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004141_2D-front.dxf&p_Doc_Ref=MCADPD0004141_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004141\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004141_3D-simplified.stp&p_Doc_Ref=MCADPD0004141_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 94.9 × 474.6 × 94.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004141_3D-simplified.stp&p_Doc_Ref=MCADPD0004141_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004141\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-6-interphase-barriers-inv-ins-nsx400-63-7fd3c79585%3Ase-42493f5e560a48f693ad/download?source=1))
+- Source document: MCADPD0004141\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-6-interphase-barriers-inv-ins-nsx400-63-7fd3c79585%3Ase-8877ae8c58104a516ac5/download?source=1))
+- Source-model envelope: 94.9 × 474.6 × 94.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-6-interphase-barriers-inv-ins-nsx400-63-7fd3c79585%3Ase-8877ae8c58104a516ac5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004141_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004141_2D-front.dxf&p_Doc_Ref=MCADPD0004141_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-6-interphase-barriers-inv-ins-nsx400-63-7fd3c79585%3Ase-42493f5e560a48f693ad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-6-interphase-barriers-inv-ins-nsx400-63-7fd3c79585/se-42493f5e560a48f693ad)
 - Redistribution: unknown
 - Original SHA-256: 5a98c669ab3532f36b98be59d40ed994105b79e7ce15a59f2aee48ccea742c80
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004141_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004141_2D-front.dxf&p_Doc_Ref=MCADPD0004141_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-6-interphase-barriers-inv-ins-nsx400-63-7fd3c79585%3Ase-42493f5e560a48f693ad/download?source=1)
 - Delivery: original; DXF; 48852 bytes
 - Delivery SHA-256: 5a98c669ab3532f36b98be59d40ed994105b79e7ce15a59f2aee48ccea742c80
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004141_3D-simplified.stp&p_Doc_Ref=MCADPD0004141_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-6-interphase-barriers-inv-ins-nsx400-63-7fd3c79585%3Ase-8877ae8c58104a516ac5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-6-interphase-barriers-inv-ins-nsx400-63-7fd3c79585/se-8877ae8c58104a516ac5)
 - Redistribution: unknown
 - Original SHA-256: c9a2a295c5e76590b938ef4cf4327bfc8c551f2d16efa3de7b1b6f7154b198f8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004141_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004141_3D-simplified.stp&p_Doc_Ref=MCADPD0004141_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-6-interphase-barriers-inv-ins-nsx400-63-7fd3c79585%3Ase-8877ae8c58104a516ac5/download?source=1)
 - Delivery: original; STEP; 82162 bytes
 - Delivery SHA-256: c9a2a295c5e76590b938ef4cf4327bfc8c551f2d16efa3de7b1b6f7154b198f8
 

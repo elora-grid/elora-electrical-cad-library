@@ -2,7 +2,7 @@
 
 Eaton HNC-25/2/01 — Residual current circuit-breaker, 25A, 2p, 100mA, type AC. Manufacturer CAD files for breakers equipment selection and layout, identified by article EP-500764.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d400c275449d1e2981175fff) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-d400c275449d1e2981175fff.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-d400c275449d1e2981175fff.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/3da5eb5d-0f6a-44f8-93ec-aad636933c3a/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d400c275449d1e2981175fff) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-d400c275449d1e2981175fff.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-d400c275449d1e2981175fff.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d400c275449d1e2981175fff%3Anative-bb1af2e7719dbe8d73b15565-step/download?source=1)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: EP-500764 ([source](https://ecat.eaton.com/downloads/3da5eb5d-0f6a-44f8-93ec-aad636933c3a/cad_files_001.zip))
-- Manufacturer type: HNC-25/2/01 ([source](https://ecat.eaton.com/downloads/3da5eb5d-0f6a-44f8-93ec-aad636933c3a/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/3da5eb5d-0f6a-44f8-93ec-aad636933c3a/cad_files_001.zip))
+- Manufacturer reference: EP-500764 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d400c275449d1e2981175fff%3Anative-bb1af2e7719dbe8d73b15565-step/download?source=1))
+- Manufacturer type: HNC-25/2/01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d400c275449d1e2981175fff%3Anative-bb1af2e7719dbe8d73b15565-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d400c275449d1e2981175fff%3Anative-bb1af2e7719dbe8d73b15565-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-residual-current-circuit-breakers-3d-models-pfi-2p.stp to place the or
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/3da5eb5d-0f6a-44f8-93ec-aad636933c3a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/3da5eb5d-0f6a-44f8-93ec-aad636933c3a/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d400c275449d1e2981175fff%3Anative-bb1af2e7719dbe8d73b15565-step/download?source=1)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/3da5eb5d-0f6a-44f8-93ec-aad636933c3a/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d400c275449d1e2981175fff%3Anative-bb1af2e7719dbe8d73b15565-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-d400c275449d1e2981175fff/native-bb1af2e7719dbe8d73b15565-step)
 - Redistribution: unknown
 - Original SHA-256: bb1af2e7719dbe8d73b1556529347a5850f1a33c24ac68d2674089d9e15a1de3
@@ -96,10 +96,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d400c275449d1e2981175fff)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/3da5eb5d-0f6a-44f8-93ec-aad636933c3a/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-d400c275449d1e2981175fff%3Anative-bb1af2e7719dbe8d73b15565-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d400c275449d1e2981175fff)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 55718 bytes
 - Delivery SHA-256: aaeb23e1e5167f9ab23804461fc6cbce71ecc27bce8000b26a6f80681dfb97fc

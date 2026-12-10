@@ -36,7 +36,7 @@ Use the manufacturer configuration named 800F 3PM Asm.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 800F 3PM Asm ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 78.5 × 58.1 × 154.2 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-3PM-Asm-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 78.5 × 58.1 × 154.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-3pm-asm-e08e7c388b%3Anhp-192024/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-3PM-Asm-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-3pm-asm-e08e7c388b%3Anhp-192024/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800f-3pm-asm-e08e7c388b/nhp-192024)
 - Redistribution: unknown
 - Original SHA-256: bb22c53fbbf06617880f938b5007fb057e53eaa7e36ae838d8b5bfcbf85cea20
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:56:01.674120+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-3PM-Asm-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-3pm-asm-e08e7c388b%3Anhp-192024/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-3PM-Asm-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-3pm-asm-e08e7c388b%3Anhp-192024/download?source=1)
 - Delivery: original; ZIP; 526424 bytes
 - Delivery SHA-256: bb22c53fbbf06617880f938b5007fb057e53eaa7e36ae838d8b5bfcbf85cea20
 

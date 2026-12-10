@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-20-40A-4P-LB-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-20-40a-4p-lb-6c97973696%3Anative-27c05708574c4743f508dbb1-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-k1-2-sw-20-40a-4p-lb-6c97973696/native-27c05708574c4743f508dbb1-dwg)
 - Redistribution: unknown
 - Original SHA-256: 27c05708574c4743f508dbb18e042da0518f5987a03dec7b3ff3afa7e292e258
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-20-40A-4P-LB-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-20-40a-4p-lb-6c97973696%3Anative-27c05708574c4743f508dbb1-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-20-40A-4P-LB-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-20-40a-4p-lb-6c97973696%3Anative-27c05708574c4743f508dbb1-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 563132 bytes
 - Delivery SHA-256: 6a9fac08c3964da1e97710161137b201565fbf89723eb167623330de79ffe6ed
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-20-40A-4P-LB-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-20-40a-4p-lb-6c97973696%3Anative-47f12d20ecf14e8b3feb035c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-k1-2-sw-20-40a-4p-lb-6c97973696/native-47f12d20ecf14e8b3feb035c-step)
 - Redistribution: unknown
 - Original SHA-256: 47f12d20ecf14e8b3feb035c04b738117a1ca554d4a0e68ba3c3eb8294dc8262
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-20-40A-4P-LB-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-20-40a-4p-lb-6c97973696%3Anative-47f12d20ecf14e8b3feb035c-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-K1-2-SW-20-40A-4P-LB-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-k1-2-sw-20-40a-4p-lb-6c97973696%3Anative-47f12d20ecf14e8b3feb035c-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1242635 bytes
 - Delivery SHA-256: 756e798d93390472e86e53b5da6a25b785d826bb0d2b2ee21137f81ef0b55046
 

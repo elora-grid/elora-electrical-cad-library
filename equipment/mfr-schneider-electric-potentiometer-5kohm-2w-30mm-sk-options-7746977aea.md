@@ -36,9 +36,9 @@ Use the manufacturer configuration named POTENTIOMETER 5KOHM 2W 30MM SK +OPTIONS
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: POTENTIOMETER 5KOHM 2W 30MM SK +OPTIONS ([source](https://www.se.com/us/en/download/document/9001sk2107_3DCAD/))
-- Source document: 9001sk2107\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001sk2107_2D-front.DXF&p_Doc_Ref=9001sk2107_3DCAD&p_enDocType=CAD))
-- Source document: 9001sk2107\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001sk2107_3DCAD.stp&p_Doc_Ref=9001sk2107_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 56.3 × 60.1 × 83.5 mm ([source](https://download.se.com/files?p_File_Name=9001sk2107_3DCAD.stp&p_Doc_Ref=9001sk2107_3DCAD&p_enDocType=CAD))
+- Source document: 9001sk2107\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-potentiometer-5kohm-2w-30mm-sk-options-7746977aea%3Ase-6576394b6c1e7b0003ac/download?source=1))
+- Source document: 9001sk2107\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-potentiometer-5kohm-2w-30mm-sk-options-7746977aea%3Ase-7601623ad77c88110465/download?source=1))
+- Source-model envelope: 56.3 × 60.1 × 83.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-potentiometer-5kohm-2w-30mm-sk-options-7746977aea%3Ase-7601623ad77c88110465/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001sk2107_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001sk2107_2D-front.DXF&p_Doc_Ref=9001sk2107_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-potentiometer-5kohm-2w-30mm-sk-options-7746977aea%3Ase-6576394b6c1e7b0003ac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-potentiometer-5kohm-2w-30mm-sk-options-7746977aea/se-6576394b6c1e7b0003ac)
 - Redistribution: unknown
 - Original SHA-256: 1ed53aad939d011a45364fbbc989fa83335b20a718f16923d3d7b3c5363608b7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001sk2107_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001sk2107_2D-front.DXF&p_Doc_Ref=9001sk2107_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-potentiometer-5kohm-2w-30mm-sk-options-7746977aea%3Ase-6576394b6c1e7b0003ac/download?source=1)
 - Delivery: original; DXF; 120458 bytes
 - Delivery SHA-256: 1ed53aad939d011a45364fbbc989fa83335b20a718f16923d3d7b3c5363608b7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001sk2107_3DCAD.stp&p_Doc_Ref=9001sk2107_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-potentiometer-5kohm-2w-30mm-sk-options-7746977aea%3Ase-7601623ad77c88110465/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-potentiometer-5kohm-2w-30mm-sk-options-7746977aea/se-7601623ad77c88110465)
 - Redistribution: unknown
 - Original SHA-256: 5b1dd5fa44ad8e916fa9aebc69ac61ec954f3e8f2ff0a6c70dad7215b5f02d6e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001sk2107_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001sk2107_3DCAD.stp&p_Doc_Ref=9001sk2107_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-potentiometer-5kohm-2w-30mm-sk-options-7746977aea%3Ase-7601623ad77c88110465/download?source=1)
 - Delivery: source-bundle; ZIP; 114987 bytes
 - Delivery SHA-256: f111fa5b18bde239f8983abd32337a730dc03701118ef637d0233f9b8cb973a9
 

@@ -2,7 +2,7 @@
 
 Eaton AFDD-15/2/C/003-LI/A-OL — Arc Fault Detection Device, 2 poles, C15A-OL, 30mA, KV, type A. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187199) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-187199.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-187199.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e1da7180-6a53-4fc8-a408-19d972b6aa14/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187199) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-187199.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-187199.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187199)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 187199 ([source](https://ecat.eaton.com/downloads/e1da7180-6a53-4fc8-a408-19d972b6aa14/cad_files_001.zip))
-- Manufacturer type: AFDD-15/2/C/003-LI/A-OL ([source](https://ecat.eaton.com/downloads/e1da7180-6a53-4fc8-a408-19d972b6aa14/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/e1da7180-6a53-4fc8-a408-19d972b6aa14/cad_files_001.zip))
+- Manufacturer reference: 187199 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187199))
+- Manufacturer type: AFDD-15/2/C/003-LI/A-OL ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187199))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187199))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-afdd-in-combination-with-rcbos-3d-models-afdd.stp to place the origina
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e1da7180-6a53-4fc8-a408-19d972b6aa14/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e1da7180-6a53-4fc8-a408-19d972b6aa14/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187199)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-afdd-in-combination-with-rcbos-3d-models-afdd.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-187199%3Anative-70487d735a2a10ae98d24a96-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-187199/native-70487d735a2a10ae98d24a96-step)
 - Redistribution: unknown
 - Original SHA-256: 70487d735a2a10ae98d24a96910381f8a84cd9a5d5a71609578c70687c4689d6
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-afdd-in-combination-with-rcbos-3d-models-afdd.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-187199%3Anative-70487d735a2a10ae98d24a96-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-afdd-in-combination-with-rcbos-3d-models-afdd.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-187199%3Anative-70487d735a2a10ae98d24a96-step/download?source=1)
 - Delivery: source-bundle; ZIP; 30011 bytes
 - Delivery SHA-256: 8242b300a01483c630a2b75f8b38bb918f43fe276d72bb98126dbb58c5fb68ab
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-afdd-in-combination-with-rcbos-mcad-drawings-afdd.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-187199%3Anative-df021c9d9c8b58da223bbe93-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-187199/native-df021c9d9c8b58da223bbe93-dwg)
 - Redistribution: unknown
 - Original SHA-256: df021c9d9c8b58da223bbe937233ab2c2b2a7c39389c371efc813fe90c2e0797
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-afdd-in-combination-with-rcbos-mcad-drawings-afdd.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-187199%3Anative-df021c9d9c8b58da223bbe93-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-afdd-in-combination-with-rcbos-mcad-drawings-afdd.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-187199%3Anative-df021c9d9c8b58da223bbe93-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 450140 bytes
 - Delivery SHA-256: 22d1bd4dce30eadbf584a122df4cbe80ba745f64298e60757730f607d4763cfa
 

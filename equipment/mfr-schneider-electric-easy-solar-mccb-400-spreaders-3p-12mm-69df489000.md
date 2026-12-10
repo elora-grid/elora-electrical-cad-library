@@ -38,9 +38,9 @@ Use the manufacturer configuration named Easy Solar MCCB 400 SPREADERS 3P 12mm.
 
 - Manufacturer drawing identity: Easy Solar MCCB 400 SPREADERS 3P 12mm ([source](https://www.se.com/us/en/download/document/SOL40SPDR3P12_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/SOL40SPDR3P12_3D-CAD/))
-- Source document: SOL40SPDR3P12\_3D-CAD; revision 1.1 ([source](https://download.se.com/files?p_File_Name=SOL40SPDR3P12_2D-front.dxf&p_Doc_Ref=SOL40SPDR3P12_3D-CAD&p_enDocType=CAD))
-- Source document: SOL40SPDR3P12\_3D-CAD; revision 1.1 ([source](https://download.se.com/files?p_File_Name=SOL40SPDR3P12_3D-simplified.stp&p_Doc_Ref=SOL40SPDR3P12_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 210 × 90 × 10 mm ([source](https://download.se.com/files?p_File_Name=SOL40SPDR3P12_3D-simplified.stp&p_Doc_Ref=SOL40SPDR3P12_3D-CAD&p_enDocType=CAD))
+- Source document: SOL40SPDR3P12\_3D-CAD; revision 1.1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-spreaders-3p-12mm-69df489000%3Ase-a74c4a78203588c3dbad/download?source=1))
+- Source document: SOL40SPDR3P12\_3D-CAD; revision 1.1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-spreaders-3p-12mm-69df489000%3Ase-c72ebec0647e420bdb15/download?source=1))
+- Source-model envelope: 210 × 90 × 10 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-spreaders-3p-12mm-69df489000%3Ase-c72ebec0647e420bdb15/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SOL40SPDR3P12_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SOL40SPDR3P12_2D-front.dxf&p_Doc_Ref=SOL40SPDR3P12_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-spreaders-3p-12mm-69df489000%3Ase-a74c4a78203588c3dbad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easy-solar-mccb-400-spreaders-3p-12mm-69df489000/se-a74c4a78203588c3dbad)
 - Redistribution: unknown
 - Original SHA-256: a3048cbdd897df7c14371f9821d424dffff5300ee35116d8b4f301b0046fe5f5
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SOL40SPDR3P12_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SOL40SPDR3P12_2D-front.dxf&p_Doc_Ref=SOL40SPDR3P12_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-spreaders-3p-12mm-69df489000%3Ase-a74c4a78203588c3dbad/download?source=1)
 - Delivery: original; DXF; 16802 bytes
 - Delivery SHA-256: a3048cbdd897df7c14371f9821d424dffff5300ee35116d8b4f301b0046fe5f5
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SOL40SPDR3P12_3D-simplified.stp&p_Doc_Ref=SOL40SPDR3P12_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-spreaders-3p-12mm-69df489000%3Ase-c72ebec0647e420bdb15/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easy-solar-mccb-400-spreaders-3p-12mm-69df489000/se-c72ebec0647e420bdb15)
 - Redistribution: unknown
 - Original SHA-256: a1533a2aadf9a159d494769ea1e4d8a2e17c7d79cc94c27bef51cbc25437cbbe
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SOL40SPDR3P12_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SOL40SPDR3P12_3D-simplified.stp&p_Doc_Ref=SOL40SPDR3P12_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easy-solar-mccb-400-spreaders-3p-12mm-69df489000%3Ase-c72ebec0647e420bdb15/download?source=1)
 - Delivery: original; STEP; 82782 bytes
 - Delivery SHA-256: a1533a2aadf9a159d494769ea1e4d8a2e17c7d79cc94c27bef51cbc25437cbbe
 

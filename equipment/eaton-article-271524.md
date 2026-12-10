@@ -2,7 +2,7 @@
 
 Eaton NZM2-XCI43-TVD — Insulated enclosure, box size HxWxD=375x250x225mm, for NZM size 3. Retained manufacturer CAD files and drawings for enclosures design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-271524) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-271524.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-271524.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-271524) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-271524.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-271524.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-271524)
 
 - Category: Enclosures & hardware
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 271524 ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
-- Manufacturer type: NZM2-XCI43-TVD ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
+- Manufacturer reference: 271524 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-271524))
+- Manufacturer type: NZM2-XCI43-TVD ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-271524))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-271524))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use nzm2\_xci43\_tvd.stp to place the original solid geometry in your 3D assembl
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-271524)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm2_xci43_tvd.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-271524%3Anative-40ba0ac6e1d942d0fb998445-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-271524/native-40ba0ac6e1d942d0fb998445-step)
 - Redistribution: unknown
 - Original SHA-256: 40ba0ac6e1d942d0fb998445c5087a2f649134110ed59bf5ccd2d253fdd7b125
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm2_xci43_tvd.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-271524%3Anative-40ba0ac6e1d942d0fb998445-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm2_xci43_tvd.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-271524%3Anative-40ba0ac6e1d942d0fb998445-step/download?source=1)
 - Delivery: source-bundle; ZIP; 918506 bytes
 - Delivery SHA-256: a38cf163d76612390d01596517ea00dd988501857928dc3139880c1e5798ca36
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-insulated-switchboard-mcad-drawings-nzm2-xci43-tvd.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-271524%3Anative-0e9447bf4eec48dbbb785dd7-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-271524/native-0e9447bf4eec48dbbb785dd7-dwg)
 - Redistribution: unknown
 - Original SHA-256: 0e9447bf4eec48dbbb785dd7026a4bb13d1ab36bcdfcc9864615de0be9a65ca5
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-insulated-switchboard-mcad-drawings-nzm2-xci43-tvd.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-271524%3Anative-0e9447bf4eec48dbbb785dd7-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-insulated-switchboard-mcad-drawings-nzm2-xci43-tvd.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-271524%3Anative-0e9447bf4eec48dbbb785dd7-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 507229 bytes
 - Delivery SHA-256: 9afcaf6861627f473275463442f5bcf4f973f254d95d3861eba52b54d2e503c7
 

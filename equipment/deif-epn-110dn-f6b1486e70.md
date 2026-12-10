@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference application-notes-interfacing-deif-equipment-4189340670-fr.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/2dmkwd3h/application-notes-interfacing-deif-equipment-4189340670-fr.pdf?rnd=133651783061230000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-epn-110dn-f6b1486e70%3Aa360f20711b885e5cf64/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a360f20711b885e5cf6407f0bdc2d1e59a2012b2183434eabec610189227951d
@@ -97,14 +97,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:13Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/2dmkwd3h/application-notes-interfacing-deif-equipment-4189340670-fr.pdf?rnd=133651783061230000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-epn-110dn-f6b1486e70%3Aa360f20711b885e5cf64/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### epn-110dn-installation-instructions-4189340132-de.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference epn-110dn-installation-instructions-4189340132-de.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/3v0lb2d0/epn-110dn-installation-instructions-4189340132-de.pdf?rnd=134376058757900000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-epn-110dn-installation-instructions-4189340132-de/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8419b6d39e1e04cfdd28682ad3af7d2e24f110d216e02b3166579a8a86164101
@@ -112,14 +112,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:04Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/3v0lb2d0/epn-110dn-installation-instructions-4189340132-de.pdf?rnd=134376058757900000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-epn-110dn-installation-instructions-4189340132-de/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/vfshtin0/epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip?rnd=133885726686130000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-epn-110dn-f6b1486e70%3A8d42188bb857fc8d98ea/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8d42188bb857fc8d98eaa27e4a731d5c8ba8f7853bc963e575dd448c810cfd81
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:59Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/vfshtin0/epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip?rnd=133885726686130000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-epn-110dn-f6b1486e70%3A8d42188bb857fc8d98ea/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

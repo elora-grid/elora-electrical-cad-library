@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RGA025581_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ansi-vacuum-circuit-breaker-advac-5kv-to-15kv-advac-rof-5kv-to-15kv-514d347913%3Anative-a78f0a5cebdb9b3f734f8a92-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ansi-vacuum-circuit-breaker-advac-5kv-to-15kv-advac-rof-5kv-to-15kv-514d347913/native-a78f0a5cebdb9b3f734f8a92-step)
 - Redistribution: unknown
 - Original SHA-256: a78f0a5cebdb9b3f734f8a92e67f6fc87cc7720a4e031351d3c970743f6e9c83
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RGA025581_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ansi-vacuum-circuit-breaker-advac-5kv-to-15kv-advac-rof-5kv-to-15kv-514d347913%3Anative-a78f0a5cebdb9b3f734f8a92-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RGA025581_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ansi-vacuum-circuit-breaker-advac-5kv-to-15kv-advac-rof-5kv-to-15kv-514d347913%3Anative-a78f0a5cebdb9b3f734f8a92-step/download?source=1)
 - Delivery: source-bundle; ZIP; 32173040 bytes
 - Delivery SHA-256: a5541a8f2752cf934a78decb736ed83558d951aff48baa2d2b2ecfa8897c44fb
 

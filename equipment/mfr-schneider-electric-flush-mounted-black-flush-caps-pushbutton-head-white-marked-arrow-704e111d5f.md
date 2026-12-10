@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002700_2D-front.dxf&p_Doc_Ref=MCADID0002700_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-head-white-marked-arrow-704e111d5f%3Anative-0508b55f0168fb9f414be603-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-head-white-marked-arrow-704e111d5f/native-0508b55f0168fb9f414be603-dxf)
 - Redistribution: unknown
 - Original SHA-256: 0508b55f0168fb9f414be6037f2f7effcab0dc909d63ccd2c88316f37abb958c
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002700_2D-front.dxf&p_Doc_Ref=MCADID0002700_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-head-white-marked-arrow-704e111d5f%3Anative-0508b55f0168fb9f414be603-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002700_2D-front.dxf&p_Doc_Ref=MCADID0002700_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-head-white-marked-arrow-704e111d5f%3Anative-0508b55f0168fb9f414be603-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 5855 bytes
 - Delivery SHA-256: 723c4ece92926d5b67d2905f5540cc276ca6f591848262bce84222f9393a631c
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002700_3D-simplified.stp&p_Doc_Ref=MCADID0002700_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-head-white-marked-arrow-704e111d5f%3Anative-dd7a259c9a3175a190ab5bf3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-head-white-marked-arrow-704e111d5f/native-dd7a259c9a3175a190ab5bf3-step)
 - Redistribution: unknown
 - Original SHA-256: dd7a259c9a3175a190ab5bf3e901311831fc4b09c4edcfcac020064cf6e16649
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002700_3D-simplified.stp&p_Doc_Ref=MCADID0002700_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-head-white-marked-arrow-704e111d5f%3Anative-dd7a259c9a3175a190ab5bf3-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002700_3D-simplified.stp&p_Doc_Ref=MCADID0002700_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-head-white-marked-arrow-704e111d5f%3Anative-dd7a259c9a3175a190ab5bf3-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1274087 bytes
 - Delivery SHA-256: 3c5782854074ff07e4cd7e195ec3e4b8d5f12e2d09219ace0f2764d91708c5f6
 

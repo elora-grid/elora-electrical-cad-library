@@ -79,7 +79,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Enclosed battery charger 3D geometry
-- [Official source](https://www.sens-usa.com/hubfs/Controlled%20Files/Drawings%20(STD)/3DCAD-MG2-STD-ENC-STEP.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-power-sens-microgenius-2-enclosed-generator-battery-charger%3Aaudit-power-sens-microgenius-2-enclosed-generator-battery-charger-3dcad-mg2-std-enc-step-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 53ed5dcf2c2aa4350a4eb8cd343ec2cbd39a4cc9017a89c74b5c41b2c83cc87b

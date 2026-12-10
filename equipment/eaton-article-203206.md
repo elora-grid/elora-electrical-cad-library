@@ -2,7 +2,7 @@
 
 Eaton TM-1-8220/EZ/S-J — Changeover switch, 10 A, center mounting, 1 contact unit, Contacts: 2, 60 °, maintained, 1-2, Design no. 8220, Key operated lock mechanism. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203206) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-203206.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-203206.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203206) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-203206.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-203206.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203206)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 203206 ([source](https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad_files_001.zip))
-- Manufacturer type: TM-1-8220/EZ/S-J ([source](https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad_files_001.zip))
+- Manufacturer reference: 203206 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203206))
+- Manufacturer type: TM-1-8220/EZ/S-J ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203206))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203206))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use tm1\_ez\_s.stp to place the original solid geometry in your 3D assembly. The
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/43a9e7eb-1977-4120-863e-181d1f307201/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-203206)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm1_ez_s.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203206%3Anative-706b79dff2c6462e6c387702-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-203206/native-706b79dff2c6462e6c387702-step)
 - Redistribution: unknown
 - Original SHA-256: 706b79dff2c6462e6c3877026f771fb081599fdce81bce3a4d0cf06b3a912509
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm1_ez_s.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203206%3Anative-706b79dff2c6462e6c387702-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm1_ez_s.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203206%3Anative-706b79dff2c6462e6c387702-step/download?source=1)
 - Delivery: source-bundle; ZIP; 171267 bytes
 - Delivery SHA-256: 8c6d4cfa643cf7e80de0299efa1c7bce65868f8dedb498de5f34c6ed6312aa00
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm1-ez-s.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203206%3Anative-0394b293340cfe5b19a17a05-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-203206/native-0394b293340cfe5b19a17a05-dwg)
 - Redistribution: unknown
 - Original SHA-256: 0394b293340cfe5b19a17a05ce01d6e1adf55a48bcf95b0f0878ba1346e53258
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm1-ez-s.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203206%3Anative-0394b293340cfe5b19a17a05-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-tm1-ez-s.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-203206%3Anative-0394b293340cfe5b19a17a05-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1299430 bytes
 - Delivery SHA-256: e429cbd7d9d29029040506e83d99ce775606a205f9c3252a86e3db0f8fb80a04
 

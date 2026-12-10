@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=NTSXTB12211H_simplified.stp&p_Doc_Ref=NTSXTB12211H_CAD_2024)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ntsxtb12211h%3Anative-b04ec435d97d51a1e5c0dc44-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b04ec435d97d51a1e5c0dc447f8a95b3fe3b2b4bdf4d0580d7dcccfd9782186e
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=NTSXTB12211H_simplified.stp&p_Doc_Ref=NTSXTB12211H_CAD_2024)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ntsxtb12211h%3Anative-b04ec435d97d51a1e5c0dc44-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ntsxtb12211h_2D-front.dxf&p_Doc_Ref=NTSXTB12211H_CAD_2024)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ntsxtb12211h%3Anative-d77ce3191e4d1d895331b054-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d77ce3191e4d1d895331b05409bf11349afe46a9d8ba9de13a46935058464621
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ntsxtb12211h_2D-front.dxf&p_Doc_Ref=NTSXTB12211H_CAD_2024)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ntsxtb12211h%3Anative-d77ce3191e4d1d895331b054-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

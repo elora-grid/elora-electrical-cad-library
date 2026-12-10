@@ -36,8 +36,8 @@ Use the manufacturer configuration named Thermal overload relay LR9G 500A Screw.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Thermal overload relay LR9G 500A Screw ([source](https://www.se.com/us/en/download/document/LR9G500C/))
-- Source document: LR9G500C; revision 01 ([source](https://download.se.com/files?p_Doc_Ref=LR9G500C&p_enDocType=CAD))
-- Source-model envelope: 140 × 114.3 × 139.2 mm ([source](https://download.se.com/files?p_Doc_Ref=LR9G500C&p_enDocType=CAD))
+- Source document: LR9G500C; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-screw-9dc52c6e50%3Ase-d305746019d6f710dc13/download?source=1))
+- Source-model envelope: 140 × 114.3 × 139.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-screw-9dc52c6e50%3Ase-d305746019d6f710dc13/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LR9G500C/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=LR9G500C&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-screw-9dc52c6e50%3Ase-d305746019d6f710dc13/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-screw-9dc52c6e50/se-d305746019d6f710dc13)
 - Redistribution: unknown
 - Original SHA-256: affc54aa21e82ea73e4c40edd45abc68705faed70dc69bd078fede931a9d546f
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LR9G500C/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LR9G500C&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-screw-9dc52c6e50%3Ase-d305746019d6f710dc13/download?source=1)
 - Delivery: source-bundle; ZIP; 299743 bytes
 - Delivery SHA-256: 629a52828e56a51e10fe9f7ccd62f72a0b0cccca2f3a9b9f95e5a1cf7216c592
 

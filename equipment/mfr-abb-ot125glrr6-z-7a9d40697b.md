@@ -39,8 +39,8 @@ OT125GLRR6AZ, OT125GLRR6TZ, stp-file
 
 - Manufacturer configuration: OT125GLRR6AZ, OT125GLRR6TZ, stp-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLRR6AZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT125GLRR6 Z ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLRR6AZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT125GLRR6AZ\_STEP.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLRR6AZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 482.3 × 279.9 × 403.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLRR6AZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT125GLRR6AZ\_STEP.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125glrr6-z-7a9d40697b%3Aabb-9c002b464be54cf2c001/download?source=1))
+- Source-model envelope: 482.3 × 279.9 × 403.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125glrr6-z-7a9d40697b%3Aabb-9c002b464be54cf2c001/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLRR6AZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLRR6AZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125glrr6-z-7a9d40697b%3Aabb-9c002b464be54cf2c001/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot125glrr6-z-7a9d40697b/abb-9c002b464be54cf2c001)
 - Redistribution: unknown
 - Original SHA-256: bf3e78447e37b4465e887701e9ff959fd083fc261647ccb3c09f595d750c6376
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLRR6AZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT125GLRR6AZ_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125glrr6-z-7a9d40697b%3Aabb-9c002b464be54cf2c001/download?source=1)
 - Delivery: original; STEP; 2490578 bytes
 - Delivery SHA-256: bf3e78447e37b4465e887701e9ff959fd083fc261647ccb3c09f595d750c6376
 

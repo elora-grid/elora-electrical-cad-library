@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/3doutline_step/dpp480-3_out_step.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-dpp480-48-3%3Anative-bd31bf48024b2dc2a7927146-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/tdk-lambda-article-dpp480-48-3/native-bd31bf48024b2dc2a7927146-zip)
 - Redistribution: unknown
 - Original SHA-256: bd31bf48024b2dc2a7927146bdb8eb59286bb23ac2107a73d3dc56fc7630928f
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: TDK-Lambda
 - [Hosting evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DPP480-48-3)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/3doutline_step/dpp480-3_out_step.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-dpp480-48-3%3Anative-bd31bf48024b2dc2a7927146-zip/download?source=1)
 - [Rights evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DPP480-48-3)
 - Delivery: original; ZIP; 1759467 bytes
 - Delivery SHA-256: bd31bf48024b2dc2a7927146bdb8eb59286bb23ac2107a73d3dc56fc7630928f
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/2doutline_dxf/dpp480xx-3_out_dwg.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-dpp480-48-3%3Anative-cf115bae0c349865bf95deff-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/tdk-lambda-article-dpp480-48-3/native-cf115bae0c349865bf95deff-zip)
 - Redistribution: unknown
 - Original SHA-256: cf115bae0c349865bf95deff192ea9fd0081434dc384949c48bb232d9e4b8054
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: TDK-Lambda
 - [Hosting evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DPP480-48-3)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/2doutline_dxf/dpp480xx-3_out_dwg.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-dpp480-48-3%3Anative-cf115bae0c349865bf95deff-zip/download?source=1)
 - [Rights evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DPP480-48-3)
 - Delivery: original; ZIP; 55892 bytes
 - Delivery SHA-256: cf115bae0c349865bf95deff192ea9fd0081434dc384949c48bb232d9e4b8054

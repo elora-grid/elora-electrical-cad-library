@@ -37,7 +37,7 @@ Fusible disconnect switch OS400J03N3
 
 - Manufacturer configuration: Fusible disconnect switch OS400J03N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311672F0002&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS400J03N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311672F0002&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311672F0002; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311672F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SCC311672F0002; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400j03n3-3b546ab36c%3Aabb-0709ade78063d87b1d23/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311672F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400j03n3-3b546ab36c%3Aabb-0709ade78063d87b1d23/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400j03n3-3b546ab36c/abb-0709ade78063d87b1d23)
 - Redistribution: unknown
 - Original SHA-256: 20ed53c391ba61e4b0f2d7ad81cbe19b90d211c857c1e1de6b2777953163d672
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311672F0002&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311672F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400j03n3-3b546ab36c%3Aabb-0709ade78063d87b1d23/download?source=1)
 - Delivery: source-bundle; ZIP; 495785 bytes
 - Delivery SHA-256: 7b12be72359dbc2badf9c486a58159b733ba970e492315dd47ac29009528822f
 

@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC318033F0002, OSM200D3N3M, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318033F0002&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSM200D3N3M ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318033F0002&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318033F0002; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318033F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SCC318033F0002; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm200d3n3m-ad695020c3%3Aabb-8d2ecfca6e1238371243/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318033F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm200d3n3m-ad695020c3%3Aabb-8d2ecfca6e1238371243/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osm200d3n3m-ad695020c3/abb-8d2ecfca6e1238371243)
 - Redistribution: unknown
 - Original SHA-256: 5dca4cdaf1594a0f97fd8258f5706beb6364352682bd73ef3c036ad66fd633b5
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318033F0002&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318033F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm200d3n3m-ad695020c3%3Aabb-8d2ecfca6e1238371243/download?source=1)
 - Delivery: source-bundle; ZIP; 522771 bytes
 - Delivery SHA-256: c750ad93fc84e2c89c07db04095d95df433cc6ecb080420f71228af37e9afa4a
 

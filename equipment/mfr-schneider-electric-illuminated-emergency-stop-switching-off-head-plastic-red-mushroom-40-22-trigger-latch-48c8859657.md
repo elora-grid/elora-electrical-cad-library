@@ -36,8 +36,8 @@ Use the manufacturer configuration named Illuminated emergency stop switching of
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Illuminated emergency stop switching off head, plastic, red mushroom Ø40, Ø22, trigger latching push-pull, with state indicator ([source](https://www.se.com/us/en/download/document/zb5at8643m-3d/))
-- Source document: zb5at8643m-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=zb5at8643m-3d&p_enDocType=CAD))
-- Source-model envelope: 40 × 39.4 × 59.2 mm ([source](https://download.se.com/files?p_Doc_Ref=zb5at8643m-3d&p_enDocType=CAD))
+- Source document: zb5at8643m-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-emergency-stop-switching-off-head-plastic-red-mushroom-40-22-trigger-latch-48c8859657%3Ase-516f97d84f4fbf79dede/download?source=1))
+- Source-model envelope: 40 × 39.4 × 59.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-emergency-stop-switching-off-head-plastic-red-mushroom-40-22-trigger-latch-48c8859657%3Ase-516f97d84f4fbf79dede/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zb5at8643m-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=zb5at8643m-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-emergency-stop-switching-off-head-plastic-red-mushroom-40-22-trigger-latch-48c8859657%3Ase-516f97d84f4fbf79dede/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-illuminated-emergency-stop-switching-off-head-plastic-red-mushroom-40-22-trigger-latch-48c8859657/se-516f97d84f4fbf79dede)
 - Redistribution: unknown
 - Original SHA-256: 25ac2350ee2f24723a88b3a03765e94744d4760e94c1bb9eebe853b6fe1db501
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zb5at8643m-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=zb5at8643m-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-emergency-stop-switching-off-head-plastic-red-mushroom-40-22-trigger-latch-48c8859657%3Ase-516f97d84f4fbf79dede/download?source=1)
 - Delivery: source-bundle; ZIP; 433268 bytes
 - Delivery SHA-256: e3acdaf92ca1a32319ce26c040c8fd8207da08a67fcf26d8b22715c6fc332a9a
 

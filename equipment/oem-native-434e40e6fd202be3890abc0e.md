@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://americas.fujielectric.com/files/SC-E1G.dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-434e40e6fd202be3890abc0e%3Anative-36260243826be3ad1b8f6679-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-434e40e6fd202be3890abc0e/native-36260243826be3ad1b8f6679-zip)
 - Redistribution: unknown
 - Original SHA-256: 36260243826be3ad1b8f6679b608649b17a2015b2a2663c5e8e55e41029cc653
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/files/SC-E1G.dxf.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-434e40e6fd202be3890abc0e%3Anative-36260243826be3ad1b8f6679-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/files/SC-E1G.dxf.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-434e40e6fd202be3890abc0e%3Anative-36260243826be3ad1b8f6679-zip/download?source=1)
 - Delivery: original; ZIP; 35267 bytes
 - Delivery SHA-256: 36260243826be3ad1b8f6679b608649b17a2015b2a2663c5e8e55e41029cc653
 

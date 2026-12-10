@@ -37,8 +37,8 @@ Dimension Drawing
 
 - Manufacturer configuration: Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307928.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: (T)AL30, (T)AL40 Contactors + LD40 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307928.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307928.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307928.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307928.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307928.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307928.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al30-t-al40-contactors-ld40-2f77b03b05%3Aabb-9c9f20b647effd1da574/download?source=1))
+- Source document: FPTE307928.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al30-t-al40-contactors-ld40-2f77b03b05%3Aabb-d60bafd774228b9de48c/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307928.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al30-t-al40-contactors-ld40-2f77b03b05%3Aabb-9c9f20b647effd1da574/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-al30-t-al40-contactors-ld40-2f77b03b05/abb-9c9f20b647effd1da574)
 - Redistribution: unknown
 - Original SHA-256: d7deb0cf91626d5b79bfd3b85ba897c944e27553c4be4515e819e06380482673
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307928.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307928.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al30-t-al40-contactors-ld40-2f77b03b05%3Aabb-9c9f20b647effd1da574/download?source=1)
 - Delivery: source-bundle; ZIP; 209492 bytes
 - Delivery SHA-256: 99c23b1a0fb67918a0331f68ec93764bf840c26a19961a6afb85a977f2d349c2
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307928.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al30-t-al40-contactors-ld40-2f77b03b05%3Aabb-d60bafd774228b9de48c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-al30-t-al40-contactors-ld40-2f77b03b05/abb-d60bafd774228b9de48c)
 - Redistribution: unknown
 - Original SHA-256: 0cd52d9e39412292543d6e1f854a2fe7d844ba899bdd948c40b14336558bd827
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307928.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307928.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al30-t-al40-contactors-ld40-2f77b03b05%3Aabb-d60bafd774228b9de48c/download?source=1)
 - Delivery: original; PDF; 83372 bytes
 - Delivery SHA-256: 0cd52d9e39412292543d6e1f854a2fe7d844ba899bdd948c40b14336558bd827
 

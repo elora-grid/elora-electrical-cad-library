@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference application-notes-interfacing-deif-equipment-4189340670-fr.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/2dmkwd3h/application-notes-interfacing-deif-equipment-4189340670-fr.pdf?rnd=133651783061230000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-114dg-c427bb5617%3Aa360f20711b885e5cf64/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a360f20711b885e5cf6407f0bdc2d1e59a2012b2183434eabec610189227951d
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:13Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/2dmkwd3h/application-notes-interfacing-deif-equipment-4189340670-fr.pdf?rnd=133651783061230000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-114dg-c427bb5617%3Aa360f20711b885e5cf64/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### fas-has-lsu-2d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference fas-has-lsu-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/4mggqch5/fas-has-lsu-2d-pdf.pdf?rnd=133929106442530000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-114dg-c427bb5617%3A4bbc05b73888bfe7d120/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4bbc05b73888bfe7d120ca2ed9c42fef154923c2e6dde920a965be6ab1a93457
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:11Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/4mggqch5/fas-has-lsu-2d-pdf.pdf?rnd=133929106442530000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-114dg-c427bb5617%3A4bbc05b73888bfe7d120/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### fas-has-lsu-3d-step-file.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference fas-has-lsu-3d-step-file.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/5ych0mkj/fas-has-lsu-3d-step-file.zip?rnd=133929104986670000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-114dg-c427bb5617%3Adc16ab7f81757263e1f5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: dc16ab7f81757263e1f5674b6779069c03592d73cad76f76d5ac2dd54a4eb3f1
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:52:12Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/5ych0mkj/fas-has-lsu-3d-step-file.zip?rnd=133929104986670000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-114dg-c427bb5617%3Adc16ab7f81757263e1f5/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### fas-has-lsu-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference fas-has-lsu-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/pp3lqhcm/fas-has-lsu-3d-pdf.pdf?rnd=133929107125500000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-114dg-c427bb5617%3A4aff1e8df11a828c1378/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4aff1e8df11a828c137822938776b8dbedb8659552cacaee14e6801321611076
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:25Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/pp3lqhcm/fas-has-lsu-3d-pdf.pdf?rnd=133929107125500000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-114dg-c427bb5617%3A4aff1e8df11a828c1378/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

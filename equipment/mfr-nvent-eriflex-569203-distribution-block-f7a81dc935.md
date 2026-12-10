@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569203-Distribution-Block-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569203-distribution-block-f7a81dc935%3Anative-abf7a7c96fd9e3aac0652576-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-569203-distribution-block-f7a81dc935/native-abf7a7c96fd9e3aac0652576-dwg)
 - Redistribution: unknown
 - Original SHA-256: abf7a7c96fd9e3aac065257633eec8e913c572d6f0cbd9fc1ce4a3016b95674e
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: nVent ERIFLEX
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569203-Distribution-Block-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569203-distribution-block-f7a81dc935%3Anative-abf7a7c96fd9e3aac0652576-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569203-Distribution-Block-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569203-distribution-block-f7a81dc935%3Anative-abf7a7c96fd9e3aac0652576-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 128561 bytes
 - Delivery SHA-256: d84805415b660aa38fb83178b17b2a1b3cdcd4cfa8aeb5dbedd5a7bbae170b64
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569203-Distribution-Block-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569203-distribution-block-f7a81dc935%3Anative-5f3b6043e076aa5b8a386e05-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-569203-distribution-block-f7a81dc935/native-5f3b6043e076aa5b8a386e05-step)
 - Redistribution: unknown
 - Original SHA-256: 5f3b6043e076aa5b8a386e0589c2a2d40406bf29a70326c46efa68697fa9e449
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: nVent ERIFLEX
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569203-Distribution-Block-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569203-distribution-block-f7a81dc935%3Anative-5f3b6043e076aa5b8a386e05-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569203-Distribution-Block-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569203-distribution-block-f7a81dc935%3Anative-5f3b6043e076aa5b8a386e05-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1373084 bytes
 - Delivery SHA-256: 22051225beddf7db5c2b70be7b1b58b5598ddd3f75a627bbb4ff302a02922f13
 

@@ -38,8 +38,8 @@ stp-file, OSP200J, 1SCA022735R9000, NEUTRAL POLE
 
 - Manufacturer configuration: stp-file, OSP200J, 1SCA022735R9000, NEUTRAL POLE ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1182&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSP200J ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1182&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108470A1182; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1182&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 198.5 × 132 × 52.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1182&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 9AKK108470A1182; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp200j-8e6ade506d%3Aabb-84a5c65a9bbdc1791069/download?source=1))
+- Source-model envelope: 198.5 × 132 × 52.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp200j-8e6ade506d%3Aabb-84a5c65a9bbdc1791069/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1182&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1182&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp200j-8e6ade506d%3Aabb-84a5c65a9bbdc1791069/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osp200j-8e6ade506d/abb-84a5c65a9bbdc1791069)
 - Redistribution: unknown
 - Original SHA-256: 3c44166ddd5c5af7fbea67ec2fd5a993efcb6e41b4ebbaf7c41927c5f3d9e269
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1182&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A1182&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osp200j-8e6ade506d%3Aabb-84a5c65a9bbdc1791069/download?source=1)
 - Delivery: source-bundle; ZIP; 285843 bytes
 - Delivery SHA-256: ea0ca9934387a724ac6ec4eb89fdd4df4c26486ad0f8241c6deb821841fbec41
 

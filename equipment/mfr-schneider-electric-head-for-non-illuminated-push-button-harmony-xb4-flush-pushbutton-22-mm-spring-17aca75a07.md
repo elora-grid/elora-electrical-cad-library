@@ -37,9 +37,9 @@ Use the manufacturer configuration named Head for non illuminated push button, H
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Head for non illuminated push button, Harmony XB4, flush pushbutton Ø22 mm spring ([source](https://www.se.com/us/en/download/document/MCADID0005941_3D-CAD/))
-- Source document: MCADID0005941\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005941_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005941_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005941\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005941_3D-simplified.stp&p_Doc_Ref=MCADID0005941_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.1 × 27 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005941_3D-simplified.stp&p_Doc_Ref=MCADID0005941_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005941\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-head-for-non-illuminated-push-button-harmony-xb4-flush-pushbutton-22-mm-spring-17aca75a07%3Ase-cf9b70d88d91bbcda1b6/download?source=1))
+- Source document: MCADID0005941\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-head-for-non-illuminated-push-button-harmony-xb4-flush-pushbutton-22-mm-spring-17aca75a07%3Ase-19ea9bf0e8ba1c40ff53/download?source=1))
+- Source-model envelope: 28.5 × 28.1 × 27 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-head-for-non-illuminated-push-button-harmony-xb4-flush-pushbutton-22-mm-spring-17aca75a07%3Ase-19ea9bf0e8ba1c40ff53/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005941_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005941_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005941_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-head-for-non-illuminated-push-button-harmony-xb4-flush-pushbutton-22-mm-spring-17aca75a07%3Ase-cf9b70d88d91bbcda1b6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-head-for-non-illuminated-push-button-harmony-xb4-flush-pushbutton-22-mm-spring-17aca75a07/se-cf9b70d88d91bbcda1b6)
 - Redistribution: unknown
 - Original SHA-256: 619e5ab33d13c79a1a4712ae914d5ed75bc42c7c01d49e7e0e8d9d1cb8cd49c3
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005941_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005941_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005941_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-head-for-non-illuminated-push-button-harmony-xb4-flush-pushbutton-22-mm-spring-17aca75a07%3Ase-cf9b70d88d91bbcda1b6/download?source=1)
 - Delivery: original; DXF; 13294 bytes
 - Delivery SHA-256: 619e5ab33d13c79a1a4712ae914d5ed75bc42c7c01d49e7e0e8d9d1cb8cd49c3
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005941_3D-simplified.stp&p_Doc_Ref=MCADID0005941_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-head-for-non-illuminated-push-button-harmony-xb4-flush-pushbutton-22-mm-spring-17aca75a07%3Ase-19ea9bf0e8ba1c40ff53/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-head-for-non-illuminated-push-button-harmony-xb4-flush-pushbutton-22-mm-spring-17aca75a07/se-19ea9bf0e8ba1c40ff53)
 - Redistribution: unknown
 - Original SHA-256: fb6fcc5e864b654c69b3aaa6a570a0896618f3c6fccc2394dfd6d1c65dd2d29f
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005941_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005941_3D-simplified.stp&p_Doc_Ref=MCADID0005941_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-head-for-non-illuminated-push-button-harmony-xb4-flush-pushbutton-22-mm-spring-17aca75a07%3Ase-19ea9bf0e8ba1c40ff53/download?source=1)
 - Delivery: original; STEP; 47191 bytes
 - Delivery SHA-256: fb6fcc5e864b654c69b3aaa6a570a0896618f3c6fccc2394dfd6d1c65dd2d29f
 

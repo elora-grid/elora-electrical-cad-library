@@ -39,8 +39,8 @@ stp-file, OS250DS30K, OS250BS30K, 1SCA022871R2260, 1SCA022870R8660
 
 - Manufacturer configuration: stp-file, OS250DS30K, OS250BS30K, 1SCA022871R2260, 1SCA022870R8660 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_S30K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS250DS30K, OS250BS30K ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_S30K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS250\_D\_B\_S30K.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_S30K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 193.3 × 167.2 × 247.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_S30K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS250\_D\_B\_S30K.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds30k-os250bs30k-8b7f80aa19%3Aabb-11d6436a2da50502667f/download?source=1))
+- Source-model envelope: 193.3 × 167.2 × 247.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds30k-os250bs30k-8b7f80aa19%3Aabb-11d6436a2da50502667f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_S30K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_S30K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds30k-os250bs30k-8b7f80aa19%3Aabb-11d6436a2da50502667f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os250ds30k-os250bs30k-8b7f80aa19/abb-11d6436a2da50502667f)
 - Redistribution: unknown
 - Original SHA-256: 5dddbdf3b350926221d83cbcf488c21d71352c5327083c322190dc8f42b747e9
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_S30K.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_S30K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250ds30k-os250bs30k-8b7f80aa19%3Aabb-11d6436a2da50502667f/download?source=1)
 - Delivery: source-bundle; ZIP; 268337 bytes
 - Delivery SHA-256: a6390f85ba7bb5c5a1ec98d29277c1d86b52c6e1eb94de7571aba4df6b92012e
 

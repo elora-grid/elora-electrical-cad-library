@@ -36,8 +36,8 @@ Use the manufacturer configuration named InLine123 labelholder.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: InLine123 labelholder ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2380&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK105152A2380 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2380&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 96 × 54 × 71 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2380&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK105152A2380 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-labelholder-b614babc5a%3Aabb-a7d483756c1eb2158ec2/download?source=1))
+- Source-model envelope: 96 × 54 × 71 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-labelholder-b614babc5a%3Aabb-a7d483756c1eb2158ec2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2380&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2380&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-labelholder-b614babc5a%3Aabb-a7d483756c1eb2158ec2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline123-labelholder-b614babc5a/abb-a7d483756c1eb2158ec2)
 - Redistribution: unknown
 - Original SHA-256: fe4434394a671445ce714351716a4c329274b7af63268a7157c3325388dc35cf
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2380&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2380&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-labelholder-b614babc5a%3Aabb-a7d483756c1eb2158ec2/download?source=1)
 - Delivery: source-bundle; ZIP; 26077 bytes
 - Delivery SHA-256: 9bf69db350e1c65d2ed0372bfcf6af655d8c0f516e8292b7cff5d6f57f30b5ba
 

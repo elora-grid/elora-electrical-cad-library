@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXHSSI42O10M-HAE-Safety-Sensor-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexhssi42o10m-hae-safety-sensor-dee473904c%3Anative-50825a56cabc01b79227647e-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-eexhssi42o10m-hae-safety-sensor-dee473904c/native-50825a56cabc01b79227647e-zip)
 - Redistribution: unknown
 - Original SHA-256: 50825a56cabc01b79227647eb9d9eb0fff32302680b2fb81a198e14689d28279
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Steute
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXHSSI42O10M-HAE-Safety-Sensor-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexhssi42o10m-hae-safety-sensor-dee473904c%3Anative-50825a56cabc01b79227647e-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXHSSI42O10M-HAE-Safety-Sensor-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexhssi42o10m-hae-safety-sensor-dee473904c%3Anative-50825a56cabc01b79227647e-zip/download?source=1)
 - Delivery: original; ZIP; 30326 bytes
 - Delivery SHA-256: 50825a56cabc01b79227647eb9d9eb0fff32302680b2fb81a198e14689d28279
 

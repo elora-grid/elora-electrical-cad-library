@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_VP\_27.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-vp-27-2ad7b7140f6c%3Areviewed-e217fb617ec96a3bbea6/download?source=1)
 - Archive member: ENYSTAR\_Verschlussplatten.zip!/ENYSTAR\_Verschlussplatten/FP\_VP\_27.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FP\_VP\_27.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Verschlussplatten.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fp-vp-27-2ad7b7140f6c%3Areviewed-a6629a4f678ee3ec2cef/download?source=1)
 - Archive member: ENYSTAR\_Verschlussplatten/FP\_VP\_27.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

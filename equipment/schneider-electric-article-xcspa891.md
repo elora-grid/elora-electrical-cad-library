@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003638_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcspa891%3Anative-795549b6156d1c303ed03f9f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcspa891/native-795549b6156d1c303ed03f9f-step)
 - Redistribution: unknown
 - Original SHA-256: 795549b6156d1c303ed03f9fd9249cfd799733e6bf775c9471852dbe3f92c3c8
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/se/en/product/reference/XCSPA891)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003638_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcspa891%3Anative-795549b6156d1c303ed03f9f-step/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/se/en/product/reference/XCSPA891)
 - Delivery: original; STEP; 1071984 bytes
 - Delivery SHA-256: 795549b6156d1c303ed03f9fd9249cfd799733e6bf775c9471852dbe3f92c3c8
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003638_3D-CAD_12?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcspa891%3Anative-d8cf6e6331dd0af5f5626980-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcspa891/native-d8cf6e6331dd0af5f5626980-dwg)
 - Redistribution: unknown
 - Original SHA-256: d8cf6e6331dd0af5f56269800df12162201111f074a61371a1ffb8f55599798c
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/se/en/product/reference/XCSPA891)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003638_3D-CAD_12?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcspa891%3Anative-d8cf6e6331dd0af5f5626980-dwg/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/se/en/product/reference/XCSPA891)
 - Delivery: original; DWG; 33527 bytes
 - Delivery SHA-256: d8cf6e6331dd0af5f56269800df12162201111f074a61371a1ffb8f55599798c
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003638_3D-CAD_11?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcspa891%3Anative-bfb1bf26b14ff106455a59e1-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcspa891/native-bfb1bf26b14ff106455a59e1-dxf)
 - Redistribution: unknown
 - Original SHA-256: bfb1bf26b14ff106455a59e1e761dc8de03b9d0e23640a65ff2e923e778ce763
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/se/en/product/reference/XCSPA891)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003638_3D-CAD_11?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcspa891%3Anative-bfb1bf26b14ff106455a59e1-dxf/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/se/en/product/reference/XCSPA891)
 - Delivery: original; DXF; 19954 bytes
 - Delivery SHA-256: bfb1bf26b14ff106455a59e1e761dc8de03b9d0e23640a65ff2e923e778ce763

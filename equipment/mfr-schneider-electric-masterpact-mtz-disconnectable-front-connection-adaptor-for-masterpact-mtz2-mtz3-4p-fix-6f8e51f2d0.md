@@ -38,9 +38,9 @@ Use the manufacturer configuration named Masterpact MTZ - Disconnectable front c
 
 - Manufacturer drawing identity: Masterpact MTZ - Disconnectable front connection adaptor - for Masterpact MTZ2/MTZ3 - 4P fixed ([source](https://www.se.com/us/en/download/document/MCADPD0005146_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0005146_3D-CAD/))
-- Source document: MCADPD0005146\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005146_2D-front.dxf&p_Doc_Ref=MCADPD0005146_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005146\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005146_3D-simplified.stp&p_Doc_Ref=MCADPD0005146_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 396.2 × 87 × 107.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005146_3D-simplified.stp&p_Doc_Ref=MCADPD0005146_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005146\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-disconnectable-front-connection-adaptor-for-masterpact-mtz2-mtz3-4p-fix-6f8e51f2d0%3Ase-4d72e2f5a96c398fc4e8/download?source=1))
+- Source document: MCADPD0005146\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-disconnectable-front-connection-adaptor-for-masterpact-mtz2-mtz3-4p-fix-6f8e51f2d0%3Ase-4cff366b91f5eed79727/download?source=1))
+- Source-model envelope: 396.2 × 87 × 107.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-disconnectable-front-connection-adaptor-for-masterpact-mtz2-mtz3-4p-fix-6f8e51f2d0%3Ase-4cff366b91f5eed79727/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005146_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005146_2D-front.dxf&p_Doc_Ref=MCADPD0005146_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-disconnectable-front-connection-adaptor-for-masterpact-mtz2-mtz3-4p-fix-6f8e51f2d0%3Ase-4d72e2f5a96c398fc4e8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-disconnectable-front-connection-adaptor-for-masterpact-mtz2-mtz3-4p-fix-6f8e51f2d0/se-4d72e2f5a96c398fc4e8)
 - Redistribution: unknown
 - Original SHA-256: 6a9308403a263df8900acb3bb7d8271b20c5fd2e43632945e6c7f2701df9f1f6
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005146_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005146_2D-front.dxf&p_Doc_Ref=MCADPD0005146_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-disconnectable-front-connection-adaptor-for-masterpact-mtz2-mtz3-4p-fix-6f8e51f2d0%3Ase-4d72e2f5a96c398fc4e8/download?source=1)
 - Delivery: original; DXF; 28054 bytes
 - Delivery SHA-256: 6a9308403a263df8900acb3bb7d8271b20c5fd2e43632945e6c7f2701df9f1f6
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005146_3D-simplified.stp&p_Doc_Ref=MCADPD0005146_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-disconnectable-front-connection-adaptor-for-masterpact-mtz2-mtz3-4p-fix-6f8e51f2d0%3Ase-4cff366b91f5eed79727/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-disconnectable-front-connection-adaptor-for-masterpact-mtz2-mtz3-4p-fix-6f8e51f2d0/se-4cff366b91f5eed79727)
 - Redistribution: unknown
 - Original SHA-256: 0939120bcabfa80277e8a8df4a79361335b6b5af6f00302a89428dd0c283278b
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005146_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005146_3D-simplified.stp&p_Doc_Ref=MCADPD0005146_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-disconnectable-front-connection-adaptor-for-masterpact-mtz2-mtz3-4p-fix-6f8e51f2d0%3Ase-4cff366b91f5eed79727/download?source=1)
 - Delivery: source-bundle; ZIP; 25250 bytes
 - Delivery SHA-256: 5623c1e4041b094a7511700cd0ec91668a1c920204a8139d556b9f4eb326ce1c
 

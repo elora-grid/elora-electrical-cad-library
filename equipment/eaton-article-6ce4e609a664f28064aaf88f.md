@@ -2,7 +2,7 @@
 
 Eaton NH FUSE 315A 500V GL/GG SIZE 2 — n/a. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6ce4e609a664f28064aaf88f) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6ce4e609a664f28064aaf88f.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6ce4e609a664f28064aaf88f.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/b6748515-ebd4-4c6c-ad59-8029f285b027/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6ce4e609a664f28064aaf88f) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6ce4e609a664f28064aaf88f.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-6ce4e609a664f28064aaf88f.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6ce4e609a664f28064aaf88f)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 315NHG2BI ([source](https://ecat.eaton.com/downloads/b6748515-ebd4-4c6c-ad59-8029f285b027/cad_files_001.zip))
-- Manufacturer type: NH FUSE 315A 500V GL/GG SIZE 2 ([source](https://ecat.eaton.com/downloads/b6748515-ebd4-4c6c-ad59-8029f285b027/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/b6748515-ebd4-4c6c-ad59-8029f285b027/cad_files_001.zip))
+- Manufacturer reference: 315NHG2BI ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6ce4e609a664f28064aaf88f))
+- Manufacturer type: NH FUSE 315A 500V GL/GG SIZE 2 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6ce4e609a664f28064aaf88f))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6ce4e609a664f28064aaf88f))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-iec-lv-fuses-mcad-3d-models-200-400a-nh-2bi.stp to place the original 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/b6748515-ebd4-4c6c-ad59-8029f285b027/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/b6748515-ebd4-4c6c-ad59-8029f285b027/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6ce4e609a664f28064aaf88f)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-200-400a-nh-2bi.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6ce4e609a664f28064aaf88f%3Anative-8781f4d47c3aebf02f622935-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-6ce4e609a664f28064aaf88f/native-8781f4d47c3aebf02f622935-step)
 - Redistribution: unknown
 - Original SHA-256: 8781f4d47c3aebf02f622935c879d3e2ae8e84d6cce4d003d11d432eeda77915
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-200-400a-nh-2bi.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6ce4e609a664f28064aaf88f%3Anative-8781f4d47c3aebf02f622935-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-200-400a-nh-2bi.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-6ce4e609a664f28064aaf88f%3Anative-8781f4d47c3aebf02f622935-step/download?source=1)
 - Delivery: source-bundle; ZIP; 332233 bytes
 - Delivery SHA-256: 29f271eb65171aae71b06bf96fb92a5ccca5e70a3c56149c42501624596bbd78
 

@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D mechanical model
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-Orion-XS-1400-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-orion-xs-1400%3Avictron-energy-dimensiondrawing-orion-xs-1400-3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-orion-xs-1400/victron-energy-dimensiondrawing-orion-xs-1400-3d-step)
 - Redistribution: unknown
 - Original SHA-256: d651041c5aaafef72689136877a1991a655285a0d2dd72598dd2c13f50ef5c70
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Victron Energy
-- [Hosting evidence](https://www.victronenergy.com/upload/documents/DimensionDrawing-Orion-XS-1400-3D.STEP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-orion-xs-1400%3Avictron-energy-dimensiondrawing-orion-xs-1400-3d-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/DimensionDrawing-Orion-XS-1400-3D.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-orion-xs-1400%3Avictron-energy-dimensiondrawing-orion-xs-1400-3d-step/download?source=1)
 - Delivery: original; STEP; 24461637 bytes
 - Delivery SHA-256: d651041c5aaafef72689136877a1991a655285a0d2dd72598dd2c13f50ef5c70
 

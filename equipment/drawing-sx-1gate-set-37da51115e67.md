@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SX-1GATE-SET.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/trappedkey.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sx-1gate-set-37da51115e67%3Acad-sx-1gate-set-dwg-8c669a4ed0469a/download?source=1)
 - Archive member: SX-1GATE-SET.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

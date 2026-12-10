@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/M105SC23S-Allen-Bradley-Electronic-Motor-Starter-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m105sc23s-allen-bradley-electronic-motor-starter-8d79e8e51e%3Anhp-181269/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-m105sc23s-allen-bradley-electronic-motor-starter-8d79e8e51e/nhp-181269)
 - Redistribution: unknown
 - Original SHA-256: d315dd95deb39d9e02e4616fce97d93d309cb77757daa101fc44dc2278ec3d38
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:46:35.017613+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/M105SC23S-Allen-Bradley-Electronic-Motor-Starter-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m105sc23s-allen-bradley-electronic-motor-starter-8d79e8e51e%3Anhp-181269/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/M105SC23S-Allen-Bradley-Electronic-Motor-Starter-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m105sc23s-allen-bradley-electronic-motor-starter-8d79e8e51e%3Anhp-181269/download?source=1)
 - Delivery: original; ZIP; 161150 bytes
 - Delivery SHA-256: d315dd95deb39d9e02e4616fce97d93d309cb77757daa101fc44dc2278ec3d38
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/M105SC23S-Allen-Bradley-Electronic-Motor-Starter-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m105sc23s-allen-bradley-electronic-motor-starter-8d79e8e51e%3Anhp-181266/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-m105sc23s-allen-bradley-electronic-motor-starter-8d79e8e51e/nhp-181266)
 - Redistribution: unknown
 - Original SHA-256: 1c9fb3d6ce4bba93af59b405eefa6746b88be34a587f9247a791267c867d9ae6
@@ -128,9 +128,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:02:53.182270+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/M105SC23S-Allen-Bradley-Electronic-Motor-Starter-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m105sc23s-allen-bradley-electronic-motor-starter-8d79e8e51e%3Anhp-181266/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/M105SC23S-Allen-Bradley-Electronic-Motor-Starter-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m105sc23s-allen-bradley-electronic-motor-starter-8d79e8e51e%3Anhp-181266/download?source=1)
 - Delivery: original; ZIP; 685843 bytes
 - Delivery SHA-256: 1c9fb3d6ce4bba93af59b405eefa6746b88be34a587f9247a791267c867d9ae6
 

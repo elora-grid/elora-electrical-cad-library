@@ -39,8 +39,8 @@ stp-file, OS250D22LR, OS250B22LR, 1SCA022853R0230, 1SCA022854R7120
 
 - Manufacturer configuration: stp-file, OS250D22LR, OS250B22LR, 1SCA022853R0230, 1SCA022854R7120 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_22LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS250D22LR, OS250B22LR ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_22LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS250\_D\_B\_22LR.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_22LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 210 × 183.2 × 350.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_22LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS250\_D\_B\_22LR.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d22lr-os250b22lr-850d5cada2%3Aabb-0e32e3c5a4f34f81332d/download?source=1))
+- Source-model envelope: 210 × 183.2 × 350.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d22lr-os250b22lr-850d5cada2%3Aabb-0e32e3c5a4f34f81332d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_22LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_22LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d22lr-os250b22lr-850d5cada2%3Aabb-0e32e3c5a4f34f81332d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os250d22lr-os250b22lr-850d5cada2/abb-0e32e3c5a4f34f81332d)
 - Redistribution: unknown
 - Original SHA-256: a408520135988507e3a793a84042f7c5492eb92c87236f9fc5a17de26a610e94
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_22LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS250_D_B_22LR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250d22lr-os250b22lr-850d5cada2%3Aabb-0e32e3c5a4f34f81332d/download?source=1)
 - Delivery: original; STEP; 2797720 bytes
 - Delivery SHA-256: a408520135988507e3a793a84042f7c5492eb92c87236f9fc5a17de26a610e94
 

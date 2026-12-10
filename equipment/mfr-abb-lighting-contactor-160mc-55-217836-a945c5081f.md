@@ -34,8 +34,8 @@ Use the manufacturer configuration named Lighting Contactor 160MC (55-217836).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Lighting Contactor 160MC (55-217836) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC911039D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Source document: 1SQC911039D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
+- Source document: 1SQC911039D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-160mc-55-217836-a945c5081f%3Aabb-eafe059a7a6749523f17/download?source=1))
+- Source document: 1SQC911039D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-160mc-55-217836-a945c5081f%3Aabb-51bab5e08e6120c801c7/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-160mc-55-217836-a945c5081f%3Aabb-eafe059a7a6749523f17/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-lighting-contactor-160mc-55-217836-a945c5081f/abb-eafe059a7a6749523f17)
 - Redistribution: unknown
 - Original SHA-256: b54b2b25ab92797e4d74394f9ed0cbe6478956f987f1096c1b8f3bc592554934
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-160mc-55-217836-a945c5081f%3Aabb-eafe059a7a6749523f17/download?source=1)
 - Delivery: original; DWG; 425090 bytes
 - Delivery SHA-256: b54b2b25ab92797e4d74394f9ed0cbe6478956f987f1096c1b8f3bc592554934
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC911039D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-160mc-55-217836-a945c5081f%3Aabb-eafe059a7a6749523f17/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b54b2b25ab92797e4d74394f9ed0cbe6478956f987f1096c1b8f3bc592554934
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-160mc-55-217836-a945c5081f%3Aabb-eafe059a7a6749523f17/download?source=1)
 - Delivery: converted; DXF; 1695751 bytes
 - Delivery SHA-256: d56b14ed3d4060437682ac241f38c12cee4f662b4b425650210e16328b8750b1
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-160mc-55-217836-a945c5081f%3Aabb-51bab5e08e6120c801c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-lighting-contactor-160mc-55-217836-a945c5081f/abb-51bab5e08e6120c801c7)
 - Redistribution: unknown
 - Original SHA-256: 1235856578c9e125cb3b49e34695a2c7c3b80c22f1560e3acb31665ad3f51cba
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911039D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-160mc-55-217836-a945c5081f%3Aabb-51bab5e08e6120c801c7/download?source=1)
 - Delivery: original; PDF; 83438 bytes
 - Delivery SHA-256: 1235856578c9e125cb3b49e34695a2c7c3b80c22f1560e3acb31665ad3f51cba
 

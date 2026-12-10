@@ -40,9 +40,9 @@ OS32GDS30, OS32GDS30P, OS63GDS30, OS63GDS30P, dxf-file, 1SCC318169F0001
 
 - Manufacturer configuration: OS32GDS30, OS32GDS30P, OS63GDS30, OS63GDS30P, dxf-file, 1SCC318169F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318169F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS32...63GDS30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318169F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318169F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318169F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OS63GDS30.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 126 × 132.5 × 155.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318169F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gds30-d6a3d12ccc%3Aabb-33583fe9c5b1c0953e7f/download?source=1))
+- Source document: OS63GDS30.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gds30-d6a3d12ccc%3Aabb-3bd5de5fd0c314b24342/download?source=1))
+- Source-model envelope: 126 × 132.5 × 155.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gds30-d6a3d12ccc%3Aabb-3bd5de5fd0c314b24342/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318169F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318169F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gds30-d6a3d12ccc%3Aabb-33583fe9c5b1c0953e7f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os32-63gds30-d6a3d12ccc/abb-33583fe9c5b1c0953e7f)
 - Redistribution: unknown
 - Original SHA-256: 08000935c3abe7d7adfe8f2320e7df4e56fc41774bd7bb97dccc30174cff488a
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318169F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318169F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gds30-d6a3d12ccc%3Aabb-33583fe9c5b1c0953e7f/download?source=1)
 - Delivery: source-bundle; ZIP; 503116 bytes
 - Delivery SHA-256: 52eeb0031265ad238594784c0c874870d199fa0eb6f6ac68507218b3ec0a7f2b
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gds30-d6a3d12ccc%3Aabb-3bd5de5fd0c314b24342/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os32-63gds30-d6a3d12ccc/abb-3bd5de5fd0c314b24342)
 - Redistribution: unknown
 - Original SHA-256: e222b337511c5054701cb6843a253579792b5920415c586098e31aded614f3bf
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS63GDS30.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gds30-d6a3d12ccc%3Aabb-3bd5de5fd0c314b24342/download?source=1)
 - Delivery: source-bundle; ZIP; 247856 bytes
 - Delivery SHA-256: 5f1ece5c73e2cf5b1c0000190fb7aef0169fc11dc897794eda6e0627e8e7e93d
 

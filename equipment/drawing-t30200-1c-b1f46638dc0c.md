@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains T30200-1C.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/tfuses.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-t30200-1c-b1f46638dc0c%3Acad-t30200-1c-dwg-a55c6a0ce241fe/download?source=1)
 - Archive member: Power Products/Edison Class T Fuses/T30200-1C.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

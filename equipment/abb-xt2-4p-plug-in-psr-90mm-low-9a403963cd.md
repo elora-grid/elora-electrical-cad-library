@@ -42,9 +42,9 @@ The supplied configuration is “XT2 4p PLUG-IN PSR 90mm LOW”. Keep those fram
 - Manufacturer reference: 1SDH001295R0342 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0342&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0342&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0342\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_PSR\_90mm\_INF.stp: 69 × 103 × 55.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0342&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0385 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0385&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0385&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0385\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PSR\_90mm\_INF.stp: 69 × 103 × 55.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0385&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0385 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-low-9a403963cd%3Afd9a6594d6aba70de4fe/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-low-9a403963cd%3Afd9a6594d6aba70de4fe/download?source=1))
+- Model envelope: 1SDH001295R0385\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PSR\_90mm\_INF.stp: 69 × 103 × 55.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-low-9a403963cd%3Afd9a6594d6aba70de4fe/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0385
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0385&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-low-9a403963cd%3Afd9a6594d6aba70de4fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-4p-plug-in-psr-90mm-low-9a403963cd/fd9a6594d6aba70de4fe)
 - Redistribution: unknown
 - Original SHA-256: fd9a6594d6aba70de4fef3a93915479904dc86985e7f5691269bcf64f2f39242
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:45:17.328952Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0385&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-low-9a403963cd%3Afd9a6594d6aba70de4fe/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0385&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-low-9a403963cd%3Afd9a6594d6aba70de4fe/download?source=1)
 - Delivery: original; STEP; 67945 bytes
 - Delivery SHA-256: fd9a6594d6aba70de4fef3a93915479904dc86985e7f5691269bcf64f2f39242
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0385\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PSR\_90mm\_INF.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0385&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-low-9a403963cd%3Afd9a6594d6aba70de4fe/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fd9a6594d6aba70de4fef3a93915479904dc86985e7f5691269bcf64f2f39242
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:45:17.328952Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0385&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-low-9a403963cd%3Afd9a6594d6aba70de4fe/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0385&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-low-9a403963cd%3Afd9a6594d6aba70de4fe/download?source=1)
 - Delivery: converted; DXF; 39988 bytes
 - Delivery SHA-256: e2c28d9379e98d18d1e74b3b0050a3ee84498a27224fcef62e0189e4f4e039d7
 

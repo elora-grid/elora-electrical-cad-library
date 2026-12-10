@@ -38,9 +38,9 @@ TeSys Overload Relay 51-81A EN
 
 - Manufacturer configuration: TeSys Overload Relay 51-81A EN ([source](https://www.se.com/us/en/download/document/LRD480C_CAD/))
 - Manufacturer drawing identity: TeSys Overload Relay 51-81A ([source](https://www.se.com/us/en/download/document/LRD480C_CAD/))
-- Source document: LRD480C\_CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=LRD480C_2D-front.dxf&p_Doc_Ref=LRD480C_CAD&p_enDocType=CAD))
-- Source document: LRD480C\_CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=LRD480C_3d-simplified.stp&p_Doc_Ref=LRD480C_CAD&p_enDocType=CAD))
-- Source-model envelope: 182.2 × 232.1 × 142.4 mm ([source](https://download.se.com/files?p_File_Name=LRD480C_3d-simplified.stp&p_Doc_Ref=LRD480C_CAD&p_enDocType=CAD))
+- Source document: LRD480C\_CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-overload-relay-51-81a-ee1a8937b4%3Ase-05886bd7a1b4e3a8ab3c/download?source=1))
+- Source document: LRD480C\_CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-overload-relay-51-81a-ee1a8937b4%3Ase-35a2f5eb0c5a35ad3f9f/download?source=1))
+- Source-model envelope: 182.2 × 232.1 × 142.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-overload-relay-51-81a-ee1a8937b4%3Ase-35a2f5eb0c5a35ad3f9f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LRD480C_CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LRD480C_2D-front.dxf&p_Doc_Ref=LRD480C_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-overload-relay-51-81a-ee1a8937b4%3Ase-05886bd7a1b4e3a8ab3c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-overload-relay-51-81a-ee1a8937b4/se-05886bd7a1b4e3a8ab3c)
 - Redistribution: unknown
 - Original SHA-256: 6e96572823d5a21c37081ae149c2d6559c4bc87c5008579ad9ce44c13419532a
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LRD480C_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LRD480C_2D-front.dxf&p_Doc_Ref=LRD480C_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-overload-relay-51-81a-ee1a8937b4%3Ase-05886bd7a1b4e3a8ab3c/download?source=1)
 - Delivery: source-bundle; ZIP; 23791 bytes
 - Delivery SHA-256: 1e0a7f80bbeaee38a27b422584a3cc2bda76fee232a1e40997787f1706cb9846
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LRD480C_3d-simplified.stp&p_Doc_Ref=LRD480C_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-overload-relay-51-81a-ee1a8937b4%3Ase-35a2f5eb0c5a35ad3f9f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-overload-relay-51-81a-ee1a8937b4/se-35a2f5eb0c5a35ad3f9f)
 - Redistribution: unknown
 - Original SHA-256: 88b18abb87f94cbd20b5ed307bc14a89b5c005b5b666d72f73a294eefe265176
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LRD480C_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LRD480C_3d-simplified.stp&p_Doc_Ref=LRD480C_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-overload-relay-51-81a-ee1a8937b4%3Ase-35a2f5eb0c5a35ad3f9f/download?source=1)
 - Delivery: source-bundle; ZIP; 439037 bytes
 - Delivery SHA-256: d05690cc01bf3648e95763d08ecc2d02d6cae1805df67de9084dfdaf85282900
 

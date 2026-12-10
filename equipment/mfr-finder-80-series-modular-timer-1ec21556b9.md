@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-80-Series-Modular-Timer-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-80-series-modular-timer-1ec21556b9%3Anative-b8c878e94b2360971aeabadf-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-80-series-modular-timer-1ec21556b9/native-b8c878e94b2360971aeabadf-zip)
 - Redistribution: unknown
 - Original SHA-256: b8c878e94b2360971aeabadfec866d391174172ca7a568f7d5b46a2b536d8341
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-80-Series-Modular-Timer-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-80-series-modular-timer-1ec21556b9%3Anative-b8c878e94b2360971aeabadf-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-80-Series-Modular-Timer-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-80-series-modular-timer-1ec21556b9%3Anative-b8c878e94b2360971aeabadf-zip/download?source=1)
 - Delivery: original; ZIP; 4568911 bytes
 - Delivery SHA-256: b8c878e94b2360971aeabadfec866d391174172ca7a568f7d5b46a2b536d8341
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-80-Series-Modular-Timer-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-80-series-modular-timer-1ec21556b9%3Anative-8e53712f1af31e67b561f2cd-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-80-series-modular-timer-1ec21556b9/native-8e53712f1af31e67b561f2cd-zip)
 - Redistribution: unknown
 - Original SHA-256: 8e53712f1af31e67b561f2cd498747e72cdedd4276f1c1c3c3c598ce1b55c520
@@ -128,9 +128,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-80-Series-Modular-Timer-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-80-series-modular-timer-1ec21556b9%3Anative-8e53712f1af31e67b561f2cd-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-80-Series-Modular-Timer-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-80-series-modular-timer-1ec21556b9%3Anative-8e53712f1af31e67b561f2cd-zip/download?source=1)
 - Delivery: original; ZIP; 43379610 bytes
 - Delivery SHA-256: 8e53712f1af31e67b561f2cd498747e72cdedd4276f1c1c3c3c598ce1b55c520
 

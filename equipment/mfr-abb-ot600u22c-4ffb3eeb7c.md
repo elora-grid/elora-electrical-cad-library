@@ -38,8 +38,8 @@ OT600U22C, OT600U22CP, transfer switch, transfer switches
 
 - Manufacturer configuration: OT600U22C, OT600U22CP, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT600U22C ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT600U22C.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 509 × 281 × 376 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT600U22C.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u22c-4ffb3eeb7c%3Aabb-df1d6074fcea9efaa586/download?source=1))
+- Source-model envelope: 509 × 281 × 376 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u22c-4ffb3eeb7c%3Aabb-df1d6074fcea9efaa586/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT600U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u22c-4ffb3eeb7c%3Aabb-df1d6074fcea9efaa586/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot600u22c-4ffb3eeb7c/abb-df1d6074fcea9efaa586)
 - Redistribution: unknown
 - Original SHA-256: cfb6c343a1166670222737b688f714be7b06c1c640a18fabd8401670184ff640
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT600U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT600U22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot600u22c-4ffb3eeb7c%3Aabb-df1d6074fcea9efaa586/download?source=1)
 - Delivery: source-bundle; ZIP; 291906 bytes
 - Delivery SHA-256: 4df6dae9ac761a071d4a408f27d93599579f844438e20f5597637b661ecd2fec
 

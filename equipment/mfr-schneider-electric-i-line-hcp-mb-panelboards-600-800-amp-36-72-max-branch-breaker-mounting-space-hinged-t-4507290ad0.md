@@ -34,7 +34,7 @@ Use the manufacturer configuration named I-LINE HCP MB PANELBOARDS 600-800 AMP 3
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: I-LINE HCP MB PANELBOARDS 600-800 AMP 36"-72" MAX BRANCH BREAKER MOUNTING SPACE HINGED TRIM - NEMA TYPE 1 ([source](https://www.se.com/us/en/download/document/PBA420HR/))
-- Source document: PBA420HR; revision 1.0 ([source](https://download.se.com/files?p_File_Name=Pba420HR.dxf&p_Doc_Ref=PBA420HR&p_enDocType=CAD))
+- Source document: PBA420HR; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcp-mb-panelboards-600-800-amp-36-72-max-branch-breaker-mounting-space-hinged-t-4507290ad0%3Ase-768be8cfb910bf9633af/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=Pba420HR.dxf&p_Doc_Ref=PBA420HR&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcp-mb-panelboards-600-800-amp-36-72-max-branch-breaker-mounting-space-hinged-t-4507290ad0%3Ase-768be8cfb910bf9633af/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-i-line-hcp-mb-panelboards-600-800-amp-36-72-max-branch-breaker-mounting-space-hinged-t-4507290ad0/se-768be8cfb910bf9633af)
 - Redistribution: unknown
 - Original SHA-256: a7d4049046389b4da222218d6b21b4137c3dfead9a96ecbe82ca7a19eaa87215
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PBA420HR/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=Pba420HR.dxf&p_Doc_Ref=PBA420HR&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-line-hcp-mb-panelboards-600-800-amp-36-72-max-branch-breaker-mounting-space-hinged-t-4507290ad0%3Ase-768be8cfb910bf9633af/download?source=1)
 - Delivery: source-bundle; ZIP; 550282 bytes
 - Delivery SHA-256: 7cca7e6a6b5e99bafd6d9c064a2661715beac38af4898d855d7c3765aa625b01
 

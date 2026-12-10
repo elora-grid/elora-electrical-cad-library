@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXXBP0800_3D.stp&p_Doc_Ref=BMXXBP0800_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxxbp0800h%3Anative-aebe0346ff5e93095a20ee55-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: aebe0346ff5e93095a20ee552bead38017af079ef127b6f091588cf0b774b9be
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXXBP0800_3D.stp&p_Doc_Ref=BMXXBP0800_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxxbp0800h%3Anative-aebe0346ff5e93095a20ee55-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXXBP0800_2D+Front+View.dxf&p_Doc_Ref=BMXXBP0800_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxxbp0800h%3Anative-717535f1a01f7be18494d12d-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 717535f1a01f7be18494d12de355f1cd71eaf5039083bb1309bbe47ed8233876
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXXBP0800_2D+Front+View.dxf&p_Doc_Ref=BMXXBP0800_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxxbp0800h%3Anative-717535f1a01f7be18494d12d-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

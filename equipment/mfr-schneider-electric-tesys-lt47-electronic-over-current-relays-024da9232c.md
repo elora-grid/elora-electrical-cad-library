@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LT47 - Electronic over current re
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LT47 - Electronic over current relays ([source](https://www.se.com/us/en/download/document/MCADPD0004688_3D-CAD/))
-- Source document: MCADPD0004688\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004688_2D-front.dxf&p_Doc_Ref=MCADPD0004688_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004688\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004688_3D-simplified.stp&p_Doc_Ref=MCADPD0004688_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 71 × 70.3 × 77.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004688_3D-simplified.stp&p_Doc_Ref=MCADPD0004688_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004688\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lt47-electronic-over-current-relays-024da9232c%3Ase-8427405e48d92b1414d5/download?source=1))
+- Source document: MCADPD0004688\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lt47-electronic-over-current-relays-024da9232c%3Ase-5d8bae7211df5966fcd3/download?source=1))
+- Source-model envelope: 71 × 70.3 × 77.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lt47-electronic-over-current-relays-024da9232c%3Ase-5d8bae7211df5966fcd3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004688_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004688_2D-front.dxf&p_Doc_Ref=MCADPD0004688_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lt47-electronic-over-current-relays-024da9232c%3Ase-8427405e48d92b1414d5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lt47-electronic-over-current-relays-024da9232c/se-8427405e48d92b1414d5)
 - Redistribution: unknown
 - Original SHA-256: e9d9d2119e9fe41498887d20307c9f3040f1a4b79564f9f4fe262994d2de880b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004688_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004688_2D-front.dxf&p_Doc_Ref=MCADPD0004688_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lt47-electronic-over-current-relays-024da9232c%3Ase-8427405e48d92b1414d5/download?source=1)
 - Delivery: original; DXF; 31918 bytes
 - Delivery SHA-256: e9d9d2119e9fe41498887d20307c9f3040f1a4b79564f9f4fe262994d2de880b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004688_3D-simplified.stp&p_Doc_Ref=MCADPD0004688_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lt47-electronic-over-current-relays-024da9232c%3Ase-5d8bae7211df5966fcd3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lt47-electronic-over-current-relays-024da9232c/se-5d8bae7211df5966fcd3)
 - Redistribution: unknown
 - Original SHA-256: bc27d450fc378652508b3679c16ed823f2479db5e5ae1280d4a401ccfac0fcc3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004688_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004688_3D-simplified.stp&p_Doc_Ref=MCADPD0004688_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lt47-electronic-over-current-relays-024da9232c%3Ase-5d8bae7211df5966fcd3/download?source=1)
 - Delivery: source-bundle; ZIP; 96811 bytes
 - Delivery SHA-256: bcc36e25a7ca363fa2aafafea23fe76ec1272e9a364a8d46b529847f89b95d2d
 

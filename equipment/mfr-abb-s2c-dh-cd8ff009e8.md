@@ -38,8 +38,8 @@ CAD Data MCB Acc. S2C-DH IGES
 
 - Manufacturer configuration: CAD Data MCB Acc. S2C-DH IGES ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0044&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: S2C-DH ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0044&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CDX405000C0044 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0044&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 36.9 × 50.7 × 105.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0044&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 2CDX405000C0044 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s2c-dh-cd8ff009e8%3Aabb-69b2b9b366466f29b1b0/download?source=1))
+- Source-model envelope: 36.9 × 50.7 × 105.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s2c-dh-cd8ff009e8%3Aabb-69b2b9b366466f29b1b0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000B0044&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0044&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s2c-dh-cd8ff009e8%3Aabb-69b2b9b366466f29b1b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s2c-dh-cd8ff009e8/abb-69b2b9b366466f29b1b0)
 - Redistribution: unknown
 - Original SHA-256: 37b352140c1140cff8d387b971945b6d84ed7bd1eb0b8829ebbc6176bc30ff9a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0044&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0044&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s2c-dh-cd8ff009e8%3Aabb-69b2b9b366466f29b1b0/download?source=1)
 - Delivery: source-bundle; ZIP; 180443 bytes
 - Delivery SHA-256: a659620757de29a220c2e75facd0f7aa79756a3826cf4b3b355ab6dd8735d4a9
 

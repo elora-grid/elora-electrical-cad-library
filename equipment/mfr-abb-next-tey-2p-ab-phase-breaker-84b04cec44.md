@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900676D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-tey-2p-ab-phase-breaker-84b04cec44%3Anative-cd541d8d66afe809acdf3d45-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-tey-2p-ab-phase-breaker-84b04cec44/native-cd541d8d66afe809acdf3d45-zip)
 - Redistribution: unknown
 - Original SHA-256: cd541d8d66afe809acdf3d450d83f9616903013657d3e91f17dc853ffecf4a11
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900676D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-tey-2p-ab-phase-breaker-84b04cec44%3Anative-cd541d8d66afe809acdf3d45-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900676D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-tey-2p-ab-phase-breaker-84b04cec44%3Anative-cd541d8d66afe809acdf3d45-zip/download?source=1)
 - Delivery: original; ZIP; 4955778 bytes
 - Delivery SHA-256: cd541d8d66afe809acdf3d450d83f9616903013657d3e91f17dc853ffecf4a11
 

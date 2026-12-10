@@ -35,7 +35,7 @@ Use the manufacturer configuration named NHP DTASAUX Auxillary.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NHP DTASAUX Auxillary ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 86 × 76.8 × 17.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTASAUX-Auxillary-3D-CAD-Block.stp))
+- Source-model envelope: 86 × 76.8 × 17.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba%3Anhp-169219/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTASAUX-Auxillary-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba%3Anhp-167939/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba/nhp-167939)
 - Redistribution: unknown
 - Original SHA-256: 81b761b2e709296d9c66d6b80d466648ba748651e4b093738014023a5b301c6f
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:45:52.710650+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTASAUX-Auxillary-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba%3Anhp-167939/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTASAUX-Auxillary-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba%3Anhp-167939/download?source=1)
 - Delivery: original; DWG; 224494 bytes
 - Delivery SHA-256: 81b761b2e709296d9c66d6b80d466648ba748651e4b093738014023a5b301c6f
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-DTASAUX-Auxillary-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTASAUX-Auxillary-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba%3Anhp-167939/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 81b761b2e709296d9c66d6b80d466648ba748651e4b093738014023a5b301c6f
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:45:52.710650+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTASAUX-Auxillary-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba%3Anhp-167939/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTASAUX-Auxillary-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba%3Anhp-167939/download?source=1)
 - Delivery: converted; DXF; 967772 bytes
 - Delivery SHA-256: 97a15c5c88e3f7af0b19e98a9b78f107fc555299e5df9127dcc00a12200577a3
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTASAUX-Auxillary-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba%3Anhp-169219/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba/nhp-169219)
 - Redistribution: unknown
 - Original SHA-256: d65d6aacb2189fee6c86b0a9bff1e674dc7093ff0775ecae8ab85a116cc62049
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:12:23.151964+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTASAUX-Auxillary-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba%3Anhp-169219/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTASAUX-Auxillary-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtasaux-auxillary-7d2ad4b0ba%3Anhp-169219/download?source=1)
 - Delivery: original; STEP; 1361797 bytes
 - Delivery SHA-256: d65d6aacb2189fee6c86b0a9bff1e674dc7093ff0775ecae8ab85a116cc62049
 

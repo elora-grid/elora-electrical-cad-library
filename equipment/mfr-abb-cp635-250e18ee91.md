@@ -34,7 +34,7 @@ Use the manufacturer configuration named CP635.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CP635 ([source](https://search.abb.com/library/Download.aspx?DocumentID=CP635-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: CP635-20120214DWG ([source](https://search.abb.com/library/Download.aspx?DocumentID=CP635-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: CP635-20120214DWG ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp635-250e18ee91%3Aabb-6bed6e8df7308c15db36/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=CP635-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp635-250e18ee91%3Aabb-6bed6e8df7308c15db36/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cp635-250e18ee91/abb-6bed6e8df7308c15db36)
 - Redistribution: unknown
 - Original SHA-256: 20c7f14097d7995a169f98814443068bc3f2662896fbf44b41fdbd99f3da9f59
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP635-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP635-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp635-250e18ee91%3Aabb-6bed6e8df7308c15db36/download?source=1)
 - Delivery: source-bundle; ZIP; 1244555 bytes
 - Delivery SHA-256: 1528af82a954717fff790e018e309525050d3acddfc1d2d75e8fbab50769cf88
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (CP635-20120214DWG.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=CP635-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp635-250e18ee91%3Aabb-6bed6e8df7308c15db36/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 20c7f14097d7995a169f98814443068bc3f2662896fbf44b41fdbd99f3da9f59
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP635-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP635-20120214DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp635-250e18ee91%3Aabb-6bed6e8df7308c15db36/download?source=1)
 - Delivery: converted; DXF; 10843190 bytes
 - Delivery SHA-256: e68ad76957e1c6797e6fbb0393724dff21946127aacf400c2664d5535d5c6341
 

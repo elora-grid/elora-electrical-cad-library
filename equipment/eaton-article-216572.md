@@ -2,7 +2,7 @@
 
 Eaton M22-CLEDC-W — LED element, white, base fixing, cage clamp. Manufacturer CAD files for wiring equipment selection and layout, identified by article 216572.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216572) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216572.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216572.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216572) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216572.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216572.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216572%3Anative-f0b4c0216f3ecdefd6fc4d45-step/download?source=1)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 216572 ([source](https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad_files_001.zip))
-- Manufacturer type: M22-CLEDC-W ([source](https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad_files_001.zip))
+- Manufacturer reference: 216572 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216572%3Anative-f0b4c0216f3ecdefd6fc4d45-step/download?source=1))
+- Manufacturer type: M22-CLEDC-W ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216572%3Anative-f0b4c0216f3ecdefd6fc4d45-step/download?source=1))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216572%3Anative-f0b4c0216f3ecdefd6fc4d45-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-lamp-holder-blocks-mcad-3d-models-m22-cledc.stp to place the original 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216572%3Anative-f0b4c0216f3ecdefd6fc4d45-step/download?source=1)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216572%3Anative-f0b4c0216f3ecdefd6fc4d45-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-216572/native-f0b4c0216f3ecdefd6fc4d45-step)
 - Redistribution: unknown
 - Original SHA-256: f0b4c0216f3ecdefd6fc4d45e0fd477900102aa67d1c62c9394b6f72576a1cc9
@@ -103,10 +103,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216572)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216572%3Anative-f0b4c0216f3ecdefd6fc4d45-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216572)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 64217 bytes
 - Delivery SHA-256: 8173582594d9a2062f883e0133645623d7500f0ea08100bdff89ad5195a8b3f6
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216572%3Anative-f0b4c0216f3ecdefd6fc4d45-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-216572/native-77e009ef5bfc46708ab36166-dwg)
 - Redistribution: unknown
 - Original SHA-256: 77e009ef5bfc46708ab36166916cdbf34bd8e5ae568a6e99d1ece4376576a10f
@@ -124,10 +124,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216572)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216572%3Anative-f0b4c0216f3ecdefd6fc4d45-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216572)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 372439 bytes
 - Delivery SHA-256: 9b485579f55e47a5ebd7c0833e782fc741e32217f6620416a2f7a4e0cf65083e

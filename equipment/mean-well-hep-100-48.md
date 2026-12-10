@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/HEP-100/HEP-100-SPEC.PDF#page=2))
-- Rated Current: 2A ([source](https://www.meanwell.com/Upload/PDF/HEP-100/HEP-100-SPEC.PDF#page=2))
-- Rated Power: 96W ([source](https://www.meanwell.com/Upload/PDF/HEP-100/HEP-100-SPEC.PDF#page=2))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-100-datasheet/download))
+- Rated Current: 2A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-100-datasheet/download))
+- Rated Power: 96W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-100-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HEP-100-3D.zip is the original MEAN WELL archive. Its 2 indexed drawing/model me
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HEP-100. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HEP-100/HEP-100-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hep-100-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HEP-100 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HEP-100/HEP-100-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hep-100-48%3Afamily-cad-9cd1299db2904406/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 9cd1299db2904406a413dd1e4e3729e9e712211011a41641ce45e5bffa71d497

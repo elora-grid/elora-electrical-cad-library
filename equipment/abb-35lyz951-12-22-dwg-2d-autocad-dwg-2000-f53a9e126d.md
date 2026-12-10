@@ -40,12 +40,12 @@ The supplied configuration is “35LYZ951\_12.22”. Keep those frame, mounting 
 - Source configurations grouped on this page: 35LYZ951\_12.22; 35LYZ951\_13.22; 35LYZ951: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_12.22&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 35LYZ951\_12.22; 35LYZ951 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_12.22&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_12.22&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 35LYZ951\_13.22; 35LYZ951 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_13.22&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_13.22&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 35LYZ951 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 35LYZ951\_13.22; 35LYZ951 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_13.22&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_13.22&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
+- Manufacturer reference: 35LYZ951\_13.22; 35LYZ951 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3A0c4f08cf285f217e0274/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3A0c4f08cf285f217e0274/download?source=1))
+- Manufacturer reference: 35LYZ951 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3Adc212b5c4d7cc7ff3cb0/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3Adc212b5c4d7cc7ff3cb0/download?source=1))
+- Manufacturer reference: 35LYZ951\_13.22; 35LYZ951 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3A1b1ae827a8f79a88f3ec/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3A1b1ae827a8f79a88f3ec/download?source=1))
 
 ## What the equipment does
 
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 35LYZ951
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3Adc212b5c4d7cc7ff3cb0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d/dc212b5c4d7cc7ff3cb0)
 - Redistribution: unknown
 - Original SHA-256: dc212b5c4d7cc7ff3cb094ab5a80ddd603c42322a06e8fe2a629cd1be849c9e6
@@ -133,9 +133,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:31:15Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3Adc212b5c4d7cc7ff3cb0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3Adc212b5c4d7cc7ff3cb0/download?source=1)
 - Delivery: original; PDF; 115132 bytes
 - Delivery SHA-256: dc212b5c4d7cc7ff3cb094ab5a80ddd603c42322a06e8fe2a629cd1be849c9e6
 
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 35LYZ951\_13.22
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_13.22&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3A0c4f08cf285f217e0274/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d/0c4f08cf285f217e0274)
 - Redistribution: unknown
 - Original SHA-256: 0c4f08cf285f217e027445f3918c9b617be438910b79809c11d77c3cb39125ed
@@ -152,9 +152,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:02:43Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_13.22&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3A0c4f08cf285f217e0274/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_13.22&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3A0c4f08cf285f217e0274/download?source=1)
 - Delivery: original; DXF; 1842687 bytes
 - Delivery SHA-256: 0c4f08cf285f217e027445f3918c9b617be438910b79809c11d77c3cb39125ed
 
@@ -162,7 +162,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LYZ951\_13.22
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_13.22&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3A1b1ae827a8f79a88f3ec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d/1b1ae827a8f79a88f3ec)
 - Redistribution: unknown
 - Original SHA-256: 1b1ae827a8f79a88f3ecb3ab019bdbbce531513a7bb5a40f8d8a27f66497009a
@@ -171,9 +171,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:39Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_13.22&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3A1b1ae827a8f79a88f3ec/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ951_13.22&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lyz951-12-22-dwg-2d-autocad-dwg-2000-f53a9e126d%3A1b1ae827a8f79a88f3ec/download?source=1)
 - Delivery: original; SLDPRT; 2351616 bytes
 - Delivery SHA-256: 1b1ae827a8f79a88f3ecb3ab019bdbbce531513a7bb5a40f8d8a27f66497009a
 

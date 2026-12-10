@@ -39,8 +39,8 @@ OS125GDS04K, OS160GDS04K, OS125GFS04K, igs-file
 
 - Manufacturer configuration: OS125GDS04K, OS160GDS04K, OS125GFS04K, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS160GD_F_S04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS125...160GDS04K, OS125GFS04K ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS160GD_F_S04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS160GD\_F\_S04K.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS160GD_F_S04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 140 × 142 × 240.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS160GD_F_S04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS160GD\_F\_S04K.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gds04k-os125gfs04k-5301b5ece7%3Aabb-cd03a938be03bd43bdcf/download?source=1))
+- Source-model envelope: 140 × 142 × 240.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gds04k-os125gfs04k-5301b5ece7%3Aabb-cd03a938be03bd43bdcf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS160GD_F_S04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS160GD_F_S04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gds04k-os125gfs04k-5301b5ece7%3Aabb-cd03a938be03bd43bdcf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os125-160gds04k-os125gfs04k-5301b5ece7/abb-cd03a938be03bd43bdcf)
 - Redistribution: unknown
 - Original SHA-256: 44056203bf49664c9e5313213154fddf5b39b1a0e7a407ceb68a1f1aa68fd095
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS160GD_F_S04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS160GD_F_S04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gds04k-os125gfs04k-5301b5ece7%3Aabb-cd03a938be03bd43bdcf/download?source=1)
 - Delivery: source-bundle; ZIP; 687255 bytes
 - Delivery SHA-256: 06b76b8176eadaa189cf1560551ac4be073a89cb1ed6d0d463a8dcd3737fad85
 

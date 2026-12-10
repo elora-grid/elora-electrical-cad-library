@@ -36,8 +36,8 @@ Use the manufacturer configuration named EasyLine XLP000.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EasyLine XLP000 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A8283&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107991A8283; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A8283&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 89 × 77.8 × 149.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A8283&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107991A8283; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-easyline-xlp000-4f4d3868c5%3Aabb-7b0ed3d0097632a92d53/download?source=1))
+- Source-model envelope: 89 × 77.8 × 149.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-easyline-xlp000-4f4d3868c5%3Aabb-7b0ed3d0097632a92d53/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A8283&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A8283&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-easyline-xlp000-4f4d3868c5%3Aabb-7b0ed3d0097632a92d53/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-easyline-xlp000-4f4d3868c5/abb-7b0ed3d0097632a92d53)
 - Redistribution: unknown
 - Original SHA-256: a107d742ccfc770c253c37c68705099de74b7d51478dcd048406fd4bf9146f5a
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A8283&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A8283&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-easyline-xlp000-4f4d3868c5%3Aabb-7b0ed3d0097632a92d53/download?source=1)
 - Delivery: source-bundle; ZIP; 404214 bytes
 - Delivery SHA-256: 16167ec3c688ba73807c58130a7e76b620c42bb20d7f082184844b086074369b
 

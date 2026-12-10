@@ -79,7 +79,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: EB-Gehäuse / EB boxes ENYFLEX\_EB-Gehaeuse.zip 16,41 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYFLEX_EB-Gehaeuse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enyflex%3Aeurope-hensel-enyflex-27d00e123325/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 456637e84ff620524908da65a4d658f6de899877f1f8bf494b6ade19b9578f40

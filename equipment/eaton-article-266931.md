@@ -2,7 +2,7 @@
 
 Eaton PBHT-125/2/03-F — Residual-current circuit breaker trip block --\> PLHT. Manufacturer CAD files for breakers equipment selection and layout, identified by article 266931.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266931) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266931.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266931.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/40e43da3-3c0d-4f80-8af8-572acd036ca1/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266931) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266931.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-266931.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266931%3Anative-31e12e51da6ee7824f395632-step/download?source=1)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 266931 ([source](https://ecat.eaton.com/downloads/40e43da3-3c0d-4f80-8af8-572acd036ca1/cad_files_001.zip))
-- Manufacturer type: PBHT-125/2/03-F ([source](https://ecat.eaton.com/downloads/40e43da3-3c0d-4f80-8af8-572acd036ca1/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/40e43da3-3c0d-4f80-8af8-572acd036ca1/cad_files_001.zip))
+- Manufacturer reference: 266931 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266931%3Anative-31e12e51da6ee7824f395632-step/download?source=1))
+- Manufacturer type: PBHT-125/2/03-F ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266931%3Anative-31e12e51da6ee7824f395632-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266931%3Anative-31e12e51da6ee7824f395632-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pbht\_2p.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/40e43da3-3c0d-4f80-8af8-572acd036ca1/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/40e43da3-3c0d-4f80-8af8-572acd036ca1/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266931%3Anative-31e12e51da6ee7824f395632-step/download?source=1)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/40e43da3-3c0d-4f80-8af8-572acd036ca1/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266931%3Anative-31e12e51da6ee7824f395632-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-266931/native-31e12e51da6ee7824f395632-step)
 - Redistribution: unknown
 - Original SHA-256: 31e12e51da6ee7824f39563277350769f4b1e1dbdabcc575b85f3870eb036347
@@ -96,10 +96,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266931)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/40e43da3-3c0d-4f80-8af8-572acd036ca1/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-266931%3Anative-31e12e51da6ee7824f395632-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266931)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 73624 bytes
 - Delivery SHA-256: a30d4a454d3a898601c4df405d8e4780413e7eb99bb3f92d1fc2708744aea1e1

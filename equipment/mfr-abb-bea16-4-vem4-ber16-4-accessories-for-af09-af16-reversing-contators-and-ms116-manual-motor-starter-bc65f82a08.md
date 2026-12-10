@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505060D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-vem4-ber16-4-accessories-for-af09-af16-reversing-contators-and-ms116-manual-motor-starter-bc65f82a08%3Anative-f09f29e386c3374e23420c06-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bea16-4-vem4-ber16-4-accessories-for-af09-af16-reversing-contators-and-ms116-manual-motor-starter-bc65f82a08/native-f09f29e386c3374e23420c06-dxf)
 - Redistribution: unknown
 - Original SHA-256: f09f29e386c3374e23420c060e8caa40bbc2f94640c4174e60f76e8ef0f34024
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505060D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-vem4-ber16-4-accessories-for-af09-af16-reversing-contators-and-ms116-manual-motor-starter-bc65f82a08%3Anative-f09f29e386c3374e23420c06-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505060D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-vem4-ber16-4-accessories-for-af09-af16-reversing-contators-and-ms116-manual-motor-starter-bc65f82a08%3Anative-f09f29e386c3374e23420c06-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 4456389 bytes
 - Delivery SHA-256: e4ace9ea163b3ff01219c3094bcdd742ca19cd165c27d0795553410302c4e509
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505060D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-vem4-ber16-4-accessories-for-af09-af16-reversing-contators-and-ms116-manual-motor-starter-bc65f82a08%3Anative-1ec1e34d67677fd8d3d4bafc-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bea16-4-vem4-ber16-4-accessories-for-af09-af16-reversing-contators-and-ms116-manual-motor-starter-bc65f82a08/native-1ec1e34d67677fd8d3d4bafc-pdf)
 - Redistribution: unknown
 - Original SHA-256: 1ec1e34d67677fd8d3d4bafc351d5cff9de2d3638b235559bcb129459db61a92
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505060D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-vem4-ber16-4-accessories-for-af09-af16-reversing-contators-and-ms116-manual-motor-starter-bc65f82a08%3Anative-1ec1e34d67677fd8d3d4bafc-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505060D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bea16-4-vem4-ber16-4-accessories-for-af09-af16-reversing-contators-and-ms116-manual-motor-starter-bc65f82a08%3Anative-1ec1e34d67677fd8d3d4bafc-pdf/download?source=1)
 - Delivery: original; PDF; 97203 bytes
 - Delivery SHA-256: 1ec1e34d67677fd8d3d4bafc351d5cff9de2d3638b235559bcb129459db61a92
 

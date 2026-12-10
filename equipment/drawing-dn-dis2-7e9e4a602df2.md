@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-DIS2.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-dis2-7e9e4a602df2%3Acad-dn-dis2-dwg-c576b0d959e13e/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Disconnect Terminal Blocks/DN-DIS2.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-DIS2MN.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-dis2-7e9e4a602df2%3Acad-dn-dis2-dwg-c576b0d959e13e/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Disconnect Terminal Blocks/DN-DIS2MN.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

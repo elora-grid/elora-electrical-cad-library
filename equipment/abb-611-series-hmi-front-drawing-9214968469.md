@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference RE\_611\_20
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=RE_611_20&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-611-series-hmi-front-drawing-9214968469%3Ab7e6b044d3d45409bf4d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-611-series-hmi-front-drawing-9214968469/b7e6b044d3d45409bf4d)
 - Redistribution: unknown
 - Original SHA-256: b7e6b044d3d45409bf4d07ef5ccd921ce1efd51f453e1d5bad4f836669b0beba
@@ -141,9 +141,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:26:42Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=RE_611_20&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-611-series-hmi-front-drawing-9214968469%3Ab7e6b044d3d45409bf4d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=RE_611_20&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-611-series-hmi-front-drawing-9214968469%3Ab7e6b044d3d45409bf4d/download?source=1)
 - Delivery: original; PDF; 73747 bytes
 - Delivery SHA-256: b7e6b044d3d45409bf4d07ef5ccd921ce1efd51f453e1d5bad4f836669b0beba
 

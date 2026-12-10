@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-front-element-for-pushbuttons-mcad-3d-models-m22-d-r-x0.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-d-r-xo%3Anative-c30b82ce2144ea662f325b59-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-d-r-xo/native-c30b82ce2144ea662f325b59-step)
 - Redistribution: unknown
 - Original SHA-256: c30b82ce2144ea662f325b59effa6dd708ef09b74b07dfe7fa6b9f8296cdd749
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.216605.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-front-element-for-pushbuttons-mcad-3d-models-m22-d-r-x0.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-d-r-xo%3Anative-c30b82ce2144ea662f325b59-step/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.216605.html)
 - Delivery: original; STEP; 80548 bytes
 - Delivery SHA-256: c30b82ce2144ea662f325b59effa6dd708ef09b74b07dfe7fa6b9f8296cdd749
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-d-r-xo%3Anative-909b4ff545ca9df3ffde0f8e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-d-r-xo/native-909b4ff545ca9df3ffde0f8e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 909b4ff545ca9df3ffde0f8eb97c3a1ca24891b2753e966c9df371ad6bb7c618
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.216605.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-d-r-xo%3Anative-909b4ff545ca9df3ffde0f8e-dwg/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.216605.html)
 - Delivery: original; DWG; 504723 bytes
 - Delivery SHA-256: 909b4ff545ca9df3ffde0f8eb97c3a1ca24891b2753e966c9df371ad6bb7c618
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216605.edz)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-d-r-xo%3Anative-3e82f031941b3fcffd08c2b6-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-d-r-xo/native-3e82f031941b3fcffd08c2b6-edz)
 - Redistribution: unknown
 - Original SHA-256: 3e82f031941b3fcffd08c2b6e06b651abc17396575b1bc9cbe96b0b41dd8c30d
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.216605.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216605.edz)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-d-r-xo%3Anative-3e82f031941b3fcffd08c2b6-edz/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.216605.html)
 - Delivery: original; EDZ; 118647 bytes
 - Delivery SHA-256: 3e82f031941b3fcffd08c2b6e06b651abc17396575b1bc9cbe96b0b41dd8c30d

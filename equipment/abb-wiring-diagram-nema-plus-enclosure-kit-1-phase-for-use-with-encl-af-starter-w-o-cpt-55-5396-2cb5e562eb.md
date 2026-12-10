@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SQC912743D0201
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912743D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-1-phase-for-use-with-encl-af-starter-w-o-cpt-55-5396-2cb5e562eb%3Acbd106049adabcb14de2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-wiring-diagram-nema-plus-enclosure-kit-1-phase-for-use-with-encl-af-starter-w-o-cpt-55-5396-2cb5e562eb/cbd106049adabcb14de2)
 - Redistribution: unknown
 - Original SHA-256: cbd106049adabcb14de28b4805d9f7b263f0cb6a355090f02d83c4b91513e47a
@@ -141,9 +141,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:40:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912743D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-1-phase-for-use-with-encl-af-starter-w-o-cpt-55-5396-2cb5e562eb%3Acbd106049adabcb14de2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912743D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-1-phase-for-use-with-encl-af-starter-w-o-cpt-55-5396-2cb5e562eb%3Acbd106049adabcb14de2/download?source=1)
 - Delivery: original; PDF; 233439 bytes
 - Delivery SHA-256: cbd106049adabcb14de28b4805d9f7b263f0cb6a355090f02d83c4b91513e47a
 

@@ -39,9 +39,9 @@ Use the manufacturer configuration named ComPacT BREAKER NSX250HB2 AC 3P 5.2E.
 
 - Manufacturer drawing identity: ComPacT BREAKER NSX250HB2 AC 3P 5.2E ([source](https://www.se.com/us/en/download/document/MCADPP0000044_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0000044_3D-CAD/))
-- Source document: MCADPP0000044\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000044_2D-front.dxf&p_Doc_Ref=MCADPP0000044_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0000044\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0000044_3D-simplified.stp&p_Doc_Ref=MCADPP0000044_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 104.7 × 161.2 × 122.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0000044_3D-simplified.stp&p_Doc_Ref=MCADPP0000044_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0000044\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx250hb2-ac-3p-5-2e-75d1ba2986%3Ase-f9b090a76147f23984e1/download?source=1))
+- Source document: MCADPP0000044\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx250hb2-ac-3p-5-2e-75d1ba2986%3Ase-452369fa927eb737495a/download?source=1))
+- Source-model envelope: 104.7 × 161.2 × 122.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx250hb2-ac-3p-5-2e-75d1ba2986%3Ase-452369fa927eb737495a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0000044_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000044_2D-front.dxf&p_Doc_Ref=MCADPP0000044_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx250hb2-ac-3p-5-2e-75d1ba2986%3Ase-f9b090a76147f23984e1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-breaker-nsx250hb2-ac-3p-5-2e-75d1ba2986/se-f9b090a76147f23984e1)
 - Redistribution: unknown
 - Original SHA-256: 253e7466966ebb0200a5c0c50a557847bfe5725c20d79d7ec361ccac9cdb9736
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000044_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000044_2D-front.dxf&p_Doc_Ref=MCADPP0000044_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx250hb2-ac-3p-5-2e-75d1ba2986%3Ase-f9b090a76147f23984e1/download?source=1)
 - Delivery: source-bundle; ZIP; 19344 bytes
 - Delivery SHA-256: 69fd164075b79444f7dcb205ef477ba26310bd2c2896107016f256c8940214f0
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0000044_3D-simplified.stp&p_Doc_Ref=MCADPP0000044_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx250hb2-ac-3p-5-2e-75d1ba2986%3Ase-452369fa927eb737495a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-breaker-nsx250hb2-ac-3p-5-2e-75d1ba2986/se-452369fa927eb737495a)
 - Redistribution: unknown
 - Original SHA-256: 92f95e822574948516b35f38f8d7953deefc3695b1b17d35ccb3f037914f1b16
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0000044_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0000044_3D-simplified.stp&p_Doc_Ref=MCADPP0000044_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-breaker-nsx250hb2-ac-3p-5-2e-75d1ba2986%3Ase-452369fa927eb737495a/download?source=1)
 - Delivery: source-bundle; ZIP; 570523 bytes
 - Delivery SHA-256: 1f1fd805eaa70986c005bc8c2b9170ae8eba58285f0b463b94374f5a47fd41c1
 

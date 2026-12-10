@@ -40,8 +40,8 @@ CAD model
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900608D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT XT7 3p breaker ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900608D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900608D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900608D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900608D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 210.7 × 282.5 × 487.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900608D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC900608D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt7-3p-breaker-57ec0dbb7a%3Aabb-e721df451c4da40d20b8/download?source=1))
+- Source-model envelope: 210.7 × 282.5 × 487.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt7-3p-breaker-57ec0dbb7a%3Aabb-e721df451c4da40d20b8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900608D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900608D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt7-3p-breaker-57ec0dbb7a%3Aabb-e721df451c4da40d20b8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-xt7-3p-breaker-57ec0dbb7a/abb-e721df451c4da40d20b8)
 - Redistribution: unknown
 - Original SHA-256: c65d70961cad6a7cb6f141d09179ed41e217c7a1dc182aca2dcdbb381942a47a
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900608D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900608D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-xt7-3p-breaker-57ec0dbb7a%3Aabb-e721df451c4da40d20b8/download?source=1)
 - Delivery: original; STEP; 2963513 bytes
 - Delivery SHA-256: c65d70961cad6a7cb6f141d09179ed41e217c7a1dc182aca2dcdbb381942a47a
 

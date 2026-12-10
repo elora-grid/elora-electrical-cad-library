@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D50AP7_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50ap7%3Anative-83ff0c8a596cf281db84f8c8-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d50ap7/native-83ff0c8a596cf281db84f8c8-zip)
 - Redistribution: unknown
 - Original SHA-256: 83ff0c8a596cf281db84f8c8f321ea362caff2fe23f801876749cad903fd36a7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/il/en/product/LC1D50AP7/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D50AP7_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50ap7%3Anative-83ff0c8a596cf281db84f8c8-zip/download?source=1)
 - [Rights evidence](https://www.se.com/il/en/product/LC1D50AP7/)
 - Delivery: original; ZIP; 150387 bytes
 - Delivery SHA-256: 83ff0c8a596cf281db84f8c8f321ea362caff2fe23f801876749cad903fd36a7
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D50AP7_2DSalesDrawing)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50ap7%3Anative-a83b8b3696c9ac1ea1eaf70d-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d50ap7/native-a83b8b3696c9ac1ea1eaf70d-pdf)
 - Redistribution: unknown
 - Original SHA-256: a83b8b3696c9ac1ea1eaf70dabe21511d353bad0987b888e7b93ecada83cdfff
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/il/en/product/LC1D50AP7/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D50AP7_2DSalesDrawing)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d50ap7%3Anative-a83b8b3696c9ac1ea1eaf70d-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/il/en/product/LC1D50AP7/)
 - Delivery: original; PDF; 26698 bytes
 - Delivery SHA-256: a83b8b3696c9ac1ea1eaf70dabe21511d353bad0987b888e7b93ecada83cdfff

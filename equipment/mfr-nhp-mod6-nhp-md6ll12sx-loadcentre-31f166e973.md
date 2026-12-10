@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/NHP-MD6LL12Sx-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ll12sx-loadcentre-31f166e973%3Anative-c050d5fa63196a6fac51e7a2-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6ll12sx-loadcentre-31f166e973/native-c050d5fa63196a6fac51e7a2-dwg)
 - Redistribution: unknown
 - Original SHA-256: c050d5fa63196a6fac51e7a2c93d905eceefa2fc8adfb1353d109ec835fb6526
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/NHP-MD6LL12Sx-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ll12sx-loadcentre-31f166e973%3Anative-c050d5fa63196a6fac51e7a2-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/NHP-MD6LL12Sx-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ll12sx-loadcentre-31f166e973%3Anative-c050d5fa63196a6fac51e7a2-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 611911 bytes
 - Delivery SHA-256: 5d40c3555da246ed6a1b6240e4a0eee011754913bd82c9c74e7085f69d148ab0
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/NHP-MD6LL12Sx-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ll12sx-loadcentre-31f166e973%3Anative-68823ad8dbd17403c6242569-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6ll12sx-loadcentre-31f166e973/native-68823ad8dbd17403c6242569-step)
 - Redistribution: unknown
 - Original SHA-256: 68823ad8dbd17403c624256976a93fa6281acbf16069be3e51bdb41231aa94fb
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/NHP-MD6LL12Sx-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ll12sx-loadcentre-31f166e973%3Anative-68823ad8dbd17403c6242569-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/NHP-MD6LL12Sx-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6ll12sx-loadcentre-31f166e973%3Anative-68823ad8dbd17403c6242569-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1551975 bytes
 - Delivery SHA-256: 1dea5fb362cfe64368a25ee7b94163da15509406550561a2b61cec9ababebff4
 

@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/422315.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-4-225-67%3Anative-dbea74858a1687a09698e13d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-4-225-67/native-dbea74858a1687a09698e13d-dwg)
 - Redistribution: unknown
 - Original SHA-256: dbea74858a1687a09698e13db07c88650b9a89af5eb716279e05f844825d9a1c
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-electronique-s1-dpx31600-pouvoir-de-coupure-70ka-400v-3p-1600a)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/422315.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-4-225-67%3Anative-dbea74858a1687a09698e13d-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-electronique-s1-dpx31600-pouvoir-de-coupure-70ka-400v-3p-1600a)
 - Delivery: original; DWG; 178619 bytes
 - Delivery SHA-256: dbea74858a1687a09698e13db07c88650b9a89af5eb716279e05f844825d9a1c

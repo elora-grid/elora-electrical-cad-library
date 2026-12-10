@@ -36,9 +36,9 @@ Use the manufacturer configuration named 10 ethernet jumper for modules LAN Powe
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 10 ethernet jumper for modules LAN PowerLogic T300 ([source](https://www.se.com/us/en/download/document/EMS59528_3D-CAD/))
-- Source document: EMS59528\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59528_2D-front.dxf&p_Doc_Ref=EMS59528_3D-CAD&p_enDocType=CAD))
-- Source document: EMS59528\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59528_3D-simplified.stp&p_Doc_Ref=EMS59528_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 41.2 × 38.2 × 16.7 mm ([source](https://download.se.com/files?p_File_Name=EMS59528_3D-simplified.stp&p_Doc_Ref=EMS59528_3D-CAD&p_enDocType=CAD))
+- Source document: EMS59528\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531%3Ase-a1c6d472f8be9485d6ce/download?source=1))
+- Source document: EMS59528\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531%3Ase-c18cc9785197ae2e07bd/download?source=1))
+- Source-model envelope: 41.2 × 38.2 × 16.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531%3Ase-c18cc9785197ae2e07bd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EMS59528_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59528_2D-front.dxf&p_Doc_Ref=EMS59528_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531%3Ase-a1c6d472f8be9485d6ce/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531/se-a1c6d472f8be9485d6ce)
 - Redistribution: unknown
 - Original SHA-256: 823278b4bf820578a5b3fb2bcce65c3f0a8442dec7529b1c4da152a9ed0a4ca6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59528_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59528_2D-front.dxf&p_Doc_Ref=EMS59528_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531%3Ase-a1c6d472f8be9485d6ce/download?source=1)
 - Delivery: original; DXF; 22863 bytes
 - Delivery SHA-256: 823278b4bf820578a5b3fb2bcce65c3f0a8442dec7529b1c4da152a9ed0a4ca6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59528_3D-simplified.stp&p_Doc_Ref=EMS59528_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531%3Ase-c18cc9785197ae2e07bd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531/se-c18cc9785197ae2e07bd)
 - Redistribution: unknown
 - Original SHA-256: 8918ad832d8bef533b6e5aae3f21c4b3625755a678179b61adccd35c3ef71ed2
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59528_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59528_3D-simplified.stp&p_Doc_Ref=EMS59528_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531%3Ase-c18cc9785197ae2e07bd/download?source=1)
 - Delivery: source-bundle; ZIP; 124148 bytes
 - Delivery SHA-256: 59d1596051db9a9f1c6a38e9f18d4fe6da8d727bd9d831ab71e8d9195af17449
 

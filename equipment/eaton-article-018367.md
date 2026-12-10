@@ -2,7 +2,7 @@
 
 Eaton T3-2-8150/E — Reversing switch, 32 A, flush mounting, 2 contact units, Contacts: 3, 45 °, maintained, 0 (Off) position, spring-return, Höher\>0\<Tiefer. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-018367) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-018367.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-018367.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-018367) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-018367.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-018367.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-018367)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 018367 ([source](https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad_files_001.zip))
-- Manufacturer type: T3-2-8150/E ([source](https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad_files_001.zip))
+- Manufacturer reference: 018367 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-018367))
+- Manufacturer type: T3-2-8150/E ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-018367))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-018367))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t3\_2\_e.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/3051b125-1dfc-403f-baa2-3562a3a6e733/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-018367)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_2_e.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-018367%3Anative-934723b63d9da4d73c42e7b9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-018367/native-934723b63d9da4d73c42e7b9-step)
 - Redistribution: unknown
 - Original SHA-256: 934723b63d9da4d73c42e7b90c5f7542ed24698d678d8f259cdfb9946f68a43c
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_2_e.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-018367%3Anative-934723b63d9da4d73c42e7b9-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t3_2_e.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-018367%3Anative-934723b63d9da4d73c42e7b9-step/download?source=1)
 - Delivery: source-bundle; ZIP; 422160 bytes
 - Delivery SHA-256: 8831ecf67f150755d30d6a571229375929d5732c988ce147e2c32b36bcf79f7d
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spacial SFN Upper and lower frame 1200x
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spacial SFN Upper and lower frame 1200x400 RAL7035 ([source](https://www.se.com/us/en/download/document/NSYSFNC124_3D-CAD/))
-- Source document: NSYSFNC124\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFNC124_2D-front.dxf&p_Doc_Ref=NSYSFNC124_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFNC124\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFNC124_3D-simplified.stp&p_Doc_Ref=NSYSFNC124_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 1200 × 301 × 400 mm ([source](https://download.se.com/files?p_File_Name=NSYSFNC124_3D-simplified.stp&p_Doc_Ref=NSYSFNC124_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSFNC124\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sfn-upper-and-lower-frame-1200x400-ral7035-a58001031d%3Ase-76c6b449b653abeaa2ad/download?source=1))
+- Source document: NSYSFNC124\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sfn-upper-and-lower-frame-1200x400-ral7035-a58001031d%3Ase-ecf57fa0e23f19b0a495/download?source=1))
+- Source-model envelope: 1200 × 301 × 400 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sfn-upper-and-lower-frame-1200x400-ral7035-a58001031d%3Ase-ecf57fa0e23f19b0a495/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFNC124_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFNC124_2D-front.dxf&p_Doc_Ref=NSYSFNC124_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sfn-upper-and-lower-frame-1200x400-ral7035-a58001031d%3Ase-76c6b449b653abeaa2ad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacial-sfn-upper-and-lower-frame-1200x400-ral7035-a58001031d/se-76c6b449b653abeaa2ad)
 - Redistribution: unknown
 - Original SHA-256: a5c0ade5127cd2aa27064c3c00d0778d60d08b11f068e65fd5f23ea1ad8fa991
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFNC124_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFNC124_2D-front.dxf&p_Doc_Ref=NSYSFNC124_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sfn-upper-and-lower-frame-1200x400-ral7035-a58001031d%3Ase-76c6b449b653abeaa2ad/download?source=1)
 - Delivery: original; DXF; 57415 bytes
 - Delivery SHA-256: a5c0ade5127cd2aa27064c3c00d0778d60d08b11f068e65fd5f23ea1ad8fa991
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFNC124_3D-simplified.stp&p_Doc_Ref=NSYSFNC124_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sfn-upper-and-lower-frame-1200x400-ral7035-a58001031d%3Ase-ecf57fa0e23f19b0a495/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacial-sfn-upper-and-lower-frame-1200x400-ral7035-a58001031d/se-ecf57fa0e23f19b0a495)
 - Redistribution: unknown
 - Original SHA-256: f21aba95123dcbd8de257911da452b38056f55a3d9d58f2e2c9f3f929c31f848
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFNC124_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFNC124_3D-simplified.stp&p_Doc_Ref=NSYSFNC124_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sfn-upper-and-lower-frame-1200x400-ral7035-a58001031d%3Ase-ecf57fa0e23f19b0a495/download?source=1)
 - Delivery: source-bundle; ZIP; 591629 bytes
 - Delivery SHA-256: 073c4332570b0307a6502f2a2078004acf7a2e5ae4ba555f4cd9ec55f738f6b1
 

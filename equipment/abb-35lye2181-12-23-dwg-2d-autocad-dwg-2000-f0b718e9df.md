@@ -39,12 +39,12 @@ The supplied configuration is “35LYE2181\_12.23”. Keep those frame, mounting
 - Source configurations grouped on this page: 35LYE2181\_12.23; 35LYE2181: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 35LYE2181\_12.23; 35LYE2181 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 35LYE2181 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 35LYE2181\_12.23; 35LYE2181 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 35LYE2181\_12.23; 35LYE2181 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
+- Manufacturer reference: 35LYE2181 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3Af32ba95a4fbbdf84db22/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3Af32ba95a4fbbdf84db22/download?source=1))
+- Manufacturer reference: 35LYE2181\_12.23; 35LYE2181 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3Af43f22c8323ef43325f2/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3Af43f22c8323ef43325f2/download?source=1))
+- Manufacturer reference: 35LYE2181\_12.23; 35LYE2181 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3A109a3bce62a67f916cb0/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3A109a3bce62a67f916cb0/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 35LYE2181
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3Af32ba95a4fbbdf84db22/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df/f32ba95a4fbbdf84db22)
 - Redistribution: unknown
 - Original SHA-256: f32ba95a4fbbdf84db226eb1b9ad9cf74d8c928ac323a41e0c7565808657d63e
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:30:35Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3Af32ba95a4fbbdf84db22/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3Af32ba95a4fbbdf84db22/download?source=1)
 - Delivery: original; PDF; 111081 bytes
 - Delivery SHA-256: f32ba95a4fbbdf84db226eb1b9ad9cf74d8c928ac323a41e0c7565808657d63e
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 35LYE2181\_12.23
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3Af43f22c8323ef43325f2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df/f43f22c8323ef43325f2)
 - Redistribution: unknown
 - Original SHA-256: f43f22c8323ef43325f25823534d563fd9de7d0b9de75687e876c4927e6ed742
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:20Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3Af43f22c8323ef43325f2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3Af43f22c8323ef43325f2/download?source=1)
 - Delivery: original; SAT; 4347296 bytes
 - Delivery SHA-256: f43f22c8323ef43325f25823534d563fd9de7d0b9de75687e876c4927e6ed742
 
@@ -182,7 +182,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LYE2181\_12.23
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3A109a3bce62a67f916cb0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df/109a3bce62a67f916cb0)
 - Redistribution: unknown
 - Original SHA-256: 109a3bce62a67f916cb015601bb7f4537b92afb6a4a41df85524d05fbc02087e
@@ -191,9 +191,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:01:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3A109a3bce62a67f916cb0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3A109a3bce62a67f916cb0/download?source=1)
 - Delivery: original; SLDPRT; 1431853 bytes
 - Delivery SHA-256: 109a3bce62a67f916cb015601bb7f4537b92afb6a4a41df85524d05fbc02087e
 
@@ -201,7 +201,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 35LYE2181\_12.23, revision C. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2181_12.23&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2181-12-23-dwg-2d-autocad-dwg-2000-f0b718e9df%3Aofficial-dxf-e86fa133924cc8e80592/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

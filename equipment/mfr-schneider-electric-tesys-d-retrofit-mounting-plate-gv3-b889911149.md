@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - RETROFIT MOUNTING PLATE (GV3.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - RETROFIT MOUNTING PLATE (GV3 ([source](https://www.se.com/us/en/download/document/MCADPD0004353_3D-CAD/))
-- Source document: MCADPD0004353\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004353_2D-front.dxf&p_Doc_Ref=MCADPD0004353_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004353\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004353_3D-simplified.stp&p_Doc_Ref=MCADPD0004353_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 60 × 163 × 7 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004353_3D-simplified.stp&p_Doc_Ref=MCADPD0004353_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004353\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-retrofit-mounting-plate-gv3-b889911149%3Ase-5b399e586730e6a0be61/download?source=1))
+- Source document: MCADPD0004353\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-retrofit-mounting-plate-gv3-b889911149%3Ase-553360d840faf15b1aaa/download?source=1))
+- Source-model envelope: 60 × 163 × 7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-retrofit-mounting-plate-gv3-b889911149%3Ase-553360d840faf15b1aaa/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004353_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004353_2D-front.dxf&p_Doc_Ref=MCADPD0004353_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-retrofit-mounting-plate-gv3-b889911149%3Ase-5b399e586730e6a0be61/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-retrofit-mounting-plate-gv3-b889911149/se-5b399e586730e6a0be61)
 - Redistribution: unknown
 - Original SHA-256: 51f9a81cdb394fbdfbbb5dd9ea9874988e342285b88ee059abd9b2b3bc69939b
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004353_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004353_2D-front.dxf&p_Doc_Ref=MCADPD0004353_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-retrofit-mounting-plate-gv3-b889911149%3Ase-5b399e586730e6a0be61/download?source=1)
 - Delivery: original; DXF; 22415 bytes
 - Delivery SHA-256: 51f9a81cdb394fbdfbbb5dd9ea9874988e342285b88ee059abd9b2b3bc69939b
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004353_3D-simplified.stp&p_Doc_Ref=MCADPD0004353_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-retrofit-mounting-plate-gv3-b889911149%3Ase-553360d840faf15b1aaa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-retrofit-mounting-plate-gv3-b889911149/se-553360d840faf15b1aaa)
 - Redistribution: unknown
 - Original SHA-256: bf17e001605d003ba90192d55fe602f2c0b8bc622e35b64926b3fb2dfb9e4e85
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004353_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004353_3D-simplified.stp&p_Doc_Ref=MCADPD0004353_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-retrofit-mounting-plate-gv3-b889911149%3Ase-553360d840faf15b1aaa/download?source=1)
 - Delivery: source-bundle; ZIP; 37975 bytes
 - Delivery SHA-256: 386586f05d5d320ae37a6ed1ad357a4780021c7d601c97f9a470e4223b91abf5
 

@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800021F0400.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F0400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t2-pluggable-prom-profile-qs-n1-ts-64de5f64e7%3A4f2110f87c39d860080c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-igs-t2-pluggable-prom-profile-qs-n1-ts-64de5f64e7/4f2110f87c39d860080c)
 - Redistribution: unknown
 - Original SHA-256: 4f2110f87c39d860080c62a9c3f25182240fe80c2be9a8ee68c0ade3db8ed76a
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:28:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F0400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t2-pluggable-prom-profile-qs-n1-ts-64de5f64e7%3A4f2110f87c39d860080c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F0400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t2-pluggable-prom-profile-qs-n1-ts-64de5f64e7%3A4f2110f87c39d860080c/download?source=1)
 - Delivery: original; PDF; 105300 bytes
 - Delivery SHA-256: 4f2110f87c39d860080c62a9c3f25182240fe80c2be9a8ee68c0ade3db8ed76a
 

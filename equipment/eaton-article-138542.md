@@ -2,7 +2,7 @@
 
 Eaton MCCB2-250/I45E-200 — Housing, insulated material, for molded-case circuit-breaker NZM2 size, HxWxD=500x375x225mm. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-138542) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-138542.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-138542.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-138542) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-138542.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-138542.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-138542)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 138542 ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
-- Manufacturer type: MCCB2-250/I45E-200 ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip))
+- Manufacturer reference: 138542 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-138542))
+- Manufacturer type: MCCB2-250/I45E-200 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-138542))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-138542))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use mccb2\_250\_i45e\_200.stp to place the original solid geometry in your 3D as
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/97c925dd-b54c-41be-af13-3fa420d8a997/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-138542)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/mccb2_250_i45e_200.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-138542%3Anative-a14dd727413ff5695448ea4a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-138542/native-a14dd727413ff5695448ea4a-step)
 - Redistribution: unknown
 - Original SHA-256: a14dd727413ff5695448ea4a0ca2d9d0f118bbc33068d1b65210ba1ef403c414
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/mccb2_250_i45e_200.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-138542%3Anative-a14dd727413ff5695448ea4a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/mccb2_250_i45e_200.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-138542%3Anative-a14dd727413ff5695448ea4a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1106506 bytes
 - Delivery SHA-256: eb097252fa428da2ba690cd59ddab2f132c279bfcc5c7378d8af7af2019f184f
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosure-mcad-drawings-mccb2-250-i45e-200.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-138542%3Anative-1a5eeeef0ae45e95a834e826-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-138542/native-1a5eeeef0ae45e95a834e826-dwg)
 - Redistribution: unknown
 - Original SHA-256: 1a5eeeef0ae45e95a834e826802d6e68ba11bbc8efddaf3405335cffa40edb83
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosure-mcad-drawings-mccb2-250-i45e-200.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-138542%3Anative-1a5eeeef0ae45e95a834e826-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg03/eaton-enclosure-mcad-drawings-mccb2-250-i45e-200.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-138542%3Anative-1a5eeeef0ae45e95a834e826-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 503547 bytes
 - Delivery SHA-256: 96e689e573d400f4433507cf6def53633f0231992ad5664c666b0a4dee2a49e0
 

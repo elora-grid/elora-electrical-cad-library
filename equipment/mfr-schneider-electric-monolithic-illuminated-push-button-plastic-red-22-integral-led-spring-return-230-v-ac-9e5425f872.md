@@ -37,8 +37,8 @@ Use the manufacturer configuration named Monolithic illuminated push button, pla
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Monolithic illuminated push button, plastic, red, Ø22, integral LED, spring return, 230 V AC, 1 NC ([source](https://www.se.com/us/en/download/document/XB7NW34M2-3d/))
-- Source document: XB7NW34M2-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XB7NW34M2-3d&p_enDocType=CAD))
-- Source-model envelope: 29 × 55.9 × 28.7 mm ([source](https://download.se.com/files?p_Doc_Ref=XB7NW34M2-3d&p_enDocType=CAD))
+- Source document: XB7NW34M2-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-illuminated-push-button-plastic-red-22-integral-led-spring-return-230-v-ac-9e5425f872%3Ase-809d82b400ae3a2b0166/download?source=1))
+- Source-model envelope: 29 × 55.9 × 28.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-illuminated-push-button-plastic-red-22-integral-led-spring-return-230-v-ac-9e5425f872%3Ase-809d82b400ae3a2b0166/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB7NW34M2-3d/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB7NW34M2-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-illuminated-push-button-plastic-red-22-integral-led-spring-return-230-v-ac-9e5425f872%3Ase-809d82b400ae3a2b0166/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-monolithic-illuminated-push-button-plastic-red-22-integral-led-spring-return-230-v-ac-9e5425f872/se-809d82b400ae3a2b0166)
 - Redistribution: unknown
 - Original SHA-256: d913a731e14c9541ddc9d1b50aa513cc70346d63630e6967b9492a6f85154c38
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB7NW34M2-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB7NW34M2-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-monolithic-illuminated-push-button-plastic-red-22-integral-led-spring-return-230-v-ac-9e5425f872%3Ase-809d82b400ae3a2b0166/download?source=1)
 - Delivery: source-bundle; ZIP; 181828 bytes
 - Delivery SHA-256: f45cb64cf4351f0e75a33447f0db2063f88106dcc788c76059d2ce30e0a7b900
 

@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider2/2020q3/documents/749fff75e1c3fc1a1776de4d982645f743901b56)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848330%3Anative-53e9a065fa16b9113e8e53a2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv848330/native-53e9a065fa16b9113e8e53a2-step)
 - Redistribution: unknown
 - Original SHA-256: 53e9a065fa16b9113e8e53a24b9b032d31faa2bdcaceaf64c83f0d2cc8addee7
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/LV848330/switch-disconnector-masterpact-mtz2-40-ha-4000-a-4-poles-drawout/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider2/2020q3/documents/749fff75e1c3fc1a1776de4d982645f743901b56)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848330%3Anative-53e9a065fa16b9113e8e53a2-step/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/LV848330/switch-disconnector-masterpact-mtz2-40-ha-4000-a-4-poles-drawout/)
 - Delivery: original; STEP; 1364793 bytes
 - Delivery SHA-256: 53e9a065fa16b9113e8e53a24b9b032d31faa2bdcaceaf64c83f0d2cc8addee7
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider2/2020q3/documents/6b69f1087a9e77e95b7a7e2dbc6edeaef808ab30)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848330%3Anative-6c831f50a4156e23cf5e0ab2-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv848330/native-6c831f50a4156e23cf5e0ab2-dwg)
 - Redistribution: unknown
 - Original SHA-256: 6c831f50a4156e23cf5e0ab21d371b59e7f6c2f4936efa16c3be55c6c35aff15
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/LV848330/switch-disconnector-masterpact-mtz2-40-ha-4000-a-4-poles-drawout/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider2/2020q3/documents/6b69f1087a9e77e95b7a7e2dbc6edeaef808ab30)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848330%3Anative-6c831f50a4156e23cf5e0ab2-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/LV848330/switch-disconnector-masterpact-mtz2-40-ha-4000-a-4-poles-drawout/)
 - Delivery: original; DWG; 4950949 bytes
 - Delivery SHA-256: 6c831f50a4156e23cf5e0ab21d371b59e7f6c2f4936efa16c3be55c6c35aff15

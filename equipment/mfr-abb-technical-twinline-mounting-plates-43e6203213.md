@@ -34,7 +34,7 @@ Use the manufacturer configuration named Technical - TwinLine Mounting Plates.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Technical - TwinLine Mounting Plates ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000032D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CPC000032D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000032D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CPC000032D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-mounting-plates-43e6203213%3Aabb-4dd33e5435a13dc977f1/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000032D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-mounting-plates-43e6203213%3Aabb-4dd33e5435a13dc977f1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-technical-twinline-mounting-plates-43e6203213/abb-4dd33e5435a13dc977f1)
 - Redistribution: unknown
 - Original SHA-256: f142a8750fc1a7367f4e73266cda34b73455288c858a1490987a4d00e72b8926
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000032D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000032D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-mounting-plates-43e6203213%3Aabb-4dd33e5435a13dc977f1/download?source=1)
 - Delivery: original; SVG; 528947 bytes
 - Delivery SHA-256: f142a8750fc1a7367f4e73266cda34b73455288c858a1490987a4d00e72b8926
 

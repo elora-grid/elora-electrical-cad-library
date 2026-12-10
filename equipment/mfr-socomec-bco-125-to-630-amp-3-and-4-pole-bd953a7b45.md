@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Socomec-BCO-125-to-630-amp-3-and-4-pole-2D-CAD-Blocks-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-bco-125-to-630-amp-3-and-4-pole-bd953a7b45%3Anhp-46809/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-bco-125-to-630-amp-3-and-4-pole-bd953a7b45/nhp-46809)
 - Redistribution: unknown
 - Original SHA-256: 998992d0a775f30b7ef2d6266532ddfa4be79a7ae3b77fdbb7e4db971d951cb7
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:19:18.382516+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Socomec-BCO-125-to-630-amp-3-and-4-pole-2D-CAD-Blocks-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-bco-125-to-630-amp-3-and-4-pole-bd953a7b45%3Anhp-46809/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Socomec-BCO-125-to-630-amp-3-and-4-pole-2D-CAD-Blocks-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-bco-125-to-630-amp-3-and-4-pole-bd953a7b45%3Anhp-46809/download?source=1)
 - Delivery: original; ZIP; 2032677 bytes
 - Delivery SHA-256: 998992d0a775f30b7ef2d6266532ddfa4be79a7ae3b77fdbb7e4db971d951cb7
 

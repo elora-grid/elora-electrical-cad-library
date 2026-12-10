@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB213F_2D-front.dxf&p_Doc_Ref=MX9SB213F_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-flush-d7fb12c456%3Anative-160d6f9bee352c60e5c69329-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-2-row-26-mod-flush-d7fb12c456/native-160d6f9bee352c60e5c69329-dxf)
 - Redistribution: unknown
 - Original SHA-256: 160d6f9bee352c60e5c69329dc17f8fe24d661da0e4271df1cad3367a4283394
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB213F_2D-front.dxf&p_Doc_Ref=MX9SB213F_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-flush-d7fb12c456%3Anative-160d6f9bee352c60e5c69329-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB213F_2D-front.dxf&p_Doc_Ref=MX9SB213F_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-flush-d7fb12c456%3Anative-160d6f9bee352c60e5c69329-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 7255 bytes
 - Delivery SHA-256: 2e411afcea71b68cbcdc6ab29fdea24833f32827ed345eb0bea6d981bb618af5
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB213F_3D-simplified.stp&p_Doc_Ref=MX9SB213F_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-flush-d7fb12c456%3Anative-c9330ba1ad422b6d2c2ae465-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-2-row-26-mod-flush-d7fb12c456/native-c9330ba1ad422b6d2c2ae465-step)
 - Redistribution: unknown
 - Original SHA-256: c9330ba1ad422b6d2c2ae46589770b127fc35d1d349d1909ee86149097d8e389
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB213F_3D-simplified.stp&p_Doc_Ref=MX9SB213F_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-flush-d7fb12c456%3Anative-c9330ba1ad422b6d2c2ae465-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB213F_3D-simplified.stp&p_Doc_Ref=MX9SB213F_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-2-row-26-mod-flush-d7fb12c456%3Anative-c9330ba1ad422b6d2c2ae465-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1067615 bytes
 - Delivery SHA-256: 432cc47de003bf4e1d22afc297e74ef23d1312dacec057f415bf1dd1ced626e0
 

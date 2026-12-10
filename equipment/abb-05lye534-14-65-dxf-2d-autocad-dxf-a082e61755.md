@@ -40,13 +40,13 @@ The supplied configuration is “05LYE534\_14.65”. Keep those frame, mounting 
 - Source configurations grouped on this page: 05LYE534\_14.65; 05LYE534: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=E))
 - Manufacturer reference: 05LYE534\_14.65; 05LYE534 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=E))
-- Motor drawing designation (05LYE534): STD HORZ 143-5TC TENV INVERTER STD "BA" (THRU-SHAFT ENC) ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 05LYE534 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 05LYE534\_14.65; 05LYE534 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 05LYE534\_14.65; 05LYE534 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
+- Motor drawing designation (05LYE534): STD HORZ 143-5TC TENV INVERTER STD "BA" (THRU-SHAFT ENC) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A3b3f1a75a3526c1a0b8c/download?source=1))
+- Manufacturer reference: 05LYE534 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A3b3f1a75a3526c1a0b8c/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A3b3f1a75a3526c1a0b8c/download?source=1))
+- Manufacturer reference: 05LYE534\_14.65; 05LYE534 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A81be5eeea628c0109e25/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A81be5eeea628c0109e25/download?source=1))
+- Manufacturer reference: 05LYE534\_14.65; 05LYE534 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A21db63534cb22b90b8e4/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A21db63534cb22b90b8e4/download?source=1))
 
 ## What the equipment does
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 05LYE534
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A3b3f1a75a3526c1a0b8c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755/3b3f1a75a3526c1a0b8c)
 - Redistribution: unknown
 - Original SHA-256: 3b3f1a75a3526c1a0b8c4f4b7c297f787e6b25f1a5dcda51c705264105722255
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:37:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A3b3f1a75a3526c1a0b8c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A3b3f1a75a3526c1a0b8c/download?source=1)
 - Delivery: original; PDF; 165596 bytes
 - Delivery SHA-256: 3b3f1a75a3526c1a0b8c4f4b7c297f787e6b25f1a5dcda51c705264105722255
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 05LYE534\_14.65
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A21db63534cb22b90b8e4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755/21db63534cb22b90b8e4)
 - Redistribution: unknown
 - Original SHA-256: 21db63534cb22b90b8e48b97df1fb068904b635c4f83a630c8becd9396459562
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:00Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A21db63534cb22b90b8e4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A21db63534cb22b90b8e4/download?source=1)
 - Delivery: original; STEP; 17091835 bytes
 - Delivery SHA-256: 21db63534cb22b90b8e48b97df1fb068904b635c4f83a630c8becd9396459562
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 05LYE534\_14.65
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A81be5eeea628c0109e25/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755/81be5eeea628c0109e25)
 - Redistribution: unknown
 - Original SHA-256: 81be5eeea628c0109e25a188f80121cdf0f87d5f50719e0bb87fd3ae22e1a830
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:23:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A81be5eeea628c0109e25/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755%3A81be5eeea628c0109e25/download?source=1)
 - Delivery: original; SLDPRT; 3584512 bytes
 - Delivery SHA-256: 81be5eeea628c0109e25a188f80121cdf0f87d5f50719e0bb87fd3ae22e1a830
 

@@ -2,7 +2,7 @@
 
 Eaton T5B-6-8362/Z — Changeover switch, 63 A, rear mounting, 6 contact units, Contacts: 12, 60 °, maintained, 0 (Off) position, 1-0-2, Design number 8362. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091716) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-091716.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-091716.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091716) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-091716.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-091716.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091716)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 091716 ([source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip))
-- Manufacturer type: T5B-6-8362/Z ([source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip))
+- Manufacturer reference: 091716 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091716))
+- Manufacturer type: T5B-6-8362/Z ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091716))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091716))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t5(b)\_6\_z.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091716)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_6_z.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-091716%3Anative-5eaa7fccc1b37fa59259ffd8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-091716/native-5eaa7fccc1b37fa59259ffd8-step)
 - Redistribution: unknown
 - Original SHA-256: 5eaa7fccc1b37fa59259ffd8a14fa59312d579abcca6ee7b81803c4af473f9f6
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_6_z.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-091716%3Anative-5eaa7fccc1b37fa59259ffd8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_6_z.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-091716%3Anative-5eaa7fccc1b37fa59259ffd8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 629999 bytes
 - Delivery SHA-256: d141571ada139195368e5f19634d1e8d70302411783059806d01d67c5dc7767c
 

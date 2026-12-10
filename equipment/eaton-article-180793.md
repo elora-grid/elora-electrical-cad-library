@@ -2,7 +2,7 @@
 
 Eaton M22-FK01SMC10 — Self-monitoring contact elements, Cage Clamp, Push-in, Front fixing, 1 NC, 24 V 1.5 A. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180793) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180793.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180793.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180793) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180793.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-180793.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180793)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 180793 ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
-- Manufacturer type: M22-FK01SMC10 ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip))
+- Manufacturer reference: 180793 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180793))
+- Manufacturer type: M22-FK01SMC10 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180793))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180793))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use m22\_fk01smc10.stp to place the original solid geometry in your 3D assembly.
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/c48be9d0-82d6-4454-a930-c3ea14da62aa/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-180793)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/m22_fk01smc10.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180793%3Anative-e61a3c402087b1ea91df439b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-180793/native-e61a3c402087b1ea91df439b-step)
 - Redistribution: unknown
 - Original SHA-256: e61a3c402087b1ea91df439bf895c1e05e0b2001280982dffa4319dfaa2abacc
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/m22_fk01smc10.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180793%3Anative-e61a3c402087b1ea91df439b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/m22_fk01smc10.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180793%3Anative-e61a3c402087b1ea91df439b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 136570 bytes
 - Delivery SHA-256: d8ab9254abbd0bac8cd3390acf0dda15f1f818d11a8bad43290a62f43e9b943e
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-m22-fk01smc10.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180793%3Anative-de33b56c6d6791bc74b9d8fc-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-180793/native-de33b56c6d6791bc74b9d8fc-dwg)
 - Redistribution: unknown
 - Original SHA-256: de33b56c6d6791bc74b9d8fcb3c2f654496cc6f1667537c33a886883540db94b
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-m22-fk01smc10.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180793%3Anative-de33b56c6d6791bc74b9d8fc-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-m22-fk01smc10.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-180793%3Anative-de33b56c6d6791bc74b9d8fc-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 437231 bytes
 - Delivery SHA-256: 9449104e89f379ed65f5b06c31ca5087053bd22b08b3904892afc02a5711d3cf
 

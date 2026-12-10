@@ -34,7 +34,7 @@ Use the manufacturer configuration named CP-S.3 24/20.0.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CP-S.3 24/20.0 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC271004V0021&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CDC271004V0021; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC271004V0021&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CDC271004V0021; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-s-3-24-20-0-92f724ddb7%3Aabb-dce1f1a7eb1a9d5740e2/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC271004V0021&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-s-3-24-20-0-92f724ddb7%3Aabb-dce1f1a7eb1a9d5740e2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cp-s-3-24-20-0-92f724ddb7/abb-dce1f1a7eb1a9d5740e2)
 - Redistribution: unknown
 - Original SHA-256: 04c37ae2c1b21da90067e44b77b995f5a17e052973a36b3715f689e53d68cbb6
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC271004V0021&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC271004V0021&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-s-3-24-20-0-92f724ddb7%3Aabb-dce1f1a7eb1a9d5740e2/download?source=1)
 - Delivery: original; SVG; 44372 bytes
 - Delivery SHA-256: 04c37ae2c1b21da90067e44b77b995f5a17e052973a36b3715f689e53d68cbb6
 

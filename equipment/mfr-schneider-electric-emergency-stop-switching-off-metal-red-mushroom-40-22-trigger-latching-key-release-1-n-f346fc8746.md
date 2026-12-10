@@ -36,9 +36,9 @@ Use the manufacturer configuration named Emergency stop switching off, metal, re
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Emergency stop switching off, metal, red mushroom Ø40, Ø22, trigger latching key release, 1 NC ([source](https://www.se.com/us/en/download/document/xb4bs9442-3d/))
-- Source document: xb4bs9442-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xb4bs9442-3d_2D-front.DXF&p_Doc_Ref=xb4bs9442-3d&p_enDocType=CAD))
-- Source document: xb4bs9442-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xb4bs9442-3d.stp&p_Doc_Ref=xb4bs9442-3d&p_enDocType=CAD))
-- Source-model envelope: 38.8 × 45.5 × 81.9 mm ([source](https://download.se.com/files?p_File_Name=xb4bs9442-3d.stp&p_Doc_Ref=xb4bs9442-3d&p_enDocType=CAD))
+- Source document: xb4bs9442-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-key-release-1-n-f346fc8746%3Ase-65a0f62d58bba35ae28c/download?source=1))
+- Source document: xb4bs9442-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-key-release-1-n-f346fc8746%3Ase-892c7781455418477c00/download?source=1))
+- Source-model envelope: 38.8 × 45.5 × 81.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-key-release-1-n-f346fc8746%3Ase-892c7781455418477c00/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/xb4bs9442-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xb4bs9442-3d_2D-front.DXF&p_Doc_Ref=xb4bs9442-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-key-release-1-n-f346fc8746%3Ase-65a0f62d58bba35ae28c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-key-release-1-n-f346fc8746/se-65a0f62d58bba35ae28c)
 - Redistribution: unknown
 - Original SHA-256: bf201aeda76b2d5ac295035af9f776caeb64f1f3cde3384903ba1e6bf2ced6f8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xb4bs9442-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xb4bs9442-3d_2D-front.DXF&p_Doc_Ref=xb4bs9442-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-key-release-1-n-f346fc8746%3Ase-65a0f62d58bba35ae28c/download?source=1)
 - Delivery: original; DXF; 115085 bytes
 - Delivery SHA-256: bf201aeda76b2d5ac295035af9f776caeb64f1f3cde3384903ba1e6bf2ced6f8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=xb4bs9442-3d.stp&p_Doc_Ref=xb4bs9442-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-key-release-1-n-f346fc8746%3Ase-892c7781455418477c00/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-key-release-1-n-f346fc8746/se-892c7781455418477c00)
 - Redistribution: unknown
 - Original SHA-256: d093d0ad64bc56b61fe2b7fbe7250acdd6fb399dbd6b795fad0f4090d7272575
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xb4bs9442-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xb4bs9442-3d.stp&p_Doc_Ref=xb4bs9442-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-key-release-1-n-f346fc8746%3Ase-892c7781455418477c00/download?source=1)
 - Delivery: source-bundle; ZIP; 489317 bytes
 - Delivery SHA-256: 171913ffea8013817b336345eb7eafda0aac63e203729c6e603eb2f453b61e08
 

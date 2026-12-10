@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P400-P630-Terminal-Cover-Wide-3P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p400-p630-terminal-cover-wide-3p-ad405ba934%3Anhp-183476/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-p400-p630-terminal-cover-wide-3p-ad405ba934/nhp-183476)
 - Redistribution: unknown
 - Original SHA-256: ac3c0aa56fc8e72a6d78a615615ddc5192cf739bbdd7f1d9692743e713d510fb
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:02.720588+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P400-P630-Terminal-Cover-Wide-3P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p400-p630-terminal-cover-wide-3p-ad405ba934%3Anhp-183476/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P400-P630-Terminal-Cover-Wide-3P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p400-p630-terminal-cover-wide-3p-ad405ba934%3Anhp-183476/download?source=1)
 - Delivery: original; DWG; 169472 bytes
 - Delivery SHA-256: ac3c0aa56fc8e72a6d78a615615ddc5192cf739bbdd7f1d9692743e713d510fb
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Terasaki-P400-P630-Terminal-Cover-Wide-3P-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P400-P630-Terminal-Cover-Wide-3P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p400-p630-terminal-cover-wide-3p-ad405ba934%3Anhp-183476/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ac3c0aa56fc8e72a6d78a615615ddc5192cf739bbdd7f1d9692743e713d510fb
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:02.720588+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P400-P630-Terminal-Cover-Wide-3P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p400-p630-terminal-cover-wide-3p-ad405ba934%3Anhp-183476/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Terasaki-P400-P630-Terminal-Cover-Wide-3P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-p400-p630-terminal-cover-wide-3p-ad405ba934%3Anhp-183476/download?source=1)
 - Delivery: converted; DXF; 830463 bytes
 - Delivery SHA-256: 639100208c3e03fe0de0517035c7c03e817af87fc574f4b3a868df65b491501e
 

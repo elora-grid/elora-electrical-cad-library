@@ -1,0 +1,2786 @@
+{
+  "schemaVersion": 1,
+  "category": "protection",
+  "page": 12,
+  "entries": [
+    {
+      "id": "harger-lightning-grounding-article-bgc4",
+      "name": "BGC4 — Water Pipe Ground Clamp",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-bgc4",
+      "recordPath": "equipment/harger-lightning-grounding-article-bgc4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-bgc4.json"
+    },
+    {
+      "id": "obo-bettermann-article-5016160",
+      "name": "5016160 — Expansion strip for foundation earth electrode systems",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5016160",
+      "recordPath": "equipment/obo-bettermann-article-5016160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5016160.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-415",
+      "name": "ERB 415 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-415",
+      "recordPath": "equipment/a-n-wallis-article-erb-415.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-415.json"
+    },
+    {
+      "id": "obo-bettermann-article-5025206",
+      "name": "5025206 — Spacer for flat conductor, with wood screw and spacer piece",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5025206",
+      "recordPath": "equipment/obo-bettermann-article-5025206.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5025206.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-418",
+      "name": "ERB 418 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-418",
+      "recordPath": "equipment/a-n-wallis-article-erb-418.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-418.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-bgc42-5-4",
+      "name": "BGC42.5-4 — Water Pipe Ground Clamp",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-bgc42-5-4",
+      "recordPath": "equipment/harger-lightning-grounding-article-bgc42-5-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-bgc42-5-4.json"
+    },
+    {
+      "id": "obo-bettermann-article-5028035",
+      "name": "5028035 — Spacer for flat conductor, with steel spreading anchor Ø 10",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5028035",
+      "recordPath": "equipment/obo-bettermann-article-5028035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5028035.json"
+    },
+    {
+      "id": "a-n-wallis-article-erb-424",
+      "name": "ERB 424 — Copperbond Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erb-424",
+      "recordPath": "equipment/a-n-wallis-article-erb-424.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erb-424.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-bgc4scs",
+      "name": "BGC4SCS — Conduit Bonding Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-bgc4scs",
+      "recordPath": "equipment/harger-lightning-grounding-article-bgc4scs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-bgc4scs.json"
+    },
+    {
+      "id": "obo-bettermann-article-5030234",
+      "name": "5030234 — Spacer for flat conductor, with wood screw",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5030234",
+      "recordPath": "equipment/obo-bettermann-article-5030234.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5030234.json"
+    },
+    {
+      "id": "obo-bettermann-article-5032040",
+      "name": "5032040 — Spacer for flat conductor with fastening hole Ø 6.5",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5032040",
+      "recordPath": "equipment/obo-bettermann-article-5032040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5032040.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cctvccat5-8",
+      "name": "CCTVCCAT5/8 — CCTV",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cctvccat5-8",
+      "recordPath": "equipment/harger-lightning-grounding-article-cctvccat5-8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cctvccat5-8.json"
+    },
+    {
+      "id": "dehn-article-635250",
+      "name": "635250 — PSE 50X50X3 2500 STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-635250",
+      "recordPath": "equipment/dehn-article-635250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-635250.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cgarrbkt12",
+      "name": "CGARRBKT12 — Ceiling / Wall Mount Arrestors",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cgarrbkt12",
+      "recordPath": "equipment/harger-lightning-grounding-article-cgarrbkt12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cgarrbkt12.json"
+    },
+    {
+      "id": "obo-bettermann-article-5032539",
+      "name": "5032539 — Spacer for flat conductor with fastening hole Ø 7",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5032539",
+      "recordPath": "equipment/obo-bettermann-article-5032539.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5032539.json"
+    },
+    {
+      "id": "obo-bettermann-article-5014469",
+      "name": "5014469 — VARIO earthing terminal for large reinforced steels",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5014469",
+      "recordPath": "equipment/obo-bettermann-article-5014469.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5014469.json"
+    },
+    {
+      "id": "obo-bettermann-article-5014468",
+      "name": "5014468 — VARIO earthing terminal for reinforced steels",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5014468",
+      "recordPath": "equipment/obo-bettermann-article-5014468.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5014468.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cpc1-1-25",
+      "name": "CPC1/1.25 — CPC Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cpc1-1-25",
+      "recordPath": "equipment/harger-lightning-grounding-article-cpc1-1-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cpc1-1-25.json"
+    },
+    {
+      "id": "obo-bettermann-article-5033209",
+      "name": "5033209 — Cable bracket for Rd 8−10 and FL 30",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5033209",
+      "recordPath": "equipment/obo-bettermann-article-5033209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5033209.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cpc1-1-25tp",
+      "name": "CPC1/1.25TP — CPC Pipe Clamps Tamper Proof",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cpc1-1-25tp",
+      "recordPath": "equipment/harger-lightning-grounding-article-cpc1-1-25tp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cpc1-1-25tp.json"
+    },
+    {
+      "id": "obo-bettermann-article-5059356",
+      "name": "5059356 — Strip steel crimp",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5059356",
+      "recordPath": "equipment/obo-bettermann-article-5059356.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5059356.json"
+    },
+    {
+      "id": "obo-bettermann-article-5032237",
+      "name": "5032237 — Spacer for flat conductor, with threaded connection M6",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5032237",
+      "recordPath": "equipment/obo-bettermann-article-5032237.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5032237.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cpc1-5-2",
+      "name": "CPC1.5/2 — CPC Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cpc1-5-2",
+      "recordPath": "equipment/harger-lightning-grounding-article-cpc1-5-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cpc1-5-2.json"
+    },
+    {
+      "id": "obo-bettermann-article-5230462",
+      "name": "5230462 — Cable bracket for flat conductor",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5230462",
+      "recordPath": "equipment/obo-bettermann-article-5230462.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5230462.json"
+    },
+    {
+      "id": "obo-bettermann-article-5304997",
+      "name": "5304997 — Connection and end piece FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5304997",
+      "recordPath": "equipment/obo-bettermann-article-5304997.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5304997.json"
+    },
+    {
+      "id": "obo-bettermann-article-5207541",
+      "name": "5207541 — Spacer",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5207541",
+      "recordPath": "equipment/obo-bettermann-article-5207541.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5207541.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cpc3-5-4",
+      "name": "CPC3.5/4 — CPC Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cpc3-5-4",
+      "recordPath": "equipment/harger-lightning-grounding-article-cpc3-5-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cpc3-5-4.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312310",
+      "name": "5312310 — Cross-connector with intermediate plate for Rd 8−10 mm FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312310",
+      "recordPath": "equipment/obo-bettermann-article-5312310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312310.json"
+    },
+    {
+      "id": "obo-bettermann-article-5033039",
+      "name": "5033039 — Spacer for flat conductor, with polyamide base",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5033039",
+      "recordPath": "equipment/obo-bettermann-article-5033039.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5033039.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cpc2-5-3",
+      "name": "CPC2.5/3 — CPC Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cpc2-5-3",
+      "recordPath": "equipment/harger-lightning-grounding-article-cpc2-5-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cpc2-5-3.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312345",
+      "name": "5312345 — Cross-connector with intermediate plate for Rd 8−10 x Rd 16 FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312345",
+      "recordPath": "equipment/obo-bettermann-article-5312345.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312345.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cpc5-6tp",
+      "name": "CPC5/6TP — CPC Pipe Clamps Tamper Proof",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cpc5-6tp",
+      "recordPath": "equipment/harger-lightning-grounding-article-cpc5-6tp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cpc5-6tp.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cpc5-6",
+      "name": "CPC5/6 — CPC Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cpc5-6",
+      "recordPath": "equipment/harger-lightning-grounding-article-cpc5-6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cpc5-6.json"
+    },
+    {
+      "id": "a-n-wallis-article-erc-124",
+      "name": "ERC 124 — Solid Copper Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erc-124",
+      "recordPath": "equipment/a-n-wallis-article-erc-124.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erc-124.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312318",
+      "name": "5312318 — Cross-connector with intermediate plate for Rd 8−10 mm A4",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312318",
+      "recordPath": "equipment/obo-bettermann-article-5312318.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312318.json"
+    },
+    {
+      "id": "a-n-wallis-article-erc-118",
+      "name": "ERC 118 — Solid Copper Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erc-118",
+      "recordPath": "equipment/a-n-wallis-article-erc-118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erc-118.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312442",
+      "name": "5312442 — Cross-connector with intermediate plate for Rd 8−10 x Rd 16 Cu",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312442",
+      "recordPath": "equipment/obo-bettermann-article-5312442.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312442.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312582",
+      "name": "5312582 — Cross-connector round/round without intermediate plate A4",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312582",
+      "recordPath": "equipment/obo-bettermann-article-5312582.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312582.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312655",
+      "name": "5312655 — Cross-connector for round and flat conductors FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312655",
+      "recordPath": "equipment/obo-bettermann-article-5312655.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312655.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cubu12i",
+      "name": "CUBU12I — Universal Air Terminal Base",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cubu12i",
+      "recordPath": "equipment/harger-lightning-grounding-article-cubu12i.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cubu12i.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312656",
+      "name": "5312656 — Cross-connector for round conductors and flat conductors A4",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312656",
+      "recordPath": "equipment/obo-bettermann-article-5312656.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312656.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cubu38i",
+      "name": "CUBU38I — Universal Air Terminal Base",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cubu38i",
+      "recordPath": "equipment/harger-lightning-grounding-article-cubu38i.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cubu38i.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cpc-5-75",
+      "name": "CPC.5/.75 — CPC Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cpc-5-75",
+      "recordPath": "equipment/harger-lightning-grounding-article-cpc-5-75.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cpc-5-75.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cubu58i",
+      "name": "CUBU58I — Universal",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cubu58i",
+      "recordPath": "equipment/harger-lightning-grounding-article-cubu58i.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cubu58i.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312809",
+      "name": "5312809 — Cross-connector for Rd 8−10 x Rd 16",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312809",
+      "recordPath": "equipment/obo-bettermann-article-5312809.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312809.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cufatm-10",
+      "name": "CUFATM-10 — Fiberglass Masts",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cufatm-10",
+      "recordPath": "equipment/harger-lightning-grounding-article-cufatm-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cufatm-10.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312346",
+      "name": "5312346 — Cross-connector with intermediate plate for Rd 8−10 x Rd 16 A4",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312346",
+      "recordPath": "equipment/obo-bettermann-article-5312346.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312346.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cufatm20-5-15",
+      "name": "CUFATM20-5-15 — Fiberglass Masts",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cufatm20-5-15",
+      "recordPath": "equipment/harger-lightning-grounding-article-cufatm20-5-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cufatm20-5-15.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312925",
+      "name": "5312925 — Cross-connector for flat conductors and round conductors stainless steel",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312925",
+      "recordPath": "equipment/obo-bettermann-article-5312925.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312925.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cufatm-50",
+      "name": "CUFATM-50 — Fiberglass Masts",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cufatm-50",
+      "recordPath": "equipment/harger-lightning-grounding-article-cufatm-50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cufatm-50.json"
+    },
+    {
+      "id": "obo-bettermann-article-5313013",
+      "name": "5313013 — Diagonal connector for A4 round conductor",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5313013",
+      "recordPath": "equipment/obo-bettermann-article-5313013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5313013.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-cufatm-90",
+      "name": "CUFATM-90 — Fiberglass Masts",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-cufatm-90",
+      "recordPath": "equipment/harger-lightning-grounding-article-cufatm-90.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-cufatm-90.json"
+    },
+    {
+      "id": "obo-bettermann-article-5313023",
+      "name": "5313023 — Diagonal clamp for flat conductors and round conductors A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5313023",
+      "recordPath": "equipment/obo-bettermann-article-5313023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5313023.json"
+    },
+    {
+      "id": "dehn-article-276056",
+      "name": "276056 — MS 37 4.7 B7.5 K GR",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-276056",
+      "recordPath": "equipment/dehn-article-276056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-276056.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-fsc2",
+      "name": "FSC2 — Flat Strap Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-fsc2",
+      "recordPath": "equipment/harger-lightning-grounding-article-fsc2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-fsc2.json"
+    },
+    {
+      "id": "obo-bettermann-article-5313031",
+      "name": "5313031 — Diagonal clamp for flat conductors and round conductors FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5313031",
+      "recordPath": "equipment/obo-bettermann-article-5313031.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5313031.json"
+    },
+    {
+      "id": "dehn-article-276057",
+      "name": "276057 — MS 37 4.7 B7.5 K BR",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-276057",
+      "recordPath": "equipment/dehn-article-276057.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-276057.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-fsc3",
+      "name": "Flat Strap Clamps — FSC3",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-fsc3",
+      "recordPath": "equipment/harger-lightning-grounding-article-fsc3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-fsc3.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312418",
+      "name": "5312418 — Cross-connector with intermediate plate for Rd 8−10 mm Cu",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312418",
+      "recordPath": "equipment/obo-bettermann-article-5312418.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312418.json"
+    },
+    {
+      "id": "dehn-article-800008",
+      "name": "800008 — RD 8 STTZN R127M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-800008",
+      "recordPath": "equipment/dehn-article-800008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-800008.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-fsc4",
+      "name": "Flat Strap Clamps — FSC4",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-fsc4",
+      "recordPath": "equipment/harger-lightning-grounding-article-fsc4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-fsc4.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312657",
+      "name": "5312657 — Cross-connector for flat conductors and round cables with threaded bolt M10x45",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312657",
+      "recordPath": "equipment/obo-bettermann-article-5312657.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312657.json"
+    },
+    {
+      "id": "dehn-article-800010",
+      "name": "800010 — RD 10 STTZN R81M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-800010",
+      "recordPath": "equipment/dehn-article-800010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-800010.json"
+    },
+    {
+      "id": "obo-bettermann-article-5314534",
+      "name": "5314534 — Cross-connector for flat conductor",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5314534",
+      "recordPath": "equipment/obo-bettermann-article-5314534.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5314534.json"
+    },
+    {
+      "id": "dehn-article-800028",
+      "name": "800028 — RD 8 STTZN R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-800028",
+      "recordPath": "equipment/dehn-article-800028.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-800028.json"
+    },
+    {
+      "id": "obo-bettermann-article-5314616",
+      "name": "5314616 — DIN cross-connector for flat conductor, with intermediate plate",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5314616",
+      "recordPath": "equipment/obo-bettermann-article-5314616.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5314616.json"
+    },
+    {
+      "id": "dehn-article-800108",
+      "name": "800108 — RD 8 KM STTZN R75M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-800108",
+      "recordPath": "equipment/dehn-article-800108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-800108.json"
+    },
+    {
+      "id": "obo-bettermann-article-5314623",
+      "name": "5314623 — DIN cross-connector for flat conductor, with intermediate plate",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5314623",
+      "recordPath": "equipment/obo-bettermann-article-5314623.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5314623.json"
+    },
+    {
+      "id": "dehn-article-800110",
+      "name": "800110 — RD 10 KM STTZN R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-800110",
+      "recordPath": "equipment/dehn-article-800110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-800110.json"
+    },
+    {
+      "id": "obo-bettermann-article-5312906",
+      "name": "5312906 — Cross-connector for flat conductors and round conductors FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5312906",
+      "recordPath": "equipment/obo-bettermann-article-5312906.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5312906.json"
+    },
+    {
+      "id": "dehn-article-800310",
+      "name": "800310 — RD 10 STTZN R30M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-800310",
+      "recordPath": "equipment/dehn-article-800310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-800310.json"
+    },
+    {
+      "id": "obo-bettermann-article-5314720",
+      "name": "5314720 — DIN cross-connector for flat conductor A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5314720",
+      "recordPath": "equipment/obo-bettermann-article-5314720.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5314720.json"
+    },
+    {
+      "id": "dehn-article-800908",
+      "name": "800908 — RD 10 STTZN L2000",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-800908",
+      "recordPath": "equipment/dehn-article-800908.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-800908.json"
+    },
+    {
+      "id": "obo-bettermann-article-5315514",
+      "name": "5315514 — Parallel clamp for the connecting of reinforcing steels FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5315514",
+      "recordPath": "equipment/obo-bettermann-article-5315514.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5315514.json"
+    },
+    {
+      "id": "dehn-article-800910",
+      "name": "800910 — RD 10 STTZN L3000",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-800910",
+      "recordPath": "equipment/dehn-article-800910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-800910.json"
+    },
+    {
+      "id": "obo-bettermann-article-5315522",
+      "name": "5315522 — Parallel clamp for the connecting of reinforcing steels VA",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5315522",
+      "recordPath": "equipment/obo-bettermann-article-5315522.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5315522.json"
+    },
+    {
+      "id": "dehn-article-800911",
+      "name": "800911 — RD 10 STTZN L6000",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-800911",
+      "recordPath": "equipment/dehn-article-800911.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-800911.json"
+    },
+    {
+      "id": "obo-bettermann-article-5334942",
+      "name": "5334942 — Connection and end piece A4",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5334942",
+      "recordPath": "equipment/obo-bettermann-article-5334942.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5334942.json"
+    },
+    {
+      "id": "dehn-article-801050",
+      "name": "801050 — SEIL 10 STGALZN R100M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-801050",
+      "recordPath": "equipment/dehn-article-801050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-801050.json"
+    },
+    {
+      "id": "obo-bettermann-article-5314658",
+      "name": "5314658 — DIN cross-connector for flat conductor",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5314658",
+      "recordPath": "equipment/obo-bettermann-article-5314658.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5314658.json"
+    },
+    {
+      "id": "a-n-wallis-article-erc-310",
+      "name": "ERC 310 — Solid Copper Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erc-310",
+      "recordPath": "equipment/a-n-wallis-article-erc-310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erc-310.json"
+    },
+    {
+      "id": "dehn-article-810225",
+      "name": "810225 — BA 20X2.5 STTZN R100M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-810225",
+      "recordPath": "equipment/dehn-article-810225.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-810225.json"
+    },
+    {
+      "id": "obo-bettermann-article-5313066",
+      "name": "5313066 — Diagonal clamp with bolt FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5313066",
+      "recordPath": "equipment/obo-bettermann-article-5313066.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5313066.json"
+    },
+    {
+      "id": "dehn-article-810304",
+      "name": "810304 — HDG steel strip — BA 30X4 STTZN R52M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-810304",
+      "recordPath": "equipment/dehn-article-810304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-810304.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-geol500mcm",
+      "name": "Copper Offset Terminal Lugs — GEOL500MCM",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-geol500mcm",
+      "recordPath": "equipment/harger-lightning-grounding-article-geol500mcm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-geol500mcm.json"
+    },
+    {
+      "id": "obo-bettermann-article-5018014",
+      "name": "5018014 — Protective cap for connection lugs, reflective",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5018014",
+      "recordPath": "equipment/obo-bettermann-article-5018014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5018014.json"
+    },
+    {
+      "id": "dehn-article-810335",
+      "name": "810335 — HDG steel strip — BA 30X3.5 STTZN R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-810335",
+      "recordPath": "equipment/dehn-article-810335.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-810335.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-gesb1-0",
+      "name": "Copper Split Bolts — GESB1/0",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-gesb1-0",
+      "recordPath": "equipment/harger-lightning-grounding-article-gesb1-0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-gesb1-0.json"
+    },
+    {
+      "id": "obo-bettermann-article-5018501",
+      "name": "5018501 — Conduttore piatto in acciaio inox",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5018501",
+      "recordPath": "equipment/obo-bettermann-article-5018501.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5018501.json"
+    },
+    {
+      "id": "dehn-article-810404",
+      "name": "810404 — BA 40X4 STTZN R40M (HDG steel strip)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-810404",
+      "recordPath": "equipment/dehn-article-810404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-810404.json"
+    },
+    {
+      "id": "obo-bettermann-article-5019340",
+      "name": "5019340 — Galvanised steel flat conductor for earth",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5019340",
+      "recordPath": "equipment/obo-bettermann-article-5019340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5019340.json"
+    },
+    {
+      "id": "dehn-article-810405",
+      "name": "810405 — BA 40X5 STTZN R30M (HDG steel strip)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-810405",
+      "recordPath": "equipment/dehn-article-810405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-810405.json"
+    },
+    {
+      "id": "obo-bettermann-article-5020638",
+      "name": "5020638 — Flat conductor, galvanised steel for foundation earthing",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5020638",
+      "recordPath": "equipment/obo-bettermann-article-5020638.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5020638.json"
+    },
+    {
+      "id": "dehn-article-810503",
+      "name": "810503 — BA 50X4 ST R30M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-810503",
+      "recordPath": "equipment/dehn-article-810503.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-810503.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021050",
+      "name": "5021050 — Round conductor, galvanised steel",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021050",
+      "recordPath": "equipment/obo-bettermann-article-5021050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021050.json"
+    },
+    {
+      "id": "dehn-article-810504",
+      "name": "810504 — BA 50X4 STTZN R30M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-810504",
+      "recordPath": "equipment/dehn-article-810504.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-810504.json"
+    },
+    {
+      "id": "obo-bettermann-article-5314518",
+      "name": "5314518 — Cross-connector for flat conductor, with intermediate plate",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5314518",
+      "recordPath": "equipment/obo-bettermann-article-5314518.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5314518.json"
+    },
+    {
+      "id": "dehn-article-814335",
+      "name": "814335 — BA 30X3.5 STTZN EASY R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-814335",
+      "recordPath": "equipment/dehn-article-814335.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-814335.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021162",
+      "name": "5021162 — Round conductor, galvanised steel with PVC jacketing",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021162",
+      "recordPath": "equipment/obo-bettermann-article-5021162.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021162.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021227",
+      "name": "5021227 — Round conductor, stainless steel A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021227",
+      "recordPath": "equipment/obo-bettermann-article-5021227.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021227.json"
+    },
+    {
+      "id": "dehn-article-830008",
+      "name": "830008 — RD 8 CU F20 WEI R100M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-830008",
+      "recordPath": "equipment/dehn-article-830008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-830008.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021286",
+      "name": "5021286 — Round conductor, aluminium",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021286",
+      "recordPath": "equipment/obo-bettermann-article-5021286.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021286.json"
+    },
+    {
+      "id": "dehn-article-830038",
+      "name": "830038 — RD 8 CU F25 HH R100M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-830038",
+      "recordPath": "equipment/dehn-article-830038.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-830038.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021332",
+      "name": "5021332 — Round conductor, aluminium, with halogen-free sheathing",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021332",
+      "recordPath": "equipment/obo-bettermann-article-5021332.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021332.json"
+    },
+    {
+      "id": "dehn-article-830048",
+      "name": "830048 — RD 8 CU F20 WEI R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-830048",
+      "recordPath": "equipment/dehn-article-830048.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-830048.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-gesb6",
+      "name": "GESB6 — Copper Split Bolts",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-gesb6",
+      "recordPath": "equipment/harger-lightning-grounding-article-gesb6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-gesb6.json"
+    },
+    {
+      "id": "obo-bettermann-article-5420022",
+      "name": "5420022 — Fixed earthing terminal with connection bolt and double thread A4",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5420022",
+      "recordPath": "equipment/obo-bettermann-article-5420022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5420022.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021830",
+      "name": "5021830 — Flat conductor, copper",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021830",
+      "recordPath": "equipment/obo-bettermann-article-5021830.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021830.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-gpc2fsrd",
+      "name": "GPC2FSRD — Ground Pedestal Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-gpc2fsrd",
+      "recordPath": "equipment/harger-lightning-grounding-article-gpc2fsrd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-gpc2fsrd.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021480",
+      "name": "5021480 — Round conductor, copper",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021480",
+      "recordPath": "equipment/obo-bettermann-article-5021480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021480.json"
+    },
+    {
+      "id": "dehn-article-832097",
+      "name": "832097 — Copper cable (500 m on a reel)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832097",
+      "recordPath": "equipment/dehn-article-832097.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832097.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-gpc2fssq",
+      "name": "GPC2FSSQ — Ground Pedestal Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-gpc2fssq",
+      "recordPath": "equipment/harger-lightning-grounding-article-gpc2fssq.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-gpc2fssq.json"
+    },
+    {
+      "id": "obo-bettermann-article-5040035",
+      "name": "5040035 — Earthing clamp, type 925",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5040035",
+      "recordPath": "equipment/obo-bettermann-article-5040035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5040035.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-gpc2rd",
+      "name": "Ground Pedestal Clamps — GPC2RD",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-gpc2rd",
+      "recordPath": "equipment/harger-lightning-grounding-article-gpc2rd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-gpc2rd.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-gpc2sq",
+      "name": "Ground Pedestal Clamps — GPC2SQ",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-gpc2sq",
+      "recordPath": "equipment/harger-lightning-grounding-article-gpc2sq.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-gpc2sq.json"
+    },
+    {
+      "id": "obo-bettermann-article-5052076",
+      "name": "5052076 — Earthing clamp, type 952",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5052076",
+      "recordPath": "equipment/obo-bettermann-article-5052076.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5052076.json"
+    },
+    {
+      "id": "dehn-article-832192",
+      "name": "832192 — SEIL 10.5 70Q CU R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832192",
+      "recordPath": "equipment/dehn-article-832192.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832192.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-gpc4rd",
+      "name": "GPC4RD — Ground Pedestal Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-gpc4rd",
+      "recordPath": "equipment/harger-lightning-grounding-article-gpc4rd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-gpc4rd.json"
+    },
+    {
+      "id": "obo-bettermann-article-5420020",
+      "name": "5420020 — Fixed earthing terminal with double thread",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5420020",
+      "recordPath": "equipment/obo-bettermann-article-5420020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5420020.json"
+    },
+    {
+      "id": "a-n-wallis-article-erc-325",
+      "name": "ERC 325 — Solid Copper Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erc-325",
+      "recordPath": "equipment/a-n-wallis-article-erc-325.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erc-325.json"
+    },
+    {
+      "id": "dehn-article-832194",
+      "name": "832194 — SEIL 10.5 70Q CU L500M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832194",
+      "recordPath": "equipment/dehn-article-832194.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832194.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-gpc4sq",
+      "name": "GPC4SQ — Ground Pedestal Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-gpc4sq",
+      "recordPath": "equipment/harger-lightning-grounding-article-gpc4sq.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-gpc4sq.json"
+    },
+    {
+      "id": "obo-bettermann-article-5038014",
+      "name": "5038014 — Earthing clamp, type 942",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5038014",
+      "recordPath": "equipment/obo-bettermann-article-5038014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5038014.json"
+    },
+    {
+      "id": "dehn-article-832202",
+      "name": "832202 — SEIL 10.5 70Q CUGALSN R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832202",
+      "recordPath": "equipment/dehn-article-832202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832202.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-gpc6rd",
+      "name": "GPC6RD — Ground Pedestal Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-gpc6rd",
+      "recordPath": "equipment/harger-lightning-grounding-article-gpc6rd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-gpc6rd.json"
+    },
+    {
+      "id": "obo-bettermann-article-5057922",
+      "name": "5057922 — Installation strip for earthing pipe clamp",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5057922",
+      "recordPath": "equipment/obo-bettermann-article-5057922.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5057922.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-gpc6sq",
+      "name": "GPC6SQ — Ground Pedestal Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-gpc6sq",
+      "recordPath": "equipment/harger-lightning-grounding-article-gpc6sq.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-gpc6sq.json"
+    },
+    {
+      "id": "obo-bettermann-article-5050030",
+      "name": "5050030 — Earthing strap, type 950 — 950 Z 1/4",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5050030",
+      "recordPath": "equipment/obo-bettermann-article-5050030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5050030.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-grdstd1-25",
+      "name": "Brass Ball Studs – GRDSTD1.25",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-grdstd1-25",
+      "recordPath": "equipment/harger-lightning-grounding-article-grdstd1-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-grdstd1-25.json"
+    },
+    {
+      "id": "obo-bettermann-article-5091322",
+      "name": "5091322 — Magnetic card and holder MK-B",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5091322",
+      "recordPath": "equipment/obo-bettermann-article-5091322.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5091322.json"
+    },
+    {
+      "id": "obo-bettermann-article-5091438",
+      "name": "5091438 — Magnetic card PCS",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5091438",
+      "recordPath": "equipment/obo-bettermann-article-5091438.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5091438.json"
+    },
+    {
+      "id": "dehn-article-832320",
+      "name": "832320 — SEIL 14.5 120Q CUGALSN R25M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832320",
+      "recordPath": "equipment/dehn-article-832320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832320.json"
+    },
+    {
+      "id": "obo-bettermann-article-5091722",
+      "name": "5091722 — Lightning strike and surge counter",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5091722",
+      "recordPath": "equipment/obo-bettermann-article-5091722.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5091722.json"
+    },
+    {
+      "id": "dehn-article-832739",
+      "name": "832739 — SEIL 9 50Q CU R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832739",
+      "recordPath": "equipment/dehn-article-832739.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832739.json"
+    },
+    {
+      "id": "obo-bettermann-article-5057507",
+      "name": "5057507 — Earthing pipe clamp, nickel-plated",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5057507",
+      "recordPath": "equipment/obo-bettermann-article-5057507.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5057507.json"
+    },
+    {
+      "id": "a-n-wallis-article-erg-112",
+      "name": "ERG 112 — Galvanised Steel Earth Rod Set",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erg-112",
+      "recordPath": "equipment/a-n-wallis-article-erg-112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erg-112.json"
+    },
+    {
+      "id": "dehn-article-832740",
+      "name": "832740 — SEIL 9 50Q CU R100M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832740",
+      "recordPath": "equipment/dehn-article-832740.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832740.json"
+    },
+    {
+      "id": "obo-bettermann-article-5057515",
+      "name": "5057515 — Earthing pipe clamp VA",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5057515",
+      "recordPath": "equipment/obo-bettermann-article-5057515.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5057515.json"
+    },
+    {
+      "id": "a-n-wallis-article-erh-20",
+      "name": "ERH 20 — Light Duty Earth Inspection Housings",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erh-20",
+      "recordPath": "equipment/a-n-wallis-article-erh-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erh-20.json"
+    },
+    {
+      "id": "dehn-article-832838",
+      "name": "832838 — SEIL 7.5 CUGALSN 35Q R100M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832838",
+      "recordPath": "equipment/dehn-article-832838.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832838.json"
+    },
+    {
+      "id": "obo-bettermann-article-5064015",
+      "name": "5064015 — Clip branch terminal",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5064015",
+      "recordPath": "equipment/obo-bettermann-article-5064015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5064015.json"
+    },
+    {
+      "id": "dehn-article-832839",
+      "name": "832839 — SEIL 9 50Q CUGALSN R100M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832839",
+      "recordPath": "equipment/dehn-article-832839.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832839.json"
+    },
+    {
+      "id": "obo-bettermann-article-5064017",
+      "name": "5064017 — Clip branch terminal, parallel",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5064017",
+      "recordPath": "equipment/obo-bettermann-article-5064017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5064017.json"
+    },
+    {
+      "id": "obo-bettermann-article-5057930",
+      "name": "5057930 — Clamp lock for earthing pipe clamp",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5057930",
+      "recordPath": "equipment/obo-bettermann-article-5057930.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5057930.json"
+    },
+    {
+      "id": "a-n-wallis-article-err-1035",
+      "name": "Earth Rod to Cable G Clamps — ERR 1035",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-err-1035",
+      "recordPath": "equipment/a-n-wallis-article-err-1035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-err-1035.json"
+    },
+    {
+      "id": "dehn-article-833008",
+      "name": "833008 — DEHNcupal wire — RD 8 AL CU WEI R110M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-833008",
+      "recordPath": "equipment/dehn-article-833008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-833008.json"
+    },
+    {
+      "id": "a-n-wallis-article-err-1635",
+      "name": "Earth Rod to Cable G Clamp — ERR 1635",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-err-1635",
+      "recordPath": "equipment/a-n-wallis-article-err-1635.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-err-1635.json"
+    },
+    {
+      "id": "dehn-article-840008",
+      "name": "840008 — DEHNalu wire — RD 8 ALMGSI HH R148M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-840008",
+      "recordPath": "equipment/dehn-article-840008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-840008.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-scbc158",
+      "name": "Strut Channel Bonding Clamp — SCBC158",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-scbc158",
+      "recordPath": "equipment/harger-lightning-grounding-article-scbc158.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-scbc158.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-rb12a",
+      "name": "Reinforcing Steel and Water Pipe Clamps — RB12A",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-rb12a",
+      "recordPath": "equipment/harger-lightning-grounding-article-rb12a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-rb12a.json"
+    },
+    {
+      "id": "a-n-wallis-article-err-1670",
+      "name": "Earth Rod to Cable G Clamp — ERR 1670",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-err-1670",
+      "recordPath": "equipment/a-n-wallis-article-err-1670.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-err-1670.json"
+    },
+    {
+      "id": "dehn-article-840010",
+      "name": "840010 — RD 10 Al WEI R100M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-840010",
+      "recordPath": "equipment/dehn-article-840010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-840010.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-sfbc3kit",
+      "name": "Flat Strap Clamps – SFBC3KIT",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-sfbc3kit",
+      "recordPath": "equipment/harger-lightning-grounding-article-sfbc3kit.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-sfbc3kit.json"
+    },
+    {
+      "id": "obo-bettermann-article-5201101",
+      "name": "5201101 — Roof penetration",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5201101",
+      "recordPath": "equipment/obo-bettermann-article-5201101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5201101.json"
+    },
+    {
+      "id": "a-n-wallis-article-err-2095",
+      "name": "Earth Rod to Cable G Clamps – ERR 2095",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-err-2095",
+      "recordPath": "equipment/a-n-wallis-article-err-2095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-err-2095.json"
+    },
+    {
+      "id": "dehn-article-840018",
+      "name": "840018 — RD 8 ALMGSI WEI R148M DEHN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-840018",
+      "recordPath": "equipment/dehn-article-840018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-840018.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-sg002",
+      "name": "SG002 — Strike View Software",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-sg002",
+      "recordPath": "equipment/harger-lightning-grounding-article-sg002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-sg002.json"
+    },
+    {
+      "id": "obo-bettermann-article-5202213",
+      "name": "5202213 — Roof conductor holder for tiled, slated and corrugated roofs, with cable bracket",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5202213",
+      "recordPath": "equipment/obo-bettermann-article-5202213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5202213.json"
+    },
+    {
+      "id": "a-n-wallis-article-eru-016",
+      "name": "ERU 016 — ‘U’ Bolt Clamps – Single Plate Type for Horizontal Flat Tapes",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-eru-016",
+      "recordPath": "equipment/a-n-wallis-article-eru-016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-eru-016.json"
+    },
+    {
+      "id": "dehn-article-840028",
+      "name": "840028 — RD 8 ALMGSI WEI R21M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-840028",
+      "recordPath": "equipment/dehn-article-840028.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-840028.json"
+    },
+    {
+      "id": "obo-bettermann-article-5202248",
+      "name": "5202248 — Roof conductor holder for tiled, slated and corrugated roofs, with crossbar",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5202248",
+      "recordPath": "equipment/obo-bettermann-article-5202248.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5202248.json"
+    },
+    {
+      "id": "dehn-article-840050",
+      "name": "840050 — SEIL 9 50Q AL R100M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-840050",
+      "recordPath": "equipment/dehn-article-840050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-840050.json"
+    },
+    {
+      "id": "obo-bettermann-article-6404006",
+      "name": "6404006 — Earthing terminal with fastening thread — EKL 25 M6",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6404006",
+      "recordPath": "equipment/obo-bettermann-article-6404006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6404006.json"
+    },
+    {
+      "id": "dehn-article-840108",
+      "name": "840108 — RD 8 ALMGSI HH R21M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-840108",
+      "recordPath": "equipment/dehn-article-840108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-840108.json"
+    },
+    {
+      "id": "obo-bettermann-article-5202515",
+      "name": "5202515 — Roof conductor holder for ridge tiles, 185−260 mm, Rd 8–10, A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5202515",
+      "recordPath": "equipment/obo-bettermann-article-5202515.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5202515.json"
+    },
+    {
+      "id": "a-n-wallis-article-eru-038",
+      "name": "ERU 038 — ‘U’ Bolt Clamps – Single Plate Type for Horizontal Flat Tapes",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-eru-038",
+      "recordPath": "equipment/a-n-wallis-article-eru-038.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-eru-038.json"
+    },
+    {
+      "id": "dehn-article-840118",
+      "name": "840118 — RD 8 ALMGSI WE KM R100M (DEHNalu wire with plastic sheath)",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-840118",
+      "recordPath": "equipment/dehn-article-840118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-840118.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-ssc25-875",
+      "name": "SSC25/875 — Stainless Steel Guy Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-ssc25-875",
+      "recordPath": "equipment/harger-lightning-grounding-article-ssc25-875.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-ssc25-875.json"
+    },
+    {
+      "id": "obo-bettermann-article-5202566",
+      "name": "5202566 — Roof conductor holder for ridge tiles, 180–240 mm, Rd 8–10, FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5202566",
+      "recordPath": "equipment/obo-bettermann-article-5202566.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5202566.json"
+    },
+    {
+      "id": "a-n-wallis-article-eru-050",
+      "name": "ERU 050 — ‘U’ Bolt Clamps – Single Plate Type for Horizontal Flat Tapes",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-eru-050",
+      "recordPath": "equipment/a-n-wallis-article-eru-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-eru-050.json"
+    },
+    {
+      "id": "dehn-article-840128",
+      "name": "840128 — RD 8 AL WE KM R100M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-840128",
+      "recordPath": "equipment/dehn-article-840128.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-840128.json"
+    },
+    {
+      "id": "obo-bettermann-article-5202568",
+      "name": "5202568 — Roof cable holder for ridge tiles with M8 threaded bolts",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5202568",
+      "recordPath": "equipment/obo-bettermann-article-5202568.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5202568.json"
+    },
+    {
+      "id": "a-n-wallis-article-erz-112",
+      "name": "ERZ 112 — Stainless Steel Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erz-112",
+      "recordPath": "equipment/a-n-wallis-article-erz-112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erz-112.json"
+    },
+    {
+      "id": "dehn-article-850008",
+      "name": "850008 — SEIL 8 V4A R100M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-850008",
+      "recordPath": "equipment/dehn-article-850008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-850008.json"
+    },
+    {
+      "id": "obo-bettermann-article-5202569",
+      "name": "5202569 — Roof conductor holder for slated roofs",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5202569",
+      "recordPath": "equipment/obo-bettermann-article-5202569.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5202569.json"
+    },
+    {
+      "id": "obo-bettermann-article-5202590",
+      "name": "5202590 — Roof conductor holder for ridge tiles, 185–260 mm, Rd 8–10, CU",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5202590",
+      "recordPath": "equipment/obo-bettermann-article-5202590.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5202590.json"
+    },
+    {
+      "id": "a-n-wallis-article-erz-115",
+      "name": "ERZ 115 — Stainless Steel Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erz-115",
+      "recordPath": "equipment/a-n-wallis-article-erz-115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erz-115.json"
+    },
+    {
+      "id": "obo-bettermann-article-6404014",
+      "name": "6404014 — Earthing terminal with fastening thread — EKL 35 M6",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6404014",
+      "recordPath": "equipment/obo-bettermann-article-6404014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6404014.json"
+    },
+    {
+      "id": "dehn-article-854335",
+      "name": "854335 — BA 30X3.5 STTZN EASY R25M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-854335",
+      "recordPath": "equipment/dehn-article-854335.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-854335.json"
+    },
+    {
+      "id": "obo-bettermann-article-5202836",
+      "name": "5202836 — Roof conductor holder for ridge tiles, 185−260 mm, Rd 8, A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5202836",
+      "recordPath": "equipment/obo-bettermann-article-5202836.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5202836.json"
+    },
+    {
+      "id": "a-n-wallis-article-erz-118",
+      "name": "ERZ 118 — Stainless Steel Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erz-118",
+      "recordPath": "equipment/a-n-wallis-article-erz-118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erz-118.json"
+    },
+    {
+      "id": "dehn-article-860008",
+      "name": "860008 — RD 8 V4A R125M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860008",
+      "recordPath": "equipment/dehn-article-860008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860008.json"
+    },
+    {
+      "id": "obo-bettermann-article-5057599",
+      "name": "5057599 — Potential connection clip for mounting on isFang",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5057599",
+      "recordPath": "equipment/obo-bettermann-article-5057599.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5057599.json"
+    },
+    {
+      "id": "dehn-article-860010",
+      "name": "860010 — RD 10 V4A R80M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860010",
+      "recordPath": "equipment/dehn-article-860010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860010.json"
+    },
+    {
+      "id": "obo-bettermann-article-5203015",
+      "name": "5203015 — Ridge conductor holder with tensioning spring",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5203015",
+      "recordPath": "equipment/obo-bettermann-article-5203015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5203015.json"
+    },
+    {
+      "id": "dehn-article-860020",
+      "name": "860020 — RD 10 V4A R20M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860020",
+      "recordPath": "equipment/dehn-article-860020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860020.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-tbc1-0",
+      "name": "TBC1/0 — Tower Bonding Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-tbc1-0",
+      "recordPath": "equipment/harger-lightning-grounding-article-tbc1-0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-tbc1-0.json"
+    },
+    {
+      "id": "obo-bettermann-article-5203018",
+      "name": "5203018 — Ridge conductor holder with tensioning spring",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5203018",
+      "recordPath": "equipment/obo-bettermann-article-5203018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5203018.json"
+    },
+    {
+      "id": "dehn-article-860050",
+      "name": "860050 — RD 10 V4A R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860050",
+      "recordPath": "equipment/dehn-article-860050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860050.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-tbc2",
+      "name": "Tower Bonding Clamp TBC2",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-tbc2",
+      "recordPath": "equipment/harger-lightning-grounding-article-tbc2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-tbc2.json"
+    },
+    {
+      "id": "obo-bettermann-article-5203023",
+      "name": "5203023 — Ridge conductor holder with tensioning spring",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5203023",
+      "recordPath": "equipment/obo-bettermann-article-5203023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5203023.json"
+    },
+    {
+      "id": "dehn-article-860325",
+      "name": "860325 — BA 30X3.5 V4A R25M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860325",
+      "recordPath": "equipment/dehn-article-860325.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860325.json"
+    },
+    {
+      "id": "obo-bettermann-article-5215277",
+      "name": "5215277 — Roof conductor holder for tiled and slated roofs",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5215277",
+      "recordPath": "equipment/obo-bettermann-article-5215277.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5215277.json"
+    },
+    {
+      "id": "dehn-article-860335",
+      "name": "860335 — BA 30X3.5 V4A R60M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860335",
+      "recordPath": "equipment/dehn-article-860335.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860335.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-tbc21-0",
+      "name": "Tower Bonding Clamp TBC21/0",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-tbc21-0",
+      "recordPath": "equipment/harger-lightning-grounding-article-tbc21-0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-tbc21-0.json"
+    },
+    {
+      "id": "obo-bettermann-article-5215307",
+      "name": "5215307 — Roof conductor holder for tiled and slated roofs",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5215307",
+      "recordPath": "equipment/obo-bettermann-article-5215307.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5215307.json"
+    },
+    {
+      "id": "dehn-article-860404",
+      "name": "860404 — BA 40X4 V4A R40M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860404",
+      "recordPath": "equipment/dehn-article-860404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860404.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-tbc22",
+      "name": "Tower Bonding Clamp TBC22",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-tbc22",
+      "recordPath": "equipment/harger-lightning-grounding-article-tbc22.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-tbc22.json"
+    },
+    {
+      "id": "obo-bettermann-article-5215374",
+      "name": "5215374 — Roof conductor holder for slated roofs, Rd 8−10, A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5215374",
+      "recordPath": "equipment/obo-bettermann-article-5215374.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5215374.json"
+    },
+    {
+      "id": "dehn-article-860405",
+      "name": "860405 — BA 40X5 V4A R30M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860405",
+      "recordPath": "equipment/dehn-article-860405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860405.json"
+    },
+    {
+      "id": "obo-bettermann-article-5215439",
+      "name": "5215439 — Roof cable holder for slated roofs, Rd 8, A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5215439",
+      "recordPath": "equipment/obo-bettermann-article-5215439.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5215439.json"
+    },
+    {
+      "id": "dehn-article-860900",
+      "name": "860900 — BA 30X3.5 V2A R60M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860900",
+      "recordPath": "equipment/dehn-article-860900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860900.json"
+    },
+    {
+      "id": "obo-bettermann-article-5215471",
+      "name": "5215471 — Roof cable holder for slated roofs, Rd 8, CU",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5215471",
+      "recordPath": "equipment/obo-bettermann-article-5215471.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5215471.json"
+    },
+    {
+      "id": "dehn-article-860908",
+      "name": "860908 — RD 8 V2A R125M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860908",
+      "recordPath": "equipment/dehn-article-860908.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860908.json"
+    },
+    {
+      "id": "obo-bettermann-article-5215625",
+      "name": "5215625 — Roof conductor holder for tiled roofs, angled, Rd 8",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5215625",
+      "recordPath": "equipment/obo-bettermann-article-5215625.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5215625.json"
+    },
+    {
+      "id": "dehn-article-860910",
+      "name": "860910 — RD 10 V2A R80M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860910",
+      "recordPath": "equipment/dehn-article-860910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860910.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-tbc4",
+      "name": "Tower Bonding Clamp TBC4",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-tbc4",
+      "recordPath": "equipment/harger-lightning-grounding-article-tbc4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-tbc4.json"
+    },
+    {
+      "id": "obo-bettermann-article-5215668",
+      "name": "5215668 — Roof conductor holder for tiled roofs, angled, Rd 8−10",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5215668",
+      "recordPath": "equipment/obo-bettermann-article-5215668.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5215668.json"
+    },
+    {
+      "id": "dehn-article-860920",
+      "name": "860920 — RD 10 V2A R20M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860920",
+      "recordPath": "equipment/dehn-article-860920.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860920.json"
+    },
+    {
+      "id": "obo-bettermann-article-5215838",
+      "name": "5215838 — Roof conductor holder for slated roofs, crimped, Rd 8−10, A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5215838",
+      "recordPath": "equipment/obo-bettermann-article-5215838.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5215838.json"
+    },
+    {
+      "id": "a-n-wallis-article-erz-224",
+      "name": "ERZ 224 — Stainless Steel Earth Rods",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erz-224",
+      "recordPath": "equipment/a-n-wallis-article-erz-224.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erz-224.json"
+    },
+    {
+      "id": "dehn-article-860925",
+      "name": "860925 — BA 30X3.5 V2A R25M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860925",
+      "recordPath": "equipment/dehn-article-860925.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860925.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-tbc8",
+      "name": "TBC8 — Tower Bonding Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-tbc8",
+      "recordPath": "equipment/harger-lightning-grounding-article-tbc8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-tbc8.json"
+    },
+    {
+      "id": "obo-bettermann-article-5215875",
+      "name": "5215875 — Roof conductor holder for tiled roofs, angled, Rd 8",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5215875",
+      "recordPath": "equipment/obo-bettermann-article-5215875.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5215875.json"
+    },
+    {
+      "id": "dehn-article-860950",
+      "name": "860950 — RD 10 V2A R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-860950",
+      "recordPath": "equipment/dehn-article-860950.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-860950.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-tbctc",
+      "name": "TBCTC Tinned Bronze Cable Tray Clamp",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-tbctc",
+      "recordPath": "equipment/harger-lightning-grounding-article-tbctc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-tbctc.json"
+    },
+    {
+      "id": "obo-bettermann-article-5215879",
+      "name": "5215879 — Roof conductor holder for tiled roofs, angled, Rd 8",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5215879",
+      "recordPath": "equipment/obo-bettermann-article-5215879.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5215879.json"
+    },
+    {
+      "id": "dehn-article-101000",
+      "name": "101000 — FS 10 1000 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-101000",
+      "recordPath": "equipment/dehn-article-101000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-101000.json"
+    },
+    {
+      "id": "obo-bettermann-article-5216184",
+      "name": "5216184 — Roof conductor holder for tiled roofs, Rd 8–10",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5216184",
+      "recordPath": "equipment/obo-bettermann-article-5216184.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5216184.json"
+    },
+    {
+      "id": "dehn-article-101007",
+      "name": "101007 — FS 10 1000 CU",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-101007",
+      "recordPath": "equipment/dehn-article-101007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-101007.json"
+    },
+    {
+      "id": "obo-bettermann-article-5216818",
+      "name": "5216818 — Roof conductor holder for tiled, slated and corrugated roofs, Rd 8−10",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5216818",
+      "recordPath": "equipment/obo-bettermann-article-5216818.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5216818.json"
+    },
+    {
+      "id": "dehn-article-101009",
+      "name": "101009 — FS 10 1000 V2A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-101009",
+      "recordPath": "equipment/dehn-article-101009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-101009.json"
+    },
+    {
+      "id": "obo-bettermann-article-5202510",
+      "name": "5202510 — Roof conductor holder for ridge tiles, metal roofs, Rd 8",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5202510",
+      "recordPath": "equipment/obo-bettermann-article-5202510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5202510.json"
+    },
+    {
+      "id": "dehn-article-101010",
+      "name": "101010 — FSP 10 1000 W55 AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-101010",
+      "recordPath": "equipment/dehn-article-101010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-101010.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-tcubu12i",
+      "name": "Universal — TCUBU12I",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-tcubu12i",
+      "recordPath": "equipment/harger-lightning-grounding-article-tcubu12i.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-tcubu12i.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218314",
+      "name": "5218314 — Roof conductor holder 55 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218314",
+      "recordPath": "equipment/obo-bettermann-article-5218314.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218314.json"
+    },
+    {
+      "id": "dehn-article-101110",
+      "name": "101110 — FSPS 10 1000 W55 FK AL",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-101110",
+      "recordPath": "equipment/dehn-article-101110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-101110.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-tcubu38i",
+      "name": "Universal — TCUBU38I",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-tcubu38i",
+      "recordPath": "equipment/harger-lightning-grounding-article-tcubu38i.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-tcubu38i.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218616",
+      "name": "5218616 — 165 MBG... roof cable holder for flat roofs, black, without concrete",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218616",
+      "recordPath": "equipment/obo-bettermann-article-5218616.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218616.json"
+    },
+    {
+      "id": "dehn-article-102002",
+      "name": "102002 — BES 17KG M16 D337",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-102002",
+      "recordPath": "equipment/dehn-article-102002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-102002.json"
+    },
+    {
+      "id": "obo-bettermann-article-5217075",
+      "name": "5217075 — Roof conductor holder for tiled, slated and corrugated roofs, Rd 8, A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5217075",
+      "recordPath": "equipment/obo-bettermann-article-5217075.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5217075.json"
+    },
+    {
+      "id": "obo-bettermann-article-5202833",
+      "name": "5202833 — Roof conductor holder for ridge tiles, 185–260 mm, Rd 8, A2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5202833",
+      "recordPath": "equipment/obo-bettermann-article-5202833.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5202833.json"
+    },
+    {
+      "id": "dehn-article-102003",
+      "name": "102003 — BES 8.5KG M16 D240",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-102003",
+      "recordPath": "equipment/dehn-article-102003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-102003.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218683",
+      "name": "5218683 — Roof conductor holder for flat roofs, without base",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218683",
+      "recordPath": "equipment/obo-bettermann-article-5218683.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218683.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-upc10c",
+      "name": "UPC10C — Universal Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-upc10c",
+      "recordPath": "equipment/harger-lightning-grounding-article-upc10c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-upc10c.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218716",
+      "name": "5218716 — 165 MBG-8-10 200 roof cable holder for flat roofs, with increased base section",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218716",
+      "recordPath": "equipment/obo-bettermann-article-5218716.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218716.json"
+    },
+    {
+      "id": "obo-bettermann-article-5202868",
+      "name": "5202868 — Roof conductor holder for ridge tiles, 185−260 mm, Rd 8 CU",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5202868",
+      "recordPath": "equipment/obo-bettermann-article-5202868.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5202868.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-upc12c",
+      "name": "UPC12C — Universal Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-upc12c",
+      "recordPath": "equipment/harger-lightning-grounding-article-upc12c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-upc12c.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218861",
+      "name": "5218861 — Roof conductor holder for flat roofs, only plastic sleeve",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218861",
+      "recordPath": "equipment/obo-bettermann-article-5218861.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218861.json"
+    },
+    {
+      "id": "dehn-article-102013",
+      "name": "102013 — Weight 17 kg, concrete base with adapted base plate",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-102013",
+      "recordPath": "equipment/dehn-article-102013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-102013.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218708",
+      "name": "5218708 — 165 MBG... roof cable holder for flat roofs, grey, with concrete",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218708",
+      "recordPath": "equipment/obo-bettermann-article-5218708.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218708.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218882",
+      "name": "5218882 — Universal flat conductor adapter for roof conductor holder, type 165/MBG",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218882",
+      "recordPath": "equipment/obo-bettermann-article-5218882.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218882.json"
+    },
+    {
+      "id": "dehn-article-102019",
+      "name": "102019 — Wedge for concrete base",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-102019",
+      "recordPath": "equipment/dehn-article-102019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-102019.json"
+    },
+    {
+      "id": "dehn-article-102012",
+      "name": "102012 — BES 17KG KT16 D337",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-102012",
+      "recordPath": "equipment/dehn-article-102012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-102012.json"
+    },
+    {
+      "id": "obo-bettermann-article-5218885",
+      "name": "5218885 — Flat conductor adapter for roof conductor holder, type 165/MBG",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5218885",
+      "recordPath": "equipment/obo-bettermann-article-5218885.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5218885.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-upc1-5-2",
+      "name": "UPC1.5/2 — Universal Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-upc1-5-2",
+      "recordPath": "equipment/harger-lightning-grounding-article-upc1-5-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-upc1-5-2.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-upc3-5-4",
+      "name": "UPC3.5/4 — Universal Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-upc3-5-4",
+      "recordPath": "equipment/harger-lightning-grounding-article-upc3-5-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-upc3-5-4.json"
+    },
+    {
+      "id": "dehn-article-102010",
+      "name": "102010 — BES 17KG KT16 D337 SET",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-102010",
+      "recordPath": "equipment/dehn-article-102010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-102010.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-upc2-5-3",
+      "name": "UPC2.5/3 — Universal Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-upc2-5-3",
+      "recordPath": "equipment/harger-lightning-grounding-article-upc2-5-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-upc2-5-3.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-upc5-6",
+      "name": "UPC5/6 — Universal Pipe Clamps",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-upc5-6",
+      "recordPath": "equipment/harger-lightning-grounding-article-upc5-6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-upc5-6.json"
+    }
+  ]
+}

@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1492-PD32P.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1492-PD32P ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 5.1 × 90.7 × 50.1 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD32P-STP-3D-CAD-Block.zip))
+- Source-model envelope: 5.1 × 90.7 × 50.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd32p-38e2066aee%3Anhp-194230/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD32P-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd32p-38e2066aee%3Anhp-194230/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-pd32p-38e2066aee/nhp-194230)
 - Redistribution: unknown
 - Original SHA-256: 6f5b3da9aa28d3400b49fd7fed9c0cb96d710a1939107973ecd67e051e202a5c
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:57.116347+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD32P-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd32p-38e2066aee%3Anhp-194230/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD32P-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd32p-38e2066aee%3Anhp-194230/download?source=1)
 - Delivery: original; ZIP; 148440 bytes
 - Delivery SHA-256: 6f5b3da9aa28d3400b49fd7fed9c0cb96d710a1939107973ecd67e051e202a5c
 

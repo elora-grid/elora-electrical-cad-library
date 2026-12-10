@@ -2,7 +2,7 @@
 
 Eaton ETR4-70-A — Timing relay, 2W, 0.05s-100h, multi-function, 24-240VAC/DC, potentiometer connection. Manufacturer CAD files for protection equipment selection and layout, identified by article 031888.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031888) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-031888.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-031888.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/aef96b83-7fa0-473c-87e0-23a4819b5833/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031888) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-031888.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-031888.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-031888%3Anative-d9db8cb854fc24d7c54cd8aa-step/download?source=1)
 
 - Category: Protection & metering
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 031888 ([source](https://ecat.eaton.com/downloads/aef96b83-7fa0-473c-87e0-23a4819b5833/cad_files_001.zip))
-- Manufacturer type: ETR4-70-A ([source](https://ecat.eaton.com/downloads/aef96b83-7fa0-473c-87e0-23a4819b5833/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/aef96b83-7fa0-473c-87e0-23a4819b5833/cad_files_001.zip))
+- Manufacturer reference: 031888 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-031888%3Anative-d9db8cb854fc24d7c54cd8aa-step/download?source=1))
+- Manufacturer type: ETR4-70-A ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-031888%3Anative-d9db8cb854fc24d7c54cd8aa-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-031888%3Anative-d9db8cb854fc24d7c54cd8aa-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use etr4\_70.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/aef96b83-7fa0-473c-87e0-23a4819b5833/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/aef96b83-7fa0-473c-87e0-23a4819b5833/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-031888%3Anative-d9db8cb854fc24d7c54cd8aa-step/download?source=1)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/aef96b83-7fa0-473c-87e0-23a4819b5833/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-031888%3Anative-d9db8cb854fc24d7c54cd8aa-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-031888/native-d9db8cb854fc24d7c54cd8aa-step)
 - Redistribution: unknown
 - Original SHA-256: d9db8cb854fc24d7c54cd8aa629675d8a38e3aa8cbc9ea90340ea881d049f648
@@ -96,10 +96,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031888)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/aef96b83-7fa0-473c-87e0-23a4819b5833/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-031888%3Anative-d9db8cb854fc24d7c54cd8aa-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031888)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 313919 bytes
 - Delivery SHA-256: dc470bba1093a08c0602b3c30d42355b027c4bb2bec17701fccb282335572c87

@@ -37,8 +37,8 @@ Dimension Drawing
 
 - Manufacturer configuration: Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505025D3501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: 4-pole CA4 aux. contact block with AF26...AF38 3-pole contactors; AF26...AF38..-30-22 3-pole contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505025D3501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505025D3501.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505025D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: 1SBB505025D3501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505025D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB505025D3501.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-3-pole-contactors-af26-af38-30-22-3-pole-contactors-dd47453a0b%3Aabb-5b453b58bf8ecc7f2924/download?source=1))
+- Source document: 1SBB505025D3501.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-3-pole-contactors-af26-af38-30-22-3-pole-contactors-dd47453a0b%3Aabb-652c0344c0ba81e2ecc1/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505025D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-3-pole-contactors-af26-af38-30-22-3-pole-contactors-dd47453a0b%3Aabb-5b453b58bf8ecc7f2924/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-3-pole-contactors-af26-af38-30-22-3-pole-contactors-dd47453a0b/abb-5b453b58bf8ecc7f2924)
 - Redistribution: unknown
 - Original SHA-256: 9ab4b2fcbf1df47638ed16bd0f3f87b8684c8f707b1a327d67bcf752b8cfe964
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505025D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505025D3501.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-3-pole-contactors-af26-af38-30-22-3-pole-contactors-dd47453a0b%3Aabb-5b453b58bf8ecc7f2924/download?source=1)
 - Delivery: source-bundle; ZIP; 497593 bytes
 - Delivery SHA-256: 0c25f73096f23de3ef24aa8d3a6d2e77dc386595a8233dec751ea3cba3aa293a
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505025D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-3-pole-contactors-af26-af38-30-22-3-pole-contactors-dd47453a0b%3Aabb-652c0344c0ba81e2ecc1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-3-pole-contactors-af26-af38-30-22-3-pole-contactors-dd47453a0b/abb-652c0344c0ba81e2ecc1)
 - Redistribution: unknown
 - Original SHA-256: e45fca511cc7ce42a30518f29b0ae13213951477661b55d6a865c934d4d2a94b
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505025D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505025D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-3-pole-contactors-af26-af38-30-22-3-pole-contactors-dd47453a0b%3Aabb-652c0344c0ba81e2ecc1/download?source=1)
 - Delivery: original; PDF; 173236 bytes
 - Delivery SHA-256: e45fca511cc7ce42a30518f29b0ae13213951477661b55d6a865c934d4d2a94b
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTRL-RCBO-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrl-rcbo-c6b6b2e6e2%3Anative-62735a10834b8d2f3e16d4f4-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtrl-rcbo-c6b6b2e6e2/native-62735a10834b8d2f3e16d4f4-dwg)
 - Redistribution: unknown
 - Original SHA-256: 62735a10834b8d2f3e16d4f45d079d5eeba4d51536d27a1eff49fb3678bef4f1
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTRL-RCBO-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrl-rcbo-c6b6b2e6e2%3Anative-62735a10834b8d2f3e16d4f4-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/NHP-DTRL-RCBO-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrl-rcbo-c6b6b2e6e2%3Anative-62735a10834b8d2f3e16d4f4-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 226904 bytes
 - Delivery SHA-256: e75824360badf8f522f055d7ce0dea3388defa26c357328e6a77dc91e7c6c271
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRL-RCBO-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrl-rcbo-c6b6b2e6e2%3Anative-f76dcf457562ea388eb0ab2b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-din-t-nhp-dtrl-rcbo-c6b6b2e6e2/native-f76dcf457562ea388eb0ab2b-step)
 - Redistribution: unknown
 - Original SHA-256: f76dcf457562ea388eb0ab2b3455e6160dc02305740a64fc5d95b6b0a074f979
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRL-RCBO-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrl-rcbo-c6b6b2e6e2%3Anative-f76dcf457562ea388eb0ab2b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10043/NHP-DTRL-RCBO-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-din-t-nhp-dtrl-rcbo-c6b6b2e6e2%3Anative-f76dcf457562ea388eb0ab2b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 212686 bytes
 - Delivery SHA-256: 29c37a5380edcca8e8f17a98404c3556eae1d37ccf80a82fe68339d4c4d9bfcb
 

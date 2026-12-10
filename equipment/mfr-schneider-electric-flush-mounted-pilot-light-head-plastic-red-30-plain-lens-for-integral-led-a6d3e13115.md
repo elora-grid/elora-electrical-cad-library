@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZB5FV043_New_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-pilot-light-head-plastic-red-30-plain-lens-for-integral-led-a6d3e13115%3Anative-a5ac4c34149d76f7bbf5c712-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-pilot-light-head-plastic-red-30-plain-lens-for-integral-led-a6d3e13115/native-a5ac4c34149d76f7bbf5c712-step)
 - Redistribution: unknown
 - Original SHA-256: a5ac4c34149d76f7bbf5c712e1cc5969a9cd8fbd712615f2a8953e95663d2804
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=ZB5FV043_New_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-pilot-light-head-plastic-red-30-plain-lens-for-integral-led-a6d3e13115%3Anative-a5ac4c34149d76f7bbf5c712-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZB5FV043_New_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-pilot-light-head-plastic-red-30-plain-lens-for-integral-led-a6d3e13115%3Anative-a5ac4c34149d76f7bbf5c712-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1409444 bytes
 - Delivery SHA-256: c40b7343bf8ebd91523692ae622ab15070c6490e812fe526ec422a93512e018d
 

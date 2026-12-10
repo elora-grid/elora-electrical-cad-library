@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference asc-drh-4189341075-br.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/nfthpe2d/asc-drh-4189341075-br.pdf?rnd=133578853958800000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-plant-management-4f471f45fe%3A4224577beb3b59683e15/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4224577beb3b59683e1526bad79757b234ed020b04989eada4cd8fc8d479e327
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:30Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/nfthpe2d/asc-drh-4189341075-br.pdf?rnd=133578853958800000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-plant-management-4f471f45fe%3A4224577beb3b59683e15/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### asc-installation-instructions-4189341076-es.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference asc-installation-instructions-4189341076-es.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/fx0j2dli/asc-installation-instructions-4189341076-es.pdf?rnd=134245155355600000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-asc-installation-instructions-4189341076-es/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: dd4c9bb9bd0e559a8b042f6121d411ee8cb9d7c7131a7c96adba88170283b9ce
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:29Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/fx0j2dli/asc-installation-instructions-4189341076-es.pdf?rnd=134245155355600000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-asc-installation-instructions-4189341076-es/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ml-2-2d-cad-drawings.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference ml-2-2d-cad-drawings.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/2j3ezggw/ml-2-2d-cad-drawings.zip?rnd=133627573532730000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-plant-management-4f471f45fe%3A608a79b0102251d23b8d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 608a79b0102251d23b8d74b2d650d8cf5a6a919341130e378c5a707fcca52b08
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:17Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/2j3ezggw/ml-2-2d-cad-drawings.zip?rnd=133627573532730000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-plant-management-4f471f45fe%3A608a79b0102251d23b8d/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ml-2-3d-step-files.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference ml-2-3d-step-files.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/w0xgfpmj/ml-2-3d-step-files.zip?rnd=133627573776900000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-plant-management-4f471f45fe%3A9770ea49aef7ae7b90fc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9770ea49aef7ae7b90fcfe7d34158c631f974a1bc7e4a68a3c24e91e61f8102e
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:23Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/w0xgfpmj/ml-2-3d-step-files.zip?rnd=133627573776900000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-asc-plant-management-4f471f45fe%3A9770ea49aef7ae7b90fc/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

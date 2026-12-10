@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000214_2D-front.dxf&p_Doc_Ref=MCADDE0000214_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-digital-2-inputs-2-relay-outputs-069b6ae347%3Anative-ad676b0d2f7ca70d2fbf29c5-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easylogic-pm2x30-i-o-module-digital-2-inputs-2-relay-outputs-069b6ae347/native-ad676b0d2f7ca70d2fbf29c5-dxf)
 - Redistribution: unknown
 - Original SHA-256: ad676b0d2f7ca70d2fbf29c59479587d1164264e4c527885d3c038937ec42465
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000214_2D-front.dxf&p_Doc_Ref=MCADDE0000214_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-digital-2-inputs-2-relay-outputs-069b6ae347%3Anative-ad676b0d2f7ca70d2fbf29c5-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000214_2D-front.dxf&p_Doc_Ref=MCADDE0000214_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-digital-2-inputs-2-relay-outputs-069b6ae347%3Anative-ad676b0d2f7ca70d2fbf29c5-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 19348 bytes
 - Delivery SHA-256: 1a7d549d209c63b384192a1f0a1171136671c5d4710e0407bbbc7dafb6a74211
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000214_3D-simplified.stp&p_Doc_Ref=MCADDE0000214_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-digital-2-inputs-2-relay-outputs-069b6ae347%3Anative-cdf2a58fc85c53f3e320e057-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easylogic-pm2x30-i-o-module-digital-2-inputs-2-relay-outputs-069b6ae347/native-cdf2a58fc85c53f3e320e057-step)
 - Redistribution: unknown
 - Original SHA-256: cdf2a58fc85c53f3e320e0571ca4a0133ec995fe3fa3f70ee348af4d032e15e6
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000214_3D-simplified.stp&p_Doc_Ref=MCADDE0000214_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-digital-2-inputs-2-relay-outputs-069b6ae347%3Anative-cdf2a58fc85c53f3e320e057-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000214_3D-simplified.stp&p_Doc_Ref=MCADDE0000214_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-digital-2-inputs-2-relay-outputs-069b6ae347%3Anative-cdf2a58fc85c53f3e320e057-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1443273 bytes
 - Delivery SHA-256: 00511698da97733f457645b032bce1fe5f65cfc7126426d29213b8c6545ec999
 

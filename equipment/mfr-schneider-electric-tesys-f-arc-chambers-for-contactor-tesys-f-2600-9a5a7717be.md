@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys F - Arc Chambers for contactor Te
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys F - Arc Chambers for contactor TeSys F 2600 ([source](https://www.se.com/us/en/download/document/MCADPD0004204_3D-CAD/))
-- Source document: MCADPD0004204\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004204_2D-front.dxf&p_Doc_Ref=MCADPD0004204_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004204\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004204_3D-simplified.stp&p_Doc_Ref=MCADPD0004204_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 429 × 107.8 × 224 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004204_3D-simplified.stp&p_Doc_Ref=MCADPD0004204_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004204\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-arc-chambers-for-contactor-tesys-f-2600-9a5a7717be%3Ase-8cd0b03120e04720b2e4/download?source=1))
+- Source document: MCADPD0004204\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-arc-chambers-for-contactor-tesys-f-2600-9a5a7717be%3Ase-feec2832e1c37d791d4a/download?source=1))
+- Source-model envelope: 429 × 107.8 × 224 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-arc-chambers-for-contactor-tesys-f-2600-9a5a7717be%3Ase-feec2832e1c37d791d4a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004204_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004204_2D-front.dxf&p_Doc_Ref=MCADPD0004204_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-arc-chambers-for-contactor-tesys-f-2600-9a5a7717be%3Ase-8cd0b03120e04720b2e4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-arc-chambers-for-contactor-tesys-f-2600-9a5a7717be/se-8cd0b03120e04720b2e4)
 - Redistribution: unknown
 - Original SHA-256: a2a9d33ab0b98b4a0a9a2d073adcd8d0b5d046d9ab1d1877969680cdd505e928
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004204_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004204_2D-front.dxf&p_Doc_Ref=MCADPD0004204_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-arc-chambers-for-contactor-tesys-f-2600-9a5a7717be%3Ase-8cd0b03120e04720b2e4/download?source=1)
 - Delivery: original; DXF; 29772 bytes
 - Delivery SHA-256: a2a9d33ab0b98b4a0a9a2d073adcd8d0b5d046d9ab1d1877969680cdd505e928
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004204_3D-simplified.stp&p_Doc_Ref=MCADPD0004204_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-arc-chambers-for-contactor-tesys-f-2600-9a5a7717be%3Ase-feec2832e1c37d791d4a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-arc-chambers-for-contactor-tesys-f-2600-9a5a7717be/se-feec2832e1c37d791d4a)
 - Redistribution: unknown
 - Original SHA-256: 9e4eefe2680f82eb4d6bb4954f60d9b5cd78524c1b6956c3c3f67fcd50967885
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004204_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004204_3D-simplified.stp&p_Doc_Ref=MCADPD0004204_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-arc-chambers-for-contactor-tesys-f-2600-9a5a7717be%3Ase-feec2832e1c37d791d4a/download?source=1)
 - Delivery: source-bundle; ZIP; 48889 bytes
 - Delivery SHA-256: e1a13e771955a769820efb8684aa39d84228a4b0ad11c8a4daf88e2430e706c7
 

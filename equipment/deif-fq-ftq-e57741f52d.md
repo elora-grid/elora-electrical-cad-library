@@ -38,7 +38,7 @@ Manufacturer reference ftq96-x-3d-pdf.pdf; ftq96-x-3d-step-file.stp identifies t
 
 - Manufacturer reference: ftq96-x-3d-pdf.pdf; ftq96-x-3d-step-file.stp ([source](https://www.deif.com/documentation/fq-ftq/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
-- Model envelope: ftq96-x-3d-step-file.stp: 95.8 × 95.8 × 68.1 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/qexpqbss/ftq96-x-3d-step-file.stp?rnd=133723471416270000&v=9))
+- Model envelope: ftq96-x-3d-step-file.stp: 95.8 × 95.8 × 68.1 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-fq-ftq-e57741f52d%3A4092be8e2cbd455a137d/download?source=1))
 
 ## What the equipment does
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference ftq96-x-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/2ovduv2l/ftq96-x-3d-pdf.pdf?rnd=133723440588170000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-fq-ftq-e57741f52d%3A12231fa0920ba5f4a906/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 12231fa0920ba5f4a906222fd436cf9e056d0eecde0d463da89f5272b891f1ba
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:13Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/2ovduv2l/ftq96-x-3d-pdf.pdf?rnd=133723440588170000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-fq-ftq-e57741f52d%3A12231fa0920ba5f4a906/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ftq96-x-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference ftq96-x-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/qexpqbss/ftq96-x-3d-step-file.stp?rnd=133723471416270000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-fq-ftq-e57741f52d%3A4092be8e2cbd455a137d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4092be8e2cbd455a137dda2fdceb72243b873f43ba7ffa435859629cacd01590
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:17Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/qexpqbss/ftq96-x-3d-step-file.stp?rnd=133723471416270000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-fq-ftq-e57741f52d%3A4092be8e2cbd455a137d/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

@@ -42,9 +42,9 @@ The supplied configuration is “A1 1p PS 50mm UP”. Keep those frame, mounting
 - Manufacturer reference: 1SDH001294R0010 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001294R0010\_1PA\_001\_00\_A1\_1p\_PS\_50mm\_sup.stp: 7 × 58 × 54 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0010&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001294R0024 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0024&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0024&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001294R0024\_1PA\_001\_00\_A1\_2p\_PS\_50mm\_sup.stp: 7 × 58 × 54 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0024&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001294R0024 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-1p-ps-50mm-up-39eae9ed66%3A9bd2c8b7815d0d0506b9/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-1p-ps-50mm-up-39eae9ed66%3A9bd2c8b7815d0d0506b9/download?source=1))
+- Model envelope: 1SDH001294R0024\_1PA\_001\_00\_A1\_2p\_PS\_50mm\_sup.stp: 7 × 58 × 54 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-1p-ps-50mm-up-39eae9ed66%3A9bd2c8b7815d0d0506b9/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001294R0024
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0024&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-1p-ps-50mm-up-39eae9ed66%3A9bd2c8b7815d0d0506b9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-a1-1p-ps-50mm-up-39eae9ed66/9bd2c8b7815d0d0506b9)
 - Redistribution: unknown
 - Original SHA-256: 9bd2c8b7815d0d0506b95da579e58dc72d8769372d7488d180dec4a5d3e66127
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:56:25Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0024&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-1p-ps-50mm-up-39eae9ed66%3A9bd2c8b7815d0d0506b9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0024&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-1p-ps-50mm-up-39eae9ed66%3A9bd2c8b7815d0d0506b9/download?source=1)
 - Delivery: original; STEP; 26878 bytes
 - Delivery SHA-256: 9bd2c8b7815d0d0506b95da579e58dc72d8769372d7488d180dec4a5d3e66127
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001294R0024\_1PA\_001\_00\_A1\_2p\_PS\_50mm\_sup.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0024&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-1p-ps-50mm-up-39eae9ed66%3A9bd2c8b7815d0d0506b9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 9bd2c8b7815d0d0506b95da579e58dc72d8769372d7488d180dec4a5d3e66127
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:56:25Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0024&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-1p-ps-50mm-up-39eae9ed66%3A9bd2c8b7815d0d0506b9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0024&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-a1-1p-ps-50mm-up-39eae9ed66%3A9bd2c8b7815d0d0506b9/download?source=1)
 - Delivery: converted; DXF; 34204 bytes
 - Delivery SHA-256: 8922901b469a32f249c7388b2345f87530dde606ff8898336f883dbeb6a35c3a
 

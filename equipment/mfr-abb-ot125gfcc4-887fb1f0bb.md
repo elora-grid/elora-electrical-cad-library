@@ -39,8 +39,8 @@ OT125GFCC4T, OT125GFCC4A, igs-file
 
 - Manufacturer configuration: OT125GFCC4T, OT125GFCC4A, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GFCC4_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT125GFCC4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GFCC4_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT125GFCC4\_STEP.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GFCC4_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 279 × 379 × 176.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GFCC4_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT125GFCC4\_STEP.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125gfcc4-887fb1f0bb%3Aabb-6fc970bc5676d72a49b3/download?source=1))
+- Source-model envelope: 279 × 379 × 176.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125gfcc4-887fb1f0bb%3Aabb-6fc970bc5676d72a49b3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GFCC4_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT125GFCC4_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125gfcc4-887fb1f0bb%3Aabb-6fc970bc5676d72a49b3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot125gfcc4-887fb1f0bb/abb-6fc970bc5676d72a49b3)
 - Redistribution: unknown
 - Original SHA-256: 17b8004002e30b2fe9a968b73efbbb615df79053001ac7220a622c86c9642158
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT125GFCC4_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT125GFCC4_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot125gfcc4-887fb1f0bb%3Aabb-6fc970bc5676d72a49b3/download?source=1)
 - Delivery: source-bundle; ZIP; 412201 bytes
 - Delivery SHA-256: 37b5e6bd16afa6a41b36aeb61dafa43ab9d0d3b332a7d727ea5314ef0de54d33
 

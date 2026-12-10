@@ -34,7 +34,7 @@ Use the manufacturer configuration named S3-S4 Application of rotary handle on F
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: S3-S4 Application of rotary handle on Fixed version breaker ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032291&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-605032291; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032291&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-605032291; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3-s4-application-of-rotary-handle-on-fixed-version-breaker-bd6cf79db4%3Aabb-30df4a67a777dd49a5b5/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032291&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3-s4-application-of-rotary-handle-on-fixed-version-breaker-bd6cf79db4%3Aabb-30df4a67a777dd49a5b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s3-s4-application-of-rotary-handle-on-fixed-version-breaker-bd6cf79db4/abb-30df4a67a777dd49a5b5)
 - Redistribution: unknown
 - Original SHA-256: 4096e5a2b105220162e2ccbc68856b131a45620648b3f1001b0ddc32b3d334fb
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032291&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032291&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3-s4-application-of-rotary-handle-on-fixed-version-breaker-bd6cf79db4%3Aabb-30df4a67a777dd49a5b5/download?source=1)
 - Delivery: source-bundle; ZIP; 29952 bytes
 - Delivery SHA-256: f6ed3530c51ef5020c418cbc4f8e1edfbd5328be86b1da05aa58681b671fd88d
 

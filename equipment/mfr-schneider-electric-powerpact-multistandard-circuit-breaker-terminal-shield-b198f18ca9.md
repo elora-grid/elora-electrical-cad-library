@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerPact MultiStandard Circuit Breaker
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerPact MultiStandard Circuit Breaker Terminal Shield ([source](https://www.se.com/us/en/download/document/MCADPD0005209_3D-CAD/))
-- Source document: MCADPD0005209\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005209_2D-front.dxf&p_Doc_Ref=MCADPD0005209_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005209\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005209_3D-simplified.stp&p_Doc_Ref=MCADPD0005209_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 105.2 × 77.6 × 74.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005209_3D-simplified.stp&p_Doc_Ref=MCADPD0005209_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005209\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-circuit-breaker-terminal-shield-b198f18ca9%3Ase-46d422f686404cee14c0/download?source=1))
+- Source document: MCADPD0005209\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-circuit-breaker-terminal-shield-b198f18ca9%3Ase-46b9391d489418663e03/download?source=1))
+- Source-model envelope: 105.2 × 77.6 × 74.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-circuit-breaker-terminal-shield-b198f18ca9%3Ase-46b9391d489418663e03/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005209_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005209_2D-front.dxf&p_Doc_Ref=MCADPD0005209_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-circuit-breaker-terminal-shield-b198f18ca9%3Ase-46d422f686404cee14c0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-multistandard-circuit-breaker-terminal-shield-b198f18ca9/se-46d422f686404cee14c0)
 - Redistribution: unknown
 - Original SHA-256: ad0f7c1b66217f36cd534f6560f71e2fe839962fc17a0cd3655d2eb8040f49e7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005209_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005209_2D-front.dxf&p_Doc_Ref=MCADPD0005209_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-circuit-breaker-terminal-shield-b198f18ca9%3Ase-46d422f686404cee14c0/download?source=1)
 - Delivery: original; DXF; 52934 bytes
 - Delivery SHA-256: ad0f7c1b66217f36cd534f6560f71e2fe839962fc17a0cd3655d2eb8040f49e7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005209_3D-simplified.stp&p_Doc_Ref=MCADPD0005209_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-circuit-breaker-terminal-shield-b198f18ca9%3Ase-46b9391d489418663e03/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-multistandard-circuit-breaker-terminal-shield-b198f18ca9/se-46b9391d489418663e03)
 - Redistribution: unknown
 - Original SHA-256: dff6932c9d285bfd6b5fa5c7e178aa1710701f76e53112f38b15d52029ae3d57
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005209_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005209_3D-simplified.stp&p_Doc_Ref=MCADPD0005209_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-circuit-breaker-terminal-shield-b198f18ca9%3Ase-46b9391d489418663e03/download?source=1)
 - Delivery: source-bundle; ZIP; 569204 bytes
 - Delivery SHA-256: 3390913f6549430e35615056519fa5142f6b47e21d3dec4fd408c37d06aca4e5
 

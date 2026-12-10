@@ -37,7 +37,7 @@ Switch-fuse OS315B03N3
 
 - Manufacturer configuration: Switch-fuse OS315B03N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311662F0002&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS315B03N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311662F0002&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311662F0002; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311662F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SCC311662F0002; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315b03n3-a68f9dfd04%3Aabb-5e32f0ba9a9d6cc829ec/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311662F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315b03n3-a68f9dfd04%3Aabb-5e32f0ba9a9d6cc829ec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os315b03n3-a68f9dfd04/abb-5e32f0ba9a9d6cc829ec)
 - Redistribution: unknown
 - Original SHA-256: b8e7e8c15be617b49a68a82ca926e64ae7effddaea0687d860ec9338dda26f36
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311662F0002&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311662F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315b03n3-a68f9dfd04%3Aabb-5e32f0ba9a9d6cc829ec/download?source=1)
 - Delivery: original; DXF; 3771223 bytes
 - Delivery SHA-256: b8e7e8c15be617b49a68a82ca926e64ae7effddaea0687d860ec9338dda26f36
 

@@ -41,23 +41,23 @@ The supplied configuration is “36LYT291\_16.54”. Keep those frame, mounting 
 - Source configurations grouped on this page: 36LYT291\_16.54; 36LYT291\_18.04; 36LYT291: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
 - Manufacturer reference: 36LYT291\_16.54; 36LYT291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT291\_18.04; 36LYT291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 36LYT291\_18.04.step: 458.2 × 272.7 × 288.1 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT291\_18.04; 36LYT291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT291\_16.54; 36LYT291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT291\_16.54; 36LYT291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT291\_16.54; 36LYT291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT291\_18.04; 36LYT291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 36LYT291\_18.04; 36LYT291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 36LYT291\_18.04; 36LYT291 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Abe369aef4f132e212687/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Abe369aef4f132e212687/download?source=1))
+- Model envelope: 36LYT291\_18.04.step: 458.2 × 272.7 × 288.1 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Af192cac47d56d424b5b7/download?source=1))
+- Manufacturer reference: 36LYT291\_18.04; 36LYT291 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Af192cac47d56d424b5b7/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Af192cac47d56d424b5b7/download?source=1))
+- Manufacturer reference: 36LYT291 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A2a942ec6684dc5be0f43/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A2a942ec6684dc5be0f43/download?source=1))
+- Manufacturer reference: 36LYT291\_16.54; 36LYT291 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A25b0d64e38a3cd31cf97/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A25b0d64e38a3cd31cf97/download?source=1))
+- Manufacturer reference: 36LYT291\_16.54; 36LYT291 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A1a97bd14d8bb2600fed3/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A1a97bd14d8bb2600fed3/download?source=1))
+- Manufacturer reference: 36LYT291\_16.54; 36LYT291 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aefc6d8d4a188b16a9057/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aefc6d8d4a188b16a9057/download?source=1))
+- Manufacturer reference: 36LYT291\_18.04; 36LYT291 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A0a52177596c450197a63/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A0a52177596c450197a63/download?source=1))
+- Manufacturer reference: 36LYT291\_18.04; 36LYT291 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aef6434c70bb998a37187/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aef6434c70bb998a37187/download?source=1))
 
 ## What the equipment does
 
@@ -165,7 +165,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 36LYT291
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A2a942ec6684dc5be0f43/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c/2a942ec6684dc5be0f43)
 - Redistribution: unknown
 - Original SHA-256: 2a942ec6684dc5be0f43526432c868e05de71a21dd51c3f2a1adf9643fc5f97b
@@ -174,9 +174,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A2a942ec6684dc5be0f43/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A2a942ec6684dc5be0f43/download?source=1)
 - Delivery: original; PDF; 85964 bytes
 - Delivery SHA-256: 2a942ec6684dc5be0f43526432c868e05de71a21dd51c3f2a1adf9643fc5f97b
 
@@ -184,7 +184,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYT291\_16.54
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A60b2cb6bd23a1c854525/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c/60b2cb6bd23a1c854525)
 - Redistribution: unknown
 - Original SHA-256: 60b2cb6bd23a1c85452559c0752ec322d652df9fcd86ba65c5f38e9a71d7c78b
@@ -193,9 +193,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:37Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A60b2cb6bd23a1c854525/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A60b2cb6bd23a1c854525/download?source=1)
 - Delivery: original; STEP; 4618734 bytes
 - Delivery SHA-256: 60b2cb6bd23a1c85452559c0752ec322d652df9fcd86ba65c5f38e9a71d7c78b
 
@@ -203,7 +203,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 36LYT291\_18.04
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Abe369aef4f132e212687/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c/be369aef4f132e212687)
 - Redistribution: unknown
 - Original SHA-256: be369aef4f132e2126870136020c61a7a5626d70dfe7c1994204b51bea6e442a
@@ -212,9 +212,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:57:53Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Abe369aef4f132e212687/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Abe369aef4f132e212687/download?source=1)
 - Delivery: original; DWG; 225733 bytes
 - Delivery SHA-256: be369aef4f132e2126870136020c61a7a5626d70dfe7c1994204b51bea6e442a
 
@@ -222,7 +222,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (36LYT291\_18.04.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Abe369aef4f132e212687/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: be369aef4f132e2126870136020c61a7a5626d70dfe7c1994204b51bea6e442a
@@ -231,9 +231,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:57:53Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Abe369aef4f132e212687/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Abe369aef4f132e212687/download?source=1)
 - Delivery: converted; DXF; 763113 bytes
 - Delivery SHA-256: caa4b385037c4a8ee6da7177d57a1ed0243c7220adb0fb64a2d91dd47df88196
 
@@ -241,7 +241,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYT291\_18.04
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Af192cac47d56d424b5b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c/f192cac47d56d424b5b7)
 - Redistribution: unknown
 - Original SHA-256: f192cac47d56d424b5b798bdbb5eb0e5bf25984aa60b0274e76c626e0b350bda
@@ -250,9 +250,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:42Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Af192cac47d56d424b5b7/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Af192cac47d56d424b5b7/download?source=1)
 - Delivery: original; STEP; 4618770 bytes
 - Delivery SHA-256: f192cac47d56d424b5b798bdbb5eb0e5bf25984aa60b0274e76c626e0b350bda
 
@@ -260,7 +260,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 36LYT291\_16.54
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A25b0d64e38a3cd31cf97/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c/25b0d64e38a3cd31cf97)
 - Redistribution: unknown
 - Original SHA-256: 25b0d64e38a3cd31cf97fea8b4671410043f792416d7b2d927be49d4e7d1ab59
@@ -269,9 +269,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:13:09Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A25b0d64e38a3cd31cf97/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A25b0d64e38a3cd31cf97/download?source=1)
 - Delivery: original; IGS; 11850148 bytes
 - Delivery SHA-256: 25b0d64e38a3cd31cf97fea8b4671410043f792416d7b2d927be49d4e7d1ab59
 
@@ -279,7 +279,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYT291\_16.54
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A1a97bd14d8bb2600fed3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c/1a97bd14d8bb2600fed3)
 - Redistribution: unknown
 - Original SHA-256: 1a97bd14d8bb2600fed3a1220a4e259770a3f8e266dd19e3bc5140c271128519
@@ -288,9 +288,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:11Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A1a97bd14d8bb2600fed3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A1a97bd14d8bb2600fed3/download?source=1)
 - Delivery: original; SAT; 4166342 bytes
 - Delivery SHA-256: 1a97bd14d8bb2600fed3a1220a4e259770a3f8e266dd19e3bc5140c271128519
 
@@ -298,7 +298,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYT291\_16.54
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aefc6d8d4a188b16a9057/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c/efc6d8d4a188b16a9057)
 - Redistribution: unknown
 - Original SHA-256: efc6d8d4a188b16a9057f801f4e6b5c390e779b10eb4fa4b314af76095540fdf
@@ -307,9 +307,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:01:51Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aefc6d8d4a188b16a9057/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aefc6d8d4a188b16a9057/download?source=1)
 - Delivery: original; SLDPRT; 1460011 bytes
 - Delivery SHA-256: efc6d8d4a188b16a9057f801f4e6b5c390e779b10eb4fa4b314af76095540fdf
 
@@ -317,7 +317,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYT291\_18.04
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A0a52177596c450197a63/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c/0a52177596c450197a63)
 - Redistribution: unknown
 - Original SHA-256: 0a52177596c450197a6364a29641258452ef53a253ad1c3fc19954f17dcd3984
@@ -326,9 +326,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:08Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A0a52177596c450197a63/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3A0a52177596c450197a63/download?source=1)
 - Delivery: original; SAT; 4132832 bytes
 - Delivery SHA-256: 0a52177596c450197a6364a29641258452ef53a253ad1c3fc19954f17dcd3984
 
@@ -336,7 +336,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYT291\_18.04
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aef6434c70bb998a37187/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c/ef6434c70bb998a37187)
 - Redistribution: unknown
 - Original SHA-256: ef6434c70bb998a37187016b533a31e9a09f3f9c3bf416a488fa3408f282453a
@@ -345,9 +345,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:01:53Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aef6434c70bb998a37187/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aef6434c70bb998a37187/download?source=1)
 - Delivery: original; SLDPRT; 1468158 bytes
 - Delivery SHA-256: ef6434c70bb998a37187016b533a31e9a09f3f9c3bf416a488fa3408f282453a
 
@@ -355,7 +355,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 36LYT291\_16.54, revision A. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_16.54&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aofficial-dxf-6ed67a58e47ff662e506/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired
@@ -367,7 +367,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 36LYT291\_18.04, revision A. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT291_18.04&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt291-16-54-dwg-2d-autocad-dwg-2000-04cc91a08c%3Aofficial-dxf-cb53c07a921c3c9b581e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

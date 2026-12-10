@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYSM20850T_2D-front.dxf&p_Doc_Ref=NSYSM20850T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-2000x800x500-a83896657e%3Anative-fb42b1b5b8c838c5896619b0-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-2000x800x500-a83896657e/native-fb42b1b5b8c838c5896619b0-dxf)
 - Redistribution: unknown
 - Original SHA-256: fb42b1b5b8c838c5896619b078f1556ed9338033f2bdbf391cfb7031b46d42b9
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYSM20850T_2D-front.dxf&p_Doc_Ref=NSYSM20850T_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-2000x800x500-a83896657e%3Anative-fb42b1b5b8c838c5896619b0-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSM20850T_2D-front.dxf&p_Doc_Ref=NSYSM20850T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-2000x800x500-a83896657e%3Anative-fb42b1b5b8c838c5896619b0-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 4766 bytes
 - Delivery SHA-256: d0ca0188a005f1c01a7922e2c194e6dcaeb521ce1fd338dada0efbda7d49a42e
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYSM20850T_3D-simplified.stp&p_Doc_Ref=NSYSM20850T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-2000x800x500-a83896657e%3Anative-b9488ebe761a784da9aa5eff-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-2000x800x500-a83896657e/native-b9488ebe761a784da9aa5eff-step)
 - Redistribution: unknown
 - Original SHA-256: b9488ebe761a784da9aa5eff6310de2e9a241cddf61f644caf33c251cfbc7bdf
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYSM20850T_3D-simplified.stp&p_Doc_Ref=NSYSM20850T_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-2000x800x500-a83896657e%3Anative-b9488ebe761a784da9aa5eff-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSM20850T_3D-simplified.stp&p_Doc_Ref=NSYSM20850T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-glazed-door-wo-mp-2000x800x500-a83896657e%3Anative-b9488ebe761a784da9aa5eff-step/download?source=1)
 - Delivery: source-bundle; ZIP; 851536 bytes
 - Delivery SHA-256: 3d154dc6648d3631b7da1e25c39944c916992563e4d9bfbc2f328799dae61488
 

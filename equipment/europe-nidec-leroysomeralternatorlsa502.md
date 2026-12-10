@@ -81,7 +81,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: LSA 502-8-006D
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dwg/LSA502-8-006d.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa502%3Aeurope-nidec-leroysomeralternatorlsa502-a9abf8e3c790/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 158f3461f4c14f2f3dcc25dab30785e3d9737bcfa59a350eb4d064202793c690
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: LSA 502-8-004D
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dwg/LSA502-8-004d.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa502%3Aeurope-nidec-leroysomeralternatorlsa502-b1aef5a9fcdd/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3c5333ab2a68c70bfbdaadbaea515ff9b5fff536b20afa68e6faa5cba186367c
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: LSA 502-8-005D
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dwg/LSA502-8-005d.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa502%3Aeurope-nidec-leroysomeralternatorlsa502-b9467c518953/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e6fb76cd561721aca05c369b3a9c9e4be0b44cdd6c4f517dee6be8c1e8800318
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: LSA 502-8-007D
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dwg/LSA502-8-007d.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroysomeralternatorlsa502%3Aeurope-nidec-leroysomeralternatorlsa502-6e9a8c3ca2e9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 15ed00e5d1d0ebdbf97be307fc1d9838ad290efe15ba14aa0d43623cc3c7e928

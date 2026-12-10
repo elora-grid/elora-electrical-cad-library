@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-LC50-24-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-lc50-24-10542c8c95%3Anative-85e9a044b524889ae6fc202f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2080-lc50-24-10542c8c95/native-85e9a044b524889ae6fc202f-dxf)
 - Redistribution: unknown
 - Original SHA-256: 85e9a044b524889ae6fc202f35b02c53c0318e649581f959b02cb53409484a77
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-LC50-24-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-lc50-24-10542c8c95%3Anative-85e9a044b524889ae6fc202f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-LC50-24-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-lc50-24-10542c8c95%3Anative-85e9a044b524889ae6fc202f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 101831 bytes
 - Delivery SHA-256: 48d6aec6a21b8f1fc42fbbba7a74cc1b295ba129b54c1a96191a8a377654e71b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-LC50-24-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-lc50-24-10542c8c95%3Anative-029953661a8aaeea686befa9-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2080-lc50-24-10542c8c95/native-029953661a8aaeea686befa9-zip)
 - Redistribution: unknown
 - Original SHA-256: 029953661a8aaeea686befa9f61ebbedcd1e43f465d88a59eadbdbb42f500642
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-LC50-24-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-lc50-24-10542c8c95%3Anative-029953661a8aaeea686befa9-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-2080-LC50-24-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2080-lc50-24-10542c8c95%3Anative-029953661a8aaeea686befa9-zip/download?source=1)
 - Delivery: original; ZIP; 6823652 bytes
 - Delivery SHA-256: 029953661a8aaeea686befa9f61ebbedcd1e43f465d88a59eadbdbb42f500642
 

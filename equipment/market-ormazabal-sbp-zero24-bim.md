@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: Revit family / Revit project / PDF archive
 - Purpose: Manufacturer BIM family archive. Check exact bay/option and revision before use.
-- [Official source](https://www.ormazabal.com/wp-content/uploads/2025/01/BIM_ORMAZABAL_sbp.zero24_v2024.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-sbp-zero24-bim%3Aarchive-7db92ab0a88c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b70e60d2add1b68d530725126d3d1dce18abbf684ee167580d3f68751320a286
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.ormazabal.com/wp-content/uploads/2025/01/BIM_ORMAZABAL_sbp.zero24_v2024.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-sbp-zero24-bim%3Aarchive-7db92ab0a88c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/market-ormazabal-sbp-zero24-bim/native-b70e60d2add1b68d53072512-zip)
 - Redistribution: unknown
 - Original SHA-256: b70e60d2add1b68d530725126d3d1dce18abbf684ee167580d3f68751320a286
@@ -120,9 +120,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Ormazabal
-- [Hosting evidence](https://www.ormazabal.com/wp-content/uploads/2025/01/BIM_ORMAZABAL_sbp.zero24_v2024.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-sbp-zero24-bim%3Aarchive-7db92ab0a88c/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.ormazabal.com/wp-content/uploads/2025/01/BIM_ORMAZABAL_sbp.zero24_v2024.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-sbp-zero24-bim%3Aarchive-7db92ab0a88c/download?source=1)
 - Delivery: original; ZIP; 36828384 bytes
 - Delivery SHA-256: b70e60d2add1b68d530725126d3d1dce18abbf684ee167580d3f68751320a286
 

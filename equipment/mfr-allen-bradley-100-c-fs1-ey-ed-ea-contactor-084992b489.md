@@ -36,7 +36,7 @@ Use the manufacturer configuration named 100-C FS1 EY ED EA Contactor.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 100-C FS1 EY ED EA Contactor ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 103.5 × 44.6 × 105.1 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-EY-ED-EA-Contactor-STP-3D-CAD-Block.zip))
+- Source-model envelope: 103.5 × 44.6 × 105.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ey-ed-ea-contactor-084992b489%3Anhp-197726/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-EY-ED-EA-Contactor-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ey-ed-ea-contactor-084992b489%3Anhp-197722/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-c-fs1-ey-ed-ea-contactor-084992b489/nhp-197722)
 - Redistribution: unknown
 - Original SHA-256: eb905a2d19089909e436ff5ed1223168f8477e4417e85cc1c2afe46e5a09d3c8
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:41:08.182407+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-EY-ED-EA-Contactor-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ey-ed-ea-contactor-084992b489%3Anhp-197722/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-EY-ED-EA-Contactor-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ey-ed-ea-contactor-084992b489%3Anhp-197722/download?source=1)
 - Delivery: source-bundle; ZIP; 22768 bytes
 - Delivery SHA-256: 003cc516177f5e8dae6024ba8da4612ccb939dc56f64877f20f9f1cc5ddd522d
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-EY-ED-EA-Contactor-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ey-ed-ea-contactor-084992b489%3Anhp-197726/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-c-fs1-ey-ed-ea-contactor-084992b489/nhp-197726)
 - Redistribution: unknown
 - Original SHA-256: b3ffc9fac71c51316f4b6bdf355c203a91ab90e788b26cf23790d524e9c8793e
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:36:31.150320+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-EY-ED-EA-Contactor-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ey-ed-ea-contactor-084992b489%3Anhp-197726/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C-FS1-EY-ED-EA-Contactor-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs1-ey-ed-ea-contactor-084992b489%3Anhp-197726/download?source=1)
 - Delivery: original; ZIP; 90568 bytes
 - Delivery SHA-256: b3ffc9fac71c51316f4b6bdf355c203a91ab90e788b26cf23790d524e9c8793e
 

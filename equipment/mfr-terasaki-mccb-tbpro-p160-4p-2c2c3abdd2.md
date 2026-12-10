@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-P160-4P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p160-4p-2c2c3abdd2%3Anhp-151310/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-mccb-tbpro-p160-4p-2c2c3abdd2/nhp-151310)
 - Redistribution: unknown
 - Original SHA-256: f98cce6343f4dd4913c961db10fedc3ee33cb5cfc77f9e9dff358e45c70c843d
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:06.643765+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-P160-4P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p160-4p-2c2c3abdd2%3Anhp-151310/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-P160-4P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p160-4p-2c2c3abdd2%3Anhp-151310/download?source=1)
 - Delivery: original; DWG; 175661 bytes
 - Delivery SHA-256: f98cce6343f4dd4913c961db10fedc3ee33cb5cfc77f9e9dff358e45c70c843d
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Terasaki-MCCB-TBPRO-P160-4P-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-P160-4P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p160-4p-2c2c3abdd2%3Anhp-151310/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f98cce6343f4dd4913c961db10fedc3ee33cb5cfc77f9e9dff358e45c70c843d
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:06.643765+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-P160-4P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p160-4p-2c2c3abdd2%3Anhp-151310/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-P160-4P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-p160-4p-2c2c3abdd2%3Anhp-151310/download?source=1)
 - Delivery: converted; DXF; 724472 bytes
 - Delivery SHA-256: ad43c56e0bd1ea81507343affa3e7866e9f16f39e29f43e6783a9d7c4e64096a
 

@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 2D CAD drawing for Type 1 Freestanding QED Switchboard. 480Y/277V 3PH 4W 60Hz, 3 phase WYE, solidly grounded, SCCR 65kA RMS, Incoming cable through the bottom. Includes dimensions for front view, side ([source](https://www.se.com/us/en/download/document/SBJ342500DR48/))
 - Manufacturer drawing identity: : QED Switchboard, Deadfront, Series 2 - ST1, Section Bus 2000A, 48 in. wide. ([source](https://www.se.com/us/en/download/document/SBJ342500DR48/))
-- Source document: SBJ342500DR48; revision 1.1 ([source](https://download.se.com/files?p_File_Name=SBJ342500DR48.dxf&p_Doc_Ref=SBJ342500DR48&p_enDocType=CAD))
+- Source document: SBJ342500DR48; revision 1.1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qed-switchboard-deadfront-series-2-st1-section-bus-2000a-48-in-wide-008d594b8a%3Ase-d256375c819f789fb9f4/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SBJ342500DR48.dxf&p_Doc_Ref=SBJ342500DR48&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qed-switchboard-deadfront-series-2-st1-section-bus-2000a-48-in-wide-008d594b8a%3Ase-d256375c819f789fb9f4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-qed-switchboard-deadfront-series-2-st1-section-bus-2000a-48-in-wide-008d594b8a/se-d256375c819f789fb9f4)
 - Redistribution: unknown
 - Original SHA-256: d55d542a03a31d477b4afa45a7ff8ffc36f2243cf132879152944c58df761520
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SBJ342500DR48/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SBJ342500DR48.dxf&p_Doc_Ref=SBJ342500DR48&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-qed-switchboard-deadfront-series-2-st1-section-bus-2000a-48-in-wide-008d594b8a%3Ase-d256375c819f789fb9f4/download?source=1)
 - Delivery: source-bundle; ZIP; 104741 bytes
 - Delivery SHA-256: f2c66e7e356d26491285f570e5e216e4f614e626b7d555f14b39c973fdd2c954
 

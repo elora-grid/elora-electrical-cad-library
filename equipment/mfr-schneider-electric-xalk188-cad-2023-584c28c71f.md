@@ -37,9 +37,9 @@ Use the manufacturer configuration named XALK188\_CAD\_2023.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XALK188\_CAD\_2023 ([source](https://www.se.com/us/en/download/document/XALK188_CAD_2023/))
-- Source document: XALK188\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xalk188_2d-front.dxf&p_Doc_Ref=XALK188_CAD_2023&p_enDocType=CAD))
-- Source document: XALK188\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALK188.stp&p_Doc_Ref=XALK188_CAD_2023&p_enDocType=CAD))
-- Source-model envelope: 68 × 68 × 102.1 mm ([source](https://download.se.com/files?p_Doc_Ref=XALK188_CAD_2023&p_enDocType=CAD&p_Archive_Name=XALK188_CAD_2023.zip))
+- Source document: XALK188\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk188-cad-2023-584c28c71f%3Ase-4a6fe325333798199023/download?source=1))
+- Source document: XALK188\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk188-cad-2023-584c28c71f%3Ase-f0c64dc1ac89abf3d2cf/download?source=1))
+- Source-model envelope: 68 × 68 × 102.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk188-cad-2023-584c28c71f%3Ase-f0c64dc1ac89abf3d2cf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALK188_CAD_2023/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xalk188_2d-front.dxf&p_Doc_Ref=XALK188_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk188-cad-2023-584c28c71f%3Ase-4a6fe325333798199023/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xalk188-cad-2023-584c28c71f/se-4a6fe325333798199023)
 - Redistribution: unknown
 - Original SHA-256: e7960a91a921ba67c1a710bae55f983f63fa4e4165dcaee4c035158daf0449d6
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALK188_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xalk188_2d-front.dxf&p_Doc_Ref=XALK188_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk188-cad-2023-584c28c71f%3Ase-4a6fe325333798199023/download?source=1)
 - Delivery: original; DXF; 66203 bytes
 - Delivery SHA-256: e7960a91a921ba67c1a710bae55f983f63fa4e4165dcaee4c035158daf0449d6
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALK188.stp&p_Doc_Ref=XALK188_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk188-cad-2023-584c28c71f%3Ase-f0c64dc1ac89abf3d2cf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xalk188-cad-2023-584c28c71f/se-f0c64dc1ac89abf3d2cf)
 - Redistribution: unknown
 - Original SHA-256: ffc27bc8d39ad71e8d4ae3799727e40026f31b33be356f1ce51aa2faa13011b8
@@ -130,8 +130,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALK188_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALK188.stp&p_Doc_Ref=XALK188_CAD_2023&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XALK188_CAD_2023&p_enDocType=CAD&p_Archive_Name=XALK188_CAD_2023.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk188-cad-2023-584c28c71f%3Ase-f0c64dc1ac89abf3d2cf/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk188-cad-2023-584c28c71f%3Ase-f0c64dc1ac89abf3d2cf/download?source=1)
 - Delivery: source-bundle; ZIP; 858740 bytes
 - Delivery SHA-256: 6afb2a90730441268377fc3221bb6579f48111115c21f8c4af73666c2ac5fec0
 

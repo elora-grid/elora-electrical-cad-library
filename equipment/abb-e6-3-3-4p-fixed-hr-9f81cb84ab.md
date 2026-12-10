@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1224
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1224&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-3-4p-fixed-hr-9f81cb84ab%3Af569985037fd1ed6bcc4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e6-3-3-4p-fixed-hr-9f81cb84ab/f569985037fd1ed6bcc4)
 - Redistribution: unknown
 - Original SHA-256: f569985037fd1ed6bcc49adee09fb0b2b695a0cc19705279ac01c2a8c09196b1
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:54:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1224&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-3-4p-fixed-hr-9f81cb84ab%3Af569985037fd1ed6bcc4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1224&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-3-3-4p-fixed-hr-9f81cb84ab%3Af569985037fd1ed6bcc4/download?source=1)
 - Delivery: original; PDF; 5336439 bytes
 - Delivery SHA-256: f569985037fd1ed6bcc49adee09fb0b2b695a0cc19705279ac01c2a8c09196b1
 

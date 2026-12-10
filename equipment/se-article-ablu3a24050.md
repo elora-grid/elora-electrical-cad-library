@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ABLU_24V_5A_Univ_3D_simpl.stp&p_Doc_Ref=ABLU3A24050_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ablu3a24050%3Anative-3438f85cb17fc736d1356665-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3438f85cb17fc736d13566656f704e84f689c07eaf5c27377a64af48d8425de1
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ABLU_24V_5A_Univ_3D_simpl.stp&p_Doc_Ref=ABLU3A24050_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ablu3a24050%3Anative-3438f85cb17fc736d1356665-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ablu_24v_5a_univ_2d_bottom.dxf&p_Doc_Ref=ABLU3A24050_3D-simpl)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ablu3a24050%3Anative-52e7bb102bdb406a9bb4953f-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 52e7bb102bdb406a9bb4953f86903d319a7cd80380eba30a31cf923e40141cf2
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=ablu_24v_5a_univ_2d_bottom.dxf&p_Doc_Ref=ABLU3A24050_3D-simpl)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-ablu3a24050%3Anative-52e7bb102bdb406a9bb4953f-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

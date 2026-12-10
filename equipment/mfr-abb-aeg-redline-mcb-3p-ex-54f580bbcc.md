@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A1363&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-redline-mcb-3p-ex-54f580bbcc%3Anative-25e236be76b5085a773283f0-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-aeg-redline-mcb-3p-ex-54f580bbcc/native-25e236be76b5085a773283f0-step)
 - Redistribution: unknown
 - Original SHA-256: 25e236be76b5085a773283f06be90cf267bb8e5fc799e81ebdc9a35cab3674a0
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A1363&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-redline-mcb-3p-ex-54f580bbcc%3Anative-25e236be76b5085a773283f0-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A1363&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-aeg-redline-mcb-3p-ex-54f580bbcc%3Anative-25e236be76b5085a773283f0-step/download?source=1)
 - Delivery: source-bundle; ZIP; 6211662 bytes
 - Delivery SHA-256: d74884f332483cd4a0e7996b8ce553bb80d2b635b796862c526ee580d7ee25a3
 

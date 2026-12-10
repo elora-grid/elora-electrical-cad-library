@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.precision-elec.com/wp-content/uploads/2020/11/ACS580-01-IP55-R3-3D-Model.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-acs580-01-039a-4-b056%3Anative-67e299a984104f0e4d37111f-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-acs580-01-039a-4-b056/native-67e299a984104f0e4d37111f-zip)
 - Redistribution: unknown
 - Original SHA-256: 67e299a984104f0e4d37111fee2a70674aa6cfd5d79f8de6bd6098ffe1459234
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://www.abb.com/global/en/products/3axd50000038979)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.precision-elec.com/wp-content/uploads/2020/11/ACS580-01-IP55-R3-3D-Model.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-acs580-01-039a-4-b056%3Anative-67e299a984104f0e4d37111f-zip/download?source=1)
 - [Rights evidence](https://www.abb.com/global/en/products/3axd50000038979)
 - Delivery: original; ZIP; 1911918 bytes
 - Delivery SHA-256: 67e299a984104f0e4d37111fee2a70674aa6cfd5d79f8de6bd6098ffe1459234
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.emero.no/product/attachment/ACS015.00353/ACS580%20IP55%20R3%20Drawing.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-acs580-01-039a-4-b056%3Anative-81ec5a7a94d4b7eb2c48e4a4-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-acs580-01-039a-4-b056/native-81ec5a7a94d4b7eb2c48e4a4-pdf)
 - Redistribution: unknown
 - Original SHA-256: 81ec5a7a94d4b7eb2c48e4a4177b10b5d532982aa315e498e8c1cc038a0bcb61
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://www.abb.com/global/en/products/3axd50000038979)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.emero.no/product/attachment/ACS015.00353/ACS580%20IP55%20R3%20Drawing.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-acs580-01-039a-4-b056%3Anative-81ec5a7a94d4b7eb2c48e4a4-pdf/download?source=1)
 - [Rights evidence](https://www.abb.com/global/en/products/3axd50000038979)
 - Delivery: original; PDF; 524416 bytes
 - Delivery SHA-256: 81ec5a7a94d4b7eb2c48e4a4177b10b5d532982aa315e498e8c1cc038a0bcb61

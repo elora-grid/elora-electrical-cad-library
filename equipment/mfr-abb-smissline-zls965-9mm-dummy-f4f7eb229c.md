@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE ZLS965 9mm dummy.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE ZLS965 9mm dummy ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS965_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLS965\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS965_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZLS965\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls965-9mm-dummy-f4f7eb229c%3Aabb-74e168787069178f64e8/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS965_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls965-9mm-dummy-f4f7eb229c%3Aabb-74e168787069178f64e8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-zls965-9mm-dummy-f4f7eb229c/abb-74e168787069178f64e8)
 - Redistribution: unknown
 - Original SHA-256: 2675cd4b54c052a1d5ce5a0c2970fa2e4fbc356f88a48c6ee49a3d14d6dc97d6
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS965_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS965_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls965-9mm-dummy-f4f7eb229c%3Aabb-74e168787069178f64e8/download?source=1)
 - Delivery: original; DXF; 248587 bytes
 - Delivery SHA-256: 2675cd4b54c052a1d5ce5a0c2970fa2e4fbc356f88a48c6ee49a3d14d6dc97d6
 

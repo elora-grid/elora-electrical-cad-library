@@ -36,7 +36,7 @@ Terminal shroud
 
 - Manufacturer configuration: Terminal shroud ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390026F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OESAZX75 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390026F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC390026F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390026F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC390026F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oesazx75-7d1826a1cf%3Aabb-694ee4ccc4117a4c04d7/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390026F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oesazx75-7d1826a1cf%3Aabb-694ee4ccc4117a4c04d7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oesazx75-7d1826a1cf/abb-694ee4ccc4117a4c04d7)
 - Redistribution: unknown
 - Original SHA-256: 2975bebefaacd381e06bad8abe09d2f34dcb1cadefcf91e9a19b1f1e074ae6f2
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390026F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC390026F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oesazx75-7d1826a1cf%3Aabb-694ee4ccc4117a4c04d7/download?source=1)
 - Delivery: original; DXF; 19303 bytes
 - Delivery SHA-256: 2975bebefaacd381e06bad8abe09d2f34dcb1cadefcf91e9a19b1f1e074ae6f2
 

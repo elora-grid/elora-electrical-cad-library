@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted selector switch Ø30.5 ke
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted selector switch Ø30.5 key 455 pos release ([source](https://www.se.com/us/en/download/document/MCADID0002146_3D-CAD/))
-- Source document: MCADID0002146\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002146_2D-front.dxf&p_Doc_Ref=MCADID0002146_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002146\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002146_3D-simplified.stp&p_Doc_Ref=MCADID0002146_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 52.1 × 95.8 × 52.1 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002146_3D-simplified.stp&p_Doc_Ref=MCADID0002146_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002146\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-key-455-pos-release-488d4b982f%3Ase-e363f8a644b37b2bb8ef/download?source=1))
+- Source document: MCADID0002146\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-key-455-pos-release-488d4b982f%3Ase-5c40cff2a4fed2ff8083/download?source=1))
+- Source-model envelope: 52.1 × 95.8 × 52.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-key-455-pos-release-488d4b982f%3Ase-5c40cff2a4fed2ff8083/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002146_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002146_2D-front.dxf&p_Doc_Ref=MCADID0002146_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-key-455-pos-release-488d4b982f%3Ase-e363f8a644b37b2bb8ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-30-5-key-455-pos-release-488d4b982f/se-e363f8a644b37b2bb8ef)
 - Redistribution: unknown
 - Original SHA-256: a5f16e0586214f9f2efa70ea3c1868377a0cec0364d4e4e17e3334f2631c52ac
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002146_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002146_2D-front.dxf&p_Doc_Ref=MCADID0002146_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-key-455-pos-release-488d4b982f%3Ase-e363f8a644b37b2bb8ef/download?source=1)
 - Delivery: source-bundle; ZIP; 26972 bytes
 - Delivery SHA-256: f43e1789cddb17ff498dc1043deba66c89da94dfccc8fad30e1967e6d13f029b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002146_3D-simplified.stp&p_Doc_Ref=MCADID0002146_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-key-455-pos-release-488d4b982f%3Ase-5c40cff2a4fed2ff8083/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-30-5-key-455-pos-release-488d4b982f/se-5c40cff2a4fed2ff8083)
 - Redistribution: unknown
 - Original SHA-256: b5d0030ed7dc02de168859302b21668199957fdad2d1435072a94c528338437e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002146_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002146_3D-simplified.stp&p_Doc_Ref=MCADID0002146_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-key-455-pos-release-488d4b982f%3Ase-5c40cff2a4fed2ff8083/download?source=1)
 - Delivery: source-bundle; ZIP; 447209 bytes
 - Delivery SHA-256: 00ed01012b243dfa20b53a51549ed6170773d350a0dd90e4f6f39ff1756621bc
 

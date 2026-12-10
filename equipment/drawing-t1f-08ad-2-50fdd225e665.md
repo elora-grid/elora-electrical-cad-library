@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains T1F-08AD-2.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/tio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-t1f-08ad-2-50fdd225e665%3Acad-t1f-08ad-2-dwg-f1456b9abf42fe/download?source=1)
 - Archive member: Other PLC Products/Terminator Field IO/T1F-08AD-2.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

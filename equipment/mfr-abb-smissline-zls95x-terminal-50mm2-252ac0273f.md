@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS959_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls95x-terminal-50mm2-252ac0273f%3Anative-ddb96c7bcc7c750dba7ee6c4-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-zls95x-terminal-50mm2-252ac0273f/native-ddb96c7bcc7c750dba7ee6c4-dxf)
 - Redistribution: unknown
 - Original SHA-256: ddb96c7bcc7c750dba7ee6c4cfa32a65850227328bce9d8d5732a72ccb32b12b
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS959_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls95x-terminal-50mm2-252ac0273f%3Anative-ddb96c7bcc7c750dba7ee6c4-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS959_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls95x-terminal-50mm2-252ac0273f%3Anative-ddb96c7bcc7c750dba7ee6c4-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 91185 bytes
 - Delivery SHA-256: 3fefd899820fd3503c35d93dd79961d096025b9112766047eb68214ea4a3c034
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, Fuse 6x32mm, LED, black
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, Fuse 6x32mm, LED, black, 2pts, 16mm², 12-30 V ([source](https://www.se.com/us/en/download/document/MCADPE0010605_3D-CAD/))
-- Source document: MCADPE0010605\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010605_2D-front.dxf&p_Doc_Ref=MCADPE0010605_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010605\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010605_3D-simplified.stp&p_Doc_Ref=MCADPE0010605_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 10.2 × 78.1 × 58.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010605_3D-simplified.stp&p_Doc_Ref=MCADPE0010605_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010605\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-6x32mm-led-black-2pts-16mm-12-30-v-7079f3abe3%3Ase-d0caa6a5b85bc60aeeaf/download?source=1))
+- Source document: MCADPE0010605\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-6x32mm-led-black-2pts-16mm-12-30-v-7079f3abe3%3Ase-9d0a6de6abc5a0aa0030/download?source=1))
+- Source-model envelope: 10.2 × 78.1 × 58.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-6x32mm-led-black-2pts-16mm-12-30-v-7079f3abe3%3Ase-9d0a6de6abc5a0aa0030/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010605_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010605_2D-front.dxf&p_Doc_Ref=MCADPE0010605_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-6x32mm-led-black-2pts-16mm-12-30-v-7079f3abe3%3Ase-d0caa6a5b85bc60aeeaf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-fuse-6x32mm-led-black-2pts-16mm-12-30-v-7079f3abe3/se-d0caa6a5b85bc60aeeaf)
 - Redistribution: unknown
 - Original SHA-256: 02ad6d0d13faa23ac30d97ca3d0d459ca414c7796c303ee0267a293573b665fa
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010605_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010605_2D-front.dxf&p_Doc_Ref=MCADPE0010605_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-6x32mm-led-black-2pts-16mm-12-30-v-7079f3abe3%3Ase-d0caa6a5b85bc60aeeaf/download?source=1)
 - Delivery: original; DXF; 30557 bytes
 - Delivery SHA-256: 02ad6d0d13faa23ac30d97ca3d0d459ca414c7796c303ee0267a293573b665fa
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010605_3D-simplified.stp&p_Doc_Ref=MCADPE0010605_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-6x32mm-led-black-2pts-16mm-12-30-v-7079f3abe3%3Ase-9d0a6de6abc5a0aa0030/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-fuse-6x32mm-led-black-2pts-16mm-12-30-v-7079f3abe3/se-9d0a6de6abc5a0aa0030)
 - Redistribution: unknown
 - Original SHA-256: 0d59b2f9803afd439eec2a917f4272c85de15edf5afc4002456be0d505fdad4f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010605_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010605_3D-simplified.stp&p_Doc_Ref=MCADPE0010605_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-6x32mm-led-black-2pts-16mm-12-30-v-7079f3abe3%3Ase-9d0a6de6abc5a0aa0030/download?source=1)
 - Delivery: source-bundle; ZIP; 95130 bytes
 - Delivery SHA-256: 975280b903cbdbb22d4f24058405b41df72c57606b25ef2dfe7e45905dc2f8fc
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named green square flush illum pushbutton hea
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: green square flush illum pushbutton head Ø22 spring return for integral LED ([source](https://www.se.com/us/en/download/document/MCADID0002766_3D-CAD/))
-- Source document: MCADID0002766\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002766_2D-front.dxf&p_Doc_Ref=MCADID0002766_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002766\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002766_3D-simplified.stp&p_Doc_Ref=MCADID0002766_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.7 × 29.7 × 27.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002766_3D-simplified.stp&p_Doc_Ref=MCADID0002766_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002766\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-square-flush-illum-pushbutton-head-22-spring-return-for-integral-led-90272759ee%3Ase-033e2c81b3d0d4702c0c/download?source=1))
+- Source document: MCADID0002766\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-square-flush-illum-pushbutton-head-22-spring-return-for-integral-led-90272759ee%3Ase-bf68fb1fa5d36bb298c4/download?source=1))
+- Source-model envelope: 29.7 × 29.7 × 27.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-square-flush-illum-pushbutton-head-22-spring-return-for-integral-led-90272759ee%3Ase-bf68fb1fa5d36bb298c4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002766_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002766_2D-front.dxf&p_Doc_Ref=MCADID0002766_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-square-flush-illum-pushbutton-head-22-spring-return-for-integral-led-90272759ee%3Ase-033e2c81b3d0d4702c0c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-green-square-flush-illum-pushbutton-head-22-spring-return-for-integral-led-90272759ee/se-033e2c81b3d0d4702c0c)
 - Redistribution: unknown
 - Original SHA-256: df56ef0c0127614468ed07fe9856d6925a37be453600495e1e75cd161cf06ef7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002766_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002766_2D-front.dxf&p_Doc_Ref=MCADID0002766_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-square-flush-illum-pushbutton-head-22-spring-return-for-integral-led-90272759ee%3Ase-033e2c81b3d0d4702c0c/download?source=1)
 - Delivery: original; DXF; 13786 bytes
 - Delivery SHA-256: df56ef0c0127614468ed07fe9856d6925a37be453600495e1e75cd161cf06ef7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002766_3D-simplified.stp&p_Doc_Ref=MCADID0002766_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-square-flush-illum-pushbutton-head-22-spring-return-for-integral-led-90272759ee%3Ase-bf68fb1fa5d36bb298c4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-green-square-flush-illum-pushbutton-head-22-spring-return-for-integral-led-90272759ee/se-bf68fb1fa5d36bb298c4)
 - Redistribution: unknown
 - Original SHA-256: d4a2d3366409ff4930d6f6acef009576165db791ffb33459e29c6e48149d4fb8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002766_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002766_3D-simplified.stp&p_Doc_Ref=MCADID0002766_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-square-flush-illum-pushbutton-head-22-spring-return-for-integral-led-90272759ee%3Ase-bf68fb1fa5d36bb298c4/download?source=1)
 - Delivery: original; STEP; 60375 bytes
 - Delivery SHA-256: d4a2d3366409ff4930d6f6acef009576165db791ffb33459e29c6e48149d4fb8
 

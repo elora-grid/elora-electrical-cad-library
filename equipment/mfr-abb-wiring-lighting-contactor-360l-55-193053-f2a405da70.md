@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911078D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=L)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70%3Anative-b60f904669bd47649c283c59-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70/native-b60f904669bd47649c283c59-dwg)
 - Redistribution: unknown
 - Original SHA-256: b60f904669bd47649c283c59af8d2ab754defd8079c80173fee1141242f3d37e
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911078D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=L)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70%3Anative-b60f904669bd47649c283c59-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911078D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=L)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70%3Anative-b60f904669bd47649c283c59-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 340729 bytes
 - Delivery SHA-256: 03bc0de26d526756b970bf79c55dcac1cf5017e9a79aace7093e5d7a9ebfd755
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911078D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70%3Anative-e134ed7ddb6a419bbf3cd8a3-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70/native-e134ed7ddb6a419bbf3cd8a3-pdf)
 - Redistribution: unknown
 - Original SHA-256: e134ed7ddb6a419bbf3cd8a3133249b04212362d6eb9dda1615e9b052217ab14
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911078D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70%3Anative-e134ed7ddb6a419bbf3cd8a3-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911078D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70%3Anative-e134ed7ddb6a419bbf3cd8a3-pdf/download?source=1)
 - Delivery: original; PDF; 147713 bytes
 - Delivery SHA-256: e134ed7ddb6a419bbf3cd8a3133249b04212362d6eb9dda1615e9b052217ab14
 

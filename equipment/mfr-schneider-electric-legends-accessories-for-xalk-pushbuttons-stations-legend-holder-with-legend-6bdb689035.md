@@ -36,9 +36,9 @@ Use the manufacturer configuration named Legends accessories for XALK pushbutton
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Legends accessories for XALK pushbuttons stations, Legend holder with legend ([source](https://www.se.com/us/en/download/document/MCADID0002845_3D-CAD/))
-- Source document: MCADID0002845\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002845_2D-front.dxf&p_Doc_Ref=MCADID0002845_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002845\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002845_3D-simplified.stp&p_Doc_Ref=MCADID0002845_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 30 × 40 × 3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002845_3D-simplified.stp&p_Doc_Ref=MCADID0002845_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002845\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legends-accessories-for-xalk-pushbuttons-stations-legend-holder-with-legend-6bdb689035%3Ase-d2a5a1eb4dc7f645b09f/download?source=1))
+- Source document: MCADID0002845\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legends-accessories-for-xalk-pushbuttons-stations-legend-holder-with-legend-6bdb689035%3Ase-67183e0ad0d7bd5694ed/download?source=1))
+- Source-model envelope: 30 × 40 × 3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legends-accessories-for-xalk-pushbuttons-stations-legend-holder-with-legend-6bdb689035%3Ase-67183e0ad0d7bd5694ed/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002845_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002845_2D-front.dxf&p_Doc_Ref=MCADID0002845_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legends-accessories-for-xalk-pushbuttons-stations-legend-holder-with-legend-6bdb689035%3Ase-d2a5a1eb4dc7f645b09f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-legends-accessories-for-xalk-pushbuttons-stations-legend-holder-with-legend-6bdb689035/se-d2a5a1eb4dc7f645b09f)
 - Redistribution: unknown
 - Original SHA-256: eaf44a851aacd0117a4ea5f1d7b5fa58c26b1b9cd6bf70ddb875f1aaee8a7a06
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002845_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002845_2D-front.dxf&p_Doc_Ref=MCADID0002845_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legends-accessories-for-xalk-pushbuttons-stations-legend-holder-with-legend-6bdb689035%3Ase-d2a5a1eb4dc7f645b09f/download?source=1)
 - Delivery: original; DXF; 36178 bytes
 - Delivery SHA-256: eaf44a851aacd0117a4ea5f1d7b5fa58c26b1b9cd6bf70ddb875f1aaee8a7a06
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002845_3D-simplified.stp&p_Doc_Ref=MCADID0002845_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legends-accessories-for-xalk-pushbuttons-stations-legend-holder-with-legend-6bdb689035%3Ase-67183e0ad0d7bd5694ed/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-legends-accessories-for-xalk-pushbuttons-stations-legend-holder-with-legend-6bdb689035/se-67183e0ad0d7bd5694ed)
 - Redistribution: unknown
 - Original SHA-256: 8d52e17e47c707d2ec0e8ca3b36095b9e2b08630be365391b9e44277766b427a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002845_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002845_3D-simplified.stp&p_Doc_Ref=MCADID0002845_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legends-accessories-for-xalk-pushbuttons-stations-legend-holder-with-legend-6bdb689035%3Ase-67183e0ad0d7bd5694ed/download?source=1)
 - Delivery: source-bundle; ZIP; 43072 bytes
 - Delivery SHA-256: 22c49d9ac3963f1a875da1de4f16e0ed651db64afa5c8c404239196c744a2cfb
 

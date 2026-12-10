@@ -38,9 +38,9 @@ Use the manufacturer configuration named Terminal connection + cover -3P- 12x5 t
 
 - Manufacturer drawing identity: Terminal connection + cover -3P- 12x5 to 30x10 busbars - 80A max - 1.5 to 16 mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010901_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPE0010901_3D-CAD/))
-- Source document: MCADPE0010901\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010901_2D-front.dxf&p_Doc_Ref=MCADPE0010901_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010901\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010901_3D-simplified.stp&p_Doc_Ref=MCADPE0010901_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 20 × 90.8 × 200 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010901_3D-simplified.stp&p_Doc_Ref=MCADPE0010901_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010901\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-connection-cover-3p-12x5-to-30x10-busbars-80a-max-1-5-to-16-mm-9af8b9792d%3Ase-9d178d956b7c76de6d20/download?source=1))
+- Source document: MCADPE0010901\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-connection-cover-3p-12x5-to-30x10-busbars-80a-max-1-5-to-16-mm-9af8b9792d%3Ase-a6375d4c59afd3d7a961/download?source=1))
+- Source-model envelope: 20 × 90.8 × 200 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-connection-cover-3p-12x5-to-30x10-busbars-80a-max-1-5-to-16-mm-9af8b9792d%3Ase-a6375d4c59afd3d7a961/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010901_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010901_2D-front.dxf&p_Doc_Ref=MCADPE0010901_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-connection-cover-3p-12x5-to-30x10-busbars-80a-max-1-5-to-16-mm-9af8b9792d%3Ase-9d178d956b7c76de6d20/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-connection-cover-3p-12x5-to-30x10-busbars-80a-max-1-5-to-16-mm-9af8b9792d/se-9d178d956b7c76de6d20)
 - Redistribution: unknown
 - Original SHA-256: 24abf38e6ca42ea259c7ffdb86743bc403670644d491ac04425fab0518c58443
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010901_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010901_2D-front.dxf&p_Doc_Ref=MCADPE0010901_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-connection-cover-3p-12x5-to-30x10-busbars-80a-max-1-5-to-16-mm-9af8b9792d%3Ase-9d178d956b7c76de6d20/download?source=1)
 - Delivery: original; DXF; 19773 bytes
 - Delivery SHA-256: 24abf38e6ca42ea259c7ffdb86743bc403670644d491ac04425fab0518c58443
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010901_3D-simplified.stp&p_Doc_Ref=MCADPE0010901_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-connection-cover-3p-12x5-to-30x10-busbars-80a-max-1-5-to-16-mm-9af8b9792d%3Ase-a6375d4c59afd3d7a961/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-connection-cover-3p-12x5-to-30x10-busbars-80a-max-1-5-to-16-mm-9af8b9792d/se-a6375d4c59afd3d7a961)
 - Redistribution: unknown
 - Original SHA-256: 3e7664653e0ab3bbfe4cbe83cdee0c60db5fde6d9a35dc163df048ff58f6b064
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010901_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010901_3D-simplified.stp&p_Doc_Ref=MCADPE0010901_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-connection-cover-3p-12x5-to-30x10-busbars-80a-max-1-5-to-16-mm-9af8b9792d%3Ase-a6375d4c59afd3d7a961/download?source=1)
 - Delivery: source-bundle; ZIP; 100266 bytes
 - Delivery SHA-256: f391acd7b9dbb6c4ad6e9cc72b09a0300fa6b2aacd10c5849e60c7a71b922679
 

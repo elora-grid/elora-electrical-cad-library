@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "wiring",
+  "page": 72,
+  "entries": [
+    {
+      "id": "southwire-article-664982",
+      "name": "SPEC 46805 — 664982, 35 kV compact aluminum MV-105 cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-664982",
+      "recordPath": "equipment/southwire-article-664982.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-664982.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-dog",
+      "name": "One-piece slip-on joint, MSA170-DOG, 170 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-dog",
+      "recordPath": "equipment/pfisterer-article-msa170-dog.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-dog.json"
+    },
+    {
+      "id": "southwire-article-457095",
+      "name": "SPEC 46719 — 457095, 35 kV compressed copper MV-105 cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-457095",
+      "recordPath": "equipment/southwire-article-457095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-457095.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-domr",
+      "name": "One-piece slip-on joint, MSA170-DOMR, 170 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-domr",
+      "recordPath": "equipment/pfisterer-article-msa170-domr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-domr.json"
+    },
+    {
+      "id": "southwire-article-457096",
+      "name": "SPEC 46719 — 457096, 35 kV compressed copper MV-105 cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-457096",
+      "recordPath": "equipment/southwire-article-457096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-457096.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xkg",
+      "name": "One-piece slip-on joint, MSA170-XKG, 170 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xkg",
+      "recordPath": "equipment/pfisterer-article-msa170-xkg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xkg.json"
+    },
+    {
+      "id": "southwire-article-55198699",
+      "name": "55198699 — 350-37 CU 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55198699",
+      "recordPath": "equipment/southwire-article-55198699.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55198699.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xlg",
+      "name": "One-piece slip-on joint, MSA170-XLG, 170 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xlg",
+      "recordPath": "equipment/pfisterer-article-msa170-xlg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xlg.json"
+    },
+    {
+      "id": "southwire-article-55583999",
+      "name": "55583999 — 1/0-19 CU 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55583999",
+      "recordPath": "equipment/southwire-article-55583999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55583999.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xlmr",
+      "name": "One-piece slip-on joint, MSA170-XLMR, 170 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xlmr",
+      "recordPath": "equipment/pfisterer-article-msa170-xlmr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xlmr.json"
+    },
+    {
+      "id": "southwire-article-55584799",
+      "name": "55584799 — 2/0-19 CU 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55584799",
+      "recordPath": "equipment/southwire-article-55584799.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55584799.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xkmr",
+      "name": "One-piece slip-on joint, MSA170-XKMR, 170 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xkmr",
+      "recordPath": "equipment/pfisterer-article-msa170-xkmr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xkmr.json"
+    },
+    {
+      "id": "southwire-article-55585499",
+      "name": "55585499 — 3/0-19 CU 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA0 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55585499",
+      "recordPath": "equipment/southwire-article-55585499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55585499.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-deg",
+      "name": "One-piece slip-on joint, MSA245-DEG, 245 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-deg",
+      "recordPath": "equipment/pfisterer-article-msa245-deg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-deg.json"
+    },
+    {
+      "id": "southwire-article-55586299",
+      "name": "55586299 — 4/0-19 CU 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55586299",
+      "recordPath": "equipment/southwire-article-55586299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55586299.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-dog",
+      "name": "One-piece slip-on joint, MSA245-DOG, 245 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-dog",
+      "recordPath": "equipment/pfisterer-article-msa245-dog.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-dog.json"
+    },
+    {
+      "id": "southwire-article-55587099",
+      "name": "55587099 — 250-37 CU 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55587099",
+      "recordPath": "equipment/southwire-article-55587099.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55587099.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-demr",
+      "name": "One-piece slip-on joint, MSA245-DEMR, 245 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-demr",
+      "recordPath": "equipment/pfisterer-article-msa245-demr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-demr.json"
+    },
+    {
+      "id": "southwire-article-55588899",
+      "name": "55588899 — 500-37 CU 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55588899",
+      "recordPath": "equipment/southwire-article-55588899.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55588899.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xkg",
+      "name": "One-piece slip-on joint, MSA245-XKG, 245 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xkg",
+      "recordPath": "equipment/pfisterer-article-msa245-xkg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xkg.json"
+    },
+    {
+      "id": "southwire-article-559357",
+      "name": "559357 — SPEC 46718 — CU Compressed 35kV NLEPR Insulation 100% IL Black LSZH-TP Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-559357",
+      "recordPath": "equipment/southwire-article-559357.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-559357.json"
+    },
+    {
+      "id": "southwire-article-566994",
+      "name": "SPEC 46710 — Stock 566994",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-566994",
+      "recordPath": "equipment/southwire-article-566994.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-566994.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-domr",
+      "name": "One-piece slip-on joint, MSA245-DOMR, 245 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-domr",
+      "recordPath": "equipment/pfisterer-article-msa245-domr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-domr.json"
+    },
+    {
+      "id": "southwire-article-566995",
+      "name": "SPEC 46710 — Stock 566995",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-566995",
+      "recordPath": "equipment/southwire-article-566995.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-566995.json"
+    },
+    {
+      "id": "southwire-article-566996",
+      "name": "SPEC 46710 — Stock 566996",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-566996",
+      "recordPath": "equipment/southwire-article-566996.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-566996.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xkmr",
+      "name": "One-piece slip-on joint, MSA245-XKMR, 245 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xkmr",
+      "recordPath": "equipment/pfisterer-article-msa245-xkmr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xkmr.json"
+    },
+    {
+      "id": "southwire-article-578178",
+      "name": "SPEC 46710 — Stock 578178",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-578178",
+      "recordPath": "equipment/southwire-article-578178.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-578178.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xlg",
+      "name": "One-piece slip-on joint, MSA245-XLG, 245 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xlg",
+      "recordPath": "equipment/pfisterer-article-msa245-xlg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xlg.json"
+    },
+    {
+      "id": "southwire-article-580895",
+      "name": "580895 — SPEC 46709",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-580895",
+      "recordPath": "equipment/southwire-article-580895.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-580895.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-deg",
+      "name": "One-piece slip-on joint, MSA300-DEG",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-deg",
+      "recordPath": "equipment/pfisterer-article-msa300-deg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-deg.json"
+    },
+    {
+      "id": "southwire-article-58089599",
+      "name": "58089599 — 500-35 3E AL 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-58089599",
+      "recordPath": "equipment/southwire-article-58089599.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-58089599.json"
+    },
+    {
+      "id": "southwire-article-580896",
+      "name": "580896 — SPEC 46709",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-580896",
+      "recordPath": "equipment/southwire-article-580896.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-580896.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-dog",
+      "name": "One-piece slip-on joint, MSA300-DOG",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-dog",
+      "recordPath": "equipment/pfisterer-article-msa300-dog.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-dog.json"
+    },
+    {
+      "id": "southwire-article-58089699",
+      "name": "58089699 — 250-22 3E AL 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-58089699",
+      "recordPath": "equipment/southwire-article-58089699.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-58089699.json"
+    },
+    {
+      "id": "southwire-article-583741",
+      "name": "583741 — SPEC 46709",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-583741",
+      "recordPath": "equipment/southwire-article-583741.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-583741.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-domr",
+      "name": "One-piece slip-on joint, MSA300-DOMR, 300 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-domr",
+      "recordPath": "equipment/pfisterer-article-msa300-domr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-domr.json"
+    },
+    {
+      "id": "southwire-article-58374199",
+      "name": "58374199 — 4/0-19 3E AL 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-58374199",
+      "recordPath": "equipment/southwire-article-58374199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-58374199.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-demr",
+      "name": "One-piece slip-on joint, MSA72-DEMR, 72.5 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-demr",
+      "recordPath": "equipment/pfisterer-article-msa72-demr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-demr.json"
+    },
+    {
+      "id": "southwire-article-590621",
+      "name": "590621 — SPEC 46710",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-590621",
+      "recordPath": "equipment/southwire-article-590621.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-590621.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-xkg",
+      "name": "One-piece slip-on joint, MSA300-XKG, 300 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-xkg",
+      "recordPath": "equipment/pfisterer-article-msa300-xkg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-xkg.json"
+    },
+    {
+      "id": "southwire-article-591197",
+      "name": "591197 — SPEC 46710",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-591197",
+      "recordPath": "equipment/southwire-article-591197.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-591197.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-xlg",
+      "name": "One-piece slip-on joint, MSA300-XLG, 300 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-xlg",
+      "recordPath": "equipment/pfisterer-article-msa300-xlg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-xlg.json"
+    },
+    {
+      "id": "southwire-article-591198",
+      "name": "591198 — SPEC 46710",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-591198",
+      "recordPath": "equipment/southwire-article-591198.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-591198.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-deg",
+      "name": "One-piece slip-on joint, MSA72-DEG, 72.5 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-deg",
+      "recordPath": "equipment/pfisterer-article-msa72-deg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-deg.json"
+    },
+    {
+      "id": "southwire-article-591199",
+      "name": "591199 — SPEC 46710",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-591199",
+      "recordPath": "equipment/southwire-article-591199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-591199.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-dog",
+      "name": "One-piece slip-on joint, MSA72-DOG, 72.5 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-dog",
+      "recordPath": "equipment/pfisterer-article-msa72-dog.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-dog.json"
+    },
+    {
+      "id": "southwire-article-597511",
+      "name": "597511 — SPEC 46709",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-597511",
+      "recordPath": "equipment/southwire-article-597511.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-597511.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xkg",
+      "name": "One-piece slip-on joint, MSA72-XKG, 72.5 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xkg",
+      "recordPath": "equipment/pfisterer-article-msa72-xkg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xkg.json"
+    },
+    {
+      "id": "southwire-article-59751199",
+      "name": "59751199 — 750-58 3E AL 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-59751199",
+      "recordPath": "equipment/southwire-article-59751199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-59751199.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-domr",
+      "name": "One-piece slip-on joint, MSA72-DOMR, 72.5 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-domr",
+      "recordPath": "equipment/pfisterer-article-msa72-domr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-domr.json"
+    },
+    {
+      "id": "southwire-article-597784",
+      "name": "597784 — SPEC 46709",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-597784",
+      "recordPath": "equipment/southwire-article-597784.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-597784.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xkmr",
+      "name": "One-piece slip-on joint, MSA72-XKMR, 72.5 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xkmr",
+      "recordPath": "equipment/pfisterer-article-msa72-xkmr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xkmr.json"
+    },
+    {
+      "id": "southwire-article-59778499",
+      "name": "59778499 — 1000-58 3E AL 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-59778499",
+      "recordPath": "equipment/southwire-article-59778499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-59778499.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xlg",
+      "name": "One-piece slip-on joint, MSA72-XLG, 72.5 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xlg",
+      "recordPath": "equipment/pfisterer-article-msa72-xlg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xlg.json"
+    },
+    {
+      "id": "southwire-article-597787",
+      "name": "597787 — SPEC 46710",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-597787",
+      "recordPath": "equipment/southwire-article-597787.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-597787.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-domg",
+      "name": "One-piece slip-on joint MSA123-DOMG, 123 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-domg",
+      "recordPath": "equipment/pfisterer-article-msa123-domg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-domg.json"
+    },
+    {
+      "id": "southwire-article-599572",
+      "name": "599572 — SPEC 46719",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-599572",
+      "recordPath": "equipment/southwire-article-599572.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-599572.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xlmr",
+      "name": "One-piece slip-on joint, MSA72-XLMR, 72.5 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xlmr",
+      "recordPath": "equipment/pfisterer-article-msa72-xlmr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xlmr.json"
+    },
+    {
+      "id": "southwire-article-605709",
+      "name": "605709 — SPEC 46702",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-605709",
+      "recordPath": "equipment/southwire-article-605709.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-605709.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-demg",
+      "name": "One-piece slip-on joint MSA123-DEMG, 123 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-demg",
+      "recordPath": "equipment/pfisterer-article-msa123-demg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-demg.json"
+    },
+    {
+      "id": "southwire-article-60570999",
+      "name": "60570999 — 250-37 CU 420 MILS NL-EPR 35KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-60570999",
+      "recordPath": "equipment/southwire-article-60570999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-60570999.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-xkmg",
+      "name": "One-piece slip-on joint MSA123-XKMG, 123 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-xkmg",
+      "recordPath": "equipment/pfisterer-article-msa123-xkmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-xkmg.json"
+    },
+    {
+      "id": "southwire-article-60899299",
+      "name": "60899299 — 1000-61 CU 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-60899299",
+      "recordPath": "equipment/southwire-article-60899299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-60899299.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-xlmg",
+      "name": "One-piece slip-on joint MSA123-XLMG, 123 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-xlmg",
+      "recordPath": "equipment/pfisterer-article-msa123-xlmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-xlmg.json"
+    },
+    {
+      "id": "southwire-article-648775",
+      "name": "648775 — SPEC 46718",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-648775",
+      "recordPath": "equipment/southwire-article-648775.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-648775.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-demg",
+      "name": "One-piece slip-on joint MSA145-DEMG, 145 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-demg",
+      "recordPath": "equipment/pfisterer-article-msa145-demg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-demg.json"
+    },
+    {
+      "id": "southwire-article-649559",
+      "name": "SPEC 46709 — 649559, 1/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-649559",
+      "recordPath": "equipment/southwire-article-649559.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-649559.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-domg",
+      "name": "One-piece slip-on joint MSA145-DOMG, 145 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-domg",
+      "recordPath": "equipment/pfisterer-article-msa145-domg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-domg.json"
+    },
+    {
+      "id": "southwire-article-64955999",
+      "name": "64955999 — 1/0-10 3E AL 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64955999",
+      "recordPath": "equipment/southwire-article-64955999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64955999.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-xlmg",
+      "name": "One-piece slip-on joint MSA145-XLMG, 145 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-xlmg",
+      "recordPath": "equipment/pfisterer-article-msa145-xlmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-xlmg.json"
+    },
+    {
+      "id": "southwire-article-649569",
+      "name": "SPEC 46709 — 649569, 3/0 AWG",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-649569",
+      "recordPath": "equipment/southwire-article-649569.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-649569.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-xkmg",
+      "name": "One-piece slip-on joint MSA145-XKMG, 145 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-xkmg",
+      "recordPath": "equipment/pfisterer-article-msa145-xkmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-xkmg.json"
+    },
+    {
+      "id": "southwire-article-649572",
+      "name": "SPEC 46709 — 649572, 350 kcmil",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-649572",
+      "recordPath": "equipment/southwire-article-649572.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-649572.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-demg",
+      "name": "One-piece slip-on joint MSA170-DEMG, 170 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-demg",
+      "recordPath": "equipment/pfisterer-article-msa170-demg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-demg.json"
+    },
+    {
+      "id": "southwire-article-64957299",
+      "name": "64957299 — 350-35 3E AL 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64957299",
+      "recordPath": "equipment/southwire-article-64957299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64957299.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xkmg",
+      "name": "One-piece slip-on joint MSA170-XKMG, 170 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xkmg",
+      "recordPath": "equipment/pfisterer-article-msa170-xkmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xkmg.json"
+    },
+    {
+      "id": "southwire-article-671709",
+      "name": "671709 — SPEC 46719",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-671709",
+      "recordPath": "equipment/southwire-article-671709.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-671709.json"
+    },
+    {
+      "id": "southwire-article-671924",
+      "name": "671924 — SPEC 46719",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-671924",
+      "recordPath": "equipment/southwire-article-671924.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-671924.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-domg",
+      "name": "One-piece slip-on joint MSA170-DOMG, 170 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-domg",
+      "recordPath": "equipment/pfisterer-article-msa170-domg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-domg.json"
+    },
+    {
+      "id": "southwire-article-672689",
+      "name": "672689 — SPEC 46702",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-672689",
+      "recordPath": "equipment/southwire-article-672689.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-672689.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xlmg",
+      "name": "One-piece slip-on joint MSA170-XLMG, 170 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xlmg",
+      "recordPath": "equipment/pfisterer-article-msa170-xlmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xlmg.json"
+    },
+    {
+      "id": "southwire-article-67268999",
+      "name": "67268999 — 3/0-19 CU 420 MILS NL-EPR 35KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67268999",
+      "recordPath": "equipment/southwire-article-67268999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67268999.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-demg",
+      "name": "One-piece slip-on joint MSA245-DEMG, 245 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-demg",
+      "recordPath": "equipment/pfisterer-article-msa245-demg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-demg.json"
+    },
+    {
+      "id": "southwire-article-673451",
+      "name": "673451 — SPEC 46706",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673451",
+      "recordPath": "equipment/southwire-article-673451.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673451.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xkmg",
+      "name": "One-piece slip-on joint MSA245-XKMG, 245 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xkmg",
+      "recordPath": "equipment/pfisterer-article-msa245-xkmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xkmg.json"
+    },
+    {
+      "id": "southwire-article-67345199",
+      "name": "67345199 — 750-61 CU 420 MILS TR-XLP 35KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67345199",
+      "recordPath": "equipment/southwire-article-67345199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67345199.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xlmg",
+      "name": "One-piece slip-on joint MSA245-XLMG, 245 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xlmg",
+      "recordPath": "equipment/pfisterer-article-msa245-xlmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xlmg.json"
+    },
+    {
+      "id": "southwire-article-673452",
+      "name": "673452 — SPEC 46706",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673452",
+      "recordPath": "equipment/southwire-article-673452.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673452.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-demg",
+      "name": "Einteilige Aufziehmuffe MSA300-DEMG, 300 kV, mit Schirmüberführung mit Erdungsabgriff",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-demg",
+      "recordPath": "equipment/pfisterer-article-msa300-demg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-demg.json"
+    },
+    {
+      "id": "southwire-article-67345299",
+      "name": "67345299 — 500-37 CU 420 MILS TR-XLP 35KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67345299",
+      "recordPath": "equipment/southwire-article-67345299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67345299.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-xkmg",
+      "name": "Einteilige Aufziehmuffe MSA300-XKMG, 300 kV, mit Schirmunterbrechung mit 1 konzentrischen Bondingkabel",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-xkmg",
+      "recordPath": "equipment/pfisterer-article-msa300-xkmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-xkmg.json"
+    },
+    {
+      "id": "southwire-article-673453",
+      "name": "673453 — SPEC 46706 — CU Compressed 35kV TRXLPE Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673453",
+      "recordPath": "equipment/southwire-article-673453.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673453.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-domg",
+      "name": "Einteilige Aufziehmuffe MSA300-DOMG, 300 kV, mit Schirmüberführung",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-domg",
+      "recordPath": "equipment/pfisterer-article-msa300-domg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-domg.json"
+    },
+    {
+      "id": "southwire-article-67345399",
+      "name": "67345399 — 350-37 CU 420 MILS TR-XLP 35KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67345399",
+      "recordPath": "equipment/southwire-article-67345399.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67345399.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-xlmg",
+      "name": "Einteilige Aufziehmuffe MSA300-XLMG, 300 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-xlmg",
+      "recordPath": "equipment/pfisterer-article-msa300-xlmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-xlmg.json"
+    },
+    {
+      "id": "southwire-article-673454",
+      "name": "673454 — SPEC 46706 — CU Compressed 35kV TRXLPE Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673454",
+      "recordPath": "equipment/southwire-article-673454.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673454.json"
+    },
+    {
+      "id": "pfisterer-article-msa420-domg",
+      "name": "One-piece slip-on joint MSA420-DOMG, 420 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa420-domg",
+      "recordPath": "equipment/pfisterer-article-msa420-domg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa420-domg.json"
+    },
+    {
+      "id": "southwire-article-67345499",
+      "name": "67345499 — 250-37 CU 420 MILS TR-XLP 35KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67345499",
+      "recordPath": "equipment/southwire-article-67345499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67345499.json"
+    },
+    {
+      "id": "pfisterer-article-msa420-demg",
+      "name": "One-piece slip-on joint MSA420-DEMG, 420 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa420-demg",
+      "recordPath": "equipment/pfisterer-article-msa420-demg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa420-demg.json"
+    },
+    {
+      "id": "southwire-article-673455",
+      "name": "673455 — CU Compressed 35kV TRXLPE Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673455",
+      "recordPath": "equipment/southwire-article-673455.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673455.json"
+    },
+    {
+      "id": "pfisterer-article-msa420-xkmg",
+      "name": "One-piece slip-on joint MSA420-XKMG, 420 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa420-xkmg",
+      "recordPath": "equipment/pfisterer-article-msa420-xkmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa420-xkmg.json"
+    },
+    {
+      "id": "southwire-article-67345599",
+      "name": "67345599 — 4/0-19 CU 420 MILS TR-XLP 35KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67345599",
+      "recordPath": "equipment/southwire-article-67345599.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67345599.json"
+    },
+    {
+      "id": "pfisterer-article-msa420-xlmg",
+      "name": "One-piece slip-on joint MSA420-XLMG, 420 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa420-xlmg",
+      "recordPath": "equipment/pfisterer-article-msa420-xlmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa420-xlmg.json"
+    },
+    {
+      "id": "southwire-article-673456",
+      "name": "673456 — CU Compressed 35kV TRXLPE Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673456",
+      "recordPath": "equipment/southwire-article-673456.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673456.json"
+    },
+    {
+      "id": "pfisterer-article-msa550-domg",
+      "name": "One-piece slip-on joint MSA550-DOMG, 550 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa550-domg",
+      "recordPath": "equipment/pfisterer-article-msa550-domg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa550-domg.json"
+    },
+    {
+      "id": "southwire-article-67345699",
+      "name": "67345699 — 3/0-19 CU 420 MILS TR-XLP 35KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67345699",
+      "recordPath": "equipment/southwire-article-67345699.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67345699.json"
+    },
+    {
+      "id": "southwire-article-673457",
+      "name": "673457 — Medium Voltage SPEC 46706",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673457",
+      "recordPath": "equipment/southwire-article-673457.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673457.json"
+    },
+    {
+      "id": "pfisterer-article-msa550-demg",
+      "name": "One-piece slip-on joint MSA550-DEMG, 550 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa550-demg",
+      "recordPath": "equipment/pfisterer-article-msa550-demg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa550-demg.json"
+    },
+    {
+      "id": "southwire-article-673458",
+      "name": "673458 — Medium Voltage SPEC 46706",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673458",
+      "recordPath": "equipment/southwire-article-673458.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673458.json"
+    },
+    {
+      "id": "pfisterer-article-msa550-xkmg",
+      "name": "One-piece slip-on joint MSA550-XKMG, 550 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa550-xkmg",
+      "recordPath": "equipment/pfisterer-article-msa550-xkmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa550-xkmg.json"
+    },
+    {
+      "id": "southwire-article-67345899",
+      "name": "67345899 — 1/0-19 CU 420 MILS TR-XLP 35KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67345899",
+      "recordPath": "equipment/southwire-article-67345899.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67345899.json"
+    },
+    {
+      "id": "pfisterer-article-msa550-xlmg",
+      "name": "One-piece slip-on joint MSA550-XLMG, 550 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa550-xlmg",
+      "recordPath": "equipment/pfisterer-article-msa550-xlmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa550-xlmg.json"
+    },
+    {
+      "id": "southwire-article-673462",
+      "name": "673462 — SPEC 46715 — AL Compact 35kV TRXLPE Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-673462",
+      "recordPath": "equipment/southwire-article-673462.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-673462.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xlmg",
+      "name": "One-piece slip-on joint MSA72-XLMG, 72.5 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xlmg",
+      "recordPath": "equipment/pfisterer-article-msa72-xlmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xlmg.json"
+    },
+    {
+      "id": "southwire-article-675797",
+      "name": "675797 — SPEC 46702 — CU Compressed 35kV NLEPR Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-675797",
+      "recordPath": "equipment/southwire-article-675797.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-675797.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-defr",
+      "name": "One-piece slip-on joint, MSA123-DEFR, 123 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-defr",
+      "recordPath": "equipment/pfisterer-article-msa123-defr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-defr.json"
+    },
+    {
+      "id": "southwire-article-677472",
+      "name": "677472 — SPEC 46710 — AL Compact 35kV NLEPR Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-677472",
+      "recordPath": "equipment/southwire-article-677472.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-677472.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xkmg",
+      "name": "One-piece slip-on joint MSA72-XKMG, 72.5 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xkmg",
+      "recordPath": "equipment/pfisterer-article-msa72-xkmg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xkmg.json"
+    },
+    {
+      "id": "southwire-article-679731",
+      "name": "679731 — SPEC 46703 — CU Compressed 35kV NLEPR Insulation 133% IL Black CPE-TP Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-679731",
+      "recordPath": "equipment/southwire-article-679731.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-679731.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-domg",
+      "name": "One-piece slip-on joint MSA72-DOMG, 72.5 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-domg",
+      "recordPath": "equipment/pfisterer-article-msa72-domg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-domg.json"
+    },
+    {
+      "id": "southwire-article-67973199",
+      "name": "67973199 — 500-37 CU 420 MILS NL-EPR 35KV 133% T/S BLACK CPE-TP UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67973199",
+      "recordPath": "equipment/southwire-article-67973199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67973199.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-der",
+      "name": "One-piece slip-on joint, MSA123-DER, 123 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-der",
+      "recordPath": "equipment/pfisterer-article-msa123-der.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-der.json"
+    },
+    {
+      "id": "southwire-article-890065",
+      "name": "SPEC 46702 — 890065",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890065",
+      "recordPath": "equipment/southwire-article-890065.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890065.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-dofr",
+      "name": "One-piece slip-on joint, MSA123-DOFR, 123 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-dofr",
+      "recordPath": "equipment/pfisterer-article-msa123-dofr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-dofr.json"
+    },
+    {
+      "id": "southwire-article-89006599",
+      "name": "89006599 — 1/0-19 CU 420 MILS NL-EPR 35KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-89006599",
+      "recordPath": "equipment/southwire-article-89006599.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-89006599.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-xkfr",
+      "name": "One-piece slip-on joint, MSA123-XKFR, 123 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-xkfr",
+      "recordPath": "equipment/pfisterer-article-msa123-xkfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-xkfr.json"
+    },
+    {
+      "id": "southwire-article-890066",
+      "name": "SPEC 46702 — 890066",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890066",
+      "recordPath": "equipment/southwire-article-890066.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890066.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-dor",
+      "name": "One-piece slip-on joint, MSA123-DOR, 123 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-dor",
+      "recordPath": "equipment/pfisterer-article-msa123-dor.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-dor.json"
+    },
+    {
+      "id": "southwire-article-89006699",
+      "name": "89006699 — 4/0-19 CU 420 MILS NL-EPR 35KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-89006699",
+      "recordPath": "equipment/southwire-article-89006699.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-89006699.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-defr",
+      "name": "One-piece slip-on joint, MSA145-DEFR, 145 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-defr",
+      "recordPath": "equipment/pfisterer-article-msa145-defr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-defr.json"
+    },
+    {
+      "id": "southwire-article-890067",
+      "name": "890067 — CU Compressed 35kV NLEPR Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890067",
+      "recordPath": "equipment/southwire-article-890067.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890067.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-xlfr",
+      "name": "One-piece slip-on joint, MSA123-XLFR, 123 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-xlfr",
+      "recordPath": "equipment/pfisterer-article-msa123-xlfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-xlfr.json"
+    },
+    {
+      "id": "southwire-article-89006799",
+      "name": "89006799 — 350-37 CU 420 MILS NL-EPR 35KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-89006799",
+      "recordPath": "equipment/southwire-article-89006799.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-89006799.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-xkr",
+      "name": "One-piece slip-on joint, MSA123-XKR, 123 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-xkr",
+      "recordPath": "equipment/pfisterer-article-msa123-xkr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-xkr.json"
+    },
+    {
+      "id": "southwire-article-890068",
+      "name": "890068 — CU Compressed 35kV NLEPR Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890068",
+      "recordPath": "equipment/southwire-article-890068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890068.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-xlr",
+      "name": "One-piece slip-on joint, MSA123-XLR, 123 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-xlr",
+      "recordPath": "equipment/pfisterer-article-msa123-xlr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-xlr.json"
+    },
+    {
+      "id": "southwire-article-89006855",
+      "name": "89006855 — 500-37 CU 420 MILS NL-EPR 35KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA0 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-89006855",
+      "recordPath": "equipment/southwire-article-89006855.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-89006855.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-der",
+      "name": "One-piece slip-on joint, MSA145-DER, 145 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-der",
+      "recordPath": "equipment/pfisterer-article-msa145-der.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-der.json"
+    },
+    {
+      "id": "southwire-article-890082",
+      "name": "SPEC 46702, stock 890082",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890082",
+      "recordPath": "equipment/southwire-article-890082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890082.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-dofr",
+      "name": "One-piece slip-on joint, MSA145-DOFR, 145 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-dofr",
+      "recordPath": "equipment/pfisterer-article-msa145-dofr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-dofr.json"
+    },
+    {
+      "id": "southwire-article-89008299",
+      "name": "89008299 — 2/0-19 CU 420 MILS NL-EPR 35KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-89008299",
+      "recordPath": "equipment/southwire-article-89008299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-89008299.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-xlfr",
+      "name": "One-piece slip-on joint, MSA145-XLFR, 145 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-xlfr",
+      "recordPath": "equipment/pfisterer-article-msa145-xlfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-xlfr.json"
+    },
+    {
+      "id": "southwire-article-890083",
+      "name": "SPEC 46702, stock 890083",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890083",
+      "recordPath": "equipment/southwire-article-890083.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890083.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-dor",
+      "name": "One-piece slip-on joint, MSA145-DOR, 145 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-dor",
+      "recordPath": "equipment/pfisterer-article-msa145-dor.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-dor.json"
+    },
+    {
+      "id": "southwire-article-890084",
+      "name": "890084 — SPEC 46702",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890084",
+      "recordPath": "equipment/southwire-article-890084.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890084.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-defr",
+      "name": "One-piece slip-on joint, MSA170-DEFR, 170 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-defr",
+      "recordPath": "equipment/pfisterer-article-msa170-defr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-defr.json"
+    },
+    {
+      "id": "southwire-article-89008455",
+      "name": "89008455 — 750-61 CU 420 MILS NL-EPR 35KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-89008455",
+      "recordPath": "equipment/southwire-article-89008455.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-89008455.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-xkfr",
+      "name": "One-piece slip-on joint, MSA145-XKFR, 145 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-xkfr",
+      "recordPath": "equipment/pfisterer-article-msa145-xkfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-xkfr.json"
+    },
+    {
+      "id": "southwire-article-890085",
+      "name": "890085 — SPEC 46702",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-890085",
+      "recordPath": "equipment/southwire-article-890085.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-890085.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-xkr",
+      "name": "One-piece slip-on joint, MSA145-XKR, 145 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-xkr",
+      "recordPath": "equipment/pfisterer-article-msa145-xkr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-xkr.json"
+    },
+    {
+      "id": "southwire-article-89008599",
+      "name": "89008599 — 1000-61 CU 420 MILS NL-EPR 35KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-89008599",
+      "recordPath": "equipment/southwire-article-89008599.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-89008599.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-xlr",
+      "name": "One-piece slip-on joint, MSA145-XLR, 145 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-xlr",
+      "recordPath": "equipment/pfisterer-article-msa145-xlr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-xlr.json"
+    },
+    {
+      "id": "southwire-article-95731699",
+      "name": "95731699 — 750-61 CU 345 MILS NL-EPR 35KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-95731699",
+      "recordPath": "equipment/southwire-article-95731699.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-95731699.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-der",
+      "name": "One-piece slip-on joint, MSA170-DER, 170 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-der",
+      "recordPath": "equipment/pfisterer-article-msa170-der.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-der.json"
+    },
+    {
+      "id": "southwire-article-55427999",
+      "name": "55427999 — 250-37 CU 260 MILS NL-EPR 25KV 100% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55427999",
+      "recordPath": "equipment/southwire-article-55427999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55427999.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-dofr",
+      "name": "One-piece slip-on joint, MSA170-DOFR, 170 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-dofr",
+      "recordPath": "equipment/pfisterer-article-msa170-dofr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-dofr.json"
+    },
+    {
+      "id": "southwire-article-55451999",
+      "name": "55451999 — 500-37 CU 260 MILS NL-EPR 25KV 100% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55451999",
+      "recordPath": "equipment/southwire-article-55451999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55451999.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xlfr",
+      "name": "One-piece slip-on joint, MSA170-XLFR, 170 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xlfr",
+      "recordPath": "equipment/pfisterer-article-msa170-xlfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xlfr.json"
+    },
+    {
+      "id": "southwire-article-55473399",
+      "name": "55473399 — 1/0-19 CU 260 MILS NL-EPR 25KV 100% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55473399",
+      "recordPath": "equipment/southwire-article-55473399.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55473399.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-dor",
+      "name": "One-piece slip-on joint, MSA170-DOR, 170 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-dor",
+      "recordPath": "equipment/pfisterer-article-msa170-dor.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-dor.json"
+    },
+    {
+      "id": "southwire-article-55574899",
+      "name": "55574899 — 750-61 CU 260 MILS NL-EPR 25KV 100% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55574899",
+      "recordPath": "equipment/southwire-article-55574899.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55574899.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xkfr",
+      "name": "One-piece slip-on joint, MSA170-XKFR, 170kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xkfr",
+      "recordPath": "equipment/pfisterer-article-msa170-xkfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xkfr.json"
+    },
+    {
+      "id": "southwire-article-56321099",
+      "name": "56321099 — 600-36 3E AL 220 MILS NL-EPR 15KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-56321099",
+      "recordPath": "equipment/southwire-article-56321099.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-56321099.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xlr",
+      "name": "One-piece slip-on joint, MSA170-XLR, 170 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xlr",
+      "recordPath": "equipment/pfisterer-article-msa170-xlr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xlr.json"
+    },
+    {
+      "id": "southwire-article-58200699",
+      "name": "58200699 — 2/0-19 CU 260 MILS NL-EPR 25KV 100% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-58200699",
+      "recordPath": "equipment/southwire-article-58200699.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-58200699.json"
+    },
+    {
+      "id": "pfisterer-article-msa170-xkr",
+      "name": "One-piece slip-on joint, MSA170-XKR, 170 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa170-xkr",
+      "recordPath": "equipment/pfisterer-article-msa170-xkr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa170-xkr.json"
+    },
+    {
+      "id": "southwire-article-585651",
+      "name": "585651 — AL Compact 25kV NLEPR Insulation 100% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-585651",
+      "recordPath": "equipment/southwire-article-585651.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-585651.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-defr",
+      "name": "One-piece slip-on joint, MSA245-DEFR, 245 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-defr",
+      "recordPath": "equipment/pfisterer-article-msa245-defr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-defr.json"
+    },
+    {
+      "id": "southwire-article-64111399",
+      "name": "64111399 — 350-35 3E AL 115 MILS NL-EPR 5KV 133%/8KV 100% T/S BLACK PVC UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64111399",
+      "recordPath": "equipment/southwire-article-64111399.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64111399.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-der",
+      "name": "One-piece slip-on joint, MSA245-DER, 245 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-der",
+      "recordPath": "equipment/pfisterer-article-msa245-der.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-der.json"
+    },
+    {
+      "id": "southwire-article-644614",
+      "name": "644614 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644614",
+      "recordPath": "equipment/southwire-article-644614.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644614.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-dofr",
+      "name": "One-piece slip-on joint, MSA245-DOFR, 245 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-dofr",
+      "recordPath": "equipment/pfisterer-article-msa245-dofr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-dofr.json"
+    },
+    {
+      "id": "southwire-article-64461499",
+      "name": "64461499 — 1/0-19 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64461499",
+      "recordPath": "equipment/southwire-article-64461499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64461499.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-dor",
+      "name": "One-piece slip-on joint, MSA245-DOR, 245 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-dor",
+      "recordPath": "equipment/pfisterer-article-msa245-dor.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-dor.json"
+    },
+    {
+      "id": "southwire-article-644615",
+      "name": "644615 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644615",
+      "recordPath": "equipment/southwire-article-644615.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644615.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xkfr",
+      "name": "One-piece slip-on joint, MSA245-XKFR, 245 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xkfr",
+      "recordPath": "equipment/pfisterer-article-msa245-xkfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xkfr.json"
+    },
+    {
+      "id": "southwire-article-64461599",
+      "name": "64461599 — 2/0-19 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64461599",
+      "recordPath": "equipment/southwire-article-64461599.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64461599.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xkr",
+      "name": "One-piece slip-on joint, MSA245-XKR, 245 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xkr",
+      "recordPath": "equipment/pfisterer-article-msa245-xkr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xkr.json"
+    },
+    {
+      "id": "southwire-article-644616",
+      "name": "644616 — SPEC 46502 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644616",
+      "recordPath": "equipment/southwire-article-644616.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644616.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-defr",
+      "name": "Einteilige Aufziehmuffe, MSA300-DEFR, 300 kV, mit Schirmüberführung mit Erdungsabgriff",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-defr",
+      "recordPath": "equipment/pfisterer-article-msa300-defr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-defr.json"
+    },
+    {
+      "id": "southwire-article-64461699",
+      "name": "64461699 — 3/0-19 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64461699",
+      "recordPath": "equipment/southwire-article-64461699.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64461699.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-der",
+      "name": "One-piece slip-on joint MSA300-DER, 300 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-der",
+      "recordPath": "equipment/pfisterer-article-msa300-der.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-der.json"
+    },
+    {
+      "id": "southwire-article-644618",
+      "name": "644618 — SPEC 46502 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644618",
+      "recordPath": "equipment/southwire-article-644618.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644618.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-dofr",
+      "name": "Einteilige Aufziehmuffe, MSA300-DOFR, 300 kV, mit Schirmüberführung",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-dofr",
+      "recordPath": "equipment/pfisterer-article-msa300-dofr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-dofr.json"
+    },
+    {
+      "id": "southwire-article-64461899",
+      "name": "64461899 — 4/0-19 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64461899",
+      "recordPath": "equipment/southwire-article-64461899.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64461899.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-xkfr",
+      "name": "One-piece slip-on joint, MSA300-XKFR, 300 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-xkfr",
+      "recordPath": "equipment/pfisterer-article-msa300-xkfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-xkfr.json"
+    },
+    {
+      "id": "southwire-article-644619",
+      "name": "644619 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644619",
+      "recordPath": "equipment/southwire-article-644619.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644619.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-dor",
+      "name": "Einteilige Aufziehmuffe, MSA300-DOR, 300 kV, mit Schirmüberführung",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-dor",
+      "recordPath": "equipment/pfisterer-article-msa300-dor.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-dor.json"
+    },
+    {
+      "id": "southwire-article-64461999",
+      "name": "64461999 — 250-37 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64461999",
+      "recordPath": "equipment/southwire-article-64461999.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64461999.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-xlfr",
+      "name": "One-piece slip-on joint, MSA300-XLFR, 300 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-xlfr",
+      "recordPath": "equipment/pfisterer-article-msa300-xlfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-xlfr.json"
+    },
+    {
+      "id": "southwire-article-644620",
+      "name": "644620 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644620",
+      "recordPath": "equipment/southwire-article-644620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644620.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xlfr",
+      "name": "One-piece slip-on joint, MSA245-XLFR, 245 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xlfr",
+      "recordPath": "equipment/pfisterer-article-msa245-xlfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xlfr.json"
+    },
+    {
+      "id": "southwire-article-64462099",
+      "name": "64462099 — 300-37 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64462099",
+      "recordPath": "equipment/southwire-article-64462099.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64462099.json"
+    },
+    {
+      "id": "pfisterer-article-msa245-xlr",
+      "name": "One-piece slip-on joint, MSA245-XLR, 245 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa245-xlr",
+      "recordPath": "equipment/pfisterer-article-msa245-xlr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa245-xlr.json"
+    },
+    {
+      "id": "southwire-article-644621",
+      "name": "644621 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644621",
+      "recordPath": "equipment/southwire-article-644621.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644621.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-xlr",
+      "name": "One-piece slip-on joint, MSA300-XLR, 300 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-xlr",
+      "recordPath": "equipment/pfisterer-article-msa300-xlr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-xlr.json"
+    },
+    {
+      "id": "southwire-article-64462199",
+      "name": "64462199 — 350-37 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64462199",
+      "recordPath": "equipment/southwire-article-64462199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64462199.json"
+    },
+    {
+      "id": "pfisterer-article-msa300-xkr",
+      "name": "One-piece slip-on joint, MSA300-XKR, 300 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa300-xkr",
+      "recordPath": "equipment/pfisterer-article-msa300-xkr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa300-xkr.json"
+    },
+    {
+      "id": "southwire-article-644623",
+      "name": "644623 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644623",
+      "recordPath": "equipment/southwire-article-644623.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644623.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-defr",
+      "name": "One-piece slip-on joint, MSA72-DEFR, 72.5 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-defr",
+      "recordPath": "equipment/pfisterer-article-msa72-defr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-defr.json"
+    },
+    {
+      "id": "southwire-article-64462399",
+      "name": "64462399 — 500-37 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64462399",
+      "recordPath": "equipment/southwire-article-64462399.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64462399.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-der",
+      "name": "One-piece slip-on joint, MSA72-DER, 72.5 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-der",
+      "recordPath": "equipment/pfisterer-article-msa72-der.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-der.json"
+    },
+    {
+      "id": "southwire-article-644624",
+      "name": "644624 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644624",
+      "recordPath": "equipment/southwire-article-644624.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644624.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-dofr",
+      "name": "One-piece slip-on joint, MSA72-DOFR, 72.5 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-dofr",
+      "recordPath": "equipment/pfisterer-article-msa72-dofr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-dofr.json"
+    },
+    {
+      "id": "southwire-article-64462499",
+      "name": "64462499 — 600-61 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64462499",
+      "recordPath": "equipment/southwire-article-64462499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64462499.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-dor",
+      "name": "One-piece slip-on joint, MSA72-DOR, 72.5 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-dor",
+      "recordPath": "equipment/pfisterer-article-msa72-dor.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-dor.json"
+    },
+    {
+      "id": "southwire-article-644626",
+      "name": "644626 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644626",
+      "recordPath": "equipment/southwire-article-644626.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644626.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xkfr",
+      "name": "One-piece slip-on joint, MSA72-XKFR, 72.5 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xkfr",
+      "recordPath": "equipment/pfisterer-article-msa72-xkfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xkfr.json"
+    },
+    {
+      "id": "southwire-article-64462655",
+      "name": "64462655 — 750-61 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA0 FT",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64462655",
+      "recordPath": "equipment/southwire-article-64462655.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64462655.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xkr",
+      "name": "One-piece slip-on joint, MSA72-XKR, 72.5 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xkr",
+      "recordPath": "equipment/pfisterer-article-msa72-xkr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xkr.json"
+    },
+    {
+      "id": "southwire-article-644627",
+      "name": "644627 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-644627",
+      "recordPath": "equipment/southwire-article-644627.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-644627.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xlfr",
+      "name": "Einteilige Aufziehmuffe, MSA72-XLFR, 72,5 kV, mit Schirmunterbrechung mit 2 Einleiter Bondingkabel",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xlfr",
+      "recordPath": "equipment/pfisterer-article-msa72-xlfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xlfr.json"
+    },
+    {
+      "id": "southwire-article-64462799",
+      "name": "64462799 — 1000-61 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64462799",
+      "recordPath": "equipment/southwire-article-64462799.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64462799.json"
+    },
+    {
+      "id": "pfisterer-article-msa72-xlr",
+      "name": "Einteilige Aufziehmuffe, MSA72-XLR, 72,5 kV, mit Schirmunterbrechung mit 2 Einleiter Bondingkabel",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa72-xlr",
+      "recordPath": "equipment/pfisterer-article-msa72-xlr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa72-xlr.json"
+    },
+    {
+      "id": "southwire-article-64943299",
+      "name": "64943299 — 750-58 3E AL 115 MILS NL-EPR 5KV 133%/8KV 100% T/S RED SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-64943299",
+      "recordPath": "equipment/southwire-article-64943299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-64943299.json"
+    },
+    {
+      "id": "pfisterer-article-239-000-055",
+      "name": "239 000 055 — Link Box LB.W.P.8.1.S1.E1.0000",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-000-055",
+      "recordPath": "equipment/pfisterer-article-239-000-055.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-000-055.json"
+    },
+    {
+      "id": "pfisterer-article-239-000-061",
+      "name": "239 000 061 — Link Box LB.W.X.8.1.S3.E1.0000",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-000-061",
+      "recordPath": "equipment/pfisterer-article-239-000-061.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-000-061.json"
+    },
+    {
+      "id": "southwire-article-664238",
+      "name": "664238 — CU Compressed 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-664238",
+      "recordPath": "equipment/southwire-article-664238.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-664238.json"
+    },
+    {
+      "id": "pfisterer-article-239-000-068",
+      "name": "239 000 068 — Link Box LB.W.P.8.1.S1.E1.0000",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-000-068",
+      "recordPath": "equipment/pfisterer-article-239-000-068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-000-068.json"
+    },
+    {
+      "id": "southwire-article-66423899",
+      "name": "66423899 — 1-19 CU 320 MILS NL-EPR 25KV 133% T/S BLACK SIMpull PVC JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-66423899",
+      "recordPath": "equipment/southwire-article-66423899.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-66423899.json"
+    },
+    {
+      "id": "pfisterer-article-239-000-162",
+      "name": "239 000 162 — Link Box LB.W.X.7.1.S3.E0.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-000-162",
+      "recordPath": "equipment/pfisterer-article-239-000-162.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-000-162.json"
+    },
+    {
+      "id": "southwire-article-665044",
+      "name": "665044 — CU Compressed 25kV NLEPR Insulation 133% IL Black CPE-TP Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-665044",
+      "recordPath": "equipment/southwire-article-665044.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-665044.json"
+    },
+    {
+      "id": "pfisterer-article-239-000-165",
+      "name": "239 000 165 — Link Box B.X.7.2.S3.E1.050a.M63.M40.d",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-000-165",
+      "recordPath": "equipment/pfisterer-article-239-000-165.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-000-165.json"
+    },
+    {
+      "id": "southwire-article-66504499",
+      "name": "66504499 — 750-61 CU 320 MILS NL-EPR 25KV 133% T/S BLACK CPE-TP UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-66504499",
+      "recordPath": "equipment/southwire-article-66504499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-66504499.json"
+    },
+    {
+      "id": "pfisterer-article-239-000-154",
+      "name": "239 000 154 — Link Box LB.W.X.7.1.S3.E0.050a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-000-154",
+      "recordPath": "equipment/pfisterer-article-239-000-154.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-000-154.json"
+    },
+    {
+      "id": "southwire-article-665046",
+      "name": "665046 — AL Compact 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket. MV 105 - Tray Rated - Sunlight Resistant - For Direct Burial",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-665046",
+      "recordPath": "equipment/southwire-article-665046.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-665046.json"
+    },
+    {
+      "id": "pfisterer-article-239-002-076",
+      "name": "239 002 076 — Link Box LB.W.X.7.1.S3.E0.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-002-076",
+      "recordPath": "equipment/pfisterer-article-239-002-076.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-002-076.json"
+    },
+    {
+      "id": "southwire-article-66504699",
+      "name": "66504699 — 500-34 3E AL 320 MILS NL-EPR SIM-PVC 25KV 133% T/S BLACK JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-66504699",
+      "recordPath": "equipment/southwire-article-66504699.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-66504699.json"
+    },
+    {
+      "id": "pfisterer-article-239-002-095",
+      "name": "239 002 095 — Link Box LB.B.X.3.2.S3.E1.030a",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-002-095",
+      "recordPath": "equipment/pfisterer-article-239-002-095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-002-095.json"
+    },
+    {
+      "id": "southwire-article-66577499",
+      "name": "66577499 — 250-37 CU 260 MILS NL-EPR 25KV 100% T/S BLACK SOLONON-TP UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-66577499",
+      "recordPath": "equipment/southwire-article-66577499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-66577499.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-doms",
+      "name": "One-piece slip-on joint, MSA123-DOMS, 123 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-doms",
+      "recordPath": "equipment/pfisterer-article-msa123-doms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-doms.json"
+    },
+    {
+      "id": "southwire-article-668311",
+      "name": "Southwire Stock # 668311 | SPEC 46503",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-668311",
+      "recordPath": "equipment/southwire-article-668311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-668311.json"
+    },
+    {
+      "id": "pfisterer-article-239-002-096",
+      "name": "239 002 096 — Link Box LB.B.X.8.2.S3.E1.0000",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-239-002-096",
+      "recordPath": "equipment/pfisterer-article-239-002-096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-239-002-096.json"
+    },
+    {
+      "id": "southwire-article-66831199",
+      "name": "66831199 — 500-37 CU 320 MILS NL-EPR 25KV 133% T/S BLACK CPE-TP UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-66831199",
+      "recordPath": "equipment/southwire-article-66831199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-66831199.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-dems",
+      "name": "One-piece slip-on joint, MSA123-DEMS, 123 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-dems",
+      "recordPath": "equipment/pfisterer-article-msa123-dems.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-dems.json"
+    },
+    {
+      "id": "southwire-article-671508",
+      "name": "Southwire Stock # 671508 | SPEC 46510",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-671508",
+      "recordPath": "equipment/southwire-article-671508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-671508.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-des",
+      "name": "One-piece slip-on joint, MSA123-DES, 123 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-des",
+      "recordPath": "equipment/pfisterer-article-msa123-des.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-des.json"
+    },
+    {
+      "id": "southwire-article-67150899",
+      "name": "67150899 — 1/0-19 3E AL 320 MILS NL-EPR SIM-PVC 25KV 133% T/S BLACK JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67150899",
+      "recordPath": "equipment/southwire-article-67150899.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67150899.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-dos",
+      "name": "One-piece slip-on joint, MSA123-DOS, 123 kV, with straight through connection",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-dos",
+      "recordPath": "equipment/pfisterer-article-msa123-dos.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-dos.json"
+    },
+    {
+      "id": "southwire-article-672018",
+      "name": "672018 — AL Compact 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-672018",
+      "recordPath": "equipment/southwire-article-672018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-672018.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-xks",
+      "name": "One-piece slip-on joint, MSA123-XKS, 123 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-xks",
+      "recordPath": "equipment/pfisterer-article-msa123-xks.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-xks.json"
+    },
+    {
+      "id": "southwire-article-67201899",
+      "name": "67201899 — 2/0-12 3E AL 320 MILS NL-EPR SIM-PVC 25KV 133% T/S BLACK JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67201899",
+      "recordPath": "equipment/southwire-article-67201899.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67201899.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-xkms",
+      "name": "One-piece slip-on joint, MSA123-XKMS, 123 kV, with screen interruption with 1 concentric bonding cable",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-xkms",
+      "recordPath": "equipment/pfisterer-article-msa123-xkms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-xkms.json"
+    },
+    {
+      "id": "southwire-article-672021",
+      "name": "672021 — AL Compact 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-672021",
+      "recordPath": "equipment/southwire-article-672021.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-672021.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-xls",
+      "name": "One-piece slip-on joint, MSA123-XLS, 123 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-xls",
+      "recordPath": "equipment/pfisterer-article-msa123-xls.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-xls.json"
+    },
+    {
+      "id": "southwire-article-67202199",
+      "name": "67202199 — 750-53 3E AL 320 MILS NL-EPR SIM-PVC 25KV 133% T/S BLACK JACKET UL/CSA",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67202199",
+      "recordPath": "equipment/southwire-article-67202199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67202199.json"
+    },
+    {
+      "id": "pfisterer-article-msa123-xlms",
+      "name": "One-piece slip-on joint, MSA123-XLMS, 123 kV, with screen interruption with 2 single core bonding cables",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa123-xlms",
+      "recordPath": "equipment/pfisterer-article-msa123-xlms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa123-xlms.json"
+    },
+    {
+      "id": "southwire-article-672158",
+      "name": "672158 — AL Compact 25kV NLEPR Insulation 133% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-672158",
+      "recordPath": "equipment/southwire-article-672158.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-672158.json"
+    },
+    {
+      "id": "pfisterer-article-msa145-dems",
+      "name": "One-piece slip-on joint, MSA145-DEMS, 145 kV, with straight through connection with additional earthing",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-msa145-dems",
+      "recordPath": "equipment/pfisterer-article-msa145-dems.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-msa145-dems.json"
+    },
+    {
+      "id": "southwire-article-67458699",
+      "name": "67458699 — 3/0-15 3E AL 320 MILS TR-XLP 25KV 133% T/S BLACK SIMpull PVC JACKET UL",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-67458699",
+      "recordPath": "equipment/southwire-article-67458699.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-67458699.json"
+    }
+  ]
+}

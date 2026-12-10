@@ -36,7 +36,7 @@ Interchange drawing, S04011.pdf, S04011, OS600J03, OES600J3, OS800L03, OES800L3
 
 - Manufacturer configuration: Interchange drawing, S04011.pdf, S04011, OS600J03, OES600J3, OS800L03, OES800L3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=S04011.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: Interchange , OS600J03 / OES600J3; OS800L03 / OES800L3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=S04011.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: S04011.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=S04011.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: S04011.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interchange-os600j03-oes600j3-os800l03-oes800l3-0629c66278%3Aabb-4751380af12dac011537/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=S04011.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interchange-os600j03-oes600j3-os800l03-oes800l3-0629c66278%3Aabb-4751380af12dac011537/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-interchange-os600j03-oes600j3-os800l03-oes800l3-0629c66278/abb-4751380af12dac011537)
 - Redistribution: unknown
 - Original SHA-256: e5e1cd75eab6c0e2a1ae86aadd05da35f585f4fef281a5826757c486ff3ec157
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=S04011.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=S04011.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-interchange-os600j03-oes600j3-os800l03-oes800l3-0629c66278%3Aabb-4751380af12dac011537/download?source=1)
 - Delivery: original; PDF; 1028822 bytes
 - Delivery SHA-256: e5e1cd75eab6c0e2a1ae86aadd05da35f585f4fef281a5826757c486ff3ec157
 

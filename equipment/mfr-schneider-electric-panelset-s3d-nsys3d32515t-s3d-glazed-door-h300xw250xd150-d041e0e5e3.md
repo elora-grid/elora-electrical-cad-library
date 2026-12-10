@@ -37,9 +37,9 @@ Use the manufacturer configuration named PanelSeT S3D - NSYS3D32515T - S3D glaze
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT S3D - NSYS3D32515T - S3D glazed door.H300xW250xD150 ([source](https://www.se.com/us/en/download/document/NSYS3D32515T_3D-CAD/))
-- Source document: NSYS3D32515T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D32515T_2D-front.dxf&p_Doc_Ref=NSYS3D32515T_3D-CAD&p_enDocType=CAD))
-- Source document: NSYS3D32515T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D32515T_3D-Simplified.stp&p_Doc_Ref=NSYS3D32515T_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 250 × 303.8 × 159 mm ([source](https://download.se.com/files?p_File_Name=NSYS3D32515T_3D-Simplified.stp&p_Doc_Ref=NSYS3D32515T_3D-CAD&p_enDocType=CAD))
+- Source document: NSYS3D32515T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3%3Ase-a44060296fe11e7eaa22/download?source=1))
+- Source document: NSYS3D32515T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3%3Ase-b035d4e81e17018ef04c/download?source=1))
+- Source-model envelope: 250 × 303.8 × 159 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3%3Ase-b035d4e81e17018ef04c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYS3D32515T_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D32515T_2D-front.dxf&p_Doc_Ref=NSYS3D32515T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3%3Ase-a44060296fe11e7eaa22/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3/se-a44060296fe11e7eaa22)
 - Redistribution: unknown
 - Original SHA-256: 94accb8277b2ef054e091c453d2741a5c72f290990e74c7d0689df11b989a920
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D32515T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D32515T_2D-front.dxf&p_Doc_Ref=NSYS3D32515T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3%3Ase-a44060296fe11e7eaa22/download?source=1)
 - Delivery: source-bundle; ZIP; 33854 bytes
 - Delivery SHA-256: 4c784b6d96b1887a96b7329ed4cf90dcd4aa86e5f3a3138c883e392a0c4daa47
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D32515T_3D-Simplified.stp&p_Doc_Ref=NSYS3D32515T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3%3Ase-b035d4e81e17018ef04c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3/se-b035d4e81e17018ef04c)
 - Redistribution: unknown
 - Original SHA-256: dc8bc62b0e7a9fe91d2bcfead42735cc6723056b4183cf4269ce283404a96d67
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D32515T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D32515T_3D-Simplified.stp&p_Doc_Ref=NSYS3D32515T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3%3Ase-b035d4e81e17018ef04c/download?source=1)
 - Delivery: source-bundle; ZIP; 779627 bytes
 - Delivery SHA-256: dd6bcb2918354b6e7ab6ddb4cb4ed7408602be8d85835f5a5bafa0a3bf994fff
 

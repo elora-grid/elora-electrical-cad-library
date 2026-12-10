@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A1555&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e-distribution-panel-mepcontent-abb-ups-powerwave-33-plus-400kw-iec-int-en-20414072f4%3Anative-c9cf56fe893daab5e069872d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e-distribution-panel-mepcontent-abb-ups-powerwave-33-plus-400kw-iec-int-en-20414072f4/native-c9cf56fe893daab5e069872d-dwg)
 - Redistribution: unknown
 - Original SHA-256: c9cf56fe893daab5e069872df5db99895c92849db428138024e07fc356bdf294
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A1555&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e-distribution-panel-mepcontent-abb-ups-powerwave-33-plus-400kw-iec-int-en-20414072f4%3Anative-c9cf56fe893daab5e069872d-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A1555&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e-distribution-panel-mepcontent-abb-ups-powerwave-33-plus-400kw-iec-int-en-20414072f4%3Anative-c9cf56fe893daab5e069872d-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 333282 bytes
 - Delivery SHA-256: b92f76cf38f4a3bbe38a96919e6cf249265b1cde358b4dca1055f8fafa096abf
 

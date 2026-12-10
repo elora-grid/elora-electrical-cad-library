@@ -34,7 +34,7 @@ Use the manufacturer configuration named CM15.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CM15 ([source](https://search.abb.com/library/Download.aspx?DocumentID=CM15-0006_DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: CM15-0006\_DWG ([source](https://search.abb.com/library/Download.aspx?DocumentID=CM15-0006_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: CM15-0006\_DWG ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cm15-a6a433bca0%3Aabb-143d2bf04e16c00ba913/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=CM15-0006_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cm15-a6a433bca0%3Aabb-143d2bf04e16c00ba913/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cm15-a6a433bca0/abb-143d2bf04e16c00ba913)
 - Redistribution: unknown
 - Original SHA-256: c9357aaa26421d688261097f6a56d89bbb16cb8f378da1f49852773469215b77
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=CM15-0006_DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=CM15-0006_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cm15-a6a433bca0%3Aabb-143d2bf04e16c00ba913/download?source=1)
 - Delivery: source-bundle; ZIP; 246514 bytes
 - Delivery SHA-256: 8dd8724d6aea96f8a0da1a3f46c508d0ea4758b0b1eedc503d67031010e7db7d
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (CM15-0006\_DWG.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=CM15-0006_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cm15-a6a433bca0%3Aabb-143d2bf04e16c00ba913/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c9357aaa26421d688261097f6a56d89bbb16cb8f378da1f49852773469215b77
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=CM15-0006_DWG&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=CM15-0006_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cm15-a6a433bca0%3Aabb-143d2bf04e16c00ba913/download?source=1)
 - Delivery: converted; DXF; 1527650 bytes
 - Delivery SHA-256: 44f1ae32c3853221b58b171bc0d48368beee81b2a297c5ccbd2115c8a6b77671
 

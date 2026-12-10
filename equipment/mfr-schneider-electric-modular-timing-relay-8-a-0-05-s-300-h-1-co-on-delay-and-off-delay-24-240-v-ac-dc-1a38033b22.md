@@ -36,8 +36,8 @@ Use the manufacturer configuration named Modular timing relay, 8 A, 0.05 s…300
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular timing relay, 8 A, 0.05 s…300 h, 1 CO, on delay and off delay, 24...240 V AC/DC ([source](https://www.se.com/us/en/download/document/re22r1acmr-3d/))
-- Source document: re22r1acmr-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=re22r1acmr-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://download.se.com/files?p_Doc_Ref=re22r1acmr-3d&p_enDocType=CAD))
+- Source document: re22r1acmr-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-on-delay-and-off-delay-24-240-v-ac-dc-1a38033b22%3Ase-9843aff472dec40f8c6a/download?source=1))
+- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-on-delay-and-off-delay-24-240-v-ac-dc-1a38033b22%3Ase-9843aff472dec40f8c6a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/re22r1acmr-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=re22r1acmr-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-on-delay-and-off-delay-24-240-v-ac-dc-1a38033b22%3Ase-9843aff472dec40f8c6a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-on-delay-and-off-delay-24-240-v-ac-dc-1a38033b22/se-9843aff472dec40f8c6a)
 - Redistribution: unknown
 - Original SHA-256: e2f2782a4ccef721cdd1f588b6ba058e7648593bdd47c2bdb5bb674d9fcbe62e
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/re22r1acmr-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=re22r1acmr-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-on-delay-and-off-delay-24-240-v-ac-dc-1a38033b22%3Ase-9843aff472dec40f8c6a/download?source=1)
 - Delivery: source-bundle; ZIP; 498066 bytes
 - Delivery SHA-256: e751633c2232f6bf410740a169852e4eb97fc6445f9aa5b2f2bd80c161dce91d
 

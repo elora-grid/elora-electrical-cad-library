@@ -36,8 +36,8 @@ Use the manufacturer configuration named OTKM604023PBLDD.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OTKM604023PBLDD ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBLDD.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTKM604023PBLDD.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBLDD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 400 × 277.3 × 683 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBLDD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTKM604023PBLDD.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm604023pbldd-59530bcf85%3Aabb-a0068c4593f253d2ff9a/download?source=1))
+- Source-model envelope: 400 × 277.3 × 683 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm604023pbldd-59530bcf85%3Aabb-a0068c4593f253d2ff9a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBLDD.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBLDD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm604023pbldd-59530bcf85%3Aabb-a0068c4593f253d2ff9a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otkm604023pbldd-59530bcf85/abb-a0068c4593f253d2ff9a)
 - Redistribution: unknown
 - Original SHA-256: d302b4fcc4e67b05a7cadf3398983f6169831b3f0d6c0f05c722cceca7379ea5
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBLDD.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTKM604023PBLDD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm604023pbldd-59530bcf85%3Aabb-a0068c4593f253d2ff9a/download?source=1)
 - Delivery: source-bundle; ZIP; 115715 bytes
 - Delivery SHA-256: 733d5203e3a59df620ec14dd30779a34adb64b9e53cac4418ffd1985eec5424b
 

@@ -37,9 +37,9 @@ Use the manufacturer configuration named ZB4BG selector switch 3D.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ZB4BG selector switch 3D ([source](https://www.se.com/us/en/download/document/ZB4BG_3DCAD/))
-- Source document: ZB4BG\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ZB4BG_2D-front.dxf&p_Doc_Ref=ZB4BG_3DCAD&p_enDocType=CAD))
-- Source document: ZB4BG\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ZB4BG.STEP&p_Doc_Ref=ZB4BG_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 28.3 × 28.3 × 74 mm ([source](https://download.se.com/files?p_File_Name=ZB4BG.STEP&p_Doc_Ref=ZB4BG_3DCAD&p_enDocType=CAD))
+- Source document: ZB4BG\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bg-selector-switch-3d-66f586f95d%3Ase-4d3189d26eb2bc4d408e/download?source=1))
+- Source document: ZB4BG\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bg-selector-switch-3d-66f586f95d%3Ase-19f3c8af62f687ed7d42/download?source=1))
+- Source-model envelope: 28.3 × 28.3 × 74 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bg-selector-switch-3d-66f586f95d%3Ase-19f3c8af62f687ed7d42/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZB4BG_3DCAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ZB4BG_2D-front.dxf&p_Doc_Ref=ZB4BG_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bg-selector-switch-3d-66f586f95d%3Ase-4d3189d26eb2bc4d408e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zb4bg-selector-switch-3d-66f586f95d/se-4d3189d26eb2bc4d408e)
 - Redistribution: unknown
 - Original SHA-256: b2455c91718c52c433c495c4e75e5c441d582165d92c1f61d045bdec0503c6f9
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB4BG_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ZB4BG_2D-front.dxf&p_Doc_Ref=ZB4BG_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bg-selector-switch-3d-66f586f95d%3Ase-4d3189d26eb2bc4d408e/download?source=1)
 - Delivery: original; DXF; 70671 bytes
 - Delivery SHA-256: b2455c91718c52c433c495c4e75e5c441d582165d92c1f61d045bdec0503c6f9
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=ZB4BG.STEP&p_Doc_Ref=ZB4BG_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bg-selector-switch-3d-66f586f95d%3Ase-19f3c8af62f687ed7d42/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zb4bg-selector-switch-3d-66f586f95d/se-19f3c8af62f687ed7d42)
 - Redistribution: unknown
 - Original SHA-256: 616e6beaa92aee8ec1743ee3ced76ad98fccaac10fd1dba8613c8a9b3b084b61
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB4BG_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ZB4BG.STEP&p_Doc_Ref=ZB4BG_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zb4bg-selector-switch-3d-66f586f95d%3Ase-19f3c8af62f687ed7d42/download?source=1)
 - Delivery: source-bundle; ZIP; 363659 bytes
 - Delivery SHA-256: 50e436f68a5cf10ff404212fab980a6e436ffcda65c925fa955c191dd08af3b8
 

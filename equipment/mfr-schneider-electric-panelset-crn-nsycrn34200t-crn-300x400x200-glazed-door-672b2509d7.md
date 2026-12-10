@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN34200T_2D-front.dxf&p_Doc_Ref=NSYCRN34200T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn34200t-crn-300x400x200-glazed-door-672b2509d7%3Anative-4704cea267c2dd4d3600c7cf-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-nsycrn34200t-crn-300x400x200-glazed-door-672b2509d7/native-4704cea267c2dd4d3600c7cf-dxf)
 - Redistribution: unknown
 - Original SHA-256: 4704cea267c2dd4d3600c7cf82188a8c32abfc25e6477d91689cb673997c54e8
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYCRN34200T_2D-front.dxf&p_Doc_Ref=NSYCRN34200T_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn34200t-crn-300x400x200-glazed-door-672b2509d7%3Anative-4704cea267c2dd4d3600c7cf-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN34200T_2D-front.dxf&p_Doc_Ref=NSYCRN34200T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn34200t-crn-300x400x200-glazed-door-672b2509d7%3Anative-4704cea267c2dd4d3600c7cf-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 32762 bytes
 - Delivery SHA-256: 80caf5f384169492054f71898f8de418bcff62066e9ecab1457be4477124de1b
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYCRN34200T_3D-Simplified.stp&p_Doc_Ref=NSYCRN34200T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn34200t-crn-300x400x200-glazed-door-672b2509d7%3Anative-9b1b4c354db38231c78eb9ae-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-nsycrn34200t-crn-300x400x200-glazed-door-672b2509d7/native-9b1b4c354db38231c78eb9ae-step)
 - Redistribution: unknown
 - Original SHA-256: 9b1b4c354db38231c78eb9ae5fad86d922892b4f4cbb2f928e9e7b372c95b63c
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYCRN34200T_3D-Simplified.stp&p_Doc_Ref=NSYCRN34200T_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn34200t-crn-300x400x200-glazed-door-672b2509d7%3Anative-9b1b4c354db38231c78eb9ae-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYCRN34200T_3D-Simplified.stp&p_Doc_Ref=NSYCRN34200T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsycrn34200t-crn-300x400x200-glazed-door-672b2509d7%3Anative-9b1b4c354db38231c78eb9ae-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1033946 bytes
 - Delivery SHA-256: 814bc1e5c06a5938de077e4567eeeb0c69b05daf3147b1ffcbed1c57b617fd85
 

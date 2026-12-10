@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800021F1000.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t2-pluggable-prom-profile-qs-4l-ts-5483609a91%3Ad70c2c89d558c70b65cd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-igs-t2-pluggable-prom-profile-qs-4l-ts-5483609a91/d70c2c89d558c70b65cd)
 - Redistribution: unknown
 - Original SHA-256: d70c2c89d558c70b65cd0866dcef624494ccc12b93a82fa6864f16637bd8a922
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t2-pluggable-prom-profile-qs-4l-ts-5483609a91%3Ad70c2c89d558c70b65cd/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t2-pluggable-prom-profile-qs-4l-ts-5483609a91%3Ad70c2c89d558c70b65cd/download?source=1)
 - Delivery: original; PDF; 134461 bytes
 - Delivery SHA-256: d70c2c89d558c70b65cd0866dcef624494ccc12b93a82fa6864f16637bd8a922
 

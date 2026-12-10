@@ -36,8 +36,8 @@ Use the manufacturer configuration named ONE BOX OF 5 PAIRS OF DIFFUSERS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ONE BOX OF 5 PAIRS OF DIFFUSERS ([source](https://www.se.com/us/en/download/document/XVBZ18_3DCAD/))
-- Source document: XVBZ18\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XVBZ18_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 64.4 × 41.7 × 63.2 mm ([source](https://download.se.com/files?p_Doc_Ref=XVBZ18_3DCAD&p_enDocType=CAD))
+- Source document: XVBZ18\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-one-box-of-5-pairs-of-diffusers-ca2940eb44%3Ase-3a361d65a624308aef17/download?source=1))
+- Source-model envelope: 64.4 × 41.7 × 63.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-one-box-of-5-pairs-of-diffusers-ca2940eb44%3Ase-3a361d65a624308aef17/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XVBZ18_3DCAD/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XVBZ18_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-one-box-of-5-pairs-of-diffusers-ca2940eb44%3Ase-3a361d65a624308aef17/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-one-box-of-5-pairs-of-diffusers-ca2940eb44/se-3a361d65a624308aef17)
 - Redistribution: unknown
 - Original SHA-256: ace056c5fd706346066f724e9bbe6b8cf135220361235ada344158a294b8607e
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XVBZ18_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XVBZ18_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-one-box-of-5-pairs-of-diffusers-ca2940eb44%3Ase-3a361d65a624308aef17/download?source=1)
 - Delivery: source-bundle; ZIP; 55292 bytes
 - Delivery SHA-256: 4ca9dfb17e5d7a0cf8f0098ea2c372bb648cba8129baa52885eafdd41f96bdf8
 

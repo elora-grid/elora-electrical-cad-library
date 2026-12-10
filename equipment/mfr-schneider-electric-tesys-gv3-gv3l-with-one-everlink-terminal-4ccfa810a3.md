@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV3 - GV3L WITH ONE EVERLINK TERM
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV3 - GV3L WITH ONE EVERLINK TERMINAL ([source](https://www.se.com/us/en/download/document/MCADPD0004015_3D-CAD/))
-- Source document: MCADPD0004015\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004015_2D-front.dxf&p_Doc_Ref=MCADPD0004015_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004015\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004015_3D-simplified.stp&p_Doc_Ref=MCADPD0004015_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54.8 × 132.2 × 134.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004015_3D-simplified.stp&p_Doc_Ref=MCADPD0004015_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004015\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-gv3l-with-one-everlink-terminal-4ccfa810a3%3Ase-1ea065283ceb58e88a66/download?source=1))
+- Source document: MCADPD0004015\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-gv3l-with-one-everlink-terminal-4ccfa810a3%3Ase-939919720b6dbd5d98fe/download?source=1))
+- Source-model envelope: 54.8 × 132.2 × 134.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-gv3l-with-one-everlink-terminal-4ccfa810a3%3Ase-939919720b6dbd5d98fe/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004015_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004015_2D-front.dxf&p_Doc_Ref=MCADPD0004015_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-gv3l-with-one-everlink-terminal-4ccfa810a3%3Ase-1ea065283ceb58e88a66/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv3-gv3l-with-one-everlink-terminal-4ccfa810a3/se-1ea065283ceb58e88a66)
 - Redistribution: unknown
 - Original SHA-256: f185dde171bb266c2bbaccc417e9abea9d58e597aeb4d29bf448c19fb42c08e5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004015_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004015_2D-front.dxf&p_Doc_Ref=MCADPD0004015_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-gv3l-with-one-everlink-terminal-4ccfa810a3%3Ase-1ea065283ceb58e88a66/download?source=1)
 - Delivery: original; DXF; 29516 bytes
 - Delivery SHA-256: f185dde171bb266c2bbaccc417e9abea9d58e597aeb4d29bf448c19fb42c08e5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004015_3D-simplified.stp&p_Doc_Ref=MCADPD0004015_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-gv3l-with-one-everlink-terminal-4ccfa810a3%3Ase-939919720b6dbd5d98fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv3-gv3l-with-one-everlink-terminal-4ccfa810a3/se-939919720b6dbd5d98fe)
 - Redistribution: unknown
 - Original SHA-256: 256138da8c6d98885411021145b011926c18ae8ad08dc47d568e91cee2df5765
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004015_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004015_3D-simplified.stp&p_Doc_Ref=MCADPD0004015_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-gv3l-with-one-everlink-terminal-4ccfa810a3%3Ase-939919720b6dbd5d98fe/download?source=1)
 - Delivery: source-bundle; ZIP; 158792 bytes
 - Delivery SHA-256: 6e388d055b41f617236ddad7bd6e856e46d3731b283016179cabeec65e5995b8
 

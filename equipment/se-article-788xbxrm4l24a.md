@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=788XBXRM4L-24A_3D.stp&p_Doc_Ref=788XBXRM4L-24A_CAD_2023)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-788xbxrm4l24a%3Anative-39e64a2317fd7d091e836027-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 39e64a2317fd7d091e8360272799e02464d1678b0f5ce775b4ad74d4430af3aa
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=788XBXRM4L-24A_3D.stp&p_Doc_Ref=788XBXRM4L-24A_CAD_2023)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-788xbxrm4l24a%3Anative-39e64a2317fd7d091e836027-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=788xbxrm4l-24a_2d-front.dxf&p_Doc_Ref=788XBXRM4L-24A_CAD_2023)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-788xbxrm4l24a%3Anative-0c78f2ac9f3149ee4934857f-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0c78f2ac9f3149ee4934857f32b42e707fbf425c6da3d3a9957856d15cb43add
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=788xbxrm4l-24a_2d-front.dxf&p_Doc_Ref=788XBXRM4L-24A_CAD_2023)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-788xbxrm4l24a%3Anative-0c78f2ac9f3149ee4934857f-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

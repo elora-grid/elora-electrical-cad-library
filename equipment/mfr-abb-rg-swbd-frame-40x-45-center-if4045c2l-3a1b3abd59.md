@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088099D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-45-center-if4045c2l-3a1b3abd59%3Anative-bc91a995c0548914ca32c8cb-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-40x-45-center-if4045c2l-3a1b3abd59/native-bc91a995c0548914ca32c8cb-step)
 - Redistribution: unknown
 - Original SHA-256: bc91a995c0548914ca32c8cb2c1ca7a3020b82de544a234facec1d587c8f4458
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088099D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-45-center-if4045c2l-3a1b3abd59%3Anative-bc91a995c0548914ca32c8cb-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088099D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-45-center-if4045c2l-3a1b3abd59%3Anative-bc91a995c0548914ca32c8cb-step/download?source=1)
 - Delivery: source-bundle; ZIP; 807739 bytes
 - Delivery SHA-256: af4d3fcd84e5da8e82c7dbed5f476bbec036129ea4499c28832f1673ed13883c
 

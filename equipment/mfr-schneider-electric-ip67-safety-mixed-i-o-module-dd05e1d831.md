@@ -39,9 +39,9 @@ Use the manufacturer configuration named IP67 Safety mixed I/O module.
 
 - Manufacturer drawing identity: IP67 Safety mixed I/O module ([source](https://www.se.com/us/en/download/document/MCADID0001993_3D-CAD/))
 - Named ingress-protection rating: IP67 ([source](https://www.se.com/us/en/download/document/MCADID0001993_3D-CAD/))
-- Source document: MCADID0001993\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001993_2D-front.dxf&p_Doc_Ref=MCADID0001993_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001993\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001993_3D-simplified.stp&p_Doc_Ref=MCADID0001993_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 53 × 155.1 × 41.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001993_3D-simplified.stp&p_Doc_Ref=MCADID0001993_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001993\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ip67-safety-mixed-i-o-module-dd05e1d831%3Ase-d329b39d49d6bf5ebd8b/download?source=1))
+- Source document: MCADID0001993\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ip67-safety-mixed-i-o-module-dd05e1d831%3Ase-2813371d39381eb8c35f/download?source=1))
+- Source-model envelope: 53 × 155.1 × 41.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ip67-safety-mixed-i-o-module-dd05e1d831%3Ase-2813371d39381eb8c35f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001993_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001993_2D-front.dxf&p_Doc_Ref=MCADID0001993_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ip67-safety-mixed-i-o-module-dd05e1d831%3Ase-d329b39d49d6bf5ebd8b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ip67-safety-mixed-i-o-module-dd05e1d831/se-d329b39d49d6bf5ebd8b)
 - Redistribution: unknown
 - Original SHA-256: fe403dab1af576a5f1b3e5392474507c5a5f2ff899521eae582b34fd000c34ab
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001993_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001993_2D-front.dxf&p_Doc_Ref=MCADID0001993_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ip67-safety-mixed-i-o-module-dd05e1d831%3Ase-d329b39d49d6bf5ebd8b/download?source=1)
 - Delivery: source-bundle; ZIP; 54475 bytes
 - Delivery SHA-256: 03a39cf5bd0dfeadf66d6b9bd5abee1a141120d2d8081c83a2f7c36b8aa1307d
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001993_3D-simplified.stp&p_Doc_Ref=MCADID0001993_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ip67-safety-mixed-i-o-module-dd05e1d831%3Ase-2813371d39381eb8c35f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ip67-safety-mixed-i-o-module-dd05e1d831/se-2813371d39381eb8c35f)
 - Redistribution: unknown
 - Original SHA-256: b1e78eea4fd3a53b388f4184ff811dcfb69641acfcd82ff318266bb8e507db85
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001993_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001993_3D-simplified.stp&p_Doc_Ref=MCADID0001993_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ip67-safety-mixed-i-o-module-dd05e1d831%3Ase-2813371d39381eb8c35f/download?source=1)
 - Delivery: source-bundle; ZIP; 619857 bytes
 - Delivery SHA-256: 80c2ae8899167df9095c0dec17e7b3d320b6f4db0fad7e9ce351c015a266bbb2
 

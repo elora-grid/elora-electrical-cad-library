@@ -36,7 +36,7 @@ MEPKS1CS1BJTV Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: MEPKS1CS1BJTV Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1CS1BJTV&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: MEPKS1CS1BJTV ([source](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1CS1BJTV&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: MEPKS1CS1BJTV; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1CS1BJTV&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: MEPKS1CS1BJTV; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mepks1cs1bjtv-c50fcb2e99%3Aabb-695183c9061cb45eb205/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1CS1BJTV&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mepks1cs1bjtv-c50fcb2e99%3Aabb-695183c9061cb45eb205/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mepks1cs1bjtv-c50fcb2e99/abb-695183c9061cb45eb205)
 - Redistribution: unknown
 - Original SHA-256: c431e832436c797216942f6b5689a542b272ac722b759087336db597bd66b3d2
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1CS1BJTV&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=MEPKS1CS1BJTV&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mepks1cs1bjtv-c50fcb2e99%3Aabb-695183c9061cb45eb205/download?source=1)
 - Delivery: original; PDF; 154927 bytes
 - Delivery SHA-256: c431e832436c797216942f6b5689a542b272ac722b759087336db597bd66b3d2
 

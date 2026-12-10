@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004062_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv4pem12n%3Anative-f26065abb2a2571a7eb3fe87-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-gv4pem12n/native-f26065abb2a2571a7eb3fe87-zip)
 - Redistribution: unknown
 - Original SHA-256: f26065abb2a2571a7eb3fe8743f36687a1c7dea6fad5293eeade4e79d8997a69
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/GV4PEM12N/tesys-gv4-thermal-magnetic-multifunction-circuit-breaker-12-5a-3p-everlink/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004062_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gv4pem12n%3Anative-f26065abb2a2571a7eb3fe87-zip/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/GV4PEM12N/tesys-gv4-thermal-magnetic-multifunction-circuit-breaker-12-5a-3p-everlink/)
 - Delivery: original; ZIP; 518302 bytes
 - Delivery SHA-256: f26065abb2a2571a7eb3fe8743f36687a1c7dea6fad5293eeade4e79d8997a69

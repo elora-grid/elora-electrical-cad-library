@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spacial SM 4 Hinges & 2D door stop.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spacial SM 4 Hinges & 2D door stop ([source](https://www.se.com/us/en/download/document/NSYDHSMN2D_3D-CAD/))
-- Source document: NSYDHSMN2D\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYDHSMN2D_2D-front.dxf&p_Doc_Ref=NSYDHSMN2D_3D-CAD&p_enDocType=CAD))
-- Source document: NSYDHSMN2D\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYDHSMN2D_3D-simplified.stp&p_Doc_Ref=NSYDHSMN2D_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 304.6 × 287 × 84.5 mm ([source](https://download.se.com/files?p_File_Name=NSYDHSMN2D_3D-simplified.stp&p_Doc_Ref=NSYDHSMN2D_3D-CAD&p_enDocType=CAD))
+- Source document: NSYDHSMN2D\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-4-hinges-2d-door-stop-91631ca7fe%3Ase-d15a667e836feaacdd9a/download?source=1))
+- Source document: NSYDHSMN2D\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-4-hinges-2d-door-stop-91631ca7fe%3Ase-c50aa0af5aa4df827866/download?source=1))
+- Source-model envelope: 304.6 × 287 × 84.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-4-hinges-2d-door-stop-91631ca7fe%3Ase-c50aa0af5aa4df827866/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYDHSMN2D_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDHSMN2D_2D-front.dxf&p_Doc_Ref=NSYDHSMN2D_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-4-hinges-2d-door-stop-91631ca7fe%3Ase-d15a667e836feaacdd9a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacial-sm-4-hinges-2d-door-stop-91631ca7fe/se-d15a667e836feaacdd9a)
 - Redistribution: unknown
 - Original SHA-256: fdc48932a95282f83b6065ba899d283867071f7e32e311ce45bde9223dc5c019
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDHSMN2D_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDHSMN2D_2D-front.dxf&p_Doc_Ref=NSYDHSMN2D_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-4-hinges-2d-door-stop-91631ca7fe%3Ase-d15a667e836feaacdd9a/download?source=1)
 - Delivery: source-bundle; ZIP; 17973 bytes
 - Delivery SHA-256: 86d0a30f0a5ee9ad37ecabe7f55627cdc8879769bbe34bbf058fd1a0dbb71df2
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDHSMN2D_3D-simplified.stp&p_Doc_Ref=NSYDHSMN2D_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-4-hinges-2d-door-stop-91631ca7fe%3Ase-c50aa0af5aa4df827866/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacial-sm-4-hinges-2d-door-stop-91631ca7fe/se-c50aa0af5aa4df827866)
 - Redistribution: unknown
 - Original SHA-256: b4f278ccb4dd42148b58b07504d6c85cd6569851598d89c3de8ab94e09000e69
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDHSMN2D_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDHSMN2D_3D-simplified.stp&p_Doc_Ref=NSYDHSMN2D_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacial-sm-4-hinges-2d-door-stop-91631ca7fe%3Ase-c50aa0af5aa4df827866/download?source=1)
 - Delivery: source-bundle; ZIP; 147118 bytes
 - Delivery SHA-256: 07519984b2a7bf60c9c0eda47757b9ab6e0376821ded24fb2c5dfb982c6510f4
 

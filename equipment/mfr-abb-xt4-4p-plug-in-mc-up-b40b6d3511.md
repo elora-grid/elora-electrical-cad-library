@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT4 4p PLUG-IN MC UP.
 
 - Manufacturer drawing identity: XT4 4p PLUG-IN MC UP ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0728&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0728&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0728; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0728&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 135 × 40 × 55 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0728&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0728; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-mc-up-b40b6d3511%3Aabb-cee450cd3d9f2cafcf42/download?source=1))
+- Source-model envelope: 135 × 40 × 55 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-mc-up-b40b6d3511%3Aabb-cee450cd3d9f2cafcf42/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0728&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0728&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-mc-up-b40b6d3511%3Aabb-cee450cd3d9f2cafcf42/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt4-4p-plug-in-mc-up-b40b6d3511/abb-cee450cd3d9f2cafcf42)
 - Redistribution: unknown
 - Original SHA-256: 31f6e835353280432d7b87f8f93eca99da8e92b39484eeabe43d8c61a27a6c08
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0728&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0728&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-mc-up-b40b6d3511%3Aabb-cee450cd3d9f2cafcf42/download?source=1)
 - Delivery: original; STEP; 346790 bytes
 - Delivery SHA-256: 31f6e835353280432d7b87f8f93eca99da8e92b39484eeabe43d8c61a27a6c08
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0728.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0728&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-mc-up-b40b6d3511%3Aabb-cee450cd3d9f2cafcf42/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 31f6e835353280432d7b87f8f93eca99da8e92b39484eeabe43d8c61a27a6c08
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0728&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0728&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-4p-plug-in-mc-up-b40b6d3511%3Aabb-cee450cd3d9f2cafcf42/download?source=1)
 - Delivery: converted; DXF; 72291 bytes
 - Delivery SHA-256: e8797421325952a8f63ed3b0ca0a263aae506892a6f2bc5667a9c3235e21df68
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Linergy passthrough terminal block - 70
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Linergy passthrough terminal block - 70mm² 192A single-level 1x1 screw - grey ([source](https://www.se.com/us/en/download/document/MCADPE0011033_3D-CAD/))
-- Source document: MCADPE0011033\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011033_2D-front.dxf&p_Doc_Ref=MCADPE0011033_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0011033\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011033_3D-simplified.stp&p_Doc_Ref=MCADPE0011033_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 22 × 80 × 77 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0011033_3D-simplified.stp&p_Doc_Ref=MCADPE0011033_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0011033\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-70mm-192a-single-level-1x1-screw-grey-b7f7e153e2%3Ase-7d945f9c908b8abb34e9/download?source=1))
+- Source document: MCADPE0011033\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-70mm-192a-single-level-1x1-screw-grey-b7f7e153e2%3Ase-e8cc6231f80854fd2dc5/download?source=1))
+- Source-model envelope: 22 × 80 × 77 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-70mm-192a-single-level-1x1-screw-grey-b7f7e153e2%3Ase-e8cc6231f80854fd2dc5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0011033_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011033_2D-front.dxf&p_Doc_Ref=MCADPE0011033_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-70mm-192a-single-level-1x1-screw-grey-b7f7e153e2%3Ase-7d945f9c908b8abb34e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-passthrough-terminal-block-70mm-192a-single-level-1x1-screw-grey-b7f7e153e2/se-7d945f9c908b8abb34e9)
 - Redistribution: unknown
 - Original SHA-256: 5d095fefd7d5f00021293bf4e6bf03dc92ba91d8d54011f7d58e80d0952fe12a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011033_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011033_2D-front.dxf&p_Doc_Ref=MCADPE0011033_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-70mm-192a-single-level-1x1-screw-grey-b7f7e153e2%3Ase-7d945f9c908b8abb34e9/download?source=1)
 - Delivery: original; DXF; 19112 bytes
 - Delivery SHA-256: 5d095fefd7d5f00021293bf4e6bf03dc92ba91d8d54011f7d58e80d0952fe12a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011033_3D-simplified.stp&p_Doc_Ref=MCADPE0011033_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-70mm-192a-single-level-1x1-screw-grey-b7f7e153e2%3Ase-e8cc6231f80854fd2dc5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-linergy-passthrough-terminal-block-70mm-192a-single-level-1x1-screw-grey-b7f7e153e2/se-e8cc6231f80854fd2dc5)
 - Redistribution: unknown
 - Original SHA-256: 75a485150a7866eb307ab47c348873e9ac6700afdedea90aa3f6b6b20f1c067c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011033_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011033_3D-simplified.stp&p_Doc_Ref=MCADPE0011033_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-linergy-passthrough-terminal-block-70mm-192a-single-level-1x1-screw-grey-b7f7e153e2%3Ase-e8cc6231f80854fd2dc5/download?source=1)
 - Delivery: source-bundle; ZIP; 46915 bytes
 - Delivery SHA-256: 9f33fdbc1b639a327555452b0be431e4a9dff8d6892ba4184802138a5bde67ff
 

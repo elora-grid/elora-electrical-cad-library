@@ -2438,6 +2438,523 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201914r1002",
       "recordPath": "equipment/abb-article-1sam201914r1002.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201914r1002.json"
+    },
+    {
+      "id": "furukawa-electric-article-001001-1i",
+      "name": "001001-1I — ゴムとう管代替品 アイヒットニューT6（CVT）並行取付仕様",
+      "manufacturer": "Furukawa Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/furukawa-electric-article-001001-1i",
+      "recordPath": "equipment/furukawa-electric-article-001001-1i.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/furukawa-electric-article-001001-1i.json"
+    },
+    {
+      "id": "nexans-article-17-24jts1",
+      "name": "MV Straight Joints 17/24JTS1 W (CS)",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-17-24jts1",
+      "recordPath": "equipment/nexans-article-17-24jts1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-17-24jts1.json"
+    },
+    {
+      "id": "nkt-article-actb-72",
+      "name": "ACTB 72 — NKT high-voltage array cable transition box",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-actb-72",
+      "recordPath": "equipment/nkt-article-actb-72.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-actb-72.json"
+    },
+    {
+      "id": "pfisterer-article-827-147-001",
+      "name": "827 147 001 — CONNEX T-Joint, size 1 up to 36 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-147-001",
+      "recordPath": "equipment/pfisterer-article-827-147-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-147-001.json"
+    },
+    {
+      "id": "prysmian-article-alsb1l1",
+      "name": "ALSB1L1 — Prysmian medium-voltage shear-bolt cable lug",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-alsb1l1",
+      "recordPath": "equipment/prysmian-article-alsb1l1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-alsb1l1.json"
+    },
+    {
+      "id": "southwire-article-551986",
+      "name": "551986 — SPEC 46701 — CU Compressed 35kV NLEPR Insulation 100% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-551986",
+      "recordPath": "equipment/southwire-article-551986.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-551986.json"
+    },
+    {
+      "id": "te-connectivity-article-cat-csja-1c",
+      "name": "CAT-CSJA-1C — Inline Splice: Cold Shrink, 15-35 kV",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-cat-csja-1c",
+      "recordPath": "equipment/te-connectivity-article-cat-csja-1c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-cat-csja-1c.json"
+    },
+    {
+      "id": "the-okonite-company-article-115-23-3230",
+      "name": "115-23-3230 — Okoguard-Okoseal Type MV-105 — 15 kV Shielded Power Cable",
+      "manufacturer": "The Okonite Company",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/the-okonite-company-article-115-23-3230",
+      "recordPath": "equipment/the-okonite-company-article-115-23-3230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/the-okonite-company-article-115-23-3230.json"
+    },
+    {
+      "id": "furukawa-electric-article-001001-2h",
+      "name": "001001-2H — アイヒットニューT6 1ツ穴（CVT・CV3心）",
+      "manufacturer": "Furukawa Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/furukawa-electric-article-001001-2h",
+      "recordPath": "equipment/furukawa-electric-article-001001-2h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/furukawa-electric-article-001001-2h.json"
+    },
+    {
+      "id": "nexans-article-17gts3-1-240w",
+      "name": "17GTS3.1.240W — Nexans heat-shrink medium-voltage transition joint",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-17gts3-1-240w",
+      "recordPath": "equipment/nexans-article-17gts3-1-240w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-17gts3-1-240w.json"
+    },
+    {
+      "id": "nkt-article-actr-72",
+      "name": "ACTR 72 — NKT array cable transition rack",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-actr-72",
+      "recordPath": "equipment/nkt-article-actr-72.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-actr-72.json"
+    },
+    {
+      "id": "pfisterer-article-827-147-002",
+      "name": "827 147 002 — CONNEX T-Joint, size 2 up to 42 kV",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-147-002",
+      "recordPath": "equipment/pfisterer-article-827-147-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-147-002.json"
+    },
+    {
+      "id": "prysmian-article-alsb1l2",
+      "name": "ALSB1L2 — Prysmian medium-voltage shear-bolt cable lug",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-alsb1l2",
+      "recordPath": "equipment/prysmian-article-alsb1l2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-alsb1l2.json"
+    },
+    {
+      "id": "southwire-article-552080",
+      "name": "552080 — SPEC 46301",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-552080",
+      "recordPath": "equipment/southwire-article-552080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-552080.json"
+    },
+    {
+      "id": "te-connectivity-article-cat-ehvs-h",
+      "name": "CAT-EHVS-H — Heat Shrink Cable Joints up to 72.5 kV",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-cat-ehvs-h",
+      "recordPath": "equipment/te-connectivity-article-cat-ehvs-h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-cat-ehvs-h.json"
+    },
+    {
+      "id": "the-okonite-company-article-115-23-3236",
+      "name": "115-23-3236 — Okoguard-Okoseal Type MV-105 15 kV Shielded Power Cable",
+      "manufacturer": "The Okonite Company",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/the-okonite-company-article-115-23-3236",
+      "recordPath": "equipment/the-okonite-company-article-115-23-3236.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/the-okonite-company-article-115-23-3236.json"
+    },
+    {
+      "id": "furukawa-electric-article-001001-3g",
+      "name": "001001-3G — アイヒットニューT6 2ツ穴（CVT・CV3心）",
+      "manufacturer": "Furukawa Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/furukawa-electric-article-001001-3g",
+      "recordPath": "equipment/furukawa-electric-article-001001-3g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/furukawa-electric-article-001001-3g.json"
+    },
+    {
+      "id": "nexans-article-17gts3-1-400w",
+      "name": "17GTS3.1.400W — Nexans heat-shrink transition cable joint",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-17gts3-1-400w",
+      "recordPath": "equipment/nexans-article-17gts3-1-400w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-17gts3-1-400w.json"
+    },
+    {
+      "id": "nkt-article-acts-72",
+      "name": "ACTS 72 — NKT offshore array cable termination system",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-acts-72",
+      "recordPath": "equipment/nkt-article-acts-72.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-acts-72.json"
+    },
+    {
+      "id": "prysmian-article-alsb1l3",
+      "name": "ALSB1L3 — Deadbreak Series shear-bolt lug",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-alsb1l3",
+      "recordPath": "equipment/prysmian-article-alsb1l3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-alsb1l3.json"
+    },
+    {
+      "id": "southwire-article-552082",
+      "name": "552082 — SPEC 46301 — CU Compressed 15kV NLEPR Insulation 100% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-552082",
+      "recordPath": "equipment/southwire-article-552082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-552082.json"
+    },
+    {
+      "id": "te-connectivity-article-cat-ehvs-s",
+      "name": "CAT-EHVS-S — High-Voltage One-Piece Heat Shrink Joint",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-cat-ehvs-s",
+      "recordPath": "equipment/te-connectivity-article-cat-ehvs-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-cat-ehvs-s.json"
+    },
+    {
+      "id": "the-okonite-company-article-115-23-3238",
+      "name": "115-23-3238 — 1/C, 15 kV Okoguard Okoseal, Copper Tape Shielded, Copper Conductor",
+      "manufacturer": "The Okonite Company",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/the-okonite-company-article-115-23-3238",
+      "recordPath": "equipment/the-okonite-company-article-115-23-3238.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/the-okonite-company-article-115-23-3238.json"
+    },
+    {
+      "id": "furukawa-electric-article-001002-1j",
+      "name": "001002-1J — 耐塩害 アイヒットPB6 1ツ穴（CVT・CV3心）",
+      "manufacturer": "Furukawa Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/furukawa-electric-article-001002-1j",
+      "recordPath": "equipment/furukawa-electric-article-001002-1j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/furukawa-electric-article-001002-1j.json"
+    },
+    {
+      "id": "nexans-article-17gts3-1-95w",
+      "name": "17GTS3.1.95W — Nexans heat-shrinkable medium-voltage transition joint",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-17gts3-1-95w",
+      "recordPath": "equipment/nexans-article-17gts3-1-95w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-17gts3-1-95w.json"
+    },
+    {
+      "id": "prysmian-article-alsb1l4",
+      "name": "Deadbreak Series (5-28kV) — ALSB1L4",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-alsb1l4",
+      "recordPath": "equipment/prysmian-article-alsb1l4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-alsb1l4.json"
+    },
+    {
+      "id": "southwire-article-554279",
+      "name": "SPEC 46501 — 554279",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-554279",
+      "recordPath": "equipment/southwire-article-554279.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-554279.json"
+    },
+    {
+      "id": "te-connectivity-article-cat-ehvs-t",
+      "name": "CAT-EHVS-T — Three-Piece Joint with Heat Shrink Rejacketing",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-cat-ehvs-t",
+      "recordPath": "equipment/te-connectivity-article-cat-ehvs-t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-cat-ehvs-t.json"
+    },
+    {
+      "id": "the-okonite-company-article-115-23-3242",
+      "name": "Okoguard-Okoseal Type MV-105 — 115-23-3242",
+      "manufacturer": "The Okonite Company",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/the-okonite-company-article-115-23-3242",
+      "recordPath": "equipment/the-okonite-company-article-115-23-3242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/the-okonite-company-article-115-23-3242.json"
+    },
+    {
+      "id": "furukawa-electric-article-001002-2h",
+      "name": "001002-2H — 耐塩害 アイヒットPB6 2ツ穴（CVT・CV3心）",
+      "manufacturer": "Furukawa Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/furukawa-electric-article-001002-2h",
+      "recordPath": "equipment/furukawa-electric-article-001002-2h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/furukawa-electric-article-001002-2h.json"
+    },
+    {
+      "id": "nkt-article-apecb-123-420-kv",
+      "name": "APECB 123-420 kV — NKT high-voltage outdoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-apecb-123-420-kv",
+      "recordPath": "equipment/nkt-article-apecb-123-420-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-apecb-123-420-kv.json"
+    },
+    {
+      "id": "pfisterer-article-827-212-001",
+      "name": "827 212 001 — CONNEX Cable Joint, size 1 up to 36 kV, not insulated against soil",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-212-001",
+      "recordPath": "equipment/pfisterer-article-827-212-001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-212-001.json"
+    },
+    {
+      "id": "prysmian-article-alsb1l5",
+      "name": "ALSB1L5 — Deadbreak Series (5-28kV)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-alsb1l5",
+      "recordPath": "equipment/prysmian-article-alsb1l5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-alsb1l5.json"
+    },
+    {
+      "id": "southwire-article-554519",
+      "name": "554519 — SPEC 46501 — CU Compressed 25kV NLEPR Insulation 100% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-554519",
+      "recordPath": "equipment/southwire-article-554519.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-554519.json"
+    },
+    {
+      "id": "te-connectivity-article-cat-elb",
+      "name": "CAT-ELB — Loadbreak Elbow: 200A, 15 and 25 kV",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-cat-elb",
+      "recordPath": "equipment/te-connectivity-article-cat-elb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-cat-elb.json"
+    },
+    {
+      "id": "the-okonite-company-article-115-23-3479",
+      "name": "115-23-3479 — Okoguard-Okoseal Type MV-105 15 kV Shielded Power Cable",
+      "manufacturer": "The Okonite Company",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/the-okonite-company-article-115-23-3479",
+      "recordPath": "equipment/the-okonite-company-article-115-23-3479.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/the-okonite-company-article-115-23-3479.json"
+    },
+    {
+      "id": "furukawa-electric-article-001030l",
+      "name": "001030L — 耐塩害 PBC76（CV1芯・CVT・CV3心）",
+      "manufacturer": "Furukawa Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/furukawa-electric-article-001030l",
+      "recordPath": "equipment/furukawa-electric-article-001030l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/furukawa-electric-article-001030l.json"
+    },
+    {
+      "id": "nkt-article-aped-12-36-kv",
+      "name": "APED 12-36 kV — NKT medium-voltage outdoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-aped-12-36-kv",
+      "recordPath": "equipment/nkt-article-aped-12-36-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-aped-12-36-kv.json"
+    },
+    {
+      "id": "pfisterer-article-827-212-002",
+      "name": "827 212 002 — CONNEX Cable Joint, size 1 up to 36 kV, insulated against soil",
+      "manufacturer": "PFISTERER",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/pfisterer-article-827-212-002",
+      "recordPath": "equipment/pfisterer-article-827-212-002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/pfisterer-article-827-212-002.json"
+    },
+    {
+      "id": "prysmian-article-alsb1l6",
+      "name": "ALSB1L6 — Deadbreak Series (35 kV)",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-alsb1l6",
+      "recordPath": "equipment/prysmian-article-alsb1l6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-alsb1l6.json"
+    },
+    {
+      "id": "southwire-article-554733",
+      "name": "554733 — SPEC 46501 CU Compressed 25 kV NLEPR MV-105",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-554733",
+      "recordPath": "equipment/southwire-article-554733.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-554733.json"
+    },
+    {
+      "id": "te-connectivity-article-cat-elb-15-28-db",
+      "name": "CAT-ELB-15-28-DB — Dead Break Elbow Connector, 600 A",
+      "manufacturer": "TE Connectivity",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/te-connectivity-article-cat-elb-15-28-db",
+      "recordPath": "equipment/te-connectivity-article-cat-elb-15-28-db.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/te-connectivity-article-cat-elb-15-28-db.json"
+    },
+    {
+      "id": "furukawa-electric-article-001031m",
+      "name": "001031M — アイヒットミニTM6（CV3心）",
+      "manufacturer": "Furukawa Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/furukawa-electric-article-001031m",
+      "recordPath": "equipment/furukawa-electric-article-001031m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/furukawa-electric-article-001031m.json"
+    },
+    {
+      "id": "nkt-article-aped-36-84-kv",
+      "name": "APED 36-84 kV — NKT high-voltage outdoor cable termination",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-aped-36-84-kv",
+      "recordPath": "equipment/nkt-article-aped-36-84-kv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-aped-36-84-kv.json"
+    },
+    {
+      "id": "nexans-article-180ar-1-2-3",
+      "name": "180AR-1/2/3 - Interface A - Equipment bushing",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-180ar-1-2-3",
+      "recordPath": "equipment/nexans-article-180ar-1-2-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-180ar-1-2-3.json"
+    },
+    {
+      "id": "prysmian-article-gs4002",
+      "name": "Deadbreak Jacket Seal and Grounding Kits — GS4002",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-gs4002",
+      "recordPath": "equipment/prysmian-article-gs4002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-gs4002.json"
+    },
+    {
+      "id": "southwire-article-555748",
+      "name": "555748 — SPEC 46501 — CU Compressed 25kV NLEPR Insulation 100% IL Black SIM-PVC Jacket",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-555748",
+      "recordPath": "equipment/southwire-article-555748.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-555748.json"
     }
   ]
 }

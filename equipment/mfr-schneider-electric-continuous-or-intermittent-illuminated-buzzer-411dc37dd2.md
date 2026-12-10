@@ -36,9 +36,9 @@ Use the manufacturer configuration named Continuous or intermittent illuminated 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Continuous or intermittent illuminated buzzer ([source](https://www.se.com/us/en/download/document/MCADID0005474_3D-CAD/))
-- Source document: MCADID0005474\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005474_2D-front.dxf&p_Doc_Ref=MCADID0005474_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005474\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005474_3D-simplified.stp&p_Doc_Ref=MCADID0005474_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29 × 28.4 × 54.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005474_3D-simplified.stp&p_Doc_Ref=MCADID0005474_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005474\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-continuous-or-intermittent-illuminated-buzzer-411dc37dd2%3Ase-9572c8ec1944e71b9d72/download?source=1))
+- Source document: MCADID0005474\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-continuous-or-intermittent-illuminated-buzzer-411dc37dd2%3Ase-9c6eeec8ef3bdae0febe/download?source=1))
+- Source-model envelope: 29 × 28.4 × 54.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-continuous-or-intermittent-illuminated-buzzer-411dc37dd2%3Ase-9c6eeec8ef3bdae0febe/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005474_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005474_2D-front.dxf&p_Doc_Ref=MCADID0005474_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-continuous-or-intermittent-illuminated-buzzer-411dc37dd2%3Ase-9572c8ec1944e71b9d72/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-continuous-or-intermittent-illuminated-buzzer-411dc37dd2/se-9572c8ec1944e71b9d72)
 - Redistribution: unknown
 - Original SHA-256: 2cc101a7cf8eb8b9ab3e8540fffa5142011209833ed4d3b892a435b648020a62
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005474_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005474_2D-front.dxf&p_Doc_Ref=MCADID0005474_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-continuous-or-intermittent-illuminated-buzzer-411dc37dd2%3Ase-9572c8ec1944e71b9d72/download?source=1)
 - Delivery: original; DXF; 15510 bytes
 - Delivery SHA-256: 2cc101a7cf8eb8b9ab3e8540fffa5142011209833ed4d3b892a435b648020a62
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005474_3D-simplified.stp&p_Doc_Ref=MCADID0005474_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-continuous-or-intermittent-illuminated-buzzer-411dc37dd2%3Ase-9c6eeec8ef3bdae0febe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-continuous-or-intermittent-illuminated-buzzer-411dc37dd2/se-9c6eeec8ef3bdae0febe)
 - Redistribution: unknown
 - Original SHA-256: 60fe203e55c78a4cce3e0ca6c4d4bcf3c8fdaaaed9e6849db03e8e5b39c7ad5c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005474_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005474_3D-simplified.stp&p_Doc_Ref=MCADID0005474_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-continuous-or-intermittent-illuminated-buzzer-411dc37dd2%3Ase-9c6eeec8ef3bdae0febe/download?source=1)
 - Delivery: source-bundle; ZIP; 55934 bytes
 - Delivery SHA-256: b8220874725b1d7d406939a0671db620ddc7e6d50dc189bbab4d966cf7f912e0
 

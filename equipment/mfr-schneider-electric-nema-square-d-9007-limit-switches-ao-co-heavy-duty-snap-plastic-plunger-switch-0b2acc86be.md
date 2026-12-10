@@ -36,9 +36,9 @@ Use the manufacturer configuration named NEMA Square D 9007 Limit Switches, AO/C
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NEMA Square D 9007 Limit Switches, AO/CO Heavy Duty Snap Plastic plunger, Switch ([source](https://www.se.com/us/en/download/document/MCADID0002694_3D-CAD/))
-- Source document: MCADID0002694\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002694_2D-front.dxf&p_Doc_Ref=MCADID0002694_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002694\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002694_3D-simplified.stp&p_Doc_Ref=MCADID0002694_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 63.5 × 21.1 × 33.6 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002694_3D-simplified.stp&p_Doc_Ref=MCADID0002694_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002694\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-ao-co-heavy-duty-snap-plastic-plunger-switch-0b2acc86be%3Ase-886d87cb83f35a70e66d/download?source=1))
+- Source document: MCADID0002694\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-ao-co-heavy-duty-snap-plastic-plunger-switch-0b2acc86be%3Ase-d2d6d6b3dee414b57e05/download?source=1))
+- Source-model envelope: 63.5 × 21.1 × 33.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-ao-co-heavy-duty-snap-plastic-plunger-switch-0b2acc86be%3Ase-d2d6d6b3dee414b57e05/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002694_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002694_2D-front.dxf&p_Doc_Ref=MCADID0002694_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-ao-co-heavy-duty-snap-plastic-plunger-switch-0b2acc86be%3Ase-886d87cb83f35a70e66d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nema-square-d-9007-limit-switches-ao-co-heavy-duty-snap-plastic-plunger-switch-0b2acc86be/se-886d87cb83f35a70e66d)
 - Redistribution: unknown
 - Original SHA-256: 5f4387e2a3de537a660eb98cd0bc97951f9bd7b6658165ebca8217cf57dd3960
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002694_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002694_2D-front.dxf&p_Doc_Ref=MCADID0002694_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-ao-co-heavy-duty-snap-plastic-plunger-switch-0b2acc86be%3Ase-886d87cb83f35a70e66d/download?source=1)
 - Delivery: original; DXF; 17065 bytes
 - Delivery SHA-256: 5f4387e2a3de537a660eb98cd0bc97951f9bd7b6658165ebca8217cf57dd3960
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002694_3D-simplified.stp&p_Doc_Ref=MCADID0002694_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-ao-co-heavy-duty-snap-plastic-plunger-switch-0b2acc86be%3Ase-d2d6d6b3dee414b57e05/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-nema-square-d-9007-limit-switches-ao-co-heavy-duty-snap-plastic-plunger-switch-0b2acc86be/se-d2d6d6b3dee414b57e05)
 - Redistribution: unknown
 - Original SHA-256: 24dce9923801161594efb2ff46abfe2f422a4c868f9fce3153a36f9136933b84
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002694_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002694_3D-simplified.stp&p_Doc_Ref=MCADID0002694_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-nema-square-d-9007-limit-switches-ao-co-heavy-duty-snap-plastic-plunger-switch-0b2acc86be%3Ase-d2d6d6b3dee414b57e05/download?source=1)
 - Delivery: source-bundle; ZIP; 38886 bytes
 - Delivery SHA-256: 26f90106f488140c423b28303027adc848d86ebe394bb2c530d82c4036db81b7
 

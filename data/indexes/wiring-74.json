@@ -1,0 +1,2759 @@
+{
+  "schemaVersion": 1,
+  "category": "wiring",
+  "page": 74,
+  "entries": [
+    {
+      "id": "harger-lightning-grounding-article-2-0-7",
+      "name": "2/0-7 — Stranded",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-2-0-7",
+      "recordPath": "equipment/harger-lightning-grounding-article-2-0-7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-2-0-7.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-250mcm-19",
+      "name": "250MCM-19 — Stranded",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-250mcm-19",
+      "recordPath": "equipment/harger-lightning-grounding-article-250mcm-19.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-250mcm-19.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-2-7",
+      "name": "2-7 — Stranded",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-2-7",
+      "recordPath": "equipment/harger-lightning-grounding-article-2-7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-2-7.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-3-0-19",
+      "name": "3/0-19 — Stranded",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-3-0-19",
+      "recordPath": "equipment/harger-lightning-grounding-article-3-0-19.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-3-0-19.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-3-0-7",
+      "name": "3/0-7 — Stranded",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-3-0-7",
+      "recordPath": "equipment/harger-lightning-grounding-article-3-0-7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-3-0-7.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-4-0-7",
+      "name": "4/0-7 — Stranded",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-4-0-7",
+      "recordPath": "equipment/harger-lightning-grounding-article-4-0-7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-4-0-7.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-4-7",
+      "name": "4-7 — Stranded",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-4-7",
+      "recordPath": "equipment/harger-lightning-grounding-article-4-7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-4-7.json"
+    },
+    {
+      "id": "a-n-wallis-article-emp-903",
+      "name": "EMP 903 — Solid Copper Earth Plates",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-emp-903",
+      "recordPath": "equipment/a-n-wallis-article-emp-903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-emp-903.json"
+    },
+    {
+      "id": "dehn-article-620151",
+      "name": "620151 — TE 20 1500 Z STTZN",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-620151",
+      "recordPath": "equipment/dehn-article-620151.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-620151.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000733",
+      "name": "5000733 — Earth rod for standard applications",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000733",
+      "recordPath": "equipment/obo-bettermann-article-5000733.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000733.json"
+    },
+    {
+      "id": "dehn-article-620902",
+      "name": "620902 — TE 20 1500 AZ V4A",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-620902",
+      "recordPath": "equipment/dehn-article-620902.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-620902.json"
+    },
+    {
+      "id": "obo-bettermann-article-5000858",
+      "name": "5000858 — Earth rod V4A 20 mm",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5000858",
+      "recordPath": "equipment/obo-bettermann-article-5000858.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5000858.json"
+    },
+    {
+      "id": "a-n-wallis-article-era-1625",
+      "name": "ERA 1625 — Earth Rod to Tape ‘A’ Clamps",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-era-1625",
+      "recordPath": "equipment/a-n-wallis-article-era-1625.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-era-1625.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-6-7",
+      "name": "6-7 — Stranded",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-6-7",
+      "recordPath": "equipment/harger-lightning-grounding-article-6-7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-6-7.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-750mcm-61",
+      "name": "750MCM-61 — Stranded",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-750mcm-61",
+      "recordPath": "equipment/harger-lightning-grounding-article-750mcm-61.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-750mcm-61.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-8-7",
+      "name": "8-7 — Stranded",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-8-7",
+      "recordPath": "equipment/harger-lightning-grounding-article-8-7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-8-7.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-gp1mci",
+      "name": "Ground Pedestal Clamps — GP1MCI",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-gp1mci",
+      "recordPath": "equipment/harger-lightning-grounding-article-gp1mci.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-gp1mci.json"
+    },
+    {
+      "id": "dehn-article-832095",
+      "name": "832095 — SEIL 12.5 95Q CU R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832095",
+      "recordPath": "equipment/dehn-article-832095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832095.json"
+    },
+    {
+      "id": "dehn-article-832120",
+      "name": "832120 — SEIL 14.5 120Q CU R25M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832120",
+      "recordPath": "equipment/dehn-article-832120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832120.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021652",
+      "name": "5021652 — Copper cable — S 9-CU",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021652",
+      "recordPath": "equipment/obo-bettermann-article-5021652.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021652.json"
+    },
+    {
+      "id": "dehn-article-832122",
+      "name": "832122 — SEIL 14.5 120Q CU L500M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832122",
+      "recordPath": "equipment/dehn-article-832122.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832122.json"
+    },
+    {
+      "id": "dehn-article-832295",
+      "name": "832295 — SEIL 12.5 95Q CUGALSN R50M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832295",
+      "recordPath": "equipment/dehn-article-832295.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832295.json"
+    },
+    {
+      "id": "dehn-article-832322",
+      "name": "832322 — SEIL 14.5 120Q CUGALSN R500M",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-832322",
+      "recordPath": "equipment/dehn-article-832322.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-832322.json"
+    },
+    {
+      "id": "harger-lightning-grounding-article-li2-0142",
+      "name": "Lay-In Lugs — LI2/0142",
+      "manufacturer": "Harger Lightning & Grounding",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/harger-lightning-grounding-article-li2-0142",
+      "recordPath": "equipment/harger-lightning-grounding-article-li2-0142.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/harger-lightning-grounding-article-li2-0142.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021308",
+      "name": "5021308 — Round conductor, aluminium — RD 10-ALU",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021308",
+      "recordPath": "equipment/obo-bettermann-article-5021308.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021308.json"
+    },
+    {
+      "id": "obo-bettermann-article-5021380",
+      "name": "5021380 — Round conductor, copper sheathed — RD 8-ST CU",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5021380",
+      "recordPath": "equipment/obo-bettermann-article-5021380.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5021380.json"
+    },
+    {
+      "id": "dehn-article-690001",
+      "name": "690001 — Basic earthing kit — ESET 1 EFH 120",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-690001",
+      "recordPath": "equipment/dehn-article-690001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-690001.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408020",
+      "name": "5408020 — Connection element for installation in the insulated air-termination rod isFang IN — isCon IN con PRE",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408020",
+      "recordPath": "equipment/obo-bettermann-article-5408020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408020.json"
+    },
+    {
+      "id": "obo-bettermann-article-5408021",
+      "name": "5408021 — isCon® connection element — isCon con 2",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5408021",
+      "recordPath": "equipment/obo-bettermann-article-5408021.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5408021.json"
+    },
+    {
+      "id": "dehn-article-563011",
+      "name": "563011 — RK 16 PAS",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563011",
+      "recordPath": "equipment/dehn-article-563011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563011.json"
+    },
+    {
+      "id": "dehn-article-563019",
+      "name": "563019 — RK FL40 PAS",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563019",
+      "recordPath": "equipment/dehn-article-563019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563019.json"
+    },
+    {
+      "id": "dehn-article-563013",
+      "name": "563013 — RK 95 PAS",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563013",
+      "recordPath": "equipment/dehn-article-563013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563013.json"
+    },
+    {
+      "id": "dehn-article-563012",
+      "name": "563012 — RK FL30 PAS",
+      "manufacturer": "DEHN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563012",
+      "recordPath": "equipment/dehn-article-563012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563012.json"
+    },
+    {
+      "id": "delta-electronics-article-pdue525",
+      "name": "ViFlow Series, Metered Rack PDU PDUE525",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdue525",
+      "recordPath": "equipment/delta-electronics-article-pdue525.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdue525.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-503",
+      "name": "DK 7979.503 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-503",
+      "recordPath": "equipment/rittal-article-dk-7979-503.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-503.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8659eu3",
+      "name": "APC NetShelter Rack PDU 2G AP8659EU3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8659eu3",
+      "recordPath": "equipment/schneider-electric-article-ap8659eu3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8659eu3.json"
+    },
+    {
+      "id": "delta-electronics-article-pdue928",
+      "name": "ViFlow Series, Metered High Density Rack PDU PDUE928",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-pdue928",
+      "recordPath": "equipment/delta-electronics-article-pdue928.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-pdue928.json"
+    },
+    {
+      "id": "rittal-article-dk-7979-512",
+      "name": "DK 7979.512 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979-512",
+      "recordPath": "equipment/rittal-article-dk-7979-512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979-512.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8659na3",
+      "name": "APC NetShelter Metered-by-Outlet with Switching Rack PDU AP8659NA3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8659na3",
+      "recordPath": "equipment/schneider-electric-article-ap8659na3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8659na3.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9953",
+      "name": "APDU9953 — APC NetShelter Switched Rack PDU, 9K series, 0U, 32A, 230V, 21 C13 and 3 C19 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9953",
+      "recordPath": "equipment/schneider-electric-article-apdu9953.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9953.json"
+    },
+    {
+      "id": "aten-article-pe0324b",
+      "name": "PE0324B — 0U Basic PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0324b",
+      "recordPath": "equipment/aten-article-pe0324b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0324b.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9959eu3",
+      "name": "APDU9959EU3 — APC NetShelter Switched Rack PDU, 9K series, 0U, 16A, 230V, 21 C13 and 3 C19 outlets, IEC309 Cord",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9959eu3",
+      "recordPath": "equipment/schneider-electric-article-apdu9959eu3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9959eu3.json"
+    },
+    {
+      "id": "aten-article-pe0324s",
+      "name": "PE0324S — 0U Basic PDU with Surge Protection",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe0324s",
+      "recordPath": "equipment/aten-article-pe0324s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe0324s.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9959j",
+      "name": "APDU9959J — APC NetShelter Switched Rack PDU, 9K series, 0U, 16A, 100-240V, 21 C13/C15 and 3 C19/C21 outlets, Japan",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9959j",
+      "recordPath": "equipment/schneider-electric-article-apdu9959j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9959j.json"
+    },
+    {
+      "id": "rittal-article-dk-7979231",
+      "name": "DK 7979231 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979231",
+      "recordPath": "equipment/rittal-article-dk-7979231.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979231.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9961",
+      "name": "APDU9961 — APC NetShelter Switched Rack PDU, 9K series, 0U, 5.7kW, 200/208V, 21 C13/C15 and 3 C19/C21 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9961",
+      "recordPath": "equipment/schneider-electric-article-apdu9961.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9961.json"
+    },
+    {
+      "id": "rittal-article-dk-7979502",
+      "name": "DK 7979502 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979502",
+      "recordPath": "equipment/rittal-article-dk-7979502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979502.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9967us",
+      "name": "APDU9967US — APC NetShelter Rack PDU, Switched, 0U, 17.3kW 208V 3-phase 60A, (42) C13/C15 and (6) C19/C21 outlets (TAA)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9967us",
+      "recordPath": "equipment/schneider-electric-article-apdu9967us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9967us.json"
+    },
+    {
+      "id": "rittal-article-dk-7979515",
+      "name": "DK 7979515 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979515",
+      "recordPath": "equipment/rittal-article-dk-7979515.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979515.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu9970",
+      "name": "APDU9970 — APC NetShelter Switched Rack PDU, 9K series, 0U, 30A, 120/208V, 16 NEMA 5-20R, 7 C13/C15, 1 C19/C21 outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu9970",
+      "recordPath": "equipment/schneider-electric-article-apdu9970.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu9970.json"
+    },
+    {
+      "id": "aten-article-pe1118sa",
+      "name": "PE1118SA — ATEN metered rack power distribution unit",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe1118sa",
+      "recordPath": "equipment/aten-article-pe1118sa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe1118sa.json"
+    },
+    {
+      "id": "rittal-article-dk-7979204",
+      "name": "DK 7979204 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979204",
+      "recordPath": "equipment/rittal-article-dk-7979204.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979204.json"
+    },
+    {
+      "id": "rittal-article-dk-7979214",
+      "name": "DK 7979214 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979214",
+      "recordPath": "equipment/rittal-article-dk-7979214.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979214.json"
+    },
+    {
+      "id": "fujikura-article-11kv-cv",
+      "name": "11kV 架橋ポリエチレン絶縁ビニルシース電力ケーブル（11kV CV）",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-11kv-cv",
+      "recordPath": "equipment/fujikura-article-11kv-cv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-11kv-cv.json"
+    },
+    {
+      "id": "nexans-article-a-sub-cable-450-750v-33377",
+      "name": "A-Sub cable 450/750V 33377 — A-Sub cable 450/750V",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-a-sub-cable-450-750v-33377",
+      "recordPath": "equipment/nexans-article-a-sub-cable-450-750v-33377.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-a-sub-cable-450-750v-33377.json"
+    },
+    {
+      "id": "nkt-article-69709",
+      "name": "69709 — EQLR 300/500 V",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-69709",
+      "recordPath": "equipment/nkt-article-69709.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-69709.json"
+    },
+    {
+      "id": "polycab-article-bspc00386",
+      "name": "BSPC00386 — Polycab BS 5467 MC 0.6/1kV AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bspc00386",
+      "recordPath": "equipment/polycab-article-bspc00386.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bspc00386.json"
+    },
+    {
+      "id": "prysmian-article-226420",
+      "name": "226420 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-226420",
+      "recordPath": "equipment/prysmian-article-226420.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-226420.json"
+    },
+    {
+      "id": "southwire-article-480616",
+      "name": "Southwire SPEC 45252, stock 480616",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-480616",
+      "recordPath": "equipment/southwire-article-480616.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-480616.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss00-2500-jkev-s",
+      "name": "HST-SS00-2500(JKEV-S) — JKEV-S",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss00-2500-jkev-s",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss00-2500-jkev-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss00-2500-jkev-s.json"
+    },
+    {
+      "id": "fujikura-article-11kv-cvt",
+      "name": "11kV CVT — Fujikura medium-voltage triplex power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-11kv-cvt",
+      "recordPath": "equipment/fujikura-article-11kv-cvt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-11kv-cvt.json"
+    },
+    {
+      "id": "nexans-article-h01n2-d-welding-cable-5030",
+      "name": "H01N2-D welding cable 5030 — H01N2-D welding cables with reinforced sheath",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-h01n2-d-welding-cable-5030",
+      "recordPath": "equipment/nexans-article-h01n2-d-welding-cable-5030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-h01n2-d-welding-cable-5030.json"
+    },
+    {
+      "id": "nkt-article-69711",
+      "name": "69711 — FQFR 300/500 V",
+      "manufacturer": "NKT",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nkt-article-69711",
+      "recordPath": "equipment/nkt-article-69711.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nkt-article-69711.json"
+    },
+    {
+      "id": "polycab-article-bspw00069",
+      "name": "BSPW00069 — Polycab Type BK BS 6231 Switch Gear & Control Gear Wiring 0.6/1kV AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bspw00069",
+      "recordPath": "equipment/polycab-article-bspw00069.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bspw00069.json"
+    },
+    {
+      "id": "prysmian-article-226500",
+      "name": "226500 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-226500",
+      "recordPath": "equipment/prysmian-article-226500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-226500.json"
+    },
+    {
+      "id": "southwire-article-480624",
+      "name": "SPEC 45252 — Stock #480624",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-480624",
+      "recordPath": "equipment/southwire-article-480624.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-480624.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss00-3500-jkpev-s",
+      "name": "HST-SS00-3500(JKPEV-S) — JKPEV-S",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss00-3500-jkpev-s",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss00-3500-jkpev-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss00-3500-jkpev-s.json"
+    },
+    {
+      "id": "fujikura-article-22kv-cv",
+      "name": "22kV 架橋ポリエチレン絶縁ビニルシース電力ケーブル（22kV CV）",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-22kv-cv",
+      "recordPath": "equipment/fujikura-article-22kv-cv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-22kv-cv.json"
+    },
+    {
+      "id": "ls-cable-system-article-a6xp",
+      "name": "Series A6XP — XLPE/PVC, 600V Instrumentation, Type TC-ER, Silicone- and PFAS-Free",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-a6xp",
+      "recordPath": "equipment/ls-cable-system-article-a6xp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-a6xp.json"
+    },
+    {
+      "id": "nexans-article-h07bq-f-pureax-4539125",
+      "name": "H07BQ-F PUREAX 4539125 — H07BQ-F 450/750 V PUREAX®",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-h07bq-f-pureax-4539125",
+      "recordPath": "equipment/nexans-article-h07bq-f-pureax-4539125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-h07bq-f-pureax-4539125.json"
+    },
+    {
+      "id": "polycab-article-bspw00070",
+      "name": "BSPW00070 — Polycab Type CK BS 6231 Switch Gear & Control Gear Wiring 0.6/1kV AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bspw00070",
+      "recordPath": "equipment/polycab-article-bspw00070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bspw00070.json"
+    },
+    {
+      "id": "prysmian-article-229600",
+      "name": "229600 — VNTC® Cable - SPEC 4700",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-229600",
+      "recordPath": "equipment/prysmian-article-229600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-229600.json"
+    },
+    {
+      "id": "southwire-article-480632",
+      "name": "SPEC 45252 — Stock #480632",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-480632",
+      "recordPath": "equipment/southwire-article-480632.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-480632.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss20-0000-cvv",
+      "name": "HST-SS20-0000(CVV) — CVV 制御用ビニル絶縁ビニルシースケーブル",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss20-0000-cvv",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss20-0000-cvv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss20-0000-cvv.json"
+    },
+    {
+      "id": "fujikura-article-22kv-cvt",
+      "name": "22kV トリプレックス形 架橋ポリエチレン絶縁ビニルシース電力ケーブル（22kV CVT）",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-22kv-cvt",
+      "recordPath": "equipment/fujikura-article-22kv-cvt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-22kv-cvt.json"
+    },
+    {
+      "id": "nexans-article-nexans-pv-h1z2z2-k-38188",
+      "name": "Nexans PV H1Z2Z2-K 38188 — Nexans PV H1Z2Z2-K SUN PLUS Cable (1.5kV DC)",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-nexans-pv-h1z2z2-k-38188",
+      "recordPath": "equipment/nexans-article-nexans-pv-h1z2z2-k-38188.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-nexans-pv-h1z2z2-k-38188.json"
+    },
+    {
+      "id": "polycab-article-encc00427",
+      "name": "ENCC00427 — Polycab Classic 100 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-encc00427",
+      "recordPath": "equipment/polycab-article-encc00427.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-encc00427.json"
+    },
+    {
+      "id": "prysmian-article-233270",
+      "name": "233270 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-233270",
+      "recordPath": "equipment/prysmian-article-233270.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-233270.json"
+    },
+    {
+      "id": "southwire-article-480640",
+      "name": "Power & Control SPEC 45252 — 480640",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-480640",
+      "recordPath": "equipment/southwire-article-480640.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-480640.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss20-0500-cvv-s",
+      "name": "HST-SS20-0500(CVV-S) — CVV-S 制御用ビニル絶縁ビニルシースケーブル（遮へい付）",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss20-0500-cvv-s",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss20-0500-cvv-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss20-0500-cvv-s.json"
+    },
+    {
+      "id": "fujikura-article-3300v-cv",
+      "name": "3300V 架橋ポリエチレン絶縁ビニルシースケーブル（3300V CV）",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-3300v-cv",
+      "recordPath": "equipment/fujikura-article-3300v-cv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-3300v-cv.json"
+    },
+    {
+      "id": "nexans-article-pfsp-500-v30311",
+      "name": "PFSP-500-V30311 — PFSP 500 V control cable (CPR)",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-pfsp-500-v30311",
+      "recordPath": "equipment/nexans-article-pfsp-500-v30311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-pfsp-500-v30311.json"
+    },
+    {
+      "id": "polycab-article-iccc00304",
+      "name": "ICCC00304 — Polycab LV 1.5 Cu IEC 60502-1 0.6/1kV MC UA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iccc00304",
+      "recordPath": "equipment/polycab-article-iccc00304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iccc00304.json"
+    },
+    {
+      "id": "prysmian-article-234590",
+      "name": "234590 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-234590",
+      "recordPath": "equipment/prysmian-article-234590.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-234590.json"
+    },
+    {
+      "id": "southwire-article-480657",
+      "name": "480657 — SPEC 45252 CU 600/1000V XLPE Insulation PVC Jacket XHHW-2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-480657",
+      "recordPath": "equipment/southwire-article-480657.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-480657.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss20-0700-cvvmazv",
+      "name": "HST-SS20-0700(CVVMAZV) — 制御用 CVVMAZV",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss20-0700-cvvmazv",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss20-0700-cvvmazv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss20-0700-cvvmazv.json"
+    },
+    {
+      "id": "fujikura-article-3300v-cvt",
+      "name": "3300V 架橋ポリエチレン絶縁ビニルシースケーブル（3300V CVT）",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-3300v-cvt",
+      "recordPath": "equipment/fujikura-article-3300v-cvt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-3300v-cvt.json"
+    },
+    {
+      "id": "ls-cable-system-article-c6np",
+      "name": "C6NP — PVC/Nylon/PVC, 600V Power, Type TC-ER, Silicone- and PFAS-Free",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-c6np",
+      "recordPath": "equipment/ls-cable-system-article-c6np.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-c6np.json"
+    },
+    {
+      "id": "nexans-article-pfsp-750-v30235",
+      "name": "PFSP-750-V30235 — PFSP 750 V control cable (CPR)",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-pfsp-750-v30235",
+      "recordPath": "equipment/nexans-article-pfsp-750-v30235.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-pfsp-750-v30235.json"
+    },
+    {
+      "id": "polycab-article-iccc00306",
+      "name": "ICCC00306 — Polycab LV 1.5 Cu IEC 60502-1 0.6/1kV MC SWA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iccc00306",
+      "recordPath": "equipment/polycab-article-iccc00306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iccc00306.json"
+    },
+    {
+      "id": "prysmian-article-234600",
+      "name": "234600 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-234600",
+      "recordPath": "equipment/prysmian-article-234600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-234600.json"
+    },
+    {
+      "id": "southwire-article-480665",
+      "name": "480665 — SPEC 45252",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-480665",
+      "recordPath": "equipment/southwire-article-480665.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-480665.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss20-0701-cvvmazv-s",
+      "name": "HST-SS20-0701(CVVMAZV-S) — CVVMAZV-S",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss20-0701-cvvmazv-s",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss20-0701-cvvmazv-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss20-0701-cvvmazv-s.json"
+    },
+    {
+      "id": "fujikura-article-33kv-cv",
+      "name": "33kV 架橋ポリエチレン絶縁ビニルシース電力ケーブル（33kV CV）",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-33kv-cv",
+      "recordPath": "equipment/fujikura-article-33kv-cv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-33kv-cv.json"
+    },
+    {
+      "id": "ls-cable-system-article-c6xp",
+      "name": "C6XP — XLPE/PVC, 600V Power, Type TC-ER",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-c6xp",
+      "recordPath": "equipment/ls-cable-system-article-c6xp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-c6xp.json"
+    },
+    {
+      "id": "nexans-article-tslf-24-36kv-single-core-32762",
+      "name": "TSLF 24-36kV single core 32762 — TSLF 24 - 36kV single core",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-tslf-24-36kv-single-core-32762",
+      "recordPath": "equipment/nexans-article-tslf-24-36kv-single-core-32762.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-tslf-24-36kv-single-core-32762.json"
+    },
+    {
+      "id": "polycab-article-iccc00307",
+      "name": "ICCC00307 — Polycab LV 2.5 Cu IEC 60502-1 0.6/1kV MC UA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iccc00307",
+      "recordPath": "equipment/polycab-article-iccc00307.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iccc00307.json"
+    },
+    {
+      "id": "prysmian-article-234620",
+      "name": "234620 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-234620",
+      "recordPath": "equipment/prysmian-article-234620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-234620.json"
+    },
+    {
+      "id": "southwire-article-480673",
+      "name": "480673 — SPEC 45252",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-480673",
+      "recordPath": "equipment/southwire-article-480673.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-480673.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss24-0001-f-cvv-lm",
+      "name": "HST-SS24-0001(F-CVV(LM)) — 難燃性制御用ビニル絶縁ビニルシースケーブル（レングスマーク付き）",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss24-0001-f-cvv-lm",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss24-0001-f-cvv-lm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss24-0001-f-cvv-lm.json"
+    },
+    {
+      "id": "fujikura-article-33kv-cvt",
+      "name": "33kV トリプレックス形 架橋ポリエチレン絶縁ビニルシース電力ケーブル（33kV CVT）",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-33kv-cvt",
+      "recordPath": "equipment/fujikura-article-33kv-cvt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-33kv-cvt.json"
+    },
+    {
+      "id": "ls-cable-system-article-g-series",
+      "name": "G-series — EPR/CTS/PVC Power, Type MV-105, 5kV–35kV, Silicone- and PFAS-Free — Series G",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-g-series",
+      "recordPath": "equipment/ls-cable-system-article-g-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-g-series.json"
+    },
+    {
+      "id": "nexans-article-tslf-24-36kv-three-core-68877",
+      "name": "TSLF 24-36kV three core 68877 — TSLF 24 - 36kV three core",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-tslf-24-36kv-three-core-68877",
+      "recordPath": "equipment/nexans-article-tslf-24-36kv-three-core-68877.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-tslf-24-36kv-three-core-68877.json"
+    },
+    {
+      "id": "polycab-article-iccc00308",
+      "name": "ICCC00308 — Polycab LV 2.5 Cu IEC 60502-1 0.6/1kV MC SFA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-iccc00308",
+      "recordPath": "equipment/polycab-article-iccc00308.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-iccc00308.json"
+    },
+    {
+      "id": "prysmian-article-234640",
+      "name": "234640 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-234640",
+      "recordPath": "equipment/prysmian-article-234640.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-234640.json"
+    },
+    {
+      "id": "southwire-article-480681",
+      "name": "480681 — Power & Control SPEC 45252",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-480681",
+      "recordPath": "equipment/southwire-article-480681.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-480681.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss24-0501-f-cvv-s-lm",
+      "name": "制御用 CVV-S — HST-SS24-0501(F-CVV-S(LM))",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss24-0501-f-cvv-s-lm",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss24-0501-f-cvv-s-lm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss24-0501-f-cvv-s-lm.json"
+    },
+    {
+      "id": "fujikura-article-600v-ce",
+      "name": "600V CE — Fujikura low-voltage power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-600v-ce",
+      "recordPath": "equipment/fujikura-article-600v-ce.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-600v-ce.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-c6np-03cb-03cge-zzz-z",
+      "name": "Spec C6NP-03CB-03CGE-ZZZ-Z — LS Cable & System low-voltage power tray cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-c6np-03cb-03cge-zzz-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-c6np-03cb-03cge-zzz-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-c6np-03cb-03cge-zzz-z.json"
+    },
+    {
+      "id": "nexans-article-tslf-m-24-36kv-three-cores-34795",
+      "name": "TSLF-M 24-36kV three cores 34795 — TSLF 24 - 36kV MP three cores with red searchable marking stripe",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-tslf-m-24-36kv-three-cores-34795",
+      "recordPath": "equipment/nexans-article-tslf-m-24-36kv-three-cores-34795.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-tslf-m-24-36kv-three-cores-34795.json"
+    },
+    {
+      "id": "polycab-article-icfl00064",
+      "name": "ICFL00064 — Polycab 110 CY IEC 60227-7 Screened control Cable 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icfl00064",
+      "recordPath": "equipment/polycab-article-icfl00064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icfl00064.json"
+    },
+    {
+      "id": "prysmian-article-234680",
+      "name": "234680 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-234680",
+      "recordPath": "equipment/prysmian-article-234680.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-234680.json"
+    },
+    {
+      "id": "southwire-article-480707",
+      "name": "480707 — SPEC 45252",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-480707",
+      "recordPath": "equipment/southwire-article-480707.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-480707.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss30-0000-600vcv",
+      "name": "HST-SS30-0000(600VCV) — 600V CV",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss30-0000-600vcv",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss30-0000-600vcv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss30-0000-600vcv.json"
+    },
+    {
+      "id": "fujikura-article-600v-ce-sp-al",
+      "name": "600V CE-SP(AL) — Fujikura aluminium metal-sheathed power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-600v-ce-sp-al",
+      "recordPath": "equipment/fujikura-article-600v-ce-sp-al.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-600v-ce-sp-al.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-c6np-50cb-04cge-1az-q",
+      "name": "Spec C6NP-50CB-04CGE-1AZ-Q — LS Cable & System low-voltage power tray cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-c6np-50cb-04cge-1az-q",
+      "recordPath": "equipment/ls-cable-system-article-spec-c6np-50cb-04cge-1az-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-c6np-50cb-04cge-1az-q.json"
+    },
+    {
+      "id": "nexans-article-tslf-mp-24-36kv-single-core-33905",
+      "name": "TSLF-MP 24-36kV single core 33905 — TSLF 24 - 36kV MP single core with red searchable marking stripe",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-tslf-mp-24-36kv-single-core-33905",
+      "recordPath": "equipment/nexans-article-tslf-mp-24-36kv-single-core-33905.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-tslf-mp-24-36kv-single-core-33905.json"
+    },
+    {
+      "id": "polycab-article-icpc00274",
+      "name": "ICPC00274 — Polycab LV AL IEC 60502-1 0.6/1kV SC UA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00274",
+      "recordPath": "equipment/polycab-article-icpc00274.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00274.json"
+    },
+    {
+      "id": "prysmian-article-235040",
+      "name": "235040 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235040",
+      "recordPath": "equipment/prysmian-article-235040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235040.json"
+    },
+    {
+      "id": "southwire-article-480715",
+      "name": "Southwire SPEC 45252 — 480715",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-480715",
+      "recordPath": "equipment/southwire-article-480715.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-480715.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss30-0008",
+      "name": "HST-SS30-0008 — 600V VVR",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss30-0008",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss30-0008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss30-0008.json"
+    },
+    {
+      "id": "fujikura-article-600v-cv",
+      "name": "600V CV — Fujikura low-voltage power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-600v-cv",
+      "recordPath": "equipment/fujikura-article-600v-cv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-600v-cv.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-c6np-60cb-03cge-zzz-z",
+      "name": "Spec C6NP-60CB-03CGE-ZZZ-Z — LS Cable & System tray power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-c6np-60cb-03cge-zzz-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-c6np-60cb-03cge-zzz-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-c6np-60cb-03cge-zzz-z.json"
+    },
+    {
+      "id": "nexans-article-tslf-mp-24kv-three-cores-37425",
+      "name": "TSLF-MP 24kV three cores 37425 — TSLF MP 24kV three cores with red searchable marking stripe",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-tslf-mp-24kv-three-cores-37425",
+      "recordPath": "equipment/nexans-article-tslf-mp-24kv-three-cores-37425.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-tslf-mp-24kv-three-cores-37425.json"
+    },
+    {
+      "id": "polycab-article-icpc00275",
+      "name": "ICPC00275 — Polycab LV AL IEC 60502-1 0.6/1kV SC AWA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00275",
+      "recordPath": "equipment/polycab-article-icpc00275.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00275.json"
+    },
+    {
+      "id": "prysmian-article-235050",
+      "name": "235050 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235050",
+      "recordPath": "equipment/prysmian-article-235050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235050.json"
+    },
+    {
+      "id": "southwire-article-55137899",
+      "name": "55137899 — 2-7 3/C CU XHHW/SOLONON PHASE ID 1X#6 GW TYPE TC-ER 600V BLACK",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-55137899",
+      "recordPath": "equipment/southwire-article-55137899.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-55137899.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss30-0500-600vcvs",
+      "name": "HST-SS30-0500(600VCVS) — 600V CV-S",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss30-0500-600vcvs",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss30-0500-600vcvs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss30-0500-600vcvs.json"
+    },
+    {
+      "id": "fujikura-article-600v-cvd",
+      "name": "600V CVD — Fujikura low-voltage power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-600v-cvd",
+      "recordPath": "equipment/fujikura-article-600v-cvd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-600v-cvd.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-c6xp-35cb-03cge-1aa-q",
+      "name": "Spec C6XP-35CB-03CGE-1AA-Q — LS Cable & System metal-clad power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-c6xp-35cb-03cge-1aa-q",
+      "recordPath": "equipment/ls-cable-system-article-spec-c6xp-35cb-03cge-1aa-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-c6xp-35cb-03cge-1aa-q.json"
+    },
+    {
+      "id": "nexans-article-tslf-o-24-36kv-single-core-4320",
+      "name": "TSLF-O 24-36kV single core 4320 — TSLF-O 24 - 36kV single core with tube",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-tslf-o-24-36kv-single-core-4320",
+      "recordPath": "equipment/nexans-article-tslf-o-24-36kv-single-core-4320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-tslf-o-24-36kv-single-core-4320.json"
+    },
+    {
+      "id": "polycab-article-icpc00287",
+      "name": "ICPC00287 — Polycab LV AL IEC 60502-1 0.6/1kV MC-3.5 SWA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00287",
+      "recordPath": "equipment/polycab-article-icpc00287.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00287.json"
+    },
+    {
+      "id": "prysmian-article-235060",
+      "name": "235060 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235060",
+      "recordPath": "equipment/prysmian-article-235060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235060.json"
+    },
+    {
+      "id": "southwire-article-554410",
+      "name": "554410 — SPEC 45252 — CU 600/1000V XLPE Insulation PVC Jacket XHHW-2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-554410",
+      "recordPath": "equipment/southwire-article-554410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-554410.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss30-0701-600vcvmazv",
+      "name": "HST-SS30-0701(600VCVMAZV) — 600V CVMAZV",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss30-0701-600vcvmazv",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss30-0701-600vcvmazv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss30-0701-600vcvmazv.json"
+    },
+    {
+      "id": "fujikura-article-600v-cvq",
+      "name": "600V CVQ — Fujikura low-voltage power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-600v-cvq",
+      "recordPath": "equipment/fujikura-article-600v-cvq.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-600v-cvq.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-c6xp-60cb-03cge-zzz-z",
+      "name": "Spec C6XP-60CB-03CGE-ZZZ-Z — LS Cable & System low-voltage power tray cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-c6xp-60cb-03cge-zzz-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-c6xp-60cb-03cge-zzz-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-c6xp-60cb-03cge-zzz-z.json"
+    },
+    {
+      "id": "nexans-article-tslf-o-24-36kv-three-cores-26908",
+      "name": "TSLF-O 24-36kV three cores 26908 — TSLF-O 24 - 36kV three cores and three tubes",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-tslf-o-24-36kv-three-cores-26908",
+      "recordPath": "equipment/nexans-article-tslf-o-24-36kv-three-cores-26908.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-tslf-o-24-36kv-three-cores-26908.json"
+    },
+    {
+      "id": "polycab-article-icpc00292",
+      "name": "ICPC00292 — Polycab LV AL IEC 60502-1 0.6/1kV MC-3 SFA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00292",
+      "recordPath": "equipment/polycab-article-icpc00292.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00292.json"
+    },
+    {
+      "id": "prysmian-article-235070",
+      "name": "235070 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235070",
+      "recordPath": "equipment/prysmian-article-235070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235070.json"
+    },
+    {
+      "id": "southwire-article-555195",
+      "name": "SPEC 45252 — Stock #555195",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-555195",
+      "recordPath": "equipment/southwire-article-555195.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-555195.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss30-3000-vvf",
+      "name": "600V VVF — HST-SS30-3000(VVF)",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss30-3000-vvf",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss30-3000-vvf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss30-3000-vvf.json"
+    },
+    {
+      "id": "fujikura-article-600v-cv-s",
+      "name": "600V CV-S — Fujikura shielded low-voltage power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-600v-cv-s",
+      "recordPath": "equipment/fujikura-article-600v-cv-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-600v-cv-s.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g15bep-2adb-3cg-t5z-z",
+      "name": "Spec G15BEP-2ADB-3CG-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g15bep-2adb-3cg-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g15bep-2adb-3cg-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g15bep-2adb-3cg-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-tslf-o-mp-24-36kv-single-core-36126",
+      "name": "TSLF-O-MP 24-36kV single core 36126 — TSLF-O 24 - 36kV MP single core with tube and red searchable marking stripe",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-tslf-o-mp-24-36kv-single-core-36126",
+      "recordPath": "equipment/nexans-article-tslf-o-mp-24-36kv-single-core-36126.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-tslf-o-mp-24-36kv-single-core-36126.json"
+    },
+    {
+      "id": "polycab-article-icpc00297",
+      "name": "ICPC00297 — Polycab LV Cu IEC 60502-1 0.6/1kV MC-3 UA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00297",
+      "recordPath": "equipment/polycab-article-icpc00297.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00297.json"
+    },
+    {
+      "id": "prysmian-article-235080",
+      "name": "235080 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235080",
+      "recordPath": "equipment/prysmian-article-235080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235080.json"
+    },
+    {
+      "id": "southwire-article-555196",
+      "name": "555196 — Power & Control SPEC 45252",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-555196",
+      "recordPath": "equipment/southwire-article-555196.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-555196.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss30-3001",
+      "name": "600V VVF — HST-SS30-3001 (VVFライン入り)",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss30-3001",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss30-3001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss30-3001.json"
+    },
+    {
+      "id": "fujikura-article-600v-cvt",
+      "name": "600V CVT — Fujikura triplex low-voltage power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-600v-cvt",
+      "recordPath": "equipment/fujikura-article-600v-cvt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-600v-cvt.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g25bep-01cb-1cz-t5z-z",
+      "name": "Spec G25BEP-01CB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g25bep-01cb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g25bep-01cb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g25bep-01cb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-30235",
+      "name": "30235 — PFSP 750 V control cable (CPR)",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-30235",
+      "recordPath": "equipment/nexans-article-30235.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-30235.json"
+    },
+    {
+      "id": "polycab-article-icpc00298",
+      "name": "ICPC00298 — Polycab LV AL IEC 60502-1 0.6/1kV MC-4 SFA",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-icpc00298",
+      "recordPath": "equipment/polycab-article-icpc00298.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-icpc00298.json"
+    },
+    {
+      "id": "prysmian-article-235090",
+      "name": "235090 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235090",
+      "recordPath": "equipment/prysmian-article-235090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235090.json"
+    },
+    {
+      "id": "southwire-article-576597",
+      "name": "576597 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-576597",
+      "recordPath": "equipment/southwire-article-576597.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-576597.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss30-3002",
+      "name": "HST-SS30-3002 — 600V VVF (200カイロ)",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss30-3002",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss30-3002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss30-3002.json"
+    },
+    {
+      "id": "fujikura-article-600v-cvt-s",
+      "name": "600V CVT-S — Fujikura shielded triplex low-voltage power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-600v-cvt-s",
+      "recordPath": "equipment/fujikura-article-600v-cvt-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-600v-cvt-s.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35aep-3act-1cz-t5z-z-compact",
+      "name": "Spec G35AEP-3ACT-1CZ-T5Z-Z (Compact) — LS Cable & System single-conductor medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35aep-3act-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35aep-3act-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35aep-3act-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-30311",
+      "name": "30311 — PFSP 500 V control cable (CPR)",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-30311",
+      "recordPath": "equipment/nexans-article-30311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-30311.json"
+    },
+    {
+      "id": "polycab-article-ispc00001",
+      "name": "ISPC00001 — Polycab LV IS-7098-I 2C 2XFY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00001",
+      "recordPath": "equipment/polycab-article-ispc00001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00001.json"
+    },
+    {
+      "id": "prysmian-article-235110",
+      "name": "235110 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235110",
+      "recordPath": "equipment/prysmian-article-235110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235110.json"
+    },
+    {
+      "id": "southwire-article-582435",
+      "name": "582435 — SPEC 45252",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-582435",
+      "recordPath": "equipment/southwire-article-582435.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-582435.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss30-3005",
+      "name": "HST-SS30-3005 — 600V セパレートアース線付きVVF",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss30-3005",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss30-3005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss30-3005.json"
+    },
+    {
+      "id": "fujikura-article-600v-f-cv",
+      "name": "600V F-CV — Fujikura flame-retardant low-voltage power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-600v-f-cv",
+      "recordPath": "equipment/fujikura-article-600v-f-cv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-600v-f-cv.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35aep-75ct-1cz-t5z-z-compact",
+      "name": "Spec G35AEP-75CT-1CZ-T5Z-Z (Compact) — LS Cable & System shielded medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35aep-75ct-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35aep-75ct-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35aep-75ct-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-10007921",
+      "name": "10007921 — H01N2-D 1x120 cut to length",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10007921",
+      "recordPath": "equipment/nexans-article-10007921.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10007921.json"
+    },
+    {
+      "id": "polycab-article-ispc00006",
+      "name": "ISPC00006 — Polycab LV IS-7098-I 3.5C 2XWY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00006",
+      "recordPath": "equipment/polycab-article-ispc00006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00006.json"
+    },
+    {
+      "id": "prysmian-article-235130",
+      "name": "235130 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235130",
+      "recordPath": "equipment/prysmian-article-235130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235130.json"
+    },
+    {
+      "id": "southwire-article-583697",
+      "name": "583697 — SPEC 45252",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-583697",
+      "recordPath": "equipment/southwire-article-583697.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-583697.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss30-3007-vvf",
+      "name": "HST-SS30-3007(セパレートアースVVF) — 600V セパレートアース線付きVVF",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss30-3007-vvf",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss30-3007-vvf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss30-3007-vvf.json"
+    },
+    {
+      "id": "fujikura-article-600v-f-cvt",
+      "name": "600V F-CVT — Fujikura low-voltage triplex power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-600v-f-cvt",
+      "recordPath": "equipment/fujikura-article-600v-f-cvt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-600v-f-cvt.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35aep-a1db-1cz-t5z-z",
+      "name": "Spec G35AEP-A1DB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35aep-a1db-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35aep-a1db-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35aep-a1db-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10007922",
+      "name": "10007922 — H01N2-D 1x16 cut to length",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10007922",
+      "recordPath": "equipment/nexans-article-10007922.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10007922.json"
+    },
+    {
+      "id": "polycab-article-ispc00012",
+      "name": "ISPC00012 — Polycab LV IS-7098-I 3C A2XWY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00012",
+      "recordPath": "equipment/polycab-article-ispc00012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00012.json"
+    },
+    {
+      "id": "prysmian-article-235150",
+      "name": "235150 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235150",
+      "recordPath": "equipment/prysmian-article-235150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235150.json"
+    },
+    {
+      "id": "southwire-article-588013",
+      "name": "588013 — SPEC 45252",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-588013",
+      "recordPath": "equipment/southwire-article-588013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-588013.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss34-0000-600vf-cv",
+      "name": "HST-SS34-0000(600VF-CV) — 600V F-CV",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss34-0000-600vf-cv",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss34-0000-600vf-cv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss34-0000-600vf-cv.json"
+    },
+    {
+      "id": "fujikura-article-6600v-cv",
+      "name": "6600V CV — Fujikura medium-voltage power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-6600v-cv",
+      "recordPath": "equipment/fujikura-article-6600v-cv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-6600v-cv.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35aep-a2cb-1cz-t5z-z",
+      "name": "Spec G35AEP-A2CB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35aep-a2cb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35aep-a2cb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35aep-a2cb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10007924",
+      "name": "10007924 — H01N2-D 1x25 cut to length",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10007924",
+      "recordPath": "equipment/nexans-article-10007924.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10007924.json"
+    },
+    {
+      "id": "polycab-article-ispc00015",
+      "name": "ISPC00015 — Polycab LV IS-7098-I 4C A2XFY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00015",
+      "recordPath": "equipment/polycab-article-ispc00015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00015.json"
+    },
+    {
+      "id": "prysmian-article-235160",
+      "name": "235160 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235160",
+      "recordPath": "equipment/prysmian-article-235160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235160.json"
+    },
+    {
+      "id": "southwire-article-589359",
+      "name": "589359 — SPEC 45252",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-589359",
+      "recordPath": "equipment/southwire-article-589359.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-589359.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss52-0000-3300vcv",
+      "name": "HST-SS52-0000(3300VCV) — 3300V CV",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss52-0000-3300vcv",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss52-0000-3300vcv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss52-0000-3300vcv.json"
+    },
+    {
+      "id": "fujikura-article-6600v-cv-ee",
+      "name": "6600V CV(EE) — Fujikura medium-voltage power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-6600v-cv-ee",
+      "recordPath": "equipment/fujikura-article-6600v-cv-ee.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-6600v-cv-ee.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-1acb-3cg-t5z-z",
+      "name": "Spec G35BEP-1ACB-3CG-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-1acb-3cg-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-1acb-3cg-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-1acb-3cg-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10007927",
+      "name": "10007927 — H01N2-D 1x35 cut to length",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10007927",
+      "recordPath": "equipment/nexans-article-10007927.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10007927.json"
+    },
+    {
+      "id": "polycab-article-ispc00020",
+      "name": "ISPC00020 — Polycab LV IS-7098-I 1C-A2XY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00020",
+      "recordPath": "equipment/polycab-article-ispc00020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00020.json"
+    },
+    {
+      "id": "prysmian-article-235170",
+      "name": "235170 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235170",
+      "recordPath": "equipment/prysmian-article-235170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235170.json"
+    },
+    {
+      "id": "southwire-article-59198799",
+      "name": "59198799 — 2-7 3/C TINNED CU XHHW/CPE 1-ONE/2-TWO/3-THREE 1x6 GW TYPE TC-ER 1000V BLACK",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-59198799",
+      "recordPath": "equipment/southwire-article-59198799.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-59198799.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss52-0200-3300vcvt",
+      "name": "HST-SS52-0200(3300VCVT) — 3300V CVT",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss52-0200-3300vcvt",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss52-0200-3300vcvt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss52-0200-3300vcvt.json"
+    },
+    {
+      "id": "fujikura-article-6600v-cv-nsp-al",
+      "name": "6600V CV-NSP(AL) — Fujikura medium-voltage power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-6600v-cv-nsp-al",
+      "recordPath": "equipment/fujikura-article-6600v-cv-nsp-al.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-6600v-cv-nsp-al.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-1act-1cz-t5z-z-compact",
+      "name": "Spec G35BEP-1ACT-1CZ-T5Z-Z (Compact) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-1act-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-1act-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-1act-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-10007930",
+      "name": "10007930 — H01N2-D 1x50 cut to length",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10007930",
+      "recordPath": "equipment/nexans-article-10007930.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10007930.json"
+    },
+    {
+      "id": "polycab-article-ispc00029",
+      "name": "ISPC00029 — Polycab LV IS-7098-I MC 1.5 2XFY",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ispc00029",
+      "recordPath": "equipment/polycab-article-ispc00029.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ispc00029.json"
+    },
+    {
+      "id": "prysmian-article-235180",
+      "name": "235180 — VNTC® Cable - SPEC 4650",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-235180",
+      "recordPath": "equipment/prysmian-article-235180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-235180.json"
+    },
+    {
+      "id": "southwire-article-593173",
+      "name": "593173 — Power & Control SPEC 45252",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-593173",
+      "recordPath": "equipment/southwire-article-593173.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-593173.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss55-0000-6600vcv",
+      "name": "HST-SS55-0000(6600VCV) — 6600V CV",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss55-0000-6600vcv",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss55-0000-6600vcv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss55-0000-6600vcv.json"
+    },
+    {
+      "id": "fujikura-article-6600v-cvt",
+      "name": "6600V CVT — Fujikura medium-voltage triplex power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-6600v-cvt",
+      "recordPath": "equipment/fujikura-article-6600v-cvt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-6600v-cvt.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-25cb-3cg-t5z-z",
+      "name": "Spec G35BEP-25CB-3CG-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-25cb-3cg-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-25cb-3cg-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-25cb-3cg-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10007932",
+      "name": "10007932 — H01N2-D 1x70 cut to length",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10007932",
+      "recordPath": "equipment/nexans-article-10007932.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10007932.json"
+    },
+    {
+      "id": "prysmian-article-236090",
+      "name": "236090 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236090",
+      "recordPath": "equipment/prysmian-article-236090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236090.json"
+    },
+    {
+      "id": "southwire-article-603776",
+      "name": "SPEC 85009 — Stock 603776",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-603776",
+      "recordPath": "equipment/southwire-article-603776.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-603776.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss55-0200-6600vcvt",
+      "name": "HST-SS55-0200(6600VCVT) — 6600V CVT",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss55-0200-6600vcvt",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss55-0200-6600vcvt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss55-0200-6600vcvt.json"
+    },
+    {
+      "id": "fujikura-article-6600v-cvt-ee",
+      "name": "6600V CVT(EE) — Fujikura triplex power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-6600v-cvt-ee",
+      "recordPath": "equipment/fujikura-article-6600v-cvt-ee.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-6600v-cvt-ee.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-25ct-1cz-t5z-z-compact",
+      "name": "Spec G35BEP-25CT-1CZ-T5Z-Z (Compact) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-25ct-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-25ct-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-25ct-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-10007934",
+      "name": "10007934 — H01N2-D 1x95 cut to length",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10007934",
+      "recordPath": "equipment/nexans-article-10007934.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10007934.json"
+    },
+    {
+      "id": "polycab-article-plcc00455",
+      "name": "PLCC00455 — Polycab Classic 110 Orange 300/500V AC",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-plcc00455",
+      "recordPath": "equipment/polycab-article-plcc00455.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-plcc00455.json"
+    },
+    {
+      "id": "prysmian-article-236100",
+      "name": "236100 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236100",
+      "recordPath": "equipment/prysmian-article-236100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236100.json"
+    },
+    {
+      "id": "southwire-article-604018",
+      "name": "604018 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604018",
+      "recordPath": "equipment/southwire-article-604018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604018.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss56-0000-6600vcv-ee",
+      "name": "HST-SS56-0000(6600VCV(EE)) — 6600V CV(EE)",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss56-0000-6600vcv-ee",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss56-0000-6600vcv-ee.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss56-0000-6600vcv-ee.json"
+    },
+    {
+      "id": "fujikura-article-cvmazv",
+      "name": "CVMAZV — Fujikura armoured power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-cvmazv",
+      "recordPath": "equipment/fujikura-article-cvmazv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-cvmazv.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-2act-1cz-t5z-z",
+      "name": "Spec G35BEP-2ACT-1CZ-T5Z-Z — LS Cable & System medium-voltage shielded power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-2act-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-2act-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-2act-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055506",
+      "name": "10055506 — Nexans H07RN-F TITANEX 5G35",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055506",
+      "recordPath": "equipment/nexans-article-10055506.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055506.json"
+    },
+    {
+      "id": "polycab-article-ulcc00131",
+      "name": "ULCC00131 — Polycab Cu Type TC/TC-ER THHN/THWN-2 16 AWG Tray Cable",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-ulcc00131",
+      "recordPath": "equipment/polycab-article-ulcc00131.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-ulcc00131.json"
+    },
+    {
+      "id": "prysmian-article-236120",
+      "name": "236120 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236120",
+      "recordPath": "equipment/prysmian-article-236120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236120.json"
+    },
+    {
+      "id": "southwire-article-604092",
+      "name": "604092 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable Color Method 1 Table 2",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604092",
+      "recordPath": "equipment/southwire-article-604092.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604092.json"
+    },
+    {
+      "id": "sumitomo-electric-article-hst-ss56-0200-6600vcvt-ee",
+      "name": "HST-SS56-0200(6600VCVT(EE)) — 6600V CVT（EE）",
+      "manufacturer": "Sumitomo Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sumitomo-electric-article-hst-ss56-0200-6600vcvt-ee",
+      "recordPath": "equipment/sumitomo-electric-article-hst-ss56-0200-6600vcvt-ee.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sumitomo-electric-article-hst-ss56-0200-6600vcvt-ee.json"
+    },
+    {
+      "id": "fujikura-article-cvv",
+      "name": "CVV — Fujikura control cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-cvv",
+      "recordPath": "equipment/fujikura-article-cvv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-cvv.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-2adb-1cz-t5z-z",
+      "name": "Spec G35BEP-2ADB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-2adb-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-2adb-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-2adb-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055508",
+      "name": "10055508 — Nexans H07RN-F TITANEX 2X1,5 100m",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055508",
+      "recordPath": "equipment/nexans-article-10055508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055508.json"
+    },
+    {
+      "id": "prysmian-article-236130",
+      "name": "236130 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236130",
+      "recordPath": "equipment/prysmian-article-236130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236130.json"
+    },
+    {
+      "id": "southwire-article-604208",
+      "name": "604208 — SPEC 85004 — Multi-Conductor CU 600 V FR-XLPE PVC Jacket Control Cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604208",
+      "recordPath": "equipment/southwire-article-604208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604208.json"
+    },
+    {
+      "id": "fujikura-article-cvvmazv",
+      "name": "CVVMAZV — Fujikura armoured control cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-cvvmazv",
+      "recordPath": "equipment/fujikura-article-cvvmazv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-cvvmazv.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-35ct-1cz-t5z-z-compact",
+      "name": "Spec G35BEP-35CT-1CZ-T5Z-Z (Compact) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-35ct-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-35ct-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-35ct-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-10055517",
+      "name": "10055517 — Nexans H07RN-F TITANEX 2x4",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055517",
+      "recordPath": "equipment/nexans-article-10055517.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055517.json"
+    },
+    {
+      "id": "polycab-article-bsbm00050",
+      "name": "BSBM00050 — Polycab BMS 300 MC-A7",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsbm00050",
+      "recordPath": "equipment/polycab-article-bsbm00050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsbm00050.json"
+    },
+    {
+      "id": "prysmian-article-236140",
+      "name": "236140 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236140",
+      "recordPath": "equipment/prysmian-article-236140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236140.json"
+    },
+    {
+      "id": "southwire-article-604210",
+      "name": "604210 — SPEC 85010 — Multi-Conductor CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Control Cable",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604210",
+      "recordPath": "equipment/southwire-article-604210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604210.json"
+    },
+    {
+      "id": "fujikura-article-cvv-s",
+      "name": "CVV-S — Fujikura shielded control cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-cvv-s",
+      "recordPath": "equipment/fujikura-article-cvv-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-cvv-s.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-35eb-1cz-t5z-z-8000-series",
+      "name": "Spec G35BEP-35EB-1CZ-T5Z-Z (8000 Series) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-35eb-1cz-t5z-z-8000-series",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-35eb-1cz-t5z-z-8000-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-35eb-1cz-t5z-z-8000-series.json"
+    },
+    {
+      "id": "nexans-article-10055522",
+      "name": "10055522 — Nexans H07RN-F TITANEX 3G1,5 C100m",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055522",
+      "recordPath": "equipment/nexans-article-10055522.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055522.json"
+    },
+    {
+      "id": "polycab-article-bsbm00051",
+      "name": "BSBM00051 — Polycab BMS 500 MC-C4",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsbm00051",
+      "recordPath": "equipment/polycab-article-bsbm00051.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsbm00051.json"
+    },
+    {
+      "id": "prysmian-article-236150",
+      "name": "236150 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236150",
+      "recordPath": "equipment/prysmian-article-236150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236150.json"
+    },
+    {
+      "id": "southwire-article-604211",
+      "name": "604211 — Multi-Conductor CU 600 V FR-XLPE Thermoplastic CPE-TP Jacket Control Cable Color Method 1 Table 1",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604211",
+      "recordPath": "equipment/southwire-article-604211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604211.json"
+    },
+    {
+      "id": "fujikura-article-cvv-ssd",
+      "name": "CVV-SSD — Fujikura self-supporting control cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-cvv-ssd",
+      "recordPath": "equipment/fujikura-article-cvv-ssd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-cvv-ssd.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-3act-1cz-t5z-z",
+      "name": "Spec G35BEP-3ACT-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-3act-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-3act-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-3act-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055527",
+      "name": "10055527 — Nexans H07RN-F TITANEX 3G2,5 50m",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055527",
+      "recordPath": "equipment/nexans-article-10055527.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055527.json"
+    },
+    {
+      "id": "polycab-article-bsbm00052",
+      "name": "BSBM00052 — Polycab BMS 500 MC-A7",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsbm00052",
+      "recordPath": "equipment/polycab-article-bsbm00052.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsbm00052.json"
+    },
+    {
+      "id": "prysmian-article-236160",
+      "name": "236160 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236160",
+      "recordPath": "equipment/prysmian-article-236160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236160.json"
+    },
+    {
+      "id": "southwire-article-604212",
+      "name": "604212 — Substation Control SPEC 85010",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604212",
+      "recordPath": "equipment/southwire-article-604212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604212.json"
+    },
+    {
+      "id": "fujikura-article-dc1500v-solar-cq",
+      "name": "DC1500V SOLAR-CQ — Fujikura photovoltaic power cable",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-dc1500v-solar-cq",
+      "recordPath": "equipment/fujikura-article-dc1500v-solar-cq.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-dc1500v-solar-cq.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-3adt-1cz-t5z-z-compact",
+      "name": "Spec G35BEP-3ADT-1CZ-T5Z-Z (Compact) — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-3adt-1cz-t5z-z-compact",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-3adt-1cz-t5z-z-compact.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-3adt-1cz-t5z-z-compact.json"
+    },
+    {
+      "id": "nexans-article-10055537",
+      "name": "10055537 — Nexans H07RN-F TITANEX 3G6",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055537",
+      "recordPath": "equipment/nexans-article-10055537.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055537.json"
+    },
+    {
+      "id": "polycab-article-bsit00035",
+      "name": "BSIT00035 — Polycab Instrumentation 300 MC(ST)",
+      "manufacturer": "Polycab",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/polycab-article-bsit00035",
+      "recordPath": "equipment/polycab-article-bsit00035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/polycab-article-bsit00035.json"
+    },
+    {
+      "id": "prysmian-article-236170",
+      "name": "236170 — VNTC® Cable - SPEC 4600",
+      "manufacturer": "Prysmian",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-236170",
+      "recordPath": "equipment/prysmian-article-236170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-236170.json"
+    },
+    {
+      "id": "southwire-article-604219",
+      "name": "604219 — Substation Control SPEC 85010",
+      "manufacturer": "Southwire",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/southwire-article-604219",
+      "recordPath": "equipment/southwire-article-604219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/southwire-article-604219.json"
+    },
+    {
+      "id": "fujikura-article-dc1500v-solar-cqd",
+      "name": "DC1500V太陽光発電用ケーブル (DC1500V SOLAR-CQD)",
+      "manufacturer": "Fujikura",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fujikura-article-dc1500v-solar-cqd",
+      "recordPath": "equipment/fujikura-article-dc1500v-solar-cqd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fujikura-article-dc1500v-solar-cqd.json"
+    },
+    {
+      "id": "ls-cable-system-article-spec-g35bep-4aab-1cz-t5z-z",
+      "name": "Spec G35BEP-4AAB-1CZ-T5Z-Z — LS Cable & System medium-voltage power cable",
+      "manufacturer": "LS Cable & System",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-cable-system-article-spec-g35bep-4aab-1cz-t5z-z",
+      "recordPath": "equipment/ls-cable-system-article-spec-g35bep-4aab-1cz-t5z-z.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-cable-system-article-spec-g35bep-4aab-1cz-t5z-z.json"
+    },
+    {
+      "id": "nexans-article-10055539",
+      "name": "10055539 — Nexans H07RN-F TITANEX 4G1,5 50m",
+      "manufacturer": "Nexans",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/nexans-article-10055539",
+      "recordPath": "equipment/nexans-article-10055539.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/nexans-article-10055539.json"
+    }
+  ]
+}

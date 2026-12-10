@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004502_3D-CAD&p_File_Name=MCADPD0004502-3D_simplified.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1e95p7%3Anative-1f3e149c72207dfcdad7de94-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1e95p7/native-1f3e149c72207dfcdad7de94-step)
 - Redistribution: unknown
 - Original SHA-256: 1f3e149c72207dfcdad7de940a25794d29f852e6df59a7bfc3116038e223a35b
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/hk/en/product/LC1E95P7/contactoreasy-tesys-controllc1e3p3noac3440v95a230v-ac-coil50-60hz/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004502_3D-CAD&p_File_Name=MCADPD0004502-3D_simplified.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1e95p7%3Anative-1f3e149c72207dfcdad7de94-step/download?source=1)
 - [Rights evidence](https://www.se.com/hk/en/product/LC1E95P7/contactoreasy-tesys-controllc1e3p3noac3440v95a230v-ac-coil50-60hz/)
 - Delivery: original; STEP; 5598980 bytes
 - Delivery SHA-256: 1f3e149c72207dfcdad7de940a25794d29f852e6df59a7bfc3116038e223a35b

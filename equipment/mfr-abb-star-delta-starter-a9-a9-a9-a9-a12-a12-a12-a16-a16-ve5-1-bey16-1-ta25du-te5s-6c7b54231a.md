@@ -35,8 +35,8 @@ Use the manufacturer configuration named Star-Delta Starter: A9/A9/A9 - A9/A12/A
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Star-Delta Starter: A9/A9/A9 - A9/A12/A12 - A12/A16/A16 + VE5-1 + BEY16..-1 + TA25DU + TE5S ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307955.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307955.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307955.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307955.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307955.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307955.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a9-a9-a9-a9-a12-a12-a12-a16-a16-ve5-1-bey16-1-ta25du-te5s-6c7b54231a%3Aabb-e9a844f2804bac3efa32/download?source=1))
+- Source document: FPTE307955.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a9-a9-a9-a9-a12-a12-a12-a16-a16-ve5-1-bey16-1-ta25du-te5s-6c7b54231a%3Aabb-2c6a01f346012118d5a9/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307955.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a9-a9-a9-a9-a12-a12-a12-a16-a16-ve5-1-bey16-1-ta25du-te5s-6c7b54231a%3Aabb-e9a844f2804bac3efa32/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-star-delta-starter-a9-a9-a9-a9-a12-a12-a12-a16-a16-ve5-1-bey16-1-ta25du-te5s-6c7b54231a/abb-e9a844f2804bac3efa32)
 - Redistribution: unknown
 - Original SHA-256: 74cddecfd0c514d3a1a7d5a14ae48ae03d1c0f25c4822d00acb80c1b6ada0f0c
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307955.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307955.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a9-a9-a9-a9-a12-a12-a12-a16-a16-ve5-1-bey16-1-ta25du-te5s-6c7b54231a%3Aabb-e9a844f2804bac3efa32/download?source=1)
 - Delivery: source-bundle; ZIP; 213237 bytes
 - Delivery SHA-256: eb8760dcbe3cba3fae73374d44d1261149a639e4f44f8f9d2dea41176576f01d
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307955.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a9-a9-a9-a9-a12-a12-a12-a16-a16-ve5-1-bey16-1-ta25du-te5s-6c7b54231a%3Aabb-2c6a01f346012118d5a9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-star-delta-starter-a9-a9-a9-a9-a12-a12-a12-a16-a16-ve5-1-bey16-1-ta25du-te5s-6c7b54231a/abb-2c6a01f346012118d5a9)
 - Redistribution: unknown
 - Original SHA-256: cab7e3fb3ffa2e898b0cf6682ef96a8d8f0dc6dc581d261a5b0ddd679067bcbb
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307955.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307955.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-star-delta-starter-a9-a9-a9-a9-a12-a12-a12-a16-a16-ve5-1-bey16-1-ta25du-te5s-6c7b54231a%3Aabb-2c6a01f346012118d5a9/download?source=1)
 - Delivery: original; PDF; 226448 bytes
 - Delivery SHA-256: cab7e3fb3ffa2e898b0cf6682ef96a8d8f0dc6dc581d261a5b0ddd679067bcbb
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named PUSHBUTTON 600VAC 10AMP 30MM SKYP +OPTI
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PUSHBUTTON 600VAC 10AMP 30MM SKYP +OPTIONS ([source](https://www.se.com/us/en/download/document/9001skru1_3DCAD/))
-- Source document: 9001skru1\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001skru1_2D-front.DXF&p_Doc_Ref=9001skru1_3DCAD&p_enDocType=CAD))
-- Source document: 9001skru1\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001skru1_3DCAD.stp&p_Doc_Ref=9001skru1_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 48.2 × 65.5 × 97.1 mm ([source](https://download.se.com/files?p_File_Name=9001skru1_3DCAD.stp&p_Doc_Ref=9001skru1_3DCAD&p_enDocType=CAD))
+- Source document: 9001skru1\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-600vac-10amp-30mm-skyp-options-489f6bbf22%3Ase-88263618dea60395d3e4/download?source=1))
+- Source document: 9001skru1\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-600vac-10amp-30mm-skyp-options-489f6bbf22%3Ase-64f6a4fbd619a6ee2e1f/download?source=1))
+- Source-model envelope: 48.2 × 65.5 × 97.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-600vac-10amp-30mm-skyp-options-489f6bbf22%3Ase-64f6a4fbd619a6ee2e1f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001skru1_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001skru1_2D-front.DXF&p_Doc_Ref=9001skru1_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-600vac-10amp-30mm-skyp-options-489f6bbf22%3Ase-88263618dea60395d3e4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pushbutton-600vac-10amp-30mm-skyp-options-489f6bbf22/se-88263618dea60395d3e4)
 - Redistribution: unknown
 - Original SHA-256: 97c561d8ea77ccf63b2e8ff5a02bea1df25ea44720eeb56a0e45ef2c4117a563
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001skru1_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001skru1_2D-front.DXF&p_Doc_Ref=9001skru1_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-600vac-10amp-30mm-skyp-options-489f6bbf22%3Ase-88263618dea60395d3e4/download?source=1)
 - Delivery: original; DXF; 124660 bytes
 - Delivery SHA-256: 97c561d8ea77ccf63b2e8ff5a02bea1df25ea44720eeb56a0e45ef2c4117a563
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001skru1_3DCAD.stp&p_Doc_Ref=9001skru1_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-600vac-10amp-30mm-skyp-options-489f6bbf22%3Ase-64f6a4fbd619a6ee2e1f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pushbutton-600vac-10amp-30mm-skyp-options-489f6bbf22/se-64f6a4fbd619a6ee2e1f)
 - Redistribution: unknown
 - Original SHA-256: 986e55249eff719bbbb11e56d9540b14d91c7939fe26693da45a5df8e80f5c14
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001skru1_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001skru1_3DCAD.stp&p_Doc_Ref=9001skru1_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-600vac-10amp-30mm-skyp-options-489f6bbf22%3Ase-64f6a4fbd619a6ee2e1f/download?source=1)
 - Delivery: source-bundle; ZIP; 126766 bytes
 - Delivery SHA-256: 1a0e8ba8df97dbe4c61ff7bcc661311bf5985659597e812c68237c0c55b946e2
 

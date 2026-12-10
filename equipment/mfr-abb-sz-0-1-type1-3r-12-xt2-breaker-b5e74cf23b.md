@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912044D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sz-0-1-type1-3r-12-xt2-breaker-b5e74cf23b%3Anative-2d88192980a8f27e5c38069c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-sz-0-1-type1-3r-12-xt2-breaker-b5e74cf23b/native-2d88192980a8f27e5c38069c-step)
 - Redistribution: unknown
 - Original SHA-256: 2d88192980a8f27e5c38069cbe5126ddb76f1a0bb0fe771a4f4d73165159bc83
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912044D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sz-0-1-type1-3r-12-xt2-breaker-b5e74cf23b%3Anative-2d88192980a8f27e5c38069c-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912044D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-sz-0-1-type1-3r-12-xt2-breaker-b5e74cf23b%3Anative-2d88192980a8f27e5c38069c-step/download?source=1)
 - Delivery: source-bundle; ZIP; 5184567 bytes
 - Delivery SHA-256: cd2f7f4e152335783ef7c64581f7988bc12f4252a982a401a159106fd0e2aa74
 

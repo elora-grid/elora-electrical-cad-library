@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains T1-1015G.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-t1-1015g-3c69b6a02f6b%3Acad-t1-1015g-dwg-bb3d7887c9cc44/download?source=1)
 - Archive member: Enclosures and Wiring/Wire Duct/T1 Series/T1-1015G.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains T1-1015W.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-t1-1015g-3c69b6a02f6b%3Acad-t1-1015g-dwg-bb3d7887c9cc44/download?source=1)
 - Archive member: Enclosures and Wiring/Wire Duct/T1 Series/T1-1015W.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains T1-1015G-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-t1-1015g-3c69b6a02f6b%3Acad-t1-1015g-dwg-bb3d7887c9cc44/download?source=1)
 - Archive member: Enclosures and Wiring/Wire Duct/T1 Series/T1-1015G-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -156,7 +156,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains T1-1015W-1.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-t1-1015g-3c69b6a02f6b%3Acad-t1-1015g-dwg-bb3d7887c9cc44/download?source=1)
 - Archive member: Enclosures and Wiring/Wire Duct/T1 Series/T1-1015W-1.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

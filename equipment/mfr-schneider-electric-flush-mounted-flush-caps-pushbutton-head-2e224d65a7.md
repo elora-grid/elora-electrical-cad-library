@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted flush caps pushbutton hea
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted flush caps pushbutton head ([source](https://www.se.com/us/en/download/document/MCADID0002774_3D-CAD/))
-- Source document: MCADID0002774\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002774_2D-front.dxf&p_Doc_Ref=MCADID0002774_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002774\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002774_3D-simplified.stp&p_Doc_Ref=MCADID0002774_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.4 × 30.4 × 35.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002774_3D-simplified.stp&p_Doc_Ref=MCADID0002774_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002774\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-head-2e224d65a7%3Ase-1b93605b408dd1b05de4/download?source=1))
+- Source document: MCADID0002774\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-head-2e224d65a7%3Ase-5d166ead9ee09945642a/download?source=1))
+- Source-model envelope: 36.4 × 30.4 × 35.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-head-2e224d65a7%3Ase-5d166ead9ee09945642a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002774_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002774_2D-front.dxf&p_Doc_Ref=MCADID0002774_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-head-2e224d65a7%3Ase-1b93605b408dd1b05de4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-head-2e224d65a7/se-1b93605b408dd1b05de4)
 - Redistribution: unknown
 - Original SHA-256: 1562da1952de6dd18a3d4def70eeb139d398ac1e000f94e60f134dac59ea3542
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002774_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002774_2D-front.dxf&p_Doc_Ref=MCADID0002774_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-head-2e224d65a7%3Ase-1b93605b408dd1b05de4/download?source=1)
 - Delivery: original; DXF; 27880 bytes
 - Delivery SHA-256: 1562da1952de6dd18a3d4def70eeb139d398ac1e000f94e60f134dac59ea3542
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002774_3D-simplified.stp&p_Doc_Ref=MCADID0002774_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-head-2e224d65a7%3Ase-5d166ead9ee09945642a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-head-2e224d65a7/se-5d166ead9ee09945642a)
 - Redistribution: unknown
 - Original SHA-256: 76258863e43046be1aa8cfb5437a6fb076873b8152e80412fede7efabc17087c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002774_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002774_3D-simplified.stp&p_Doc_Ref=MCADID0002774_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-head-2e224d65a7%3Ase-5d166ead9ee09945642a/download?source=1)
 - Delivery: source-bundle; ZIP; 52344 bytes
 - Delivery SHA-256: 6794f43fb83b351a47241e12e4cebc739644b244f39ef2bf161c8042dc883353
 

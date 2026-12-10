@@ -36,9 +36,9 @@ Use the manufacturer configuration named Push-in terminal, Knife Disconnect, gre
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push-in terminal, Knife Disconnect, grey, 3pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010472_3D-CAD/))
-- Source document: MCADPE0010472\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010472_2D-front.dxf&p_Doc_Ref=MCADPE0010472_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010472\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010472_3D-simplified.stp&p_Doc_Ref=MCADPE0010472_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.2 × 73.7 × 36.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010472_3D-simplified.stp&p_Doc_Ref=MCADPE0010472_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010472\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-knife-disconnect-grey-3pts-2-5mm-cb0cfe789b%3Ase-ce12d7b296cbfaae1b55/download?source=1))
+- Source document: MCADPE0010472\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-knife-disconnect-grey-3pts-2-5mm-cb0cfe789b%3Ase-76c4f0a81cc2ae3a2020/download?source=1))
+- Source-model envelope: 5.2 × 73.7 × 36.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-knife-disconnect-grey-3pts-2-5mm-cb0cfe789b%3Ase-76c4f0a81cc2ae3a2020/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010472_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010472_2D-front.dxf&p_Doc_Ref=MCADPE0010472_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-knife-disconnect-grey-3pts-2-5mm-cb0cfe789b%3Ase-ce12d7b296cbfaae1b55/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-knife-disconnect-grey-3pts-2-5mm-cb0cfe789b/se-ce12d7b296cbfaae1b55)
 - Redistribution: unknown
 - Original SHA-256: 01284148d4c1e291f95e026c4e8d494bb2bcc5ed0139129f658142d21c5ed236
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010472_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010472_2D-front.dxf&p_Doc_Ref=MCADPE0010472_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-knife-disconnect-grey-3pts-2-5mm-cb0cfe789b%3Ase-ce12d7b296cbfaae1b55/download?source=1)
 - Delivery: original; DXF; 62797 bytes
 - Delivery SHA-256: 01284148d4c1e291f95e026c4e8d494bb2bcc5ed0139129f658142d21c5ed236
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010472_3D-simplified.stp&p_Doc_Ref=MCADPE0010472_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-knife-disconnect-grey-3pts-2-5mm-cb0cfe789b%3Ase-76c4f0a81cc2ae3a2020/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-knife-disconnect-grey-3pts-2-5mm-cb0cfe789b/se-76c4f0a81cc2ae3a2020)
 - Redistribution: unknown
 - Original SHA-256: 7c1759570116ecc11d43a50973392653b940a61b4ddc2cd9393e3f70de01b9db
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010472_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010472_3D-simplified.stp&p_Doc_Ref=MCADPE0010472_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-knife-disconnect-grey-3pts-2-5mm-cb0cfe789b%3Ase-76c4f0a81cc2ae3a2020/download?source=1)
 - Delivery: source-bundle; ZIP; 183541 bytes
 - Delivery SHA-256: 8c7aa76063da3acfee5155a84b584d0df8c0b32e5bbd540e5ab63de9f3e10621
 

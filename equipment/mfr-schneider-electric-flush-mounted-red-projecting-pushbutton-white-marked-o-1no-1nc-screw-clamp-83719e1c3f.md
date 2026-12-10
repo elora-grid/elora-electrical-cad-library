@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted red projecting pushbutton
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted red projecting pushbutton white "marked O" 1NO 1NC screw clamp ([source](https://www.se.com/us/en/download/document/MCADID0002152_3D-CAD/))
-- Source document: MCADID0002152\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002152_2D-front.dxf&p_Doc_Ref=MCADID0002152_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002152\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002152_3D-simplified.stp&p_Doc_Ref=MCADID0002152_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.4 × 78.5 × 53.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002152_3D-simplified.stp&p_Doc_Ref=MCADID0002152_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002152\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-white-marked-o-1no-1nc-screw-clamp-83719e1c3f%3Ase-dbaa72a6f9bf64a3b942/download?source=1))
+- Source document: MCADID0002152\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-white-marked-o-1no-1nc-screw-clamp-83719e1c3f%3Ase-f3513978e3340e80fb17/download?source=1))
+- Source-model envelope: 36.4 × 78.5 × 53.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-white-marked-o-1no-1nc-screw-clamp-83719e1c3f%3Ase-f3513978e3340e80fb17/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002152_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002152_2D-front.dxf&p_Doc_Ref=MCADID0002152_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-white-marked-o-1no-1nc-screw-clamp-83719e1c3f%3Ase-dbaa72a6f9bf64a3b942/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-white-marked-o-1no-1nc-screw-clamp-83719e1c3f/se-dbaa72a6f9bf64a3b942)
 - Redistribution: unknown
 - Original SHA-256: b06843adb2c5e3446f772422b20f4cf86889b149195ad8235b37e59644370514
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002152_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002152_2D-front.dxf&p_Doc_Ref=MCADID0002152_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-white-marked-o-1no-1nc-screw-clamp-83719e1c3f%3Ase-dbaa72a6f9bf64a3b942/download?source=1)
 - Delivery: source-bundle; ZIP; 27784 bytes
 - Delivery SHA-256: b080de70afe579da62a5c8b3253cda9d13fa22549a741e1cf488c4256a565a5d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002152_3D-simplified.stp&p_Doc_Ref=MCADID0002152_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-white-marked-o-1no-1nc-screw-clamp-83719e1c3f%3Ase-f3513978e3340e80fb17/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-white-marked-o-1no-1nc-screw-clamp-83719e1c3f/se-f3513978e3340e80fb17)
 - Redistribution: unknown
 - Original SHA-256: 383b32ce5c2d4edef29d278f9f62077366cbc1d989ee0ab21a92cc103fbb9dde
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002152_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002152_3D-simplified.stp&p_Doc_Ref=MCADID0002152_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-white-marked-o-1no-1nc-screw-clamp-83719e1c3f%3Ase-f3513978e3340e80fb17/download?source=1)
 - Delivery: source-bundle; ZIP; 478964 bytes
 - Delivery SHA-256: 852c8889d38be1ba85deed927b6753d20a6529a300aff09d58acc827235758a7
 

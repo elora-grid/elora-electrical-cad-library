@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB113S_2D-front.dxf&p_Doc_Ref=MX9SB113S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-1-row-13-mod-surface-ecf3cc181a%3Anative-82072d97baa6462288bcd86e-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-1-row-13-mod-surface-ecf3cc181a/native-82072d97baa6462288bcd86e-dxf)
 - Redistribution: unknown
 - Original SHA-256: 82072d97baa6462288bcd86ed4d18d524aaa6b397eb87af557786486d2823f62
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB113S_2D-front.dxf&p_Doc_Ref=MX9SB113S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-1-row-13-mod-surface-ecf3cc181a%3Anative-82072d97baa6462288bcd86e-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB113S_2D-front.dxf&p_Doc_Ref=MX9SB113S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-1-row-13-mod-surface-ecf3cc181a%3Anative-82072d97baa6462288bcd86e-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 7323 bytes
 - Delivery SHA-256: 82ef8823497b1bcca97a6bfa97e624a00cefdd5d835b84db3d1e7af5f83f4aef
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB113S_3D-simplified.stp&p_Doc_Ref=MX9SB113S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-1-row-13-mod-surface-ecf3cc181a%3Anative-23b19ca54c39a35418f47ed6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-1-row-13-mod-surface-ecf3cc181a/native-23b19ca54c39a35418f47ed6-step)
 - Redistribution: unknown
 - Original SHA-256: 23b19ca54c39a35418f47ed630a468a960d243d224ea002623066eff54d29772
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB113S_3D-simplified.stp&p_Doc_Ref=MX9SB113S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-1-row-13-mod-surface-ecf3cc181a%3Anative-23b19ca54c39a35418f47ed6-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB113S_3D-simplified.stp&p_Doc_Ref=MX9SB113S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-1-row-13-mod-surface-ecf3cc181a%3Anative-23b19ca54c39a35418f47ed6-step/download?source=1)
 - Delivery: source-bundle; ZIP; 947698 bytes
 - Delivery SHA-256: 8b4bda145b2c8a0b5c08b2eab8dea897f91fe77907daa53bb4a12678835d7927
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Illuminated push-button, Harmony 9001K,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Illuminated push-button, Harmony 9001K, metal, metal guard flush, red, 30mm, spring return, LED red, 24-28V, 1 C/O ([source](https://www.se.com/us/en/download/document/9001K3L35LRRH13_3DCAD/))
-- Source document: 9001K3L35LRRH13\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001K3L35LRRH13_2D-front.dwg.DXF&p_Doc_Ref=9001K3L35LRRH13_3DCAD&p_enDocType=CAD))
-- Source document: 9001K3L35LRRH13\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001K3L35LRRH13.STEP&p_Doc_Ref=9001K3L35LRRH13_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 41.2 × 54.1 × 100.4 mm ([source](https://download.se.com/files?p_File_Name=9001K3L35LRRH13.STEP&p_Doc_Ref=9001K3L35LRRH13_3DCAD&p_enDocType=CAD))
+- Source document: 9001K3L35LRRH13\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-push-button-harmony-9001k-metal-metal-guard-flush-red-30mm-spring-return-l-4357267d44%3Ase-b184c80d168ecf1770b3/download?source=1))
+- Source document: 9001K3L35LRRH13\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-push-button-harmony-9001k-metal-metal-guard-flush-red-30mm-spring-return-l-4357267d44%3Ase-7e7d957af637c417c2d3/download?source=1))
+- Source-model envelope: 41.2 × 54.1 × 100.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-push-button-harmony-9001k-metal-metal-guard-flush-red-30mm-spring-return-l-4357267d44%3Ase-7e7d957af637c417c2d3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001K3L35LRRH13_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001K3L35LRRH13_2D-front.dwg.DXF&p_Doc_Ref=9001K3L35LRRH13_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-push-button-harmony-9001k-metal-metal-guard-flush-red-30mm-spring-return-l-4357267d44%3Ase-b184c80d168ecf1770b3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-illuminated-push-button-harmony-9001k-metal-metal-guard-flush-red-30mm-spring-return-l-4357267d44/se-b184c80d168ecf1770b3)
 - Redistribution: unknown
 - Original SHA-256: 84f43eebff1b1e21adcf784519f51708b64303a546fac6c49f3e8f0714e2fb35
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001K3L35LRRH13_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001K3L35LRRH13_2D-front.dwg.DXF&p_Doc_Ref=9001K3L35LRRH13_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-push-button-harmony-9001k-metal-metal-guard-flush-red-30mm-spring-return-l-4357267d44%3Ase-b184c80d168ecf1770b3/download?source=1)
 - Delivery: original; DXF; 118305 bytes
 - Delivery SHA-256: 84f43eebff1b1e21adcf784519f51708b64303a546fac6c49f3e8f0714e2fb35
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001K3L35LRRH13.STEP&p_Doc_Ref=9001K3L35LRRH13_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-push-button-harmony-9001k-metal-metal-guard-flush-red-30mm-spring-return-l-4357267d44%3Ase-7e7d957af637c417c2d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-illuminated-push-button-harmony-9001k-metal-metal-guard-flush-red-30mm-spring-return-l-4357267d44/se-7e7d957af637c417c2d3)
 - Redistribution: unknown
 - Original SHA-256: 068659f2eacec183d2775d4be5274a29b48d0bd50f1f2862d4b208f4ba15f91e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001K3L35LRRH13_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001K3L35LRRH13.STEP&p_Doc_Ref=9001K3L35LRRH13_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-push-button-harmony-9001k-metal-metal-guard-flush-red-30mm-spring-return-l-4357267d44%3Ase-7e7d957af637c417c2d3/download?source=1)
 - Delivery: source-bundle; ZIP; 443667 bytes
 - Delivery SHA-256: a1b4fe838602850e1e35f579628875e92f6b3eb14bba300cf08053b6a649c692
 

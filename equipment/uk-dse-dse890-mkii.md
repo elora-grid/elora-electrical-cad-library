@@ -79,7 +79,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: CAD
 - Purpose: y Typical Wiring Diagram (CAD)
-- [Official source](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse890-mkii/downloads/technical-drawing-cad/1355)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-dse-dse890-mkii%3Auk-dse-dse890-mkii-047088057b42/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

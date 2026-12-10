@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains 31548revC.dwg; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/269/BPGF_DWG.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-31548revc-634ce0ac5571%3Areviewed-fa089dec1df298c9657a/download?source=1)
 - Archive member: 31548revC.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-31548revc-634ce0ac5571/reviewed-fa089dec1df298c9657a)
 - Redistribution: unknown

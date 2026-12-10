@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Official STEP drawing: Dimension-Drawing-SmartShunt-300A-3D.STEP
-- [Official source](https://www.victronenergy.com/upload/documents/Dimension-Drawing-SmartShunt-300A-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dimension-drawing-smartshunt-300a-3d-c40893683e23%3Acad-dimension-drawing-smartshunt-300a-3d-step-22004e3842c851/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-dimension-drawing-smartshunt-300a-3d-c40893683e23/cad-dimension-drawing-smartshunt-300a-3d-step-22004e3842c851)
 - Redistribution: unknown
 - Original SHA-256: d2977551c63f8341d0524bffaf5425549caa16f106c62e70a2083012d5b0f8ae
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/drawing-dimension-drawing-smartshunt-300a-3d-c40893683e23)
 - Delivery: original; STEP; 1937939 bytes
 - Delivery SHA-256: d2977551c63f8341d0524bffaf5425549caa16f106c62e70a2083012d5b0f8ae
 

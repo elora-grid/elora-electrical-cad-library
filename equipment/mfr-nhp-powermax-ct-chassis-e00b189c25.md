@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/CT-Chassis-2D-DWG-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-powermax-ct-chassis-e00b189c25%3Anhp-37566/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-powermax-ct-chassis-e00b189c25/nhp-37566)
 - Redistribution: unknown
 - Original SHA-256: 81c42fce6b9825194af8338d4636606dea852b4f919b8fa1cd4d5eb0c308810d
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:09:57.220593+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/CT-Chassis-2D-DWG-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-powermax-ct-chassis-e00b189c25%3Anhp-37566/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/CT-Chassis-2D-DWG-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-powermax-ct-chassis-e00b189c25%3Anhp-37566/download?source=1)
 - Delivery: original; ZIP; 1155091 bytes
 - Delivery SHA-256: 81c42fce6b9825194af8338d4636606dea852b4f919b8fa1cd4d5eb0c308810d
 

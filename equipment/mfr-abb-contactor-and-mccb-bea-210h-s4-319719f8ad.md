@@ -34,7 +34,7 @@ Use the manufacturer configuration named Contactor and MCCB, BEA 210H/S4.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor and MCCB, BEA 210H/S4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-35.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-35.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-35.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-35.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-210h-s4-319719f8ad%3Aabb-0c9072a46398191c9f72/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-35.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-210h-s4-319719f8ad%3Aabb-0c9072a46398191c9f72/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-mccb-bea-210h-s4-319719f8ad/abb-0c9072a46398191c9f72)
 - Redistribution: unknown
 - Original SHA-256: a0a3234d9bc5364e984ca041c76fe422fb77d37a879f3ec444456630a33b688c
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-35.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-35.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-210h-s4-319719f8ad%3Aabb-0c9072a46398191c9f72/download?source=1)
 - Delivery: original; PDF; 44684 bytes
 - Delivery SHA-256: a0a3234d9bc5364e984ca041c76fe422fb77d37a879f3ec444456630a33b688c
 

@@ -38,8 +38,8 @@ OSS200G1L.stp, OSS200G1L, TERMINAL SHROUD, 1SCA022731R8910
 
 - Manufacturer configuration: OSS200G1L.stp, OSS200G1L, TERMINAL SHROUD, 1SCA022731R8910 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSS200G1L ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSS200G1L.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 43.4 × 74.7 × 114.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OSS200G1L.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss200g1l-ee96acb755%3Aabb-38daaa04a226eda5ce8e/download?source=1))
+- Source-model envelope: 43.4 × 74.7 × 114.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss200g1l-ee96acb755%3Aabb-38daaa04a226eda5ce8e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss200g1l-ee96acb755%3Aabb-38daaa04a226eda5ce8e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oss200g1l-ee96acb755/abb-38daaa04a226eda5ce8e)
 - Redistribution: unknown
 - Original SHA-256: 3bd44c78da1e92f52c1e2f019f141d63d3f9bd7ccd73c73f1cc6b8f70ac356a4
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS200G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss200g1l-ee96acb755%3Aabb-38daaa04a226eda5ce8e/download?source=1)
 - Delivery: original; STEP; 565844 bytes
 - Delivery SHA-256: 3bd44c78da1e92f52c1e2f019f141d63d3f9bd7ccd73c73f1cc6b8f70ac356a4
 

@@ -2,7 +2,7 @@
 
 Eaton M22-CK10-GVP — Contact element, Cage Clamp, Front fixing, 1 N/O, 24 V 3 A, 220 V 230 V 240 V 6 A, big pack. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199867) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199867.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199867.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/313a29dd-a9d2-4283-9375-9e784fc575fe/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199867) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199867.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199867.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199867)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 199867 ([source](https://ecat.eaton.com/downloads/313a29dd-a9d2-4283-9375-9e784fc575fe/cad_files_001.zip))
-- Manufacturer type: M22-CK10-GVP ([source](https://ecat.eaton.com/downloads/313a29dd-a9d2-4283-9375-9e784fc575fe/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/313a29dd-a9d2-4283-9375-9e784fc575fe/cad_files_001.zip))
+- Manufacturer reference: 199867 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199867))
+- Manufacturer type: M22-CK10-GVP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199867))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199867))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-contact-blocks-mcad-3d-models-m22-ck10.stp to place the original solid
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/313a29dd-a9d2-4283-9375-9e784fc575fe/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/313a29dd-a9d2-4283-9375-9e784fc575fe/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199867)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-ck10.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199867%3Anative-3c923b0dff8b8f1a1afe1292-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199867/native-3c923b0dff8b8f1a1afe1292-step)
 - Redistribution: unknown
 - Original SHA-256: 3c923b0dff8b8f1a1afe1292c7d8e67a3fc39ddd475c50ec8bd265d5218d647d
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-ck10.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199867%3Anative-3c923b0dff8b8f1a1afe1292-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-ck10.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199867%3Anative-3c923b0dff8b8f1a1afe1292-step/download?source=1)
 - Delivery: source-bundle; ZIP; 59033 bytes
 - Delivery SHA-256: 271beaf186433a035a604d1772e78bdbd7e0ec77fc5781a2f6cec7dc16e9f60b
 

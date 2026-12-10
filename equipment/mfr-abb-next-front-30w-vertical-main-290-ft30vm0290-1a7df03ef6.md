@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900226D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT FRONT 30W VERTICAL MAIN 290 - FT30VM0290 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900226D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900226D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900226D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 746.9 × 732.5 × 37.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900226D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900226D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-30w-vertical-main-290-ft30vm0290-1a7df03ef6%3Aabb-49b5ee775de48e4b554d/download?source=1))
+- Source-model envelope: 746.9 × 732.5 × 37.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-30w-vertical-main-290-ft30vm0290-1a7df03ef6%3Aabb-49b5ee775de48e4b554d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900226D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900226D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-30w-vertical-main-290-ft30vm0290-1a7df03ef6%3Aabb-49b5ee775de48e4b554d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-front-30w-vertical-main-290-ft30vm0290-1a7df03ef6/abb-49b5ee775de48e4b554d)
 - Redistribution: unknown
 - Original SHA-256: 1d41bc15ee16cb864866e9b98fbc53b027d03cd0f5f62cf28d8c589217b0a747
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900226D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900226D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-30w-vertical-main-290-ft30vm0290-1a7df03ef6%3Aabb-49b5ee775de48e4b554d/download?source=1)
 - Delivery: original; ZIP; 255535 bytes
 - Delivery SHA-256: 1d41bc15ee16cb864866e9b98fbc53b027d03cd0f5f62cf28d8c589217b0a747
 

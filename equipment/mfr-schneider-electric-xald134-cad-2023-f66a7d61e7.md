@@ -37,9 +37,9 @@ Use the manufacturer configuration named XALD134\_CAD\_2023.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XALD134\_CAD\_2023 ([source](https://www.se.com/us/en/download/document/XALD134_CAD_2023/))
-- Source document: XALD134\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xald134_2d-front.dxf&p_Doc_Ref=XALD134_CAD_2023&p_enDocType=CAD))
-- Source document: XALD134\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALD134.stp&p_Doc_Ref=XALD134_CAD_2023&p_enDocType=CAD))
-- Source-model envelope: 68 × 68 × 80.9 mm ([source](https://download.se.com/files?p_File_Name=XALD134.stp&p_Doc_Ref=XALD134_CAD_2023&p_enDocType=CAD))
+- Source document: XALD134\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald134-cad-2023-f66a7d61e7%3Ase-7664173b7cc3999950d0/download?source=1))
+- Source document: XALD134\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald134-cad-2023-f66a7d61e7%3Ase-688733dccc8fe5f9ae4a/download?source=1))
+- Source-model envelope: 68 × 68 × 80.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald134-cad-2023-f66a7d61e7%3Ase-688733dccc8fe5f9ae4a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALD134_CAD_2023/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xald134_2d-front.dxf&p_Doc_Ref=XALD134_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald134-cad-2023-f66a7d61e7%3Ase-7664173b7cc3999950d0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald134-cad-2023-f66a7d61e7/se-7664173b7cc3999950d0)
 - Redistribution: unknown
 - Original SHA-256: 48a70e5d804e1a8f7ba3e7448e1443883145cc55d6c867ec52afee2d70fbec68
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD134_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xald134_2d-front.dxf&p_Doc_Ref=XALD134_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald134-cad-2023-f66a7d61e7%3Ase-7664173b7cc3999950d0/download?source=1)
 - Delivery: original; DXF; 92799 bytes
 - Delivery SHA-256: 48a70e5d804e1a8f7ba3e7448e1443883145cc55d6c867ec52afee2d70fbec68
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALD134.stp&p_Doc_Ref=XALD134_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald134-cad-2023-f66a7d61e7%3Ase-688733dccc8fe5f9ae4a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald134-cad-2023-f66a7d61e7/se-688733dccc8fe5f9ae4a)
 - Redistribution: unknown
 - Original SHA-256: 27ce6a2716804e9d4b7147089f35634cbe11eb0fca33e65b33e55469e8b19f6a
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD134_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD134.stp&p_Doc_Ref=XALD134_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald134-cad-2023-f66a7d61e7%3Ase-688733dccc8fe5f9ae4a/download?source=1)
 - Delivery: source-bundle; ZIP; 657504 bytes
 - Delivery SHA-256: e78969830825666b207e136792593bc363b63c9cf1e81d8401720f1c1358b110
 

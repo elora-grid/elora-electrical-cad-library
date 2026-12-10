@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Außenlasche.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/HENSEL_ENYCASE_DK_KF_Unterteile.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-au-enlasche-15a1233c476b%3Areviewed-ede1b30442c9eabbde1d/download?source=1)
 - Archive member: Außenlasche.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

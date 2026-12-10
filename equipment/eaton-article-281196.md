@@ -2,7 +2,7 @@
 
 Eaton DILM12-XMV — Interlock, mechanical, for DILM7-15. Retained manufacturer CAD files and drawings for automation design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-281196) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-281196.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-281196.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-281196) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-281196.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-281196.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-281196)
 
 - Category: Automation & controls
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 281196 ([source](https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad_files_001.zip))
-- Manufacturer type: DILM12-XMV ([source](https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad_files_001.zip))
+- Manufacturer reference: 281196 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-281196))
+- Manufacturer type: DILM12-XMV ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-281196))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-281196))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dil\_m12\_xmv.stp to place the original solid geometry in your 3D assembly. 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/5f9c55ab-9f2f-4be1-b332-a105bc9b0580/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-281196)
 
 ## Choosing a file
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m12_xmv.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-938ac08f5f1c2625bd6dbfa8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-281196/native-938ac08f5f1c2625bd6dbfa8-step)
 - Redistribution: unknown
 - Original SHA-256: 938ac08f5f1c2625bd6dbfa856fb3b58fc1a3da3b3840e544795a8737619f5eb
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m12_xmv.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-938ac08f5f1c2625bd6dbfa8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m12_xmv.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-938ac08f5f1c2625bd6dbfa8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 13914 bytes
 - Delivery SHA-256: a65049179312f864934f8a1089a235af66b2e3fd030562d3577a35dcff4f54b2
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-dil-m12-xmv.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-ac70c339edaba8fba392f534-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-281196/native-ac70c339edaba8fba392f534-dwg)
 - Redistribution: unknown
 - Original SHA-256: ac70c339edaba8fba392f53493257b64360870e3a7ac1f38ea837834a314f3c5
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-dil-m12-xmv.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-ac70c339edaba8fba392f534-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-accessories-mcad-drawings-dil-m12-xmv.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-ac70c339edaba8fba392f534-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1063728 bytes
 - Delivery SHA-256: 77cd91ad20648fe2c7c5e94fd1ed3fab025c0564c1a0a0e4d2f57770b9d573b6
 
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: 3MF
 - Purpose: mesh converted from dil\_m12\_xmv.stp.
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m12_xmv.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-938ac08f5f1c2625bd6dbfa8-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 938ac08f5f1c2625bd6dbfa856fb3b58fc1a3da3b3840e544795a8737619f5eb
@@ -137,9 +137,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m12_xmv.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-938ac08f5f1c2625bd6dbfa8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m12_xmv.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-938ac08f5f1c2625bd6dbfa8-step/download?source=1)
 - Delivery: converted; 3MF; 39680 bytes
 - Delivery SHA-256: b248862daf6b1548da879fa5ac6e514dc906f0634f8081cb5532996dc4d40ff2
 
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STL
 - Purpose: mesh converted from dil\_m12\_xmv.stp.
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m12_xmv.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-938ac08f5f1c2625bd6dbfa8-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 938ac08f5f1c2625bd6dbfa856fb3b58fc1a3da3b3840e544795a8737619f5eb
@@ -156,9 +156,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m12_xmv.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-938ac08f5f1c2625bd6dbfa8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_m12_xmv.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-281196%3Anative-938ac08f5f1c2625bd6dbfa8-step/download?source=1)
 - Delivery: converted; STL; 129684 bytes
 - Delivery SHA-256: eeba5c0b679981946315d958bb56940da75530dc7e7a461b3e44ee4f87732b8a
 

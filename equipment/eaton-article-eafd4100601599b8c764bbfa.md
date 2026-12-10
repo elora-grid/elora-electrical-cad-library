@@ -2,7 +2,7 @@
 
 Eaton 80NHG1BI-690 — Fuse-link, low voltage, 80 A, AC 690 V, NH1, gL/gG, IEC, dual indicator, insulated gripping lugs. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-eafd4100601599b8c764bbfa) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-eafd4100601599b8c764bbfa.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-eafd4100601599b8c764bbfa.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e1da7180-6a53-4fc8-a408-19d972b6aa14/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-eafd4100601599b8c764bbfa) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-eafd4100601599b8c764bbfa.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-eafd4100601599b8c764bbfa.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-eafd4100601599b8c764bbfa)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -33,8 +33,8 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 80NHG1BI-690 ([source](https://ecat.eaton.com/downloads/e1da7180-6a53-4fc8-a408-19d972b6aa14/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/e1da7180-6a53-4fc8-a408-19d972b6aa14/cad_files_001.zip))
+- Manufacturer reference: 80NHG1BI-690 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-eafd4100601599b8c764bbfa))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-eafd4100601599b8c764bbfa))
 
 ## What the equipment does
 
@@ -58,7 +58,7 @@ Use eaton-iec-lv-fuses-mcad-3d-models-50-250a-nh-1bi.stp to place the original s
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e1da7180-6a53-4fc8-a408-19d972b6aa14/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e1da7180-6a53-4fc8-a408-19d972b6aa14/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-eafd4100601599b8c764bbfa)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-50-250a-nh-1bi.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-eafd4100601599b8c764bbfa%3Anative-c48d9890adbbf687fcc49db2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-eafd4100601599b8c764bbfa/native-c48d9890adbbf687fcc49db2-step)
 - Redistribution: unknown
 - Original SHA-256: c48d9890adbbf687fcc49db215558f112ca6e884934db6fdb94bb8e29c5eadbe
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-50-250a-nh-1bi.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-eafd4100601599b8c764bbfa%3Anative-c48d9890adbbf687fcc49db2-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-50-250a-nh-1bi.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-eafd4100601599b8c764bbfa%3Anative-c48d9890adbbf687fcc49db2-step/download?source=1)
 - Delivery: source-bundle; ZIP; 331988 bytes
 - Delivery SHA-256: 62d485ca240d0898fabdf42df801b01cfda19f26a7eb616373380e81e2c46bb6
 

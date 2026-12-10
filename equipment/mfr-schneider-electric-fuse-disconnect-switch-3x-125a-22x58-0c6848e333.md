@@ -36,9 +36,9 @@ Use the manufacturer configuration named FUSE DISCONNECT SWITCH 3X 125A 22X58.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: FUSE DISCONNECT SWITCH 3X 125A 22X58 ([source](https://www.se.com/us/en/download/document/GS2K3_3D-CAD/))
-- Source document: GS2K3\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GS2K3_2D-front.dxf&p_Doc_Ref=GS2K3_3D-CAD&p_enDocType=CAD))
-- Source document: GS2K3\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GS2K3_3D-simplified.stp&p_Doc_Ref=GS2K3_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 148.8 × 162 × 117 mm ([source](https://download.se.com/files?p_File_Name=GS2K3_3D-simplified.stp&p_Doc_Ref=GS2K3_3D-CAD&p_enDocType=CAD))
+- Source document: GS2K3\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-disconnect-switch-3x-125a-22x58-0c6848e333%3Ase-6f07eb664017c9d08c09/download?source=1))
+- Source document: GS2K3\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-disconnect-switch-3x-125a-22x58-0c6848e333%3Ase-08b91403005dd7e25e2f/download?source=1))
+- Source-model envelope: 148.8 × 162 × 117 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-disconnect-switch-3x-125a-22x58-0c6848e333%3Ase-08b91403005dd7e25e2f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GS2K3_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=GS2K3_2D-front.dxf&p_Doc_Ref=GS2K3_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-disconnect-switch-3x-125a-22x58-0c6848e333%3Ase-6f07eb664017c9d08c09/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fuse-disconnect-switch-3x-125a-22x58-0c6848e333/se-6f07eb664017c9d08c09)
 - Redistribution: unknown
 - Original SHA-256: 91c2997aba5944aad89d9b885da33faf002b9f80d95ff7e7c2487441a5e5bece
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GS2K3_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GS2K3_2D-front.dxf&p_Doc_Ref=GS2K3_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-disconnect-switch-3x-125a-22x58-0c6848e333%3Ase-6f07eb664017c9d08c09/download?source=1)
 - Delivery: source-bundle; ZIP; 14902 bytes
 - Delivery SHA-256: 93a3301cefed00083c955fb932e51481d3e12022901cfe3b4b8e77977b319ea2
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=GS2K3_3D-simplified.stp&p_Doc_Ref=GS2K3_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-disconnect-switch-3x-125a-22x58-0c6848e333%3Ase-08b91403005dd7e25e2f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fuse-disconnect-switch-3x-125a-22x58-0c6848e333/se-08b91403005dd7e25e2f)
 - Redistribution: unknown
 - Original SHA-256: 1226b7fe0dcece081e7d63c050ea4ff37cb37a432ee0a3bbc73d8b9f3813e619
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GS2K3_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GS2K3_3D-simplified.stp&p_Doc_Ref=GS2K3_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fuse-disconnect-switch-3x-125a-22x58-0c6848e333%3Ase-08b91403005dd7e25e2f/download?source=1)
 - Delivery: source-bundle; ZIP; 468157 bytes
 - Delivery SHA-256: 0f62e1d92ec379efea2ca7152fb2d3a9141d6f731ae24a20c7741ed3ad0b1e08
 

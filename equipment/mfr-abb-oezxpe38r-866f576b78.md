@@ -38,8 +38,8 @@ OEZXPE38R.stp 1SCA022399R0710
 
 - Manufacturer configuration: OEZXPE38R.stp 1SCA022399R0710 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE38R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXPE38R ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE38R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXPE38R.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE38R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 803.5 × 331.1 × 62 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE38R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXPE38R.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe38r-866f576b78%3Aabb-20879f75bc0f584ce0db/download?source=1))
+- Source-model envelope: 803.5 × 331.1 × 62 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe38r-866f576b78%3Aabb-20879f75bc0f584ce0db/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE38R.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE38R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe38r-866f576b78%3Aabb-20879f75bc0f584ce0db/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxpe38r-866f576b78/abb-20879f75bc0f584ce0db)
 - Redistribution: unknown
 - Original SHA-256: d4ede23425c8684d6615559aa8ac439b4a5ff1e32aa945592b5d3c7e0fdc8e11
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE38R.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPE38R.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpe38r-866f576b78%3Aabb-20879f75bc0f584ce0db/download?source=1)
 - Delivery: original; STEP; 2567332 bytes
 - Delivery SHA-256: d4ede23425c8684d6615559aa8ac439b4a5ff1e32aa945592b5d3c7e0fdc8e11
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerPact H-Frame Molded Case Circuit B
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerPact H-Frame Molded Case Circuit Breakers - HJPA padlock attachment ([source](https://www.se.com/us/en/download/document/MCADPP0003463_3D-CAD/))
-- Source document: MCADPP0003463\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003463_2D-front.dxf&p_Doc_Ref=MCADPP0003463_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003463\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003463_3D-simplified.stp&p_Doc_Ref=MCADPP0003463_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 59 × 60 × 20.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003463_3D-simplified.stp&p_Doc_Ref=MCADPP0003463_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003463\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-frame-molded-case-circuit-breakers-hjpa-padlock-attachment-0d606ff35f%3Ase-30c2c55b6b5cd39dee36/download?source=1))
+- Source document: MCADPP0003463\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-frame-molded-case-circuit-breakers-hjpa-padlock-attachment-0d606ff35f%3Ase-feb0658e9b3ef25814c7/download?source=1))
+- Source-model envelope: 59 × 60 × 20.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-frame-molded-case-circuit-breakers-hjpa-padlock-attachment-0d606ff35f%3Ase-feb0658e9b3ef25814c7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003463_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003463_2D-front.dxf&p_Doc_Ref=MCADPP0003463_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-frame-molded-case-circuit-breakers-hjpa-padlock-attachment-0d606ff35f%3Ase-30c2c55b6b5cd39dee36/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-h-frame-molded-case-circuit-breakers-hjpa-padlock-attachment-0d606ff35f/se-30c2c55b6b5cd39dee36)
 - Redistribution: unknown
 - Original SHA-256: 6df83aaea5727f4dfc252ae52fb11bbe5ca469899c0a6da4b0a98af870f072b6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003463_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003463_2D-front.dxf&p_Doc_Ref=MCADPP0003463_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-frame-molded-case-circuit-breakers-hjpa-padlock-attachment-0d606ff35f%3Ase-30c2c55b6b5cd39dee36/download?source=1)
 - Delivery: original; DXF; 44849 bytes
 - Delivery SHA-256: 6df83aaea5727f4dfc252ae52fb11bbe5ca469899c0a6da4b0a98af870f072b6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003463_3D-simplified.stp&p_Doc_Ref=MCADPP0003463_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-frame-molded-case-circuit-breakers-hjpa-padlock-attachment-0d606ff35f%3Ase-feb0658e9b3ef25814c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-h-frame-molded-case-circuit-breakers-hjpa-padlock-attachment-0d606ff35f/se-feb0658e9b3ef25814c7)
 - Redistribution: unknown
 - Original SHA-256: b40116650c2619f33920e512eec4f5f34d92f4146b99eb5bafd2c653244cc096
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003463_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003463_3D-simplified.stp&p_Doc_Ref=MCADPP0003463_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-h-frame-molded-case-circuit-breakers-hjpa-padlock-attachment-0d606ff35f%3Ase-feb0658e9b3ef25814c7/download?source=1)
 - Delivery: source-bundle; ZIP; 138026 bytes
 - Delivery SHA-256: e2bba684e79ca61e9da1d9ab956183b74c0149932135e0e03cbd67ce05b1cdb1
 

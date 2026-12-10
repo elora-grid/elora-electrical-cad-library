@@ -36,9 +36,9 @@ Use the manufacturer configuration named Harmony XAC, Double contact block, spri
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony XAC, Double contact block, spring return, front mounting, single speed C/O ([source](https://www.se.com/us/en/download/document/XESD1181-3dCAD/))
-- Source document: XESD1181-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xesd1181-3dCAD_2D-front.DXF&p_Doc_Ref=XESD1181-3dCAD&p_enDocType=CAD))
-- Source document: XESD1181-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xesd1181-3dCAD.stp&p_Doc_Ref=XESD1181-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 80 × 64 × 59 mm ([source](https://download.se.com/files?p_File_Name=xesd1181-3dCAD.stp&p_Doc_Ref=XESD1181-3dCAD&p_enDocType=CAD))
+- Source document: XESD1181-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-front-mounting-single-speed-c-o-6fcc061dd8%3Ase-8b2559c67fc4a3754391/download?source=1))
+- Source document: XESD1181-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-front-mounting-single-speed-c-o-6fcc061dd8%3Ase-54b388dfe462c3045df8/download?source=1))
+- Source-model envelope: 80 × 64 × 59 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-front-mounting-single-speed-c-o-6fcc061dd8%3Ase-54b388dfe462c3045df8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XESD1181-3dCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xesd1181-3dCAD_2D-front.DXF&p_Doc_Ref=XESD1181-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-front-mounting-single-speed-c-o-6fcc061dd8%3Ase-8b2559c67fc4a3754391/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-front-mounting-single-speed-c-o-6fcc061dd8/se-8b2559c67fc4a3754391)
 - Redistribution: unknown
 - Original SHA-256: 2eb1cac403b13600f617082a58246e76f2579654e454de07df86308a9d9ee099
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XESD1181-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xesd1181-3dCAD_2D-front.DXF&p_Doc_Ref=XESD1181-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-front-mounting-single-speed-c-o-6fcc061dd8%3Ase-8b2559c67fc4a3754391/download?source=1)
 - Delivery: original; DXF; 108900 bytes
 - Delivery SHA-256: 2eb1cac403b13600f617082a58246e76f2579654e454de07df86308a9d9ee099
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=xesd1181-3dCAD.stp&p_Doc_Ref=XESD1181-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-front-mounting-single-speed-c-o-6fcc061dd8%3Ase-54b388dfe462c3045df8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-front-mounting-single-speed-c-o-6fcc061dd8/se-54b388dfe462c3045df8)
 - Redistribution: unknown
 - Original SHA-256: 43b5b8600e46ad29f82a2bdd6ed2dbba06701e082fd4281ace46463fea592e41
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XESD1181-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xesd1181-3dCAD.stp&p_Doc_Ref=XESD1181-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-front-mounting-single-speed-c-o-6fcc061dd8%3Ase-54b388dfe462c3045df8/download?source=1)
 - Delivery: original; STEP; 100863 bytes
 - Delivery SHA-256: 43b5b8600e46ad29f82a2bdd6ed2dbba06701e082fd4281ace46463fea592e41
 

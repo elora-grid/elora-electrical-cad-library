@@ -2,7 +2,7 @@
 
 Eaton 170M5923 — n/a. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e1cd70b7d48c56d340905433) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e1cd70b7d48c56d340905433.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e1cd70b7d48c56d340905433.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/83740c2c-c63e-4eb8-ba2c-976619b53cfe/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e1cd70b7d48c56d340905433) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e1cd70b7d48c56d340905433.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e1cd70b7d48c56d340905433.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e1cd70b7d48c56d340905433)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -33,8 +33,8 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170M5923 ([source](https://ecat.eaton.com/downloads/83740c2c-c63e-4eb8-ba2c-976619b53cfe/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/83740c2c-c63e-4eb8-ba2c-976619b53cfe/cad_files_001.zip))
+- Manufacturer reference: 170M5923 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e1cd70b7d48c56d340905433))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e1cd70b7d48c56d340905433))
 
 ## What the equipment does
 
@@ -58,7 +58,7 @@ Use eaton-fuse-links-and-accessories-mcad-3d-models-170m5923.stp to place the or
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/83740c2c-c63e-4eb8-ba2c-976619b53cfe/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/83740c2c-c63e-4eb8-ba2c-976619b53cfe/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e1cd70b7d48c56d340905433)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-fuse-links-and-accessories-mcad-3d-models-170m5923.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e1cd70b7d48c56d340905433%3Anative-d438a8d70c37b84ed3d96df1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-e1cd70b7d48c56d340905433/native-d438a8d70c37b84ed3d96df1-step)
 - Redistribution: unknown
 - Original SHA-256: d438a8d70c37b84ed3d96df15c8ff185bae806da47570d580633adde8b89999f
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-fuse-links-and-accessories-mcad-3d-models-170m5923.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e1cd70b7d48c56d340905433%3Anative-d438a8d70c37b84ed3d96df1-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-fuse-links-and-accessories-mcad-3d-models-170m5923.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e1cd70b7d48c56d340905433%3Anative-d438a8d70c37b84ed3d96df1-step/download?source=1)
 - Delivery: source-bundle; ZIP; 557653 bytes
 - Delivery SHA-256: f44eaadac0c504f4016a9e4d09509bfb1eaa34de8af259be366ec5403dcc4d3c
 

@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F2600.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2600.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-t2-pluggable-prom-high-profile-double-3l-ts-e55846e1cf%3A26d1a39fcafa90cc3e2b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t1-t2-pluggable-prom-high-profile-double-3l-ts-e55846e1cf/26d1a39fcafa90cc3e2b)
 - Redistribution: unknown
 - Original SHA-256: 26d1a39fcafa90cc3e2b2ab847e6cb8e1cbc67338eca6d17f3f5bf8d6de666fe
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2600.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-t2-pluggable-prom-high-profile-double-3l-ts-e55846e1cf%3A26d1a39fcafa90cc3e2b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2600.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t1-t2-pluggable-prom-high-profile-double-3l-ts-e55846e1cf%3A26d1a39fcafa90cc3e2b/download?source=1)
 - Delivery: original; PDF; 135373 bytes
 - Delivery SHA-256: 26d1a39fcafa90cc3e2b2ab847e6cb8e1cbc67338eca6d17f3f5bf8d6de666fe
 

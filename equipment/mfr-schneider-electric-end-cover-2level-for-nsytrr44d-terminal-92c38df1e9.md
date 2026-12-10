@@ -36,9 +36,9 @@ Use the manufacturer configuration named End Cover 2Level for NSYTRR44D terminal
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: End Cover 2Level for NSYTRR44D terminal ([source](https://www.se.com/us/en/download/document/MCADPE0010368_3D-CAD/))
-- Source document: MCADPE0010368\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010368_2D-front.dxf&p_Doc_Ref=MCADPE0010368_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010368\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010368_3D-simplified.stp&p_Doc_Ref=MCADPE0010368_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2.2 × 90.7 × 60.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010368_3D-simplified.stp&p_Doc_Ref=MCADPE0010368_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010368\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2level-for-nsytrr44d-terminal-92c38df1e9%3Ase-517631449b45ad1d69c1/download?source=1))
+- Source document: MCADPE0010368\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2level-for-nsytrr44d-terminal-92c38df1e9%3Ase-bcb44c3266c235ed0d79/download?source=1))
+- Source-model envelope: 2.2 × 90.7 × 60.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2level-for-nsytrr44d-terminal-92c38df1e9%3Ase-bcb44c3266c235ed0d79/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010368_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010368_2D-front.dxf&p_Doc_Ref=MCADPE0010368_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2level-for-nsytrr44d-terminal-92c38df1e9%3Ase-517631449b45ad1d69c1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-cover-2level-for-nsytrr44d-terminal-92c38df1e9/se-517631449b45ad1d69c1)
 - Redistribution: unknown
 - Original SHA-256: 2a5c09811f13fd76758d32c8e1196fe1db3127f0e069c83d3cd38ac98152ad3a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010368_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010368_2D-front.dxf&p_Doc_Ref=MCADPE0010368_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2level-for-nsytrr44d-terminal-92c38df1e9%3Ase-517631449b45ad1d69c1/download?source=1)
 - Delivery: original; DXF; 16185 bytes
 - Delivery SHA-256: 2a5c09811f13fd76758d32c8e1196fe1db3127f0e069c83d3cd38ac98152ad3a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010368_3D-simplified.stp&p_Doc_Ref=MCADPE0010368_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2level-for-nsytrr44d-terminal-92c38df1e9%3Ase-bcb44c3266c235ed0d79/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-cover-2level-for-nsytrr44d-terminal-92c38df1e9/se-bcb44c3266c235ed0d79)
 - Redistribution: unknown
 - Original SHA-256: ae17514fdb944fb190a9429ce030700c77f4e640d2cd19dc0389f4d949643a58
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010368_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010368_3D-simplified.stp&p_Doc_Ref=MCADPE0010368_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2level-for-nsytrr44d-terminal-92c38df1e9%3Ase-bcb44c3266c235ed0d79/download?source=1)
 - Delivery: original; STEP; 69530 bytes
 - Delivery SHA-256: ae17514fdb944fb190a9429ce030700c77f4e640d2cd19dc0389f4d949643a58
 

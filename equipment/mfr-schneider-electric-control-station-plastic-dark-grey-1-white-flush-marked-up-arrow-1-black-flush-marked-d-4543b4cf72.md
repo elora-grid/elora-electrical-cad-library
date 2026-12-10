@@ -37,9 +37,9 @@ Use the manufacturer configuration named Control station, plastic, dark grey, 1 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control station, plastic, dark grey, 1 white flush marked UP ARROW/1 black flush marked DOWN ARROW push buttons, Ø22 , spring return, UL/CSA certified ([source](https://www.se.com/us/en/download/document/XALD222H7-3d/))
-- Source document: XALD222H7-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALD222H7-3d_2D-front.DXF&p_Doc_Ref=XALD222H7-3d&p_enDocType=CAD))
-- Source document: XALD222H7-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALD222H7-3d.stp&p_Doc_Ref=XALD222H7-3d&p_enDocType=CAD))
-- Source-model envelope: 68 × 106 × 65 mm ([source](https://download.se.com/files?p_File_Name=XALD222H7-3d.stp&p_Doc_Ref=XALD222H7-3d&p_enDocType=CAD))
+- Source document: XALD222H7-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-white-flush-marked-up-arrow-1-black-flush-marked-d-4543b4cf72%3Ase-a046df291c84c0e43608/download?source=1))
+- Source document: XALD222H7-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-white-flush-marked-up-arrow-1-black-flush-marked-d-4543b4cf72%3Ase-5b5ab2a0df648c2362a8/download?source=1))
+- Source-model envelope: 68 × 106 × 65 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-white-flush-marked-up-arrow-1-black-flush-marked-d-4543b4cf72%3Ase-5b5ab2a0df648c2362a8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALD222H7-3d/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALD222H7-3d_2D-front.DXF&p_Doc_Ref=XALD222H7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-white-flush-marked-up-arrow-1-black-flush-marked-d-4543b4cf72%3Ase-a046df291c84c0e43608/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-dark-grey-1-white-flush-marked-up-arrow-1-black-flush-marked-d-4543b4cf72/se-a046df291c84c0e43608)
 - Redistribution: unknown
 - Original SHA-256: 617929982609052ebffb6f044dd8e60a6619393922e716578e835efe4003f8a2
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD222H7-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD222H7-3d_2D-front.DXF&p_Doc_Ref=XALD222H7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-white-flush-marked-up-arrow-1-black-flush-marked-d-4543b4cf72%3Ase-a046df291c84c0e43608/download?source=1)
 - Delivery: source-bundle; ZIP; 16542 bytes
 - Delivery SHA-256: 14e1a3f5b1fbb2e4913cec4e43a28ca547bcc0cfa0dab99ccc5d312617aa4e30
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALD222H7-3d.stp&p_Doc_Ref=XALD222H7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-white-flush-marked-up-arrow-1-black-flush-marked-d-4543b4cf72%3Ase-5b5ab2a0df648c2362a8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-dark-grey-1-white-flush-marked-up-arrow-1-black-flush-marked-d-4543b4cf72/se-5b5ab2a0df648c2362a8)
 - Redistribution: unknown
 - Original SHA-256: 6418457eae03b5071022aa17987b8f4f5524658eb702c66459a087fe2c1871ee
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD222H7-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD222H7-3d.stp&p_Doc_Ref=XALD222H7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-white-flush-marked-up-arrow-1-black-flush-marked-d-4543b4cf72%3Ase-5b5ab2a0df648c2362a8/download?source=1)
 - Delivery: source-bundle; ZIP; 586938 bytes
 - Delivery SHA-256: f1b3227027be08f6f6e11077f99771719a79bdc78ef19be2a096799da1dd2adf
 

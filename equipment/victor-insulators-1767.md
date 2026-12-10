@@ -39,12 +39,12 @@ Use the row for 1767 on PDF page 8. The download is the complete catalogue, not 
 
 ## Source-linked technical facts
 
-- Height (in.): 12 ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=8))
-- ANSI TR reference: 225 227 ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=8))
-- Voltage rating (kV): 15 ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=8))
-- BIL (kV): 110 ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=8))
-- Cantilever strength (lb): 4000 4000 ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=8))
-- Import alternative: 1767I ([source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=8))
+- Height (in.): 12 ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1767%3Acatalogue/download?source=1))
+- ANSI TR reference: 225 227 ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1767%3Acatalogue/download?source=1))
+- Voltage rating (kV): 15 ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1767%3Acatalogue/download?source=1))
+- BIL (kV): 110 ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1767%3Acatalogue/download?source=1))
+- Cantilever strength (lb): 4000 4000 ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1767%3Acatalogue/download?source=1))
+- Import alternative: 1767I ([source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1767%3Acatalogue/download?source=1))
 
 ## What the equipment does
 
@@ -68,7 +68,7 @@ Use Victor-Insulators-2026-Catalog\_full-Substation.pdf to read the original she
 
 Victor Insulators supplied the original files through https://www.victorinsulators.com/products/substation-products/station-posts/. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Victor Insulators official source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=8)
+- [Victor Insulators official source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1767%3Acatalogue/download?source=1)
 
 ## Choosing a file
 
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer catalogue with 1767 data and outline references on PDF page 8
-- [Official source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1767%3Acatalogue/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victor-insulators-1767/catalogue)
 - Redistribution: unknown
 - Original SHA-256: cd4b2c7e19718be233ee6820589e786bc30f6f80eaff72afd5889943d3fad5ec
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://www.victorinsulators.com/products/substation-products/station-posts/)
 - Rights review: Current manufacturer download listing and the complete catalogue text were inspected. No explicit reproduction prohibition was identified in this catalogue. Copyright remains with the named manufacturer; no redistribution licence is asserted.
 - [Rights evidence](https://www.victorinsulators.com/products/substation-products/station-posts/)
-- [Rights evidence](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victor-insulators-1767%3Acatalogue/download?source=1)
 - Delivery: original; PDF; 14636783 bytes
 - Delivery SHA-256: cd4b2c7e19718be233ee6820589e786bc30f6f80eaff72afd5889943d3fad5ec
 

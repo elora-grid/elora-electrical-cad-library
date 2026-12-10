@@ -36,9 +36,9 @@ Use the manufacturer configuration named POWERLOGIC INTEGRATED METER ION7400.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: POWERLOGIC INTEGRATED METER ION7400 ([source](https://www.se.com/us/en/download/document/MCADDE0000199_3D-CAD/))
-- Source document: MCADDE0000199\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000199_2D-front.dxf&p_Doc_Ref=MCADDE0000199_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000199\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000199_3D-simplified.stp&p_Doc_Ref=MCADDE0000199_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 96.7 × 110.7 × 105.9 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000199_3D-simplified.stp&p_Doc_Ref=MCADDE0000199_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000199\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-integrated-meter-ion7400-75784eb227%3Ase-edd310dcaf7a2d707307/download?source=1))
+- Source document: MCADDE0000199\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-integrated-meter-ion7400-75784eb227%3Ase-eeaa129faff15448de44/download?source=1))
+- Source-model envelope: 96.7 × 110.7 × 105.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-integrated-meter-ion7400-75784eb227%3Ase-eeaa129faff15448de44/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000199_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000199_2D-front.dxf&p_Doc_Ref=MCADDE0000199_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-integrated-meter-ion7400-75784eb227%3Ase-edd310dcaf7a2d707307/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-integrated-meter-ion7400-75784eb227/se-edd310dcaf7a2d707307)
 - Redistribution: unknown
 - Original SHA-256: a086da8701e8027418103c6adaf34caf5f0b8f27bc3c386c72cd6353abd1266d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000199_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000199_2D-front.dxf&p_Doc_Ref=MCADDE0000199_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-integrated-meter-ion7400-75784eb227%3Ase-edd310dcaf7a2d707307/download?source=1)
 - Delivery: original; DXF; 48088 bytes
 - Delivery SHA-256: a086da8701e8027418103c6adaf34caf5f0b8f27bc3c386c72cd6353abd1266d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000199_3D-simplified.stp&p_Doc_Ref=MCADDE0000199_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-integrated-meter-ion7400-75784eb227%3Ase-eeaa129faff15448de44/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-integrated-meter-ion7400-75784eb227/se-eeaa129faff15448de44)
 - Redistribution: unknown
 - Original SHA-256: f59a6ccc32f4b882b0aa186fc371065d56ab3f5f808d8b8609bba09d6b7e8916
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000199_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000199_3D-simplified.stp&p_Doc_Ref=MCADDE0000199_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-integrated-meter-ion7400-75784eb227%3Ase-eeaa129faff15448de44/download?source=1)
 - Delivery: source-bundle; ZIP; 227503 bytes
 - Delivery SHA-256: 26d90e4fea5345b1cc4c36d20acfa20c8287f5ffddb10b0d51ad7acf84dd6e0c
 

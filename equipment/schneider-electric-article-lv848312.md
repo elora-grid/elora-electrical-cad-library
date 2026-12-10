@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0005132_3D-CAD&p_File_Name=MCADPD0005132_2D-front.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848312%3Anative-038560a1670e8e13116b94d5-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv848312/native-038560a1670e8e13116b94d5-dwg)
 - Redistribution: unknown
 - Original SHA-256: 038560a1670e8e13116b94d55a08e846777a80567e09a08e67c50ec856ee1670
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/au/en/product/LV848312/circuit-breaker-frame-masterpact-mtz2-32h1-drawout-for-micrologic-x-3200a-66ka-415vac-icu-3p/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0005132_3D-CAD&p_File_Name=MCADPD0005132_2D-front.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv848312%3Anative-038560a1670e8e13116b94d5-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/product/LV848312/circuit-breaker-frame-masterpact-mtz2-32h1-drawout-for-micrologic-x-3200a-66ka-415vac-icu-3p/)
 - Delivery: original; DWG; 29494 bytes
 - Delivery SHA-256: 038560a1670e8e13116b94d55a08e846777a80567e09a08e67c50ec856ee1670

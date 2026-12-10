@@ -35,8 +35,8 @@ Use the manufacturer configuration named MS325 + BEA26/325 + 2 x A26 + BER40.. +
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MS325 + BEA26/325 + 2 x A26 + BER40.. + PM26-23 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307908.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307908.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307908.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307908.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307908.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307908.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms325-bea26-325-2-x-a26-ber40-pm26-23-d053bcea3d%3Aabb-13b19dc611df1b17f6b4/download?source=1))
+- Source document: FPTE307908.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms325-bea26-325-2-x-a26-ber40-pm26-23-d053bcea3d%3Aabb-238d95b8b509263060bb/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307908.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms325-bea26-325-2-x-a26-ber40-pm26-23-d053bcea3d%3Aabb-13b19dc611df1b17f6b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ms325-bea26-325-2-x-a26-ber40-pm26-23-d053bcea3d/abb-13b19dc611df1b17f6b4)
 - Redistribution: unknown
 - Original SHA-256: 1c52f9d9d1daf9b3ca7a399255fc8b0b7e26af899b9c14318b299b9aec525d9b
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307908.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307908.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms325-bea26-325-2-x-a26-ber40-pm26-23-d053bcea3d%3Aabb-13b19dc611df1b17f6b4/download?source=1)
 - Delivery: source-bundle; ZIP; 203797 bytes
 - Delivery SHA-256: 9c14bc008c950e1dd99d7100659b92f6d0aa4d13b86d0c8b96f81170390b0c54
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307908.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms325-bea26-325-2-x-a26-ber40-pm26-23-d053bcea3d%3Aabb-238d95b8b509263060bb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ms325-bea26-325-2-x-a26-ber40-pm26-23-d053bcea3d/abb-238d95b8b509263060bb)
 - Redistribution: unknown
 - Original SHA-256: 3499e1f259a1362a5c4f032ac7201b5df99a00084aae6544bd0104792ae56eb5
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307908.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307908.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms325-bea26-325-2-x-a26-ber40-pm26-23-d053bcea3d%3Aabb-238d95b8b509263060bb/download?source=1)
 - Delivery: original; PDF; 83614 bytes
 - Delivery SHA-256: 3499e1f259a1362a5c4f032ac7201b5df99a00084aae6544bd0104792ae56eb5
 

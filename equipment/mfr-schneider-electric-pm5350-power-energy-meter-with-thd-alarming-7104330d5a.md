@@ -37,9 +37,9 @@ Use the manufacturer configuration named PM5350 Power & Energy meter with THD, a
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM5350 Power & Energy meter with THD, alarming ([source](https://www.se.com/us/en/download/document/METSEPM5350_3D/))
-- Source document: MCADDE0000231\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000231_2D-front.dxf&p_Doc_Ref=MCADDE0000231_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000231\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000231_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000231_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 102.8 × 96 × 56.2 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000231_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000231_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000231\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5350-power-energy-meter-with-thd-alarming-7104330d5a%3Ase-9c392370d7b5ebdece30/download?source=1))
+- Source document: MCADDE0000231\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5350-power-energy-meter-with-thd-alarming-7104330d5a%3Ase-827ad30e293b9301eab9/download?source=1))
+- Source-model envelope: 102.8 × 96 × 56.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5350-power-energy-meter-with-thd-alarming-7104330d5a%3Ase-827ad30e293b9301eab9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEPM5350_3D/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000231_2D-front.dxf&p_Doc_Ref=MCADDE0000231_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5350-power-energy-meter-with-thd-alarming-7104330d5a%3Ase-9c392370d7b5ebdece30/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5350-power-energy-meter-with-thd-alarming-7104330d5a/se-9c392370d7b5ebdece30)
 - Redistribution: unknown
 - Original SHA-256: 1c6255fce647a82537d3a99b1788ac6a6f9ee83e51372dedefc9b606986e3f50
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000231_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000231_2D-front.dxf&p_Doc_Ref=MCADDE0000231_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5350-power-energy-meter-with-thd-alarming-7104330d5a%3Ase-9c392370d7b5ebdece30/download?source=1)
 - Delivery: source-bundle; ZIP; 59433 bytes
 - Delivery SHA-256: 419b029666560d9329198c22d6c0dcd72a638c8ddd88ce2b5d03fc172bf0e85d
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000231_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000231_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5350-power-energy-meter-with-thd-alarming-7104330d5a%3Ase-827ad30e293b9301eab9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5350-power-energy-meter-with-thd-alarming-7104330d5a/se-827ad30e293b9301eab9)
 - Redistribution: unknown
 - Original SHA-256: d6456accd8c99f5e8afcc44c1218956e31857c062c14212107aba08122498c00
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000231_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000231_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000231_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5350-power-energy-meter-with-thd-alarming-7104330d5a%3Ase-827ad30e293b9301eab9/download?source=1)
 - Delivery: source-bundle; ZIP; 771751 bytes
 - Delivery SHA-256: 843b8a6129ab3b13d804fea0990c4271cee75cbb8cd23ea2e26a96d4ec56444d
 

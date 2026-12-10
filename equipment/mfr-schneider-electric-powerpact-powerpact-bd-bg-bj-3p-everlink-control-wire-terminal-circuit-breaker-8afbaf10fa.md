@@ -38,9 +38,9 @@ Use the manufacturer configuration named PowerPact - PowerPact BD/BG/BJ 3P EverL
 
 - Manufacturer drawing identity: PowerPact - PowerPact BD/BG/BJ 3P EverLink control wire terminal circuit breaker ([source](https://www.se.com/us/en/download/document/MCADPP0003270_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0003270_3D-CAD/))
-- Source document: MCADPP0003270\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003270_2D-front.dxf&p_Doc_Ref=MCADPP0003270_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003270\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003270_3D-simplified.stp&p_Doc_Ref=MCADPP0003270_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 157 × 109.1 × 81 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003270_3D-simplified.stp&p_Doc_Ref=MCADPP0003270_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003270\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-3p-everlink-control-wire-terminal-circuit-breaker-8afbaf10fa%3Ase-5d01fe2277477d5caf70/download?source=1))
+- Source document: MCADPP0003270\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-3p-everlink-control-wire-terminal-circuit-breaker-8afbaf10fa%3Ase-3b8c2fe7eb5e6323d843/download?source=1))
+- Source-model envelope: 157 × 109.1 × 81 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-3p-everlink-control-wire-terminal-circuit-breaker-8afbaf10fa%3Ase-3b8c2fe7eb5e6323d843/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003270_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003270_2D-front.dxf&p_Doc_Ref=MCADPP0003270_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-3p-everlink-control-wire-terminal-circuit-breaker-8afbaf10fa%3Ase-5d01fe2277477d5caf70/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-3p-everlink-control-wire-terminal-circuit-breaker-8afbaf10fa/se-5d01fe2277477d5caf70)
 - Redistribution: unknown
 - Original SHA-256: 5070fe07974fccc928ae99d13fc1a98330c6d8c99c84c99df9fa3ee310cca173
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003270_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003270_2D-front.dxf&p_Doc_Ref=MCADPP0003270_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-3p-everlink-control-wire-terminal-circuit-breaker-8afbaf10fa%3Ase-5d01fe2277477d5caf70/download?source=1)
 - Delivery: original; DXF; 19279 bytes
 - Delivery SHA-256: 5070fe07974fccc928ae99d13fc1a98330c6d8c99c84c99df9fa3ee310cca173
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003270_3D-simplified.stp&p_Doc_Ref=MCADPP0003270_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-3p-everlink-control-wire-terminal-circuit-breaker-8afbaf10fa%3Ase-3b8c2fe7eb5e6323d843/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-3p-everlink-control-wire-terminal-circuit-breaker-8afbaf10fa/se-3b8c2fe7eb5e6323d843)
 - Redistribution: unknown
 - Original SHA-256: 48b4063eb63a973ebbc520b1476e25afebdde1b6fe02f21c8a52de1ed8473fc3
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003270_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003270_3D-simplified.stp&p_Doc_Ref=MCADPP0003270_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-powerpact-bd-bg-bj-3p-everlink-control-wire-terminal-circuit-breaker-8afbaf10fa%3Ase-3b8c2fe7eb5e6323d843/download?source=1)
 - Delivery: source-bundle; ZIP; 76482 bytes
 - Delivery SHA-256: 7ee67a52cb1adc9201350b9919ec367663c737ab28d1771be839787624355cba
 

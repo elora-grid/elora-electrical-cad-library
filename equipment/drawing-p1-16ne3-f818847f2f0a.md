@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains P1-16NE3.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/p1000.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-p1-16ne3-f818847f2f0a%3Acad-p1-16ne3-dwg-1e46bb6b906f6b/download?source=1)
 - Archive member: PLC Families/P1000/P1-16NE3.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains iE\_250\_EPLAN\_10.edz; download the original archive and locate the named member.
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/fi5ic53h/ie-250-eplan-drawings-7-10.zip?rnd=134164976549570000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ie-250-eplan-10-f87afffd9888%3Areviewed-5e966d63dbf564cf05e1/download?source=1)
 - Archive member: iE\_250\_EPLAN\_10.edz
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

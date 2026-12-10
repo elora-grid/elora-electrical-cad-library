@@ -39,8 +39,8 @@ MOTORIZED SWITCH, OTM630E2M230V, 1SCA121190R1001, OTM800E2M230V, 1SCA121197R1001
 
 - Manufacturer configuration: MOTORIZED SWITCH, OTM630E2M230V, 1SCA121190R1001, OTM800E2M230V, 1SCA121197R1001, STP-FILE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E2M.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTM630-800E2M ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E2M.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTM630-800E2M.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E2M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 250 × 311.8 × 350 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E2M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTM630-800E2M.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e2m-e0ed1d6800%3Aabb-7d9d1c199495d6f1f2ef/download?source=1))
+- Source-model envelope: 250 × 311.8 × 350 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e2m-e0ed1d6800%3Aabb-7d9d1c199495d6f1f2ef/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E2M.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E2M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e2m-e0ed1d6800%3Aabb-7d9d1c199495d6f1f2ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm630-800e2m-e0ed1d6800/abb-7d9d1c199495d6f1f2ef)
 - Redistribution: unknown
 - Original SHA-256: e4faf2a2fef7accfce6581ac1a4cbfe436ba3f90a79dc5573044fd3b8a14ba42
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E2M.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM630-800E2M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm630-800e2m-e0ed1d6800%3Aabb-7d9d1c199495d6f1f2ef/download?source=1)
 - Delivery: original; STEP; 1121083 bytes
 - Delivery SHA-256: e4faf2a2fef7accfce6581ac1a4cbfe436ba3f90a79dc5573044fd3b8a14ba42
 

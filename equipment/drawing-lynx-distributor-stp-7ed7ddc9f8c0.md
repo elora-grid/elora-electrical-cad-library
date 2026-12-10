@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Official STEP drawing: Lynx-Distributor-(stp).STEP
-- [Official source](https://www.victronenergy.com/upload/documents/Lynx-Distributor-(stp).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-lynx-distributor-stp-7ed7ddc9f8c0%3Acad-lynx-distributor-stp-step-d0fa2bcb17438e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-lynx-distributor-stp-7ed7ddc9f8c0/cad-lynx-distributor-stp-step-d0fa2bcb17438e)
 - Redistribution: unknown
 - Original SHA-256: e274c49537ac5a8849af6deca2dbdd98421b1fa648975c1b2da5e097a99a6dd3
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/drawing-lynx-distributor-stp-7ed7ddc9f8c0)
 - Delivery: original; STEP; 46527318 bytes
 - Delivery SHA-256: e274c49537ac5a8849af6deca2dbdd98421b1fa648975c1b2da5e097a99a6dd3
 

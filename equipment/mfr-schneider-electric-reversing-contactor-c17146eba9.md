@@ -37,9 +37,9 @@ Use the manufacturer configuration named REVERSING CONTACTOR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: REVERSING CONTACTOR ([source](https://www.se.com/us/en/download/document/LC2D096BD_3D-CAD/))
-- Source document: LC1D25BNE\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1D25BNE_2D-front.dxf&p_Doc_Ref=LC1D25BNE_3D-CAD&p_enDocType=CAD))
-- Source document: LC2D099BD\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC2D099BD_3D-simplified.stp&p_Doc_Ref=LC2D099BD_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 89.7 × 83.6 × 94.5 mm ([source](https://download.se.com/files?p_File_Name=LC2D099BD_3D-simplified.stp&p_Doc_Ref=LC2D099BD_3D-CAD&p_enDocType=CAD))
+- Source document: LC1D25BNE\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-c17146eba9%3Ase-afa5fcab840f10cd52ff/download?source=1))
+- Source document: LC2D099BD\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-c17146eba9%3Ase-c1da842398793855c634/download?source=1))
+- Source-model envelope: 89.7 × 83.6 × 94.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-c17146eba9%3Ase-c1da842398793855c634/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC2D096BD_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D25BNE_2D-front.dxf&p_Doc_Ref=LC1D25BNE_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-c17146eba9%3Ase-afa5fcab840f10cd52ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reversing-contactor-c17146eba9/se-afa5fcab840f10cd52ff)
 - Redistribution: unknown
 - Original SHA-256: a5d6baab98bac3a9c1598b5d718ff008854d64b453a2a4a3f3a732512290a366
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D25BNE_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D25BNE_2D-front.dxf&p_Doc_Ref=LC1D25BNE_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-c17146eba9%3Ase-afa5fcab840f10cd52ff/download?source=1)
 - Delivery: original; DXF; 58071 bytes
 - Delivery SHA-256: a5d6baab98bac3a9c1598b5d718ff008854d64b453a2a4a3f3a732512290a366
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC2D099BD_3D-simplified.stp&p_Doc_Ref=LC2D099BD_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-c17146eba9%3Ase-c1da842398793855c634/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reversing-contactor-c17146eba9/se-c1da842398793855c634)
 - Redistribution: unknown
 - Original SHA-256: cb004364bf12ad0a1427a038193e89ab12054f46a887d30c2b12817ba23a72d9
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC2D099BD_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC2D099BD_3D-simplified.stp&p_Doc_Ref=LC2D099BD_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-c17146eba9%3Ase-c1da842398793855c634/download?source=1)
 - Delivery: source-bundle; ZIP; 200522 bytes
 - Delivery SHA-256: ea5a33123c8fa8a3dceec3b01ff31d23ca24f6d9185b4fa589779bfa696103ef
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Current control relay 4mA…1A, 2 C/O.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Current control relay 4mA…1A, 2 C/O ([source](https://www.se.com/us/en/download/document/MCADID0001768_3D-CAD/))
-- Source document: MCADID0001768\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001768_2D-front.dxf&p_Doc_Ref=MCADID0001768_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001768\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001768_3D-simplified.stp&p_Doc_Ref=MCADID0001768_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 80 × 92.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001768_3D-simplified.stp&p_Doc_Ref=MCADID0001768_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001768\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-control-relay-4ma-1a-2-c-o-fa8a3fa990%3Ase-4c68512350b53bdb50ec/download?source=1))
+- Source document: MCADID0001768\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-control-relay-4ma-1a-2-c-o-fa8a3fa990%3Ase-57f113fd383794037762/download?source=1))
+- Source-model envelope: 22.9 × 80 × 92.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-control-relay-4ma-1a-2-c-o-fa8a3fa990%3Ase-57f113fd383794037762/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001768_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001768_2D-front.dxf&p_Doc_Ref=MCADID0001768_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-control-relay-4ma-1a-2-c-o-fa8a3fa990%3Ase-4c68512350b53bdb50ec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-control-relay-4ma-1a-2-c-o-fa8a3fa990/se-4c68512350b53bdb50ec)
 - Redistribution: unknown
 - Original SHA-256: b6a4316451d2e45e53cfd4614f33caddc4436c23900a949f5f4279a78eabecaf
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001768_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001768_2D-front.dxf&p_Doc_Ref=MCADID0001768_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-control-relay-4ma-1a-2-c-o-fa8a3fa990%3Ase-4c68512350b53bdb50ec/download?source=1)
 - Delivery: original; DXF; 57727 bytes
 - Delivery SHA-256: b6a4316451d2e45e53cfd4614f33caddc4436c23900a949f5f4279a78eabecaf
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001768_3D-simplified.stp&p_Doc_Ref=MCADID0001768_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-control-relay-4ma-1a-2-c-o-fa8a3fa990%3Ase-57f113fd383794037762/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-control-relay-4ma-1a-2-c-o-fa8a3fa990/se-57f113fd383794037762)
 - Redistribution: unknown
 - Original SHA-256: 5b3777c2c0068a71cebe28dd50e1745b6dd12f3caefda0f14f285dc64eb5da45
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001768_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001768_3D-simplified.stp&p_Doc_Ref=MCADID0001768_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-control-relay-4ma-1a-2-c-o-fa8a3fa990%3Ase-57f113fd383794037762/download?source=1)
 - Delivery: source-bundle; ZIP; 109663 bytes
 - Delivery SHA-256: 9b9f0f5efe516aeeee647ae5848e042d47861c3e541bc56ee4b8d914800b1ec0
 

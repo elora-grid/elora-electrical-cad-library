@@ -2,7 +2,7 @@
 
 Manufacturer evidence supports this family or project route. Verify exact geometry, interfaces, revision and access; request-only routes are not downloadable CAD.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/market-iem-lv-switchboard-standard-installation-arrangements) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/market-iem-lv-switchboard-standard-installation-arrangements.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/market-iem-lv-switchboard-standard-installation-arrangements.json) · [Official manufacturer source](https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard_Installation_Guide_0.pdf)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/market-iem-lv-switchboard-standard-installation-arrangements) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/market-iem-lv-switchboard-standard-installation-arrangements.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/market-iem-lv-switchboard-standard-installation-arrangements.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/market-iem-lv-switchboard-standard-installation-arrangements)
 
 - Category: Switchboards & switchgear
 - Entry type: family
@@ -31,7 +31,7 @@ IEM LV switchboard standard installation arrangements: use the manufacturer fami
 
 ## Source-linked technical facts
 
-- Family or project scope: LV switchboard standard installation arrangements ([source](https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard_Installation_Guide_0.pdf))
+- Family or project scope: LV switchboard standard installation arrangements ([source](https://eloragrid.ai/tools/cad-library/equipment/market-iem-lv-switchboard-standard-installation-arrangements))
 
 ## What the equipment does
 
@@ -53,7 +53,7 @@ Manufacturer evidence supports this family or project route. Verify exact geomet
 
 IEM supplied the original files through https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard\_Installation\_Guide\_0.pdf. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [IEM official source](https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard_Installation_Guide_0.pdf)
+- [IEM official source](https://eloragrid.ai/tools/cad-library/equipment/market-iem-lv-switchboard-standard-installation-arrangements)
 
 ## Choosing a file
 

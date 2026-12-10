@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-MBB1250A3P-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-mbb1250a3p-ffd35db0ef%3Anative-098d4ba6e6728b65406ba959-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-mersen-mbb1250a3p-ffd35db0ef/native-098d4ba6e6728b65406ba959-dwg)
 - Redistribution: unknown
 - Original SHA-256: 098d4ba6e6728b65406ba9592118027eaa1528cb8feddec72e363f571a914e8b
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Mersen
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-MBB1250A3P-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-mbb1250a3p-ffd35db0ef%3Anative-098d4ba6e6728b65406ba959-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-MBB1250A3P-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-mbb1250a3p-ffd35db0ef%3Anative-098d4ba6e6728b65406ba959-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 602071 bytes
 - Delivery SHA-256: 3cfb888734c1a489525f91ee9a254b1085c71d44167b95559dbfd0d0042aefd6
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-MBB1250A3P-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-mbb1250a3p-ffd35db0ef%3Anative-80f48c84899468a4be2845b1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-mersen-mbb1250a3p-ffd35db0ef/native-80f48c84899468a4be2845b1-step)
 - Redistribution: unknown
 - Original SHA-256: 80f48c84899468a4be2845b15b478fb6ac39476b2a4dcfdba28651d99ac9f7ab
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Mersen
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-MBB1250A3P-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-mbb1250a3p-ffd35db0ef%3Anative-80f48c84899468a4be2845b1-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Mersen-MBB1250A3P-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-mersen-mbb1250a3p-ffd35db0ef%3Anative-80f48c84899468a4be2845b1-step/download?source=1)
 - Delivery: source-bundle; ZIP; 7682066 bytes
 - Delivery SHA-256: 2eac25fad7171b391f4e22a4f826fe223308b7885151e1fbf0988051b2d7fb85
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV3 - TeSys GV3 - Enclosure for T
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV3 - TeSys GV3 - Enclosure for TeSys GV3P/L - With handle ([source](https://www.se.com/us/en/download/document/MCADPD0004028_3D-CAD/))
-- Source document: MCADPD0004028\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004028_2D-front.dxf&p_Doc_Ref=MCADPD0004028_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004028\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004028_3D-simplified.stp&p_Doc_Ref=MCADPD0004028_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 200 × 156 × 300 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004028_3D-simplified.stp&p_Doc_Ref=MCADPD0004028_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004028\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-tesys-gv3-enclosure-for-tesys-gv3p-l-with-handle-a751a998a6%3Ase-a97aa164e389c867a290/download?source=1))
+- Source document: MCADPD0004028\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-tesys-gv3-enclosure-for-tesys-gv3p-l-with-handle-a751a998a6%3Ase-bc97294fb3370fa8b981/download?source=1))
+- Source-model envelope: 200 × 156 × 300 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-tesys-gv3-enclosure-for-tesys-gv3p-l-with-handle-a751a998a6%3Ase-bc97294fb3370fa8b981/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004028_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004028_2D-front.dxf&p_Doc_Ref=MCADPD0004028_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-tesys-gv3-enclosure-for-tesys-gv3p-l-with-handle-a751a998a6%3Ase-a97aa164e389c867a290/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv3-tesys-gv3-enclosure-for-tesys-gv3p-l-with-handle-a751a998a6/se-a97aa164e389c867a290)
 - Redistribution: unknown
 - Original SHA-256: dddf4fb66a344c49559ad257d8dfeca6e5cce7ca27208ef0d21b8c2aa72f250a
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004028_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004028_2D-front.dxf&p_Doc_Ref=MCADPD0004028_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-tesys-gv3-enclosure-for-tesys-gv3p-l-with-handle-a751a998a6%3Ase-a97aa164e389c867a290/download?source=1)
 - Delivery: original; DXF; 16554 bytes
 - Delivery SHA-256: dddf4fb66a344c49559ad257d8dfeca6e5cce7ca27208ef0d21b8c2aa72f250a
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004028_3D-simplified.stp&p_Doc_Ref=MCADPD0004028_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-tesys-gv3-enclosure-for-tesys-gv3p-l-with-handle-a751a998a6%3Ase-bc97294fb3370fa8b981/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv3-tesys-gv3-enclosure-for-tesys-gv3p-l-with-handle-a751a998a6/se-bc97294fb3370fa8b981)
 - Redistribution: unknown
 - Original SHA-256: d7699e38d2f4177e646f9e9ded9133924c1e6ad9bf7187913c0d83afc6802959
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004028_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004028_3D-simplified.stp&p_Doc_Ref=MCADPD0004028_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv3-tesys-gv3-enclosure-for-tesys-gv3p-l-with-handle-a751a998a6%3Ase-bc97294fb3370fa8b981/download?source=1)
 - Delivery: source-bundle; ZIP; 60292 bytes
 - Delivery SHA-256: df5887b0fe8302fe5c65ff062ec295e8fc04cec805fb007b75600ce2263cf6a0
 

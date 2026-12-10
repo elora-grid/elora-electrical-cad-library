@@ -34,7 +34,7 @@ Use the manufacturer configuration named Mini Reversing Contactor VB6 / VB6A / V
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mini Reversing Contactor VB6 / VB6A / VBC6 / VBC6A / VB7 / VB7A / VBC7 / VBC7A ([source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200447F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: GJL1200447F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200447F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: GJL1200447F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-reversing-contactor-vb6-vb6a-vbc6-vbc6a-vb7-vb7a-vbc7-vbc7a-b257c14231%3Aabb-4dabd6b1190456a3fb7b/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200447F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-reversing-contactor-vb6-vb6a-vbc6-vbc6a-vb7-vb7a-vbc7-vbc7a-b257c14231%3Aabb-4dabd6b1190456a3fb7b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mini-reversing-contactor-vb6-vb6a-vbc6-vbc6a-vb7-vb7a-vbc7-vbc7a-b257c14231/abb-4dabd6b1190456a3fb7b)
 - Redistribution: unknown
 - Original SHA-256: d1eb943ecddace9d5aac3c432683e4c8f7b4d5555231e44b53651a5f3504893c
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200447F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=GJL1200447F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mini-reversing-contactor-vb6-vb6a-vbc6-vbc6a-vb7-vb7a-vbc7-vbc7a-b257c14231%3Aabb-4dabd6b1190456a3fb7b/download?source=1)
 - Delivery: original; PDF; 123432 bytes
 - Delivery SHA-256: d1eb943ecddace9d5aac3c432683e4c8f7b4d5555231e44b53651a5f3504893c
 

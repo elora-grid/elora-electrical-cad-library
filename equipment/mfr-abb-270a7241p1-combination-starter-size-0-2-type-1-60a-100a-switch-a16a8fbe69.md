@@ -34,8 +34,8 @@ Use the manufacturer configuration named 270A7241P1 - COMBINATION STARTER SIZE 0
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 270A7241P1 - COMBINATION STARTER SIZE 0-2 TYPE 1, 60A & 100A SWITCH ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC912023D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC912023D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC912023D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7241p1-combination-starter-size-0-2-type-1-60a-100a-switch-a16a8fbe69%3Aabb-6cfd03e82a54d763483a/download?source=1))
+- Source document: 1SQC912023D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7241p1-combination-starter-size-0-2-type-1-60a-100a-switch-a16a8fbe69%3Aabb-c7decee31d1e4890edf1/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7241p1-combination-starter-size-0-2-type-1-60a-100a-switch-a16a8fbe69%3Aabb-6cfd03e82a54d763483a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-270a7241p1-combination-starter-size-0-2-type-1-60a-100a-switch-a16a8fbe69/abb-6cfd03e82a54d763483a)
 - Redistribution: unknown
 - Original SHA-256: 3462a6739c4bf0cf41794cb084cbcc91a1e40387848fb55ef58ab9079b6d8808
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7241p1-combination-starter-size-0-2-type-1-60a-100a-switch-a16a8fbe69%3Aabb-6cfd03e82a54d763483a/download?source=1)
 - Delivery: source-bundle; ZIP; 140181 bytes
 - Delivery SHA-256: 4e2d4716ad15bd88626391564c698b52a58f78d6ab9817884989f75200a9e262
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC912023D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7241p1-combination-starter-size-0-2-type-1-60a-100a-switch-a16a8fbe69%3Aabb-6cfd03e82a54d763483a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3462a6739c4bf0cf41794cb084cbcc91a1e40387848fb55ef58ab9079b6d8808
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7241p1-combination-starter-size-0-2-type-1-60a-100a-switch-a16a8fbe69%3Aabb-6cfd03e82a54d763483a/download?source=1)
 - Delivery: converted; DXF; 749098 bytes
 - Delivery SHA-256: 08faf57449166749c35b7a54e9f4022adbbf390c3b25acd0a8a22bedf5e53638
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7241p1-combination-starter-size-0-2-type-1-60a-100a-switch-a16a8fbe69%3Aabb-c7decee31d1e4890edf1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-270a7241p1-combination-starter-size-0-2-type-1-60a-100a-switch-a16a8fbe69/abb-c7decee31d1e4890edf1)
 - Redistribution: unknown
 - Original SHA-256: ec72361a06ad43a10e365f294e7e71586219eadbbad556a01f050e6b8b2d6f18
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912023D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-270a7241p1-combination-starter-size-0-2-type-1-60a-100a-switch-a16a8fbe69%3Aabb-c7decee31d1e4890edf1/download?source=1)
 - Delivery: original; PDF; 655261 bytes
 - Delivery SHA-256: ec72361a06ad43a10e365f294e7e71586219eadbbad556a01f050e6b8b2d6f18
 

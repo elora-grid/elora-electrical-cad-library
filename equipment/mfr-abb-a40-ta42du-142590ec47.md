@@ -36,7 +36,7 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307712.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A40 + TA42DU ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307712.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307712.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307712.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307712.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a40-ta42du-142590ec47%3Aabb-ad089e5ef3f3da344cda/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307712.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a40-ta42du-142590ec47%3Aabb-ad089e5ef3f3da344cda/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a40-ta42du-142590ec47/abb-ad089e5ef3f3da344cda)
 - Redistribution: unknown
 - Original SHA-256: 9f6760e75d69ca3689f2f216105b106d81e4cbe42e64e4c501849a13a965d4b7
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307712.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307712.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a40-ta42du-142590ec47%3Aabb-ad089e5ef3f3da344cda/download?source=1)
 - Delivery: original; PDF; 103676 bytes
 - Delivery SHA-256: 9f6760e75d69ca3689f2f216105b106d81e4cbe42e64e4c501849a13a965d4b7
 

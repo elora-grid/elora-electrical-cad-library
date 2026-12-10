@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: \[2D - 3D\] ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0020&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: T4 4 poles Plug-in fixed part (right connectors) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0020&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001291R0020 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0020&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 11 × 49 × 36 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0020&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SDH001291R0020 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t4-4-poles-plug-in-fixed-part-right-connectors-9f8ba5e0ce%3Aabb-7a096773c62ea8aaaa69/download?source=1))
+- Source-model envelope: 11 × 49 × 36 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t4-4-poles-plug-in-fixed-part-right-connectors-9f8ba5e0ce%3Aabb-7a096773c62ea8aaaa69/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0020&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0020&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t4-4-poles-plug-in-fixed-part-right-connectors-9f8ba5e0ce%3Aabb-7a096773c62ea8aaaa69/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t4-4-poles-plug-in-fixed-part-right-connectors-9f8ba5e0ce/abb-7a096773c62ea8aaaa69)
 - Redistribution: unknown
 - Original SHA-256: 54859c3fb5842ac5c86cffbace6178a77d0082c1d83074eb10e6bd10e485de64
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0020&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0020&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t4-4-poles-plug-in-fixed-part-right-connectors-9f8ba5e0ce%3Aabb-7a096773c62ea8aaaa69/download?source=1)
 - Delivery: original; ZIP; 3093 bytes
 - Delivery SHA-256: 54859c3fb5842ac5c86cffbace6178a77d0082c1d83074eb10e6bd10e485de64
 

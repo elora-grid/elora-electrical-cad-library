@@ -34,7 +34,7 @@ Use the manufacturer configuration named WIRING MAGNETIC REVERSING CONTROLLER CR
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING MAGNETIC REVERSING CONTROLLER CR309 B& C WITH DC CONTROL(55-518736S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913622D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913622D0201; revision F ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913622D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=F))
+- Source document: 1SQC913622D0201; revision F ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-reversing-controller-cr309-b-c-with-dc-control-55-518736s1-8390e866b8%3Aabb-2626a8e7c39fcfb3fe93/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913622D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-reversing-controller-cr309-b-c-with-dc-control-55-518736s1-8390e866b8%3Aabb-2626a8e7c39fcfb3fe93/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-magnetic-reversing-controller-cr309-b-c-with-dc-control-55-518736s1-8390e866b8/abb-2626a8e7c39fcfb3fe93)
 - Redistribution: unknown
 - Original SHA-256: 53cba1d0f31382d8383cfeae362a5bc875c661c4ffc8cd9e10f17ce8fad78ca3
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913622D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913622D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-reversing-controller-cr309-b-c-with-dc-control-55-518736s1-8390e866b8%3Aabb-2626a8e7c39fcfb3fe93/download?source=1)
 - Delivery: original; PDF; 1238876 bytes
 - Delivery SHA-256: 53cba1d0f31382d8383cfeae362a5bc875c661c4ffc8cd9e10f17ce8fad78ca3
 

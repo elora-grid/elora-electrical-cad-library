@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LE - enclosed DOL starter - 18 A 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LE - enclosed DOL starter - 18 A 25 A - AC coil - selector 2 pos + reset ([source](https://www.se.com/us/en/download/document/MCADPP0003399_3D-CAD/))
-- Source document: MCADPP0003399\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003399_2D-front.dxf&p_Doc_Ref=MCADPP0003399_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003399\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003399_3D-simplified.stp&p_Doc_Ref=MCADPP0003399_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 103 × 169.6 × 201 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003399_3D-simplified.stp&p_Doc_Ref=MCADPP0003399_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003399\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-ac-coil-selector-2-pos-reset-57d27197cc%3Ase-7c27d508e81dfa314c97/download?source=1))
+- Source document: MCADPP0003399\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-ac-coil-selector-2-pos-reset-57d27197cc%3Ase-2dc799fd351b97c4c083/download?source=1))
+- Source-model envelope: 103 × 169.6 × 201 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-ac-coil-selector-2-pos-reset-57d27197cc%3Ase-2dc799fd351b97c4c083/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003399_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003399_2D-front.dxf&p_Doc_Ref=MCADPP0003399_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-ac-coil-selector-2-pos-reset-57d27197cc%3Ase-7c27d508e81dfa314c97/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-ac-coil-selector-2-pos-reset-57d27197cc/se-7c27d508e81dfa314c97)
 - Redistribution: unknown
 - Original SHA-256: d64fc29bae550bcb8a086452dc77e9d06fb63c51c5c1d22e18ad049de24addf7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003399_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003399_2D-front.dxf&p_Doc_Ref=MCADPP0003399_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-ac-coil-selector-2-pos-reset-57d27197cc%3Ase-7c27d508e81dfa314c97/download?source=1)
 - Delivery: original; DXF; 125117 bytes
 - Delivery SHA-256: d64fc29bae550bcb8a086452dc77e9d06fb63c51c5c1d22e18ad049de24addf7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003399_3D-simplified.stp&p_Doc_Ref=MCADPP0003399_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-ac-coil-selector-2-pos-reset-57d27197cc%3Ase-2dc799fd351b97c4c083/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-ac-coil-selector-2-pos-reset-57d27197cc/se-2dc799fd351b97c4c083)
 - Redistribution: unknown
 - Original SHA-256: c2ef6e0cc2ec925da09e10f59a68f7242ad2facaf9f9c9e540d74b787f6e5191
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003399_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003399_3D-simplified.stp&p_Doc_Ref=MCADPP0003399_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-ac-coil-selector-2-pos-reset-57d27197cc%3Ase-2dc799fd351b97c4c083/download?source=1)
 - Delivery: source-bundle; ZIP; 445756 bytes
 - Delivery SHA-256: 1d517b6b1036f8acfc8af430e14e9ec6e259bfd6d94dbdf8c5f44b5761744201
 

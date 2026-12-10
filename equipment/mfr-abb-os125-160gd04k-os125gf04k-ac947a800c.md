@@ -37,7 +37,7 @@ OS125GD04K, OS160GD04K, OS125GF04K, dxf-file, 1SCC318279F0001
 
 - Manufacturer configuration: OS125GD04K, OS160GD04K, OS125GF04K, dxf-file, 1SCC318279F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318279F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS125...160GD04K, OS125GF04K ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318279F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318279F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318279F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318279F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gd04k-os125gf04k-ac947a800c%3Aabb-5558b0f2ad8eadc928e9/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318279F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gd04k-os125gf04k-ac947a800c%3Aabb-5558b0f2ad8eadc928e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os125-160gd04k-os125gf04k-ac947a800c/abb-5558b0f2ad8eadc928e9)
 - Redistribution: unknown
 - Original SHA-256: 0fb4133f2186bc9b03188009fe74f221d2104b2c5bffef916c8d1cb5512cffbe
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318279F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318279F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os125-160gd04k-os125gf04k-ac947a800c%3Aabb-5558b0f2ad8eadc928e9/download?source=1)
 - Delivery: source-bundle; ZIP; 575736 bytes
 - Delivery SHA-256: 3d4d8b31ca93f7010a652d566fa753047673073650b17e6827c9846efc647e9a
 

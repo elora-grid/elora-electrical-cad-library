@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/421060.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-421060%3Anative-682edd1f2e3cecbcfdc28cfd-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-421060/native-682edd1f2e3cecbcfdc28cfd-dwg)
 - Redistribution: unknown
 - Original SHA-256: 682edd1f2e3cecbcfdc28cfd981ea27cba6121ee87647779b05db7da5ad9b5b3
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/commande-motorisee-laterale-pour-dpx3250-ou-dpx3160avec-moteur-24v-a-230v-et-24v-a-230v)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/421060.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-421060%3Anative-682edd1f2e3cecbcfdc28cfd-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/commande-motorisee-laterale-pour-dpx3250-ou-dpx3160avec-moteur-24v-a-230v-et-24v-a-230v)
 - Delivery: original; DWG; 94485 bytes
 - Delivery SHA-256: 682edd1f2e3cecbcfdc28cfd981ea27cba6121ee87647779b05db7da5ad9b5b3

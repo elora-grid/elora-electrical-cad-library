@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3620&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rcbo-smissline-fs403-new-rcbo-2024-a7ed646d50%3Anative-dea690371d76cb2ca698c403-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rcbo-smissline-fs403-new-rcbo-2024-a7ed646d50/native-dea690371d76cb2ca698c403-dxf)
 - Redistribution: unknown
 - Original SHA-256: dea690371d76cb2ca698c403374b1bc7b7798a8a794455bcffa717e5116b24f8
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3620&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rcbo-smissline-fs403-new-rcbo-2024-a7ed646d50%3Anative-dea690371d76cb2ca698c403-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3620&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rcbo-smissline-fs403-new-rcbo-2024-a7ed646d50%3Anative-dea690371d76cb2ca698c403-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 205228 bytes
 - Delivery SHA-256: a592c9600f67d773c317736eeaf92dfe955f17566ddac88ab80aa5ea46c2b127
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3618&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rcbo-smissline-fs403-new-rcbo-2024-a7ed646d50%3Anative-f6603b1d8576e1f860b7b24f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rcbo-smissline-fs403-new-rcbo-2024-a7ed646d50/native-f6603b1d8576e1f860b7b24f-step)
 - Redistribution: unknown
 - Original SHA-256: f6603b1d8576e1f860b7b24f82181ce3e72248f8969f14c6a623a695fca15b4b
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3618&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rcbo-smissline-fs403-new-rcbo-2024-a7ed646d50%3Anative-f6603b1d8576e1f860b7b24f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3618&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rcbo-smissline-fs403-new-rcbo-2024-a7ed646d50%3Anative-f6603b1d8576e1f860b7b24f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 86877131 bytes
 - Delivery SHA-256: 41c033835282881205d672b2f453afac9cf2f3957dc2fd3c012ffa6d3460bbf1
 

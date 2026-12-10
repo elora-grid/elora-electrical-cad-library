@@ -37,9 +37,9 @@ Use the manufacturer configuration named PanelSeT S3D - NSYS3D4420 - S3D H400xW4
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT S3D - NSYS3D4420 - S3D H400xW400xD200 one plain door ([source](https://www.se.com/us/en/download/document/NSYS3D4420_3D-CAD/))
-- Source document: NSYS3D4420\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D4420_2D-front.dxf&p_Doc_Ref=NSYS3D4420_3D-CAD&p_enDocType=CAD))
-- Source document: NSYS3D4420\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D4420_3D-Simplified.stp&p_Doc_Ref=NSYS3D4420_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 400 × 400.5 × 209 mm ([source](https://download.se.com/files?p_File_Name=NSYS3D4420_3D-Simplified.stp&p_Doc_Ref=NSYS3D4420_3D-CAD&p_enDocType=CAD))
+- Source document: NSYS3D4420\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43%3Ase-9bb5418d305348ec5b61/download?source=1))
+- Source document: NSYS3D4420\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43%3Ase-ce52ad12511c293dc30b/download?source=1))
+- Source-model envelope: 400 × 400.5 × 209 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43%3Ase-ce52ad12511c293dc30b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYS3D4420_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D4420_2D-front.dxf&p_Doc_Ref=NSYS3D4420_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43%3Ase-9bb5418d305348ec5b61/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43/se-9bb5418d305348ec5b61)
 - Redistribution: unknown
 - Original SHA-256: 9e5c9c54d75aa8b498a8643527c4ec4127ae5055d1db3ffc93c472204638048e
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D4420_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D4420_2D-front.dxf&p_Doc_Ref=NSYS3D4420_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43%3Ase-9bb5418d305348ec5b61/download?source=1)
 - Delivery: source-bundle; ZIP; 35736 bytes
 - Delivery SHA-256: f85eacbe7110327b1d0f5d06b5d88715f5d6ee088573ec31f7d0fee247535c01
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D4420_3D-Simplified.stp&p_Doc_Ref=NSYS3D4420_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43%3Ase-ce52ad12511c293dc30b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43/se-ce52ad12511c293dc30b)
 - Redistribution: unknown
 - Original SHA-256: 9e5b8cc946dd7825ed8e8777e33a9ae7a5e26142266a2545f472e64a69bb1fa7
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D4420_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D4420_3D-Simplified.stp&p_Doc_Ref=NSYS3D4420_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43%3Ase-ce52ad12511c293dc30b/download?source=1)
 - Delivery: source-bundle; ZIP; 843131 bytes
 - Delivery SHA-256: b22c6eb92c3bc3fd59887de82402478bdcc64964b2e821c0882fbce8ae4afb99
 

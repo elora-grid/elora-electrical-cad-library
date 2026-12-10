@@ -36,9 +36,9 @@ Use the manufacturer configuration named 40mm,24V,R,Buzzer,3 pin.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 40mm,24V,R,Buzzer,3 pin ([source](https://www.se.com/us/en/download/document/XV4_C2_1_LENS_3DCAD/))
-- Source document: XV4\_C2\_1\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV4CB1SW_front.dxf&p_Doc_Ref=XV4_C2_1_LENS_3DCAD&p_enDocType=CAD))
-- Source document: XV4\_C2\_1\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV4_C2_1_LENS_3DCAD.stp&p_Doc_Ref=XV4_C2_1_LENS_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 40 × 173 × 41.4 mm ([source](https://download.se.com/files?p_File_Name=XV4_C2_1_LENS_3DCAD.stp&p_Doc_Ref=XV4_C2_1_LENS_3DCAD&p_enDocType=CAD))
+- Source document: XV4\_C2\_1\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-r-buzzer-3-pin-b98692f02b%3Ase-3476750f413448146c49/download?source=1))
+- Source document: XV4\_C2\_1\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-r-buzzer-3-pin-b98692f02b%3Ase-f8ada685cdd7f9ef6ed5/download?source=1))
+- Source-model envelope: 40 × 173 × 41.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-r-buzzer-3-pin-b98692f02b%3Ase-f8ada685cdd7f9ef6ed5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XV4_C2_1_LENS_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV4CB1SW_front.dxf&p_Doc_Ref=XV4_C2_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-r-buzzer-3-pin-b98692f02b%3Ase-3476750f413448146c49/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-40mm-24v-r-buzzer-3-pin-b98692f02b/se-3476750f413448146c49)
 - Redistribution: unknown
 - Original SHA-256: 9a1eb6d1283523548c9dc646966675cb3a95197ce92a5eced64a8fb153f9b5fc
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV4_C2_1_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV4CB1SW_front.dxf&p_Doc_Ref=XV4_C2_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-r-buzzer-3-pin-b98692f02b%3Ase-3476750f413448146c49/download?source=1)
 - Delivery: source-bundle; ZIP; 407265 bytes
 - Delivery SHA-256: 3a22f949ef67066e6396ba83a7f68f4f768aae0a668ca43dcdc106c7fce79723
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV4_C2_1_LENS_3DCAD.stp&p_Doc_Ref=XV4_C2_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-r-buzzer-3-pin-b98692f02b%3Ase-f8ada685cdd7f9ef6ed5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-40mm-24v-r-buzzer-3-pin-b98692f02b/se-f8ada685cdd7f9ef6ed5)
 - Redistribution: unknown
 - Original SHA-256: 21fc9ecf2803e32b3d4cba3e5b10e7a5468fd78705ed49c1f7a7e05fa5b54da7
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV4_C2_1_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV4_C2_1_LENS_3DCAD.stp&p_Doc_Ref=XV4_C2_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-r-buzzer-3-pin-b98692f02b%3Ase-f8ada685cdd7f9ef6ed5/download?source=1)
 - Delivery: source-bundle; ZIP; 693568 bytes
 - Delivery SHA-256: 8a2e283f3dd33e2d85c4d345703720dbbc66dedc8068f6f8d49c26f7c8e4f999
 

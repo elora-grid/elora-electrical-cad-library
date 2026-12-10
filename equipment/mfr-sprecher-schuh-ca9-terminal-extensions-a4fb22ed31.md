@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/Sprecher-Schuh-CA9-Terminal-Extensions-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-terminal-extensions-a4fb22ed31%3Anhp-190705/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-ca9-terminal-extensions-a4fb22ed31/nhp-190705)
 - Redistribution: unknown
 - Original SHA-256: 2915280c0e9ecaa0c6a74a2b269a60d50b6703ccacb2a1695b52c1a974bbab34
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T07:52:27.436187+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/Sprecher-Schuh-CA9-Terminal-Extensions-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-terminal-extensions-a4fb22ed31%3Anhp-190705/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/Sprecher-Schuh-CA9-Terminal-Extensions-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-ca9-terminal-extensions-a4fb22ed31%3Anhp-190705/download?source=1)
 - Delivery: original; ZIP; 282026 bytes
 - Delivery SHA-256: 2915280c0e9ecaa0c6a74a2b269a60d50b6703ccacb2a1695b52c1a974bbab34
 

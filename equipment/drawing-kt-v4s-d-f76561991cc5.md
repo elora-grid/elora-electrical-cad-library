@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KT-V4S-D.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/timers.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kt-v4s-d-f76561991cc5%3Acad-kt-v4s-d-dwg-d5488b301b875e/download?source=1)
 - Archive member: Relays and Timers/Timers and Sockets/KT-V4S-D.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

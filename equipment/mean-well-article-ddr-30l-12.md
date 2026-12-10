@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://img.nodoseco.com/DDR-30-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-ddr-30l-12%3Anative-c76b5e5188b11601bc2ed14a-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-article-ddr-30l-12/native-c76b5e5188b11601bc2ed14a-zip)
 - Redistribution: unknown
 - Original SHA-256: c76b5e5188b11601bc2ed14a3a5ac3aafbd59bc237b6eb77977b33d8a3bd4a5f
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MEAN WELL
 - [Hosting evidence](https://www.meanwell.eu/productPdf.aspx?i=854)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://img.nodoseco.com/DDR-30-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-ddr-30l-12%3Anative-c76b5e5188b11601bc2ed14a-zip/download?source=1)
 - [Rights evidence](https://www.meanwell.eu/productPdf.aspx?i=854)
 - Delivery: original; ZIP; 1236496 bytes
 - Delivery SHA-256: c76b5e5188b11601bc2ed14a3a5ac3aafbd59bc237b6eb77977b33d8a3bd4a5f

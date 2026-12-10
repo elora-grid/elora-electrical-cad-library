@@ -38,8 +38,8 @@ OTKM404023PBL64MDD OT125GAUM3TZ 1SCA161650R1001 OT90GAUM3TZ 1SCA161656R1001
 
 - Manufacturer configuration: OTKM404023PBL64MDD OT125GAUM3TZ 1SCA161650R1001 OT90GAUM3TZ 1SCA161656R1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM404023PBL64MDD&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTKM404023PBL64MDD ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM404023PBL64MDD&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTKM404023PBL64MDD; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM404023PBL64MDD&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 400 × 277.3 × 483 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM404023PBL64MDD&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTKM404023PBL64MDD; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm404023pbl64mdd-476c5b3d4c%3Aabb-486ff969e6d880f15bf2/download?source=1))
+- Source-model envelope: 400 × 277.3 × 483 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm404023pbl64mdd-476c5b3d4c%3Aabb-486ff969e6d880f15bf2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM404023PBL64MDD&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTKM404023PBL64MDD&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm404023pbl64mdd-476c5b3d4c%3Aabb-486ff969e6d880f15bf2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otkm404023pbl64mdd-476c5b3d4c/abb-486ff969e6d880f15bf2)
 - Redistribution: unknown
 - Original SHA-256: ec90e42185cc8ce1df58ada88621184f1b71ff03c24fc864e94827a2e42d3f8e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTKM404023PBL64MDD&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTKM404023PBL64MDD&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otkm404023pbl64mdd-476c5b3d4c%3Aabb-486ff969e6d880f15bf2/download?source=1)
 - Delivery: source-bundle; ZIP; 178778 bytes
 - Delivery SHA-256: 84f2b536d9e7f2c35ed6cfcb74a7c0c526aeeed756af1792f8cdd800bf5d11c4
 

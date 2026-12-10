@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-POLE-N-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-n-570e3219ca%3Anative-ba976dc7870d0b51737862f4-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-spm-3-pole-n-570e3219ca/native-ba976dc7870d0b51737862f4-dwg)
 - Redistribution: unknown
 - Original SHA-256: ba976dc7870d0b51737862f40c975cec80e75e2aca68a1e3a71a6337bb242619
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-POLE-N-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-n-570e3219ca%3Anative-ba976dc7870d0b51737862f4-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-POLE-N-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-n-570e3219ca%3Anative-ba976dc7870d0b51737862f4-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1379707 bytes
 - Delivery SHA-256: 799dfa354ccaea84ac9eaaa866786391838e3a58a08a502d8a87c8a80fe38e6d
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-Pole-N-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-n-570e3219ca%3Anative-b8dac9fc449ed16256085dcb-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-spm-3-pole-n-570e3219ca/native-b8dac9fc449ed16256085dcb-zip)
 - Redistribution: unknown
 - Original SHA-256: b8dac9fc449ed16256085dcbebf3124b6dcd0ffb37dd07a1ea5fb708df11a928
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-Pole-N-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-n-570e3219ca%3Anative-b8dac9fc449ed16256085dcb-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-1492-SPM-3-Pole-N-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-spm-3-pole-n-570e3219ca%3Anative-b8dac9fc449ed16256085dcb-zip/download?source=1)
 - Delivery: original; ZIP; 3611700 bytes
 - Delivery SHA-256: b8dac9fc449ed16256085dcbebf3124b6dcd0ffb37dd07a1ea5fb708df11a928
 

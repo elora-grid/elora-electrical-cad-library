@@ -36,8 +36,8 @@ Use the manufacturer configuration named OS60GJS30K.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OS60GJS30K ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS60GJS30K.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 126 × 130 × 201.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS60GJS30K.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gjs30k-158d09362f%3Aabb-c55e7cc4f0864e4778cf/download?source=1))
+- Source-model envelope: 126 × 130 × 201.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gjs30k-158d09362f%3Aabb-c55e7cc4f0864e4778cf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gjs30k-158d09362f%3Aabb-c55e7cc4f0864e4778cf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os60gjs30k-158d09362f/abb-c55e7cc4f0864e4778cf)
 - Redistribution: unknown
 - Original SHA-256: 207addf3057558f691283f937a3798973f4e59bf09800fd5a23780d216cf416c
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJS30K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gjs30k-158d09362f%3Aabb-c55e7cc4f0864e4778cf/download?source=1)
 - Delivery: source-bundle; ZIP; 628099 bytes
 - Delivery SHA-256: 3dafdfb2768a129d42de0cfb3ab2e78ae843611df4b75b79de46c7bd2f05759c
 

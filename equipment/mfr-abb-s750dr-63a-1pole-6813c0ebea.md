@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0049&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s750dr-63a-1pole-6813c0ebea%3Anative-6319d53ed25cfe6ea5cb5d8d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s750dr-63a-1pole-6813c0ebea/native-6319d53ed25cfe6ea5cb5d8d-step)
 - Redistribution: unknown
 - Original SHA-256: 6319d53ed25cfe6ea5cb5d8dd26f63e54c6c1ab7291525b925039d62ad04f1b8
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0049&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s750dr-63a-1pole-6813c0ebea%3Anative-6319d53ed25cfe6ea5cb5d8d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDX405000C0049&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s750dr-63a-1pole-6813c0ebea%3Anative-6319d53ed25cfe6ea5cb5d8d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2301321 bytes
 - Delivery SHA-256: ac29d0779c4aea2e5011a564775cab897875c6c080d801b76f5a5736eb7fdcc5
 

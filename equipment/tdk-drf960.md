@@ -80,7 +80,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Official STEP download (local retrieval unavailable)
-- [Official source](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/3doutline_step/drf960_out_step.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/tdk-drf960%3Atdk-drf960-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: cd8a6fc084b3ca85a584863b067acccbdb44b21e9f67705647bab60254b632dd

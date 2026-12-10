@@ -34,8 +34,8 @@ Use the manufacturer configuration named CR309D REV. HORZ. INTERLOCK W/O OL (55-
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CR309D REV. HORZ. INTERLOCK W/O OL (55-206749) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC912413D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC912413D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC912413D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f%3Aabb-602482dc5341c247436c/download?source=1))
+- Source document: 1SQC912413D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f%3Aabb-6eb86098a5528a4fe185/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f%3Aabb-602482dc5341c247436c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f/abb-602482dc5341c247436c)
 - Redistribution: unknown
 - Original SHA-256: 1db13dcd106485bd434b14bd0c1267c754f2958096de1fb03332774de70e45b1
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f%3Aabb-602482dc5341c247436c/download?source=1)
 - Delivery: original; DWG; 326741 bytes
 - Delivery SHA-256: 1db13dcd106485bd434b14bd0c1267c754f2958096de1fb03332774de70e45b1
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC912413D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f%3Aabb-602482dc5341c247436c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 1db13dcd106485bd434b14bd0c1267c754f2958096de1fb03332774de70e45b1
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f%3Aabb-602482dc5341c247436c/download?source=1)
 - Delivery: converted; DXF; 1040297 bytes
 - Delivery SHA-256: b0a3c6a2ea2de39dedc43d9d23738c4bc7200afd7d9d44d8843b2173ce50b922
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f%3Aabb-6eb86098a5528a4fe185/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f/abb-6eb86098a5528a4fe185)
 - Redistribution: unknown
 - Original SHA-256: 07d2a3c82bd9a561224376bbdaa9f952a99bfdc50ee4f9545ab73f562b7b00ba
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912413D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f%3Aabb-6eb86098a5528a4fe185/download?source=1)
 - Delivery: original; PDF; 53377 bytes
 - Delivery SHA-256: 07d2a3c82bd9a561224376bbdaa9f952a99bfdc50ee4f9545ab73f562b7b00ba
 

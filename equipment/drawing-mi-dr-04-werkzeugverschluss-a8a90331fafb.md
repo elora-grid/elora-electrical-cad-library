@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_DR\_04\_Werkzeugverschluss.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-dr-04-werkzeugverschluss-a8a90331fafb%3Areviewed-8c2731b52b29a524593d/download?source=1)
 - Archive member: Mi\_Verschluss.zip!/Mi\_Verschluss/Mi\_DR\_04\_Werkzeugverschluss.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Mi\_DR\_04\_Werkzeugverschluss.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Verschluss.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mi-dr-04-werkzeugverschluss-a8a90331fafb%3Areviewed-59b11dd511eae7c52adc/download?source=1)
 - Archive member: Mi\_Verschluss/Mi\_DR\_04\_Werkzeugverschluss.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

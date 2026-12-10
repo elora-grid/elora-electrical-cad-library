@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 15V ([source](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF#page=2))
-- Rated Current: 14A ([source](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF#page=2))
-- Rated Power: 210W ([source](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF#page=2))
+- Dc Voltage: 15V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-200-datasheet/download))
+- Rated Current: 14A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-200-datasheet/download))
+- Rated Power: 210W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-200-datasheet/download))
 
 ## What the equipment does
 
@@ -57,7 +57,7 @@ MEAN WELL LRS-200-15 power supply: 15V DC output, 14A rated current and 210W rat
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-200. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-200-datasheet/download)
 
 ## Choosing a file
 

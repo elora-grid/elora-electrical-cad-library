@@ -36,7 +36,7 @@ Dimension Drawing
 
 - Manufacturer configuration: Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505072D4501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: 4-pole CA4 aux. contact block with AF26, AF38 4-pole contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505072D4501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505072D4501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505072D4501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB505072D4501.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-4-pole-contactors-2bb28ce96f%3Aabb-04b954be015a4ab911e2/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505072D4501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-4-pole-contactors-2bb28ce96f%3Aabb-04b954be015a4ab911e2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-4-pole-contactors-2bb28ce96f/abb-04b954be015a4ab911e2)
 - Redistribution: unknown
 - Original SHA-256: 743c3fd91a40e756e049bd3a236d2db4b235cf7b3ab03b8c9ae39e90967db16a
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505072D4501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505072D4501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-4-pole-ca4-aux-contact-block-with-af26-af38-4-pole-contactors-2bb28ce96f%3Aabb-04b954be015a4ab911e2/download?source=1)
 - Delivery: original; PDF; 87223 bytes
 - Delivery SHA-256: 743c3fd91a40e756e049bd3a236d2db4b235cf7b3ab03b8c9ae39e90967db16a
 

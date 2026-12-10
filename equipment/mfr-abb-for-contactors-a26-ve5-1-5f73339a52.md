@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a26-ve5-1-5f73339a52%3Anative-9a600e53a2c46bb4acddabf5-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-contactors-a26-ve5-1-5f73339a52/native-9a600e53a2c46bb4acddabf5-dxf)
 - Redistribution: unknown
 - Original SHA-256: 9a600e53a2c46bb4acddabf52469922bc3b6c82d5eafbc6d2ecf74fd960ea626
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a26-ve5-1-5f73339a52%3Anative-9a600e53a2c46bb4acddabf5-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a26-ve5-1-5f73339a52%3Anative-9a600e53a2c46bb4acddabf5-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 98566 bytes
 - Delivery SHA-256: 474de86de1e1ae442ffc61fa4b6a8c1cca11eba21dbfd594a53d99a374831d29
 

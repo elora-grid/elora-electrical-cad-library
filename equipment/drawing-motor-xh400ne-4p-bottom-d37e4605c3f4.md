@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XH400NE-4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xh400ne-4p-bottom-d37e4605c3f4%3Acad-motor-xh400ne-4p-bottom-dwg-92586b3dc19d17/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XH400NE-4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xh400ne-4p-bottom-d37e4605c3f4/cad-motor-xh400ne-4p-bottom-dwg-92586b3dc19d17)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XH400NE-4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xh400ne-4p-bottom-d37e4605c3f4%3Acad-motor-xh400ne-4p-bottom-dwg-92586b3dc19d17/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XH400NE-4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xh400ne-4p-bottom-d37e4605c3f4/cad-motor-xh400ne-4p-front-dwg-f08b8733bf64ca)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XH400NE-4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xh400ne-4p-bottom-d37e4605c3f4%3Acad-motor-xh400ne-4p-bottom-dwg-92586b3dc19d17/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XH400NE-4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xh400ne-4p-bottom-d37e4605c3f4/cad-motor-xh400ne-4p-top-dwg-5c7a489ed9c11c)
 - Redistribution: unknown

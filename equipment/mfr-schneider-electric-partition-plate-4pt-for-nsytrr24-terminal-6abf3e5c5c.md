@@ -36,9 +36,9 @@ Use the manufacturer configuration named Partition Plate 4pt for NSYTRR24 termin
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Partition Plate 4pt for NSYTRR24 terminal ([source](https://www.se.com/us/en/download/document/MCADPE0010444_3D-CAD/))
-- Source document: MCADPE0010444\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010444_2D-front.dxf&p_Doc_Ref=MCADPE0010444_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010444\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010444_3D-simplified.stp&p_Doc_Ref=MCADPE0010444_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2 × 90.9 × 39 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010444_3D-simplified.stp&p_Doc_Ref=MCADPE0010444_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010444\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pt-for-nsytrr24-terminal-6abf3e5c5c%3Ase-1a5d2afa1ec66b0c1f1c/download?source=1))
+- Source document: MCADPE0010444\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pt-for-nsytrr24-terminal-6abf3e5c5c%3Ase-9707d5aa0870060470ab/download?source=1))
+- Source-model envelope: 2 × 90.9 × 39 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pt-for-nsytrr24-terminal-6abf3e5c5c%3Ase-9707d5aa0870060470ab/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010444_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010444_2D-front.dxf&p_Doc_Ref=MCADPE0010444_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pt-for-nsytrr24-terminal-6abf3e5c5c%3Ase-1a5d2afa1ec66b0c1f1c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-partition-plate-4pt-for-nsytrr24-terminal-6abf3e5c5c/se-1a5d2afa1ec66b0c1f1c)
 - Redistribution: unknown
 - Original SHA-256: d78c8e9fe5abd155d3d092c9ed3bdcbaaaca2253c91a0cf68986e362d8aec160
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010444_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010444_2D-front.dxf&p_Doc_Ref=MCADPE0010444_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pt-for-nsytrr24-terminal-6abf3e5c5c%3Ase-1a5d2afa1ec66b0c1f1c/download?source=1)
 - Delivery: original; DXF; 13897 bytes
 - Delivery SHA-256: d78c8e9fe5abd155d3d092c9ed3bdcbaaaca2253c91a0cf68986e362d8aec160
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010444_3D-simplified.stp&p_Doc_Ref=MCADPE0010444_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pt-for-nsytrr24-terminal-6abf3e5c5c%3Ase-9707d5aa0870060470ab/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-partition-plate-4pt-for-nsytrr24-terminal-6abf3e5c5c/se-9707d5aa0870060470ab)
 - Redistribution: unknown
 - Original SHA-256: a663f2f45c6ffa9fa721e4d49dc38f9363d21b9d26886d29e1796b9ea24bc724
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010444_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010444_3D-simplified.stp&p_Doc_Ref=MCADPE0010444_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-4pt-for-nsytrr24-terminal-6abf3e5c5c%3Ase-9707d5aa0870060470ab/download?source=1)
 - Delivery: original; STEP; 69029 bytes
 - Delivery SHA-256: a663f2f45c6ffa9fa721e4d49dc38f9363d21b9d26886d29e1796b9ea24bc724
 

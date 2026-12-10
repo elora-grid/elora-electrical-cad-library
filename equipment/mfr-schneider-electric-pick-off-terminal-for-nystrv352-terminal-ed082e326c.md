@@ -36,9 +36,9 @@ Use the manufacturer configuration named Pick-off terminal for NYSTRV352 termina
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Pick-off terminal for NYSTRV352 terminal ([source](https://www.se.com/us/en/download/document/MCADPE0010447_3D-CAD/))
-- Source document: MCADPE0010447\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010447_2D-front.dxf&p_Doc_Ref=MCADPE0010447_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010447\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010447_3D-simplified.stp&p_Doc_Ref=MCADPE0010447_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 42.4 × 25.6 × 9.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010447_3D-simplified.stp&p_Doc_Ref=MCADPE0010447_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010447\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pick-off-terminal-for-nystrv352-terminal-ed082e326c%3Ase-732b2eded280c673f1b0/download?source=1))
+- Source document: MCADPE0010447\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pick-off-terminal-for-nystrv352-terminal-ed082e326c%3Ase-ca6ed1ede79c707af130/download?source=1))
+- Source-model envelope: 42.4 × 25.6 × 9.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pick-off-terminal-for-nystrv352-terminal-ed082e326c%3Ase-ca6ed1ede79c707af130/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010447_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010447_2D-front.dxf&p_Doc_Ref=MCADPE0010447_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pick-off-terminal-for-nystrv352-terminal-ed082e326c%3Ase-732b2eded280c673f1b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pick-off-terminal-for-nystrv352-terminal-ed082e326c/se-732b2eded280c673f1b0)
 - Redistribution: unknown
 - Original SHA-256: 6eca891b8d04ec0e995bd610f8bdd45035fd0a247f127288a20f7c106a653e00
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010447_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010447_2D-front.dxf&p_Doc_Ref=MCADPE0010447_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pick-off-terminal-for-nystrv352-terminal-ed082e326c%3Ase-732b2eded280c673f1b0/download?source=1)
 - Delivery: original; DXF; 22334 bytes
 - Delivery SHA-256: 6eca891b8d04ec0e995bd610f8bdd45035fd0a247f127288a20f7c106a653e00
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010447_3D-simplified.stp&p_Doc_Ref=MCADPE0010447_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pick-off-terminal-for-nystrv352-terminal-ed082e326c%3Ase-ca6ed1ede79c707af130/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pick-off-terminal-for-nystrv352-terminal-ed082e326c/se-ca6ed1ede79c707af130)
 - Redistribution: unknown
 - Original SHA-256: 571cfbc943b6388c1351afbf87e9b1d8148c7ed80258a1ea1b2ea160d76d62a9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010447_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010447_3D-simplified.stp&p_Doc_Ref=MCADPE0010447_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pick-off-terminal-for-nystrv352-terminal-ed082e326c%3Ase-ca6ed1ede79c707af130/download?source=1)
 - Delivery: source-bundle; ZIP; 46516 bytes
 - Delivery SHA-256: ba8f70b4c31a11e141e08d2329af202ff67066d5bd4f8ffd36cd70957d2bd191
 

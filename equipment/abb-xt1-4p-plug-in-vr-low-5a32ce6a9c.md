@@ -42,9 +42,9 @@ The supplied configuration is “XT1 4p PLUG-IN VR LOW”. Keep those frame, mou
 - Manufacturer reference: 1SDH001295R0148 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0148&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0148&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0148\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_VR\_INF.stp: 91.5 × 96 × 16.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0148&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0149 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0149&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0149&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0149\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_VR\_SUP.stp: 91.5 × 96 × 16.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0149&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0149 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-vr-low-5a32ce6a9c%3A36b47f3276474815e18f/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-vr-low-5a32ce6a9c%3A36b47f3276474815e18f/download?source=1))
+- Model envelope: 1SDH001295R0149\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_VR\_SUP.stp: 91.5 × 96 × 16.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-vr-low-5a32ce6a9c%3A36b47f3276474815e18f/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0149
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0149&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-vr-low-5a32ce6a9c%3A36b47f3276474815e18f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt1-4p-plug-in-vr-low-5a32ce6a9c/36b47f3276474815e18f)
 - Redistribution: unknown
 - Original SHA-256: 36b47f3276474815e18f622574928eb51d45e1436a6a1372fabdc7492bb69913
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:40.289149Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0149&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-vr-low-5a32ce6a9c%3A36b47f3276474815e18f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0149&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-vr-low-5a32ce6a9c%3A36b47f3276474815e18f/download?source=1)
 - Delivery: original; STEP; 101006 bytes
 - Delivery SHA-256: 36b47f3276474815e18f622574928eb51d45e1436a6a1372fabdc7492bb69913
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0149\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_VR\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0149&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-vr-low-5a32ce6a9c%3A36b47f3276474815e18f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 36b47f3276474815e18f622574928eb51d45e1436a6a1372fabdc7492bb69913
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:40.289149Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0149&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-vr-low-5a32ce6a9c%3A36b47f3276474815e18f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0149&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt1-4p-plug-in-vr-low-5a32ce6a9c%3A36b47f3276474815e18f/download?source=1)
 - Delivery: converted; DXF; 48686 bytes
 - Delivery SHA-256: 142b529a1a111dc7ae7399be17ab70d1e2c55dc3a3bc750fd71b344013e65651
 

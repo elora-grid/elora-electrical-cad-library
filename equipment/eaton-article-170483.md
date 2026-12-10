@@ -2,7 +2,7 @@
 
 Eaton PKE65/AK/XTUW-32-SP — Motor-protective circuit-breaker, Type E DOL starters (complete devices), Electronic, 8 - 32 A, Turn button, Screw connection, North America. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170483) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170483.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170483.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/6345b015-a553-4cdf-9069-e4fd1352e223/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170483) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170483.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170483.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170483)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170483 ([source](https://ecat.eaton.com/downloads/6345b015-a553-4cdf-9069-e4fd1352e223/cad_files_001.zip))
-- Manufacturer type: PKE65/AK/XTUW-32-SP ([source](https://ecat.eaton.com/downloads/6345b015-a553-4cdf-9069-e4fd1352e223/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/6345b015-a553-4cdf-9069-e4fd1352e223/cad_files_001.zip))
+- Manufacturer reference: 170483 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170483))
+- Manufacturer type: PKE65/AK/XTUW-32-SP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170483))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170483))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pke65\_ak\_xtu\_65\_sp.stp to place the original solid geometry in your 3D a
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/6345b015-a553-4cdf-9069-e4fd1352e223/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/6345b015-a553-4cdf-9069-e4fd1352e223/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170483)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke65_ak_xtu_65_sp.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170483%3Anative-33fdf86bbfeb5eb60075b366-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-170483/native-33fdf86bbfeb5eb60075b366-step)
 - Redistribution: unknown
 - Original SHA-256: 33fdf86bbfeb5eb60075b36617daf6b509ae5c7629d61b95dd80b222544508be
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke65_ak_xtu_65_sp.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170483%3Anative-33fdf86bbfeb5eb60075b366-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke65_ak_xtu_65_sp.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170483%3Anative-33fdf86bbfeb5eb60075b366-step/download?source=1)
 - Delivery: source-bundle; ZIP; 320150 bytes
 - Delivery SHA-256: 3ea98ee25af8063070f595df8669d9b7c56b56a15c6e7a629712a3c55d81affd
 

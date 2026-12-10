@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer 2D drawing for OTDCKIT250GS11; ABB document 1SCC301838F0201, revision A
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301838F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdckit250gs11-5a9dbc22%3Adrawing-3d5ca423/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-otdckit250gs11-5a9dbc22/drawing-3d5ca423)
 - Redistribution: unknown
 - Original SHA-256: ca1560a379e70e9970fe8038b08a285389fe1a0e45ceeebbb9f27260392a21ee
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTDCKIT250GS11.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: The released public source has the exact same normalized equipment title as the STEP model. The complete source and decoded drawing notices were checked; no explicit reproduction prohibition was identified. Copyright remains with ABB; no redistribution licence is asserted.
 - [Rights evidence](https://library.abb.com/)
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301838F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdckit250gs11-5a9dbc22%3Adrawing-3d5ca423/download?source=1)
 - Delivery: original; DXF; 12248271 bytes
 - Delivery SHA-256: ca1560a379e70e9970fe8038b08a285389fe1a0e45ceeebbb9f27260392a21ee
 

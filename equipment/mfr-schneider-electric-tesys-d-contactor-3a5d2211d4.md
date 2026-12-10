@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys D contactor.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D contactor ([source](https://www.se.com/us/en/download/document/MCADPP0003734_3D-CAD/))
-- Source document: MCADPD0004124\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004124_2D-front.dxf&p_Doc_Ref=MCADPD0004124_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004124\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004124_3D-simplified.stp&p_Doc_Ref=MCADPD0004124_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 95.5 × 131.4 × 121.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004124_3D-simplified.stp&p_Doc_Ref=MCADPD0004124_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004124\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3a5d2211d4%3Ase-e91446989ee4ae93efba/download?source=1))
+- Source document: MCADPD0004124\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3a5d2211d4%3Ase-1283dbe4ca9f8b7c197e/download?source=1))
+- Source-model envelope: 95.5 × 131.4 × 121.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3a5d2211d4%3Ase-1283dbe4ca9f8b7c197e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003734_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004124_2D-front.dxf&p_Doc_Ref=MCADPD0004124_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3a5d2211d4%3Ase-e91446989ee4ae93efba/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-3a5d2211d4/se-e91446989ee4ae93efba)
 - Redistribution: unknown
 - Original SHA-256: db2f5ca6381706a792cfb9847c06701f2522047732cad9254d4bafbfe0724afe
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004124_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004124_2D-front.dxf&p_Doc_Ref=MCADPD0004124_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3a5d2211d4%3Ase-e91446989ee4ae93efba/download?source=1)
 - Delivery: original; DXF; 37036 bytes
 - Delivery SHA-256: db2f5ca6381706a792cfb9847c06701f2522047732cad9254d4bafbfe0724afe
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004124_3D-simplified.stp&p_Doc_Ref=MCADPD0004124_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3a5d2211d4%3Ase-1283dbe4ca9f8b7c197e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-3a5d2211d4/se-1283dbe4ca9f8b7c197e)
 - Redistribution: unknown
 - Original SHA-256: f4f0ab8b0d0f2ffe07e85d40f6772b4d9ec4a209152600a575c4dcae50540a9d
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004124_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004124_3D-simplified.stp&p_Doc_Ref=MCADPD0004124_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3a5d2211d4%3Ase-1283dbe4ca9f8b7c197e/download?source=1)
 - Delivery: source-bundle; ZIP; 137466 bytes
 - Delivery SHA-256: 44b3aa17276bc547a116302ca905046caf689b50e115dae7436b624bd1e2dcb1
 

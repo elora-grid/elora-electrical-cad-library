@@ -2,7 +2,7 @@
 
 Official construction guide says project drawings can be supplied in AutoCAD or MicroStation format. Request configuration and drawing revision.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-power-center) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-power-center.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-power-center.json) · [Official manufacturer source](https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/switchgear-power-center-construction-td02104001e.pdf)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-power-center) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-power-center.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-power-center.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-power-center)
 
 - Category: Switchroom services
 - Entry type: family
@@ -48,7 +48,7 @@ Official construction guide says project drawings can be supplied in AutoCAD or 
 
 Eaton supplied the original files through https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/switchgear-power-center-construction-td02104001e.pdf. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/switchgear-power-center-construction-td02104001e.pdf)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-power-center)
 
 ## Choosing a file
 

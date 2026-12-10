@@ -34,8 +34,8 @@ Use the manufacturer configuration named WIRING NEMA SIZE 00, 0 & 1(55-181053S1)
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING NEMA SIZE 00, 0 & 1(55-181053S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913539D0201; revision J ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=J))
-- Source document: 1SQC913539D0201; revision J ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=J))
+- Source document: 1SQC913539D0201; revision J ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-181053s1-846fca380d%3Aabb-1f84656f7fe560796454/download?source=1))
+- Source document: 1SQC913539D0201; revision J ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-181053s1-846fca380d%3Aabb-8aa53a77d911cf8245e8/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=J)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-181053s1-846fca380d%3Aabb-1f84656f7fe560796454/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-00-0-1-55-181053s1-846fca380d/abb-1f84656f7fe560796454)
 - Redistribution: unknown
 - Original SHA-256: d59a855e4e014d261f01c54765f36e5f03648140dce502393a32a8b8db79d7b8
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=J)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-181053s1-846fca380d%3Aabb-1f84656f7fe560796454/download?source=1)
 - Delivery: original; DWG; 283454 bytes
 - Delivery SHA-256: d59a855e4e014d261f01c54765f36e5f03648140dce502393a32a8b8db79d7b8
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913539D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=J)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-181053s1-846fca380d%3Aabb-1f84656f7fe560796454/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d59a855e4e014d261f01c54765f36e5f03648140dce502393a32a8b8db79d7b8
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=J)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-181053s1-846fca380d%3Aabb-1f84656f7fe560796454/download?source=1)
 - Delivery: converted; DXF; 923129 bytes
 - Delivery SHA-256: 86f63baaa4fda6300945a0eb1220db30d1a2eb01a2363f7c0fa9b50ddd94bb88
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=J)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-181053s1-846fca380d%3Aabb-8aa53a77d911cf8245e8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-00-0-1-55-181053s1-846fca380d/abb-8aa53a77d911cf8245e8)
 - Redistribution: unknown
 - Original SHA-256: 476f716fdb6abf4bddab15836baee0f25e593505ced4ea58015681aff69622fd
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913539D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=J)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-00-0-1-55-181053s1-846fca380d%3Aabb-8aa53a77d911cf8245e8/download?source=1)
 - Delivery: original; PDF; 154116 bytes
 - Delivery SHA-256: 476f716fdb6abf4bddab15836baee0f25e593505ced4ea58015681aff69622fd
 

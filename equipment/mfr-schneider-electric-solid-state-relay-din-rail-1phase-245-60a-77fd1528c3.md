@@ -36,9 +36,9 @@ Use the manufacturer configuration named Solid state relay-DIN rail, 1phase, 245
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Solid state relay-DIN rail, 1phase, 245..60A ([source](https://www.se.com/us/en/download/document/MCADID0002056_3D-CAD/))
-- Source document: MCADID0002056\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002056_2D-front.dxf&p_Doc_Ref=MCADID0002056_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002056\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002056_3D-simplified.stp&p_Doc_Ref=MCADID0002056_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 111.5 × 154.4 × 45 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002056_3D-simplified.stp&p_Doc_Ref=MCADID0002056_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002056\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-din-rail-1phase-245-60a-77fd1528c3%3Ase-5e7f2a7153bcf88f4d06/download?source=1))
+- Source document: MCADID0002056\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-din-rail-1phase-245-60a-77fd1528c3%3Ase-66fd73d9805989a3288f/download?source=1))
+- Source-model envelope: 111.5 × 154.4 × 45 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-din-rail-1phase-245-60a-77fd1528c3%3Ase-66fd73d9805989a3288f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002056_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002056_2D-front.dxf&p_Doc_Ref=MCADID0002056_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-din-rail-1phase-245-60a-77fd1528c3%3Ase-5e7f2a7153bcf88f4d06/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-din-rail-1phase-245-60a-77fd1528c3/se-5e7f2a7153bcf88f4d06)
 - Redistribution: unknown
 - Original SHA-256: 0c3f59706b48360f475f323070b35012a8d79088a2b3b51558d2196ea069481d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002056_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002056_2D-front.dxf&p_Doc_Ref=MCADID0002056_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-din-rail-1phase-245-60a-77fd1528c3%3Ase-5e7f2a7153bcf88f4d06/download?source=1)
 - Delivery: original; DXF; 52686 bytes
 - Delivery SHA-256: 0c3f59706b48360f475f323070b35012a8d79088a2b3b51558d2196ea069481d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002056_3D-simplified.stp&p_Doc_Ref=MCADID0002056_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-din-rail-1phase-245-60a-77fd1528c3%3Ase-66fd73d9805989a3288f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-din-rail-1phase-245-60a-77fd1528c3/se-66fd73d9805989a3288f)
 - Redistribution: unknown
 - Original SHA-256: b537d852525732a1bf77273bbf640d65885814d7b2e1cf90a4b9385a9990e9b6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002056_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002056_3D-simplified.stp&p_Doc_Ref=MCADID0002056_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-din-rail-1phase-245-60a-77fd1528c3%3Ase-66fd73d9805989a3288f/download?source=1)
 - Delivery: source-bundle; ZIP; 454277 bytes
 - Delivery SHA-256: cdbae62deaae3f094bff7f9bf3d32f1bd11c3538e6a217b5ad389ee83d49bcb1
 

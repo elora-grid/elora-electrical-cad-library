@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF#page=2))
-- Rated Current: 3.3A ([source](https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF#page=2))
-- Rated Power: 158.4W ([source](https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF#page=2))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-150-datasheet/download))
+- Rated Current: 3.3A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-150-datasheet/download))
+- Rated Power: 158.4W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-150-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ LRS-150-3D.zip is the original MEAN WELL archive. Open LRS-150(230808).stp insid
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-150. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-150-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the LRS-150 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/LRS-150/LRS-150-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-lrs-150-48%3Afamily-cad-3a0f5b5cd364c0e1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3a0f5b5cd364c0e1a5bb4c3e5fdd0848f1c3ec22b9dc54d7871a7a458f8d32b3

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LR9 - TeSys D thermal overload re
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LR9 - TeSys D thermal overload relays - Mechanical remote control ([source](https://www.se.com/us/en/download/document/MCADPD0004349_3D-CAD/))
-- Source document: MCADPD0004349\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004349_2D-front.dxf&p_Doc_Ref=MCADPD0004349_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004349\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004349_3D-simplified.stp&p_Doc_Ref=MCADPD0004349_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45.7 × 644.1 × 33.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004349_3D-simplified.stp&p_Doc_Ref=MCADPD0004349_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004349\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-mechanical-remote-control-8d81571e5b%3Ase-ae42b88b72c0c9d6f2f4/download?source=1))
+- Source document: MCADPD0004349\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-mechanical-remote-control-8d81571e5b%3Ase-31e8077d1795e03ad97a/download?source=1))
+- Source-model envelope: 45.7 × 644.1 × 33.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-mechanical-remote-control-8d81571e5b%3Ase-31e8077d1795e03ad97a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004349_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004349_2D-front.dxf&p_Doc_Ref=MCADPD0004349_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-mechanical-remote-control-8d81571e5b%3Ase-ae42b88b72c0c9d6f2f4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-mechanical-remote-control-8d81571e5b/se-ae42b88b72c0c9d6f2f4)
 - Redistribution: unknown
 - Original SHA-256: 807645a0e91de8e4d2ea278e5fbd7c0c062790f2e21057449351a5d8106f2645
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004349_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004349_2D-front.dxf&p_Doc_Ref=MCADPD0004349_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-mechanical-remote-control-8d81571e5b%3Ase-ae42b88b72c0c9d6f2f4/download?source=1)
 - Delivery: original; DXF; 42096 bytes
 - Delivery SHA-256: 807645a0e91de8e4d2ea278e5fbd7c0c062790f2e21057449351a5d8106f2645
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004349_3D-simplified.stp&p_Doc_Ref=MCADPD0004349_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-mechanical-remote-control-8d81571e5b%3Ase-31e8077d1795e03ad97a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-mechanical-remote-control-8d81571e5b/se-31e8077d1795e03ad97a)
 - Redistribution: unknown
 - Original SHA-256: 2e03ed6e0938801fbbe1a24a7a12e2590c217e488ab92aca7513ab2fe7a0ba68
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004349_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004349_3D-simplified.stp&p_Doc_Ref=MCADPD0004349_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-tesys-d-thermal-overload-relays-mechanical-remote-control-8d81571e5b%3Ase-31e8077d1795e03ad97a/download?source=1)
 - Delivery: source-bundle; ZIP; 64357 bytes
 - Delivery SHA-256: 6b68a4a4f00e0de5d13dc672538cd0e2aee04ec896bcb934c28e8b880fd28526
 

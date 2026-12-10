@@ -37,7 +37,7 @@ Use the manufacturer configuration named 569030 Distribution Block.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 569030 Distribution Block ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 77.2 × 47.5 × 29.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569030-Distribution-Block-STEP-3D-CAD-Block.step))
+- Source-model envelope: 77.2 × 47.5 × 29.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569030-distribution-block-645b8c114e%3Anhp-199220/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569030-Distribution-Block-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569030-distribution-block-645b8c114e%3Anhp-198918/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-569030-distribution-block-645b8c114e/nhp-198918)
 - Redistribution: unknown
 - Original SHA-256: 6b96c8e74464d291fc0c6749bfc967f7b759fa1b53ac9963c825a94639734366
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:35:50.862540+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569030-Distribution-Block-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569030-distribution-block-645b8c114e%3Anhp-198918/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569030-Distribution-Block-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569030-distribution-block-645b8c114e%3Anhp-198918/download?source=1)
 - Delivery: original; DWG; 77570 bytes
 - Delivery SHA-256: 6b96c8e74464d291fc0c6749bfc967f7b759fa1b53ac9963c825a94639734366
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (569030-Distribution-Block-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569030-Distribution-Block-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569030-distribution-block-645b8c114e%3Anhp-198918/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6b96c8e74464d291fc0c6749bfc967f7b759fa1b53ac9963c825a94639734366
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:35:50.862540+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569030-Distribution-Block-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569030-distribution-block-645b8c114e%3Anhp-198918/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569030-Distribution-Block-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569030-distribution-block-645b8c114e%3Anhp-198918/download?source=1)
 - Delivery: converted; DXF; 203058 bytes
 - Delivery SHA-256: c81a45a5cf9e43f7be8a5d616a7e034a9d04c040af3df7ce8dbe234bdefc4ae8
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569030-Distribution-Block-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569030-distribution-block-645b8c114e%3Anhp-199220/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-569030-distribution-block-645b8c114e/nhp-199220)
 - Redistribution: unknown
 - Original SHA-256: e88f7d857cbc21fde009023e85a8d9749f743fa6593b2a23a1c3997cca796542
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:04:21.286056+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569030-Distribution-Block-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569030-distribution-block-645b8c114e%3Anhp-199220/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/569030-Distribution-Block-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-569030-distribution-block-645b8c114e%3Anhp-199220/download?source=1)
 - Delivery: original; STEP; 898075 bytes
 - Delivery SHA-256: e88f7d857cbc21fde009023e85a8d9749f743fa6593b2a23a1c3997cca796542
 

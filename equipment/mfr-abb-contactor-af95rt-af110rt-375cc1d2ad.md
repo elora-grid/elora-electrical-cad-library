@@ -34,7 +34,7 @@ Use the manufacturer configuration named Contactor, AF95RT, AF110RT.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor, AF95RT, AF110RT ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1005.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SFB535001G1005.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1005.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SFB535001G1005.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af95rt-af110rt-375cc1d2ad%3Aabb-baed932721f6ff411f71/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1005.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af95rt-af110rt-375cc1d2ad%3Aabb-baed932721f6ff411f71/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-af95rt-af110rt-375cc1d2ad/abb-baed932721f6ff411f71)
 - Redistribution: unknown
 - Original SHA-256: e21c98b3c955931e4c3e79b5ee03a6bd1b2579303b624b3ecae597f08c44f07f
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1005.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SFB535001G1005.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af95rt-af110rt-375cc1d2ad%3Aabb-baed932721f6ff411f71/download?source=1)
 - Delivery: original; PDF; 545328 bytes
 - Delivery SHA-256: e21c98b3c955931e4c3e79b5ee03a6bd1b2579303b624b3ecae597f08c44f07f
 

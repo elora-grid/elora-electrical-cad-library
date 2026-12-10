@@ -2,7 +2,7 @@
 
 Eaton NZMH4-4-VX800-AVE — NZM4 PXR20 circuit breaker, 800A, 4p, withdrawable unit. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-193337) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-193337.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-193337.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-193337) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-193337.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-193337.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-193337)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 193337 ([source](https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad_files_001.zip))
-- Manufacturer type: NZMH4-4-VX800-AVE ([source](https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad_files_001.zip))
+- Manufacturer reference: 193337 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-193337))
+- Manufacturer type: NZMH4-4-VX800-AVE ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-193337))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-193337))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use nzm4\_4p.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-193337)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm4_4p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-193337%3Anative-cde020107306fb7aee32daa8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-193337/native-cde020107306fb7aee32daa8-step)
 - Redistribution: unknown
 - Original SHA-256: cde020107306fb7aee32daa8e7466d92ddd16036b35cbb9068a9589560464a3d
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm4_4p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-193337%3Anative-cde020107306fb7aee32daa8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/nzm4_4p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-193337%3Anative-cde020107306fb7aee32daa8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 60990 bytes
 - Delivery SHA-256: d12a642a1fc76b8eb6777fbb8aac7abe02acbd46fd4caf2e3fca4f16b70ed657
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-molded-case-switches-mcad-drawings-nzm4-4p.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-193337%3Anative-37afb0ff38dc7673f0dec3ee-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-193337/native-37afb0ff38dc7673f0dec3ee-dwg)
 - Redistribution: unknown
 - Original SHA-256: 37afb0ff38dc7673f0dec3eeb1844d415ee7262e49918f006a2a6c3e3a12b3c8
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-molded-case-switches-mcad-drawings-nzm4-4p.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-193337%3Anative-37afb0ff38dc7673f0dec3ee-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-molded-case-switches-mcad-drawings-nzm4-4p.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-193337%3Anative-37afb0ff38dc7673f0dec3ee-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 842813 bytes
 - Delivery SHA-256: 81050661d1aeff3c9bc36223fe5705f0d9eb8e19d752e048b27a1326321efcc2
 

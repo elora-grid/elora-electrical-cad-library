@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FC\_L\_10.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Fixconnect_Klemmen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fc-l-10-5544948a5bc2%3Areviewed-7deb53fa1983bfb0574f/download?source=1)
 - Archive member: Mi\_Fixconnect\_Klemmen/FC\_L\_10.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains FC\_L\_10.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-fc-l-10-5544948a5bc2%3Areviewed-28872736b00bbdc13d1d/download?source=1)
 - Archive member: Mi\_Fixconnect\_Klemmen.zip!/Mi\_Fixconnect\_Klemmen/FC\_L\_10.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

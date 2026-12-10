@@ -2,7 +2,7 @@
 
 Eaton T0-3-8342/EA/SVB-SW — Main switch, T0, 20 A, flush mounting, 3 contact unit(s), 6 pole, STOP function, black rotary handle and locking ring, Lockable in 0 (Off) position. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031755) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-031755.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-031755.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031755) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-031755.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-031755.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031755)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 031755 ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
-- Manufacturer type: T0-3-8342/EA/SVB-SW ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip))
+- Manufacturer reference: 031755 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031755))
+- Manufacturer type: T0-3-8342/EA/SVB-SW ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031755))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031755))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t0\_3\_ea.stp to place the original solid geometry in your 3D assembly. The 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/77c6ef8d-4e09-421f-9640-1ea876c22013/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031755)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_3_ea.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-031755%3Anative-e76fbb03602c7c4177cfccea-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-031755/native-e76fbb03602c7c4177cfccea-step)
 - Redistribution: unknown
 - Original SHA-256: e76fbb03602c7c4177cfcceada50fff17aba8e71362dd23090afcc15b18f12ea
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_3_ea.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-031755%3Anative-e76fbb03602c7c4177cfccea-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t0_3_ea.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-031755%3Anative-e76fbb03602c7c4177cfccea-step/download?source=1)
 - Delivery: source-bundle; ZIP; 439402 bytes
 - Delivery SHA-256: c70199ff21515be0bf503add8575dbfc54885d2bccf4ae2133b2e36435da6ef8
 

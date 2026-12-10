@@ -39,8 +39,8 @@ Manufacturer reference bq48-3d-pdf.pdf; bq48-3d-step-file.stp; bq72-3d-pdf.pdf i
 
 - Manufacturer reference: bq48-3d-pdf.pdf; bq48-3d-step-file.stp; bq72-3d-pdf.pdf; bq72-3d-step-file.stp ([source](https://www.deif.com/documentation/bq/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
-- Model envelope: bq48-3d-step-file.stp: 48 × 48 × 57.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/tm2l4pev/bq48-3d-step-file.stp?rnd=133718332227770000&v=9))
-- Model envelope: bq72-3d-step-file.stp: 72 × 72 × 68.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/hqwhh04r/bq72-3d-step-file.stp?rnd=133718334933200000&v=9))
+- Model envelope: bq48-3d-step-file.stp: 48 × 48 × 57.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-bq-1fd95635f6%3Aac8c3d487cd587c0a92b/download?source=1))
+- Model envelope: bq72-3d-step-file.stp: 72 × 72 × 68.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-bq-1fd95635f6%3A099ed343d9ec39c9f8b2/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference bq48-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/t2ues5sp/bq48-3d-pdf.pdf?rnd=133718330722730000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-bq-1fd95635f6%3Aaec47472c3dba2b9ea67/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: aec47472c3dba2b9ea67422e7a2542c1c97df59187c93453305783605037c526
@@ -102,14 +102,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:36Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/t2ues5sp/bq48-3d-pdf.pdf?rnd=133718330722730000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-bq-1fd95635f6%3Aaec47472c3dba2b9ea67/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### bq48-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference bq48-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/tm2l4pev/bq48-3d-step-file.stp?rnd=133718332227770000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-bq-1fd95635f6%3Aac8c3d487cd587c0a92b/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ac8c3d487cd587c0a92b4e834cbad2e2b26c878ee22af88b010efe3043a13147
@@ -117,14 +117,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:39Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/tm2l4pev/bq48-3d-step-file.stp?rnd=133718332227770000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-bq-1fd95635f6%3Aac8c3d487cd587c0a92b/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### bq72-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference bq72-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/4fefu3t1/bq72-3d-pdf.pdf?rnd=133718333610070000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-bq-1fd95635f6%3Aee3a824d8670a6da6464/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ee3a824d8670a6da6464d2cc624d6e64cebb89325862071521cee6319200e4e9
@@ -132,14 +132,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:04Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/4fefu3t1/bq72-3d-pdf.pdf?rnd=133718333610070000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-bq-1fd95635f6%3Aee3a824d8670a6da6464/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### bq72-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference bq72-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/hqwhh04r/bq72-3d-step-file.stp?rnd=133718334933200000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-bq-1fd95635f6%3A099ed343d9ec39c9f8b2/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 099ed343d9ec39c9f8b20127ceba6d1ec41711edb399adad98c98a8194b0b959
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:10Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/hqwhh04r/bq72-3d-step-file.stp?rnd=133718334933200000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-bq-1fd95635f6%3A099ed343d9ec39c9f8b2/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

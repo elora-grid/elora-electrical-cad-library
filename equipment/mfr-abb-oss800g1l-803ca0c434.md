@@ -38,8 +38,8 @@ igs-file, OSS800G1L, OSS800G1L/3, OSS800G1L/4, 1SCA022776R7200, 1SCA022776R7380,
 
 - Manufacturer configuration: igs-file, OSS800G1L, OSS800G1L/3, OSS800G1L/4, 1SCA022776R7200, 1SCA022776R7380, TERMINAL SHROUD ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSS800G1L ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSS800G1L.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 142.1 × 160.5 × 88 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OSS800G1L.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss800g1l-803ca0c434%3Aabb-5d1964954f3924d5a091/download?source=1))
+- Source-model envelope: 142.1 × 160.5 × 88 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss800g1l-803ca0c434%3Aabb-5d1964954f3924d5a091/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss800g1l-803ca0c434%3Aabb-5d1964954f3924d5a091/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oss800g1l-803ca0c434/abb-5d1964954f3924d5a091)
 - Redistribution: unknown
 - Original SHA-256: 35af59ef065c33b5671b0434e77c1c87fd7a846bcef3244a97b603d7a8b54754
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss800g1l-803ca0c434%3Aabb-5d1964954f3924d5a091/download?source=1)
 - Delivery: source-bundle; ZIP; 264926 bytes
 - Delivery SHA-256: bd5dd8633dd963d4e06be648dff4fffe0d856797fa918b5434f7b65bb30f1552
 

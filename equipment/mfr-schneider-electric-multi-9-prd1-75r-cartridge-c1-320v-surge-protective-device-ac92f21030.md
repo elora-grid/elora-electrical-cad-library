@@ -36,9 +36,9 @@ Use the manufacturer configuration named Multi 9 PRD1 75r Cartridge C1 320V Surg
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Multi 9 PRD1 75r Cartridge C1 320V Surge Protective Device ([source](https://www.se.com/us/en/download/document/MCADFD0002511_3D-CAD/))
-- Source document: MCADFD0002511\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002511_2D-front.dxf&p_Doc_Ref=MCADFD0002511_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002511\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002511_3D-simplified.stp&p_Doc_Ref=MCADFD0002511_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.3 × 58.8 × 48.5 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002511_3D-simplified.stp&p_Doc_Ref=MCADFD0002511_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002511\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-cartridge-c1-320v-surge-protective-device-ac92f21030%3Ase-13ca807301bd6440bd53/download?source=1))
+- Source document: MCADFD0002511\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-cartridge-c1-320v-surge-protective-device-ac92f21030%3Ase-c6342e9f9556c5656a8f/download?source=1))
+- Source-model envelope: 17.3 × 58.8 × 48.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-cartridge-c1-320v-surge-protective-device-ac92f21030%3Ase-c6342e9f9556c5656a8f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002511_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002511_2D-front.dxf&p_Doc_Ref=MCADFD0002511_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-cartridge-c1-320v-surge-protective-device-ac92f21030%3Ase-13ca807301bd6440bd53/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-prd1-75r-cartridge-c1-320v-surge-protective-device-ac92f21030/se-13ca807301bd6440bd53)
 - Redistribution: unknown
 - Original SHA-256: 8bce1f311359d4868d7e4d425ab99e8ead65def7109bf150b01e7417ab60df56
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002511_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002511_2D-front.dxf&p_Doc_Ref=MCADFD0002511_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-cartridge-c1-320v-surge-protective-device-ac92f21030%3Ase-13ca807301bd6440bd53/download?source=1)
 - Delivery: original; DXF; 24730 bytes
 - Delivery SHA-256: 8bce1f311359d4868d7e4d425ab99e8ead65def7109bf150b01e7417ab60df56
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002511_3D-simplified.stp&p_Doc_Ref=MCADFD0002511_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-cartridge-c1-320v-surge-protective-device-ac92f21030%3Ase-c6342e9f9556c5656a8f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-prd1-75r-cartridge-c1-320v-surge-protective-device-ac92f21030/se-c6342e9f9556c5656a8f)
 - Redistribution: unknown
 - Original SHA-256: cfb4f1a1a17d56f90690b504fbf7a1316132fb1edc9ba78ce529d02493f49dcc
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002511_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002511_3D-simplified.stp&p_Doc_Ref=MCADFD0002511_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-cartridge-c1-320v-surge-protective-device-ac92f21030%3Ase-c6342e9f9556c5656a8f/download?source=1)
 - Delivery: source-bundle; ZIP; 89911 bytes
 - Delivery SHA-256: ed210ded673a6a8941774798e90a9c856190da9f5caba1ef12d9698b9c4995a1
 

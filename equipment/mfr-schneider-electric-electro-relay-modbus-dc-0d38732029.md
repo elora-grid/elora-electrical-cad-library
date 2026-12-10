@@ -36,9 +36,9 @@ Use the manufacturer configuration named Electro relay Modbus DC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Electro relay Modbus DC ([source](https://www.se.com/us/en/download/document/SB115302_3D-CAD/))
-- Source document: SB115302\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115302_2D-front.dxf&p_Doc_Ref=SB115302_3D-CAD&p_enDocType=CAD))
-- Source document: SB115302\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115302_3D-simplified.stp&p_Doc_Ref=SB115302_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 111.5 × 45.2 × 88.1 mm ([source](https://download.se.com/files?p_File_Name=SB115302_3D-simplified.stp&p_Doc_Ref=SB115302_3D-CAD&p_enDocType=CAD))
+- Source document: SB115302\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-modbus-dc-0d38732029%3Ase-c0335c22b6365584ee73/download?source=1))
+- Source document: SB115302\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-modbus-dc-0d38732029%3Ase-e32c3c5b1f136ee4ec89/download?source=1))
+- Source-model envelope: 111.5 × 45.2 × 88.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-modbus-dc-0d38732029%3Ase-e32c3c5b1f136ee4ec89/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115302_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115302_2D-front.dxf&p_Doc_Ref=SB115302_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-modbus-dc-0d38732029%3Ase-c0335c22b6365584ee73/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-modbus-dc-0d38732029/se-c0335c22b6365584ee73)
 - Redistribution: unknown
 - Original SHA-256: 767bae962a981f406bd61e79e5d27dd8a7c9ce6cf071803efeae84a48f6d917e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115302_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115302_2D-front.dxf&p_Doc_Ref=SB115302_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-modbus-dc-0d38732029%3Ase-c0335c22b6365584ee73/download?source=1)
 - Delivery: original; DXF; 92195 bytes
 - Delivery SHA-256: 767bae962a981f406bd61e79e5d27dd8a7c9ce6cf071803efeae84a48f6d917e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115302_3D-simplified.stp&p_Doc_Ref=SB115302_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-modbus-dc-0d38732029%3Ase-e32c3c5b1f136ee4ec89/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-modbus-dc-0d38732029/se-e32c3c5b1f136ee4ec89)
 - Redistribution: unknown
 - Original SHA-256: 0ad6f8d5d46de08e1efc7e06c9e1280ff38a956c02cb8f3570f112feaf47ef3f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115302_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115302_3D-simplified.stp&p_Doc_Ref=SB115302_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-modbus-dc-0d38732029%3Ase-e32c3c5b1f136ee4ec89/download?source=1)
 - Delivery: source-bundle; ZIP; 438532 bytes
 - Delivery SHA-256: d9c99e29a537888be8c9a45f7de7faf3541c3bb7c78b82df107eeab8cdd174a4
 

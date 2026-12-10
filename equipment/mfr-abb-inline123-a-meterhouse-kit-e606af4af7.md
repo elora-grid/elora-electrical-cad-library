@@ -36,8 +36,8 @@ Use the manufacturer configuration named InLine123 a meterhouse kit.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: InLine123 a meterhouse kit ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2374&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK105152A2374 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2374&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 96 × 96 × 73 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2374&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK105152A2374 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-a-meterhouse-kit-e606af4af7%3Aabb-64ab26ceace4b65106d9/download?source=1))
+- Source-model envelope: 96 × 96 × 73 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-a-meterhouse-kit-e606af4af7%3Aabb-64ab26ceace4b65106d9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2374&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2374&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-a-meterhouse-kit-e606af4af7%3Aabb-64ab26ceace4b65106d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline123-a-meterhouse-kit-e606af4af7/abb-64ab26ceace4b65106d9)
 - Redistribution: unknown
 - Original SHA-256: b3ddb9c95839298a53f48518431027d59bdf0f9d1963b881629c4d4fd0e190ec
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2374&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2374&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline123-a-meterhouse-kit-e606af4af7%3Aabb-64ab26ceace4b65106d9/download?source=1)
 - Delivery: source-bundle; ZIP; 82003 bytes
 - Delivery SHA-256: ab1a25bef8e650b5ebe5f9e7e23a418066674363dcdb28663df4dfc8a6e16d09
 

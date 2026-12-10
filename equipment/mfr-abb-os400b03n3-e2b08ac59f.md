@@ -37,7 +37,7 @@ Switch-fuse OS400B03N3
 
 - Manufacturer configuration: Switch-fuse OS400B03N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311680F0002&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS400B03N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311680F0002&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311680F0002; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311680F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SCC311680F0002; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400b03n3-e2b08ac59f%3Aabb-eda5358fa2086ff8df9b/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311680F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400b03n3-e2b08ac59f%3Aabb-eda5358fa2086ff8df9b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400b03n3-e2b08ac59f/abb-eda5358fa2086ff8df9b)
 - Redistribution: unknown
 - Original SHA-256: e7dccf17b1b3190871805705774b703a1f0b60084bd1ce52720a1c1c008d9b4f
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311680F0002&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311680F0002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400b03n3-e2b08ac59f%3Aabb-eda5358fa2086ff8df9b/download?source=1)
 - Delivery: source-bundle; ZIP; 492458 bytes
 - Delivery SHA-256: df18486144b6708b88b1806942a06458a3f490b9ded1904f83ae869a35205093
 

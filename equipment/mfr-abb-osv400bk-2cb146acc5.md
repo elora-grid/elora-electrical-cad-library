@@ -36,8 +36,8 @@ Use the manufacturer configuration named OSV400BK.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OSV400BK ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSV400BK-PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSV400BK-PALIKKA.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSV400BK-PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 140 × 130.3 × 103.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSV400BK-PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OSV400BK-PALIKKA.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osv400bk-2cb146acc5%3Aabb-17e90772f3cee9225e9a/download?source=1))
+- Source-model envelope: 140 × 130.3 × 103.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osv400bk-2cb146acc5%3Aabb-17e90772f3cee9225e9a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSV400BK-PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSV400BK-PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osv400bk-2cb146acc5%3Aabb-17e90772f3cee9225e9a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osv400bk-2cb146acc5/abb-17e90772f3cee9225e9a)
 - Redistribution: unknown
 - Original SHA-256: 76141728d5eec9f99b2afbd1c6e1798eb4288d60baf6d10a749d32592c6935c7
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSV400BK-PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSV400BK-PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osv400bk-2cb146acc5%3Aabb-17e90772f3cee9225e9a/download?source=1)
 - Delivery: source-bundle; ZIP; 603328 bytes
 - Delivery SHA-256: 53dff6985188f2481f0f71b7cb7c68c9c6f384a56d923d8c7af1c9cae82486c3
 

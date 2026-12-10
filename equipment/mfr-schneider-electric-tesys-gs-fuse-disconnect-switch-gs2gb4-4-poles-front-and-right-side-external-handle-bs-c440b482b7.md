@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - Fuse disconnect switch GS2GB
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - Fuse disconnect switch GS2GB4, 4 poles, front and right side external handle, BS fuses ([source](https://www.se.com/us/en/download/document/MCADPD0003909_3D-CAD/))
-- Source document: MCADPD0003909\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003909_2D-front.dxf&p_Doc_Ref=MCADPD0003909_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003909\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003909_3D-simplified.stp&p_Doc_Ref=MCADPD0003909_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 165.2 × 122.5 × 116.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003909_3D-simplified.stp&p_Doc_Ref=MCADPD0003909_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003909\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs2gb4-4-poles-front-and-right-side-external-handle-bs-c440b482b7%3Ase-3dbc3c094e965ac10c72/download?source=1))
+- Source document: MCADPD0003909\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs2gb4-4-poles-front-and-right-side-external-handle-bs-c440b482b7%3Ase-5b24867e3b0a0c077665/download?source=1))
+- Source-model envelope: 165.2 × 122.5 × 116.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs2gb4-4-poles-front-and-right-side-external-handle-bs-c440b482b7%3Ase-5b24867e3b0a0c077665/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003909_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003909_2D-front.dxf&p_Doc_Ref=MCADPD0003909_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs2gb4-4-poles-front-and-right-side-external-handle-bs-c440b482b7%3Ase-3dbc3c094e965ac10c72/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs2gb4-4-poles-front-and-right-side-external-handle-bs-c440b482b7/se-3dbc3c094e965ac10c72)
 - Redistribution: unknown
 - Original SHA-256: d837c370e5c1d5658ff5f6576ec61da1d706603a8f35a734733496e9db620b21
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003909_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003909_2D-front.dxf&p_Doc_Ref=MCADPD0003909_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs2gb4-4-poles-front-and-right-side-external-handle-bs-c440b482b7%3Ase-3dbc3c094e965ac10c72/download?source=1)
 - Delivery: source-bundle; ZIP; 21165 bytes
 - Delivery SHA-256: 0c028d512012570886375b70fa2ddaadd5224581463d13e83d3bc796b634e4ff
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003909_3D-simplified.stp&p_Doc_Ref=MCADPD0003909_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs2gb4-4-poles-front-and-right-side-external-handle-bs-c440b482b7%3Ase-5b24867e3b0a0c077665/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs2gb4-4-poles-front-and-right-side-external-handle-bs-c440b482b7/se-5b24867e3b0a0c077665)
 - Redistribution: unknown
 - Original SHA-256: e113f59d47d67583adc6a759c6104892475b022afd77acb760f57a86ff7613d9
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003909_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003909_3D-simplified.stp&p_Doc_Ref=MCADPD0003909_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs2gb4-4-poles-front-and-right-side-external-handle-bs-c440b482b7%3Ase-5b24867e3b0a0c077665/download?source=1)
 - Delivery: source-bundle; ZIP; 290643 bytes
 - Delivery SHA-256: 8918a79b40913c2734dc88861b51d6895df70dfa1550a54221612843823bee64
 

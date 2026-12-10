@@ -275,6 +275,775 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/deep-sea-electronics-article-dseg7400",
       "recordPath": "equipment/deep-sea-electronics-article-dseg7400.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/deep-sea-electronics-article-dseg7400.json"
+    },
+    {
+      "id": "honeywell-article-035m",
+      "name": "035M — 3.5M/G65 RABO METER",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-035m",
+      "recordPath": "equipment/honeywell-article-035m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-035m.json"
+    },
+    {
+      "id": "honeywell-article-055m",
+      "name": "055M — 5.5M/G100 RABO METER",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-055m",
+      "recordPath": "equipment/honeywell-article-055m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-055m.json"
+    },
+    {
+      "id": "honeywell-article-090m",
+      "name": "090M — 9M/G160 RABO METER",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-090m",
+      "recordPath": "equipment/honeywell-article-090m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-090m.json"
+    },
+    {
+      "id": "honeywell-article-140m",
+      "name": "140M — 14M/G250 RABO METER",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-140m",
+      "recordPath": "equipment/honeywell-article-140m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-140m.json"
+    },
+    {
+      "id": "honeywell-article-80001952",
+      "name": "80001952 — BK-G16 V6 EI7.00 Te A280 DN40 EX EN K61",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-80001952",
+      "recordPath": "equipment/honeywell-article-80001952.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-80001952.json"
+    },
+    {
+      "id": "honeywell-article-bd226p",
+      "name": "BD226P — SERIES 226P REGULATOR",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd226p",
+      "recordPath": "equipment/honeywell-article-bd226p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd226p.json"
+    },
+    {
+      "id": "honeywell-article-bd270bp",
+      "name": "BD270BP — SERIES 270P REGULATOR NO INTERNAL RELIEF",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd270bp",
+      "recordPath": "equipment/honeywell-article-bd270bp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd270bp.json"
+    },
+    {
+      "id": "honeywell-article-bd270br",
+      "name": "BD270BR — SERIES 270R REG WITH INTERNAL RELIEF",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd270br",
+      "recordPath": "equipment/honeywell-article-bd270br.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd270br.json"
+    },
+    {
+      "id": "honeywell-article-bd270hp",
+      "name": "BD270HP — SERIES 270H-P REG NO INTERNAL RELIEF",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd270hp",
+      "recordPath": "equipment/honeywell-article-bd270hp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd270hp.json"
+    },
+    {
+      "id": "honeywell-article-bd270hr",
+      "name": "BD270HR — SERIES 270H-R REG WITH INTERNAL RELIEF",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd270hr",
+      "recordPath": "equipment/honeywell-article-bd270hr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd270hr.json"
+    },
+    {
+      "id": "honeywell-article-bd277bp",
+      "name": "BD277BP — SERIES 277P REGULATOR NO INTERNAL RELIEF",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd277bp",
+      "recordPath": "equipment/honeywell-article-bd277bp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd277bp.json"
+    },
+    {
+      "id": "honeywell-article-bd277br",
+      "name": "BD277BR — SERIES 277R REG WITH INTERNAL RELIEF",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd277br",
+      "recordPath": "equipment/honeywell-article-bd277br.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd277br.json"
+    },
+    {
+      "id": "honeywell-article-bd277hp",
+      "name": "BD277HP — SERIES 277H-P REG NO INTERNAL RELIEF",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd277hp",
+      "recordPath": "equipment/honeywell-article-bd277hp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd277hp.json"
+    },
+    {
+      "id": "honeywell-article-bd277hr",
+      "name": "BD277HR — SERIES 277H-R REG WITH INTERNAL RELIEF",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd277hr",
+      "recordPath": "equipment/honeywell-article-bd277hr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd277hr.json"
+    },
+    {
+      "id": "honeywell-article-bd280h-309lp",
+      "name": "BD280H-309LP — SERIES 280H-309LP REGULATOR WITH SCOV",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd280h-309lp",
+      "recordPath": "equipment/honeywell-article-bd280h-309lp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd280h-309lp.json"
+    },
+    {
+      "id": "honeywell-article-bd305lp",
+      "name": "BD305LP — Series 305LP safety cut-off valve",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd305lp",
+      "recordPath": "equipment/honeywell-article-bd305lp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd305lp.json"
+    },
+    {
+      "id": "honeywell-article-bd305mp",
+      "name": "BD305MP — Series 305MP safety cut-off valve",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-bd305mp",
+      "recordPath": "equipment/honeywell-article-bd305mp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-bd305mp.json"
+    },
+    {
+      "id": "honeywell-article-hon213",
+      "name": "HON213 — HON 213 (D 36 Hb)",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon213",
+      "recordPath": "equipment/honeywell-article-hon213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon213.json"
+    },
+    {
+      "id": "honeywell-article-hon280",
+      "name": "HON280 — Series 280 regulator",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon280",
+      "recordPath": "equipment/honeywell-article-hon280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon280.json"
+    },
+    {
+      "id": "honeywell-article-hon280h",
+      "name": "HON280H — Series 280H regulator",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon280h",
+      "recordPath": "equipment/honeywell-article-hon280h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon280h.json"
+    },
+    {
+      "id": "honeywell-article-hon280h-309lp",
+      "name": "HON280H-309LP — Series 280H-309LP regulator with SCOV",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon280h-309lp",
+      "recordPath": "equipment/honeywell-article-hon280h-309lp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon280h-309lp.json"
+    },
+    {
+      "id": "honeywell-article-hon282h",
+      "name": "HON282H — Series 282H regulator",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon282h",
+      "recordPath": "equipment/honeywell-article-hon282h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon282h.json"
+    },
+    {
+      "id": "honeywell-article-hon201",
+      "name": "HON201 — Gas Pressure Regulator HON 201",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon201",
+      "recordPath": "equipment/honeywell-article-hon201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon201.json"
+    },
+    {
+      "id": "honeywell-article-hon305ip",
+      "name": "HON305IP — Series 305IP safety cut-off valve",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon305ip",
+      "recordPath": "equipment/honeywell-article-hon305ip.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon305ip.json"
+    },
+    {
+      "id": "honeywell-article-hon305lp",
+      "name": "HON305LP — Series 305LP safety cut-off valve",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon305lp",
+      "recordPath": "equipment/honeywell-article-hon305lp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon305lp.json"
+    },
+    {
+      "id": "honeywell-article-hon305mp",
+      "name": "HON305MP — Series 305MP safety cut-off valve",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon305mp",
+      "recordPath": "equipment/honeywell-article-hon305mp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon305mp.json"
+    },
+    {
+      "id": "honeywell-article-hon219",
+      "name": "HON219 — HON 219 (D 119a)",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon219",
+      "recordPath": "equipment/honeywell-article-hon219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon219.json"
+    },
+    {
+      "id": "honeywell-article-hon200",
+      "name": "HON200 — Gas pressure regulator HON 200",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon200",
+      "recordPath": "equipment/honeywell-article-hon200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon200.json"
+    },
+    {
+      "id": "honeywell-article-hon370",
+      "name": "HON370 — Gas pressure regulator HON 370",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon370",
+      "recordPath": "equipment/honeywell-article-hon370.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon370.json"
+    },
+    {
+      "id": "honeywell-article-hon330",
+      "name": "HON330 — Gas Pressure Regulator HON 330",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon330",
+      "recordPath": "equipment/honeywell-article-hon330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon330.json"
+    },
+    {
+      "id": "honeywell-article-hon372",
+      "name": "HON372 — Gas pressure regulator HON 372",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon372",
+      "recordPath": "equipment/honeywell-article-hon372.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon372.json"
+    },
+    {
+      "id": "honeywell-article-hon380",
+      "name": "HON380 — GAS PRESSURE REGULATOR HON 380",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon380",
+      "recordPath": "equipment/honeywell-article-hon380.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon380.json"
+    },
+    {
+      "id": "honeywell-article-hon5020ssv",
+      "name": "HON5020SSV — Gas Pressure Regulator HON 5020 SSV",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon5020ssv",
+      "recordPath": "equipment/honeywell-article-hon5020ssv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon5020ssv.json"
+    },
+    {
+      "id": "honeywell-article-hon503",
+      "name": "HON503 — Gas Pressure Regulator HON 503",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon503",
+      "recordPath": "equipment/honeywell-article-hon503.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon503.json"
+    },
+    {
+      "id": "honeywell-article-hon512",
+      "name": "HON512 — Gas Pressure Regulator HON 512",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon512",
+      "recordPath": "equipment/honeywell-article-hon512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon512.json"
+    },
+    {
+      "id": "honeywell-article-hon530-e-sp",
+      "name": "HON530-E-SP — Flow Control Valve HON 530 E-SP",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon530-e-sp",
+      "recordPath": "equipment/honeywell-article-hon530-e-sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon530-e-sp.json"
+    },
+    {
+      "id": "honeywell-article-hon530e-wg",
+      "name": "HON530E-WG — Flow Control Valve HON 530 E-WG",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon530e-wg",
+      "recordPath": "equipment/honeywell-article-hon530e-wg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon530e-wg.json"
+    },
+    {
+      "id": "honeywell-article-hon703",
+      "name": "HON703 — HON 703",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon703",
+      "recordPath": "equipment/honeywell-article-hon703.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon703.json"
+    },
+    {
+      "id": "honeywell-article-hon704",
+      "name": "HON704 — HON 704",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon704",
+      "recordPath": "equipment/honeywell-article-hon704.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon704.json"
+    },
+    {
+      "id": "honeywell-article-hon711",
+      "name": "HON711 — HON 711 - DN 200 thru 300",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon711",
+      "recordPath": "equipment/honeywell-article-hon711.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon711.json"
+    },
+    {
+      "id": "honeywell-article-hon720",
+      "name": "HON720 — HON 720",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon720",
+      "recordPath": "equipment/honeywell-article-hon720.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon720.json"
+    },
+    {
+      "id": "honeywell-article-hon721",
+      "name": "HON721 — HON 721",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon721",
+      "recordPath": "equipment/honeywell-article-hon721.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon721.json"
+    },
+    {
+      "id": "honeywell-article-hon750",
+      "name": "HON750 — HON 750",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon750",
+      "recordPath": "equipment/honeywell-article-hon750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon750.json"
+    },
+    {
+      "id": "honeywell-article-hon905",
+      "name": "HON905 — Fine Filter HON 905",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon905",
+      "recordPath": "equipment/honeywell-article-hon905.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon905.json"
+    },
+    {
+      "id": "honeywell-article-hon906",
+      "name": "HON906 — Gas Filter HON 906",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon906",
+      "recordPath": "equipment/honeywell-article-hon906.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon906.json"
+    },
+    {
+      "id": "honeywell-article-hon906a",
+      "name": "HON906A — Gas Filter HON 906a",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon906a",
+      "recordPath": "equipment/honeywell-article-hon906a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon906a.json"
+    },
+    {
+      "id": "honeywell-article-hon907",
+      "name": "HON907 — Gas Filter HON 907",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon907",
+      "recordPath": "equipment/honeywell-article-hon907.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon907.json"
+    },
+    {
+      "id": "honeywell-article-hon907-pa",
+      "name": "HON907_PA — Gas Filter HON 907 Pre-assembly",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon907-pa",
+      "recordPath": "equipment/honeywell-article-hon907-pa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon907-pa.json"
+    },
+    {
+      "id": "honeywell-article-hon910",
+      "name": "HON910 — Push Button Valve HON 910",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon910",
+      "recordPath": "equipment/honeywell-article-hon910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon910.json"
+    },
+    {
+      "id": "honeywell-article-hon911",
+      "name": "HON911 — Push Button Valve HON 911a",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon911",
+      "recordPath": "equipment/honeywell-article-hon911.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon911.json"
+    },
+    {
+      "id": "honeywell-article-hon917",
+      "name": "HON917 — Monitoring Device f. Gas Leakage HON 917",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon917",
+      "recordPath": "equipment/honeywell-article-hon917.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon917.json"
+    },
+    {
+      "id": "honeywell-article-hon925",
+      "name": "HON925 — Overpressure shut off valve HON 925",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon925",
+      "recordPath": "equipment/honeywell-article-hon925.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon925.json"
+    },
+    {
+      "id": "honeywell-article-hon983",
+      "name": "HON983 — Gas Mixer HON 983",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon983",
+      "recordPath": "equipment/honeywell-article-hon983.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon983.json"
+    },
+    {
+      "id": "honeywell-article-hon985",
+      "name": "HON985 — Gas Mixer HON 985",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon985",
+      "recordPath": "equipment/honeywell-article-hon985.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon985.json"
+    },
+    {
+      "id": "honeywell-article-hsv086rf",
+      "name": "HSV086RF — SERIES HSV086 RF",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hsv086rf",
+      "recordPath": "equipment/honeywell-article-hsv086rf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hsv086rf.json"
+    },
+    {
+      "id": "honeywell-article-hsv086rfn",
+      "name": "HSV086RFN — SERIES HSV086 RF NACE",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hsv086rfn",
+      "recordPath": "equipment/honeywell-article-hsv086rfn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hsv086rfn.json"
+    },
+    {
+      "id": "honeywell-article-hsv086rtj",
+      "name": "HSV086RTJ — SERIES HSV086 RTJ",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hsv086rtj",
+      "recordPath": "equipment/honeywell-article-hsv086rtj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hsv086rtj.json"
+    },
+    {
+      "id": "honeywell-article-hsv086rtjn",
+      "name": "HSV086RTJN — SERIES HSV086 RTJ NACE",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hsv086rtjn",
+      "recordPath": "equipment/honeywell-article-hsv086rtjn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hsv086rtjn.json"
+    },
+    {
+      "id": "honeywell-article-hsvs086rf",
+      "name": "HSVS086RF — SERIES HSVS086 RF",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hsvs086rf",
+      "recordPath": "equipment/honeywell-article-hsvs086rf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hsvs086rf.json"
+    },
+    {
+      "id": "honeywell-article-hsvs086rfn",
+      "name": "HSVS086RFN — SERIES HSVS086 RF NACE",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hsvs086rfn",
+      "recordPath": "equipment/honeywell-article-hsvs086rfn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hsvs086rfn.json"
+    },
+    {
+      "id": "honeywell-article-r100smrf",
+      "name": "R100SMRF — SERIES R100S-M RF",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-r100smrf",
+      "recordPath": "equipment/honeywell-article-r100smrf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-r100smrf.json"
+    },
+    {
+      "id": "honeywell-article-r100smrfn",
+      "name": "R100SMRFN — SERIES R100S-M RF NACE",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-r100smrfn",
+      "recordPath": "equipment/honeywell-article-r100smrfn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-r100smrfn.json"
+    },
+    {
+      "id": "honeywell-article-rmg905",
+      "name": "RMG905 — Fine Filter RMG 905",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-rmg905",
+      "recordPath": "equipment/honeywell-article-rmg905.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-rmg905.json"
+    },
+    {
+      "id": "honeywell-article-rmg907",
+      "name": "RMG907 — Gas Filter RMG 907",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-rmg907",
+      "recordPath": "equipment/honeywell-article-rmg907.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-rmg907.json"
+    },
+    {
+      "id": "honeywell-article-rmg907-pa",
+      "name": "RMG907_PA — Gas Filter RMG 907 Pre-assembly",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-rmg907-pa",
+      "recordPath": "equipment/honeywell-article-rmg907-pa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-rmg907-pa.json"
+    },
+    {
+      "id": "honeywell-article-rmg925",
+      "name": "RMG925 — Overpressure shut off valve RMG 925",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-rmg925",
+      "recordPath": "equipment/honeywell-article-rmg925.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-rmg925.json"
+    },
+    {
+      "id": "honeywell-article-hon300",
+      "name": "HON300 — Gas Pressure Regulator HON 300",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon300",
+      "recordPath": "equipment/honeywell-article-hon300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon300.json"
+    },
+    {
+      "id": "honeywell-article-hon502",
+      "name": "HON502 — HON 502",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon502",
+      "recordPath": "equipment/honeywell-article-hon502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon502.json"
+    },
+    {
+      "id": "honeywell-article-hon5020reg",
+      "name": "HON5020REG — GAS PRESSURE REGULATOR HON 5020",
+      "manufacturer": "Honeywell",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon5020reg",
+      "recordPath": "equipment/honeywell-article-hon5020reg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon5020reg.json"
     }
   ]
 }

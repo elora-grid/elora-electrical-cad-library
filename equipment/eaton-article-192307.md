@@ -2,7 +2,7 @@
 
 Eaton NZMS3-4-PX250/VAR-AVE — NZM3 PXR25 circuit breaker - integrated energy measurement class 1, 250A, 4p, variable, withdrawable unit. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192307) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192307.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192307.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/8c8a7eaa-0ff5-4110-a949-54b1c98cf6b9/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192307) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192307.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192307.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192307)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 192307 ([source](https://ecat.eaton.com/downloads/8c8a7eaa-0ff5-4110-a949-54b1c98cf6b9/cad_files_001.zip))
-- Manufacturer type: NZMS3-4-PX250/VAR-AVE ([source](https://ecat.eaton.com/downloads/8c8a7eaa-0ff5-4110-a949-54b1c98cf6b9/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/8c8a7eaa-0ff5-4110-a949-54b1c98cf6b9/cad_files_001.zip))
+- Manufacturer reference: 192307 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192307))
+- Manufacturer type: NZMS3-4-PX250/VAR-AVE ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192307))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192307))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm3-4p-xave.stp to place the orig
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/8c8a7eaa-0ff5-4110-a949-54b1c98cf6b9/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/8c8a7eaa-0ff5-4110-a949-54b1c98cf6b9/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192307)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-4p-xave.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192307%3Anative-b8251613c5c03e5ac29bf1d5-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-192307/native-b8251613c5c03e5ac29bf1d5-step)
 - Redistribution: unknown
 - Original SHA-256: b8251613c5c03e5ac29bf1d530eb8d571bc2a5cdfab17eba0f876b3a1950e665
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-4p-xave.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192307%3Anative-b8251613c5c03e5ac29bf1d5-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm3-4p-xave.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192307%3Anative-b8251613c5c03e5ac29bf1d5-step/download?source=1)
 - Delivery: source-bundle; ZIP; 310659 bytes
 - Delivery SHA-256: 74fee42dca8d27fed2c9c0cf8b26e256161bea89b9cfc9565ea501e87e574822
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-4p-xave.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192307%3Anative-e9d6d8ff38d6c14230ef5b2c-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-192307/native-e9d6d8ff38d6c14230ef5b2c-dwg)
 - Redistribution: unknown
 - Original SHA-256: e9d6d8ff38d6c14230ef5b2ccbf63502b0b507053884e36fe0fb5a69a53ce9f5
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-4p-xave.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192307%3Anative-e9d6d8ff38d6c14230ef5b2c-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm3-4p-xave.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192307%3Anative-e9d6d8ff38d6c14230ef5b2c-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 546108 bytes
 - Delivery SHA-256: b1e5180712612b2988e5d37f10b0099021acfa5443dd362bd474d97e749583fd
 

@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1492-P16T.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1492-P16T ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 12 × 101.5 × 51.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P16T-STP-3D-CAD-Block.zip))
+- Source-model envelope: 12 × 101.5 × 51.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p16t-ebf87a7084%3Anhp-194451/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P16T-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p16t-ebf87a7084%3Anhp-194454/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-p16t-ebf87a7084/nhp-194454)
 - Redistribution: unknown
 - Original SHA-256: 8f21e43f1c7519668d13b43f6ae72df443c4017969f3c31b20ef00d70b094a73
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:36:54.289123+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P16T-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p16t-ebf87a7084%3Anhp-194454/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P16T-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p16t-ebf87a7084%3Anhp-194454/download?source=1)
 - Delivery: original; DXF; 4783093 bytes
 - Delivery SHA-256: 8f21e43f1c7519668d13b43f6ae72df443c4017969f3c31b20ef00d70b094a73
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P16T-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p16t-ebf87a7084%3Anhp-194451/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-p16t-ebf87a7084/nhp-194451)
 - Redistribution: unknown
 - Original SHA-256: 48c652e96d776ade78fb80955d2663a36576f9d06d1fef43890c05e74b200863
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:39:19.438849+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P16T-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p16t-ebf87a7084%3Anhp-194451/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1492-P16T-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-p16t-ebf87a7084%3Anhp-194451/download?source=1)
 - Delivery: original; ZIP; 121457 bytes
 - Delivery SHA-256: 48c652e96d776ade78fb80955d2663a36576f9d06d1fef43890c05e74b200863
 

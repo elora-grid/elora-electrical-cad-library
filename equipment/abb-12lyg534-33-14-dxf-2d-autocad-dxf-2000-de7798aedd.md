@@ -40,13 +40,13 @@ The supplied configuration is “12LYG534\_33.14”. Keep those frame, mounting 
 - Source configurations grouped on this page: 12LYG534\_33.14; 12LYG534: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 12LYG534\_33.14; 12LYG534 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- Motor drawing designation (12LYG534): HORZ TEFC 324-6T DBL SH W/ENC PROV. & ENC COVER ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 12LYG534 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 12LYG534\_33.14; 12LYG534 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 12LYG534\_33.14; 12LYG534 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
+- Motor drawing designation (12LYG534): HORZ TEFC 324-6T DBL SH W/ENC PROV. & ENC COVER ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A5cbbb7c061390091629d/download?source=1))
+- Manufacturer reference: 12LYG534 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A5cbbb7c061390091629d/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A5cbbb7c061390091629d/download?source=1))
+- Manufacturer reference: 12LYG534\_33.14; 12LYG534 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A9cf3431c93e8f340dce4/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A9cf3431c93e8f340dce4/download?source=1))
+- Manufacturer reference: 12LYG534\_33.14; 12LYG534 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A29791f8d831fbefebad7/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A29791f8d831fbefebad7/download?source=1))
 
 ## What the equipment does
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 12LYG534
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A5cbbb7c061390091629d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd/5cbbb7c061390091629d)
 - Redistribution: unknown
 - Original SHA-256: 5cbbb7c061390091629dbbedd640ac8e7c1e44b6df153caf10b451bd605e21b9
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:40:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A5cbbb7c061390091629d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A5cbbb7c061390091629d/download?source=1)
 - Delivery: original; PDF; 223326 bytes
 - Delivery SHA-256: 5cbbb7c061390091629dbbedd640ac8e7c1e44b6df153caf10b451bd605e21b9
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 12LYG534\_33.14
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A9cf3431c93e8f340dce4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd/9cf3431c93e8f340dce4)
 - Redistribution: unknown
 - Original SHA-256: 9cf3431c93e8f340dce4d550ffe34ff9d52ec2504d3ff100b91ac80d5274f252
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:18:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A9cf3431c93e8f340dce4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A9cf3431c93e8f340dce4/download?source=1)
 - Delivery: original; IGS; 16251662 bytes
 - Delivery SHA-256: 9cf3431c93e8f340dce4d550ffe34ff9d52ec2504d3ff100b91ac80d5274f252
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 12LYG534\_33.14
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A29791f8d831fbefebad7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd/29791f8d831fbefebad7)
 - Redistribution: unknown
 - Original SHA-256: 29791f8d831fbefebad70fd173f30be4135fb41b56978f040fe54e126aed307c
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:05:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A29791f8d831fbefebad7/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG534_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg534-33-14-dxf-2d-autocad-dxf-2000-de7798aedd%3A29791f8d831fbefebad7/download?source=1)
 - Delivery: original; SLDPRT; 3393536 bytes
 - Delivery SHA-256: 29791f8d831fbefebad70fd173f30be4135fb41b56978f040fe54e126aed307c
 

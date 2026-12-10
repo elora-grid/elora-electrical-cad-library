@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-88-Series-Plug-In-Timer-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-88-series-plug-in-timer-636719350a%3Anative-50cdd6112e66ece236315758-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-88-series-plug-in-timer-636719350a/native-50cdd6112e66ece236315758-zip)
 - Redistribution: unknown
 - Original SHA-256: 50cdd6112e66ece236315758a28c21286c35f0acb3d7f294f2b5a3c84864e475
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-88-Series-Plug-In-Timer-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-88-series-plug-in-timer-636719350a%3Anative-50cdd6112e66ece236315758-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-88-Series-Plug-In-Timer-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-88-series-plug-in-timer-636719350a%3Anative-50cdd6112e66ece236315758-zip/download?source=1)
 - Delivery: original; ZIP; 9122196 bytes
 - Delivery SHA-256: 50cdd6112e66ece236315758a28c21286c35f0acb3d7f294f2b5a3c84864e475
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-88-Series-Plug-In-Timer-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-88-series-plug-in-timer-636719350a%3Anative-2b01311d5d243cca0ae15c1b-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-88-series-plug-in-timer-636719350a/native-2b01311d5d243cca0ae15c1b-zip)
 - Redistribution: unknown
 - Original SHA-256: 2b01311d5d243cca0ae15c1b4be1e7150a6a530eef3a0c7a6c28a4f296f105bb
@@ -120,9 +120,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-88-Series-Plug-In-Timer-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-88-series-plug-in-timer-636719350a%3Anative-2b01311d5d243cca0ae15c1b-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-88-Series-Plug-In-Timer-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-88-series-plug-in-timer-636719350a%3Anative-2b01311d5d243cca0ae15c1b-zip/download?source=1)
 - Delivery: original; ZIP; 85073288 bytes
 - Delivery SHA-256: 2b01311d5d243cca0ae15c1b4be1e7150a6a530eef3a0c7a6c28a4f296f105bb
 

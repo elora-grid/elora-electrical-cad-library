@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE TP ZLS725.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP ZLS725 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS725&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE ZLS725 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS725&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 87 × 66.9 × 18 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS725&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE ZLS725 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zls725-ef132974bd%3Aabb-86c7b97eeca7f52a02c8/download?source=1))
+- Source-model envelope: 87 × 66.9 × 18 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zls725-ef132974bd%3Aabb-86c7b97eeca7f52a02c8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS725&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS725&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zls725-ef132974bd%3Aabb-86c7b97eeca7f52a02c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-zls725-ef132974bd/abb-86c7b97eeca7f52a02c8)
 - Redistribution: unknown
 - Original SHA-256: 867fbaeecb5565fbea196f152bfccc212eaf8791a0981f43a711b78432682bfe
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS725&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS725&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zls725-ef132974bd%3Aabb-86c7b97eeca7f52a02c8/download?source=1)
 - Delivery: original; STEP; 449029 bytes
 - Delivery SHA-256: 867fbaeecb5565fbea196f152bfccc212eaf8791a0981f43a711b78432682bfe
 

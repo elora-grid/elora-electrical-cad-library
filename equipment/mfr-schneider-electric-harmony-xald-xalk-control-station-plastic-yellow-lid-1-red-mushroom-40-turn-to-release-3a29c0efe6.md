@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=xalk1786-3dCAD_2D-front.DXF&p_Doc_Ref=XALK1786-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xald-xalk-control-station-plastic-yellow-lid-1-red-mushroom-40-turn-to-release-3a29c0efe6%3Anative-2f66b22baf0f31ce0dd37140-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xald-xalk-control-station-plastic-yellow-lid-1-red-mushroom-40-turn-to-release-3a29c0efe6/native-2f66b22baf0f31ce0dd37140-dxf)
 - Redistribution: unknown
 - Original SHA-256: 2f66b22baf0f31ce0dd37140bf9405b90bd2234eaa1ca1dccf5b232713c9b8a6
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=xalk1786-3dCAD_2D-front.DXF&p_Doc_Ref=XALK1786-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xald-xalk-control-station-plastic-yellow-lid-1-red-mushroom-40-turn-to-release-3a29c0efe6%3Anative-2f66b22baf0f31ce0dd37140-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xalk1786-3dCAD_2D-front.DXF&p_Doc_Ref=XALK1786-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xald-xalk-control-station-plastic-yellow-lid-1-red-mushroom-40-turn-to-release-3a29c0efe6%3Anative-2f66b22baf0f31ce0dd37140-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 15613 bytes
 - Delivery SHA-256: 828507353f2ab3b008e32facfbbc87562d009fb87c71c26497edaaf7e32c8867
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=xalk1786-3dCAD.stp&p_Doc_Ref=XALK1786-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xald-xalk-control-station-plastic-yellow-lid-1-red-mushroom-40-turn-to-release-3a29c0efe6%3Anative-77a200a06d09320c0d58fd43-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xald-xalk-control-station-plastic-yellow-lid-1-red-mushroom-40-turn-to-release-3a29c0efe6/native-77a200a06d09320c0d58fd43-step)
 - Redistribution: unknown
 - Original SHA-256: 77a200a06d09320c0d58fd438e7e5984bb0c439c2a153389a6f677fe519e3a94
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=xalk1786-3dCAD.stp&p_Doc_Ref=XALK1786-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xald-xalk-control-station-plastic-yellow-lid-1-red-mushroom-40-turn-to-release-3a29c0efe6%3Anative-77a200a06d09320c0d58fd43-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xalk1786-3dCAD.stp&p_Doc_Ref=XALK1786-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xald-xalk-control-station-plastic-yellow-lid-1-red-mushroom-40-turn-to-release-3a29c0efe6%3Anative-77a200a06d09320c0d58fd43-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2705499 bytes
 - Delivery SHA-256: 97a0feb89db376ccf06d0dfafcd55a45a965539b8ea55ff12966456419cbdf19
 

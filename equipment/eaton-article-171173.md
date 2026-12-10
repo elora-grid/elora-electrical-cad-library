@@ -2,7 +2,7 @@
 
 Eaton FRCMM-125/2/05-S/A — Residual current circuit breaker (RCCB), 125A, 2p, 500mA, type S/A. Manufacturer CAD files for breakers equipment selection and layout, identified by article 171173.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171173) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-171173.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-171173.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/9f08bf9e-de43-44ba-a162-b6f2c61f2b2e/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171173) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-171173.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-171173.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-171173%3Anative-de50198774ca6fb8817d563c-step/download?source=1)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 171173 ([source](https://ecat.eaton.com/downloads/9f08bf9e-de43-44ba-a162-b6f2c61f2b2e/cad_files_001.zip))
-- Manufacturer type: FRCMM-125/2/05-S/A ([source](https://ecat.eaton.com/downloads/9f08bf9e-de43-44ba-a162-b6f2c61f2b2e/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/9f08bf9e-de43-44ba-a162-b6f2c61f2b2e/cad_files_001.zip))
+- Manufacturer reference: 171173 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-171173%3Anative-de50198774ca6fb8817d563c-step/download?source=1))
+- Manufacturer type: FRCMM-125/2/05-S/A ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-171173%3Anative-de50198774ca6fb8817d563c-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-171173%3Anative-de50198774ca6fb8817d563c-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dfs\_2.stp to place the original solid geometry in your 3D assembly. The ZIP
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/9f08bf9e-de43-44ba-a162-b6f2c61f2b2e/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/9f08bf9e-de43-44ba-a162-b6f2c61f2b2e/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-171173%3Anative-de50198774ca6fb8817d563c-step/download?source=1)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/9f08bf9e-de43-44ba-a162-b6f2c61f2b2e/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-171173%3Anative-de50198774ca6fb8817d563c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-171173/native-de50198774ca6fb8817d563c-step)
 - Redistribution: unknown
 - Original SHA-256: de50198774ca6fb8817d563c0de5f89304820162cb2b267828efe33777bd0699
@@ -96,10 +96,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171173)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/9f08bf9e-de43-44ba-a162-b6f2c61f2b2e/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-171173%3Anative-de50198774ca6fb8817d563c-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171173)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 33177 bytes
 - Delivery SHA-256: 6b9e7c5ae7e2882f7134fe652760949e47782316f520bc71d96644823e2fad98

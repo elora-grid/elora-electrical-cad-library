@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE 250A System socket end left Z
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE 250A System socket end left ZLSP920 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20LEFT%20ZLSP920&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SOCKET END PIECE LEFT ZLSP920; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20LEFT%20ZLSP920&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 39.7 × 85.5 × 42.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20LEFT%20ZLSP920&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SOCKET END PIECE LEFT ZLSP920; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-socket-end-left-zlsp920-054ef98cef%3Aabb-21d06c87afec5371858c/download?source=1))
+- Source-model envelope: 39.7 × 85.5 × 42.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-socket-end-left-zlsp920-054ef98cef%3Aabb-21d06c87afec5371858c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20LEFT%20ZLSP920&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20LEFT%20ZLSP920&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-socket-end-left-zlsp920-054ef98cef%3Aabb-21d06c87afec5371858c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-250a-system-socket-end-left-zlsp920-054ef98cef/abb-21d06c87afec5371858c)
 - Redistribution: unknown
 - Original SHA-256: 5b6b41be074c25522e98b4a68f8c7b7e488bd176e81d3a1404e1af85272af610
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20LEFT%20ZLSP920&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SOCKET%20END%20PIECE%20LEFT%20ZLSP920&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-system-socket-end-left-zlsp920-054ef98cef%3Aabb-21d06c87afec5371858c/download?source=1)
 - Delivery: original; STEP; 287661 bytes
 - Delivery SHA-256: 5b6b41be074c25522e98b4a68f8c7b7e488bd176e81d3a1404e1af85272af610
 

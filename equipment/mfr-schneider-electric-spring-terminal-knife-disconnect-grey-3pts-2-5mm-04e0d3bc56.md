@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spring terminal, Knife Disconnect, grey
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spring terminal, Knife Disconnect, grey, 3pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010516_3D-CAD/))
-- Source document: MCADPE0010516\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010516_2D-front.dxf&p_Doc_Ref=MCADPE0010516_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010516\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010516_3D-simplified.stp&p_Doc_Ref=MCADPE0010516_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.2 × 72.2 × 36.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010516_3D-simplified.stp&p_Doc_Ref=MCADPE0010516_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010516\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-knife-disconnect-grey-3pts-2-5mm-04e0d3bc56%3Ase-3db24ada1222c06f902b/download?source=1))
+- Source document: MCADPE0010516\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-knife-disconnect-grey-3pts-2-5mm-04e0d3bc56%3Ase-f21d680d19c066e670f6/download?source=1))
+- Source-model envelope: 5.2 × 72.2 × 36.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-knife-disconnect-grey-3pts-2-5mm-04e0d3bc56%3Ase-f21d680d19c066e670f6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010516_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010516_2D-front.dxf&p_Doc_Ref=MCADPE0010516_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-knife-disconnect-grey-3pts-2-5mm-04e0d3bc56%3Ase-3db24ada1222c06f902b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-knife-disconnect-grey-3pts-2-5mm-04e0d3bc56/se-3db24ada1222c06f902b)
 - Redistribution: unknown
 - Original SHA-256: 9a8a7e202d7a3f34bc0ec1711ad249fa7b812398ec028ded829bc669358bd076
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010516_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010516_2D-front.dxf&p_Doc_Ref=MCADPE0010516_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-knife-disconnect-grey-3pts-2-5mm-04e0d3bc56%3Ase-3db24ada1222c06f902b/download?source=1)
 - Delivery: original; DXF; 40329 bytes
 - Delivery SHA-256: 9a8a7e202d7a3f34bc0ec1711ad249fa7b812398ec028ded829bc669358bd076
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010516_3D-simplified.stp&p_Doc_Ref=MCADPE0010516_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-knife-disconnect-grey-3pts-2-5mm-04e0d3bc56%3Ase-f21d680d19c066e670f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-knife-disconnect-grey-3pts-2-5mm-04e0d3bc56/se-f21d680d19c066e670f6)
 - Redistribution: unknown
 - Original SHA-256: 0eb22707e86c1e50e6ad5e2897db9c3296ac169d8eef84d4941fd8ad8cc9e122
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010516_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010516_3D-simplified.stp&p_Doc_Ref=MCADPE0010516_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-knife-disconnect-grey-3pts-2-5mm-04e0d3bc56%3Ase-f21d680d19c066e670f6/download?source=1)
 - Delivery: source-bundle; ZIP; 122407 bytes
 - Delivery SHA-256: 8551c36d34b22cd572f8222807bbf594f9e8cfd84dc5c4537e50e0eefa7c8a17
 

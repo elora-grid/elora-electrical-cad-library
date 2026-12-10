@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT30-60F3.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT30-60F3.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot30-ot60f3-igs-file-31cb653046%3Ae2e52ca79401f517e745/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot30-ot60f3-igs-file-31cb653046/e2e52ca79401f517e745)
 - Redistribution: unknown
 - Original SHA-256: e2e52ca79401f517e7450c84b4520ca92d8e3c4a2ea7dcf1651fb2a09f945cc0
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:27:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT30-60F3.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot30-ot60f3-igs-file-31cb653046%3Ae2e52ca79401f517e745/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT30-60F3.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot30-ot60f3-igs-file-31cb653046%3Ae2e52ca79401f517e745/download?source=1)
 - Delivery: original; STEP; 1496363 bytes
 - Delivery SHA-256: e2e52ca79401f517e7450c84b4520ca92d8e3c4a2ea7dcf1651fb2a09f945cc0
 

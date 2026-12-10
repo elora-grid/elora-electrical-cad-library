@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Verschluss\_DK\_KF\_02xx.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/HENSEL_ENYCASE_DK_KF_Verschluesse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-verschluss-dk-kf-02xx-7985b7c0cab5%3Areviewed-68c94aa8e514a788c949/download?source=1)
 - Archive member: ENYCASE\_KF\_Verschluesse/Verschluss\_DK\_KF\_02xx.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -39,8 +39,8 @@ OT160EVTRR6AZ, OT160EVTRR6TZ, OT160EVLRR6AZ, OT160EVLRR6TZ, igs-file
 
 - Manufacturer configuration: OT160EVTRR6AZ, OT160EVTRR6TZ, OT160EVLRR6AZ, OT160EVLRR6TZ, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EV_RR6_Z_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT160EV RR6 Z ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EV_RR6_Z_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT160EV\_RR6\_Z\_STEP.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EV_RR6_Z_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 803.5 × 680 × 280.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EV_RR6_Z_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT160EV\_RR6\_Z\_STEP.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160ev-rr6-z-8043a809b6%3Aabb-1d507a5c324b82b5ce3a/download?source=1))
+- Source-model envelope: 803.5 × 680 × 280.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160ev-rr6-z-8043a809b6%3Aabb-1d507a5c324b82b5ce3a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EV_RR6_Z_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT160EV_RR6_Z_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160ev-rr6-z-8043a809b6%3Aabb-1d507a5c324b82b5ce3a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot160ev-rr6-z-8043a809b6/abb-1d507a5c324b82b5ce3a)
 - Redistribution: unknown
 - Original SHA-256: a1243402770481ef933084d621375e158d0b1db286cbccf6da31675085cef721
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT160EV_RR6_Z_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT160EV_RR6_Z_STEP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160ev-rr6-z-8043a809b6%3Aabb-1d507a5c324b82b5ce3a/download?source=1)
 - Delivery: source-bundle; ZIP; 216685 bytes
 - Delivery SHA-256: 09b8d53817094dd445480e973bf85747a413d3db36c35ccfc15e42cd680b0d19
 

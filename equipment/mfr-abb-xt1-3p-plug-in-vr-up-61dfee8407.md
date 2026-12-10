@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT1 3p PLUG-IN VR UP.
 
 - Manufacturer drawing identity: XT1 3p PLUG-IN VR UP ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0074&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0074&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0074; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0074&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 65.8 × 96 × 16.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0074&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0074; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-3p-plug-in-vr-up-61dfee8407%3Aabb-95fd13242861f8cf47e8/download?source=1))
+- Source-model envelope: 65.8 × 96 × 16.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-3p-plug-in-vr-up-61dfee8407%3Aabb-95fd13242861f8cf47e8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0074&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0074&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-3p-plug-in-vr-up-61dfee8407%3Aabb-95fd13242861f8cf47e8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt1-3p-plug-in-vr-up-61dfee8407/abb-95fd13242861f8cf47e8)
 - Redistribution: unknown
 - Original SHA-256: be41b3cb3586faf7f6d5cecc4af29b6664af4b083915781119a67e44add08513
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0074&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0074&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-3p-plug-in-vr-up-61dfee8407%3Aabb-95fd13242861f8cf47e8/download?source=1)
 - Delivery: original; STEP; 70875 bytes
 - Delivery SHA-256: be41b3cb3586faf7f6d5cecc4af29b6664af4b083915781119a67e44add08513
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0074.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0074&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-3p-plug-in-vr-up-61dfee8407%3Aabb-95fd13242861f8cf47e8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: be41b3cb3586faf7f6d5cecc4af29b6664af4b083915781119a67e44add08513
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0074&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0074&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-3p-plug-in-vr-up-61dfee8407%3Aabb-95fd13242861f8cf47e8/download?source=1)
 - Delivery: converted; DXF; 44234 bytes
 - Delivery SHA-256: bdf8673410beafa24a6c4a6cf02aed2607f896ff4f452283564e1eb4435f78ad
 

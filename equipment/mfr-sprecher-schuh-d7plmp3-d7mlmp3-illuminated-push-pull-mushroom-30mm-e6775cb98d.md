@@ -37,7 +37,7 @@ Use the manufacturer configuration named D7PLMP3/D7MLMP3 Illuminated Push Pull M
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: D7PLMP3/D7MLMP3 Illuminated Push Pull Mushroom 30mm ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 29.3 × 29.7 × 69.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7PLMP3-D7MLMP3-Illuminated-Push-Pull-Mushroom-30mm-STP-3D-CAD-Block.stp))
+- Source-model envelope: 29.3 × 29.7 × 69.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7plmp3-d7mlmp3-illuminated-push-pull-mushroom-30mm-e6775cb98d%3Anhp-193111/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7PLMP3-D7MLMP3-Illuminated-Push-Pull-Mushroom-30mm-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7plmp3-d7mlmp3-illuminated-push-pull-mushroom-30mm-e6775cb98d%3Anhp-193111/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7plmp3-d7mlmp3-illuminated-push-pull-mushroom-30mm-e6775cb98d/nhp-193111)
 - Redistribution: unknown
 - Original SHA-256: 5b967f921167e0b4540d31ccfb342314f5d454ea6155bda534ebf8a2be43b6f4
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:08:57.943157+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7PLMP3-D7MLMP3-Illuminated-Push-Pull-Mushroom-30mm-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7plmp3-d7mlmp3-illuminated-push-pull-mushroom-30mm-e6775cb98d%3Anhp-193111/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7PLMP3-D7MLMP3-Illuminated-Push-Pull-Mushroom-30mm-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7plmp3-d7mlmp3-illuminated-push-pull-mushroom-30mm-e6775cb98d%3Anhp-193111/download?source=1)
 - Delivery: source-bundle; ZIP; 595961 bytes
 - Delivery SHA-256: d4aed215c1e08b7a60fa778aec1b6ae2f82596df8773fbd06d1fdd737fcf2331
 

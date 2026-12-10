@@ -36,9 +36,9 @@ Use the manufacturer configuration named Green illuminated Selector switch head 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Green illuminated Selector switch head Ã˜22 2-position stay put ([source](https://www.se.com/us/en/download/document/MCADID0005580_3D-CAD/))
-- Source document: MCADID0005580\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005580_2D-front.dxf&p_Doc_Ref=MCADID0005580_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005580\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005580_3D-simplified.stp&p_Doc_Ref=MCADID0005580_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.4 × 29.5 × 46.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005580_3D-simplified.stp&p_Doc_Ref=MCADID0005580_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005580\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-illuminated-selector-switch-head-22-2-position-stay-put-851d3247cd%3Ase-6a4b216a42c2c6026b49/download?source=1))
+- Source document: MCADID0005580\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-illuminated-selector-switch-head-22-2-position-stay-put-851d3247cd%3Ase-4847687fa127d5fd1c05/download?source=1))
+- Source-model envelope: 29.4 × 29.5 × 46.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-illuminated-selector-switch-head-22-2-position-stay-put-851d3247cd%3Ase-4847687fa127d5fd1c05/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005580_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005580_2D-front.dxf&p_Doc_Ref=MCADID0005580_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-illuminated-selector-switch-head-22-2-position-stay-put-851d3247cd%3Ase-6a4b216a42c2c6026b49/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-green-illuminated-selector-switch-head-22-2-position-stay-put-851d3247cd/se-6a4b216a42c2c6026b49)
 - Redistribution: unknown
 - Original SHA-256: e52b0f45b4d7a2d547d3572194ffb62d1db5d3a05fc87e03e70f2baca008e32a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005580_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005580_2D-front.dxf&p_Doc_Ref=MCADID0005580_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-illuminated-selector-switch-head-22-2-position-stay-put-851d3247cd%3Ase-6a4b216a42c2c6026b49/download?source=1)
 - Delivery: original; DXF; 21872 bytes
 - Delivery SHA-256: e52b0f45b4d7a2d547d3572194ffb62d1db5d3a05fc87e03e70f2baca008e32a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005580_3D-simplified.stp&p_Doc_Ref=MCADID0005580_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-illuminated-selector-switch-head-22-2-position-stay-put-851d3247cd%3Ase-4847687fa127d5fd1c05/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-green-illuminated-selector-switch-head-22-2-position-stay-put-851d3247cd/se-4847687fa127d5fd1c05)
 - Redistribution: unknown
 - Original SHA-256: 5ca2ecb0312e416117db2be1875c31ae5f4601efc22a0db91c662538016fed6f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005580_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005580_3D-simplified.stp&p_Doc_Ref=MCADID0005580_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-green-illuminated-selector-switch-head-22-2-position-stay-put-851d3247cd%3Ase-4847687fa127d5fd1c05/download?source=1)
 - Delivery: source-bundle; ZIP; 288641 bytes
 - Delivery SHA-256: d3c40088e74a79e93411ed0ac055d790d342b64dcec71ddbb4ce764ac19c62f2
 

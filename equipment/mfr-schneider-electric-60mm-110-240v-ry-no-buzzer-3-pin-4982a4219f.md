@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C12_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C12_2_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f%3Anative-6ccbc7c68743f6e749091e3f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f/native-6ccbc7c68743f6e749091e3f-dxf)
 - Redistribution: unknown
 - Original SHA-256: 6ccbc7c68743f6e749091e3f8d350062e3616c8c0164749898d0f1e8d2808d14
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C12_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C12_2_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f%3Anative-6ccbc7c68743f6e749091e3f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C12_2_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C12_2_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f%3Anative-6ccbc7c68743f6e749091e3f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 147346 bytes
 - Delivery SHA-256: 04ca708b53a1d5914b86b1436ef6bde60c0cca73663518d170a4e078b839530a
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C12_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C12_2_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f%3Anative-2582d0169c43b1d1b5c8f9b4-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f/native-2582d0169c43b1d1b5c8f9b4-step)
 - Redistribution: unknown
 - Original SHA-256: 2582d0169c43b1d1b5c8f9b4d92dbfaee877106f2ad493179a7c0f713a2a09c0
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C12_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C12_2_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f%3Anative-2582d0169c43b1d1b5c8f9b4-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C12_2_LENS_3DCAD.stp&p_Doc_Ref=XV6_C12_2_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f%3Anative-2582d0169c43b1d1b5c8f9b4-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1137052 bytes
 - Delivery SHA-256: 4a7bb529cedd9c941292d448ee83144b23b5493911754dafbd0fb59a04e2d747
 

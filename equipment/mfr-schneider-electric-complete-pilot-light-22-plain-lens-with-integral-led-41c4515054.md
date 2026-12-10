@@ -37,9 +37,9 @@ Use the manufacturer configuration named complete pilot light Ø22 plain lens wi
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: complete pilot light Ø22 plain lens with integral LED ([source](https://www.se.com/us/en/download/document/MCADID0002128_3D-CAD/))
-- Source document: MCADID0002128\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002128_2D-front.dxf&p_Doc_Ref=MCADID0002128_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002127\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002127_3D-simplified.stp&p_Doc_Ref=MCADID0002127_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 45.5 × 77.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002127_3D-simplified.stp&p_Doc_Ref=MCADID0002127_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002128\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-pilot-light-22-plain-lens-with-integral-led-41c4515054%3Ase-d56f29e55054b2efae82/download?source=1))
+- Source document: MCADID0002127\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-pilot-light-22-plain-lens-with-integral-led-41c4515054%3Ase-6e496b5be3b4afed3a40/download?source=1))
+- Source-model envelope: 29.9 × 45.5 × 77.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-pilot-light-22-plain-lens-with-integral-led-41c4515054%3Ase-6e496b5be3b4afed3a40/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002128_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002128_2D-front.dxf&p_Doc_Ref=MCADID0002128_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-pilot-light-22-plain-lens-with-integral-led-41c4515054%3Ase-d56f29e55054b2efae82/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-complete-pilot-light-22-plain-lens-with-integral-led-41c4515054/se-d56f29e55054b2efae82)
 - Redistribution: unknown
 - Original SHA-256: c3e64b28e62c684e2ac8e0e52754c7b4ee35ed4759d6c1ecd7e3256757440b28
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002128_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002128_2D-front.dxf&p_Doc_Ref=MCADID0002128_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-pilot-light-22-plain-lens-with-integral-led-41c4515054%3Ase-d56f29e55054b2efae82/download?source=1)
 - Delivery: original; DXF; 31029 bytes
 - Delivery SHA-256: c3e64b28e62c684e2ac8e0e52754c7b4ee35ed4759d6c1ecd7e3256757440b28
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002127_3D-simplified.stp&p_Doc_Ref=MCADID0002127_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-pilot-light-22-plain-lens-with-integral-led-41c4515054%3Ase-6e496b5be3b4afed3a40/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-complete-pilot-light-22-plain-lens-with-integral-led-41c4515054/se-6e496b5be3b4afed3a40)
 - Redistribution: unknown
 - Original SHA-256: 4f4b5c66ac6f1e3bda1c9611f4b8a9059201bc992a332201f52f4b8aaddc526a
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002127_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002127_3D-simplified.stp&p_Doc_Ref=MCADID0002127_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-pilot-light-22-plain-lens-with-integral-led-41c4515054%3Ase-6e496b5be3b4afed3a40/download?source=1)
 - Delivery: source-bundle; ZIP; 63131 bytes
 - Delivery SHA-256: 39f90a187a35789ff9d37cc08280096516b98abc8e1f48acd089226ec4cc345f
 

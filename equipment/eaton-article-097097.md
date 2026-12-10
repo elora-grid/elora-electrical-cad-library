@@ -2,7 +2,7 @@
 
 Eaton T5-10-8356/Z — On-Off switch, T5, 100 A, rear mounting, 10 contact unit(s), 20-pole, with black thumb grip and front plate. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-097097) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-097097.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-097097.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-097097) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-097097.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-097097.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-097097)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 097097 ([source](https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad_files_001.zip))
-- Manufacturer type: T5-10-8356/Z ([source](https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad_files_001.zip))
+- Manufacturer reference: 097097 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-097097))
+- Manufacturer type: T5-10-8356/Z ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-097097))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-097097))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t5(b)\_10\_z.stp to place the original solid geometry in your 3D assembly. T
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/6f632ab2-a822-4831-91b4-cbb88a36c682/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-097097)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_10_z.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-097097%3Anative-8154241ca1df27832f98f88a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-097097/native-8154241ca1df27832f98f88a-step)
 - Redistribution: unknown
 - Original SHA-256: 8154241ca1df27832f98f88a2c2a2d9b1d3959613a2c34a1fd72c848793c2096
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_10_z.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-097097%3Anative-8154241ca1df27832f98f88a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_10_z.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-097097%3Anative-8154241ca1df27832f98f88a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 634226 bytes
 - Delivery SHA-256: fa7f140f604c71b8cf9da86740c70d231b8c4fcb353af9df48888d9dd8f5c430
 

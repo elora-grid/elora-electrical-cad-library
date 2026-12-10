@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys F - TeSys contactors For motor co
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys F - TeSys contactors For motor control in utilisation category AC-4 ([source](https://www.se.com/us/en/download/document/MCADPD0004416_3D-CAD/))
-- Source document: MCADPD0004416\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004416_2D-front.dxf&p_Doc_Ref=MCADPD0004416_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004416\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004416_3D-simplified.stp&p_Doc_Ref=MCADPD0004416_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 168.5 × 180.7 × 174 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004416_3D-simplified.stp&p_Doc_Ref=MCADPD0004416_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004416\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactors-for-motor-control-in-utilisation-category-ac-4-06d100d006%3Ase-22b4412ea731202227fc/download?source=1))
+- Source document: MCADPD0004416\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactors-for-motor-control-in-utilisation-category-ac-4-06d100d006%3Ase-27a63605905b9edb1052/download?source=1))
+- Source-model envelope: 168.5 × 180.7 × 174 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactors-for-motor-control-in-utilisation-category-ac-4-06d100d006%3Ase-27a63605905b9edb1052/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004416_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004416_2D-front.dxf&p_Doc_Ref=MCADPD0004416_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactors-for-motor-control-in-utilisation-category-ac-4-06d100d006%3Ase-22b4412ea731202227fc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-tesys-contactors-for-motor-control-in-utilisation-category-ac-4-06d100d006/se-22b4412ea731202227fc)
 - Redistribution: unknown
 - Original SHA-256: 1738124b4ef19f7ad7bbe3460c299ca466f547d3fba7a6471f216f7b6097aedb
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004416_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004416_2D-front.dxf&p_Doc_Ref=MCADPD0004416_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactors-for-motor-control-in-utilisation-category-ac-4-06d100d006%3Ase-22b4412ea731202227fc/download?source=1)
 - Delivery: original; DXF; 55826 bytes
 - Delivery SHA-256: 1738124b4ef19f7ad7bbe3460c299ca466f547d3fba7a6471f216f7b6097aedb
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004416_3D-simplified.stp&p_Doc_Ref=MCADPD0004416_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactors-for-motor-control-in-utilisation-category-ac-4-06d100d006%3Ase-27a63605905b9edb1052/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-tesys-contactors-for-motor-control-in-utilisation-category-ac-4-06d100d006/se-27a63605905b9edb1052)
 - Redistribution: unknown
 - Original SHA-256: 0c18aa52eaff1a4bddb839e27d47c3496bf94bedd55357e5e62d2802949428cf
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004416_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004416_3D-simplified.stp&p_Doc_Ref=MCADPD0004416_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-contactors-for-motor-control-in-utilisation-category-ac-4-06d100d006%3Ase-27a63605905b9edb1052/download?source=1)
 - Delivery: source-bundle; ZIP; 248476 bytes
 - Delivery SHA-256: da4147e1ee3344d5948963e77ddc25698ee13b035891fd8c4aae8ece643bf5a3
 

@@ -36,7 +36,7 @@ Use the manufacturer configuration named AI 10 15A FP LB.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: AI 10 15A FP LB ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 95 × 72.9 × 95.8 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-10-15A-FP-LB-3D-CAD-Block.step))
+- Source-model envelope: 95 × 72.9 × 95.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078%3Anhp-201549/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-10-15A-FP-LB-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078%3Anhp-201574/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078/nhp-201574)
 - Redistribution: unknown
 - Original SHA-256: 3166261f34e84d0905d95687bf05652f8580485703a34e8b459c02c2376be6ee
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:14.667006+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-10-15A-FP-LB-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078%3Anhp-201574/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-10-15A-FP-LB-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078%3Anhp-201574/download?source=1)
 - Delivery: original; DWG; 574964 bytes
 - Delivery SHA-256: 3166261f34e84d0905d95687bf05652f8580485703a34e8b459c02c2376be6ee
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-AI-10-15A-FP-LB-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-10-15A-FP-LB-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078%3Anhp-201574/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3166261f34e84d0905d95687bf05652f8580485703a34e8b459c02c2376be6ee
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:14.667006+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-10-15A-FP-LB-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078%3Anhp-201574/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-10-15A-FP-LB-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078%3Anhp-201574/download?source=1)
 - Delivery: converted; DXF; 2440483 bytes
 - Delivery SHA-256: 6c388add526d5efab53364330c3e4d506802af748ddd64c982817c52787c4ec2
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-10-15A-FP-LB-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078%3Anhp-201549/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078/nhp-201549)
 - Redistribution: unknown
 - Original SHA-256: 2aaea5e039dc16d5631f0ebf304cc687a998c2e7f377de99fbf6abbee6f470b6
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:34:30.544810+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-10-15A-FP-LB-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078%3Anhp-201549/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AI-10-15A-FP-LB-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ai-10-15a-fp-lb-8ccce13078%3Anhp-201549/download?source=1)
 - Delivery: original; STEP; 4269191 bytes
 - Delivery SHA-256: 2aaea5e039dc16d5631f0ebf304cc687a998c2e7f377de99fbf6abbee6f470b6
 

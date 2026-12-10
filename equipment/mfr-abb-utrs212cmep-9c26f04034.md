@@ -36,7 +36,7 @@ UTRS212CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTRS212CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS212CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTRS212CMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS212CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTRS212CMEP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS212CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: UTRS212CMEP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs212cmep-9c26f04034%3Aabb-2a500adc66070424597d/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTRS212CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs212cmep-9c26f04034%3Aabb-2a500adc66070424597d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-utrs212cmep-9c26f04034/abb-2a500adc66070424597d)
 - Redistribution: unknown
 - Original SHA-256: 524e76d11072b93615bfecaca379df06c8d779515d8009de357c76b76be76e18
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS212CMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTRS212CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utrs212cmep-9c26f04034%3Aabb-2a500adc66070424597d/download?source=1)
 - Delivery: original; PDF; 145093 bytes
 - Delivery SHA-256: 524e76d11072b93615bfecaca379df06c8d779515d8009de357c76b76be76e18
 

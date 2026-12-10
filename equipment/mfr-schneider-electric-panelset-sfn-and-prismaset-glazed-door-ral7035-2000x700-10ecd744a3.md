@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN and PrismaSeT Glazed door 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN and PrismaSeT Glazed door RAL7035 2000x700 ([source](https://www.se.com/us/en/download/document/NSYSFND207TG_3D-CAD/))
-- Source document: NSYSFND207TG\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND207TG_2D-front.dxf&p_Doc_Ref=NSYSFND207TG_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFND207TG\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND207TG_3D-simplified.stp&p_Doc_Ref=NSYSFND207TG_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 672 × 1982 × 64.8 mm ([source](https://download.se.com/files?p_File_Name=NSYSFND207TG_3D-simplified.stp&p_Doc_Ref=NSYSFND207TG_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSFND207TG\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-glazed-door-ral7035-2000x700-10ecd744a3%3Ase-e5fbd38c4d5f9b77b6ff/download?source=1))
+- Source document: NSYSFND207TG\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-glazed-door-ral7035-2000x700-10ecd744a3%3Ase-379dfcc83e6c0da40f09/download?source=1))
+- Source-model envelope: 672 × 1982 × 64.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-glazed-door-ral7035-2000x700-10ecd744a3%3Ase-379dfcc83e6c0da40f09/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFND207TG_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND207TG_2D-front.dxf&p_Doc_Ref=NSYSFND207TG_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-glazed-door-ral7035-2000x700-10ecd744a3%3Ase-e5fbd38c4d5f9b77b6ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-prismaset-glazed-door-ral7035-2000x700-10ecd744a3/se-e5fbd38c4d5f9b77b6ff)
 - Redistribution: unknown
 - Original SHA-256: 36b5665763c73f8adf1e609f1539250bb36e036433b69c3786d248b5c6a59ffb
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND207TG_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND207TG_2D-front.dxf&p_Doc_Ref=NSYSFND207TG_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-glazed-door-ral7035-2000x700-10ecd744a3%3Ase-e5fbd38c4d5f9b77b6ff/download?source=1)
 - Delivery: original; DXF; 30730 bytes
 - Delivery SHA-256: 36b5665763c73f8adf1e609f1539250bb36e036433b69c3786d248b5c6a59ffb
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND207TG_3D-simplified.stp&p_Doc_Ref=NSYSFND207TG_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-glazed-door-ral7035-2000x700-10ecd744a3%3Ase-379dfcc83e6c0da40f09/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-prismaset-glazed-door-ral7035-2000x700-10ecd744a3/se-379dfcc83e6c0da40f09)
 - Redistribution: unknown
 - Original SHA-256: 3d487001c819f854d819fcd99c54bbf2830944c2613bd46b8de6d75f97712655
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND207TG_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND207TG_3D-simplified.stp&p_Doc_Ref=NSYSFND207TG_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-prismaset-glazed-door-ral7035-2000x700-10ecd744a3%3Ase-379dfcc83e6c0da40f09/download?source=1)
 - Delivery: source-bundle; ZIP; 353867 bytes
 - Delivery SHA-256: ed338a0b2e7c702c0ea9c7dacff621a3e62b39c3dc824f6dd41bcb67f3909551
 

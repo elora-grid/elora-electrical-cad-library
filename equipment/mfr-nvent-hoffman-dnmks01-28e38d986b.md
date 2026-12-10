@@ -36,7 +36,7 @@ Use the manufacturer configuration named DNMKS01.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: DNMKS01 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 27.2 × 21.7 × 119.2 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-DNMKS01-3D-CAD-Block.step))
+- Source-model envelope: 27.2 × 21.7 × 119.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-dnmks01-28e38d986b%3Anhp-204828/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-DNMKS01-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-dnmks01-28e38d986b%3Anhp-204831/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-dnmks01-28e38d986b/nhp-204831)
 - Redistribution: unknown
 - Original SHA-256: beedbc43357d15728442711850ecafa47bdd352b2c778bfec2a6392caa39c7e6
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:09:28.494434+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-DNMKS01-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-dnmks01-28e38d986b%3Anhp-204831/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-DNMKS01-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-dnmks01-28e38d986b%3Anhp-204831/download?source=1)
 - Delivery: original; DXF; 1136652 bytes
 - Delivery SHA-256: beedbc43357d15728442711850ecafa47bdd352b2c778bfec2a6392caa39c7e6
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-DNMKS01-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-dnmks01-28e38d986b%3Anhp-204828/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-dnmks01-28e38d986b/nhp-204828)
 - Redistribution: unknown
 - Original SHA-256: b4cffb5bb7c22c200ec9ff86678e7b48fe4bc3f3c358cbae401e1fd3e4fb4ee1
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:56:02.406137+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-DNMKS01-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-dnmks01-28e38d986b%3Anhp-204828/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-DNMKS01-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-dnmks01-28e38d986b%3Anhp-204828/download?source=1)
 - Delivery: original; STEP; 526762 bytes
 - Delivery SHA-256: b4cffb5bb7c22c200ec9ff86678e7b48fe4bc3f3c358cbae401e1fd3e4fb4ee1
 

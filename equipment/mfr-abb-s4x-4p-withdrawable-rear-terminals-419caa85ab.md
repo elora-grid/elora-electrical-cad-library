@@ -36,7 +36,7 @@ Use the manufacturer configuration named S4X 4p Withdrawable Rear terminals.
 
 - Manufacturer drawing identity: S4X 4p Withdrawable Rear terminals ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032271&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032271&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-605032271; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032271&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-605032271; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s4x-4p-withdrawable-rear-terminals-419caa85ab%3Aabb-975ff50eaadc52bcef8b/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032271&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s4x-4p-withdrawable-rear-terminals-419caa85ab%3Aabb-975ff50eaadc52bcef8b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s4x-4p-withdrawable-rear-terminals-419caa85ab/abb-975ff50eaadc52bcef8b)
 - Redistribution: unknown
 - Original SHA-256: 5506264d12ed39e5ac92f7877cee7a1ed6e0b840777144cd8d8a44671a39fb68
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032271&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032271&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s4x-4p-withdrawable-rear-terminals-419caa85ab%3Aabb-975ff50eaadc52bcef8b/download?source=1)
 - Delivery: source-bundle; ZIP; 32081 bytes
 - Delivery SHA-256: 793a9ff66d1a5001c5bf0c7779d4e465937624a506d15bb005a6632fc0424bc7
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic SC150H CT-LPVT/VT: Horizonta
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic SC150H CT-LPVT/VT: Horizontal switch controller - 1/5A - LPVT/VT sensors ([source](https://www.se.com/us/en/download/document/EMS59203_3D-CAD/))
-- Source document: EMS59203\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59203_2D-front.dxf&p_Doc_Ref=EMS59203_3D-CAD&p_enDocType=CAD))
-- Source document: EMS59203\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59203_3D-simplified.stp&p_Doc_Ref=EMS59203_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 145.9 × 141.8 mm ([source](https://download.se.com/files?p_File_Name=EMS59203_3D-simplified.stp&p_Doc_Ref=EMS59203_3D-CAD&p_enDocType=CAD))
+- Source document: EMS59203\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150h-ct-lpvt-vt-horizontal-switch-controller-1-5a-lpvt-vt-sensors-5b45cfe470%3Ase-6be081c85b3002694b2d/download?source=1))
+- Source document: EMS59203\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150h-ct-lpvt-vt-horizontal-switch-controller-1-5a-lpvt-vt-sensors-5b45cfe470%3Ase-68d876b2a3e576db2810/download?source=1))
+- Source-model envelope: 45 × 145.9 × 141.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150h-ct-lpvt-vt-horizontal-switch-controller-1-5a-lpvt-vt-sensors-5b45cfe470%3Ase-68d876b2a3e576db2810/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EMS59203_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59203_2D-front.dxf&p_Doc_Ref=EMS59203_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150h-ct-lpvt-vt-horizontal-switch-controller-1-5a-lpvt-vt-sensors-5b45cfe470%3Ase-6be081c85b3002694b2d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-sc150h-ct-lpvt-vt-horizontal-switch-controller-1-5a-lpvt-vt-sensors-5b45cfe470/se-6be081c85b3002694b2d)
 - Redistribution: unknown
 - Original SHA-256: fb2e87362764f9260fa285f5d7d55f067420b5e51f330969eea6dc730906311e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59203_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59203_2D-front.dxf&p_Doc_Ref=EMS59203_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150h-ct-lpvt-vt-horizontal-switch-controller-1-5a-lpvt-vt-sensors-5b45cfe470%3Ase-6be081c85b3002694b2d/download?source=1)
 - Delivery: original; DXF; 119145 bytes
 - Delivery SHA-256: fb2e87362764f9260fa285f5d7d55f067420b5e51f330969eea6dc730906311e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59203_3D-simplified.stp&p_Doc_Ref=EMS59203_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150h-ct-lpvt-vt-horizontal-switch-controller-1-5a-lpvt-vt-sensors-5b45cfe470%3Ase-68d876b2a3e576db2810/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-sc150h-ct-lpvt-vt-horizontal-switch-controller-1-5a-lpvt-vt-sensors-5b45cfe470/se-68d876b2a3e576db2810)
 - Redistribution: unknown
 - Original SHA-256: 25a59aeeaa63fa3b79be8b51ea610a6f17f6d5f3a24f2eae42032b5a35d597ff
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59203_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59203_3D-simplified.stp&p_Doc_Ref=EMS59203_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc150h-ct-lpvt-vt-horizontal-switch-controller-1-5a-lpvt-vt-sensors-5b45cfe470%3Ase-68d876b2a3e576db2810/download?source=1)
 - Delivery: source-bundle; ZIP; 309348 bytes
 - Delivery SHA-256: b02559fd7c18350468c31d6bac02bd658ff6f8e082d59350bcef47f7fcb20282
 

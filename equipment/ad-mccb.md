@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/mccb.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-mccb%3Aad-mccb-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: de6e5d7ed99c22bcb3522ec75fc7717627cab92f8696c3d345a470af8b0036e1

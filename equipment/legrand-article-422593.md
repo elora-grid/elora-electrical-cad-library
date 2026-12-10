@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/422593.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-422593%3Anative-36f2d68765d54dd79bc6c948-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-422593/native-36f2d68765d54dd79bc6c948-dwg)
 - Redistribution: unknown
 - Original SHA-256: 36f2d68765d54dd79bc6c948f0e67bff868d4aa802803d1989a9a3f244c2de72
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/mecanisme-debro-lift-pour-debrochage-dun-dpx31600-3p-plastronne-tout-en-le-maintenant-sur-sa-base)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/422593.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-422593%3Anative-36f2d68765d54dd79bc6c948-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/mecanisme-debro-lift-pour-debrochage-dun-dpx31600-3p-plastronne-tout-en-le-maintenant-sur-sa-base)
 - Delivery: original; DWG; 172111 bytes
 - Delivery SHA-256: 36f2d68765d54dd79bc6c948f0e67bff868d4aa802803d1989a9a3f244c2de72

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys VLS - TeSys VLS- 3Poles- Body swi
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys VLS - TeSys VLS- 3Poles- Body switch disconnector - Door mounting ([source](https://www.se.com/us/en/download/document/MCADPD0005338_3D-CAD/))
-- Source document: MCADPD0005338\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005338_2D-front.dxf&p_Doc_Ref=MCADPD0005338_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005338\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005338_3D-simplified.stp&p_Doc_Ref=MCADPD0005338_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 70 × 100 × 70.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005338_3D-simplified.stp&p_Doc_Ref=MCADPD0005338_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005338\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-door-mounting-82009ef99d%3Ase-d39f016d8548cc398b23/download?source=1))
+- Source document: MCADPD0005338\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-door-mounting-82009ef99d%3Ase-cf8a8c62f1950c72c30b/download?source=1))
+- Source-model envelope: 70 × 100 × 70.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-door-mounting-82009ef99d%3Ase-cf8a8c62f1950c72c30b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005338_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005338_2D-front.dxf&p_Doc_Ref=MCADPD0005338_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-door-mounting-82009ef99d%3Ase-d39f016d8548cc398b23/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-door-mounting-82009ef99d/se-d39f016d8548cc398b23)
 - Redistribution: unknown
 - Original SHA-256: 31071f7d0d2991f1e6e62a2778d35ec8d6e6375ca77801d51c12f0ba1f6ac3e4
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005338_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005338_2D-front.dxf&p_Doc_Ref=MCADPD0005338_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-door-mounting-82009ef99d%3Ase-d39f016d8548cc398b23/download?source=1)
 - Delivery: original; DXF; 71037 bytes
 - Delivery SHA-256: 31071f7d0d2991f1e6e62a2778d35ec8d6e6375ca77801d51c12f0ba1f6ac3e4
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005338_3D-simplified.stp&p_Doc_Ref=MCADPD0005338_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-door-mounting-82009ef99d%3Ase-cf8a8c62f1950c72c30b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-door-mounting-82009ef99d/se-cf8a8c62f1950c72c30b)
 - Redistribution: unknown
 - Original SHA-256: 77513b50aea8a729490f594bbb2c479bc89df1996801c1bc61e81d7eee1e9e1c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005338_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005338_3D-simplified.stp&p_Doc_Ref=MCADPD0005338_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-door-mounting-82009ef99d%3Ase-cf8a8c62f1950c72c30b/download?source=1)
 - Delivery: source-bundle; ZIP; 132656 bytes
 - Delivery SHA-256: bf03a96326429351925eac82816f06c1d87daddd50eb515666aeb5e92bac9317
 

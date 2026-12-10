@@ -38,9 +38,9 @@ Use the manufacturer configuration named Acti9 iID 4P.
 
 - Manufacturer drawing identity: Acti9 iID 4P ([source](https://www.se.com/us/en/download/document/MCADFD0001753_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADFD0001753_3D-CAD/))
-- Source document: MCADFD0001753\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0001753_2D-front.dxf&p_Doc_Ref=MCADFD0001753_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0001753\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0001753_3D-simplified.stp&p_Doc_Ref=MCADFD0001753_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 71.7 × 95.3 × 74.4 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0001753_3D-simplified.stp&p_Doc_Ref=MCADFD0001753_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0001753\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-iid-4p-dba4696e6f%3Ase-0418c23dcfe96ef77d1d/download?source=1))
+- Source document: MCADFD0001753\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-iid-4p-dba4696e6f%3Ase-6f59a9cfac0302efb5ea/download?source=1))
+- Source-model envelope: 71.7 × 95.3 × 74.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-iid-4p-dba4696e6f%3Ase-6f59a9cfac0302efb5ea/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0001753_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0001753_2D-front.dxf&p_Doc_Ref=MCADFD0001753_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-iid-4p-dba4696e6f%3Ase-0418c23dcfe96ef77d1d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-iid-4p-dba4696e6f/se-0418c23dcfe96ef77d1d)
 - Redistribution: unknown
 - Original SHA-256: 40083966d018c9ab473a03bbb566c2a6343ef960e75a6d4bdffec3a6ebddfe33
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0001753_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0001753_2D-front.dxf&p_Doc_Ref=MCADFD0001753_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-iid-4p-dba4696e6f%3Ase-0418c23dcfe96ef77d1d/download?source=1)
 - Delivery: original; DXF; 60266 bytes
 - Delivery SHA-256: 40083966d018c9ab473a03bbb566c2a6343ef960e75a6d4bdffec3a6ebddfe33
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0001753_3D-simplified.stp&p_Doc_Ref=MCADFD0001753_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-iid-4p-dba4696e6f%3Ase-6f59a9cfac0302efb5ea/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-iid-4p-dba4696e6f/se-6f59a9cfac0302efb5ea)
 - Redistribution: unknown
 - Original SHA-256: cfcf565a48c1625764355c74373bc99870a5b6f043413c52023906ea5e1b6bab
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0001753_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0001753_3D-simplified.stp&p_Doc_Ref=MCADFD0001753_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-iid-4p-dba4696e6f%3Ase-6f59a9cfac0302efb5ea/download?source=1)
 - Delivery: source-bundle; ZIP; 143703 bytes
 - Delivery SHA-256: 00c30f27c10c162fc3c7b8e31738ab902f08d1680a0699e0da04cf74b4c40134
 

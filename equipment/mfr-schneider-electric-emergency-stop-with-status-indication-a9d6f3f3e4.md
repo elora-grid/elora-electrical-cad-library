@@ -36,8 +36,8 @@ Use the manufacturer configuration named EMERGENCY STOP WITH STATUS INDICATION.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EMERGENCY STOP WITH STATUS INDICATION ([source](https://www.se.com/us/en/download/document/ZB5AT8643M_3DCAD/))
-- Source document: ZB5AT8643M\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=ZB5AT8643M_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 59.2 × 39.4 × 40 mm ([source](https://download.se.com/files?p_Doc_Ref=ZB5AT8643M_3DCAD&p_enDocType=CAD))
+- Source document: ZB5AT8643M\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-with-status-indication-a9d6f3f3e4%3Ase-695f4afefd2447824015/download?source=1))
+- Source-model envelope: 59.2 × 39.4 × 40 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-with-status-indication-a9d6f3f3e4%3Ase-695f4afefd2447824015/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZB5AT8643M_3DCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZB5AT8643M_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-with-status-indication-a9d6f3f3e4%3Ase-695f4afefd2447824015/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emergency-stop-with-status-indication-a9d6f3f3e4/se-695f4afefd2447824015)
 - Redistribution: unknown
 - Original SHA-256: 7ca56a5e492c316854b3f5197077524bad6e9353c515d29b60bc15eed7349e07
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZB5AT8643M_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZB5AT8643M_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-with-status-indication-a9d6f3f3e4%3Ase-695f4afefd2447824015/download?source=1)
 - Delivery: source-bundle; ZIP; 809686 bytes
 - Delivery SHA-256: 43fb9131c212a5790e9afaef4f6eeceb701fbc99cb67b1815606b15889492389
 

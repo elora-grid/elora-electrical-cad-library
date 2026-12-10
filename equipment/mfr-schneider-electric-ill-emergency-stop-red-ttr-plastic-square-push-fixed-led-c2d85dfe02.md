@@ -36,9 +36,9 @@ Use the manufacturer configuration named Ill. emergency stop red ttr plastic squ
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Ill. emergency stop red ttr plastic square push fixed LED ([source](https://www.se.com/us/en/download/document/MCADID0002741_3D-CAD/))
-- Source document: MCADID0002741\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002741_2D-front.dxf&p_Doc_Ref=MCADID0002741_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002741\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002741_3D-simplified.stp&p_Doc_Ref=MCADID0002741_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 59.4 × 61.1 × 60.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002741_3D-simplified.stp&p_Doc_Ref=MCADID0002741_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002741\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-fixed-led-c2d85dfe02%3Ase-69ed88296078904c64ac/download?source=1))
+- Source document: MCADID0002741\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-fixed-led-c2d85dfe02%3Ase-8b37ca8fc3373cf8f5d3/download?source=1))
+- Source-model envelope: 59.4 × 61.1 × 60.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-fixed-led-c2d85dfe02%3Ase-8b37ca8fc3373cf8f5d3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002741_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002741_2D-front.dxf&p_Doc_Ref=MCADID0002741_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-fixed-led-c2d85dfe02%3Ase-69ed88296078904c64ac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-fixed-led-c2d85dfe02/se-69ed88296078904c64ac)
 - Redistribution: unknown
 - Original SHA-256: 6192db94bdef07f07684c63a377d6521e9099680573a66882c06839818629334
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002741_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002741_2D-front.dxf&p_Doc_Ref=MCADID0002741_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-fixed-led-c2d85dfe02%3Ase-69ed88296078904c64ac/download?source=1)
 - Delivery: source-bundle; ZIP; 76850 bytes
 - Delivery SHA-256: 05c27408605988b03b7e6dd6f165464c3b644a0db9f20171cbcb7db925781faa
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002741_3D-simplified.stp&p_Doc_Ref=MCADID0002741_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-fixed-led-c2d85dfe02%3Ase-8b37ca8fc3373cf8f5d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-fixed-led-c2d85dfe02/se-8b37ca8fc3373cf8f5d3)
 - Redistribution: unknown
 - Original SHA-256: 4304517df97e3254768619b4eb0e3b9edb4a5b20def668f85f96557dc55b7b6f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002741_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002741_3D-simplified.stp&p_Doc_Ref=MCADID0002741_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ill-emergency-stop-red-ttr-plastic-square-push-fixed-led-c2d85dfe02%3Ase-8b37ca8fc3373cf8f5d3/download?source=1)
 - Delivery: source-bundle; ZIP; 805770 bytes
 - Delivery SHA-256: eea793272ba8f527529c7a913780a8a5c7be18b2512d62fa2f575d5da2f9da76
 

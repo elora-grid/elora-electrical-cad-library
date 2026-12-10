@@ -37,7 +37,7 @@ Use the manufacturer configuration named D7PSMM22/D7MSM22 Knob Selector Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: D7PSMM22/D7MSM22 Knob Selector Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 29.3 × 29.7 × 49.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp))
+- Source-model envelope: 29.3 × 29.7 × 49.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b%3Anhp-192472/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b%3Anhp-192471/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b/nhp-192471)
 - Redistribution: unknown
 - Original SHA-256: 6589e20a2522554730039610ad4981f0da04a6533dea4893f6ee945fdf86e7f0
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:45:17.647105+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b%3Anhp-192471/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b%3Anhp-192471/download?source=1)
 - Delivery: original; DWG; 22211 bytes
 - Delivery SHA-256: 6589e20a2522554730039610ad4981f0da04a6533dea4893f6ee945fdf86e7f0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b%3Anhp-192471/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6589e20a2522554730039610ad4981f0da04a6533dea4893f6ee945fdf86e7f0
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:45:17.647105+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b%3Anhp-192471/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b%3Anhp-192471/download?source=1)
 - Delivery: converted; DXF; 81479 bytes
 - Delivery SHA-256: e00a023384ec5f693a354e08e1ab813d76dd320c5d8dc035fc77575a66c8b108
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b%3Anhp-192472/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b/nhp-192472)
 - Redistribution: unknown
 - Original SHA-256: 705b46d81686dc6e13b294a5f08219a3caedbb2c17c68235f311963e768cdb38
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:07:00.565158+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b%3Anhp-192472/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b%3Anhp-192472/download?source=1)
 - Delivery: source-bundle; ZIP; 258836 bytes
 - Delivery SHA-256: ee36df08eb3bbd3b50eb3e79006fc24264890e358785e6546aa18d3a73aed308
 

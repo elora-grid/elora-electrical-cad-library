@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=HCP36XXXM_3D_Tech&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3d-model-i-line-panelboard-hcp-42-in-w-600a-or-800a-mcb-72-in-breaker-mounting-space-8-0d62c6a1a5%3Anative-694e61e593a71e6abaf84f9d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-3d-model-i-line-panelboard-hcp-42-in-w-600a-or-800a-mcb-72-in-breaker-mounting-space-8-0d62c6a1a5/native-694e61e593a71e6abaf84f9d-step)
 - Redistribution: unknown
 - Original SHA-256: 694e61e593a71e6abaf84f9db123da00bf763c8648b6bbf97ec9af9aaec23baa
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=HCP36XXXM_3D_Tech&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3d-model-i-line-panelboard-hcp-42-in-w-600a-or-800a-mcb-72-in-breaker-mounting-space-8-0d62c6a1a5%3Anative-694e61e593a71e6abaf84f9d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=HCP36XXXM_3D_Tech&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3d-model-i-line-panelboard-hcp-42-in-w-600a-or-800a-mcb-72-in-breaker-mounting-space-8-0d62c6a1a5%3Anative-694e61e593a71e6abaf84f9d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 5351060 bytes
 - Delivery SHA-256: 2a8394b32cfcf5da99042ac92eca1efe58c9a89f3d2a4cc8ca930a426d2c5f22
 

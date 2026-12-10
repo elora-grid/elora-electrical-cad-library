@@ -34,7 +34,7 @@ Use the manufacturer configuration named ReliaGear Merchandised SB Switchboard -
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ReliaGear Merchandised SB Switchboard - RSBM42010C3RBD1 2000A 1 sided N3R ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0101&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A0101; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A0101; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd1-2000a-1-sided-n3r-fdfd7026c5%3Aabb-b30cbc6ea13d38f5fd83/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd1-2000a-1-sided-n3r-fdfd7026c5%3Aabb-b30cbc6ea13d38f5fd83/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd1-2000a-1-sided-n3r-fdfd7026c5/abb-b30cbc6ea13d38f5fd83)
 - Redistribution: unknown
 - Original SHA-256: 5120f0248d4ab556ce9283f43b5abf99b33b3742fdf612febd3bc2f45b2ea32b
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0101&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A0101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd1-2000a-1-sided-n3r-fdfd7026c5%3Aabb-b30cbc6ea13d38f5fd83/download?source=1)
 - Delivery: original; PDF; 38603 bytes
 - Delivery SHA-256: 5120f0248d4ab556ce9283f43b5abf99b33b3742fdf612febd3bc2f45b2ea32b
 

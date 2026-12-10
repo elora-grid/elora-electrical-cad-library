@@ -2,7 +2,7 @@
 
 Eaton M22-K01PV6 — Contact element M22, 1 N/C, Front fastening, Front fixing, Single contact. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150643) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-150643.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-150643.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150643) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-150643.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-150643.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150643)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 150643 ([source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip))
-- Manufacturer type: M22-K01PV6 ([source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip))
+- Manufacturer reference: 150643 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150643))
+- Manufacturer type: M22-K01PV6 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150643))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150643))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use kontaktelement\_schraube\_front.stp to place the original solid geometry in 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/3be3ad5a-e5f8-4b1c-9c15-bd42ccb9d0f1/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150643)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/kontaktelement_schraube_front.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150643%3Anative-f88d1a751dd35c19f20e3e37-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-150643/native-f88d1a751dd35c19f20e3e37-step)
 - Redistribution: unknown
 - Original SHA-256: f88d1a751dd35c19f20e3e37a3c17e46ea61c65b2aae08849512dcd4189092e2
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/kontaktelement_schraube_front.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150643%3Anative-f88d1a751dd35c19f20e3e37-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/kontaktelement_schraube_front.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150643%3Anative-f88d1a751dd35c19f20e3e37-step/download?source=1)
 - Delivery: source-bundle; ZIP; 68592 bytes
 - Delivery SHA-256: fa671c3f4392a2e8c5eeef337c70ef7f976b78de2dcf51e8340019dc05fa5628
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cont-blocks-mcad-drawings-kontakt-schraube-front.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150643%3Anative-9397103210c5a339fe0a88d6-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-150643/native-9397103210c5a339fe0a88d6-dwg)
 - Redistribution: unknown
 - Original SHA-256: 9397103210c5a339fe0a88d628732e40acd5df05447ff063a7582b407719be6a
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cont-blocks-mcad-drawings-kontakt-schraube-front.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150643%3Anative-9397103210c5a339fe0a88d6-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cont-blocks-mcad-drawings-kontakt-schraube-front.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150643%3Anative-9397103210c5a339fe0a88d6-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 415955 bytes
 - Delivery SHA-256: 3ef90fb351cdccd466a7b879f89354e581386fb4000c0aff713b8f881fa9622b
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named black boot for standard handle selector
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: black boot for standard handle selector switch Ø22 ([source](https://www.se.com/us/en/download/document/MCADID0002815_3D-CAD/))
-- Source document: MCADID0002815\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002815_2D-front.dxf&p_Doc_Ref=MCADID0002815_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002815\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002815_3D-simplified.stp&p_Doc_Ref=MCADID0002815_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 34.3 × 29.3 × 34.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002815_3D-simplified.stp&p_Doc_Ref=MCADID0002815_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002815\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-boot-for-standard-handle-selector-switch-22-5e7137c14b%3Ase-b7ee56f1f837d9563580/download?source=1))
+- Source document: MCADID0002815\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-boot-for-standard-handle-selector-switch-22-5e7137c14b%3Ase-e93413a87de8878fd756/download?source=1))
+- Source-model envelope: 34.3 × 29.3 × 34.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-boot-for-standard-handle-selector-switch-22-5e7137c14b%3Ase-e93413a87de8878fd756/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002815_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002815_2D-front.dxf&p_Doc_Ref=MCADID0002815_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-boot-for-standard-handle-selector-switch-22-5e7137c14b%3Ase-b7ee56f1f837d9563580/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-boot-for-standard-handle-selector-switch-22-5e7137c14b/se-b7ee56f1f837d9563580)
 - Redistribution: unknown
 - Original SHA-256: c74f9d0777a4d04d73966f82f5db61f2d84aced0aff1f76ef7a9722d0f817303
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002815_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002815_2D-front.dxf&p_Doc_Ref=MCADID0002815_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-boot-for-standard-handle-selector-switch-22-5e7137c14b%3Ase-b7ee56f1f837d9563580/download?source=1)
 - Delivery: original; DXF; 46595 bytes
 - Delivery SHA-256: c74f9d0777a4d04d73966f82f5db61f2d84aced0aff1f76ef7a9722d0f817303
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002815_3D-simplified.stp&p_Doc_Ref=MCADID0002815_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-boot-for-standard-handle-selector-switch-22-5e7137c14b%3Ase-e93413a87de8878fd756/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-boot-for-standard-handle-selector-switch-22-5e7137c14b/se-e93413a87de8878fd756)
 - Redistribution: unknown
 - Original SHA-256: a776976610a34050fdc8d78e8a1b92385537635a8224e926f84501662fb98638
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002815_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002815_3D-simplified.stp&p_Doc_Ref=MCADID0002815_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-boot-for-standard-handle-selector-switch-22-5e7137c14b%3Ase-e93413a87de8878fd756/download?source=1)
 - Delivery: source-bundle; ZIP; 157811 bytes
 - Delivery SHA-256: f54cd07a2d0f51437eed1944f2196c4b977d512385ec39c5f3ecfb1fd11de031
 

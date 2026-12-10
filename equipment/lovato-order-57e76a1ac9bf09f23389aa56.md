@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C2D%20Drawings%5C2d_HR402CD024.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/lovato-order-57e76a1ac9bf09f23389aa56%3Anative-5abc328c2e3b70a02b1127d8-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/lovato-order-57e76a1ac9bf09f23389aa56/native-5abc328c2e3b70a02b1127d8-dwg)
 - Redistribution: unknown
 - Original SHA-256: 5abc328c2e3b70a02b1127d8969e577097de07124aa19374e876210f8f88ef49
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: LOVATO Electric
-- [Hosting evidence](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C2D%20Drawings%5C2d_HR402CD024.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/lovato-order-57e76a1ac9bf09f23389aa56%3Anative-5abc328c2e3b70a02b1127d8-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C2D%20Drawings%5C2d_HR402CD024.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/lovato-order-57e76a1ac9bf09f23389aa56%3Anative-5abc328c2e3b70a02b1127d8-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 22342 bytes
 - Delivery SHA-256: 0afa522336f7d2c63d05786800c9d60768a6753b142b35f003e89f9e28a7864c
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_HR402CD024.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/lovato-order-57e76a1ac9bf09f23389aa56%3Anative-18f402dc1702e51085f2f6de-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/lovato-order-57e76a1ac9bf09f23389aa56/native-18f402dc1702e51085f2f6de-step)
 - Redistribution: unknown
 - Original SHA-256: 18f402dc1702e51085f2f6decb08bfb6cfd0977e91cc1d6092a56297c8ad0b02
@@ -115,9 +115,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: LOVATO Electric
-- [Hosting evidence](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_HR402CD024.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/lovato-order-57e76a1ac9bf09f23389aa56%3Anative-18f402dc1702e51085f2f6de-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://catalogue.lovatoelectric.com/gl_en/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_HR402CD024.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/lovato-order-57e76a1ac9bf09f23389aa56%3Anative-18f402dc1702e51085f2f6de-step/download?source=1)
 - Delivery: source-bundle; ZIP; 24433 bytes
 - Delivery SHA-256: c6b78c48bbe7ecd41ef3aa03080f80f0be5f9a56a5dd34bc6613f50545602f29
 

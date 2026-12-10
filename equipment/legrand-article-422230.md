@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/422230.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-422230%3Anative-3f61a5946201b6ac72848711-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-422230/native-3f61a5946201b6ac72848711-dwg)
 - Redistribution: unknown
 - Original SHA-256: 3f61a5946201b6ac72848711b2701e6d9e0fe71fb15d6bffd5af305f3f206bdb
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/bloc-de-4-contacts-auxiliaires-automatiques-pour-dpx31600-ou-dpx3630-debrochable)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/422230.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-422230%3Anative-3f61a5946201b6ac72848711-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/bloc-de-4-contacts-auxiliaires-automatiques-pour-dpx31600-ou-dpx3630-debrochable)
 - Delivery: original; DWG; 190095 bytes
 - Delivery SHA-256: 3f61a5946201b6ac72848711b2701e6d9e0fe71fb15d6bffd5af305f3f206bdb

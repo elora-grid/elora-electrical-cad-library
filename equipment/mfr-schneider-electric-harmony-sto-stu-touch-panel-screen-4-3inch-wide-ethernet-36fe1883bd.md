@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMISTO_4W_ETH_2D-front.dxf&p_Doc_Ref=HMISTO_4W_ETH_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd%3Anative-50eb47595a5ba824a647d249-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd/native-50eb47595a5ba824a647d249-dxf)
 - Redistribution: unknown
 - Original SHA-256: 50eb47595a5ba824a647d249882d591de10fdbdc02576b1d452a50f44d093a24
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMISTO_4W_ETH_2D-front.dxf&p_Doc_Ref=HMISTO_4W_ETH_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd%3Anative-50eb47595a5ba824a647d249-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMISTO_4W_ETH_2D-front.dxf&p_Doc_Ref=HMISTO_4W_ETH_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd%3Anative-50eb47595a5ba824a647d249-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 11705 bytes
 - Delivery SHA-256: 6f15963be2b03bcaed8cee174618a8ca3678ef29f14748cfd71e5ce475862a17
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMISTO_4W_ETH_3D-simpl.STEP&p_Doc_Ref=HMISTO_4W_ETH_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd%3Anative-512057058da3dd777b8e2d4c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd/native-512057058da3dd777b8e2d4c-step)
 - Redistribution: unknown
 - Original SHA-256: 512057058da3dd777b8e2d4c31ab50168832d890475cb09fcdae0d6f5a0edc9b
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMISTO_4W_ETH_3D-simpl.STEP&p_Doc_Ref=HMISTO_4W_ETH_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd%3Anative-512057058da3dd777b8e2d4c-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMISTO_4W_ETH_3D-simpl.STEP&p_Doc_Ref=HMISTO_4W_ETH_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd%3Anative-512057058da3dd777b8e2d4c-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1257907 bytes
 - Delivery SHA-256: 16ae282d2729fa598af38bb5a96044351f815630d8a98bc49591d24bbe4c5d19
 

@@ -2,7 +2,7 @@
 
 Eaton Z-DST — Distance piece , 0.5HP. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248949) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248949.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248949.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248949) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248949.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248949.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248949)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 248949 ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Manufacturer type: Z-DST ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
+- Manufacturer reference: 248949 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248949))
+- Manufacturer type: Z-DST ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248949))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248949))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-electronic-relay-accessories-mcad-3d-models-z-dst.stp to place the ori
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248949)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-electronic-relay-accessories-mcad-3d-models-z-dst.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248949%3Anative-44665082d36697c50d631aa6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-248949/native-44665082d36697c50d631aa6-step)
 - Redistribution: unknown
 - Original SHA-256: 44665082d36697c50d631aa66392fd942cebf04eaa05bf67955e1f6b994c003c
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-electronic-relay-accessories-mcad-3d-models-z-dst.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248949%3Anative-44665082d36697c50d631aa6-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-electronic-relay-accessories-mcad-3d-models-z-dst.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248949%3Anative-44665082d36697c50d631aa6-step/download?source=1)
 - Delivery: source-bundle; ZIP; 8886 bytes
 - Delivery SHA-256: 37630adadb3ddc4d87a40923313a2ece16c247e2dd5769bc97bb2c07b28b31c6
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-electronic-relay-accessories-mcad-drawings-z-dst.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248949%3Anative-7005f3fe6125c00222bb7a59-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-248949/native-7005f3fe6125c00222bb7a59-dwg)
 - Redistribution: unknown
 - Original SHA-256: 7005f3fe6125c00222bb7a599f2a60eb334b1b01e19c9df82beda9ab3406005c
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-electronic-relay-accessories-mcad-drawings-z-dst.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248949%3Anative-7005f3fe6125c00222bb7a59-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-electronic-relay-accessories-mcad-drawings-z-dst.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248949%3Anative-7005f3fe6125c00222bb7a59-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 395535 bytes
 - Delivery SHA-256: d342bb70da358af2fd365c9091e6d18e06fcde2bb039e43347e683cf2519fb32
 

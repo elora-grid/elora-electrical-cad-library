@@ -50,21 +50,21 @@ The supplied configuration is “XT3 4p PLUG-IN VR LOW”. Keep those frame, mou
 - Manufacturer reference: 1SDH001295R0550 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0550&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0550&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0550\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_VR\_INF.stp: 125.7 × 98 × 21.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0550&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0551 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0551&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0551&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0551\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_VR\_SUP.stp: 125.7 × 98 × 21.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0551&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0747 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0747&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0747&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0747\_1PA\_001\_00\_XT4\_4P\_PLUG\_IN\_VR\_INF.stp: 125.7 × 98 × 21.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0747&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0748 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0748&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0748&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0748\_1PA\_001\_00\_XT4\_4P\_PLUG\_IN\_VR\_SUP.stp: 125.7 × 98 × 21.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0748&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0794 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0794&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0794&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0794\_1PA\_001\_00\_XT4\_4P\_WITHDRAWABLE\_VR\_INF.stp: 125.7 × 98 × 21.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0794&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0795 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0795&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0795&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0795\_1PA\_001\_00\_XT4\_4P\_WITHDRAWABLE\_VR\_SUP.stp: 125.7 × 98 × 21.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0795&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0551 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A99b6b1d9939ecbf8ba60/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A99b6b1d9939ecbf8ba60/download?source=1))
+- Model envelope: 1SDH001295R0551\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_VR\_SUP.stp: 125.7 × 98 × 21.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A99b6b1d9939ecbf8ba60/download?source=1))
+- Manufacturer reference: 1SDH001295R0747 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A610531ce02a294046525/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A610531ce02a294046525/download?source=1))
+- Model envelope: 1SDH001295R0747\_1PA\_001\_00\_XT4\_4P\_PLUG\_IN\_VR\_INF.stp: 125.7 × 98 × 21.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A610531ce02a294046525/download?source=1))
+- Manufacturer reference: 1SDH001295R0748 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Acc957e4dcd2c5dd7fc88/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Acc957e4dcd2c5dd7fc88/download?source=1))
+- Model envelope: 1SDH001295R0748\_1PA\_001\_00\_XT4\_4P\_PLUG\_IN\_VR\_SUP.stp: 125.7 × 98 × 21.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Acc957e4dcd2c5dd7fc88/download?source=1))
+- Manufacturer reference: 1SDH001295R0794 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A20972a3da9a10112c67e/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A20972a3da9a10112c67e/download?source=1))
+- Model envelope: 1SDH001295R0794\_1PA\_001\_00\_XT4\_4P\_WITHDRAWABLE\_VR\_INF.stp: 125.7 × 98 × 21.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A20972a3da9a10112c67e/download?source=1))
+- Manufacturer reference: 1SDH001295R0795 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Aff0677971905b2ffa056/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Aff0677971905b2ffa056/download?source=1))
+- Model envelope: 1SDH001295R0795\_1PA\_001\_00\_XT4\_4P\_WITHDRAWABLE\_VR\_SUP.stp: 125.7 × 98 × 21.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Aff0677971905b2ffa056/download?source=1))
 
 ## What the equipment does
 
@@ -170,7 +170,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0551
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0551&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A99b6b1d9939ecbf8ba60/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt3-4p-plug-in-vr-low-138c119a39/99b6b1d9939ecbf8ba60)
 - Redistribution: unknown
 - Original SHA-256: 99b6b1d9939ecbf8ba60d924fa2cd5f2bd2ffdee8bef518ad9de0603b261de01
@@ -179,9 +179,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:31.934315Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0551&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A99b6b1d9939ecbf8ba60/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0551&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A99b6b1d9939ecbf8ba60/download?source=1)
 - Delivery: original; STEP; 94003 bytes
 - Delivery SHA-256: 99b6b1d9939ecbf8ba60d924fa2cd5f2bd2ffdee8bef518ad9de0603b261de01
 
@@ -189,7 +189,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0551\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_VR\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0551&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A99b6b1d9939ecbf8ba60/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 99b6b1d9939ecbf8ba60d924fa2cd5f2bd2ffdee8bef518ad9de0603b261de01
@@ -198,9 +198,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:31.934315Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0551&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A99b6b1d9939ecbf8ba60/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0551&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A99b6b1d9939ecbf8ba60/download?source=1)
 - Delivery: converted; DXF; 44940 bytes
 - Delivery SHA-256: 75780b3fe2d97a82d56d9c049d7a738df7b96fb59c0f3da14b28cdea1ef7e438
 
@@ -208,7 +208,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0747
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0747&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A610531ce02a294046525/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt3-4p-plug-in-vr-low-138c119a39/610531ce02a294046525)
 - Redistribution: unknown
 - Original SHA-256: 610531ce02a29404652586c28abd22d3e46123de694d720ac5e342d7f75acd58
@@ -217,9 +217,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:34.183481Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0747&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A610531ce02a294046525/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0747&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A610531ce02a294046525/download?source=1)
 - Delivery: original; STEP; 94379 bytes
 - Delivery SHA-256: 610531ce02a29404652586c28abd22d3e46123de694d720ac5e342d7f75acd58
 
@@ -227,7 +227,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0747\_1PA\_001\_00\_XT4\_4P\_PLUG\_IN\_VR\_INF.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0747&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A610531ce02a294046525/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 610531ce02a29404652586c28abd22d3e46123de694d720ac5e342d7f75acd58
@@ -236,9 +236,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:34.183481Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0747&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A610531ce02a294046525/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0747&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A610531ce02a294046525/download?source=1)
 - Delivery: converted; DXF; 44978 bytes
 - Delivery SHA-256: 42050da66767f1fcb4fe272133ec5e31b67eeb459d99d56dd2bdc90a95c8f5b4
 
@@ -246,7 +246,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0748
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0748&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Acc957e4dcd2c5dd7fc88/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt3-4p-plug-in-vr-low-138c119a39/cc957e4dcd2c5dd7fc88)
 - Redistribution: unknown
 - Original SHA-256: cc957e4dcd2c5dd7fc88172a04501b5228da5b31db86e40bfc5922aeb73c71e6
@@ -255,9 +255,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:35.325958Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0748&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Acc957e4dcd2c5dd7fc88/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0748&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Acc957e4dcd2c5dd7fc88/download?source=1)
 - Delivery: original; STEP; 93999 bytes
 - Delivery SHA-256: cc957e4dcd2c5dd7fc88172a04501b5228da5b31db86e40bfc5922aeb73c71e6
 
@@ -265,7 +265,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0748\_1PA\_001\_00\_XT4\_4P\_PLUG\_IN\_VR\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0748&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Acc957e4dcd2c5dd7fc88/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: cc957e4dcd2c5dd7fc88172a04501b5228da5b31db86e40bfc5922aeb73c71e6
@@ -274,9 +274,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:35.325958Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0748&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Acc957e4dcd2c5dd7fc88/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0748&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Acc957e4dcd2c5dd7fc88/download?source=1)
 - Delivery: converted; DXF; 44936 bytes
 - Delivery SHA-256: af1451594903920d2514f1dbbd8dd55c17630b6de2e36ae57a2c763bd76882da
 
@@ -284,7 +284,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0794
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0794&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A20972a3da9a10112c67e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt3-4p-plug-in-vr-low-138c119a39/20972a3da9a10112c67e)
 - Redistribution: unknown
 - Original SHA-256: 20972a3da9a10112c67e09eb7ebdcbc7a19519a47a05014cfd1f54ba300a2ea6
@@ -293,9 +293,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:37.142972Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0794&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A20972a3da9a10112c67e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0794&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A20972a3da9a10112c67e/download?source=1)
 - Delivery: original; STEP; 94389 bytes
 - Delivery SHA-256: 20972a3da9a10112c67e09eb7ebdcbc7a19519a47a05014cfd1f54ba300a2ea6
 
@@ -303,7 +303,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0794\_1PA\_001\_00\_XT4\_4P\_WITHDRAWABLE\_VR\_INF.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0794&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A20972a3da9a10112c67e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 20972a3da9a10112c67e09eb7ebdcbc7a19519a47a05014cfd1f54ba300a2ea6
@@ -312,9 +312,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:37.142972Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0794&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A20972a3da9a10112c67e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0794&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3A20972a3da9a10112c67e/download?source=1)
 - Delivery: converted; DXF; 44978 bytes
 - Delivery SHA-256: d5d24da670484427762eda1f590a569635188c495bd6828f1ca89667ce1ab738
 
@@ -322,7 +322,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0795
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0795&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Aff0677971905b2ffa056/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt3-4p-plug-in-vr-low-138c119a39/ff0677971905b2ffa056)
 - Redistribution: unknown
 - Original SHA-256: ff0677971905b2ffa056e61ac32f4766fd5887b923d6bdc2fc8ed439a7d2afc5
@@ -331,9 +331,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:37.723578Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0795&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Aff0677971905b2ffa056/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0795&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Aff0677971905b2ffa056/download?source=1)
 - Delivery: original; STEP; 94009 bytes
 - Delivery SHA-256: ff0677971905b2ffa056e61ac32f4766fd5887b923d6bdc2fc8ed439a7d2afc5
 
@@ -341,7 +341,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0795\_1PA\_001\_00\_XT4\_4P\_WITHDRAWABLE\_VR\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0795&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Aff0677971905b2ffa056/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ff0677971905b2ffa056e61ac32f4766fd5887b923d6bdc2fc8ed439a7d2afc5
@@ -350,9 +350,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:46:37.723578Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0795&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Aff0677971905b2ffa056/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0795&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt3-4p-plug-in-vr-low-138c119a39%3Aff0677971905b2ffa056/download?source=1)
 - Delivery: converted; DXF; 44936 bytes
 - Delivery SHA-256: 9eac3b10d3d6654c6d0d2c8a62e5de795546db01c50ddb312a2073fc08738ab6
 

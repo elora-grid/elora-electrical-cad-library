@@ -34,7 +34,7 @@ Use the manufacturer configuration named 3Pole low voltage MCCB series Isomax - 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 3Pole low voltage MCCB series Isomax - Rotary handle operating mechanism S7 ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840281&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-601840281; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840281&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-601840281; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3pole-low-voltage-mccb-series-isomax-rotary-handle-operating-mechanism-s7-a0e89fe7a4%3Aabb-e65d74004983a71cc780/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840281&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3pole-low-voltage-mccb-series-isomax-rotary-handle-operating-mechanism-s7-a0e89fe7a4%3Aabb-e65d74004983a71cc780/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-3pole-low-voltage-mccb-series-isomax-rotary-handle-operating-mechanism-s7-a0e89fe7a4/abb-e65d74004983a71cc780)
 - Redistribution: unknown
 - Original SHA-256: e4e40d0c368c41c21b5f66171718eba4ce9ead26a9f18268307dc86550226bb8
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840281&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601840281&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3pole-low-voltage-mccb-series-isomax-rotary-handle-operating-mechanism-s7-a0e89fe7a4%3Aabb-e65d74004983a71cc780/download?source=1)
 - Delivery: source-bundle; ZIP; 34051 bytes
 - Delivery SHA-256: 93530a10e07a1ff80daee1387164d54e43cd12f39e40d5d18d1f451b85ea58b3
 

@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1794ACNR15XT.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1794ACNR15XT ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 94 × 92 × 83.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794ACNR15XT-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 94 × 92 × 83.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794acnr15xt-e83e45b354%3Anhp-206477/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794ACNR15XT-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794acnr15xt-e83e45b354%3Anhp-206478/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1794acnr15xt-e83e45b354/nhp-206478)
 - Redistribution: unknown
 - Original SHA-256: fe2be000cca259298c17706992a13fe3f12c9a7fb627eaea789c9e08381f9f10
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:03.524791+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794ACNR15XT-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794acnr15xt-e83e45b354%3Anhp-206478/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794ACNR15XT-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794acnr15xt-e83e45b354%3Anhp-206478/download?source=1)
 - Delivery: source-bundle; ZIP; 49947 bytes
 - Delivery SHA-256: e711a633167c62d1951172bd135f53f2cf4ac44292058cc91c5e6684f436b940
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1794ACNR15XT-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794ACNR15XT-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794acnr15xt-e83e45b354%3Anhp-206478/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fe2be000cca259298c17706992a13fe3f12c9a7fb627eaea789c9e08381f9f10
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:03.524791+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794ACNR15XT-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794acnr15xt-e83e45b354%3Anhp-206478/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794ACNR15XT-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794acnr15xt-e83e45b354%3Anhp-206478/download?source=1)
 - Delivery: converted; DXF; 377196 bytes
 - Delivery SHA-256: f775d9ed563f08b185944607162a6f3d7ea8bf4e88e677b6fed5514226fc83da
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794ACNR15XT-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794acnr15xt-e83e45b354%3Anhp-206477/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1794acnr15xt-e83e45b354/nhp-206477)
 - Redistribution: unknown
 - Original SHA-256: 063cafc318ed37224502eccf5997e6f941aa69f7ee24ff08661cd0acae705271
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:03:17.704976+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794ACNR15XT-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794acnr15xt-e83e45b354%3Anhp-206477/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1794ACNR15XT-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1794acnr15xt-e83e45b354%3Anhp-206477/download?source=1)
 - Delivery: original; ZIP; 864655 bytes
 - Delivery SHA-256: 063cafc318ed37224502eccf5997e6f941aa69f7ee24ff08661cd0acae705271
 

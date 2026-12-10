@@ -42,9 +42,9 @@ The supplied configuration is “XT2 4p PLUG-IN PSR 90mm UP”. Keep those frame
 - Manufacturer reference: 1SDH001295R0343 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0343&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0343&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0343\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_PSR\_90mm\_SUP.stp: 69 × 103 × 55.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0343&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0386 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0386&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0386&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0386\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PSR\_90mm\_SUP.stp: 69 × 103 × 55.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0386&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0386 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-up-34d0b64750%3Ac85ae0234049469dfe78/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-up-34d0b64750%3Ac85ae0234049469dfe78/download?source=1))
+- Model envelope: 1SDH001295R0386\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PSR\_90mm\_SUP.stp: 69 × 103 × 55.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-up-34d0b64750%3Ac85ae0234049469dfe78/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0386
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0386&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-up-34d0b64750%3Ac85ae0234049469dfe78/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-4p-plug-in-psr-90mm-up-34d0b64750/c85ae0234049469dfe78)
 - Redistribution: unknown
 - Original SHA-256: c85ae0234049469dfe78b2570eb18adb270e362add5fd9a08755422c27b7d853
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:45:18.035664Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0386&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-up-34d0b64750%3Ac85ae0234049469dfe78/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0386&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-up-34d0b64750%3Ac85ae0234049469dfe78/download?source=1)
 - Delivery: original; STEP; 67661 bytes
 - Delivery SHA-256: c85ae0234049469dfe78b2570eb18adb270e362add5fd9a08755422c27b7d853
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0386\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_PSR\_90mm\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0386&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-up-34d0b64750%3Ac85ae0234049469dfe78/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c85ae0234049469dfe78b2570eb18adb270e362add5fd9a08755422c27b7d853
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:45:18.035664Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0386&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-up-34d0b64750%3Ac85ae0234049469dfe78/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0386&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-psr-90mm-up-34d0b64750%3Ac85ae0234049469dfe78/download?source=1)
 - Delivery: converted; DXF; 36428 bytes
 - Delivery SHA-256: cb3174017b7191c7f995931ea80f607e3cbe14577d1330285823471660449f63
 

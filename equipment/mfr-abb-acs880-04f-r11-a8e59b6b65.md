@@ -37,8 +37,8 @@ ACS880-04F R11 frame dimension drawing files in pdf and dxf format
 
 - Manufacturer configuration: ACS880-04F R11 frame dimension drawing files in pdf and dxf format ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000496949&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: ACS880-04F R11 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000496949&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3AXD10000609156; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000609156&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 870 × 2360 × 555.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000609156&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 3AXD10000609156; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs880-04f-r11-a8e59b6b65%3Aabb-7281a66179af9d2efe38/download?source=1))
+- Source-model envelope: 870 × 2360 × 555.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs880-04f-r11-a8e59b6b65%3Aabb-7281a66179af9d2efe38/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000496949&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000609156&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs880-04f-r11-a8e59b6b65%3Aabb-7281a66179af9d2efe38/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs880-04f-r11-a8e59b6b65/abb-7281a66179af9d2efe38)
 - Redistribution: unknown
 - Original SHA-256: c3f2cdc9f7ffd527842bb121bc7a4fcbef80c32a3676e54c8942b40f50a9505d
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000609156&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3AXD10000609156&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs880-04f-r11-a8e59b6b65%3Aabb-7281a66179af9d2efe38/download?source=1)
 - Delivery: original; ZIP; 2440953 bytes
 - Delivery SHA-256: c3f2cdc9f7ffd527842bb121bc7a4fcbef80c32a3676e54c8942b40f50a9505d
 

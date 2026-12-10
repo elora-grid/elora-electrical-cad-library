@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys U - WIRED REV COIL TERMINALS.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys U - WIRED REV COIL TERMINALS ([source](https://www.se.com/us/en/download/document/MCADPD0004709_3D-CAD/))
-- Source document: MCADPD0004709\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004709_2D-front.dxf&p_Doc_Ref=MCADPD0004709_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004709\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004709_3D-simplified.stp&p_Doc_Ref=MCADPD0004709_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 112.6 × 48.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004709_3D-simplified.stp&p_Doc_Ref=MCADPD0004709_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004709\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-wired-rev-coil-terminals-ecb2dedd4a%3Ase-76a631d2eb4494834b35/download?source=1))
+- Source document: MCADPD0004709\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-wired-rev-coil-terminals-ecb2dedd4a%3Ase-2d183c38da4d1ddf448c/download?source=1))
+- Source-model envelope: 44.8 × 112.6 × 48.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-wired-rev-coil-terminals-ecb2dedd4a%3Ase-2d183c38da4d1ddf448c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004709_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004709_2D-front.dxf&p_Doc_Ref=MCADPD0004709_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-wired-rev-coil-terminals-ecb2dedd4a%3Ase-76a631d2eb4494834b35/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-wired-rev-coil-terminals-ecb2dedd4a/se-76a631d2eb4494834b35)
 - Redistribution: unknown
 - Original SHA-256: 877a2840712fc3906558d7d1837693cf8e96374ba983c7fa1c46a8cc39dc92bc
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004709_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004709_2D-front.dxf&p_Doc_Ref=MCADPD0004709_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-wired-rev-coil-terminals-ecb2dedd4a%3Ase-76a631d2eb4494834b35/download?source=1)
 - Delivery: original; DXF; 34407 bytes
 - Delivery SHA-256: 877a2840712fc3906558d7d1837693cf8e96374ba983c7fa1c46a8cc39dc92bc
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004709_3D-simplified.stp&p_Doc_Ref=MCADPD0004709_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-wired-rev-coil-terminals-ecb2dedd4a%3Ase-2d183c38da4d1ddf448c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-wired-rev-coil-terminals-ecb2dedd4a/se-2d183c38da4d1ddf448c)
 - Redistribution: unknown
 - Original SHA-256: 7c167046529dbee28634bff23b5fa8fb82987e85b95b08d0a245f0180d774b77
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004709_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004709_3D-simplified.stp&p_Doc_Ref=MCADPD0004709_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-wired-rev-coil-terminals-ecb2dedd4a%3Ase-2d183c38da4d1ddf448c/download?source=1)
 - Delivery: source-bundle; ZIP; 101159 bytes
 - Delivery SHA-256: 3d2d29baa9ca55a3e2a108356831d462f534957898154ac56acfa17b63580d86
 

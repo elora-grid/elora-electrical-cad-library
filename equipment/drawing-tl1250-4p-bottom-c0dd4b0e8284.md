@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains TL1250-4p-bottom.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-tl1250-4p-bottom-c0dd4b0e8284%3Acad-tl1250-4p-bottom-dwg-4d83703215b485/download?source=1)
 - Archive member: Tembreak 1/MCCB/TL1250-4p-bottom.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-tl1250-4p-bottom-c0dd4b0e8284/cad-tl1250-4p-bottom-dwg-4d83703215b485)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains TL1250-4p-front.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-tl1250-4p-bottom-c0dd4b0e8284%3Acad-tl1250-4p-bottom-dwg-4d83703215b485/download?source=1)
 - Archive member: Tembreak 1/MCCB/TL1250-4p-front.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-tl1250-4p-bottom-c0dd4b0e8284/cad-tl1250-4p-front-dwg-1f57be8bd9e369)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains TL1250-4p-top.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-tl1250-4p-bottom-c0dd4b0e8284%3Acad-tl1250-4p-bottom-dwg-4d83703215b485/download?source=1)
 - Archive member: Tembreak 1/MCCB/TL1250-4p-top.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-tl1250-4p-bottom-c0dd4b0e8284/cad-tl1250-4p-top-dwg-89bb01cacba636)
 - Redistribution: unknown

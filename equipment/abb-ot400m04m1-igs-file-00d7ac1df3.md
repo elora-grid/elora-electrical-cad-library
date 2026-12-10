@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT400M04M1.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT400M04M1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot400m04m1-igs-file-00d7ac1df3%3Afd7a17612c0133a5ec28/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot400m04m1-igs-file-00d7ac1df3/fd7a17612c0133a5ec28)
 - Redistribution: unknown
 - Original SHA-256: fd7a17612c0133a5ec280bc7f39933829283bf9e76c6222666d1f83ce380b2c8
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:17Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT400M04M1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot400m04m1-igs-file-00d7ac1df3%3Afd7a17612c0133a5ec28/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT400M04M1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot400m04m1-igs-file-00d7ac1df3%3Afd7a17612c0133a5ec28/download?source=1)
 - Delivery: original; STEP; 840678 bytes
 - Delivery SHA-256: fd7a17612c0133a5ec280bc7f39933829283bf9e76c6222666d1f83ce380b2c8
 

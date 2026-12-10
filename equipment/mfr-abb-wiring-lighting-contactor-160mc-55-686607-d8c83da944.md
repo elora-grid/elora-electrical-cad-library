@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911064D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944%3Anative-ef3684dd7f6a9935572f0983-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944/native-ef3684dd7f6a9935572f0983-dwg)
 - Redistribution: unknown
 - Original SHA-256: ef3684dd7f6a9935572f09836cd0b7aee36c89de3fa01a1add9b64da52ec1389
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911064D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944%3Anative-ef3684dd7f6a9935572f0983-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911064D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944%3Anative-ef3684dd7f6a9935572f0983-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 573433 bytes
 - Delivery SHA-256: e1d1e4258a49bad736ba05175f52c2ef94fec7406eaf342908c98f01519f912a
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911064D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944%3Anative-7f6350c00f08d60ae279a1b8-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944/native-7f6350c00f08d60ae279a1b8-pdf)
 - Redistribution: unknown
 - Original SHA-256: 7f6350c00f08d60ae279a1b860d6203f23bb7e22128be15d6818d794e75cfce2
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911064D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944%3Anative-7f6350c00f08d60ae279a1b8-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911064D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944%3Anative-7f6350c00f08d60ae279a1b8-pdf/download?source=1)
 - Delivery: original; PDF; 65271 bytes
 - Delivery SHA-256: 7f6350c00f08d60ae279a1b860d6203f23bb7e22128be15d6818d794e75cfce2
 

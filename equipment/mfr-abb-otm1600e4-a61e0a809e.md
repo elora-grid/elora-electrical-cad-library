@@ -39,9 +39,9 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC303484F0001, OTM1600, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303484F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTM1600E4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303484F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC303484F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303484F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OTM1600E4.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM1600E4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 172 × 372.7 × 586 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM1600E4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC303484F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm1600e4-a61e0a809e%3Aabb-1ae3caa0f3450e483800/download?source=1))
+- Source document: OTM1600E4.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm1600e4-a61e0a809e%3Aabb-acb8b67035574afc61a3/download?source=1))
+- Source-model envelope: 172 × 372.7 × 586 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm1600e4-a61e0a809e%3Aabb-acb8b67035574afc61a3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303484F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303484F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm1600e4-a61e0a809e%3Aabb-1ae3caa0f3450e483800/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm1600e4-a61e0a809e/abb-1ae3caa0f3450e483800)
 - Redistribution: unknown
 - Original SHA-256: 4ae9c4a6a0cdd6b1735b9c68b61c31d15086cef4a2500464488512ebef102711
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303484F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303484F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm1600e4-a61e0a809e%3Aabb-1ae3caa0f3450e483800/download?source=1)
 - Delivery: source-bundle; ZIP; 1504523 bytes
 - Delivery SHA-256: 7ed23d5e1df60a6a53c489a4deaf714eb96e0a391c8656bcc85434480c42bc55
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTM1600E4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm1600e4-a61e0a809e%3Aabb-acb8b67035574afc61a3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm1600e4-a61e0a809e/abb-acb8b67035574afc61a3)
 - Redistribution: unknown
 - Original SHA-256: 98214af39086b3ab0ebe804619ee6264c83758c8d321c6b432f198b9fc742659
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM1600E4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM1600E4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm1600e4-a61e0a809e%3Aabb-acb8b67035574afc61a3/download?source=1)
 - Delivery: source-bundle; ZIP; 292155 bytes
 - Delivery SHA-256: fbb7dd4c9abde58c168d69014ad08fc1d1770feeea14e91217bc2a3659bfbdd9
 

@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB418S_2D-front.dxf&p_Doc_Ref=MX9SB418S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-72-mod-surface-219a9191a5%3Anative-6d0a460e8bb4616819024cd4-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-4-row-72-mod-surface-219a9191a5/native-6d0a460e8bb4616819024cd4-dxf)
 - Redistribution: unknown
 - Original SHA-256: 6d0a460e8bb4616819024cd41032742ab9b94946437965335580e78e0b2255f6
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB418S_2D-front.dxf&p_Doc_Ref=MX9SB418S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-72-mod-surface-219a9191a5%3Anative-6d0a460e8bb4616819024cd4-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB418S_2D-front.dxf&p_Doc_Ref=MX9SB418S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-72-mod-surface-219a9191a5%3Anative-6d0a460e8bb4616819024cd4-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 7628 bytes
 - Delivery SHA-256: bd9757eb3adc9dbc0b7f5c9b22307b123cd7185a37fae163996a1fc1f6196770
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MX9SB418S_3D-simplified.stp&p_Doc_Ref=MX9SB418S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-72-mod-surface-219a9191a5%3Anative-738816f0b410ad0a7e7df6df-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-4-row-72-mod-surface-219a9191a5/native-738816f0b410ad0a7e7df6df-step)
 - Redistribution: unknown
 - Original SHA-256: 738816f0b410ad0a7e7df6df5f4afa79e354c55840a568b8580e267d6f3cf11c
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MX9SB418S_3D-simplified.stp&p_Doc_Ref=MX9SB418S_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-72-mod-surface-219a9191a5%3Anative-738816f0b410ad0a7e7df6df-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9SB418S_3D-simplified.stp&p_Doc_Ref=MX9SB418S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-4-row-72-mod-surface-219a9191a5%3Anative-738816f0b410ad0a7e7df6df-step/download?source=1)
 - Delivery: source-bundle; ZIP; 4517289 bytes
 - Delivery SHA-256: 22f7d624975e18840d8fc108c69fed1ebf72781356f376c309d93d782c3253c7
 

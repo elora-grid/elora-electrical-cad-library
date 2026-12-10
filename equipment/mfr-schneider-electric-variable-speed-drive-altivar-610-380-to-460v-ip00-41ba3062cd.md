@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://download.se.com/files?p_File_Name=ATV610_S7_2D-front.DXF&p_Doc_Ref=ATV610_S7_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-altivar-610-380-to-460v-ip00-41ba3062cd%3Anative-ba482105da90192df212c95b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-altivar-610-380-to-460v-ip00-41ba3062cd/native-ba482105da90192df212c95b-dwg)
 - Redistribution: unknown
 - Original SHA-256: ba482105da90192df212c95b33109bcb7c09e057aeb6e81891ee4b9b94717c09
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=ATV610_S7_2D-front.DXF&p_Doc_Ref=ATV610_S7_CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-altivar-610-380-to-460v-ip00-41ba3062cd%3Anative-ba482105da90192df212c95b-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ATV610_S7_2D-front.DXF&p_Doc_Ref=ATV610_S7_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-altivar-610-380-to-460v-ip00-41ba3062cd%3Anative-ba482105da90192df212c95b-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 19696 bytes
 - Delivery SHA-256: 464cacce1a3ab342b89c81dcce807cd5300349782fb0297b0d00e336550d1cd4
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=ATV610_S7_3D-simpl.STEP&p_Doc_Ref=ATV610_S7_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-altivar-610-380-to-460v-ip00-41ba3062cd%3Anative-33d2fc7aaafc595af221206b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-altivar-610-380-to-460v-ip00-41ba3062cd/native-33d2fc7aaafc595af221206b-step)
 - Redistribution: unknown
 - Original SHA-256: 33d2fc7aaafc595af221206bd6833ccfa24295683e1fad4bd17e33cc8c887437
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=ATV610_S7_3D-simpl.STEP&p_Doc_Ref=ATV610_S7_CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-altivar-610-380-to-460v-ip00-41ba3062cd%3Anative-33d2fc7aaafc595af221206b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ATV610_S7_3D-simpl.STEP&p_Doc_Ref=ATV610_S7_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-altivar-610-380-to-460v-ip00-41ba3062cd%3Anative-33d2fc7aaafc595af221206b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1751093 bytes
 - Delivery SHA-256: bc087940fb7c6fc824da7ff2ab60c35a3807ceac918956487e657e6f2759acff
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Three-Phase Undervoltage control relay 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Three-Phase Undervoltage control relay 200…240Vac, 2 C/O ([source](https://www.se.com/us/en/download/document/MCADID0001774_3D-CAD/))
-- Source document: MCADID0001774\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001774_2D-front.dxf&p_Doc_Ref=MCADID0001774_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001774\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001774_3D-simplified.stp&p_Doc_Ref=MCADID0001774_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 80 × 92.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001774_3D-simplified.stp&p_Doc_Ref=MCADID0001774_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001774\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-undervoltage-control-relay-200-240vac-2-c-o-f40d5b9212%3Ase-2a5d5d8a88836a2c8c06/download?source=1))
+- Source document: MCADID0001774\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-undervoltage-control-relay-200-240vac-2-c-o-f40d5b9212%3Ase-6196018b4864736ca302/download?source=1))
+- Source-model envelope: 22.9 × 80 × 92.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-undervoltage-control-relay-200-240vac-2-c-o-f40d5b9212%3Ase-6196018b4864736ca302/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001774_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001774_2D-front.dxf&p_Doc_Ref=MCADID0001774_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-undervoltage-control-relay-200-240vac-2-c-o-f40d5b9212%3Ase-2a5d5d8a88836a2c8c06/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-three-phase-undervoltage-control-relay-200-240vac-2-c-o-f40d5b9212/se-2a5d5d8a88836a2c8c06)
 - Redistribution: unknown
 - Original SHA-256: aa01914dae88f983c73b275df94541053f30f9b0166d0fcb8a8a44fa496d8a0c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001774_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001774_2D-front.dxf&p_Doc_Ref=MCADID0001774_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-undervoltage-control-relay-200-240vac-2-c-o-f40d5b9212%3Ase-2a5d5d8a88836a2c8c06/download?source=1)
 - Delivery: original; DXF; 37169 bytes
 - Delivery SHA-256: aa01914dae88f983c73b275df94541053f30f9b0166d0fcb8a8a44fa496d8a0c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001774_3D-simplified.stp&p_Doc_Ref=MCADID0001774_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-undervoltage-control-relay-200-240vac-2-c-o-f40d5b9212%3Ase-6196018b4864736ca302/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-three-phase-undervoltage-control-relay-200-240vac-2-c-o-f40d5b9212/se-6196018b4864736ca302)
 - Redistribution: unknown
 - Original SHA-256: 0adbf081e68da58357443fad2b9b1cbe57df88d8deee0cd30d4d2eb3d1d8054e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001774_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001774_3D-simplified.stp&p_Doc_Ref=MCADID0001774_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-three-phase-undervoltage-control-relay-200-240vac-2-c-o-f40d5b9212%3Ase-6196018b4864736ca302/download?source=1)
 - Delivery: source-bundle; ZIP; 92489 bytes
 - Delivery SHA-256: 2a8c25b4db11fcfdd79ff6f8e90321a8274f0f7cc270df106fe893587bbd7b3e
 

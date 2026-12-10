@@ -36,9 +36,9 @@ Use the manufacturer configuration named Emergency Light Kit, Acti9, 2 N/C, Sele
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Emergency Light Kit, Acti9, 2 N/C, Selector Switch ([source](https://www.se.com/us/en/download/document/PBELKIT2_3D-CAD/))
-- Source document: PBELKIT2\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PBELKIT2_2D-front.dxf&p_Doc_Ref=PBELKIT2_3D-CAD&p_enDocType=CAD))
-- Source document: PBELKIT2\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PBELKIT2_3D-simplified.stp&p_Doc_Ref=PBELKIT2_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 133 × 85.8 × 94.2 mm ([source](https://download.se.com/files?p_File_Name=PBELKIT2_3D-simplified.stp&p_Doc_Ref=PBELKIT2_3D-CAD&p_enDocType=CAD))
+- Source document: PBELKIT2\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-selector-switch-e06d7b9b5b%3Ase-cadd2b748b0cd8cd93e1/download?source=1))
+- Source document: PBELKIT2\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-selector-switch-e06d7b9b5b%3Ase-d5ab7be65cc201cf4a1d/download?source=1))
+- Source-model envelope: 133 × 85.8 × 94.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-selector-switch-e06d7b9b5b%3Ase-d5ab7be65cc201cf4a1d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/PBELKIT2_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=PBELKIT2_2D-front.dxf&p_Doc_Ref=PBELKIT2_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-selector-switch-e06d7b9b5b%3Ase-cadd2b748b0cd8cd93e1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-selector-switch-e06d7b9b5b/se-cadd2b748b0cd8cd93e1)
 - Redistribution: unknown
 - Original SHA-256: 4bb3a9f58f0fe4ad53881855a3641892745950e8587c9de7f6ad1e66791d45f5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PBELKIT2_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PBELKIT2_2D-front.dxf&p_Doc_Ref=PBELKIT2_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-selector-switch-e06d7b9b5b%3Ase-cadd2b748b0cd8cd93e1/download?source=1)
 - Delivery: original; DXF; 125709 bytes
 - Delivery SHA-256: 4bb3a9f58f0fe4ad53881855a3641892745950e8587c9de7f6ad1e66791d45f5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=PBELKIT2_3D-simplified.stp&p_Doc_Ref=PBELKIT2_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-selector-switch-e06d7b9b5b%3Ase-d5ab7be65cc201cf4a1d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-selector-switch-e06d7b9b5b/se-d5ab7be65cc201cf4a1d)
 - Redistribution: unknown
 - Original SHA-256: 92f60e2df3992dab2eabcf2d7b80d8f96c278aeed10e458efca4d6c6a49dec17
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PBELKIT2_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PBELKIT2_3D-simplified.stp&p_Doc_Ref=PBELKIT2_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-selector-switch-e06d7b9b5b%3Ase-d5ab7be65cc201cf4a1d/download?source=1)
 - Delivery: source-bundle; ZIP; 496845 bytes
 - Delivery SHA-256: bd6c6b1fe2af405ca531c36d7e3567583d1bbdc3be4f6bcb63f8026f55068503
 

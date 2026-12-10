@@ -36,8 +36,8 @@ Use the manufacturer configuration named 1SEP619510P0001-ZHBM 00 CT Slide on rea
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1SEP619510P0001-ZHBM 00 CT Slide on rear side 100/5A 1,5V ACI.1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8398&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A8398; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8398&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 45 × 65 × 34 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8398&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A8398; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619510p0001-zhbm-00-ct-slide-on-rear-side-100-5a-1-5v-aci-1-8770f360ed%3Aabb-099b437d3d6161ddb195/download?source=1))
+- Source-model envelope: 45 × 65 × 34 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619510p0001-zhbm-00-ct-slide-on-rear-side-100-5a-1-5v-aci-1-8770f360ed%3Aabb-099b437d3d6161ddb195/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8398&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8398&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619510p0001-zhbm-00-ct-slide-on-rear-side-100-5a-1-5v-aci-1-8770f360ed%3Aabb-099b437d3d6161ddb195/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep619510p0001-zhbm-00-ct-slide-on-rear-side-100-5a-1-5v-aci-1-8770f360ed/abb-099b437d3d6161ddb195)
 - Redistribution: unknown
 - Original SHA-256: c7322e21b599573902679f2ea496a714b36b4cbe310cd263a56f56e65978a36b
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8398&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8398&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619510p0001-zhbm-00-ct-slide-on-rear-side-100-5a-1-5v-aci-1-8770f360ed%3Aabb-099b437d3d6161ddb195/download?source=1)
 - Delivery: original; STEP; 5068156 bytes
 - Delivery SHA-256: c7322e21b599573902679f2ea496a714b36b4cbe310cd263a56f56e65978a36b
 

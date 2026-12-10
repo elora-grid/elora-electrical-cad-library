@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic PS60 24V-48V Back up Power S
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic PS60 24V-48V Back up Power Supply ([source](https://www.se.com/us/en/download/document/SB115205_3D-CAD/))
-- Source document: SB115205\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115205_2D-front.dxf&p_Doc_Ref=SB115205_3D-CAD&p_enDocType=CAD))
-- Source document: SB115205\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115205_3D-simplified.stp&p_Doc_Ref=SB115205_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 273.5 × 196.2 × 86.2 mm ([source](https://download.se.com/files?p_File_Name=SB115205_3D-simplified.stp&p_Doc_Ref=SB115205_3D-CAD&p_enDocType=CAD))
+- Source document: SB115205\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ps60-24v-48v-back-up-power-supply-f168ff753e%3Ase-12ebf720f51cc502b109/download?source=1))
+- Source document: SB115205\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ps60-24v-48v-back-up-power-supply-f168ff753e%3Ase-72068afda7be9ebe4d7b/download?source=1))
+- Source-model envelope: 273.5 × 196.2 × 86.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ps60-24v-48v-back-up-power-supply-f168ff753e%3Ase-72068afda7be9ebe4d7b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115205_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115205_2D-front.dxf&p_Doc_Ref=SB115205_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ps60-24v-48v-back-up-power-supply-f168ff753e%3Ase-12ebf720f51cc502b109/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-ps60-24v-48v-back-up-power-supply-f168ff753e/se-12ebf720f51cc502b109)
 - Redistribution: unknown
 - Original SHA-256: 22327d5e28f5fb2f808db821822156b03c086f4d282d69574b19f70eac7298ca
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115205_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115205_2D-front.dxf&p_Doc_Ref=SB115205_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ps60-24v-48v-back-up-power-supply-f168ff753e%3Ase-12ebf720f51cc502b109/download?source=1)
 - Delivery: source-bundle; ZIP; 14684 bytes
 - Delivery SHA-256: 1bfb1c25eacbdaa006c2264b0bac4d3efc1ea24019df0f0b65e34b9e02f303aa
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115205_3D-simplified.stp&p_Doc_Ref=SB115205_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ps60-24v-48v-back-up-power-supply-f168ff753e%3Ase-72068afda7be9ebe4d7b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-ps60-24v-48v-back-up-power-supply-f168ff753e/se-72068afda7be9ebe4d7b)
 - Redistribution: unknown
 - Original SHA-256: fbda989575a85b2d8004c4481b267d39154734ac1237bce00f6698fd67c8a5fa
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115205_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115205_3D-simplified.stp&p_Doc_Ref=SB115205_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-ps60-24v-48v-back-up-power-supply-f168ff753e%3Ase-72068afda7be9ebe4d7b/download?source=1)
 - Delivery: source-bundle; ZIP; 654310 bytes
 - Delivery SHA-256: 22c399e18b2c6d5e461908ff39b601778df5feba57f22dc8d46a6541abed784a
 

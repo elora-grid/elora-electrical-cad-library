@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://content.wistexllc.com/assets/Uploads/Dimension-Diagram-MO165-v9.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam461000r1018%3Anative-af5da27f45d4c74288756cfa-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-1sam461000r1018/native-af5da27f45d4c74288756cfa-pdf)
 - Redistribution: unknown
 - Original SHA-256: af5da27f45d4c74288756cfa2d66727e1d47fb69bb4d55d77a8f0cc14751193d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://new.abb.com/products/1SAM461000R1018/mo165-73)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://content.wistexllc.com/assets/Uploads/Dimension-Diagram-MO165-v9.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam461000r1018%3Anative-af5da27f45d4c74288756cfa-pdf/download?source=1)
 - [Rights evidence](https://new.abb.com/products/1SAM461000R1018/mo165-73)
 - Delivery: original; PDF; 220594 bytes
 - Delivery SHA-256: af5da27f45d4c74288756cfa2d66727e1d47fb69bb4d55d77a8f0cc14751193d

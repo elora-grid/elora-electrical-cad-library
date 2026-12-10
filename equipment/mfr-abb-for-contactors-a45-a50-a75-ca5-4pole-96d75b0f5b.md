@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307800.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a45-a50-a75-ca5-4pole-96d75b0f5b%3Anative-2b34d5cfa80b1c571f079053-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-contactors-a45-a50-a75-ca5-4pole-96d75b0f5b/native-2b34d5cfa80b1c571f079053-dxf)
 - Redistribution: unknown
 - Original SHA-256: 2b34d5cfa80b1c571f079053cec4fb539a7b430faa311dad59f6e3ed7846171d
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307800.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a45-a50-a75-ca5-4pole-96d75b0f5b%3Anative-2b34d5cfa80b1c571f079053-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307800.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a45-a50-a75-ca5-4pole-96d75b0f5b%3Anative-2b34d5cfa80b1c571f079053-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 132406 bytes
 - Delivery SHA-256: bc805f59e513aae3d450ec9a0e7b30bd471097606a621fffd0af96a973c81731
 

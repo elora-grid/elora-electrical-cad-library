@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys island Bus Coupler Ethernet Switc
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys island Bus Coupler Ethernet Switch ([source](https://www.se.com/us/en/download/document/MCADPD0005274_3D-CAD/))
-- Source document: MCADPD0005274\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005274_2D-front.dxf&p_Doc_Ref=MCADPD0005274_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005274\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005274_3D-simplified.stp&p_Doc_Ref=MCADPD0005274_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 50.1 × 118.2 × 113.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005274_3D-simplified.stp&p_Doc_Ref=MCADPD0005274_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005274\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95%3Ase-0477dc3683a1e6c8b1c7/download?source=1))
+- Source document: MCADPD0005274\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95%3Ase-ab072ac172018489a68c/download?source=1))
+- Source-model envelope: 50.1 × 118.2 × 113.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95%3Ase-ab072ac172018489a68c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005274_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005274_2D-front.dxf&p_Doc_Ref=MCADPD0005274_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95%3Ase-0477dc3683a1e6c8b1c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95/se-0477dc3683a1e6c8b1c7)
 - Redistribution: unknown
 - Original SHA-256: e8af10a6c8d958fb45be6fe5c95d3d39279e6d954c5b1037558ef18f3a3d8822
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005274_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005274_2D-front.dxf&p_Doc_Ref=MCADPD0005274_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95%3Ase-0477dc3683a1e6c8b1c7/download?source=1)
 - Delivery: original; DXF; 115326 bytes
 - Delivery SHA-256: e8af10a6c8d958fb45be6fe5c95d3d39279e6d954c5b1037558ef18f3a3d8822
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005274_3D-simplified.stp&p_Doc_Ref=MCADPD0005274_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95%3Ase-ab072ac172018489a68c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95/se-ab072ac172018489a68c)
 - Redistribution: unknown
 - Original SHA-256: 4d509d8fce0417a13780aa9d9529acf1d2cf7084bc6fc119013239be835be7a1
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005274_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005274_3D-simplified.stp&p_Doc_Ref=MCADPD0005274_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95%3Ase-ab072ac172018489a68c/download?source=1)
 - Delivery: source-bundle; ZIP; 410082 bytes
 - Delivery SHA-256: fda7c7d4c4048f66c7d2cdd57c928bdaf132da144e26e14eb9553d2dd5bedd6c
 

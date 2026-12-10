@@ -36,9 +36,9 @@ Use the manufacturer configuration named 40mm, 24V, RYG, Buzzer, Wall mount.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 40mm, 24V, RYG, Buzzer, Wall mount ([source](https://www.se.com/us/en/download/document/XV4_C7_3_LENS_3DCAD/))
-- Source document: XV4\_C7\_3\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV4KB3SL_front.dxf&p_Doc_Ref=XV4_C7_3_LENS_3DCAD&p_enDocType=CAD))
-- Source document: XV4\_C7\_3\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV4_C7_3_LENS_3DCAD.stp&p_Doc_Ref=XV4_C7_3_LENS_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 65.9 × 272.1 × 62.4 mm ([source](https://download.se.com/files?p_File_Name=XV4_C7_3_LENS_3DCAD.stp&p_Doc_Ref=XV4_C7_3_LENS_3DCAD&p_enDocType=CAD))
+- Source document: XV4\_C7\_3\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18%3Ase-4660038a9cc4fe973313/download?source=1))
+- Source document: XV4\_C7\_3\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18%3Ase-0d574a3214898be93252/download?source=1))
+- Source-model envelope: 65.9 × 272.1 × 62.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18%3Ase-0d574a3214898be93252/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XV4_C7_3_LENS_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV4KB3SL_front.dxf&p_Doc_Ref=XV4_C7_3_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18%3Ase-4660038a9cc4fe973313/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18/se-4660038a9cc4fe973313)
 - Redistribution: unknown
 - Original SHA-256: e37c5620a2237de3abf7a27d2082280b608be3c358e14110af7030eb6fca9975
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV4_C7_3_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV4KB3SL_front.dxf&p_Doc_Ref=XV4_C7_3_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18%3Ase-4660038a9cc4fe973313/download?source=1)
 - Delivery: source-bundle; ZIP; 141368 bytes
 - Delivery SHA-256: f0838cab32e6ad8932ad720cea0f4288204b92c7523f286e656b2431ab760515
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV4_C7_3_LENS_3DCAD.stp&p_Doc_Ref=XV4_C7_3_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18%3Ase-0d574a3214898be93252/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18/se-0d574a3214898be93252)
 - Redistribution: unknown
 - Original SHA-256: 20e1dc0ec1b06b0e88337c3f0eb6ba35381f8090cf39d45028a606f0963b39ad
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV4_C7_3_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV4_C7_3_LENS_3DCAD.stp&p_Doc_Ref=XV4_C7_3_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18%3Ase-0d574a3214898be93252/download?source=1)
 - Delivery: source-bundle; ZIP; 813403 bytes
 - Delivery SHA-256: 672cf3005fb95bd77035e3a6f72cca803d2a42289c02d4fae8c28b375eeae2be
 

@@ -42,9 +42,9 @@ The supplied configuration is “E2.2/E2.3 IV W FLAT TERM 2000A LOWER”. Keep t
 - Manufacturer reference: 1SDH001252R0440 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Model envelope: 1SDH001252R0440.stp: 332.7 × 97.1 × 60 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0440&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Manufacturer reference: 1SDH001252R0439 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0439&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0439&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Model envelope: 1SDH001252R0439.stp: 332.7 × 97.1 × 60 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0439&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Manufacturer reference: 1SDH001252R0439 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-flat-term-2000a-lower-17b0f6cab9%3Ac3304a94ba0031aa5a54/download?source=1))
+- Document revision: - ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-flat-term-2000a-lower-17b0f6cab9%3Ac3304a94ba0031aa5a54/download?source=1))
+- Model envelope: 1SDH001252R0439.stp: 332.7 × 97.1 × 60 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-flat-term-2000a-lower-17b0f6cab9%3Ac3304a94ba0031aa5a54/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001252R0439
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0439&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-flat-term-2000a-lower-17b0f6cab9%3Ac3304a94ba0031aa5a54/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e2-2-e2-3-iv-w-flat-term-2000a-lower-17b0f6cab9/c3304a94ba0031aa5a54)
 - Redistribution: unknown
 - Original SHA-256: c3304a94ba0031aa5a547ded886c0c5ee255514c095ea7d9ce85541d10ad9abd
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:55:46.945202Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0439&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-flat-term-2000a-lower-17b0f6cab9%3Ac3304a94ba0031aa5a54/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0439&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-flat-term-2000a-lower-17b0f6cab9%3Ac3304a94ba0031aa5a54/download?source=1)
 - Delivery: original; STEP; 1456260 bytes
 - Delivery SHA-256: c3304a94ba0031aa5a547ded886c0c5ee255514c095ea7d9ce85541d10ad9abd
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0439.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0439&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-flat-term-2000a-lower-17b0f6cab9%3Ac3304a94ba0031aa5a54/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c3304a94ba0031aa5a547ded886c0c5ee255514c095ea7d9ce85541d10ad9abd
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:55:46.945202Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0439&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-flat-term-2000a-lower-17b0f6cab9%3Ac3304a94ba0031aa5a54/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0439&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iv-w-flat-term-2000a-lower-17b0f6cab9%3Ac3304a94ba0031aa5a54/download?source=1)
 - Delivery: converted; DXF; 264534 bytes
 - Delivery SHA-256: 94c72104830c37e27c39201a37f78f0d098452e1a73fcb8aeae56bb582d89d23
 

@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/EDR-75/EDR-75-SPEC.PDF#page=2))
-- Rated Current: 3.2A ([source](https://www.meanwell.com/Upload/PDF/EDR-75/EDR-75-SPEC.PDF#page=2))
-- Rated Power: 76.8W ([source](https://www.meanwell.com/Upload/PDF/EDR-75/EDR-75-SPEC.PDF#page=2))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-edr-75-datasheet/download))
+- Rated Current: 3.2A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-edr-75-datasheet/download))
+- Rated Power: 76.8W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-edr-75-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ EDR-75-3D.zip is the original MEAN WELL archive. Open EDR-75.stp inside it to pl
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=EDR-75. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/EDR-75/EDR-75-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-edr-75-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the EDR-75 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/EDR-75/EDR-75-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-edr-75-24%3Afamily-cad-d7c089da3fc8ba22/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d7c089da3fc8ba2269b7ddee62e4cf9c1d001bf8653a347117554e5130661bf8

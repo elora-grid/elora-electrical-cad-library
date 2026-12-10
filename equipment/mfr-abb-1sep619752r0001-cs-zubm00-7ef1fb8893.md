@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SEP619752R0001\_drawing\_CS-ZUBM00(STP-file)，Accessories InLine II，InLine II ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8786&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: 1SEP619752R0001 CS-ZUBM00 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8786&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A8786; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8786&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 49.1 × 114.9 × 204.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8786&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A8786; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619752r0001-cs-zubm00-7ef1fb8893%3Aabb-e1122ea9b3b12b0f53ae/download?source=1))
+- Source-model envelope: 49.1 × 114.9 × 204.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619752r0001-cs-zubm00-7ef1fb8893%3Aabb-e1122ea9b3b12b0f53ae/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8786&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8786&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619752r0001-cs-zubm00-7ef1fb8893%3Aabb-e1122ea9b3b12b0f53ae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep619752r0001-cs-zubm00-7ef1fb8893/abb-e1122ea9b3b12b0f53ae)
 - Redistribution: unknown
 - Original SHA-256: 976d4596c69afdfd7a94cb9f9816fdbb2c7a87835c69aec7dceffc5f0e997bf4
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8786&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8786&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619752r0001-cs-zubm00-7ef1fb8893%3Aabb-e1122ea9b3b12b0f53ae/download?source=1)
 - Delivery: original; STEP; 134335 bytes
 - Delivery SHA-256: 976d4596c69afdfd7a94cb9f9816fdbb2c7a87835c69aec7dceffc5f0e997bf4
 

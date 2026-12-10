@@ -38,8 +38,8 @@ UL 3D FORMULA A2 high terminal cover drawing
 
 - Manufacturer configuration: UL 3D FORMULA A2 high terminal cover drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_HTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UL A2 HTC ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_HTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UL\_A2\_3P\_HTC\_SUP.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_HTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 105 × 60 × 79.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_HTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: UL\_A2\_3P\_HTC\_SUP.IGS ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-htc-c5c8947fc8%3Aabb-dc00eb62702dd15275ae/download?source=1))
+- Source-model envelope: 105 × 60 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-htc-c5c8947fc8%3Aabb-dc00eb62702dd15275ae/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_HTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_HTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-htc-c5c8947fc8%3Aabb-dc00eb62702dd15275ae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ul-a2-htc-c5c8947fc8/abb-dc00eb62702dd15275ae)
 - Redistribution: unknown
 - Original SHA-256: fe321d9f34fd89e4aa000552b01af4875679e6153899547febf80279d40ab54d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_HTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UL_A2_3P_HTC_SUP.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ul-a2-htc-c5c8947fc8%3Aabb-dc00eb62702dd15275ae/download?source=1)
 - Delivery: source-bundle; ZIP; 19527 bytes
 - Delivery SHA-256: e13dec6f95b31466fe84ea44192a0be1e0094ee05e27c028db9236cf31303b12
 

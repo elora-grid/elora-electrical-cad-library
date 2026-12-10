@@ -36,7 +36,7 @@ Dimension Drawing BER38-4
 
 - Manufacturer configuration: Dimension Drawing BER38-4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505032D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: BER38-4 connection set for AF26...AF38 reversing contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505032D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505032D3501.PDF; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505032D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SBB505032D3501.PDF; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ber38-4-connection-set-for-af26-af38-reversing-contactors-ef31d8372e%3Aabb-e85f4f2b98c43e26b3c7/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505032D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ber38-4-connection-set-for-af26-af38-reversing-contactors-ef31d8372e%3Aabb-e85f4f2b98c43e26b3c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ber38-4-connection-set-for-af26-af38-reversing-contactors-ef31d8372e/abb-e85f4f2b98c43e26b3c7)
 - Redistribution: unknown
 - Original SHA-256: 8b4b93d1a8d7e9da8987e521a8c496d2b8100da309ee16890933b6c664bf1002
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505032D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505032D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ber38-4-connection-set-for-af26-af38-reversing-contactors-ef31d8372e%3Aabb-e85f4f2b98c43e26b3c7/download?source=1)
 - Delivery: original; PDF; 190788 bytes
 - Delivery SHA-256: 8b4b93d1a8d7e9da8987e521a8c496d2b8100da309ee16890933b6c664bf1002
 

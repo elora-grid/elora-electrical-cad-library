@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclosurethermmgmt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-enclosurethermmgmt%3Aad-enclosurethermmgmt-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5f477e288c6eff05b20b2851fe91d7b986c628e19d7a8de86975bed2708de41f

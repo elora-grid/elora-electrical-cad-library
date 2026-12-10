@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2RCA039301A0001
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RCA039301A0001&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-flush-mounting-a-case-into-a-panel-cut-out-620-series-products-drawing-14e38ed6f8%3A0b0a516491390b8890bb/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0b0a516491390b8890bb87f56ad23f0b3fd42fdc90026ada8dffe41771d93251
@@ -109,6 +109,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: A
 - Retrieved: 2026-11-04T00:43:04Z
 - Rights review: Copying or disclosure expressly prohibited. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RCA039301A0001&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-flush-mounting-a-case-into-a-panel-cut-out-620-series-products-drawing-14e38ed6f8%3A0b0a516491390b8890bb/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

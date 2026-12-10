@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pk-d7mk-key-selector-switch-11f15c71e7%3Anhp-192466/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7pk-d7mk-key-selector-switch-11f15c71e7/nhp-192466)
 - Redistribution: unknown
 - Original SHA-256: 81c167deff9738216a7d50eb12b01c1f9e11163c99e8ebcd3d0ae221c3b12f29
@@ -101,9 +101,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:45:17.720086+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pk-d7mk-key-selector-switch-11f15c71e7%3Anhp-192466/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pk-d7mk-key-selector-switch-11f15c71e7%3Anhp-192466/download?source=1)
 - Delivery: original; DWG; 22274 bytes
 - Delivery SHA-256: 81c167deff9738216a7d50eb12b01c1f9e11163c99e8ebcd3d0ae221c3b12f29
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pk-d7mk-key-selector-switch-11f15c71e7%3Anhp-192466/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 81c167deff9738216a7d50eb12b01c1f9e11163c99e8ebcd3d0ae221c3b12f29
@@ -120,9 +120,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:45:17.720086+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pk-d7mk-key-selector-switch-11f15c71e7%3Anhp-192466/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7pk-d7mk-key-selector-switch-11f15c71e7%3Anhp-192466/download?source=1)
 - Delivery: converted; DXF; 81528 bytes
 - Delivery SHA-256: d11930ab64292e074d77a9510d14f8d4090519b536591783db1679a13f3fa56e
 

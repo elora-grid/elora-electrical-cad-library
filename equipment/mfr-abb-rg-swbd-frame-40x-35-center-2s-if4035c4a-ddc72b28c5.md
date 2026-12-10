@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900751D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: RG SWBD Frame 40X 35 Center 2S - IF4035C4A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900751D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900751D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900751D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 835.9 × 1621.9 × 37 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900751D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900751D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-35-center-2s-if4035c4a-ddc72b28c5%3Aabb-f58a6a344f9863470d97/download?source=1))
+- Source-model envelope: 835.9 × 1621.9 × 37 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-35-center-2s-if4035c4a-ddc72b28c5%3Aabb-f58a6a344f9863470d97/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900751D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900751D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-35-center-2s-if4035c4a-ddc72b28c5%3Aabb-f58a6a344f9863470d97/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-40x-35-center-2s-if4035c4a-ddc72b28c5/abb-f58a6a344f9863470d97)
 - Redistribution: unknown
 - Original SHA-256: c0da786076913acc5ddb1450c7eb99a17eae13fa1bf4987c427f0b27b678f323
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900751D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900751D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-35-center-2s-if4035c4a-ddc72b28c5%3Aabb-f58a6a344f9863470d97/download?source=1)
 - Delivery: original; ZIP; 439935 bytes
 - Delivery SHA-256: c0da786076913acc5ddb1450c7eb99a17eae13fa1bf4987c427f0b27b678f323
 

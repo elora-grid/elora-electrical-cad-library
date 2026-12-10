@@ -36,9 +36,9 @@ Use the manufacturer configuration named illuminated double-headed pushbutton Ø
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: illuminated double-headed pushbutton Ø22 ([source](https://www.se.com/us/en/download/document/MCADID0002434_3D-CAD/))
-- Source document: MCADID0002434\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002434_2D-front.dxf&p_Doc_Ref=MCADID0002434_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002434\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002434_3D-simplified.stp&p_Doc_Ref=MCADID0002434_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.5 × 49.5 × 30.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002434_3D-simplified.stp&p_Doc_Ref=MCADID0002434_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002434\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-double-headed-pushbutton-22-d3e31c01ae%3Ase-5345b9d1734ac07523d6/download?source=1))
+- Source document: MCADID0002434\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-double-headed-pushbutton-22-d3e31c01ae%3Ase-5913ee1b52b44a4ee91a/download?source=1))
+- Source-model envelope: 29.5 × 49.5 × 30.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-double-headed-pushbutton-22-d3e31c01ae%3Ase-5913ee1b52b44a4ee91a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002434_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002434_2D-front.dxf&p_Doc_Ref=MCADID0002434_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-double-headed-pushbutton-22-d3e31c01ae%3Ase-5345b9d1734ac07523d6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-illuminated-double-headed-pushbutton-22-d3e31c01ae/se-5345b9d1734ac07523d6)
 - Redistribution: unknown
 - Original SHA-256: 6682fdd19a724256ef18c42936ff9e7a1dfabb282f282bec9fcde4d61fff6557
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002434_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002434_2D-front.dxf&p_Doc_Ref=MCADID0002434_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-double-headed-pushbutton-22-d3e31c01ae%3Ase-5345b9d1734ac07523d6/download?source=1)
 - Delivery: original; DXF; 46242 bytes
 - Delivery SHA-256: 6682fdd19a724256ef18c42936ff9e7a1dfabb282f282bec9fcde4d61fff6557
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002434_3D-simplified.stp&p_Doc_Ref=MCADID0002434_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-double-headed-pushbutton-22-d3e31c01ae%3Ase-5913ee1b52b44a4ee91a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-illuminated-double-headed-pushbutton-22-d3e31c01ae/se-5913ee1b52b44a4ee91a)
 - Redistribution: unknown
 - Original SHA-256: 6ea3c381dfc04b39330770590a446b3803966d1706e8e77b88152a9036312790
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002434_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002434_3D-simplified.stp&p_Doc_Ref=MCADID0002434_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-double-headed-pushbutton-22-d3e31c01ae%3Ase-5913ee1b52b44a4ee91a/download?source=1)
 - Delivery: source-bundle; ZIP; 68100 bytes
 - Delivery SHA-256: 05dcb6557f1267b9cd9f4be6c199ab7fa9390cd1a7a0823416dbfced3076ec18
 

@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.meanwell.com/upload/pdf/DUPS40/DUPS40-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-dups40%3Anative-2dca5517abbef3600a3ed225-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-article-dups40/native-2dca5517abbef3600a3ed225-zip)
 - Redistribution: unknown
 - Original SHA-256: 2dca5517abbef3600a3ed22543513828f42171979f71635637490be47fe42107
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MEAN WELL
 - [Hosting evidence](https://www.meanwellusa.com/webapp/product/search.aspx?prod=DUPS40)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.meanwell.com/upload/pdf/DUPS40/DUPS40-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-dups40%3Anative-2dca5517abbef3600a3ed225-zip/download?source=1)
 - [Rights evidence](https://www.meanwellusa.com/webapp/product/search.aspx?prod=DUPS40)
 - Delivery: original; ZIP; 735900 bytes
 - Delivery SHA-256: 2dca5517abbef3600a3ed22543513828f42171979f71635637490be47fe42107

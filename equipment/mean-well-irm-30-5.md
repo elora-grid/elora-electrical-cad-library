@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 5V ([source](https://www.meanwell.com/Upload/PDF/IRM-30/IRM-30-SPEC.PDF#page=2))
-- Rated Current: 6A ([source](https://www.meanwell.com/Upload/PDF/IRM-30/IRM-30-SPEC.PDF#page=2))
-- Rated Power: 30W ([source](https://www.meanwell.com/Upload/PDF/IRM-30/IRM-30-SPEC.PDF#page=2))
+- Dc Voltage: 5V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-irm-30-datasheet/download))
+- Rated Current: 6A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-irm-30-datasheet/download))
+- Rated Power: 30W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-irm-30-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ IRM-30-3D.zip is the original MEAN WELL archive. Its 2 indexed drawing/model mem
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=IRM-30. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/IRM-30/IRM-30-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-irm-30-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the IRM-30 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/IRM-30/IRM-30-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-irm-30-5%3Afamily-cad-fe04bd86a3124196/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fe04bd86a31241962566c659fd529f7f178aa1d6b8c986ff55184fe4dc6ae4f1

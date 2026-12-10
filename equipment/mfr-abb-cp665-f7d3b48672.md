@@ -34,7 +34,7 @@ Use the manufacturer configuration named CP665.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CP665 ([source](https://search.abb.com/library/Download.aspx?DocumentID=CP665-DIS4363-20141216&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: CP665-DIS4363-20141216 ([source](https://search.abb.com/library/Download.aspx?DocumentID=CP665-DIS4363-20141216&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: CP665-DIS4363-20141216 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp665-f7d3b48672%3Aabb-34a71c43da0c2618073a/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=CP665-DIS4363-20141216&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp665-f7d3b48672%3Aabb-34a71c43da0c2618073a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cp665-f7d3b48672/abb-34a71c43da0c2618073a)
 - Redistribution: unknown
 - Original SHA-256: 61512d5bbfb1cb2221157246972fd49f70d1a6129caef78954ea7306e67b2973
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP665-DIS4363-20141216&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP665-DIS4363-20141216&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp665-f7d3b48672%3Aabb-34a71c43da0c2618073a/download?source=1)
 - Delivery: source-bundle; ZIP; 1317235 bytes
 - Delivery SHA-256: 423df47fa9cf67c8a0ab3acca378fc0dae03380d85b4f89441e58429581be963
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (CP665-DIS4363-20141216.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=CP665-DIS4363-20141216&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp665-f7d3b48672%3Aabb-34a71c43da0c2618073a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 61512d5bbfb1cb2221157246972fd49f70d1a6129caef78954ea7306e67b2973
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP665-DIS4363-20141216&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=CP665-DIS4363-20141216&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp665-f7d3b48672%3Aabb-34a71c43da0c2618073a/download?source=1)
 - Delivery: converted; DXF; 10973271 bytes
 - Delivery SHA-256: bcc870cfb4f7647aedafb73a2e338e5fc7f428e978ef8dfc92e0fd6ec7c21b92
 

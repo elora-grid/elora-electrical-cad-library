@@ -36,9 +36,9 @@ Use the manufacturer configuration named Emergency Light Kit, Acti9, 2 N/C, Push
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Emergency Light Kit, Acti9, 2 N/C, Push Button ([source](https://www.se.com/us/en/download/document/PBELKIT2PB_3D-CAD/))
-- Source document: PBELKIT2PB\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PBELKIT2PB_2D-front.dxf&p_Doc_Ref=PBELKIT2PB_3D-CAD&p_enDocType=CAD))
-- Source document: PBELKIT2PB\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PBELKIT2PB_3D-simplified.stp&p_Doc_Ref=PBELKIT2PB_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 133 × 90.9 × 73.2 mm ([source](https://download.se.com/files?p_File_Name=PBELKIT2PB_3D-simplified.stp&p_Doc_Ref=PBELKIT2PB_3D-CAD&p_enDocType=CAD))
+- Source document: PBELKIT2PB\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-push-button-8a2f6b90f1%3Ase-c6e78d1d5002be0bab1c/download?source=1))
+- Source document: PBELKIT2PB\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-push-button-8a2f6b90f1%3Ase-d99fec3f49addb1e77d9/download?source=1))
+- Source-model envelope: 133 × 90.9 × 73.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-push-button-8a2f6b90f1%3Ase-d99fec3f49addb1e77d9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/PBELKIT2PB_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=PBELKIT2PB_2D-front.dxf&p_Doc_Ref=PBELKIT2PB_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-push-button-8a2f6b90f1%3Ase-c6e78d1d5002be0bab1c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-push-button-8a2f6b90f1/se-c6e78d1d5002be0bab1c)
 - Redistribution: unknown
 - Original SHA-256: 3034814a1eef6f62bfa90aa84ce2ae7d2f500f938d883f824c2d3ae23647a65f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PBELKIT2PB_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PBELKIT2PB_2D-front.dxf&p_Doc_Ref=PBELKIT2PB_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-push-button-8a2f6b90f1%3Ase-c6e78d1d5002be0bab1c/download?source=1)
 - Delivery: original; DXF; 103124 bytes
 - Delivery SHA-256: 3034814a1eef6f62bfa90aa84ce2ae7d2f500f938d883f824c2d3ae23647a65f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=PBELKIT2PB_3D-simplified.stp&p_Doc_Ref=PBELKIT2PB_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-push-button-8a2f6b90f1%3Ase-d99fec3f49addb1e77d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-push-button-8a2f6b90f1/se-d99fec3f49addb1e77d9)
 - Redistribution: unknown
 - Original SHA-256: e3fb90f2e596e5f3733e8ad88a376f475bc7b2f2f00c8b880ae47a7bb98b40b7
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PBELKIT2PB_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PBELKIT2PB_3D-simplified.stp&p_Doc_Ref=PBELKIT2PB_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-push-button-8a2f6b90f1%3Ase-d99fec3f49addb1e77d9/download?source=1)
 - Delivery: source-bundle; ZIP; 324202 bytes
 - Delivery SHA-256: c7310f50afdb9dd8903c43189dbbf2d5c6d3b9da002fba51d9fba04f7c8648cf
 

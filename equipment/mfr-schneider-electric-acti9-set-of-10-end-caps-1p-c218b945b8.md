@@ -38,9 +38,9 @@ Use the manufacturer configuration named Acti9 SET OF 10 END CAPS 1P.
 
 - Manufacturer drawing identity: Acti9 SET OF 10 END CAPS 1P ([source](https://www.se.com/us/en/download/document/MCADFD0001775_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADFD0001775_3D-CAD/))
-- Source document: MCADFD0001775\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0001775_2D-front.dxf&p_Doc_Ref=MCADFD0001775_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0001775\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0001775_3D-simplified.stp&p_Doc_Ref=MCADFD0001775_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29 × 17.9 × 4.9 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0001775_3D-simplified.stp&p_Doc_Ref=MCADFD0001775_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0001775\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-set-of-10-end-caps-1p-c218b945b8%3Ase-feeae364d11c53bd50c8/download?source=1))
+- Source document: MCADFD0001775\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-set-of-10-end-caps-1p-c218b945b8%3Ase-743bba31a72ed01f3988/download?source=1))
+- Source-model envelope: 29 × 17.9 × 4.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-set-of-10-end-caps-1p-c218b945b8%3Ase-743bba31a72ed01f3988/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0001775_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0001775_2D-front.dxf&p_Doc_Ref=MCADFD0001775_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-set-of-10-end-caps-1p-c218b945b8%3Ase-feeae364d11c53bd50c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-set-of-10-end-caps-1p-c218b945b8/se-feeae364d11c53bd50c8)
 - Redistribution: unknown
 - Original SHA-256: f8d20608832579e2c5c9113025c3607d3f33ac1c0c0467ce9dfcfed02e2028cb
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0001775_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0001775_2D-front.dxf&p_Doc_Ref=MCADFD0001775_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-set-of-10-end-caps-1p-c218b945b8%3Ase-feeae364d11c53bd50c8/download?source=1)
 - Delivery: original; DXF; 21086 bytes
 - Delivery SHA-256: f8d20608832579e2c5c9113025c3607d3f33ac1c0c0467ce9dfcfed02e2028cb
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0001775_3D-simplified.stp&p_Doc_Ref=MCADFD0001775_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-set-of-10-end-caps-1p-c218b945b8%3Ase-743bba31a72ed01f3988/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-set-of-10-end-caps-1p-c218b945b8/se-743bba31a72ed01f3988)
 - Redistribution: unknown
 - Original SHA-256: 63f9d5e039aac6d0296611972cc9c1a133b59a77386c55fb036ad5f2a706a896
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0001775_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0001775_3D-simplified.stp&p_Doc_Ref=MCADFD0001775_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-set-of-10-end-caps-1p-c218b945b8%3Ase-743bba31a72ed01f3988/download?source=1)
 - Delivery: source-bundle; ZIP; 35852 bytes
 - Delivery SHA-256: 375645f0272ebb7a856486b9cce49958b115759a2509b8daf8c401e37eb1acef
 

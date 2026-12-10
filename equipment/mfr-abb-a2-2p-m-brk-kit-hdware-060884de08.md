@@ -40,8 +40,8 @@ MBA12 Main Breaker Kit Hardware CAD Model
 - Manufacturer configuration: MBA12 Main Breaker Kit Hardware CAD Model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173177D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: A2 2P M BRK KIT HDWARE ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173177D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 2P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173177D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC173177D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173177D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 285.8 × 185.2 × 99.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173177D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC173177D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a2-2p-m-brk-kit-hdware-060884de08%3Aabb-e3a31075c358104e13bf/download?source=1))
+- Source-model envelope: 285.8 × 185.2 × 99.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a2-2p-m-brk-kit-hdware-060884de08%3Aabb-e3a31075c358104e13bf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173177D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173177D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a2-2p-m-brk-kit-hdware-060884de08%3Aabb-e3a31075c358104e13bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a2-2p-m-brk-kit-hdware-060884de08/abb-e3a31075c358104e13bf)
 - Redistribution: unknown
 - Original SHA-256: c801c43f1b95b0529ad70f3d8badff5ddcc6e1818c8e8bfc4aac445ebfaf2ff0
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173177D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173177D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a2-2p-m-brk-kit-hdware-060884de08%3Aabb-e3a31075c358104e13bf/download?source=1)
 - Delivery: original; ZIP; 1278485 bytes
 - Delivery SHA-256: c801c43f1b95b0529ad70f3d8badff5ddcc6e1818c8e8bfc4aac445ebfaf2ff0
 

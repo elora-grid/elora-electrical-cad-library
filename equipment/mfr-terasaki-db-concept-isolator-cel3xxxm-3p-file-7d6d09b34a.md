@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Terasaki-Concept-Isolator-CEL3xxxM-3P-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-db-concept-isolator-cel3xxxm-3p-file-7d6d09b34a%3Anative-14a525af5ce8b6325e2f606e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-db-concept-isolator-cel3xxxm-3p-file-7d6d09b34a/native-14a525af5ce8b6325e2f606e-step)
 - Redistribution: unknown
 - Original SHA-256: 14a525af5ce8b6325e2f606e6a27192bbf3e3e900ce61c4e5352b2c1160dce74
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Terasaki
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Terasaki-Concept-Isolator-CEL3xxxM-3P-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-db-concept-isolator-cel3xxxm-3p-file-7d6d09b34a%3Anative-14a525af5ce8b6325e2f606e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Terasaki-Concept-Isolator-CEL3xxxM-3P-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-db-concept-isolator-cel3xxxm-3p-file-7d6d09b34a%3Anative-14a525af5ce8b6325e2f606e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 6528267 bytes
 - Delivery SHA-256: be6e1446eb6c476468cbed55a5563c5f7782b73e08245d625ac4b1d332cf13cb
 

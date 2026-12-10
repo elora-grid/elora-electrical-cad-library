@@ -36,9 +36,9 @@ Use the manufacturer configuration named Push-in terminal, Ground, green-yellow,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push-in terminal, Ground, green-yellow, 2pts, 4mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010483_3D-CAD/))
-- Source document: MCADPE0010483\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010483_2D-front.dxf&p_Doc_Ref=MCADPE0010483_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010483\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010483_3D-simplified.stp&p_Doc_Ref=MCADPE0010483_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 6.2 × 55.9 × 35.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010483_3D-simplified.stp&p_Doc_Ref=MCADPE0010483_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010483\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-ground-green-yellow-2pts-4mm-8d21454569%3Ase-2573977ccf8e3d0ac285/download?source=1))
+- Source document: MCADPE0010483\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-ground-green-yellow-2pts-4mm-8d21454569%3Ase-a9017234e0634d6b0cb3/download?source=1))
+- Source-model envelope: 6.2 × 55.9 × 35.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-ground-green-yellow-2pts-4mm-8d21454569%3Ase-a9017234e0634d6b0cb3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010483_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010483_2D-front.dxf&p_Doc_Ref=MCADPE0010483_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-ground-green-yellow-2pts-4mm-8d21454569%3Ase-2573977ccf8e3d0ac285/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-ground-green-yellow-2pts-4mm-8d21454569/se-2573977ccf8e3d0ac285)
 - Redistribution: unknown
 - Original SHA-256: e83787773aa54a3c210a277d53963671e7fc33a1538d65a6e19de0cd5f4a32d2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010483_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010483_2D-front.dxf&p_Doc_Ref=MCADPE0010483_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-ground-green-yellow-2pts-4mm-8d21454569%3Ase-2573977ccf8e3d0ac285/download?source=1)
 - Delivery: original; DXF; 53186 bytes
 - Delivery SHA-256: e83787773aa54a3c210a277d53963671e7fc33a1538d65a6e19de0cd5f4a32d2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010483_3D-simplified.stp&p_Doc_Ref=MCADPE0010483_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-ground-green-yellow-2pts-4mm-8d21454569%3Ase-a9017234e0634d6b0cb3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-ground-green-yellow-2pts-4mm-8d21454569/se-a9017234e0634d6b0cb3)
 - Redistribution: unknown
 - Original SHA-256: 545794a4dc38683208415262e2ef090fbc83819b265d9fa5c431071dc427f8d3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010483_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010483_3D-simplified.stp&p_Doc_Ref=MCADPE0010483_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-ground-green-yellow-2pts-4mm-8d21454569%3Ase-a9017234e0634d6b0cb3/download?source=1)
 - Delivery: source-bundle; ZIP; 127979 bytes
 - Delivery SHA-256: 9ea1c433a0dd8279678a09c5cdef7f1be6dfe185976fb0de34789af39ba8a61d
 

@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900529D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT LUGS NEUTRALS 500 MCM - LGN500 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900529D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900529D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900529D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 44.5 × 89.7 × 185.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900529D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900529D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-lugs-neutrals-500-mcm-lgn500-349427225d%3Aabb-a02d8a47c168b6da7393/download?source=1))
+- Source-model envelope: 44.5 × 89.7 × 185.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-lugs-neutrals-500-mcm-lgn500-349427225d%3Aabb-a02d8a47c168b6da7393/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900529D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900529D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-lugs-neutrals-500-mcm-lgn500-349427225d%3Aabb-a02d8a47c168b6da7393/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-lugs-neutrals-500-mcm-lgn500-349427225d/abb-a02d8a47c168b6da7393)
 - Redistribution: unknown
 - Original SHA-256: fa46da1d2634feb17f8d985b3e816197edaa8d59dbad290d2679ab386d9da920
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900529D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900529D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-lugs-neutrals-500-mcm-lgn500-349427225d%3Aabb-a02d8a47c168b6da7393/download?source=1)
 - Delivery: original; ZIP; 34965 bytes
 - Delivery SHA-256: fa46da1d2634feb17f8d985b3e816197edaa8d59dbad290d2679ab386d9da920
 

@@ -44,12 +44,12 @@ The supplied configuration is “XT2 4p FIXED MC UP”. Keep those frame, mounti
 - Manufacturer reference: 1SDH001295R0295 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0295&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0295&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0295\_1PA\_001\_00\_XT2\_4P\_FIXED\_MC\_SUP.stp: 111.5 × 39 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0295&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0335 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0335&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0335&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0335\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_MC\_SUP.stp: 111.5 × 39 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0335&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0377 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0377\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_MC\_SUP.stp: 111.5 × 39 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0335 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3Aead475500059ad6c8891/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3Aead475500059ad6c8891/download?source=1))
+- Model envelope: 1SDH001295R0335\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_MC\_SUP.stp: 111.5 × 39 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3Aead475500059ad6c8891/download?source=1))
+- Manufacturer reference: 1SDH001295R0377 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3A6d771e94a936c79953a8/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3A6d771e94a936c79953a8/download?source=1))
+- Model envelope: 1SDH001295R0377\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_MC\_SUP.stp: 111.5 × 39 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3A6d771e94a936c79953a8/download?source=1))
 
 ## What the equipment does
 
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0335
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0335&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3Aead475500059ad6c8891/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-4p-fixed-mc-up-627c3f1bf9/ead475500059ad6c8891)
 - Redistribution: unknown
 - Original SHA-256: ead475500059ad6c8891a2020150f5a239e9774ad7620d5318a8bbe11bbf3bdf
@@ -158,9 +158,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:50:20.131987Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0335&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3Aead475500059ad6c8891/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0335&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3Aead475500059ad6c8891/download?source=1)
 - Delivery: original; STEP; 355463 bytes
 - Delivery SHA-256: ead475500059ad6c8891a2020150f5a239e9774ad7620d5318a8bbe11bbf3bdf
 
@@ -168,7 +168,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0335\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_MC\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0335&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3Aead475500059ad6c8891/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ead475500059ad6c8891a2020150f5a239e9774ad7620d5318a8bbe11bbf3bdf
@@ -177,9 +177,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:50:20.131987Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0335&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3Aead475500059ad6c8891/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0335&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3Aead475500059ad6c8891/download?source=1)
 - Delivery: converted; DXF; 76293 bytes
 - Delivery SHA-256: c93682ddcb278cebb1ad63bd355d7289fceec453b17a9044b3298849823727c3
 
@@ -187,7 +187,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0377
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3A6d771e94a936c79953a8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-4p-fixed-mc-up-627c3f1bf9/6d771e94a936c79953a8)
 - Redistribution: unknown
 - Original SHA-256: 6d771e94a936c79953a84ed3f6e46b09b92359b4aa558b5a3ab58f3160b503bb
@@ -196,9 +196,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:50:23.318498Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3A6d771e94a936c79953a8/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3A6d771e94a936c79953a8/download?source=1)
 - Delivery: original; STEP; 355473 bytes
 - Delivery SHA-256: 6d771e94a936c79953a84ed3f6e46b09b92359b4aa558b5a3ab58f3160b503bb
 
@@ -206,7 +206,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0377\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_MC\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3A6d771e94a936c79953a8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6d771e94a936c79953a84ed3f6e46b09b92359b4aa558b5a3ab58f3160b503bb
@@ -215,9 +215,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:50:23.318498Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3A6d771e94a936c79953a8/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-fixed-mc-up-627c3f1bf9%3A6d771e94a936c79953a8/download?source=1)
 - Delivery: converted; DXF; 76293 bytes
 - Delivery SHA-256: b2ac5d283b9942ce239dfeb42c3ed3253a6f5963253d26f45052c26d4de84eb2
 

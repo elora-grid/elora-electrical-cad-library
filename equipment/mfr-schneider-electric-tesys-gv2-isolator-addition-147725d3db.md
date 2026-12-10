@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV2 - ISOLATOR ADDITION.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2 - ISOLATOR ADDITION ([source](https://www.se.com/us/en/download/document/MCADPD0003965_3D-CAD/))
-- Source document: MCADPD0003965\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003965_2D-front.dxf&p_Doc_Ref=MCADPD0003965_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003965\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003965_3D-simplified.stp&p_Doc_Ref=MCADPD0003965_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 46.8 × 56.2 × 97 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003965_3D-simplified.stp&p_Doc_Ref=MCADPD0003965_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003965\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-isolator-addition-147725d3db%3Ase-e050e0d09c2cc261e7b1/download?source=1))
+- Source document: MCADPD0003965\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-isolator-addition-147725d3db%3Ase-fe1708575a32c1f17798/download?source=1))
+- Source-model envelope: 46.8 × 56.2 × 97 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-isolator-addition-147725d3db%3Ase-fe1708575a32c1f17798/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003965_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003965_2D-front.dxf&p_Doc_Ref=MCADPD0003965_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-isolator-addition-147725d3db%3Ase-e050e0d09c2cc261e7b1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-isolator-addition-147725d3db/se-e050e0d09c2cc261e7b1)
 - Redistribution: unknown
 - Original SHA-256: 8e5c0560887eaeb61bdf2145a27486e8ca495108f5ffddf9a01ca635399b9df2
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003965_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003965_2D-front.dxf&p_Doc_Ref=MCADPD0003965_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-isolator-addition-147725d3db%3Ase-e050e0d09c2cc261e7b1/download?source=1)
 - Delivery: original; DXF; 29055 bytes
 - Delivery SHA-256: 8e5c0560887eaeb61bdf2145a27486e8ca495108f5ffddf9a01ca635399b9df2
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003965_3D-simplified.stp&p_Doc_Ref=MCADPD0003965_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-isolator-addition-147725d3db%3Ase-fe1708575a32c1f17798/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-isolator-addition-147725d3db/se-fe1708575a32c1f17798)
 - Redistribution: unknown
 - Original SHA-256: 44c9a787fb755f0533e1dc33e4010d15ff2a1f8b1269e542a403ef3343dbceab
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003965_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003965_3D-simplified.stp&p_Doc_Ref=MCADPD0003965_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-isolator-addition-147725d3db%3Ase-fe1708575a32c1f17798/download?source=1)
 - Delivery: source-bundle; ZIP; 62481 bytes
 - Delivery SHA-256: 25bf7fb0925e1b5d58facd8e9b45d407355aec5da0874d4d5ea9f22ab798301f
 

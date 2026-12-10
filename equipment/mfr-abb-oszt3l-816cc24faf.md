@@ -38,8 +38,8 @@ stp-file, OSZT3L, 1SCA106540R1001, INTERLOCK
 
 - Manufacturer configuration: stp-file, OSZT3L, 1SCA106540R1001, INTERLOCK ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT3L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSZT3L ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT3L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSZT3L.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT3L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 224 × 150.2 × 65 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT3L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OSZT3L.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oszt3l-816cc24faf%3Aabb-69bdbf278ace0555ae92/download?source=1))
+- Source-model envelope: 224 × 150.2 × 65 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oszt3l-816cc24faf%3Aabb-69bdbf278ace0555ae92/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT3L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT3L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oszt3l-816cc24faf%3Aabb-69bdbf278ace0555ae92/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oszt3l-816cc24faf/abb-69bdbf278ace0555ae92)
 - Redistribution: unknown
 - Original SHA-256: 7585d6744af2642a2b3ecd2ea13df55c4df4e98fbec064c111301bd12fe06bab
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSZT3L.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSZT3L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oszt3l-816cc24faf%3Aabb-69bdbf278ace0555ae92/download?source=1)
 - Delivery: original; STEP; 1819084 bytes
 - Delivery SHA-256: 7585d6744af2642a2b3ecd2ea13df55c4df4e98fbec064c111301bd12fe06bab
 

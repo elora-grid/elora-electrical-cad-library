@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE ZLS938.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE ZLS938 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS938_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZMS938\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS938_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZMS938\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls938-b9357d13ab%3Aabb-6f59d309a77716e6e476/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS938_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls938-b9357d13ab%3Aabb-6f59d309a77716e6e476/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-zls938-b9357d13ab/abb-6f59d309a77716e6e476)
 - Redistribution: unknown
 - Original SHA-256: dc5b5f35c47a161a68a346a1a73c16dda52c5d3d7a6982bac5348faaf265ea5a
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS938_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZMS938_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls938-b9357d13ab%3Aabb-6f59d309a77716e6e476/download?source=1)
 - Delivery: source-bundle; ZIP; 59504 bytes
 - Delivery SHA-256: a62bf22cb4e7d7de6770051b3c4749f0f4267ba768a1b5b61c76fbb11e53cfdb
 

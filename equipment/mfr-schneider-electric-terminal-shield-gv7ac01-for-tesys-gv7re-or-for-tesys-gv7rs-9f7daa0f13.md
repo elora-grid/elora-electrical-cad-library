@@ -36,9 +36,9 @@ Use the manufacturer configuration named Terminal shield GV7AC01 for TeSys GV7RE
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Terminal shield GV7AC01 for TeSys GV7RE or for TeSys GV7RS ([source](https://www.se.com/us/en/download/document/MCADPD0004077_3D-CAD/))
-- Source document: MCADPD0004077\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004077_2D-front.dxf&p_Doc_Ref=MCADPD0004077_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004077\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004077_3D-simplified.stp&p_Doc_Ref=MCADPD0004077_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 104.7 × 76.2 × 102.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004077_3D-simplified.stp&p_Doc_Ref=MCADPD0004077_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004077\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shield-gv7ac01-for-tesys-gv7re-or-for-tesys-gv7rs-9f7daa0f13%3Ase-602ff5fa191acf4b2dc5/download?source=1))
+- Source document: MCADPD0004077\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shield-gv7ac01-for-tesys-gv7re-or-for-tesys-gv7rs-9f7daa0f13%3Ase-5a74f196d4c8ffbc133f/download?source=1))
+- Source-model envelope: 104.7 × 76.2 × 102.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shield-gv7ac01-for-tesys-gv7re-or-for-tesys-gv7rs-9f7daa0f13%3Ase-5a74f196d4c8ffbc133f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004077_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004077_2D-front.dxf&p_Doc_Ref=MCADPD0004077_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shield-gv7ac01-for-tesys-gv7re-or-for-tesys-gv7rs-9f7daa0f13%3Ase-602ff5fa191acf4b2dc5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-shield-gv7ac01-for-tesys-gv7re-or-for-tesys-gv7rs-9f7daa0f13/se-602ff5fa191acf4b2dc5)
 - Redistribution: unknown
 - Original SHA-256: e78bdfea7dfe434f7c2a83cb68720dc815b8fdd35988a4627e61fc33e2d3c07c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004077_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004077_2D-front.dxf&p_Doc_Ref=MCADPD0004077_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shield-gv7ac01-for-tesys-gv7re-or-for-tesys-gv7rs-9f7daa0f13%3Ase-602ff5fa191acf4b2dc5/download?source=1)
 - Delivery: original; DXF; 16567 bytes
 - Delivery SHA-256: e78bdfea7dfe434f7c2a83cb68720dc815b8fdd35988a4627e61fc33e2d3c07c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004077_3D-simplified.stp&p_Doc_Ref=MCADPD0004077_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shield-gv7ac01-for-tesys-gv7re-or-for-tesys-gv7rs-9f7daa0f13%3Ase-5a74f196d4c8ffbc133f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-shield-gv7ac01-for-tesys-gv7re-or-for-tesys-gv7rs-9f7daa0f13/se-5a74f196d4c8ffbc133f)
 - Redistribution: unknown
 - Original SHA-256: a949ce0fb637e32e83c31794959afa5c23754206ed309588078e66d91bd947ce
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004077_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004077_3D-simplified.stp&p_Doc_Ref=MCADPD0004077_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-shield-gv7ac01-for-tesys-gv7re-or-for-tesys-gv7rs-9f7daa0f13%3Ase-5a74f196d4c8ffbc133f/download?source=1)
 - Delivery: source-bundle; ZIP; 61702 bytes
 - Delivery SHA-256: a97ef72c396d84eeff5251a3e62537823d0101a48c2c42c28aaeb3c1efaaace2
 

@@ -2,7 +2,7 @@
 
 Eaton Z-D63/P — Penetration for neutral conductor with test connector, 63A, 50/60Hz, 1HP. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248268) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248268.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248268.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248268) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248268.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-248268.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248268)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 248268 ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Manufacturer type: Z-D63/P ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
+- Manufacturer reference: 248268 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248268))
+- Manufacturer type: Z-D63/P ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248268))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248268))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-feed-through-terminal-blocks-mcad-3d-models-zd63p.stp to place the ori
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-248268)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-feed-through-terminal-blocks-mcad-3d-models-zd63p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248268%3Anative-735ab0135ade0968a2d196c5-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-248268/native-735ab0135ade0968a2d196c5-step)
 - Redistribution: unknown
 - Original SHA-256: 735ab0135ade0968a2d196c5dd3bb65e099aaa6402cdcbf539737a5fb157b90d
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-feed-through-terminal-blocks-mcad-3d-models-zd63p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248268%3Anative-735ab0135ade0968a2d196c5-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-feed-through-terminal-blocks-mcad-3d-models-zd63p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248268%3Anative-735ab0135ade0968a2d196c5-step/download?source=1)
 - Delivery: source-bundle; ZIP; 31818 bytes
 - Delivery SHA-256: cd664754b5eee2889a15c115e56255c1a5d737e3527d7c25f3207a81e3481fea
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-feed-through-terminal-blocks-mcad-drawings-zd63p.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248268%3Anative-c57649f63c73a486347af1bb-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-248268/native-c57649f63c73a486347af1bb-dwg)
 - Redistribution: unknown
 - Original SHA-256: c57649f63c73a486347af1bb8294f5ac7382f95bb96729596323f25fcfcafb9c
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-feed-through-terminal-blocks-mcad-drawings-zd63p.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248268%3Anative-c57649f63c73a486347af1bb-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-feed-through-terminal-blocks-mcad-drawings-zd63p.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-248268%3Anative-c57649f63c73a486347af1bb-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 432894 bytes
 - Delivery SHA-256: 3fa65d80269258d75732d3dff762a669ea743db9bbb71fae943562277b55ec74
 

@@ -2,7 +2,7 @@
 
 Eaton M22-SWD-K22 — Function element, for combination with RMQ-Titan operating elements M22-..., 2 changeover contact, Front fixing. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115965) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115965.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115965.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115965) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115965.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115965.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115965)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 115965 ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
-- Manufacturer type: M22-SWD-K22 ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
+- Manufacturer reference: 115965 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115965))
+- Manufacturer type: M22-SWD-K22 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115965))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115965))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use funktionselement\_k22\_front.stp to place the original solid geometry in you
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115965)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/funktionselement_k22_front.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115965%3Anative-8f4e145ccb809d4c1e364b1b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-115965/native-8f4e145ccb809d4c1e364b1b-step)
 - Redistribution: unknown
 - Original SHA-256: 8f4e145ccb809d4c1e364b1bbfae877f07b374df6a46ac5b41f6ffb98560c770
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/funktionselement_k22_front.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115965%3Anative-8f4e145ccb809d4c1e364b1b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/funktionselement_k22_front.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115965%3Anative-8f4e145ccb809d4c1e364b1b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 53884 bytes
 - Delivery SHA-256: 41fb7297fbf30b34e7684e617f040e8b6d70c315e32b59f9311883d3a4d7055e
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-funktions-k22-front.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115965%3Anative-1bafc424729b90112461b5ae-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-115965/native-1bafc424729b90112461b5ae-dwg)
 - Redistribution: unknown
 - Original SHA-256: 1bafc424729b90112461b5aed4d1f28ec1503463f34eb29180a46eaff7d38890
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-funktions-k22-front.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115965%3Anative-1bafc424729b90112461b5ae-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-funktions-k22-front.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115965%3Anative-1bafc424729b90112461b5ae-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 412697 bytes
 - Delivery SHA-256: fe95a93c2a247eb35e2e0a3e9d0acfa8fdc773040358356acd7277d0c92a7522
 

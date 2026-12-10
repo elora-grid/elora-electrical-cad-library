@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT1 4p FIXED RHE MAX WIDE HANDLE.
 
 - Manufacturer drawing identity: XT1 4p FIXED RHE MAX WIDE HANDLE ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0107&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0107&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0107; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0107&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 71 × 546.5 × 127.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0107&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0107; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-fixed-rhe-max-wide-handle-604d7f1a5c%3Aabb-c7987e6c1e90acb76ea6/download?source=1))
+- Source-model envelope: 71 × 546.5 × 127.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-fixed-rhe-max-wide-handle-604d7f1a5c%3Aabb-c7987e6c1e90acb76ea6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0107&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0107&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-fixed-rhe-max-wide-handle-604d7f1a5c%3Aabb-c7987e6c1e90acb76ea6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt1-4p-fixed-rhe-max-wide-handle-604d7f1a5c/abb-c7987e6c1e90acb76ea6)
 - Redistribution: unknown
 - Original SHA-256: 71b2f7499c009397d202dc068898cab33211fe66e1fe0f1e6c23d7a4bd228b92
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0107&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0107&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-fixed-rhe-max-wide-handle-604d7f1a5c%3Aabb-c7987e6c1e90acb76ea6/download?source=1)
 - Delivery: source-bundle; ZIP; 49625 bytes
 - Delivery SHA-256: 7feb121c5a92e4878c20072710d048f1aae78591cdb124b151ffed8ea4a0479a
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0107.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0107&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-fixed-rhe-max-wide-handle-604d7f1a5c%3Aabb-c7987e6c1e90acb76ea6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 71b2f7499c009397d202dc068898cab33211fe66e1fe0f1e6c23d7a4bd228b92
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0107&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0107&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-4p-fixed-rhe-max-wide-handle-604d7f1a5c%3Aabb-c7987e6c1e90acb76ea6/download?source=1)
 - Delivery: converted; DXF; 114473 bytes
 - Delivery SHA-256: e347ed79a65f9401b11b6ceb8742c1eac59be3ff45a4c3606b2fbf57f37775b9
 

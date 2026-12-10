@@ -36,9 +36,9 @@ Use the manufacturer configuration named Push-in terminal, Basic Disconnect, gre
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push-in terminal, Basic Disconnect, grey, 2pts, 4mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010484_3D-CAD/))
-- Source document: MCADPE0010484\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010484_2D-front.dxf&p_Doc_Ref=MCADPE0010484_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010484\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010484_3D-simplified.stp&p_Doc_Ref=MCADPE0010484_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 6.2 × 55.9 × 35.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010484_3D-simplified.stp&p_Doc_Ref=MCADPE0010484_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010484\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-basic-disconnect-grey-2pts-4mm-08c57bf05f%3Ase-83563d60ad494abba45c/download?source=1))
+- Source document: MCADPE0010484\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-basic-disconnect-grey-2pts-4mm-08c57bf05f%3Ase-6beba01aff6bb1a50cd2/download?source=1))
+- Source-model envelope: 6.2 × 55.9 × 35.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-basic-disconnect-grey-2pts-4mm-08c57bf05f%3Ase-6beba01aff6bb1a50cd2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010484_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010484_2D-front.dxf&p_Doc_Ref=MCADPE0010484_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-basic-disconnect-grey-2pts-4mm-08c57bf05f%3Ase-83563d60ad494abba45c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-basic-disconnect-grey-2pts-4mm-08c57bf05f/se-83563d60ad494abba45c)
 - Redistribution: unknown
 - Original SHA-256: 4ac8653cdb4cc02cfb65bb27572215793725ab618bb9692147fcd6f85f5063c7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010484_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010484_2D-front.dxf&p_Doc_Ref=MCADPE0010484_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-basic-disconnect-grey-2pts-4mm-08c57bf05f%3Ase-83563d60ad494abba45c/download?source=1)
 - Delivery: original; DXF; 50622 bytes
 - Delivery SHA-256: 4ac8653cdb4cc02cfb65bb27572215793725ab618bb9692147fcd6f85f5063c7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010484_3D-simplified.stp&p_Doc_Ref=MCADPE0010484_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-basic-disconnect-grey-2pts-4mm-08c57bf05f%3Ase-6beba01aff6bb1a50cd2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-in-terminal-basic-disconnect-grey-2pts-4mm-08c57bf05f/se-6beba01aff6bb1a50cd2)
 - Redistribution: unknown
 - Original SHA-256: a394932a704d378b3fa0cc7d62cf52eb4c6d437b2ac9686c95b5fd792ad3449d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010484_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010484_3D-simplified.stp&p_Doc_Ref=MCADPE0010484_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-in-terminal-basic-disconnect-grey-2pts-4mm-08c57bf05f%3Ase-6beba01aff6bb1a50cd2/download?source=1)
 - Delivery: source-bundle; ZIP; 167028 bytes
 - Delivery SHA-256: 2656fb81f931e7f1ef6478ca470899267e817027baf7b1b5970666cd5a0f5a1c
 

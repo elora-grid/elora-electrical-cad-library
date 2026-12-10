@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.niedax.de/media/leaflet/en/en/pdf_documents//OPK_StepDateien/NDX_GRMB_50_MED_214.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-grmb-50%3Anative-145f1cd2cad2e773dc7c99a0-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/niedax-article-grmb-50/native-145f1cd2cad2e773dc7c99a0-step)
 - Redistribution: unknown
 - Original SHA-256: 145f1cd2cad2e773dc7c99a09be91bd2669ac68df9acd5ecd99413bda4688fa0
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Niedax
 - [Hosting evidence](https://products.niedax.de/niedax_en/leafletproduct/catalog/leafletproduct/product_id/86959/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.niedax.de/media/leaflet/en/en/pdf_documents//OPK_StepDateien/NDX_GRMB_50_MED_214.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-grmb-50%3Anative-145f1cd2cad2e773dc7c99a0-step/download?source=1)
 - [Rights evidence](https://products.niedax.de/niedax_en/leafletproduct/catalog/leafletproduct/product_id/86959/)
 - Delivery: original; STEP; 127037 bytes
 - Delivery SHA-256: 145f1cd2cad2e773dc7c99a09be91bd2669ac68df9acd5ecd99413bda4688fa0

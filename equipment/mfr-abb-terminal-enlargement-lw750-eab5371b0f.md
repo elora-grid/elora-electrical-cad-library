@@ -34,7 +34,7 @@ Use the manufacturer configuration named Terminal Enlargement, LW750.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Terminal Enlargement, LW750 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-73.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-73.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-73.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-73.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-terminal-enlargement-lw750-eab5371b0f%3Aabb-0a05e85437fcc2f5640e/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-73.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-terminal-enlargement-lw750-eab5371b0f%3Aabb-0a05e85437fcc2f5640e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-terminal-enlargement-lw750-eab5371b0f/abb-0a05e85437fcc2f5640e)
 - Redistribution: unknown
 - Original SHA-256: 883549df5071f2ff12bd789b5f6c24dcb81f838cd1f9e9c2fcce615ed1126cb7
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-73.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-73.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-terminal-enlargement-lw750-eab5371b0f%3Aabb-0a05e85437fcc2f5640e/download?source=1)
 - Delivery: original; PDF; 245195 bytes
 - Delivery SHA-256: 883549df5071f2ff12bd789b5f6c24dcb81f838cd1f9e9c2fcce615ed1126cb7
 

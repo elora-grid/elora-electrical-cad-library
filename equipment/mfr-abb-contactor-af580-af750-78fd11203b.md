@@ -34,7 +34,7 @@ Use the manufacturer configuration named Contactor, AF580, AF750.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor, AF580, AF750 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-60.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-60.PDF; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-60.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 53540919-60.PDF; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af580-af750-78fd11203b%3Aabb-b3db8e8399de796351cb/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-60.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af580-af750-78fd11203b%3Aabb-b3db8e8399de796351cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-af580-af750-78fd11203b/abb-b3db8e8399de796351cb)
 - Redistribution: unknown
 - Original SHA-256: eefc3ba41c5b9625e21180a8452c2f272fbca892d595dd6dd67121a7a4743299
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-60.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-60.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af580-af750-78fd11203b%3Aabb-b3db8e8399de796351cb/download?source=1)
 - Delivery: original; PDF; 92677 bytes
 - Delivery SHA-256: eefc3ba41c5b9625e21180a8452c2f272fbca892d595dd6dd67121a7a4743299
 

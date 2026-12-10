@@ -34,7 +34,7 @@ Use the manufacturer configuration named Auxiliary Contact Block, D-Line, LA1DN0
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Auxiliary Contact Block, D-Line, LA1DN02, DN11, and DN20 ([source](https://www.se.com/us/en/download/document/E0203101-01/))
-- Source document: E0203101-01; revision 1.2 ([source](https://download.se.com/files?p_File_Name=E0203101-01.dxf&p_Doc_Ref=E0203101-01&p_enDocType=CAD))
+- Source document: E0203101-01; revision 1.2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-block-d-line-la1dn02-dn11-and-dn20-037a6011c7%3Ase-fe9cbf4c270eb4f81985/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=E0203101-01.dxf&p_Doc_Ref=E0203101-01&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-block-d-line-la1dn02-dn11-and-dn20-037a6011c7%3Ase-fe9cbf4c270eb4f81985/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-auxiliary-contact-block-d-line-la1dn02-dn11-and-dn20-037a6011c7/se-fe9cbf4c270eb4f81985)
 - Redistribution: unknown
 - Original SHA-256: 7a335fd87b5e97ac49458335936945eaa20d830d548be9d2754df54756a56e2e
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/E0203101-01/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=E0203101-01.dxf&p_Doc_Ref=E0203101-01&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-auxiliary-contact-block-d-line-la1dn02-dn11-and-dn20-037a6011c7%3Ase-fe9cbf4c270eb4f81985/download?source=1)
 - Delivery: original; DXF; 130207 bytes
 - Delivery SHA-256: 7a335fd87b5e97ac49458335936945eaa20d830d548be9d2754df54756a56e2e
 

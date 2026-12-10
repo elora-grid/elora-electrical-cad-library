@@ -39,9 +39,9 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC303772F0001, OSM100GB4M, OSM125GB4M, OSM160GB4M, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303772F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSM100-160GB4M ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303772F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC303772F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303772F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OSM100-160GB4.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSM100-160GB4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 140 × 181.8 × 324.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSM100-160GB4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC303772F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm100-160gb4m-784a3b1a2b%3Aabb-2a7e6b36bf52ce33e47c/download?source=1))
+- Source document: OSM100-160GB4.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm100-160gb4m-784a3b1a2b%3Aabb-9c5f75f664ccbf102887/download?source=1))
+- Source-model envelope: 140 × 181.8 × 324.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm100-160gb4m-784a3b1a2b%3Aabb-9c5f75f664ccbf102887/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303772F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303772F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm100-160gb4m-784a3b1a2b%3Aabb-2a7e6b36bf52ce33e47c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osm100-160gb4m-784a3b1a2b/abb-2a7e6b36bf52ce33e47c)
 - Redistribution: unknown
 - Original SHA-256: b7a2a47d090994cd37e9ff2d6a103be3b46274d937d2b905f4b433fbc3508881
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303772F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC303772F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm100-160gb4m-784a3b1a2b%3Aabb-2a7e6b36bf52ce33e47c/download?source=1)
 - Delivery: original; DXF; 4997768 bytes
 - Delivery SHA-256: b7a2a47d090994cd37e9ff2d6a103be3b46274d937d2b905f4b433fbc3508881
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSM100-160GB4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm100-160gb4m-784a3b1a2b%3Aabb-9c5f75f664ccbf102887/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osm100-160gb4m-784a3b1a2b/abb-9c5f75f664ccbf102887)
 - Redistribution: unknown
 - Original SHA-256: 7c1b890cb5cc034b4b552c97959bbfc1a9d08f77658193f52949f08fe7208b89
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSM100-160GB4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSM100-160GB4.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osm100-160gb4m-784a3b1a2b%3Aabb-9c5f75f664ccbf102887/download?source=1)
 - Delivery: source-bundle; ZIP; 395034 bytes
 - Delivery SHA-256: 45e0da17fea74f1c21eabfee9d90d5e8f033024a6f8e32846f8ea0ce5614d748
 

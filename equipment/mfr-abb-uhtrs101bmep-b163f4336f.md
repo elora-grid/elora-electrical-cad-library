@@ -36,7 +36,7 @@ UHTRS101BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UHTRS101BMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UHTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UHTRS101BMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UHTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UHTRS101BMEP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UHTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: UHTRS101BMEP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uhtrs101bmep-b163f4336f%3Aabb-8a6644fe326b779f29d2/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UHTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uhtrs101bmep-b163f4336f%3Aabb-8a6644fe326b779f29d2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uhtrs101bmep-b163f4336f/abb-8a6644fe326b779f29d2)
 - Redistribution: unknown
 - Original SHA-256: 170e99c07669a0476d4a619aec831fd9bb26c65aaea7d0b6ddbf5d7a6dee77cd
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UHTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UHTRS101BMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uhtrs101bmep-b163f4336f%3Aabb-8a6644fe326b779f29d2/download?source=1)
 - Delivery: original; PDF; 126194 bytes
 - Delivery SHA-256: 170e99c07669a0476d4a619aec831fd9bb26c65aaea7d0b6ddbf5d7a6dee77cd
 

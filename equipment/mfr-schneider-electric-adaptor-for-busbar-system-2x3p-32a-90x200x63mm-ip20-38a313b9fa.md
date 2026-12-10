@@ -38,9 +38,9 @@ Use the manufacturer configuration named adaptor for busbar system - 2x3P - 32A 
 
 - Manufacturer drawing identity: adaptor for busbar system - 2x3P - 32A - 90x200x63mm - IP20 ([source](https://www.se.com/us/en/download/document/MCADPE0011825_3D-CAD/))
 - Named ingress-protection rating: IP20 ([source](https://www.se.com/us/en/download/document/MCADPE0011825_3D-CAD/))
-- Source document: MCADPE0011825\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011825_2D-front.dxf&p_Doc_Ref=MCADPE0011825_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0011825\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0011825_3D-simplified.stp&p_Doc_Ref=MCADPE0011825_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90 × 147 × 200 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0011825_3D-simplified.stp&p_Doc_Ref=MCADPE0011825_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0011825\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adaptor-for-busbar-system-2x3p-32a-90x200x63mm-ip20-38a313b9fa%3Ase-2eff4f92f91230f9310d/download?source=1))
+- Source document: MCADPE0011825\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adaptor-for-busbar-system-2x3p-32a-90x200x63mm-ip20-38a313b9fa%3Ase-8bfcca849d366b3da42c/download?source=1))
+- Source-model envelope: 90 × 147 × 200 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adaptor-for-busbar-system-2x3p-32a-90x200x63mm-ip20-38a313b9fa%3Ase-8bfcca849d366b3da42c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0011825_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011825_2D-front.dxf&p_Doc_Ref=MCADPE0011825_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adaptor-for-busbar-system-2x3p-32a-90x200x63mm-ip20-38a313b9fa%3Ase-2eff4f92f91230f9310d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-adaptor-for-busbar-system-2x3p-32a-90x200x63mm-ip20-38a313b9fa/se-2eff4f92f91230f9310d)
 - Redistribution: unknown
 - Original SHA-256: d75efb3d76b004204a45f62c4a3747d82c3254dd6433b6ddd0bcba35d3c7aefa
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011825_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011825_2D-front.dxf&p_Doc_Ref=MCADPE0011825_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adaptor-for-busbar-system-2x3p-32a-90x200x63mm-ip20-38a313b9fa%3Ase-2eff4f92f91230f9310d/download?source=1)
 - Delivery: original; DXF; 21680 bytes
 - Delivery SHA-256: d75efb3d76b004204a45f62c4a3747d82c3254dd6433b6ddd0bcba35d3c7aefa
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0011825_3D-simplified.stp&p_Doc_Ref=MCADPE0011825_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adaptor-for-busbar-system-2x3p-32a-90x200x63mm-ip20-38a313b9fa%3Ase-8bfcca849d366b3da42c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-adaptor-for-busbar-system-2x3p-32a-90x200x63mm-ip20-38a313b9fa/se-8bfcca849d366b3da42c)
 - Redistribution: unknown
 - Original SHA-256: 75eac6ef899f3d1374c88c1e1e903c8ec111293919999df87f79603389ec14c3
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0011825_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0011825_3D-simplified.stp&p_Doc_Ref=MCADPE0011825_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adaptor-for-busbar-system-2x3p-32a-90x200x63mm-ip20-38a313b9fa%3Ase-8bfcca849d366b3da42c/download?source=1)
 - Delivery: source-bundle; ZIP; 144315 bytes
 - Delivery SHA-256: c4929874ddaf94f84c6464abed52d6a59a74841b41e1d5389d85264f443d5d8e
 

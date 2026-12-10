@@ -34,7 +34,7 @@ Use the manufacturer configuration named Technical - TwinLine L.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Technical - TwinLine L ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000023D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CPC000023D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000023D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CPC000023D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-l-dc6551fa0c%3Aabb-493470c95a3d2a460de3/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000023D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-l-dc6551fa0c%3Aabb-493470c95a3d2a460de3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-technical-twinline-l-dc6551fa0c/abb-493470c95a3d2a460de3)
 - Redistribution: unknown
 - Original SHA-256: 93faa9c6573cdaf0d8ab8d07fe16b66af21f8f543195100c7cc59faf996f645e
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000023D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CPC000023D0201&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-technical-twinline-l-dc6551fa0c%3Aabb-493470c95a3d2a460de3/download?source=1)
 - Delivery: original; SVG; 988764 bytes
 - Delivery SHA-256: 93faa9c6573cdaf0d8ab8d07fe16b66af21f8f543195100c7cc59faf996f645e
 

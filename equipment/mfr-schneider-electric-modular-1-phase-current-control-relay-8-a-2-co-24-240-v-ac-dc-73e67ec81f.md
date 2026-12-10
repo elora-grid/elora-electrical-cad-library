@@ -36,9 +36,9 @@ Use the manufacturer configuration named Modular 1-phase current control relay, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular 1-phase current control relay, 8 A, 2 CO, 24…240 V AC/DC ([source](https://www.se.com/us/en/download/document/rm22ja21mr-3d/))
-- Source document: rm22ja21mr-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RM22JA21MR_3D_2D-front.DXF&p_Doc_Ref=rm22ja21mr-3d&p_enDocType=CAD))
-- Source document: rm22ja21mr-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RM22JA21MR_3D.stp&p_Doc_Ref=rm22ja21mr-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 92.7 × 80 mm ([source](https://download.se.com/files?p_File_Name=RM22JA21MR_3D.stp&p_Doc_Ref=rm22ja21mr-3d&p_enDocType=CAD))
+- Source document: rm22ja21mr-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-1-phase-current-control-relay-8-a-2-co-24-240-v-ac-dc-73e67ec81f%3Ase-599828d997029aaba19c/download?source=1))
+- Source document: rm22ja21mr-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-1-phase-current-control-relay-8-a-2-co-24-240-v-ac-dc-73e67ec81f%3Ase-06f69465827383e2049c/download?source=1))
+- Source-model envelope: 22.9 × 92.7 × 80 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-1-phase-current-control-relay-8-a-2-co-24-240-v-ac-dc-73e67ec81f%3Ase-06f69465827383e2049c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/rm22ja21mr-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=RM22JA21MR_3D_2D-front.DXF&p_Doc_Ref=rm22ja21mr-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-1-phase-current-control-relay-8-a-2-co-24-240-v-ac-dc-73e67ec81f%3Ase-599828d997029aaba19c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-1-phase-current-control-relay-8-a-2-co-24-240-v-ac-dc-73e67ec81f/se-599828d997029aaba19c)
 - Redistribution: unknown
 - Original SHA-256: 44615fe82f5cf38a9a8079692987fe16e60c7934e062b891c35169ce605b4a14
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rm22ja21mr-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RM22JA21MR_3D_2D-front.DXF&p_Doc_Ref=rm22ja21mr-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-1-phase-current-control-relay-8-a-2-co-24-240-v-ac-dc-73e67ec81f%3Ase-599828d997029aaba19c/download?source=1)
 - Delivery: source-bundle; ZIP; 24676 bytes
 - Delivery SHA-256: 9bf7e5c499051b4beace9b653c5db8d8d98f2db36dd08dc15efd189c560c6f99
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=RM22JA21MR_3D.stp&p_Doc_Ref=rm22ja21mr-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-1-phase-current-control-relay-8-a-2-co-24-240-v-ac-dc-73e67ec81f%3Ase-06f69465827383e2049c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-1-phase-current-control-relay-8-a-2-co-24-240-v-ac-dc-73e67ec81f/se-06f69465827383e2049c)
 - Redistribution: unknown
 - Original SHA-256: 081c092930112a3486a4d692075f1339efebb4c8bd9e982008b97cf2e4751047
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rm22ja21mr-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RM22JA21MR_3D.stp&p_Doc_Ref=rm22ja21mr-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-1-phase-current-control-relay-8-a-2-co-24-240-v-ac-dc-73e67ec81f%3Ase-06f69465827383e2049c/download?source=1)
 - Delivery: source-bundle; ZIP; 159091 bytes
 - Delivery SHA-256: 5295e3a91f502413a0b27c591d4628d9a383b7a7b7c566c13666ad5a35efb508
 

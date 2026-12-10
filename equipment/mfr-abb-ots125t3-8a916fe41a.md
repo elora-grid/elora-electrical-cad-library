@@ -38,8 +38,8 @@ OTS125T3, 1SCA022379R9680, stp-file
 
 - Manufacturer configuration: OTS125T3, 1SCA022379R9680, stp-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTS125T3&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTS125T3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTS125T3&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTS125T3; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTS125T3&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 70 × 35.5 × 53 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTS125T3&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTS125T3; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ots125t3-8a916fe41a%3Aabb-51e0edf397ce6c1be497/download?source=1))
+- Source-model envelope: 70 × 35.5 × 53 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ots125t3-8a916fe41a%3Aabb-51e0edf397ce6c1be497/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTS125T3&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTS125T3&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ots125t3-8a916fe41a%3Aabb-51e0edf397ce6c1be497/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ots125t3-8a916fe41a/abb-51e0edf397ce6c1be497)
 - Redistribution: unknown
 - Original SHA-256: 868df260ed51d272718be8e3c0d21472f3d6b35c2fe8447d26c6fee70c8b6feb
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTS125T3&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTS125T3&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ots125t3-8a916fe41a%3Aabb-51e0edf397ce6c1be497/download?source=1)
 - Delivery: source-bundle; ZIP; 76759 bytes
 - Delivery SHA-256: bb93949fd7496b0a642205d06f0d0ac073df7df5d2a78096c1c8f5de3d711934
 

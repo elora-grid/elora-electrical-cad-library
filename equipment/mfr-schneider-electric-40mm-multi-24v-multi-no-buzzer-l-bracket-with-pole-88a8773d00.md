@@ -36,9 +36,9 @@ Use the manufacturer configuration named 40mm,Multi 24V,Multi No Buzzer,L bracke
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 40mm,Multi 24V,Multi No Buzzer,L bracket with Pole ([source](https://www.se.com/us/en/download/document/XV4_C7_1_LENS_3DCAD/))
-- Source document: XV4\_C7\_1\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV4CB1_front.dxf&p_Doc_Ref=XV4_C7_1_LENS_3DCAD&p_enDocType=CAD))
-- Source document: XV4\_C7\_1\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV4_C7_1_LENS_3DCAD.stp&p_Doc_Ref=XV4_C7_1_LENS_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 41.5 × 424.4 × 80.7 mm ([source](https://download.se.com/files?p_File_Name=XV4_C7_1_LENS_3DCAD.stp&p_Doc_Ref=XV4_C7_1_LENS_3DCAD&p_enDocType=CAD))
+- Source document: XV4\_C7\_1\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-multi-24v-multi-no-buzzer-l-bracket-with-pole-88a8773d00%3Ase-9c2439faba4cf173f790/download?source=1))
+- Source document: XV4\_C7\_1\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-multi-24v-multi-no-buzzer-l-bracket-with-pole-88a8773d00%3Ase-b84f6bdf0c5a2b8e8899/download?source=1))
+- Source-model envelope: 41.5 × 424.4 × 80.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-multi-24v-multi-no-buzzer-l-bracket-with-pole-88a8773d00%3Ase-b84f6bdf0c5a2b8e8899/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XV4_C7_1_LENS_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV4CB1_front.dxf&p_Doc_Ref=XV4_C7_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-multi-24v-multi-no-buzzer-l-bracket-with-pole-88a8773d00%3Ase-9c2439faba4cf173f790/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-40mm-multi-24v-multi-no-buzzer-l-bracket-with-pole-88a8773d00/se-9c2439faba4cf173f790)
 - Redistribution: unknown
 - Original SHA-256: d335fee00e24bf8481709794af7832aedec73e0de5d872b2861ad07019f28699
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV4_C7_1_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV4CB1_front.dxf&p_Doc_Ref=XV4_C7_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-multi-24v-multi-no-buzzer-l-bracket-with-pole-88a8773d00%3Ase-9c2439faba4cf173f790/download?source=1)
 - Delivery: source-bundle; ZIP; 121706 bytes
 - Delivery SHA-256: e173addd2cca07b056de83e8389d9c1f077d5852b134b1fedcdd6328ef18ac8d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV4_C7_1_LENS_3DCAD.stp&p_Doc_Ref=XV4_C7_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-multi-24v-multi-no-buzzer-l-bracket-with-pole-88a8773d00%3Ase-b84f6bdf0c5a2b8e8899/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-40mm-multi-24v-multi-no-buzzer-l-bracket-with-pole-88a8773d00/se-b84f6bdf0c5a2b8e8899)
 - Redistribution: unknown
 - Original SHA-256: 198e43713740b8ed081e754b052734eb5dbf74de973fbb537cae6b206bac182b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV4_C7_1_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV4_C7_1_LENS_3DCAD.stp&p_Doc_Ref=XV4_C7_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-40mm-multi-24v-multi-no-buzzer-l-bracket-with-pole-88a8773d00%3Ase-b84f6bdf0c5a2b8e8899/download?source=1)
 - Delivery: source-bundle; ZIP; 877968 bytes
 - Delivery SHA-256: c0fd0899ccdc60195c73a57dabc9c5201673121b81e31cf61500776624411151
 

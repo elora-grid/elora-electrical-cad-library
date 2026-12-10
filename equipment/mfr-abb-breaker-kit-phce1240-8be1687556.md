@@ -36,8 +36,8 @@ Use the manufacturer configuration named breaker kit PHCE1240.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: breaker kit PHCE1240 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000002&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1STD000002 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 275.4 × 655.8 × 498 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1STD000002 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-breaker-kit-phce1240-8be1687556%3Aabb-0e81b45a2ff2bebe612f/download?source=1))
+- Source-model envelope: 275.4 × 655.8 × 498 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-breaker-kit-phce1240-8be1687556%3Aabb-0e81b45a2ff2bebe612f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000002&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-breaker-kit-phce1240-8be1687556%3Aabb-0e81b45a2ff2bebe612f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-breaker-kit-phce1240-8be1687556/abb-0e81b45a2ff2bebe612f)
 - Redistribution: unknown
 - Original SHA-256: f7dbf90c5502cce81b760aee89119701cb749fce6cc290a87f8cd50108b9617f
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000002&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-breaker-kit-phce1240-8be1687556%3Aabb-0e81b45a2ff2bebe612f/download?source=1)
 - Delivery: original; ZIP; 1253201 bytes
 - Delivery SHA-256: f7dbf90c5502cce81b760aee89119701cb749fce6cc290a87f8cd50108b9617f
 

@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A6931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs480-and-ach480-r3-400-v-0eae3937ad%3Anative-a7b70f5c09361ff968ac5885-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs480-and-ach480-r3-400-v-0eae3937ad/native-a7b70f5c09361ff968ac5885-zip)
 - Redistribution: unknown
 - Original SHA-256: a7b70f5c09361ff968ac58851ed2d4844eaff0cd8ab7e94f782609eed757a6e8
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A6931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs480-and-ach480-r3-400-v-0eae3937ad%3Anative-a7b70f5c09361ff968ac5885-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A6931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs480-and-ach480-r3-400-v-0eae3937ad%3Anative-a7b70f5c09361ff968ac5885-zip/download?source=1)
 - Delivery: original; ZIP; 5486579 bytes
 - Delivery SHA-256: a7b70f5c09361ff968ac58851ed2d4844eaff0cd8ab7e94f782609eed757a6e8
 

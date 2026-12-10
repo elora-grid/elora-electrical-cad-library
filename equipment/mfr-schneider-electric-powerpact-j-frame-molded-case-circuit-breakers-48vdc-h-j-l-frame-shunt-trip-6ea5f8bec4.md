@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005206_2D-front.dxf&p_Doc_Ref=MCADPD0005206_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-j-frame-molded-case-circuit-breakers-48vdc-h-j-l-frame-shunt-trip-6ea5f8bec4%3Anative-1b76efb8f5dbd7f4146cfe6f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-j-frame-molded-case-circuit-breakers-48vdc-h-j-l-frame-shunt-trip-6ea5f8bec4/native-1b76efb8f5dbd7f4146cfe6f-dxf)
 - Redistribution: unknown
 - Original SHA-256: 1b76efb8f5dbd7f4146cfe6f309768edb62425c6077853f7cd9ea927ee744cc3
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005206_2D-front.dxf&p_Doc_Ref=MCADPD0005206_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-j-frame-molded-case-circuit-breakers-48vdc-h-j-l-frame-shunt-trip-6ea5f8bec4%3Anative-1b76efb8f5dbd7f4146cfe6f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005206_2D-front.dxf&p_Doc_Ref=MCADPD0005206_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-j-frame-molded-case-circuit-breakers-48vdc-h-j-l-frame-shunt-trip-6ea5f8bec4%3Anative-1b76efb8f5dbd7f4146cfe6f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 15893 bytes
 - Delivery SHA-256: 1319331571934304bcb5e03211911489bb740bfc6f68fc1be61a3694a16da689
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005206_3D-simplified.stp&p_Doc_Ref=MCADPD0005206_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-j-frame-molded-case-circuit-breakers-48vdc-h-j-l-frame-shunt-trip-6ea5f8bec4%3Anative-957b15273b29569aaaf2b8ae-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-j-frame-molded-case-circuit-breakers-48vdc-h-j-l-frame-shunt-trip-6ea5f8bec4/native-957b15273b29569aaaf2b8ae-step)
 - Redistribution: unknown
 - Original SHA-256: 957b15273b29569aaaf2b8ae5e2d5248d7db8b0cd84cba10b175476d083196d9
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0005206_3D-simplified.stp&p_Doc_Ref=MCADPD0005206_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-j-frame-molded-case-circuit-breakers-48vdc-h-j-l-frame-shunt-trip-6ea5f8bec4%3Anative-957b15273b29569aaaf2b8ae-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005206_3D-simplified.stp&p_Doc_Ref=MCADPD0005206_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-j-frame-molded-case-circuit-breakers-48vdc-h-j-l-frame-shunt-trip-6ea5f8bec4%3Anative-957b15273b29569aaaf2b8ae-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1145909 bytes
 - Delivery SHA-256: dffa2c00dafdccff4fad895cde139891d1820e662b571f6213c3e09f9c67b165
 

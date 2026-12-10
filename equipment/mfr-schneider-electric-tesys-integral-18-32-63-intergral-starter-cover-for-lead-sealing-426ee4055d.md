@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Integral 18, 32, 63 - Intergral s
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Integral 18, 32, 63 - Intergral starter cover for lead sealing ([source](https://www.se.com/us/en/download/document/MCADPD0004185_3D-CAD/))
-- Source document: MCADPD0004185\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004185_2D-front.dxf&p_Doc_Ref=MCADPD0004185_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004185\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004185_3D-simplified.stp&p_Doc_Ref=MCADPD0004185_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 60 × 47 × 4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004185_3D-simplified.stp&p_Doc_Ref=MCADPD0004185_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004185\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-intergral-starter-cover-for-lead-sealing-426ee4055d%3Ase-4a0565edfb1d0050eb73/download?source=1))
+- Source document: MCADPD0004185\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-intergral-starter-cover-for-lead-sealing-426ee4055d%3Ase-f646841bae05ac3d491a/download?source=1))
+- Source-model envelope: 60 × 47 × 4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-intergral-starter-cover-for-lead-sealing-426ee4055d%3Ase-f646841bae05ac3d491a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004185_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004185_2D-front.dxf&p_Doc_Ref=MCADPD0004185_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-intergral-starter-cover-for-lead-sealing-426ee4055d%3Ase-4a0565edfb1d0050eb73/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-integral-18-32-63-intergral-starter-cover-for-lead-sealing-426ee4055d/se-4a0565edfb1d0050eb73)
 - Redistribution: unknown
 - Original SHA-256: f1102296d14711aa343d76ec0bb4486705f7ddef180014111145dea70ef422b1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004185_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004185_2D-front.dxf&p_Doc_Ref=MCADPD0004185_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-intergral-starter-cover-for-lead-sealing-426ee4055d%3Ase-4a0565edfb1d0050eb73/download?source=1)
 - Delivery: original; DXF; 20381 bytes
 - Delivery SHA-256: f1102296d14711aa343d76ec0bb4486705f7ddef180014111145dea70ef422b1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004185_3D-simplified.stp&p_Doc_Ref=MCADPD0004185_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-intergral-starter-cover-for-lead-sealing-426ee4055d%3Ase-f646841bae05ac3d491a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-integral-18-32-63-intergral-starter-cover-for-lead-sealing-426ee4055d/se-f646841bae05ac3d491a)
 - Redistribution: unknown
 - Original SHA-256: c350ed5129748e38b227227e1afa3485e49a86690891ebe52d393fac2ac1e31c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004185_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004185_3D-simplified.stp&p_Doc_Ref=MCADPD0004185_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-intergral-starter-cover-for-lead-sealing-426ee4055d%3Ase-f646841bae05ac3d491a/download?source=1)
 - Delivery: original; STEP; 89593 bytes
 - Delivery SHA-256: c350ed5129748e38b227227e1afa3485e49a86690891ebe52d393fac2ac1e31c
 

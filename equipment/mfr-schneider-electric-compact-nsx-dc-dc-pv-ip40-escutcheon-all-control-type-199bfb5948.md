@@ -38,9 +38,9 @@ Use the manufacturer configuration named Compact NSX DC / DC PV - IP40 ESCUTCHEO
 
 - Manufacturer drawing identity: Compact NSX DC / DC PV - IP40 ESCUTCHEON ALL CONTROL TYPE ([source](https://www.se.com/us/en/download/document/MCADPD0004752_3D-CAD/))
 - Named ingress-protection rating: IP40 ([source](https://www.se.com/us/en/download/document/MCADPD0004752_3D-CAD/))
-- Source document: MCADPD0004752\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004752_2D-front.dxf&p_Doc_Ref=MCADPD0004752_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004752\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004752_3D-simplified.stp&p_Doc_Ref=MCADPD0004752_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 157 × 114 × 12 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004752_3D-simplified.stp&p_Doc_Ref=MCADPD0004752_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004752\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-ip40-escutcheon-all-control-type-199bfb5948%3Ase-17c52166475c2856e3bd/download?source=1))
+- Source document: MCADPD0004752\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-ip40-escutcheon-all-control-type-199bfb5948%3Ase-829abbc75054a269c5fb/download?source=1))
+- Source-model envelope: 157 × 114 × 12 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-ip40-escutcheon-all-control-type-199bfb5948%3Ase-829abbc75054a269c5fb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004752_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004752_2D-front.dxf&p_Doc_Ref=MCADPD0004752_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-ip40-escutcheon-all-control-type-199bfb5948%3Ase-17c52166475c2856e3bd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-dc-dc-pv-ip40-escutcheon-all-control-type-199bfb5948/se-17c52166475c2856e3bd)
 - Redistribution: unknown
 - Original SHA-256: fe225586e928270a6093e9cdc1614226f11a8b15bbf1c47645ed73d88cf0ae6e
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004752_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004752_2D-front.dxf&p_Doc_Ref=MCADPD0004752_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-ip40-escutcheon-all-control-type-199bfb5948%3Ase-17c52166475c2856e3bd/download?source=1)
 - Delivery: original; DXF; 24390 bytes
 - Delivery SHA-256: fe225586e928270a6093e9cdc1614226f11a8b15bbf1c47645ed73d88cf0ae6e
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004752_3D-simplified.stp&p_Doc_Ref=MCADPD0004752_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-ip40-escutcheon-all-control-type-199bfb5948%3Ase-829abbc75054a269c5fb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-dc-dc-pv-ip40-escutcheon-all-control-type-199bfb5948/se-829abbc75054a269c5fb)
 - Redistribution: unknown
 - Original SHA-256: 8ebaa8f6828fae02b263a4026e22d88ccb02976c9246f417082c35801b461a76
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004752_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004752_3D-simplified.stp&p_Doc_Ref=MCADPD0004752_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-ip40-escutcheon-all-control-type-199bfb5948%3Ase-829abbc75054a269c5fb/download?source=1)
 - Delivery: source-bundle; ZIP; 62260 bytes
 - Delivery SHA-256: 002c12d9d7866e7821011e78149fdfff41212b11fb79717cea862bee12c65032
 

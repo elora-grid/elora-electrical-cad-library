@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse890-mkii/downloads/3d-models/1261)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dse890-mkii%3Anative-a02f4bff1d717b62acf72edf-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/deep-sea-electronics-article-dse890-mkii/native-a02f4bff1d717b62acf72edf-step)
 - Redistribution: unknown
 - Original SHA-256: a02f4bff1d717b62acf72edff9e2a73335aadc3c03544b73e15b7effb11f16fd
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Deep Sea Electronics
 - [Hosting evidence](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse890-mkii)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse890-mkii/downloads/3d-models/1261)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dse890-mkii%3Anative-a02f4bff1d717b62acf72edf-step/download?source=1)
 - [Rights evidence](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse890-mkii)
 - Delivery: original; STEP; 3031859 bytes
 - Delivery SHA-256: a02f4bff1d717b62acf72edff9e2a73335aadc3c03544b73e15b7effb11f16fd

@@ -36,7 +36,7 @@ Dimensional Drawing (.SVG) \[XX\] PS/E2.2 Maßbild (.SVG) \[XX\] PS/E2.2
 
 - Manufacturer configuration: Dimensional Drawing (.SVG) \[XX\] PS/E2.2 Maßbild (.SVG) \[XX\] PS/E2.2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0924&LanguageCode=de&LanguageCode=en&DocumentPartId=_SVG&Action=Launch))
 - Manufacturer drawing identity: (.SVG) PS/E2.2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0924&LanguageCode=de&LanguageCode=en&DocumentPartId=_SVG&Action=Launch))
-- Source document: 9AKK108464A0924; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0924&LanguageCode=de&LanguageCode=en&DocumentPartId=_SVG&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108464A0924; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-svg-ps-e2-2-2c11f26a24%3Aabb-adadc0cd934322c50972/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0924&LanguageCode=de&LanguageCode=en&DocumentPartId=_SVG&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-svg-ps-e2-2-2c11f26a24%3Aabb-adadc0cd934322c50972/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-svg-ps-e2-2-2c11f26a24/abb-adadc0cd934322c50972)
 - Redistribution: unknown
 - Original SHA-256: 3819cd94b701c2c6ca37139e9f9071d99aeb133ad8c506f37a0280d6aa43177f
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0924&LanguageCode=de&LanguageCode=en&DocumentPartId=_SVG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0924&LanguageCode=de&LanguageCode=en&DocumentPartId=_SVG&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-svg-ps-e2-2-2c11f26a24%3Aabb-adadc0cd934322c50972/download?source=1)
 - Delivery: original; SVG; 5142 bytes
 - Delivery SHA-256: 3819cd94b701c2c6ca37139e9f9071d99aeb133ad8c506f37a0280d6aa43177f
 

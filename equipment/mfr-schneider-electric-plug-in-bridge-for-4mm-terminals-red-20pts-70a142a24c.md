@@ -36,9 +36,9 @@ Use the manufacturer configuration named Plug-in Bridge, for 4mm² terminals, re
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Plug-in Bridge, for 4mm² terminals, red, 20pts ([source](https://www.se.com/us/en/download/document/MCADPE0010405_3D-CAD/))
-- Source document: MCADPE0010405\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010405_2D-front.dxf&p_Doc_Ref=MCADPE0010405_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010405\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010405_3D-simplified.stp&p_Doc_Ref=MCADPE0010405_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 122.3 × 22.7 × 3 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010405_3D-simplified.stp&p_Doc_Ref=MCADPE0010405_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010405\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-4mm-terminals-red-20pts-70a142a24c%3Ase-8b2881251f01da1b358e/download?source=1))
+- Source document: MCADPE0010405\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-4mm-terminals-red-20pts-70a142a24c%3Ase-5a1a9a7706928df5dd41/download?source=1))
+- Source-model envelope: 122.3 × 22.7 × 3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-4mm-terminals-red-20pts-70a142a24c%3Ase-5a1a9a7706928df5dd41/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010405_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010405_2D-front.dxf&p_Doc_Ref=MCADPE0010405_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-4mm-terminals-red-20pts-70a142a24c%3Ase-8b2881251f01da1b358e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-plug-in-bridge-for-4mm-terminals-red-20pts-70a142a24c/se-8b2881251f01da1b358e)
 - Redistribution: unknown
 - Original SHA-256: c1cc77c4be7f1703f4a9fdb6108a631b9dc3a77dc724e8236b7c3818da4c6b48
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010405_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010405_2D-front.dxf&p_Doc_Ref=MCADPE0010405_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-4mm-terminals-red-20pts-70a142a24c%3Ase-8b2881251f01da1b358e/download?source=1)
 - Delivery: original; DXF; 50459 bytes
 - Delivery SHA-256: c1cc77c4be7f1703f4a9fdb6108a631b9dc3a77dc724e8236b7c3818da4c6b48
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010405_3D-simplified.stp&p_Doc_Ref=MCADPE0010405_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-4mm-terminals-red-20pts-70a142a24c%3Ase-5a1a9a7706928df5dd41/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-plug-in-bridge-for-4mm-terminals-red-20pts-70a142a24c/se-5a1a9a7706928df5dd41)
 - Redistribution: unknown
 - Original SHA-256: d928a9273e37d29ec05557f64e9f1adc32f6f2f14dc56c3e2e1b163f6b81f283
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010405_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010405_3D-simplified.stp&p_Doc_Ref=MCADPE0010405_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-plug-in-bridge-for-4mm-terminals-red-20pts-70a142a24c%3Ase-5a1a9a7706928df5dd41/download?source=1)
 - Delivery: source-bundle; ZIP; 68574 bytes
 - Delivery SHA-256: e1f3114326af47533933679247a138d26f202552f92c2502b1da1198bafa0204
 

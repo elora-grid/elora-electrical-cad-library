@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB115269_2D-front.dxf&p_Doc_Ref=MCADFD0002493_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-3p-t1-120-208v-20ka-175v-surge-protective-device-e409f23356%3Anative-52b3ef9bb30267279e813d35-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-prd1-75r-3p-t1-120-208v-20ka-175v-surge-protective-device-e409f23356/native-52b3ef9bb30267279e813d35-dxf)
 - Redistribution: unknown
 - Original SHA-256: 52b3ef9bb30267279e813d35adb3e26cf54f37f35caf2917a6e94b48377c229f
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=SB115269_2D-front.dxf&p_Doc_Ref=MCADFD0002493_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-3p-t1-120-208v-20ka-175v-surge-protective-device-e409f23356%3Anative-52b3ef9bb30267279e813d35-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115269_2D-front.dxf&p_Doc_Ref=MCADFD0002493_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-3p-t1-120-208v-20ka-175v-surge-protective-device-e409f23356%3Anative-52b3ef9bb30267279e813d35-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 10851 bytes
 - Delivery SHA-256: 6606e5b67c0a8f0edfa92cc97a377027f430fd5e8522e362f0d330e27e91c933
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB115269_3D-simplified.stp&p_Doc_Ref=MCADFD0002493_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-3p-t1-120-208v-20ka-175v-surge-protective-device-e409f23356%3Anative-3ac3755a4ffa037927f802f6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-prd1-75r-3p-t1-120-208v-20ka-175v-surge-protective-device-e409f23356/native-3ac3755a4ffa037927f802f6-step)
 - Redistribution: unknown
 - Original SHA-256: 3ac3755a4ffa037927f802f6a3cba2797d45f29ec866070f42b44d62de2538dc
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=SB115269_3D-simplified.stp&p_Doc_Ref=MCADFD0002493_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-3p-t1-120-208v-20ka-175v-surge-protective-device-e409f23356%3Anative-3ac3755a4ffa037927f802f6-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115269_3D-simplified.stp&p_Doc_Ref=MCADFD0002493_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-3p-t1-120-208v-20ka-175v-surge-protective-device-e409f23356%3Anative-3ac3755a4ffa037927f802f6-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1681102 bytes
 - Delivery SHA-256: 47e5d0147dcd284314c340b178ae65661f3fe85c27743622814ed121c7bf5f54
 

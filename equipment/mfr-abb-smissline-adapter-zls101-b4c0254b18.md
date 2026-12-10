@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE Adapter ZLS101.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE Adapter ZLS101 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ADAPTER%20DIN%20ZLS101&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE ADAPTER DIN ZLS101 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ADAPTER%20DIN%20ZLS101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 35 × 18 × 10.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ADAPTER%20DIN%20ZLS101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE ADAPTER DIN ZLS101 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-adapter-zls101-b4c0254b18%3Aabb-53d4cc463ac81a2e3207/download?source=1))
+- Source-model envelope: 35 × 18 × 10.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-adapter-zls101-b4c0254b18%3Aabb-53d4cc463ac81a2e3207/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ADAPTER%20DIN%20ZLS101&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ADAPTER%20DIN%20ZLS101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-adapter-zls101-b4c0254b18%3Aabb-53d4cc463ac81a2e3207/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-adapter-zls101-b4c0254b18/abb-53d4cc463ac81a2e3207)
 - Redistribution: unknown
 - Original SHA-256: c6afdb5f01287e5db6a037c3fc4dc8ca6e9b14fc476f9a7e7ea104adada981df
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ADAPTER%20DIN%20ZLS101&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ADAPTER%20DIN%20ZLS101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-adapter-zls101-b4c0254b18%3Aabb-53d4cc463ac81a2e3207/download?source=1)
 - Delivery: source-bundle; ZIP; 371592 bytes
 - Delivery SHA-256: e954e85a814a52f76dbd074f2a287daaff4438baa6fe96eb0b95f05defc9e63e
 

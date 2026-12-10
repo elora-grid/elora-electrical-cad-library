@@ -36,7 +36,7 @@ Use the manufacturer configuration named 800T FA S.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 800T FA S ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 91.7 × 42.7 × 44.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-800T-FA-S-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 91.7 × 42.7 × 44.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fa-s-5c4e58a0a7%3Anhp-205204/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-800T-FA-S-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fa-s-5c4e58a0a7%3Anhp-205204/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800t-fa-s-5c4e58a0a7/nhp-205204)
 - Redistribution: unknown
 - Original SHA-256: 7ecaad10f7d4227470d70024d9f60143faf00ee821fdead085f1159f98e215d2
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:36:30.531462+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-800T-FA-S-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fa-s-5c4e58a0a7%3Anhp-205204/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-800T-FA-S-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800t-fa-s-5c4e58a0a7%3Anhp-205204/download?source=1)
 - Delivery: original; ZIP; 88972 bytes
 - Delivery SHA-256: 7ecaad10f7d4227470d70024d9f60143faf00ee821fdead085f1159f98e215d2
 

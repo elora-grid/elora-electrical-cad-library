@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT2 4p WITHDRAWABLE FLANGE MOE.
 
 - Manufacturer drawing identity: XT2 4p WITHDRAWABLE FLANGE MOE ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0382&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0382&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0382; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0382&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 134.5 × 7.5 × 114.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0382&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0382; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-flange-moe-9b76d577ff%3Aabb-979cb2f579864c1ad1bf/download?source=1))
+- Source-model envelope: 134.5 × 7.5 × 114.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-flange-moe-9b76d577ff%3Aabb-979cb2f579864c1ad1bf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0382&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0382&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-flange-moe-9b76d577ff%3Aabb-979cb2f579864c1ad1bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt2-4p-withdrawable-flange-moe-9b76d577ff/abb-979cb2f579864c1ad1bf)
 - Redistribution: unknown
 - Original SHA-256: fd768606ba7985812f314d567913d9ed89539d39e6347b6999ce3cb474d343a5
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0382&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0382&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-flange-moe-9b76d577ff%3Aabb-979cb2f579864c1ad1bf/download?source=1)
 - Delivery: original; STEP; 43416 bytes
 - Delivery SHA-256: fd768606ba7985812f314d567913d9ed89539d39e6347b6999ce3cb474d343a5
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0382.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0382&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-flange-moe-9b76d577ff%3Aabb-979cb2f579864c1ad1bf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fd768606ba7985812f314d567913d9ed89539d39e6347b6999ce3cb474d343a5
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0382&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0382&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-4p-withdrawable-flange-moe-9b76d577ff%3Aabb-979cb2f579864c1ad1bf/download?source=1)
 - Delivery: converted; DXF; 36930 bytes
 - Delivery SHA-256: d38fa2c68db07b576688ad9354d4370b701112a95dd6aedd4321db736035ddb4
 

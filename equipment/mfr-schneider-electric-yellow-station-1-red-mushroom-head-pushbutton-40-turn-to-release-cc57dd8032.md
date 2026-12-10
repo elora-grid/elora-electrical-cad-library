@@ -36,9 +36,9 @@ Use the manufacturer configuration named Yellow station - 1 red mushroom head pu
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Yellow station - 1 red mushroom head pushbutton Ø40 turn to release ([source](https://www.se.com/us/en/download/document/MCADID0002101_3D-CAD/))
-- Source document: MCADID0002101\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002101_2D-front.dxf&p_Doc_Ref=MCADID0002101_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002101\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002101_3D-simplified.stp&p_Doc_Ref=MCADID0002101_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 68 × 68 × 91 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002101_3D-simplified.stp&p_Doc_Ref=MCADID0002101_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002101\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-station-1-red-mushroom-head-pushbutton-40-turn-to-release-cc57dd8032%3Ase-52c86e72d063739b2888/download?source=1))
+- Source document: MCADID0002101\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-station-1-red-mushroom-head-pushbutton-40-turn-to-release-cc57dd8032%3Ase-5b92d2d0d14ce972a9ca/download?source=1))
+- Source-model envelope: 68 × 68 × 91 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-station-1-red-mushroom-head-pushbutton-40-turn-to-release-cc57dd8032%3Ase-5b92d2d0d14ce972a9ca/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002101_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002101_2D-front.dxf&p_Doc_Ref=MCADID0002101_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-station-1-red-mushroom-head-pushbutton-40-turn-to-release-cc57dd8032%3Ase-52c86e72d063739b2888/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-yellow-station-1-red-mushroom-head-pushbutton-40-turn-to-release-cc57dd8032/se-52c86e72d063739b2888)
 - Redistribution: unknown
 - Original SHA-256: 0a6c4d7b29de293a0c370c172e77794b36653fbc81760b02590d6d409cb3a3a2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002101_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002101_2D-front.dxf&p_Doc_Ref=MCADID0002101_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-station-1-red-mushroom-head-pushbutton-40-turn-to-release-cc57dd8032%3Ase-52c86e72d063739b2888/download?source=1)
 - Delivery: original; DXF; 17373 bytes
 - Delivery SHA-256: 0a6c4d7b29de293a0c370c172e77794b36653fbc81760b02590d6d409cb3a3a2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002101_3D-simplified.stp&p_Doc_Ref=MCADID0002101_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-station-1-red-mushroom-head-pushbutton-40-turn-to-release-cc57dd8032%3Ase-5b92d2d0d14ce972a9ca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-yellow-station-1-red-mushroom-head-pushbutton-40-turn-to-release-cc57dd8032/se-5b92d2d0d14ce972a9ca)
 - Redistribution: unknown
 - Original SHA-256: b5cbb061b9fcd4fd2cf833fdb8e86897eef4b1ddc4c461577d17abf1b6371309
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002101_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002101_3D-simplified.stp&p_Doc_Ref=MCADID0002101_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-yellow-station-1-red-mushroom-head-pushbutton-40-turn-to-release-cc57dd8032%3Ase-5b92d2d0d14ce972a9ca/download?source=1)
 - Delivery: original; STEP; 82027 bytes
 - Delivery SHA-256: b5cbb061b9fcd4fd2cf833fdb8e86897eef4b1ddc4c461577d17abf1b6371309
 

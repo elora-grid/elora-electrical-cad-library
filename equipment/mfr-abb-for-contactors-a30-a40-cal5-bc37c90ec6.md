@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307666.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a30-a40-cal5-bc37c90ec6%3Anative-8da19baa748d3f213eeac7a0-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-contactors-a30-a40-cal5-bc37c90ec6/native-8da19baa748d3f213eeac7a0-pdf)
 - Redistribution: unknown
 - Original SHA-256: 8da19baa748d3f213eeac7a08104a143168f6f6e0e6bb97cf76cc2cbbdcd6976
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307666.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a30-a40-cal5-bc37c90ec6%3Anative-8da19baa748d3f213eeac7a0-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307666.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a30-a40-cal5-bc37c90ec6%3Anative-8da19baa748d3f213eeac7a0-pdf/download?source=1)
 - Delivery: original; PDF; 119820 bytes
 - Delivery SHA-256: 8da19baa748d3f213eeac7a08104a143168f6f6e0e6bb97cf76cc2cbbdcd6976
 

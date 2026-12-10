@@ -35,9 +35,9 @@ Use the manufacturer configuration named heavy duty PowerLogic PFC Capacitor, 15
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: heavy duty PowerLogic PFC Capacitor, 15/18 kvar - 690V - 50/60Hz ([source](https://www.se.com/us/en/download/document/BLRCH150A180B69_3D-CAD/))
-- Source document: BLRCH150A180B69\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=BLRCH150A180B69_2D-front.dxf&p_Doc_Ref=BLRCH150A180B69_3D-CAD&p_enDocType=CAD))
-- Source document: BLRCH150A180B69\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=BLRCH150A180B69_3D-simplified.stp&p_Doc_Ref=BLRCH150A180B69_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 121.1 × 261.7 × 121.1 mm ([source](https://download.se.com/files?p_File_Name=BLRCH150A180B69_3D-simplified.stp&p_Doc_Ref=BLRCH150A180B69_3D-CAD&p_enDocType=CAD))
+- Source document: BLRCH150A180B69\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-heavy-duty-powerlogic-pfc-capacitor-15-18-kvar-690v-50-60hz-014ec61ff3%3Ase-13d39030bee9b02c67d0/download?source=1))
+- Source document: BLRCH150A180B69\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-heavy-duty-powerlogic-pfc-capacitor-15-18-kvar-690v-50-60hz-014ec61ff3%3Ase-fb68d08cfb0c422d258a/download?source=1))
+- Source-model envelope: 121.1 × 261.7 × 121.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-heavy-duty-powerlogic-pfc-capacitor-15-18-kvar-690v-50-60hz-014ec61ff3%3Ase-fb68d08cfb0c422d258a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/BLRCH150A180B69_3D-CAD/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=BLRCH150A180B69_2D-front.dxf&p_Doc_Ref=BLRCH150A180B69_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-heavy-duty-powerlogic-pfc-capacitor-15-18-kvar-690v-50-60hz-014ec61ff3%3Ase-13d39030bee9b02c67d0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-heavy-duty-powerlogic-pfc-capacitor-15-18-kvar-690v-50-60hz-014ec61ff3/se-13d39030bee9b02c67d0)
 - Redistribution: unknown
 - Original SHA-256: caea07b9850c5171e0854cae60bd5265001c0bca85c31aa68431431db351b400
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/BLRCH150A180B69_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=BLRCH150A180B69_2D-front.dxf&p_Doc_Ref=BLRCH150A180B69_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-heavy-duty-powerlogic-pfc-capacitor-15-18-kvar-690v-50-60hz-014ec61ff3%3Ase-13d39030bee9b02c67d0/download?source=1)
 - Delivery: original; DXF; 26640 bytes
 - Delivery SHA-256: caea07b9850c5171e0854cae60bd5265001c0bca85c31aa68431431db351b400
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=BLRCH150A180B69_3D-simplified.stp&p_Doc_Ref=BLRCH150A180B69_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-heavy-duty-powerlogic-pfc-capacitor-15-18-kvar-690v-50-60hz-014ec61ff3%3Ase-fb68d08cfb0c422d258a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-heavy-duty-powerlogic-pfc-capacitor-15-18-kvar-690v-50-60hz-014ec61ff3/se-fb68d08cfb0c422d258a)
 - Redistribution: unknown
 - Original SHA-256: 63f74d533383d0f250a593451117a6281e4973141bc5c1d087f0da7cfa5099a4
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/BLRCH150A180B69_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=BLRCH150A180B69_3D-simplified.stp&p_Doc_Ref=BLRCH150A180B69_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-heavy-duty-powerlogic-pfc-capacitor-15-18-kvar-690v-50-60hz-014ec61ff3%3Ase-fb68d08cfb0c422d258a/download?source=1)
 - Delivery: source-bundle; ZIP; 109888 bytes
 - Delivery SHA-256: 9a9a2c42e44bcaac6408f9f8c697bd6b2781b7c5717fd2a520c64dc76842ef31
 

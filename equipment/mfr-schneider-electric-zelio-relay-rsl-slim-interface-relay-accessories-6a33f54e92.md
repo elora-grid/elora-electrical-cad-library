@@ -36,9 +36,9 @@ Use the manufacturer configuration named Zelio relay RSL slim interface relay - 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Zelio relay RSL slim interface relay - Accessories ([source](https://www.se.com/us/en/download/document/MCADID0001851_3D-CAD/))
-- Source document: MCADID0001851\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001851_2D-front.dxf&p_Doc_Ref=MCADID0001851_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001851\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001851_3D-simplified.stp&p_Doc_Ref=MCADID0001851_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2 × 98.5 × 72.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001851_3D-simplified.stp&p_Doc_Ref=MCADID0001851_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001851\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-rsl-slim-interface-relay-accessories-6a33f54e92%3Ase-75c9214022c6361699d7/download?source=1))
+- Source document: MCADID0001851\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-rsl-slim-interface-relay-accessories-6a33f54e92%3Ase-24ba2cf03dea6a9dfcc8/download?source=1))
+- Source-model envelope: 2 × 98.5 × 72.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-rsl-slim-interface-relay-accessories-6a33f54e92%3Ase-24ba2cf03dea6a9dfcc8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001851_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001851_2D-front.dxf&p_Doc_Ref=MCADID0001851_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-rsl-slim-interface-relay-accessories-6a33f54e92%3Ase-75c9214022c6361699d7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-relay-rsl-slim-interface-relay-accessories-6a33f54e92/se-75c9214022c6361699d7)
 - Redistribution: unknown
 - Original SHA-256: 3bf0f88fbd328fdfea58ff83ab4b5859914cf4dc8925787050921d2b0fe002be
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001851_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001851_2D-front.dxf&p_Doc_Ref=MCADID0001851_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-rsl-slim-interface-relay-accessories-6a33f54e92%3Ase-75c9214022c6361699d7/download?source=1)
 - Delivery: original; DXF; 21064 bytes
 - Delivery SHA-256: 3bf0f88fbd328fdfea58ff83ab4b5859914cf4dc8925787050921d2b0fe002be
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001851_3D-simplified.stp&p_Doc_Ref=MCADID0001851_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-rsl-slim-interface-relay-accessories-6a33f54e92%3Ase-24ba2cf03dea6a9dfcc8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-relay-rsl-slim-interface-relay-accessories-6a33f54e92/se-24ba2cf03dea6a9dfcc8)
 - Redistribution: unknown
 - Original SHA-256: 6cc1634fad4144c563a6cf072f1e994405376a8108335479cf97c9ee6e53a6d7
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001851_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001851_3D-simplified.stp&p_Doc_Ref=MCADID0001851_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-relay-rsl-slim-interface-relay-accessories-6a33f54e92%3Ase-24ba2cf03dea6a9dfcc8/download?source=1)
 - Delivery: source-bundle; ZIP; 72167 bytes
 - Delivery SHA-256: 78051f883585ec08417351c0c57d6c62e5170ff9ae27da9b0794e06e299e67a3
 

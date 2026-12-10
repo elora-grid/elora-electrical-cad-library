@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 5V ([source](https://www.meanwell.com/Upload/PDF/LPV-20/LPV-20-SPEC.PDF#page=1))
-- Rated Current: 3A ([source](https://www.meanwell.com/Upload/PDF/LPV-20/LPV-20-SPEC.PDF#page=1))
-- Rated Power: 15W ([source](https://www.meanwell.com/Upload/PDF/LPV-20/LPV-20-SPEC.PDF#page=1))
+- Dc Voltage: 5V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpv-20-datasheet/download))
+- Rated Current: 3A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpv-20-datasheet/download))
+- Rated Power: 15W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpv-20-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ LPV-20-3D.zip is the original MEAN WELL archive. Open 972.stp inside it to place
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-20. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/LPV-20/LPV-20-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpv-20-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the LPV-20 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/LPV-20/LPV-20-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-lpv-20-5%3Afamily-cad-e96ec8afd3d65810/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: e96ec8afd3d65810b361fffd4104ad703007d162d6fb58ee8486c4585b82ffde

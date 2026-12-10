@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains Unterteil-DK-01xx.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/HENSEL_ENYCASE_DK_KF_Unterteile.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-unterteil-dk-01xx-2667d47cb81d%3Areviewed-e56d01aaf1b70a1f8e9b/download?source=1)
 - Archive member: ENYCASE\_DK\_Unterteile/Unterteil-DK-01xx.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

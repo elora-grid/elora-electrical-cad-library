@@ -78,7 +78,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer quick installation guide (PDF)
-- [Official source](https://info-support.sungrowpower.com/application/pdf/2025/03/19/SG75CX-LV-QIMUL-Ver13-202501_compress.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/sungrow-sungrow-inverter-and-storage-official-documents%3Anative-75b11f24de28e3a408e03737-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/sungrow-sungrow-inverter-and-storage-official-documents/native-75b11f24de28e3a408e03737-pdf)
 - Redistribution: unknown
 - Original SHA-256: 75b11f24de28e3a408e03737ef5ed13556c6e6ec633d543978fb37e86cb72682
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Sungrow
 - [Hosting evidence](https://www.sungrowpower.com/bra/pt/products/string-inverter/sg75cx-lv)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://info-support.sungrowpower.com/application/pdf/2025/03/19/SG75CX-LV-QIMUL-Ver13-202501_compress.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/sungrow-sungrow-inverter-and-storage-official-documents%3Anative-75b11f24de28e3a408e03737-pdf/download?source=1)
 - [Rights evidence](https://www.sungrowpower.com/bra/pt/products/string-inverter/sg75cx-lv)
 - Delivery: original; PDF; 27270124 bytes
 - Delivery SHA-256: 75b11f24de28e3a408e03737ef5ed13556c6e6ec633d543978fb37e86cb72682

@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT315-400U13.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400U13.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot315-ot400u13-igs-file-58f36be8d6%3A490ac3c1164fcc0fd304/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot315-ot400u13-igs-file-58f36be8d6/490ac3c1164fcc0fd304)
 - Redistribution: unknown
 - Original SHA-256: 490ac3c1164fcc0fd304c4058f97500c5ca5ed350330d1e8decb4cdbf3c9aeb6
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400U13.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot315-ot400u13-igs-file-58f36be8d6%3A490ac3c1164fcc0fd304/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400U13.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot315-ot400u13-igs-file-58f36be8d6%3A490ac3c1164fcc0fd304/download?source=1)
 - Delivery: original; STEP; 893463 bytes
 - Delivery SHA-256: 490ac3c1164fcc0fd304c4058f97500c5ca5ed350330d1e8decb4cdbf3c9aeb6
 

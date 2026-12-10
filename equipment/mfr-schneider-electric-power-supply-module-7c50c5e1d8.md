@@ -36,9 +36,9 @@ Use the manufacturer configuration named Power Supply Module.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Power Supply Module ([source](https://www.se.com/us/en/download/document/NTSPFD1002H_CAD_2024/))
-- Source document: NTSPFB1002H\_CAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ntspfb1002h_2D-front.dxf&p_Doc_Ref=NTSPFB1002H_CAD_2024&p_enDocType=CAD))
-- Source document: NTSPFB1002H\_CAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NTSPFB1002H_simplified.stp&p_Doc_Ref=NTSPFB1002H_CAD_2024&p_enDocType=CAD))
-- Source-model envelope: 15 × 102.7 × 68.8 mm ([source](https://download.se.com/files?p_File_Name=NTSPFB1002H_simplified.stp&p_Doc_Ref=NTSPFB1002H_CAD_2024&p_enDocType=CAD))
+- Source document: NTSPFB1002H\_CAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-module-7c50c5e1d8%3Ase-c195a24afe5e51bb89da/download?source=1))
+- Source document: NTSPFB1002H\_CAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-module-7c50c5e1d8%3Ase-af68d93335f78be2b6e6/download?source=1))
+- Source-model envelope: 15 × 102.7 × 68.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-module-7c50c5e1d8%3Ase-af68d93335f78be2b6e6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NTSPFD1002H_CAD_2024/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ntspfb1002h_2D-front.dxf&p_Doc_Ref=NTSPFB1002H_CAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-module-7c50c5e1d8%3Ase-c195a24afe5e51bb89da/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-supply-module-7c50c5e1d8/se-c195a24afe5e51bb89da)
 - Redistribution: unknown
 - Original SHA-256: 119ec6859febed1dd0f4c82727336240384535328a6270ac62c2390c5c41793f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NTSPFB1002H_CAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ntspfb1002h_2D-front.dxf&p_Doc_Ref=NTSPFB1002H_CAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-module-7c50c5e1d8%3Ase-c195a24afe5e51bb89da/download?source=1)
 - Delivery: original; DXF; 95941 bytes
 - Delivery SHA-256: 119ec6859febed1dd0f4c82727336240384535328a6270ac62c2390c5c41793f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NTSPFB1002H_simplified.stp&p_Doc_Ref=NTSPFB1002H_CAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-module-7c50c5e1d8%3Ase-af68d93335f78be2b6e6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-supply-module-7c50c5e1d8/se-af68d93335f78be2b6e6)
 - Redistribution: unknown
 - Original SHA-256: d57624ab1f7408d5ac5b8476f090458c1fb3754fca62e631df272bd3edce67c8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NTSPFB1002H_CAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NTSPFB1002H_simplified.stp&p_Doc_Ref=NTSPFB1002H_CAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-supply-module-7c50c5e1d8%3Ase-af68d93335f78be2b6e6/download?source=1)
 - Delivery: source-bundle; ZIP; 333137 bytes
 - Delivery SHA-256: 792783563908fd466eeeb7b2f38b3d4037b967a6d69f2543936fea1a557eaf45
 

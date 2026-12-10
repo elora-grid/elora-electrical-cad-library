@@ -36,9 +36,9 @@ Use the manufacturer configuration named main busbar kit for 2 power module in c
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: main busbar kit for 2 power module in cabinet - Altivar Process Modular ([source](https://www.se.com/us/en/download/document/MCADID0005930_3D-CAD/))
-- Source document: MCADID0005930\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005930_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005930_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005930\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005930_3D-simplified.stp&p_Doc_Ref=MCADID0005930_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 507 × 260 × 37.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005930_3D-simplified.stp&p_Doc_Ref=MCADID0005930_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005930\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-power-module-in-cabinet-altivar-process-modular-c09a7a343b%3Ase-88f4bba1dd0fc217a329/download?source=1))
+- Source document: MCADID0005930\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-power-module-in-cabinet-altivar-process-modular-c09a7a343b%3Ase-02571b2cf029bc47053e/download?source=1))
+- Source-model envelope: 507 × 260 × 37.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-power-module-in-cabinet-altivar-process-modular-c09a7a343b%3Ase-02571b2cf029bc47053e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005930_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005930_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005930_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-power-module-in-cabinet-altivar-process-modular-c09a7a343b%3Ase-88f4bba1dd0fc217a329/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-busbar-kit-for-2-power-module-in-cabinet-altivar-process-modular-c09a7a343b/se-88f4bba1dd0fc217a329)
 - Redistribution: unknown
 - Original SHA-256: 7f249738222aa48445e665fb2f52c1c69adabc66b39d4d19c17c9b345a5eb1ae
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005930_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005930_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005930_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-power-module-in-cabinet-altivar-process-modular-c09a7a343b%3Ase-88f4bba1dd0fc217a329/download?source=1)
 - Delivery: original; DXF; 121511 bytes
 - Delivery SHA-256: 7f249738222aa48445e665fb2f52c1c69adabc66b39d4d19c17c9b345a5eb1ae
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005930_3D-simplified.stp&p_Doc_Ref=MCADID0005930_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-power-module-in-cabinet-altivar-process-modular-c09a7a343b%3Ase-02571b2cf029bc47053e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-busbar-kit-for-2-power-module-in-cabinet-altivar-process-modular-c09a7a343b/se-02571b2cf029bc47053e)
 - Redistribution: unknown
 - Original SHA-256: 74f21a0327d171294ddef3ec32974ae2a4f4710d1f991857404018208e90716a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005930_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005930_3D-simplified.stp&p_Doc_Ref=MCADID0005930_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-power-module-in-cabinet-altivar-process-modular-c09a7a343b%3Ase-02571b2cf029bc47053e/download?source=1)
 - Delivery: source-bundle; ZIP; 414920 bytes
 - Delivery SHA-256: 17f20157996dabaead309563fb8ff4b4abf0067ce18ac517c3eced60c3c538be
 

@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 12V ([source](https://www.meanwell.com/Upload/PDF/HRPG-450/HRPG-450-SPEC.PDF#page=1))
-- Rated Current: 37.5A ([source](https://www.meanwell.com/Upload/PDF/HRPG-450/HRPG-450-SPEC.PDF#page=1))
-- Rated Power: 450W ([source](https://www.meanwell.com/Upload/PDF/HRPG-450/HRPG-450-SPEC.PDF#page=1))
+- Dc Voltage: 12V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-450-datasheet/download))
+- Rated Current: 37.5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-450-datasheet/download))
+- Rated Power: 450W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-450-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HRPG-450-3D.zip is the original MEAN WELL archive. Open HRPG-450.stp inside it t
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HRPG-450. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HRPG-450/HRPG-450-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-450-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HRPG-450 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HRPG-450/HRPG-450-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hrpg-450-12%3Afamily-cad-fd8501ab442ce9db/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fd8501ab442ce9db3f5f90a8b9cf647ca6b598d1aab8e466a7173d0c4f93299d

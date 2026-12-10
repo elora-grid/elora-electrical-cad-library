@@ -36,8 +36,8 @@ Use the manufacturer configuration named Emergency stop switching off, metal, re
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Emergency stop switching off, metal, red mushroom Ø40, Ø22, trigger latching turn to release, 1 NO + 1 NC, ATEX ([source](https://www.se.com/us/en/download/document/XB4BS8445EX-3d/))
-- Source document: XB4BS8445EX-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XB4BS8445EX-3d&p_enDocType=CAD))
-- Source-model envelope: 38.8 × 45.5 × 81.9 mm ([source](https://download.se.com/files?p_Doc_Ref=XB4BS8445EX-3d&p_enDocType=CAD))
+- Source document: XB4BS8445EX-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-turn-to-release-eb30984487%3Ase-9f8da0ae6a2660888ac7/download?source=1))
+- Source-model envelope: 38.8 × 45.5 × 81.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-turn-to-release-eb30984487%3Ase-9f8da0ae6a2660888ac7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB4BS8445EX-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB4BS8445EX-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-turn-to-release-eb30984487%3Ase-9f8da0ae6a2660888ac7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-turn-to-release-eb30984487/se-9f8da0ae6a2660888ac7)
 - Redistribution: unknown
 - Original SHA-256: 5b155dfc51a20891815003eb72e7ff115827a219dbf2788a2c86f33c53aa07f1
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB4BS8445EX-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB4BS8445EX-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emergency-stop-switching-off-metal-red-mushroom-40-22-trigger-latching-turn-to-release-eb30984487%3Ase-9f8da0ae6a2660888ac7/download?source=1)
 - Delivery: source-bundle; ZIP; 81553 bytes
 - Delivery SHA-256: 3a1b37cf23b11bd249b4b6f0f5a2e86b682221dec18e3686eea5166c53719e02
 

@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Stainless steel exhaust rain cap dimensional CAD
-- [Official source](https://miratechcorp.com/document_library2/Silencers_Accessories/Drawings/Accessory_Sales_Drawings/Rain_Caps/304_Stainless_Steel/RCHD-3000-3_SD_0.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/miratech-rchd-3000-3-stainless-steel-exhaust-rain-cap%3Amiratech-rchd-3000-3-sd-0-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/miratech-rchd-3000-3-stainless-steel-exhaust-rain-cap/miratech-rchd-3000-3-sd-0-dwg)
 - Redistribution: unknown
 - Original SHA-256: 70dadeb06d5f6f723a92c4f168dbbd7e58ffaabb1de9e91fea0f99b489187e6f
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (RCHD-3000-3\_SD\_0.DWG).
-- [Official source](https://miratechcorp.com/document_library2/Silencers_Accessories/Drawings/Accessory_Sales_Drawings/Rain_Caps/304_Stainless_Steel/RCHD-3000-3_SD_0.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/miratech-rchd-3000-3-stainless-steel-exhaust-rain-cap%3Amiratech-rchd-3000-3-sd-0-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 70dadeb06d5f6f723a92c4f168dbbd7e58ffaabb1de9e91fea0f99b489187e6f

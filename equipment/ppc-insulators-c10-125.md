@@ -38,11 +38,11 @@ Use the C10-125 column on PDF page 22. The download is the complete catalogue, n
 
 ## Source-linked technical facts
 
-- Height H \[mm\]: 305 ± 1 ([source](https://ppcinsulators.com/wp-content/uploads/2018/05/PPC_IEC_Solid-Core_A4_LQ.pdf#page=22))
-- Max. nom. diameter of insulating part d1 \[mm\]: 190 ([source](https://ppcinsulators.com/wp-content/uploads/2018/05/PPC_IEC_Solid-Core_A4_LQ.pdf#page=22))
-- Minimum failing load - Bending \[kN\]: 10 ([source](https://ppcinsulators.com/wp-content/uploads/2018/05/PPC_IEC_Solid-Core_A4_LQ.pdf#page=22))
-- Lightning impulse withstand voltage, dry \[kV peak value\]: 125 ([source](https://ppcinsulators.com/wp-content/uploads/2018/05/PPC_IEC_Solid-Core_A4_LQ.pdf#page=22))
-- Power frequency withstand voltage, wet \[kV r.m.s.\]: 50 ([source](https://ppcinsulators.com/wp-content/uploads/2018/05/PPC_IEC_Solid-Core_A4_LQ.pdf#page=22))
+- Height H \[mm\]: 305 ± 1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-c10-125%3Acatalogue/download?source=1))
+- Max. nom. diameter of insulating part d1 \[mm\]: 190 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-c10-125%3Acatalogue/download?source=1))
+- Minimum failing load - Bending \[kN\]: 10 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-c10-125%3Acatalogue/download?source=1))
+- Lightning impulse withstand voltage, dry \[kV peak value\]: 125 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-c10-125%3Acatalogue/download?source=1))
+- Power frequency withstand voltage, wet \[kV r.m.s.\]: 50 ([source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-c10-125%3Acatalogue/download?source=1))
 
 ## What the equipment does
 
@@ -66,7 +66,7 @@ Use PPC\_IEC\_Solid-Core\_A4\_LQ.pdf to read the original sheet, including its a
 
 PPC Insulators supplied the original files through https://ppcinsulators.com/download-area/. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [PPC Insulators official source](https://ppcinsulators.com/wp-content/uploads/2018/05/PPC_IEC_Solid-Core_A4_LQ.pdf#page=22)
+- [PPC Insulators official source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-c10-125%3Acatalogue/download?source=1)
 
 ## Choosing a file
 
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer catalogue with C10-125 data and outline references on PDF page 22, 23
-- [Official source](https://ppcinsulators.com/wp-content/uploads/2018/05/PPC_IEC_Solid-Core_A4_LQ.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-c10-125%3Acatalogue/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/ppc-insulators-c10-125/catalogue)
 - Redistribution: unknown
 - Original SHA-256: 506a8514c890a941a0070b83a7d41fc8b5c10217be71bda6fc66ff1bcfe9f40f
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://ppcinsulators.com/download-area/)
 - Rights review: Current manufacturer download listing and the complete catalogue text were inspected. No explicit reproduction prohibition was identified in this catalogue. Copyright remains with the named manufacturer; no redistribution licence is asserted.
 - [Rights evidence](https://ppcinsulators.com/download-area/)
-- [Rights evidence](https://ppcinsulators.com/wp-content/uploads/2018/05/PPC_IEC_Solid-Core_A4_LQ.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/ppc-insulators-c10-125%3Acatalogue/download?source=1)
 - Delivery: original; PDF; 2087364 bytes
 - Delivery SHA-256: 506a8514c890a941a0070b83a7d41fc8b5c10217be71bda6fc66ff1bcfe9f40f
 

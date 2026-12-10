@@ -2,7 +2,7 @@
 
 Official brochure describes iCad/iDraft and construction drawings, material lists and assembly estimates for Techno users. Request current software and project outputs.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/ipd-techno) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/ipd-techno.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/ipd-techno.json) · [Official manufacturer source](https://www.ipd.com.au/documents/catalogues/power-distribution/switchboard-systems/techno-brochure.pdf)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/ipd-techno) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/ipd-techno.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/ipd-techno.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/ipd-techno)
 
 - Category: Switchboards & switchgear
 - Entry type: family
@@ -48,7 +48,7 @@ Official brochure describes iCad/iDraft and construction drawings, material list
 
 IPD supplied the original files through https://www.ipd.com.au/documents/catalogues/power-distribution/switchboard-systems/techno-brochure.pdf. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [IPD official source](https://www.ipd.com.au/documents/catalogues/power-distribution/switchboard-systems/techno-brochure.pdf)
+- [IPD official source](https://eloragrid.ai/tools/cad-library/equipment/ipd-techno)
 
 ## Choosing a file
 

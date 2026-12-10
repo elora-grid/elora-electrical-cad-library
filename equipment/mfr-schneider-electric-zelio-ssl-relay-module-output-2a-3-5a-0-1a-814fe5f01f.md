@@ -36,9 +36,9 @@ Use the manufacturer configuration named Zelio SSL Relay module,Output 2A 3.5A 0
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Zelio SSL Relay module,Output 2A 3.5A 0.1A ([source](https://www.se.com/us/en/download/document/MCADID0002063_3D-CAD/))
-- Source document: MCADID0002062\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002062_2D-front.dxf&p_Doc_Ref=MCADID0002062_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002062\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002062_3D-simplified.stp&p_Doc_Ref=MCADID0002062_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 103 × 78.6 × 6.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002062_3D-simplified.stp&p_Doc_Ref=MCADID0002062_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002062\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-ssl-relay-module-output-2a-3-5a-0-1a-814fe5f01f%3Ase-032a67645a70007e7157/download?source=1))
+- Source document: MCADID0002062\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-ssl-relay-module-output-2a-3-5a-0-1a-814fe5f01f%3Ase-305cea87b6df05d6e27c/download?source=1))
+- Source-model envelope: 103 × 78.6 × 6.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-ssl-relay-module-output-2a-3-5a-0-1a-814fe5f01f%3Ase-305cea87b6df05d6e27c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002063_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002062_2D-front.dxf&p_Doc_Ref=MCADID0002062_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-ssl-relay-module-output-2a-3-5a-0-1a-814fe5f01f%3Ase-032a67645a70007e7157/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-ssl-relay-module-output-2a-3-5a-0-1a-814fe5f01f/se-032a67645a70007e7157)
 - Redistribution: unknown
 - Original SHA-256: 169487c33cbb3fa510ccbc6b261b21813e938bdf5ba8af33ece0066e7e2a1899
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002062_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002062_2D-front.dxf&p_Doc_Ref=MCADID0002062_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-ssl-relay-module-output-2a-3-5a-0-1a-814fe5f01f%3Ase-032a67645a70007e7157/download?source=1)
 - Delivery: original; DXF; 70821 bytes
 - Delivery SHA-256: 169487c33cbb3fa510ccbc6b261b21813e938bdf5ba8af33ece0066e7e2a1899
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002062_3D-simplified.stp&p_Doc_Ref=MCADID0002062_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-ssl-relay-module-output-2a-3-5a-0-1a-814fe5f01f%3Ase-305cea87b6df05d6e27c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-zelio-ssl-relay-module-output-2a-3-5a-0-1a-814fe5f01f/se-305cea87b6df05d6e27c)
 - Redistribution: unknown
 - Original SHA-256: 40e1f207a5008c1c08e801ceb382baf3f775e9241faae601ae32985408659398
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002062_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002062_3D-simplified.stp&p_Doc_Ref=MCADID0002062_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-zelio-ssl-relay-module-output-2a-3-5a-0-1a-814fe5f01f%3Ase-305cea87b6df05d6e27c/download?source=1)
 - Delivery: source-bundle; ZIP; 446921 bytes
 - Delivery SHA-256: 707376670c13b4829292cc72dcf29d918e9eb8f8661bee5025f5739828e5de9b
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named 1SEP619517R0001-CT-ZLBM/ZUBM123-600/5-1
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1SEP619517R0001-CT-ZLBM/ZUBM123-600/5-1-TE ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7961&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A7961; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7961&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 220.7 × 605.4 × 292 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7961&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A7961; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619517r0001-ct-zlbm-zubm123-600-5-1-te-5c22e44ee5%3Aabb-9e980a95ad4412585986/download?source=1))
+- Source-model envelope: 220.7 × 605.4 × 292 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619517r0001-ct-zlbm-zubm123-600-5-1-te-5c22e44ee5%3Aabb-9e980a95ad4412585986/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7961&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7961&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619517r0001-ct-zlbm-zubm123-600-5-1-te-5c22e44ee5%3Aabb-9e980a95ad4412585986/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep619517r0001-ct-zlbm-zubm123-600-5-1-te-5c22e44ee5/abb-9e980a95ad4412585986)
 - Redistribution: unknown
 - Original SHA-256: cc16943311a5322fac1ec17e1e4aafe5b98ac33f17ad99cf7e41154ff8305ea8
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7961&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7961&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep619517r0001-ct-zlbm-zubm123-600-5-1-te-5c22e44ee5%3Aabb-9e980a95ad4412585986/download?source=1)
 - Delivery: source-bundle; ZIP; 177287 bytes
 - Delivery SHA-256: 0707c96056ccd04570376d2d3e555f89f83a782576d1994bc7fa32715db85d75
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://download.se.com/files?p_File_Name=Lexium_Cabin_L07C_2D-front.DXF&p_Doc_Ref=LXMRL07C1000_3D-Simpl&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-cobot-controller-l07c-simplified-fd326f99e8%3Anative-09369d348eba6b764ad9ed8e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lexium-cobot-controller-l07c-simplified-fd326f99e8/native-09369d348eba6b764ad9ed8e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 09369d348eba6b764ad9ed8ebca53ebe6f949acd66bfd61474750ccdc097800e
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=Lexium_Cabin_L07C_2D-front.DXF&p_Doc_Ref=LXMRL07C1000_3D-Simpl&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-cobot-controller-l07c-simplified-fd326f99e8%3Anative-09369d348eba6b764ad9ed8e-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=Lexium_Cabin_L07C_2D-front.DXF&p_Doc_Ref=LXMRL07C1000_3D-Simpl&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-cobot-controller-l07c-simplified-fd326f99e8%3Anative-09369d348eba6b764ad9ed8e-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 6961 bytes
 - Delivery SHA-256: fd2a69d1ed4e8b7594d64ff5ae4fed1b5ecd845574196547850db004981ef225
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=Lexium_Controller_L07C_3D-simpl.STEP&p_Doc_Ref=LXMRL07C1000_3D-Simpl&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-cobot-controller-l07c-simplified-fd326f99e8%3Anative-ebbc2aff8f1575756b9370b4-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lexium-cobot-controller-l07c-simplified-fd326f99e8/native-ebbc2aff8f1575756b9370b4-step)
 - Redistribution: unknown
 - Original SHA-256: ebbc2aff8f1575756b9370b4ec07d8046c07df64b556ad8386782cc4e8e1ea05
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=Lexium_Controller_L07C_3D-simpl.STEP&p_Doc_Ref=LXMRL07C1000_3D-Simpl&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-cobot-controller-l07c-simplified-fd326f99e8%3Anative-ebbc2aff8f1575756b9370b4-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=Lexium_Controller_L07C_3D-simpl.STEP&p_Doc_Ref=LXMRL07C1000_3D-Simpl&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-cobot-controller-l07c-simplified-fd326f99e8%3Anative-ebbc2aff8f1575756b9370b4-step/download?source=1)
 - Delivery: source-bundle; ZIP; 583553 bytes
 - Delivery SHA-256: b8dfa7e17e2f3ca019d16444bcc7770fe63dae1d669b30a1d3a0f2fbdb2f1f51
 

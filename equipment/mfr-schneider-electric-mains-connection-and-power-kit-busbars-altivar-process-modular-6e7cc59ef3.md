@@ -36,9 +36,9 @@ Use the manufacturer configuration named Mains connection and power kit, busbars
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mains connection and power kit, busbars,Altivar Process Modular ([source](https://www.se.com/us/en/download/document/MCADID0005964_3D-CAD/))
-- Source document: MCADID0005964\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005964_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005964_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005964\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005964_3D-simplified.stp&p_Doc_Ref=MCADID0005964_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 613.8 × 309 × 346 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005964_3D-simplified.stp&p_Doc_Ref=MCADID0005964_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005964\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-connection-and-power-kit-busbars-altivar-process-modular-6e7cc59ef3%3Ase-70d9659e312963ee6324/download?source=1))
+- Source document: MCADID0005964\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-connection-and-power-kit-busbars-altivar-process-modular-6e7cc59ef3%3Ase-aadb5622ef579639bee7/download?source=1))
+- Source-model envelope: 613.8 × 309 × 346 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-connection-and-power-kit-busbars-altivar-process-modular-6e7cc59ef3%3Ase-aadb5622ef579639bee7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005964_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005964_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005964_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-connection-and-power-kit-busbars-altivar-process-modular-6e7cc59ef3%3Ase-70d9659e312963ee6324/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mains-connection-and-power-kit-busbars-altivar-process-modular-6e7cc59ef3/se-70d9659e312963ee6324)
 - Redistribution: unknown
 - Original SHA-256: be2d957d5642b8708c9e92c534cc4d5214378ad67b21e5afade311c264df224e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005964_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005964_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005964_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-connection-and-power-kit-busbars-altivar-process-modular-6e7cc59ef3%3Ase-70d9659e312963ee6324/download?source=1)
 - Delivery: original; DXF; 53836 bytes
 - Delivery SHA-256: be2d957d5642b8708c9e92c534cc4d5214378ad67b21e5afade311c264df224e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005964_3D-simplified.stp&p_Doc_Ref=MCADID0005964_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-connection-and-power-kit-busbars-altivar-process-modular-6e7cc59ef3%3Ase-aadb5622ef579639bee7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mains-connection-and-power-kit-busbars-altivar-process-modular-6e7cc59ef3/se-aadb5622ef579639bee7)
 - Redistribution: unknown
 - Original SHA-256: 2e015b7b0563e8b0d0918f98cfa32e12de17cb6b060b29aa5ce02bce68c94944
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005964_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005964_3D-simplified.stp&p_Doc_Ref=MCADID0005964_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mains-connection-and-power-kit-busbars-altivar-process-modular-6e7cc59ef3%3Ase-aadb5622ef579639bee7/download?source=1)
 - Delivery: source-bundle; ZIP; 105312 bytes
 - Delivery SHA-256: 0b55fad3ffcde02adf4c587e668c1cf6789442cd1ff9d31864bd4875686d3f75
 

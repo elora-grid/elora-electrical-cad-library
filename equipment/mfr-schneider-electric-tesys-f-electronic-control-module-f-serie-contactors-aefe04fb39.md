@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys F - Electronic Control Module F S
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys F - Electronic Control Module F Serie Contactors ([source](https://www.se.com/us/en/download/document/MCADPD0004196_3D-CAD/))
-- Source document: MCADPD0004196\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004196_2D-front.dxf&p_Doc_Ref=MCADPD0004196_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004196\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004196_3D-simplified.stp&p_Doc_Ref=MCADPD0004196_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 43.9 × 75.2 × 113.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004196_3D-simplified.stp&p_Doc_Ref=MCADPD0004196_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004196\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-electronic-control-module-f-serie-contactors-aefe04fb39%3Ase-c0da6e9c71f97cb45a52/download?source=1))
+- Source document: MCADPD0004196\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-electronic-control-module-f-serie-contactors-aefe04fb39%3Ase-95569ebc17bbd13852aa/download?source=1))
+- Source-model envelope: 43.9 × 75.2 × 113.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-electronic-control-module-f-serie-contactors-aefe04fb39%3Ase-95569ebc17bbd13852aa/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004196_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004196_2D-front.dxf&p_Doc_Ref=MCADPD0004196_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-electronic-control-module-f-serie-contactors-aefe04fb39%3Ase-c0da6e9c71f97cb45a52/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-electronic-control-module-f-serie-contactors-aefe04fb39/se-c0da6e9c71f97cb45a52)
 - Redistribution: unknown
 - Original SHA-256: 6dfbe6fdce430a49aaee4598dd8aace37f56e2a976b00d79c52ffb6cfa0c0524
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004196_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004196_2D-front.dxf&p_Doc_Ref=MCADPD0004196_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-electronic-control-module-f-serie-contactors-aefe04fb39%3Ase-c0da6e9c71f97cb45a52/download?source=1)
 - Delivery: original; DXF; 24284 bytes
 - Delivery SHA-256: 6dfbe6fdce430a49aaee4598dd8aace37f56e2a976b00d79c52ffb6cfa0c0524
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004196_3D-simplified.stp&p_Doc_Ref=MCADPD0004196_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-electronic-control-module-f-serie-contactors-aefe04fb39%3Ase-95569ebc17bbd13852aa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-electronic-control-module-f-serie-contactors-aefe04fb39/se-95569ebc17bbd13852aa)
 - Redistribution: unknown
 - Original SHA-256: bfb65a915c4e5b9ba95ecd41f146b253a2ab0165b92d1cdcb04d927f89c7d86d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004196_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004196_3D-simplified.stp&p_Doc_Ref=MCADPD0004196_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-electronic-control-module-f-serie-contactors-aefe04fb39%3Ase-95569ebc17bbd13852aa/download?source=1)
 - Delivery: source-bundle; ZIP; 126382 bytes
 - Delivery SHA-256: 0ca78437ddc2713e6408017127c4ef6c2b129512560dba30759f5cd92b345735
 

@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557180-copper-braid-lug-a7af203674%3Anhp-198861/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-557180-copper-braid-lug-a7af203674/nhp-198861)
 - Redistribution: unknown
 - Original SHA-256: 8542ff004b790443bed59e84e1f5c00539a1730ca3a7da220e5f3eb80f1d5198
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:00.842609+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557180-copper-braid-lug-a7af203674%3Anhp-198861/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557180-copper-braid-lug-a7af203674%3Anhp-198861/download?source=1)
 - Delivery: original; DWG; 34782 bytes
 - Delivery SHA-256: 8542ff004b790443bed59e84e1f5c00539a1730ca3a7da220e5f3eb80f1d5198
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557180-copper-braid-lug-a7af203674%3Anhp-198861/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 8542ff004b790443bed59e84e1f5c00539a1730ca3a7da220e5f3eb80f1d5198
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:00.842609+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557180-copper-braid-lug-a7af203674%3Anhp-198861/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557180-copper-braid-lug-a7af203674%3Anhp-198861/download?source=1)
 - Delivery: converted; DXF; 42611 bytes
 - Delivery SHA-256: 36e0c1036f5d9f709d9f91e77fd8f0fdc2a5b4943b20153edb0a8ee0b85ac14f
 

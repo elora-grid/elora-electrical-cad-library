@@ -34,7 +34,7 @@ Use the manufacturer configuration named Connection CP-S.DC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Connection CP-S.DC ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC272014F0B04&LanguageCode=en&DocumentPartId=_DC&Action=Launch))
-- Source document: 2CDC272014F0B04; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC272014F0B04&LanguageCode=en&DocumentPartId=_DC&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CDC272014F0B04; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-connection-cp-s-dc-20fc3258c9%3Aabb-d21d7bc6418164c66e01/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SVG
 - Purpose: Original manufacturer SVG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC272014F0B04&LanguageCode=en&DocumentPartId=_DC&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-connection-cp-s-dc-20fc3258c9%3Aabb-d21d7bc6418164c66e01/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-connection-cp-s-dc-20fc3258c9/abb-d21d7bc6418164c66e01)
 - Redistribution: unknown
 - Original SHA-256: c35e63fce7cea1692d111c730f4c9d188764131854a369efa093b1de300306e7
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC272014F0B04&LanguageCode=en&DocumentPartId=_DC&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC272014F0B04&LanguageCode=en&DocumentPartId=_DC&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-connection-cp-s-dc-20fc3258c9%3Aabb-d21d7bc6418164c66e01/download?source=1)
 - Delivery: original; SVG; 7415 bytes
 - Delivery SHA-256: c35e63fce7cea1692d111c730f4c9d188764131854a369efa093b1de300306e7
 

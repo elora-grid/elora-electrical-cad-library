@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 2.8V ([source](https://www.meanwell.com/Upload/PDF/HSP-300/HSP-300-SPEC.PDF#page=1))
-- Rated Current: 60A ([source](https://www.meanwell.com/Upload/PDF/HSP-300/HSP-300-SPEC.PDF#page=1))
-- Rated Power: 168W ([source](https://www.meanwell.com/Upload/PDF/HSP-300/HSP-300-SPEC.PDF#page=1))
+- Dc Voltage: 2.8V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hsp-300-datasheet/download))
+- Rated Current: 60A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hsp-300-datasheet/download))
+- Rated Power: 168W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hsp-300-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HSP-300-3D.zip is the original MEAN WELL archive. Open HSP-300.stp inside it to 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HSP-300. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HSP-300/HSP-300-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hsp-300-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HSP-300 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HSP-300/HSP-300-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hsp-300-2-8%3Afamily-cad-d6d8b381446bd9c4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d6d8b381446bd9c4cd973d7d938211e7b3f5fbf708a4dd0dab8ce4bbcaa4df4c

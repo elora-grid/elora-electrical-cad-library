@@ -36,9 +36,9 @@ Use the manufacturer configuration named PILOT LIGHT LED.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PILOT LIGHT LED ([source](https://www.se.com/us/en/download/document/MCADID0005475_3D-CAD/))
-- Source document: MCADID0005475\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005475_2D-front.dxf&p_Doc_Ref=MCADID0005475_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005475\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005475_3D-simplified.stp&p_Doc_Ref=MCADID0005475_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.1 × 28.5 × 53.2 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005475_3D-simplified.stp&p_Doc_Ref=MCADID0005475_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005475\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-led-4cdac5481e%3Ase-b7dcf2523c209636a9d6/download?source=1))
+- Source document: MCADID0005475\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-led-4cdac5481e%3Ase-a880a401c7ded6b284f8/download?source=1))
+- Source-model envelope: 28.1 × 28.5 × 53.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-led-4cdac5481e%3Ase-a880a401c7ded6b284f8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005475_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005475_2D-front.dxf&p_Doc_Ref=MCADID0005475_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-led-4cdac5481e%3Ase-b7dcf2523c209636a9d6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pilot-light-led-4cdac5481e/se-b7dcf2523c209636a9d6)
 - Redistribution: unknown
 - Original SHA-256: 4a8c3c79bdf0085a426987c566bb583355dff8950d22413333bb81c68caf3600
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005475_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005475_2D-front.dxf&p_Doc_Ref=MCADID0005475_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-led-4cdac5481e%3Ase-b7dcf2523c209636a9d6/download?source=1)
 - Delivery: original; DXF; 12419 bytes
 - Delivery SHA-256: 4a8c3c79bdf0085a426987c566bb583355dff8950d22413333bb81c68caf3600
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005475_3D-simplified.stp&p_Doc_Ref=MCADID0005475_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-led-4cdac5481e%3Ase-a880a401c7ded6b284f8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pilot-light-led-4cdac5481e/se-a880a401c7ded6b284f8)
 - Redistribution: unknown
 - Original SHA-256: 0319b4915cd8ad0a915171087e5e821ed03fbc93f088218983c0fb52c4121259
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005475_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005475_3D-simplified.stp&p_Doc_Ref=MCADID0005475_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pilot-light-led-4cdac5481e%3Ase-a880a401c7ded6b284f8/download?source=1)
 - Delivery: source-bundle; ZIP; 62259 bytes
 - Delivery SHA-256: 387e665480c1ccf4174e30056a9c8d587fb9bcdc2715ee99ba7c092f520c503e
 

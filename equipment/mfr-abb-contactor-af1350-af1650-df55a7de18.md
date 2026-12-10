@@ -34,7 +34,7 @@ Use the manufacturer configuration named Contactor, AF1350, AF1650.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor, AF1350, AF1650 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-7&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540930-7; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-7&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
+- Source document: 53540930-7; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af1350-af1650-df55a7de18%3Aabb-feff68d63a8ebd455179/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-7&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af1350-af1650-df55a7de18%3Aabb-feff68d63a8ebd455179/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-af1350-af1650-df55a7de18/abb-feff68d63a8ebd455179)
 - Redistribution: unknown
 - Original SHA-256: 321d3cff667e1f59437330c9b723c74bcae98bf52b76610ef1630293dbfd9105
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540930-7&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540930-7&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-af1350-af1650-df55a7de18%3Aabb-feff68d63a8ebd455179/download?source=1)
 - Delivery: original; PDF; 637651 bytes
 - Delivery SHA-256: 321d3cff667e1f59437330c9b723c74bcae98bf52b76610ef1630293dbfd9105
 

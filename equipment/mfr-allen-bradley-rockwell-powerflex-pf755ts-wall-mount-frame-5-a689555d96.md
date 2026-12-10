@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-Wall-Mount-Frame-5-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-5-a689555d96%3Anative-fabfc92d710cef027f64613a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-5-a689555d96/native-fabfc92d710cef027f64613a-step)
 - Redistribution: unknown
 - Original SHA-256: fabfc92d710cef027f64613a1dd0a8f93af9694ea011af1b252d14acf4d40c43
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-Wall-Mount-Frame-5-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-5-a689555d96%3Anative-fabfc92d710cef027f64613a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-Powerflex-PF755TS-Wall-Mount-Frame-5-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf755ts-wall-mount-frame-5-a689555d96%3Anative-fabfc92d710cef027f64613a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2343739 bytes
 - Delivery SHA-256: 127741d5e8179b04754f78db95ea7583d2d0ea044bca94764849f1e4fc8b90cd
 

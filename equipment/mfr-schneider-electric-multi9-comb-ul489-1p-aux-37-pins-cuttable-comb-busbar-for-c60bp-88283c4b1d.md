@@ -38,9 +38,9 @@ Use the manufacturer configuration named Multi9 Comb UL489 1P+Aux 37 pins Cuttab
 
 - Manufacturer drawing identity: Multi9 Comb UL489 1P+Aux 37 pins Cuttable Comb busbar for C60BP ([source](https://www.se.com/us/en/download/document/MCADFD0002522_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADFD0002522_3D-CAD/))
-- Source document: MCADFD0002522\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002522_2D-front.dxf&p_Doc_Ref=MCADFD0002522_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002522\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002522_3D-simplified.stp&p_Doc_Ref=MCADFD0002522_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 19.3 × 56.8 × 974.6 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002522_3D-simplified.stp&p_Doc_Ref=MCADFD0002522_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002522\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-ul489-1p-aux-37-pins-cuttable-comb-busbar-for-c60bp-88283c4b1d%3Ase-c97ebc2c317954340b57/download?source=1))
+- Source document: MCADFD0002522\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-ul489-1p-aux-37-pins-cuttable-comb-busbar-for-c60bp-88283c4b1d%3Ase-0b83e8980ca212cf9aac/download?source=1))
+- Source-model envelope: 19.3 × 56.8 × 974.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-ul489-1p-aux-37-pins-cuttable-comb-busbar-for-c60bp-88283c4b1d%3Ase-0b83e8980ca212cf9aac/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002522_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002522_2D-front.dxf&p_Doc_Ref=MCADFD0002522_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-ul489-1p-aux-37-pins-cuttable-comb-busbar-for-c60bp-88283c4b1d%3Ase-c97ebc2c317954340b57/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi9-comb-ul489-1p-aux-37-pins-cuttable-comb-busbar-for-c60bp-88283c4b1d/se-c97ebc2c317954340b57)
 - Redistribution: unknown
 - Original SHA-256: 10a429df06adf0634dbebc2641ab5d2471694493ae8a92566a84baa8fca935c1
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002522_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002522_2D-front.dxf&p_Doc_Ref=MCADFD0002522_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-ul489-1p-aux-37-pins-cuttable-comb-busbar-for-c60bp-88283c4b1d%3Ase-c97ebc2c317954340b57/download?source=1)
 - Delivery: original; DXF; 21107 bytes
 - Delivery SHA-256: 10a429df06adf0634dbebc2641ab5d2471694493ae8a92566a84baa8fca935c1
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002522_3D-simplified.stp&p_Doc_Ref=MCADFD0002522_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-ul489-1p-aux-37-pins-cuttable-comb-busbar-for-c60bp-88283c4b1d%3Ase-0b83e8980ca212cf9aac/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi9-comb-ul489-1p-aux-37-pins-cuttable-comb-busbar-for-c60bp-88283c4b1d/se-0b83e8980ca212cf9aac)
 - Redistribution: unknown
 - Original SHA-256: 1d18101df06c081e08ac2517869c72da2b6cee8f09c8b43d93532b984627f45e
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002522_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002522_3D-simplified.stp&p_Doc_Ref=MCADFD0002522_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-ul489-1p-aux-37-pins-cuttable-comb-busbar-for-c60bp-88283c4b1d%3Ase-0b83e8980ca212cf9aac/download?source=1)
 - Delivery: source-bundle; ZIP; 255045 bytes
 - Delivery SHA-256: 446d29c45ab93321242452fc8108dbcf847d57aab9db640fd283b12c380c30c9
 

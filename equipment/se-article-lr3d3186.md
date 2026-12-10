@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=LR3D3186_3D.stp&p_Doc_Ref=LR3D3186_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-lr3d3186%3Anative-e99ee6f3987b3f191f765191-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e99ee6f3987b3f191f765191db2e3dff300ff342e157b67b47d9259325eb7a78
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=LR3D3186_3D.stp&p_Doc_Ref=LR3D3186_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-lr3d3186%3Anative-e99ee6f3987b3f191f765191-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=LRD3326_2D+Front+View.dxf&p_Doc_Ref=LRD3326_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-lr3d3186%3Anative-921fd6ae1e20d09220997845-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 921fd6ae1e20d09220997845c5334bbe1952fc0d08e6b0e5c9d478e3fa459197
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=LRD3326_2D+Front+View.dxf&p_Doc_Ref=LRD3326_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-lr3d3186%3Anative-921fd6ae1e20d09220997845-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

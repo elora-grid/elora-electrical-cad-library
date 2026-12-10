@@ -38,7 +38,7 @@ Use the manufacturer configuration named MCCB TBPRO A160 3P.
 
 - Manufacturer drawing identity: MCCB TBPRO A160 3P ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 - Named pole configuration: 3P ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 130.1 × 93.7 × 74.3 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-A160-3P-3D-CAD-Block.stp))
+- Source-model envelope: 130.1 × 93.7 × 74.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e%3Anhp-151820/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-A160-3P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e%3Anhp-151819/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e/nhp-151819)
 - Redistribution: unknown
 - Original SHA-256: ac4c274dec8028f50ea065837f1f4ee1c01cee84555dbb5594ab088ffab754bf
@@ -110,9 +110,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:37.260670+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-A160-3P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e%3Anhp-151819/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-A160-3P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e%3Anhp-151819/download?source=1)
 - Delivery: original; DWG; 181673 bytes
 - Delivery SHA-256: ac4c274dec8028f50ea065837f1f4ee1c01cee84555dbb5594ab088ffab754bf
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Terasaki-MCCB-TBPRO-A160-3P-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-A160-3P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e%3Anhp-151819/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ac4c274dec8028f50ea065837f1f4ee1c01cee84555dbb5594ab088ffab754bf
@@ -129,9 +129,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:37.260670+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-A160-3P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e%3Anhp-151819/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-A160-3P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e%3Anhp-151819/download?source=1)
 - Delivery: converted; DXF; 756847 bytes
 - Delivery SHA-256: b6858c0895379f08982ce0d097025288123fcdc889d38e64163263b1f6d64323
 
@@ -139,7 +139,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-A160-3P-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e%3Anhp-151820/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e/nhp-151820)
 - Redistribution: unknown
 - Original SHA-256: 0133d912028c1fe7b5d472ebdc0fdca049d54a2ba23acd00b3da6d7839ac828b
@@ -148,9 +148,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:36:22.936077+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-A160-3P-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e%3Anhp-151820/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10039/Terasaki-MCCB-TBPRO-A160-3P-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-terasaki-mccb-tbpro-a160-3p-1920eeed3e%3Anhp-151820/download?source=1)
 - Delivery: source-bundle; ZIP; 957170 bytes
 - Delivery SHA-256: ab4f5283de683c98e879a6ad7dd1ecb1eee73821236f8f745ab36a0ed61e6b73
 

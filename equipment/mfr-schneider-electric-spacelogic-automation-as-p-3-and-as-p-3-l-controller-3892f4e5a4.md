@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB115402_2D-front.dxf&p_Doc_Ref=SB115402_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-automation-as-p-3-and-as-p-3-l-controller-3892f4e5a4%3Anative-c4404a1dbd98b0ecfe883bb3-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-automation-as-p-3-and-as-p-3-l-controller-3892f4e5a4/native-c4404a1dbd98b0ecfe883bb3-dxf)
 - Redistribution: unknown
 - Original SHA-256: c4404a1dbd98b0ecfe883bb3c584788fce0119d0710feac7d4eca57e40f346b3
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=SB115402_2D-front.dxf&p_Doc_Ref=SB115402_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-automation-as-p-3-and-as-p-3-l-controller-3892f4e5a4%3Anative-c4404a1dbd98b0ecfe883bb3-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115402_2D-front.dxf&p_Doc_Ref=SB115402_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-automation-as-p-3-and-as-p-3-l-controller-3892f4e5a4%3Anative-c4404a1dbd98b0ecfe883bb3-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 46615 bytes
 - Delivery SHA-256: d4a6fbf5aab943b4db75382209fd73f620ade105076ba8c8fed3e70ded686613
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB115402_3D-simplified.stp&p_Doc_Ref=SB115402_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-automation-as-p-3-and-as-p-3-l-controller-3892f4e5a4%3Anative-18285efcd2aeeb8e4de9fd96-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-automation-as-p-3-and-as-p-3-l-controller-3892f4e5a4/native-18285efcd2aeeb8e4de9fd96-step)
 - Redistribution: unknown
 - Original SHA-256: 18285efcd2aeeb8e4de9fd961008e23b9ed0c58d87668b54943dc5410e5a9fb6
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=SB115402_3D-simplified.stp&p_Doc_Ref=SB115402_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-automation-as-p-3-and-as-p-3-l-controller-3892f4e5a4%3Anative-18285efcd2aeeb8e4de9fd96-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115402_3D-simplified.stp&p_Doc_Ref=SB115402_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-automation-as-p-3-and-as-p-3-l-controller-3892f4e5a4%3Anative-18285efcd2aeeb8e4de9fd96-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1250824 bytes
 - Delivery SHA-256: 026fad676ae783963646866aa9981590f4644eb44d68c7891a65481f0821dffe
 

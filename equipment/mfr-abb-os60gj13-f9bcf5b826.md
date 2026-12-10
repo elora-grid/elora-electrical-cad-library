@@ -39,9 +39,9 @@ OS60GJ13, OS60GJ13P, dxf-file, 1SCC301796F0001
 
 - Manufacturer configuration: OS60GJ13, OS60GJ13P, dxf-file, 1SCC301796F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301796F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS60GJ13 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301796F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC301796F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301796F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OS60GJ13.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJ13.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 126 × 118 × 193.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJ13.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC301796F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gj13-f9bcf5b826%3Aabb-189fcceb1adbaa3b4cba/download?source=1))
+- Source document: OS60GJ13.IGS ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gj13-f9bcf5b826%3Aabb-8d14aaf5fe59e142c033/download?source=1))
+- Source-model envelope: 126 × 118 × 193.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gj13-f9bcf5b826%3Aabb-8d14aaf5fe59e142c033/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301796F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301796F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gj13-f9bcf5b826%3Aabb-189fcceb1adbaa3b4cba/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os60gj13-f9bcf5b826/abb-189fcceb1adbaa3b4cba)
 - Redistribution: unknown
 - Original SHA-256: 25b83ffbfb8762b8c97bacaee0a0ded7e9cd40496fd1eb0496193d8063b8c8ef
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301796F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301796F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gj13-f9bcf5b826%3Aabb-189fcceb1adbaa3b4cba/download?source=1)
 - Delivery: original; DXF; 3038285 bytes
 - Delivery SHA-256: 25b83ffbfb8762b8c97bacaee0a0ded7e9cd40496fd1eb0496193d8063b8c8ef
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJ13.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gj13-f9bcf5b826%3Aabb-8d14aaf5fe59e142c033/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os60gj13-f9bcf5b826/abb-8d14aaf5fe59e142c033)
 - Redistribution: unknown
 - Original SHA-256: b352e96a4f5ecbef31441271408a93860773b8ec83bd84068915b5e3787ad750
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJ13.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS60GJ13.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gj13-f9bcf5b826%3Aabb-8d14aaf5fe59e142c033/download?source=1)
 - Delivery: source-bundle; ZIP; 364616 bytes
 - Delivery SHA-256: 9b3729ad8d73ace44987da952a4df4b9b217eba2db20d9d9b90e172112dd3562
 

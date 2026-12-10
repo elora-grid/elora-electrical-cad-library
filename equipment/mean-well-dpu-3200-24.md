@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/DPU-3200/DPU-3200-SPEC.PDF#page=2))
-- Rated Current: 133A ([source](https://www.meanwell.com/Upload/PDF/DPU-3200/DPU-3200-SPEC.PDF#page=2))
-- Rated Power: 3192W ([source](https://www.meanwell.com/Upload/PDF/DPU-3200/DPU-3200-SPEC.PDF#page=2))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-dpu-3200-datasheet/download))
+- Rated Current: 133A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-dpu-3200-datasheet/download))
+- Rated Power: 3192W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-dpu-3200-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ DPU-3200-3D.zip is the original MEAN WELL archive. Open DPU-3200\_0417.stp insid
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=DPU-3200. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/DPU-3200/DPU-3200-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-dpu-3200-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the DPU-3200 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/DPU-3200/DPU-3200-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-dpu-3200-24%3Afamily-cad-460ff60fde42f949/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 460ff60fde42f9497acd63d587d64e15675b0ea3fb4703a0830984819939b8f9

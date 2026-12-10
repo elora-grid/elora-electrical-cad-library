@@ -39,8 +39,8 @@ SWITCH FUSE, FUSIBLE DISCONNECT SWITCH, OS400B03, 1SCA022737R4900, OS400B03P, 1S
 
 - Manufacturer configuration: SWITCH FUSE, FUSIBLE DISCONNECT SWITCH, OS400B03, 1SCA022737R4900, OS400B03P, 1SCA022719R0840, OS400D03, 1SCA022753R1000, OS400D03P, 1SCA022719R0250, OS400J03, 1SCA022755R0810, OS400J03P, 1SCA022719R1140, OS400\_B\_D\_J\_03.stp, stp-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400_B_D_J_03.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS400 B D J 03 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400_B_D_J_03.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS400\_B\_D\_J\_03.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400_B_D_J_03.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 229.6 × 176.2 × 256.1 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400_B_D_J_03.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS400\_B\_D\_J\_03.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400-b-d-j-03-3c5e0f178d%3Aabb-18704c4789d4ea9390d9/download?source=1))
+- Source-model envelope: 229.6 × 176.2 × 256.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400-b-d-j-03-3c5e0f178d%3Aabb-18704c4789d4ea9390d9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400_B_D_J_03.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS400_B_D_J_03.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400-b-d-j-03-3c5e0f178d%3Aabb-18704c4789d4ea9390d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400-b-d-j-03-3c5e0f178d/abb-18704c4789d4ea9390d9)
 - Redistribution: unknown
 - Original SHA-256: 8aefc90569c3ca968d1ebda8ab43e5b31a75448e63173d46a60f4b0158e85dde
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400_B_D_J_03.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400_B_D_J_03.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400-b-d-j-03-3c5e0f178d%3Aabb-18704c4789d4ea9390d9/download?source=1)
 - Delivery: original; STEP; 2960969 bytes
 - Delivery SHA-256: 8aefc90569c3ca968d1ebda8ab43e5b31a75448e63173d46a60f4b0158e85dde
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named Contactor for charging post Easy TeSys 
 
 - Manufacturer drawing identity: Contactor for charging post Easy TeSys Control 3P 3NO ([source](https://www.se.com/us/en/download/document/SB115162_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/SB115162_3D-CAD/))
-- Source document: SB115162\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115162_2D-front.dxf&p_Doc_Ref=SB115162_3D-CAD&p_enDocType=CAD))
-- Source document: SB115162\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115162_3D-simplified.stp&p_Doc_Ref=SB115162_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 168.5 × 197 × 181.7 mm ([source](https://download.se.com/files?p_File_Name=SB115162_3D-simplified.stp&p_Doc_Ref=SB115162_3D-CAD&p_enDocType=CAD))
+- Source document: SB115162\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-for-charging-post-easy-tesys-control-3p-3no-a0076be7d8%3Ase-6fdd26c04264a4c63088/download?source=1))
+- Source document: SB115162\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-for-charging-post-easy-tesys-control-3p-3no-a0076be7d8%3Ase-d79eba62b154064ad05b/download?source=1))
+- Source-model envelope: 168.5 × 197 × 181.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-for-charging-post-easy-tesys-control-3p-3no-a0076be7d8%3Ase-d79eba62b154064ad05b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115162_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115162_2D-front.dxf&p_Doc_Ref=SB115162_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-for-charging-post-easy-tesys-control-3p-3no-a0076be7d8%3Ase-6fdd26c04264a4c63088/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-for-charging-post-easy-tesys-control-3p-3no-a0076be7d8/se-6fdd26c04264a4c63088)
 - Redistribution: unknown
 - Original SHA-256: a72b41d052447002a4ab642200cc3ae45586e388715c15e9b43d9dfdc3b90d47
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115162_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115162_2D-front.dxf&p_Doc_Ref=SB115162_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-for-charging-post-easy-tesys-control-3p-3no-a0076be7d8%3Ase-6fdd26c04264a4c63088/download?source=1)
 - Delivery: original; DXF; 59489 bytes
 - Delivery SHA-256: a72b41d052447002a4ab642200cc3ae45586e388715c15e9b43d9dfdc3b90d47
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115162_3D-simplified.stp&p_Doc_Ref=SB115162_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-for-charging-post-easy-tesys-control-3p-3no-a0076be7d8%3Ase-d79eba62b154064ad05b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-for-charging-post-easy-tesys-control-3p-3no-a0076be7d8/se-d79eba62b154064ad05b)
 - Redistribution: unknown
 - Original SHA-256: 49d0cbd89e03789151725ba6ee7a23440b6c43eddad92f6b3f3a3c6817fa2fe3
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115162_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115162_3D-simplified.stp&p_Doc_Ref=SB115162_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-for-charging-post-easy-tesys-control-3p-3no-a0076be7d8%3Ase-d79eba62b154064ad05b/download?source=1)
 - Delivery: source-bundle; ZIP; 420237 bytes
 - Delivery SHA-256: 5cffeaae0720ca9cacf2f3d1f7e685bdd35c10d21150d7f90edf1b987a3173e3
 

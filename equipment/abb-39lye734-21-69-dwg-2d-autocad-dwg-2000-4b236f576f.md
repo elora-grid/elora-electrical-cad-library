@@ -39,10 +39,10 @@ The supplied configuration is “39LYE734\_21.69”. Keep those frame, mounting 
 - Source configurations grouped on this page: 39LYE734\_21.69; 39LYE734: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 39LYE734\_21.69; 39LYE734 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 39LYE734 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 39LYE734\_21.69; 39LYE734 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
+- Manufacturer reference: 39LYE734 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f%3Afc34f0d458a0c3a07f87/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f%3Afc34f0d458a0c3a07f87/download?source=1))
+- Manufacturer reference: 39LYE734\_21.69; 39LYE734 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f%3Af2b867a358583e741806/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f%3Af2b867a358583e741806/download?source=1))
 
 ## What the equipment does
 
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 39LYE734
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f%3Afc34f0d458a0c3a07f87/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f/fc34f0d458a0c3a07f87)
 - Redistribution: unknown
 - Original SHA-256: fc34f0d458a0c3a07f87520c91fd8725ed9f4b3a3d27dfedf109cb884d4a777e
@@ -150,9 +150,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:35:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f%3Afc34f0d458a0c3a07f87/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f%3Afc34f0d458a0c3a07f87/download?source=1)
 - Delivery: original; PDF; 148191 bytes
 - Delivery SHA-256: fc34f0d458a0c3a07f87520c91fd8725ed9f4b3a3d27dfedf109cb884d4a777e
 
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 39LYE734\_21.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f%3Af2b867a358583e741806/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f/f2b867a358583e741806)
 - Redistribution: unknown
 - Original SHA-256: f2b867a358583e741806c91819131a995ce2204835e9c7387c479dffbc463521
@@ -169,9 +169,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:03:33Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f%3Af2b867a358583e741806/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f%3Af2b867a358583e741806/download?source=1)
 - Delivery: original; IGS; 38410522 bytes
 - Delivery SHA-256: f2b867a358583e741806c91819131a995ce2204835e9c7387c479dffbc463521
 
@@ -179,7 +179,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 39LYE734\_21.69, revision C. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f%3Aofficial-dxf-8c2949dccb0377001c76/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

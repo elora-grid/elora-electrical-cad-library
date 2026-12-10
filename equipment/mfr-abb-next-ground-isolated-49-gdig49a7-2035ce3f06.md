@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900814D0202&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT Ground Isolated 49 - GDIG49A7 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900814D0202&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900814D0202; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900814D0202&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 306.8 × 133.9 × 228.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900814D0202&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900814D0202; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-ground-isolated-49-gdig49a7-2035ce3f06%3Aabb-19cfb126579a24e7891f/download?source=1))
+- Source-model envelope: 306.8 × 133.9 × 228.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-ground-isolated-49-gdig49a7-2035ce3f06%3Aabb-19cfb126579a24e7891f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900814D0202&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900814D0202&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-ground-isolated-49-gdig49a7-2035ce3f06%3Aabb-19cfb126579a24e7891f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-ground-isolated-49-gdig49a7-2035ce3f06/abb-19cfb126579a24e7891f)
 - Redistribution: unknown
 - Original SHA-256: a05b2651416537da2ae09c1d2fd8a09e6dd4e1f089e510a9a6bdce6e64611c32
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900814D0202&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900814D0202&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-ground-isolated-49-gdig49a7-2035ce3f06%3Aabb-19cfb126579a24e7891f/download?source=1)
 - Delivery: original; ZIP; 745541 bytes
 - Delivery SHA-256: a05b2651416537da2ae09c1d2fd8a09e6dd4e1f089e510a9a6bdce6e64611c32
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named grounding accessory kit for PowerLogic 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: grounding accessory kit for PowerLogic PM5000 ([source](https://www.se.com/us/en/download/document/METSEPM55GRMD_3D/))
-- Source document: METSEPM55GRMD\_3D; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=METSEPM55GRMD_3D&p_enDocType=CAD))
-- Source-model envelope: 28.2 × 16.7 × 47.1 mm ([source](https://download.se.com/files?p_Doc_Ref=METSEPM55GRMD_3D&p_enDocType=CAD))
+- Source document: METSEPM55GRMD\_3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-grounding-accessory-kit-for-powerlogic-pm5000-b608e4e1f1%3Ase-140201766572c5748925/download?source=1))
+- Source-model envelope: 28.2 × 16.7 × 47.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-grounding-accessory-kit-for-powerlogic-pm5000-b608e4e1f1%3Ase-140201766572c5748925/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEPM55GRMD_3D/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=METSEPM55GRMD_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-grounding-accessory-kit-for-powerlogic-pm5000-b608e4e1f1%3Ase-140201766572c5748925/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-grounding-accessory-kit-for-powerlogic-pm5000-b608e4e1f1/se-140201766572c5748925)
 - Redistribution: unknown
 - Original SHA-256: c2e2b7ccc348c6229908dcdb03ac4f0f2bf83b5eb660977dfd5a9cee426608bc
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEPM55GRMD_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=METSEPM55GRMD_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-grounding-accessory-kit-for-powerlogic-pm5000-b608e4e1f1%3Ase-140201766572c5748925/download?source=1)
 - Delivery: source-bundle; ZIP; 130784 bytes
 - Delivery SHA-256: 0025f4fdbccf1817d4b6b073588032e17e294f786c811f8d19f32a3879689083
 

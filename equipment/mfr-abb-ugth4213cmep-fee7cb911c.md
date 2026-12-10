@@ -36,7 +36,7 @@ UGTH4213CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UGTH4213CMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UGTH4213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UGTH4213CMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UGTH4213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UGTH4213CMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UGTH4213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UGTH4213CMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ugth4213cmep-fee7cb911c%3Aabb-7198a39896165b4b652d/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UGTH4213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ugth4213cmep-fee7cb911c%3Aabb-7198a39896165b4b652d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ugth4213cmep-fee7cb911c/abb-7198a39896165b4b652d)
 - Redistribution: unknown
 - Original SHA-256: 07326d8b35dee6261af79a01b0d318c240ab70525324d2163a79790e5641b0e1
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UGTH4213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UGTH4213CMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ugth4213cmep-fee7cb911c%3Aabb-7198a39896165b4b652d/download?source=1)
 - Delivery: original; PDF; 172456 bytes
 - Delivery SHA-256: 07326d8b35dee6261af79a01b0d318c240ab70525324d2163a79790e5641b0e1
 

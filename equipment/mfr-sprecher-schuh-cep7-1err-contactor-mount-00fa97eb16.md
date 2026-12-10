@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Sprecher-Schuh-CEP7-1ERR-Contactor-Mount-3D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-cep7-1err-contactor-mount-00fa97eb16%3Anhp-175907/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-cep7-1err-contactor-mount-00fa97eb16/nhp-175907)
 - Redistribution: unknown
 - Original SHA-256: cfb27ff37e311a629d9123f504f6c9bb27d98e435bd60d40cd8533152a2ea2f0
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:51:34.151717+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Sprecher-Schuh-CEP7-1ERR-Contactor-Mount-3D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-cep7-1err-contactor-mount-00fa97eb16%3Anhp-175907/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Sprecher-Schuh-CEP7-1ERR-Contactor-Mount-3D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-cep7-1err-contactor-mount-00fa97eb16%3Anhp-175907/download?source=1)
 - Delivery: original; DWG; 371485 bytes
 - Delivery SHA-256: cfb27ff37e311a629d9123f504f6c9bb27d98e435bd60d40cd8533152a2ea2f0
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Sprecher-Schuh-CEP7-1ERR-Contactor-Mount-3D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Sprecher-Schuh-CEP7-1ERR-Contactor-Mount-3D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-cep7-1err-contactor-mount-00fa97eb16%3Anhp-175907/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: cfb27ff37e311a629d9123f504f6c9bb27d98e435bd60d40cd8533152a2ea2f0
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:51:34.151717+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Sprecher-Schuh-CEP7-1ERR-Contactor-Mount-3D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-cep7-1err-contactor-mount-00fa97eb16%3Anhp-175907/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Sprecher-Schuh-CEP7-1ERR-Contactor-Mount-3D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-cep7-1err-contactor-mount-00fa97eb16%3Anhp-175907/download?source=1)
 - Delivery: converted; DXF; 1702252 bytes
 - Delivery SHA-256: 99e2fd87e67ca6ae3cda8ea02974c51655905521028ef791eab6e42041d78d55
 

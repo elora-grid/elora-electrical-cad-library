@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A5391&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs880-01-r6-flange-c17d9aed8e%3Anative-d53318de2ded817b8e297e76-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-acs880-01-r6-flange-c17d9aed8e/native-d53318de2ded817b8e297e76-zip)
 - Redistribution: unknown
 - Original SHA-256: d53318de2ded817b8e297e76af3a1e6683101f0f05e229b16422ed9a439f28ed
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A5391&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs880-01-r6-flange-c17d9aed8e%3Anative-d53318de2ded817b8e297e76-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A5391&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-acs880-01-r6-flange-c17d9aed8e%3Anative-d53318de2ded817b8e297e76-zip/download?source=1)
 - Delivery: original; ZIP; 55125773 bytes
 - Delivery SHA-256: d53318de2ded817b8e297e76af3a1e6683101f0f05e229b16422ed9a439f28ed
 

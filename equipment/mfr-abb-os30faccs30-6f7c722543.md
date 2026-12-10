@@ -39,8 +39,8 @@ OS30FACCS30, 1SCA108822R1001, stp-file, FUSIBLE DISCONNECT SWITCH
 
 - Manufacturer configuration: OS30FACCS30, 1SCA108822R1001, stp-file, FUSIBLE DISCONNECT SWITCH ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACCS30.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS30FACCS30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACCS30.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS30FACCS30.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACCS30.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 113 × 118.4 × 127.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACCS30.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS30FACCS30.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os30faccs30-6f7c722543%3Aabb-ef6831209a7f0721810a/download?source=1))
+- Source-model envelope: 113 × 118.4 × 127.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os30faccs30-6f7c722543%3Aabb-ef6831209a7f0721810a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACCS30.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACCS30.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os30faccs30-6f7c722543%3Aabb-ef6831209a7f0721810a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os30faccs30-6f7c722543/abb-ef6831209a7f0721810a)
 - Redistribution: unknown
 - Original SHA-256: 823a47e32038b9c13aa524e74a504ea70e24a62f84c8e35acb467369efcb195b
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACCS30.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACCS30.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os30faccs30-6f7c722543%3Aabb-ef6831209a7f0721810a/download?source=1)
 - Delivery: source-bundle; ZIP; 95677 bytes
 - Delivery SHA-256: 31a65043a05334a55cca66e487e5ab280bd921b7b92807a3112d0d06e1dac94c
 

@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D mechanical model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSW_120xx/PSW_120xx.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psw-120xx%3Aaltech-psw-120xx-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-psw-120xx/altech-psw-120xx-step)
 - Redistribution: unknown
 - Original SHA-256: 580411536ca668dd5caabef4ceacf5f1543e5e014f1ca6ceffa819093c6bfa0f
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech Corporation
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSW_120xx/PSW_120xx.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psw-120xx%3Aaltech-psw-120xx-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSW_120xx/PSW_120xx.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psw-120xx%3Aaltech-psw-120xx-step/download?source=1)
 - Delivery: original; STEP; 2523295 bytes
 - Delivery SHA-256: 580411536ca668dd5caabef4ceacf5f1543e5e014f1ca6ceffa819093c6bfa0f
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSW_120xx/PSW_120xx_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psw-120xx%3Aaltech-psw-120xx-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b9a77bd55fa05fa7f5cfbbf936f841494ddce495072bf8426a26dd46cd9bc5dc
@@ -115,13 +115,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PSW\_120xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSW_120xx/PSW_120xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psw-120xx%3Aaltech-psw-120xx-dxf/download?source=1)
 
 ### PSW\_120xx\_D.dxf
 
 - Format: DXF
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSW_120xx/PSW_120xx_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psw-120xx%3Aaltech-psw-120xx-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 981de26102fdc9780d42d3ee298c3bb408c351b1c60941ae54070ce073e38e0c
@@ -130,6 +130,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PSW\_120xx DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSW_120xx/PSW_120xx_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psw-120xx%3Aaltech-psw-120xx-dxf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://kz.obo-bettermann.com/out/pictures/master/product/11/6042201_KSTP1.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6042201%3Anative-69603ccb80a2450cfa342a94-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/obo-bettermann-article-6042201/native-69603ccb80a2450cfa342a94-step)
 - Redistribution: unknown
 - Original SHA-256: 69603ccb80a2450cfa342a940e7472e2b52c7e3e0ac4ad25c17365e7c03c0bba
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: OBO Bettermann
 - [Hosting evidence](https://www.obo-bettermann.com/en-xi/products/add-on-tee-35-ft-100-zinc-6042201.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://kz.obo-bettermann.com/out/pictures/master/product/11/6042201_KSTP1.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6042201%3Anative-69603ccb80a2450cfa342a94-step/download?source=1)
 - [Rights evidence](https://www.obo-bettermann.com/en-xi/products/add-on-tee-35-ft-100-zinc-6042201.html)
 - Delivery: original; STEP; 473261 bytes
 - Delivery SHA-256: 69603ccb80a2450cfa342a940e7472e2b52c7e3e0ac4ad25c17365e7c03c0bba

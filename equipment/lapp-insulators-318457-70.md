@@ -40,14 +40,14 @@ Use the 318457-70 column on PDF page 1. The download is the complete catalogue, 
 
 ## Source-linked technical facts
 
-- Leakage Distance, Reference Standard, in. \[mm\]: 99 \[2515\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/550kV.pdf#page=1))
-- Leakage Distance, High Leak, in. \[mm\]: 135 \[3429\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/550kV.pdf#page=1))
-- Leakage Distance, Extra High Leak, inches \[mm\]: 155 \[3937\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/550kV.pdf#page=1))
-- Cantilever Strength, lbs. \[kN\]: 4500 \[20.0\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/550kV.pdf#page=1))
-- Tensile Strength, lbs. \[kN\]: 40000 \[177.9\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/550kV.pdf#page=1))
-- Compression Strength, lbs. \[kN\]: 120000 \[533.8\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/550kV.pdf#page=1))
-- Impulse Withstand, kV: 550 ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/550kV.pdf#page=1))
-- Net Weight, Each, lbs. \[kg\]: 220.5 \[100.0\] ([source](https://us.lappinsulators.com/wp-content/uploads/2026/07/550kV.pdf#page=1))
+- Leakage Distance, Reference Standard, in. \[mm\]: 99 \[2515\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318457-70%3Acatalogue/download?source=1))
+- Leakage Distance, High Leak, in. \[mm\]: 135 \[3429\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318457-70%3Acatalogue/download?source=1))
+- Leakage Distance, Extra High Leak, inches \[mm\]: 155 \[3937\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318457-70%3Acatalogue/download?source=1))
+- Cantilever Strength, lbs. \[kN\]: 4500 \[20.0\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318457-70%3Acatalogue/download?source=1))
+- Tensile Strength, lbs. \[kN\]: 40000 \[177.9\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318457-70%3Acatalogue/download?source=1))
+- Compression Strength, lbs. \[kN\]: 120000 \[533.8\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318457-70%3Acatalogue/download?source=1))
+- Impulse Withstand, kV: 550 ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318457-70%3Acatalogue/download?source=1))
+- Net Weight, Each, lbs. \[kg\]: 220.5 \[100.0\] ([source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318457-70%3Acatalogue/download?source=1))
 
 ## What the equipment does
 
@@ -71,7 +71,7 @@ Use 550kV.pdf to read the original sheet, including its annotations and any mark
 
 LAPP Insulators supplied the original files through https://us.lappinsulators.com/documentation/. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [LAPP Insulators official source](https://us.lappinsulators.com/wp-content/uploads/2026/07/550kV.pdf#page=1)
+- [LAPP Insulators official source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318457-70%3Acatalogue/download?source=1)
 
 ## Choosing a file
 
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer catalogue with 318457-70 data and outline references on PDF page 1
-- [Official source](https://us.lappinsulators.com/wp-content/uploads/2026/07/550kV.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318457-70%3Acatalogue/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/lapp-insulators-318457-70/catalogue)
 - Redistribution: unknown
 - Original SHA-256: bfd48f098ca639dc145d01f62b045f29a0d268aa840ebc11452d2a4f2811f930
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://us.lappinsulators.com/documentation/)
 - Rights review: Current manufacturer download listing and the complete catalogue text were inspected. No explicit reproduction prohibition was identified in this catalogue. Copyright remains with the named manufacturer; no redistribution licence is asserted.
 - [Rights evidence](https://us.lappinsulators.com/documentation/)
-- [Rights evidence](https://us.lappinsulators.com/wp-content/uploads/2026/07/550kV.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/lapp-insulators-318457-70%3Acatalogue/download?source=1)
 - Delivery: original; PDF; 196775 bytes
 - Delivery SHA-256: bfd48f098ca639dc145d01f62b045f29a0d268aa840ebc11452d2a4f2811f930
 

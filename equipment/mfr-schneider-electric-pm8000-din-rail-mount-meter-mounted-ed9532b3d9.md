@@ -37,9 +37,9 @@ Use the manufacturer configuration named PM8000 DIN Rail Mount Meter - Mounted.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM8000 DIN Rail Mount Meter - Mounted ([source](https://www.se.com/us/en/download/document/MCADDE0000237_3D-CAD/))
-- Source document: MCADDE0000237\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000237_2D-front.dxf&p_Doc_Ref=MCADDE0000237_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000237\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000237_3D-simplified.stp&p_Doc_Ref=MCADDE0000237_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 91.7 × 107.6 × 89.1 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000237_3D-simplified.stp&p_Doc_Ref=MCADDE0000237_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000237\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-din-rail-mount-meter-mounted-ed9532b3d9%3Ase-778bb2e8d9b59c25cd41/download?source=1))
+- Source document: MCADDE0000237\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-din-rail-mount-meter-mounted-ed9532b3d9%3Ase-ce6c5510e4c8bce478fe/download?source=1))
+- Source-model envelope: 91.7 × 107.6 × 89.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-din-rail-mount-meter-mounted-ed9532b3d9%3Ase-ce6c5510e4c8bce478fe/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000237_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000237_2D-front.dxf&p_Doc_Ref=MCADDE0000237_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-din-rail-mount-meter-mounted-ed9532b3d9%3Ase-778bb2e8d9b59c25cd41/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm8000-din-rail-mount-meter-mounted-ed9532b3d9/se-778bb2e8d9b59c25cd41)
 - Redistribution: unknown
 - Original SHA-256: be3aa33691400e0cf5d28f7d537a10d4bb029536cd043245745b5510595d97a8
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000237_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000237_2D-front.dxf&p_Doc_Ref=MCADDE0000237_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-din-rail-mount-meter-mounted-ed9532b3d9%3Ase-778bb2e8d9b59c25cd41/download?source=1)
 - Delivery: original; DXF; 43119 bytes
 - Delivery SHA-256: be3aa33691400e0cf5d28f7d537a10d4bb029536cd043245745b5510595d97a8
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000237_3D-simplified.stp&p_Doc_Ref=MCADDE0000237_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-din-rail-mount-meter-mounted-ed9532b3d9%3Ase-ce6c5510e4c8bce478fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm8000-din-rail-mount-meter-mounted-ed9532b3d9/se-ce6c5510e4c8bce478fe)
 - Redistribution: unknown
 - Original SHA-256: 21adba083cf3c9cffa85efb94a5d59719ff0b122bf683ae73b7ae236951d350d
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000237_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000237_3D-simplified.stp&p_Doc_Ref=MCADDE0000237_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm8000-din-rail-mount-meter-mounted-ed9532b3d9%3Ase-ce6c5510e4c8bce478fe/download?source=1)
 - Delivery: source-bundle; ZIP; 337166 bytes
 - Delivery SHA-256: 0d61204a8ab40e38800285264d5d46099629177fc30ec9e9e6e7551d0e930ea9
 

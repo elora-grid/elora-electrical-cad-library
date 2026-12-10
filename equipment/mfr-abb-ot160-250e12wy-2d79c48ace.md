@@ -37,7 +37,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC304007F0001, OT160E12WY, OT200E12WY, OT250E12WY, OT160E12WYP, OT200E12WYP, OT250E12WYP, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304007F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT160-250E12WY ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304007F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC304007F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304007F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC304007F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160-250e12wy-2d79c48ace%3Aabb-966ba1dcf2284593d3fa/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304007F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160-250e12wy-2d79c48ace%3Aabb-966ba1dcf2284593d3fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot160-250e12wy-2d79c48ace/abb-966ba1dcf2284593d3fa)
 - Redistribution: unknown
 - Original SHA-256: f4bf828ccdfe4f6c749f0770536d36b0dba63ac22997d3f9cd42a241e582dc89
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304007F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304007F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot160-250e12wy-2d79c48ace%3Aabb-966ba1dcf2284593d3fa/download?source=1)
 - Delivery: source-bundle; ZIP; 221473 bytes
 - Delivery SHA-256: 5c230d156a061c651d96585d998aeaea9d666b370c4993aa1ae8016594650fb4
 

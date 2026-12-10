@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference cnk-ta26269m-cybersecurity-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/sagfw2dc/cnk-ta26269m-cybersecurity-uk.pdf?rnd=134249521423600000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-650-plc-adf6abaaf9%3A219a5936604c94ca85b3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 219a5936604c94ca85b32218dbde457eb0bf50f2417971a579a1f8bf050d4ac5
@@ -96,14 +96,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:21Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/sagfw2dc/cnk-ta26269m-cybersecurity-uk.pdf?rnd=134249521423600000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-650-plc-adf6abaaf9%3A219a5936604c94ca85b3/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ie-650-modules-2d-pdfs.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference ie-650-modules-2d-pdfs.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/4lndkt0t/ie-650-modules-2d-pdfs.zip?rnd=133870161444000000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-650-plc-adf6abaaf9%3A8bbd4d5f7bbbd9a8d6d2/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8bbd4d5f7bbbd9a8d6d21ad4664a7b133bf74ee7f7629fafc6443dc8105b28b5
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:34Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/4lndkt0t/ie-650-modules-2d-pdfs.zip?rnd=133870161444000000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-650-plc-adf6abaaf9%3A8bbd4d5f7bbbd9a8d6d2/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

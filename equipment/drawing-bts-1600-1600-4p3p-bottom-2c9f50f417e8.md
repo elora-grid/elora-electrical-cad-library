@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-1600\_1600-4P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8%3Acad-bts-1600-1600-4p3p-bottom-dwg-5c599e92df5336/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS WITH XMD/BTS-1600\_1600-4P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8/cad-bts-1600-1600-4p3p-bottom-dwg-5c599e92df5336)
 - Redistribution: unknown
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-1600\_1600-4P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8%3Acad-bts-1600-1600-4p3p-bottom-dwg-5c599e92df5336/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-1600\_1600-4P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8/cad-bts-1600-1600-4p3p-bottom-dwg-67cf5caa145386)
 - Redistribution: unknown
@@ -157,7 +157,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-1600\_1600-4P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8%3Acad-bts-1600-1600-4p3p-bottom-dwg-5c599e92df5336/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS WITH XMD/BTS-1600\_1600-4P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8/cad-bts-1600-1600-4p3p-front-dwg-ea54f8ee62174f)
 - Redistribution: unknown
@@ -187,7 +187,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-1600\_1600-4P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8%3Acad-bts-1600-1600-4p3p-bottom-dwg-5c599e92df5336/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-1600\_1600-4P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8/cad-bts-1600-1600-4p3p-front-dwg-45b1661a89032c)
 - Redistribution: unknown
@@ -217,7 +217,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-1600\_1600-4P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8%3Acad-bts-1600-1600-4p3p-bottom-dwg-5c599e92df5336/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS WITH XMD/BTS-1600\_1600-4P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8/cad-bts-1600-1600-4p3p-top-dwg-2e11ae2c4b715e)
 - Redistribution: unknown
@@ -247,7 +247,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BTS-1600\_1600-4P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8%3Acad-bts-1600-1600-4p3p-bottom-dwg-5c599e92df5336/download?source=1)
 - Archive member: Tembreak 1/BTS/BTS-1600\_1600-4P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bts-1600-1600-4p3p-bottom-2c9f50f417e8/cad-bts-1600-1600-4p3p-top-dwg-051cd9a728f0ef)
 - Redistribution: unknown

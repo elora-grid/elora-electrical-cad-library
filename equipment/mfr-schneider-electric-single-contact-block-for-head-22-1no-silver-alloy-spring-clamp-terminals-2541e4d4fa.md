@@ -36,9 +36,9 @@ Use the manufacturer configuration named Single contact block for head Ø22 1NO 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Single contact block for head Ø22 1NO silver alloy spring clamp terminals ([source](https://www.se.com/us/en/download/document/MCADID0002816_3D-CAD/))
-- Source document: MCADID0002816\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002816_2D-front.dxf&p_Doc_Ref=MCADID0002816_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002816\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002816_3D-simplified.stp&p_Doc_Ref=MCADID0002816_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2870.2 × 1000 × 4599.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002816_3D-simplified.stp&p_Doc_Ref=MCADID0002816_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002816\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-for-head-22-1no-silver-alloy-spring-clamp-terminals-2541e4d4fa%3Ase-fac8efd830f3269c4492/download?source=1))
+- Source document: MCADID0002816\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-for-head-22-1no-silver-alloy-spring-clamp-terminals-2541e4d4fa%3Ase-5bad9dfa1bbacba91f03/download?source=1))
+- Source-model envelope: 2870.2 × 1000 × 4599.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-for-head-22-1no-silver-alloy-spring-clamp-terminals-2541e4d4fa%3Ase-5bad9dfa1bbacba91f03/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002816_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002816_2D-front.dxf&p_Doc_Ref=MCADID0002816_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-for-head-22-1no-silver-alloy-spring-clamp-terminals-2541e4d4fa%3Ase-fac8efd830f3269c4492/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-single-contact-block-for-head-22-1no-silver-alloy-spring-clamp-terminals-2541e4d4fa/se-fac8efd830f3269c4492)
 - Redistribution: unknown
 - Original SHA-256: eea0728f63a33a51a1dc075b33669e45d08c0989e18ebb1e2338f8ec8f8e73eb
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002816_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002816_2D-front.dxf&p_Doc_Ref=MCADID0002816_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-for-head-22-1no-silver-alloy-spring-clamp-terminals-2541e4d4fa%3Ase-fac8efd830f3269c4492/download?source=1)
 - Delivery: original; DXF; 20986 bytes
 - Delivery SHA-256: eea0728f63a33a51a1dc075b33669e45d08c0989e18ebb1e2338f8ec8f8e73eb
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002816_3D-simplified.stp&p_Doc_Ref=MCADID0002816_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-for-head-22-1no-silver-alloy-spring-clamp-terminals-2541e4d4fa%3Ase-5bad9dfa1bbacba91f03/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-single-contact-block-for-head-22-1no-silver-alloy-spring-clamp-terminals-2541e4d4fa/se-5bad9dfa1bbacba91f03)
 - Redistribution: unknown
 - Original SHA-256: 11b6a4ede7c1200e0c133c05c96c1ba5546637b88a569193068348ea825e7b48
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002816_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002816_3D-simplified.stp&p_Doc_Ref=MCADID0002816_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-contact-block-for-head-22-1no-silver-alloy-spring-clamp-terminals-2541e4d4fa%3Ase-5bad9dfa1bbacba91f03/download?source=1)
 - Delivery: source-bundle; ZIP; 44229 bytes
 - Delivery SHA-256: 67ac6ea9e544186309112df343299c884729a0e52d24594f36455ead32945fb6
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_19W_HD_DC_2D-front.dxf&p_Doc_Ref=HMI_19W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-19w-hd-dc-991327f6f5%3Anative-fc7d1d8368da789427e1f93c-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-19w-hd-dc-991327f6f5/native-fc7d1d8368da789427e1f93c-dxf)
 - Redistribution: unknown
 - Original SHA-256: fc7d1d8368da789427e1f93cd63ff4023150c96862617725b51d5cf2e90155c7
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_19W_HD_DC_2D-front.dxf&p_Doc_Ref=HMI_19W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-19w-hd-dc-991327f6f5%3Anative-fc7d1d8368da789427e1f93c-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_19W_HD_DC_2D-front.dxf&p_Doc_Ref=HMI_19W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-19w-hd-dc-991327f6f5%3Anative-fc7d1d8368da789427e1f93c-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 7993 bytes
 - Delivery SHA-256: b1ed25cdbe19e874af7d3cb8fda987985d048f72d42b57c77696997ddf32443c
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=HMI_19W_HD_DC_3D-simpl.stp&p_Doc_Ref=HMI_19W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-19w-hd-dc-991327f6f5%3Anative-194271536cc48d8f5cdc0183-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-hmi-19w-hd-dc-991327f6f5/native-194271536cc48d8f5cdc0183-step)
 - Redistribution: unknown
 - Original SHA-256: 194271536cc48d8f5cdc01835ed51e647f18b98ef769563e8f048e75735be2df
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=HMI_19W_HD_DC_3D-simpl.stp&p_Doc_Ref=HMI_19W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-19w-hd-dc-991327f6f5%3Anative-194271536cc48d8f5cdc0183-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=HMI_19W_HD_DC_3D-simpl.stp&p_Doc_Ref=HMI_19W_HD_DC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-hmi-19w-hd-dc-991327f6f5%3Anative-194271536cc48d8f5cdc0183-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2283678 bytes
 - Delivery SHA-256: 6555fba26fa466660bb5e1117d1d524d0a1fa7783d090e440acc67c2795e88d2
 

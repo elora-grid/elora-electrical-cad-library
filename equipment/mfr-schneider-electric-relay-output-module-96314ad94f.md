@@ -37,9 +37,9 @@ Use the manufacturer configuration named Relay Output Module.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Relay Output Module ([source](https://www.se.com/us/en/download/document/NTSDRC0415K_CAD_2024/))
-- Source document: NTSDRC0415H\_CAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ntsdrc0415h_2D-front.dxf&p_Doc_Ref=NTSDRC0415H_CAD_2024&p_enDocType=CAD))
-- Source document: NTSDRC0215\_CAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NTSDRC0215_simplified.stp&p_Doc_Ref=NTSDRC0215_CAD_2024&p_enDocType=CAD))
-- Source-model envelope: 15 × 108.2 × 68.8 mm ([source](https://download.se.com/files?p_File_Name=NTSDRC0215_simplified.stp&p_Doc_Ref=NTSDRC0215_CAD_2024&p_enDocType=CAD))
+- Source document: NTSDRC0415H\_CAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-output-module-96314ad94f%3Ase-ed84f9303e72a2c1e28c/download?source=1))
+- Source document: NTSDRC0215\_CAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-output-module-96314ad94f%3Ase-c0a116b07fb87b553d5f/download?source=1))
+- Source-model envelope: 15 × 108.2 × 68.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-output-module-96314ad94f%3Ase-c0a116b07fb87b553d5f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NTSDRC0415K_CAD_2024/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ntsdrc0415h_2D-front.dxf&p_Doc_Ref=NTSDRC0415H_CAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-output-module-96314ad94f%3Ase-ed84f9303e72a2c1e28c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-relay-output-module-96314ad94f/se-ed84f9303e72a2c1e28c)
 - Redistribution: unknown
 - Original SHA-256: dbffe8e8fcaa4303354388f4aa539900efe3381e951a18fc7a8837b1e58161ff
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NTSDRC0415H_CAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ntsdrc0415h_2D-front.dxf&p_Doc_Ref=NTSDRC0415H_CAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-output-module-96314ad94f%3Ase-ed84f9303e72a2c1e28c/download?source=1)
 - Delivery: original; DXF; 106139 bytes
 - Delivery SHA-256: dbffe8e8fcaa4303354388f4aa539900efe3381e951a18fc7a8837b1e58161ff
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NTSDRC0215_simplified.stp&p_Doc_Ref=NTSDRC0215_CAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-output-module-96314ad94f%3Ase-c0a116b07fb87b553d5f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-relay-output-module-96314ad94f/se-c0a116b07fb87b553d5f)
 - Redistribution: unknown
 - Original SHA-256: 70d39abd218f4b76ddc4f0baa9af6e510d89b1b36a3f4f48a2dc50e66e39164e
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NTSDRC0215_CAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NTSDRC0215_simplified.stp&p_Doc_Ref=NTSDRC0215_CAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-relay-output-module-96314ad94f%3Ase-c0a116b07fb87b553d5f/download?source=1)
 - Delivery: source-bundle; ZIP; 372927 bytes
 - Delivery SHA-256: c5f34a93cd40815db9662c8d59c35229b037b826ab87a7c27f477b27ff2c3880
 

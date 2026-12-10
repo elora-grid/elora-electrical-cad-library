@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002703_2D-front.dxf&p_Doc_Ref=MCADID0002703_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-projecting-pushbutton-6865746722%3Anative-27ab031645c47e5487416558-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-projecting-pushbutton-6865746722/native-27ab031645c47e5487416558-dxf)
 - Redistribution: unknown
 - Original SHA-256: 27ab031645c47e548741655852b037311514c81cf718e0393acd68aa4c0410bc
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002703_2D-front.dxf&p_Doc_Ref=MCADID0002703_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-projecting-pushbutton-6865746722%3Anative-27ab031645c47e5487416558-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002703_2D-front.dxf&p_Doc_Ref=MCADID0002703_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-projecting-pushbutton-6865746722%3Anative-27ab031645c47e5487416558-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 19561 bytes
 - Delivery SHA-256: 8d73e26f4bf09983effe355f707da9cd4f072429373de7660a588f80194bf56d
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002703_3D-simplified.stp&p_Doc_Ref=MCADID0002703_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-projecting-pushbutton-6865746722%3Anative-74cf2b77f42fc84012bdff6d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-projecting-pushbutton-6865746722/native-74cf2b77f42fc84012bdff6d-step)
 - Redistribution: unknown
 - Original SHA-256: 74cf2b77f42fc84012bdff6d0c7dae443e053fdf3567caeb4395b039871a366d
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002703_3D-simplified.stp&p_Doc_Ref=MCADID0002703_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-projecting-pushbutton-6865746722%3Anative-74cf2b77f42fc84012bdff6d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002703_3D-simplified.stp&p_Doc_Ref=MCADID0002703_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-projecting-pushbutton-6865746722%3Anative-74cf2b77f42fc84012bdff6d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1931759 bytes
 - Delivery SHA-256: d2662e7144aabc34dcf76533c8fbb5f9a21fd0ea04ef2ff4b9e2723796d9afef
 

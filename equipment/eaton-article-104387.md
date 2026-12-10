@@ -2,7 +2,7 @@
 
 Eaton Z-WFR3-U — Ring-type transformer, 130mm. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104387) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-104387.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-104387.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/96b76b34-6961-4d6b-bd1c-393c42f29e44/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104387) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-104387.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-104387.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104387)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 104387 ([source](https://ecat.eaton.com/downloads/96b76b34-6961-4d6b-bd1c-393c42f29e44/cad_files_001.zip))
-- Manufacturer type: Z-WFR3-U ([source](https://ecat.eaton.com/downloads/96b76b34-6961-4d6b-bd1c-393c42f29e44/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/96b76b34-6961-4d6b-bd1c-393c42f29e44/cad_files_001.zip))
+- Manufacturer reference: 104387 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104387))
+- Manufacturer type: Z-WFR3-U ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104387))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104387))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-internal-tripping-accessories-mcad-3d-models-nzm1-xa.stp to place the 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/96b76b34-6961-4d6b-bd1c-393c42f29e44/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/96b76b34-6961-4d6b-bd1c-393c42f29e44/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104387)
 
 ## Choosing a file
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-internal-tripping-accessories-mcad-3d-models-nzm1-xa.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104387%3Anative-4f1f44cc77e8d642a42e9d14-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-104387/native-4f1f44cc77e8d642a42e9d14-step)
 - Redistribution: unknown
 - Original SHA-256: 4f1f44cc77e8d642a42e9d1493587227fa846a6075ede5b4792343cec0884589
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-internal-tripping-accessories-mcad-3d-models-nzm1-xa.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104387%3Anative-4f1f44cc77e8d642a42e9d14-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-internal-tripping-accessories-mcad-3d-models-nzm1-xa.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104387%3Anative-4f1f44cc77e8d642a42e9d14-step/download?source=1)
 - Delivery: source-bundle; ZIP; 64293 bytes
 - Delivery SHA-256: 1b7b039ac4bd8215e33d26f6fdfa196df7d8d7d0864eb4f7304e929369677ef6
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104387%3Anative-c22fd6283fd4d8583a3ae08f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-104387/native-c22fd6283fd4d8583a3ae08f-step)
 - Redistribution: unknown
 - Original SHA-256: c22fd6283fd4d8583a3ae08f2c730b84cd3a87d7f52d94b67f29e4bde2757b92
@@ -124,9 +124,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104387%3Anative-c22fd6283fd4d8583a3ae08f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104387%3Anative-c22fd6283fd4d8583a3ae08f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 6156 bytes
 - Delivery SHA-256: 6f57a82827742b1390bad7bbe6db2b29f07c2241b1b34c170831e678c37e8e41
 
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-mcb-rcd-accessories-transformers-mcad-drawings-z-wfr3.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104387%3Anative-03bafa0e34e57d33778c8579-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-104387/native-03bafa0e34e57d33778c8579-dwg)
 - Redistribution: unknown
 - Original SHA-256: 03bafa0e34e57d33778c85792823fac752b02d219033809247763f76e9ed89cf
@@ -143,9 +143,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-mcb-rcd-accessories-transformers-mcad-drawings-z-wfr3.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104387%3Anative-03bafa0e34e57d33778c8579-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-mcb-rcd-accessories-transformers-mcad-drawings-z-wfr3.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-104387%3Anative-03bafa0e34e57d33778c8579-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 424697 bytes
 - Delivery SHA-256: 56c531b1e4ded9e18eb4131c67ddcdae15c3f365fc5d62607dd2da91e44f9a6c
 

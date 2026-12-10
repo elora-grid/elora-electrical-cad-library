@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference D 2501 8013-009 - OS100GJ03\_PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-009%20-%20OS100GJ03_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-os100gj03-fusible-100a-frame-ul98-class-j-fuse-dwg-9ab47ce0e9%3A3d43f27a32ed0b68a8fb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-os100gj03-fusible-100a-frame-ul98-class-j-fuse-dwg-9ab47ce0e9/3d43f27a32ed0b68a8fb)
 - Redistribution: unknown
 - Original SHA-256: 3d43f27a32ed0b68a8fb80c80c106e9f6789803b9fd4321b8faf077e949d8792
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:26:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-009%20-%20OS100GJ03_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os100gj03-fusible-100a-frame-ul98-class-j-fuse-dwg-9ab47ce0e9%3A3d43f27a32ed0b68a8fb/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-009%20-%20OS100GJ03_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os100gj03-fusible-100a-frame-ul98-class-j-fuse-dwg-9ab47ce0e9%3A3d43f27a32ed0b68a8fb/download?source=1)
 - Delivery: original; PDF; 69928 bytes
 - Delivery SHA-256: 3d43f27a32ed0b68a8fb80c80c106e9f6789803b9fd4321b8faf077e949d8792
 

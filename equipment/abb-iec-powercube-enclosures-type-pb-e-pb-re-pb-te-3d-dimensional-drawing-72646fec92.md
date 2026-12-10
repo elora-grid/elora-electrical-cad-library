@@ -37,7 +37,7 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 
 - Manufacturer reference: 1VCD003381\_ES.F0000\_3D; 1VCD003374.F0001\_2D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1VCD003381_ES.F0000_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1VCD003381_ES.F0000_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Drawing views (1VCD003374.F0001\_2D.pdf, page 1): front view, rear view, bottom view ([source](https://search.abb.com/library/Download.aspx?DocumentID=1VCD003374.F0001_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Drawing views (1VCD003374.F0001\_2D.pdf, page 1): front view, rear view, bottom view ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-iec-powercube-enclosures-type-pb-e-pb-re-pb-te-3d-dimensional-drawing-72646fec92%3Afcd8f87c9ddaf169d731/download?source=1))
 
 ## What the equipment does
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1VCD003374.F0001\_2D
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1VCD003374.F0001_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-iec-powercube-enclosures-type-pb-e-pb-re-pb-te-3d-dimensional-drawing-72646fec92%3Afcd8f87c9ddaf169d731/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: fcd8f87c9ddaf169d73124fa98f26c73655fe163116a8ba892bcec53b13be55e
@@ -117,6 +117,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: A
 - Retrieved: 2026-11-04T00:49:23Z
 - Rights review: Copying or disclosure expressly prohibited. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1VCD003374.F0001_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-iec-powercube-enclosures-type-pb-e-pb-re-pb-te-3d-dimensional-drawing-72646fec92%3Afcd8f87c9ddaf169d731/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

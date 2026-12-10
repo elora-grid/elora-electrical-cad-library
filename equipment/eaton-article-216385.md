@@ -2,7 +2,7 @@
 
 Eaton M22-CK01 — Contact element, Cage Clamp, Front fixing, 1 NC, 24 V 3 A, 220 V 230 V 240 V 6 A. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216385) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216385.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216385.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216385) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216385.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216385.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216385)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 216385 ([source](https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad_files_001.zip))
-- Manufacturer type: M22-CK01 ([source](https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad_files_001.zip))
+- Manufacturer reference: 216385 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216385))
+- Manufacturer type: M22-CK01 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216385))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216385))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-contact-blocks-mcad-3d-models-m22-ck01.stp to place the original solid
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216385)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-ck01.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216385%3Anative-021ca85c85dec5754ce47d81-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-216385/native-021ca85c85dec5754ce47d81-step)
 - Redistribution: unknown
 - Original SHA-256: 021ca85c85dec5754ce47d81938cd4c459486489f05665d5a0c96444a52e5bb2
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-ck01.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216385%3Anative-021ca85c85dec5754ce47d81-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-ck01.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216385%3Anative-021ca85c85dec5754ce47d81-step/download?source=1)
 - Delivery: source-bundle; ZIP; 59034 bytes
 - Delivery SHA-256: 443d47a0e7c585ca1b3b56e2a6ffbdc29073bf3e704c537885aa8418e16d4052
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-cage-front.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216385%3Anative-eab1a26ff1c50815aa23a35f-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-216385/native-eab1a26ff1c50815aa23a35f-dwg)
 - Redistribution: unknown
 - Original SHA-256: eab1a26ff1c50815aa23a35f7a5091511fad6fd1be7e6eebe2de03bd75f89c64
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-cage-front.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216385%3Anative-eab1a26ff1c50815aa23a35f-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-cage-front.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216385%3Anative-eab1a26ff1c50815aa23a35f-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 460457 bytes
 - Delivery SHA-256: c1c3eac40ffb1cc48fc2c39316201e032019cbff3e07584c1980fdd466bf9691
 

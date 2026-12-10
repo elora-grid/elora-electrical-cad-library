@@ -36,9 +36,9 @@ Use the manufacturer configuration named contact block with body/fixing collar f
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: contact block with body/fixing collar for 2-direction joystick controller ([source](https://www.se.com/us/en/download/document/MCADID0002876_3D-CAD/))
-- Source document: MCADID0002876\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002876_2D-front.dxf&p_Doc_Ref=MCADID0002876_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002876\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002876_3D-simplified.stp&p_Doc_Ref=MCADID0002876_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.8 × 41.2 × 32.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002876_3D-simplified.stp&p_Doc_Ref=MCADID0002876_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002876\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contact-block-with-body-fixing-collar-for-2-direction-joystick-controller-23b5c85b1e%3Ase-cb40dd92baaf30d0c576/download?source=1))
+- Source document: MCADID0002876\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contact-block-with-body-fixing-collar-for-2-direction-joystick-controller-23b5c85b1e%3Ase-13688d0e4fab19079dbe/download?source=1))
+- Source-model envelope: 29.8 × 41.2 × 32.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contact-block-with-body-fixing-collar-for-2-direction-joystick-controller-23b5c85b1e%3Ase-13688d0e4fab19079dbe/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002876_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002876_2D-front.dxf&p_Doc_Ref=MCADID0002876_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contact-block-with-body-fixing-collar-for-2-direction-joystick-controller-23b5c85b1e%3Ase-cb40dd92baaf30d0c576/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contact-block-with-body-fixing-collar-for-2-direction-joystick-controller-23b5c85b1e/se-cb40dd92baaf30d0c576)
 - Redistribution: unknown
 - Original SHA-256: 70a0d0efc215c684bdb0c1a1e08296e54367be6515223403327fc2965ad43666
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002876_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002876_2D-front.dxf&p_Doc_Ref=MCADID0002876_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contact-block-with-body-fixing-collar-for-2-direction-joystick-controller-23b5c85b1e%3Ase-cb40dd92baaf30d0c576/download?source=1)
 - Delivery: original; DXF; 25872 bytes
 - Delivery SHA-256: 70a0d0efc215c684bdb0c1a1e08296e54367be6515223403327fc2965ad43666
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002876_3D-simplified.stp&p_Doc_Ref=MCADID0002876_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contact-block-with-body-fixing-collar-for-2-direction-joystick-controller-23b5c85b1e%3Ase-13688d0e4fab19079dbe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contact-block-with-body-fixing-collar-for-2-direction-joystick-controller-23b5c85b1e/se-13688d0e4fab19079dbe)
 - Redistribution: unknown
 - Original SHA-256: 9c22a48730549a511ebaf4912f71729f95f28c83e97f1a39972036e88f71c9f1
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002876_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002876_3D-simplified.stp&p_Doc_Ref=MCADID0002876_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contact-block-with-body-fixing-collar-for-2-direction-joystick-controller-23b5c85b1e%3Ase-13688d0e4fab19079dbe/download?source=1)
 - Delivery: source-bundle; ZIP; 70079 bytes
 - Delivery SHA-256: f1b82c93282c9467e05af69fc8b2a62016023d2bf141ff4bdc8dcc2eda546360
 

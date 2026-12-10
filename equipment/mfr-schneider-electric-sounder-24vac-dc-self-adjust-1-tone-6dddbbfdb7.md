@@ -36,9 +36,9 @@ Use the manufacturer configuration named Sounder 24VAC/DC, self-adjust, 1 tone.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Sounder 24VAC/DC, self-adjust, 1 tone ([source](https://www.se.com/us/en/download/document/XVB7C9SS_3DCAD/))
-- Source document: XVB7C9SS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XVB7C9SS_2D-front.dxf&p_Doc_Ref=XVB7C9SS_3DCAD&p_enDocType=CAD))
-- Source document: XVB7C9SS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XVB7C9SS_3D-simplified.stp&p_Doc_Ref=XVB7C9SS_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 70 × 52.6 × 70.3 mm ([source](https://download.se.com/files?p_File_Name=XVB7C9SS_3D-simplified.stp&p_Doc_Ref=XVB7C9SS_3DCAD&p_enDocType=CAD))
+- Source document: XVB7C9SS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-self-adjust-1-tone-6dddbbfdb7%3Ase-7deccc84268b3e9a56e3/download?source=1))
+- Source document: XVB7C9SS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-self-adjust-1-tone-6dddbbfdb7%3Ase-72ceb458e72f5fdc6330/download?source=1))
+- Source-model envelope: 70 × 52.6 × 70.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-self-adjust-1-tone-6dddbbfdb7%3Ase-72ceb458e72f5fdc6330/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XVB7C9SS_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XVB7C9SS_2D-front.dxf&p_Doc_Ref=XVB7C9SS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-self-adjust-1-tone-6dddbbfdb7%3Ase-7deccc84268b3e9a56e3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sounder-24vac-dc-self-adjust-1-tone-6dddbbfdb7/se-7deccc84268b3e9a56e3)
 - Redistribution: unknown
 - Original SHA-256: c1b87c292e43d2dd4ff52df92a25ba47c9735b59246329477fa38371eef4930a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XVB7C9SS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XVB7C9SS_2D-front.dxf&p_Doc_Ref=XVB7C9SS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-self-adjust-1-tone-6dddbbfdb7%3Ase-7deccc84268b3e9a56e3/download?source=1)
 - Delivery: source-bundle; ZIP; 26789 bytes
 - Delivery SHA-256: bd01eb565f10f1df5248f8b6de28a13ebfc0f9f94c99237089d37b3cd6b4d048
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XVB7C9SS_3D-simplified.stp&p_Doc_Ref=XVB7C9SS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-self-adjust-1-tone-6dddbbfdb7%3Ase-72ceb458e72f5fdc6330/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-sounder-24vac-dc-self-adjust-1-tone-6dddbbfdb7/se-72ceb458e72f5fdc6330)
 - Redistribution: unknown
 - Original SHA-256: 56aa0f4ed029866b7302692fec733175d7b0ea05d3b5ac7ed34fedda9024ef32
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XVB7C9SS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XVB7C9SS_3D-simplified.stp&p_Doc_Ref=XVB7C9SS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-sounder-24vac-dc-self-adjust-1-tone-6dddbbfdb7%3Ase-72ceb458e72f5fdc6330/download?source=1)
 - Delivery: source-bundle; ZIP; 369979 bytes
 - Delivery SHA-256: e8625eb2f9114bff3140e5e194c3ad9ffc9ae00386bf6f939970e0d0752badff
 

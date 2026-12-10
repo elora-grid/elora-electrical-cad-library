@@ -41,13 +41,13 @@ The supplied configuration is “617429-200”. Keep those frame, mounting and a
 - Source configurations grouped on this page: 617429-200; 617429-200: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 617429-200 ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- MOUNTING (617429-200): FOOT F-1 INCLUDES 404T FRAME MOUNTING HOLES STANDARD INDUSTRIAL/ ZDVSM ENCLOSURE ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Drawing units (617429-200.pdf, page 1): inches / millimetres ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Drawing units (617429-200.pdf, page 2): inches / millimetres ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 617429-200 ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 617429-200 ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
+- MOUNTING (617429-200): FOOT F-1 INCLUDES 404T FRAME MOUNTING HOLES STANDARD INDUSTRIAL/ ZDVSM ENCLOSURE ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A953d09073c7e233d327c/download?source=1))
+- Drawing units (617429-200.pdf, page 1): inches / millimetres ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A953d09073c7e233d327c/download?source=1))
+- Drawing units (617429-200.pdf, page 2): inches / millimetres ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A953d09073c7e233d327c/download?source=1))
+- Manufacturer reference: 617429-200 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A953d09073c7e233d327c/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A953d09073c7e233d327c/download?source=1))
+- Manufacturer reference: 617429-200 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A1f7ee2f3d23d23f27f64/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A1f7ee2f3d23d23f27f64/download?source=1))
 
 ## What the equipment does
 
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 617429-200
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A953d09073c7e233d327c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325/953d09073c7e233d327c)
 - Redistribution: unknown
 - Original SHA-256: 953d09073c7e233d327cd2dae3e3549af351697ce0979d62255b772db6c81a12
@@ -135,9 +135,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:47:53Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A953d09073c7e233d327c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A953d09073c7e233d327c/download?source=1)
 - Delivery: original; PDF; 1125449 bytes
 - Delivery SHA-256: 953d09073c7e233d327cd2dae3e3549af351697ce0979d62255b772db6c81a12
 
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 617429-200
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A1f7ee2f3d23d23f27f64/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325/1f7ee2f3d23d23f27f64)
 - Redistribution: unknown
 - Original SHA-256: 1f7ee2f3d23d23f27f6410ab5ff8667123eee18170fff51ecf3ab039623524e9
@@ -154,9 +154,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:12:22Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A1f7ee2f3d23d23f27f64/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=617429-200&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-617429-200-dxf-2d-autocad-dxf-2000-7eec92f325%3A1f7ee2f3d23d23f27f64/download?source=1)
 - Delivery: original; STEP; 11101644 bytes
 - Delivery SHA-256: 1f7ee2f3d23d23f27f6410ab5ff8667123eee18170fff51ecf3ab039623524e9
 

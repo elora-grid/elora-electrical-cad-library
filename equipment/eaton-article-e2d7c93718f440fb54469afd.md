@@ -2,7 +2,7 @@
 
 Eaton DDC-800/2 — DC switch disconnector, 800 A, 2 pole, 1 N/O, 1 N/C, with grey knob, service distribution board mounting. Manufacturer CAD files for wiring equipment selection and layout, identified by article 6098950.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2d7c93718f440fb54469afd) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e2d7c93718f440fb54469afd.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e2d7c93718f440fb54469afd.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/f074c81a-0d1d-4716-b3c7-ead225aa4a1b/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2d7c93718f440fb54469afd) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e2d7c93718f440fb54469afd.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e2d7c93718f440fb54469afd.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e2d7c93718f440fb54469afd%3Anative-796b004cffe53178d15a5aeb-step/download?source=1)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 6098950 ([source](https://ecat.eaton.com/downloads/f074c81a-0d1d-4716-b3c7-ead225aa4a1b/cad_files_001.zip))
-- Manufacturer type: DDC-800/2 ([source](https://ecat.eaton.com/downloads/f074c81a-0d1d-4716-b3c7-ead225aa4a1b/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/f074c81a-0d1d-4716-b3c7-ead225aa4a1b/cad_files_001.zip))
+- Manufacturer reference: 6098950 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e2d7c93718f440fb54469afd%3Anative-796b004cffe53178d15a5aeb-step/download?source=1))
+- Manufacturer type: DDC-800/2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e2d7c93718f440fb54469afd%3Anative-796b004cffe53178d15a5aeb-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e2d7c93718f440fb54469afd%3Anative-796b004cffe53178d15a5aeb-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use ddc\_800\_2.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/f074c81a-0d1d-4716-b3c7-ead225aa4a1b/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/f074c81a-0d1d-4716-b3c7-ead225aa4a1b/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e2d7c93718f440fb54469afd%3Anative-796b004cffe53178d15a5aeb-step/download?source=1)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/f074c81a-0d1d-4716-b3c7-ead225aa4a1b/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e2d7c93718f440fb54469afd%3Anative-796b004cffe53178d15a5aeb-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-e2d7c93718f440fb54469afd/native-796b004cffe53178d15a5aeb-step)
 - Redistribution: unknown
 - Original SHA-256: 796b004cffe53178d15a5aeb07b83c237c91b09ec7d58c6c78ef806a84ef16d3
@@ -96,10 +96,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2d7c93718f440fb54469afd)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/f074c81a-0d1d-4716-b3c7-ead225aa4a1b/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e2d7c93718f440fb54469afd%3Anative-796b004cffe53178d15a5aeb-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2d7c93718f440fb54469afd)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 493487 bytes
 - Delivery SHA-256: 37f7dec8648949427dbca554a4ba3b1f109ffe26a6a0968a7610014437861c47

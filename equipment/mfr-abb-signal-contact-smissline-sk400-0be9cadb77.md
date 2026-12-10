@@ -34,7 +34,7 @@ Use the manufacturer configuration named signal contact SMISSLINE SK400.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: signal contact SMISSLINE SK400 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_SK400_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_SK400\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_SK400_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_SK400\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-signal-contact-smissline-sk400-0be9cadb77%3Aabb-fb9d57c8e045e0e7519e/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_SK400_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-signal-contact-smissline-sk400-0be9cadb77%3Aabb-fb9d57c8e045e0e7519e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-signal-contact-smissline-sk400-0be9cadb77/abb-fb9d57c8e045e0e7519e)
 - Redistribution: unknown
 - Original SHA-256: 3c8bdbb733c6bb99e4ca7aaee92758dea61a75e9fecd6bfb645689423e90a308
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_SK400_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_SK400_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-signal-contact-smissline-sk400-0be9cadb77%3Aabb-fb9d57c8e045e0e7519e/download?source=1)
 - Delivery: source-bundle; ZIP; 41128 bytes
 - Delivery SHA-256: 91d134d17e5e06bb0531fa68471db17583726f6b10f2910e8a797830f3fa7f62
 

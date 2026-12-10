@@ -2,7 +2,7 @@
 
 Eaton 32A 660V CAMASTER FUSEHOLDER — Fuse-holder, LV, 32 A, AC 690 V, BS88/A2, 1P, BS, black. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dc92b04c74937f2ca846533c) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-dc92b04c74937f2ca846533c.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-dc92b04c74937f2ca846533c.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/c18537d1-4585-49b6-acb2-a90a63676032/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dc92b04c74937f2ca846533c) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-dc92b04c74937f2ca846533c.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-dc92b04c74937f2ca846533c.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dc92b04c74937f2ca846533c)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: CM32F ([source](https://ecat.eaton.com/downloads/c18537d1-4585-49b6-acb2-a90a63676032/cad_files_001.zip))
-- Manufacturer type: 32A 660V CAMASTER FUSEHOLDER ([source](https://ecat.eaton.com/downloads/c18537d1-4585-49b6-acb2-a90a63676032/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/c18537d1-4585-49b6-acb2-a90a63676032/cad_files_001.zip))
+- Manufacturer reference: CM32F ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dc92b04c74937f2ca846533c))
+- Manufacturer type: 32A 660V CAMASTER FUSEHOLDER ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dc92b04c74937f2ca846533c))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dc92b04c74937f2ca846533c))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-iec-lv-fuse-holders-mcad-3d-models-cm32f.stp to place the original sol
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/c18537d1-4585-49b6-acb2-a90a63676032/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/c18537d1-4585-49b6-acb2-a90a63676032/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dc92b04c74937f2ca846533c)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-iec-lv-fuse-holders-mcad-3d-models-cm32f.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dc92b04c74937f2ca846533c%3Anative-4e252fac189195b465ebba3f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-dc92b04c74937f2ca846533c/native-4e252fac189195b465ebba3f-step)
 - Redistribution: unknown
 - Original SHA-256: 4e252fac189195b465ebba3fb0fd03956a6ee5ee6e5bbb00350fb1abb6753698
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-iec-lv-fuse-holders-mcad-3d-models-cm32f.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dc92b04c74937f2ca846533c%3Anative-4e252fac189195b465ebba3f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-iec-lv-fuse-holders-mcad-3d-models-cm32f.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-dc92b04c74937f2ca846533c%3Anative-4e252fac189195b465ebba3f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 723006 bytes
 - Delivery SHA-256: b613aadee419e80aa8643af82261ad37f31354d50be6dbf365708e6c99672a8c
 

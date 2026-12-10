@@ -36,7 +36,7 @@ Use the manufacturer configuration named Plastic Terminal Box 403018.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Plastic Terminal Box 403018 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 331 × 182.5 × 398 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/NHP-NLINE-Plastic-Terminal-Box-403018-STEP-3D-CAD-Block.step))
+- Source-model envelope: 331 × 182.5 × 398 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-plastic-terminal-box-403018-262b1adf1b%3Anhp-198137/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/NHP-NLINE-Plastic-Terminal-Box-403018-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-plastic-terminal-box-403018-262b1adf1b%3Anhp-198137/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-nline-plastic-terminal-box-403018-262b1adf1b/nhp-198137)
 - Redistribution: unknown
 - Original SHA-256: f8506f65525bbed1082abf28a7876c11e6730befb22d899982fbed800a01dbf3
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:31:18.541149+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/NHP-NLINE-Plastic-Terminal-Box-403018-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-plastic-terminal-box-403018-262b1adf1b%3Anhp-198137/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/NHP-NLINE-Plastic-Terminal-Box-403018-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-nline-plastic-terminal-box-403018-262b1adf1b%3Anhp-198137/download?source=1)
 - Delivery: original; STEP; 3715180 bytes
 - Delivery SHA-256: f8506f65525bbed1082abf28a7876c11e6730befb22d899982fbed800a01dbf3
 

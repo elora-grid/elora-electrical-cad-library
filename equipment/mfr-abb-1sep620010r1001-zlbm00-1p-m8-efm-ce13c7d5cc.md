@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A1521&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep620010r1001-zlbm00-1p-m8-efm-ce13c7d5cc%3Anative-be7712711de18684212f9f70-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep620010r1001-zlbm00-1p-m8-efm-ce13c7d5cc/native-be7712711de18684212f9f70-step)
 - Redistribution: unknown
 - Original SHA-256: be7712711de18684212f9f706302ec52902614dd5e8c1f0d00bd421d334d3726
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A1521&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep620010r1001-zlbm00-1p-m8-efm-ce13c7d5cc%3Anative-be7712711de18684212f9f70-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A1521&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep620010r1001-zlbm00-1p-m8-efm-ce13c7d5cc%3Anative-be7712711de18684212f9f70-step/download?source=1)
 - Delivery: source-bundle; ZIP; 9086404 bytes
 - Delivery SHA-256: 5d2985af28c52638752590184db79d364a61875a517572778c9080d314d66484
 

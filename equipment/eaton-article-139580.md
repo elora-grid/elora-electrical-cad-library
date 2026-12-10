@@ -2,7 +2,7 @@
 
 Eaton DILA-XHIR22 — Auxiliary contact module, 4 pole, Ith= 16 A, 2 N/O, 2 NC, Microswitch, Front fixing, Screw terminals, DILA, DILM7 - DILM38. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-139580) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-139580.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-139580.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-139580) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-139580.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-139580.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-139580)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 139580 ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
-- Manufacturer type: DILA-XHIR22 ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
+- Manufacturer reference: 139580 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-139580))
+- Manufacturer type: DILA-XHIR22 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-139580))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-139580))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dil\_a\_xhir22.stp to place the original solid geometry in your 3D assembly.
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-139580)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_a_xhir22.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-139580%3Anative-b33f1613fc270aa89f9fb2d3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-139580/native-b33f1613fc270aa89f9fb2d3-step)
 - Redistribution: unknown
 - Original SHA-256: b33f1613fc270aa89f9fb2d3cc29c3a6f28664ffa722db6a91650ba7046e2008
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_a_xhir22.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-139580%3Anative-b33f1613fc270aa89f9fb2d3-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_a_xhir22.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-139580%3Anative-b33f1613fc270aa89f9fb2d3-step/download?source=1)
 - Delivery: source-bundle; ZIP; 131221 bytes
 - Delivery SHA-256: e769d5349b1a7cf8151bffca2b5dffb545c4ce75af394fda1b3bbcff2dad69bf
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhir22.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-139580%3Anative-d190f1c3f8ceb0068c7d9c2e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-139580/native-d190f1c3f8ceb0068c7d9c2e-dwg)
 - Redistribution: unknown
 - Original SHA-256: d190f1c3f8ceb0068c7d9c2ec8e937a2d8edd61efe576ec97d9a0539733799a1
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhir22.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-139580%3Anative-d190f1c3f8ceb0068c7d9c2e-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhir22.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-139580%3Anative-d190f1c3f8ceb0068c7d9c2e-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 466160 bytes
 - Delivery SHA-256: 62b7ff00419eabf372f6117a8602d850fa34f3b5100bd91ab6e752def1fd12c9
 

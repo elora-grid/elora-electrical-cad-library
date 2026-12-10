@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=SSP3A225P7R-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-random-switching-input-180-280-v-ac-output-9052278ef6%3Anative-878cda5a53ac13889f27a60a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-random-switching-input-180-280-v-ac-output-9052278ef6/native-878cda5a53ac13889f27a60a-step)
 - Redistribution: unknown
 - Original SHA-256: 878cda5a53ac13889f27a60a6bea1d3b3915cc3af61e954a615a5e46d195f481
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=SSP3A225P7R-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-random-switching-input-180-280-v-ac-output-9052278ef6%3Anative-878cda5a53ac13889f27a60a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SSP3A225P7R-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-random-switching-input-180-280-v-ac-output-9052278ef6%3Anative-878cda5a53ac13889f27a60a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1432434 bytes
 - Delivery SHA-256: a20a603f1558cffde69f741ff08a7e925c02db7966fc562b974daaae44791ffd
 

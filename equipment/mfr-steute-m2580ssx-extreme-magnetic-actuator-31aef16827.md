@@ -36,7 +36,7 @@ Use the manufacturer configuration named M2580SSX Extreme Magnetic Actuator.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: M2580SSX Extreme Magnetic Actuator ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 67 × 19 × 13 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-M2580SSX-Extreme-Magnetic-Actuator-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 67 × 19 × 13 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-m2580ssx-extreme-magnetic-actuator-31aef16827%3Anhp-186028/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-M2580SSX-Extreme-Magnetic-Actuator-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-m2580ssx-extreme-magnetic-actuator-31aef16827%3Anhp-186028/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-m2580ssx-extreme-magnetic-actuator-31aef16827/nhp-186028)
 - Redistribution: unknown
 - Original SHA-256: 3576fbb28f4e73543492a89331a9f8e4eb56c385b71d4db88662ece9ee191ce1
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:29:24.291240+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-M2580SSX-Extreme-Magnetic-Actuator-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-m2580ssx-extreme-magnetic-actuator-31aef16827%3Anhp-186028/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-M2580SSX-Extreme-Magnetic-Actuator-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-m2580ssx-extreme-magnetic-actuator-31aef16827%3Anhp-186028/download?source=1)
 - Delivery: original; ZIP; 5813 bytes
 - Delivery SHA-256: 3576fbb28f4e73543492a89331a9f8e4eb56c385b71d4db88662ece9ee191ce1
 

@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: FCSTD
 - Purpose: housing/bms-c1.FCStd
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-c1/0ca09706f49906bdc73f6ccf99635de349d47474/housing/bms-c1.FCStd)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-c1%3Aopen-hardware-bms-c1-a7905d496279/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-c1/open-hardware-bms-c1-a7905d496279)
 - Redistribution: permitted
 - Original SHA-256: bd97dfe3710a7a8890629fd3822b43c41a45b6dc5d588cadd40b09b77708dee7
@@ -6463,7 +6463,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: KICAD_PCB
 - Purpose: kicad/bms-c1.kicad\_pcb
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-c1/0ca09706f49906bdc73f6ccf99635de349d47474/kicad/bms-c1.kicad_pcb)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-c1%3Aopen-hardware-bms-c1-f83e7873fa24/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-c1/open-hardware-bms-c1-f83e7873fa24)
 - Redistribution: permitted
 - Original SHA-256: e9da18c610ae379a185c97edc8ea0ab7d155d67807ca1d5dc02183acd1750aee
@@ -6483,7 +6483,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: KICAD_SCH
 - Purpose: kicad/bms-c1.kicad\_sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-c1/0ca09706f49906bdc73f6ccf99635de349d47474/kicad/bms-c1.kicad_sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-c1%3Aopen-hardware-bms-c1-1c81f1f51cbe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-c1/open-hardware-bms-c1-1c81f1f51cbe)
 - Redistribution: permitted
 - Original SHA-256: 1f88ff1e1391db88278e801f97d9c6ddb50cdc17ada4877a01c5c06e5031b509
@@ -6503,7 +6503,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: KICAD_SCH
 - Purpose: kicad/bq76952.kicad\_sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-c1/0ca09706f49906bdc73f6ccf99635de349d47474/kicad/bq76952.kicad_sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-c1%3Aopen-hardware-bms-c1-c8af05bb558f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-c1/open-hardware-bms-c1-c8af05bb558f)
 - Redistribution: permitted
 - Original SHA-256: a5a971f63bcabb93ccc73a2d4c06e22ef3cc30e0d2b25005031d4734e3b17dfc
@@ -6523,7 +6523,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: KICAD_SCH
 - Purpose: kicad/esp32-c3.kicad\_sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-c1/0ca09706f49906bdc73f6ccf99635de349d47474/kicad/esp32-c3.kicad_sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-c1%3Aopen-hardware-bms-c1-de8f0462e100/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-c1/open-hardware-bms-c1-de8f0462e100)
 - Redistribution: permitted
 - Original SHA-256: 06db911cb94ccf0d6276f7ed67957788cb6bb8447f9d8304a8fb35aecba2deac
@@ -6543,7 +6543,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: KICAD_SCH
 - Purpose: kicad/power-part.kicad\_sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-c1/0ca09706f49906bdc73f6ccf99635de349d47474/kicad/power-part.kicad_sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-c1%3Aopen-hardware-bms-c1-a56d82d891e5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-c1/open-hardware-bms-c1-a56d82d891e5)
 - Redistribution: permitted
 - Original SHA-256: 2ace1b2c201dbc99241e0fb5600de54a13cef1c7d08a2d8ab812447545c5343f
@@ -6563,7 +6563,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: KICAD_SCH
 - Purpose: kicad/power\_supply.kicad\_sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/bms-c1/0ca09706f49906bdc73f6ccf99635de349d47474/kicad/power_supply.kicad_sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-bms-c1%3Aopen-hardware-bms-c1-b08f1fd911fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-bms-c1/open-hardware-bms-c1-b08f1fd911fe)
 - Redistribution: permitted
 - Original SHA-256: c68cd758dba26456b63866f800b1f9a3d21a7dbbb64a86934f1d456e4943ade9

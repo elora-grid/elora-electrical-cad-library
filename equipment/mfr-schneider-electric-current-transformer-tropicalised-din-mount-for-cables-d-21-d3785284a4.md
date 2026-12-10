@@ -36,9 +36,9 @@ Use the manufacturer configuration named Current transformer tropicalised DIN mo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Current transformer tropicalised DIN mount for cables d. 21 ([source](https://www.se.com/us/en/download/document/MCADDE0000177_3D-CAD/))
-- Source document: MCADDE0000177\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000177_2D-front.dxf&p_Doc_Ref=MCADDE0000177_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000177\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000177_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000177_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44 × 76 × 43.3 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000177_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000177_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000177\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-21-d3785284a4%3Ase-48637ed9f126da78db45/download?source=1))
+- Source document: MCADDE0000177\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-21-d3785284a4%3Ase-8bca39a57b491c582b13/download?source=1))
+- Source-model envelope: 44 × 76 × 43.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-21-d3785284a4%3Ase-8bca39a57b491c582b13/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000177_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000177_2D-front.dxf&p_Doc_Ref=MCADDE0000177_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-21-d3785284a4%3Ase-48637ed9f126da78db45/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-21-d3785284a4/se-48637ed9f126da78db45)
 - Redistribution: unknown
 - Original SHA-256: 429fe28a87b026eaa06a199878bb778df73883b2d251a8147439183a1f37bb46
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000177_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000177_2D-front.dxf&p_Doc_Ref=MCADDE0000177_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-21-d3785284a4%3Ase-48637ed9f126da78db45/download?source=1)
 - Delivery: original; DXF; 19280 bytes
 - Delivery SHA-256: 429fe28a87b026eaa06a199878bb778df73883b2d251a8147439183a1f37bb46
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000177_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000177_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-21-d3785284a4%3Ase-8bca39a57b491c582b13/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-21-d3785284a4/se-8bca39a57b491c582b13)
 - Redistribution: unknown
 - Original SHA-256: 414084420422a7470f4adadcb660ff15d6a00883805d067f9d6ff65b3294acd5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000177_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000177_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000177_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-cables-d-21-d3785284a4%3Ase-8bca39a57b491c582b13/download?source=1)
 - Delivery: source-bundle; ZIP; 66047 bytes
 - Delivery SHA-256: 634bcc78de842ab702fe9f4342642a056fae74154308b0770d4ff3f95a73f0f0
 

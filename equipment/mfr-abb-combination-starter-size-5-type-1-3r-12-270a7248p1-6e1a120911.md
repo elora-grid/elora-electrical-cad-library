@@ -36,8 +36,8 @@ DWG
 
 - Manufacturer configuration: DWG ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912030D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
 - Manufacturer drawing identity: COMBINATION STARTER SIZE 5, TYPE 1/3R/12 (270A7248P1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912030D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC912030D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912030D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
-- Source document: 1SQC912030D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912030D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC912030D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starter-size-5-type-1-3r-12-270a7248p1-6e1a120911%3Aabb-910093e1362620b153ea/download?source=1))
+- Source document: 1SQC912030D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starter-size-5-type-1-3r-12-270a7248p1-6e1a120911%3Aabb-50db030e5eb21e732acd/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912030D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starter-size-5-type-1-3r-12-270a7248p1-6e1a120911%3Aabb-910093e1362620b153ea/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-combination-starter-size-5-type-1-3r-12-270a7248p1-6e1a120911/abb-910093e1362620b153ea)
 - Redistribution: unknown
 - Original SHA-256: eabfc18c13d60f04e54e3c95c14b1524972a71c47d2d4353148fa8a92a5ca635
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912030D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912030D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starter-size-5-type-1-3r-12-270a7248p1-6e1a120911%3Aabb-910093e1362620b153ea/download?source=1)
 - Delivery: source-bundle; ZIP; 62221 bytes
 - Delivery SHA-256: 83d75e2a93a02186edd763de078135ee708de7ecc0ab4518d76fb7bfa6498798
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912030D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starter-size-5-type-1-3r-12-270a7248p1-6e1a120911%3Aabb-50db030e5eb21e732acd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-combination-starter-size-5-type-1-3r-12-270a7248p1-6e1a120911/abb-50db030e5eb21e732acd)
 - Redistribution: unknown
 - Original SHA-256: 3c29cdea8f6645bb5ad594136d9897c87b595ed9ee82468bdf07d6b010718543
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912030D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912030D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-combination-starter-size-5-type-1-3r-12-270a7248p1-6e1a120911%3Aabb-50db030e5eb21e732acd/download?source=1)
 - Delivery: original; PDF; 107513 bytes
 - Delivery SHA-256: 3c29cdea8f6645bb5ad594136d9897c87b595ed9ee82468bdf07d6b010718543
 

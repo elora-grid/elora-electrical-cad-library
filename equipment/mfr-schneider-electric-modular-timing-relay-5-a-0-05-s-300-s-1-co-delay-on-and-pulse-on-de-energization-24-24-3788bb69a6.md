@@ -36,8 +36,8 @@ Use the manufacturer configuration named Modular timing relay, 5 A, 0.05 s…300
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular timing relay, 5 A, 0.05 s…300 s, 1 CO, delay on and pulse on de-energization, 24...240 V AC/DC ([source](https://www.se.com/us/en/download/document/re22r1mkmr-3d/))
-- Source document: re22r1mkmr-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=re22r1mkmr-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://download.se.com/files?p_Doc_Ref=re22r1mkmr-3d&p_enDocType=CAD))
+- Source document: re22r1mkmr-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-300-s-1-co-delay-on-and-pulse-on-de-energization-24-24-3788bb69a6%3Ase-63d0f9d8dff82d33004c/download?source=1))
+- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-300-s-1-co-delay-on-and-pulse-on-de-energization-24-24-3788bb69a6%3Ase-63d0f9d8dff82d33004c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/re22r1mkmr-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=re22r1mkmr-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-300-s-1-co-delay-on-and-pulse-on-de-energization-24-24-3788bb69a6%3Ase-63d0f9d8dff82d33004c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-300-s-1-co-delay-on-and-pulse-on-de-energization-24-24-3788bb69a6/se-63d0f9d8dff82d33004c)
 - Redistribution: unknown
 - Original SHA-256: 0cff4a1d6ee6adbdd78c2e8aa3fecced6e55e9dffd524bd0e228615b7a3a0567
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/re22r1mkmr-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=re22r1mkmr-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-300-s-1-co-delay-on-and-pulse-on-de-energization-24-24-3788bb69a6%3Ase-63d0f9d8dff82d33004c/download?source=1)
 - Delivery: source-bundle; ZIP; 481860 bytes
 - Delivery SHA-256: 2b88af2084de9b9741b888fb8d157402f2879bcb3952f2db65db6729a4a49bce
 

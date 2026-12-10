@@ -36,9 +36,9 @@ Use the manufacturer configuration named CONTROLLER M221-24IO Ethernet Compact.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CONTROLLER M221-24IO Ethernet Compact ([source](https://www.se.com/us/en/download/document/MCADID0000724_3D-CAD/))
-- Source document: MCADID0000724\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0000724_2D-front.dxf&p_Doc_Ref=MCADID0000724_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0000724\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0000724_3D-simplified.stp&p_Doc_Ref=MCADID0000724_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 110 × 106.2 × 75.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0000724_3D-simplified.stp&p_Doc_Ref=MCADID0000724_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0000724\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462%3Ase-19b237ae6db1051e7b32/download?source=1))
+- Source document: MCADID0000724\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462%3Ase-cdf0de9bb541e88aed30/download?source=1))
+- Source-model envelope: 110 × 106.2 × 75.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462%3Ase-cdf0de9bb541e88aed30/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0000724_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0000724_2D-front.dxf&p_Doc_Ref=MCADID0000724_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462%3Ase-19b237ae6db1051e7b32/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462/se-19b237ae6db1051e7b32)
 - Redistribution: unknown
 - Original SHA-256: 79d3f8568dc1d97e27783365f2183210bbc54fcf351c223a5101af08f3d7d40f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0000724_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0000724_2D-front.dxf&p_Doc_Ref=MCADID0000724_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462%3Ase-19b237ae6db1051e7b32/download?source=1)
 - Delivery: original; DXF; 60875 bytes
 - Delivery SHA-256: 79d3f8568dc1d97e27783365f2183210bbc54fcf351c223a5101af08f3d7d40f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0000724_3D-simplified.stp&p_Doc_Ref=MCADID0000724_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462%3Ase-cdf0de9bb541e88aed30/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462/se-cdf0de9bb541e88aed30)
 - Redistribution: unknown
 - Original SHA-256: 9f60ea4e295032af8facfb90432e74591dcaebc701240881f70b59150cf061af
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0000724_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0000724_3D-simplified.stp&p_Doc_Ref=MCADID0000724_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462%3Ase-cdf0de9bb541e88aed30/download?source=1)
 - Delivery: source-bundle; ZIP; 367568 bytes
 - Delivery SHA-256: 1f75bfd5506fc5a33e9f002f0da077e1b2b6c4bb038b6b3db751115269af6faf
 

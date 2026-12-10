@@ -38,9 +38,9 @@ Use the manufacturer configuration named Multi9 comb busbar UL489 1P 2P 3P 12 pi
 
 - Manufacturer drawing identity: Multi9 comb busbar UL489 1P 2P 3P 12 pins UL508 for C60BP ([source](https://www.se.com/us/en/download/document/MCADFD0002528_3D-CAD/))
 - Named pole configuration: 1P / 2P / 3P ([source](https://www.se.com/us/en/download/document/MCADFD0002528_3D-CAD/))
-- Source document: MCADFD0002528\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002528_2D-front.dxf&p_Doc_Ref=MCADFD0002528_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002528\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002528_3D-simplified.stp&p_Doc_Ref=MCADFD0002528_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 204.6 × 15.5 × 46 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002528_3D-simplified.stp&p_Doc_Ref=MCADFD0002528_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002528\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-busbar-ul489-1p-2p-3p-12-pins-ul508-for-c60bp-13472fb431%3Ase-32dfe3f41dcdf47c5006/download?source=1))
+- Source document: MCADFD0002528\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-busbar-ul489-1p-2p-3p-12-pins-ul508-for-c60bp-13472fb431%3Ase-391b4073edf7e7af8702/download?source=1))
+- Source-model envelope: 204.6 × 15.5 × 46 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-busbar-ul489-1p-2p-3p-12-pins-ul508-for-c60bp-13472fb431%3Ase-391b4073edf7e7af8702/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002528_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002528_2D-front.dxf&p_Doc_Ref=MCADFD0002528_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-busbar-ul489-1p-2p-3p-12-pins-ul508-for-c60bp-13472fb431%3Ase-32dfe3f41dcdf47c5006/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi9-comb-busbar-ul489-1p-2p-3p-12-pins-ul508-for-c60bp-13472fb431/se-32dfe3f41dcdf47c5006)
 - Redistribution: unknown
 - Original SHA-256: 7b8f17ff1d81d10c08edda8cd5c2604f5ea51774f0073819a4912e1f80735af2
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002528_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002528_2D-front.dxf&p_Doc_Ref=MCADFD0002528_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-busbar-ul489-1p-2p-3p-12-pins-ul508-for-c60bp-13472fb431%3Ase-32dfe3f41dcdf47c5006/download?source=1)
 - Delivery: original; DXF; 13216 bytes
 - Delivery SHA-256: 7b8f17ff1d81d10c08edda8cd5c2604f5ea51774f0073819a4912e1f80735af2
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002528_3D-simplified.stp&p_Doc_Ref=MCADFD0002528_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-busbar-ul489-1p-2p-3p-12-pins-ul508-for-c60bp-13472fb431%3Ase-391b4073edf7e7af8702/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi9-comb-busbar-ul489-1p-2p-3p-12-pins-ul508-for-c60bp-13472fb431/se-391b4073edf7e7af8702)
 - Redistribution: unknown
 - Original SHA-256: c69a2a187af0d5ff4d8958b8f22058bccd409a6c6e7be71afbb3e788ecb43194
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002528_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002528_3D-simplified.stp&p_Doc_Ref=MCADFD0002528_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi9-comb-busbar-ul489-1p-2p-3p-12-pins-ul508-for-c60bp-13472fb431%3Ase-391b4073edf7e7af8702/download?source=1)
 - Delivery: source-bundle; ZIP; 82006 bytes
 - Delivery SHA-256: 6fcebcd16ec7cfec0f2a9b267c012f044aff85b16011b1100b6965f3534aa853
 

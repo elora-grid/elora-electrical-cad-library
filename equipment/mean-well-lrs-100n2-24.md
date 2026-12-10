@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/LRS-100N2/LRS-100N2-SPEC.PDF#page=2))
-- Rated Current: 4.2A ([source](https://www.meanwell.com/Upload/PDF/LRS-100N2/LRS-100N2-SPEC.PDF#page=2))
-- Rated Power: 100.8W ([source](https://www.meanwell.com/Upload/PDF/LRS-100N2/LRS-100N2-SPEC.PDF#page=2))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-100n2-datasheet/download))
+- Rated Current: 4.2A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-100n2-datasheet/download))
+- Rated Power: 100.8W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-100n2-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ LRS-100N2-3D.zip is the original MEAN WELL archive. Open LRS-100(N2)-3D.stp insi
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-100N2. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/LRS-100N2/LRS-100N2-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lrs-100n2-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the LRS-100N2 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/LRS-100N2/LRS-100N2-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-lrs-100n2-24%3Afamily-cad-31c57d8a20ec5ee4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 31c57d8a20ec5ee43b5ddc2bd5e497373bf00ecd4e3621873c327f5a1feb299f

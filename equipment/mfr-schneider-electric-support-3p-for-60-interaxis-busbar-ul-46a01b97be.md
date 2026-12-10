@@ -38,9 +38,9 @@ Use the manufacturer configuration named SUPPORT 3P FOR 60 INTERAXIS BUSBAR UL.
 
 - Manufacturer drawing identity: SUPPORT 3P FOR 60 INTERAXIS BUSBAR UL ([source](https://www.se.com/us/en/download/document/MCADPE0010899_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPE0010899_3D-CAD/))
-- Source document: MCADPE0010899\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010899_2D-front.dxf&p_Doc_Ref=MCADPE0010899_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010899\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010899_3D-simplified.stp&p_Doc_Ref=MCADPE0010899_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 50 × 190 × 20 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010899_3D-simplified.stp&p_Doc_Ref=MCADPE0010899_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010899\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-support-3p-for-60-interaxis-busbar-ul-46a01b97be%3Ase-648c1cbdb60c11b1aaed/download?source=1))
+- Source document: MCADPE0010899\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-support-3p-for-60-interaxis-busbar-ul-46a01b97be%3Ase-c08d6c49261443d2af5a/download?source=1))
+- Source-model envelope: 50 × 190 × 20 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-support-3p-for-60-interaxis-busbar-ul-46a01b97be%3Ase-c08d6c49261443d2af5a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010899_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010899_2D-front.dxf&p_Doc_Ref=MCADPE0010899_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-support-3p-for-60-interaxis-busbar-ul-46a01b97be%3Ase-648c1cbdb60c11b1aaed/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-support-3p-for-60-interaxis-busbar-ul-46a01b97be/se-648c1cbdb60c11b1aaed)
 - Redistribution: unknown
 - Original SHA-256: b24b83dc60891b42697deb0232e4f3634610df37f48b5a42b21b617a2e1df85f
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010899_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010899_2D-front.dxf&p_Doc_Ref=MCADPE0010899_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-support-3p-for-60-interaxis-busbar-ul-46a01b97be%3Ase-648c1cbdb60c11b1aaed/download?source=1)
 - Delivery: original; DXF; 23497 bytes
 - Delivery SHA-256: b24b83dc60891b42697deb0232e4f3634610df37f48b5a42b21b617a2e1df85f
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010899_3D-simplified.stp&p_Doc_Ref=MCADPE0010899_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-support-3p-for-60-interaxis-busbar-ul-46a01b97be%3Ase-c08d6c49261443d2af5a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-support-3p-for-60-interaxis-busbar-ul-46a01b97be/se-c08d6c49261443d2af5a)
 - Redistribution: unknown
 - Original SHA-256: f53bb15349a0165d75bc4e894e1e48e6dd3264f57113e446b9a1a1c8c4c136cb
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010899_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010899_3D-simplified.stp&p_Doc_Ref=MCADPE0010899_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-support-3p-for-60-interaxis-busbar-ul-46a01b97be%3Ase-c08d6c49261443d2af5a/download?source=1)
 - Delivery: source-bundle; ZIP; 127027 bytes
 - Delivery SHA-256: 5379eb6181322740001848accdb8c204763d6916f61408db2e0c4410bd782b34
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys U - SCREW CLAMP BASE.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys U - SCREW CLAMP BASE ([source](https://www.se.com/us/en/download/document/MCADPD0004719_3D-CAD/))
-- Source document: MCADPD0004719\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004719_2D-front.dxf&p_Doc_Ref=MCADPD0004719_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004719\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004719_3D-simplified.stp&p_Doc_Ref=MCADPD0004719_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 158.6 × 130.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004719_3D-simplified.stp&p_Doc_Ref=MCADPD0004719_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004719\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-screw-clamp-base-7454b5d599%3Ase-835e9b7733ba3a712f63/download?source=1))
+- Source document: MCADPD0004719\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-screw-clamp-base-7454b5d599%3Ase-5552188d4e2473dbbc2e/download?source=1))
+- Source-model envelope: 45 × 158.6 × 130.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-screw-clamp-base-7454b5d599%3Ase-5552188d4e2473dbbc2e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004719_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004719_2D-front.dxf&p_Doc_Ref=MCADPD0004719_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-screw-clamp-base-7454b5d599%3Ase-835e9b7733ba3a712f63/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-screw-clamp-base-7454b5d599/se-835e9b7733ba3a712f63)
 - Redistribution: unknown
 - Original SHA-256: e6d798a2056a87433e480ceec6e163b5b74ba54f9ddfc96228195add7e044cab
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004719_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004719_2D-front.dxf&p_Doc_Ref=MCADPD0004719_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-screw-clamp-base-7454b5d599%3Ase-835e9b7733ba3a712f63/download?source=1)
 - Delivery: original; DXF; 40718 bytes
 - Delivery SHA-256: e6d798a2056a87433e480ceec6e163b5b74ba54f9ddfc96228195add7e044cab
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004719_3D-simplified.stp&p_Doc_Ref=MCADPD0004719_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-screw-clamp-base-7454b5d599%3Ase-5552188d4e2473dbbc2e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-u-screw-clamp-base-7454b5d599/se-5552188d4e2473dbbc2e)
 - Redistribution: unknown
 - Original SHA-256: 881cfb73cf490e07596d44e479c8a14a1ae299d3d5ef698895974ca2339338ea
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004719_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004719_3D-simplified.stp&p_Doc_Ref=MCADPD0004719_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-u-screw-clamp-base-7454b5d599%3Ase-5552188d4e2473dbbc2e/download?source=1)
 - Delivery: source-bundle; ZIP; 141601 bytes
 - Delivery SHA-256: 304c5b286091387e28caa90fab15fc56bd6691c1844a9f3bd3f6b7e6d8b35434
 

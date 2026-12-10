@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=9001KYK111_2D-front.dwg.DXF&p_Doc_Ref=9001KYK111_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-1-push-button-1no-1nc-hand-off-au-8b0cfc2e3d%3Anative-ff21fdb2ab0b053b5c446e11-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-1-push-button-1no-1nc-hand-off-au-8b0cfc2e3d/native-ff21fdb2ab0b053b5c446e11-dxf)
 - Redistribution: unknown
 - Original SHA-256: ff21fdb2ab0b053b5c446e11285010ffd77e4a2bde2d4f1ee958294b2df7cade
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=9001KYK111_2D-front.dwg.DXF&p_Doc_Ref=9001KYK111_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-1-push-button-1no-1nc-hand-off-au-8b0cfc2e3d%3Anative-ff21fdb2ab0b053b5c446e11-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KYK111_2D-front.dwg.DXF&p_Doc_Ref=9001KYK111_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-1-push-button-1no-1nc-hand-off-au-8b0cfc2e3d%3Anative-ff21fdb2ab0b053b5c446e11-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 115735 bytes
 - Delivery SHA-256: 929814b17b81dd57ae024ebb7bc79fdf7b4ae554a84af4afab63371c726cf8d5
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=9001KYK111.stp&p_Doc_Ref=9001KYK111_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-1-push-button-1no-1nc-hand-off-au-8b0cfc2e3d%3Anative-945bacaa5805b35a0b3d7aa8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-1-push-button-1no-1nc-hand-off-au-8b0cfc2e3d/native-945bacaa5805b35a0b3d7aa8-step)
 - Redistribution: unknown
 - Original SHA-256: 945bacaa5805b35a0b3d7aa8165026a0946d6b2a85f895f6f959f94fc437e4da
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=9001KYK111.stp&p_Doc_Ref=9001KYK111_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-1-push-button-1no-1nc-hand-off-au-8b0cfc2e3d%3Anative-945bacaa5805b35a0b3d7aa8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KYK111.stp&p_Doc_Ref=9001KYK111_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-1-push-button-1no-1nc-hand-off-au-8b0cfc2e3d%3Anative-945bacaa5805b35a0b3d7aa8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1798255 bytes
 - Delivery SHA-256: 624f924807ba0f59bfef9b1f12892d9ff653b22f8c7b594cd060a59271785b8a
 

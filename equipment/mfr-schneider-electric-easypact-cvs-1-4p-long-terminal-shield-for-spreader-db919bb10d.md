@@ -38,9 +38,9 @@ Use the manufacturer configuration named EasyPact CVS - 1 4P LONG TERMINAL SHIEL
 
 - Manufacturer drawing identity: EasyPact CVS - 1 4P LONG TERMINAL SHIELD FOR SPREADER ([source](https://www.se.com/us/en/download/document/MCADPD0004769_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0004769_3D-CAD/))
-- Source document: MCADPD0004769\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004769_2D-front.dxf&p_Doc_Ref=MCADPD0004769_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004769\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004769_3D-simplified.stp&p_Doc_Ref=MCADPD0004769_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 210 × 148.9 × 99.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004769_3D-simplified.stp&p_Doc_Ref=MCADPD0004769_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004769\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-1-4p-long-terminal-shield-for-spreader-db919bb10d%3Ase-fabbf7a423f31db4f443/download?source=1))
+- Source document: MCADPD0004769\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-1-4p-long-terminal-shield-for-spreader-db919bb10d%3Ase-1812c88afdfd06802884/download?source=1))
+- Source-model envelope: 210 × 148.9 × 99.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-1-4p-long-terminal-shield-for-spreader-db919bb10d%3Ase-1812c88afdfd06802884/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004769_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004769_2D-front.dxf&p_Doc_Ref=MCADPD0004769_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-1-4p-long-terminal-shield-for-spreader-db919bb10d%3Ase-fabbf7a423f31db4f443/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-cvs-1-4p-long-terminal-shield-for-spreader-db919bb10d/se-fabbf7a423f31db4f443)
 - Redistribution: unknown
 - Original SHA-256: 32cec8f35da4b4fc0bf5a4fa0c68d2c74750cbe256514a087f067915d13ee3c1
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004769_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004769_2D-front.dxf&p_Doc_Ref=MCADPD0004769_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-1-4p-long-terminal-shield-for-spreader-db919bb10d%3Ase-fabbf7a423f31db4f443/download?source=1)
 - Delivery: original; DXF; 33880 bytes
 - Delivery SHA-256: 32cec8f35da4b4fc0bf5a4fa0c68d2c74750cbe256514a087f067915d13ee3c1
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004769_3D-simplified.stp&p_Doc_Ref=MCADPD0004769_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-1-4p-long-terminal-shield-for-spreader-db919bb10d%3Ase-1812c88afdfd06802884/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easypact-cvs-1-4p-long-terminal-shield-for-spreader-db919bb10d/se-1812c88afdfd06802884)
 - Redistribution: unknown
 - Original SHA-256: 03fa6ff8ef0cfef7a4b270467b0ab78d30e5163aae93fae70355fa52564ac369
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004769_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004769_3D-simplified.stp&p_Doc_Ref=MCADPD0004769_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easypact-cvs-1-4p-long-terminal-shield-for-spreader-db919bb10d%3Ase-1812c88afdfd06802884/download?source=1)
 - Delivery: source-bundle; ZIP; 82222 bytes
 - Delivery SHA-256: cfa190bb73e58d62166f1a7bd931b8e35e44926572eb53a7ee83fa1957e231d0
 

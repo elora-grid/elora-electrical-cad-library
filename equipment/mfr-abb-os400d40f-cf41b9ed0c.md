@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS400D40F.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d40f-cf41b9ed0c%3Anative-0d74046fc7f64229006e4ee3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400d40f-cf41b9ed0c/native-0d74046fc7f64229006e4ee3-step)
 - Redistribution: unknown
 - Original SHA-256: 0d74046fc7f64229006e4ee3a1bdb07ac72ec12abba077c4163d5934920d7c23
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400D40F.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d40f-cf41b9ed0c%3Anative-0d74046fc7f64229006e4ee3-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400D40F.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d40f-cf41b9ed0c%3Anative-0d74046fc7f64229006e4ee3-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1370727 bytes
 - Delivery SHA-256: 8e336840d87eb0b9fa0c78eb2fc8f07f37f9c24065a4c468dc3108e61e3b95ad
 

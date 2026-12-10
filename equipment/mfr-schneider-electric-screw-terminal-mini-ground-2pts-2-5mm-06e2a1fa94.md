@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, Mini, Ground, 2pts, 2,5
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, Mini, Ground, 2pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010569_3D-CAD/))
-- Source document: MCADPE0010569\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010569_2D-front.dxf&p_Doc_Ref=MCADPE0010569_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010569\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010569_3D-simplified.stp&p_Doc_Ref=MCADPE0010569_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.1 × 29.9 × 33.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010569_3D-simplified.stp&p_Doc_Ref=MCADPE0010569_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010569\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-ground-2pts-2-5mm-06e2a1fa94%3Ase-e5c50ea98ce0f6052543/download?source=1))
+- Source document: MCADPE0010569\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-ground-2pts-2-5mm-06e2a1fa94%3Ase-45c96d3d57b69b1bed7c/download?source=1))
+- Source-model envelope: 5.1 × 29.9 × 33.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-ground-2pts-2-5mm-06e2a1fa94%3Ase-45c96d3d57b69b1bed7c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010569_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010569_2D-front.dxf&p_Doc_Ref=MCADPE0010569_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-ground-2pts-2-5mm-06e2a1fa94%3Ase-e5c50ea98ce0f6052543/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-mini-ground-2pts-2-5mm-06e2a1fa94/se-e5c50ea98ce0f6052543)
 - Redistribution: unknown
 - Original SHA-256: 4ec525eafe71fe15e64b88ecdc71af74679f29721f81ca1955296d6b14f66efd
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010569_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010569_2D-front.dxf&p_Doc_Ref=MCADPE0010569_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-ground-2pts-2-5mm-06e2a1fa94%3Ase-e5c50ea98ce0f6052543/download?source=1)
 - Delivery: original; DXF; 26251 bytes
 - Delivery SHA-256: 4ec525eafe71fe15e64b88ecdc71af74679f29721f81ca1955296d6b14f66efd
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010569_3D-simplified.stp&p_Doc_Ref=MCADPE0010569_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-ground-2pts-2-5mm-06e2a1fa94%3Ase-45c96d3d57b69b1bed7c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-mini-ground-2pts-2-5mm-06e2a1fa94/se-45c96d3d57b69b1bed7c)
 - Redistribution: unknown
 - Original SHA-256: d9127dae47bce03ff50505fd2b39051e4a4335c336c1d6cfa74f9431e0d44c8e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010569_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010569_3D-simplified.stp&p_Doc_Ref=MCADPE0010569_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-mini-ground-2pts-2-5mm-06e2a1fa94%3Ase-45c96d3d57b69b1bed7c/download?source=1)
 - Delivery: source-bundle; ZIP; 113208 bytes
 - Delivery SHA-256: 2a3cb7d09383983a2f0acac561d8d1760e614f88da1b680d5247a7ea417dc445
 

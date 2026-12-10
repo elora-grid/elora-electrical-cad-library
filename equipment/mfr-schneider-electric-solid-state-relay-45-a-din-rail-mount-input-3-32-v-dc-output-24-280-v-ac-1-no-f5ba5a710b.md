@@ -36,8 +36,8 @@ Use the manufacturer configuration named Solid state relay, 45 A, DIN rail mount
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Solid state relay, 45 A, DIN rail mount, input 3…32 V DC, output 24…280 V AC, 1 NO ([source](https://www.se.com/us/en/download/document/ssm1a145bd-3d/))
-- Source document: ssm1a145bd-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=ssm1a145bd-3d&p_enDocType=CAD))
-- Source-model envelope: 45.5 × 98.8 × 107.3 mm ([source](https://download.se.com/files?p_Doc_Ref=ssm1a145bd-3d&p_enDocType=CAD))
+- Source document: ssm1a145bd-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-45-a-din-rail-mount-input-3-32-v-dc-output-24-280-v-ac-1-no-f5ba5a710b%3Ase-40c2c6d96a90cfa34e46/download?source=1))
+- Source-model envelope: 45.5 × 98.8 × 107.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-45-a-din-rail-mount-input-3-32-v-dc-output-24-280-v-ac-1-no-f5ba5a710b%3Ase-40c2c6d96a90cfa34e46/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ssm1a145bd-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=ssm1a145bd-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-45-a-din-rail-mount-input-3-32-v-dc-output-24-280-v-ac-1-no-f5ba5a710b%3Ase-40c2c6d96a90cfa34e46/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-45-a-din-rail-mount-input-3-32-v-dc-output-24-280-v-ac-1-no-f5ba5a710b/se-40c2c6d96a90cfa34e46)
 - Redistribution: unknown
 - Original SHA-256: ca0030edf9ce8e103ab5ac9f79fa76c4f060784e5d8cc5cbe7c45720bd832413
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ssm1a145bd-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ssm1a145bd-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-45-a-din-rail-mount-input-3-32-v-dc-output-24-280-v-ac-1-no-f5ba5a710b%3Ase-40c2c6d96a90cfa34e46/download?source=1)
 - Delivery: source-bundle; ZIP; 518581 bytes
 - Delivery SHA-256: 1de483572f29d917b182ac8d418c0a84d387309b292181bcbc14a724dd35499c
 

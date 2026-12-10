@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088042D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-40-offset-if4040f4u-14f726475b%3Anative-ba3db2256573d2cbedeff8a7-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-40x-40-offset-if4040f4u-14f726475b/native-ba3db2256573d2cbedeff8a7-step)
 - Redistribution: unknown
 - Original SHA-256: ba3db2256573d2cbedeff8a73280674b27b5395e0e2c52fd22c893949fbf9f3d
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088042D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-40-offset-if4040f4u-14f726475b%3Anative-ba3db2256573d2cbedeff8a7-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088042D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-40x-40-offset-if4040f4u-14f726475b%3Anative-ba3db2256573d2cbedeff8a7-step/download?source=1)
 - Delivery: source-bundle; ZIP; 814668 bytes
 - Delivery SHA-256: 22290b93c150f7dc8ea28a958b7e5e302ac604916176dfe2281820e289c1bd8e
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named 4P IEC standard busbar support - size 1
 
 - Manufacturer drawing identity: 4P IEC standard busbar support - size 12 / 15 /20 /25 / 30 x 5/10 mm² ([source](https://www.se.com/us/en/download/document/MCADPE0009236_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPE0009236_3D-CAD/))
-- Source document: MCADPE0009236\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0009236_2D-front.dxf&p_Doc_Ref=MCADPE0009236_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0009236\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0009236_3D-simplified.stp&p_Doc_Ref=MCADPE0009236_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 245 × 51 × 20 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0009236_3D-simplified.stp&p_Doc_Ref=MCADPE0009236_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0009236\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-iec-standard-busbar-support-size-12-15-20-25-30-x-5-10-mm-c1f5cf04c6%3Ase-83818c3a9c98c019032e/download?source=1))
+- Source document: MCADPE0009236\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-iec-standard-busbar-support-size-12-15-20-25-30-x-5-10-mm-c1f5cf04c6%3Ase-72cbae5d75a1283042f9/download?source=1))
+- Source-model envelope: 245 × 51 × 20 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-iec-standard-busbar-support-size-12-15-20-25-30-x-5-10-mm-c1f5cf04c6%3Ase-72cbae5d75a1283042f9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0009236_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0009236_2D-front.dxf&p_Doc_Ref=MCADPE0009236_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-iec-standard-busbar-support-size-12-15-20-25-30-x-5-10-mm-c1f5cf04c6%3Ase-83818c3a9c98c019032e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-4p-iec-standard-busbar-support-size-12-15-20-25-30-x-5-10-mm-c1f5cf04c6/se-83818c3a9c98c019032e)
 - Redistribution: unknown
 - Original SHA-256: bbf000343876c35523d0ae60738b1397d6197814eae4def460a250a3066c6289
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0009236_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0009236_2D-front.dxf&p_Doc_Ref=MCADPE0009236_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-iec-standard-busbar-support-size-12-15-20-25-30-x-5-10-mm-c1f5cf04c6%3Ase-83818c3a9c98c019032e/download?source=1)
 - Delivery: original; DXF; 20415 bytes
 - Delivery SHA-256: bbf000343876c35523d0ae60738b1397d6197814eae4def460a250a3066c6289
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0009236_3D-simplified.stp&p_Doc_Ref=MCADPE0009236_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-iec-standard-busbar-support-size-12-15-20-25-30-x-5-10-mm-c1f5cf04c6%3Ase-72cbae5d75a1283042f9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-4p-iec-standard-busbar-support-size-12-15-20-25-30-x-5-10-mm-c1f5cf04c6/se-72cbae5d75a1283042f9)
 - Redistribution: unknown
 - Original SHA-256: 31917d0ee2bdf2e61539b1d77f6df9d7693da75bd254a4d28b2088c2fd4cf15b
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0009236_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0009236_3D-simplified.stp&p_Doc_Ref=MCADPE0009236_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-4p-iec-standard-busbar-support-size-12-15-20-25-30-x-5-10-mm-c1f5cf04c6%3Ase-72cbae5d75a1283042f9/download?source=1)
 - Delivery: source-bundle; ZIP; 90902 bytes
 - Delivery SHA-256: 85d30eb5cf456002ccd06061695c80f333a05a1a3b7e892009d6005cd8b94e5b
 

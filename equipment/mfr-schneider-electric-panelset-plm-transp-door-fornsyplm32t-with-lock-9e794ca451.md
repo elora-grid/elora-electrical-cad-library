@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT PLM - Transp door forNSYPLM32T
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT PLM - Transp door forNSYPLM32T with lock ([source](https://www.se.com/us/en/download/document/NSYDPLM32TG_3D-CAD/))
-- Source document: NSYDPLM32TG\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM32TG_2D-front.dxf&p_Doc_Ref=NSYDPLM32TG_3D-CAD&p_enDocType=CAD))
-- Source document: NSYDPLM32TG\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYDPLM32TG_3D-simplified.stp&p_Doc_Ref=NSYDPLM32TG_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 209 × 295 × 39.1 mm ([source](https://download.se.com/files?p_File_Name=NSYDPLM32TG_3D-simplified.stp&p_Doc_Ref=NSYDPLM32TG_3D-CAD&p_enDocType=CAD))
+- Source document: NSYDPLM32TG\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-transp-door-fornsyplm32t-with-lock-9e794ca451%3Ase-9fd744524a9e627d0ad9/download?source=1))
+- Source document: NSYDPLM32TG\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-transp-door-fornsyplm32t-with-lock-9e794ca451%3Ase-e1c82687f347ebf0cc76/download?source=1))
+- Source-model envelope: 209 × 295 × 39.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-transp-door-fornsyplm32t-with-lock-9e794ca451%3Ase-e1c82687f347ebf0cc76/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYDPLM32TG_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM32TG_2D-front.dxf&p_Doc_Ref=NSYDPLM32TG_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-transp-door-fornsyplm32t-with-lock-9e794ca451%3Ase-9fd744524a9e627d0ad9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-transp-door-fornsyplm32t-with-lock-9e794ca451/se-9fd744524a9e627d0ad9)
 - Redistribution: unknown
 - Original SHA-256: 6f525b9f1fed25519ab6eb1d0d8c0189f2a0bc832680700b00f84ae1895b7c20
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM32TG_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM32TG_2D-front.dxf&p_Doc_Ref=NSYDPLM32TG_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-transp-door-fornsyplm32t-with-lock-9e794ca451%3Ase-9fd744524a9e627d0ad9/download?source=1)
 - Delivery: original; DXF; 20348 bytes
 - Delivery SHA-256: 6f525b9f1fed25519ab6eb1d0d8c0189f2a0bc832680700b00f84ae1895b7c20
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYDPLM32TG_3D-simplified.stp&p_Doc_Ref=NSYDPLM32TG_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-transp-door-fornsyplm32t-with-lock-9e794ca451%3Ase-e1c82687f347ebf0cc76/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-plm-transp-door-fornsyplm32t-with-lock-9e794ca451/se-e1c82687f347ebf0cc76)
 - Redistribution: unknown
 - Original SHA-256: e0e1997a8a847ade7f2e7b46e65495006acf5536549c0a07b2df28c9cdddfdc6
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYDPLM32TG_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYDPLM32TG_3D-simplified.stp&p_Doc_Ref=NSYDPLM32TG_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-plm-transp-door-fornsyplm32t-with-lock-9e794ca451%3Ase-e1c82687f347ebf0cc76/download?source=1)
 - Delivery: source-bundle; ZIP; 170739 bytes
 - Delivery SHA-256: 5b0cf4f4f9625387e4fac08d2a28905741e9f521acd2e5b3fdd33932486193e5
 

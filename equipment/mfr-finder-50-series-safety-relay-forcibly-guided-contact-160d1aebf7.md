@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-50-Series-Safety-Relay-Forcibly-Guided-Contact-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-50-series-safety-relay-forcibly-guided-contact-160d1aebf7%3Anative-ed9c7e83c501fc87a99b1957-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-50-series-safety-relay-forcibly-guided-contact-160d1aebf7/native-ed9c7e83c501fc87a99b1957-zip)
 - Redistribution: unknown
 - Original SHA-256: ed9c7e83c501fc87a99b19579d84e3d8f629b6fa21c2072e1da2728cb8823515
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-50-Series-Safety-Relay-Forcibly-Guided-Contact-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-50-series-safety-relay-forcibly-guided-contact-160d1aebf7%3Anative-ed9c7e83c501fc87a99b1957-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-50-Series-Safety-Relay-Forcibly-Guided-Contact-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-50-series-safety-relay-forcibly-guided-contact-160d1aebf7%3Anative-ed9c7e83c501fc87a99b1957-zip/download?source=1)
 - Delivery: original; ZIP; 737531 bytes
 - Delivery SHA-256: ed9c7e83c501fc87a99b19579d84e3d8f629b6fa21c2072e1da2728cb8823515
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-50-Series-Safety-Relay-Forcibly-Guided-Contact-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-50-series-safety-relay-forcibly-guided-contact-160d1aebf7%3Anative-7e845845fbd022c80b214808-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-50-series-safety-relay-forcibly-guided-contact-160d1aebf7/native-7e845845fbd022c80b214808-zip)
 - Redistribution: unknown
 - Original SHA-256: 7e845845fbd022c80b214808a1e8bfe8ea40a476e6fc9d315080921c63067056
@@ -120,9 +120,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-50-Series-Safety-Relay-Forcibly-Guided-Contact-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-50-series-safety-relay-forcibly-guided-contact-160d1aebf7%3Anative-7e845845fbd022c80b214808-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-50-Series-Safety-Relay-Forcibly-Guided-Contact-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-50-series-safety-relay-forcibly-guided-contact-160d1aebf7%3Anative-7e845845fbd022c80b214808-zip/download?source=1)
 - Delivery: original; ZIP; 15283192 bytes
 - Delivery SHA-256: 7e845845fbd022c80b214808a1e8bfe8ea40a476e6fc9d315080921c63067056
 

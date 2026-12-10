@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Manufacturer IGES CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSV200BK-PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osv200bk-ee46c31581%3Anative-81f0c3a57ec325c8801b572d-iges/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-osv200bk-ee46c31581/native-81f0c3a57ec325c8801b572d-iges)
 - Redistribution: unknown
 - Original SHA-256: 81f0c3a57ec325c8801b572d9454b859edfa3d52917115d66682cf77ab7a0ac4
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSV200BK-PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osv200bk-ee46c31581%3Anative-81f0c3a57ec325c8801b572d-iges/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSV200BK-PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-osv200bk-ee46c31581%3Anative-81f0c3a57ec325c8801b572d-iges/download?source=1)
 - Delivery: source-bundle; ZIP; 1056440 bytes
 - Delivery SHA-256: ad9bc6a2a577bab49c76bfcf90017cd3fd8dd6467e5081d0e06e4e3cd8fef1db
 

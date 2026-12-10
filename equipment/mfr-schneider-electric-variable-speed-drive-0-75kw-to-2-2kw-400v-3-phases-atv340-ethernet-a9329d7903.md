@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005931_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005931_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-0-75kw-to-2-2kw-400v-3-phases-atv340-ethernet-a9329d7903%3Anative-f4531552b4560c0b3e0d4fe0-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-0-75kw-to-2-2kw-400v-3-phases-atv340-ethernet-a9329d7903/native-f4531552b4560c0b3e0d4fe0-dxf)
 - Redistribution: unknown
 - Original SHA-256: f4531552b4560c0b3e0d4fe04e8b577129eebe11fbe1e0a07bca8a8e6566edd5
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=mcadid0005931_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005931_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-0-75kw-to-2-2kw-400v-3-phases-atv340-ethernet-a9329d7903%3Anative-f4531552b4560c0b3e0d4fe0-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005931_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005931_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-0-75kw-to-2-2kw-400v-3-phases-atv340-ethernet-a9329d7903%3Anative-f4531552b4560c0b3e0d4fe0-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 9575 bytes
 - Delivery SHA-256: 75ddf6fb9201ad7d60c90baabea20824948a8cb14bde59e9e27e62fd8a310c96
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005931_3D-simplified.stp&p_Doc_Ref=MCADID0005931_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-0-75kw-to-2-2kw-400v-3-phases-atv340-ethernet-a9329d7903%3Anative-7f490936b61590a4bb1df581-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-0-75kw-to-2-2kw-400v-3-phases-atv340-ethernet-a9329d7903/native-7f490936b61590a4bb1df581-step)
 - Redistribution: unknown
 - Original SHA-256: 7f490936b61590a4bb1df581070d8c294ef8f4df04ca57544df8bb0eb5528872
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0005931_3D-simplified.stp&p_Doc_Ref=MCADID0005931_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-0-75kw-to-2-2kw-400v-3-phases-atv340-ethernet-a9329d7903%3Anative-7f490936b61590a4bb1df581-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005931_3D-simplified.stp&p_Doc_Ref=MCADID0005931_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-0-75kw-to-2-2kw-400v-3-phases-atv340-ethernet-a9329d7903%3Anative-7f490936b61590a4bb1df581-step/download?source=1)
 - Delivery: source-bundle; ZIP; 838759 bytes
 - Delivery SHA-256: c95d20d2c1211ca96b1d7ce7ed3b642a68c06e1ecfa9425e349fd97136b9800e
 

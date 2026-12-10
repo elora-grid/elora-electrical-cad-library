@@ -36,7 +36,7 @@ UTZRS101CFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTZRS101CFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTZRS101CFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTZRS101CFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UTZRS101CFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utzrs101cflmep-a74aa75bc8%3Aabb-e9d09ad723f8089e1d1d/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utzrs101cflmep-a74aa75bc8%3Aabb-e9d09ad723f8089e1d1d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-utzrs101cflmep-a74aa75bc8/abb-e9d09ad723f8089e1d1d)
 - Redistribution: unknown
 - Original SHA-256: 3a10d0ac13d90b5063bf69ff8da2f9fca858bbedf543e5c2db8f05ac04182ba8
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTZRS101CFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-utzrs101cflmep-a74aa75bc8%3Aabb-e9d09ad723f8089e1d1d/download?source=1)
 - Delivery: original; PDF; 141558 bytes
 - Delivery SHA-256: 3a10d0ac13d90b5063bf69ff8da2f9fca858bbedf543e5c2db8f05ac04182ba8
 

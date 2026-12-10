@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Sprecher-and-Schuh-Motor-Protection-Circuit-Breakers-KT7-3D-STP-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-sprecher-and-schuh-motor-protection-circuit-breakers-kt7-3c4c35053d%3Anative-4fc8bfcd38f24f87f799d6c3-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-sprecher-and-schuh-motor-protection-circuit-breakers-kt7-3c4c35053d/native-4fc8bfcd38f24f87f799d6c3-zip)
 - Redistribution: unknown
 - Original SHA-256: 4fc8bfcd38f24f87f799d6c38f9a8cc0b1bd7597f294bacdd34a7b7b3555b1ae
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Sprecher + Schuh
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Sprecher-and-Schuh-Motor-Protection-Circuit-Breakers-KT7-3D-STP-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-sprecher-and-schuh-motor-protection-circuit-breakers-kt7-3c4c35053d%3Anative-4fc8bfcd38f24f87f799d6c3-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/Sprecher-and-Schuh-Motor-Protection-Circuit-Breakers-KT7-3D-STP-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-sprecher-and-schuh-motor-protection-circuit-breakers-kt7-3c4c35053d%3Anative-4fc8bfcd38f24f87f799d6c3-zip/download?source=1)
 - Delivery: original; ZIP; 8743715 bytes
 - Delivery SHA-256: 4fc8bfcd38f24f87f799d6c38f9a8cc0b1bd7597f294bacdd34a7b7b3555b1ae
 

@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADID0005472_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5avb6%3Anative-4c4b2441fb142a9cefc800b2-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb5avb6/native-4c4b2441fb142a9cefc800b2-zip)
 - Redistribution: unknown
 - Original SHA-256: 4c4b2441fb142a9cefc800b233ee8b7eea305f0820b1c724cb7ee7ae0fa6b2ca
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.clipsal.com/products/industrial/harmony/pilot-light-grey-plastic-blue-22mm-universal-led-plain-lens-24v-ac-dc-xb5avb6?itemno=XB5AVB6)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADID0005472_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5avb6%3Anative-4c4b2441fb142a9cefc800b2-zip/download?source=1)
 - [Rights evidence](https://www.clipsal.com/products/industrial/harmony/pilot-light-grey-plastic-blue-22mm-universal-led-plain-lens-24v-ac-dc-xb5avb6?itemno=XB5AVB6)
 - Delivery: original; ZIP; 230289 bytes
 - Delivery SHA-256: 4c4b2441fb142a9cefc800b233ee8b7eea305f0820b1c724cb7ee7ae0fa6b2ca

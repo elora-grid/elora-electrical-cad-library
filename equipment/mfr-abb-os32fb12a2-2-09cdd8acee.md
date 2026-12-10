@@ -39,8 +39,8 @@ stp-file, OS32FB12A2, OS32FB12A2-2, OS20FB12A1, OS20FB12A1-2, 1SCA108847R1001, 1
 
 - Manufacturer configuration: stp-file, OS32FB12A2, OS32FB12A2-2, OS20FB12A1, OS20FB12A1-2, 1SCA108847R1001, 1SCA108841R1001, 1SCA108790R1001, 1SCA108791R1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32FB12A2.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS32FB12A2-2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32FB12A2.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS32FB12A2.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32FB12A2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 105.2 × 97.2 × 103.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32FB12A2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS32FB12A2.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32fb12a2-2-09cdd8acee%3Aabb-64cff473f0c8f7e3c19e/download?source=1))
+- Source-model envelope: 105.2 × 97.2 × 103.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32fb12a2-2-09cdd8acee%3Aabb-64cff473f0c8f7e3c19e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32FB12A2.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS32FB12A2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32fb12a2-2-09cdd8acee%3Aabb-64cff473f0c8f7e3c19e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os32fb12a2-2-09cdd8acee/abb-64cff473f0c8f7e3c19e)
 - Redistribution: unknown
 - Original SHA-256: af29238909f4625b16963bc96dd4be8c15d40a00355f6c6c51bc7bb7d5d5c94e
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS32FB12A2.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS32FB12A2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32fb12a2-2-09cdd8acee%3Aabb-64cff473f0c8f7e3c19e/download?source=1)
 - Delivery: original; STEP; 2292840 bytes
 - Delivery SHA-256: af29238909f4625b16963bc96dd4be8c15d40a00355f6c6c51bc7bb7d5d5c94e
 

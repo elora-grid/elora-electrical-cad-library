@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://image.schrack.com/caddrawing_expanded/c_is503735--_e.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eplan-oem-697863%3Anative-658bf51b6b06c420af18d96d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eplan-oem-697863/native-658bf51b6b06c420af18d96d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 658bf51b6b06c420af18d96d34866d6205c5100df187cabf9614d1f473822021
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schrack
-- [Hosting evidence](https://image.schrack.com/caddrawing_expanded/c_is503735--_e.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eplan-oem-697863%3Anative-658bf51b6b06c420af18d96d-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://image.schrack.com/caddrawing_expanded/c_is503735--_e.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eplan-oem-697863%3Anative-658bf51b6b06c420af18d96d-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 13439 bytes
 - Delivery SHA-256: 486aa056c0120536273a987282bf6e52dbb5de220ad8cfdaea6ecd14a4c36c49
 

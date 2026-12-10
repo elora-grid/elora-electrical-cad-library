@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1734TOP3.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1734TOP3 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 167.6 × 14 × 79 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TOP3-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 167.6 × 14 × 79 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734top3-50ec0a6a12%3Anhp-207645/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TOP3-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734top3-50ec0a6a12%3Anhp-207654/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1734top3-50ec0a6a12/nhp-207654)
 - Redistribution: unknown
 - Original SHA-256: 6c6fc8752f8f76f9dc7300c802109435c39768f03021d24bd10416938ddef073
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:24:42.301088+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TOP3-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734top3-50ec0a6a12%3Anhp-207654/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TOP3-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734top3-50ec0a6a12%3Anhp-207654/download?source=1)
 - Delivery: source-bundle; ZIP; 415596 bytes
 - Delivery SHA-256: 957567111dd196db6ade8ffc3de6b1e4ff5d3068c0869a2fb59d9ddac205c6ce
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TOP3-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734top3-50ec0a6a12%3Anhp-207645/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1734top3-50ec0a6a12/nhp-207645)
 - Redistribution: unknown
 - Original SHA-256: be4953b0ecaf3d7c9bb5aa82ebb5c6d9ab8ba4dab32eaa926b61f68cbfd4dbb1
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:24:11.967266+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TOP3-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734top3-50ec0a6a12%3Anhp-207645/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1734TOP3-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1734top3-50ec0a6a12%3Anhp-207645/download?source=1)
 - Delivery: original; ZIP; 2665552 bytes
 - Delivery SHA-256: be4953b0ecaf3d7c9bb5aa82ebb5c6d9ab8ba4dab32eaa926b61f68cbfd4dbb1
 

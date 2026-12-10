@@ -36,9 +36,9 @@ Use the manufacturer configuration named Red Ø40 Emergency stop, switching off 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Red Ø40 Emergency stop, switching off pushbutton Ø22 latching turn release 1NC ([source](https://www.se.com/us/en/download/document/MCADID0002168_3D-CAD/))
-- Source document: MCADID0002168\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002168_2D-front.dxf&p_Doc_Ref=MCADID0002168_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002168\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002168_3D-simplified.stp&p_Doc_Ref=MCADID0002168_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 38.8 × 41.9 × 78.2 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002168_3D-simplified.stp&p_Doc_Ref=MCADID0002168_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002168\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-pushbutton-22-latching-turn-release-1nc-b25e69429f%3Ase-1af6c98aaf2abef077b7/download?source=1))
+- Source document: MCADID0002168\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-pushbutton-22-latching-turn-release-1nc-b25e69429f%3Ase-f6d54e3a7a24ee593f95/download?source=1))
+- Source-model envelope: 38.8 × 41.9 × 78.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-pushbutton-22-latching-turn-release-1nc-b25e69429f%3Ase-f6d54e3a7a24ee593f95/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002168_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002168_2D-front.dxf&p_Doc_Ref=MCADID0002168_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-pushbutton-22-latching-turn-release-1nc-b25e69429f%3Ase-1af6c98aaf2abef077b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-red-40-emergency-stop-switching-off-pushbutton-22-latching-turn-release-1nc-b25e69429f/se-1af6c98aaf2abef077b7)
 - Redistribution: unknown
 - Original SHA-256: 01a86d3184e48f071bfb08d5d3ac5e28588fa8fcdd641b352f466eeabcfafe05
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002168_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002168_2D-front.dxf&p_Doc_Ref=MCADID0002168_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-pushbutton-22-latching-turn-release-1nc-b25e69429f%3Ase-1af6c98aaf2abef077b7/download?source=1)
 - Delivery: original; DXF; 20919 bytes
 - Delivery SHA-256: 01a86d3184e48f071bfb08d5d3ac5e28588fa8fcdd641b352f466eeabcfafe05
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002168_3D-simplified.stp&p_Doc_Ref=MCADID0002168_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-pushbutton-22-latching-turn-release-1nc-b25e69429f%3Ase-f6d54e3a7a24ee593f95/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-red-40-emergency-stop-switching-off-pushbutton-22-latching-turn-release-1nc-b25e69429f/se-f6d54e3a7a24ee593f95)
 - Redistribution: unknown
 - Original SHA-256: cf4ee58b728cd1d08e5828005b2a2dd96e5b9f1f2020fc495fc68f3d78ea39c4
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002168_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002168_3D-simplified.stp&p_Doc_Ref=MCADID0002168_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-red-40-emergency-stop-switching-off-pushbutton-22-latching-turn-release-1nc-b25e69429f%3Ase-f6d54e3a7a24ee593f95/download?source=1)
 - Delivery: source-bundle; ZIP; 81555 bytes
 - Delivery SHA-256: 4e6e1b1484bbd1c24dc33bc5e0e2a1c7d6626343432f67f3b06879267807a952
 

@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://files.pepperl-fuchs.com/webcat/navi/productInfo/cad/cad8809a.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eplan-oem-2520106%3Anative-1ca0757307fba2d2fa5828a9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eplan-oem-2520106/native-1ca0757307fba2d2fa5828a9-step)
 - Redistribution: unknown
 - Original SHA-256: 1ca0757307fba2d2fa5828a976abd9a0b4f06a5ffa84412fb43560853cf65020
@@ -94,9 +94,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Pepperl+Fuchs
-- [Hosting evidence](https://files.pepperl-fuchs.com/webcat/navi/productInfo/cad/cad8809a.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eplan-oem-2520106%3Anative-1ca0757307fba2d2fa5828a9-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://files.pepperl-fuchs.com/webcat/navi/productInfo/cad/cad8809a.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eplan-oem-2520106%3Anative-1ca0757307fba2d2fa5828a9-step/download?source=1)
 - Delivery: source-bundle; ZIP; 809635 bytes
 - Delivery SHA-256: f164bb9d7dc0e4b4175dc7614224ec6cb234e83f6070337c58f926367770d775
 

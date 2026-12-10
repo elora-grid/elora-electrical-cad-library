@@ -36,9 +36,9 @@ Use the manufacturer configuration named Main switch disconnector VBF3, VBF4, VC
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Main switch disconnector VBF3, VBF4, VCF3, VCF4 for door mounting,63A to 80A, red or black handle, 60x60 ([source](https://www.se.com/us/en/download/document/MCADPD0005307_3D-CAD/))
-- Source document: MCADPD0005307\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005307_2D-front.dxf&p_Doc_Ref=MCADPD0005307_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005307\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005307_3D-simplified.stp&p_Doc_Ref=MCADPD0005307_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 63 × 111.7 × 83 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005307_3D-simplified.stp&p_Doc_Ref=MCADPD0005307_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005307\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-red-or-black-bc078e373e%3Ase-d80975a599132a874005/download?source=1))
+- Source document: MCADPD0005307\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-red-or-black-bc078e373e%3Ase-6420e012331c6bdc3bf1/download?source=1))
+- Source-model envelope: 63 × 111.7 × 83 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-red-or-black-bc078e373e%3Ase-6420e012331c6bdc3bf1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005307_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005307_2D-front.dxf&p_Doc_Ref=MCADPD0005307_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-red-or-black-bc078e373e%3Ase-d80975a599132a874005/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-switch-disconnector-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-red-or-black-bc078e373e/se-d80975a599132a874005)
 - Redistribution: unknown
 - Original SHA-256: 000bc196b9411c231cb56f7f235ce9705bdfcb02ff1609e77458e5be2af5bdaa
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005307_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005307_2D-front.dxf&p_Doc_Ref=MCADPD0005307_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-red-or-black-bc078e373e%3Ase-d80975a599132a874005/download?source=1)
 - Delivery: original; DXF; 40925 bytes
 - Delivery SHA-256: 000bc196b9411c231cb56f7f235ce9705bdfcb02ff1609e77458e5be2af5bdaa
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005307_3D-simplified.stp&p_Doc_Ref=MCADPD0005307_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-red-or-black-bc078e373e%3Ase-6420e012331c6bdc3bf1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-switch-disconnector-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-red-or-black-bc078e373e/se-6420e012331c6bdc3bf1)
 - Redistribution: unknown
 - Original SHA-256: d3a26a75b030ffe23c9ed19896b69573948d8016c74bed75c3d06adcc160efbf
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005307_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005307_3D-simplified.stp&p_Doc_Ref=MCADPD0005307_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf3-vbf4-vcf3-vcf4-for-door-mounting-63a-to-80a-red-or-black-bc078e373e%3Ase-6420e012331c6bdc3bf1/download?source=1)
 - Delivery: source-bundle; ZIP; 115038 bytes
 - Delivery SHA-256: 8483423e4bce304a80db71504e9181b1b9eccb3fce08d8e83654b2b3a6df3f5e
 

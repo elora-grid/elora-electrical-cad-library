@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/422506.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-4-225-35%3Anative-0b6022da4ba9ce5e1af1392b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-4-225-35/native-0b6022da4ba9ce5e1af1392b-dwg)
 - Redistribution: unknown
 - Original SHA-256: 0b6022da4ba9ce5e1af1392bb5595da132871fdb2fd98b763921aa9b21b550d2
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-electronique-s1-dpx3630-pouvoir-de-coupure-100ka-400v-4p-400a)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/422506.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-4-225-35%3Anative-0b6022da4ba9ce5e1af1392b-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-electronique-s1-dpx3630-pouvoir-de-coupure-100ka-400v-4p-400a)
 - Delivery: original; DWG; 191094 bytes
 - Delivery SHA-256: 0b6022da4ba9ce5e1af1392bb5595da132871fdb2fd98b763921aa9b21b550d2
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://assets.legrand.com/pim/DOCUMENT/cm222600_0383a0385ab.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-4-225-35%3Anative-b43c8b44e9c0634e4e0cdb20-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-4-225-35/native-b43c8b44e9c0634e4e0cdb20-pdf)
 - Redistribution: unknown
 - Original SHA-256: b43c8b44e9c0634e4e0cdb20dba7b83fb08fbda0372f73987680f78801c39633
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-electronique-s1-dpx3630-pouvoir-de-coupure-100ka-400v-4p-400a)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/DOCUMENT/cm222600_0383a0385ab.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-4-225-35%3Anative-b43c8b44e9c0634e4e0cdb20-pdf/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-electronique-s1-dpx3630-pouvoir-de-coupure-100ka-400v-4p-400a)
 - Delivery: original; PDF; 184095 bytes
 - Delivery SHA-256: b43c8b44e9c0634e4e0cdb20dba7b83fb08fbda0372f73987680f78801c39633

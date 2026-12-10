@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 36V ([source](https://www.meanwell.com/Upload/PDF/LPF-16/LPF-16-SPEC.PDF#page=2))
-- Rated Current: 0.45A ([source](https://www.meanwell.com/Upload/PDF/LPF-16/LPF-16-SPEC.PDF#page=2))
-- Rated Power: 16.2W ([source](https://www.meanwell.com/Upload/PDF/LPF-16/LPF-16-SPEC.PDF#page=2))
+- Dc Voltage: 36V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpf-16-datasheet/download))
+- Rated Current: 0.45A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpf-16-datasheet/download))
+- Rated Power: 16.2W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpf-16-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ LPF-16-3D.zip is the original MEAN WELL archive. Open LPF-25-16.stp inside it to
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=LPF-16. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/LPF-16/LPF-16-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lpf-16-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the LPF-16 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/LPF-16/LPF-16-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-lpf-16-36%3Afamily-cad-ac43fab929db8563/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ac43fab929db85639cbadb8836e7b482bfaaa6d4547bd24d9e4ab06475ae3714

@@ -2,7 +2,7 @@
 
 Eaton T5B-4-8902/X — Changeover switch, 63 A, rear mounting, Basic switch, 4 contact units, Contacts: 8, 60 °, Design number 8902. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222462) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-222462.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-222462.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222462) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-222462.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-222462.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222462)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 222462 ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
-- Manufacturer type: T5B-4-8902/X ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip))
+- Manufacturer reference: 222462 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222462))
+- Manufacturer type: T5B-4-8902/X ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222462))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222462))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t5\_b\_xz\_4.stp to place the original solid geometry in your 3D assembly. T
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/cbc85442-0ba6-4b36-a87a-078a0a4fc2ea/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222462)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5_b_xz_4.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222462%3Anative-ef2d09390bb9444aff9daee1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-222462/native-ef2d09390bb9444aff9daee1-step)
 - Redistribution: unknown
 - Original SHA-256: ef2d09390bb9444aff9daee16751ae1b13203fead5a8dfabf59813f7c0627053
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5_b_xz_4.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222462%3Anative-ef2d09390bb9444aff9daee1-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5_b_xz_4.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222462%3Anative-ef2d09390bb9444aff9daee1-step/download?source=1)
 - Delivery: source-bundle; ZIP; 510596 bytes
 - Delivery SHA-256: f1a44babcae8e21fe033fb96326e013d50e236273414eecf7be71e28454e341a
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-modular-i-o-system-mcad-drawings-t5-b-xz-4.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222462%3Anative-83ab4a55c1a30f7047048515-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-222462/native-83ab4a55c1a30f7047048515-dwg)
 - Redistribution: unknown
 - Original SHA-256: 83ab4a55c1a30f7047048515f6b2c01a7d1b4147770cdd7292eeed31c95274a0
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-modular-i-o-system-mcad-drawings-t5-b-xz-4.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222462%3Anative-83ab4a55c1a30f7047048515-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-modular-i-o-system-mcad-drawings-t5-b-xz-4.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-222462%3Anative-83ab4a55c1a30f7047048515-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 530100 bytes
 - Delivery SHA-256: 90161becf0d78a458aaf86b1ba914b176615ad7646f48e691827c8764fbf1672
 

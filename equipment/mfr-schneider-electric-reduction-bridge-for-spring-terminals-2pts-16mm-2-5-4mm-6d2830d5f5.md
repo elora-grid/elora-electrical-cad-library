@@ -36,9 +36,9 @@ Use the manufacturer configuration named Reduction Bridge, for spring terminals,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Reduction Bridge, for spring terminals, 2pts, 16mm² -\> 2,5/4mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010422_3D-CAD/))
-- Source document: MCADPE0010422\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010422_2D-front.dxf&p_Doc_Ref=MCADPE0010422_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010422\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010422_3D-simplified.stp&p_Doc_Ref=MCADPE0010422_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.4 × 37.2 × 3.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010422_3D-simplified.stp&p_Doc_Ref=MCADPE0010422_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010422\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-spring-terminals-2pts-16mm-2-5-4mm-6d2830d5f5%3Ase-547534af3cb9e6a6a00e/download?source=1))
+- Source document: MCADPE0010422\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-spring-terminals-2pts-16mm-2-5-4mm-6d2830d5f5%3Ase-5809c28f032bb3d7f9e2/download?source=1))
+- Source-model envelope: 17.4 × 37.2 × 3.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-spring-terminals-2pts-16mm-2-5-4mm-6d2830d5f5%3Ase-5809c28f032bb3d7f9e2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010422_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010422_2D-front.dxf&p_Doc_Ref=MCADPE0010422_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-spring-terminals-2pts-16mm-2-5-4mm-6d2830d5f5%3Ase-547534af3cb9e6a6a00e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reduction-bridge-for-spring-terminals-2pts-16mm-2-5-4mm-6d2830d5f5/se-547534af3cb9e6a6a00e)
 - Redistribution: unknown
 - Original SHA-256: afdba2872af1e22cc58a23c27c43f83982f06bd2e339c80abbac142134031423
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010422_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010422_2D-front.dxf&p_Doc_Ref=MCADPE0010422_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-spring-terminals-2pts-16mm-2-5-4mm-6d2830d5f5%3Ase-547534af3cb9e6a6a00e/download?source=1)
 - Delivery: original; DXF; 16627 bytes
 - Delivery SHA-256: afdba2872af1e22cc58a23c27c43f83982f06bd2e339c80abbac142134031423
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010422_3D-simplified.stp&p_Doc_Ref=MCADPE0010422_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-spring-terminals-2pts-16mm-2-5-4mm-6d2830d5f5%3Ase-5809c28f032bb3d7f9e2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reduction-bridge-for-spring-terminals-2pts-16mm-2-5-4mm-6d2830d5f5/se-5809c28f032bb3d7f9e2)
 - Redistribution: unknown
 - Original SHA-256: af3863bfc1d043245ad671121fd0e4e11c3c65ff747a9a66443089b64dc7420a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010422_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010422_3D-simplified.stp&p_Doc_Ref=MCADPE0010422_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reduction-bridge-for-spring-terminals-2pts-16mm-2-5-4mm-6d2830d5f5%3Ase-5809c28f032bb3d7f9e2/download?source=1)
 - Delivery: original; STEP; 59260 bytes
 - Delivery SHA-256: af3863bfc1d043245ad671121fd0e4e11c3c65ff747a9a66443089b64dc7420a
 

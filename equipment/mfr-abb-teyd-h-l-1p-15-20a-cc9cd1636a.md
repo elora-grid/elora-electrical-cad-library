@@ -40,8 +40,8 @@ TEYD/H/L 1-pole 15A-20A breaker CAD model CAD model
 - Manufacturer configuration: TEYD/H/L 1-pole 15A-20A breaker CAD model CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173149D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: TEYD-H-L 1P 15-20A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173149D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 1P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173149D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC173149D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173149D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 138.8 × 100.1 × 25.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173149D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC173149D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-teyd-h-l-1p-15-20a-cc9cd1636a%3Aabb-525c5b65b5804d86a899/download?source=1))
+- Source-model envelope: 138.8 × 100.1 × 25.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-teyd-h-l-1p-15-20a-cc9cd1636a%3Aabb-525c5b65b5804d86a899/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173149D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173149D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-teyd-h-l-1p-15-20a-cc9cd1636a%3Aabb-525c5b65b5804d86a899/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-teyd-h-l-1p-15-20a-cc9cd1636a/abb-525c5b65b5804d86a899)
 - Redistribution: unknown
 - Original SHA-256: 79ef4fd2edba60552ea85f3abba5e409f3396900c20bffc9ea7fbb95cc73dd64
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173149D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173149D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-teyd-h-l-1p-15-20a-cc9cd1636a%3Aabb-525c5b65b5804d86a899/download?source=1)
 - Delivery: original; ZIP; 1471450 bytes
 - Delivery SHA-256: 79ef4fd2edba60552ea85f3abba5e409f3396900c20bffc9ea7fbb95cc73dd64
 

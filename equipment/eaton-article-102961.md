@@ -2,7 +2,7 @@
 
 Eaton MSC-D-16-M17(230V50HZ)/BBA — DOL starter, 380 V 400 V 415 V: 7.5 kW, Ir= 10 - 16 A, 230 V 50 Hz, 240 V 60 Hz, AC voltage. Retained manufacturer CAD files and drawings for automation design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102961) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-102961.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-102961.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102961) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-102961.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-102961.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102961)
 
 - Category: Automation & controls
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 102961 ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Manufacturer type: MSC-D-16-M17(230V50HZ)/BBA ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
+- Manufacturer reference: 102961 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102961))
+- Manufacturer type: MSC-D-16-M17(230V50HZ)/BBA ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102961))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102961))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use msc\_d\_bba\_bg2.stp to place the original solid geometry in your 3D assembl
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102961)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_d_bba_bg2.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102961%3Anative-d1ea606c7d7e530e71741941-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-102961/native-d1ea606c7d7e530e71741941-step)
 - Redistribution: unknown
 - Original SHA-256: d1ea606c7d7e530e71741941845cb88f930073943eeb18713b67c77b9ea5adea
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_d_bba_bg2.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102961%3Anative-d1ea606c7d7e530e71741941-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_d_bba_bg2.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102961%3Anative-d1ea606c7d7e530e71741941-step/download?source=1)
 - Delivery: source-bundle; ZIP; 484713 bytes
 - Delivery SHA-256: a1e853b15f9c9ccdd9d1d2147291e5ecdc4e9a197d00420e0be0883529feed50
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-d-bba-bg2.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102961%3Anative-ef0dcc5df15828d3f2187d51-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-102961/native-ef0dcc5df15828d3f2187d51-dwg)
 - Redistribution: unknown
 - Original SHA-256: ef0dcc5df15828d3f2187d51d324d7f7c448708217a4b496ea0bf86f47a2b5e0
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-d-bba-bg2.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102961%3Anative-ef0dcc5df15828d3f2187d51-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-d-bba-bg2.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102961%3Anative-ef0dcc5df15828d3f2187d51-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 521069 bytes
 - Delivery SHA-256: a0f7244df84eb62602e1c3d323b6a13b620ebe33a871596d264750e1ddbd65af
 

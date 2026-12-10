@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/1173/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm4-wall%3Anative-60dfd4b4a945e215d1a9160c-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-zm4-wall/native-60dfd4b4a945e215d1a9160c-zip)
 - Redistribution: unknown
 - Original SHA-256: 60dfd4b4a945e215d1a9160ca240388e814ec8b902ac37fec64561de83a56cc7
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/us/zm4-wall.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/us/mwdownloads/download/link/id/1173/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm4-wall%3Anative-60dfd4b4a945e215d1a9160c-zip/download?source=1)
 - [Rights evidence](https://products.pulspower.com/us/zm4-wall.html)
 - Delivery: original; ZIP; 43960 bytes
 - Delivery SHA-256: 60dfd4b4a945e215d1a9160ca240388e814ec8b902ac37fec64561de83a56cc7
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/683/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm4-wall%3Anative-f35b5d113adfb888995d56a2-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-zm4-wall/native-f35b5d113adfb888995d56a2-dxf)
 - Redistribution: unknown
 - Original SHA-256: f35b5d113adfb888995d56a26759f1e67091199ff513e59e63288e1250c3973d
@@ -140,7 +140,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/us/zm4-wall.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/us/mwdownloads/download/link/id/683/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm4-wall%3Anative-f35b5d113adfb888995d56a2-dxf/download?source=1)
 - [Rights evidence](https://products.pulspower.com/us/zm4-wall.html)
 - Delivery: original; DXF; 396274 bytes
 - Delivery SHA-256: f35b5d113adfb888995d56a26759f1e67091199ff513e59e63288e1250c3973d
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/us/mwdownloads/download/link/id/942/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm4-wall%3Anative-601acd25d61a05162b0e5f57-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-zm4-wall/native-601acd25d61a05162b0e5f57-dwg)
 - Redistribution: unknown
 - Original SHA-256: 601acd25d61a05162b0e5f579722f619a3947cb6915b4ace1b2010ecce64be04
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/us/zm4-wall.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/us/mwdownloads/download/link/id/942/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm4-wall%3Anative-601acd25d61a05162b0e5f57-dwg/download?source=1)
 - [Rights evidence](https://products.pulspower.com/us/zm4-wall.html)
 - Delivery: original; DWG; 1144247 bytes
 - Delivery SHA-256: 601acd25d61a05162b0e5f579722f619a3947cb6915b4ace1b2010ecce64be04

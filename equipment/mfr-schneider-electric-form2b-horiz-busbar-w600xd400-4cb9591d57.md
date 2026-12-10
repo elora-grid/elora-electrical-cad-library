@@ -36,9 +36,9 @@ Use the manufacturer configuration named Form2b horiz.busbar W600xD400.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Form2b horiz.busbar W600xD400 ([source](https://www.se.com/us/en/download/document/NSYHPF2B3M64_3D-CAD/))
-- Source document: NSYHPF2B3M64\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYHPF2B3M64_2D-front.dxf&p_Doc_Ref=NSYHPF2B3M64_3D-CAD&p_enDocType=CAD))
-- Source document: NSYHPF2B3M64\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYHPF2B3M64_3D-simplified.stp&p_Doc_Ref=NSYHPF2B3M64_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 1580 × 37 × 396 mm ([source](https://download.se.com/files?p_File_Name=NSYHPF2B3M64_3D-simplified.stp&p_Doc_Ref=NSYHPF2B3M64_3D-CAD&p_enDocType=CAD))
+- Source document: NSYHPF2B3M64\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-form2b-horiz-busbar-w600xd400-4cb9591d57%3Ase-de5f9a30295363ba66d8/download?source=1))
+- Source document: NSYHPF2B3M64\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-form2b-horiz-busbar-w600xd400-4cb9591d57%3Ase-5594aa65f1c8868a40a7/download?source=1))
+- Source-model envelope: 1580 × 37 × 396 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-form2b-horiz-busbar-w600xd400-4cb9591d57%3Ase-5594aa65f1c8868a40a7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYHPF2B3M64_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYHPF2B3M64_2D-front.dxf&p_Doc_Ref=NSYHPF2B3M64_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-form2b-horiz-busbar-w600xd400-4cb9591d57%3Ase-de5f9a30295363ba66d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-form2b-horiz-busbar-w600xd400-4cb9591d57/se-de5f9a30295363ba66d8)
 - Redistribution: unknown
 - Original SHA-256: a4fdf712bcadea0355ef7e3c722d343aeef8f1f1b8530c25ec81a48bbd5d8a5f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYHPF2B3M64_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYHPF2B3M64_2D-front.dxf&p_Doc_Ref=NSYHPF2B3M64_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-form2b-horiz-busbar-w600xd400-4cb9591d57%3Ase-de5f9a30295363ba66d8/download?source=1)
 - Delivery: original; DXF; 34464 bytes
 - Delivery SHA-256: a4fdf712bcadea0355ef7e3c722d343aeef8f1f1b8530c25ec81a48bbd5d8a5f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYHPF2B3M64_3D-simplified.stp&p_Doc_Ref=NSYHPF2B3M64_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-form2b-horiz-busbar-w600xd400-4cb9591d57%3Ase-5594aa65f1c8868a40a7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-form2b-horiz-busbar-w600xd400-4cb9591d57/se-5594aa65f1c8868a40a7)
 - Redistribution: unknown
 - Original SHA-256: 8002e3749d15b5af1eb1d3d183a6490136bda0a5625321ea990f612106d8bf19
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYHPF2B3M64_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYHPF2B3M64_3D-simplified.stp&p_Doc_Ref=NSYHPF2B3M64_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-form2b-horiz-busbar-w600xd400-4cb9591d57%3Ase-5594aa65f1c8868a40a7/download?source=1)
 - Delivery: source-bundle; ZIP; 367653 bytes
 - Delivery SHA-256: fcfdd4103802de38f549705dd8c12b8f5c78d31ed908170dbf30e924b8372987
 

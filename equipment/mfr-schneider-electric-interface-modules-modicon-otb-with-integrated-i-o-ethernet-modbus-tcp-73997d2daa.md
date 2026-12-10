@@ -36,9 +36,9 @@ Use the manufacturer configuration named Interface modules Modicon OTB with inte
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Interface modules Modicon OTB with integrated I/O - Ethernet Modbus/TCP ([source](https://www.se.com/us/en/download/document/MCADID0004968_3D-CAD/))
-- Source document: MCADID0004968\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0004968_2D-front.dxf&p_Doc_Ref=MCADID0004968_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0004968\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0004968_3D-simplified.stp&p_Doc_Ref=MCADID0004968_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54.6 × 94.3 × 71 mm ([source](https://download.se.com/files?p_File_Name=MCADID0004968_3D-simplified.stp&p_Doc_Ref=MCADID0004968_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0004968\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-ethernet-modbus-tcp-73997d2daa%3Ase-2b0f12a9569196424bb9/download?source=1))
+- Source document: MCADID0004968\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-ethernet-modbus-tcp-73997d2daa%3Ase-a8c2340630454e585294/download?source=1))
+- Source-model envelope: 54.6 × 94.3 × 71 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-ethernet-modbus-tcp-73997d2daa%3Ase-a8c2340630454e585294/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0004968_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0004968_2D-front.dxf&p_Doc_Ref=MCADID0004968_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-ethernet-modbus-tcp-73997d2daa%3Ase-2b0f12a9569196424bb9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-ethernet-modbus-tcp-73997d2daa/se-2b0f12a9569196424bb9)
 - Redistribution: unknown
 - Original SHA-256: 8d9de71d9bdf2d70a7d71cc6116feb445618e49691074e22dd867720ca6bb78e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0004968_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0004968_2D-front.dxf&p_Doc_Ref=MCADID0004968_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-ethernet-modbus-tcp-73997d2daa%3Ase-2b0f12a9569196424bb9/download?source=1)
 - Delivery: source-bundle; ZIP; 52458 bytes
 - Delivery SHA-256: 96724669c5924ee0fc3532a66e7696d926d6de781b70cac634d327b9a42ef3f8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0004968_3D-simplified.stp&p_Doc_Ref=MCADID0004968_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-ethernet-modbus-tcp-73997d2daa%3Ase-a8c2340630454e585294/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-ethernet-modbus-tcp-73997d2daa/se-a8c2340630454e585294)
 - Redistribution: unknown
 - Original SHA-256: a774c7e976b7c264eb01ebfe476b35c03e7c1c1e9693027fa01837287be6bf82
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0004968_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0004968_3D-simplified.stp&p_Doc_Ref=MCADID0004968_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-ethernet-modbus-tcp-73997d2daa%3Ase-a8c2340630454e585294/download?source=1)
 - Delivery: source-bundle; ZIP; 465398 bytes
 - Delivery SHA-256: 030801e4092068c29fd12b32f983d4c22078b58ddc972e94c3d7fbfd531968e4
 

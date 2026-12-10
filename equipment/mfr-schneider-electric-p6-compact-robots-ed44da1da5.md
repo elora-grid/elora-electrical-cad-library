@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002028_2D-front.dxf&p_Doc_Ref=MCADID0002028_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-p6-compact-robots-ed44da1da5%3Anative-6251eda8d1dcf9c357bf5b5f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-p6-compact-robots-ed44da1da5/native-6251eda8d1dcf9c357bf5b5f-dxf)
 - Redistribution: unknown
 - Original SHA-256: 6251eda8d1dcf9c357bf5b5f9955f20fc01e08b833471f116f3e8e49bb0ad1c1
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002028_2D-front.dxf&p_Doc_Ref=MCADID0002028_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-p6-compact-robots-ed44da1da5%3Anative-6251eda8d1dcf9c357bf5b5f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002028_2D-front.dxf&p_Doc_Ref=MCADID0002028_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-p6-compact-robots-ed44da1da5%3Anative-6251eda8d1dcf9c357bf5b5f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 122968 bytes
 - Delivery SHA-256: bcbe75e6d2293e0a185e6b9d0913140a2a99763d6e8652157e46dac0a125c5eb
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002028_3D-simplified.stp&p_Doc_Ref=MCADID0002028_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-p6-compact-robots-ed44da1da5%3Anative-54f84395df06d4905539ac15-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-p6-compact-robots-ed44da1da5/native-54f84395df06d4905539ac15-step)
 - Redistribution: unknown
 - Original SHA-256: 54f84395df06d4905539ac15346dc86500f6a3b0dfe58aaf3c7c7b516a829bf1
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002028_3D-simplified.stp&p_Doc_Ref=MCADID0002028_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-p6-compact-robots-ed44da1da5%3Anative-54f84395df06d4905539ac15-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002028_3D-simplified.stp&p_Doc_Ref=MCADID0002028_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-p6-compact-robots-ed44da1da5%3Anative-54f84395df06d4905539ac15-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3647258 bytes
 - Delivery SHA-256: 648090a09138e656558990781d3914604f67a952ce5daa75105c049b5fcb3c69
 

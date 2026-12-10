@@ -36,9 +36,9 @@ Use the manufacturer configuration named CT, Volt, Split Core, Sz1, 200A:0.333VA
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT, Volt, Split Core, Sz1, 200A:0.333VAC, S4 - 360 Set of Images ([source](https://www.se.com/us/en/download/document/LVCT00201S_3D-CAD/))
-- Source document: LVCT00201S\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVCT00201S_2D-front.dxf&p_Doc_Ref=LVCT00201S_3D-CAD&p_enDocType=CAD))
-- Source document: LVCT00201S\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVCT00201S_3D-simplified.stp&p_Doc_Ref=LVCT00201S_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 62.4 × 107.4 × 37.1 mm ([source](https://download.se.com/files?p_File_Name=LVCT00201S_3D-simplified.stp&p_Doc_Ref=LVCT00201S_3D-CAD&p_enDocType=CAD))
+- Source document: LVCT00201S\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-split-core-sz1-200a-0-333vac-s4-360-set-of-images-a368423779%3Ase-31f18101d8f87f7b3bff/download?source=1))
+- Source document: LVCT00201S\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-split-core-sz1-200a-0-333vac-s4-360-set-of-images-a368423779%3Ase-57968b413f2d366af493/download?source=1))
+- Source-model envelope: 62.4 × 107.4 × 37.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-split-core-sz1-200a-0-333vac-s4-360-set-of-images-a368423779%3Ase-57968b413f2d366af493/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LVCT00201S_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVCT00201S_2D-front.dxf&p_Doc_Ref=LVCT00201S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-split-core-sz1-200a-0-333vac-s4-360-set-of-images-a368423779%3Ase-31f18101d8f87f7b3bff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-volt-split-core-sz1-200a-0-333vac-s4-360-set-of-images-a368423779/se-31f18101d8f87f7b3bff)
 - Redistribution: unknown
 - Original SHA-256: 2a313f94c7a83d08ba46be510c644db1b7b39d2f767cd09493030b5fa01fa4f1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVCT00201S_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVCT00201S_2D-front.dxf&p_Doc_Ref=LVCT00201S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-split-core-sz1-200a-0-333vac-s4-360-set-of-images-a368423779%3Ase-31f18101d8f87f7b3bff/download?source=1)
 - Delivery: original; DXF; 43750 bytes
 - Delivery SHA-256: 2a313f94c7a83d08ba46be510c644db1b7b39d2f767cd09493030b5fa01fa4f1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVCT00201S_3D-simplified.stp&p_Doc_Ref=LVCT00201S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-split-core-sz1-200a-0-333vac-s4-360-set-of-images-a368423779%3Ase-57968b413f2d366af493/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-volt-split-core-sz1-200a-0-333vac-s4-360-set-of-images-a368423779/se-57968b413f2d366af493)
 - Redistribution: unknown
 - Original SHA-256: d731a696719e18fd17253b2f43330c692e3444f84685bf9944da9c51f44ec565
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVCT00201S_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVCT00201S_3D-simplified.stp&p_Doc_Ref=LVCT00201S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-split-core-sz1-200a-0-333vac-s4-360-set-of-images-a368423779%3Ase-57968b413f2d366af493/download?source=1)
 - Delivery: source-bundle; ZIP; 119805 bytes
 - Delivery SHA-256: 2b9b24333d87826f047da7099848ff52251b0025c94f0a109a7b5f0dfe4f366a
 

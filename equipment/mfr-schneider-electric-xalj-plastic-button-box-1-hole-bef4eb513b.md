@@ -36,9 +36,9 @@ Use the manufacturer configuration named XALJ plastic button box, 1 hole.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XALJ plastic button box, 1 hole ([source](https://www.se.com/us/en/download/document/XALJ015C_3DCAD/))
-- Source document: XALJ015C\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALJ015C_2D-front.dxf&p_Doc_Ref=XALJ015C_3DCAD&p_enDocType=CAD))
-- Source document: XALJ015C\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALJ015C_3D-simplified.stp&p_Doc_Ref=XALJ015C_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 75 × 75 × 76.6 mm ([source](https://download.se.com/files?p_File_Name=XALJ015C_3D-simplified.stp&p_Doc_Ref=XALJ015C_3DCAD&p_enDocType=CAD))
+- Source document: XALJ015C\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalj-plastic-button-box-1-hole-bef4eb513b%3Ase-0078c53555836f6c0dca/download?source=1))
+- Source document: XALJ015C\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalj-plastic-button-box-1-hole-bef4eb513b%3Ase-d6d38ba40d7e6380f3b6/download?source=1))
+- Source-model envelope: 75 × 75 × 76.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalj-plastic-button-box-1-hole-bef4eb513b%3Ase-d6d38ba40d7e6380f3b6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALJ015C_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALJ015C_2D-front.dxf&p_Doc_Ref=XALJ015C_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalj-plastic-button-box-1-hole-bef4eb513b%3Ase-0078c53555836f6c0dca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xalj-plastic-button-box-1-hole-bef4eb513b/se-0078c53555836f6c0dca)
 - Redistribution: unknown
 - Original SHA-256: 80904e398d5bce68ed1712c0b097efacc418746f33406760de32d5b22816bb2a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALJ015C_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALJ015C_2D-front.dxf&p_Doc_Ref=XALJ015C_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalj-plastic-button-box-1-hole-bef4eb513b%3Ase-0078c53555836f6c0dca/download?source=1)
 - Delivery: original; DXF; 46842 bytes
 - Delivery SHA-256: 80904e398d5bce68ed1712c0b097efacc418746f33406760de32d5b22816bb2a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALJ015C_3D-simplified.stp&p_Doc_Ref=XALJ015C_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalj-plastic-button-box-1-hole-bef4eb513b%3Ase-d6d38ba40d7e6380f3b6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xalj-plastic-button-box-1-hole-bef4eb513b/se-d6d38ba40d7e6380f3b6)
 - Redistribution: unknown
 - Original SHA-256: b1d66f0ceb34c1e627f3df178cc03aed37c2d8d4b332996aade92ded553216b8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALJ015C_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALJ015C_3D-simplified.stp&p_Doc_Ref=XALJ015C_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalj-plastic-button-box-1-hole-bef4eb513b%3Ase-d6d38ba40d7e6380f3b6/download?source=1)
 - Delivery: source-bundle; ZIP; 340233 bytes
 - Delivery SHA-256: f0dd9d4f81e0dbc8e535bab5db1a07fbd7c39368e3e310911a3ce1d5373b12ae
 

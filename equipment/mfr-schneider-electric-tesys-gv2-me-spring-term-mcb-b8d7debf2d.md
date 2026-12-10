@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV2-ME - SPRING TERM. MCB.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2-ME - SPRING TERM. MCB ([source](https://www.se.com/us/en/download/document/MCADPD0003999_3D-CAD/))
-- Source document: MCADPD0003999\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003999_2D-front.dxf&p_Doc_Ref=MCADPD0003999_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003999\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003999_3D-simplified.stp&p_Doc_Ref=MCADPD0003999_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.6 × 105.2 × 78.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003999_3D-simplified.stp&p_Doc_Ref=MCADPD0003999_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003999\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-spring-term-mcb-b8d7debf2d%3Ase-c92346082572a5350b35/download?source=1))
+- Source document: MCADPD0003999\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-spring-term-mcb-b8d7debf2d%3Ase-4b9c00d816971e4a0490/download?source=1))
+- Source-model envelope: 44.6 × 105.2 × 78.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-spring-term-mcb-b8d7debf2d%3Ase-4b9c00d816971e4a0490/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003999_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003999_2D-front.dxf&p_Doc_Ref=MCADPD0003999_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-spring-term-mcb-b8d7debf2d%3Ase-c92346082572a5350b35/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-me-spring-term-mcb-b8d7debf2d/se-c92346082572a5350b35)
 - Redistribution: unknown
 - Original SHA-256: 49f06f04db494c40216b912c86229dae845bcc47cc52e893d9c6c036bfb688dd
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003999_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003999_2D-front.dxf&p_Doc_Ref=MCADPD0003999_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-spring-term-mcb-b8d7debf2d%3Ase-c92346082572a5350b35/download?source=1)
 - Delivery: original; DXF; 47759 bytes
 - Delivery SHA-256: 49f06f04db494c40216b912c86229dae845bcc47cc52e893d9c6c036bfb688dd
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003999_3D-simplified.stp&p_Doc_Ref=MCADPD0003999_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-spring-term-mcb-b8d7debf2d%3Ase-4b9c00d816971e4a0490/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-me-spring-term-mcb-b8d7debf2d/se-4b9c00d816971e4a0490)
 - Redistribution: unknown
 - Original SHA-256: a3e4e09bca008ef8584603ed0f975e19c156080ec813c877333b6e7e5d36fe10
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003999_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003999_3D-simplified.stp&p_Doc_Ref=MCADPD0003999_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-me-spring-term-mcb-b8d7debf2d%3Ase-4b9c00d816971e4a0490/download?source=1)
 - Delivery: source-bundle; ZIP; 83619 bytes
 - Delivery SHA-256: a5411f4c64632b83843973bb82fae36aa98a1c0d100a1657e82adfce3bc47dd8
 

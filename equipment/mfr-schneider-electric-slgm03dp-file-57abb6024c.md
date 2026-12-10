@@ -37,7 +37,7 @@ SpaceLogic Modbus Glass Touch Panel, Door Panel with 1 button, 2 indicators and 
 
 - Manufacturer configuration: SpaceLogic Modbus Glass Touch Panel, Door Panel with 1 button, 2 indicators and room number ([source](https://www.se.com/us/en/download/document/SLGM03DP_CAD/))
 - Manufacturer drawing identity: SLGM03DP file ([source](https://www.se.com/us/en/download/document/SLGM03DP_CAD/))
-- Source document: SLGM03DP\_CAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=SLGM03DP_CAD&p_enDocType=CAD))
+- Source document: SLGM03DP\_CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm03dp-file-57abb6024c%3Ase-d7018632e1bdc89cd667/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=SLGM03DP_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm03dp-file-57abb6024c%3Ase-d7018632e1bdc89cd667/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-slgm03dp-file-57abb6024c/se-d7018632e1bdc89cd667)
 - Redistribution: unknown
 - Original SHA-256: e91c8f0ea0b9fc49b2e3545ebab432e68bc8831841fcf00aa43e82537e80fd88
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SLGM03DP_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SLGM03DP_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm03dp-file-57abb6024c%3Ase-d7018632e1bdc89cd667/download?source=1)
 - Delivery: original; DWG; 180078 bytes
 - Delivery SHA-256: e91c8f0ea0b9fc49b2e3545ebab432e68bc8831841fcf00aa43e82537e80fd88
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SLGM03DP.dwg).
-- [Official source](https://download.se.com/files?p_Doc_Ref=SLGM03DP_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm03dp-file-57abb6024c%3Ase-d7018632e1bdc89cd667/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: e91c8f0ea0b9fc49b2e3545ebab432e68bc8831841fcf00aa43e82537e80fd88
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SLGM03DP_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SLGM03DP_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-slgm03dp-file-57abb6024c%3Ase-d7018632e1bdc89cd667/download?source=1)
 - Delivery: converted; DXF; 1036327 bytes
 - Delivery SHA-256: 79bb7642574d29bcd2727d6324bea5786f7eaabe1ec7b04b02fb5efac39f0d37
 

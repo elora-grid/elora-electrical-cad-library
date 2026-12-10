@@ -38,9 +38,9 @@ Use the manufacturer configuration named Type LK4 - DISCONNECT SWITCH NO FUSE 60
 
 - Manufacturer drawing identity: Type LK4 - DISCONNECT SWITCH NO FUSE 600V 200A 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004643_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004643_3D-CAD/))
-- Source document: MCADPD0004643\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004643_2D-front.dxf&p_Doc_Ref=MCADPD0004643_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004643\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004643_3D-simplified.stp&p_Doc_Ref=MCADPD0004643_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 280 × 167.6 × 332 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004643_3D-simplified.stp&p_Doc_Ref=MCADPD0004643_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004643\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-disconnect-switch-no-fuse-600v-200a-3p-1d8901130a%3Ase-2047e9da64d95d7a8d1b/download?source=1))
+- Source document: MCADPD0004643\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-disconnect-switch-no-fuse-600v-200a-3p-1d8901130a%3Ase-9e4066a737bc5f72e9c9/download?source=1))
+- Source-model envelope: 280 × 167.6 × 332 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-disconnect-switch-no-fuse-600v-200a-3p-1d8901130a%3Ase-9e4066a737bc5f72e9c9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004643_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004643_2D-front.dxf&p_Doc_Ref=MCADPD0004643_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-disconnect-switch-no-fuse-600v-200a-3p-1d8901130a%3Ase-2047e9da64d95d7a8d1b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-type-lk4-disconnect-switch-no-fuse-600v-200a-3p-1d8901130a/se-2047e9da64d95d7a8d1b)
 - Redistribution: unknown
 - Original SHA-256: 8b9a8becbd383da58dd39acde163169623f972f2ae2ddbb81d71497c985b799b
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004643_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004643_2D-front.dxf&p_Doc_Ref=MCADPD0004643_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-disconnect-switch-no-fuse-600v-200a-3p-1d8901130a%3Ase-2047e9da64d95d7a8d1b/download?source=1)
 - Delivery: original; DXF; 24671 bytes
 - Delivery SHA-256: 8b9a8becbd383da58dd39acde163169623f972f2ae2ddbb81d71497c985b799b
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004643_3D-simplified.stp&p_Doc_Ref=MCADPD0004643_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-disconnect-switch-no-fuse-600v-200a-3p-1d8901130a%3Ase-9e4066a737bc5f72e9c9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-type-lk4-disconnect-switch-no-fuse-600v-200a-3p-1d8901130a/se-9e4066a737bc5f72e9c9)
 - Redistribution: unknown
 - Original SHA-256: 8d7f9ef504f68d6788f347ef73707192c2838ff91aca9fb9a07d07a514df6b0b
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004643_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004643_3D-simplified.stp&p_Doc_Ref=MCADPD0004643_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-type-lk4-disconnect-switch-no-fuse-600v-200a-3p-1d8901130a%3Ase-9e4066a737bc5f72e9c9/download?source=1)
 - Delivery: source-bundle; ZIP; 77625 bytes
 - Delivery SHA-256: f7bac78b35b598d8164f6d87717fac92d834d2d2b856823bacd010d06329b375
 

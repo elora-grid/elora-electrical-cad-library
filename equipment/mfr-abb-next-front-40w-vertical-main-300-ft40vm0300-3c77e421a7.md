@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900281D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT Front 40W Vertical Main 300 - FT40VM0300 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900281D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900281D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900281D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 1000.9 × 757.9 × 39.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900281D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900281D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-40w-vertical-main-300-ft40vm0300-3c77e421a7%3Aabb-543d1ff8764899f6b6fe/download?source=1))
+- Source-model envelope: 1000.9 × 757.9 × 39.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-40w-vertical-main-300-ft40vm0300-3c77e421a7%3Aabb-543d1ff8764899f6b6fe/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900281D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900281D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-40w-vertical-main-300-ft40vm0300-3c77e421a7%3Aabb-543d1ff8764899f6b6fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-front-40w-vertical-main-300-ft40vm0300-3c77e421a7/abb-543d1ff8764899f6b6fe)
 - Redistribution: unknown
 - Original SHA-256: 7e63cface003bf17891b4c150796424389f2c0829401de5235dee6c36c5093ca
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900281D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900281D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-40w-vertical-main-300-ft40vm0300-3c77e421a7%3Aabb-543d1ff8764899f6b6fe/download?source=1)
 - Delivery: original; ZIP; 295396 bytes
 - Delivery SHA-256: 7e63cface003bf17891b4c150796424389f2c0829401de5235dee6c36c5093ca
 

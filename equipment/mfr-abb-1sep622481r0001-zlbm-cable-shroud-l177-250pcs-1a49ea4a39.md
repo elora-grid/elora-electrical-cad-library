@@ -39,9 +39,9 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SEP622481R0001\_drawing\_ZLBM\_Cable\_Shroud\_L177\_250pcs，Accessories InLine II ，Inline II ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8771&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: 1SEP622481R0001 ZLBM Cable Shroud L177 250pcs ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8771&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A7771; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7771&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: 9AKK108469A8771; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8771&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 181.8 × 117.5 × 98 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8771&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A7771; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622481r0001-zlbm-cable-shroud-l177-250pcs-1a49ea4a39%3Aabb-c1b16daab04c8b5e1e04/download?source=1))
+- Source document: 9AKK108469A8771; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622481r0001-zlbm-cable-shroud-l177-250pcs-1a49ea4a39%3Aabb-edd58755039a2d68d31c/download?source=1))
+- Source-model envelope: 181.8 × 117.5 × 98 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622481r0001-zlbm-cable-shroud-l177-250pcs-1a49ea4a39%3Aabb-edd58755039a2d68d31c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8771&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7771&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622481r0001-zlbm-cable-shroud-l177-250pcs-1a49ea4a39%3Aabb-c1b16daab04c8b5e1e04/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep622481r0001-zlbm-cable-shroud-l177-250pcs-1a49ea4a39/abb-c1b16daab04c8b5e1e04)
 - Redistribution: unknown
 - Original SHA-256: 1ee8828b170064dca52bbfd6866edf4b37af78f8bf818d390201f285ab46f24e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7771&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7771&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622481r0001-zlbm-cable-shroud-l177-250pcs-1a49ea4a39%3Aabb-c1b16daab04c8b5e1e04/download?source=1)
 - Delivery: source-bundle; ZIP; 899998 bytes
 - Delivery SHA-256: f540d36bfaeeb33887ff6c94b20d44cd5f69ec2707fb70cffa1d63b0be097f91
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8771&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622481r0001-zlbm-cable-shroud-l177-250pcs-1a49ea4a39%3Aabb-edd58755039a2d68d31c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep622481r0001-zlbm-cable-shroud-l177-250pcs-1a49ea4a39/abb-edd58755039a2d68d31c)
 - Redistribution: unknown
 - Original SHA-256: 25d853d15c1983cd085c68e578ab181282c7f44a5b2fae7817ed4e5d343e9b09
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8771&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8771&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622481r0001-zlbm-cable-shroud-l177-250pcs-1a49ea4a39%3Aabb-edd58755039a2d68d31c/download?source=1)
 - Delivery: original; STEP; 269471 bytes
 - Delivery SHA-256: 25d853d15c1983cd085c68e578ab181282c7f44a5b2fae7817ed4e5d343e9b09
 

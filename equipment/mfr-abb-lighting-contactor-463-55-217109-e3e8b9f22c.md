@@ -34,8 +34,8 @@ Use the manufacturer configuration named Lighting Contactor 463 (55-217109).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Lighting Contactor 463 (55-217109) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC911034D0201; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Source document: 1SQC911034D0201; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: 1SQC911034D0201; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-463-55-217109-e3e8b9f22c%3Aabb-b51d16b166bc3bbffc38/download?source=1))
+- Source document: 1SQC911034D0201; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-463-55-217109-e3e8b9f22c%3Aabb-e91288130e02dfa20e36/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-463-55-217109-e3e8b9f22c%3Aabb-b51d16b166bc3bbffc38/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-lighting-contactor-463-55-217109-e3e8b9f22c/abb-b51d16b166bc3bbffc38)
 - Redistribution: unknown
 - Original SHA-256: 48d7509e3dba1110621b5d8c692c992ad78897320088346efbf1261f3f442026
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-463-55-217109-e3e8b9f22c%3Aabb-b51d16b166bc3bbffc38/download?source=1)
 - Delivery: original; DWG; 244832 bytes
 - Delivery SHA-256: 48d7509e3dba1110621b5d8c692c992ad78897320088346efbf1261f3f442026
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC911034D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-463-55-217109-e3e8b9f22c%3Aabb-b51d16b166bc3bbffc38/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 48d7509e3dba1110621b5d8c692c992ad78897320088346efbf1261f3f442026
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-463-55-217109-e3e8b9f22c%3Aabb-b51d16b166bc3bbffc38/download?source=1)
 - Delivery: converted; DXF; 835908 bytes
 - Delivery SHA-256: 08f252eedea7013ad1819d4e0a220d0e42a837faa0622582c0d4435d2d9413fe
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-463-55-217109-e3e8b9f22c%3Aabb-e91288130e02dfa20e36/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-lighting-contactor-463-55-217109-e3e8b9f22c/abb-e91288130e02dfa20e36)
 - Redistribution: unknown
 - Original SHA-256: 8ac76b4702aee749cf3bf6624e5444960ad8c6c86b142ba91ed2a8c2f14af5c7
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911034D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-463-55-217109-e3e8b9f22c%3Aabb-e91288130e02dfa20e36/download?source=1)
 - Delivery: original; PDF; 59059 bytes
 - Delivery SHA-256: 8ac76b4702aee749cf3bf6624e5444960ad8c6c86b142ba91ed2a8c2f14af5c7
 

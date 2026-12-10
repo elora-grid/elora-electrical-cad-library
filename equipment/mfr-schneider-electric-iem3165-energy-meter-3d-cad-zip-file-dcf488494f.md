@@ -36,9 +36,9 @@ Use the manufacturer configuration named iEM3165\_Energy Meter\_3D CAD\_Zip File
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: iEM3165\_Energy Meter\_3D CAD\_Zip File ([source](https://www.se.com/us/en/download/document/MCADDE0000089_3D-CAD/))
-- Source document: MCADDE0000089\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000089_2D-front.dxf&p_Doc_Ref=MCADDE0000089_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000089\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000089_3D-simplified.stp&p_Doc_Ref=MCADDE0000089_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90 × 101.4 × 69.2 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000089_3D-simplified.stp&p_Doc_Ref=MCADDE0000089_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000089\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-iem3165-energy-meter-3d-cad-zip-file-dcf488494f%3Ase-30620ba8f50debd2ce42/download?source=1))
+- Source document: MCADDE0000089\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-iem3165-energy-meter-3d-cad-zip-file-dcf488494f%3Ase-c355c118d78ecd0d2fa1/download?source=1))
+- Source-model envelope: 90 × 101.4 × 69.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-iem3165-energy-meter-3d-cad-zip-file-dcf488494f%3Ase-c355c118d78ecd0d2fa1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000089_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000089_2D-front.dxf&p_Doc_Ref=MCADDE0000089_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-iem3165-energy-meter-3d-cad-zip-file-dcf488494f%3Ase-30620ba8f50debd2ce42/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-iem3165-energy-meter-3d-cad-zip-file-dcf488494f/se-30620ba8f50debd2ce42)
 - Redistribution: unknown
 - Original SHA-256: 4f13c904cd358669d342dc35a5a00cf54a7f567f873153db71098fe4edeeb527
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000089_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000089_2D-front.dxf&p_Doc_Ref=MCADDE0000089_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-iem3165-energy-meter-3d-cad-zip-file-dcf488494f%3Ase-30620ba8f50debd2ce42/download?source=1)
 - Delivery: original; DXF; 32214 bytes
 - Delivery SHA-256: 4f13c904cd358669d342dc35a5a00cf54a7f567f873153db71098fe4edeeb527
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000089_3D-simplified.stp&p_Doc_Ref=MCADDE0000089_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-iem3165-energy-meter-3d-cad-zip-file-dcf488494f%3Ase-c355c118d78ecd0d2fa1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-iem3165-energy-meter-3d-cad-zip-file-dcf488494f/se-c355c118d78ecd0d2fa1)
 - Redistribution: unknown
 - Original SHA-256: e250f9c412d8d043acfab10fc7ae8001904e284669b3a4b1c550196a78ec7ccf
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000089_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000089_3D-simplified.stp&p_Doc_Ref=MCADDE0000089_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-iem3165-energy-meter-3d-cad-zip-file-dcf488494f%3Ase-c355c118d78ecd0d2fa1/download?source=1)
 - Delivery: source-bundle; ZIP; 156706 bytes
 - Delivery SHA-256: e6d66549204ae8b96458b6d2d945fe7e5dd11c22225c9d16add1510b4f00bf85
 

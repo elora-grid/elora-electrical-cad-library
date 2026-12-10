@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1783 ETAP.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1783 ETAP ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 35 × 131.5 × 104.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-ETAP-STP-3D-CAD-Block.zip))
+- Source-model envelope: 35 × 131.5 × 104.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-etap-8d3975da8c%3Anhp-204237/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-etap-8d3975da8c%3Anhp-204236/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1783-etap-8d3975da8c/nhp-204236)
 - Redistribution: unknown
 - Original SHA-256: 855380642b89858ddd3a59aa6a62dbfce487c126d867b4fb009e77cd4506b288
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:15.135666+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-etap-8d3975da8c%3Anhp-204236/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-etap-8d3975da8c%3Anhp-204236/download?source=1)
 - Delivery: original; DWG; 575452 bytes
 - Delivery SHA-256: 855380642b89858ddd3a59aa6a62dbfce487c126d867b4fb009e77cd4506b288
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-etap-8d3975da8c%3Anhp-204236/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 855380642b89858ddd3a59aa6a62dbfce487c126d867b4fb009e77cd4506b288
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:15.135666+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-etap-8d3975da8c%3Anhp-204236/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-etap-8d3975da8c%3Anhp-204236/download?source=1)
 - Delivery: converted; DXF; 837694 bytes
 - Delivery SHA-256: 4a437ae2b020e252349d821bfbde3a34d6f77a477373a89728bfe8376086f94a
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-ETAP-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-etap-8d3975da8c%3Anhp-204237/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1783-etap-8d3975da8c/nhp-204237)
 - Redistribution: unknown
 - Original SHA-256: 7d26aeb2da21a840346e5ef4e61a5fd21376f841d607ade32a3ff03b7f51dfd9
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:14:02.611304+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-ETAP-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-etap-8d3975da8c%3Anhp-204237/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1783-ETAP-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1783-etap-8d3975da8c%3Anhp-204237/download?source=1)
 - Delivery: original; ZIP; 1515259 bytes
 - Delivery SHA-256: 7d26aeb2da21a840346e5ef4e61a5fd21376f841d607ade32a3ff03b7f51dfd9
 

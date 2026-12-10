@@ -36,9 +36,9 @@ Use the manufacturer configuration named double contact block's for head Ø22 sc
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: double contact block's for head Ø22 screw clamp terminal ([source](https://www.se.com/us/en/download/document/MCADID0002823_3D-CAD/))
-- Source document: MCADID0002823\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002823_2D-front.dxf&p_Doc_Ref=MCADID0002823_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002823\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002823_3D-simplified.stp&p_Doc_Ref=MCADID0002823_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.8 × 35 × 35 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002823_3D-simplified.stp&p_Doc_Ref=MCADID0002823_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002823\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-double-contact-block-s-for-head-22-screw-clamp-terminal-fb3fde3763%3Ase-485cdc31d97f8dd70c2b/download?source=1))
+- Source document: MCADID0002823\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-double-contact-block-s-for-head-22-screw-clamp-terminal-fb3fde3763%3Ase-802fc7c7d353064f79bc/download?source=1))
+- Source-model envelope: 29.8 × 35 × 35 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-double-contact-block-s-for-head-22-screw-clamp-terminal-fb3fde3763%3Ase-802fc7c7d353064f79bc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002823_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002823_2D-front.dxf&p_Doc_Ref=MCADID0002823_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-double-contact-block-s-for-head-22-screw-clamp-terminal-fb3fde3763%3Ase-485cdc31d97f8dd70c2b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-double-contact-block-s-for-head-22-screw-clamp-terminal-fb3fde3763/se-485cdc31d97f8dd70c2b)
 - Redistribution: unknown
 - Original SHA-256: 888ad26b1fda61d6bf12490e6ff9d1d58edcc97f90616bb76d8ea52b7b936e96
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002823_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002823_2D-front.dxf&p_Doc_Ref=MCADID0002823_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-double-contact-block-s-for-head-22-screw-clamp-terminal-fb3fde3763%3Ase-485cdc31d97f8dd70c2b/download?source=1)
 - Delivery: original; DXF; 49887 bytes
 - Delivery SHA-256: 888ad26b1fda61d6bf12490e6ff9d1d58edcc97f90616bb76d8ea52b7b936e96
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002823_3D-simplified.stp&p_Doc_Ref=MCADID0002823_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-double-contact-block-s-for-head-22-screw-clamp-terminal-fb3fde3763%3Ase-802fc7c7d353064f79bc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-double-contact-block-s-for-head-22-screw-clamp-terminal-fb3fde3763/se-802fc7c7d353064f79bc)
 - Redistribution: unknown
 - Original SHA-256: 9cad5890fa466ffd72f3febb21ab1372381cff2949e88b003c68b7340f612c57
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002823_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002823_3D-simplified.stp&p_Doc_Ref=MCADID0002823_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-double-contact-block-s-for-head-22-screw-clamp-terminal-fb3fde3763%3Ase-802fc7c7d353064f79bc/download?source=1)
 - Delivery: source-bundle; ZIP; 173292 bytes
 - Delivery SHA-256: cad2939c7bb4e08174eadbd579c105477b8768bccb0b693bc350657f8aac7304
 

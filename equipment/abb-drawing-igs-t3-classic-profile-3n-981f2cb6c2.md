@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800028F0200.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800028F0200.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t3-classic-profile-3n-981f2cb6c2%3A02341bffa5ca326fb10b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-igs-t3-classic-profile-3n-981f2cb6c2/02341bffa5ca326fb10b)
 - Redistribution: unknown
 - Original SHA-256: 02341bffa5ca326fb10b16ae506a348d37d4638c94aaee5228d4ca0336c6b5e9
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:20Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800028F0200.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t3-classic-profile-3n-981f2cb6c2%3A02341bffa5ca326fb10b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800028F0200.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t3-classic-profile-3n-981f2cb6c2%3A02341bffa5ca326fb10b/download?source=1)
 - Delivery: original; PDF; 82453 bytes
 - Delivery SHA-256: 02341bffa5ca326fb10b16ae506a348d37d4638c94aaee5228d4ca0336c6b5e9
 

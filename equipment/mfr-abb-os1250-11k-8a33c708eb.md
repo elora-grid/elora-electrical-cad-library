@@ -37,7 +37,7 @@ OS1250D11K, OS1250DA11K, dxf-file, 1SCC318396F0201.dxf
 
 - Manufacturer configuration: OS1250D11K, OS1250DA11K, dxf-file, 1SCC318396F0201.dxf ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318396F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS1250 11K ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318396F0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318396F0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318396F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318396F0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250-11k-8a33c708eb%3Aabb-e247794fae8c92a4395f/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318396F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250-11k-8a33c708eb%3Aabb-e247794fae8c92a4395f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os1250-11k-8a33c708eb/abb-e247794fae8c92a4395f)
 - Redistribution: unknown
 - Original SHA-256: 621bd11f211d9dcaad88146db38e5b9b1b340dff79f67a285adbe0426d879e8e
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318396F0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318396F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250-11k-8a33c708eb%3Aabb-e247794fae8c92a4395f/download?source=1)
 - Delivery: source-bundle; ZIP; 709693 bytes
 - Delivery SHA-256: de49a3d37a381033a1e6b19cbf580ba5027410d89256dcb3df2e843ed85e4372
 

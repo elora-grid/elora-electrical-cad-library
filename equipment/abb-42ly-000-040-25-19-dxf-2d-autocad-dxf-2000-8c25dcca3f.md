@@ -40,13 +40,13 @@ The supplied configuration is “42LY-000-040\_25.19”. Keep those frame, mount
 - Source configurations grouped on this page: 42LY-000-040\_25.19; 42LY-000-040: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
 - Manufacturer reference: 42LY-000-040\_25.19; 42LY-000-040 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
-- Drawing views (42LY-000-040.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 42LY-000-040 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 42LY-000-040\_25.19; 42LY-000-040 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 42LY-000-040\_25.19; 42LY-000-040 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
+- Drawing views (42LY-000-040.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A6f2021c71ce1ded50875/download?source=1))
+- Manufacturer reference: 42LY-000-040 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A6f2021c71ce1ded50875/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A6f2021c71ce1ded50875/download?source=1))
+- Manufacturer reference: 42LY-000-040\_25.19; 42LY-000-040 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A87372fc77e9d65cc37cf/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A87372fc77e9d65cc37cf/download?source=1))
+- Manufacturer reference: 42LY-000-040\_25.19; 42LY-000-040 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A06ce4beac73a30f04d14/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A06ce4beac73a30f04d14/download?source=1))
 
 ## What the equipment does
 
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 42LY-000-040
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A6f2021c71ce1ded50875/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f/6f2021c71ce1ded50875)
 - Redistribution: unknown
 - Original SHA-256: 6f2021c71ce1ded5087504f452352850789fd2408e0d4c755daa3f4da145a8c2
@@ -135,9 +135,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:35:33Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A6f2021c71ce1ded50875/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A6f2021c71ce1ded50875/download?source=1)
 - Delivery: original; PDF; 151881 bytes
 - Delivery SHA-256: 6f2021c71ce1ded5087504f452352850789fd2408e0d4c755daa3f4da145a8c2
 
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 42LY-000-040\_25.19
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A4df8a66f130baaa3d385/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f/4df8a66f130baaa3d385)
 - Redistribution: unknown
 - Original SHA-256: 4df8a66f130baaa3d385715462b589dfbb75384194ca0e9bc082bfd30f87b765
@@ -154,9 +154,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:27:53Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A4df8a66f130baaa3d385/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A4df8a66f130baaa3d385/download?source=1)
 - Delivery: original; STEP; 9735104 bytes
 - Delivery SHA-256: 4df8a66f130baaa3d385715462b589dfbb75384194ca0e9bc082bfd30f87b765
 
@@ -164,7 +164,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 42LY-000-040\_25.19
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A87372fc77e9d65cc37cf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f/87372fc77e9d65cc37cf)
 - Redistribution: unknown
 - Original SHA-256: 87372fc77e9d65cc37cfc8b9dd01e3d6e41c57b52b5c76cf87005b9acfb4a79f
@@ -173,9 +173,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:20:46Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A87372fc77e9d65cc37cf/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A87372fc77e9d65cc37cf/download?source=1)
 - Delivery: original; IGS; 18617690 bytes
 - Delivery SHA-256: 87372fc77e9d65cc37cfc8b9dd01e3d6e41c57b52b5c76cf87005b9acfb4a79f
 
@@ -183,7 +183,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 42LY-000-040\_25.19
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A06ce4beac73a30f04d14/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f/06ce4beac73a30f04d14)
 - Redistribution: unknown
 - Original SHA-256: 06ce4beac73a30f04d14d3f4bb75c54e957b1ccd8e9e9a5872f83783bcd9126b
@@ -192,9 +192,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:40Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A06ce4beac73a30f04d14/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-040_25.19&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42ly-000-040-25-19-dxf-2d-autocad-dxf-2000-8c25dcca3f%3A06ce4beac73a30f04d14/download?source=1)
 - Delivery: original; SLDPRT; 2998420 bytes
 - Delivery SHA-256: 06ce4beac73a30f04d14d3f4bb75c54e957b1ccd8e9e9a5872f83783bcd9126b
 

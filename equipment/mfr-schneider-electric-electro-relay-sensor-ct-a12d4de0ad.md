@@ -36,9 +36,9 @@ Use the manufacturer configuration named Electro relay sensor CT.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Electro relay sensor CT ([source](https://www.se.com/us/en/download/document/SB115304_3D-CAD/))
-- Source document: SB115304\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115304_2D-front.dxf&p_Doc_Ref=SB115304_3D-CAD&p_enDocType=CAD))
-- Source document: SB115304\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115304_3D-simplified.stp&p_Doc_Ref=SB115304_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45.2 × 125.9 × 59.8 mm ([source](https://download.se.com/files?p_File_Name=SB115304_3D-simplified.stp&p_Doc_Ref=SB115304_3D-CAD&p_enDocType=CAD))
+- Source document: SB115304\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-a12d4de0ad%3Ase-709fedf9bb58479b7e15/download?source=1))
+- Source document: SB115304\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-a12d4de0ad%3Ase-4f71092b9feff278de9a/download?source=1))
+- Source-model envelope: 45.2 × 125.9 × 59.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-a12d4de0ad%3Ase-4f71092b9feff278de9a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115304_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115304_2D-front.dxf&p_Doc_Ref=SB115304_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-a12d4de0ad%3Ase-709fedf9bb58479b7e15/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ct-a12d4de0ad/se-709fedf9bb58479b7e15)
 - Redistribution: unknown
 - Original SHA-256: 1a8cf2b7c7170e471f1b7fdeb008aac188356444f4f872492241933bf417848a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115304_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115304_2D-front.dxf&p_Doc_Ref=SB115304_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-a12d4de0ad%3Ase-709fedf9bb58479b7e15/download?source=1)
 - Delivery: original; DXF; 19184 bytes
 - Delivery SHA-256: 1a8cf2b7c7170e471f1b7fdeb008aac188356444f4f872492241933bf417848a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115304_3D-simplified.stp&p_Doc_Ref=SB115304_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-a12d4de0ad%3Ase-4f71092b9feff278de9a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ct-a12d4de0ad/se-4f71092b9feff278de9a)
 - Redistribution: unknown
 - Original SHA-256: c69508a843dad139d98e3a716b328e3c13b0a8d589ffa644db5d1cdfef7116a5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115304_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115304_3D-simplified.stp&p_Doc_Ref=SB115304_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ct-a12d4de0ad%3Ase-4f71092b9feff278de9a/download?source=1)
 - Delivery: source-bundle; ZIP; 126388 bytes
 - Delivery SHA-256: 69eab7d62824bbd60d5a47851990223e626d27d4825ce60e4baeb222a70de529
 

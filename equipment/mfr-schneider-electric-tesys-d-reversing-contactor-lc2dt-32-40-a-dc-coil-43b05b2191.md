@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004574_2D-front.dxf&p_Doc_Ref=MCADPD0004574_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-lc2dt-32-40-a-dc-coil-43b05b2191%3Anative-c83662ac2070bf56bc8b658d-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-reversing-contactor-lc2dt-32-40-a-dc-coil-43b05b2191/native-c83662ac2070bf56bc8b658d-dxf)
 - Redistribution: unknown
 - Original SHA-256: c83662ac2070bf56bc8b658ded4fe2ab4557869b03a32646b4e92f6f3731a685
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004574_2D-front.dxf&p_Doc_Ref=MCADPD0004574_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-lc2dt-32-40-a-dc-coil-43b05b2191%3Anative-c83662ac2070bf56bc8b658d-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004574_2D-front.dxf&p_Doc_Ref=MCADPD0004574_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-lc2dt-32-40-a-dc-coil-43b05b2191%3Anative-c83662ac2070bf56bc8b658d-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 54283 bytes
 - Delivery SHA-256: 4cbfb1cf1cd7d4c4151851b3274227b475a681512d9fb95f5f804082c748bf9b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004574_3D-simplified.stp&p_Doc_Ref=MCADPD0004574_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-lc2dt-32-40-a-dc-coil-43b05b2191%3Anative-1fd22d83a7faa809d66c9edf-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-reversing-contactor-lc2dt-32-40-a-dc-coil-43b05b2191/native-1fd22d83a7faa809d66c9edf-step)
 - Redistribution: unknown
 - Original SHA-256: 1fd22d83a7faa809d66c9edf3a8b98e5c954425dbac8ce0162e30b3247290e45
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004574_3D-simplified.stp&p_Doc_Ref=MCADPD0004574_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-lc2dt-32-40-a-dc-coil-43b05b2191%3Anative-1fd22d83a7faa809d66c9edf-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004574_3D-simplified.stp&p_Doc_Ref=MCADPD0004574_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-lc2dt-32-40-a-dc-coil-43b05b2191%3Anative-1fd22d83a7faa809d66c9edf-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2443047 bytes
 - Delivery SHA-256: bd843f80b15742b4a119b6cb32c73fa4f262cb6f76dbf5cff92c5e4d7fa41b6c
 

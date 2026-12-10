@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SD1-032-RR.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/nonfused_disconnects.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sd1-032-rr-caa0f84de931%3Acad-sd1-032-rr-dwg-9ccb82bb29c1a4/download?source=1)
 - Archive member: Power Products/Non-fused Disconnects/SD1-032-RR.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

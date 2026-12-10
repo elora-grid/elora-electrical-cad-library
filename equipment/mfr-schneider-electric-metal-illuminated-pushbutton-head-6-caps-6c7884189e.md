@@ -36,9 +36,9 @@ Use the manufacturer configuration named Metal illuminated pushbutton head - 6 c
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Metal illuminated pushbutton head - 6 caps ([source](https://www.se.com/us/en/download/document/MCADID0002375_3D-CAD/))
-- Source document: MCADID0002375\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002375_2D-front.dxf&p_Doc_Ref=MCADID0002375_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002375\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002375_3D-simplified.stp&p_Doc_Ref=MCADID0002375_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.5 × 28.1 × 30.1 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002375_3D-simplified.stp&p_Doc_Ref=MCADID0002375_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002375\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-illuminated-pushbutton-head-6-caps-6c7884189e%3Ase-24ab7f049b56bfe0eca5/download?source=1))
+- Source document: MCADID0002375\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-illuminated-pushbutton-head-6-caps-6c7884189e%3Ase-fe3bde4d8e262179d16a/download?source=1))
+- Source-model envelope: 28.5 × 28.1 × 30.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-illuminated-pushbutton-head-6-caps-6c7884189e%3Ase-fe3bde4d8e262179d16a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002375_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002375_2D-front.dxf&p_Doc_Ref=MCADID0002375_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-illuminated-pushbutton-head-6-caps-6c7884189e%3Ase-24ab7f049b56bfe0eca5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-metal-illuminated-pushbutton-head-6-caps-6c7884189e/se-24ab7f049b56bfe0eca5)
 - Redistribution: unknown
 - Original SHA-256: f0e58258ba48fbf76aee3b83526071647ffbafff73fe418184a4be998cd50807
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002375_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002375_2D-front.dxf&p_Doc_Ref=MCADID0002375_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-illuminated-pushbutton-head-6-caps-6c7884189e%3Ase-24ab7f049b56bfe0eca5/download?source=1)
 - Delivery: original; DXF; 22003 bytes
 - Delivery SHA-256: f0e58258ba48fbf76aee3b83526071647ffbafff73fe418184a4be998cd50807
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002375_3D-simplified.stp&p_Doc_Ref=MCADID0002375_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-illuminated-pushbutton-head-6-caps-6c7884189e%3Ase-fe3bde4d8e262179d16a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-metal-illuminated-pushbutton-head-6-caps-6c7884189e/se-fe3bde4d8e262179d16a)
 - Redistribution: unknown
 - Original SHA-256: 7df4204427417e48ba720a8351124767fcb0f832fb5dbe5dbd1ae08e02017db6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002375_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002375_3D-simplified.stp&p_Doc_Ref=MCADID0002375_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-metal-illuminated-pushbutton-head-6-caps-6c7884189e%3Ase-fe3bde4d8e262179d16a/download?source=1)
 - Delivery: source-bundle; ZIP; 55326 bytes
 - Delivery SHA-256: 34b0906d95e68ef64d93af5f4bf8328b400f0b4a89dd9e860678b0ec61bb7470
 

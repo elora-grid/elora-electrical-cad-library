@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800020F2700
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2700&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-3n-u-0feb35b9af%3A53693d4352fbad3f0a0c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-stp-t2-pluggable-prom-profile-3n-u-0feb35b9af/53693d4352fbad3f0a0c)
 - Redistribution: unknown
 - Original SHA-256: 53693d4352fbad3f0a0cdc0e2bbcacad6c4de8a1209521b896fc1b4657128849
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2700&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-3n-u-0feb35b9af%3A53693d4352fbad3f0a0c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2700&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-3n-u-0feb35b9af%3A53693d4352fbad3f0a0c/download?source=1)
 - Delivery: original; PDF; 135978 bytes
 - Delivery SHA-256: 53693d4352fbad3f0a0cdc0e2bbcacad6c4de8a1209521b896fc1b4657128849
 

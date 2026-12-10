@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 9AKK108466A5300
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5300&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ovr-pv-t2-with-auxiliary-contact-83da5afa63%3Af73c29796f490ca4866b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ovr-pv-t2-with-auxiliary-contact-83da5afa63/f73c29796f490ca4866b)
 - Redistribution: unknown
 - Original SHA-256: f73c29796f490ca4866bfc27d56a682c72458435749be991497a4503ce89de3f
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:26:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5300&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ovr-pv-t2-with-auxiliary-contact-83da5afa63%3Af73c29796f490ca4866b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A5300&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ovr-pv-t2-with-auxiliary-contact-83da5afa63%3Af73c29796f490ca4866b/download?source=1)
 - Delivery: original; PDF; 58119 bytes
 - Delivery SHA-256: f73c29796f490ca4866bfc27d56a682c72458435749be991497a4503ce89de3f
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named 1SEP407793R0001 XLP00 Cable shroud.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1SEP407793R0001 XLP00 Cable shroud ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A0354&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108466A0354; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A0354&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 96 × 42.5 × 63.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A0354&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108466A0354; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep407793r0001-xlp00-cable-shroud-1fe5b5cacc%3Aabb-a4e06809875d163c79d9/download?source=1))
+- Source-model envelope: 96 × 42.5 × 63.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep407793r0001-xlp00-cable-shroud-1fe5b5cacc%3Aabb-a4e06809875d163c79d9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A0354&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A0354&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep407793r0001-xlp00-cable-shroud-1fe5b5cacc%3Aabb-a4e06809875d163c79d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep407793r0001-xlp00-cable-shroud-1fe5b5cacc/abb-a4e06809875d163c79d9)
 - Redistribution: unknown
 - Original SHA-256: 802655c20ec63e15cca4010caaee68071aa8ab66859c41b2ae813ede7d0f9193
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A0354&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A0354&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep407793r0001-xlp00-cable-shroud-1fe5b5cacc%3Aabb-a4e06809875d163c79d9/download?source=1)
 - Delivery: source-bundle; ZIP; 202233 bytes
 - Delivery SHA-256: b923c48a7f64e213afc5fa06db2139bccc5bcb3ed08996e4ee3ef9a7b58a450a
 

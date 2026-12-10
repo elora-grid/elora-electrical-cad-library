@@ -34,8 +34,8 @@ Use the manufacturer configuration named Wiring , FVNR 2 Poles (55-540085).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Wiring , FVNR 2 Poles (55-540085) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC913050D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Source document: 1SQC913050D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC913050D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-2-poles-55-540085-7a4f0b855c%3Aabb-236d633569d8e020e8c7/download?source=1))
+- Source document: 1SQC913050D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-2-poles-55-540085-7a4f0b855c%3Aabb-adb1edb8997fcf2e7c50/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-2-poles-55-540085-7a4f0b855c%3Aabb-236d633569d8e020e8c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-2-poles-55-540085-7a4f0b855c/abb-236d633569d8e020e8c7)
 - Redistribution: unknown
 - Original SHA-256: 0d7dc19e45040401fd3d1f7bcc80aca7bf7d6325e96f3a8e3688f35e0d7972c8
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-2-poles-55-540085-7a4f0b855c%3Aabb-236d633569d8e020e8c7/download?source=1)
 - Delivery: source-bundle; ZIP; 207998 bytes
 - Delivery SHA-256: 083cdf9a49a5d930f94c97fc3813ca058dbc901da11f2e93f9ad9d3878ef9721
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913050D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-2-poles-55-540085-7a4f0b855c%3Aabb-236d633569d8e020e8c7/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0d7dc19e45040401fd3d1f7bcc80aca7bf7d6325e96f3a8e3688f35e0d7972c8
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-2-poles-55-540085-7a4f0b855c%3Aabb-236d633569d8e020e8c7/download?source=1)
 - Delivery: converted; DXF; 1022031 bytes
 - Delivery SHA-256: a22d60a6b773ce4b00d287c5e989feccebc4c8c057b374a3d4f680f6f4a5b3ae
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-2-poles-55-540085-7a4f0b855c%3Aabb-adb1edb8997fcf2e7c50/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-2-poles-55-540085-7a4f0b855c/abb-adb1edb8997fcf2e7c50)
 - Redistribution: unknown
 - Original SHA-256: f9cd9a0655b56e36959afa3649e5390b14130a2401fa7e3334f8d1039cc60f92
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913050D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-2-poles-55-540085-7a4f0b855c%3Aabb-adb1edb8997fcf2e7c50/download?source=1)
 - Delivery: original; PDF; 113712 bytes
 - Delivery SHA-256: f9cd9a0655b56e36959afa3649e5390b14130a2401fa7e3334f8d1039cc60f92
 

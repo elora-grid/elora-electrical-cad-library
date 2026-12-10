@@ -37,9 +37,9 @@ Use the manufacturer configuration named Modular timing relay, 5 A, 0.05 s…10 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular timing relay, 5 A, 0.05 s…10 min, 1 CO, delay on de-energization, 24...240 V AC/DC ([source](https://www.se.com/us/en/download/document/re22r1kmr-3d/))
-- Source document: re22r1kmr-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RE22R1KMR_2D-front.dxf&p_Doc_Ref=re22r1kmr-3d&p_enDocType=CAD))
-- Source document: re22r1kmr-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=RE22R1KMR.stp&p_Doc_Ref=re22r1kmr-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://download.se.com/files?p_File_Name=RE22R1KMR.stp&p_Doc_Ref=re22r1kmr-3d&p_enDocType=CAD))
+- Source document: re22r1kmr-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-10-min-1-co-delay-on-de-energization-24-240-v-ac-dc-dc91783d2f%3Ase-d0db89540e2a1b39f4f8/download?source=1))
+- Source document: re22r1kmr-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-10-min-1-co-delay-on-de-energization-24-240-v-ac-dc-dc91783d2f%3Ase-d84a8c7543f7e16ce0eb/download?source=1))
+- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-10-min-1-co-delay-on-de-energization-24-240-v-ac-dc-dc91783d2f%3Ase-d84a8c7543f7e16ce0eb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/re22r1kmr-3d/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=RE22R1KMR_2D-front.dxf&p_Doc_Ref=re22r1kmr-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-10-min-1-co-delay-on-de-energization-24-240-v-ac-dc-dc91783d2f%3Ase-d0db89540e2a1b39f4f8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-10-min-1-co-delay-on-de-energization-24-240-v-ac-dc-dc91783d2f/se-d0db89540e2a1b39f4f8)
 - Redistribution: unknown
 - Original SHA-256: 9a7079a2332715ce15ba76432a442eee9baa0ffd721359cb29fff2dd85a7fe9f
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/re22r1kmr-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RE22R1KMR_2D-front.dxf&p_Doc_Ref=re22r1kmr-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-10-min-1-co-delay-on-de-energization-24-240-v-ac-dc-dc91783d2f%3Ase-d0db89540e2a1b39f4f8/download?source=1)
 - Delivery: original; DXF; 88380 bytes
 - Delivery SHA-256: 9a7079a2332715ce15ba76432a442eee9baa0ffd721359cb29fff2dd85a7fe9f
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=RE22R1KMR.stp&p_Doc_Ref=re22r1kmr-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-10-min-1-co-delay-on-de-energization-24-240-v-ac-dc-dc91783d2f%3Ase-d84a8c7543f7e16ce0eb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-10-min-1-co-delay-on-de-energization-24-240-v-ac-dc-dc91783d2f/se-d84a8c7543f7e16ce0eb)
 - Redistribution: unknown
 - Original SHA-256: c95ad0aef433b72fc2983e5a5f8efd5f9437e358da7f718f3f01b1b82d050849
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/re22r1kmr-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=RE22R1KMR.stp&p_Doc_Ref=re22r1kmr-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-5-a-0-05-s-10-min-1-co-delay-on-de-energization-24-240-v-ac-dc-dc91783d2f%3Ase-d84a8c7543f7e16ce0eb/download?source=1)
 - Delivery: source-bundle; ZIP; 80149 bytes
 - Delivery SHA-256: 230dd2979c54463076930cf32d0bf2f36439d5150fba06ce7a1d75b7d17e6d9f
 

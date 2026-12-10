@@ -36,9 +36,9 @@ Use the manufacturer configuration named main busbar kit for 2 LH/regen power mo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: main busbar kit for 2 LH/regen power module in cabinet - Altivar Process Modular ([source](https://www.se.com/us/en/download/document/MCADID0005908_3D-CAD/))
-- Source document: MCADID0005908\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005908_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005908_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005908\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005908_3D-simplified.stp&p_Doc_Ref=MCADID0005908_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 947 × 240 × 38 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005908_3D-simplified.stp&p_Doc_Ref=MCADID0005908_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005908\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-lh-regen-power-module-in-cabinet-altivar-process-modular-51babc969c%3Ase-4e8f3c4e0b412c9dc597/download?source=1))
+- Source document: MCADID0005908\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-lh-regen-power-module-in-cabinet-altivar-process-modular-51babc969c%3Ase-a1895ae33ed8531d3dc2/download?source=1))
+- Source-model envelope: 947 × 240 × 38 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-lh-regen-power-module-in-cabinet-altivar-process-modular-51babc969c%3Ase-a1895ae33ed8531d3dc2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005908_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005908_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005908_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-lh-regen-power-module-in-cabinet-altivar-process-modular-51babc969c%3Ase-4e8f3c4e0b412c9dc597/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-busbar-kit-for-2-lh-regen-power-module-in-cabinet-altivar-process-modular-51babc969c/se-4e8f3c4e0b412c9dc597)
 - Redistribution: unknown
 - Original SHA-256: cf47cf745fbea0dd0c6b487900fc00b80b97da5b4858278834bc514a06c270c1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005908_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005908_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005908_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-lh-regen-power-module-in-cabinet-altivar-process-modular-51babc969c%3Ase-4e8f3c4e0b412c9dc597/download?source=1)
 - Delivery: original; DXF; 34101 bytes
 - Delivery SHA-256: cf47cf745fbea0dd0c6b487900fc00b80b97da5b4858278834bc514a06c270c1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005908_3D-simplified.stp&p_Doc_Ref=MCADID0005908_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-lh-regen-power-module-in-cabinet-altivar-process-modular-51babc969c%3Ase-a1895ae33ed8531d3dc2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-busbar-kit-for-2-lh-regen-power-module-in-cabinet-altivar-process-modular-51babc969c/se-a1895ae33ed8531d3dc2)
 - Redistribution: unknown
 - Original SHA-256: 63aefdff8ac0fefad5d0b2794b9a186548dd2d95f8d4534df4d60682344c33f6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005908_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005908_3D-simplified.stp&p_Doc_Ref=MCADID0005908_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-busbar-kit-for-2-lh-regen-power-module-in-cabinet-altivar-process-modular-51babc969c%3Ase-a1895ae33ed8531d3dc2/download?source=1)
 - Delivery: source-bundle; ZIP; 102826 bytes
 - Delivery SHA-256: 72e4e48e50a8f009fa2d699e565ed57ff1d225d33b72dfc129ff24703282a19c
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=xb4rfb01-3d_2D-front.DXF&p_Doc_Ref=xb4rfb01-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-push-button-and-non-configurable-receiver-with-6-colored-caps-metal-22-24-v-d-372a1e72db%3Anative-bce31a367c135b44b428d80c-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-wireless-push-button-and-non-configurable-receiver-with-6-colored-caps-metal-22-24-v-d-372a1e72db/native-bce31a367c135b44b428d80c-dxf)
 - Redistribution: unknown
 - Original SHA-256: bce31a367c135b44b428d80cb337d1f3b71fe5e390e303c619469bedc65bbf50
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=xb4rfb01-3d_2D-front.DXF&p_Doc_Ref=xb4rfb01-3d&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-push-button-and-non-configurable-receiver-with-6-colored-caps-metal-22-24-v-d-372a1e72db%3Anative-bce31a367c135b44b428d80c-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xb4rfb01-3d_2D-front.DXF&p_Doc_Ref=xb4rfb01-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-push-button-and-non-configurable-receiver-with-6-colored-caps-metal-22-24-v-d-372a1e72db%3Anative-bce31a367c135b44b428d80c-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 18229 bytes
 - Delivery SHA-256: e82046f82c9ececb29394ede966b1a6b0add84734c6207cd908ed25050e71f88
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=xb4rfb01-3d.stp&p_Doc_Ref=xb4rfb01-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-push-button-and-non-configurable-receiver-with-6-colored-caps-metal-22-24-v-d-372a1e72db%3Anative-7117d6fd7b5c9f33d59ccdc4-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-wireless-push-button-and-non-configurable-receiver-with-6-colored-caps-metal-22-24-v-d-372a1e72db/native-7117d6fd7b5c9f33d59ccdc4-step)
 - Redistribution: unknown
 - Original SHA-256: 7117d6fd7b5c9f33d59ccdc46c202e3d7f371eb426e680f39d3c7de9a9d44e5b
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=xb4rfb01-3d.stp&p_Doc_Ref=xb4rfb01-3d&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-push-button-and-non-configurable-receiver-with-6-colored-caps-metal-22-24-v-d-372a1e72db%3Anative-7117d6fd7b5c9f33d59ccdc4-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xb4rfb01-3d.stp&p_Doc_Ref=xb4rfb01-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-wireless-push-button-and-non-configurable-receiver-with-6-colored-caps-metal-22-24-v-d-372a1e72db%3Anative-7117d6fd7b5c9f33d59ccdc4-step/download?source=1)
 - Delivery: source-bundle; ZIP; 957785 bytes
 - Delivery SHA-256: 108a5e5d4906bbe027758fd550773af9e1cc149ba084ea37d1185d87263bb7bf
 

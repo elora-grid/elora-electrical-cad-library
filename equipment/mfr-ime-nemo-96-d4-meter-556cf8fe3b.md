@@ -36,7 +36,7 @@ Use the manufacturer configuration named NEMO 96 D4 Meter.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NEMO 96 D4 Meter ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 95.8 × 57.7 × 95.8 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/IME-NEMO-96-D4-Meter-3D-STP-CAD-Block.ZIP))
+- Source-model envelope: 95.8 × 57.7 × 95.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-nemo-96-d4-meter-556cf8fe3b%3Anhp-37603/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/IME-NEMO-96-D4-Meter-2D-DWG-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-nemo-96-d4-meter-556cf8fe3b%3Anhp-37605/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-ime-nemo-96-d4-meter-556cf8fe3b/nhp-37605)
 - Redistribution: unknown
 - Original SHA-256: b561ba8229698e50a42ea15077832bd7c28f64d4e90b01980b4b7adbbde00dc9
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:42:06.458935+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/IME-NEMO-96-D4-Meter-2D-DWG-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-nemo-96-d4-meter-556cf8fe3b%3Anhp-37605/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/IME-NEMO-96-D4-Meter-2D-DWG-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-nemo-96-d4-meter-556cf8fe3b%3Anhp-37605/download?source=1)
 - Delivery: original; ZIP; 157171 bytes
 - Delivery SHA-256: b561ba8229698e50a42ea15077832bd7c28f64d4e90b01980b4b7adbbde00dc9
 
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/IME-NEMO-96-D4-Meter-3D-STP-CAD-Block.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-nemo-96-d4-meter-556cf8fe3b%3Anhp-37603/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-ime-nemo-96-d4-meter-556cf8fe3b/nhp-37603)
 - Redistribution: unknown
 - Original SHA-256: a85c6a5e8b5d1e1a9d56be2cdb83b43b6b5a8d94efae5f9fa7e01103e3d1ab65
@@ -134,9 +134,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:29:37.560269+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/IME-NEMO-96-D4-Meter-3D-STP-CAD-Block.ZIP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-nemo-96-d4-meter-556cf8fe3b%3Anhp-37603/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10027/IME-NEMO-96-D4-Meter-3D-STP-CAD-Block.ZIP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-nemo-96-d4-meter-556cf8fe3b%3Anhp-37603/download?source=1)
 - Delivery: original; ZIP; 19190 bytes
 - Delivery SHA-256: a85c6a5e8b5d1e1a9d56be2cdb83b43b6b5a8d94efae5f9fa7e01103e3d1ab65
 

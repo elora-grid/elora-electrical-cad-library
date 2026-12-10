@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://library.e.abb.com/public/c66f6878c3e244ed816dad7797936711/3AXD10000370964_en_A_ACS580-01%2C%20ACH580-01%2C%20ACQ580-01%20IP55%2C%20R7%2C%203D%20step%20model.zip?x-sign=B%2bLUaXqgfqJdzpieFqFbafiw8PfXHmRq8edAFK38jqSFhuFHO1V7KDI9mRMWAuoD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-acs580-01-206a-4-b056%3Anative-bd4c7fe6641d521ceca243f4-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-acs580-01-206a-4-b056/native-bd4c7fe6641d521ceca243f4-zip)
 - Redistribution: unknown
 - Original SHA-256: bd4c7fe6641d521ceca243f4aae732c6a20269210a54f98f52e6e7da6ab76486
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://www.abb.com/global/en/products/3aua0000083581)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://library.e.abb.com/public/c66f6878c3e244ed816dad7797936711/3AXD10000370964_en_A_ACS580-01%2C%20ACH580-01%2C%20ACQ580-01%20IP55%2C%20R7%2C%203D%20step%20model.zip?x-sign=B%2bLUaXqgfqJdzpieFqFbafiw8PfXHmRq8edAFK38jqSFhuFHO1V7KDI9mRMWAuoD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-acs580-01-206a-4-b056%3Anative-bd4c7fe6641d521ceca243f4-zip/download?source=1)
 - [Rights evidence](https://www.abb.com/global/en/products/3aua0000083581)
 - Delivery: original; ZIP; 1366478 bytes
 - Delivery SHA-256: bd4c7fe6641d521ceca243f4aae732c6a20269210a54f98f52e6e7da6ab76486
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://library.e.abb.com/public/dab968e84d544a5aa346a5e6d81f2eaf/3axd50000016852.zip?x-sign=v0tsSQdCAqSq9WJeIswOIabvvkBRQduHMsLBHjUdgchWxuHYY1s8%2fvbow%2birygD2)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-acs580-01-206a-4-b056%3Anative-d1f5feeb0fedc1df1e3241df-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-acs580-01-206a-4-b056/native-d1f5feeb0fedc1df1e3241df-zip)
 - Redistribution: unknown
 - Original SHA-256: d1f5feeb0fedc1df1e3241dfc58f4ba92db730974f9c883efe79f8006075b251
@@ -138,7 +138,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://www.abb.com/global/en/products/3aua0000083581)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://library.e.abb.com/public/dab968e84d544a5aa346a5e6d81f2eaf/3axd50000016852.zip?x-sign=v0tsSQdCAqSq9WJeIswOIabvvkBRQduHMsLBHjUdgchWxuHYY1s8%2fvbow%2birygD2)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-acs580-01-206a-4-b056%3Anative-d1f5feeb0fedc1df1e3241df-zip/download?source=1)
 - [Rights evidence](https://www.abb.com/global/en/products/3aua0000083581)
 - Delivery: original; ZIP; 2004237 bytes
 - Delivery SHA-256: d1f5feeb0fedc1df1e3241dfc58f4ba92db730974f9c883efe79f8006075b251

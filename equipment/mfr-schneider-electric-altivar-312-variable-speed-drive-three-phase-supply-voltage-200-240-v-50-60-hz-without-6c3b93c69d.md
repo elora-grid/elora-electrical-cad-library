@@ -36,9 +36,9 @@ Use the manufacturer configuration named Altivar 312 - Variable speed drive, thr
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Altivar 312 - Variable speed drive, three-phase supply voltage : 200…240 V 50/60 Hz, without EMC filter ([source](https://www.se.com/us/en/download/document/MCADID0001656_3D-CAD/))
-- Source document: MCADID0001664\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001664_2D-front.dxf&p_Doc_Ref=MCADID0001664_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001667\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001667_3D-simplified.stp&p_Doc_Ref=MCADID0001667_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 180 × 232.5 × 177.8 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001667_3D-simplified.stp&p_Doc_Ref=MCADID0001667_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001664\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-three-phase-supply-voltage-200-240-v-50-60-hz-without-6c3b93c69d%3Ase-c554183aaea12a6de05b/download?source=1))
+- Source document: MCADID0001667\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-three-phase-supply-voltage-200-240-v-50-60-hz-without-6c3b93c69d%3Ase-6452a0338d4ca703411b/download?source=1))
+- Source-model envelope: 180 × 232.5 × 177.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-three-phase-supply-voltage-200-240-v-50-60-hz-without-6c3b93c69d%3Ase-6452a0338d4ca703411b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001656_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001664_2D-front.dxf&p_Doc_Ref=MCADID0001664_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-three-phase-supply-voltage-200-240-v-50-60-hz-without-6c3b93c69d%3Ase-c554183aaea12a6de05b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-altivar-312-variable-speed-drive-three-phase-supply-voltage-200-240-v-50-60-hz-without-6c3b93c69d/se-c554183aaea12a6de05b)
 - Redistribution: unknown
 - Original SHA-256: 922c2520d3b5b10c48c6974f37de64754b48b42868d38ccba3a091f124ee2195
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001664_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001664_2D-front.dxf&p_Doc_Ref=MCADID0001664_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-three-phase-supply-voltage-200-240-v-50-60-hz-without-6c3b93c69d%3Ase-c554183aaea12a6de05b/download?source=1)
 - Delivery: original; DXF; 35242 bytes
 - Delivery SHA-256: 922c2520d3b5b10c48c6974f37de64754b48b42868d38ccba3a091f124ee2195
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001667_3D-simplified.stp&p_Doc_Ref=MCADID0001667_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-three-phase-supply-voltage-200-240-v-50-60-hz-without-6c3b93c69d%3Ase-6452a0338d4ca703411b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-altivar-312-variable-speed-drive-three-phase-supply-voltage-200-240-v-50-60-hz-without-6c3b93c69d/se-6452a0338d4ca703411b)
 - Redistribution: unknown
 - Original SHA-256: f46a8669709caaa8df60885fa6bf6848c0b574f4994aeb43ce675a3bedb5dc6e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001667_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001667_3D-simplified.stp&p_Doc_Ref=MCADID0001667_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-altivar-312-variable-speed-drive-three-phase-supply-voltage-200-240-v-50-60-hz-without-6c3b93c69d%3Ase-6452a0338d4ca703411b/download?source=1)
 - Delivery: source-bundle; ZIP; 61324 bytes
 - Delivery SHA-256: 4151cc95f9fb09319a390248a0fd2808fe79e838af1f68346ccede4b4190c58e
 

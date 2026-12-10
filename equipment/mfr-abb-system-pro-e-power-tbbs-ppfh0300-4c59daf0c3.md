@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 2 IP31 HORIZONTAL PROFILE W=300MM - 3D DRAWING ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000508&LanguageCode=en&DocumentPartId=1STQ008053A0000&Action=Launch))
 - Manufacturer drawing identity: System pro E power TBBS - PPFH0300 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000508&LanguageCode=en&DocumentPartId=1STQ008053A0000&Action=Launch))
-- Source document: 1STD000508; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000508&LanguageCode=en&DocumentPartId=1STQ008053A0000&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 365.3 × 21.3 × 1906.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000508&LanguageCode=en&DocumentPartId=1STQ008053A0000&Action=Launch&DocumentRevisionId=A))
+- Source document: 1STD000508; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-ppfh0300-4c59daf0c3%3Aabb-1a53f8e0cc4339677e8f/download?source=1))
+- Source-model envelope: 365.3 × 21.3 × 1906.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-ppfh0300-4c59daf0c3%3Aabb-1a53f8e0cc4339677e8f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000508&LanguageCode=en&DocumentPartId=1STQ008053A0000&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000508&LanguageCode=en&DocumentPartId=1STQ008053A0000&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-ppfh0300-4c59daf0c3%3Aabb-1a53f8e0cc4339677e8f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-system-pro-e-power-tbbs-ppfh0300-4c59daf0c3/abb-1a53f8e0cc4339677e8f)
 - Redistribution: unknown
 - Original SHA-256: 22f5ec40d278d20cd978081ef2b845a2fd4c00c7ff9c6c44187d1f08c4c415f3
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000508&LanguageCode=en&DocumentPartId=1STQ008053A0000&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000508&LanguageCode=en&DocumentPartId=1STQ008053A0000&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-tbbs-ppfh0300-4c59daf0c3%3Aabb-1a53f8e0cc4339677e8f/download?source=1)
 - Delivery: original; STEP; 682133 bytes
 - Delivery SHA-256: 22f5ec40d278d20cd978081ef2b845a2fd4c00c7ff9c6c44187d1f08c4c415f3
 

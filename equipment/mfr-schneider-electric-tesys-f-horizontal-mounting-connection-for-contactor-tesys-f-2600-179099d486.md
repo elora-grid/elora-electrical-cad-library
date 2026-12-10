@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys F - Horizontal mounting connectio
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys F - Horizontal mounting connection for contactor TeSys F 2600 ([source](https://www.se.com/us/en/download/document/MCADPD0004223_3D-CAD/))
-- Source document: MCADPD0004223\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004223_2D-front.dxf&p_Doc_Ref=MCADPD0004223_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004223\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004223_3D-simplified.stp&p_Doc_Ref=MCADPD0004223_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 388 × 65 × 463 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004223_3D-simplified.stp&p_Doc_Ref=MCADPD0004223_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004223\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-horizontal-mounting-connection-for-contactor-tesys-f-2600-179099d486%3Ase-84926a082efef7c8e99e/download?source=1))
+- Source document: MCADPD0004223\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-horizontal-mounting-connection-for-contactor-tesys-f-2600-179099d486%3Ase-6ce43e48a4bec69c4c02/download?source=1))
+- Source-model envelope: 388 × 65 × 463 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-horizontal-mounting-connection-for-contactor-tesys-f-2600-179099d486%3Ase-6ce43e48a4bec69c4c02/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004223_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004223_2D-front.dxf&p_Doc_Ref=MCADPD0004223_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-horizontal-mounting-connection-for-contactor-tesys-f-2600-179099d486%3Ase-84926a082efef7c8e99e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-horizontal-mounting-connection-for-contactor-tesys-f-2600-179099d486/se-84926a082efef7c8e99e)
 - Redistribution: unknown
 - Original SHA-256: 5e532901edbef2fc8929dfb6331b1f090f329bd3cec7bff6972b3e840773579d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004223_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004223_2D-front.dxf&p_Doc_Ref=MCADPD0004223_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-horizontal-mounting-connection-for-contactor-tesys-f-2600-179099d486%3Ase-84926a082efef7c8e99e/download?source=1)
 - Delivery: original; DXF; 18089 bytes
 - Delivery SHA-256: 5e532901edbef2fc8929dfb6331b1f090f329bd3cec7bff6972b3e840773579d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004223_3D-simplified.stp&p_Doc_Ref=MCADPD0004223_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-horizontal-mounting-connection-for-contactor-tesys-f-2600-179099d486%3Ase-6ce43e48a4bec69c4c02/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-horizontal-mounting-connection-for-contactor-tesys-f-2600-179099d486/se-6ce43e48a4bec69c4c02)
 - Redistribution: unknown
 - Original SHA-256: ca7b32030c90eb20cdcf473c045a98d8e580e08faf1b995ca8a1302240396982
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004223_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004223_3D-simplified.stp&p_Doc_Ref=MCADPD0004223_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-horizontal-mounting-connection-for-contactor-tesys-f-2600-179099d486%3Ase-6ce43e48a4bec69c4c02/download?source=1)
 - Delivery: source-bundle; ZIP; 51452 bytes
 - Delivery SHA-256: e83e83640338cc8f86cda204675c8741ec65e57c069188d4938521cf414fcd41
 

@@ -38,9 +38,9 @@ Use the manufacturer configuration named PowerPact Multistandard - PowerPact BD/
 
 - Manufacturer drawing identity: PowerPact Multistandard - PowerPact BD/BG/BJ 4P busbar circuit breaker ([source](https://www.se.com/us/en/download/document/MCADPP0003325_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPP0003325_3D-CAD/))
-- Source document: MCADPP0003325\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003325_2D-front.dxf&p_Doc_Ref=MCADPP0003325_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003325\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003325_3D-simplified.stp&p_Doc_Ref=MCADPP0003325_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 165.6 × 108.9 × 108 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003325_3D-simplified.stp&p_Doc_Ref=MCADPP0003325_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003325\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-4p-busbar-circuit-breaker-bec3cc9bc2%3Ase-46feceddc02dfe271036/download?source=1))
+- Source document: MCADPP0003325\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-4p-busbar-circuit-breaker-bec3cc9bc2%3Ase-def51301104b0bf0615a/download?source=1))
+- Source-model envelope: 165.6 × 108.9 × 108 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-4p-busbar-circuit-breaker-bec3cc9bc2%3Ase-def51301104b0bf0615a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003325_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003325_2D-front.dxf&p_Doc_Ref=MCADPP0003325_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-4p-busbar-circuit-breaker-bec3cc9bc2%3Ase-46feceddc02dfe271036/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-4p-busbar-circuit-breaker-bec3cc9bc2/se-46feceddc02dfe271036)
 - Redistribution: unknown
 - Original SHA-256: c09d1ce9bd32a3f5215255d440cddbd311e8cbc5b7770721c4101a302fb20cd8
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003325_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003325_2D-front.dxf&p_Doc_Ref=MCADPP0003325_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-4p-busbar-circuit-breaker-bec3cc9bc2%3Ase-46feceddc02dfe271036/download?source=1)
 - Delivery: original; DXF; 19266 bytes
 - Delivery SHA-256: c09d1ce9bd32a3f5215255d440cddbd311e8cbc5b7770721c4101a302fb20cd8
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003325_3D-simplified.stp&p_Doc_Ref=MCADPP0003325_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-4p-busbar-circuit-breaker-bec3cc9bc2%3Ase-def51301104b0bf0615a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-4p-busbar-circuit-breaker-bec3cc9bc2/se-def51301104b0bf0615a)
 - Redistribution: unknown
 - Original SHA-256: 6261dcf5ade32a1e7a1d8a481d27b404020e16c90647a344bfa369d899edec69
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003325_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003325_3D-simplified.stp&p_Doc_Ref=MCADPP0003325_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-4p-busbar-circuit-breaker-bec3cc9bc2%3Ase-def51301104b0bf0615a/download?source=1)
 - Delivery: source-bundle; ZIP; 72621 bytes
 - Delivery SHA-256: 75c1cb80194b194899da99716f6d3a35527971c6b4d2430cef9d90c55fa784e5
 

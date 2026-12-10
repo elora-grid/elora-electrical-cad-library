@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted selector switch key 455 2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted selector switch key 455 2 pos key release left 1NO screw clamp ([source](https://www.se.com/us/en/download/document/MCADID0002188_3D-CAD/))
-- Source document: MCADID0002188\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002188_2D-front.dxf&p_Doc_Ref=MCADID0002188_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002188\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002188_3D-simplified.stp&p_Doc_Ref=MCADID0002188_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 47.2 × 72.1 × 47.1 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002188_3D-simplified.stp&p_Doc_Ref=MCADID0002188_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002188\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-key-455-2-pos-key-release-left-1no-screw-clamp-038605effa%3Ase-7cfeb49ec194392c6f4c/download?source=1))
+- Source document: MCADID0002188\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-key-455-2-pos-key-release-left-1no-screw-clamp-038605effa%3Ase-4c87aa45a862251efae1/download?source=1))
+- Source-model envelope: 47.2 × 72.1 × 47.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-key-455-2-pos-key-release-left-1no-screw-clamp-038605effa%3Ase-4c87aa45a862251efae1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002188_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002188_2D-front.dxf&p_Doc_Ref=MCADID0002188_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-key-455-2-pos-key-release-left-1no-screw-clamp-038605effa%3Ase-7cfeb49ec194392c6f4c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-key-455-2-pos-key-release-left-1no-screw-clamp-038605effa/se-7cfeb49ec194392c6f4c)
 - Redistribution: unknown
 - Original SHA-256: bf9a7c09baae2a6bb762950afe2370ae093529b4bd260fbe2f89d4abf30b86f7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002188_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002188_2D-front.dxf&p_Doc_Ref=MCADID0002188_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-key-455-2-pos-key-release-left-1no-screw-clamp-038605effa%3Ase-7cfeb49ec194392c6f4c/download?source=1)
 - Delivery: source-bundle; ZIP; 28414 bytes
 - Delivery SHA-256: c9848af382ec90184dce97eabc311510d48116ad97f5a99e541d3b872ab9f7fd
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002188_3D-simplified.stp&p_Doc_Ref=MCADID0002188_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-key-455-2-pos-key-release-left-1no-screw-clamp-038605effa%3Ase-4c87aa45a862251efae1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-key-455-2-pos-key-release-left-1no-screw-clamp-038605effa/se-4c87aa45a862251efae1)
 - Redistribution: unknown
 - Original SHA-256: 9f2da3e2cf6b6c72c9ed673d26680dbe3f4bc61457fe44e3210e3dd0a1c00bb1
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002188_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002188_3D-simplified.stp&p_Doc_Ref=MCADID0002188_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-key-455-2-pos-key-release-left-1no-screw-clamp-038605effa%3Ase-4c87aa45a862251efae1/download?source=1)
 - Delivery: source-bundle; ZIP; 461928 bytes
 - Delivery SHA-256: a5bfaeb439a18369b96902c8f1de1ce620168df54ccab3d2a257f3a5470943b6
 

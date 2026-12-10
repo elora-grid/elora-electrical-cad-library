@@ -36,7 +36,7 @@ Use the manufacturer configuration named 4300 2 PORT WIRED ROUTER.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 4300 2 PORT WIRED ROUTER ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 146.2 × 133.9 × 36.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-2-PORT-WIRED-ROUTER-STP-3D-CAD-Block.zip))
+- Source-model envelope: 146.2 × 133.9 × 36.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-2-port-wired-router-6ce8d7de74%3Anhp-204307/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-2-PORT-WIRED-ROUTER-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-2-port-wired-router-6ce8d7de74%3Anhp-204302/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-4300-2-port-wired-router-6ce8d7de74/nhp-204302)
 - Redistribution: unknown
 - Original SHA-256: 21445b7d3e7f13833b78ff63062dcf0dafa05734c5c44404f40c456ed340c6b5
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:12:29.032157+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-2-PORT-WIRED-ROUTER-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-2-port-wired-router-6ce8d7de74%3Anhp-204302/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-2-PORT-WIRED-ROUTER-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-2-port-wired-router-6ce8d7de74%3Anhp-204302/download?source=1)
 - Delivery: source-bundle; ZIP; 131796 bytes
 - Delivery SHA-256: 77f1c8e0e099dec6b94cf65a61d2a807e3fbae7c928bb53860282df97eecf0e1
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-2-PORT-WIRED-ROUTER-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-2-port-wired-router-6ce8d7de74%3Anhp-204307/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-4300-2-port-wired-router-6ce8d7de74/nhp-204307)
 - Redistribution: unknown
 - Original SHA-256: ff2e114913ea2589e54e756690b61e100e247e076fe2a2bffa0534e8a1beba0f
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:25:10.776021+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-2-PORT-WIRED-ROUTER-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-2-port-wired-router-6ce8d7de74%3Anhp-204307/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-4300-2-PORT-WIRED-ROUTER-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-4300-2-port-wired-router-6ce8d7de74%3Anhp-204307/download?source=1)
 - Delivery: original; ZIP; 2810740 bytes
 - Delivery SHA-256: ff2e114913ea2589e54e756690b61e100e247e076fe2a2bffa0534e8a1beba0f
 

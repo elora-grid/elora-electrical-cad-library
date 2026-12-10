@@ -36,9 +36,9 @@ Use the manufacturer configuration named Bistable USB Biometric switch RGPD - co
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Bistable USB Biometric switch RGPD - connection by M12 connector ([source](https://www.se.com/us/en/download/document/MCADID0002211_3D-CAD/))
-- Source document: MCADID0002211\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002211_2D-front.dxf&p_Doc_Ref=MCADID0002211_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002211\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002211_3D-simplified.stp&p_Doc_Ref=MCADID0002211_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 116.3 × 82 × 86.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002211_3D-simplified.stp&p_Doc_Ref=MCADID0002211_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002211\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bistable-usb-biometric-switch-rgpd-connection-by-m12-connector-05d400c901%3Ase-ac876114c91c252fc20f/download?source=1))
+- Source document: MCADID0002211\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bistable-usb-biometric-switch-rgpd-connection-by-m12-connector-05d400c901%3Ase-a532010842777fa40fc0/download?source=1))
+- Source-model envelope: 116.3 × 82 × 86.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bistable-usb-biometric-switch-rgpd-connection-by-m12-connector-05d400c901%3Ase-a532010842777fa40fc0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002211_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002211_2D-front.dxf&p_Doc_Ref=MCADID0002211_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bistable-usb-biometric-switch-rgpd-connection-by-m12-connector-05d400c901%3Ase-ac876114c91c252fc20f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bistable-usb-biometric-switch-rgpd-connection-by-m12-connector-05d400c901/se-ac876114c91c252fc20f)
 - Redistribution: unknown
 - Original SHA-256: 068de41cb64b7181d5fc074c71b4451317e9e1648241b4766981dc8a6ccc6a22
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002211_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002211_2D-front.dxf&p_Doc_Ref=MCADID0002211_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bistable-usb-biometric-switch-rgpd-connection-by-m12-connector-05d400c901%3Ase-ac876114c91c252fc20f/download?source=1)
 - Delivery: original; DXF; 122714 bytes
 - Delivery SHA-256: 068de41cb64b7181d5fc074c71b4451317e9e1648241b4766981dc8a6ccc6a22
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002211_3D-simplified.stp&p_Doc_Ref=MCADID0002211_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bistable-usb-biometric-switch-rgpd-connection-by-m12-connector-05d400c901%3Ase-a532010842777fa40fc0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bistable-usb-biometric-switch-rgpd-connection-by-m12-connector-05d400c901/se-a532010842777fa40fc0)
 - Redistribution: unknown
 - Original SHA-256: 53a22169ea0b5eb8e7c5a8cb6c2b1f6ca47756812c177455b663a005ec1c342f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002211_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002211_3D-simplified.stp&p_Doc_Ref=MCADID0002211_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bistable-usb-biometric-switch-rgpd-connection-by-m12-connector-05d400c901%3Ase-a532010842777fa40fc0/download?source=1)
 - Delivery: source-bundle; ZIP; 143503 bytes
 - Delivery SHA-256: 7f65c9e9fbc48a48c8b4bfc2ec17c0343a15fb0433946d958159374037e34276
 

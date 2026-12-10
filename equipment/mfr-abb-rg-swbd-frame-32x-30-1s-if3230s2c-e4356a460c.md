@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088131D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: RG SWBD Frame 32X 30 1S IF3230S2C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088131D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC088131D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088131D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 708.9 × 1368.9 × 37 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088131D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC088131D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-32x-30-1s-if3230s2c-e4356a460c%3Aabb-e632c2345983942b1e46/download?source=1))
+- Source-model envelope: 708.9 × 1368.9 × 37 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-32x-30-1s-if3230s2c-e4356a460c%3Aabb-e632c2345983942b1e46/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088131D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088131D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-32x-30-1s-if3230s2c-e4356a460c%3Aabb-e632c2345983942b1e46/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-32x-30-1s-if3230s2c-e4356a460c/abb-e632c2345983942b1e46)
 - Redistribution: unknown
 - Original SHA-256: 2784efa40bfb514b647b9de8a47bfb3e88f5298189fe7a84f1da911dd37d2304
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088131D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088131D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-32x-30-1s-if3230s2c-e4356a460c%3Aabb-e632c2345983942b1e46/download?source=1)
 - Delivery: original; STEP; 2245140 bytes
 - Delivery SHA-256: 2784efa40bfb514b647b9de8a47bfb3e88f5298189fe7a84f1da911dd37d2304
 

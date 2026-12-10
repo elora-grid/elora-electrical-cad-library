@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XFH-XS1600NE-3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xfh-xs1600ne-3p-bottom-0f6b7bef4c0e%3Acad-xfh-xs1600ne-3p-bottom-dwg-cd79a2213e02e8/download?source=1)
 - Archive member: Tembreak 1/XFH Handle/XFH-XS1600NE-3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xfh-xs1600ne-3p-bottom-0f6b7bef4c0e/cad-xfh-xs1600ne-3p-bottom-dwg-cd79a2213e02e8)
 - Redistribution: unknown
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XFH-XS1600NE-3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xfh-xs1600ne-3p-bottom-0f6b7bef4c0e%3Acad-xfh-xs1600ne-3p-bottom-dwg-cd79a2213e02e8/download?source=1)
 - Archive member: Tembreak 1/XFH Handle/XFH-XS1600NE-3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xfh-xs1600ne-3p-bottom-0f6b7bef4c0e/cad-xfh-xs1600ne-3p-front-dwg-a38784297ba2e8)
 - Redistribution: unknown

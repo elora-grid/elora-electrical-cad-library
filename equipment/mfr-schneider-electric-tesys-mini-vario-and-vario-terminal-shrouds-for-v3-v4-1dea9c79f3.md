@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Mini-VARIO and VARIO - terminal s
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Mini-VARIO and VARIO - terminal shrouds - for V3 / V4 ([source](https://www.se.com/us/en/download/document/MCADPD0005438_3D-CAD/))
-- Source document: MCADPD0005438\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005438_2D-front.dxf&p_Doc_Ref=MCADPD0005438_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005438\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005438_3D-simplified.stp&p_Doc_Ref=MCADPD0005438_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 32.5 × 40.5 × 59.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005438_3D-simplified.stp&p_Doc_Ref=MCADPD0005438_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005438\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-and-vario-terminal-shrouds-for-v3-v4-1dea9c79f3%3Ase-1d0196577e0e74599bda/download?source=1))
+- Source document: MCADPD0005438\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-and-vario-terminal-shrouds-for-v3-v4-1dea9c79f3%3Ase-96292b77394308340dee/download?source=1))
+- Source-model envelope: 32.5 × 40.5 × 59.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-and-vario-terminal-shrouds-for-v3-v4-1dea9c79f3%3Ase-96292b77394308340dee/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005438_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005438_2D-front.dxf&p_Doc_Ref=MCADPD0005438_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-and-vario-terminal-shrouds-for-v3-v4-1dea9c79f3%3Ase-1d0196577e0e74599bda/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-and-vario-terminal-shrouds-for-v3-v4-1dea9c79f3/se-1d0196577e0e74599bda)
 - Redistribution: unknown
 - Original SHA-256: ccd5bfc8e3baae57a4ba581830da4f80c139f9cdd37510b71ba4eb8c3e16e5aa
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005438_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005438_2D-front.dxf&p_Doc_Ref=MCADPD0005438_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-and-vario-terminal-shrouds-for-v3-v4-1dea9c79f3%3Ase-1d0196577e0e74599bda/download?source=1)
 - Delivery: original; DXF; 14588 bytes
 - Delivery SHA-256: ccd5bfc8e3baae57a4ba581830da4f80c139f9cdd37510b71ba4eb8c3e16e5aa
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005438_3D-simplified.stp&p_Doc_Ref=MCADPD0005438_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-and-vario-terminal-shrouds-for-v3-v4-1dea9c79f3%3Ase-96292b77394308340dee/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-mini-vario-and-vario-terminal-shrouds-for-v3-v4-1dea9c79f3/se-96292b77394308340dee)
 - Redistribution: unknown
 - Original SHA-256: 442559b213ca0c9a6ac4c7369f871cac5f7f7ea846388047789a705227ab6b9e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005438_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005438_3D-simplified.stp&p_Doc_Ref=MCADPD0005438_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-mini-vario-and-vario-terminal-shrouds-for-v3-v4-1dea9c79f3%3Ase-96292b77394308340dee/download?source=1)
 - Delivery: original; STEP; 79261 bytes
 - Delivery SHA-256: 442559b213ca0c9a6ac4c7369f871cac5f7f7ea846388047789a705227ab6b9e
 

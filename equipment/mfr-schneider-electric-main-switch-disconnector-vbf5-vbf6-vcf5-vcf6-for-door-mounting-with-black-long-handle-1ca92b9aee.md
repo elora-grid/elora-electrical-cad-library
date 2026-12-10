@@ -36,9 +36,9 @@ Use the manufacturer configuration named Main switch disconnector VBF5, VBF6, VC
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Main switch disconnector VBF5, VBF6, VCF5, VCF6 for door mounting with black long handle,125A to 175A, 90x90, red or black handle ([source](https://www.se.com/us/en/download/document/MCADPD0005309_3D-CAD/))
-- Source document: MCADPD0005309\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005309_2D-front.dxf&p_Doc_Ref=MCADPD0005309_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005309\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005309_3D-simplified.stp&p_Doc_Ref=MCADPD0005309_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 141 × 124 × 152.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005309_3D-simplified.stp&p_Doc_Ref=MCADPD0005309_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005309\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf5-vbf6-vcf5-vcf6-for-door-mounting-with-black-long-handle-1ca92b9aee%3Ase-f56e7d22e259116dba17/download?source=1))
+- Source document: MCADPD0005309\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf5-vbf6-vcf5-vcf6-for-door-mounting-with-black-long-handle-1ca92b9aee%3Ase-b756af392b34960668fd/download?source=1))
+- Source-model envelope: 141 × 124 × 152.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf5-vbf6-vcf5-vcf6-for-door-mounting-with-black-long-handle-1ca92b9aee%3Ase-b756af392b34960668fd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005309_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005309_2D-front.dxf&p_Doc_Ref=MCADPD0005309_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf5-vbf6-vcf5-vcf6-for-door-mounting-with-black-long-handle-1ca92b9aee%3Ase-f56e7d22e259116dba17/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-switch-disconnector-vbf5-vbf6-vcf5-vcf6-for-door-mounting-with-black-long-handle-1ca92b9aee/se-f56e7d22e259116dba17)
 - Redistribution: unknown
 - Original SHA-256: cf6bcfc7fca1b672a601bc50e6a936c9acd86c37eda900a79418cefc026493a7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005309_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005309_2D-front.dxf&p_Doc_Ref=MCADPD0005309_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf5-vbf6-vcf5-vcf6-for-door-mounting-with-black-long-handle-1ca92b9aee%3Ase-f56e7d22e259116dba17/download?source=1)
 - Delivery: original; DXF; 18298 bytes
 - Delivery SHA-256: cf6bcfc7fca1b672a601bc50e6a936c9acd86c37eda900a79418cefc026493a7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005309_3D-simplified.stp&p_Doc_Ref=MCADPD0005309_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf5-vbf6-vcf5-vcf6-for-door-mounting-with-black-long-handle-1ca92b9aee%3Ase-b756af392b34960668fd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-main-switch-disconnector-vbf5-vbf6-vcf5-vcf6-for-door-mounting-with-black-long-handle-1ca92b9aee/se-b756af392b34960668fd)
 - Redistribution: unknown
 - Original SHA-256: 4a3c1c62b585eb08ee177148c85c24eceba2ab86d47cae8bbb410781b5d07482
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005309_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005309_3D-simplified.stp&p_Doc_Ref=MCADPD0005309_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-main-switch-disconnector-vbf5-vbf6-vcf5-vcf6-for-door-mounting-with-black-long-handle-1ca92b9aee%3Ase-b756af392b34960668fd/download?source=1)
 - Delivery: source-bundle; ZIP; 68830 bytes
 - Delivery SHA-256: a99c5909f741b5d12308f646a2c269ffe63beaf8c73f2d3a7d74da442c0b5d0f
 

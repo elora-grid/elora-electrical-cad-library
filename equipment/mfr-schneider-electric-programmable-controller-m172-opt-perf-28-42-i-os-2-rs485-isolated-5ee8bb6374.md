@@ -36,9 +36,9 @@ Use the manufacturer configuration named Programmable controller M172 Opt/Perf, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Programmable controller M172 Opt/Perf, 28/42 I/Os, 2 RS485, Isolated ([source](https://www.se.com/us/en/download/document/MCADID0001964_3D-CAD/))
-- Source document: MCADID0001964\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001964_2D-front.dxf&p_Doc_Ref=MCADID0001964_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001964\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001964_3D-simplified.stp&p_Doc_Ref=MCADID0001964_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 145.5 × 158.8 × 164.6 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001964_3D-simplified.stp&p_Doc_Ref=MCADID0001964_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001964\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-programmable-controller-m172-opt-perf-28-42-i-os-2-rs485-isolated-5ee8bb6374%3Ase-a71e623fbf145c5d8d9e/download?source=1))
+- Source document: MCADID0001964\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-programmable-controller-m172-opt-perf-28-42-i-os-2-rs485-isolated-5ee8bb6374%3Ase-b89f7218a58145d44aa6/download?source=1))
+- Source-model envelope: 145.5 × 158.8 × 164.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-programmable-controller-m172-opt-perf-28-42-i-os-2-rs485-isolated-5ee8bb6374%3Ase-b89f7218a58145d44aa6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001964_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001964_2D-front.dxf&p_Doc_Ref=MCADID0001964_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-programmable-controller-m172-opt-perf-28-42-i-os-2-rs485-isolated-5ee8bb6374%3Ase-a71e623fbf145c5d8d9e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-programmable-controller-m172-opt-perf-28-42-i-os-2-rs485-isolated-5ee8bb6374/se-a71e623fbf145c5d8d9e)
 - Redistribution: unknown
 - Original SHA-256: e0a3e3d5d10b0cd99a24cfa88b37b8dd5e36e10290367dacf84f1c2ddc380d98
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001964_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001964_2D-front.dxf&p_Doc_Ref=MCADID0001964_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-programmable-controller-m172-opt-perf-28-42-i-os-2-rs485-isolated-5ee8bb6374%3Ase-a71e623fbf145c5d8d9e/download?source=1)
 - Delivery: original; DXF; 24706 bytes
 - Delivery SHA-256: e0a3e3d5d10b0cd99a24cfa88b37b8dd5e36e10290367dacf84f1c2ddc380d98
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001964_3D-simplified.stp&p_Doc_Ref=MCADID0001964_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-programmable-controller-m172-opt-perf-28-42-i-os-2-rs485-isolated-5ee8bb6374%3Ase-b89f7218a58145d44aa6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-programmable-controller-m172-opt-perf-28-42-i-os-2-rs485-isolated-5ee8bb6374/se-b89f7218a58145d44aa6)
 - Redistribution: unknown
 - Original SHA-256: 0a024725030d8921ebbaa38e62319a646adbc338da7d0eaf38690aa22af97f7b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001964_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001964_3D-simplified.stp&p_Doc_Ref=MCADID0001964_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-programmable-controller-m172-opt-perf-28-42-i-os-2-rs485-isolated-5ee8bb6374%3Ase-b89f7218a58145d44aa6/download?source=1)
 - Delivery: original; STEP; 47636 bytes
 - Delivery SHA-256: 0a024725030d8921ebbaa38e62319a646adbc338da7d0eaf38690aa22af97f7b
 

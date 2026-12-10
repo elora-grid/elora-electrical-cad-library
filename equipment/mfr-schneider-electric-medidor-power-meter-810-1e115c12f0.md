@@ -36,9 +36,9 @@ Use the manufacturer configuration named MEDIDOR POWER METER 810.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MEDIDOR POWER METER 810 ([source](https://www.se.com/us/en/download/document/MCADDE0000273_3D-CAD/))
-- Source document: MCADDE0000273\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000273_2D-front.dxf&p_Doc_Ref=MCADDE0000273_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000273\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000273_3D-simplified.stp&p_Doc_Ref=MCADDE0000273_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 95.9 × 110 × 91.1 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000273_3D-simplified.stp&p_Doc_Ref=MCADDE0000273_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000273\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-medidor-power-meter-810-1e115c12f0%3Ase-430042143aa04a8a9aaa/download?source=1))
+- Source document: MCADDE0000273\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-medidor-power-meter-810-1e115c12f0%3Ase-e0a1a47382b643bb7504/download?source=1))
+- Source-model envelope: 95.9 × 110 × 91.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-medidor-power-meter-810-1e115c12f0%3Ase-e0a1a47382b643bb7504/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000273_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000273_2D-front.dxf&p_Doc_Ref=MCADDE0000273_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-medidor-power-meter-810-1e115c12f0%3Ase-430042143aa04a8a9aaa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-medidor-power-meter-810-1e115c12f0/se-430042143aa04a8a9aaa)
 - Redistribution: unknown
 - Original SHA-256: 29e93be263ef6d71e06632bf64d3b0db740bd8c1a65c7a637c310ab1e922edc5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000273_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000273_2D-front.dxf&p_Doc_Ref=MCADDE0000273_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-medidor-power-meter-810-1e115c12f0%3Ase-430042143aa04a8a9aaa/download?source=1)
 - Delivery: original; DXF; 15853 bytes
 - Delivery SHA-256: 29e93be263ef6d71e06632bf64d3b0db740bd8c1a65c7a637c310ab1e922edc5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000273_3D-simplified.stp&p_Doc_Ref=MCADDE0000273_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-medidor-power-meter-810-1e115c12f0%3Ase-e0a1a47382b643bb7504/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-medidor-power-meter-810-1e115c12f0/se-e0a1a47382b643bb7504)
 - Redistribution: unknown
 - Original SHA-256: 2b2af881a9cfc2b619adf3fc5d467878a028b6b2c56525a83daef49562c2aa84
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000273_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000273_3D-simplified.stp&p_Doc_Ref=MCADDE0000273_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-medidor-power-meter-810-1e115c12f0%3Ase-e0a1a47382b643bb7504/download?source=1)
 - Delivery: source-bundle; ZIP; 128740 bytes
 - Delivery SHA-256: 70fef2f2383655bbce583fd8903be92c4844c39d61329ae9a803690d2c731282
 

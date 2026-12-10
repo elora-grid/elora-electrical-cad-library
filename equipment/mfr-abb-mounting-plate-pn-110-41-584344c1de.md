@@ -34,7 +34,7 @@ Use the manufacturer configuration named Mounting Plate, PN 110-41.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mounting Plate, PN 110-41 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-94.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-94.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-94.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-94.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate-pn-110-41-584344c1de%3Aabb-6d6ad47eaaaf0d2fa4e1/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-94.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate-pn-110-41-584344c1de%3Aabb-6d6ad47eaaaf0d2fa4e1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-mounting-plate-pn-110-41-584344c1de/abb-6d6ad47eaaaf0d2fa4e1)
 - Redistribution: unknown
 - Original SHA-256: d39bda9104ab70b884090f13465c7d2bca7d63c04b6e37418700445c6a98e5f0
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-94.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-94.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-mounting-plate-pn-110-41-584344c1de%3Aabb-6d6ad47eaaaf0d2fa4e1/download?source=1)
 - Delivery: original; PDF; 158727 bytes
 - Delivery SHA-256: d39bda9104ab70b884090f13465c7d2bca7d63c04b6e37418700445c6a98e5f0
 

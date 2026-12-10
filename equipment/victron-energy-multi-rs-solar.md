@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/Multi-RS-Solar-1-tracker-PMR482602000-(step).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-multi-rs-solar%3Avictron-energy-multi-rs-solar-1-tracker-pmr482602000-step-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-multi-rs-solar/victron-energy-multi-rs-solar-1-tracker-pmr482602000-step-step)
 - Redistribution: unknown
 - Original SHA-256: a0824d867d89362e71bfd26c4a101669182c83f9526d2de33ca7bb85627da9fc
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-multi-rs-solar)
 - Delivery: original; STEP; 26796066 bytes
 - Delivery SHA-256: a0824d867d89362e71bfd26c4a101669182c83f9526d2de33ca7bb85627da9fc
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/Multi-RS-Solar-PMR482602020-(step).STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-multi-rs-solar%3Avictron-energy-multi-rs-solar-pmr482602020-step-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-multi-rs-solar/victron-energy-multi-rs-solar-pmr482602020-step-step)
 - Redistribution: unknown
 - Original SHA-256: 5428da7e2ca907bd72841e17025c7e349006f1a8d5f8c1f55e04993e5cb3855c
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-multi-rs-solar)
 - Delivery: original; STEP; 27180320 bytes
 - Delivery SHA-256: 5428da7e2ca907bd72841e17025c7e349006f1a8d5f8c1f55e04993e5cb3855c
 

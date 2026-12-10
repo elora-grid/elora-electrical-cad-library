@@ -35,7 +35,7 @@ Use the manufacturer configuration named AM25P.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: AM25P ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 51.5 × 51.5 × 56.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AM25P-3D-CAD-Block.step))
+- Source-model envelope: 51.5 × 51.5 × 56.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-am25p-084918f9e2%3Anhp-201827/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AM25P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-am25p-084918f9e2%3Anhp-201804/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-am25p-084918f9e2/nhp-201804)
 - Redistribution: unknown
 - Original SHA-256: 0018c3794f8328185d8b5ff93be9dab6056b62b416ba9f94890e6bd751d74098
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:49:08.557329+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AM25P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-am25p-084918f9e2%3Anhp-201804/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AM25P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-am25p-084918f9e2%3Anhp-201804/download?source=1)
 - Delivery: original; DWG; 311134 bytes
 - Delivery SHA-256: 0018c3794f8328185d8b5ff93be9dab6056b62b416ba9f94890e6bd751d74098
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-AM25P-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AM25P-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-am25p-084918f9e2%3Anhp-201804/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0018c3794f8328185d8b5ff93be9dab6056b62b416ba9f94890e6bd751d74098
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:49:08.557329+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AM25P-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-am25p-084918f9e2%3Anhp-201804/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AM25P-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-am25p-084918f9e2%3Anhp-201804/download?source=1)
 - Delivery: converted; DXF; 1199465 bytes
 - Delivery SHA-256: 114f62081d7f155a3b1567b7fbb0dc59b4e815b377dfd82f7b1ec23bff08f3da
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AM25P-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-am25p-084918f9e2%3Anhp-201827/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-am25p-084918f9e2/nhp-201827)
 - Redistribution: unknown
 - Original SHA-256: c984d0ce9cbf39692dd5e26a1b18ac8d694bf6ca7c1bd1facc55645b8630563c
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:26:27.803455+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AM25P-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-am25p-084918f9e2%3Anhp-201827/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-AM25P-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-am25p-084918f9e2%3Anhp-201827/download?source=1)
 - Delivery: source-bundle; ZIP; 809467 bytes
 - Delivery SHA-256: 2c255706f31b0ebe36f3e26944a04346805ac23b9663a961a9aa47b3678ccfe2
 

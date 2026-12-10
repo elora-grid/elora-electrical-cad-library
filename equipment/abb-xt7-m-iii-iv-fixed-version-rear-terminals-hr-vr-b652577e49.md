@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D model (STEP)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1337&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-d8bad0a3dd1b2b86dc8abc3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-d8bad0a3dd1b2b86dc8abc3d-step)
 - Redistribution: unknown
 - Original SHA-256: d8bad0a3dd1b2b86dc8abc3d2b73d2ac77e8d062e9a93ca15e6a932ec3a904dd
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1337&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-d8bad0a3dd1b2b86dc8abc3d-step/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Delivery: original; STEP; 36562111 bytes
 - Delivery SHA-256: d8bad0a3dd1b2b86dc8abc3d2b73d2ac77e8d062e9a93ca15e6a932ec3a904dd
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D model (STEP)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1437&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-1514b230a46d9c0c6a9c8b0d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-1514b230a46d9c0c6a9c8b0d-step)
 - Redistribution: unknown
 - Original SHA-256: 1514b230a46d9c0c6a9c8b0dbe1abbfd76b96af75594d4c7f88bd6d536ec73b8
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1437&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-1514b230a46d9c0c6a9c8b0d-step/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Delivery: original; STEP; 22702352 bytes
 - Delivery SHA-256: 1514b230a46d9c0c6a9c8b0dbe1abbfd76b96af75594d4c7f88bd6d536ec73b8
@@ -156,7 +156,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D model (STEP)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1479&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-13df0fa40182792370ed4ad3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-13df0fa40182792370ed4ad3-step)
 - Redistribution: unknown
 - Original SHA-256: 13df0fa40182792370ed4ad35458af32681858e9cde04f12af3c47bd1d6bc6ed
@@ -167,7 +167,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1479&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-13df0fa40182792370ed4ad3-step/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Delivery: original; STEP; 943655 bytes
 - Delivery SHA-256: 13df0fa40182792370ed4ad35458af32681858e9cde04f12af3c47bd1d6bc6ed
@@ -176,7 +176,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D model (STEP)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1481&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-e7c31d66d22c797fc7b315d2-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-e7c31d66d22c797fc7b315d2-step)
 - Redistribution: unknown
 - Original SHA-256: e7c31d66d22c797fc7b315d276706548ad8210d26c864b3bbf6c732fa61e30f8
@@ -187,7 +187,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1481&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-e7c31d66d22c797fc7b315d2-step/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Delivery: original; STEP; 946689 bytes
 - Delivery SHA-256: e7c31d66d22c797fc7b315d276706548ad8210d26c864b3bbf6c732fa61e30f8
@@ -196,7 +196,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D model (STEP)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1482&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-97b902beb5f8a9ebc66c7c3c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-97b902beb5f8a9ebc66c7c3c-step)
 - Redistribution: unknown
 - Original SHA-256: 97b902beb5f8a9ebc66c7c3cc7ed44c7bd10bf1b683a77fdf4fdd6df1b6c50f0
@@ -207,7 +207,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1482&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-97b902beb5f8a9ebc66c7c3c-step/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Delivery: original; STEP; 1284191 bytes
 - Delivery SHA-256: 97b902beb5f8a9ebc66c7c3cc7ed44c7bd10bf1b683a77fdf4fdd6df1b6c50f0
@@ -216,7 +216,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D model (STEP)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1484&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-8932819fbd58fc939bec21cf-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-8932819fbd58fc939bec21cf-step)
 - Redistribution: unknown
 - Original SHA-256: 8932819fbd58fc939bec21cf9122e20ff80600228223d7778505c1bb3ddf516f
@@ -227,7 +227,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1484&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-8932819fbd58fc939bec21cf-step/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Delivery: original; STEP; 1235286 bytes
 - Delivery SHA-256: 8932819fbd58fc939bec21cf9122e20ff80600228223d7778505c1bb3ddf516f
@@ -236,7 +236,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D model (STEP)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1488&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-5204ac18679637bad356d7d8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-5204ac18679637bad356d7d8-step)
 - Redistribution: unknown
 - Original SHA-256: 5204ac18679637bad356d7d8ddce0c4c95759bd260da667f65b9bd7308eeb8f6
@@ -247,7 +247,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1488&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-5204ac18679637bad356d7d8-step/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Delivery: original; STEP; 940429 bytes
 - Delivery SHA-256: 5204ac18679637bad356d7d8ddce0c4c95759bd260da667f65b9bd7308eeb8f6
@@ -256,7 +256,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D model (STEP)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-b25ef9c307dc0b07546d672c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-b25ef9c307dc0b07546d672c-step)
 - Redistribution: unknown
 - Original SHA-256: b25ef9c307dc0b07546d672c1353788198d6832aedf40059d08e6de9092fa45a
@@ -267,7 +267,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-b25ef9c307dc0b07546d672c-step/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Delivery: original; STEP; 952572 bytes
 - Delivery SHA-256: b25ef9c307dc0b07546d672c1353788198d6832aedf40059d08e6de9092fa45a
@@ -276,7 +276,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D model (STEP)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1509&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-993460b1a1ce2bc5e204cf82-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-993460b1a1ce2bc5e204cf82-step)
 - Redistribution: unknown
 - Original SHA-256: 993460b1a1ce2bc5e204cf82b6c9f6cfca2a1f8598ca6a394f7fc22cb76f1bc6
@@ -287,7 +287,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1509&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-993460b1a1ce2bc5e204cf82-step/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Delivery: original; STEP; 1309342 bytes
 - Delivery SHA-256: 993460b1a1ce2bc5e204cf82b6c9f6cfca2a1f8598ca6a394f7fc22cb76f1bc6
@@ -296,7 +296,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D model (STEP)
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1511&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-7a24e80237b9ad8bd2361534-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-7a24e80237b9ad8bd2361534-step)
 - Redistribution: unknown
 - Original SHA-256: 7a24e80237b9ad8bd236153401cf975f76ea9eeb28da783c7d8afe3ab3aa39f2
@@ -307,7 +307,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1511&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49%3Anative-7a24e80237b9ad8bd2361534-step/download?source=1)
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 - Delivery: original; STEP; 1261336 bytes
 - Delivery SHA-256: 7a24e80237b9ad8bd236153401cf975f76ea9eeb28da783c7d8afe3ab3aa39f2

@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Finder-11-Series-Relays-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-11-series-relays-fbb3112484%3Anative-e141df94f5c56a2e4e105723-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-11-series-relays-fbb3112484/native-e141df94f5c56a2e4e105723-zip)
 - Redistribution: unknown
 - Original SHA-256: e141df94f5c56a2e4e10572307ca0d5cbe3c4a93177114d8ea6660c35edc4c3d
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Finder-11-Series-Relays-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-11-series-relays-fbb3112484%3Anative-e141df94f5c56a2e4e105723-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Finder-11-Series-Relays-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-11-series-relays-fbb3112484%3Anative-e141df94f5c56a2e4e105723-zip/download?source=1)
 - Delivery: original; ZIP; 11089940 bytes
 - Delivery SHA-256: e141df94f5c56a2e4e10572307ca0d5cbe3c4a93177114d8ea6660c35edc4c3d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Finder-11-Series-Relays-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-11-series-relays-fbb3112484%3Anative-ac7318a3a31b80cdb6019779-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-11-series-relays-fbb3112484/native-ac7318a3a31b80cdb6019779-zip)
 - Redistribution: unknown
 - Original SHA-256: ac7318a3a31b80cdb60197790fce0e48f5cfd490974fa51164a4eb5dc8734756
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Finder-11-Series-Relays-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-11-series-relays-fbb3112484%3Anative-ac7318a3a31b80cdb6019779-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Finder-11-Series-Relays-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-11-series-relays-fbb3112484%3Anative-ac7318a3a31b80cdb6019779-zip/download?source=1)
 - Delivery: original; ZIP; 53581702 bytes
 - Delivery SHA-256: ac7318a3a31b80cdb60197790fce0e48f5cfd490974fa51164a4eb5dc8734756
 

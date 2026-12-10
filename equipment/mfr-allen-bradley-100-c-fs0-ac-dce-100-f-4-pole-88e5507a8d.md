@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-100-C-FS0-AC-DCE-100-F-4POL-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs0-ac-dce-100-f-4-pole-88e5507a8d%3Anhp-203545/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-c-fs0-ac-dce-100-f-4-pole-88e5507a8d/nhp-203545)
 - Redistribution: unknown
 - Original SHA-256: 3d593a979925ba87447da927d7a1675b64a27a07541d9e53466805baafae5937
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:43:07.089440+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-100-C-FS0-AC-DCE-100-F-4POL-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs0-ac-dce-100-f-4-pole-88e5507a8d%3Anhp-203545/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-100-C-FS0-AC-DCE-100-F-4POL-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c-fs0-ac-dce-100-f-4-pole-88e5507a8d%3Anhp-203545/download?source=1)
 - Delivery: source-bundle; ZIP; 27341 bytes
 - Delivery SHA-256: de1451ff08eae2d5a41d4daa8124db3d775130f9036ef64ee2005efafd92674a
 

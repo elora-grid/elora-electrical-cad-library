@@ -36,9 +36,9 @@ Use the manufacturer configuration named Steel FS accessories - 2 earthing colle
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Steel FS accessories - 2 earthing collect + rail supports ([source](https://www.se.com/us/en/download/document/NSYEDCOC_3D-CAD/))
-- Source document: NSYEDCOC\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYEDCOC_2D-front.dxf&p_Doc_Ref=NSYEDCOC_3D-CAD&p_enDocType=CAD))
-- Source document: NSYEDCOC\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYEDCOC-3D-simplified.stp&p_Doc_Ref=NSYEDCOC_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 100.6 × 60.7 × 20 mm ([source](https://download.se.com/files?p_File_Name=NSYEDCOC-3D-simplified.stp&p_Doc_Ref=NSYEDCOC_3D-CAD&p_enDocType=CAD))
+- Source document: NSYEDCOC\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-steel-fs-accessories-2-earthing-collect-rail-supports-eae413f926%3Ase-356af85a8bfecc232d00/download?source=1))
+- Source document: NSYEDCOC\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-steel-fs-accessories-2-earthing-collect-rail-supports-eae413f926%3Ase-5505ad91ac6121d70482/download?source=1))
+- Source-model envelope: 100.6 × 60.7 × 20 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-steel-fs-accessories-2-earthing-collect-rail-supports-eae413f926%3Ase-5505ad91ac6121d70482/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYEDCOC_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYEDCOC_2D-front.dxf&p_Doc_Ref=NSYEDCOC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-steel-fs-accessories-2-earthing-collect-rail-supports-eae413f926%3Ase-356af85a8bfecc232d00/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-steel-fs-accessories-2-earthing-collect-rail-supports-eae413f926/se-356af85a8bfecc232d00)
 - Redistribution: unknown
 - Original SHA-256: 0955b856aff7f93e6a2899b57b05f71fc8a1b53e70ccf98b013abc1de742f467
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYEDCOC_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYEDCOC_2D-front.dxf&p_Doc_Ref=NSYEDCOC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-steel-fs-accessories-2-earthing-collect-rail-supports-eae413f926%3Ase-356af85a8bfecc232d00/download?source=1)
 - Delivery: original; DXF; 15116 bytes
 - Delivery SHA-256: 0955b856aff7f93e6a2899b57b05f71fc8a1b53e70ccf98b013abc1de742f467
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYEDCOC-3D-simplified.stp&p_Doc_Ref=NSYEDCOC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-steel-fs-accessories-2-earthing-collect-rail-supports-eae413f926%3Ase-5505ad91ac6121d70482/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-steel-fs-accessories-2-earthing-collect-rail-supports-eae413f926/se-5505ad91ac6121d70482)
 - Redistribution: unknown
 - Original SHA-256: bd15803e2be8473ceb085480d68c5fe262188c0f43c576992ac1b62ea8c4926f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYEDCOC_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYEDCOC-3D-simplified.stp&p_Doc_Ref=NSYEDCOC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-steel-fs-accessories-2-earthing-collect-rail-supports-eae413f926%3Ase-5505ad91ac6121d70482/download?source=1)
 - Delivery: original; STEP; 72324 bytes
 - Delivery SHA-256: bd15803e2be8473ceb085480d68c5fe262188c0f43c576992ac1b62ea8c4926f
 

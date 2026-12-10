@@ -34,7 +34,7 @@ Use the manufacturer configuration named / , IRC5 Compact, 2nd gen, rev00.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: / , IRC5 Compact, 2nd gen, rev00 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A5800&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107680A5800; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A5800&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107680A5800; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irc5-compact-2nd-gen-rev00-919b9082de%3Aabb-32d055b25e878482f522/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A5800&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irc5-compact-2nd-gen-rev00-919b9082de%3Aabb-32d055b25e878482f522/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-irc5-compact-2nd-gen-rev00-919b9082de/abb-32d055b25e878482f522)
 - Redistribution: unknown
 - Original SHA-256: 477eeba2fa74e8ca60eaa47899919b9b13eebf9b1088bdb937f4a80e168addaf
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A5800&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A5800&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irc5-compact-2nd-gen-rev00-919b9082de%3Aabb-32d055b25e878482f522/download?source=1)
 - Delivery: original; ZIP; 1188847 bytes
 - Delivery SHA-256: 477eeba2fa74e8ca60eaa47899919b9b13eebf9b1088bdb937f4a80e168addaf
 

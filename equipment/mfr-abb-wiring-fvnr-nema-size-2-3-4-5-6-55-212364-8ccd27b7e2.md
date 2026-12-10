@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912248D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212364-8ccd27b7e2%3Anative-8ef2f480295f3360df02f068-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212364-8ccd27b7e2/native-8ef2f480295f3360df02f068-pdf)
 - Redistribution: unknown
 - Original SHA-256: 8ef2f480295f3360df02f068146450e98c95eee7a234c8993f57549f27d52fc7
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912248D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212364-8ccd27b7e2%3Anative-8ef2f480295f3360df02f068-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912248D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212364-8ccd27b7e2%3Anative-8ef2f480295f3360df02f068-pdf/download?source=1)
 - Delivery: original; PDF; 633010 bytes
 - Delivery SHA-256: 8ef2f480295f3360df02f068146450e98c95eee7a234c8993f57549f27d52fc7
 

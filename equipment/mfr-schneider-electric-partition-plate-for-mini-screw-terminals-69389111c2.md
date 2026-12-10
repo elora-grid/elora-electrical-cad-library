@@ -36,9 +36,9 @@ Use the manufacturer configuration named Partition Plate for mini screw terminal
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Partition Plate for mini screw terminals ([source](https://www.se.com/us/en/download/document/MCADPE0010442_3D-CAD/))
-- Source document: MCADPE0010442\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010442_2D-front.dxf&p_Doc_Ref=MCADPE0010442_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010442\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010442_3D-simplified.stp&p_Doc_Ref=MCADPE0010442_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2.5 × 42.5 × 30.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010442_3D-simplified.stp&p_Doc_Ref=MCADPE0010442_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010442\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-for-mini-screw-terminals-69389111c2%3Ase-fb05e85284dd6d6db741/download?source=1))
+- Source document: MCADPE0010442\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-for-mini-screw-terminals-69389111c2%3Ase-8869a6f7dc29c93e50a3/download?source=1))
+- Source-model envelope: 2.5 × 42.5 × 30.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-for-mini-screw-terminals-69389111c2%3Ase-8869a6f7dc29c93e50a3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010442_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010442_2D-front.dxf&p_Doc_Ref=MCADPE0010442_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-for-mini-screw-terminals-69389111c2%3Ase-fb05e85284dd6d6db741/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-partition-plate-for-mini-screw-terminals-69389111c2/se-fb05e85284dd6d6db741)
 - Redistribution: unknown
 - Original SHA-256: f9b58dcf881e22e330c37b808a96cbcda35f87b530bee408d16450503c35fb1b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010442_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010442_2D-front.dxf&p_Doc_Ref=MCADPE0010442_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-for-mini-screw-terminals-69389111c2%3Ase-fb05e85284dd6d6db741/download?source=1)
 - Delivery: original; DXF; 13251 bytes
 - Delivery SHA-256: f9b58dcf881e22e330c37b808a96cbcda35f87b530bee408d16450503c35fb1b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010442_3D-simplified.stp&p_Doc_Ref=MCADPE0010442_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-for-mini-screw-terminals-69389111c2%3Ase-8869a6f7dc29c93e50a3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-partition-plate-for-mini-screw-terminals-69389111c2/se-8869a6f7dc29c93e50a3)
 - Redistribution: unknown
 - Original SHA-256: d2fc49851293e7fa55e7c8b473fce443da08c6218634e65ce8371b6ad901451c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010442_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010442_3D-simplified.stp&p_Doc_Ref=MCADPE0010442_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-partition-plate-for-mini-screw-terminals-69389111c2%3Ase-8869a6f7dc29c93e50a3/download?source=1)
 - Delivery: original; STEP; 45133 bytes
 - Delivery SHA-256: d2fc49851293e7fa55e7c8b473fce443da08c6218634e65ce8371b6ad901451c
 

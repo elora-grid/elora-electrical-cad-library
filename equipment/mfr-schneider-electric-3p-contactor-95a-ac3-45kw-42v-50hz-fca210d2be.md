@@ -38,9 +38,9 @@ Use the manufacturer configuration named 3P CONTACTOR 95A AC3 45KW 42V 50HZ.
 
 - Manufacturer drawing identity: 3P CONTACTOR 95A AC3 45KW 42V 50HZ ([source](https://www.se.com/us/en/download/document/LC1D80D5_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1D80D5_3D-CAD/))
-- Source document: LC1D80D5\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1D80D5_2D-front.dxf&p_Doc_Ref=LC1D80D5_3D-CAD&p_enDocType=CAD))
-- Source document: LC1D80D5\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1D80D5_3D-simplified.stp&p_Doc_Ref=LC1D80D5_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 84.5 × 127 × 124.6 mm ([source](https://download.se.com/files?p_File_Name=LC1D80D5_3D-simplified.stp&p_Doc_Ref=LC1D80D5_3D-CAD&p_enDocType=CAD))
+- Source document: LC1D80D5\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3p-contactor-95a-ac3-45kw-42v-50hz-fca210d2be%3Ase-f29e119db2bd8ec53484/download?source=1))
+- Source document: LC1D80D5\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3p-contactor-95a-ac3-45kw-42v-50hz-fca210d2be%3Ase-d78327d0b8f3df113ee4/download?source=1))
+- Source-model envelope: 84.5 × 127 × 124.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3p-contactor-95a-ac3-45kw-42v-50hz-fca210d2be%3Ase-d78327d0b8f3df113ee4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D80D5_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D80D5_2D-front.dxf&p_Doc_Ref=LC1D80D5_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3p-contactor-95a-ac3-45kw-42v-50hz-fca210d2be%3Ase-f29e119db2bd8ec53484/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-3p-contactor-95a-ac3-45kw-42v-50hz-fca210d2be/se-f29e119db2bd8ec53484)
 - Redistribution: unknown
 - Original SHA-256: c19cdb03723a254652b8c6847326f098b1f448542c5efbcac6ca666f1a114eeb
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D80D5_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D80D5_2D-front.dxf&p_Doc_Ref=LC1D80D5_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3p-contactor-95a-ac3-45kw-42v-50hz-fca210d2be%3Ase-f29e119db2bd8ec53484/download?source=1)
 - Delivery: original; DXF; 101183 bytes
 - Delivery SHA-256: c19cdb03723a254652b8c6847326f098b1f448542c5efbcac6ca666f1a114eeb
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D80D5_3D-simplified.stp&p_Doc_Ref=LC1D80D5_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3p-contactor-95a-ac3-45kw-42v-50hz-fca210d2be%3Ase-d78327d0b8f3df113ee4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-3p-contactor-95a-ac3-45kw-42v-50hz-fca210d2be/se-d78327d0b8f3df113ee4)
 - Redistribution: unknown
 - Original SHA-256: 495a7219206089d945401d26e34d507d2ce52ffa802dbe1bb4d3b68a009567e1
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D80D5_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D80D5_3D-simplified.stp&p_Doc_Ref=LC1D80D5_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3p-contactor-95a-ac3-45kw-42v-50hz-fca210d2be%3Ase-d78327d0b8f3df113ee4/download?source=1)
 - Delivery: source-bundle; ZIP; 759412 bytes
 - Delivery SHA-256: 09a137ef46c922b2c29e2038e600c13d2808e0070f16b4fb0c963fdc471655ee
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named 60mm,24V,R,Buzzer,Wall mount.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 60mm,24V,R,Buzzer,Wall mount ([source](https://www.se.com/us/en/download/document/XV6_C7_1_LENS_3DCAD/))
-- Source document: XV6\_C7\_1\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV6_C7_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C7_1_LENS_3DCAD&p_enDocType=CAD))
-- Source document: XV6\_C7\_1\_LENS\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XV6_C7_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C7_1_LENS_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 65.9 × 172.4 × 82.3 mm ([source](https://download.se.com/files?p_File_Name=XV6_C7_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C7_1_LENS_3DCAD&p_enDocType=CAD))
+- Source document: XV6\_C7\_1\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-wall-mount-1698b8154e%3Ase-2b88462ab7db44f939a9/download?source=1))
+- Source document: XV6\_C7\_1\_LENS\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-wall-mount-1698b8154e%3Ase-5db2dd8f81c41bb3c34d/download?source=1))
+- Source-model envelope: 65.9 × 172.4 × 82.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-wall-mount-1698b8154e%3Ase-5db2dd8f81c41bb3c34d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XV6_C7_1_LENS_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C7_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C7_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-wall-mount-1698b8154e%3Ase-2b88462ab7db44f939a9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-r-buzzer-wall-mount-1698b8154e/se-2b88462ab7db44f939a9)
 - Redistribution: unknown
 - Original SHA-256: d6dcced9cc65c7daebe973621c7993a1cbbeb1a3f75aba151ea9e57f175440f2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV6_C7_1_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C7_1_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C7_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-wall-mount-1698b8154e%3Ase-2b88462ab7db44f939a9/download?source=1)
 - Delivery: source-bundle; ZIP; 206973 bytes
 - Delivery SHA-256: 7cddb85bc240b99d6d43f410f3c59ab4d661bf506d0511fd595b6052b5a2b9cf
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C7_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C7_1_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-wall-mount-1698b8154e%3Ase-5db2dd8f81c41bb3c34d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-r-buzzer-wall-mount-1698b8154e/se-5db2dd8f81c41bb3c34d)
 - Redistribution: unknown
 - Original SHA-256: 50e51542850cf2eb7aade5ff107a6cf286c1eed34440a6874b81a683124add08
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XV6_C7_1_LENS_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C7_1_LENS_3DCAD.stp&p_Doc_Ref=XV6_C7_1_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-r-buzzer-wall-mount-1698b8154e%3Ase-5db2dd8f81c41bb3c34d/download?source=1)
 - Delivery: source-bundle; ZIP; 1016800 bytes
 - Delivery SHA-256: 5a76285d7e1e50b852144168c93c9e70f04e9f472818552d2460e2bd016133ef
 

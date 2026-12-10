@@ -40,8 +40,8 @@ TeSys Deca 956 BD -3P contactor AC-3 DC Coil RING LUG EN
 - Manufacturer configuration: TeSys Deca 956 BD -3P contactor AC-3 DC Coil RING LUG EN ([source](https://www.se.com/us/en/download/document/LC1D956BD-CAD/))
 - Manufacturer drawing identity: TeSys Deca 956 BD -3P contactor AC-3 DC Coil RING LUG ([source](https://www.se.com/us/en/download/document/LC1D956BD-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1D956BD-CAD/))
-- Source document: LC1D956BD-CAD; revision 04 ([source](https://download.se.com/files?p_Doc_Ref=LC1D956BD-CAD&p_enDocType=CAD))
-- Source-model envelope: 84.6 × 126.6 × 180.9 mm ([source](https://download.se.com/files?p_Doc_Ref=LC1D956BD-CAD&p_enDocType=CAD))
+- Source document: LC1D956BD-CAD; revision 04 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-956-bd-3p-contactor-ac-3-dc-coil-ring-lug-4eb40254de%3Ase-7cea1487b23ce85b7ace/download?source=1))
+- Source-model envelope: 84.6 × 126.6 × 180.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-956-bd-3p-contactor-ac-3-dc-coil-ring-lug-4eb40254de%3Ase-7cea1487b23ce85b7ace/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D956BD-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D956BD-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-956-bd-3p-contactor-ac-3-dc-coil-ring-lug-4eb40254de%3Ase-7cea1487b23ce85b7ace/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-956-bd-3p-contactor-ac-3-dc-coil-ring-lug-4eb40254de/se-7cea1487b23ce85b7ace)
 - Redistribution: unknown
 - Original SHA-256: e1726b29d519f563a63c5af7e4a29fa822352ede58d9e4ec2b10e90afcd99ab3
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D956BD-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D956BD-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-956-bd-3p-contactor-ac-3-dc-coil-ring-lug-4eb40254de%3Ase-7cea1487b23ce85b7ace/download?source=1)
 - Delivery: source-bundle; ZIP; 588773 bytes
 - Delivery SHA-256: fce333dc9e6bc2194676212c3b0570549024a92ae03ecf8710ebd557080703fe
 

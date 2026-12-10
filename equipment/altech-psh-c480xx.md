@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer mechanical 3D model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSH_C480xx/PSH_C480xx.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psh-c480xx%3Aaltech-psh-c480xx-stp/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-psh-c480xx/altech-psh-c480xx-stp)
 - Redistribution: unknown
 - Original SHA-256: e1d761b38b900320738d87ffdd838a10059f67defe7bdfa5f0e903becdaf7f5d
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSH_C480xx/PSH_C480xx.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psh-c480xx%3Aaltech-psh-c480xx-stp/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSH_C480xx/PSH_C480xx.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-psh-c480xx%3Aaltech-psh-c480xx-stp/download?source=1)
 - Delivery: original; STEP; 5033374 bytes
 - Delivery SHA-256: e1d761b38b900320738d87ffdd838a10059f67defe7bdfa5f0e903becdaf7f5d
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer mechanical 2D dimension drawing
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSH_C480xx/PSH_C480xx_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psh-c480xx%3Aaltech-psh-c480xx-d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8580f34fa39d30620aa358229c04a96850f72d73f8cd8e8d4fdb7854fef8b641
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer mechanical 2D dimension drawing
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Compact_Housing/PSH_C480xx/PSH_C480xx_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-psh-c480xx%3Aaltech-psh-c480xx-d-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0dc511980a730b9a6932f13f53d3df821a91bdab292392f4d2d9bf43a7612837

@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 1,
+  "category": "power-supplies",
+  "page": 10,
+  "entries": [
+    {
+      "id": "rittal-article-dk-7979513",
+      "name": "DK 7979513 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979513",
+      "recordPath": "equipment/rittal-article-dk-7979513.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979513.json"
+    },
+    {
+      "id": "schneider-electric-article-ap8681",
+      "name": "AP8681 — APC NetShelter Metered-by-Outlet with Switching Rack PDU, 2G, 0U, 11.0kW, 230V, 21 C13 and 3 C19 outlet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap8681",
+      "recordPath": "equipment/schneider-electric-article-ap8681.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap8681.json"
+    },
+    {
+      "id": "schneider-electric-article-apdu10451sw",
+      "name": "APDU10451SW — APC NetShelter Rack PDU Advanced, Switched, 3Phase, 14.4kW, 208V 50A, 42 Outlets, CS8365C",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apdu10451sw",
+      "recordPath": "equipment/schneider-electric-article-apdu10451sw.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apdu10451sw.json"
+    },
+    {
+      "id": "rittal-article-dk-7979516",
+      "name": "DK 7979516 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979516",
+      "recordPath": "equipment/rittal-article-dk-7979516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979516.json"
+    },
+    {
+      "id": "rittal-article-dk-7979531",
+      "name": "DK 7979531 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979531",
+      "recordPath": "equipment/rittal-article-dk-7979531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979531.json"
+    },
+    {
+      "id": "rittal-article-dk-7979532",
+      "name": "DK 7979532 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979532",
+      "recordPath": "equipment/rittal-article-dk-7979532.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979532.json"
+    },
+    {
+      "id": "rittal-article-dk-7979535",
+      "name": "DK 7979535 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979535",
+      "recordPath": "equipment/rittal-article-dk-7979535.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979535.json"
+    },
+    {
+      "id": "rittal-article-dk-7979536",
+      "name": "DK 7979536 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979536",
+      "recordPath": "equipment/rittal-article-dk-7979536.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979536.json"
+    },
+    {
+      "id": "rittal-article-dk-7979537",
+      "name": "DK 7979537 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979537",
+      "recordPath": "equipment/rittal-article-dk-7979537.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979537.json"
+    },
+    {
+      "id": "rittal-article-dk-7979538",
+      "name": "DK 7979538 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979538",
+      "recordPath": "equipment/rittal-article-dk-7979538.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979538.json"
+    },
+    {
+      "id": "rittal-article-dk-7979540",
+      "name": "DK 7979540 — PDU metered plus",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979540",
+      "recordPath": "equipment/rittal-article-dk-7979540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979540.json"
+    },
+    {
+      "id": "rittal-article-dk-7979213",
+      "name": "DK 7979213 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979213",
+      "recordPath": "equipment/rittal-article-dk-7979213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979213.json"
+    },
+    {
+      "id": "aten-article-pe6208b",
+      "name": "PE6208B — ATEN metered and switched rack power distribution unit",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe6208b",
+      "recordPath": "equipment/aten-article-pe6208b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe6208b.json"
+    },
+    {
+      "id": "rittal-article-dk-7979276",
+      "name": "DK 7979276 — PDU metered",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979276",
+      "recordPath": "equipment/rittal-article-dk-7979276.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979276.json"
+    },
+    {
+      "id": "aten-article-pe6208g",
+      "name": "PE6208G — 20A/16A 8-Outlet 1U Metered & Switched eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe6208g",
+      "recordPath": "equipment/aten-article-pe6208g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe6208g.json"
+    },
+    {
+      "id": "rittal-article-dk-7979110",
+      "name": "DK 7979110 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979110",
+      "recordPath": "equipment/rittal-article-dk-7979110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979110.json"
+    },
+    {
+      "id": "aten-article-pe5342tg",
+      "name": "PE5342TG — 32A 42-Outlet Metered Thin Form Factor eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe5342tg",
+      "recordPath": "equipment/aten-article-pe5342tg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe5342tg.json"
+    },
+    {
+      "id": "rittal-article-dk-7979112",
+      "name": "DK 7979112 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979112",
+      "recordPath": "equipment/rittal-article-dk-7979112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979112.json"
+    },
+    {
+      "id": "rittal-article-dk-7979115",
+      "name": "DK 7979115 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979115",
+      "recordPath": "equipment/rittal-article-dk-7979115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979115.json"
+    },
+    {
+      "id": "rittal-article-dk-7979116",
+      "name": "DK 7979116 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979116",
+      "recordPath": "equipment/rittal-article-dk-7979116.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979116.json"
+    },
+    {
+      "id": "rittal-article-dk-7979130",
+      "name": "DK 7979130 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979130",
+      "recordPath": "equipment/rittal-article-dk-7979130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979130.json"
+    },
+    {
+      "id": "rittal-article-dk-7979131",
+      "name": "DK 7979131 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979131",
+      "recordPath": "equipment/rittal-article-dk-7979131.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979131.json"
+    },
+    {
+      "id": "rittal-article-dk-7979132",
+      "name": "DK 7979132 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979132",
+      "recordPath": "equipment/rittal-article-dk-7979132.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979132.json"
+    },
+    {
+      "id": "rittal-article-dk-7979133",
+      "name": "DK 7979133 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979133",
+      "recordPath": "equipment/rittal-article-dk-7979133.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979133.json"
+    },
+    {
+      "id": "rittal-article-dk-7979134",
+      "name": "DK 7979134 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979134",
+      "recordPath": "equipment/rittal-article-dk-7979134.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979134.json"
+    },
+    {
+      "id": "rittal-article-dk-7979135",
+      "name": "DK 7979135 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979135",
+      "recordPath": "equipment/rittal-article-dk-7979135.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979135.json"
+    },
+    {
+      "id": "rittal-article-dk-7979136",
+      "name": "DK 7979136 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979136",
+      "recordPath": "equipment/rittal-article-dk-7979136.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979136.json"
+    },
+    {
+      "id": "rittal-article-dk-7979138",
+      "name": "DK 7979138 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979138",
+      "recordPath": "equipment/rittal-article-dk-7979138.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979138.json"
+    },
+    {
+      "id": "rittal-article-dk-7979140",
+      "name": "DK 7979140 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979140",
+      "recordPath": "equipment/rittal-article-dk-7979140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979140.json"
+    },
+    {
+      "id": "rittal-article-dk-7979142",
+      "name": "DK 7979142 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979142",
+      "recordPath": "equipment/rittal-article-dk-7979142.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979142.json"
+    },
+    {
+      "id": "rittal-article-dk-7979143",
+      "name": "DK 7979143 — PDU basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979143",
+      "recordPath": "equipment/rittal-article-dk-7979143.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979143.json"
+    },
+    {
+      "id": "rittal-article-dk-7979811",
+      "name": "DK 7979811 — PDU UK basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979811",
+      "recordPath": "equipment/rittal-article-dk-7979811.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979811.json"
+    },
+    {
+      "id": "rittal-article-dk-7979814",
+      "name": "DK 7979814 — PDU UK basic",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979814",
+      "recordPath": "equipment/rittal-article-dk-7979814.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979814.json"
+    },
+    {
+      "id": "rittal-article-dk-7979302",
+      "name": "DK 7979302 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979302",
+      "recordPath": "equipment/rittal-article-dk-7979302.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979302.json"
+    },
+    {
+      "id": "rittal-article-dk-7979303",
+      "name": "DK 7979303 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979303",
+      "recordPath": "equipment/rittal-article-dk-7979303.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979303.json"
+    },
+    {
+      "id": "rittal-article-dk-7979304",
+      "name": "DK 7979304 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979304",
+      "recordPath": "equipment/rittal-article-dk-7979304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979304.json"
+    },
+    {
+      "id": "rittal-article-dk-7979311",
+      "name": "DK 7979311 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979311",
+      "recordPath": "equipment/rittal-article-dk-7979311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979311.json"
+    },
+    {
+      "id": "rittal-article-dk-7979312",
+      "name": "DK 7979312 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979312",
+      "recordPath": "equipment/rittal-article-dk-7979312.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979312.json"
+    },
+    {
+      "id": "rittal-article-dk-7979313",
+      "name": "DK 7979313 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979313",
+      "recordPath": "equipment/rittal-article-dk-7979313.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979313.json"
+    },
+    {
+      "id": "rittal-article-dk-7979316",
+      "name": "DK 7979316 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979316",
+      "recordPath": "equipment/rittal-article-dk-7979316.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979316.json"
+    },
+    {
+      "id": "rittal-article-dk-7979317",
+      "name": "DK 7979317 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979317",
+      "recordPath": "equipment/rittal-article-dk-7979317.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979317.json"
+    },
+    {
+      "id": "rittal-article-dk-7979318",
+      "name": "DK 7979318 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979318",
+      "recordPath": "equipment/rittal-article-dk-7979318.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979318.json"
+    },
+    {
+      "id": "aten-article-pe6108",
+      "name": "PE6108 — 15A/10A 8-Outlet 1U Metered & Switched eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe6108",
+      "recordPath": "equipment/aten-article-pe6108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe6108.json"
+    },
+    {
+      "id": "rittal-article-dk-7979320",
+      "name": "DK 7979320 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979320",
+      "recordPath": "equipment/rittal-article-dk-7979320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979320.json"
+    },
+    {
+      "id": "rittal-article-dk-7979330",
+      "name": "DK 7979330 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979330",
+      "recordPath": "equipment/rittal-article-dk-7979330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979330.json"
+    },
+    {
+      "id": "rittal-article-dk-7979334",
+      "name": "DK 7979334 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979334",
+      "recordPath": "equipment/rittal-article-dk-7979334.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979334.json"
+    },
+    {
+      "id": "aten-article-pe6216",
+      "name": "PE6216 — 20A/16A 16-Outlet Metered & Switched eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe6216",
+      "recordPath": "equipment/aten-article-pe6216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe6216.json"
+    },
+    {
+      "id": "rittal-article-dk-7979335",
+      "name": "DK 7979335 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979335",
+      "recordPath": "equipment/rittal-article-dk-7979335.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979335.json"
+    },
+    {
+      "id": "rittal-article-dk-7979336",
+      "name": "DK 7979336 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979336",
+      "recordPath": "equipment/rittal-article-dk-7979336.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979336.json"
+    },
+    {
+      "id": "rittal-article-dk-7979337",
+      "name": "DK 7979337 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979337",
+      "recordPath": "equipment/rittal-article-dk-7979337.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979337.json"
+    },
+    {
+      "id": "rittal-article-dk-7979339",
+      "name": "DK 7979339 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979339",
+      "recordPath": "equipment/rittal-article-dk-7979339.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979339.json"
+    },
+    {
+      "id": "aten-article-pe5224ta",
+      "name": "PE5224TA — 20A 24-Outlet eco PDU (Thin Form Factor eco PDU)",
+      "manufacturer": "ATEN",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pe5224ta",
+      "recordPath": "equipment/aten-article-pe5224ta.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pe5224ta.json"
+    },
+    {
+      "id": "rittal-article-dk-7979340",
+      "name": "DK 7979340 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979340",
+      "recordPath": "equipment/rittal-article-dk-7979340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979340.json"
+    },
+    {
+      "id": "rittal-article-dk-7979345",
+      "name": "DK 7979345 — PDU switched",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7979345",
+      "recordPath": "equipment/rittal-article-dk-7979345.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7979345.json"
+    },
+    {
+      "id": "aten-article-pg6308",
+      "name": "PG6308 — 30A/32A 8-Outlet 1U Switched eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pg6308",
+      "recordPath": "equipment/aten-article-pg6308.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pg6308.json"
+    },
+    {
+      "id": "aten-article-pg8308",
+      "name": "PG8308 — 30A/32A 8-Outlet 1U Outlet-Metered & Switched eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pg8308",
+      "recordPath": "equipment/aten-article-pg8308.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pg8308.json"
+    },
+    {
+      "id": "aten-article-pg5308a",
+      "name": "PG5308A — 30A/32A 8-Outlet 1U Metered eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pg5308a",
+      "recordPath": "equipment/aten-article-pg5308a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pg5308a.json"
+    },
+    {
+      "id": "aten-article-pg95230",
+      "name": "PG95230 — 20A/16A 30-Outlet 3-Phase Metered eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pg95230",
+      "recordPath": "equipment/aten-article-pg95230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pg95230.json"
+    },
+    {
+      "id": "aten-article-pg95230b",
+      "name": "PG95230B — ATEN metered rack power distribution unit",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pg95230b",
+      "recordPath": "equipment/aten-article-pg95230b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pg95230b.json"
+    },
+    {
+      "id": "aten-article-pg95330b2",
+      "name": "PG95330B2 — 30A/32A 30-Outlet 3-Phase Metered eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pg95330b2",
+      "recordPath": "equipment/aten-article-pg95330b2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pg95330b2.json"
+    },
+    {
+      "id": "aten-article-pg95330g",
+      "name": "PG95330G — 30A/32A 30-Outlet 3-Phase Metered eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pg95330g",
+      "recordPath": "equipment/aten-article-pg95330g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pg95330g.json"
+    },
+    {
+      "id": "aten-article-pg95230b2",
+      "name": "PG95230B2 — ATEN metered rack power distribution unit",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pg95230b2",
+      "recordPath": "equipment/aten-article-pg95230b2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pg95230b2.json"
+    },
+    {
+      "id": "aten-article-pg95230g",
+      "name": "PG95230G — ATEN metered rack power distribution unit",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pg95230g",
+      "recordPath": "equipment/aten-article-pg95230g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pg95230g.json"
+    },
+    {
+      "id": "aten-article-pg96330",
+      "name": "PG96330 — 30A/32A 30-Outlet 3-Phase Switched eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pg96330",
+      "recordPath": "equipment/aten-article-pg96330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pg96330.json"
+    },
+    {
+      "id": "aten-article-pg95330",
+      "name": "PG95330 — 30A/32A 30-Outlet 3-Phase Metered eco PDU",
+      "manufacturer": "ATEN",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/aten-article-pg95330",
+      "recordPath": "equipment/aten-article-pg95330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/aten-article-pg95330.json"
+    }
+  ]
+}

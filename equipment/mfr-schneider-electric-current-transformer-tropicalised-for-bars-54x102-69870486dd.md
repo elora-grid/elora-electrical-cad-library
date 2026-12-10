@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000185_2D-front.dxf&p_Doc_Ref=MCADDE0000185_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-54x102-69870486dd%3Anative-c91fd57810e9670af8429124-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-tropicalised-for-bars-54x102-69870486dd/native-c91fd57810e9670af8429124-dxf)
 - Redistribution: unknown
 - Original SHA-256: c91fd57810e9670af8429124941c20e959e67358ac287014f9382025967b7ad4
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000185_2D-front.dxf&p_Doc_Ref=MCADDE0000185_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-54x102-69870486dd%3Anative-c91fd57810e9670af8429124-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000185_2D-front.dxf&p_Doc_Ref=MCADDE0000185_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-54x102-69870486dd%3Anative-c91fd57810e9670af8429124-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 237073 bytes
 - Delivery SHA-256: 275b11cdd89eef1b91e1dd257e222db72c926b5dd2cd5c7eeb14d8371f435cce
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000185_3D-simplified.stp&p_Doc_Ref=MCADDE0000185_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-54x102-69870486dd%3Anative-407fd3929858046882bf9313-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-tropicalised-for-bars-54x102-69870486dd/native-407fd3929858046882bf9313-step)
 - Redistribution: unknown
 - Original SHA-256: 407fd3929858046882bf9313230cd634c48e255e2621ef6fe334678c635b544e
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000185_3D-simplified.stp&p_Doc_Ref=MCADDE0000185_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-54x102-69870486dd%3Anative-407fd3929858046882bf9313-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000185_3D-simplified.stp&p_Doc_Ref=MCADDE0000185_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-for-bars-54x102-69870486dd%3Anative-407fd3929858046882bf9313-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2003470 bytes
 - Delivery SHA-256: d3c4719a58f9f5c257226230a431340740e75aa2cd485c4479676022bfeb9ff0
 

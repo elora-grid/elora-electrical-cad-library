@@ -36,9 +36,9 @@ Use the manufacturer configuration named mounting plate LA9Z 1x3P 63A - 54x200x6
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: mounting plate LA9Z 1x3P 63A - 54x200x63mm for GV3P ([source](https://www.se.com/us/en/download/document/MCADPE0009234_3D-CAD/))
-- Source document: MCADPE0009234\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0009234_2D-front.dxf&p_Doc_Ref=MCADPE0009234_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0009234\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0009234_3D-simplified.stp&p_Doc_Ref=MCADPE0009234_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54 × 168 × 200 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0009234_3D-simplified.stp&p_Doc_Ref=MCADPE0009234_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0009234\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-54x200x63mm-for-gv3p-a72a26bd44%3Ase-4009a3a4137fe05c2cda/download?source=1))
+- Source document: MCADPE0009234\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-54x200x63mm-for-gv3p-a72a26bd44%3Ase-8d742cbc90a301c745df/download?source=1))
+- Source-model envelope: 54 × 168 × 200 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-54x200x63mm-for-gv3p-a72a26bd44%3Ase-8d742cbc90a301c745df/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0009234_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0009234_2D-front.dxf&p_Doc_Ref=MCADPE0009234_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-54x200x63mm-for-gv3p-a72a26bd44%3Ase-4009a3a4137fe05c2cda/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-54x200x63mm-for-gv3p-a72a26bd44/se-4009a3a4137fe05c2cda)
 - Redistribution: unknown
 - Original SHA-256: 10350840cdf42f6c0c84fd929233f8c5c1fbf8cf3ee1fad784cc4f7e862522de
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0009234_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0009234_2D-front.dxf&p_Doc_Ref=MCADPE0009234_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-54x200x63mm-for-gv3p-a72a26bd44%3Ase-4009a3a4137fe05c2cda/download?source=1)
 - Delivery: original; DXF; 20358 bytes
 - Delivery SHA-256: 10350840cdf42f6c0c84fd929233f8c5c1fbf8cf3ee1fad784cc4f7e862522de
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0009234_3D-simplified.stp&p_Doc_Ref=MCADPE0009234_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-54x200x63mm-for-gv3p-a72a26bd44%3Ase-8d742cbc90a301c745df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-54x200x63mm-for-gv3p-a72a26bd44/se-8d742cbc90a301c745df)
 - Redistribution: unknown
 - Original SHA-256: 4c5bbde4ac25c802c9ff425b12b4ece8715c3eae408a8dff28dfd63e972778dd
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0009234_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0009234_3D-simplified.stp&p_Doc_Ref=MCADPE0009234_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-la9z-1x3p-63a-54x200x63mm-for-gv3p-a72a26bd44%3Ase-8d742cbc90a301c745df/download?source=1)
 - Delivery: source-bundle; ZIP; 75026 bytes
 - Delivery SHA-256: 197da3c5bceb48d0e40d281a0757fbe15f2fc3ee4814f50058a95835b1fcaa44
 

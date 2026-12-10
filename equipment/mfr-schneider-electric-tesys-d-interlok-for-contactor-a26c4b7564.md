@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys D - INTERLOK FOR CONTACTOR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - INTERLOK FOR CONTACTOR ([source](https://www.se.com/us/en/download/document/LA9D80978_3D-CAD/))
-- Source document: LA9D80978\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LA9D80978_2D-front.dxf&p_Doc_Ref=LA9D80978_3D-CAD&p_enDocType=CAD))
-- Source document: LA9D80978\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LA9D80978_3D-simplified.stp&p_Doc_Ref=LA9D80978_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 191.5 × 106.8 × 18.5 mm ([source](https://download.se.com/files?p_File_Name=LA9D80978_3D-simplified.stp&p_Doc_Ref=LA9D80978_3D-CAD&p_enDocType=CAD))
+- Source document: LA9D80978\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interlok-for-contactor-a26c4b7564%3Ase-11f22e8ef1c7c7dc2e74/download?source=1))
+- Source document: LA9D80978\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interlok-for-contactor-a26c4b7564%3Ase-bfe697acba659549642a/download?source=1))
+- Source-model envelope: 191.5 × 106.8 × 18.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interlok-for-contactor-a26c4b7564%3Ase-bfe697acba659549642a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LA9D80978_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9D80978_2D-front.dxf&p_Doc_Ref=LA9D80978_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interlok-for-contactor-a26c4b7564%3Ase-11f22e8ef1c7c7dc2e74/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-interlok-for-contactor-a26c4b7564/se-11f22e8ef1c7c7dc2e74)
 - Redistribution: unknown
 - Original SHA-256: cc3ae35210527eb40fb96d21a99422b7ef445cea2f64459fc0c214e987b91adb
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9D80978_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9D80978_2D-front.dxf&p_Doc_Ref=LA9D80978_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interlok-for-contactor-a26c4b7564%3Ase-11f22e8ef1c7c7dc2e74/download?source=1)
 - Delivery: original; DXF; 47021 bytes
 - Delivery SHA-256: cc3ae35210527eb40fb96d21a99422b7ef445cea2f64459fc0c214e987b91adb
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9D80978_3D-simplified.stp&p_Doc_Ref=LA9D80978_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interlok-for-contactor-a26c4b7564%3Ase-bfe697acba659549642a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-interlok-for-contactor-a26c4b7564/se-bfe697acba659549642a)
 - Redistribution: unknown
 - Original SHA-256: 6093b107c5ebc7036270b14e7dacc2dcabd5f18347f7b808a0667ccde49b1b70
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9D80978_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9D80978_3D-simplified.stp&p_Doc_Ref=LA9D80978_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-interlok-for-contactor-a26c4b7564%3Ase-bfe697acba659549642a/download?source=1)
 - Delivery: source-bundle; ZIP; 95188 bytes
 - Delivery SHA-256: fcbb462a5b56572c0e2803ec769902df73a0b656db075ef9e253e545838cd61e
 

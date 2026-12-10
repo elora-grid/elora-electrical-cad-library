@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-65-Series-Power-Relay-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-65-series-power-relay-f36fd65516%3Anative-f8f23cdaaff558ffd0cba766-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-65-series-power-relay-f36fd65516/native-f8f23cdaaff558ffd0cba766-zip)
 - Redistribution: unknown
 - Original SHA-256: f8f23cdaaff558ffd0cba7661bde4e40a1d0adb3322bd00848d7043b77d0127e
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-65-Series-Power-Relay-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-65-series-power-relay-f36fd65516%3Anative-f8f23cdaaff558ffd0cba766-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-65-Series-Power-Relay-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-65-series-power-relay-f36fd65516%3Anative-f8f23cdaaff558ffd0cba766-zip/download?source=1)
 - Delivery: original; ZIP; 2426783 bytes
 - Delivery SHA-256: f8f23cdaaff558ffd0cba7661bde4e40a1d0adb3322bd00848d7043b77d0127e
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-65-Series-Power-Relay-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-65-series-power-relay-f36fd65516%3Anative-d906457218425e1f199d9e40-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-65-series-power-relay-f36fd65516/native-d906457218425e1f199d9e40-zip)
 - Redistribution: unknown
 - Original SHA-256: d906457218425e1f199d9e40b5545c6d3727ee41f3d75912952f422ada44d913
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-65-Series-Power-Relay-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-65-series-power-relay-f36fd65516%3Anative-d906457218425e1f199d9e40-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-65-Series-Power-Relay-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-65-series-power-relay-f36fd65516%3Anative-d906457218425e1f199d9e40-zip/download?source=1)
 - Delivery: original; ZIP; 11931871 bytes
 - Delivery SHA-256: d906457218425e1f199d9e40b5545c6d3727ee41f3d75912952f422ada44d913
 

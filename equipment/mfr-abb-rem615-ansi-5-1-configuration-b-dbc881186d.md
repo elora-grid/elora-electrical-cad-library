@@ -35,8 +35,8 @@ Use the manufacturer configuration named REM615 ANSI 5.1 configuration B.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: REM615 ANSI 5.1 configuration B ([source](https://search.abb.com/library/Download.aspx?DocumentID=2RCA025331_REM615_CONF_B&LanguageCode=en&DocumentPartId=dwg&Action=Launch))
-- Source document: 2RCA025331\_REM615\_CONF\_B; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2RCA025331_REM615_CONF_B&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=A))
-- Source document: 9AKK108469A3647; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3647&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A))
+- Source document: 2RCA025331\_REM615\_CONF\_B; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d%3Aabb-92c5699ed1340ecb5f17/download?source=1))
+- Source document: 9AKK108469A3647; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d%3Aabb-6961f40e93f6aa837861/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RCA025331_REM615_CONF_B&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d%3Aabb-92c5699ed1340ecb5f17/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d/abb-92c5699ed1340ecb5f17)
 - Redistribution: unknown
 - Original SHA-256: a1dabfcd303cda1bbafa2f4a15171eaf01528bfda4ec904e4293dd21cc6ec54d
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RCA025331_REM615_CONF_B&LanguageCode=en&DocumentPartId=dwg&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RCA025331_REM615_CONF_B&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d%3Aabb-92c5699ed1340ecb5f17/download?source=1)
 - Delivery: original; DWG; 123967 bytes
 - Delivery SHA-256: a1dabfcd303cda1bbafa2f4a15171eaf01528bfda4ec904e4293dd21cc6ec54d
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (2RCA025331\_REM615\_CONF\_B.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RCA025331_REM615_CONF_B&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d%3Aabb-92c5699ed1340ecb5f17/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a1dabfcd303cda1bbafa2f4a15171eaf01528bfda4ec904e4293dd21cc6ec54d
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RCA025331_REM615_CONF_B&LanguageCode=en&DocumentPartId=dwg&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RCA025331_REM615_CONF_B&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d%3Aabb-92c5699ed1340ecb5f17/download?source=1)
 - Delivery: converted; DXF; 498943 bytes
 - Delivery SHA-256: 1b291f92c3c59efbca6da1a73f2b46aa8ace95870eef614036612d451902a0e3
 
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3647&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d%3Aabb-6961f40e93f6aa837861/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d/abb-6961f40e93f6aa837861)
 - Redistribution: unknown
 - Original SHA-256: a7589b1aeeaf0ff71ffa9afcd804c8d5d62c401b0c1bbb7a15f625ae0af7e4bc
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3647&LanguageCode=en&DocumentPartId=pdf&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3647&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d%3Aabb-6961f40e93f6aa837861/download?source=1)
 - Delivery: original; PDF; 14317 bytes
 - Delivery SHA-256: a7589b1aeeaf0ff71ffa9afcd804c8d5d62c401b0c1bbb7a15f625ae0af7e4bc
 

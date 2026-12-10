@@ -37,7 +37,7 @@ Use the manufacturer configuration named BC125.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BC125 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 125 × 176 × 125 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Moflash-BC125-STEP-3D-CAD-Block.stp))
+- Source-model envelope: 125 × 176 × 125 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-bc125-75dbc81044%3Anhp-182394/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Moflash-BC125-STEP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-bc125-75dbc81044%3Anhp-182394/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-moflash-bc125-75dbc81044/nhp-182394)
 - Redistribution: unknown
 - Original SHA-256: b44291ae51a73169a0c653da1161e113b3e9a9053eb47cc55fb0a728a57ae461
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:28:22.552318+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Moflash-BC125-STEP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-bc125-75dbc81044%3Anhp-182394/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10047/Moflash-BC125-STEP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-bc125-75dbc81044%3Anhp-182394/download?source=1)
 - Delivery: original; STEP; 3386425 bytes
 - Delivery SHA-256: b44291ae51a73169a0c653da1161e113b3e9a9053eb47cc55fb0a728a57ae461
 

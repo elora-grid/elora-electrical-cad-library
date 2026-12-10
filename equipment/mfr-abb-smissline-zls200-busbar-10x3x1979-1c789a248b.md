@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE ZLS200 busbar-10x3x1979.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE ZLS200 busbar-10x3x1979 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE ZLS200\_BUSBAR-10X3X1979 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 3 × 10 × 1979 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE ZLS200\_BUSBAR-10X3X1979 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b%3Aabb-63337685d7a35a3139e6/download?source=1))
+- Source-model envelope: 3 × 10 × 1979 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b%3Aabb-63337685d7a35a3139e6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b%3Aabb-63337685d7a35a3139e6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b/abb-63337685d7a35a3139e6)
 - Redistribution: unknown
 - Original SHA-256: 502203a97733cec577b3b7ebd1d8b2f79950dbbf893fca3e600f85aab9902cf0
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b%3Aabb-63337685d7a35a3139e6/download?source=1)
 - Delivery: original; STEP; 14721 bytes
 - Delivery SHA-256: 502203a97733cec577b3b7ebd1d8b2f79950dbbf893fca3e600f85aab9902cf0
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: 3MF
 - Purpose: mesh converted from SMISSLINE ZLS200\_BUSBAR-10X3X1979.step.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b%3Aabb-63337685d7a35a3139e6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 502203a97733cec577b3b7ebd1d8b2f79950dbbf893fca3e600f85aab9902cf0
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b%3Aabb-63337685d7a35a3139e6/download?source=1)
 - Delivery: converted; 3MF; 1278 bytes
 - Delivery SHA-256: b523231527f54c3f7a469eacbb22a54f196f462b3eb11d9b12dd04d5b703a59d
 
@@ -138,7 +138,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: brep solid converted from SMISSLINE ZLS200\_BUSBAR-10X3X1979.step.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b%3Aabb-63337685d7a35a3139e6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 502203a97733cec577b3b7ebd1d8b2f79950dbbf893fca3e600f85aab9902cf0
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b%3Aabb-63337685d7a35a3139e6/download?source=1)
 - Delivery: converted; IGES; 13365 bytes
 - Delivery SHA-256: 769e94b2f13797f3d913bab804b09b6806933214ded84f516b827e72fbc6df33
 
@@ -157,7 +157,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STL
 - Purpose: mesh converted from SMISSLINE ZLS200\_BUSBAR-10X3X1979.step.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b%3Aabb-63337685d7a35a3139e6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 502203a97733cec577b3b7ebd1d8b2f79950dbbf893fca3e600f85aab9902cf0
@@ -168,7 +168,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS200_BUSBAR-10X3X1979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b%3Aabb-63337685d7a35a3139e6/download?source=1)
 - Delivery: converted; STL; 684 bytes
 - Delivery SHA-256: 468219e6c8a2ce247c455f0945ef6d5fa19609e5c72a3d554255dea2ab84c844
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, Fuse 5x20mm, black, 2pt
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, Fuse 5x20mm, black, 2pts, 4mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010600_3D-CAD/))
-- Source document: MCADPE0010600\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010600_2D-front.dxf&p_Doc_Ref=MCADPE0010600_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010600\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010600_3D-simplified.stp&p_Doc_Ref=MCADPE0010600_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 8.2 × 72.7 × 55.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010600_3D-simplified.stp&p_Doc_Ref=MCADPE0010600_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010600\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-black-2pts-4mm-1b851bc926%3Ase-8278cefcf1db77855339/download?source=1))
+- Source document: MCADPE0010600\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-black-2pts-4mm-1b851bc926%3Ase-52fb3f34b0f491acd2ef/download?source=1))
+- Source-model envelope: 8.2 × 72.7 × 55.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-black-2pts-4mm-1b851bc926%3Ase-52fb3f34b0f491acd2ef/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010600_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010600_2D-front.dxf&p_Doc_Ref=MCADPE0010600_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-black-2pts-4mm-1b851bc926%3Ase-8278cefcf1db77855339/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-fuse-5x20mm-black-2pts-4mm-1b851bc926/se-8278cefcf1db77855339)
 - Redistribution: unknown
 - Original SHA-256: e85f816d7ae4a8cc33882be5930d3c2f3469657c348719190665bf18120217dd
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010600_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010600_2D-front.dxf&p_Doc_Ref=MCADPE0010600_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-black-2pts-4mm-1b851bc926%3Ase-8278cefcf1db77855339/download?source=1)
 - Delivery: original; DXF; 26973 bytes
 - Delivery SHA-256: e85f816d7ae4a8cc33882be5930d3c2f3469657c348719190665bf18120217dd
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010600_3D-simplified.stp&p_Doc_Ref=MCADPE0010600_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-black-2pts-4mm-1b851bc926%3Ase-52fb3f34b0f491acd2ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-fuse-5x20mm-black-2pts-4mm-1b851bc926/se-52fb3f34b0f491acd2ef)
 - Redistribution: unknown
 - Original SHA-256: 23c6743476599123bc196f89b2123d1d3962ba0dce8711d05ccfa08ecf54d94f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010600_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010600_3D-simplified.stp&p_Doc_Ref=MCADPE0010600_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-fuse-5x20mm-black-2pts-4mm-1b851bc926%3Ase-52fb3f34b0f491acd2ef/download?source=1)
 - Delivery: source-bundle; ZIP; 77127 bytes
 - Delivery SHA-256: 9c89ae2b42f96a09a8995cc783f776dfa89cfb21601088fd61889eb7c8e5253b
 

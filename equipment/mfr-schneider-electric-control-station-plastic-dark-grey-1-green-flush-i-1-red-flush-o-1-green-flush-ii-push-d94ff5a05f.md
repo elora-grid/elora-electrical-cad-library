@@ -36,9 +36,9 @@ Use the manufacturer configuration named Control station, plastic, dark grey, 1 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control station, plastic, dark grey, 1 green flush I/1 red flush O/1 green flush II push buttons, Ø22 , spring return ([source](https://www.se.com/us/en/download/document/XALD339-3d/))
-- Source document: XALD339-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALD339-3d_2D-front.DXF&p_Doc_Ref=XALD339-3d&p_enDocType=CAD))
-- Source document: XALD339-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALD339-3d.stp&p_Doc_Ref=XALD339-3d&p_enDocType=CAD))
-- Source-model envelope: 68 × 136 × 65 mm ([source](https://download.se.com/files?p_File_Name=XALD339-3d.stp&p_Doc_Ref=XALD339-3d&p_enDocType=CAD))
+- Source document: XALD339-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-i-1-red-flush-o-1-green-flush-ii-push-d94ff5a05f%3Ase-556146b97a8a2c612b52/download?source=1))
+- Source document: XALD339-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-i-1-red-flush-o-1-green-flush-ii-push-d94ff5a05f%3Ase-cd4d419187e20d7d1aa3/download?source=1))
+- Source-model envelope: 68 × 136 × 65 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-i-1-red-flush-o-1-green-flush-ii-push-d94ff5a05f%3Ase-cd4d419187e20d7d1aa3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALD339-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALD339-3d_2D-front.DXF&p_Doc_Ref=XALD339-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-i-1-red-flush-o-1-green-flush-ii-push-d94ff5a05f%3Ase-556146b97a8a2c612b52/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-i-1-red-flush-o-1-green-flush-ii-push-d94ff5a05f/se-556146b97a8a2c612b52)
 - Redistribution: unknown
 - Original SHA-256: afade11465f4df2ceb1d766a799ee0c264bd42ffd42fce1bd0b6a3ec2c68dd5d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD339-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD339-3d_2D-front.DXF&p_Doc_Ref=XALD339-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-i-1-red-flush-o-1-green-flush-ii-push-d94ff5a05f%3Ase-556146b97a8a2c612b52/download?source=1)
 - Delivery: source-bundle; ZIP; 24560 bytes
 - Delivery SHA-256: ae8a8640dcb25e2d9dbf2d2ba253a36a2f0ede21bb9d6611a3824400120c1c5c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALD339-3d.stp&p_Doc_Ref=XALD339-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-i-1-red-flush-o-1-green-flush-ii-push-d94ff5a05f%3Ase-cd4d419187e20d7d1aa3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-i-1-red-flush-o-1-green-flush-ii-push-d94ff5a05f/se-cd4d419187e20d7d1aa3)
 - Redistribution: unknown
 - Original SHA-256: 7a8d3703889ba48af823e2456be117fc268f2986302dc8f34165ced655fc19f1
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD339-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD339-3d.stp&p_Doc_Ref=XALD339-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-i-1-red-flush-o-1-green-flush-ii-push-d94ff5a05f%3Ase-cd4d419187e20d7d1aa3/download?source=1)
 - Delivery: source-bundle; ZIP; 538960 bytes
 - Delivery SHA-256: 6e2455c190bb40495c3f51ebb5074eb6278fa6ca2663fddefe2a3f70b46a896f
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named black cap marked arrow for circular pus
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: black cap marked arrow for circular pushbutton Ø22 ([source](https://www.se.com/us/en/download/document/MCADID0002805_3D-CAD/))
-- Source document: MCADID0002805\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002805_2D-front.dxf&p_Doc_Ref=MCADID0002805_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002805\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002805_3D-simplified.stp&p_Doc_Ref=MCADID0002805_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 24.7 × 12.5 × 24.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002805_3D-simplified.stp&p_Doc_Ref=MCADID0002805_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002805\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-marked-arrow-for-circular-pushbutton-22-4422c8ca28%3Ase-3c254dc12a0491e05b80/download?source=1))
+- Source document: MCADID0002805\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-marked-arrow-for-circular-pushbutton-22-4422c8ca28%3Ase-92269c88d68af627fe39/download?source=1))
+- Source-model envelope: 24.7 × 12.5 × 24.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-marked-arrow-for-circular-pushbutton-22-4422c8ca28%3Ase-92269c88d68af627fe39/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002805_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002805_2D-front.dxf&p_Doc_Ref=MCADID0002805_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-marked-arrow-for-circular-pushbutton-22-4422c8ca28%3Ase-3c254dc12a0491e05b80/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-cap-marked-arrow-for-circular-pushbutton-22-4422c8ca28/se-3c254dc12a0491e05b80)
 - Redistribution: unknown
 - Original SHA-256: 5d9c87c8421736ed0edcf7287b1cf489e135d40e9979d0ccfff694b39f83ebfc
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002805_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002805_2D-front.dxf&p_Doc_Ref=MCADID0002805_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-marked-arrow-for-circular-pushbutton-22-4422c8ca28%3Ase-3c254dc12a0491e05b80/download?source=1)
 - Delivery: original; DXF; 25062 bytes
 - Delivery SHA-256: 5d9c87c8421736ed0edcf7287b1cf489e135d40e9979d0ccfff694b39f83ebfc
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002805_3D-simplified.stp&p_Doc_Ref=MCADID0002805_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-marked-arrow-for-circular-pushbutton-22-4422c8ca28%3Ase-92269c88d68af627fe39/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-cap-marked-arrow-for-circular-pushbutton-22-4422c8ca28/se-92269c88d68af627fe39)
 - Redistribution: unknown
 - Original SHA-256: f86752a268c11c87a840e86836c8ee1b5bc334665369478fbd2ec6dfac0031b8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002805_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002805_3D-simplified.stp&p_Doc_Ref=MCADID0002805_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-marked-arrow-for-circular-pushbutton-22-4422c8ca28%3Ase-92269c88d68af627fe39/download?source=1)
 - Delivery: source-bundle; ZIP; 25042 bytes
 - Delivery SHA-256: 8ac5c27105bc1c97495a7f804b5b3de93996eed4b6d46db8c47b197f3e410652
 

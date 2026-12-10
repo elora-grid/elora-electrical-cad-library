@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900499D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT CMP LUG W FT 4 - 350 mcm - LGE435 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900499D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900499D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900499D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 369.8 × 84.4 × 309 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900499D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900499D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-cmp-lug-w-ft-4-350-mcm-lge435-d2c06e5fe7%3Aabb-6aee60da1fae8f9c48f7/download?source=1))
+- Source-model envelope: 369.8 × 84.4 × 309 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-cmp-lug-w-ft-4-350-mcm-lge435-d2c06e5fe7%3Aabb-6aee60da1fae8f9c48f7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900499D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900499D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-cmp-lug-w-ft-4-350-mcm-lge435-d2c06e5fe7%3Aabb-6aee60da1fae8f9c48f7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-cmp-lug-w-ft-4-350-mcm-lge435-d2c06e5fe7/abb-6aee60da1fae8f9c48f7)
 - Redistribution: unknown
 - Original SHA-256: e4e3416314b0329e77f51a69f20d24793a61413bf5664e61ef84bc7a0c2a4b73
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900499D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900499D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-cmp-lug-w-ft-4-350-mcm-lge435-d2c06e5fe7%3Aabb-6aee60da1fae8f9c48f7/download?source=1)
 - Delivery: original; ZIP; 201584 bytes
 - Delivery SHA-256: e4e3416314b0329e77f51a69f20d24793a61413bf5664e61ef84bc7a0c2a4b73
 

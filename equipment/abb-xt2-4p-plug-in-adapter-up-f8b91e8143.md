@@ -42,9 +42,9 @@ The supplied configuration is “XT2 4p PLUG-IN ADAPTER UP”. Keep those frame,
 - Manufacturer reference: 1SDH001295R0317 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0317&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0317&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0317\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_BASETTA\_SUP.stp: 120 × 82.5 × 25.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0317&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001295R0359 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0359&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0359&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001295R0359\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_BASETTA\_SUP.stp: 120 × 82.5 × 25.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0359&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001295R0359 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-adapter-up-f8b91e8143%3A9ec0d615380dc0db810b/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-adapter-up-f8b91e8143%3A9ec0d615380dc0db810b/download?source=1))
+- Model envelope: 1SDH001295R0359\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_BASETTA\_SUP.stp: 120 × 82.5 × 25.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-adapter-up-f8b91e8143%3A9ec0d615380dc0db810b/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001295R0359
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0359&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-adapter-up-f8b91e8143%3A9ec0d615380dc0db810b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt2-4p-plug-in-adapter-up-f8b91e8143/9ec0d615380dc0db810b)
 - Redistribution: unknown
 - Original SHA-256: 9ec0d615380dc0db810b1ff9b824de2bb0e9659297c866a236943bc9bf148242
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:47:52.550946Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0359&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-adapter-up-f8b91e8143%3A9ec0d615380dc0db810b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0359&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-adapter-up-f8b91e8143%3A9ec0d615380dc0db810b/download?source=1)
 - Delivery: original; STEP; 157260 bytes
 - Delivery SHA-256: 9ec0d615380dc0db810b1ff9b824de2bb0e9659297c866a236943bc9bf148242
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0359\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_BASETTA\_SUP.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0359&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-adapter-up-f8b91e8143%3A9ec0d615380dc0db810b/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 9ec0d615380dc0db810b1ff9b824de2bb0e9659297c866a236943bc9bf148242
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:47:52.550946Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0359&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-adapter-up-f8b91e8143%3A9ec0d615380dc0db810b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0359&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-xt2-4p-plug-in-adapter-up-f8b91e8143%3A9ec0d615380dc0db810b/download?source=1)
 - Delivery: converted; DXF; 49512 bytes
 - Delivery SHA-256: c4dc60134dd30381b0ff2b81b8a5bbd13c74f4e14e9cffa4025390b478018ddb
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Adapter for EIST Module with EasyPact N
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Adapter for EIST Module with EasyPact NW1 Fixed Circuit Breakers ([source](https://www.se.com/us/en/download/document/LV454015_3D-CAD/))
-- Source document: LV454015\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LV454015_2D-front.dxf&p_Doc_Ref=LV454015_3D-CAD&p_enDocType=CAD))
-- Source document: LV454015\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LV454015_3D-simplified.stp&p_Doc_Ref=LV454015_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 57.1 × 38.9 × 36.9 mm ([source](https://download.se.com/files?p_File_Name=LV454015_3D-simplified.stp&p_Doc_Ref=LV454015_3D-CAD&p_enDocType=CAD))
+- Source document: LV454015\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adapter-for-eist-module-with-easypact-nw1-fixed-circuit-breakers-885cbdb7e6%3Ase-2561428428d532f5a206/download?source=1))
+- Source document: LV454015\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adapter-for-eist-module-with-easypact-nw1-fixed-circuit-breakers-885cbdb7e6%3Ase-c5d3eac54d763557206f/download?source=1))
+- Source-model envelope: 57.1 × 38.9 × 36.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adapter-for-eist-module-with-easypact-nw1-fixed-circuit-breakers-885cbdb7e6%3Ase-c5d3eac54d763557206f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LV454015_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LV454015_2D-front.dxf&p_Doc_Ref=LV454015_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adapter-for-eist-module-with-easypact-nw1-fixed-circuit-breakers-885cbdb7e6%3Ase-2561428428d532f5a206/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-adapter-for-eist-module-with-easypact-nw1-fixed-circuit-breakers-885cbdb7e6/se-2561428428d532f5a206)
 - Redistribution: unknown
 - Original SHA-256: b9c307076484d77c2cd6cc3c84645ccd6243ee43394c0de2b8e178ac10aa994d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LV454015_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV454015_2D-front.dxf&p_Doc_Ref=LV454015_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adapter-for-eist-module-with-easypact-nw1-fixed-circuit-breakers-885cbdb7e6%3Ase-2561428428d532f5a206/download?source=1)
 - Delivery: original; DXF; 34436 bytes
 - Delivery SHA-256: b9c307076484d77c2cd6cc3c84645ccd6243ee43394c0de2b8e178ac10aa994d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LV454015_3D-simplified.stp&p_Doc_Ref=LV454015_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adapter-for-eist-module-with-easypact-nw1-fixed-circuit-breakers-885cbdb7e6%3Ase-c5d3eac54d763557206f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-adapter-for-eist-module-with-easypact-nw1-fixed-circuit-breakers-885cbdb7e6/se-c5d3eac54d763557206f)
 - Redistribution: unknown
 - Original SHA-256: 19eaf5fd8b9c6f93e7537bead7af156e2bb8ee8de0daa8b1792880ac1e6a2c96
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LV454015_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV454015_3D-simplified.stp&p_Doc_Ref=LV454015_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-adapter-for-eist-module-with-easypact-nw1-fixed-circuit-breakers-885cbdb7e6%3Ase-c5d3eac54d763557206f/download?source=1)
 - Delivery: source-bundle; ZIP; 63656 bytes
 - Delivery SHA-256: e8a6bbfdd2bf1c9cbb299cd7afd23cdbaec0cc5bfdf0206a4de91de6490295f1
 

@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZP-PNA-06-101.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/pic.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zp-pna-06-101-4fc8035c2f18%3Acad-zp-pna-06-101-dwg-c87d5925a5ce39/download?source=1)
 - Archive member: Enclosures and Wiring/ZIPport PIC/ZP-PNA-06-101.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

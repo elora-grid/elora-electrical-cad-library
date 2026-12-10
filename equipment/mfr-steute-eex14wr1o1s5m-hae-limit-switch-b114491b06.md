@@ -37,7 +37,7 @@ Use the manufacturer configuration named EEX14WR1O1S5M HAE Limit Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EEX14WR1O1S5M HAE Limit Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 30 × 92.9 × 16 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEX14WR1O1S5M-HAE-Limit-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 30 × 92.9 × 16 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eex14wr1o1s5m-hae-limit-switch-b114491b06%3Anhp-185768/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEX14WR1O1S5M-HAE-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eex14wr1o1s5m-hae-limit-switch-b114491b06%3Anhp-185768/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-eex14wr1o1s5m-hae-limit-switch-b114491b06/nhp-185768)
 - Redistribution: unknown
 - Original SHA-256: 35ea2b5d672b0292e0cecf8679be2a92232405658f865f2597cf1df342ec8b21
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:23.691145+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEX14WR1O1S5M-HAE-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eex14wr1o1s5m-hae-limit-switch-b114491b06%3Anhp-185768/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEX14WR1O1S5M-HAE-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eex14wr1o1s5m-hae-limit-switch-b114491b06%3Anhp-185768/download?source=1)
 - Delivery: original; ZIP; 48480 bytes
 - Delivery SHA-256: 35ea2b5d672b0292e0cecf8679be2a92232405658f865f2597cf1df342ec8b21
 

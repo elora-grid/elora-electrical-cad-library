@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN and Spacial SM Glazed door
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN and Spacial SM Glazed door 1400x600 ([source](https://www.se.com/us/en/download/document/NSYSFND146T_3D-CAD/))
-- Source document: NSYSFND146T\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND146T_2D-front.dxf&p_Doc_Ref=NSYSFND146T_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFND146T\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND146T_3D-simplified.stp&p_Doc_Ref=NSYSFND146T_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 572 × 1382 × 82.7 mm ([source](https://download.se.com/files?p_File_Name=NSYSFND146T_3D-simplified.stp&p_Doc_Ref=NSYSFND146T_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSFND146T\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-1400x600-0a473fc981%3Ase-027cc34033a26e6df5e6/download?source=1))
+- Source document: NSYSFND146T\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-1400x600-0a473fc981%3Ase-992af55e8b28c9945253/download?source=1))
+- Source-model envelope: 572 × 1382 × 82.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-1400x600-0a473fc981%3Ase-992af55e8b28c9945253/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFND146T_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND146T_2D-front.dxf&p_Doc_Ref=NSYSFND146T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-1400x600-0a473fc981%3Ase-027cc34033a26e6df5e6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-1400x600-0a473fc981/se-027cc34033a26e6df5e6)
 - Redistribution: unknown
 - Original SHA-256: 723b6300dcc6bce3260dd8d5a366ac1d406501d2b5639c86cf28a44372e08c9f
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND146T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND146T_2D-front.dxf&p_Doc_Ref=NSYSFND146T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-1400x600-0a473fc981%3Ase-027cc34033a26e6df5e6/download?source=1)
 - Delivery: original; DXF; 31655 bytes
 - Delivery SHA-256: 723b6300dcc6bce3260dd8d5a366ac1d406501d2b5639c86cf28a44372e08c9f
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND146T_3D-simplified.stp&p_Doc_Ref=NSYSFND146T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-1400x600-0a473fc981%3Ase-992af55e8b28c9945253/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-1400x600-0a473fc981/se-992af55e8b28c9945253)
 - Redistribution: unknown
 - Original SHA-256: f03bf91df49c11c0cd4eec6bfe095b239d2646052afdc03b36484ba1df9de466
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND146T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND146T_3D-simplified.stp&p_Doc_Ref=NSYSFND146T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-1400x600-0a473fc981%3Ase-992af55e8b28c9945253/download?source=1)
 - Delivery: source-bundle; ZIP; 178511 bytes
 - Delivery SHA-256: fd1f73e173ce59d1bda50966c9d4ea59b97e2eb4cecaa6368e9409ad8fe204b0
 

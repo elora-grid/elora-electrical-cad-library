@@ -44,12 +44,12 @@ The supplied configuration is “OX\_30U-250\_2O4\_B”. Keep those frame, mount
 - Manufacturer reference: OX\_30U-250\_2O4\_B\_ ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_2O4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_2O4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OX\_30U\_250\_2O4\_B\_LIGHT.stp: 304.5 × 181.2 × 329.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_2O4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: OX\_30U-250\_2S4\_B\_ ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_2S4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_2S4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: OX\_30U\_250\_2S4\_B\_LIGHT.stp: 304.5 × 181.2 × 329.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_2S4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: OX\_30U-250\_3X4\_B\_ ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: OX\_30U\_250\_3X4\_B\_LIGHT.stp: 304.5 × 181.2 × 329.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: OX\_30U-250\_2S4\_B\_ ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3Adb5e8269c362f45a5b10/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3Adb5e8269c362f45a5b10/download?source=1))
+- Model envelope: OX\_30U\_250\_2S4\_B\_LIGHT.stp: 304.5 × 181.2 × 329.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3Adb5e8269c362f45a5b10/download?source=1))
+- Manufacturer reference: OX\_30U-250\_3X4\_B\_ ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3A781c560a5d98acdeb023/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3A781c560a5d98acdeb023/download?source=1))
+- Model envelope: OX\_30U\_250\_3X4\_B\_LIGHT.stp: 304.5 × 181.2 × 329.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3A781c560a5d98acdeb023/download?source=1))
 
 ## What the equipment does
 
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OX\_30U-250\_2S4\_B\_
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_2S4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3Adb5e8269c362f45a5b10/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ox-30u-250-2o4-b-ec2cebbda8/db5e8269c362f45a5b10)
 - Redistribution: unknown
 - Original SHA-256: db5e8269c362f45a5b100677da188fc5f042ebff1ab335338d02a3d2118aee6a
@@ -137,9 +137,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T02:01:39.326207Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_2S4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3Adb5e8269c362f45a5b10/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_2S4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3Adb5e8269c362f45a5b10/download?source=1)
 - Delivery: original; STEP; 3655795 bytes
 - Delivery SHA-256: db5e8269c362f45a5b100677da188fc5f042ebff1ab335338d02a3d2118aee6a
 
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OX\_30U-250\_3X4\_B\_
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3A781c560a5d98acdeb023/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ox-30u-250-2o4-b-ec2cebbda8/781c560a5d98acdeb023)
 - Redistribution: unknown
 - Original SHA-256: 781c560a5d98acdeb02364619ff1ea8e35afb3fce20e7a87cc1445601ffb3486
@@ -156,9 +156,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T02:01:50.347329Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3A781c560a5d98acdeb023/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ox-30u-250-2o4-b-ec2cebbda8%3A781c560a5d98acdeb023/download?source=1)
 - Delivery: original; STEP; 3655795 bytes
 - Delivery SHA-256: 781c560a5d98acdeb02364619ff1ea8e35afb3fce20e7a87cc1445601ffb3486
 

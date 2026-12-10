@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dwg drawings
-- [Official source](https://catalogue.lovatoelectric.com/gb_en/Product/GetDocument?doc=CAD%5C2D%20Drawings%5C2d_RGK400SA.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-rgk400sa%3Aeurope-lovato-rgk400sa-6f1c41697927/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/europe-lovato-rgk400sa/europe-lovato-rgk400sa-6f1c41697927)
 - Redistribution: unknown
 - Original SHA-256: 21ba74e2dad6b2ebd11ffb7339c67e581efcfad749f97609be51e1743ce8e55e
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (2d\_RGK400SA.dwg).
-- [Official source](https://catalogue.lovatoelectric.com/gb_en/Product/GetDocument?doc=CAD%5C2D%20Drawings%5C2d_RGK400SA.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-rgk400sa%3Aeurope-lovato-rgk400sa-6f1c41697927/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 21ba74e2dad6b2ebd11ffb7339c67e581efcfad749f97609be51e1743ce8e55e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STP
 - Purpose: 3D step drawings
-- [Official source](https://catalogue.lovatoelectric.com/gb_en/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_RGK400SA.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-rgk400sa%3Aeurope-lovato-rgk400sa-de1fc35cadf7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/europe-lovato-rgk400sa/europe-lovato-rgk400sa-de1fc35cadf7)
 - Redistribution: unknown
 - Original SHA-256: e26d0c5dfc7f123e02428235845a5af324825c7530b72a7a18ba1f7ece69ac93
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer CAD-library source view; application helper dimensions and attributes remain in the unchanged native file
-- [Official source](https://download.lovatoelectric.com/lovato-cad-2024-04.exe)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-rgk400sa%3Anative-f747450faf5de6159c344a77-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/europe-lovato-rgk400sa/native-f747450faf5de6159c344a77-dxf)
 - Redistribution: unknown
 - Original SHA-256: f747450faf5de6159c344a77d81333691009541600175b96392b7b5505d8e474
@@ -158,9 +158,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: LOVATO Electric
-- [Hosting evidence](https://download.lovatoelectric.com/lovato-cad-2024-04.exe)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-rgk400sa%3Anative-f747450faf5de6159c344a77-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.lovatoelectric.com/lovato-cad-2024-04.exe)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-rgk400sa%3Anative-f747450faf5de6159c344a77-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 31207 bytes
 - Delivery SHA-256: 8312dc072b7528a744828c3bbb113dbaf2cba1a0a0d54dad99922437ba81634a
 

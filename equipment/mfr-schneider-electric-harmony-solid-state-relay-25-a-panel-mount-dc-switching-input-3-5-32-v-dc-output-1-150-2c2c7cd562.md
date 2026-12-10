@@ -36,9 +36,9 @@ Use the manufacturer configuration named Harmony, Solid state relay, 25 A, panel
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony, Solid state relay, 25 A, panel mount, DC switching, input 3.5...32 V DC, output 1…150 V DC ([source](https://www.se.com/us/en/download/document/SSP1D425BD-3dCAD/))
-- Source document: SSP1D425BD-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1d425bd-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1D425BD-3dCAD&p_enDocType=CAD))
-- Source document: SSP1D425BD-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1d425bd-3dCAD.stp&p_Doc_Ref=SSP1D425BD-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://download.se.com/files?p_Doc_Ref=SSP1D425BD-3dCAD&p_enDocType=CAD&p_Archive_Name=SSP1D425BD-3dCAD.zip))
+- Source document: SSP1D425BD-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-dc-switching-input-3-5-32-v-dc-output-1-150-2c2c7cd562%3Ase-cd5a285ad229f8f24b3e/download?source=1))
+- Source document: SSP1D425BD-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-dc-switching-input-3-5-32-v-dc-output-1-150-2c2c7cd562%3Ase-aace13e21ee979225bd4/download?source=1))
+- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-dc-switching-input-3-5-32-v-dc-output-1-150-2c2c7cd562%3Ase-aace13e21ee979225bd4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SSP1D425BD-3dCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1d425bd-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1D425BD-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-dc-switching-input-3-5-32-v-dc-output-1-150-2c2c7cd562%3Ase-cd5a285ad229f8f24b3e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-dc-switching-input-3-5-32-v-dc-output-1-150-2c2c7cd562/se-cd5a285ad229f8f24b3e)
 - Redistribution: unknown
 - Original SHA-256: 0341f7e832011cefae988d1a463f3ddb8322625e9a919bbf5bc7bec735b57a6e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1D425BD-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1d425bd-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1D425BD-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-dc-switching-input-3-5-32-v-dc-output-1-150-2c2c7cd562%3Ase-cd5a285ad229f8f24b3e/download?source=1)
 - Delivery: original; DXF; 120526 bytes
 - Delivery SHA-256: 0341f7e832011cefae988d1a463f3ddb8322625e9a919bbf5bc7bec735b57a6e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1d425bd-3dCAD.stp&p_Doc_Ref=SSP1D425BD-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-dc-switching-input-3-5-32-v-dc-output-1-150-2c2c7cd562%3Ase-aace13e21ee979225bd4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-dc-switching-input-3-5-32-v-dc-output-1-150-2c2c7cd562/se-aace13e21ee979225bd4)
 - Redistribution: unknown
 - Original SHA-256: 45dfb30dcc9caa0f6c6da540acf360b9da4dc15e5aa620ace445fa2024579e74
@@ -129,8 +129,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1D425BD-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1d425bd-3dCAD.stp&p_Doc_Ref=SSP1D425BD-3dCAD&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SSP1D425BD-3dCAD&p_enDocType=CAD&p_Archive_Name=SSP1D425BD-3dCAD.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-dc-switching-input-3-5-32-v-dc-output-1-150-2c2c7cd562%3Ase-aace13e21ee979225bd4/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-dc-switching-input-3-5-32-v-dc-output-1-150-2c2c7cd562%3Ase-aace13e21ee979225bd4/download?source=1)
 - Delivery: source-bundle; ZIP; 835754 bytes
 - Delivery SHA-256: 8f4a746c434017bdcd6ff5a0c44beb8e162aecad1fb167891ee554a74a56762f
 

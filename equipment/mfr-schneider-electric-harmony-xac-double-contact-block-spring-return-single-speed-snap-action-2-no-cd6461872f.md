@@ -36,9 +36,9 @@ Use the manufacturer configuration named Harmony XAC, Double contact block, spri
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony XAC, Double contact block, spring return, single speed, snap action, 2 NO ([source](https://www.se.com/us/en/download/document/XESD1191-3dCAD/))
-- Source document: XESD1191-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xesd1191-3dCAD_2D-front.DXF&p_Doc_Ref=XESD1191-3dCAD&p_enDocType=CAD))
-- Source document: XESD1191-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xesd1191-3dCAD.stp&p_Doc_Ref=XESD1191-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 80 × 64 × 59 mm ([source](https://download.se.com/files?p_File_Name=xesd1191-3dCAD.stp&p_Doc_Ref=XESD1191-3dCAD&p_enDocType=CAD))
+- Source document: XESD1191-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-single-speed-snap-action-2-no-cd6461872f%3Ase-c9db8218927af48484e7/download?source=1))
+- Source document: XESD1191-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-single-speed-snap-action-2-no-cd6461872f%3Ase-8194c25e6712363c0966/download?source=1))
+- Source-model envelope: 80 × 64 × 59 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-single-speed-snap-action-2-no-cd6461872f%3Ase-8194c25e6712363c0966/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XESD1191-3dCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xesd1191-3dCAD_2D-front.DXF&p_Doc_Ref=XESD1191-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-single-speed-snap-action-2-no-cd6461872f%3Ase-c9db8218927af48484e7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-single-speed-snap-action-2-no-cd6461872f/se-c9db8218927af48484e7)
 - Redistribution: unknown
 - Original SHA-256: 26b2e0ec82c3818f30336dafbaed9bb9e073eaaee331adfbdb246ffd357f8366
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XESD1191-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xesd1191-3dCAD_2D-front.DXF&p_Doc_Ref=XESD1191-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-single-speed-snap-action-2-no-cd6461872f%3Ase-c9db8218927af48484e7/download?source=1)
 - Delivery: original; DXF; 108900 bytes
 - Delivery SHA-256: 26b2e0ec82c3818f30336dafbaed9bb9e073eaaee331adfbdb246ffd357f8366
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=xesd1191-3dCAD.stp&p_Doc_Ref=XESD1191-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-single-speed-snap-action-2-no-cd6461872f%3Ase-8194c25e6712363c0966/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-single-speed-snap-action-2-no-cd6461872f/se-8194c25e6712363c0966)
 - Redistribution: unknown
 - Original SHA-256: 1e8f321f6f81534a708123ca38e7d1ae07fb3838035079cb2ba951f005b4960d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XESD1191-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xesd1191-3dCAD.stp&p_Doc_Ref=XESD1191-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-xac-double-contact-block-spring-return-single-speed-snap-action-2-no-cd6461872f%3Ase-8194c25e6712363c0966/download?source=1)
 - Delivery: original; STEP; 100863 bytes
 - Delivery SHA-256: 1e8f321f6f81534a708123ca38e7d1ae07fb3838035079cb2ba951f005b4960d
 

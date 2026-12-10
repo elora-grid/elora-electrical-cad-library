@@ -40,13 +40,13 @@ The supplied configuration is “35LYE2215\_13.28”. Keep those frame, mounting
 - Source configurations grouped on this page: 35LYE2215\_13.28; 35LYE2215: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Manufacturer reference: 35LYE2215\_13.28; 35LYE2215 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Model envelope: 35LYE2215\_13.28.step: 337.4 × 181.5 × 234.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 35LYE2215\_13.28; 35LYE2215 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 35LYE2215 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 35LYE2215\_13.28; 35LYE2215 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
+- Model envelope: 35LYE2215\_13.28.step: 337.4 × 181.5 × 234.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A047f80db51c0c091ac98/download?source=1))
+- Manufacturer reference: 35LYE2215\_13.28; 35LYE2215 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A047f80db51c0c091ac98/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A047f80db51c0c091ac98/download?source=1))
+- Manufacturer reference: 35LYE2215 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A08547b442bb6196f980b/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A08547b442bb6196f980b/download?source=1))
+- Manufacturer reference: 35LYE2215\_13.28; 35LYE2215 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A09109fd5cbf9d03ee224/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A09109fd5cbf9d03ee224/download?source=1))
 
 ## What the equipment does
 
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 35LYE2215
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A08547b442bb6196f980b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f/08547b442bb6196f980b)
 - Redistribution: unknown
 - Original SHA-256: 08547b442bb6196f980bafe5378f23be4c4c00d4a03eeaf73f22a162b945a838
@@ -155,9 +155,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:29:09Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A08547b442bb6196f980b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A08547b442bb6196f980b/download?source=1)
 - Delivery: original; PDF; 109566 bytes
 - Delivery SHA-256: 08547b442bb6196f980bafe5378f23be4c4c00d4a03eeaf73f22a162b945a838
 
@@ -165,7 +165,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 35LYE2215\_13.28
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A047f80db51c0c091ac98/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f/047f80db51c0c091ac98)
 - Redistribution: unknown
 - Original SHA-256: 047f80db51c0c091ac98d11480362bbea0b14b2f22e90429bd901ade76ba3a30
@@ -174,9 +174,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A047f80db51c0c091ac98/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A047f80db51c0c091ac98/download?source=1)
 - Delivery: original; STEP; 4471265 bytes
 - Delivery SHA-256: 047f80db51c0c091ac98d11480362bbea0b14b2f22e90429bd901ade76ba3a30
 
@@ -184,7 +184,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LYE2215\_13.28
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A09109fd5cbf9d03ee224/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f/09109fd5cbf9d03ee224)
 - Redistribution: unknown
 - Original SHA-256: 09109fd5cbf9d03ee224c4bce8d934fedab9f14d84b80b485664fe06f68c5e81
@@ -193,9 +193,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:50Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A09109fd5cbf9d03ee224/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3A09109fd5cbf9d03ee224/download?source=1)
 - Delivery: original; SLDPRT; 2435584 bytes
 - Delivery SHA-256: 09109fd5cbf9d03ee224c4bce8d934fedab9f14d84b80b485664fe06f68c5e81
 
@@ -203,7 +203,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 35LYE2215\_13.28, revision D. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2215_13.28&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye2215-13-28-dwg-2d-autocad-dwg-2000-b57b9b740f%3Aofficial-dxf-3e3194e443bf21512894/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

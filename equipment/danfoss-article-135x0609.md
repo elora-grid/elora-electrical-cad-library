@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.danfoss.com/drawings/278906/ID362147654977-0101.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-135x0609%3Anative-a221d1a549d3da5b1074c42f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/danfoss-article-135x0609/native-a221d1a549d3da5b1074c42f-step)
 - Redistribution: unknown
 - Original SHA-256: a221d1a549d3da5b1074c42f56bc636b99a2bb78e0e76aaca2613cacc19c6f6e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Danfoss
 - [Hosting evidence](https://store.danfoss.com/en/p/135X0609)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.danfoss.com/drawings/278906/ID362147654977-0101.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-135x0609%3Anative-a221d1a549d3da5b1074c42f-step/download?source=1)
 - [Rights evidence](https://store.danfoss.com/en/p/135X0609)
 - Delivery: original; STEP; 49418826 bytes
 - Delivery SHA-256: a221d1a549d3da5b1074c42f56bc636b99a2bb78e0e76aaca2613cacc19c6f6e
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.danfoss.com/drawings/278909/ID362147654970-0101.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-135x0609%3Anative-71313a74f035c7e71d2489f6-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/danfoss-article-135x0609/native-71313a74f035c7e71d2489f6-dxf)
 - Redistribution: unknown
 - Original SHA-256: 71313a74f035c7e71d2489f6e2d3d6731a173791dc408565d454249e5e7392bb
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Danfoss
 - [Hosting evidence](https://store.danfoss.com/en/p/135X0609)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.danfoss.com/drawings/278909/ID362147654970-0101.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-135x0609%3Anative-71313a74f035c7e71d2489f6-dxf/download?source=1)
 - [Rights evidence](https://store.danfoss.com/en/p/135X0609)
 - Delivery: original; DXF; 2523714 bytes
 - Delivery SHA-256: 71313a74f035c7e71d2489f6e2d3d6731a173791dc408565d454249e5e7392bb

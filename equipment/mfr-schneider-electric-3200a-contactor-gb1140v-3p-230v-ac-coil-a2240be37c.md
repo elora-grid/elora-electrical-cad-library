@@ -39,9 +39,9 @@ Use the manufacturer configuration named 3200A CONTACTOR GB1140V 3P 230V AC COIL
 
 - Manufacturer drawing identity: 3200A CONTACTOR GB1140V 3P 230V AC COIL ([source](https://www.se.com/us/en/download/document/LC1F3200S410P7_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1F3200S410P7_3D-CAD/))
-- Source document: LC1F3200S410P7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1F3200S410P7_2D-front.dxf&p_Doc_Ref=LC1F3200S410P7_3D-CAD&p_enDocType=CAD))
-- Source document: LC1F3200S410P7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1F3200S410P7_3D-simplified.stp&p_Doc_Ref=LC1F3200S410P7_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 538.9 × 500.6 × 258.8 mm ([source](https://download.se.com/files?p_File_Name=LC1F3200S410P7_3D-simplified.stp&p_Doc_Ref=LC1F3200S410P7_3D-CAD&p_enDocType=CAD))
+- Source document: LC1F3200S410P7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3200a-contactor-gb1140v-3p-230v-ac-coil-a2240be37c%3Ase-52669f258f2e11682513/download?source=1))
+- Source document: LC1F3200S410P7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3200a-contactor-gb1140v-3p-230v-ac-coil-a2240be37c%3Ase-e6f83405a7fb6e59f5fe/download?source=1))
+- Source-model envelope: 538.9 × 500.6 × 258.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3200a-contactor-gb1140v-3p-230v-ac-coil-a2240be37c%3Ase-e6f83405a7fb6e59f5fe/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1F3200S410P7_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1F3200S410P7_2D-front.dxf&p_Doc_Ref=LC1F3200S410P7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3200a-contactor-gb1140v-3p-230v-ac-coil-a2240be37c%3Ase-52669f258f2e11682513/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-3200a-contactor-gb1140v-3p-230v-ac-coil-a2240be37c/se-52669f258f2e11682513)
 - Redistribution: unknown
 - Original SHA-256: 995c6e4ad07d7bad18edadff87f18d2fb7ce0b3b3e42480b7b165796fb5f558c
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1F3200S410P7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1F3200S410P7_2D-front.dxf&p_Doc_Ref=LC1F3200S410P7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3200a-contactor-gb1140v-3p-230v-ac-coil-a2240be37c%3Ase-52669f258f2e11682513/download?source=1)
 - Delivery: original; DXF; 60849 bytes
 - Delivery SHA-256: 995c6e4ad07d7bad18edadff87f18d2fb7ce0b3b3e42480b7b165796fb5f558c
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1F3200S410P7_3D-simplified.stp&p_Doc_Ref=LC1F3200S410P7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3200a-contactor-gb1140v-3p-230v-ac-coil-a2240be37c%3Ase-e6f83405a7fb6e59f5fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-3200a-contactor-gb1140v-3p-230v-ac-coil-a2240be37c/se-e6f83405a7fb6e59f5fe)
 - Redistribution: unknown
 - Original SHA-256: 7bd90e9799e0f969eacbd4500bc725b002b06cd21e34204bb4e920337b5a51f9
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1F3200S410P7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1F3200S410P7_3D-simplified.stp&p_Doc_Ref=LC1F3200S410P7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-3200a-contactor-gb1140v-3p-230v-ac-coil-a2240be37c%3Ase-e6f83405a7fb6e59f5fe/download?source=1)
 - Delivery: source-bundle; ZIP; 551306 bytes
 - Delivery SHA-256: b033ef851fb69291cc4ec3ddd3fedae1e0fe984c9d901977cc460f2a405dc8c5
 

@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004153_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gvau225%3Anative-65ffe01cc4fb4b2df02e69ec-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-gvau225/native-65ffe01cc4fb4b2df02e69ec-zip)
 - Redistribution: unknown
 - Original SHA-256: 65ffe01cc4fb4b2df02e69ec951133be880139f246b8d09ff85deed149a39154
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/GVAU225/undervoltage-release-mn-tesys-deca-220240v-ac-50-hz/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004153_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gvau225%3Anative-65ffe01cc4fb4b2df02e69ec-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/GVAU225/undervoltage-release-mn-tesys-deca-220240v-ac-50-hz/)
 - Delivery: original; ZIP; 176366 bytes
 - Delivery SHA-256: 65ffe01cc4fb4b2df02e69ec951133be880139f246b8d09ff85deed149a39154

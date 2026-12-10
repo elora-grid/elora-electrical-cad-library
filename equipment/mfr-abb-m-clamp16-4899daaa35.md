@@ -34,7 +34,7 @@ Use the manufacturer configuration named M-clamp16.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: M-clamp16 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A8379&LanguageCode=en&LanguageCode=fi&LanguageCode=sv&DocumentPartId=PDF&Action=Launch))
-- Source document: 9AKK108470A8379; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A8379&LanguageCode=en&LanguageCode=fi&LanguageCode=sv&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108470A8379; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m-clamp16-4899daaa35%3Aabb-e209cbecf0398fcb215f/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A8379&LanguageCode=en&LanguageCode=fi&LanguageCode=sv&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m-clamp16-4899daaa35%3Aabb-e209cbecf0398fcb215f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-m-clamp16-4899daaa35/abb-e209cbecf0398fcb215f)
 - Redistribution: unknown
 - Original SHA-256: 6aa20cdc6b2f11c50fbb0b6dec7b2f1950558e3b3dc316a99d8955fc9e0d9f61
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A8379&LanguageCode=en&LanguageCode=fi&LanguageCode=sv&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A8379&LanguageCode=en&LanguageCode=fi&LanguageCode=sv&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m-clamp16-4899daaa35%3Aabb-e209cbecf0398fcb215f/download?source=1)
 - Delivery: original; PDF; 99101 bytes
 - Delivery SHA-256: 6aa20cdc6b2f11c50fbb0b6dec7b2f1950558e3b3dc316a99d8955fc9e0d9f61
 

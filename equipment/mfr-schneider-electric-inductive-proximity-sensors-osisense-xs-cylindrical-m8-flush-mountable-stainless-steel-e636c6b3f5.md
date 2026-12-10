@@ -36,9 +36,9 @@ Use the manufacturer configuration named Inductive proximity sensors OsiSense XS
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Inductive proximity sensors OsiSense XS, cylindrical M8, flush mountable, stainless steel, Sn2.5 mm, DC PNP ([source](https://www.se.com/us/en/download/document/MCADID0004020_3D-CAD/))
-- Source document: MCADID0004020\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0004020_2D-front.dxf&p_Doc_Ref=MCADID0004020_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0004020\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0004020_3D-simplified.stp&p_Doc_Ref=MCADID0004020_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 61 × 12.3 × 10.9 mm ([source](https://download.se.com/files?p_File_Name=MCADID0004020_3D-simplified.stp&p_Doc_Ref=MCADID0004020_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0004020\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-inductive-proximity-sensors-osisense-xs-cylindrical-m8-flush-mountable-stainless-steel-e636c6b3f5%3Ase-ba1c1c4d821c898d57e2/download?source=1))
+- Source document: MCADID0004020\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-inductive-proximity-sensors-osisense-xs-cylindrical-m8-flush-mountable-stainless-steel-e636c6b3f5%3Ase-cee4b586786e0f2d1ebd/download?source=1))
+- Source-model envelope: 61 × 12.3 × 10.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-inductive-proximity-sensors-osisense-xs-cylindrical-m8-flush-mountable-stainless-steel-e636c6b3f5%3Ase-cee4b586786e0f2d1ebd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0004020_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0004020_2D-front.dxf&p_Doc_Ref=MCADID0004020_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-inductive-proximity-sensors-osisense-xs-cylindrical-m8-flush-mountable-stainless-steel-e636c6b3f5%3Ase-ba1c1c4d821c898d57e2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-inductive-proximity-sensors-osisense-xs-cylindrical-m8-flush-mountable-stainless-steel-e636c6b3f5/se-ba1c1c4d821c898d57e2)
 - Redistribution: unknown
 - Original SHA-256: b44888ca712d59c33b652dd910a542883561bde15186d7bb2b286f58668db20f
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0004020_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0004020_2D-front.dxf&p_Doc_Ref=MCADID0004020_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-inductive-proximity-sensors-osisense-xs-cylindrical-m8-flush-mountable-stainless-steel-e636c6b3f5%3Ase-ba1c1c4d821c898d57e2/download?source=1)
 - Delivery: original; DXF; 43573 bytes
 - Delivery SHA-256: b44888ca712d59c33b652dd910a542883561bde15186d7bb2b286f58668db20f
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0004020_3D-simplified.stp&p_Doc_Ref=MCADID0004020_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-inductive-proximity-sensors-osisense-xs-cylindrical-m8-flush-mountable-stainless-steel-e636c6b3f5%3Ase-cee4b586786e0f2d1ebd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-inductive-proximity-sensors-osisense-xs-cylindrical-m8-flush-mountable-stainless-steel-e636c6b3f5/se-cee4b586786e0f2d1ebd)
 - Redistribution: unknown
 - Original SHA-256: 91c7b1bfa20548624ab4201018ba92369b0b081fb8bdde2a3bf23253d044f412
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0004020_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0004020_3D-simplified.stp&p_Doc_Ref=MCADID0004020_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-inductive-proximity-sensors-osisense-xs-cylindrical-m8-flush-mountable-stainless-steel-e636c6b3f5%3Ase-cee4b586786e0f2d1ebd/download?source=1)
 - Delivery: source-bundle; ZIP; 23632 bytes
 - Delivery SHA-256: f118a1075e951237b3b551f1ed321905fd532105f5b2774548e62fb4ab35f0db
 

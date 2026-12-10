@@ -37,9 +37,9 @@ Use the manufacturer configuration named Control and signalling units Ø 22, Har
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control and signalling units Ø 22, Harmony® XB5 plastic, Selector switch with knurled knob, Head only ([source](https://www.se.com/us/en/download/document/MCADID0002727_3D-CAD/))
-- Source document: MCADID0002727\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002727_2D-front.dxf&p_Doc_Ref=MCADID0002727_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002727\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002727_3D-simplified.stp&p_Doc_Ref=MCADID0002727_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.4 × 29.5 × 46.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002727_3D-simplified.stp&p_Doc_Ref=MCADID0002727_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002727\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb5-plastic-selector-switch-with-knurled-knob-f9af13b0f4%3Ase-82faf1f939664dd141c3/download?source=1))
+- Source document: MCADID0002727\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb5-plastic-selector-switch-with-knurled-knob-f9af13b0f4%3Ase-1e58a39d14897185c5a3/download?source=1))
+- Source-model envelope: 29.4 × 29.5 × 46.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb5-plastic-selector-switch-with-knurled-knob-f9af13b0f4%3Ase-1e58a39d14897185c5a3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002727_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002727_2D-front.dxf&p_Doc_Ref=MCADID0002727_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb5-plastic-selector-switch-with-knurled-knob-f9af13b0f4%3Ase-82faf1f939664dd141c3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb5-plastic-selector-switch-with-knurled-knob-f9af13b0f4/se-82faf1f939664dd141c3)
 - Redistribution: unknown
 - Original SHA-256: ee609292fc993a65551bbeb36770faf967f404fa5792df5b050701661dcf777f
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002727_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002727_2D-front.dxf&p_Doc_Ref=MCADID0002727_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb5-plastic-selector-switch-with-knurled-knob-f9af13b0f4%3Ase-82faf1f939664dd141c3/download?source=1)
 - Delivery: original; DXF; 116323 bytes
 - Delivery SHA-256: ee609292fc993a65551bbeb36770faf967f404fa5792df5b050701661dcf777f
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002727_3D-simplified.stp&p_Doc_Ref=MCADID0002727_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb5-plastic-selector-switch-with-knurled-knob-f9af13b0f4%3Ase-1e58a39d14897185c5a3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb5-plastic-selector-switch-with-knurled-knob-f9af13b0f4/se-1e58a39d14897185c5a3)
 - Redistribution: unknown
 - Original SHA-256: 3b6c0e3e50978c4a9aa10e3686d5ce37f8b74972022d8e3374e56af4c0d19313
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002727_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002727_3D-simplified.stp&p_Doc_Ref=MCADID0002727_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-and-signalling-units-22-harmony-xb5-plastic-selector-switch-with-knurled-knob-f9af13b0f4%3Ase-1e58a39d14897185c5a3/download?source=1)
 - Delivery: source-bundle; ZIP; 319925 bytes
 - Delivery SHA-256: 1028f1e73fc429a3e28afa625a5631d0dc6c97c04ec15814add11e45693719d2
 

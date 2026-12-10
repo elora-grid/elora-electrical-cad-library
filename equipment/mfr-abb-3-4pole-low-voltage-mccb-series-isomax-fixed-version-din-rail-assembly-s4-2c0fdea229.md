@@ -34,7 +34,7 @@ Use the manufacturer configuration named 3/4Pole low voltage MCCB series Isomax 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 3/4Pole low voltage MCCB series Isomax - Fixed version DIN rail assembly S4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812441&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-601812441; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812441&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-601812441; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s4-2c0fdea229%3Aabb-e2c50506fb919c6f8e32/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812441&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s4-2c0fdea229%3Aabb-e2c50506fb919c6f8e32/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s4-2c0fdea229/abb-e2c50506fb919c6f8e32)
 - Redistribution: unknown
 - Original SHA-256: 4f046265d24a1d492d1d5611fb827084a1cb27276d194a85a5403e8c529d5386
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812441&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601812441&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s4-2c0fdea229%3Aabb-e2c50506fb919c6f8e32/download?source=1)
 - Delivery: original; DXF; 189673 bytes
 - Delivery SHA-256: 4f046265d24a1d492d1d5611fb827084a1cb27276d194a85a5403e8c529d5386
 

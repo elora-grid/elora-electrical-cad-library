@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-56-Series-Miniature-Power-Relay-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-56-series-miniature-power-relay-c36ad5fa5e%3Anative-b11125408f3ea802c982de2e-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-56-series-miniature-power-relay-c36ad5fa5e/native-b11125408f3ea802c982de2e-zip)
 - Redistribution: unknown
 - Original SHA-256: b11125408f3ea802c982de2e8259c1c5d063bf064679412978b7da87f54ec94d
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-56-Series-Miniature-Power-Relay-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-56-series-miniature-power-relay-c36ad5fa5e%3Anative-b11125408f3ea802c982de2e-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-56-Series-Miniature-Power-Relay-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-56-series-miniature-power-relay-c36ad5fa5e%3Anative-b11125408f3ea802c982de2e-zip/download?source=1)
 - Delivery: original; ZIP; 8091769 bytes
 - Delivery SHA-256: b11125408f3ea802c982de2e8259c1c5d063bf064679412978b7da87f54ec94d
 
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-56-Series-Miniature-Power-Relay-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-56-series-miniature-power-relay-c36ad5fa5e%3Anative-ae3af9256bc55c94e8876349-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-56-series-miniature-power-relay-c36ad5fa5e/native-ae3af9256bc55c94e8876349-zip)
 - Redistribution: unknown
 - Original SHA-256: ae3af9256bc55c94e88763498a6e1ef4c3828f99e8ca70316de0eb876b9b6227
@@ -135,9 +135,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-56-Series-Miniature-Power-Relay-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-56-series-miniature-power-relay-c36ad5fa5e%3Anative-ae3af9256bc55c94e8876349-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-56-Series-Miniature-Power-Relay-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-56-series-miniature-power-relay-c36ad5fa5e%3Anative-ae3af9256bc55c94e8876349-zip/download?source=1)
 - Delivery: original; ZIP; 13173909 bytes
 - Delivery SHA-256: ae3af9256bc55c94e88763498a6e1ef4c3828f99e8ca70316de0eb876b9b6227
 

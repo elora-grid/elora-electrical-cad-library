@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.mennekes.ch/fileadmin/products_media/medien_sge2/cad_daten/stp/amtron_4you_100.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-1311202205bk%3Anative-74557f8eb85bcd6415ab5202-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-1311202205bk/native-74557f8eb85bcd6415ab5202-zip)
 - Redistribution: unknown
 - Original SHA-256: 74557f8eb85bcd6415ab52022ccb571d258a765104344f38fcb3579ac2fa3dcb
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MENNEKES
 - [Hosting evidence](https://www.mennekes.ch/emobility/produkt-details/1311202205BK/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.mennekes.ch/fileadmin/products_media/medien_sge2/cad_daten/stp/amtron_4you_100.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-1311202205bk%3Anative-74557f8eb85bcd6415ab5202-zip/download?source=1)
 - [Rights evidence](https://www.mennekes.ch/emobility/produkt-details/1311202205BK/)
 - Delivery: original; ZIP; 4015808 bytes
 - Delivery SHA-256: 74557f8eb85bcd6415ab52022ccb571d258a765104344f38fcb3579ac2fa3dcb

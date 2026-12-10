@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 36V ([source](https://www.meanwell.com/Upload/PDF/LPH-18/LPH-18-SPEC.PDF#page=1))
-- Rated Current: 0.5A ([source](https://www.meanwell.com/Upload/PDF/LPH-18/LPH-18-SPEC.PDF#page=1))
-- Rated Power: 18W ([source](https://www.meanwell.com/Upload/PDF/LPH-18/LPH-18-SPEC.PDF#page=1))
+- Dc Voltage: 36V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lph-18-datasheet/download))
+- Rated Current: 0.5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lph-18-datasheet/download))
+- Rated Power: 18W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lph-18-datasheet/download))
 
 ## What the equipment does
 
@@ -57,7 +57,7 @@ MEAN WELL LPH-18-36 power supply: 36V DC output, 0.5A rated current and 18W rate
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=LPH-18. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/LPH-18/LPH-18-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-lph-18-datasheet/download)
 
 ## Choosing a file
 

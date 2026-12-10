@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spring terminal, Feed through, blue, 2p
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spring terminal, Feed through, blue, 2pts, 16mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010495_3D-CAD/))
-- Source document: MCADPE0010495\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010495_2D-front.dxf&p_Doc_Ref=MCADPE0010495_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010495\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010495_3D-simplified.stp&p_Doc_Ref=MCADPE0010495_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 12.2 × 80.2 × 50.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010495_3D-simplified.stp&p_Doc_Ref=MCADPE0010495_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010495\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-blue-2pts-16mm-df997fa382%3Ase-c281e34556ca1a9d8bb6/download?source=1))
+- Source document: MCADPE0010495\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-blue-2pts-16mm-df997fa382%3Ase-c4807b75ee2fdeee444c/download?source=1))
+- Source-model envelope: 12.2 × 80.2 × 50.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-blue-2pts-16mm-df997fa382%3Ase-c4807b75ee2fdeee444c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010495_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010495_2D-front.dxf&p_Doc_Ref=MCADPE0010495_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-blue-2pts-16mm-df997fa382%3Ase-c281e34556ca1a9d8bb6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-feed-through-blue-2pts-16mm-df997fa382/se-c281e34556ca1a9d8bb6)
 - Redistribution: unknown
 - Original SHA-256: 68f3fdbf329b13e92730ee76eb7b9e9c03f41a2e018e6040ca01582381b1c5b2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010495_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010495_2D-front.dxf&p_Doc_Ref=MCADPE0010495_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-blue-2pts-16mm-df997fa382%3Ase-c281e34556ca1a9d8bb6/download?source=1)
 - Delivery: original; DXF; 35422 bytes
 - Delivery SHA-256: 68f3fdbf329b13e92730ee76eb7b9e9c03f41a2e018e6040ca01582381b1c5b2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010495_3D-simplified.stp&p_Doc_Ref=MCADPE0010495_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-blue-2pts-16mm-df997fa382%3Ase-c4807b75ee2fdeee444c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-feed-through-blue-2pts-16mm-df997fa382/se-c4807b75ee2fdeee444c)
 - Redistribution: unknown
 - Original SHA-256: 7b0df9a5e21fe201b45d850170493c1dbad028e3fabcf99b0109d7d9a6a5ccd8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010495_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010495_3D-simplified.stp&p_Doc_Ref=MCADPE0010495_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-blue-2pts-16mm-df997fa382%3Ase-c4807b75ee2fdeee444c/download?source=1)
 - Delivery: source-bundle; ZIP; 72193 bytes
 - Delivery SHA-256: f3062c19a29024aad5e286fa07fd656f9ca5be2984e9abc7d868926ad1737b2c
 

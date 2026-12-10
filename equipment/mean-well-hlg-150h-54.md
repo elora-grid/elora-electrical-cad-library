@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 54V ([source](https://www.meanwell.com/Upload/PDF/HLG-150H/HLG-150H-SPEC.PDF#page=2))
-- Rated Current: 2.8A ([source](https://www.meanwell.com/Upload/PDF/HLG-150H/HLG-150H-SPEC.PDF#page=2))
-- Rated Power: 151.2W ([source](https://www.meanwell.com/Upload/PDF/HLG-150H/HLG-150H-SPEC.PDF#page=2))
+- Dc Voltage: 54V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-150h-datasheet/download))
+- Rated Current: 2.8A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-150h-datasheet/download))
+- Rated Power: 151.2W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-150h-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HLG-150H-3D.zip is the original MEAN WELL archive. Its 4 indexed drawing/model m
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HLG-150H. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HLG-150H/HLG-150H-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-150h-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HLG-150H family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HLG-150H/HLG-150H-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hlg-150h-54%3Afamily-cad-47422df3c4040b49/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 47422df3c4040b49e26a2ff50da153cd051406ac40ee8ccc5ae4b53636a4f638

@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307806.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-ae50-ae63-ae75-ve5-2-d089d6387c%3Anative-65b9aa42fc7fdc859a00cbda-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-contactors-ae50-ae63-ae75-ve5-2-d089d6387c/native-65b9aa42fc7fdc859a00cbda-dxf)
 - Redistribution: unknown
 - Original SHA-256: 65b9aa42fc7fdc859a00cbda6607169e4032de985388793b514d87735d07a183
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307806.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-ae50-ae63-ae75-ve5-2-d089d6387c%3Anative-65b9aa42fc7fdc859a00cbda-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307806.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-ae50-ae63-ae75-ve5-2-d089d6387c%3Anative-65b9aa42fc7fdc859a00cbda-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 225928 bytes
 - Delivery SHA-256: 2e347682c42c3073c37557919eef4a738d9129738d3fa7f87897ba7673776508
 

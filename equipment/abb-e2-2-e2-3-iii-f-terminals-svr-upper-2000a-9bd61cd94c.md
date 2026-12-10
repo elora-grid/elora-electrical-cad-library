@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “E2.2/E2.3 III F TE
 - Manufacturer reference: 1SDH001252R0098 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0098&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0098&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0098\_1PA\_001\_01\_E2.2\_III\_F\_TERMINALS\_SVR\_UPPER\_2000A.stp: 225 × 79.9 × 100 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0098&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001252R0117 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0117&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0117&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001252R0117\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_SVR\_UPPER\_2000A.stp: 225 × 79.9 × 100 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0117&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001252R0117 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-f-terminals-svr-upper-2000a-9bd61cd94c%3A6f68ab7cf40ebe90e19e/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-f-terminals-svr-upper-2000a-9bd61cd94c%3A6f68ab7cf40ebe90e19e/download?source=1))
+- Model envelope: 1SDH001252R0117\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_SVR\_UPPER\_2000A.stp: 225 × 79.9 × 100 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-f-terminals-svr-upper-2000a-9bd61cd94c%3A6f68ab7cf40ebe90e19e/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001252R0117
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0117&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-f-terminals-svr-upper-2000a-9bd61cd94c%3A6f68ab7cf40ebe90e19e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e2-2-e2-3-iii-f-terminals-svr-upper-2000a-9bd61cd94c/6f68ab7cf40ebe90e19e)
 - Redistribution: unknown
 - Original SHA-256: 6f68ab7cf40ebe90e19ebdfa578d6cce4688ea1c35dcd83a853a4c610374a410
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:52:46.376137Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0117&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-f-terminals-svr-upper-2000a-9bd61cd94c%3A6f68ab7cf40ebe90e19e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0117&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-f-terminals-svr-upper-2000a-9bd61cd94c%3A6f68ab7cf40ebe90e19e/download?source=1)
 - Delivery: original; STEP; 550909 bytes
 - Delivery SHA-256: 6f68ab7cf40ebe90e19ebdfa578d6cce4688ea1c35dcd83a853a4c610374a410
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0117\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_SVR\_UPPER\_2000A.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0117&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-f-terminals-svr-upper-2000a-9bd61cd94c%3A6f68ab7cf40ebe90e19e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6f68ab7cf40ebe90e19ebdfa578d6cce4688ea1c35dcd83a853a4c610374a410
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:52:46.376137Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0117&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-f-terminals-svr-upper-2000a-9bd61cd94c%3A6f68ab7cf40ebe90e19e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0117&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-f-terminals-svr-upper-2000a-9bd61cd94c%3A6f68ab7cf40ebe90e19e/download?source=1)
 - Delivery: converted; DXF; 127472 bytes
 - Delivery SHA-256: 5d5532df92a43c7bf06984874af4b7f6f41a0380d9e4bfeb6089ec3286ddc82f
 

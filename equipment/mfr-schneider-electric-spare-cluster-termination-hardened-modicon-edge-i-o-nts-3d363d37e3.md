@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spare Cluster Termination, Hardened, Mo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spare Cluster Termination, Hardened, Modicon Edge I/O NTS ([source](https://www.se.com/us/en/download/document/NTSXMP0000H_CAD_2024/))
-- Source document: NTSXMP0000H\_CAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ntsxmp0000h_2D-front.dxf&p_Doc_Ref=NTSXMP0000H_CAD_2024&p_enDocType=CAD))
-- Source document: NTSXMP0000H\_CAD\_2024; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NTSXMP0000H_simplified.stp&p_Doc_Ref=NTSXMP0000H_CAD_2024&p_enDocType=CAD))
-- Source-model envelope: 15 × 108.4 × 79.5 mm ([source](https://download.se.com/files?p_File_Name=NTSXMP0000H_simplified.stp&p_Doc_Ref=NTSXMP0000H_CAD_2024&p_enDocType=CAD))
+- Source document: NTSXMP0000H\_CAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spare-cluster-termination-hardened-modicon-edge-i-o-nts-3d363d37e3%3Ase-68ec79bf3d7ac656a889/download?source=1))
+- Source document: NTSXMP0000H\_CAD\_2024; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spare-cluster-termination-hardened-modicon-edge-i-o-nts-3d363d37e3%3Ase-d7e22d526fa768924ed5/download?source=1))
+- Source-model envelope: 15 × 108.4 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spare-cluster-termination-hardened-modicon-edge-i-o-nts-3d363d37e3%3Ase-d7e22d526fa768924ed5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NTSXMP0000H_CAD_2024/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ntsxmp0000h_2D-front.dxf&p_Doc_Ref=NTSXMP0000H_CAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spare-cluster-termination-hardened-modicon-edge-i-o-nts-3d363d37e3%3Ase-68ec79bf3d7ac656a889/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spare-cluster-termination-hardened-modicon-edge-i-o-nts-3d363d37e3/se-68ec79bf3d7ac656a889)
 - Redistribution: unknown
 - Original SHA-256: 419b6a9917b0b93bcac30dce3bd4dc39eb9003186948aa657d7ec21af9d01486
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NTSXMP0000H_CAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ntsxmp0000h_2D-front.dxf&p_Doc_Ref=NTSXMP0000H_CAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spare-cluster-termination-hardened-modicon-edge-i-o-nts-3d363d37e3%3Ase-68ec79bf3d7ac656a889/download?source=1)
 - Delivery: source-bundle; ZIP; 32647 bytes
 - Delivery SHA-256: e9444d15b4c1690b723fac8a3901496ac1789806f5af3f84c7104fd5f2f59f63
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NTSXMP0000H_simplified.stp&p_Doc_Ref=NTSXMP0000H_CAD_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spare-cluster-termination-hardened-modicon-edge-i-o-nts-3d363d37e3%3Ase-d7e22d526fa768924ed5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spare-cluster-termination-hardened-modicon-edge-i-o-nts-3d363d37e3/se-d7e22d526fa768924ed5)
 - Redistribution: unknown
 - Original SHA-256: 8da80b35d4ffadb55642d189457a3177529fddce8b75ae5f70acc595bf1085ea
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NTSXMP0000H_CAD_2024/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NTSXMP0000H_simplified.stp&p_Doc_Ref=NTSXMP0000H_CAD_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spare-cluster-termination-hardened-modicon-edge-i-o-nts-3d363d37e3%3Ase-d7e22d526fa768924ed5/download?source=1)
 - Delivery: source-bundle; ZIP; 685839 bytes
 - Delivery SHA-256: 5be567f756c6f52671cbbe5bed01df29bb6a75f14c2c25bd2b19893a524234bf
 

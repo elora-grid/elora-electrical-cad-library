@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV2 - Enclosure for TeSys GV2ME.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2 - Enclosure for TeSys GV2ME ([source](https://www.se.com/us/en/download/document/MCADPD0003995_3D-CAD/))
-- Source document: MCADPD0003995\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003995_2D-front.dxf&p_Doc_Ref=MCADPD0003995_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003995\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003995_3D-simplified.stp&p_Doc_Ref=MCADPD0003995_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 93 × 147 × 89.1 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003995_3D-simplified.stp&p_Doc_Ref=MCADPD0003995_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003995\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-enclosure-for-tesys-gv2me-71fc9a8925%3Ase-2cde53f2131708d28cc9/download?source=1))
+- Source document: MCADPD0003995\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-enclosure-for-tesys-gv2me-71fc9a8925%3Ase-e24ea6597a3fb9b2a9b0/download?source=1))
+- Source-model envelope: 93 × 147 × 89.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-enclosure-for-tesys-gv2me-71fc9a8925%3Ase-e24ea6597a3fb9b2a9b0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003995_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003995_2D-front.dxf&p_Doc_Ref=MCADPD0003995_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-enclosure-for-tesys-gv2me-71fc9a8925%3Ase-2cde53f2131708d28cc9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-enclosure-for-tesys-gv2me-71fc9a8925/se-2cde53f2131708d28cc9)
 - Redistribution: unknown
 - Original SHA-256: 1ed1bcbb856bd9f39d34ee22efad83bb0d172e4d75c5959d996af18b50d83278
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003995_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003995_2D-front.dxf&p_Doc_Ref=MCADPD0003995_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-enclosure-for-tesys-gv2me-71fc9a8925%3Ase-2cde53f2131708d28cc9/download?source=1)
 - Delivery: original; DXF; 30254 bytes
 - Delivery SHA-256: 1ed1bcbb856bd9f39d34ee22efad83bb0d172e4d75c5959d996af18b50d83278
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003995_3D-simplified.stp&p_Doc_Ref=MCADPD0003995_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-enclosure-for-tesys-gv2me-71fc9a8925%3Ase-e24ea6597a3fb9b2a9b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-enclosure-for-tesys-gv2me-71fc9a8925/se-e24ea6597a3fb9b2a9b0)
 - Redistribution: unknown
 - Original SHA-256: b43b5a288c13afc1db6867a03a1476ffe0d7aac1307ecf915bab6ab4769bc56f
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003995_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003995_3D-simplified.stp&p_Doc_Ref=MCADPD0003995_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-enclosure-for-tesys-gv2me-71fc9a8925%3Ase-e24ea6597a3fb9b2a9b0/download?source=1)
 - Delivery: source-bundle; ZIP; 58630 bytes
 - Delivery SHA-256: 366fe854e8ec2986bfa42839431949f6b705e77941fd9e5df6472da4b62c9037
 

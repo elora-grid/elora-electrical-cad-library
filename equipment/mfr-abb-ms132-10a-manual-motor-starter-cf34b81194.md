@@ -34,7 +34,7 @@ Use the manufacturer configuration named MS132 (\<10A) Manual Motor Starter.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MS132 (\<10A) Manual Motor Starter ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM300402F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SAM300402F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM300402F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SAM300402F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms132-10a-manual-motor-starter-cf34b81194%3Aabb-e3a20fedf41df0b1177c/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM300402F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms132-10a-manual-motor-starter-cf34b81194%3Aabb-e3a20fedf41df0b1177c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ms132-10a-manual-motor-starter-cf34b81194/abb-e3a20fedf41df0b1177c)
 - Redistribution: unknown
 - Original SHA-256: 6c528859bf9887914ad9d0a32f459b2e18c3f26918cf168d3f0f25544b94656c
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAM300402F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAM300402F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms132-10a-manual-motor-starter-cf34b81194%3Aabb-e3a20fedf41df0b1177c/download?source=1)
 - Delivery: original; PDF; 32353 bytes
 - Delivery SHA-256: 6c528859bf9887914ad9d0a32f459b2e18c3f26918cf168d3f0f25544b94656c
 

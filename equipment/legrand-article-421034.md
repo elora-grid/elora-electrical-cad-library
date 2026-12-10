@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/421034.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-421034%3Anative-a71add26906e0b81df1334b5-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-421034/native-a71add26906e0b81df1334b5-dwg)
 - Redistribution: unknown
 - Original SHA-256: a71add26906e0b81df1334b5c4d248efc833e9807f583f6ddf2467a1415bd46e
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/epanouisseur-amont-pour-barres-ou-cosses-pour-dpx3250-3p)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/421034.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-421034%3Anative-a71add26906e0b81df1334b5-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/epanouisseur-amont-pour-barres-ou-cosses-pour-dpx3250-3p)
 - Delivery: original; DWG; 52825 bytes
 - Delivery SHA-256: a71add26906e0b81df1334b5c4d248efc833e9807f583f6ddf2467a1415bd46e

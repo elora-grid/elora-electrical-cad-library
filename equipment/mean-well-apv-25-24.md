@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/APV-25/APV-25-SPEC.PDF#page=1))
-- Rated Current: 1.05A ([source](https://www.meanwell.com/Upload/PDF/APV-25/APV-25-SPEC.PDF#page=1))
-- Rated Power: 25.2W ([source](https://www.meanwell.com/Upload/PDF/APV-25/APV-25-SPEC.PDF#page=1))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-apv-25-datasheet/download))
+- Rated Current: 1.05A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-apv-25-datasheet/download))
+- Rated Power: 25.2W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-apv-25-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ APV-25-3D.zip is the original MEAN WELL archive. Open APV-25.stp inside it to pl
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=APV-25. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/APV-25/APV-25-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-apv-25-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the APV-25 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/APV-25/APV-25-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-apv-25-24%3Afamily-cad-2e0f39a79c09bd50/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2e0f39a79c09bd50f5e05b12f98d04ce3aac2c5d1b5971fb3c492bca40ffbd9d

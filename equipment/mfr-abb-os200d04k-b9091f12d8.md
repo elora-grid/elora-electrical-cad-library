@@ -37,7 +37,7 @@ OS200D04K, dxf-file, 1SCC318283F0001
 
 - Manufacturer configuration: OS200D04K, dxf-file, 1SCC318283F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318283F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS200D04K ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318283F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318283F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318283F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318283F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200d04k-b9091f12d8%3Aabb-d9530b92af94ea6e2a68/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318283F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200d04k-b9091f12d8%3Aabb-d9530b92af94ea6e2a68/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os200d04k-b9091f12d8/abb-d9530b92af94ea6e2a68)
 - Redistribution: unknown
 - Original SHA-256: faf04493bbef58d83420e5daaf9467bf9c9e2a7b194cf7595bc820c7b995348c
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318283F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318283F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os200d04k-b9091f12d8%3Aabb-d9530b92af94ea6e2a68/download?source=1)
 - Delivery: original; DXF; 3885863 bytes
 - Delivery SHA-256: faf04493bbef58d83420e5daaf9467bf9c9e2a7b194cf7595bc820c7b995348c
 

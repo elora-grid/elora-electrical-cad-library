@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, Ground, green-yellow, 3
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, Ground, green-yellow, 3pts, 4mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010612_3D-CAD/))
-- Source document: MCADPE0010612\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010612_2D-front.dxf&p_Doc_Ref=MCADPE0010612_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010612\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010612_3D-simplified.stp&p_Doc_Ref=MCADPE0010612_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 6.2 × 57.8 × 46.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010612_3D-simplified.stp&p_Doc_Ref=MCADPE0010612_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010612\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-ground-green-yellow-3pts-4mm-0a36afa0bd%3Ase-0e9ced5444fff1adec70/download?source=1))
+- Source document: MCADPE0010612\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-ground-green-yellow-3pts-4mm-0a36afa0bd%3Ase-85d1891e248441102c70/download?source=1))
+- Source-model envelope: 6.2 × 57.8 × 46.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-ground-green-yellow-3pts-4mm-0a36afa0bd%3Ase-85d1891e248441102c70/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010612_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010612_2D-front.dxf&p_Doc_Ref=MCADPE0010612_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-ground-green-yellow-3pts-4mm-0a36afa0bd%3Ase-0e9ced5444fff1adec70/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-ground-green-yellow-3pts-4mm-0a36afa0bd/se-0e9ced5444fff1adec70)
 - Redistribution: unknown
 - Original SHA-256: 105f4e659cbe453160167bfd964ff78d9cc34cdffc83ab41edc0e896c810f4f2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010612_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010612_2D-front.dxf&p_Doc_Ref=MCADPE0010612_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-ground-green-yellow-3pts-4mm-0a36afa0bd%3Ase-0e9ced5444fff1adec70/download?source=1)
 - Delivery: original; DXF; 33848 bytes
 - Delivery SHA-256: 105f4e659cbe453160167bfd964ff78d9cc34cdffc83ab41edc0e896c810f4f2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010612_3D-simplified.stp&p_Doc_Ref=MCADPE0010612_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-ground-green-yellow-3pts-4mm-0a36afa0bd%3Ase-85d1891e248441102c70/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-ground-green-yellow-3pts-4mm-0a36afa0bd/se-85d1891e248441102c70)
 - Redistribution: unknown
 - Original SHA-256: 60f0af335c75784a00f8fc674a5b13369eb24bf6ec9541cae722125449487588
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010612_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010612_3D-simplified.stp&p_Doc_Ref=MCADPE0010612_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-ground-green-yellow-3pts-4mm-0a36afa0bd%3Ase-85d1891e248441102c70/download?source=1)
 - Delivery: source-bundle; ZIP; 112440 bytes
 - Delivery SHA-256: a5538f8410a95a550326cd1ba9172df4bf7b89d7b222f60052714fc76fa9c984
 

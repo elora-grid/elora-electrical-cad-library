@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys LR9 - Power terminal protection s
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys LR9 - Power terminal protection shroud for electronic thermal overload relay LR9F ([source](https://www.se.com/us/en/download/document/MCADPD0004212_3D-CAD/))
-- Source document: MCADPD0004212\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004212_2D-front.dxf&p_Doc_Ref=MCADPD0004212_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004212\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004212_3D-simplified.stp&p_Doc_Ref=MCADPD0004212_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 118.5 × 29 × 43 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004212_3D-simplified.stp&p_Doc_Ref=MCADPD0004212_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004212\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-power-terminal-protection-shroud-for-electronic-thermal-overload-relay-lr9f-b0249ca383%3Ase-496fa5829bab2829bdde/download?source=1))
+- Source document: MCADPD0004212\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-power-terminal-protection-shroud-for-electronic-thermal-overload-relay-lr9f-b0249ca383%3Ase-a128279f653575dbdd58/download?source=1))
+- Source-model envelope: 118.5 × 29 × 43 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-power-terminal-protection-shroud-for-electronic-thermal-overload-relay-lr9f-b0249ca383%3Ase-a128279f653575dbdd58/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004212_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004212_2D-front.dxf&p_Doc_Ref=MCADPD0004212_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-power-terminal-protection-shroud-for-electronic-thermal-overload-relay-lr9f-b0249ca383%3Ase-496fa5829bab2829bdde/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9-power-terminal-protection-shroud-for-electronic-thermal-overload-relay-lr9f-b0249ca383/se-496fa5829bab2829bdde)
 - Redistribution: unknown
 - Original SHA-256: b278f0add22784dec147248ef23da5e72c54fe521c9923d2298a54ea39a85ff8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004212_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004212_2D-front.dxf&p_Doc_Ref=MCADPD0004212_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-power-terminal-protection-shroud-for-electronic-thermal-overload-relay-lr9f-b0249ca383%3Ase-496fa5829bab2829bdde/download?source=1)
 - Delivery: original; DXF; 23031 bytes
 - Delivery SHA-256: b278f0add22784dec147248ef23da5e72c54fe521c9923d2298a54ea39a85ff8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004212_3D-simplified.stp&p_Doc_Ref=MCADPD0004212_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-power-terminal-protection-shroud-for-electronic-thermal-overload-relay-lr9f-b0249ca383%3Ase-a128279f653575dbdd58/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-lr9-power-terminal-protection-shroud-for-electronic-thermal-overload-relay-lr9f-b0249ca383/se-a128279f653575dbdd58)
 - Redistribution: unknown
 - Original SHA-256: dcf917a53a98d7c1a2a418cb6789b603ef02421ecb57403ce1f2c2010b50211a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004212_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004212_3D-simplified.stp&p_Doc_Ref=MCADPD0004212_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-lr9-power-terminal-protection-shroud-for-electronic-thermal-overload-relay-lr9f-b0249ca383%3Ase-a128279f653575dbdd58/download?source=1)
 - Delivery: source-bundle; ZIP; 54733 bytes
 - Delivery SHA-256: 41de15e986a97078b7d2940da5063e1e45a5761e6eba5383f5f4c80e0abd0dc7
 

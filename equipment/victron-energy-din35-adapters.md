@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-DIN-35-adapter-large-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-din35-adapters%3Avictron-energy-dimensiondrawing-din-35-adapter-large-3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-din35-adapters/victron-energy-dimensiondrawing-din-35-adapter-large-3d-step)
 - Redistribution: unknown
 - Original SHA-256: 679adc37703215e38ec0f78a45b47c60f40a9f9dbdd1daa14aaebaf8508745fc
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-din35-adapters)
 - Delivery: original; STEP; 5212798 bytes
 - Delivery SHA-256: 679adc37703215e38ec0f78a45b47c60f40a9f9dbdd1daa14aaebaf8508745fc
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D mounting/dimensional CAD
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-DIN-35-adapter-large.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-din35-adapters%3Avictron-energy-dimensiondrawing-din-35-adapter-large-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-din35-adapters/victron-energy-dimensiondrawing-din-35-adapter-large-dwg)
 - Redistribution: unknown
 - Original SHA-256: 6a734e12cde55b109015df13bcce5800b5e81bd74d056325fff5d1c384f33e6d
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-din35-adapters)
 - Delivery: original; DWG; 561997 bytes
 - Delivery SHA-256: 6a734e12cde55b109015df13bcce5800b5e81bd74d056325fff5d1c384f33e6d
 
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (DimensionDrawing-DIN-35-adapter-large.DWG).
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-DIN-35-adapter-large.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-din35-adapters%3Avictron-energy-dimensiondrawing-din-35-adapter-large-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 6a734e12cde55b109015df13bcce5800b5e81bd74d056325fff5d1c384f33e6d
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-din35-adapters)
 - Delivery: converted; DXF; 2860672 bytes
 - Delivery SHA-256: 0bb54693baddfeef66d8cf8beb9d15fa2b514e66bd53a4d1af2f9258cdfd6b0f
 
@@ -155,7 +155,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-DIN-35-adapter-medium-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-din35-adapters%3Avictron-energy-dimensiondrawing-din-35-adapter-medium-3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-din35-adapters/victron-energy-dimensiondrawing-din-35-adapter-medium-3d-step)
 - Redistribution: unknown
 - Original SHA-256: 9e932b2fbcc879d872ee91814b9394bd213b5886d8a6d0bab57c2b48b4bc717b
@@ -168,7 +168,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-din35-adapters)
 - Delivery: original; STEP; 5000360 bytes
 - Delivery SHA-256: 9e932b2fbcc879d872ee91814b9394bd213b5886d8a6d0bab57c2b48b4bc717b
 
@@ -176,7 +176,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D mounting/dimensional CAD
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-DIN-35-adapter-medium.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-din35-adapters%3Avictron-energy-dimensiondrawing-din-35-adapter-medium-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-din35-adapters/victron-energy-dimensiondrawing-din-35-adapter-medium-dwg)
 - Redistribution: unknown
 - Original SHA-256: 245f1462d2f54bf93edc8bfeec81f542a7891b4c9bca79861bd3b7132fc73596
@@ -189,7 +189,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-din35-adapters)
 - Delivery: original; DWG; 491212 bytes
 - Delivery SHA-256: 245f1462d2f54bf93edc8bfeec81f542a7891b4c9bca79861bd3b7132fc73596
 
@@ -197,7 +197,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (DimensionDrawing-DIN-35-adapter-medium.DWG).
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-DIN-35-adapter-medium.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-din35-adapters%3Avictron-energy-dimensiondrawing-din-35-adapter-medium-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 245f1462d2f54bf93edc8bfeec81f542a7891b4c9bca79861bd3b7132fc73596
@@ -210,7 +210,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-din35-adapters)
 - Delivery: converted; DXF; 2567896 bytes
 - Delivery SHA-256: d5ccd0406719e755437df312946d08fdd61220f187f47477935c69f32f206830
 
@@ -218,7 +218,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-DIN-35-adapter-small-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-din35-adapters%3Avictron-energy-dimensiondrawing-din-35-adapter-small-3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-din35-adapters/victron-energy-dimensiondrawing-din-35-adapter-small-3d-step)
 - Redistribution: unknown
 - Original SHA-256: 76b45975daae6a1bc10c627e5de5d937f70935c1732cbb86a5abd96b0d52e6f6
@@ -231,7 +231,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-din35-adapters)
 - Delivery: original; STEP; 6054017 bytes
 - Delivery SHA-256: 76b45975daae6a1bc10c627e5de5d937f70935c1732cbb86a5abd96b0d52e6f6
 
@@ -239,7 +239,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D mounting/dimensional CAD
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-DIN-35-adapter-small.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-din35-adapters%3Avictron-energy-dimensiondrawing-din-35-adapter-small-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-din35-adapters/victron-energy-dimensiondrawing-din-35-adapter-small-dwg)
 - Redistribution: unknown
 - Original SHA-256: b99b1a7869c0a391e7167afeefa2ad5f3b547e2f1cec101dac1a2a65a693bd75
@@ -252,7 +252,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-din35-adapters)
 - Delivery: original; DWG; 563699 bytes
 - Delivery SHA-256: b99b1a7869c0a391e7167afeefa2ad5f3b547e2f1cec101dac1a2a65a693bd75
 
@@ -260,7 +260,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (DimensionDrawing-DIN-35-adapter-small.DWG).
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-DIN-35-adapter-small.DWG)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-din35-adapters%3Avictron-energy-dimensiondrawing-din-35-adapter-small-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b99b1a7869c0a391e7167afeefa2ad5f3b547e2f1cec101dac1a2a65a693bd75
@@ -273,7 +273,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-din35-adapters)
 - Delivery: converted; DXF; 2833956 bytes
 - Delivery SHA-256: 5118dceb928c4188829234ca89692e14f1369bfe6f51e4cb454eb6ff2d68ba94
 

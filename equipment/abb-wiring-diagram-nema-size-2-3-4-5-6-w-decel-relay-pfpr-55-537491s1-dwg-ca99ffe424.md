@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SQC913907D0201
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913907D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-size-2-3-4-5-6-w-decel-relay-pfpr-55-537491s1-dwg-ca99ffe424%3A83ab80de67f62d0d999c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-wiring-diagram-nema-size-2-3-4-5-6-w-decel-relay-pfpr-55-537491s1-dwg-ca99ffe424/83ab80de67f62d0d999c)
 - Redistribution: unknown
 - Original SHA-256: 83ab80de67f62d0d999cedba3d876df4ae060a5c82ba0bbf6767ad8b5e0a9b52
@@ -141,9 +141,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:39:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913907D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-size-2-3-4-5-6-w-decel-relay-pfpr-55-537491s1-dwg-ca99ffe424%3A83ab80de67f62d0d999c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913907D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-size-2-3-4-5-6-w-decel-relay-pfpr-55-537491s1-dwg-ca99ffe424%3A83ab80de67f62d0d999c/download?source=1)
 - Delivery: original; PDF; 209654 bytes
 - Delivery SHA-256: 83ab80de67f62d0d999cedba3d876df4ae060a5c82ba0bbf6767ad8b5e0a9b52
 

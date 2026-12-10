@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D enclosure geometry
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing_CerboGX-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-cerbo-gx%3Avictron-energy-dimensiondrawing-cerbogx-3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-cerbo-gx/victron-energy-dimensiondrawing-cerbogx-3d-step)
 - Redistribution: unknown
 - Original SHA-256: d1854c9b5e384426863ec1d1aa3b61c820c2ce0f23d447bc55d8b58ccea39ab5
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
 - [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
 - [Rights evidence](https://www.victronenergy.com/)
-- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-cerbo-gx)
 - Delivery: source-bundle; ZIP; 11921468 bytes
 - Delivery SHA-256: ed6dc246d5eb5cf9800c0490e8e8e0c9983135cd9ccdf9489b99e7d07ea1c361
 

@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900791D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT NEUT 400A XT5 BOT 12IN STD - NL04I0GXT5BA7 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900791D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900791D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900791D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 617.6 × 278.1 × 209.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900791D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900791D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-400a-xt5-bot-12in-std-nl04i0gxt5ba7-c8198d748c%3Aabb-bc5d072543d92e4228f2/download?source=1))
+- Source-model envelope: 617.6 × 278.1 × 209.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-400a-xt5-bot-12in-std-nl04i0gxt5ba7-c8198d748c%3Aabb-bc5d072543d92e4228f2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900791D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900791D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-400a-xt5-bot-12in-std-nl04i0gxt5ba7-c8198d748c%3Aabb-bc5d072543d92e4228f2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-neut-400a-xt5-bot-12in-std-nl04i0gxt5ba7-c8198d748c/abb-bc5d072543d92e4228f2)
 - Redistribution: unknown
 - Original SHA-256: 54c3b89f16505a4ed03df47dcd4c414b2455d0e0e9688b5d1e18025e5a94c7bb
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900791D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900791D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-neut-400a-xt5-bot-12in-std-nl04i0gxt5ba7-c8198d748c%3Aabb-bc5d072543d92e4228f2/download?source=1)
 - Delivery: original; ZIP; 731323 bytes
 - Delivery SHA-256: 54c3b89f16505a4ed03df47dcd4c414b2455d0e0e9688b5d1e18025e5a94c7bb
 

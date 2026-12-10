@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SAX711001F1101
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX711001F1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-e500du-electronic-overload-relay-dxf-ba0e2dbac5%3Ad0bea423c93329c67a24/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-dimension-drawing-e500du-electronic-overload-relay-dxf-ba0e2dbac5/d0bea423c93329c67a24)
 - Redistribution: unknown
 - Original SHA-256: d0bea423c93329c67a24caaff473c3739170d2e882f15e7bae859c91dbf0c651
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:43:59Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAX711001F1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-e500du-electronic-overload-relay-dxf-ba0e2dbac5%3Ad0bea423c93329c67a24/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAX711001F1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-e500du-electronic-overload-relay-dxf-ba0e2dbac5%3Ad0bea423c93329c67a24/download?source=1)
 - Delivery: original; PDF; 400754 bytes
 - Delivery SHA-256: d0bea423c93329c67a24caaff473c3739170d2e882f15e7bae859c91dbf0c651
 

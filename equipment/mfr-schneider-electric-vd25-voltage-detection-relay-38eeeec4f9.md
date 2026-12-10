@@ -37,9 +37,9 @@ Use the manufacturer configuration named VD25 Voltage Detection relay.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: VD25 Voltage Detection relay ([source](https://www.se.com/us/en/download/document/EMS58424_3D-CAD/))
-- Source document: EMS58424\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS58424_2D-front.dxf&p_Doc_Ref=EMS58424_3D-CAD&p_enDocType=CAD))
-- Source document: EMS58424\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS58424_3D-simplified.stp&p_Doc_Ref=EMS58424_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 97 × 51.7 × 95.8 mm ([source](https://download.se.com/files?p_File_Name=EMS58424_3D-simplified.stp&p_Doc_Ref=EMS58424_3D-CAD&p_enDocType=CAD))
+- Source document: EMS58424\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vd25-voltage-detection-relay-38eeeec4f9%3Ase-d21dce136d34852fbbf7/download?source=1))
+- Source document: EMS58424\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vd25-voltage-detection-relay-38eeeec4f9%3Ase-19fa5a4861d194df9a77/download?source=1))
+- Source-model envelope: 97 × 51.7 × 95.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vd25-voltage-detection-relay-38eeeec4f9%3Ase-19fa5a4861d194df9a77/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EMS58424_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS58424_2D-front.dxf&p_Doc_Ref=EMS58424_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vd25-voltage-detection-relay-38eeeec4f9%3Ase-d21dce136d34852fbbf7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vd25-voltage-detection-relay-38eeeec4f9/se-d21dce136d34852fbbf7)
 - Redistribution: unknown
 - Original SHA-256: 9e7aa64fb1559f5c1001772e97bbe554399b63d63228ba7417f58a0803be4518
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS58424_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS58424_2D-front.dxf&p_Doc_Ref=EMS58424_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vd25-voltage-detection-relay-38eeeec4f9%3Ase-d21dce136d34852fbbf7/download?source=1)
 - Delivery: original; DXF; 23167 bytes
 - Delivery SHA-256: 9e7aa64fb1559f5c1001772e97bbe554399b63d63228ba7417f58a0803be4518
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS58424_3D-simplified.stp&p_Doc_Ref=EMS58424_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vd25-voltage-detection-relay-38eeeec4f9%3Ase-19fa5a4861d194df9a77/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-vd25-voltage-detection-relay-38eeeec4f9/se-19fa5a4861d194df9a77)
 - Redistribution: unknown
 - Original SHA-256: df27e28a3c1d443cef465eec000dd0e5ab26687a16ca2232c637b432a0fa08b5
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS58424_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS58424_3D-simplified.stp&p_Doc_Ref=EMS58424_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-vd25-voltage-detection-relay-38eeeec4f9%3Ase-19fa5a4861d194df9a77/download?source=1)
 - Delivery: source-bundle; ZIP; 194126 bytes
 - Delivery SHA-256: 69c24074be30c3e5f20bdf47810f46047e97f262f51bc1707aac539e8360c512
 

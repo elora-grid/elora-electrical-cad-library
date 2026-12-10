@@ -37,9 +37,9 @@ Use the manufacturer configuration named XALK01\_CAD\_2023.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XALK01\_CAD\_2023 ([source](https://www.se.com/us/en/download/document/XALK01_CAD_2023/))
-- Source document: XALK01\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xalk01_2d-front.dxf&p_Doc_Ref=XALK01_CAD_2023&p_enDocType=CAD))
-- Source document: XALK01\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALK01.stp&p_Doc_Ref=XALK01_CAD_2023&p_enDocType=CAD))
-- Source-model envelope: 68 × 68 × 53.4 mm ([source](https://download.se.com/files?p_File_Name=XALK01.stp&p_Doc_Ref=XALK01_CAD_2023&p_enDocType=CAD))
+- Source document: XALK01\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk01-cad-2023-c3a9478b81%3Ase-c2ce1d072c34316738ce/download?source=1))
+- Source document: XALK01\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk01-cad-2023-c3a9478b81%3Ase-2111d9f9af13ef567e66/download?source=1))
+- Source-model envelope: 68 × 68 × 53.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk01-cad-2023-c3a9478b81%3Ase-2111d9f9af13ef567e66/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALK01_CAD_2023/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xalk01_2d-front.dxf&p_Doc_Ref=XALK01_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk01-cad-2023-c3a9478b81%3Ase-c2ce1d072c34316738ce/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xalk01-cad-2023-c3a9478b81/se-c2ce1d072c34316738ce)
 - Redistribution: unknown
 - Original SHA-256: ac19510cfa8a8095ad402981d83a9ce879d5253a222ef7f1f4e2f44526bcecdf
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALK01_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xalk01_2d-front.dxf&p_Doc_Ref=XALK01_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk01-cad-2023-c3a9478b81%3Ase-c2ce1d072c34316738ce/download?source=1)
 - Delivery: original; DXF; 48069 bytes
 - Delivery SHA-256: ac19510cfa8a8095ad402981d83a9ce879d5253a222ef7f1f4e2f44526bcecdf
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALK01.stp&p_Doc_Ref=XALK01_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk01-cad-2023-c3a9478b81%3Ase-2111d9f9af13ef567e66/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xalk01-cad-2023-c3a9478b81/se-2111d9f9af13ef567e66)
 - Redistribution: unknown
 - Original SHA-256: ad954cb36cd693255f6348690c2d0ba77f6b1d44fe65b22e6b9abadfb3c72647
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALK01_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALK01.stp&p_Doc_Ref=XALK01_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xalk01-cad-2023-c3a9478b81%3Ase-2111d9f9af13ef567e66/download?source=1)
 - Delivery: source-bundle; ZIP; 390729 bytes
 - Delivery SHA-256: cceed2bb79a353988d98959de14d40bbb24f40bfa6e29b466d015262b64035b9
 

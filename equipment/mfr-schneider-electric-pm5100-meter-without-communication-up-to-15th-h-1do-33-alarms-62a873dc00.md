@@ -37,8 +37,8 @@ Use the manufacturer configuration named PM5100 Meter, without communication, up
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM5100 Meter, without communication, up to 15th H, 1DO 33 alarms ([source](https://www.se.com/us/en/download/document/METSEPM5100_3D/))
-- Source document: METSEPM5100\_3D; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5100_3D&p_enDocType=CAD))
-- Source-model envelope: 110.2 × 108.1 × 90.1 mm ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5100_3D&p_enDocType=CAD))
+- Source document: METSEPM5100\_3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5100-meter-without-communication-up-to-15th-h-1do-33-alarms-62a873dc00%3Ase-34c48d5c47235a20676e/download?source=1))
+- Source-model envelope: 110.2 × 108.1 × 90.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5100-meter-without-communication-up-to-15th-h-1do-33-alarms-62a873dc00%3Ase-34c48d5c47235a20676e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEPM5100_3D/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=METSEPM5100_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5100-meter-without-communication-up-to-15th-h-1do-33-alarms-62a873dc00%3Ase-34c48d5c47235a20676e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5100-meter-without-communication-up-to-15th-h-1do-33-alarms-62a873dc00/se-34c48d5c47235a20676e)
 - Redistribution: unknown
 - Original SHA-256: acccec4bef7db09a7cc59593ecbe356f120764237632e54c039eca1fc7f7b02f
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEPM5100_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=METSEPM5100_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5100-meter-without-communication-up-to-15th-h-1do-33-alarms-62a873dc00%3Ase-34c48d5c47235a20676e/download?source=1)
 - Delivery: source-bundle; ZIP; 538169 bytes
 - Delivery SHA-256: f59d82707238aaa86224944c2d04f9c955ac555fa4191a8c2908307057b38379
 

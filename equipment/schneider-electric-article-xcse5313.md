@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003615_3D-CAD?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcse5313%3Anative-5506f823212d05257d70ac20-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcse5313/native-5506f823212d05257d70ac20-step)
 - Redistribution: unknown
 - Original SHA-256: 5506f823212d05257d70ac20110b17c38e54fe9a46b8e5cc61115192b782e55d
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.telemecaniquesensors.com/global/en/product/reference/XCSE5313)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003615_3D-CAD?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcse5313%3Anative-5506f823212d05257d70ac20-step/download?source=1)
 - [Rights evidence](https://www.telemecaniquesensors.com/global/en/product/reference/XCSE5313)
 - Delivery: original; STEP; 909319 bytes
 - Delivery SHA-256: 5506f823212d05257d70ac20110b17c38e54fe9a46b8e5cc61115192b782e55d
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003615_3D-CAD_4?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcse5313%3Anative-60c9f161881bb82913104f9f-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xcse5313/native-60c9f161881bb82913104f9f-dwg)
 - Redistribution: unknown
 - Original SHA-256: 60c9f161881bb82913104f9f102f8cee8ba7d7967adf5d405e0417a81eaecd9d
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.telemecaniquesensors.com/global/en/product/reference/XCSE5313)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0003615_3D-CAD_4?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xcse5313%3Anative-60c9f161881bb82913104f9f-dwg/download?source=1)
 - [Rights evidence](https://www.telemecaniquesensors.com/global/en/product/reference/XCSE5313)
 - Delivery: original; DWG; 20760 bytes
 - Delivery SHA-256: 60c9f161881bb82913104f9f102f8cee8ba7d7967adf5d405e0417a81eaecd9d

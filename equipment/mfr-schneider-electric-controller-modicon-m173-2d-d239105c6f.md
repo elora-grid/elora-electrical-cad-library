@@ -36,9 +36,9 @@ Use the manufacturer configuration named Controller, Modicon M173 2D/.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Controller, Modicon M173 2D/ ([source](https://www.se.com/us/en/download/document/TM173OFM22x_3DCAD/))
-- Source document: TM173OFM22x\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=tm173ofm22x_2D-front.dxf&p_Doc_Ref=TM173OFM22x_3DCAD&p_enDocType=CAD))
-- Source document: TM173OFM22x\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=TM173OFM22R_3D-simplified.stp&p_Doc_Ref=TM173OFM22x_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 80.5 × 34.5 × 92.8 mm ([source](https://download.se.com/files?p_File_Name=TM173OFM22R_3D-simplified.stp&p_Doc_Ref=TM173OFM22x_3DCAD&p_enDocType=CAD))
+- Source document: TM173OFM22x\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-modicon-m173-2d-d239105c6f%3Ase-84f1502105ce00244826/download?source=1))
+- Source document: TM173OFM22x\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-modicon-m173-2d-d239105c6f%3Ase-b494d472d453d681103d/download?source=1))
+- Source-model envelope: 80.5 × 34.5 × 92.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-modicon-m173-2d-d239105c6f%3Ase-b494d472d453d681103d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/TM173OFM22x_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=tm173ofm22x_2D-front.dxf&p_Doc_Ref=TM173OFM22x_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-modicon-m173-2d-d239105c6f%3Ase-84f1502105ce00244826/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-controller-modicon-m173-2d-d239105c6f/se-84f1502105ce00244826)
 - Redistribution: unknown
 - Original SHA-256: 7fc48650cbf22362b13ad6d7b3bfc9de1f3ee86a53a15084d76a50df4e3a21fa
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/TM173OFM22x_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=tm173ofm22x_2D-front.dxf&p_Doc_Ref=TM173OFM22x_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-modicon-m173-2d-d239105c6f%3Ase-84f1502105ce00244826/download?source=1)
 - Delivery: original; DXF; 54435 bytes
 - Delivery SHA-256: 7fc48650cbf22362b13ad6d7b3bfc9de1f3ee86a53a15084d76a50df4e3a21fa
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=TM173OFM22R_3D-simplified.stp&p_Doc_Ref=TM173OFM22x_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-modicon-m173-2d-d239105c6f%3Ase-b494d472d453d681103d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-controller-modicon-m173-2d-d239105c6f/se-b494d472d453d681103d)
 - Redistribution: unknown
 - Original SHA-256: a1f22882cc3f5675cd851681208598a1725168b10e3dedfa631cfaec64bb9cf4
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/TM173OFM22x_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=TM173OFM22R_3D-simplified.stp&p_Doc_Ref=TM173OFM22x_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-controller-modicon-m173-2d-d239105c6f%3Ase-b494d472d453d681103d/download?source=1)
 - Delivery: source-bundle; ZIP; 739258 bytes
 - Delivery SHA-256: 4d5f5f06c31251325f9588aaa65f0e2bcd9de18c719cd8d28e478b9efaa52e71
 

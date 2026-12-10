@@ -34,7 +34,7 @@ Use the manufacturer configuration named MS116 (20A) + HKF1 Manual Motor Starter
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MS116 (20A) + HKF1 Manual Motor Starter ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200420F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SAM200420F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200420F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SAM200420F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-20a-hkf1-manual-motor-starter-59dfaba86b%3Aabb-1e566d32b331027e6fb7/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200420F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-20a-hkf1-manual-motor-starter-59dfaba86b%3Aabb-1e566d32b331027e6fb7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ms116-20a-hkf1-manual-motor-starter-59dfaba86b/abb-1e566d32b331027e6fb7)
 - Redistribution: unknown
 - Original SHA-256: b3717f20b158188bc2b5f441faa285a704182d2173a9dc9ee44e7b3439089cda
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200420F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200420F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-20a-hkf1-manual-motor-starter-59dfaba86b%3Aabb-1e566d32b331027e6fb7/download?source=1)
 - Delivery: original; PDF; 271914 bytes
 - Delivery SHA-256: b3717f20b158188bc2b5f441faa285a704182d2173a9dc9ee44e7b3439089cda
 

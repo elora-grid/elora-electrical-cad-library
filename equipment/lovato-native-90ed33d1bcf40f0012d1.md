@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://lovatoelectric.hr/wp-content/uploads/2025/01/CAD_Rastavne_sklopke_CS_Velicina_A0.dwg_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/lovato-native-90ed33d1bcf40f0012d1%3Anative-01a867ad668554bea1d8deaf-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/lovato-native-90ed33d1bcf40f0012d1/native-01a867ad668554bea1d8deaf-zip)
 - Redistribution: unknown
 - Original SHA-256: 01a867ad668554bea1d8deaf711f8cf9b768df841960e896a7e02e11b575259b
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: LOVATO Electric
-- [Hosting evidence](https://lovatoelectric.hr/wp-content/uploads/2025/01/CAD_Rastavne_sklopke_CS_Velicina_A0.dwg_.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/lovato-native-90ed33d1bcf40f0012d1%3Anative-01a867ad668554bea1d8deaf-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://lovatoelectric.hr/wp-content/uploads/2025/01/CAD_Rastavne_sklopke_CS_Velicina_A0.dwg_.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/lovato-native-90ed33d1bcf40f0012d1%3Anative-01a867ad668554bea1d8deaf-zip/download?source=1)
 - Delivery: original; ZIP; 613497 bytes
 - Delivery SHA-256: 01a867ad668554bea1d8deaf711f8cf9b768df841960e896a7e02e11b575259b
 

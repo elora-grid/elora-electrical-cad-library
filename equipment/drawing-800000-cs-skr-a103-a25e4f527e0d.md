@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains 800000-CS-SKR-A103.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/trappedkey.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-800000-cs-skr-a103-a25e4f527e0d%3Acad-800000-cs-skr-a103-dwg-a8fbc82cc59f80/download?source=1)
 - Archive member: 800000-CS-SKR-A103.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains 800000-CS-SKR-A105.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/trappedkey.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-800000-cs-skr-a103-a25e4f527e0d%3Acad-800000-cs-skr-a103-dwg-a8fbc82cc59f80/download?source=1)
 - Archive member: 800000-CS-SKR-A105.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

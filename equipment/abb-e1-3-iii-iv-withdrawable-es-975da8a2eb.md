@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002309A1104
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1104&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-3-iii-iv-withdrawable-es-975da8a2eb%3A2ac200f36ad4652a3ae1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e1-3-iii-iv-withdrawable-es-975da8a2eb/2ac200f36ad4652a3ae1)
 - Redistribution: unknown
 - Original SHA-256: 2ac200f36ad4652a3ae11a743a1b7d0e4af294f9c31ac77989ccd9426d735e8c
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:54:16Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1104&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-3-iii-iv-withdrawable-es-975da8a2eb%3A2ac200f36ad4652a3ae1/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1104&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-3-iii-iv-withdrawable-es-975da8a2eb%3A2ac200f36ad4652a3ae1/download?source=1)
 - Delivery: original; PDF; 4518069 bytes
 - Delivery SHA-256: 2ac200f36ad4652a3ae11a743a1b7d0e4af294f9c31ac77989ccd9426d735e8c
 

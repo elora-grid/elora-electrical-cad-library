@@ -37,9 +37,9 @@ Use the manufacturer configuration named SMISSLINE socket end piece right ZLS920
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE socket end piece right ZLS920 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SOCKET%20END%20PIECE%20RIGHT%20ZLS920&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLS920 RECHTS\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS920%20RECHTS_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: SMISSLINE SOCKET END PIECE RIGHT ZLS920 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SOCKET%20END%20PIECE%20RIGHT%20ZLS920&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 39.1 × 148.3 × 26.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SOCKET%20END%20PIECE%20RIGHT%20ZLS920&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE TP\_ZLS920 RECHTS\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-socket-end-piece-right-zls920-68e8e02da9%3Aabb-9286032dea1b0deaa756/download?source=1))
+- Source document: SMISSLINE SOCKET END PIECE RIGHT ZLS920 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-socket-end-piece-right-zls920-68e8e02da9%3Aabb-7d2bbf04cba893604123/download?source=1))
+- Source-model envelope: 39.1 × 148.3 × 26.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-socket-end-piece-right-zls920-68e8e02da9%3Aabb-7d2bbf04cba893604123/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SOCKET%20END%20PIECE%20RIGHT%20ZLS920&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS920%20RECHTS_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-socket-end-piece-right-zls920-68e8e02da9%3Aabb-9286032dea1b0deaa756/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-socket-end-piece-right-zls920-68e8e02da9/abb-9286032dea1b0deaa756)
 - Redistribution: unknown
 - Original SHA-256: e281531bed6057a6acc1500bb36fd7ca0eb6e1108050b69ea2fa8229baf2e543
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS920%20RECHTS_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS920%20RECHTS_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-socket-end-piece-right-zls920-68e8e02da9%3Aabb-9286032dea1b0deaa756/download?source=1)
 - Delivery: original; DXF; 1220067 bytes
 - Delivery SHA-256: e281531bed6057a6acc1500bb36fd7ca0eb6e1108050b69ea2fa8229baf2e543
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SOCKET%20END%20PIECE%20RIGHT%20ZLS920&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-socket-end-piece-right-zls920-68e8e02da9%3Aabb-7d2bbf04cba893604123/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-socket-end-piece-right-zls920-68e8e02da9/abb-7d2bbf04cba893604123)
 - Redistribution: unknown
 - Original SHA-256: 5af938db20ee8f74ea1565afcd71dfaa9d764fb1e2e8fc1fa146c0787d1d1943
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SOCKET%20END%20PIECE%20RIGHT%20ZLS920&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20SOCKET%20END%20PIECE%20RIGHT%20ZLS920&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-socket-end-piece-right-zls920-68e8e02da9%3Aabb-7d2bbf04cba893604123/download?source=1)
 - Delivery: original; STEP; 638973 bytes
 - Delivery SHA-256: 5af938db20ee8f74ea1565afcd71dfaa9d764fb1e2e8fc1fa146c0787d1d1943
 

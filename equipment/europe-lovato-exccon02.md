@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dwg drawings
-- [Official source](https://catalogue.lovatoelectric.com/de_de/Product/GetDocument?doc=CAD%5C2D%20Drawings%5C2d_EXCCON02.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-exccon02%3Aeurope-lovato-exccon02-260161752896/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/europe-lovato-exccon02/europe-lovato-exccon02-260161752896)
 - Redistribution: unknown
 - Original SHA-256: 11398c47323d171d1f07ae5bf71d632c1d8704496921f1c57d5018e24609b4d2
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (2d\_EXCCON02.dwg).
-- [Official source](https://catalogue.lovatoelectric.com/de_de/Product/GetDocument?doc=CAD%5C2D%20Drawings%5C2d_EXCCON02.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-exccon02%3Aeurope-lovato-exccon02-260161752896/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 11398c47323d171d1f07ae5bf71d632c1d8704496921f1c57d5018e24609b4d2
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STP
 - Purpose: 3D step drawings
-- [Official source](https://catalogue.lovatoelectric.com/de_de/Product/GetDocument?doc=CAD%5C3D%20Drawings%5C3d_EXCCON02.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-lovato-exccon02%3Aeurope-lovato-exccon02-610d64b7f087/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/europe-lovato-exccon02/europe-lovato-exccon02-610d64b7f087)
 - Redistribution: unknown
 - Original SHA-256: 57cda641009cc5ab3f4516640445bbc7d44c836dfe372658fcbc9791631f3b04

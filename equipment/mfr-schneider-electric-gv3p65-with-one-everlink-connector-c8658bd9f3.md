@@ -38,9 +38,9 @@ Use the manufacturer configuration named GV3P65 WITH ONE EVERLINK CONNECTOR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: GV3P65 WITH ONE EVERLINK CONNECTOR ([source](https://www.se.com/us/en/download/document/GV3P80_3D-CAD/))
-- Source document: GV3P80\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV3P80_2D-front.dxf&p_Doc_Ref=GV3P80_3D-CAD&p_enDocType=CAD))
-- Source document: GV3P80\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV3P80_3D-simplified.stp&p_Doc_Ref=GV3P80_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54.8 × 132.3 × 136.2 mm ([source](https://download.se.com/files?p_File_Name=GV3P80_3D-simplified.stp&p_Doc_Ref=GV3P80_3D-CAD&p_enDocType=CAD))
+- Source document: GV3P80\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gv3p65-with-one-everlink-connector-c8658bd9f3%3Ase-3a0d5ae13cd278ada015/download?source=1))
+- Source document: GV3P80\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gv3p65-with-one-everlink-connector-c8658bd9f3%3Ase-3bbba91109a273893ddd/download?source=1))
+- Source-model envelope: 54.8 × 132.3 × 136.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gv3p65-with-one-everlink-connector-c8658bd9f3%3Ase-3bbba91109a273893ddd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GV3P80_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV3P80_2D-front.dxf&p_Doc_Ref=GV3P80_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gv3p65-with-one-everlink-connector-c8658bd9f3%3Ase-3a0d5ae13cd278ada015/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-gv3p65-with-one-everlink-connector-c8658bd9f3/se-3a0d5ae13cd278ada015)
 - Redistribution: unknown
 - Original SHA-256: 6bd094921a75102fd520f61984fd6052356ed3c49f4b93eb95ca79ee6a1b6d04
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV3P80_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV3P80_2D-front.dxf&p_Doc_Ref=GV3P80_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gv3p65-with-one-everlink-connector-c8658bd9f3%3Ase-3a0d5ae13cd278ada015/download?source=1)
 - Delivery: original; DXF; 57159 bytes
 - Delivery SHA-256: 6bd094921a75102fd520f61984fd6052356ed3c49f4b93eb95ca79ee6a1b6d04
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV3P80_3D-simplified.stp&p_Doc_Ref=GV3P80_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gv3p65-with-one-everlink-connector-c8658bd9f3%3Ase-3bbba91109a273893ddd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-gv3p65-with-one-everlink-connector-c8658bd9f3/se-3bbba91109a273893ddd)
 - Redistribution: unknown
 - Original SHA-256: 6aa92be18438819f82d84f9e00e914eb35df2b6a626ae4427e8e1ef287068f8d
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV3P80_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV3P80_3D-simplified.stp&p_Doc_Ref=GV3P80_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-gv3p65-with-one-everlink-connector-c8658bd9f3%3Ase-3bbba91109a273893ddd/download?source=1)
 - Delivery: source-bundle; ZIP; 395375 bytes
 - Delivery SHA-256: 611d58af705f1f21facdbe81a56abcd4069079c34640f0c5d6770367a0927fe0
 

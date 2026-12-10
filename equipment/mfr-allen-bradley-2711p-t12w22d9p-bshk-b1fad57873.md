@@ -36,7 +36,7 @@ Use the manufacturer configuration named 2711P T12W22D9P BSHK.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 2711P T12W22D9P BSHK ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 354 × 92.5 × 260 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-2711P-T12W22D9P-BSHK-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 354 × 92.5 × 260 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2711p-t12w22d9p-bshk-b1fad57873%3Anhp-196995/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-2711P-T12W22D9P-BSHK-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2711p-t12w22d9p-bshk-b1fad57873%3Anhp-196991/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2711p-t12w22d9p-bshk-b1fad57873/nhp-196991)
 - Redistribution: unknown
 - Original SHA-256: 51a7eae578fca6223aacd37da7511e640ac25349a0d033a1e55025167f754420
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:22:24.813361+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-2711P-T12W22D9P-BSHK-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2711p-t12w22d9p-bshk-b1fad57873%3Anhp-196991/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-2711P-T12W22D9P-BSHK-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2711p-t12w22d9p-bshk-b1fad57873%3Anhp-196991/download?source=1)
 - Delivery: original; DXF; 2452473 bytes
 - Delivery SHA-256: 51a7eae578fca6223aacd37da7511e640ac25349a0d033a1e55025167f754420
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-2711P-T12W22D9P-BSHK-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2711p-t12w22d9p-bshk-b1fad57873%3Anhp-196995/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-2711p-t12w22d9p-bshk-b1fad57873/nhp-196995)
 - Redistribution: unknown
 - Original SHA-256: fab8beff89676afa693c384ea4e80f18291942dadc221449caf3f5f9399bf0a6
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:17:34.795593+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-2711P-T12W22D9P-BSHK-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2711p-t12w22d9p-bshk-b1fad57873%3Anhp-196995/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-2711P-T12W22D9P-BSHK-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-2711p-t12w22d9p-bshk-b1fad57873%3Anhp-196995/download?source=1)
 - Delivery: original; ZIP; 1857164 bytes
 - Delivery SHA-256: fab8beff89676afa693c384ea4e80f18291942dadc221449caf3f5f9399bf0a6
 

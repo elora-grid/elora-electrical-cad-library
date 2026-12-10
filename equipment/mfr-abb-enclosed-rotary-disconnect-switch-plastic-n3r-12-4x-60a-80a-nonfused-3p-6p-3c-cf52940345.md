@@ -36,8 +36,8 @@ Use the manufacturer configuration named Enclosed Rotary Disconnect Switch , Pla
 
 - Manufacturer drawing identity: Enclosed Rotary Disconnect Switch , Plastic, N3R/12/4X, 60A/80A NonFused 3P/6P/3C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920113D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920113D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC920113D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920113D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC920113D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920113D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC920113D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-60a-80a-nonfused-3p-6p-3c-cf52940345%3Aabb-47f1c1e081eeb69cd104/download?source=1))
+- Source document: 1SQC920113D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-60a-80a-nonfused-3p-6p-3c-cf52940345%3Aabb-7f9599ced9ab537d9031/download?source=1))
 
 ## What the equipment does
 
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920113D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-60a-80a-nonfused-3p-6p-3c-cf52940345%3Aabb-47f1c1e081eeb69cd104/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-60a-80a-nonfused-3p-6p-3c-cf52940345/abb-47f1c1e081eeb69cd104)
 - Redistribution: unknown
 - Original SHA-256: 5d94a48d5bb0cdad19250a18d4b4526621e6d3e6a1263ebbd377e63db700ba81
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920113D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920113D0201&LanguageCode=en&DocumentPartId=CAD&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-60a-80a-nonfused-3p-6p-3c-cf52940345%3Aabb-47f1c1e081eeb69cd104/download?source=1)
 - Delivery: source-bundle; ZIP; 570137 bytes
 - Delivery SHA-256: f369b08dbb138c6cf5c216ede8dc6d03da6b5990d4e313a31e978ec5a1851e9f
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920113D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-60a-80a-nonfused-3p-6p-3c-cf52940345%3Aabb-7f9599ced9ab537d9031/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-60a-80a-nonfused-3p-6p-3c-cf52940345/abb-7f9599ced9ab537d9031)
 - Redistribution: unknown
 - Original SHA-256: 6b090ba41195852611c64fda881935c887a749b7563eab8229426732048b30a1
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920113D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920113D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-60a-80a-nonfused-3p-6p-3c-cf52940345%3Aabb-7f9599ced9ab537d9031/download?source=1)
 - Delivery: original; PDF; 665830 bytes
 - Delivery SHA-256: 6b090ba41195852611c64fda881935c887a749b7563eab8229426732048b30a1
 

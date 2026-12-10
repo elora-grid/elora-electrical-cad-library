@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/421000.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-421000%3Anative-0fd7adc257fc7d8e88207aa2-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-421000/native-0fd7adc257fc7d8e88207aa2-dwg)
 - Redistribution: unknown
 - Original SHA-256: 0fd7adc257fc7d8e88207aa23470eb64440ca32074395feeaa91752a74bdef9c
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/commande-rotative-standard-directe-pour-dpx3250-ou-dpx3160-magnetothermique-sans-differentiel)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/421000.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-421000%3Anative-0fd7adc257fc7d8e88207aa2-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/commande-rotative-standard-directe-pour-dpx3250-ou-dpx3160-magnetothermique-sans-differentiel)
 - Delivery: original; DWG; 74570 bytes
 - Delivery SHA-256: 0fd7adc257fc7d8e88207aa23470eb64440ca32074395feeaa91752a74bdef9c

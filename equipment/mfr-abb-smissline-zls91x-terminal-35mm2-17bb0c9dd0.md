@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE ZLS91X terminal 35mm2.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE ZLS91X terminal 35mm2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS913_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLS913\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS913_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZLS913\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls91x-terminal-35mm2-17bb0c9dd0%3Aabb-fe12f2d38997ba0bf21e/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS913_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls91x-terminal-35mm2-17bb0c9dd0%3Aabb-fe12f2d38997ba0bf21e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-zls91x-terminal-35mm2-17bb0c9dd0/abb-fe12f2d38997ba0bf21e)
 - Redistribution: unknown
 - Original SHA-256: a6cf8958b1fecda6ee89f2f2cfc983ff6f4b7060bce8ef8eace997e00ba4d99e
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS913_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS913_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls91x-terminal-35mm2-17bb0c9dd0%3Aabb-fe12f2d38997ba0bf21e/download?source=1)
 - Delivery: original; DXF; 1030804 bytes
 - Delivery SHA-256: a6cf8958b1fecda6ee89f2f2cfc983ff6f4b7060bce8ef8eace997e00ba4d99e
 

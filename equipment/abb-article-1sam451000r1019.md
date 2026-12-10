@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://stoklink.com/cdn/shop/files/abb-1SAM400401F0001.pdf?v=17041689959609830344)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam451000r1019%3Anative-25add19214d7a18ffe134f9f-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-1sam451000r1019/native-25add19214d7a18ffe134f9f-pdf)
 - Redistribution: unknown
 - Original SHA-256: 25add19214d7a18ffe134f9f331a4d86c3c253aeac2dd83ac7ad3acaaf4fed4c
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://new.abb.com/products/1SAM451000R1019/ms165-80)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://stoklink.com/cdn/shop/files/abb-1SAM400401F0001.pdf?v=17041689959609830344)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam451000r1019%3Anative-25add19214d7a18ffe134f9f-pdf/download?source=1)
 - [Rights evidence](https://new.abb.com/products/1SAM451000R1019/ms165-80)
 - Delivery: original; PDF; 222061 bytes
 - Delivery SHA-256: 25add19214d7a18ffe134f9f331a4d86c3c253aeac2dd83ac7ad3acaaf4fed4c

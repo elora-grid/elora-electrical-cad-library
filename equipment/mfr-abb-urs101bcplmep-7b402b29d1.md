@@ -36,7 +36,7 @@ URS101BCPLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: URS101BCPLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=URS101BCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: URS101BCPLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=URS101BCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: URS101BCPLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=URS101BCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: URS101BCPLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-urs101bcplmep-7b402b29d1%3Aabb-0f8e65cb7e83da7cc014/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=URS101BCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-urs101bcplmep-7b402b29d1%3Aabb-0f8e65cb7e83da7cc014/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-urs101bcplmep-7b402b29d1/abb-0f8e65cb7e83da7cc014)
 - Redistribution: unknown
 - Original SHA-256: 1e1e1f9fb575ee9d0c8071ac46fda995e3a0d2fffd01cb2fe3dce4851ba9caee
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=URS101BCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=URS101BCPLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-urs101bcplmep-7b402b29d1%3Aabb-0f8e65cb7e83da7cc014/download?source=1)
 - Delivery: original; PDF; 135053 bytes
 - Delivery SHA-256: 1e1e1f9fb575ee9d0c8071ac46fda995e3a0d2fffd01cb2fe3dce4851ba9caee
 

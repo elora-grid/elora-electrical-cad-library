@@ -36,7 +36,7 @@ Dimension Drawing BER16-4
 
 - Manufacturer configuration: Dimension Drawing BER16-4 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505033D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: BER16-4 connection set for AF09...AF16 reversing contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505033D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB505033D3501.PDF; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505033D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SBB505033D3501.PDF; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ber16-4-connection-set-for-af09-af16-reversing-contactors-4b75f26447%3Aabb-fdab8ba8a1308b9f4f59/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505033D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ber16-4-connection-set-for-af09-af16-reversing-contactors-4b75f26447%3Aabb-fdab8ba8a1308b9f4f59/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ber16-4-connection-set-for-af09-af16-reversing-contactors-4b75f26447/abb-fdab8ba8a1308b9f4f59)
 - Redistribution: unknown
 - Original SHA-256: cebf751e00d248801a389784be2bed2147a322da7bc06d5d0aa52437278b0b29
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505033D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505033D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ber16-4-connection-set-for-af09-af16-reversing-contactors-4b75f26447%3Aabb-fdab8ba8a1308b9f4f59/download?source=1)
 - Delivery: original; PDF; 210876 bytes
 - Delivery SHA-256: cebf751e00d248801a389784be2bed2147a322da7bc06d5d0aa52437278b0b29
 

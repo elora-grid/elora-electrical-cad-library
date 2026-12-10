@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT CRN - NSYEDCO - 2 terminal blo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT CRN - NSYEDCO - 2 terminal block rail supports ([source](https://www.se.com/us/en/download/document/NSYEDCO_3D-CAD/))
-- Source document: NSYEDCO\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYEDCO_2D-front.dxf&p_Doc_Ref=NSYEDCO_3D-CAD&p_enDocType=CAD))
-- Source document: NSYEDCO\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYEDCO_3D-Simplified.stp&p_Doc_Ref=NSYEDCO_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 20 × 34.7 × 58.2 mm ([source](https://download.se.com/files?p_File_Name=NSYEDCO_3D-Simplified.stp&p_Doc_Ref=NSYEDCO_3D-CAD&p_enDocType=CAD))
+- Source document: NSYEDCO\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsyedco-2-terminal-block-rail-supports-34e0d3c45f%3Ase-581769742e96e4ead446/download?source=1))
+- Source document: NSYEDCO\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsyedco-2-terminal-block-rail-supports-34e0d3c45f%3Ase-3b726ae0b1c248818e91/download?source=1))
+- Source-model envelope: 20 × 34.7 × 58.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsyedco-2-terminal-block-rail-supports-34e0d3c45f%3Ase-3b726ae0b1c248818e91/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYEDCO_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYEDCO_2D-front.dxf&p_Doc_Ref=NSYEDCO_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsyedco-2-terminal-block-rail-supports-34e0d3c45f%3Ase-581769742e96e4ead446/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-nsyedco-2-terminal-block-rail-supports-34e0d3c45f/se-581769742e96e4ead446)
 - Redistribution: unknown
 - Original SHA-256: b06d4e0fb0e4a9a95e0f7df6cafc2621e4039f52a0f1915e230f9c4365f4fcbf
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYEDCO_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYEDCO_2D-front.dxf&p_Doc_Ref=NSYEDCO_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsyedco-2-terminal-block-rail-supports-34e0d3c45f%3Ase-581769742e96e4ead446/download?source=1)
 - Delivery: original; DXF; 19102 bytes
 - Delivery SHA-256: b06d4e0fb0e4a9a95e0f7df6cafc2621e4039f52a0f1915e230f9c4365f4fcbf
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYEDCO_3D-Simplified.stp&p_Doc_Ref=NSYEDCO_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsyedco-2-terminal-block-rail-supports-34e0d3c45f%3Ase-3b726ae0b1c248818e91/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-crn-nsyedco-2-terminal-block-rail-supports-34e0d3c45f/se-3b726ae0b1c248818e91)
 - Redistribution: unknown
 - Original SHA-256: 2eb2b868c48c7c68674a3472897e06f01c7054fcacdc3d64813bf67f2c73daea
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYEDCO_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYEDCO_3D-Simplified.stp&p_Doc_Ref=NSYEDCO_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-crn-nsyedco-2-terminal-block-rail-supports-34e0d3c45f%3Ase-3b726ae0b1c248818e91/download?source=1)
 - Delivery: original; STEP; 42552 bytes
 - Delivery SHA-256: 2eb2b868c48c7c68674a3472897e06f01c7054fcacdc3d64813bf67f2c73daea
 

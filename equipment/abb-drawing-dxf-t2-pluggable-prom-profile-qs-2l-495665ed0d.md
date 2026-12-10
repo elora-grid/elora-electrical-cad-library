@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800021F1500
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1500&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-495665ed0d%3Ab58abb88e79c9dcf552a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-495665ed0d/b58abb88e79c9dcf552a)
 - Redistribution: unknown
 - Original SHA-256: b58abb88e79c9dcf552ae52737e22382d6dcff5b89dd254bbfcc09fdbe8f8d31
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:28:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1500&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-495665ed0d%3Ab58abb88e79c9dcf552a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1500&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-dxf-t2-pluggable-prom-profile-qs-2l-495665ed0d%3Ab58abb88e79c9dcf552a/download?source=1)
 - Delivery: original; PDF; 107083 bytes
 - Delivery SHA-256: b58abb88e79c9dcf552ae52737e22382d6dcff5b89dd254bbfcc09fdbe8f8d31
 

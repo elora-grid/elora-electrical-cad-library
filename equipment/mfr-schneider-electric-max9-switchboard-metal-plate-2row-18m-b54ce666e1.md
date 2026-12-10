@@ -37,9 +37,9 @@ Use the manufacturer configuration named MAX9 Switchboard Metal Plate 2Row 18M.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MAX9 Switchboard Metal Plate 2Row 18M ([source](https://www.se.com/us/en/download/document/MX9EMP218_3D-CAD/))
-- Source document: MX9EMP218\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MX9EMP218_2D-front.dxf&p_Doc_Ref=MX9EMP218_3D-CAD&p_enDocType=CAD))
-- Source document: MX9EMP218\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MX9EMP218_3D-simplified.stp&p_Doc_Ref=MX9EMP218_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 410 × 681.7 × 25 mm ([source](https://download.se.com/files?p_File_Name=MX9EMP218_3D-simplified.stp&p_Doc_Ref=MX9EMP218_3D-CAD&p_enDocType=CAD))
+- Source document: MX9EMP218\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-metal-plate-2row-18m-b54ce666e1%3Ase-85f383a960333c36ab4c/download?source=1))
+- Source document: MX9EMP218\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-metal-plate-2row-18m-b54ce666e1%3Ase-c95a60ee751eca521ca5/download?source=1))
+- Source-model envelope: 410 × 681.7 × 25 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-metal-plate-2row-18m-b54ce666e1%3Ase-c95a60ee751eca521ca5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MX9EMP218_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MX9EMP218_2D-front.dxf&p_Doc_Ref=MX9EMP218_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-metal-plate-2row-18m-b54ce666e1%3Ase-85f383a960333c36ab4c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-metal-plate-2row-18m-b54ce666e1/se-85f383a960333c36ab4c)
 - Redistribution: unknown
 - Original SHA-256: 908e07ba6b2dab994a40f43dd0f1e8782c69afa6813e0e21fe0d49c5a7f41366
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MX9EMP218_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9EMP218_2D-front.dxf&p_Doc_Ref=MX9EMP218_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-metal-plate-2row-18m-b54ce666e1%3Ase-85f383a960333c36ab4c/download?source=1)
 - Delivery: original; DXF; 29719 bytes
 - Delivery SHA-256: 908e07ba6b2dab994a40f43dd0f1e8782c69afa6813e0e21fe0d49c5a7f41366
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MX9EMP218_3D-simplified.stp&p_Doc_Ref=MX9EMP218_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-metal-plate-2row-18m-b54ce666e1%3Ase-c95a60ee751eca521ca5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-max9-switchboard-metal-plate-2row-18m-b54ce666e1/se-c95a60ee751eca521ca5)
 - Redistribution: unknown
 - Original SHA-256: f54ac0b62aaf12c2c536c45370cad1561c0cce71f564fd84611e2bf8e0d27ae6
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MX9EMP218_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MX9EMP218_3D-simplified.stp&p_Doc_Ref=MX9EMP218_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-max9-switchboard-metal-plate-2row-18m-b54ce666e1%3Ase-c95a60ee751eca521ca5/download?source=1)
 - Delivery: source-bundle; ZIP; 59103 bytes
 - Delivery SHA-256: 81db3c44851b76637340106b20f45399cf413e479b173f46ab7f17b52808e7f8
 

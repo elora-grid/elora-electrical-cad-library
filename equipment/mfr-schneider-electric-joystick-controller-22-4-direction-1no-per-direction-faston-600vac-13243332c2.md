@@ -36,9 +36,9 @@ Use the manufacturer configuration named joystick controller - Ø22 4-direction 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: joystick controller - Ø22 4-direction 1NO per direction faston 600VAC ([source](https://www.se.com/us/en/download/document/MCADID0002219_3D-CAD/))
-- Source document: MCADID0002219\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002219_2D-front.dxf&p_Doc_Ref=MCADID0002219_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002219\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002219_3D-simplified.stp&p_Doc_Ref=MCADID0002219_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.8 × 41.2 × 133.6 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002219_3D-simplified.stp&p_Doc_Ref=MCADID0002219_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002219\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-1no-per-direction-faston-600vac-13243332c2%3Ase-49df9aaaaf12132d77ef/download?source=1))
+- Source document: MCADID0002219\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-1no-per-direction-faston-600vac-13243332c2%3Ase-c79b0fd2122179489b5c/download?source=1))
+- Source-model envelope: 29.8 × 41.2 × 133.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-1no-per-direction-faston-600vac-13243332c2%3Ase-c79b0fd2122179489b5c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002219_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002219_2D-front.dxf&p_Doc_Ref=MCADID0002219_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-1no-per-direction-faston-600vac-13243332c2%3Ase-49df9aaaaf12132d77ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-joystick-controller-22-4-direction-1no-per-direction-faston-600vac-13243332c2/se-49df9aaaaf12132d77ef)
 - Redistribution: unknown
 - Original SHA-256: d0db02f6d9cc0692698875dd2e4280b79ba3af58ee1b4cd1b42d6ca2f11730d0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002219_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002219_2D-front.dxf&p_Doc_Ref=MCADID0002219_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-1no-per-direction-faston-600vac-13243332c2%3Ase-49df9aaaaf12132d77ef/download?source=1)
 - Delivery: original; DXF; 27683 bytes
 - Delivery SHA-256: d0db02f6d9cc0692698875dd2e4280b79ba3af58ee1b4cd1b42d6ca2f11730d0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002219_3D-simplified.stp&p_Doc_Ref=MCADID0002219_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-1no-per-direction-faston-600vac-13243332c2%3Ase-c79b0fd2122179489b5c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-joystick-controller-22-4-direction-1no-per-direction-faston-600vac-13243332c2/se-c79b0fd2122179489b5c)
 - Redistribution: unknown
 - Original SHA-256: 60608c5cbd9e60d73787e55a2b5e738f3772b1758a9e18d3bc1572a35e828ddd
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002219_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002219_3D-simplified.stp&p_Doc_Ref=MCADID0002219_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-joystick-controller-22-4-direction-1no-per-direction-faston-600vac-13243332c2%3Ase-c79b0fd2122179489b5c/download?source=1)
 - Delivery: source-bundle; ZIP; 95542 bytes
 - Delivery SHA-256: 29fda43b15e1455245b714ef8ffa61e021e52926ee81ed07576ef53dc3923e9f
 

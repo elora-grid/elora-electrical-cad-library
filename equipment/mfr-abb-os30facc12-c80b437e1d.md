@@ -39,8 +39,8 @@ OS30FACC12.stp, OS30FACC12, 1SCA108813R1001
 
 - Manufacturer configuration: OS30FACC12.stp, OS30FACC12, 1SCA108813R1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACC12.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS30FACC12 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACC12.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS30FACC12.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACC12.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 105.2 × 113 × 104.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACC12.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS30FACC12.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os30facc12-c80b437e1d%3Aabb-e9340d81ff2e32248fad/download?source=1))
+- Source-model envelope: 105.2 × 113 × 104.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os30facc12-c80b437e1d%3Aabb-e9340d81ff2e32248fad/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACC12.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACC12.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os30facc12-c80b437e1d%3Aabb-e9340d81ff2e32248fad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os30facc12-c80b437e1d/abb-e9340d81ff2e32248fad)
 - Redistribution: unknown
 - Original SHA-256: 288d16dd5838a33554bf7092ef8b1475dc219645f74c0f73cc508330521f5556
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACC12.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS30FACC12.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os30facc12-c80b437e1d%3Aabb-e9340d81ff2e32248fad/download?source=1)
 - Delivery: original; STEP; 4347392 bytes
 - Delivery SHA-256: 288d16dd5838a33554bf7092ef8b1475dc219645f74c0f73cc508330521f5556
 

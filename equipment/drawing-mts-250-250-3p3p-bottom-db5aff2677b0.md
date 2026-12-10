@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-250\_250-3P3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-250-250-3p3p-bottom-db5aff2677b0%3Acad-mts-250-250-3p3p-bottom-dwg-81bab8c990f0e6/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-250\_250-3P3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-250-250-3p3p-bottom-db5aff2677b0/cad-mts-250-250-3p3p-bottom-dwg-81bab8c990f0e6)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-250\_250-3P3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-250-250-3p3p-bottom-db5aff2677b0%3Acad-mts-250-250-3p3p-bottom-dwg-81bab8c990f0e6/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-250\_250-3P3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-250-250-3p3p-bottom-db5aff2677b0/cad-mts-250-250-3p3p-front-dwg-b7d4792fe5fa5f)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-250\_250-3P3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-250-250-3p3p-bottom-db5aff2677b0%3Acad-mts-250-250-3p3p-bottom-dwg-81bab8c990f0e6/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-250\_250-3P3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-250-250-3p3p-bottom-db5aff2677b0/cad-mts-250-250-3p3p-top-dwg-aee12b127810e3)
 - Redistribution: unknown

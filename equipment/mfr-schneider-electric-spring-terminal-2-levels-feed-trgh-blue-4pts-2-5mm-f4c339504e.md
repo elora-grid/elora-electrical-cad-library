@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spring terminal, 2 Levels, Feed-trgh bl
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spring terminal, 2 Levels, Feed-trgh blue, 4pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010523_3D-CAD/))
-- Source document: MCADPE0010523\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010523_2D-front.dxf&p_Doc_Ref=MCADPE0010523_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010523\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010523_3D-simplified.stp&p_Doc_Ref=MCADPE0010523_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.2 × 78 × 53 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010523_3D-simplified.stp&p_Doc_Ref=MCADPE0010523_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010523\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-feed-trgh-blue-4pts-2-5mm-f4c339504e%3Ase-927bec79e843fa091e94/download?source=1))
+- Source document: MCADPE0010523\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-feed-trgh-blue-4pts-2-5mm-f4c339504e%3Ase-ed86771eaff8ce2850a6/download?source=1))
+- Source-model envelope: 5.2 × 78 × 53 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-feed-trgh-blue-4pts-2-5mm-f4c339504e%3Ase-ed86771eaff8ce2850a6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010523_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010523_2D-front.dxf&p_Doc_Ref=MCADPE0010523_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-feed-trgh-blue-4pts-2-5mm-f4c339504e%3Ase-927bec79e843fa091e94/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-2-levels-feed-trgh-blue-4pts-2-5mm-f4c339504e/se-927bec79e843fa091e94)
 - Redistribution: unknown
 - Original SHA-256: b83d237e556a47aea3df37b6f5c89083a71cb20f886d6138199ba8c30a2a3a42
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010523_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010523_2D-front.dxf&p_Doc_Ref=MCADPE0010523_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-feed-trgh-blue-4pts-2-5mm-f4c339504e%3Ase-927bec79e843fa091e94/download?source=1)
 - Delivery: original; DXF; 45690 bytes
 - Delivery SHA-256: b83d237e556a47aea3df37b6f5c89083a71cb20f886d6138199ba8c30a2a3a42
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010523_3D-simplified.stp&p_Doc_Ref=MCADPE0010523_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-feed-trgh-blue-4pts-2-5mm-f4c339504e%3Ase-ed86771eaff8ce2850a6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-2-levels-feed-trgh-blue-4pts-2-5mm-f4c339504e/se-ed86771eaff8ce2850a6)
 - Redistribution: unknown
 - Original SHA-256: dc5757a243ab6239fc8264fba549f344b97bcd0bcab72e98c01ef105c89d3c36
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010523_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010523_3D-simplified.stp&p_Doc_Ref=MCADPE0010523_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-2-levels-feed-trgh-blue-4pts-2-5mm-f4c339504e%3Ase-ed86771eaff8ce2850a6/download?source=1)
 - Delivery: source-bundle; ZIP; 71184 bytes
 - Delivery SHA-256: 8a95777bbb83a45e806d7ce5ff89e3a5ed207bff1ab0cbeea57d44a0a3fe8c92
 

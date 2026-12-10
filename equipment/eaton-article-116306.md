@@ -2,7 +2,7 @@
 
 Eaton NZMH2-A250-FIA30-BT — Circuit-breaker, 3p, 250A, box terminals, +residual current circuit-breaker, 30mA, AC/DC sensitive. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116306) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-116306.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-116306.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116306) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-116306.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-116306.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116306)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 116306 ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
-- Manufacturer type: NZMH2-A250-FIA30-BT ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
+- Manufacturer reference: 116306 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116306))
+- Manufacturer type: NZMH2-A250-FIA30-BT ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116306))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116306))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p-fia30-bt.stp to place the 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116306)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p-fia30-bt.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-116306%3Anative-399202e5dcd266e1c3d8b600-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-116306/native-399202e5dcd266e1c3d8b600-step)
 - Redistribution: unknown
 - Original SHA-256: 399202e5dcd266e1c3d8b600035f38d98fabacbc50b5962d95f95c4300c874f5
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p-fia30-bt.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-116306%3Anative-399202e5dcd266e1c3d8b600-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p-fia30-bt.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-116306%3Anative-399202e5dcd266e1c3d8b600-step/download?source=1)
 - Delivery: source-bundle; ZIP; 107435 bytes
 - Delivery SHA-256: 03e2d3745c8893e788b83432ae1551da8081bc35949a9da809fdbf756b11d94d
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p-fia30-bt.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-116306%3Anative-68098169dd5707857306e3aa-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-116306/native-68098169dd5707857306e3aa-dwg)
 - Redistribution: unknown
 - Original SHA-256: 68098169dd5707857306e3aa31feee8b17a3a0e6383bf458a0b70d7b23f02e5b
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p-fia30-bt.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-116306%3Anative-68098169dd5707857306e3aa-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p-fia30-bt.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-116306%3Anative-68098169dd5707857306e3aa-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 441109 bytes
 - Delivery SHA-256: d4751476f4aa5e90e8e8e87c57950d1033e3703ef5979c8825ca87039e9fa9b3
 

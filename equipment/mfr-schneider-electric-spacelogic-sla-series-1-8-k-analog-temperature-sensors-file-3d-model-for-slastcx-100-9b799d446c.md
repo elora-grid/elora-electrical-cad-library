@@ -38,8 +38,8 @@ The SpaceLogic SLA Series of 1.8 kΩ temperature sensors for living space is a f
 
 - Manufacturer configuration: The SpaceLogic SLA Series of 1.8 kΩ temperature sensors for living space is a flexible multisensor platform for use with Schneider Electric controllers designed to accept 4 to 20mA, 0 to 5Vdc or 0 ([source](https://www.se.com/us/en/download/document/CAD_LSA-SLASTC2-3D-SIMP/))
 - Manufacturer drawing identity: SpaceLogic SLA Series 1.8 kΩ Analog Temperature Sensors, File (3D Model) for SLASTCX-100 ([source](https://www.se.com/us/en/download/document/CAD_LSA-SLASTC2-3D-SIMP/))
-- Source document: CAD\_LSA-SLASTC2-3D-SIMP; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=CAD_LSA-SLASTC2-3D-SIMP&p_enDocType=CAD))
-- Source-model envelope: 85 × 115.9 × 23.6 mm ([source](https://download.se.com/files?p_Doc_Ref=CAD_LSA-SLASTC2-3D-SIMP&p_enDocType=CAD))
+- Source document: CAD\_LSA-SLASTC2-3D-SIMP; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-sla-series-1-8-k-analog-temperature-sensors-file-3d-model-for-slastcx-100-9b799d446c%3Ase-60b942c9bdbd762eb9f4/download?source=1))
+- Source-model envelope: 85 × 115.9 × 23.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-sla-series-1-8-k-analog-temperature-sensors-file-3d-model-for-slastcx-100-9b799d446c%3Ase-60b942c9bdbd762eb9f4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/CAD_LSA-SLASTC2-3D-SIMP/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=CAD_LSA-SLASTC2-3D-SIMP&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-sla-series-1-8-k-analog-temperature-sensors-file-3d-model-for-slastcx-100-9b799d446c%3Ase-60b942c9bdbd762eb9f4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-sla-series-1-8-k-analog-temperature-sensors-file-3d-model-for-slastcx-100-9b799d446c/se-60b942c9bdbd762eb9f4)
 - Redistribution: unknown
 - Original SHA-256: 1c807a789f60b788b0db2e0bb5ac8f089f6ca8d033ef2a101006873525ff6cd1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/CAD_LSA-SLASTC2-3D-SIMP/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=CAD_LSA-SLASTC2-3D-SIMP&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-sla-series-1-8-k-analog-temperature-sensors-file-3d-model-for-slastcx-100-9b799d446c%3Ase-60b942c9bdbd762eb9f4/download?source=1)
 - Delivery: source-bundle; ZIP; 637811 bytes
 - Delivery SHA-256: 47cbde1d1a5feea5ce945756b6a99fe322cc2f9b921240ade472683b33ae9793
 

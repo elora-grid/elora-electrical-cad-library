@@ -37,9 +37,9 @@ Use the manufacturer configuration named Active harmonic filter 60 amp 208-240 V
 
 - Manufacturer drawing identity: Active harmonic filter 60 amp 208-240 VAC IP00 Enclosure ([source](https://www.se.com/us/en/download/document/PCSP060D2IP00_3D-CAD/))
 - Named ingress-protection rating: IP00 ([source](https://www.se.com/us/en/download/document/PCSP060D2IP00_3D-CAD/))
-- Source document: PCSP060D2IP00\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PCSP060D2IP00_2D-front.dxf&p_Doc_Ref=PCSP060D2IP00_3D-CAD&p_enDocType=CAD))
-- Source document: PCSP060D2IP00\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PCSP060D2IP00_3D-simplified.stp&p_Doc_Ref=PCSP060D2IP00_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 425 × 1300 × 371 mm ([source](https://download.se.com/files?p_File_Name=PCSP060D2IP00_3D-simplified.stp&p_Doc_Ref=PCSP060D2IP00_3D-CAD&p_enDocType=CAD))
+- Source document: PCSP060D2IP00\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-60-amp-208-240-vac-ip00-enclosure-5e78dedbc0%3Ase-a452118387a4636fdbb8/download?source=1))
+- Source document: PCSP060D2IP00\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-60-amp-208-240-vac-ip00-enclosure-5e78dedbc0%3Ase-d21f2fc5757a793b60ab/download?source=1))
+- Source-model envelope: 425 × 1300 × 371 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-60-amp-208-240-vac-ip00-enclosure-5e78dedbc0%3Ase-d21f2fc5757a793b60ab/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/PCSP060D2IP00_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=PCSP060D2IP00_2D-front.dxf&p_Doc_Ref=PCSP060D2IP00_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-60-amp-208-240-vac-ip00-enclosure-5e78dedbc0%3Ase-a452118387a4636fdbb8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-active-harmonic-filter-60-amp-208-240-vac-ip00-enclosure-5e78dedbc0/se-a452118387a4636fdbb8)
 - Redistribution: unknown
 - Original SHA-256: 1df1a620bc68c196acc964a8d864ec2b2d5dfcb109a450732480c410845f0627
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PCSP060D2IP00_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PCSP060D2IP00_2D-front.dxf&p_Doc_Ref=PCSP060D2IP00_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-60-amp-208-240-vac-ip00-enclosure-5e78dedbc0%3Ase-a452118387a4636fdbb8/download?source=1)
 - Delivery: original; DXF; 106416 bytes
 - Delivery SHA-256: 1df1a620bc68c196acc964a8d864ec2b2d5dfcb109a450732480c410845f0627
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=PCSP060D2IP00_3D-simplified.stp&p_Doc_Ref=PCSP060D2IP00_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-60-amp-208-240-vac-ip00-enclosure-5e78dedbc0%3Ase-d21f2fc5757a793b60ab/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-active-harmonic-filter-60-amp-208-240-vac-ip00-enclosure-5e78dedbc0/se-d21f2fc5757a793b60ab)
 - Redistribution: unknown
 - Original SHA-256: cd38aa288dda33e84ac043ec615ec41c00b0b9c26a335a58200d18cfd56a3650
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PCSP060D2IP00_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PCSP060D2IP00_3D-simplified.stp&p_Doc_Ref=PCSP060D2IP00_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-60-amp-208-240-vac-ip00-enclosure-5e78dedbc0%3Ase-d21f2fc5757a793b60ab/download?source=1)
 - Delivery: source-bundle; ZIP; 189195 bytes
 - Delivery SHA-256: 735c44c869d10eb07a13ca76ce863f0122e6cc02be04bb9331bc1deab4a44b2c
 

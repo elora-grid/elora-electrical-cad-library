@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys F standard & latching contactors 
 
 - Manufacturer drawing identity: TeSys F standard & latching contactors - 3P (3NO) - 500 A - AC-3 ([source](https://www.se.com/us/en/download/document/MCADPP0003386_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0003386_3D-CAD/))
-- Source document: MCADPP0003386\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003386_2D-front.dxf&p_Doc_Ref=MCADPP0003386_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003386\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003386_3D-simplified.stp&p_Doc_Ref=MCADPP0003386_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 233.1 × 232 × 238 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003386_3D-simplified.stp&p_Doc_Ref=MCADPP0003386_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003386\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-standard-latching-contactors-3p-3no-500-a-ac-3-4af93bc376%3Ase-c7c27fae33dacbbfe4b2/download?source=1))
+- Source document: MCADPP0003386\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-standard-latching-contactors-3p-3no-500-a-ac-3-4af93bc376%3Ase-2830d1afd8b10c5894ad/download?source=1))
+- Source-model envelope: 233.1 × 232 × 238 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-standard-latching-contactors-3p-3no-500-a-ac-3-4af93bc376%3Ase-2830d1afd8b10c5894ad/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003386_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003386_2D-front.dxf&p_Doc_Ref=MCADPP0003386_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-standard-latching-contactors-3p-3no-500-a-ac-3-4af93bc376%3Ase-c7c27fae33dacbbfe4b2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-standard-latching-contactors-3p-3no-500-a-ac-3-4af93bc376/se-c7c27fae33dacbbfe4b2)
 - Redistribution: unknown
 - Original SHA-256: 42feda0e07a5ff46e0c1438621e668638d00394ac008943e004db43c615f9640
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003386_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003386_2D-front.dxf&p_Doc_Ref=MCADPP0003386_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-standard-latching-contactors-3p-3no-500-a-ac-3-4af93bc376%3Ase-c7c27fae33dacbbfe4b2/download?source=1)
 - Delivery: original; DXF; 28250 bytes
 - Delivery SHA-256: 42feda0e07a5ff46e0c1438621e668638d00394ac008943e004db43c615f9640
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003386_3D-simplified.stp&p_Doc_Ref=MCADPP0003386_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-standard-latching-contactors-3p-3no-500-a-ac-3-4af93bc376%3Ase-2830d1afd8b10c5894ad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-standard-latching-contactors-3p-3no-500-a-ac-3-4af93bc376/se-2830d1afd8b10c5894ad)
 - Redistribution: unknown
 - Original SHA-256: 0300bdd677d8647932015648bb51a0caa86a0f70497f37e36b643b758218a19c
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003386_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003386_3D-simplified.stp&p_Doc_Ref=MCADPP0003386_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-standard-latching-contactors-3p-3no-500-a-ac-3-4af93bc376%3Ase-2830d1afd8b10c5894ad/download?source=1)
 - Delivery: source-bundle; ZIP; 93809 bytes
 - Delivery SHA-256: 589ca880fdcf9610945643308584021c402ced381afb760139bb76277bbc89d6
 

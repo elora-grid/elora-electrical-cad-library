@@ -37,7 +37,7 @@ Use the manufacturer configuration named NHP MD6MD11 MCBs.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NHP MD6MD11 MCBs ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 17.6 × 74.6 × 92.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NHP-MD6MD11-MCBs-3D-CAD-Block.stp))
+- Source-model envelope: 17.6 × 74.6 × 92.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6md11-mcbs-1efea0e552%3Anhp-179705/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NHP-MD6MD11-MCBs-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6md11-mcbs-1efea0e552%3Anhp-179705/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6md11-mcbs-1efea0e552/nhp-179705)
 - Redistribution: unknown
 - Original SHA-256: 31796504f6bc70fffdefb88f46d178facb81579248e23c35bdbd61b4c5f96952
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:14:45.793676+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NHP-MD6MD11-MCBs-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6md11-mcbs-1efea0e552%3Anhp-179705/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NHP-MD6MD11-MCBs-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6md11-mcbs-1efea0e552%3Anhp-179705/download?source=1)
 - Delivery: original; STEP; 1605147 bytes
 - Delivery SHA-256: 31796504f6bc70fffdefb88f46d178facb81579248e23c35bdbd61b4c5f96952
 

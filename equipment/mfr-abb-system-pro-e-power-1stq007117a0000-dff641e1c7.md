@@ -39,8 +39,8 @@ IP40 BLIND TOP/BOTTOM W=600MM D=200MM - 3D DRAWING
 
 - Manufacturer configuration: IP40 BLIND TOP/BOTTOM W=600MM D=200MM - 3D DRAWING ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000356&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: System pro E power - 1STQ007117A0000 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000356&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1STD000356; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000356&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 681 × 281 × 26.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000356&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1STD000356; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007117a0000-dff641e1c7%3Aabb-fcae3d36cd637e01c557/download?source=1))
+- Source-model envelope: 681 × 281 × 26.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007117a0000-dff641e1c7%3Aabb-fcae3d36cd637e01c557/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000356&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000356&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007117a0000-dff641e1c7%3Aabb-fcae3d36cd637e01c557/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-system-pro-e-power-1stq007117a0000-dff641e1c7/abb-fcae3d36cd637e01c557)
 - Redistribution: unknown
 - Original SHA-256: e9bdd238c3b17057bf2209d9248146db194b2df6f01e19fbc8cdd0507a5bdae1
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000356&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000356&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-system-pro-e-power-1stq007117a0000-dff641e1c7%3Aabb-fcae3d36cd637e01c557/download?source=1)
 - Delivery: original; STEP; 206620 bytes
 - Delivery SHA-256: e9bdd238c3b17057bf2209d9248146db194b2df6f01e19fbc8cdd0507a5bdae1
 

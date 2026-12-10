@@ -36,9 +36,9 @@ Use the manufacturer configuration named Chassis slide plates for breaker - ComP
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Chassis slide plates for breaker - ComPact NSX 100-160-250 withdrawable - 2-3-4 poles ([source](https://www.se.com/us/en/download/document/LV429283_3D-CAD/))
-- Source document: LV429283\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LV429283_2D-front.dxf&p_Doc_Ref=LV429283_3D-CAD&p_enDocType=CAD))
-- Source document: LV429283\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LV429283_3D-simplified.stp&p_Doc_Ref=LV429283_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 105.3 × 185.5 × 170 mm ([source](https://download.se.com/files?p_File_Name=LV429283_3D-simplified.stp&p_Doc_Ref=LV429283_3D-CAD&p_enDocType=CAD))
+- Source document: LV429283\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-slide-plates-for-breaker-compact-nsx-100-160-250-withdrawable-2-3-4-poles-a6071095b1%3Ase-baaa42b8993cd5b7cb3e/download?source=1))
+- Source document: LV429283\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-slide-plates-for-breaker-compact-nsx-100-160-250-withdrawable-2-3-4-poles-a6071095b1%3Ase-873092818a0efcc48d4b/download?source=1))
+- Source-model envelope: 105.3 × 185.5 × 170 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-slide-plates-for-breaker-compact-nsx-100-160-250-withdrawable-2-3-4-poles-a6071095b1%3Ase-873092818a0efcc48d4b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LV429283_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LV429283_2D-front.dxf&p_Doc_Ref=LV429283_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-slide-plates-for-breaker-compact-nsx-100-160-250-withdrawable-2-3-4-poles-a6071095b1%3Ase-baaa42b8993cd5b7cb3e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-chassis-slide-plates-for-breaker-compact-nsx-100-160-250-withdrawable-2-3-4-poles-a6071095b1/se-baaa42b8993cd5b7cb3e)
 - Redistribution: unknown
 - Original SHA-256: 2c618ed5a5cfa0896751d18a5454195c0cc3f4c9739ca025d157b6d7068c28fe
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LV429283_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV429283_2D-front.dxf&p_Doc_Ref=LV429283_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-slide-plates-for-breaker-compact-nsx-100-160-250-withdrawable-2-3-4-poles-a6071095b1%3Ase-baaa42b8993cd5b7cb3e/download?source=1)
 - Delivery: source-bundle; ZIP; 104608 bytes
 - Delivery SHA-256: ea18cb152731b58ad3ac8d066d65c5f85df2830c918e570f27eb5d89e239fc2d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LV429283_3D-simplified.stp&p_Doc_Ref=LV429283_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-slide-plates-for-breaker-compact-nsx-100-160-250-withdrawable-2-3-4-poles-a6071095b1%3Ase-873092818a0efcc48d4b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-chassis-slide-plates-for-breaker-compact-nsx-100-160-250-withdrawable-2-3-4-poles-a6071095b1/se-873092818a0efcc48d4b)
 - Redistribution: unknown
 - Original SHA-256: f09598f16d6d4f81d6be434d65abf8486909acc638ab1f6f4816b84f5f30a995
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LV429283_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV429283_3D-simplified.stp&p_Doc_Ref=LV429283_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-chassis-slide-plates-for-breaker-compact-nsx-100-160-250-withdrawable-2-3-4-poles-a6071095b1%3Ase-873092818a0efcc48d4b/download?source=1)
 - Delivery: source-bundle; ZIP; 243195 bytes
 - Delivery SHA-256: 7b9b369450988855a3cd7671e85ad97bcfad2cfc24509cb327fd8006b812f459
 

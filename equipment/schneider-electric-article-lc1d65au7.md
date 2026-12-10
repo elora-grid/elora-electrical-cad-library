@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D65AU7_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d65au7%3Anative-0f1a46de99b27d9603249be3-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d65au7/native-0f1a46de99b27d9603249be3-zip)
 - Redistribution: unknown
 - Original SHA-256: 0f1a46de99b27d9603249be351f280304e9f0d934437955048ec6c59ed5d2a4e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/au/en/product/LC1D65AU7/contactor-tesys-d-tesys-deca-3p3-no-ac3-ac3e-0-to-440v-65a-240vac-50-60hz-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D65AU7_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d65au7%3Anative-0f1a46de99b27d9603249be3-zip/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/product/LC1D65AU7/contactor-tesys-d-tesys-deca-3p3-no-ac3-ac3e-0-to-440v-65a-240vac-50-60hz-coil/)
 - Delivery: original; ZIP; 150448 bytes
 - Delivery SHA-256: 0f1a46de99b27d9603249be351f280304e9f0d934437955048ec6c59ed5d2a4e
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D65AU7_2DSalesDrawing)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d65au7%3Anative-c6b948a6ae756de56998c720-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d65au7/native-c6b948a6ae756de56998c720-pdf)
 - Redistribution: unknown
 - Original SHA-256: c6b948a6ae756de56998c7200edb4ab3c5bcd25253ed2baa91a26352e5e700f2
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/au/en/product/LC1D65AU7/contactor-tesys-d-tesys-deca-3p3-no-ac3-ac3e-0-to-440v-65a-240vac-50-60hz-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D65AU7_2DSalesDrawing)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d65au7%3Anative-c6b948a6ae756de56998c720-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/product/LC1D65AU7/contactor-tesys-d-tesys-deca-3p3-no-ac3-ac3e-0-to-440v-65a-240vac-50-60hz-coil/)
 - Delivery: original; PDF; 26698 bytes
 - Delivery SHA-256: c6b948a6ae756de56998c7200edb4ab3c5bcd25253ed2baa91a26352e5e700f2

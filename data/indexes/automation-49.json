@@ -1,0 +1,1262 @@
+{
+  "schemaVersion": 1,
+  "category": "automation",
+  "page": 49,
+  "entries": [
+    {
+      "id": "ckd-article-mdc2-y",
+      "name": "MDC2-Y — CKD single-acting pneumatic cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-mdc2-y",
+      "recordPath": "equipment/ckd-article-mdc2-y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-mdc2-y.json"
+    },
+    {
+      "id": "emerson-article-7320301000",
+      "name": "AVENTICS™ Flat suction gripper, Series FSR 7320301000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7320301000",
+      "recordPath": "equipment/emerson-article-7320301000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7320301000.json"
+    },
+    {
+      "id": "norgren-article-v60a517a-a218j",
+      "name": "V60A517A-A218J — V60 series inline solenoid valve, G1/8, 5/2, solenoid pilot / spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a517a-a218j",
+      "recordPath": "equipment/norgren-article-v60a517a-a218j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a517a-a218j.json"
+    },
+    {
+      "id": "smc-article-ana1-c12",
+      "name": "ANA1-C12 — ANA1, High Noise Reduction Silencer - 40dB(A)",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ana1-c12",
+      "recordPath": "equipment/smc-article-ana1-c12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ana1-c12.json"
+    },
+    {
+      "id": "ckd-article-msdg-l",
+      "name": "MSDG-L — Double acting / guided / with switch",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-msdg-l",
+      "recordPath": "equipment/ckd-article-msdg-l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-msdg-l.json"
+    },
+    {
+      "id": "emerson-article-7320302000",
+      "name": "AVENTICS™ Flat suction gripper, Series FSR 7320302000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7320302000",
+      "recordPath": "equipment/emerson-article-7320302000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7320302000.json"
+    },
+    {
+      "id": "norgren-article-v60a517a-a313j",
+      "name": "V60A517A-A313J — V60 series inline solenoid valve, G1/8, 5/2, solenoid pilot / spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a517a-a313j",
+      "recordPath": "equipment/norgren-article-v60a517a-a313j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a517a-a313j.json"
+    },
+    {
+      "id": "smc-article-anb1-01",
+      "name": "ANB1-01 — ANB1 High Noise Reduction Silencer - 38dB(A)",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-anb1-01",
+      "recordPath": "equipment/smc-article-anb1-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-anb1-01.json"
+    },
+    {
+      "id": "ckd-article-msdg-lf",
+      "name": "MSDG-LF — Double acting / guided / fine speed / with switch",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-msdg-lf",
+      "recordPath": "equipment/ckd-article-msdg-lf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-msdg-lf.json"
+    },
+    {
+      "id": "emerson-article-7320500000",
+      "name": "AVENTICS™ Flat suction gripper, Series FSR 7320500000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7320500000",
+      "recordPath": "equipment/emerson-article-7320500000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7320500000.json"
+    },
+    {
+      "id": "norgren-article-v60a417a-a2000",
+      "name": "V60A417A-A2000 — V60 series inline solenoid valve, G1/8, 3/2, NC, solenoid pilot / spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a417a-a2000",
+      "recordPath": "equipment/norgren-article-v60a417a-a2000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a417a-a2000.json"
+    },
+    {
+      "id": "smc-article-anb1-02",
+      "name": "ANB1-02 — ANB1 Series Silencer 38 dB (A): High Noise Reduction Type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-anb1-02",
+      "recordPath": "equipment/smc-article-anb1-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-anb1-02.json"
+    },
+    {
+      "id": "ckd-article-msd-k",
+      "name": "MSD-K — Double acting / high load",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-msd-k",
+      "recordPath": "equipment/ckd-article-msd-k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-msd-k.json"
+    },
+    {
+      "id": "emerson-article-7320501000",
+      "name": "AVENTICS™ Flat suction gripper, Series FSR 7320501000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7320501000",
+      "recordPath": "equipment/emerson-article-7320501000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7320501000.json"
+    },
+    {
+      "id": "norgren-article-v60a417a-a3000",
+      "name": "V60A417A-A3000 — Norgren pneumatic solenoid valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a417a-a3000",
+      "recordPath": "equipment/norgren-article-v60a417a-a3000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a417a-a3000.json"
+    },
+    {
+      "id": "smc-article-anb1-03",
+      "name": "ANB1-03 — SMC pneumatic exhaust silencer",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-anb1-03",
+      "recordPath": "equipment/smc-article-anb1-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-anb1-03.json"
+    },
+    {
+      "id": "ckd-article-msd-kf",
+      "name": "MSD-KF — CKD double-acting pneumatic cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-msd-kf",
+      "recordPath": "equipment/ckd-article-msd-kf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-msd-kf.json"
+    },
+    {
+      "id": "emerson-article-7320502000",
+      "name": "AVENTICS Flat suction gripper, Series FSR 7320502000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7320502000",
+      "recordPath": "equipment/emerson-article-7320502000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7320502000.json"
+    },
+    {
+      "id": "norgren-article-v60a417a-a313j",
+      "name": "V60A417A-A313J — Norgren pneumatic solenoid valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a417a-a313j",
+      "recordPath": "equipment/norgren-article-v60a417a-a313j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a417a-a313j.json"
+    },
+    {
+      "id": "smc-article-anb1-04",
+      "name": "ANB1-04 — SMC pneumatic exhaust silencer",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-anb1-04",
+      "recordPath": "equipment/smc-article-anb1-04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-anb1-04.json"
+    },
+    {
+      "id": "ckd-article-msd-x",
+      "name": "MSD-X — Single acting / push",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-msd-x",
+      "recordPath": "equipment/ckd-article-msd-x.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-msd-x.json"
+    },
+    {
+      "id": "emerson-article-7320750000",
+      "name": "AVENTICS Flat suction gripper, Series FSR 7320750000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7320750000",
+      "recordPath": "equipment/emerson-article-7320750000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7320750000.json"
+    },
+    {
+      "id": "norgren-article-v60a417a-a319j",
+      "name": "V60A417A-A319J — V60 series inline solenoid valve, G1/8, 3/2, NC, solenoid pilot / spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a417a-a319j",
+      "recordPath": "equipment/norgren-article-v60a417a-a319j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a417a-a319j.json"
+    },
+    {
+      "id": "smc-article-anb1-06",
+      "name": "ANB1-06 — ANB1 Series Silencer 38 dB (A): High Noise Reduction Type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-anb1-06",
+      "recordPath": "equipment/smc-article-anb1-06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-anb1-06.json"
+    },
+    {
+      "id": "ckd-article-msd-y",
+      "name": "MSD-Y — Single acting / pull",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-msd-y",
+      "recordPath": "equipment/ckd-article-msd-y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-msd-y.json"
+    },
+    {
+      "id": "emerson-article-7320751000",
+      "name": "AVENTICS Flat suction gripper, Series FSR 7320751000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7320751000",
+      "recordPath": "equipment/emerson-article-7320751000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7320751000.json"
+    },
+    {
+      "id": "norgren-article-v60a423a-a2000",
+      "name": "V60A423A-A2000 — V60 series inline solenoid valve, 1/8\" ISO G, 3/2, NC, solenoid pilot / air spring return",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a423a-a2000",
+      "recordPath": "equipment/norgren-article-v60a423a-a2000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a423a-a2000.json"
+    },
+    {
+      "id": "smc-article-anb1-10",
+      "name": "ANB1-10 — ANB1 High Noise Reduction Silencer - 38dB(A)",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-anb1-10",
+      "recordPath": "equipment/smc-article-anb1-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-anb1-10.json"
+    },
+    {
+      "id": "ckd-article-scm-d-fp1",
+      "name": "SCM-D-FP1 — Double acting / double rod (food manufacturing processes)",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-d-fp1",
+      "recordPath": "equipment/ckd-article-scm-d-fp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-d-fp1.json"
+    },
+    {
+      "id": "emerson-article-7320752000",
+      "name": "AVENTICS™ Flat suction gripper, Series FSR 7320752000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7320752000",
+      "recordPath": "equipment/emerson-article-7320752000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7320752000.json"
+    },
+    {
+      "id": "norgren-article-v60a423a-a213j",
+      "name": "V60A423A-A213J — Norgren pneumatic solenoid-operated directional control valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a423a-a213j",
+      "recordPath": "equipment/norgren-article-v60a423a-a213j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a423a-a213j.json"
+    },
+    {
+      "id": "smc-article-anb1-12",
+      "name": "ANB1-12 — ANB1 High Noise Reduction Silencer - 38dB(A)",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-anb1-12",
+      "recordPath": "equipment/smc-article-anb1-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-anb1-12.json"
+    },
+    {
+      "id": "ckd-article-scm-f",
+      "name": "SCM-F — Double acting / fine speed",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-f",
+      "recordPath": "equipment/ckd-article-scm-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-f.json"
+    },
+    {
+      "id": "emerson-article-7321000000",
+      "name": "AVENTICS Flat suction gripper, Series FSR 7321000000",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-7321000000",
+      "recordPath": "equipment/emerson-article-7321000000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-7321000000.json"
+    },
+    {
+      "id": "norgren-article-v60a423a-a213l",
+      "name": "V60A423A-A213L — Norgren pneumatic directional control valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a423a-a213l",
+      "recordPath": "equipment/norgren-article-v60a423a-a213l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a423a-a213l.json"
+    },
+    {
+      "id": "smc-article-anb1-14",
+      "name": "ANB1 High Noise Reduction Silencer - 38dB(A), ANB1-14",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-anb1-14",
+      "recordPath": "equipment/smc-article-anb1-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-anb1-14.json"
+    },
+    {
+      "id": "ckd-article-scm-fp1",
+      "name": "SCM-FP1 — FP* Series for Food manufacturing processes Round shaped cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-fp1",
+      "recordPath": "equipment/ckd-article-scm-fp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-fp1.json"
+    },
+    {
+      "id": "norgren-article-v60a423a-a3000",
+      "name": "V60A423A-A3000 — Norgren pneumatic directional control valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60a423a-a3000",
+      "recordPath": "equipment/norgren-article-v60a423a-a3000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60a423a-a3000.json"
+    },
+    {
+      "id": "smc-article-anb1-c06",
+      "name": "ANB1 High Noise Reduction Silencer - 38dB(A), ANB1-C06",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-anb1-c06",
+      "recordPath": "equipment/smc-article-anb1-c06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-anb1-c06.json"
+    },
+    {
+      "id": "ckd-article-scm-ld",
+      "name": "SCM-LD — Double acting / direct mounting foot",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-ld",
+      "recordPath": "equipment/ckd-article-scm-ld.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-ld.json"
+    },
+    {
+      "id": "emerson-article-8215g030ac120-60d",
+      "name": "ASCO™ 8215G030AC120/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8215g030ac120-60d",
+      "recordPath": "equipment/emerson-article-8215g030ac120-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8215g030ac120-60d.json"
+    },
+    {
+      "id": "norgren-article-v60p511a-a3000a",
+      "name": "V60P511A-A3000A — V60 series inline solenoid valve, 1/8\" NPT, 5/2, solenoid pilot / solenoid pilot",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60p511a-a3000a",
+      "recordPath": "equipment/norgren-article-v60p511a-a3000a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60p511a-a3000a.json"
+    },
+    {
+      "id": "smc-article-anb1-c08",
+      "name": "ANB1-C08 — ANB1 Series Silencer 38 dB (A): High Noise Reduction Type",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-anb1-c08",
+      "recordPath": "equipment/smc-article-anb1-c08.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-anb1-c08.json"
+    },
+    {
+      "id": "ckd-article-scm-m",
+      "name": "SCM-M — Double acting / rotation-stop",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-m",
+      "recordPath": "equipment/ckd-article-scm-m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-m.json"
+    },
+    {
+      "id": "emerson-article-8215g030dc12-dcd",
+      "name": "ASCO™ 8215G030DC12/DCD",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8215g030dc12-dcd",
+      "recordPath": "equipment/emerson-article-8215g030dc12-dcd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8215g030dc12-dcd.json"
+    },
+    {
+      "id": "norgren-article-v60p517a-a3000a",
+      "name": "V60P517A-A3000A — Norgren pneumatic directional solenoid valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60p517a-a3000a",
+      "recordPath": "equipment/norgren-article-v60p517a-a3000a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60p517a-a3000a.json"
+    },
+    {
+      "id": "smc-article-anb1-c10",
+      "name": "ANB1-C10 — ANB1 High Noise Reduction Silencer - 38dB(A)",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-anb1-c10",
+      "recordPath": "equipment/smc-article-anb1-c10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-anb1-c10.json"
+    },
+    {
+      "id": "ckd-article-scm-m-fp1",
+      "name": "SCM-M-FP1 — CKD double-acting non-rotating pneumatic cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-m-fp1",
+      "recordPath": "equipment/ckd-article-scm-m-fp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-m-fp1.json"
+    },
+    {
+      "id": "norgren-article-v60p517a-a313ja",
+      "name": "V60P517A-A313JA — Norgren pneumatic directional solenoid valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60p517a-a313ja",
+      "recordPath": "equipment/norgren-article-v60p517a-a313ja.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60p517a-a313ja.json"
+    },
+    {
+      "id": "smc-article-ac10-a",
+      "name": "AC10-A (FRL), Modular Type, Air Filter + Regulator + Lubricator",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ac10-a",
+      "recordPath": "equipment/smc-article-ac10-a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ac10-a.json"
+    },
+    {
+      "id": "smc-article-ac10b-a",
+      "name": "AC10B-A (FRL), Modular Type, Air Filter + Regulator",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ac10b-a",
+      "recordPath": "equipment/smc-article-ac10b-a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ac10b-a.json"
+    },
+    {
+      "id": "ckd-article-scm-q",
+      "name": "SCM-Q — Double acting / position locking",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-q",
+      "recordPath": "equipment/ckd-article-scm-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-q.json"
+    },
+    {
+      "id": "emerson-article-8210b020ac120-60d",
+      "name": "ASCO 8210B020AC120/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b020ac120-60d",
+      "recordPath": "equipment/emerson-article-8210b020ac120-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b020ac120-60d.json"
+    },
+    {
+      "id": "norgren-article-v60p611a-a318jb",
+      "name": "V60P611A-A318JB — Norgren inline pneumatic directional control solenoid valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60p611a-a318jb",
+      "recordPath": "equipment/norgren-article-v60p611a-a318jb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60p611a-a318jb.json"
+    },
+    {
+      "id": "smc-article-ams20x-30x-40x-60x-x2044-x2045",
+      "name": "Air Management System, IO-Link compatible - AMS20X/30X/40X/60X-X2044/X2045",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-ams20x-30x-40x-60x-x2044-x2045",
+      "recordPath": "equipment/smc-article-ams20x-30x-40x-60x-x2044-x2045.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-ams20x-30x-40x-60x-x2044-x2045.json"
+    },
+    {
+      "id": "ckd-article-scm-r",
+      "name": "SCM-R — Double acting / stroke adjustable (pull)",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-r",
+      "recordPath": "equipment/ckd-article-scm-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-r.json"
+    },
+    {
+      "id": "emerson-article-8210b020ac24-60d",
+      "name": "ASCO 8210B020AC24/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b020ac24-60d",
+      "recordPath": "equipment/emerson-article-8210b020ac24-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b020ac24-60d.json"
+    },
+    {
+      "id": "smc-article-exa1",
+      "name": "Air Management Hub – EXA1",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-exa1",
+      "recordPath": "equipment/smc-article-exa1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-exa1.json"
+    },
+    {
+      "id": "ckd-article-scm-u",
+      "name": "SCM-U — Double acting / low friction",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-u",
+      "recordPath": "equipment/ckd-article-scm-u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-u.json"
+    },
+    {
+      "id": "emerson-article-8210b020csaac24-60d",
+      "name": "ASCO 8210B020CSAAC24/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b020csaac24-60d",
+      "recordPath": "equipment/emerson-article-8210b020csaac24-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b020csaac24-60d.json"
+    },
+    {
+      "id": "norgren-article-v60abdda-xa020",
+      "name": "V60ABDDA-XA020 — Norgren pneumatically piloted directional control valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60abdda-xa020",
+      "recordPath": "equipment/norgren-article-v60abdda-xa020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60abdda-xa020.json"
+    },
+    {
+      "id": "ckd-article-scm-w",
+      "name": "SCM-W — Double acting / two-stage",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-w",
+      "recordPath": "equipment/ckd-article-scm-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-w.json"
+    },
+    {
+      "id": "emerson-article-8210b021ac120-60d",
+      "name": "ASCO 8210B021AC120/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b021ac120-60d",
+      "recordPath": "equipment/emerson-article-8210b021ac120-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b021ac120-60d.json"
+    },
+    {
+      "id": "norgren-article-v60acdda-xa020",
+      "name": "V60ACDDA-XA020 — Norgren pneumatic directional control valve",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-v60acdda-xa020",
+      "recordPath": "equipment/norgren-article-v60acdda-xa020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-v60acdda-xa020.json"
+    },
+    {
+      "id": "smc-article-hf2-bac",
+      "name": "Antibacterial Air Combination Unit – HF2-BAC",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-hf2-bac",
+      "recordPath": "equipment/smc-article-hf2-bac.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-hf2-bac.json"
+    },
+    {
+      "id": "ckd-article-scm-w4-fp1",
+      "name": "SCM-W4-FP1 — Double acting / tandem (food manufacturing processes)",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-w4-fp1",
+      "recordPath": "equipment/ckd-article-scm-w4-fp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-w4-fp1.json"
+    },
+    {
+      "id": "emerson-article-8210b021ac24-60d",
+      "name": "ASCO 8210B021AC24/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b021ac24-60d",
+      "recordPath": "equipment/emerson-article-8210b021ac24-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b021ac24-60d.json"
+    },
+    {
+      "id": "norgren-article-km-8012-m-80",
+      "name": "KM/8012/M/80 — Norgren double-acting roundline pneumatic cylinder",
+      "manufacturer": "Norgren",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/norgren-article-km-8012-m-80",
+      "recordPath": "equipment/norgren-article-km-8012-m-80.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/norgren-article-km-8012-m-80.json"
+    },
+    {
+      "id": "smc-article-av-a",
+      "name": "Soft Start-up Valve - AV-A",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-av-a",
+      "recordPath": "equipment/smc-article-av-a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-av-a.json"
+    },
+    {
+      "id": "ckd-article-scm-x",
+      "name": "SCM-X — Single acting / push type",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-x",
+      "recordPath": "equipment/ckd-article-scm-x.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-x.json"
+    },
+    {
+      "id": "emerson-article-8210b021csaac120-60d",
+      "name": "ASCO™ 8210B021CSAAC120/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b021csaac120-60d",
+      "recordPath": "equipment/emerson-article-8210b021csaac120-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b021csaac120-60d.json"
+    },
+    {
+      "id": "ckd-article-scm-x-fp1",
+      "name": "SCM-X-FP1 — Single acting / push type (food manufacturing processes)",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-x-fp1",
+      "recordPath": "equipment/ckd-article-scm-x-fp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-x-fp1.json"
+    },
+    {
+      "id": "emerson-article-8210b021csaac24-60d",
+      "name": "ASCO™ 8210B021CSAAC24/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b021csaac24-60d",
+      "recordPath": "equipment/emerson-article-8210b021csaac24-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b021csaac24-60d.json"
+    },
+    {
+      "id": "smc-article-in-225",
+      "name": "IN-225, Wide Angle Blow Nozzle",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-in-225",
+      "recordPath": "equipment/smc-article-in-225.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-in-225.json"
+    },
+    {
+      "id": "ckd-article-scm-y",
+      "name": "SCM-Y — Single acting / pull",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-y",
+      "recordPath": "equipment/ckd-article-scm-y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-y.json"
+    },
+    {
+      "id": "emerson-article-8210b026ac110-50d",
+      "name": "ASCO™ 8210B026AC110/50D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b026ac110-50d",
+      "recordPath": "equipment/emerson-article-8210b026ac110-50d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b026ac110-50d.json"
+    },
+    {
+      "id": "smc-article-kn",
+      "name": "KN, Nozzle for One-touch Fitting",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-kn",
+      "recordPath": "equipment/smc-article-kn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-kn.json"
+    },
+    {
+      "id": "ckd-article-scm-y-fp1",
+      "name": "SCM-Y-FP1 — Single acting / pull (food manufacturing processes)",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-scm-y-fp1",
+      "recordPath": "equipment/ckd-article-scm-y-fp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-scm-y-fp1.json"
+    },
+    {
+      "id": "emerson-article-8210b026ac120-60d",
+      "name": "ASCO™ 8210B026AC120/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b026ac120-60d",
+      "recordPath": "equipment/emerson-article-8210b026ac120-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b026ac120-60d.json"
+    },
+    {
+      "id": "ckd-article-fcd-d",
+      "name": "Flat compact cylinder FCD-D",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-fcd-d",
+      "recordPath": "equipment/ckd-article-fcd-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-fcd-d.json"
+    },
+    {
+      "id": "camozzi-article-h8512",
+      "name": "H8512 BSP Male Connector | Series H8000",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-h8512",
+      "recordPath": "equipment/camozzi-article-h8512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-h8512.json"
+    },
+    {
+      "id": "ckd-article-fcd-k",
+      "name": "Flat compact cylinder FCD-K",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-fcd-k",
+      "recordPath": "equipment/ckd-article-fcd-k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-fcd-k.json"
+    },
+    {
+      "id": "camozzi-article-h8522",
+      "name": "H8522 BSP Swivel Male Elbow | Series H8000",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-h8522",
+      "recordPath": "equipment/camozzi-article-h8522.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-h8522.json"
+    },
+    {
+      "id": "emerson-article-8210b026moac110-50d",
+      "name": "ASCO™ 8210B026MOAC110/50D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b026moac110-50d",
+      "recordPath": "equipment/emerson-article-8210b026moac110-50d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b026moac110-50d.json"
+    },
+    {
+      "id": "camozzi-article-h8540",
+      "name": "H8540 Tee Connector",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-h8540",
+      "recordPath": "equipment/camozzi-article-h8540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-h8540.json"
+    },
+    {
+      "id": "ckd-article-fck-p4",
+      "name": "FCK-P4 — P4* Series for Rechargeable battery manufacturing processes Shock absorber adjustable type",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-fck-p4",
+      "recordPath": "equipment/ckd-article-fck-p4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-fck-p4.json"
+    },
+    {
+      "id": "emerson-article-8210b026moac120-60d",
+      "name": "ASCO™ 8210B026MOAC120/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b026moac120-60d",
+      "recordPath": "equipment/emerson-article-8210b026moac120-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b026moac120-60d.json"
+    },
+    {
+      "id": "smc-article-knp",
+      "name": "KNP, Measuring Part",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-knp",
+      "recordPath": "equipment/smc-article-knp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-knp.json"
+    },
+    {
+      "id": "ckd-article-fcm",
+      "name": "FCM — Compact flow rate controller RAPIFLOW®",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-fcm",
+      "recordPath": "equipment/ckd-article-fcm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-fcm.json"
+    },
+    {
+      "id": "emerson-article-8210b026moac208-60d",
+      "name": "ASCO™ 8210B026MOAC208/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b026moac208-60d",
+      "recordPath": "equipment/emerson-article-8210b026moac208-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b026moac208-60d.json"
+    },
+    {
+      "id": "smc-article-kns",
+      "name": "KNS, Low Noise Nozzle",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-kns",
+      "recordPath": "equipment/smc-article-kns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-kns.json"
+    },
+    {
+      "id": "ckd-article-fcs1000",
+      "name": "FCS1000 — Inline clean filter Resin type",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-fcs1000",
+      "recordPath": "equipment/ckd-article-fcs1000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-fcs1000.json"
+    },
+    {
+      "id": "emerson-article-8210b026moac240-60d",
+      "name": "ASCO™ 8210B026MOAC240/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8210b026moac240-60d",
+      "recordPath": "equipment/emerson-article-8210b026moac240-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8210b026moac240-60d.json"
+    },
+    {
+      "id": "smc-article-vex-x115",
+      "name": "VEX-X115, Stand-by Valve",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vex-x115",
+      "recordPath": "equipment/smc-article-vex-x115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vex-x115.json"
+    },
+    {
+      "id": "ckd-article-fcs500",
+      "name": "FCS500 — Inline clean filter Resin type",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-fcs500",
+      "recordPath": "equipment/ckd-article-fcs500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-fcs500.json"
+    },
+    {
+      "id": "emerson-article-fb8210b020ac110-50d",
+      "name": "ASCO™ FB8210B020AC110/50D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-fb8210b020ac110-50d",
+      "recordPath": "equipment/emerson-article-fb8210b020ac110-50d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-fb8210b020ac110-50d.json"
+    },
+    {
+      "id": "smc-article-vhs-d",
+      "name": "Pressure Relief 3 Port Valve with Locking Holes - VHS-D",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vhs-d",
+      "recordPath": "equipment/smc-article-vhs-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vhs-d.json"
+    },
+    {
+      "id": "ckd-article-cmk2-b-fp1",
+      "name": "CMK2-B-FP1 — Double acting / back-to-back (food manufacturing processes)",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-cmk2-b-fp1",
+      "recordPath": "equipment/ckd-article-cmk2-b-fp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-cmk2-b-fp1.json"
+    },
+    {
+      "id": "emerson-article-fb8210b020ac120-60d",
+      "name": "ASCO™ FB8210B020AC120/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-fb8210b020ac120-60d",
+      "recordPath": "equipment/emerson-article-fb8210b020ac120-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-fb8210b020ac120-60d.json"
+    },
+    {
+      "id": "ckd-article-cmk2-c-fp1",
+      "name": "CMK2-C-FP1 — Double acting / air cushioned (food manufacturing processes)",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-cmk2-c-fp1",
+      "recordPath": "equipment/ckd-article-cmk2-c-fp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-cmk2-c-fp1.json"
+    },
+    {
+      "id": "smc-article-vmg11-x54",
+      "name": "VMG11-X54, Blow Gun with Flow Rate Adjustment Function",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vmg11-x54",
+      "recordPath": "equipment/smc-article-vmg11-x54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vmg11-x54.json"
+    },
+    {
+      "id": "ckd-article-cmk2-d-fp1",
+      "name": "CMK2-D-FP1 — Double acting / double rod (food manufacturing processes)",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-cmk2-d-fp1",
+      "recordPath": "equipment/ckd-article-cmk2-d-fp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-cmk2-d-fp1.json"
+    },
+    {
+      "id": "emerson-article-u8210b021ac24-60d",
+      "name": "ASCO U8210B021AC24/60D",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-u8210b021ac24-60d",
+      "recordPath": "equipment/emerson-article-u8210b021ac24-60d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-u8210b021ac24-60d.json"
+    },
+    {
+      "id": "smc-article-vp",
+      "name": "VP — SMC three-port residual-pressure release solenoid valve",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vp",
+      "recordPath": "equipment/smc-article-vp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vp.json"
+    },
+    {
+      "id": "emerson-article-usm8210b021ac24-60",
+      "name": "ASCO USM8210B021AC24/60",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-usm8210b021ac24-60",
+      "recordPath": "equipment/emerson-article-usm8210b021ac24-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-usm8210b021ac24-60.json"
+    },
+    {
+      "id": "smc-article-vp346e-546e-746e-946e",
+      "name": "VP346E/546E/746E/946E — VP346E/VP546E/VP746E/VP946E",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vp346e-546e-746e-946e",
+      "recordPath": "equipment/smc-article-vp346e-546e-746e-946e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vp346e-546e-746e-946e.json"
+    },
+    {
+      "id": "camozzi-article-s2090",
+      "name": "S2090 Female Branch - Taper",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-s2090",
+      "recordPath": "equipment/camozzi-article-s2090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-s2090.json"
+    },
+    {
+      "id": "ckd-article-cmk2-g2",
+      "name": "CMK2-G2 Small bore size cylinder",
+      "manufacturer": "CKD",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ckd-article-cmk2-g2",
+      "recordPath": "equipment/ckd-article-cmk2-g2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ckd-article-cmk2-g2.json"
+    },
+    {
+      "id": "emerson-article-8215g001dc120-dcd",
+      "name": "ASCO™ 8215G001DC120/DCD",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-8215g001dc120-dcd",
+      "recordPath": "equipment/emerson-article-8215g001dc120-dcd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-8215g001dc120-dcd.json"
+    },
+    {
+      "id": "smc-article-vp517-717",
+      "name": "VP517/717, 3 Port Solenoid, Residual Pressure Relief, Modular Connection",
+      "manufacturer": "SMC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vp517-717",
+      "recordPath": "equipment/smc-article-vp517-717.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vp517-717.json"
+    },
+    {
+      "id": "camozzi-article-s2500",
+      "name": "S2500 Nipple Taper | Series S2000",
+      "manufacturer": "Camozzi",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/camozzi-article-s2500",
+      "recordPath": "equipment/camozzi-article-s2500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/camozzi-article-s2500.json"
+    },
+    {
+      "id": "emerson-article-1820415074",
+      "name": "AVENTICS™ Bellow suction gripper, BSA series 1820415074",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-1820415074",
+      "recordPath": "equipment/emerson-article-1820415074.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-1820415074.json"
+    },
+    {
+      "id": "emerson-article-1820415030",
+      "name": "AVENTICS™ Bellow suction gripper, BSG series 1820415030",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-1820415030",
+      "recordPath": "equipment/emerson-article-1820415030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-1820415030.json"
+    },
+    {
+      "id": "emerson-article-1820415167",
+      "name": "AVENTICS™ Flat suction gripper, Series FSG 1820415167",
+      "manufacturer": "Emerson",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/emerson-article-1820415167",
+      "recordPath": "equipment/emerson-article-1820415167.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/emerson-article-1820415167.json"
+    }
+  ]
+}

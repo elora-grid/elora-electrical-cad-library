@@ -37,9 +37,9 @@ Use the manufacturer configuration named Tesys - GVAED011 - N/O FAULTCONTACTORN/
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Tesys - GVAED011 - N/O FAULTCONTACTORN/C INST FOR GV3P/L ([source](https://www.se.com/us/en/download/document/GVAED011_3D-simplified/))
-- Source document: GVAED011\_3D-simplified; revision 2.0 ([source](https://download.se.com/files?p_File_Name=SB115781_2D-front.dxf&p_Doc_Ref=GVAED011_3D-simplified&p_enDocType=CAD))
-- Source document: GVAED011\_3D-simplified; revision 2.0 ([source](https://download.se.com/files?p_File_Name=SB115781_3D-simplified.stp&p_Doc_Ref=GVAED011_3D-simplified&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 28.7 × 12 mm ([source](https://download.se.com/files?p_File_Name=SB115781_3D-simplified.stp&p_Doc_Ref=GVAED011_3D-simplified&p_enDocType=CAD))
+- Source document: GVAED011\_3D-simplified; revision 2.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gvaed011-n-o-faultcontactorn-c-inst-for-gv3p-l-ace88ee15a%3Ase-ab7ed26a0cf10c171545/download?source=1))
+- Source document: GVAED011\_3D-simplified; revision 2.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gvaed011-n-o-faultcontactorn-c-inst-for-gv3p-l-ace88ee15a%3Ase-010a6766ff4543690d21/download?source=1))
+- Source-model envelope: 44.5 × 28.7 × 12 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gvaed011-n-o-faultcontactorn-c-inst-for-gv3p-l-ace88ee15a%3Ase-010a6766ff4543690d21/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GVAED011_3D-simplified/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115781_2D-front.dxf&p_Doc_Ref=GVAED011_3D-simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gvaed011-n-o-faultcontactorn-c-inst-for-gv3p-l-ace88ee15a%3Ase-ab7ed26a0cf10c171545/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gvaed011-n-o-faultcontactorn-c-inst-for-gv3p-l-ace88ee15a/se-ab7ed26a0cf10c171545)
 - Redistribution: unknown
 - Original SHA-256: 5f157274409e4d6f334274839e5dbbc500c8041ad8881d578087612696438381
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GVAED011_3D-simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115781_2D-front.dxf&p_Doc_Ref=GVAED011_3D-simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gvaed011-n-o-faultcontactorn-c-inst-for-gv3p-l-ace88ee15a%3Ase-ab7ed26a0cf10c171545/download?source=1)
 - Delivery: original; DXF; 37359 bytes
 - Delivery SHA-256: 5f157274409e4d6f334274839e5dbbc500c8041ad8881d578087612696438381
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115781_3D-simplified.stp&p_Doc_Ref=GVAED011_3D-simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gvaed011-n-o-faultcontactorn-c-inst-for-gv3p-l-ace88ee15a%3Ase-010a6766ff4543690d21/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gvaed011-n-o-faultcontactorn-c-inst-for-gv3p-l-ace88ee15a/se-010a6766ff4543690d21)
 - Redistribution: unknown
 - Original SHA-256: fe8b243bbfae3f5fb1b5f6a64407e00bd6d84136f724d514ad7970390dc485bc
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GVAED011_3D-simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115781_3D-simplified.stp&p_Doc_Ref=GVAED011_3D-simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gvaed011-n-o-faultcontactorn-c-inst-for-gv3p-l-ace88ee15a%3Ase-010a6766ff4543690d21/download?source=1)
 - Delivery: source-bundle; ZIP; 392438 bytes
 - Delivery SHA-256: a34d74d78db9842bdfbf38f890534c7ecf2918b55e9b0319fde05d7f462a6cdc
 

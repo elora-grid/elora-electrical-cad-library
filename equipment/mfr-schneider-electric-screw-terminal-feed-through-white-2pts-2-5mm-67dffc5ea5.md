@@ -36,9 +36,9 @@ Use the manufacturer configuration named Screw terminal, Feed through, white, 2p
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Screw terminal, Feed through, white, 2pts, 2,5mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010574_3D-CAD/))
-- Source document: MCADPE0010574\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010574_2D-front.dxf&p_Doc_Ref=MCADPE0010574_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010574\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010574_3D-simplified.stp&p_Doc_Ref=MCADPE0010574_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 5.2 × 49.1 × 50.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010574_3D-simplified.stp&p_Doc_Ref=MCADPE0010574_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010574\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-white-2pts-2-5mm-67dffc5ea5%3Ase-286163f817bb66185fc2/download?source=1))
+- Source document: MCADPE0010574\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-white-2pts-2-5mm-67dffc5ea5%3Ase-2f6664ac98eec2a068f8/download?source=1))
+- Source-model envelope: 5.2 × 49.1 × 50.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-white-2pts-2-5mm-67dffc5ea5%3Ase-2f6664ac98eec2a068f8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010574_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010574_2D-front.dxf&p_Doc_Ref=MCADPE0010574_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-white-2pts-2-5mm-67dffc5ea5%3Ase-286163f817bb66185fc2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-feed-through-white-2pts-2-5mm-67dffc5ea5/se-286163f817bb66185fc2)
 - Redistribution: unknown
 - Original SHA-256: 01d6263086ec0fb17f1c26da8c61d9b589e833c858623b7bd2840ab15b879b4d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010574_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010574_2D-front.dxf&p_Doc_Ref=MCADPE0010574_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-white-2pts-2-5mm-67dffc5ea5%3Ase-286163f817bb66185fc2/download?source=1)
 - Delivery: original; DXF; 45717 bytes
 - Delivery SHA-256: 01d6263086ec0fb17f1c26da8c61d9b589e833c858623b7bd2840ab15b879b4d
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010574_3D-simplified.stp&p_Doc_Ref=MCADPE0010574_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-white-2pts-2-5mm-67dffc5ea5%3Ase-2f6664ac98eec2a068f8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-feed-through-white-2pts-2-5mm-67dffc5ea5/se-2f6664ac98eec2a068f8)
 - Redistribution: unknown
 - Original SHA-256: 731d177d21908d46873912ef3d0bc21e00af01c26d7e6e42c2d2461534d29ba2
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010574_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010574_3D-simplified.stp&p_Doc_Ref=MCADPE0010574_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-feed-through-white-2pts-2-5mm-67dffc5ea5%3Ase-2f6664ac98eec2a068f8/download?source=1)
 - Delivery: source-bundle; ZIP; 90690 bytes
 - Delivery SHA-256: 375e05691d05a5441dc29eafbc8a72c6bd81dda466a29321198ef4729dac9cf9
 

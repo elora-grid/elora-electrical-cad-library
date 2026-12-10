@@ -2,7 +2,7 @@
 
 Eaton M22-SWD-KC11 — Function element M22, 1 N/O, 1 N/C, 1 C/O, Floor fastening, Base fixing, SWD: Plug, 8-pole. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115995) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115995.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115995.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115995) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115995.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-115995.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115995)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 115995 ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
-- Manufacturer type: M22-SWD-KC11 ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip))
+- Manufacturer reference: 115995 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115995))
+- Manufacturer type: M22-SWD-KC11 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115995))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115995))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use funktionselement\_k11\_boden.stp to place the original solid geometry in you
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/a9f1f109-bdbb-4bfd-8e10-4123a540882e/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115995)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/funktionselement_k11_boden.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115995%3Anative-3708c6786aea4eaed163fa3b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-115995/native-3708c6786aea4eaed163fa3b-step)
 - Redistribution: unknown
 - Original SHA-256: 3708c6786aea4eaed163fa3b002f044d43b6e8ba522861d771f29378404e73c7
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/funktionselement_k11_boden.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115995%3Anative-3708c6786aea4eaed163fa3b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/funktionselement_k11_boden.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115995%3Anative-3708c6786aea4eaed163fa3b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 31753 bytes
 - Delivery SHA-256: 580974a2905d028372fc28062c866f8d153d3c9b87347a31debc61633209365d
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-funktions-k11-boden.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115995%3Anative-e9b8e0a1cd90239281a47b0f-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-115995/native-e9b8e0a1cd90239281a47b0f-dwg)
 - Redistribution: unknown
 - Original SHA-256: e9b8e0a1cd90239281a47b0fbfe42f7e14a7659c41b023160c52b08985292d28
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-funktions-k11-boden.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115995%3Anative-e9b8e0a1cd90239281a47b0f-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-funktions-k11-boden.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-115995%3Anative-e9b8e0a1cd90239281a47b0f-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 356254 bytes
 - Delivery SHA-256: b532d77964e1d104cd4a29ba90a4ea19e46afddabdcb3240eef16d23d7aadb3d
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys G - Mechanical Interlock G265-500
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys G - Mechanical Interlock G265-500to G115-225 ([source](https://www.se.com/us/en/download/document/MCADPD0004314_3D-CAD/))
-- Source document: MCADPD0004314\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004314_2D-front.dxf&p_Doc_Ref=MCADPD0004314_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004314\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004314_3D-simplified.stp&p_Doc_Ref=MCADPD0004314_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 135 × 74.8 × 39.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004314_3D-simplified.stp&p_Doc_Ref=MCADPD0004314_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004314\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g265-500to-g115-225-8a13e364fb%3Ase-8425c56513e54c748192/download?source=1))
+- Source document: MCADPD0004314\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g265-500to-g115-225-8a13e364fb%3Ase-1b581badcb6f4e08d6fa/download?source=1))
+- Source-model envelope: 135 × 74.8 × 39.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g265-500to-g115-225-8a13e364fb%3Ase-1b581badcb6f4e08d6fa/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004314_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004314_2D-front.dxf&p_Doc_Ref=MCADPD0004314_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g265-500to-g115-225-8a13e364fb%3Ase-8425c56513e54c748192/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-mechanical-interlock-g265-500to-g115-225-8a13e364fb/se-8425c56513e54c748192)
 - Redistribution: unknown
 - Original SHA-256: ac87d8b5b153467748267129159cb66141c7ec2497e27cba06576a3a5af25684
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004314_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004314_2D-front.dxf&p_Doc_Ref=MCADPD0004314_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g265-500to-g115-225-8a13e364fb%3Ase-8425c56513e54c748192/download?source=1)
 - Delivery: original; DXF; 55752 bytes
 - Delivery SHA-256: ac87d8b5b153467748267129159cb66141c7ec2497e27cba06576a3a5af25684
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004314_3D-simplified.stp&p_Doc_Ref=MCADPD0004314_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g265-500to-g115-225-8a13e364fb%3Ase-1b581badcb6f4e08d6fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-mechanical-interlock-g265-500to-g115-225-8a13e364fb/se-1b581badcb6f4e08d6fa)
 - Redistribution: unknown
 - Original SHA-256: 58f06c8cf4c363d9d6a4bce758f6a35cbb4373c08773c60ac2319b090302d085
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004314_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004314_3D-simplified.stp&p_Doc_Ref=MCADPD0004314_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-mechanical-interlock-g265-500to-g115-225-8a13e364fb%3Ase-1b581badcb6f4e08d6fa/download?source=1)
 - Delivery: source-bundle; ZIP; 176595 bytes
 - Delivery SHA-256: 75863a4927e7747fd7253feeb522e621cc279bf60847b4828b460666c48b0811
 

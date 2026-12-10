@@ -37,8 +37,8 @@ Dimensions, Drilling plan
 
 - Manufacturer configuration: Dimensions, Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307905&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: (T)AL 26..RT Contactors ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307905&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307905.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307905.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307905 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307905.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-26-rt-contactors-9c90cdfb86%3Aabb-491c0b10150432f95284/download?source=1))
+- Source document: FPTE307905 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-26-rt-contactors-9c90cdfb86%3Aabb-40c7f9350cd7a41c5c10/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307905.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-26-rt-contactors-9c90cdfb86%3Aabb-491c0b10150432f95284/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-al-26-rt-contactors-9c90cdfb86/abb-491c0b10150432f95284)
 - Redistribution: unknown
 - Original SHA-256: 3f9ecf1e9f4d60cd9d8e9b6449b1061f583a3714a6b4e75d6bd6f20e845c30f8
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307905.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307905.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-26-rt-contactors-9c90cdfb86%3Aabb-491c0b10150432f95284/download?source=1)
 - Delivery: source-bundle; ZIP; 239907 bytes
 - Delivery SHA-256: 70f5c7611cbcdfabe5d9dfea1099c4372acc2368f058568240bff686ee435a07
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-26-rt-contactors-9c90cdfb86%3Aabb-40c7f9350cd7a41c5c10/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-t-al-26-rt-contactors-9c90cdfb86/abb-40c7f9350cd7a41c5c10)
 - Redistribution: unknown
 - Original SHA-256: cb6b09c12c1a0283c7204310b231a30a1d1e231a142e7c73260bcb4d318b54f7
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307905&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307905&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-t-al-26-rt-contactors-9c90cdfb86%3Aabb-40c7f9350cd7a41c5c10/download?source=1)
 - Delivery: original; PDF; 97071 bytes
 - Delivery SHA-256: cb6b09c12c1a0283c7204310b231a30a1d1e231a142e7c73260bcb4d318b54f7
 

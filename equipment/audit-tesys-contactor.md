@@ -80,7 +80,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: TeSys D 3D CAD; local retrieval blocked
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPP0003728_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/audit-tesys-contactor%3Aaudit-tesys-3d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 073cd7f9d8990529e6bd01dcb516ad7e96f2a9057d512343eea8dd2e246226e2

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-MB-RTB-Spring-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-mb-rtb-spring-f78c2b9b7a%3Anative-b9358dce8094ad6675d09c31-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-5094-mb-rtb-spring-f78c2b9b7a/native-b9358dce8094ad6675d09c31-dxf)
 - Redistribution: unknown
 - Original SHA-256: b9358dce8094ad6675d09c31366a5fa620d901327b02abe7b654388df2dff1a7
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-MB-RTB-Spring-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-mb-rtb-spring-f78c2b9b7a%3Anative-b9358dce8094ad6675d09c31-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-MB-RTB-Spring-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-mb-rtb-spring-f78c2b9b7a%3Anative-b9358dce8094ad6675d09c31-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 1535737 bytes
 - Delivery SHA-256: 8a4d07981843c69c8a67f184bd7bcd95eb2926611dee9ee0a22dab8fdab27e6a
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-MB-RTB-Spring-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-mb-rtb-spring-f78c2b9b7a%3Anative-cc9c785dc432c71adb13d2e4-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-5094-mb-rtb-spring-f78c2b9b7a/native-cc9c785dc432c71adb13d2e4-zip)
 - Redistribution: unknown
 - Original SHA-256: cc9c785dc432c71adb13d2e472ef32d69d1c1a55df2883daa30b889e525240f1
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-MB-RTB-Spring-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-mb-rtb-spring-f78c2b9b7a%3Anative-cc9c785dc432c71adb13d2e4-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-5094-MB-RTB-Spring-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-5094-mb-rtb-spring-f78c2b9b7a%3Anative-cc9c785dc432c71adb13d2e4-zip/download?source=1)
 - Delivery: original; ZIP; 5400658 bytes
 - Delivery SHA-256: cc9c785dc432c71adb13d2e472ef32d69d1c1a55df2883daa30b889e525240f1
 

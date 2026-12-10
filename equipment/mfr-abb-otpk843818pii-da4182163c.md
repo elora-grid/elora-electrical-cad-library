@@ -39,8 +39,8 @@ SAFETY SWITCH, STP-FILE, OTPK843818PII.stp OT400DFCC3A, 1SCA022278R3120, OT400DF
 
 - Manufacturer configuration: SAFETY SWITCH, STP-FILE, OTPK843818PII.stp OT400DFCC3A, 1SCA022278R3120, OT400DFCC3T, 1SCA022277R0490 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK843818PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTPK843818PII ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK843818PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTPK843818PII.STP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK843818PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 380.2 × 838 × 225.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK843818PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: OTPK843818PII.STP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk843818pii-da4182163c%3Aabb-ad1ae98cc488cd534456/download?source=1))
+- Source-model envelope: 380.2 × 838 × 225.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk843818pii-da4182163c%3Aabb-ad1ae98cc488cd534456/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK843818PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK843818PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk843818pii-da4182163c%3Aabb-ad1ae98cc488cd534456/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otpk843818pii-da4182163c/abb-ad1ae98cc488cd534456)
 - Redistribution: unknown
 - Original SHA-256: fa33da13a9a9d3a9bb6b00e8a106a633c3815fb744981630d32ae8454c1a4cbc
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTPK843818PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTPK843818PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk843818pii-da4182163c%3Aabb-ad1ae98cc488cd534456/download?source=1)
 - Delivery: source-bundle; ZIP; 1053472 bytes
 - Delivery SHA-256: e62f277ee723cc8608604486ba32e22b97ee373de74bd5a4a943044c01f7fb97
 

@@ -2,7 +2,7 @@
 
 Eaton IS-16/1 — Main load disconnector Switch with isolation function, highly wear resistant contacts and classified for the use in rail rolling stock, 240 V, 16 A, 1P. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276254) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-276254.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-276254.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/b7e9c0cd-50cd-4e68-bd81-2dbb6c2d2d4b/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276254) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-276254.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-276254.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276254)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 276254 ([source](https://ecat.eaton.com/downloads/b7e9c0cd-50cd-4e68-bd81-2dbb6c2d2d4b/cad_files_001.zip))
-- Manufacturer type: IS-16/1 ([source](https://ecat.eaton.com/downloads/b7e9c0cd-50cd-4e68-bd81-2dbb6c2d2d4b/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/b7e9c0cd-50cd-4e68-bd81-2dbb6c2d2d4b/cad_files_001.zip))
+- Manufacturer reference: 276254 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276254))
+- Manufacturer type: IS-16/1 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276254))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276254))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-main-load-disconnector-switch-mcad-3d-models-is-1p.stp to place the or
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/b7e9c0cd-50cd-4e68-bd81-2dbb6c2d2d4b/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/b7e9c0cd-50cd-4e68-bd81-2dbb6c2d2d4b/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276254)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-main-load-disconnector-switch-mcad-3d-models-is-1p.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276254%3Anative-8f91160af34f42eb9af03258-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-276254/native-8f91160af34f42eb9af03258-step)
 - Redistribution: unknown
 - Original SHA-256: 8f91160af34f42eb9af03258136527f64b8e9097dccc427127db52932d4891db
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-main-load-disconnector-switch-mcad-3d-models-is-1p.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276254%3Anative-8f91160af34f42eb9af03258-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-main-load-disconnector-switch-mcad-3d-models-is-1p.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276254%3Anative-8f91160af34f42eb9af03258-step/download?source=1)
 - Delivery: source-bundle; ZIP; 38208 bytes
 - Delivery SHA-256: 693d13cc9acb1f27ce588e969265b73711850a8f9857ebc83d9863516678416a
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-main-load-disconnector-switch-mcad-drawings-is-1p.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276254%3Anative-458a8c585e190fa9fd3ed553-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-276254/native-458a8c585e190fa9fd3ed553-dwg)
 - Redistribution: unknown
 - Original SHA-256: 458a8c585e190fa9fd3ed553760ed76b0b98e7ef93683179a6e0bc34977d4876
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-main-load-disconnector-switch-mcad-drawings-is-1p.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276254%3Anative-458a8c585e190fa9fd3ed553-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-main-load-disconnector-switch-mcad-drawings-is-1p.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276254%3Anative-458a8c585e190fa9fd3ed553-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 421825 bytes
 - Delivery SHA-256: 670f3fa80673d32e9c9ef1cfba052373adb00384a63d5e8ac90f7b052f76be25
 

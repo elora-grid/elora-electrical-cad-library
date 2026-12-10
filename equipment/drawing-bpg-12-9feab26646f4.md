@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BPG 12.STEP; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/184/BPG%2012.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bpg-12-9feab26646f4%3Areviewed-bb86de8ea3bf0f669476/download?source=1)
 - Archive member: BPG 12.STEP
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bpg-12-9feab26646f4/reviewed-bb86de8ea3bf0f669476)
 - Redistribution: unknown
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BPG12.dwg; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/127/bpg.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bpg-12-9feab26646f4%3Areviewed-189847e457257e619890/download?source=1)
 - Archive member: BPG12.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bpg-12-9feab26646f4/reviewed-189847e457257e619890)
 - Redistribution: unknown

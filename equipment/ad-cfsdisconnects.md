@@ -79,7 +79,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/cfsdisconnects.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-cfsdisconnects%3Aad-cfsdisconnects-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d4a824eec535548e1b3516b542563d17bd8c44f8d93aa4f1c097ea224442f4ae

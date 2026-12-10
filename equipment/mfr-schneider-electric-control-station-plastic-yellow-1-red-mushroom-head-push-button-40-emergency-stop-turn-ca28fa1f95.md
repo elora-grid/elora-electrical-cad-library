@@ -36,9 +36,9 @@ Use the manufacturer configuration named Control station, plastic, yellow, 1 red
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control station, plastic, yellow, 1 red mushroom head push button Ø40, emergency stop turn to release 2 NC, unmarked, UL/CSA certified ([source](https://www.se.com/us/en/download/document/xalk178fh7-3d/))
-- Source document: xalk178fh7-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xalk178fh7-3d_2D-front.DXF&p_Doc_Ref=xalk178fh7-3d&p_enDocType=CAD))
-- Source document: xalk178fh7-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xalk178fh7-3d.stp&p_Doc_Ref=xalk178fh7-3d&p_enDocType=CAD))
-- Source-model envelope: 68 × 68 × 86.7 mm ([source](https://download.se.com/files?p_File_Name=xalk178fh7-3d.stp&p_Doc_Ref=xalk178fh7-3d&p_enDocType=CAD))
+- Source document: xalk178fh7-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-yellow-1-red-mushroom-head-push-button-40-emergency-stop-turn-ca28fa1f95%3Ase-1497a9f6f515ec9f7cec/download?source=1))
+- Source document: xalk178fh7-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-yellow-1-red-mushroom-head-push-button-40-emergency-stop-turn-ca28fa1f95%3Ase-0f730dbc20c52e75107e/download?source=1))
+- Source-model envelope: 68 × 68 × 86.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-yellow-1-red-mushroom-head-push-button-40-emergency-stop-turn-ca28fa1f95%3Ase-0f730dbc20c52e75107e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/xalk178fh7-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xalk178fh7-3d_2D-front.DXF&p_Doc_Ref=xalk178fh7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-yellow-1-red-mushroom-head-push-button-40-emergency-stop-turn-ca28fa1f95%3Ase-1497a9f6f515ec9f7cec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-yellow-1-red-mushroom-head-push-button-40-emergency-stop-turn-ca28fa1f95/se-1497a9f6f515ec9f7cec)
 - Redistribution: unknown
 - Original SHA-256: 056fd41cf3c1a157b9ec149dc7bb00b2a2883e781d11355e865aa041548f0a52
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xalk178fh7-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xalk178fh7-3d_2D-front.DXF&p_Doc_Ref=xalk178fh7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-yellow-1-red-mushroom-head-push-button-40-emergency-stop-turn-ca28fa1f95%3Ase-1497a9f6f515ec9f7cec/download?source=1)
 - Delivery: original; DXF; 104108 bytes
 - Delivery SHA-256: 056fd41cf3c1a157b9ec149dc7bb00b2a2883e781d11355e865aa041548f0a52
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=xalk178fh7-3d.stp&p_Doc_Ref=xalk178fh7-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-yellow-1-red-mushroom-head-push-button-40-emergency-stop-turn-ca28fa1f95%3Ase-0f730dbc20c52e75107e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-yellow-1-red-mushroom-head-push-button-40-emergency-stop-turn-ca28fa1f95/se-0f730dbc20c52e75107e)
 - Redistribution: unknown
 - Original SHA-256: 5b5ff7709a52ab1629eab9a4ed412b4856d41502cd3dff5673b84cbe0fd731a6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xalk178fh7-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xalk178fh7-3d.stp&p_Doc_Ref=xalk178fh7-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-yellow-1-red-mushroom-head-push-button-40-emergency-stop-turn-ca28fa1f95%3Ase-0f730dbc20c52e75107e/download?source=1)
 - Delivery: source-bundle; ZIP; 659520 bytes
 - Delivery SHA-256: f71b0f9f283d830d5bc00f505bfa8fa4bdbc140fd9dde469716a20db29c5d5a8
 

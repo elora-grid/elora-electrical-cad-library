@@ -35,7 +35,7 @@ Use the manufacturer configuration named 100 E09 12 16 EQ.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 100 E09 12 16 EQ ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 45 × 85.9 × 76.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-100-E09-12-16-EQ-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 45 × 85.9 × 76.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-e09-12-16-eq-0ea3349d42%3Anhp-208630/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-100-E09-12-16-EQ-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-e09-12-16-eq-0ea3349d42%3Anhp-208630/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-e09-12-16-eq-0ea3349d42/nhp-208630)
 - Redistribution: unknown
 - Original SHA-256: 88fd0b09b8b698e18a41cfb63c8409ecf5f68b67e7591ed090b326611ab1f5e0
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:46:47.446821+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-100-E09-12-16-EQ-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-e09-12-16-eq-0ea3349d42%3Anhp-208630/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Allen-Bradley-100-E09-12-16-EQ-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-e09-12-16-eq-0ea3349d42%3Anhp-208630/download?source=1)
 - Delivery: original; ZIP; 224611 bytes
 - Delivery SHA-256: 88fd0b09b8b698e18a41cfb63c8409ecf5f68b67e7591ed090b326611ab1f5e0
 

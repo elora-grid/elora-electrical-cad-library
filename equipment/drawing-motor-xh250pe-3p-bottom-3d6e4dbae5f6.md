@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XH250PE-3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xh250pe-3p-bottom-3d6e4dbae5f6%3Acad-motor-xh250pe-3p-bottom-dwg-431754f60d8e88/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XH250PE-3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xh250pe-3p-bottom-3d6e4dbae5f6/cad-motor-xh250pe-3p-bottom-dwg-431754f60d8e88)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XH250PE-3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xh250pe-3p-bottom-3d6e4dbae5f6%3Acad-motor-xh250pe-3p-bottom-dwg-431754f60d8e88/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XH250PE-3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xh250pe-3p-bottom-3d6e4dbae5f6/cad-motor-xh250pe-3p-front-dwg-4984df8b9bcd00)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XH250PE-3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xh250pe-3p-bottom-3d6e4dbae5f6%3Acad-motor-xh250pe-3p-bottom-dwg-431754f60d8e88/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XH250PE-3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xh250pe-3p-bottom-3d6e4dbae5f6/cad-motor-xh250pe-3p-top-dwg-02bddecbc89c78)
 - Redistribution: unknown

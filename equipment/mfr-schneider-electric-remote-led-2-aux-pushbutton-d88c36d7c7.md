@@ -36,8 +36,8 @@ Use the manufacturer configuration named REMOTE LED 2 AUX. PUSHBUTTON.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: REMOTE LED 2 AUX. PUSHBUTTON ([source](https://www.se.com/us/en/download/document/zart8l_3DCAD/))
-- Source document: zart8l\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=zart8l_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 92 × 111 × 323 mm ([source](https://download.se.com/files?p_Doc_Ref=zart8l_3DCAD&p_enDocType=CAD))
+- Source document: zart8l\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-remote-led-2-aux-pushbutton-d88c36d7c7%3Ase-162a66e77c3bf15b42ff/download?source=1))
+- Source-model envelope: 92 × 111 × 323 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-remote-led-2-aux-pushbutton-d88c36d7c7%3Ase-162a66e77c3bf15b42ff/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zart8l_3DCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=zart8l_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-remote-led-2-aux-pushbutton-d88c36d7c7%3Ase-162a66e77c3bf15b42ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-remote-led-2-aux-pushbutton-d88c36d7c7/se-162a66e77c3bf15b42ff)
 - Redistribution: unknown
 - Original SHA-256: 21c9136a22545fc8106de2d7d72cb041453e67fa37ddbcffd921579e09bf84ca
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zart8l_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=zart8l_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-remote-led-2-aux-pushbutton-d88c36d7c7%3Ase-162a66e77c3bf15b42ff/download?source=1)
 - Delivery: source-bundle; ZIP; 86594 bytes
 - Delivery SHA-256: b079de33a2b8b5bc68ddd116c7244799b3f4584f87f23ce1302001f74ac1ab01
 

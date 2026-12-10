@@ -2,7 +2,7 @@
 
 Eaton NZM3-XTVD — Door coupling rotary handle, lockable, size 3. Retained manufacturer CAD files and drawings for enclosures design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260170) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-260170.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-260170.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260170) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-260170.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-260170.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260170)
 
 - Category: Enclosures & hardware
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 260170 ([source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip))
-- Manufacturer type: NZM3-XTVD ([source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip))
+- Manufacturer reference: 260170 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260170))
+- Manufacturer type: NZM3-XTVD ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260170))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260170))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-handle-mechanisms-mcad-3d-models-nzm3-xtvd-60.stp to place the origina
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/66870ce8-168a-443e-aad5-cc2ebf4d8b62/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-260170)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm3-xtvd-60.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260170%3Anative-c6e61a0dfa171cd62816e279-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-260170/native-c6e61a0dfa171cd62816e279-step)
 - Redistribution: unknown
 - Original SHA-256: c6e61a0dfa171cd62816e2792d5ee95c028c0e3c58b2702814ef67f896411187
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm3-xtvd-60.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260170%3Anative-c6e61a0dfa171cd62816e279-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-handle-mechanisms-mcad-3d-models-nzm3-xtvd-60.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260170%3Anative-c6e61a0dfa171cd62816e279-step/download?source=1)
 - Delivery: source-bundle; ZIP; 69866 bytes
 - Delivery SHA-256: 50a9192704c109480896f6ca5d3c68b10a684975cd9095c4182034f75c14163f
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xtvd.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260170%3Anative-c2e7053f16b6a7ece4294672-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-260170/native-c2e7053f16b6a7ece4294672-dwg)
 - Redistribution: unknown
 - Original SHA-256: c2e7053f16b6a7ece42946723538eedcfa56c88b733256f846663a1110990716
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xtvd.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260170%3Anative-c2e7053f16b6a7ece4294672-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-handle-mechanisms-mcad-drawings-nzm3-xtvd.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-260170%3Anative-c2e7053f16b6a7ece4294672-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 433560 bytes
 - Delivery SHA-256: a9083978eb13b133b137fb3c38f7bf2a5173e955c1dfdd7bbbd8c13c3bc8ebd1
 

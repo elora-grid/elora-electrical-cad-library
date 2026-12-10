@@ -36,7 +36,7 @@ UAFHTRS202BSHMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UAFHTRS202BSHMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UAFHTRS202BSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UAFHTRS202BSHMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UAFHTRS202BSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UAFHTRS202BSHMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UAFHTRS202BSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UAFHTRS202BSHMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uafhtrs202bshmep-5a6a0ad4ad%3Aabb-9af933b67eb0a6fce714/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UAFHTRS202BSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uafhtrs202bshmep-5a6a0ad4ad%3Aabb-9af933b67eb0a6fce714/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uafhtrs202bshmep-5a6a0ad4ad/abb-9af933b67eb0a6fce714)
 - Redistribution: unknown
 - Original SHA-256: 706a2ff357f158210dd650a13db972d8b8c1cd4f627d5038cac3e174cd02e66c
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UAFHTRS202BSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UAFHTRS202BSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uafhtrs202bshmep-5a6a0ad4ad%3Aabb-9af933b67eb0a6fce714/download?source=1)
 - Delivery: original; PDF; 168142 bytes
 - Delivery SHA-256: 706a2ff357f158210dd650a13db972d8b8c1cd4f627d5038cac3e174cd02e66c
 

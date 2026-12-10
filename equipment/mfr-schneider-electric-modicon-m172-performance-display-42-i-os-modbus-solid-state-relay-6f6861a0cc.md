@@ -36,9 +36,9 @@ Use the manufacturer configuration named Modicon M172 Performance Display 42 I/O
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modicon M172 Performance Display 42 I/Os, Modbus, Solid State Relay ([source](https://www.se.com/us/en/download/document/MCADID0001976_3D-CAD/))
-- Source document: MCADID0001976\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001976_2D-front.dxf&p_Doc_Ref=MCADID0001976_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001976\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001976_3D-simplified.stp&p_Doc_Ref=MCADID0001976_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 110.4 × 60.8 × 143.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001976_3D-simplified.stp&p_Doc_Ref=MCADID0001976_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001976\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-display-42-i-os-modbus-solid-state-relay-6f6861a0cc%3Ase-a6a277d27350bd7e2d01/download?source=1))
+- Source document: MCADID0001976\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-display-42-i-os-modbus-solid-state-relay-6f6861a0cc%3Ase-291f9ddd10fcd215a303/download?source=1))
+- Source-model envelope: 110.4 × 60.8 × 143.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-display-42-i-os-modbus-solid-state-relay-6f6861a0cc%3Ase-291f9ddd10fcd215a303/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001976_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001976_2D-front.dxf&p_Doc_Ref=MCADID0001976_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-display-42-i-os-modbus-solid-state-relay-6f6861a0cc%3Ase-a6a277d27350bd7e2d01/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modicon-m172-performance-display-42-i-os-modbus-solid-state-relay-6f6861a0cc/se-a6a277d27350bd7e2d01)
 - Redistribution: unknown
 - Original SHA-256: 3ca92e88d3acbe161ba0b5895c186b448795b466979c4edef78ba5a6393ab43e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001976_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001976_2D-front.dxf&p_Doc_Ref=MCADID0001976_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-display-42-i-os-modbus-solid-state-relay-6f6861a0cc%3Ase-a6a277d27350bd7e2d01/download?source=1)
 - Delivery: original; DXF; 39131 bytes
 - Delivery SHA-256: 3ca92e88d3acbe161ba0b5895c186b448795b466979c4edef78ba5a6393ab43e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001976_3D-simplified.stp&p_Doc_Ref=MCADID0001976_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-display-42-i-os-modbus-solid-state-relay-6f6861a0cc%3Ase-291f9ddd10fcd215a303/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modicon-m172-performance-display-42-i-os-modbus-solid-state-relay-6f6861a0cc/se-291f9ddd10fcd215a303)
 - Redistribution: unknown
 - Original SHA-256: 9a979fa02b23e377e04ae00015bc8649918257dfb583789930fc94ee9e0d677a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001976_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001976_3D-simplified.stp&p_Doc_Ref=MCADID0001976_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-performance-display-42-i-os-modbus-solid-state-relay-6f6861a0cc%3Ase-291f9ddd10fcd215a303/download?source=1)
 - Delivery: source-bundle; ZIP; 636544 bytes
 - Delivery SHA-256: c4b4699b7d86f5801bcb2d5472d47f44898ad8fd772dfe7e88cedd106224b4ef
 

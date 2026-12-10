@@ -40,9 +40,9 @@ Tesys D Contactor D115 3P With Aux EN
 - Manufacturer configuration: Tesys D Contactor D115 3P With Aux EN ([source](https://www.se.com/us/en/download/document/LC1D11500P5_CAD/))
 - Manufacturer drawing identity: Tesys D Contactor D115 3P With Aux ([source](https://www.se.com/us/en/download/document/LC1D11500P5_CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1D11500P5_CAD/))
-- Source document: LC1D11500P5\_CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=LC1D11500P5_2D+Right+Side+View.dxf&p_Doc_Ref=LC1D11500P5_CAD&p_enDocType=CAD))
-- Source document: LC1D11500P5\_CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=horus_3p_wo_aux.stp&p_Doc_Ref=LC1D11500P5_CAD&p_enDocType=CAD))
-- Source-model envelope: 119.9 × 132.3 × 158 mm ([source](https://download.se.com/files?p_File_Name=horus_3p_wo_aux.stp&p_Doc_Ref=LC1D11500P5_CAD&p_enDocType=CAD))
+- Source document: LC1D11500P5\_CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-with-aux-d0595df1db%3Ase-387455b60ebd0ee4f290/download?source=1))
+- Source document: LC1D11500P5\_CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-with-aux-d0595df1db%3Ase-a14fd27de5098f02334e/download?source=1))
+- Source-model envelope: 119.9 × 132.3 × 158 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-with-aux-d0595df1db%3Ase-a14fd27de5098f02334e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D11500P5_CAD/))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D11500P5_2D+Right+Side+View.dxf&p_Doc_Ref=LC1D11500P5_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-with-aux-d0595df1db%3Ase-387455b60ebd0ee4f290/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-d115-3p-with-aux-d0595df1db/se-387455b60ebd0ee4f290)
 - Redistribution: unknown
 - Original SHA-256: 243a65fb099d1c84cfc4b4d95ef6d93e3c80557c548bf9fd0c81cf778ad7468e
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D11500P5_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D11500P5_2D+Right+Side+View.dxf&p_Doc_Ref=LC1D11500P5_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-with-aux-d0595df1db%3Ase-387455b60ebd0ee4f290/download?source=1)
 - Delivery: original; DXF; 12350 bytes
 - Delivery SHA-256: 243a65fb099d1c84cfc4b4d95ef6d93e3c80557c548bf9fd0c81cf778ad7468e
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=horus_3p_wo_aux.stp&p_Doc_Ref=LC1D11500P5_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-with-aux-d0595df1db%3Ase-a14fd27de5098f02334e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-d115-3p-with-aux-d0595df1db/se-a14fd27de5098f02334e)
 - Redistribution: unknown
 - Original SHA-256: 53c5d1708374177a9b908d05e7ebd99d4e5cae64908dc462c072d0b2b98c6f0f
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D11500P5_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=horus_3p_wo_aux.stp&p_Doc_Ref=LC1D11500P5_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-with-aux-d0595df1db%3Ase-a14fd27de5098f02334e/download?source=1)
 - Delivery: source-bundle; ZIP; 69184 bytes
 - Delivery SHA-256: 1167a365dfb4ebfc84a23c43c6e87039948cbeae1cdb6700837a01d42d91a5c5
 

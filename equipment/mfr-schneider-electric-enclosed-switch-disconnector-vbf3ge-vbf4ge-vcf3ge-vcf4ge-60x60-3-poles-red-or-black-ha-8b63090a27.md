@@ -36,9 +36,9 @@ Use the manufacturer configuration named Enclosed switch disconnector VBF3GE, VB
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Enclosed switch disconnector VBF3GE, VBF4GE, VCF3GE, VCF4GE, 60x60, 3 poles, red or black handle, 50A to 63A ([source](https://www.se.com/us/en/download/document/MCADPD0005308_3D-CAD/))
-- Source document: MCADPD0005308\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005308_2D-front.dxf&p_Doc_Ref=MCADPD0005308_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005308\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005308_3D-simplified.stp&p_Doc_Ref=MCADPD0005308_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 180 × 150.5 × 157 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005308_3D-simplified.stp&p_Doc_Ref=MCADPD0005308_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005308\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf3ge-vbf4ge-vcf3ge-vcf4ge-60x60-3-poles-red-or-black-ha-8b63090a27%3Ase-4610d8e6a9117b3f4b63/download?source=1))
+- Source document: MCADPD0005308\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf3ge-vbf4ge-vcf3ge-vcf4ge-60x60-3-poles-red-or-black-ha-8b63090a27%3Ase-bf112c9568f7b7c004b8/download?source=1))
+- Source-model envelope: 180 × 150.5 × 157 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf3ge-vbf4ge-vcf3ge-vcf4ge-60x60-3-poles-red-or-black-ha-8b63090a27%3Ase-bf112c9568f7b7c004b8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005308_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005308_2D-front.dxf&p_Doc_Ref=MCADPD0005308_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf3ge-vbf4ge-vcf3ge-vcf4ge-60x60-3-poles-red-or-black-ha-8b63090a27%3Ase-4610d8e6a9117b3f4b63/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-enclosed-switch-disconnector-vbf3ge-vbf4ge-vcf3ge-vcf4ge-60x60-3-poles-red-or-black-ha-8b63090a27/se-4610d8e6a9117b3f4b63)
 - Redistribution: unknown
 - Original SHA-256: 9c7ef16d73ecbfeece0a0f5e42bbe0c38ad9ed680264cb03cf472ec515c1e3f2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005308_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005308_2D-front.dxf&p_Doc_Ref=MCADPD0005308_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf3ge-vbf4ge-vcf3ge-vcf4ge-60x60-3-poles-red-or-black-ha-8b63090a27%3Ase-4610d8e6a9117b3f4b63/download?source=1)
 - Delivery: original; DXF; 35954 bytes
 - Delivery SHA-256: 9c7ef16d73ecbfeece0a0f5e42bbe0c38ad9ed680264cb03cf472ec515c1e3f2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005308_3D-simplified.stp&p_Doc_Ref=MCADPD0005308_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf3ge-vbf4ge-vcf3ge-vcf4ge-60x60-3-poles-red-or-black-ha-8b63090a27%3Ase-bf112c9568f7b7c004b8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-enclosed-switch-disconnector-vbf3ge-vbf4ge-vcf3ge-vcf4ge-60x60-3-poles-red-or-black-ha-8b63090a27/se-bf112c9568f7b7c004b8)
 - Redistribution: unknown
 - Original SHA-256: 3229213490d5f9f54122fbf1ae1450fa5a0dbfe62a62a0b50b2429249df6b14d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005308_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005308_3D-simplified.stp&p_Doc_Ref=MCADPD0005308_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enclosed-switch-disconnector-vbf3ge-vbf4ge-vcf3ge-vcf4ge-60x60-3-poles-red-or-black-ha-8b63090a27%3Ase-bf112c9568f7b7c004b8/download?source=1)
 - Delivery: source-bundle; ZIP; 78879 bytes
 - Delivery SHA-256: b02c12d6155d89223dd3bc5ed58e9d0ac6e3490d408ee3a4e9791299dd7b3c64
 

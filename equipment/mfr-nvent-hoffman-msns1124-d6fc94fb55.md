@@ -36,7 +36,7 @@ Use the manufacturer configuration named MSNS1124.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MSNS1124 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 1200 × 100 × 328 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MSNS1124-3D-CAD-Block.stp))
+- Source-model envelope: 1200 × 100 × 328 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msns1124-d6fc94fb55%3Anhp-204867/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MSNS1124-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msns1124-d6fc94fb55%3Anhp-179079/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-msns1124-d6fc94fb55/nhp-179079)
 - Redistribution: unknown
 - Original SHA-256: 8aa434ff996a855f34bccbfd7c494a0dc1754789b561353d4c6ea0c1d5913bb8
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:57:24.668606+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MSNS1124-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msns1124-d6fc94fb55%3Anhp-179079/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MSNS1124-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msns1124-d6fc94fb55%3Anhp-179079/download?source=1)
 - Delivery: original; DXF; 579410 bytes
 - Delivery SHA-256: 8aa434ff996a855f34bccbfd7c494a0dc1754789b561353d4c6ea0c1d5913bb8
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MSNS1124-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msns1124-d6fc94fb55%3Anhp-204867/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-msns1124-d6fc94fb55/nhp-204867)
 - Redistribution: unknown
 - Original SHA-256: 26dc36ccf10628b85b8448ce0296a3d8693e850a47aae84f6efcc06f6b8be7f5
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:40:17.136102+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MSNS1124-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msns1124-d6fc94fb55%3Anhp-204867/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MSNS1124-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-msns1124-d6fc94fb55%3Anhp-204867/download?source=1)
 - Delivery: source-bundle; ZIP; 25077 bytes
 - Delivery SHA-256: 26454468011a7f3fc08cf860f3f6ea838304da0792129c7daacc6d6788b4e1b7
 

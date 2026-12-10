@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000190_2D-front.dxf&p_Doc_Ref=MCADDE0000190_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-d-40-bars-12x50-20x40-feaa655065%3Anative-5fe81442ab38bd2561e53ccd-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-tropicalised-din-mount-d-40-bars-12x50-20x40-feaa655065/native-5fe81442ab38bd2561e53ccd-dxf)
 - Redistribution: unknown
 - Original SHA-256: 5fe81442ab38bd2561e53ccd4f07114f9736fb2d62596cb0db90331889322446
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000190_2D-front.dxf&p_Doc_Ref=MCADDE0000190_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-d-40-bars-12x50-20x40-feaa655065%3Anative-5fe81442ab38bd2561e53ccd-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000190_2D-front.dxf&p_Doc_Ref=MCADDE0000190_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-d-40-bars-12x50-20x40-feaa655065%3Anative-5fe81442ab38bd2561e53ccd-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 81751 bytes
 - Delivery SHA-256: 8ba5def34ca5db1bcec3f8b5c7bd729a76f4bfe4206d6ebd7efee53d2b8483ef
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000190_3D-simplified.stp&p_Doc_Ref=MCADDE0000190_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-d-40-bars-12x50-20x40-feaa655065%3Anative-49bd50103a0f195ee13cd88b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-current-transformer-tropicalised-din-mount-d-40-bars-12x50-20x40-feaa655065/native-49bd50103a0f195ee13cd88b-step)
 - Redistribution: unknown
 - Original SHA-256: 49bd50103a0f195ee13cd88b29cf7e95e4f90e1b98fe8742d91575edadc93590
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000190_3D-simplified.stp&p_Doc_Ref=MCADDE0000190_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-d-40-bars-12x50-20x40-feaa655065%3Anative-49bd50103a0f195ee13cd88b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000190_3D-simplified.stp&p_Doc_Ref=MCADDE0000190_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-current-transformer-tropicalised-din-mount-d-40-bars-12x50-20x40-feaa655065%3Anative-49bd50103a0f195ee13cd88b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1187132 bytes
 - Delivery SHA-256: dbec2bf32b55eee8657689b8b14cfb5ae85d35b2a5ab73a0218cdb71f4eb50ce
 

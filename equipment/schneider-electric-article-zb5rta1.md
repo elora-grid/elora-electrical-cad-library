@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://tradelco.com/downloads/schneider_synd_rework/2024q1/documents/3ceceb043a390beabf5000349cf958e1bbbfa770.stp?i=ZB5RTA1)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb5rta1%3Anative-4e5fa9f9ff3cbdfd64941be0-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-zb5rta1/native-4e5fa9f9ff3cbdfd64941be0-step)
 - Redistribution: unknown
 - Original SHA-256: 4e5fa9f9ff3cbdfd64941be017936bf7596ad7182078f66b8e4d638e1146e0b7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ZB5RTA1/wireless-and-batteryless-transmitter-harmony-xb5r-push-button-plastic-white-22mm-spring-return/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://tradelco.com/downloads/schneider_synd_rework/2024q1/documents/3ceceb043a390beabf5000349cf958e1bbbfa770.stp?i=ZB5RTA1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb5rta1%3Anative-4e5fa9f9ff3cbdfd64941be0-step/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ZB5RTA1/wireless-and-batteryless-transmitter-harmony-xb5r-push-button-plastic-white-22mm-spring-return/)
 - Delivery: original; STEP; 1762898 bytes
 - Delivery SHA-256: 4e5fa9f9ff3cbdfd64941be017936bf7596ad7182078f66b8e4d638e1146e0b7
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://tradelco.com/downloads/schneider_synd_rework/2024q1/documents/d759906658234da75e8b66c988fea162cc5bfca4.dwg?i=ZB5RTA1)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb5rta1%3Anative-7aad8687ba2fe8be5bd6516f-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-zb5rta1/native-7aad8687ba2fe8be5bd6516f-dwg)
 - Redistribution: unknown
 - Original SHA-256: 7aad8687ba2fe8be5bd6516fd6fa19d0cbe2627f451ba3faf0963489ecc83d5f
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/ZB5RTA1/wireless-and-batteryless-transmitter-harmony-xb5r-push-button-plastic-white-22mm-spring-return/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://tradelco.com/downloads/schneider_synd_rework/2024q1/documents/d759906658234da75e8b66c988fea162cc5bfca4.dwg?i=ZB5RTA1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-zb5rta1%3Anative-7aad8687ba2fe8be5bd6516f-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/ZB5RTA1/wireless-and-batteryless-transmitter-harmony-xb5r-push-button-plastic-white-22mm-spring-return/)
 - Delivery: original; DWG; 24186 bytes
 - Delivery SHA-256: 7aad8687ba2fe8be5bd6516fd6fa19d0cbe2627f451ba3faf0963489ecc83d5f

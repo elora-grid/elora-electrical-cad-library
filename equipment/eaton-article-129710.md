@@ -2,7 +2,7 @@
 
 Eaton NZMH2-A125-FIA30 — Circuit-breaker, 3p, 125A, +residual current circuit-breaker, 30mA, AC/DC sensitive. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-129710) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-129710.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-129710.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-129710) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-129710.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-129710.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-129710)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 129710 ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
-- Manufacturer type: NZMH2-A125-FIA30 ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip))
+- Manufacturer reference: 129710 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-129710))
+- Manufacturer type: NZMH2-A125-FIA30 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-129710))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-129710))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p-fia30.stp to place the ori
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/add788fa-76cd-4cdc-a2e2-1c79e65d39dd/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-129710)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p-fia30.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-129710%3Anative-4fb274958caf8da2d950b679-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-129710/native-4fb274958caf8da2d950b679-step)
 - Redistribution: unknown
 - Original SHA-256: 4fb274958caf8da2d950b6792744cec05cc855a6e45022bfc14d90789b9f1c9e
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p-fia30.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-129710%3Anative-4fb274958caf8da2d950b679-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p-fia30.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-129710%3Anative-4fb274958caf8da2d950b679-step/download?source=1)
 - Delivery: source-bundle; ZIP; 89524 bytes
 - Delivery SHA-256: 3325d5fa78ff04ee2cd013648a14b26a13697ad9d636ab12ec911accb352b91d
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p-fia30.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-129710%3Anative-eaca82021df74dedb7ce3e2d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-129710/native-eaca82021df74dedb7ce3e2d-dwg)
 - Redistribution: unknown
 - Original SHA-256: eaca82021df74dedb7ce3e2d48f44f426b677ac6ad5542acec6c32ddaba6911d
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p-fia30.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-129710%3Anative-eaca82021df74dedb7ce3e2d-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p-fia30.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-129710%3Anative-eaca82021df74dedb7ce3e2d-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 454881 bytes
 - Delivery SHA-256: ca259ce662c6324c0aa50e478f1e47ad20611b5c91fd7f6eaa01d2c4b48cee5f
 

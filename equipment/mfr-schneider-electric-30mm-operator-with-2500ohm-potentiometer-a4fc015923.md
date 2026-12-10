@@ -37,9 +37,9 @@ Use the manufacturer configuration named 30MM OPERATOR WITH 2500OHM POTENTIOMETE
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 30MM OPERATOR WITH 2500OHM POTENTIOMETER ([source](https://www.se.com/us/en/download/document/9001k2106_3DCAD/))
-- Source document: 9001k2106\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001k2106_2D-front.DXF&p_Doc_Ref=9001k2106_3DCAD&p_enDocType=CAD))
-- Source document: 9001k2106\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001k2106_3DCAD.stp&p_Doc_Ref=9001k2106_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 43.6 × 48.6 × 83.5 mm ([source](https://download.se.com/files?p_File_Name=9001k2106_3DCAD.stp&p_Doc_Ref=9001k2106_3DCAD&p_enDocType=CAD))
+- Source document: 9001k2106\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-30mm-operator-with-2500ohm-potentiometer-a4fc015923%3Ase-d32c5cd24fe6e7a08a63/download?source=1))
+- Source document: 9001k2106\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-30mm-operator-with-2500ohm-potentiometer-a4fc015923%3Ase-212ed9fb1e395ee63c95/download?source=1))
+- Source-model envelope: 43.6 × 48.6 × 83.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-30mm-operator-with-2500ohm-potentiometer-a4fc015923%3Ase-212ed9fb1e395ee63c95/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001k2106_3DCAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001k2106_2D-front.DXF&p_Doc_Ref=9001k2106_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-30mm-operator-with-2500ohm-potentiometer-a4fc015923%3Ase-d32c5cd24fe6e7a08a63/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-30mm-operator-with-2500ohm-potentiometer-a4fc015923/se-d32c5cd24fe6e7a08a63)
 - Redistribution: unknown
 - Original SHA-256: 9e98222635252eab322cda479ab40c0dac0efcc3f3bfb41c8fcec67e026d1508
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001k2106_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001k2106_2D-front.DXF&p_Doc_Ref=9001k2106_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-30mm-operator-with-2500ohm-potentiometer-a4fc015923%3Ase-d32c5cd24fe6e7a08a63/download?source=1)
 - Delivery: original; DXF; 122735 bytes
 - Delivery SHA-256: 9e98222635252eab322cda479ab40c0dac0efcc3f3bfb41c8fcec67e026d1508
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001k2106_3DCAD.stp&p_Doc_Ref=9001k2106_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-30mm-operator-with-2500ohm-potentiometer-a4fc015923%3Ase-212ed9fb1e395ee63c95/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-30mm-operator-with-2500ohm-potentiometer-a4fc015923/se-212ed9fb1e395ee63c95)
 - Redistribution: unknown
 - Original SHA-256: 39f2507641997f7a73ba169bf47e0ca95cf5afacadb8f22d093dc814f5537793
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001k2106_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001k2106_3DCAD.stp&p_Doc_Ref=9001k2106_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-30mm-operator-with-2500ohm-potentiometer-a4fc015923%3Ase-212ed9fb1e395ee63c95/download?source=1)
 - Delivery: source-bundle; ZIP; 113621 bytes
 - Delivery SHA-256: ead1879671759dac39d2d5378dd18f2be82d37ee2676d372e5ce0000b6bf70aa
 

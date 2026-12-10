@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys D - COIL FOR CONTACTOR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - COIL FOR CONTACTOR ([source](https://www.se.com/us/en/download/document/LX1D8B5_3D-CAD/))
-- Source document: LX1D8B5\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LX1D8B5_2D-front.dxf&p_Doc_Ref=LX1D8B5_3D-CAD&p_enDocType=CAD))
-- Source document: LX1D8B5\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LX1D8B5_3D-simplified.stp&p_Doc_Ref=LX1D8B5_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 110 × 156 × 51.6 mm ([source](https://download.se.com/files?p_File_Name=LX1D8B5_3D-simplified.stp&p_Doc_Ref=LX1D8B5_3D-CAD&p_enDocType=CAD))
+- Source document: LX1D8B5\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-for-contactor-37efc4c5af%3Ase-1935e1c2cc31831ab44d/download?source=1))
+- Source document: LX1D8B5\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-for-contactor-37efc4c5af%3Ase-e5fe981c659d73a38b93/download?source=1))
+- Source-model envelope: 110 × 156 × 51.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-for-contactor-37efc4c5af%3Ase-e5fe981c659d73a38b93/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LX1D8B5_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LX1D8B5_2D-front.dxf&p_Doc_Ref=LX1D8B5_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-for-contactor-37efc4c5af%3Ase-1935e1c2cc31831ab44d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-coil-for-contactor-37efc4c5af/se-1935e1c2cc31831ab44d)
 - Redistribution: unknown
 - Original SHA-256: 01164213a9626342dd6b4850ddc735df2de9eac2e5f9655408c8bd3a9e0826a5
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LX1D8B5_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LX1D8B5_2D-front.dxf&p_Doc_Ref=LX1D8B5_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-for-contactor-37efc4c5af%3Ase-1935e1c2cc31831ab44d/download?source=1)
 - Delivery: original; DXF; 50618 bytes
 - Delivery SHA-256: 01164213a9626342dd6b4850ddc735df2de9eac2e5f9655408c8bd3a9e0826a5
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LX1D8B5_3D-simplified.stp&p_Doc_Ref=LX1D8B5_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-for-contactor-37efc4c5af%3Ase-e5fe981c659d73a38b93/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-coil-for-contactor-37efc4c5af/se-e5fe981c659d73a38b93)
 - Redistribution: unknown
 - Original SHA-256: 852862d6c8f21bcb4956aa511ba0fa4ccd98a17408535d2dd6c97382ccd9dcd4
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LX1D8B5_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LX1D8B5_3D-simplified.stp&p_Doc_Ref=LX1D8B5_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-for-contactor-37efc4c5af%3Ase-e5fe981c659d73a38b93/download?source=1)
 - Delivery: source-bundle; ZIP; 135455 bytes
 - Delivery SHA-256: 79676e2f6133a696bbfa5a1f84e257c6db61498a2fcfe6292828cafbaad29c03
 

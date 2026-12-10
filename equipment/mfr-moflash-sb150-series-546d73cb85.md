@@ -36,7 +36,7 @@ Use the manufacturer configuration named SB150 Series.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SB150 Series ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 283 × 416 × 324 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Moflash-SB150-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 283 × 416 × 324 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-sb150-series-546d73cb85%3Anhp-206915/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Moflash-SB150-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-sb150-series-546d73cb85%3Anhp-206915/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-moflash-sb150-series-546d73cb85/nhp-206915)
 - Redistribution: unknown
 - Original SHA-256: c8cdb6652ac0d82ddcb1efae0456e81055c07c97ee5f695958744ca31d9445f9
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:13:02.892477+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Moflash-SB150-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-sb150-series-546d73cb85%3Anhp-206915/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Moflash-SB150-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-moflash-sb150-series-546d73cb85%3Anhp-206915/download?source=1)
 - Delivery: original; ZIP; 1424024 bytes
 - Delivery SHA-256: c8cdb6652ac0d82ddcb1efae0456e81055c07c97ee5f695958744ca31d9445f9
 

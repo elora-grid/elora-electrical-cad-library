@@ -2,7 +2,7 @@
 
 Eaton NZM2/3-XUHIV2048AC — Under Undervoltage release, 48VAC, +2N/O early. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-259643) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-259643.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-259643.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-259643) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-259643.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-259643.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-259643)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 259643 ([source](https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad_files_001.zip))
-- Manufacturer type: NZM2/3-XUHIV2048AC ([source](https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad_files_001.zip))
+- Manufacturer reference: 259643 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-259643))
+- Manufacturer type: NZM2/3-XUHIV2048AC ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-259643))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-259643))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-int-tripping-acc-mcad-3d-models-nzm2-3-xuhiv20-lk.stp to place the ori
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/56fc1a73-e0c1-4576-8515-e60f122b6f21/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-259643)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-int-tripping-acc-mcad-3d-models-nzm2-3-xuhiv20-lk.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-259643%3Anative-b2a92325e717145ff7ca63eb-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-259643/native-b2a92325e717145ff7ca63eb-step)
 - Redistribution: unknown
 - Original SHA-256: b2a92325e717145ff7ca63ebe068f4d1a737b1a6b658bd71bcb595a660276a15
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-int-tripping-acc-mcad-3d-models-nzm2-3-xuhiv20-lk.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-259643%3Anative-b2a92325e717145ff7ca63eb-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-int-tripping-acc-mcad-3d-models-nzm2-3-xuhiv20-lk.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-259643%3Anative-b2a92325e717145ff7ca63eb-step/download?source=1)
 - Delivery: source-bundle; ZIP; 44484 bytes
 - Delivery SHA-256: e293a82f82a399989a226766a0a1f9f08f1a4dec7d1b2f7238d59af5601f59e7
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-int-tripping-acc-mcad-drawings-nzm2-3-xuhiv20-lk.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-259643%3Anative-da366879c35065b5ce302b5f-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-259643/native-da366879c35065b5ce302b5f-dwg)
 - Redistribution: unknown
 - Original SHA-256: da366879c35065b5ce302b5f84e5fc56b0ea6964b304f572bec732773fdf7c36
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-int-tripping-acc-mcad-drawings-nzm2-3-xuhiv20-lk.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-259643%3Anative-da366879c35065b5ce302b5f-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-int-tripping-acc-mcad-drawings-nzm2-3-xuhiv20-lk.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-259643%3Anative-da366879c35065b5ce302b5f-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 420709 bytes
 - Delivery SHA-256: 51a3abe49fe0ab888d6e101d8f2719b40fe068a31855c975b17bdb793d7e6de9
 

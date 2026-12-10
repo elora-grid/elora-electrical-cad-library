@@ -34,8 +34,8 @@ Use the manufacturer configuration named WIRING MAGNETIC REVERSING CONTROLLER CR
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING MAGNETIC REVERSING CONTROLLER CR 209 E&F(55-202083S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC913567D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC913567D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC913567D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-reversing-controller-cr-209-e-f-55-202083s1-eeaad6fddd%3Aabb-4831ac26526c7362c2b1/download?source=1))
+- Source document: 1SQC913567D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-reversing-controller-cr-209-e-f-55-202083s1-eeaad6fddd%3Aabb-f9352e4670e477a3c79e/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-reversing-controller-cr-209-e-f-55-202083s1-eeaad6fddd%3Aabb-4831ac26526c7362c2b1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-magnetic-reversing-controller-cr-209-e-f-55-202083s1-eeaad6fddd/abb-4831ac26526c7362c2b1)
 - Redistribution: unknown
 - Original SHA-256: d835bf8e11f4f8ea5eb1b858c24423a460c9eac9d110d347b6935746bb1a2658
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-reversing-controller-cr-209-e-f-55-202083s1-eeaad6fddd%3Aabb-4831ac26526c7362c2b1/download?source=1)
 - Delivery: original; DWG; 59927 bytes
 - Delivery SHA-256: d835bf8e11f4f8ea5eb1b858c24423a460c9eac9d110d347b6935746bb1a2658
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913567D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-reversing-controller-cr-209-e-f-55-202083s1-eeaad6fddd%3Aabb-4831ac26526c7362c2b1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d835bf8e11f4f8ea5eb1b858c24423a460c9eac9d110d347b6935746bb1a2658
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-reversing-controller-cr-209-e-f-55-202083s1-eeaad6fddd%3Aabb-4831ac26526c7362c2b1/download?source=1)
 - Delivery: converted; DXF; 134853 bytes
 - Delivery SHA-256: 930574b1ce59f20ac81c5abb379c24be25ecab3a87ea754fe432210f3c92ac89
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-reversing-controller-cr-209-e-f-55-202083s1-eeaad6fddd%3Aabb-f9352e4670e477a3c79e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-magnetic-reversing-controller-cr-209-e-f-55-202083s1-eeaad6fddd/abb-f9352e4670e477a3c79e)
 - Redistribution: unknown
 - Original SHA-256: 16a60ab11172157c1ff1f3a99dffd2a34646c791758543b4a122fadf9383f913
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913567D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-magnetic-reversing-controller-cr-209-e-f-55-202083s1-eeaad6fddd%3Aabb-f9352e4670e477a3c79e/download?source=1)
 - Delivery: original; PDF; 62638 bytes
 - Delivery SHA-256: 16a60ab11172157c1ff1f3a99dffd2a34646c791758543b4a122fadf9383f913
 

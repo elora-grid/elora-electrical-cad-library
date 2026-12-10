@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-078_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-6a196c7ed20c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ece2b2bc21a43a5cb79b727c372fb4cef4df31e69762be53891874ce5c6c6a4a
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-106_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-8b5d21887e16/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5f4af148f138294248d47d3495b7709b050eda0328de636e8c8a88c759f5a97c
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-022_c.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-2f21d20df5e0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b8ecf5922d6ed117785a9b87fae4b1a0f4942ed7da0538a617e756aab272216c
@@ -164,7 +164,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-023_c.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-b60bb0558441/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: be208e85637248ebca75b82b5b35e58f61cd3710afa4bcbdc4ac410efb01349b
@@ -178,7 +178,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-024_d.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-4dc70dbc9829/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 15f7b5125f442b1eaba942240eff12d86c875a95fc9e0040baf18be21e256915
@@ -192,7 +192,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-080_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-4606b417468b/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: cffb57af02873aafdebc93e3ab01a4a30580a171e599ecf28b8542d73ab0910e
@@ -206,7 +206,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-019_c.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-2cdee252884f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b961b85512a1a3b4df866b1d7dc1b12fe24b9caf05a536e43ff869dae49d6f58
@@ -220,7 +220,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-020_d.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-52e1710e1da6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 01d36ef9f2498493d4507f98d81408b49bf36d09ac75ba735f7b019f082f18c5
@@ -234,7 +234,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-021_d.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-463eb7ec6415/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7595a8f5715076fa2a1a702061b44003811d3c1a3fdf910f089e564c1e8c4cc7
@@ -248,7 +248,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-091_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-e7e8e2d54d82/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4c265c286202996e4b4473329713ef82d6df70c7fbe757176fcf89b331e5fbf1
@@ -262,7 +262,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-084_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-642ab749fd90/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a4b320fc3c377ef78940251a23c0ed8baa740360be3402264f43ca780eaa533e
@@ -276,7 +276,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-058_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-896011895efa/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d40fe9fa7a64650176c4826bd9f6b000cfd906ed3dea63671575516db850e9d4
@@ -290,7 +290,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-054_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-c955dbba5fae/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9e0a491bad60820ffff949cfb51cf625590dfcf583495e4602e319898f134d92
@@ -304,7 +304,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-110_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-2ba8f1e1534e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1b10c0e4154edb52e70c36a0daef7584d5975cc6ac9ff2bafdd0e8eff584f1e6
@@ -318,7 +318,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-109_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-6c17f0f9ace2/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 26ef7975b11f0312ffd7c1b6e0cb375d78ad9ffc5d5a3263acf5ce0e0feef9c1
@@ -332,7 +332,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-037_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-0f0403b5d97e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4a059807ca4c071bd27734b08e169fc91bdba139e0d4d0c358c7e27976143d00
@@ -346,7 +346,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-038_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-db817502041d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8bc96ebf5325cdff2d9b8c3abbc331a1f364bfbb9470b8ddd0dc536496057b40
@@ -360,7 +360,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-039_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-63fff1260a12/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 34541d145a4a5c77de17bf4d3d99237602cf952cd12533ede3bea233a9a3cb18
@@ -374,7 +374,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-041_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-f7637da25eb5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 6e9f1718a3c3df4dab7dd45363f0901a59ebd9a0dddef1c2ac00c410280b60af
@@ -388,7 +388,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-034_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-17ed8de19861/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b0f563b9c3e74229129ee3f721b890c4ae39d33cfc21c7e5335e3e8be52f5971
@@ -402,7 +402,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-035_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-17e3809c19e6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b02b758f16f622b0c42af6949b992153bc46f1c4e4f33b5cab46aacc85bf9f97
@@ -416,7 +416,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-036_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-92f1342a6697/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 127ff90fe7f623bcab2019b7348a1bf826f127d7811d54051e75d69a62f4cbb5
@@ -430,7 +430,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-070_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-40da1fd20192/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0ac1ad8943663ee83c1afebced2ba05e1381dfdcaeb20e68dcec63eff5cc4470
@@ -444,7 +444,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-040_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-95782e532bf0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 96d9e37fc2a69ac6a196382a4acb38ca6dbb94f6de2a1b8a83887de6a43570dd
@@ -458,7 +458,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-011_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-3653af0e5365/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 58c2349c988b6e97435420d16266e18eb62534f16bcd93376243085fc32d720d
@@ -472,7 +472,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-015_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-cd571020b273/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: c87938dc0210a01481b01f86b8fe66b7acb084542ff594647202ebfc2d0c806e
@@ -486,7 +486,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-013_c.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-e43fafd3f2d6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 06b1ead3bdf6843f066e7171d695f4fcdd44ca662bf6a4d42ac7128120f1c613
@@ -500,7 +500,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-016_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-116dda9256bf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 84dacbca17cce87c17de5881196a023423d3c3dbc9cfdea553cbdc20a960b205
@@ -514,7 +514,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-008_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-af3420a42933/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8afbe99504dd9bbbc5a74770420a47265214c1066ac297edc52a65185da11b6b
@@ -528,7 +528,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-005_c.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-afa5b5d80c9b/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: Not acquired
@@ -542,7 +542,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-010_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-1c2c7f8cc311/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8bdbdcc0cb62fa5320e238bb4304a7581f536562c07c50406379e4ce448bf874
@@ -556,7 +556,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-001_e.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-67256da28592/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0d6f05d4575c4441741277e8b47188450c65390d0a3d992c4f144ac715f0fb0b
@@ -570,7 +570,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 44.3 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-004_c.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-81ed97abb2d7/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 6a0991440d6265c239baa8796616fe110cb3c8ada6c5d5654178b9e10ebfdc8f
@@ -584,7 +584,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-003_c.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-c8a951269731/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 95a905e964aba522e88de91898a3eb709d50f077b7373ffdb66f2868b48332fe
@@ -598,7 +598,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-007_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-e13a12f12e6f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5c32b646c4f198c2fa52b0cb2a1b740cc2869b319ecc9309907f6ba939d2be2d
@@ -612,7 +612,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-002.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-87dd599f44b1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 85f26eeff760fbc39261eb6298b14a0bda2c367f24502b504aca8d9537c0a9c9
@@ -626,7 +626,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-012_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-33a9d902e923/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4d4ab026265d3fe457bee99742c046a5570f4c81afd76eed4edfbd95f4de8740
@@ -640,7 +640,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-014_c.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-dbd43bb078e0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0b6c05fd79cfad1b72dab12e3b81e8ba96863943d4a857bdab5516cfde5def5c
@@ -654,7 +654,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 L
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-017_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-bb7c42986db4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b6c069d2f217ad4a3fe4645ff69e9fabd6b2f5c4310f8ddbd87b9bd2a7178344
@@ -668,7 +668,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-009_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-4429221d6a6c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: bbf95a591b2b7b0926b6bad2601fc7c678b4dc8fded2c1f920acb48e420c18ac
@@ -682,7 +682,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-006_c.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-fd557284e012/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e582d2d0411855241892c7f7189c872377af4ea5b38a49aba3f57e58326f2850
@@ -696,7 +696,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 M
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-018_b.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-64ba5c503f9c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8ce458f2be617b7ef4d69c5f7d8f01112e571d7e38969a5164327201df75861c
@@ -710,7 +710,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-063_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-3ecfe057525b/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 63bd83ffa4572eba0ba17741547e90e1c55c98ea781162aa54c8a42b00915fb2
@@ -724,7 +724,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: LSA 443 S
-- [Official source](https://www.leroy-somer.com/documentation_pdf/plans/dxf/lsa443-8-108_a.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-nidec-leroy-somer-alternator-lsa-44-3%3Aeurope-nidec-leroy-somer-alternator-lsa-44-3-1d1a88be45aa/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 321dc88de46d04aeef293df26bfe0e8c00c31b69630b5174ec8370caa4a7feb2

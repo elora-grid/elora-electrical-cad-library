@@ -34,8 +34,8 @@ Use the manufacturer configuration named CR305D CONTACTOR OPEN (55-204300).
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CR305D CONTACTOR OPEN (55-204300) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC912407D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Source document: 1SQC912407D0201; revision D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
+- Source document: 1SQC912407D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b%3Aabb-651b69bf37948ec18ee6/download?source=1))
+- Source document: 1SQC912407D0201; revision D ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b%3Aabb-46114101203b2779bacc/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b%3Aabb-651b69bf37948ec18ee6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b/abb-651b69bf37948ec18ee6)
 - Redistribution: unknown
 - Original SHA-256: b8f1783e3a31c8de3db283aac83233e91bbb8d0083c6e78602f00111ddcd8bbd
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b%3Aabb-651b69bf37948ec18ee6/download?source=1)
 - Delivery: original; DWG; 228127 bytes
 - Delivery SHA-256: b8f1783e3a31c8de3db283aac83233e91bbb8d0083c6e78602f00111ddcd8bbd
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC912407D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b%3Aabb-651b69bf37948ec18ee6/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: b8f1783e3a31c8de3db283aac83233e91bbb8d0083c6e78602f00111ddcd8bbd
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b%3Aabb-651b69bf37948ec18ee6/download?source=1)
 - Delivery: converted; DXF; 685451 bytes
 - Delivery SHA-256: 493bbe2104f057f27a21826f800bd52e2afb3cb3c60efba4c35473ea7b362b97
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b%3Aabb-46114101203b2779bacc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b/abb-46114101203b2779bacc)
 - Redistribution: unknown
 - Original SHA-256: a663c5dca1955c3071ab7473442f0d95b9ab43c3aabf734eff59c4bb6d539727
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912407D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b%3Aabb-46114101203b2779bacc/download?source=1)
 - Delivery: original; PDF; 257786 bytes
 - Delivery SHA-256: a663c5dca1955c3071ab7473442f0d95b9ab43c3aabf734eff59c4bb6d539727
 

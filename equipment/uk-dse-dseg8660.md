@@ -78,7 +78,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: CAD
 - Purpose: y Typical Wiring Diagram (CAD)
-- [Official source](https://www.deepseaelectronics.com/genset/advanced-paralleling-gen-set-controllers/dseg8660/downloads/technical-drawing-cad/1351)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-dse-dseg8660%3Auk-dse-dseg8660-7a97484e9c4f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

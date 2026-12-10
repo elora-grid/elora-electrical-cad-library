@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLS240-UPS-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xls240-ups-508e5915d9%3Anative-fe0c76874359af3517273264-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1606-xls240-ups-508e5915d9/native-fe0c76874359af3517273264-dxf)
 - Redistribution: unknown
 - Original SHA-256: fe0c76874359af351727326495523141570a0282c255303b533b272a84c87c03
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLS240-UPS-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xls240-ups-508e5915d9%3Anative-fe0c76874359af3517273264-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLS240-UPS-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xls240-ups-508e5915d9%3Anative-fe0c76874359af3517273264-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 563475 bytes
 - Delivery SHA-256: d0786571e8e2139baf154ae6fae75df27d99cc75ebdb18f76bd2be0214226a0a
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLS240-UPS-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xls240-ups-508e5915d9%3Anative-81948b6fa56c1cc7baf41e32-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1606-xls240-ups-508e5915d9/native-81948b6fa56c1cc7baf41e32-zip)
 - Redistribution: unknown
 - Original SHA-256: 81948b6fa56c1cc7baf41e326c4cc0c8b8da952f23bdb5398535f0ba9a012e73
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLS240-UPS-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xls240-ups-508e5915d9%3Anative-81948b6fa56c1cc7baf41e32-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10053/Allen-Bradley-1606-XLS240-UPS-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1606-xls240-ups-508e5915d9%3Anative-81948b6fa56c1cc7baf41e32-zip/download?source=1)
 - Delivery: original; ZIP; 6785686 bytes
 - Delivery SHA-256: 81948b6fa56c1cc7baf41e326c4cc0c8b8da952f23bdb5398535f0ba9a012e73
 

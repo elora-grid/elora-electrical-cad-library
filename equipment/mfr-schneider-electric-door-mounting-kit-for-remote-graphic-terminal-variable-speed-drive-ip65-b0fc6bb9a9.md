@@ -38,9 +38,9 @@ Use the manufacturer configuration named Door mounting kit - for remote graphic 
 
 - Manufacturer drawing identity: Door mounting kit - for remote graphic terminal - variable speed drive - IP65 / ([source](https://www.se.com/us/en/download/document/MCADID0001185_3D-CAD/))
 - Named ingress-protection rating: IP65 ([source](https://www.se.com/us/en/download/document/MCADID0001185_3D-CAD/))
-- Source document: MCADID0001185\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001185_2D-front.dxf&p_Doc_Ref=MCADID0001185_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001185\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001185_3D-simplified.stp&p_Doc_Ref=MCADID0001185_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 80 × 128.8 × 48.6 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001185_3D-simplified.stp&p_Doc_Ref=MCADID0001185_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001185\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-door-mounting-kit-for-remote-graphic-terminal-variable-speed-drive-ip65-b0fc6bb9a9%3Ase-473270c6075303efdf7d/download?source=1))
+- Source document: MCADID0001185\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-door-mounting-kit-for-remote-graphic-terminal-variable-speed-drive-ip65-b0fc6bb9a9%3Ase-ecc3e15e0049a7bfe6c8/download?source=1))
+- Source-model envelope: 80 × 128.8 × 48.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-door-mounting-kit-for-remote-graphic-terminal-variable-speed-drive-ip65-b0fc6bb9a9%3Ase-ecc3e15e0049a7bfe6c8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001185_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001185_2D-front.dxf&p_Doc_Ref=MCADID0001185_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-door-mounting-kit-for-remote-graphic-terminal-variable-speed-drive-ip65-b0fc6bb9a9%3Ase-473270c6075303efdf7d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-door-mounting-kit-for-remote-graphic-terminal-variable-speed-drive-ip65-b0fc6bb9a9/se-473270c6075303efdf7d)
 - Redistribution: unknown
 - Original SHA-256: b7f182c1035706975d128872d520d4b361bfc4c96e5a6dc3a1125a0e81bff2a1
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001185_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001185_2D-front.dxf&p_Doc_Ref=MCADID0001185_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-door-mounting-kit-for-remote-graphic-terminal-variable-speed-drive-ip65-b0fc6bb9a9%3Ase-473270c6075303efdf7d/download?source=1)
 - Delivery: original; DXF; 56021 bytes
 - Delivery SHA-256: b7f182c1035706975d128872d520d4b361bfc4c96e5a6dc3a1125a0e81bff2a1
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001185_3D-simplified.stp&p_Doc_Ref=MCADID0001185_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-door-mounting-kit-for-remote-graphic-terminal-variable-speed-drive-ip65-b0fc6bb9a9%3Ase-ecc3e15e0049a7bfe6c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-door-mounting-kit-for-remote-graphic-terminal-variable-speed-drive-ip65-b0fc6bb9a9/se-ecc3e15e0049a7bfe6c8)
 - Redistribution: unknown
 - Original SHA-256: b32f81158bc1cebf927b88aaccb4f63f83b5469c81df5ca5bbfb41379b209c8e
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001185_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001185_3D-simplified.stp&p_Doc_Ref=MCADID0001185_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-door-mounting-kit-for-remote-graphic-terminal-variable-speed-drive-ip65-b0fc6bb9a9%3Ase-ecc3e15e0049a7bfe6c8/download?source=1)
 - Delivery: source-bundle; ZIP; 146981 bytes
 - Delivery SHA-256: b3bcedd8153a8b8e0fc9c1ab3671ba49a8d8ed412b15304e26c495f5f042361f
 

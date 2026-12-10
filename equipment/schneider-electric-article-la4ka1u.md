@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004197_3D-CAD&p_File_Name=MCADPD0004197_3D-simplified.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la4ka1u%3Anative-b20fc48754d5cb9b42a84260-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-la4ka1u/native-b20fc48754d5cb9b42a84260-step)
 - Redistribution: unknown
 - Original SHA-256: b20fc48754d5cb9b42a8426011a6b52f985c341847f76814232f6ddc799bad26
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://shop.se.com/pro/ca/en/product/suppressor-module-tesys-k-rc-circuit-110-to-250v/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004197_3D-CAD&p_File_Name=MCADPD0004197_3D-simplified.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la4ka1u%3Anative-b20fc48754d5cb9b42a84260-step/download?source=1)
 - [Rights evidence](https://shop.se.com/pro/ca/en/product/suppressor-module-tesys-k-rc-circuit-110-to-250v/)
 - Delivery: original; STEP; 182331 bytes
 - Delivery SHA-256: b20fc48754d5cb9b42a8426011a6b52f985c341847f76814232f6ddc799bad26
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004197_3D-CAD&p_File_Name=MCADPD0004197_2D-back.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la4ka1u%3Anative-bd05ed59f012fad733b6a503-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-la4ka1u/native-bd05ed59f012fad733b6a503-dwg)
 - Redistribution: unknown
 - Original SHA-256: bd05ed59f012fad733b6a50363befd36e29aaad0386b13549cca9316e69f7354
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://shop.se.com/pro/ca/en/product/suppressor-module-tesys-k-rc-circuit-110-to-250v/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004197_3D-CAD&p_File_Name=MCADPD0004197_2D-back.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la4ka1u%3Anative-bd05ed59f012fad733b6a503-dwg/download?source=1)
 - [Rights evidence](https://shop.se.com/pro/ca/en/product/suppressor-module-tesys-k-rc-circuit-110-to-250v/)
 - Delivery: original; DWG; 20472 bytes
 - Delivery SHA-256: bd05ed59f012fad733b6a50363befd36e29aaad0386b13549cca9316e69f7354

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://download.se.com/files?p_File_Name=ATS130_38-73A_2D-front.dxf&p_Doc_Ref=ATS130_38-73A_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-soft-starter-ats130-38-73a-200-480v-0651f68723%3Anative-0f03ae9a56f0bc148ff9262e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-soft-starter-ats130-38-73a-200-480v-0651f68723/native-0f03ae9a56f0bc148ff9262e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 0f03ae9a56f0bc148ff9262e18f8e85525c0efc8047a4d8fa7ac088dbbefc3e3
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=ATS130_38-73A_2D-front.dxf&p_Doc_Ref=ATS130_38-73A_CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-soft-starter-ats130-38-73a-200-480v-0651f68723%3Anative-0f03ae9a56f0bc148ff9262e-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ATS130_38-73A_2D-front.dxf&p_Doc_Ref=ATS130_38-73A_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-soft-starter-ats130-38-73a-200-480v-0651f68723%3Anative-0f03ae9a56f0bc148ff9262e-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 66067 bytes
 - Delivery SHA-256: 872d4a5e2e2c9ca5ce9156c2406f410189d16eda6bcbd042553cfab70bffb8e9
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=ATS130_38-73A_3D-simplified.step&p_Doc_Ref=ATS130_38-73A_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-soft-starter-ats130-38-73a-200-480v-0651f68723%3Anative-3ac2159e9af1de763d144b4c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-soft-starter-ats130-38-73a-200-480v-0651f68723/native-3ac2159e9af1de763d144b4c-step)
 - Redistribution: unknown
 - Original SHA-256: 3ac2159e9af1de763d144b4cd1aeba92eb24ab4aac5659578688a45f15c48fb3
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=ATS130_38-73A_3D-simplified.step&p_Doc_Ref=ATS130_38-73A_CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-soft-starter-ats130-38-73a-200-480v-0651f68723%3Anative-3ac2159e9af1de763d144b4c-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ATS130_38-73A_3D-simplified.step&p_Doc_Ref=ATS130_38-73A_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-soft-starter-ats130-38-73a-200-480v-0651f68723%3Anative-3ac2159e9af1de763d144b4c-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2370907 bytes
 - Delivery SHA-256: a9c8f1c87422643ac99ee52df157d8129adb1bbc7c8e05fc2e1de0f43facdcfd
 

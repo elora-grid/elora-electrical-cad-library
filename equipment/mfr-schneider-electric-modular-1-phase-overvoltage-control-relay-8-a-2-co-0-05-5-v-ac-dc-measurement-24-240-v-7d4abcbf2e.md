@@ -37,8 +37,8 @@ Use the manufacturer configuration named Modular 1-phase overvoltage control rel
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular 1-phase overvoltage control relay, 8 A, 2 CO, 0.05…5 V AC/DC measurement, 24…240 V AC/DC ([source](https://www.se.com/us/en/download/document/RM22UA21MR-3d/))
-- Source document: RM22UA21MR-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=RM22UA21MR-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 95.4 × 79.5 mm ([source](https://download.se.com/files?p_Doc_Ref=RM22UA21MR-3d&p_enDocType=CAD))
+- Source document: RM22UA21MR-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-1-phase-overvoltage-control-relay-8-a-2-co-0-05-5-v-ac-dc-measurement-24-240-v-7d4abcbf2e%3Ase-9732e635fe6c22e2ebfb/download?source=1))
+- Source-model envelope: 22.9 × 95.4 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-1-phase-overvoltage-control-relay-8-a-2-co-0-05-5-v-ac-dc-measurement-24-240-v-7d4abcbf2e%3Ase-9732e635fe6c22e2ebfb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RM22UA21MR-3d/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=RM22UA21MR-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-1-phase-overvoltage-control-relay-8-a-2-co-0-05-5-v-ac-dc-measurement-24-240-v-7d4abcbf2e%3Ase-9732e635fe6c22e2ebfb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-1-phase-overvoltage-control-relay-8-a-2-co-0-05-5-v-ac-dc-measurement-24-240-v-7d4abcbf2e/se-9732e635fe6c22e2ebfb)
 - Redistribution: unknown
 - Original SHA-256: 9cb7eb45d21144b901dcefc2471589a19dac3c0f5e468a47390fd39c9254b0a6
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RM22UA21MR-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=RM22UA21MR-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-1-phase-overvoltage-control-relay-8-a-2-co-0-05-5-v-ac-dc-measurement-24-240-v-7d4abcbf2e%3Ase-9732e635fe6c22e2ebfb/download?source=1)
 - Delivery: source-bundle; ZIP; 525936 bytes
 - Delivery SHA-256: e4bf6bf0394eabe432632e910bea29f5d5e6a90a0a0428c181a6a88f37595ddc
 

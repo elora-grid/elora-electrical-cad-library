@@ -2,7 +2,7 @@
 
 Eaton T5B-8-8352/V/SVB — Main switch, T5B, 63 A, rear mounting, 8 contact unit(s), 16-pole, Emergency switching off function, With red rotary handle and yellow locking ring. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091218) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-091218.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-091218.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091218) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-091218.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-091218.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091218)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 091218 ([source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip))
-- Manufacturer type: T5B-8-8352/V/SVB ([source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip))
+- Manufacturer reference: 091218 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091218))
+- Manufacturer type: T5B-8-8352/V/SVB ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091218))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091218))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t5(b)\_8\_svb.stp to place the original solid geometry in your 3D assembly. 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/87097038-2fd1-424e-9c2d-164ccea4acb9/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091218)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_8_svb.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-091218%3Anative-566324f72b1f297a4ad50088-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-091218/native-566324f72b1f297a4ad50088-step)
 - Redistribution: unknown
 - Original SHA-256: 566324f72b1f297a4ad50088a065100a6c5440994c944da37ae3dc77e55dc903
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_8_svb.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-091218%3Anative-566324f72b1f297a4ad50088-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_8_svb.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-091218%3Anative-566324f72b1f297a4ad50088-step/download?source=1)
 - Delivery: source-bundle; ZIP; 855908 bytes
 - Delivery SHA-256: 461d4e4051fb963eb6aaf63d971bf52baa7f692dd45a68669ca03c612b88ed4a
 

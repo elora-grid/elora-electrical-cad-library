@@ -36,7 +36,7 @@ Tipico impianto chiamata ospedaliera con prodotti Clinos
 
 - Manufacturer configuration: Tipico impianto chiamata ospedaliera con prodotti Clinos ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8923&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: BLD009 Hospital call system solution with Touch IP audio ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8923&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A8923; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8923&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 9AKK108471A8923; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld009-hospital-call-system-solution-with-touch-ip-audio-a1d5f06e98%3Aabb-d827c1a06a342cb85e89/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8923&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld009-hospital-call-system-solution-with-touch-ip-audio-a1d5f06e98%3Aabb-d827c1a06a342cb85e89/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bld009-hospital-call-system-solution-with-touch-ip-audio-a1d5f06e98/abb-d827c1a06a342cb85e89)
 - Redistribution: unknown
 - Original SHA-256: 0931ddbbbf510e4c8d5e857d681967dd06a9c807c1346c0de8c4d9f9d9de8740
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8923&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8923&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld009-hospital-call-system-solution-with-touch-ip-audio-a1d5f06e98%3Aabb-d827c1a06a342cb85e89/download?source=1)
 - Delivery: original; DWG; 1243860 bytes
 - Delivery SHA-256: 0931ddbbbf510e4c8d5e857d681967dd06a9c807c1346c0de8c4d9f9d9de8740
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108471A8923.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8923&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld009-hospital-call-system-solution-with-touch-ip-audio-a1d5f06e98%3Aabb-d827c1a06a342cb85e89/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 0931ddbbbf510e4c8d5e857d681967dd06a9c807c1346c0de8c4d9f9d9de8740
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8923&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8923&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld009-hospital-call-system-solution-with-touch-ip-audio-a1d5f06e98%3Aabb-d827c1a06a342cb85e89/download?source=1)
 - Delivery: converted; DXF; 6082622 bytes
 - Delivery SHA-256: a4cf7a8b709b20755c1ab468163e89be1ac2ad7ddd032f3c4b97df50dd226ad1
 

@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 53540930-3.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-3.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-terminal-extension-lx-185-de897ce32b%3A47983ec4d636be8b5e4f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-dimension-drawing-terminal-extension-lx-185-de897ce32b/47983ec4d636be8b5e4f)
 - Redistribution: unknown
 - Original SHA-256: 47983ec4d636be8b5e4f323c20beab95c510308b7e3d57b0584bc56de1fb4e3a
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:26:41Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540930-3.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-terminal-extension-lx-185-de897ce32b%3A47983ec4d636be8b5e4f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540930-3.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-dimension-drawing-terminal-extension-lx-185-de897ce32b%3A47983ec4d636be8b5e4f/download?source=1)
 - Delivery: original; PDF; 73046 bytes
 - Delivery SHA-256: 47983ec4d636be8b5e4f323c20beab95c510308b7e3d57b0584bc56de1fb4e3a
 

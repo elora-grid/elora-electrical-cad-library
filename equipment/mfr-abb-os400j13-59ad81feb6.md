@@ -40,9 +40,9 @@ Fusible disconnect switch OS400J13
 
 - Manufacturer configuration: Fusible disconnect switch OS400J13 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311618F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS400J13 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311618F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311618F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311618F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OS400J13.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400J13.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 229.6 × 176 × 316.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400J13.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC311618F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400j13-59ad81feb6%3Aabb-77678aebd9cbc15bbb30/download?source=1))
+- Source document: OS400J13.IGS ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400j13-59ad81feb6%3Aabb-61fde91e6aafb88347ef/download?source=1))
+- Source-model envelope: 229.6 × 176 × 316.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400j13-59ad81feb6%3Aabb-61fde91e6aafb88347ef/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311618F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311618F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400j13-59ad81feb6%3Aabb-77678aebd9cbc15bbb30/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400j13-59ad81feb6/abb-77678aebd9cbc15bbb30)
 - Redistribution: unknown
 - Original SHA-256: 4bb9b322260ec4286c7aea5546172dbacfd22169a085509d8df9d810c09e86e5
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311618F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311618F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400j13-59ad81feb6%3Aabb-77678aebd9cbc15bbb30/download?source=1)
 - Delivery: source-bundle; ZIP; 442673 bytes
 - Delivery SHA-256: 34f9d9486cfc4365ab190aa82348f11bcb0bf8a9056f328f76d7c9cbfffde16f
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS400J13.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400j13-59ad81feb6%3Aabb-61fde91e6aafb88347ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400j13-59ad81feb6/abb-61fde91e6aafb88347ef)
 - Redistribution: unknown
 - Original SHA-256: 959b6b66bd1cec6aca03a44e70910d882f1a12fb3ea2e07f41e0881f7e0e4337
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400J13.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400J13.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400j13-59ad81feb6%3Aabb-61fde91e6aafb88347ef/download?source=1)
 - Delivery: source-bundle; ZIP; 135366 bytes
 - Delivery SHA-256: 6b1b22c2ef4c5c94b43fa0fe754c51e2ac42f22dbb7258ad62a200c17cecbf27
 

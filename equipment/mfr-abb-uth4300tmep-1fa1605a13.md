@@ -36,7 +36,7 @@ UTH4300TMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTH4300TMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH4300TMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTH4300TMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH4300TMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTH4300TMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH4300TMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UTH4300TMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth4300tmep-1fa1605a13%3Aabb-a19f2330ab6bffdf4f6d/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTH4300TMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth4300tmep-1fa1605a13%3Aabb-a19f2330ab6bffdf4f6d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uth4300tmep-1fa1605a13/abb-a19f2330ab6bffdf4f6d)
 - Redistribution: unknown
 - Original SHA-256: 9cb9f6723151c127f11bf11bcc214fce5b9544704f389642a7d135ab6ba44be6
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH4300TMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH4300TMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth4300tmep-1fa1605a13%3Aabb-a19f2330ab6bffdf4f6d/download?source=1)
 - Delivery: original; PDF; 130073 bytes
 - Delivery SHA-256: 9cb9f6723151c127f11bf11bcc214fce5b9544704f389642a7d135ab6ba44be6
 

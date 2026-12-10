@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE ZLS931.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE ZLS931 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS931&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE ZLS931 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 91.3 × 64.9 × 13.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: SMISSLINE ZLS931 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls931-4821e4539d%3Aabb-c33e640724201f6f964e/download?source=1))
+- Source-model envelope: 91.3 × 64.9 × 13.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls931-4821e4539d%3Aabb-c33e640724201f6f964e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS931&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls931-4821e4539d%3Aabb-c33e640724201f6f964e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-zls931-4821e4539d/abb-c33e640724201f6f964e)
 - Redistribution: unknown
 - Original SHA-256: 63a65f72d8a68ef35d5154d1d104756038154a868ba9eb89b835655b21095ad5
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS931&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS931&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls931-4821e4539d%3Aabb-c33e640724201f6f964e/download?source=1)
 - Delivery: source-bundle; ZIP; 75937 bytes
 - Delivery SHA-256: 5282c6eeb7d52cb2c6aa8e92fd54470dfe9affbbbfc7be3160c1e0b37d177bed
 

@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference D 2501 8013-020\_PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-020_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-os800l03-fusible-800a-frame-ul98-class-l-fuse-dwg-e8a4264a5a%3Ae370c6343d123509bd85/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-os800l03-fusible-800a-frame-ul98-class-l-fuse-dwg-e8a4264a5a/e370c6343d123509bd85)
 - Redistribution: unknown
 - Original SHA-256: e370c6343d123509bd8537c2479519c792d6da6e728b4bd5a31ebbb61c21aea6
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:28:00Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-020_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os800l03-fusible-800a-frame-ul98-class-l-fuse-dwg-e8a4264a5a%3Ae370c6343d123509bd85/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208013-020_PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-os800l03-fusible-800a-frame-ul98-class-l-fuse-dwg-e8a4264a5a%3Ae370c6343d123509bd85/download?source=1)
 - Delivery: original; PDF; 93963 bytes
 - Delivery SHA-256: e370c6343d123509bd8537c2479519c792d6da6e728b4bd5a31ebbb61c21aea6
 

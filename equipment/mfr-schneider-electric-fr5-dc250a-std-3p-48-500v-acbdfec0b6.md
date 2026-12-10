@@ -37,9 +37,9 @@ Use the manufacturer configuration named FR5-DC250A-STD-3P\_48-500V.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: FR5-DC250A-STD-3P\_48-500V ([source](https://www.se.com/us/en/download/document/SB115399_3D-CAD/))
-- Source document: SB115399\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115399_2D-front.dxf&p_Doc_Ref=SB115399_3D-CAD&p_enDocType=CAD))
-- Source document: SB115399\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115399_3D-simplified.stp&p_Doc_Ref=SB115399_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 107.7 × 193 × 192.9 mm ([source](https://download.se.com/files?p_File_Name=SB115399_3D-simplified.stp&p_Doc_Ref=SB115399_3D-CAD&p_enDocType=CAD))
+- Source document: SB115399\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fr5-dc250a-std-3p-48-500v-acbdfec0b6%3Ase-dfb87a1386e9db64d3ad/download?source=1))
+- Source document: SB115399\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fr5-dc250a-std-3p-48-500v-acbdfec0b6%3Ase-d149ed827e5ef932f4da/download?source=1))
+- Source-model envelope: 107.7 × 193 × 192.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fr5-dc250a-std-3p-48-500v-acbdfec0b6%3Ase-d149ed827e5ef932f4da/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115399_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115399_2D-front.dxf&p_Doc_Ref=SB115399_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fr5-dc250a-std-3p-48-500v-acbdfec0b6%3Ase-dfb87a1386e9db64d3ad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fr5-dc250a-std-3p-48-500v-acbdfec0b6/se-dfb87a1386e9db64d3ad)
 - Redistribution: unknown
 - Original SHA-256: 56f96294d753f2d4ffd9691222608da00d44458cdc0045f3d998f7a404631602
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115399_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115399_2D-front.dxf&p_Doc_Ref=SB115399_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fr5-dc250a-std-3p-48-500v-acbdfec0b6%3Ase-dfb87a1386e9db64d3ad/download?source=1)
 - Delivery: source-bundle; ZIP; 14955 bytes
 - Delivery SHA-256: d95a2063b4bf02a800b0a3503408eaae4b92dfd9f2580fb492e1c3b3405a5473
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115399_3D-simplified.stp&p_Doc_Ref=SB115399_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fr5-dc250a-std-3p-48-500v-acbdfec0b6%3Ase-d149ed827e5ef932f4da/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fr5-dc250a-std-3p-48-500v-acbdfec0b6/se-d149ed827e5ef932f4da)
 - Redistribution: unknown
 - Original SHA-256: 50323989c08390723e2d97ed004e05b9eaa6396a2137f5935787c911ff18a0cf
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115399_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115399_3D-simplified.stp&p_Doc_Ref=SB115399_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fr5-dc250a-std-3p-48-500v-acbdfec0b6%3Ase-d149ed827e5ef932f4da/download?source=1)
 - Delivery: source-bundle; ZIP; 666372 bytes
 - Delivery SHA-256: 9362ec9d67eb88a238b1627e033fdd5d20eba589e7cc0529fc83b11486ae8685
 

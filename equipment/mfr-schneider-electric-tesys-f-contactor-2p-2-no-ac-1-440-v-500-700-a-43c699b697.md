@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys F contactor - 2P (2 NO) - AC-1 - 
 
 - Manufacturer drawing identity: TeSys F contactor - 2P (2 NO) - AC-1 - \<= 440 V 500 - 700 A ([source](https://www.se.com/us/en/download/document/MCADPD0004520_3D-CAD/))
 - Named pole configuration: 2P ([source](https://www.se.com/us/en/download/document/MCADPD0004520_3D-CAD/))
-- Source document: MCADPD0004520\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004520_2D-front.dxf&p_Doc_Ref=MCADPD0004520_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004520\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004520_3D-simplified.stp&p_Doc_Ref=MCADPD0004520_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 213 × 219 × 209 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004520_3D-simplified.stp&p_Doc_Ref=MCADPD0004520_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004520\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-2p-2-no-ac-1-440-v-500-700-a-43c699b697%3Ase-4d5adf444c0251b3cca5/download?source=1))
+- Source document: MCADPD0004520\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-2p-2-no-ac-1-440-v-500-700-a-43c699b697%3Ase-055ad39d919cfcd03022/download?source=1))
+- Source-model envelope: 213 × 219 × 209 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-2p-2-no-ac-1-440-v-500-700-a-43c699b697%3Ase-055ad39d919cfcd03022/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004520_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004520_2D-front.dxf&p_Doc_Ref=MCADPD0004520_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-2p-2-no-ac-1-440-v-500-700-a-43c699b697%3Ase-4d5adf444c0251b3cca5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-contactor-2p-2-no-ac-1-440-v-500-700-a-43c699b697/se-4d5adf444c0251b3cca5)
 - Redistribution: unknown
 - Original SHA-256: ff42a04dd36a3dbb934920fe2c1fa25e1e2a0be4d8927370bbc5dfc7528356bc
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004520_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004520_2D-front.dxf&p_Doc_Ref=MCADPD0004520_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-2p-2-no-ac-1-440-v-500-700-a-43c699b697%3Ase-4d5adf444c0251b3cca5/download?source=1)
 - Delivery: original; DXF; 26964 bytes
 - Delivery SHA-256: ff42a04dd36a3dbb934920fe2c1fa25e1e2a0be4d8927370bbc5dfc7528356bc
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004520_3D-simplified.stp&p_Doc_Ref=MCADPD0004520_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-2p-2-no-ac-1-440-v-500-700-a-43c699b697%3Ase-055ad39d919cfcd03022/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-contactor-2p-2-no-ac-1-440-v-500-700-a-43c699b697/se-055ad39d919cfcd03022)
 - Redistribution: unknown
 - Original SHA-256: c1c02f064326daa0b1301d3cf1f0d890c0ac8a32126edf841cec22113ee88f3d
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004520_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004520_3D-simplified.stp&p_Doc_Ref=MCADPD0004520_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-contactor-2p-2-no-ac-1-440-v-500-700-a-43c699b697%3Ase-055ad39d919cfcd03022/download?source=1)
 - Delivery: source-bundle; ZIP; 88797 bytes
 - Delivery SHA-256: 1b9849d845db94de6a7cf0949bbc628428cddc1c5b1b95b88753f5e48d29e6ac
 

@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BPG12.5.dwg; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/127/bpg.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bpg12-5-ca765aa528a2%3Areviewed-b7d4e4a461118ca61ea6/download?source=1)
 - Archive member: BPG12.5.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-bpg12-5-ca765aa528a2/reviewed-b7d4e4a461118ca61ea6)
 - Redistribution: unknown

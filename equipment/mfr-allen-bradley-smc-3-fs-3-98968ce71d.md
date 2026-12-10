@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-SMC-3-FS-3-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-smc-3-fs-3-98968ce71d%3Anative-9e9db2fc95f2c3ff03473271-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-smc-3-fs-3-98968ce71d/native-9e9db2fc95f2c3ff03473271-zip)
 - Redistribution: unknown
 - Original SHA-256: 9e9db2fc95f2c3ff034732719cdacb1f36f5a75f7d2866dcd55044c52a0fb461
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-SMC-3-FS-3-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-smc-3-fs-3-98968ce71d%3Anative-9e9db2fc95f2c3ff03473271-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-SMC-3-FS-3-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-smc-3-fs-3-98968ce71d%3Anative-9e9db2fc95f2c3ff03473271-zip/download?source=1)
 - Delivery: original; ZIP; 7701921 bytes
 - Delivery SHA-256: 9e9db2fc95f2c3ff034732719cdacb1f36f5a75f7d2866dcd55044c52a0fb461
 

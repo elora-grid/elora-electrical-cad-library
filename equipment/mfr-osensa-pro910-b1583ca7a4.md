@@ -36,7 +36,7 @@ Use the manufacturer configuration named PRO910.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PRO910 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 446 × 9.1 × 10.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/OSENSA-PRB910-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 446 × 9.1 × 10.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-osensa-pro910-b1583ca7a4%3Anhp-208168/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/OSENSA-PRB910-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-osensa-pro910-b1583ca7a4%3Anhp-208168/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-osensa-pro910-b1583ca7a4/nhp-208168)
 - Redistribution: unknown
 - Original SHA-256: 3dcc89549f35f30b10f4cfee562491eceb85fcf00be6c3a66949e8fb5248930b
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:04:55.506473+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/OSENSA-PRB910-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-osensa-pro910-b1583ca7a4%3Anhp-208168/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/OSENSA-PRB910-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-osensa-pro910-b1583ca7a4%3Anhp-208168/download?source=1)
 - Delivery: original; ZIP; 919518 bytes
 - Delivery SHA-256: 3dcc89549f35f30b10f4cfee562491eceb85fcf00be6c3a66949e8fb5248930b
 

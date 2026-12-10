@@ -36,9 +36,9 @@ Use the manufacturer configuration named Multi 9 N40 Vigi 10A-40A 1PPN 30/300mA 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Multi 9 N40 Vigi 10A-40A 1PPN 30/300mA Residual Current Breaker Over ([source](https://www.se.com/us/en/download/document/MCADFD0002473_3D-CAD/))
-- Source document: MCADFD0002473\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002473_2D-front.dxf&p_Doc_Ref=MCADFD0002473_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002473\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002473_3D-simplified.stp&p_Doc_Ref=MCADFD0002473_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 73 × 89.7 × 35.6 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002473_3D-simplified.stp&p_Doc_Ref=MCADFD0002473_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002473\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-n40-vigi-10a-40a-1ppn-30-300ma-residual-current-breaker-over-e1317e9a6d%3Ase-cf8df76bd28908a9edf7/download?source=1))
+- Source document: MCADFD0002473\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-n40-vigi-10a-40a-1ppn-30-300ma-residual-current-breaker-over-e1317e9a6d%3Ase-305fe510edfe7f576d0e/download?source=1))
+- Source-model envelope: 73 × 89.7 × 35.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-n40-vigi-10a-40a-1ppn-30-300ma-residual-current-breaker-over-e1317e9a6d%3Ase-305fe510edfe7f576d0e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002473_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002473_2D-front.dxf&p_Doc_Ref=MCADFD0002473_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-n40-vigi-10a-40a-1ppn-30-300ma-residual-current-breaker-over-e1317e9a6d%3Ase-cf8df76bd28908a9edf7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-n40-vigi-10a-40a-1ppn-30-300ma-residual-current-breaker-over-e1317e9a6d/se-cf8df76bd28908a9edf7)
 - Redistribution: unknown
 - Original SHA-256: 5abcb8af272569dc699fec30846ad0f8d3dab29d6f7e0b2b88f787cc50973925
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002473_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002473_2D-front.dxf&p_Doc_Ref=MCADFD0002473_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-n40-vigi-10a-40a-1ppn-30-300ma-residual-current-breaker-over-e1317e9a6d%3Ase-cf8df76bd28908a9edf7/download?source=1)
 - Delivery: original; DXF; 83528 bytes
 - Delivery SHA-256: 5abcb8af272569dc699fec30846ad0f8d3dab29d6f7e0b2b88f787cc50973925
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002473_3D-simplified.stp&p_Doc_Ref=MCADFD0002473_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-n40-vigi-10a-40a-1ppn-30-300ma-residual-current-breaker-over-e1317e9a6d%3Ase-305fe510edfe7f576d0e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-n40-vigi-10a-40a-1ppn-30-300ma-residual-current-breaker-over-e1317e9a6d/se-305fe510edfe7f576d0e)
 - Redistribution: unknown
 - Original SHA-256: 73123238ec22864fee4277d259ee4b644478ddfda9c9b0ad432ec8aeefa8aaf0
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002473_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002473_3D-simplified.stp&p_Doc_Ref=MCADFD0002473_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-n40-vigi-10a-40a-1ppn-30-300ma-residual-current-breaker-over-e1317e9a6d%3Ase-305fe510edfe7f576d0e/download?source=1)
 - Delivery: source-bundle; ZIP; 285006 bytes
 - Delivery SHA-256: f9d672979920de5f3b5b6ee862b36b075e248eeae96183a97c2853eab7009a83
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named End Cover, 2pts for mini spring termina
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: End Cover, 2pts for mini spring terminal ([source](https://www.se.com/us/en/download/document/MCADPE0010369_3D-CAD/))
-- Source document: MCADPE0010369\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010369_2D-front.dxf&p_Doc_Ref=MCADPE0010369_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010369\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010369_3D-simplified.stp&p_Doc_Ref=MCADPE0010369_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 32 × 22 × 4 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010369_3D-simplified.stp&p_Doc_Ref=MCADPE0010369_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010369\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-mini-spring-terminal-f2401f4dd8%3Ase-98481b4dfdafd72f7d50/download?source=1))
+- Source document: MCADPE0010369\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-mini-spring-terminal-f2401f4dd8%3Ase-a6553688e6f8d17eae31/download?source=1))
+- Source-model envelope: 32 × 22 × 4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-mini-spring-terminal-f2401f4dd8%3Ase-a6553688e6f8d17eae31/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010369_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010369_2D-front.dxf&p_Doc_Ref=MCADPE0010369_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-mini-spring-terminal-f2401f4dd8%3Ase-98481b4dfdafd72f7d50/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-cover-2pts-for-mini-spring-terminal-f2401f4dd8/se-98481b4dfdafd72f7d50)
 - Redistribution: unknown
 - Original SHA-256: cdb2a58da67ab440db4a284a259fa5e9b43cf80faf9ed753fc60c174bc650349
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010369_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010369_2D-front.dxf&p_Doc_Ref=MCADPE0010369_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-mini-spring-terminal-f2401f4dd8%3Ase-98481b4dfdafd72f7d50/download?source=1)
 - Delivery: original; DXF; 14213 bytes
 - Delivery SHA-256: cdb2a58da67ab440db4a284a259fa5e9b43cf80faf9ed753fc60c174bc650349
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010369_3D-simplified.stp&p_Doc_Ref=MCADPE0010369_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-mini-spring-terminal-f2401f4dd8%3Ase-a6553688e6f8d17eae31/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-end-cover-2pts-for-mini-spring-terminal-f2401f4dd8/se-a6553688e6f8d17eae31)
 - Redistribution: unknown
 - Original SHA-256: 61fa0a589b42c5aa28227facbf2fa96b2fbad740b677066557588cf8f34e3c14
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010369_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010369_3D-simplified.stp&p_Doc_Ref=MCADPE0010369_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-end-cover-2pts-for-mini-spring-terminal-f2401f4dd8%3Ase-a6553688e6f8d17eae31/download?source=1)
 - Delivery: original; STEP; 21919 bytes
 - Delivery SHA-256: 61fa0a589b42c5aa28227facbf2fa96b2fbad740b677066557588cf8f34e3c14
 

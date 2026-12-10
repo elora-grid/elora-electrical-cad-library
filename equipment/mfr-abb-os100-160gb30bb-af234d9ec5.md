@@ -37,7 +37,7 @@ OS100GB30BB, OS100GB30BBP, OS125GB30BB, OS125GB30BBP, OS160GB30BB, OS160GB30BBP,
 
 - Manufacturer configuration: OS100GB30BB, OS100GB30BBP, OS125GB30BB, OS125GB30BBP, OS160GB30BB, OS160GB30BBP, dxf-file, 1SCC318247F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318247F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS100...160GB30BB ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318247F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318247F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318247F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318247F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100-160gb30bb-af234d9ec5%3Aabb-c4d788eef71e11dcfd7c/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318247F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100-160gb30bb-af234d9ec5%3Aabb-c4d788eef71e11dcfd7c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os100-160gb30bb-af234d9ec5/abb-c4d788eef71e11dcfd7c)
 - Redistribution: unknown
 - Original SHA-256: 4be68fb1471dfb2570881d196d38f842943681b03b23a365305bfea9e9f3892d
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318247F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318247F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os100-160gb30bb-af234d9ec5%3Aabb-c4d788eef71e11dcfd7c/download?source=1)
 - Delivery: source-bundle; ZIP; 264464 bytes
 - Delivery SHA-256: 4fbda076405e996329e290d78214c8b892e609b73784d8c5c2abd859e2e565c7
 

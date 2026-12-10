@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.meanwell.com/upload/pdf/DRDN20/DRDN20-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-drdn20-48%3Anative-01dcabfdd6f15e6ae6359bfa-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-article-drdn20-48/native-01dcabfdd6f15e6ae6359bfa-zip)
 - Redistribution: unknown
 - Original SHA-256: 01dcabfdd6f15e6ae6359bfaadb20b56d4577d93d9b5f21cd83381a85e3ec4e2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MEAN WELL
 - [Hosting evidence](https://www.meanwell.com/webapp/product/search.aspx?prod=DRDN20)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.meanwell.com/upload/pdf/DRDN20/DRDN20-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-drdn20-48%3Anative-01dcabfdd6f15e6ae6359bfa-zip/download?source=1)
 - [Rights evidence](https://www.meanwell.com/webapp/product/search.aspx?prod=DRDN20)
 - Delivery: original; ZIP; 3907578 bytes
 - Delivery SHA-256: 01dcabfdd6f15e6ae6359bfaadb20b56d4577d93d9b5f21cd83381a85e3ec4e2

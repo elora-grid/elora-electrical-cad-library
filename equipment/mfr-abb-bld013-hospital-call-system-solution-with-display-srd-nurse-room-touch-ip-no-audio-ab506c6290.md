@@ -36,7 +36,7 @@ Tipico impianto chiamata ospedaliera con prodotti Clinos
 
 - Manufacturer configuration: Tipico impianto chiamata ospedaliera con prodotti Clinos ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0398&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: BLD013 Hospital call system solution with display SRD, nurse room Touch IP (no audio) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0398&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108473A0398; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0398&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108473A0398; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld013-hospital-call-system-solution-with-display-srd-nurse-room-touch-ip-no-audio-ab506c6290%3Aabb-5ca6b987112e65c6fd0a/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0398&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld013-hospital-call-system-solution-with-display-srd-nurse-room-touch-ip-no-audio-ab506c6290%3Aabb-5ca6b987112e65c6fd0a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bld013-hospital-call-system-solution-with-display-srd-nurse-room-touch-ip-no-audio-ab506c6290/abb-5ca6b987112e65c6fd0a)
 - Redistribution: unknown
 - Original SHA-256: 22048450270ab847c1dc9acc859a47955967989766f3a48e4db929adcdffad92
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0398&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0398&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld013-hospital-call-system-solution-with-display-srd-nurse-room-touch-ip-no-audio-ab506c6290%3Aabb-5ca6b987112e65c6fd0a/download?source=1)
 - Delivery: original; DWG; 1223487 bytes
 - Delivery SHA-256: 22048450270ab847c1dc9acc859a47955967989766f3a48e4db929adcdffad92
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108473A0398.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0398&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld013-hospital-call-system-solution-with-display-srd-nurse-room-touch-ip-no-audio-ab506c6290%3Aabb-5ca6b987112e65c6fd0a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 22048450270ab847c1dc9acc859a47955967989766f3a48e4db929adcdffad92
@@ -125,7 +125,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0398&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0398&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bld013-hospital-call-system-solution-with-display-srd-nurse-room-touch-ip-no-audio-ab506c6290%3Aabb-5ca6b987112e65c6fd0a/download?source=1)
 - Delivery: converted; DXF; 6359486 bytes
 - Delivery SHA-256: dc5cc3f3cfae322ac757325ecd0ddb9af8fe49e43d9813103cab99b3089a6dcb
 

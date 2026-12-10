@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://library.e.abb.com/public/43227f47e3d54d4085d412e560919f0a/3GZF500010-34_D_en_1.pdf?x-sign=RBUXz0N3wSkvzVfH2hGKPDvCr1U9CFgXM5DVJluzQJ8sFgqPXmj8o2aTtWNLE4Ti)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-3gbp101810-ask%3Anative-eb0cd6b23c70456fbd790244-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-3gbp101810-ask/native-eb0cd6b23c70456fbd790244-pdf)
 - Redistribution: unknown
 - Original SHA-256: eb0cd6b23c70456fbd79024496b1134aa7650ae7a3c6bf3ff992e2c8a02697c7
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://www.abb.com/global/en/products/3gbp101810-ask)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://library.e.abb.com/public/43227f47e3d54d4085d412e560919f0a/3GZF500010-34_D_en_1.pdf?x-sign=RBUXz0N3wSkvzVfH2hGKPDvCr1U9CFgXM5DVJluzQJ8sFgqPXmj8o2aTtWNLE4Ti)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-3gbp101810-ask%3Anative-eb0cd6b23c70456fbd790244-pdf/download?source=1)
 - [Rights evidence](https://www.abb.com/global/en/products/3gbp101810-ask)
 - Delivery: original; PDF; 36049 bytes
 - Delivery SHA-256: eb0cd6b23c70456fbd79024496b1134aa7650ae7a3c6bf3ff992e2c8a02697c7

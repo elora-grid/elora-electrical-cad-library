@@ -37,7 +37,7 @@ OS400B21BL, OS400B21BLP, dxf-file
 
 - Manufacturer configuration: OS400B21BL, OS400B21BLP, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311866F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS400B21BL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311866F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311866F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311866F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC311866F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400b21bl-a41edc7ce7%3Aabb-4cc29f1093f1b43a73ce/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311866F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400b21bl-a41edc7ce7%3Aabb-4cc29f1093f1b43a73ce/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400b21bl-a41edc7ce7/abb-4cc29f1093f1b43a73ce)
 - Redistribution: unknown
 - Original SHA-256: 5b47f3bb44019f2b8aad7fa7149ce2125c9add0c72d0a7e40ff0730399294290
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311866F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311866F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400b21bl-a41edc7ce7%3Aabb-4cc29f1093f1b43a73ce/download?source=1)
 - Delivery: source-bundle; ZIP; 641838 bytes
 - Delivery SHA-256: 46040b86694813ea3eb85640c85c1b9c01a57be650fc428463df910a0388e9f7
 

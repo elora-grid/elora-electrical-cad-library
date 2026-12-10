@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1492-PD4C B.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1492-PD4C B ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 6.1 × 100 × 53.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD4C-B-STP-3D-CAD-Block.zip))
+- Source-model envelope: 6.1 × 100 × 53.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd4c-b-dae4b7a5e7%3Anhp-194217/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD4C-B-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd4c-b-dae4b7a5e7%3Anhp-194217/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-pd4c-b-dae4b7a5e7/nhp-194217)
 - Redistribution: unknown
 - Original SHA-256: dc5bed33a37c99c97f8f2488e54bfbc6d20879359bce17524e29fabe8d056ecf
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:45:55.765693+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD4C-B-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd4c-b-dae4b7a5e7%3Anhp-194217/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Allen-Bradley-1492-PD4C-B-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-pd4c-b-dae4b7a5e7%3Anhp-194217/download?source=1)
 - Delivery: original; ZIP; 229161 bytes
 - Delivery SHA-256: dc5bed33a37c99c97f8f2488e54bfbc6d20879359bce17524e29fabe8d056ecf
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named 2 Button,Momentary,Interlocked,2 Speed.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 2 Button,Momentary,Interlocked,2 Speed ([source](https://www.se.com/us/en/download/document/9001skru2_3DCAD/))
-- Source document: 9001skru2\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001skru2_2D-front.DXF&p_Doc_Ref=9001skru2_3DCAD&p_enDocType=CAD))
-- Source document: 9001skru2\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001skru2_3DCAD.stp&p_Doc_Ref=9001skru2_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 56.7 × 98.4 × 68.7 mm ([source](https://download.se.com/files?p_File_Name=9001skru2_3DCAD.stp&p_Doc_Ref=9001skru2_3DCAD&p_enDocType=CAD))
+- Source document: 9001skru2\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-button-momentary-interlocked-2-speed-12b9170a26%3Ase-6ceb04202b511d924033/download?source=1))
+- Source document: 9001skru2\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-button-momentary-interlocked-2-speed-12b9170a26%3Ase-83adc2e7288f0f989e32/download?source=1))
+- Source-model envelope: 56.7 × 98.4 × 68.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-button-momentary-interlocked-2-speed-12b9170a26%3Ase-83adc2e7288f0f989e32/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001skru2_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001skru2_2D-front.DXF&p_Doc_Ref=9001skru2_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-button-momentary-interlocked-2-speed-12b9170a26%3Ase-6ceb04202b511d924033/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-2-button-momentary-interlocked-2-speed-12b9170a26/se-6ceb04202b511d924033)
 - Redistribution: unknown
 - Original SHA-256: 1c3d6ff7dd9498f6b98960767e8e00cfd9d656deeabc19b68a6b898baa194e94
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001skru2_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001skru2_2D-front.DXF&p_Doc_Ref=9001skru2_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-button-momentary-interlocked-2-speed-12b9170a26%3Ase-6ceb04202b511d924033/download?source=1)
 - Delivery: source-bundle; ZIP; 15639 bytes
 - Delivery SHA-256: 04d60a0023851aceba68e512aa0d14697b1603e142f77d96a7841e1f3d68d9d9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001skru2_3DCAD.stp&p_Doc_Ref=9001skru2_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-button-momentary-interlocked-2-speed-12b9170a26%3Ase-83adc2e7288f0f989e32/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-2-button-momentary-interlocked-2-speed-12b9170a26/se-83adc2e7288f0f989e32)
 - Redistribution: unknown
 - Original SHA-256: b72e382b2bda06a781af71c62f575e389cb533fcc88e3135cb55dd84f31f8822
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001skru2_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001skru2_3DCAD.stp&p_Doc_Ref=9001skru2_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-button-momentary-interlocked-2-speed-12b9170a26%3Ase-83adc2e7288f0f989e32/download?source=1)
 - Delivery: source-bundle; ZIP; 104808 bytes
 - Delivery SHA-256: 4247e6af552547e29b28ecb956ed67282bc104f7447e9da4c838ad283ebfa427
 

@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference cu8-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/tdyhem2b/cu8-2d-pdf.pdf?rnd=134201014876100000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-convert-0f9e357e6c%3Abe0854ef7503dd5b86bf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: be0854ef7503dd5b86bf248270b24feeb449ed4933f32f251d0b25044deecc09
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:45:27Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/tdyhem2b/cu8-2d-pdf.pdf?rnd=134201014876100000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-convert-0f9e357e6c%3Abe0854ef7503dd5b86bf/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

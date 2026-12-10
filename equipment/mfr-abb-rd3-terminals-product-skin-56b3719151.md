@@ -36,8 +36,8 @@ Use the manufacturer configuration named RD3 - terminals Product skin.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RD3 - terminals Product skin ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6859&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107680A6859; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6859&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 22.9 × 15.5 × 19.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6859&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107680A6859; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rd3-terminals-product-skin-56b3719151%3Aabb-bd8430cc4b5c0e32480a/download?source=1))
+- Source-model envelope: 22.9 × 15.5 × 19.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rd3-terminals-product-skin-56b3719151%3Aabb-bd8430cc4b5c0e32480a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6859&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6859&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rd3-terminals-product-skin-56b3719151%3Aabb-bd8430cc4b5c0e32480a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rd3-terminals-product-skin-56b3719151/abb-bd8430cc4b5c0e32480a)
 - Redistribution: unknown
 - Original SHA-256: 76e343c44e5de32dbada15ce98b9552c4790477d177185a398c5bc3e58e5ffce
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6859&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A6859&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rd3-terminals-product-skin-56b3719151%3Aabb-bd8430cc4b5c0e32480a/download?source=1)
 - Delivery: original; ZIP; 158614 bytes
 - Delivery SHA-256: 76e343c44e5de32dbada15ce98b9552c4790477d177185a398c5bc3e58e5ffce
 

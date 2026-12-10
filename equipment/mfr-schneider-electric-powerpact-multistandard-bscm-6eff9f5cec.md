@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerPact Multistandard - BSCM.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerPact Multistandard - BSCM ([source](https://www.se.com/us/en/download/document/MCADPD0004779_3D-CAD/))
-- Source document: MCADPD0004779\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004779_2D-front.dxf&p_Doc_Ref=MCADPD0004779_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004779\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004779_3D-simplified.stp&p_Doc_Ref=MCADPD0004779_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 27.5 × 34.3 × 25.4 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004779_3D-simplified.stp&p_Doc_Ref=MCADPD0004779_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004779\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-bscm-6eff9f5cec%3Ase-5997021419c5ce4d4afe/download?source=1))
+- Source document: MCADPD0004779\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-bscm-6eff9f5cec%3Ase-bc427a4377304b7540fd/download?source=1))
+- Source-model envelope: 27.5 × 34.3 × 25.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-bscm-6eff9f5cec%3Ase-bc427a4377304b7540fd/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004779_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004779_2D-front.dxf&p_Doc_Ref=MCADPD0004779_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-bscm-6eff9f5cec%3Ase-5997021419c5ce4d4afe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-multistandard-bscm-6eff9f5cec/se-5997021419c5ce4d4afe)
 - Redistribution: unknown
 - Original SHA-256: a1da611a1823f8f6950e2a06accf5cbd8b4ed5bcc872398f073b5a3ab3d90894
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004779_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004779_2D-front.dxf&p_Doc_Ref=MCADPD0004779_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-bscm-6eff9f5cec%3Ase-5997021419c5ce4d4afe/download?source=1)
 - Delivery: original; DXF; 22584 bytes
 - Delivery SHA-256: a1da611a1823f8f6950e2a06accf5cbd8b4ed5bcc872398f073b5a3ab3d90894
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004779_3D-simplified.stp&p_Doc_Ref=MCADPD0004779_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-bscm-6eff9f5cec%3Ase-bc427a4377304b7540fd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-multistandard-bscm-6eff9f5cec/se-bc427a4377304b7540fd)
 - Redistribution: unknown
 - Original SHA-256: 2f0995ef9c6033d996548cd41610a04fe741313ed37d3ccbf8b65cd8c7637f32
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004779_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004779_3D-simplified.stp&p_Doc_Ref=MCADPD0004779_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-bscm-6eff9f5cec%3Ase-bc427a4377304b7540fd/download?source=1)
 - Delivery: source-bundle; ZIP; 69292 bytes
 - Delivery SHA-256: d0406c78a40c6e158060dc5338833a46d388966fcb98e3d3a4ee88cd1387863b
 

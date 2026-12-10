@@ -36,9 +36,9 @@ Use the manufacturer configuration named Safe logic controllers SLC.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Safe logic controllers SLC ([source](https://www.se.com/us/en/download/document/MCADID0001985_3D-CAD/))
-- Source document: MCADID0001985\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001985_2D-front.dxf&p_Doc_Ref=MCADID0001985_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001985\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001985_3D-simplified.stp&p_Doc_Ref=MCADID0001985_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 87.5 × 77.1 × 103.7 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001985_3D-simplified.stp&p_Doc_Ref=MCADID0001985_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001985\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safe-logic-controllers-slc-986db2117e%3Ase-b536e7566834987a6b74/download?source=1))
+- Source document: MCADID0001985\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safe-logic-controllers-slc-986db2117e%3Ase-9323d1af7a14db028c02/download?source=1))
+- Source-model envelope: 87.5 × 77.1 × 103.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safe-logic-controllers-slc-986db2117e%3Ase-9323d1af7a14db028c02/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001985_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001985_2D-front.dxf&p_Doc_Ref=MCADID0001985_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safe-logic-controllers-slc-986db2117e%3Ase-b536e7566834987a6b74/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-safe-logic-controllers-slc-986db2117e/se-b536e7566834987a6b74)
 - Redistribution: unknown
 - Original SHA-256: e1819be620fc90b1c8b943c2b11de3c8c68c738d6d47ee259c437b5b8e416e21
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001985_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001985_2D-front.dxf&p_Doc_Ref=MCADID0001985_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safe-logic-controllers-slc-986db2117e%3Ase-b536e7566834987a6b74/download?source=1)
 - Delivery: original; DXF; 27249 bytes
 - Delivery SHA-256: e1819be620fc90b1c8b943c2b11de3c8c68c738d6d47ee259c437b5b8e416e21
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001985_3D-simplified.stp&p_Doc_Ref=MCADID0001985_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safe-logic-controllers-slc-986db2117e%3Ase-9323d1af7a14db028c02/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-safe-logic-controllers-slc-986db2117e/se-9323d1af7a14db028c02)
 - Redistribution: unknown
 - Original SHA-256: 5b07470e57e421bf3ec9aa863e224d7e37bcefee5707c0b2ab3cf5da2e0b656e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001985_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001985_3D-simplified.stp&p_Doc_Ref=MCADID0001985_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-safe-logic-controllers-slc-986db2117e%3Ase-9323d1af7a14db028c02/download?source=1)
 - Delivery: source-bundle; ZIP; 72790 bytes
 - Delivery SHA-256: 6276016a42bc076843a68335183029fa4fd993ff6f2e148896e4075be54ea41c
 

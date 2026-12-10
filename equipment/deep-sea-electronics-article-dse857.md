@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse857/downloads/3d-models/1268)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dse857%3Anative-46e253f4daa1029c4d7134e6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/deep-sea-electronics-article-dse857/native-46e253f4daa1029c4d7134e6-step)
 - Redistribution: unknown
 - Original SHA-256: 46e253f4daa1029c4d7134e62863af24a6a3bfa27e90ccbcd9096f0f402fad17
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Deep Sea Electronics
 - [Hosting evidence](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse857)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse857/downloads/3d-models/1268)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deep-sea-electronics-article-dse857%3Anative-46e253f4daa1029c4d7134e6-step/download?source=1)
 - [Rights evidence](https://www.deepseaelectronics.com/genset/remote-communications-overview-displays/dse857)
 - Delivery: original; STEP; 1738410 bytes
 - Delivery SHA-256: 46e253f4daa1029c4d7134e62863af24a6a3bfa27e90ccbcd9096f0f402fad17

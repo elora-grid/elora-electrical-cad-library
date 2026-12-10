@@ -36,7 +36,7 @@ Use the manufacturer configuration named 552200 Insulator Mounting Kit.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 552200 Insulator Mounting Kit ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 15.8 × 25 × 16 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/552200-Insulator-Mounting-Kit-STEP-3D-CAD-Block.step))
+- Source-model envelope: 15.8 × 25 × 16 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2%3Anhp-199185/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/552200-Insulator-Mounting-Kit-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2%3Anhp-198858/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2/nhp-198858)
 - Redistribution: unknown
 - Original SHA-256: 75257875d1acea33f73bf168e12f893f2adf42ff40d1d9c1ed5e046cf421db9d
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:11.028819+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/552200-Insulator-Mounting-Kit-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2%3Anhp-198858/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/552200-Insulator-Mounting-Kit-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2%3Anhp-198858/download?source=1)
 - Delivery: original; DWG; 44725 bytes
 - Delivery SHA-256: 75257875d1acea33f73bf168e12f893f2adf42ff40d1d9c1ed5e046cf421db9d
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (552200-Insulator-Mounting-Kit-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/552200-Insulator-Mounting-Kit-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2%3Anhp-198858/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 75257875d1acea33f73bf168e12f893f2adf42ff40d1d9c1ed5e046cf421db9d
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:32:11.028819+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/552200-Insulator-Mounting-Kit-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2%3Anhp-198858/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/552200-Insulator-Mounting-Kit-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2%3Anhp-198858/download?source=1)
 - Delivery: converted; DXF; 79709 bytes
 - Delivery SHA-256: 647b7e2b9c6481584d55879ec372d20417aa3f897242d1ad47b2be6d4849d282
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/552200-Insulator-Mounting-Kit-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2%3Anhp-199185/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2/nhp-199185)
 - Redistribution: unknown
 - Original SHA-256: e9e9643270f1f7976cb93b61b814a1626b40281befd907ffe4ddb3d13c4f0966
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:50:58.191675+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/552200-Insulator-Mounting-Kit-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2%3Anhp-199185/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/552200-Insulator-Mounting-Kit-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-552200-insulator-mounting-kit-c7dd4783e2%3Anhp-199185/download?source=1)
 - Delivery: source-bundle; ZIP; 73433 bytes
 - Delivery SHA-256: eedd7d84dc400c295ae4afebd4ce956559f0bfb5b962bf70f0191c5ed274cb5e
 

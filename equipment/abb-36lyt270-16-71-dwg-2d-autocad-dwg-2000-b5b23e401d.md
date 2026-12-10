@@ -41,23 +41,23 @@ The supplied configuration is “36LYT270\_16.71”. Keep those frame, mounting 
 - Source configurations grouped on this page: 36LYT270\_16.71; 36LYT270\_18.21; 36LYT270: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
 - Manufacturer reference: 36LYT270\_16.71; 36LYT270 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Motor drawing designation (36LYT270): VERT 182-4TC TEFC 36B, TOP MOUNT DRV, BALDOR INT SH GND, ECS ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT270\_18.21; 36LYT270 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT270 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT270\_16.71; 36LYT270 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT270\_16.71; 36LYT270 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT270\_16.71; 36LYT270 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT270\_18.21; 36LYT270 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT270\_18.21; 36LYT270 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E))
-- Manufacturer reference: 36LYT270\_18.21; 36LYT270 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
-- Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
+- Motor drawing designation (36LYT270): VERT 182-4TC TEFC 36B, TOP MOUNT DRV, BALDOR INT SH GND, ECS ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A35e7d76644a41e5cada4/download?source=1))
+- Manufacturer reference: 36LYT270\_18.21; 36LYT270 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8776f6292a07f6a9e12c/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8776f6292a07f6a9e12c/download?source=1))
+- Manufacturer reference: 36LYT270 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A35e7d76644a41e5cada4/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A35e7d76644a41e5cada4/download?source=1))
+- Manufacturer reference: 36LYT270\_16.71; 36LYT270 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A5c9d3ac2987d3a59b1de/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A5c9d3ac2987d3a59b1de/download?source=1))
+- Manufacturer reference: 36LYT270\_16.71; 36LYT270 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aa2beec2a06b1ddee4467/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aa2beec2a06b1ddee4467/download?source=1))
+- Manufacturer reference: 36LYT270\_16.71; 36LYT270 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A5d213666891d85e2188d/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A5d213666891d85e2188d/download?source=1))
+- Manufacturer reference: 36LYT270\_18.21; 36LYT270 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Afbd0b76d683b69790d69/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Afbd0b76d683b69790d69/download?source=1))
+- Manufacturer reference: 36LYT270\_18.21; 36LYT270 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8501a1e1163339a11960/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8501a1e1163339a11960/download?source=1))
+- Manufacturer reference: 36LYT270\_18.21; 36LYT270 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aabed245ad9e98633e98f/download?source=1))
+- Document revision: E ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aabed245ad9e98633e98f/download?source=1))
 
 ## What the equipment does
 
@@ -164,7 +164,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 36LYT270
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A35e7d76644a41e5cada4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d/35e7d76644a41e5cada4)
 - Redistribution: unknown
 - Original SHA-256: 35e7d76644a41e5cada4bfb42bf1673b643b79a0c69d8a6aaf4783515b777840
@@ -173,9 +173,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:29:46Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A35e7d76644a41e5cada4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A35e7d76644a41e5cada4/download?source=1)
 - Delivery: original; PDF; 103401 bytes
 - Delivery SHA-256: 35e7d76644a41e5cada4bfb42bf1673b643b79a0c69d8a6aaf4783515b777840
 
@@ -183,7 +183,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYT270\_16.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A5d213666891d85e2188d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d/5d213666891d85e2188d)
 - Redistribution: unknown
 - Original SHA-256: 5d213666891d85e2188d401902a8c3215fadb93443375025a7ebcea3ef15d458
@@ -192,9 +192,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:32:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A5d213666891d85e2188d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A5d213666891d85e2188d/download?source=1)
 - Delivery: original; STEP; 28608986 bytes
 - Delivery SHA-256: 5d213666891d85e2188d401902a8c3215fadb93443375025a7ebcea3ef15d458
 
@@ -202,7 +202,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 36LYT270\_18.21
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8776f6292a07f6a9e12c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d/8776f6292a07f6a9e12c)
 - Redistribution: unknown
 - Original SHA-256: 8776f6292a07f6a9e12c2152dd3f5acdfc43d93d4f182929b435d3a24c859c6d
@@ -211,9 +211,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:00:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8776f6292a07f6a9e12c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8776f6292a07f6a9e12c/download?source=1)
 - Delivery: original; DWG; 1027691 bytes
 - Delivery SHA-256: 8776f6292a07f6a9e12c2152dd3f5acdfc43d93d4f182929b435d3a24c859c6d
 
@@ -221,7 +221,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (36LYT270\_18.21.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8776f6292a07f6a9e12c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d/8776f6292a07f6a9e12c-dxf)
 - Redistribution: unknown
 - Original SHA-256: 8776f6292a07f6a9e12c2152dd3f5acdfc43d93d4f182929b435d3a24c859c6d
@@ -230,9 +230,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:00:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8776f6292a07f6a9e12c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8776f6292a07f6a9e12c/download?source=1)
 - Delivery: converted; DXF; 2583596 bytes
 - Delivery SHA-256: dee756a22d5cb14e3797c82316d5c4d5399942eed3eeeb8ec500a3271d3b54f6
 
@@ -240,7 +240,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYT270\_16.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A5c9d3ac2987d3a59b1de/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d/5c9d3ac2987d3a59b1de)
 - Redistribution: unknown
 - Original SHA-256: 5c9d3ac2987d3a59b1de886f11e6f17dc62e1bad563c5f8a09825a8b19f5d578
@@ -249,9 +249,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:34:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A5c9d3ac2987d3a59b1de/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A5c9d3ac2987d3a59b1de/download?source=1)
 - Delivery: original; SAT; 30421283 bytes
 - Delivery SHA-256: 5c9d3ac2987d3a59b1de886f11e6f17dc62e1bad563c5f8a09825a8b19f5d578
 
@@ -259,7 +259,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYT270\_16.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aa2beec2a06b1ddee4467/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d/a2beec2a06b1ddee4467)
 - Redistribution: unknown
 - Original SHA-256: a2beec2a06b1ddee4467b05d4cf23a132b1c1b4a38497eaec9cf9c01bcf4c772
@@ -268,9 +268,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:12:05Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aa2beec2a06b1ddee4467/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aa2beec2a06b1ddee4467/download?source=1)
 - Delivery: original; SLDPRT; 10852196 bytes
 - Delivery SHA-256: a2beec2a06b1ddee4467b05d4cf23a132b1c1b4a38497eaec9cf9c01bcf4c772
 
@@ -278,7 +278,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 36LYT270\_18.21
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Afbd0b76d683b69790d69/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d/fbd0b76d683b69790d69)
 - Redistribution: unknown
 - Original SHA-256: fbd0b76d683b69790d69f19001575e0a0f58b0d45be0158d6d76234da9e49a7a
@@ -287,9 +287,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:02:34Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Afbd0b76d683b69790d69/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Afbd0b76d683b69790d69/download?source=1)
 - Delivery: original; IGS; 60667782 bytes
 - Delivery SHA-256: fbd0b76d683b69790d69f19001575e0a0f58b0d45be0158d6d76234da9e49a7a
 
@@ -297,7 +297,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYT270\_18.21
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8501a1e1163339a11960/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d/8501a1e1163339a11960)
 - Redistribution: unknown
 - Original SHA-256: 8501a1e1163339a11960af60595f1dfa97979a0182d8079f22ed218746a9e621
@@ -306,9 +306,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:34:00Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8501a1e1163339a11960/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3A8501a1e1163339a11960/download?source=1)
 - Delivery: original; SAT; 30406677 bytes
 - Delivery SHA-256: 8501a1e1163339a11960af60595f1dfa97979a0182d8079f22ed218746a9e621
 
@@ -316,7 +316,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYT270\_18.21
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aabed245ad9e98633e98f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d/abed245ad9e98633e98f)
 - Redistribution: unknown
 - Original SHA-256: abed245ad9e98633e98fe386426c682ab071d3d4b7c7530d9f62f3bcc3d670ac
@@ -325,9 +325,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:12:07Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aabed245ad9e98633e98f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aabed245ad9e98633e98f/download?source=1)
 - Delivery: original; SLDPRT; 10853172 bytes
 - Delivery SHA-256: abed245ad9e98633e98fe386426c682ab071d3d4b7c7530d9f62f3bcc3d670ac
 
@@ -335,7 +335,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 36LYT270\_16.71, revision E. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_16.71&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aofficial-dxf-af060cac2e677ff47610/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired
@@ -347,7 +347,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 36LYT270\_18.21, revision E. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT270_18.21&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt270-16-71-dwg-2d-autocad-dwg-2000-b5b23e401d%3Aofficial-dxf-e0b07b1f703afaa1d410/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

@@ -41,16 +41,16 @@ The supplied configuration is “07LYL783\_18.45.”. Keep those frame, mounting
 - Source configurations grouped on this page: 07LYL783\_18.45.; 07LYL783: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 07LYL783\_18.45.; 07LYL783 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Motor drawing designation (07LYL783): HORZ 213-5T TEFC M, LOCKED BRG, INTERNAL AEGIS SHAFT GROUND ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Drawing views (07LYL783.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYL783 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYL783\_18.45.; 07LYL783 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYL783\_18.45.; 07LYL783 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYL783\_18.45.; 07LYL783 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
+- Motor drawing designation (07LYL783): HORZ 213-5T TEFC M, LOCKED BRG, INTERNAL AEGIS SHAFT GROUND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A69124931920e35838601/download?source=1))
+- Drawing views (07LYL783.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A69124931920e35838601/download?source=1))
+- Manufacturer reference: 07LYL783 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A69124931920e35838601/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A69124931920e35838601/download?source=1))
+- Manufacturer reference: 07LYL783\_18.45.; 07LYL783 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3Afc7bd8219a866d8234ea/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3Afc7bd8219a866d8234ea/download?source=1))
+- Manufacturer reference: 07LYL783\_18.45.; 07LYL783 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A67243a42f9d79e4427af/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A67243a42f9d79e4427af/download?source=1))
+- Manufacturer reference: 07LYL783\_18.45.; 07LYL783 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A7a098c55059c584f3dca/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A7a098c55059c584f3dca/download?source=1))
 
 ## What the equipment does
 
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 07LYL783
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A69124931920e35838601/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74/69124931920e35838601)
 - Redistribution: unknown
 - Original SHA-256: 69124931920e35838601d0afeec788c826476bcafee9060d14f8f9a0b13e0c5b
@@ -160,9 +160,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:38:39Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A69124931920e35838601/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A69124931920e35838601/download?source=1)
 - Delivery: original; PDF; 190237 bytes
 - Delivery SHA-256: 69124931920e35838601d0afeec788c826476bcafee9060d14f8f9a0b13e0c5b
 
@@ -170,7 +170,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 07LYL783\_18.45.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3Afc7bd8219a866d8234ea/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74/fc7bd8219a866d8234ea)
 - Redistribution: unknown
 - Original SHA-256: fc7bd8219a866d8234eab64044d8e63531deeae18330f69bbb2d5cd672827e9f
@@ -179,9 +179,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:16Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3Afc7bd8219a866d8234ea/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3Afc7bd8219a866d8234ea/download?source=1)
 - Delivery: original; IGS; 19621206 bytes
 - Delivery SHA-256: fc7bd8219a866d8234eab64044d8e63531deeae18330f69bbb2d5cd672827e9f
 
@@ -189,7 +189,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 07LYL783\_18.45.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A67243a42f9d79e4427af/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74/67243a42f9d79e4427af)
 - Redistribution: unknown
 - Original SHA-256: 67243a42f9d79e4427af70d605fc6ca28611f13a185e47850c7ab68854b44c45
@@ -198,9 +198,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:17Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A67243a42f9d79e4427af/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A67243a42f9d79e4427af/download?source=1)
 - Delivery: original; SAT; 8107625 bytes
 - Delivery SHA-256: 67243a42f9d79e4427af70d605fc6ca28611f13a185e47850c7ab68854b44c45
 
@@ -208,7 +208,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 07LYL783\_18.45.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A7a098c55059c584f3dca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74/7a098c55059c584f3dca)
 - Redistribution: unknown
 - Original SHA-256: 7a098c55059c584f3dca3df9381d828c604dca84613c3d97760f85ebf5497bc1
@@ -217,9 +217,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:17Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A7a098c55059c584f3dca/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3A7a098c55059c584f3dca/download?source=1)
 - Delivery: original; SLDPRT; 2629054 bytes
 - Delivery SHA-256: 7a098c55059c584f3dca3df9381d828c604dca84613c3d97760f85ebf5497bc1
 
@@ -227,7 +227,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 07LYL783\_18.45., revision C. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74%3Aofficial-dxf-a65db52fe8d0ddd25773/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

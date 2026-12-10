@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=GV2ME016_3D-simplified.stp&p_Doc_Ref=GV2ME016_3D-simplified)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-gv2me026%3Anative-3a4dfd409d1397296c5185a6-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3a4dfd409d1397296c5185a6c0033815400286a14dd27954258609c220faca9e
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=GV2ME016_3D-simplified.stp&p_Doc_Ref=GV2ME016_3D-simplified)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-gv2me026%3Anative-3a4dfd409d1397296c5185a6-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=GV2ME016_2D-front.dxf&p_Doc_Ref=GV2ME016_3D-simplified)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-gv2me026%3Anative-0bdaf5579b79f5babea9bbf6-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0bdaf5579b79f5babea9bbf6ef38556bc390176ab6f5d39d5d394ef2c27eb880
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=GV2ME016_2D-front.dxf&p_Doc_Ref=GV2ME016_3D-simplified)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-gv2me026%3Anative-0bdaf5579b79f5babea9bbf6-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

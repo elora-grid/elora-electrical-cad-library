@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561166-High-Current-Terminal-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561166-high-current-terminal-c557c7fcc3%3Anative-d31da43f0c5b66d98800425c-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-561166-high-current-terminal-c557c7fcc3/native-d31da43f0c5b66d98800425c-dwg)
 - Redistribution: unknown
 - Original SHA-256: d31da43f0c5b66d98800425ca696410d0228373600b697b91c64894ef9e89379
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: nVent ERIFLEX
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561166-High-Current-Terminal-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561166-high-current-terminal-c557c7fcc3%3Anative-d31da43f0c5b66d98800425c-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561166-High-Current-Terminal-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561166-high-current-terminal-c557c7fcc3%3Anative-d31da43f0c5b66d98800425c-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 190194 bytes
 - Delivery SHA-256: dd4adbb1e5e998d450dda3084bf4fa3ddbce74e646ffcdf8c93d021e090c284f
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561166-High-Current-Terminal-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561166-high-current-terminal-c557c7fcc3%3Anative-43d91d4b61de25a20c80ec49-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-561166-high-current-terminal-c557c7fcc3/native-43d91d4b61de25a20c80ec49-step)
 - Redistribution: unknown
 - Original SHA-256: 43d91d4b61de25a20c80ec49270e31e863b84a943d26e9b875e94f3572014456
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: nVent ERIFLEX
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561166-High-Current-Terminal-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561166-high-current-terminal-c557c7fcc3%3Anative-43d91d4b61de25a20c80ec49-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/561166-High-Current-Terminal-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-561166-high-current-terminal-c557c7fcc3%3Anative-43d91d4b61de25a20c80ec49-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2332720 bytes
 - Delivery SHA-256: df3b6360815b44bd44d4adfb8db0aa22a73b6e78c90426a1366a4cd2897da445
 

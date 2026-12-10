@@ -34,7 +34,7 @@ Use the manufacturer configuration named S203 Na-S204.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: S203 Na-S204 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4849&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK106930A4849 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4849&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK106930A4849 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s203-na-s204-a84523cfed%3Aabb-05c14f09292248f08387/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4849&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s203-na-s204-a84523cfed%3Aabb-05c14f09292248f08387/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s203-na-s204-a84523cfed/abb-05c14f09292248f08387)
 - Redistribution: unknown
 - Original SHA-256: c0ce2667878696f676c2e6b1c20d06fa985687a8857262039ff5089ba6c6488e
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4849&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4849&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s203-na-s204-a84523cfed%3Aabb-05c14f09292248f08387/download?source=1)
 - Delivery: original; DWG; 574624 bytes
 - Delivery SHA-256: c0ce2667878696f676c2e6b1c20d06fa985687a8857262039ff5089ba6c6488e
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK106930A4849.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4849&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s203-na-s204-a84523cfed%3Aabb-05c14f09292248f08387/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c0ce2667878696f676c2e6b1c20d06fa985687a8857262039ff5089ba6c6488e
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4849&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4849&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s203-na-s204-a84523cfed%3Aabb-05c14f09292248f08387/download?source=1)
 - Delivery: converted; DXF; 3119940 bytes
 - Delivery SHA-256: 0f805b0519663da498a42ae1a825bc653f56128539cec6b0928928479f3b95b4
 

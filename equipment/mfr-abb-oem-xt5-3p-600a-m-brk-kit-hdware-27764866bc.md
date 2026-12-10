@@ -40,8 +40,8 @@ OEM MBM336 Main Breaker Kit Hardware CAD Model
 - Manufacturer configuration: OEM MBM336 Main Breaker Kit Hardware CAD Model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173176D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEM XT5 3P 600A M BRK KIT HDWARE ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173176D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173176D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC173176D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173176D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 254 × 131.3 × 498.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173176D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC173176D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-xt5-3p-600a-m-brk-kit-hdware-27764866bc%3Aabb-8e6cf0ddcbd317e61585/download?source=1))
+- Source-model envelope: 254 × 131.3 × 498.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-xt5-3p-600a-m-brk-kit-hdware-27764866bc%3Aabb-8e6cf0ddcbd317e61585/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173176D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173176D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-xt5-3p-600a-m-brk-kit-hdware-27764866bc%3Aabb-8e6cf0ddcbd317e61585/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oem-xt5-3p-600a-m-brk-kit-hdware-27764866bc/abb-8e6cf0ddcbd317e61585)
 - Redistribution: unknown
 - Original SHA-256: 081d06a44e8d0f740d9f06035107e87dd5d6806cb1cf5277719e54ce497cf1a3
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173176D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173176D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oem-xt5-3p-600a-m-brk-kit-hdware-27764866bc%3Aabb-8e6cf0ddcbd317e61585/download?source=1)
 - Delivery: source-bundle; ZIP; 507685 bytes
 - Delivery SHA-256: caf27925aaaf3122ee2950fd67efc0455a7797423bca18e32c600997b1087444
 

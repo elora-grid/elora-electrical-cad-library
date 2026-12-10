@@ -37,8 +37,8 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: A26 + VE5-1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307674.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307674.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307674.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ve5-1-90bac1b7ef%3Aabb-a33c8528afc1843b98e2/download?source=1))
+- Source document: FPTE307674.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ve5-1-90bac1b7ef%3Aabb-b5a0c2dc6eb0663b799f/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ve5-1-90bac1b7ef%3Aabb-a33c8528afc1843b98e2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a26-ve5-1-90bac1b7ef/abb-a33c8528afc1843b98e2)
 - Redistribution: unknown
 - Original SHA-256: 9a600e53a2c46bb4acddabf52469922bc3b6c82d5eafbc6d2ecf74fd960ea626
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.DXF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ve5-1-90bac1b7ef%3Aabb-a33c8528afc1843b98e2/download?source=1)
 - Delivery: source-bundle; ZIP; 98586 bytes
 - Delivery SHA-256: 8314eb486b534120bb20a8d89cd712318d620710bd56eaac40b01a60639fa82c
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ve5-1-90bac1b7ef%3Aabb-b5a0c2dc6eb0663b799f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a26-ve5-1-90bac1b7ef/abb-b5a0c2dc6eb0663b799f)
 - Redistribution: unknown
 - Original SHA-256: 2dfd9d713a1f44a2afa07bf25a316c4aabca970a66f0c732dcc4625e45d376b9
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307674.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ve5-1-90bac1b7ef%3Aabb-b5a0c2dc6eb0663b799f/download?source=1)
 - Delivery: original; PDF; 146941 bytes
 - Delivery SHA-256: 2dfd9d713a1f44a2afa07bf25a316c4aabca970a66f0c732dcc4625e45d376b9
 

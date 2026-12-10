@@ -34,7 +34,7 @@ Use the manufacturer configuration named for (T)AL30 and (T)AL40 contactors with
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: for (T)AL30 and (T)AL40 contactors with CA5 4-pole aux. contact block ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307865&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307865; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307865&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: FPTE307865; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-t-al30-and-t-al40-contactors-with-ca5-4-pole-aux-contact-block-4b14db26a6%3Aabb-33c61dcc8dc78245ecbb/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307865&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-t-al30-and-t-al40-contactors-with-ca5-4-pole-aux-contact-block-4b14db26a6%3Aabb-33c61dcc8dc78245ecbb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-t-al30-and-t-al40-contactors-with-ca5-4-pole-aux-contact-block-4b14db26a6/abb-33c61dcc8dc78245ecbb)
 - Redistribution: unknown
 - Original SHA-256: 9ce9bccd2ffd524076cfb354230b476b56ecf734f711e70956985d3349b5ab1f
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307865&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307865&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-t-al30-and-t-al40-contactors-with-ca5-4-pole-aux-contact-block-4b14db26a6%3Aabb-33c61dcc8dc78245ecbb/download?source=1)
 - Delivery: original; PDF; 97228 bytes
 - Delivery SHA-256: 9ce9bccd2ffd524076cfb354230b476b56ecf734f711e70956985d3349b5ab1f
 

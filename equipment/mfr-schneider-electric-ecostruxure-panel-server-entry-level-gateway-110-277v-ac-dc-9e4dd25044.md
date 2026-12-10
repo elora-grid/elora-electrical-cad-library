@@ -36,9 +36,9 @@ Use the manufacturer configuration named EcoStruxure Panel Server - entry level 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EcoStruxure Panel Server - entry level gateway 110-277V AC/DC ([source](https://www.se.com/us/en/download/document/PAS400_3D-CAD/))
-- Source document: PAS400\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PAS400_2D-front.dxf&p_Doc_Ref=PAS400_3D-CAD&p_enDocType=CAD))
-- Source document: PAS400\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=PAS400_3d-simplified.stp&p_Doc_Ref=PAS400_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54.3 × 99.9 × 70.2 mm ([source](https://download.se.com/files?p_File_Name=PAS400_3d-simplified.stp&p_Doc_Ref=PAS400_3D-CAD&p_enDocType=CAD))
+- Source document: PAS400\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-entry-level-gateway-110-277v-ac-dc-9e4dd25044%3Ase-052832b37ce691914d62/download?source=1))
+- Source document: PAS400\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-entry-level-gateway-110-277v-ac-dc-9e4dd25044%3Ase-59fdf4bdeefafc256f28/download?source=1))
+- Source-model envelope: 54.3 × 99.9 × 70.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-entry-level-gateway-110-277v-ac-dc-9e4dd25044%3Ase-59fdf4bdeefafc256f28/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/PAS400_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=PAS400_2D-front.dxf&p_Doc_Ref=PAS400_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-entry-level-gateway-110-277v-ac-dc-9e4dd25044%3Ase-052832b37ce691914d62/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ecostruxure-panel-server-entry-level-gateway-110-277v-ac-dc-9e4dd25044/se-052832b37ce691914d62)
 - Redistribution: unknown
 - Original SHA-256: 8762199e95c784e68261fc3eda6da25dbf327f6089ac279122374ab71b289dd5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PAS400_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PAS400_2D-front.dxf&p_Doc_Ref=PAS400_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-entry-level-gateway-110-277v-ac-dc-9e4dd25044%3Ase-052832b37ce691914d62/download?source=1)
 - Delivery: original; DXF; 54072 bytes
 - Delivery SHA-256: 8762199e95c784e68261fc3eda6da25dbf327f6089ac279122374ab71b289dd5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=PAS400_3d-simplified.stp&p_Doc_Ref=PAS400_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-entry-level-gateway-110-277v-ac-dc-9e4dd25044%3Ase-59fdf4bdeefafc256f28/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ecostruxure-panel-server-entry-level-gateway-110-277v-ac-dc-9e4dd25044/se-59fdf4bdeefafc256f28)
 - Redistribution: unknown
 - Original SHA-256: ec650521b2c957bfaa0733a6c2a1dac1f64238dd083b4c1e11783357bc9d041c
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/PAS400_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=PAS400_3d-simplified.stp&p_Doc_Ref=PAS400_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ecostruxure-panel-server-entry-level-gateway-110-277v-ac-dc-9e4dd25044%3Ase-59fdf4bdeefafc256f28/download?source=1)
 - Delivery: source-bundle; ZIP; 308989 bytes
 - Delivery SHA-256: 41f0640f7bb431fcd79a25903b5c8ab9ccbabfdb8e555084dfd6c3589492afa2
 

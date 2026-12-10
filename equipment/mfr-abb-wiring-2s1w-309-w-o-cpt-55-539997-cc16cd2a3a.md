@@ -34,8 +34,8 @@ Use the manufacturer configuration named Wiring , 2S1W, 309, W/O CPT (55-539997)
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Wiring , 2S1W, 309, W/O CPT (55-539997) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC912975D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Source document: 1SQC912975D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC912975D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-2s1w-309-w-o-cpt-55-539997-cc16cd2a3a%3Aabb-31e94c9e49ee26af895e/download?source=1))
+- Source document: 1SQC912975D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-2s1w-309-w-o-cpt-55-539997-cc16cd2a3a%3Aabb-e0678a67107458da62b5/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-2s1w-309-w-o-cpt-55-539997-cc16cd2a3a%3Aabb-31e94c9e49ee26af895e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-2s1w-309-w-o-cpt-55-539997-cc16cd2a3a/abb-31e94c9e49ee26af895e)
 - Redistribution: unknown
 - Original SHA-256: 37ce6b92fccc8d56a0eeb46a259a414bbed84944ca1722d0394ce7c34c082237
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-2s1w-309-w-o-cpt-55-539997-cc16cd2a3a%3Aabb-31e94c9e49ee26af895e/download?source=1)
 - Delivery: source-bundle; ZIP; 210626 bytes
 - Delivery SHA-256: 2bb13bcef7fb01e5f3aa89387eab0ace63005a07dc9f231574dc0260e11a6f37
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC912975D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-2s1w-309-w-o-cpt-55-539997-cc16cd2a3a%3Aabb-31e94c9e49ee26af895e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 37ce6b92fccc8d56a0eeb46a259a414bbed84944ca1722d0394ce7c34c082237
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-2s1w-309-w-o-cpt-55-539997-cc16cd2a3a%3Aabb-31e94c9e49ee26af895e/download?source=1)
 - Delivery: converted; DXF; 1044912 bytes
 - Delivery SHA-256: 6835ee118db1d94bbe18c9a53eb52050aa4c4ec86fc7f1703fef88964329a47a
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-2s1w-309-w-o-cpt-55-539997-cc16cd2a3a%3Aabb-e0678a67107458da62b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-2s1w-309-w-o-cpt-55-539997-cc16cd2a3a/abb-e0678a67107458da62b5)
 - Redistribution: unknown
 - Original SHA-256: f48b19cdcb7a87ba33c2c994b1f557e6c125cd36c7fd251dfaeb2fa77aeef5ae
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912975D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-2s1w-309-w-o-cpt-55-539997-cc16cd2a3a%3Aabb-e0678a67107458da62b5/download?source=1)
 - Delivery: original; PDF; 119734 bytes
 - Delivery SHA-256: f48b19cdcb7a87ba33c2c994b1f557e6c125cd36c7fd251dfaeb2fa77aeef5ae
 

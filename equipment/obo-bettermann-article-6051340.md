@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://kz.obo-bettermann.com/out/pictures/master/product/11/6051340_KSTP1.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6051340%3Anative-941f265445d66fd96c919f28-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/obo-bettermann-article-6051340/native-941f265445d66fd96c919f28-step)
 - Redistribution: unknown
 - Original SHA-256: 941f265445d66fd96c919f286edefe36ba5e41f13f543cc01d951e3877412e18
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: OBO Bettermann
 - [Hosting evidence](https://www.obo-bettermann.com/en-xi/products/cover-with-turn-buckle-ft-3000-100-1-6051340.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://kz.obo-bettermann.com/out/pictures/master/product/11/6051340_KSTP1.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6051340%3Anative-941f265445d66fd96c919f28-step/download?source=1)
 - [Rights evidence](https://www.obo-bettermann.com/en-xi/products/cover-with-turn-buckle-ft-3000-100-1-6051340.html)
 - Delivery: original; STEP; 306456 bytes
 - Delivery SHA-256: 941f265445d66fd96c919f286edefe36ba5e41f13f543cc01d951e3877412e18

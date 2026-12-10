@@ -36,8 +36,8 @@ Use the manufacturer configuration named InLine II AD-ZLBM123-210-185.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: InLine II AD-ZLBM123-210-185 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5737&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK107991A5737; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5737&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 112 × 595 × 91.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5737&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK107991A5737; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-ad-zlbm123-210-185-a1f04bc104%3Aabb-815e37b9d5f93d281c2d/download?source=1))
+- Source-model envelope: 112 × 595 × 91.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-ad-zlbm123-210-185-a1f04bc104%3Aabb-815e37b9d5f93d281c2d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5737&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5737&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-ad-zlbm123-210-185-a1f04bc104%3Aabb-815e37b9d5f93d281c2d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline-ii-ad-zlbm123-210-185-a1f04bc104/abb-815e37b9d5f93d281c2d)
 - Redistribution: unknown
 - Original SHA-256: 7451bdfe4d802b47eb7a85c51e5e0d499f530a75e78abf3c18d273850eee3135
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5737&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5737&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-ad-zlbm123-210-185-a1f04bc104%3Aabb-815e37b9d5f93d281c2d/download?source=1)
 - Delivery: source-bundle; ZIP; 227177 bytes
 - Delivery SHA-256: 99811f0acaf77a2023ee8e543494736a31ad82ef2924bf9e9434860c7e844337
 

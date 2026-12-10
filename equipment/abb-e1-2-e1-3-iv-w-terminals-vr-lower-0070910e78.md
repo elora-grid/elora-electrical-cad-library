@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “E1.2/E1.3 IV W TER
 - Manufacturer reference: 1SDH001252R0081 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0081&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0081&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0081\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_VR\_LOWER.stp: 254 × 48.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0081&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001252R0082 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0082&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0082&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001252R0082\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_VR\_UPPER.stp: 254 × 48.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0082&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001252R0082 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-w-terminals-vr-lower-0070910e78%3A2cc49277094293228cc0/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-w-terminals-vr-lower-0070910e78%3A2cc49277094293228cc0/download?source=1))
+- Model envelope: 1SDH001252R0082\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_VR\_UPPER.stp: 254 × 48.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-w-terminals-vr-lower-0070910e78%3A2cc49277094293228cc0/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001252R0082
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0082&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-w-terminals-vr-lower-0070910e78%3A2cc49277094293228cc0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e1-2-e1-3-iv-w-terminals-vr-lower-0070910e78/2cc49277094293228cc0)
 - Redistribution: unknown
 - Original SHA-256: 2cc49277094293228cc08436355c6444ef2c6f46d2eed70bc05634e228d91665
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:52:58.990319Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0082&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-w-terminals-vr-lower-0070910e78%3A2cc49277094293228cc0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0082&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-w-terminals-vr-lower-0070910e78%3A2cc49277094293228cc0/download?source=1)
 - Delivery: original; STEP; 619750 bytes
 - Delivery SHA-256: 2cc49277094293228cc08436355c6444ef2c6f46d2eed70bc05634e228d91665
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0082\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_VR\_UPPER.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0082&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-w-terminals-vr-lower-0070910e78%3A2cc49277094293228cc0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2cc49277094293228cc08436355c6444ef2c6f46d2eed70bc05634e228d91665
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:52:58.990319Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0082&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-w-terminals-vr-lower-0070910e78%3A2cc49277094293228cc0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0082&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iv-w-terminals-vr-lower-0070910e78%3A2cc49277094293228cc0/download?source=1)
 - Delivery: converted; DXF; 174927 bytes
 - Delivery SHA-256: c624a5ac10b62ba3912bcbec04b6220444d20c9a8fa26aeaabf7ce55a1a61915
 

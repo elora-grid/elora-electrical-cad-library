@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-D12LED-24AC.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-d12led-24ac-e4ff87734f9e%3Acad-kn-d12led-24ac-dwg-879a23ac9b3981/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-D12LED-24AC.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-D12LED-24DC.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-d12led-24ac-e4ff87734f9e%3Acad-kn-d12led-24ac-dwg-879a23ac9b3981/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-D12LED-24DC.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-D12LED-110AC.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-d12led-24ac-e4ff87734f9e%3Acad-kn-d12led-24ac-dwg-879a23ac9b3981/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-D12LED-110AC.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -156,7 +156,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-D12LED-110DC.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-d12led-24ac-e4ff87734f9e%3Acad-kn-d12led-24ac-dwg-879a23ac9b3981/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-D12LED-110DC.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

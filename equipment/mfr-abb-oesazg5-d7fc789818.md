@@ -38,8 +38,8 @@ OESAZG5.stp 1SCA022057R1380
 
 - Manufacturer configuration: OESAZG5.stp 1SCA022057R1380 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OESAZG5.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OESAZG5 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OESAZG5.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OESAZG5.STP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OESAZG5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 89 × 10 × 12 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OESAZG5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: OESAZG5.STP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oesazg5-d7fc789818%3Aabb-9e80268f20a7dae3fa1a/download?source=1))
+- Source-model envelope: 89 × 10 × 12 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oesazg5-d7fc789818%3Aabb-9e80268f20a7dae3fa1a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OESAZG5.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OESAZG5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oesazg5-d7fc789818%3Aabb-9e80268f20a7dae3fa1a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oesazg5-d7fc789818/abb-9e80268f20a7dae3fa1a)
 - Redistribution: unknown
 - Original SHA-256: 5f0f6d5db84b41be63abcae26a7a639573a8588a112c2924fe032177d377bf73
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OESAZG5.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OESAZG5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oesazg5-d7fc789818%3Aabb-9e80268f20a7dae3fa1a/download?source=1)
 - Delivery: original; STEP; 80968 bytes
 - Delivery SHA-256: 5f0f6d5db84b41be63abcae26a7a639573a8588a112c2924fe032177d377bf73
 

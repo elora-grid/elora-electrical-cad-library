@@ -37,8 +37,8 @@ Use the manufacturer configuration named Modular timing relay, 8 A, 0.05 s…300
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular timing relay, 8 A, 0.05 s…300 h, 1 CO, interval, 24...240 V AC/DC ([source](https://www.se.com/us/en/download/document/RE22R1HMR-3d/))
-- Source document: RE22R1HMR-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=RE22R1HMR-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 92.9 × 79.5 mm ([source](https://download.se.com/files?p_Doc_Ref=RE22R1HMR-3d&p_enDocType=CAD))
+- Source document: RE22R1HMR-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-interval-24-240-v-ac-dc-eb23adef77%3Ase-08b89df09923e76974c7/download?source=1))
+- Source-model envelope: 22.9 × 92.9 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-interval-24-240-v-ac-dc-eb23adef77%3Ase-08b89df09923e76974c7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RE22R1HMR-3d/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=RE22R1HMR-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-interval-24-240-v-ac-dc-eb23adef77%3Ase-08b89df09923e76974c7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-interval-24-240-v-ac-dc-eb23adef77/se-08b89df09923e76974c7)
 - Redistribution: unknown
 - Original SHA-256: fd09a2102171bb4fe330aa1357c9b68689a14bc7b3a05180d58dea595c0028c7
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RE22R1HMR-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=RE22R1HMR-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-interval-24-240-v-ac-dc-eb23adef77%3Ase-08b89df09923e76974c7/download?source=1)
 - Delivery: source-bundle; ZIP; 584827 bytes
 - Delivery SHA-256: 99c763825013326442cdf6c9fdf6930a5a422364b93b00ada4830877a383dfb8
 

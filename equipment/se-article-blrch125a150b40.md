@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BLRCH125A150B44_3D-simplified.stp&p_Doc_Ref=BLRCH125A150B44_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-blrch125a150b40%3Anative-e340095ec9ee8fd35e6cac04-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e340095ec9ee8fd35e6cac048a6e8d5080e10c96d2653bfbb52c8f36e5cd920d
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BLRCH125A150B44_3D-simplified.stp&p_Doc_Ref=BLRCH125A150B44_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-blrch125a150b40%3Anative-e340095ec9ee8fd35e6cac04-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BLRCH125A150B44_2D-front.dxf&p_Doc_Ref=BLRCH125A150B44_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-blrch125a150b40%3Anative-89e6f04f981bf0732bc69d15-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 89e6f04f981bf0732bc69d151d9d2a7829478bd61fb8e9b423d27327600db5ec
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BLRCH125A150B44_2D-front.dxf&p_Doc_Ref=BLRCH125A150B44_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-blrch125a150b40%3Anative-89e6f04f981bf0732bc69d15-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

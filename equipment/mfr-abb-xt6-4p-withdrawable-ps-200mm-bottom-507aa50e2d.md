@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT6 4P Withdrawable PS 200mm bottom.
 
 - Manufacturer drawing identity: XT6 4P Withdrawable PS 200mm bottom ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1429&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 4P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1429&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH002065A1429; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1429&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 101 × 149 × 207.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1429&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH002065A1429; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-ps-200mm-bottom-507aa50e2d%3Aabb-2be4c37d674fb947d0c4/download?source=1))
+- Source-model envelope: 101 × 149 × 207.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-ps-200mm-bottom-507aa50e2d%3Aabb-2be4c37d674fb947d0c4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1429&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1429&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-ps-200mm-bottom-507aa50e2d%3Aabb-2be4c37d674fb947d0c4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt6-4p-withdrawable-ps-200mm-bottom-507aa50e2d/abb-2be4c37d674fb947d0c4)
 - Redistribution: unknown
 - Original SHA-256: 509b58df489039c984cc186992e44d0d2cbd033223afe5c9908eafd46b50dd94
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1429&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1429&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-ps-200mm-bottom-507aa50e2d%3Aabb-2be4c37d674fb947d0c4/download?source=1)
 - Delivery: source-bundle; ZIP; 441212 bytes
 - Delivery SHA-256: bbaa2085f76cb3fc11aa65ed92d5ccd7478ccd7a29e36b8e65884175b640d070
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH002065A1429.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1429&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-ps-200mm-bottom-507aa50e2d%3Aabb-2be4c37d674fb947d0c4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 509b58df489039c984cc186992e44d0d2cbd033223afe5c9908eafd46b50dd94
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1429&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1429&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt6-4p-withdrawable-ps-200mm-bottom-507aa50e2d%3Aabb-2be4c37d674fb947d0c4/download?source=1)
 - Delivery: converted; DXF; 434939 bytes
 - Delivery SHA-256: a80a2077b245d7d7949a70e1009c604ba2b1dd251c6f6cc52d7ad2ee1e9f2f75
 

@@ -2,7 +2,7 @@
 
 Find the IEM source catalogue for switchgear and assembly equipment used in switchboard or switchroom design. Select the exact product at the original source to establish available drawings and model formats. Official LV switchboard installation planner contains dimensioned standard arrangements. Verify the current revision with IEM.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/market-iem-engineering-sources) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/market-iem-engineering-sources.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/market-iem-engineering-sources.json) · [Official manufacturer source](https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard_Installation_Guide_0.pdf)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/market-iem-engineering-sources) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/market-iem-engineering-sources.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/market-iem-engineering-sources.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/market-iem-engineering-sources)
 
 - Category: Switchboards & switchgear
 - Entry type: library
@@ -34,10 +34,10 @@ This is a manufacturer source collection. Use the original catalogue to select a
 
 ## Source-linked technical facts
 
-- Evidence: manufacturer dimensioned PDF; editable CAD unverified ([source](https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard_Installation_Guide_0.pdf))
-- Source collection: IEM ([source](https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard_Installation_Guide_0.pdf))
-- Design scope: switchgear and assembly ([source](https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard_Installation_Guide_0.pdf))
-- File status: Individual products, formats and downloads must be confirmed at the source; no files acquired for this collection page. ([source](https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard_Installation_Guide_0.pdf))
+- Evidence: manufacturer dimensioned PDF; editable CAD unverified ([source](https://eloragrid.ai/tools/cad-library/equipment/market-iem-engineering-sources))
+- Source collection: IEM ([source](https://eloragrid.ai/tools/cad-library/equipment/market-iem-engineering-sources))
+- Design scope: switchgear and assembly ([source](https://eloragrid.ai/tools/cad-library/equipment/market-iem-engineering-sources))
+- File status: Individual products, formats and downloads must be confirmed at the source; no files acquired for this collection page. ([source](https://eloragrid.ai/tools/cad-library/equipment/market-iem-engineering-sources))
 
 ## What this resource helps you do
 
@@ -59,7 +59,7 @@ Find the IEM source catalogue for switchgear and assembly equipment used in swit
 
 IEM supplied the original files through https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard\_Installation\_Guide\_0.pdf. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [IEM official source](https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard_Installation_Guide_0.pdf)
+- [IEM official source](https://eloragrid.ai/tools/cad-library/equipment/market-iem-engineering-sources)
 
 ## Choosing a file
 

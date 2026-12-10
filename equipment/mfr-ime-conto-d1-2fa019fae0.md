@@ -35,7 +35,7 @@ Use the manufacturer configuration named Conto D1.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Conto D1 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 18 × 63 × 118 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D1-STEP-3D-CAD-Block.stp))
+- Source-model envelope: 18 × 63 × 118 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d1-2fa019fae0%3Anhp-190638/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D1-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d1-2fa019fae0%3Anhp-190629/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-ime-conto-d1-2fa019fae0/nhp-190629)
 - Redistribution: unknown
 - Original SHA-256: c756d043e0ac1e4381bda7f8cd7d4cc616261f324d04f9a211aacb37cf23dca0
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:44:29.031918+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D1-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d1-2fa019fae0%3Anhp-190629/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D1-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d1-2fa019fae0%3Anhp-190629/download?source=1)
 - Delivery: original; ZIP; 199609 bytes
 - Delivery SHA-256: c756d043e0ac1e4381bda7f8cd7d4cc616261f324d04f9a211aacb37cf23dca0
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D1-STEP-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d1-2fa019fae0%3Anhp-190638/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-ime-conto-d1-2fa019fae0/nhp-190638)
 - Redistribution: unknown
 - Original SHA-256: 913688cfc9ade94940711ba2e4e87e0789a610ca62d18575cae3fae98acd1a32
@@ -141,9 +141,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:13:39.239089+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D1-STEP-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d1-2fa019fae0%3Anhp-190638/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10050/IME-Conto-D1-STEP-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-conto-d1-2fa019fae0%3Anhp-190638/download?source=1)
 - Delivery: source-bundle; ZIP; 263212 bytes
 - Delivery SHA-256: 53907f0b9dc50866786eff756d582cc5ef2ddfcafef5f30bb1c92a99a32c26e9
 

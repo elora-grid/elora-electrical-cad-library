@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SEP-30E.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sep-30e-a76897775df6%3Acad-sep-30e-dwg-94427f911a7425/download?source=1)
 - Archive member: Enclosures and Wiring/Wire Duct/Accessories/SEP-30E.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains SEP-30E-1.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-sep-30e-a76897775df6%3Acad-sep-30e-dwg-94427f911a7425/download?source=1)
 - Archive member: Enclosures and Wiring/Wire Duct/Accessories/SEP-30E-1.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

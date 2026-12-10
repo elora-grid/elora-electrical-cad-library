@@ -36,7 +36,7 @@ Use the manufacturer configuration named EX 10 20A RP.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EX 10 20A RP ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 80.2 × 94 × 172.1 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-10-20A-RP-3D-CAD-Block.step))
+- Source-model envelope: 80.2 × 94 × 172.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-10-20a-rp-1d293b4757%3Anhp-201553/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-10-20A-RP-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-10-20a-rp-1d293b4757%3Anhp-201607/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ex-10-20a-rp-1d293b4757/nhp-201607)
 - Redistribution: unknown
 - Original SHA-256: dda0479b3f4af880932c1deeb4a5819831510561fe51266fdd8fe07ec78ad1e7
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:58:09.211383+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-10-20A-RP-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-10-20a-rp-1d293b4757%3Anhp-201607/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-10-20A-RP-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-10-20a-rp-1d293b4757%3Anhp-201607/download?source=1)
 - Delivery: original; DWG; 612707 bytes
 - Delivery SHA-256: dda0479b3f4af880932c1deeb4a5819831510561fe51266fdd8fe07ec78ad1e7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-ISO-EX-10-20A-RP-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-10-20A-RP-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-10-20a-rp-1d293b4757%3Anhp-201607/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: dda0479b3f4af880932c1deeb4a5819831510561fe51266fdd8fe07ec78ad1e7
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:58:09.211383+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-10-20A-RP-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-10-20a-rp-1d293b4757%3Anhp-201607/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-10-20A-RP-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-10-20a-rp-1d293b4757%3Anhp-201607/download?source=1)
 - Delivery: converted; DXF; 2409592 bytes
 - Delivery SHA-256: 5cc3bc653e6734cf44440733706300e22296020d03d34d764b23a1f9019822ed
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-10-20A-RP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-10-20a-rp-1d293b4757%3Anhp-201553/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-iso-ex-10-20a-rp-1d293b4757/nhp-201553)
 - Redistribution: unknown
 - Original SHA-256: b092e708f1b2fd574f524658608ea19f384575432df41b86538430a9856e4db7
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:27:48.389036+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-10-20A-RP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-10-20a-rp-1d293b4757%3Anhp-201553/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10056/NHP-ISO-EX-10-20A-RP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-iso-ex-10-20a-rp-1d293b4757%3Anhp-201553/download?source=1)
 - Delivery: original; STEP; 3251554 bytes
 - Delivery SHA-256: b092e708f1b2fd574f524658608ea19f384575432df41b86538430a9856e4db7
 

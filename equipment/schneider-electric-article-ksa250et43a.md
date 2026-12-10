@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPE0006356_3D-CAD&p_File_Name=MCADPE0006356_3D-simplified.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ksa250et43a%3Anative-f0e34a1615eeeef12b1e050e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-ksa250et43a/native-f0e34a1615eeeef12b1e050e-step)
 - Redistribution: unknown
 - Original SHA-256: f0e34a1615eeeef12b1e050ec8f204575bf1a02acc93aed7d22eaffab9a05f81
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/sa/en/product/KSA250ET43A/horizontal-transport-length-canalis-ksa250-aluminium-100-160-250a-made-to-measure-length-0-51-9m-3l%2Bn%2Bpe-ral9001/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPE0006356_3D-CAD&p_File_Name=MCADPE0006356_3D-simplified.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ksa250et43a%3Anative-f0e34a1615eeeef12b1e050e-step/download?source=1)
 - [Rights evidence](https://www.se.com/sa/en/product/KSA250ET43A/horizontal-transport-length-canalis-ksa250-aluminium-100-160-250a-made-to-measure-length-0-51-9m-3l%2Bn%2Bpe-ral9001/)
 - Delivery: original; STEP; 21972606 bytes
 - Delivery SHA-256: f0e34a1615eeeef12b1e050ec8f204575bf1a02acc93aed7d22eaffab9a05f81
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPE0006356_3D-CAD&p_File_Name=MCADPE0006356_2D-front.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ksa250et43a%3Anative-2c7c03cbd819e4e37ae267dd-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-ksa250et43a/native-2c7c03cbd819e4e37ae267dd-dwg)
 - Redistribution: unknown
 - Original SHA-256: 2c7c03cbd819e4e37ae267ddbb6c3583fcbf085bbabd10a8c0548dc045b5a894
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/sa/en/product/KSA250ET43A/horizontal-transport-length-canalis-ksa250-aluminium-100-160-250a-made-to-measure-length-0-51-9m-3l%2Bn%2Bpe-ral9001/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPE0006356_3D-CAD&p_File_Name=MCADPE0006356_2D-front.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ksa250et43a%3Anative-2c7c03cbd819e4e37ae267dd-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/sa/en/product/KSA250ET43A/horizontal-transport-length-canalis-ksa250-aluminium-100-160-250a-made-to-measure-length-0-51-9m-3l%2Bn%2Bpe-ral9001/)
 - Delivery: original; DWG; 122196 bytes
 - Delivery SHA-256: 2c7c03cbd819e4e37ae267ddbb6c3583fcbf085bbabd10a8c0548dc045b5a894
@@ -138,7 +138,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPE0006356_3D-CAD&p_File_Name=MCADPE0006356_2D-top.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ksa250et43a%3Anative-feaa6ca11558544704c447f2-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-ksa250et43a/native-feaa6ca11558544704c447f2-dwg)
 - Redistribution: unknown
 - Original SHA-256: feaa6ca11558544704c447f20b035728816303b40e88e74acf48bada516141d4
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/sa/en/product/KSA250ET43A/horizontal-transport-length-canalis-ksa250-aluminium-100-160-250a-made-to-measure-length-0-51-9m-3l%2Bn%2Bpe-ral9001/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPE0006356_3D-CAD&p_File_Name=MCADPE0006356_2D-top.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ksa250et43a%3Anative-feaa6ca11558544704c447f2-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/sa/en/product/KSA250ET43A/horizontal-transport-length-canalis-ksa250-aluminium-100-160-250a-made-to-measure-length-0-51-9m-3l%2Bn%2Bpe-ral9001/)
 - Delivery: original; DWG; 184714 bytes
 - Delivery SHA-256: feaa6ca11558544704c447f20b035728816303b40e88e74acf48bada516141d4
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPE0006356_3D-CAD&p_File_Name=MCADPE0006356_2D-right.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ksa250et43a%3Anative-6e34ad38d5081573ddfa2cbd-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-ksa250et43a/native-6e34ad38d5081573ddfa2cbd-dwg)
 - Redistribution: unknown
 - Original SHA-256: 6e34ad38d5081573ddfa2cbdfc00dad83d420834f44a126ab8362d4058c5d03e
@@ -169,7 +169,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/sa/en/product/KSA250ET43A/horizontal-transport-length-canalis-ksa250-aluminium-100-160-250a-made-to-measure-length-0-51-9m-3l%2Bn%2Bpe-ral9001/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPE0006356_3D-CAD&p_File_Name=MCADPE0006356_2D-right.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ksa250et43a%3Anative-6e34ad38d5081573ddfa2cbd-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/sa/en/product/KSA250ET43A/horizontal-transport-length-canalis-ksa250-aluminium-100-160-250a-made-to-measure-length-0-51-9m-3l%2Bn%2Bpe-ral9001/)
 - Delivery: original; DWG; 331305 bytes
 - Delivery SHA-256: 6e34ad38d5081573ddfa2cbdfc00dad83d420834f44a126ab8362d4058c5d03e

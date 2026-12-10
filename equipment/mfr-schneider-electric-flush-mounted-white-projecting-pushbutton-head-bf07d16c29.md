@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002702_2D-front.dxf&p_Doc_Ref=MCADID0002702_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-projecting-pushbutton-head-bf07d16c29%3Anative-42d5fcebd1058bbe71a86472-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-white-projecting-pushbutton-head-bf07d16c29/native-42d5fcebd1058bbe71a86472-dxf)
 - Redistribution: unknown
 - Original SHA-256: 42d5fcebd1058bbe71a8647222dfcfb7ac3fb9eede729250c588a6b989522a16
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002702_2D-front.dxf&p_Doc_Ref=MCADID0002702_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-projecting-pushbutton-head-bf07d16c29%3Anative-42d5fcebd1058bbe71a86472-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002702_2D-front.dxf&p_Doc_Ref=MCADID0002702_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-projecting-pushbutton-head-bf07d16c29%3Anative-42d5fcebd1058bbe71a86472-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 19561 bytes
 - Delivery SHA-256: 80ee03a9eb2c512673de2e1ce48b0e7633347d70b58e1da5a0f43116eae8078b
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002702_3D-simplified.stp&p_Doc_Ref=MCADID0002702_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-projecting-pushbutton-head-bf07d16c29%3Anative-104477cb80bf557298a44c4b-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-white-projecting-pushbutton-head-bf07d16c29/native-104477cb80bf557298a44c4b-step)
 - Redistribution: unknown
 - Original SHA-256: 104477cb80bf557298a44c4b373658da9ae036dbd92617f9b5a7ca6506fe8163
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0002702_3D-simplified.stp&p_Doc_Ref=MCADID0002702_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-projecting-pushbutton-head-bf07d16c29%3Anative-104477cb80bf557298a44c4b-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002702_3D-simplified.stp&p_Doc_Ref=MCADID0002702_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-white-projecting-pushbutton-head-bf07d16c29%3Anative-104477cb80bf557298a44c4b-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1935166 bytes
 - Delivery SHA-256: f0779fb8edbb948bf953327caf8d551e2a14aaad66a49113538b56439e2e4e2b
 

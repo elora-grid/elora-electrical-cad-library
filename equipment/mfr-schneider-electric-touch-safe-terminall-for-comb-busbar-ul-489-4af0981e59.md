@@ -36,9 +36,9 @@ Use the manufacturer configuration named Touch safe terminall for comb busbar UL
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Touch safe terminall for comb busbar UL 489 ([source](https://www.se.com/us/en/download/document/MCADFD0002530_3D-CAD/))
-- Source document: MCADFD0002530\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002530_2D-front.dxf&p_Doc_Ref=MCADFD0002530_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002530\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002530_3D-simplified.stp&p_Doc_Ref=MCADFD0002530_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 48.2 × 16 × 24.7 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002530_3D-simplified.stp&p_Doc_Ref=MCADFD0002530_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002530\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-touch-safe-terminall-for-comb-busbar-ul-489-4af0981e59%3Ase-e136e6d762c647fbdb98/download?source=1))
+- Source document: MCADFD0002530\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-touch-safe-terminall-for-comb-busbar-ul-489-4af0981e59%3Ase-8efbbdb7eaf002130cb7/download?source=1))
+- Source-model envelope: 48.2 × 16 × 24.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-touch-safe-terminall-for-comb-busbar-ul-489-4af0981e59%3Ase-8efbbdb7eaf002130cb7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002530_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002530_2D-front.dxf&p_Doc_Ref=MCADFD0002530_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-touch-safe-terminall-for-comb-busbar-ul-489-4af0981e59%3Ase-e136e6d762c647fbdb98/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-touch-safe-terminall-for-comb-busbar-ul-489-4af0981e59/se-e136e6d762c647fbdb98)
 - Redistribution: unknown
 - Original SHA-256: 3b1237035d6c7431ed7880e476b3cbb4cbbd682caaee82c580740fb79fb0f037
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002530_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002530_2D-front.dxf&p_Doc_Ref=MCADFD0002530_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-touch-safe-terminall-for-comb-busbar-ul-489-4af0981e59%3Ase-e136e6d762c647fbdb98/download?source=1)
 - Delivery: original; DXF; 48547 bytes
 - Delivery SHA-256: 3b1237035d6c7431ed7880e476b3cbb4cbbd682caaee82c580740fb79fb0f037
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002530_3D-simplified.stp&p_Doc_Ref=MCADFD0002530_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-touch-safe-terminall-for-comb-busbar-ul-489-4af0981e59%3Ase-8efbbdb7eaf002130cb7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-touch-safe-terminall-for-comb-busbar-ul-489-4af0981e59/se-8efbbdb7eaf002130cb7)
 - Redistribution: unknown
 - Original SHA-256: 66c9fab8ec0adf863ab5691e384843f281963b1db46ca8433838de7cd6c8546f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002530_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002530_3D-simplified.stp&p_Doc_Ref=MCADFD0002530_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-touch-safe-terminall-for-comb-busbar-ul-489-4af0981e59%3Ase-8efbbdb7eaf002130cb7/download?source=1)
 - Delivery: source-bundle; ZIP; 56851 bytes
 - Delivery SHA-256: 7011f252369294a341e3775e666c5a0067c5a5a54a0a30d8c1efa39940cc533e
 

@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7X01S-Self-Monitoring-Contact-Block-DXF-3D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7x01s-self-monitoring-contact-block-ad2290e8d1%3Anhp-193169/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-sprecher-schuh-d7x01s-self-monitoring-contact-block-ad2290e8d1/nhp-193169)
 - Redistribution: unknown
 - Original SHA-256: 083814cd75aafe42c206ffbab14157227b2a0afcec057f245b7350caad23a165
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:48:45.651115+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7X01S-Self-Monitoring-Contact-Block-DXF-3D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7x01s-self-monitoring-contact-block-ad2290e8d1%3Anhp-193169/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10052/Sprecher-Schuh-D7X01S-Self-Monitoring-Contact-Block-DXF-3D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-sprecher-schuh-d7x01s-self-monitoring-contact-block-ad2290e8d1%3Anhp-193169/download?source=1)
 - Delivery: source-bundle; ZIP; 47202 bytes
 - Delivery SHA-256: dbd44185d3cc6d8749d66f95f4e7bdec94416a97419e4fac9e60ec257bc41d1f
 

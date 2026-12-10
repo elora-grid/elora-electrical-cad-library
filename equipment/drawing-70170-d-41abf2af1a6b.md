@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains 70170-D.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/timers.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-70170-d-41abf2af1a6b%3Acad-70170-d-dwg-86e43efd78ee7b/download?source=1)
 - Archive member: Relays and Timers/Timers and Sockets/70170-D.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

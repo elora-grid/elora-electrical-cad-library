@@ -36,9 +36,9 @@ Use the manufacturer configuration named FLUSH MOUNTED ILLUM SELECTOR SWITCH HEA
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: FLUSH MOUNTED ILLUM SELECTOR SWITCH HEAD ([source](https://www.se.com/us/en/download/document/MCADID0002792_3D-CAD/))
-- Source document: MCADID0002792\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002792_2D-front.dxf&p_Doc_Ref=MCADID0002792_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002792\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002792_3D-simplified.stp&p_Doc_Ref=MCADID0002792_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.4 × 46.1 × 36 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002792_3D-simplified.stp&p_Doc_Ref=MCADID0002792_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002792\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-switch-head-7e967cdd35%3Ase-d955a8b38904d51d5da0/download?source=1))
+- Source document: MCADID0002792\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-switch-head-7e967cdd35%3Ase-41f196833d42219572ed/download?source=1))
+- Source-model envelope: 36.4 × 46.1 × 36 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-switch-head-7e967cdd35%3Ase-41f196833d42219572ed/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002792_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002792_2D-front.dxf&p_Doc_Ref=MCADID0002792_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-switch-head-7e967cdd35%3Ase-d955a8b38904d51d5da0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-illum-selector-switch-head-7e967cdd35/se-d955a8b38904d51d5da0)
 - Redistribution: unknown
 - Original SHA-256: 00d1d41112c13b87244b987ded249e53ccb2218b76ef10c59e4ea9c14ca64717
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002792_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002792_2D-front.dxf&p_Doc_Ref=MCADID0002792_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-switch-head-7e967cdd35%3Ase-d955a8b38904d51d5da0/download?source=1)
 - Delivery: original; DXF; 28895 bytes
 - Delivery SHA-256: 00d1d41112c13b87244b987ded249e53ccb2218b76ef10c59e4ea9c14ca64717
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002792_3D-simplified.stp&p_Doc_Ref=MCADID0002792_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-switch-head-7e967cdd35%3Ase-41f196833d42219572ed/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-illum-selector-switch-head-7e967cdd35/se-41f196833d42219572ed)
 - Redistribution: unknown
 - Original SHA-256: a37fbe1f471f105f6ebac27a92841023b877298a74fba733e20d75c5f6d602a9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002792_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002792_3D-simplified.stp&p_Doc_Ref=MCADID0002792_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-illum-selector-switch-head-7e967cdd35%3Ase-41f196833d42219572ed/download?source=1)
 - Delivery: source-bundle; ZIP; 71180 bytes
 - Delivery SHA-256: 9084b05e47fdf217acb9433a1fe1935986a175671e4ba0041f40b628fef965dd
 

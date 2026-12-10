@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted green illum selector swit
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted green illum selector switch 3 pos stay put 24VAC/DC 1NO 1NC screw ([source](https://www.se.com/us/en/download/document/MCADID0002150_3D-CAD/))
-- Source document: MCADID0002150\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002150_2D-front.dxf&p_Doc_Ref=MCADID0002150_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002150\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002150_3D-simplified.stp&p_Doc_Ref=MCADID0002150_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35.9 × 92.3 × 53.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002150_3D-simplified.stp&p_Doc_Ref=MCADID0002150_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002150\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-illum-selector-switch-3-pos-stay-put-24vac-dc-1no-1nc-screw-d109670fa3%3Ase-3b214c9120659e48f7b7/download?source=1))
+- Source document: MCADID0002150\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-illum-selector-switch-3-pos-stay-put-24vac-dc-1no-1nc-screw-d109670fa3%3Ase-acb1de0868fc98f4c983/download?source=1))
+- Source-model envelope: 35.9 × 92.3 × 53.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-illum-selector-switch-3-pos-stay-put-24vac-dc-1no-1nc-screw-d109670fa3%3Ase-acb1de0868fc98f4c983/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002150_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002150_2D-front.dxf&p_Doc_Ref=MCADID0002150_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-illum-selector-switch-3-pos-stay-put-24vac-dc-1no-1nc-screw-d109670fa3%3Ase-3b214c9120659e48f7b7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-green-illum-selector-switch-3-pos-stay-put-24vac-dc-1no-1nc-screw-d109670fa3/se-3b214c9120659e48f7b7)
 - Redistribution: unknown
 - Original SHA-256: ed3d1130c0533228965e91addb6d523e0bc69dad33ebd37a8f8d93dcc6ed31e5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002150_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002150_2D-front.dxf&p_Doc_Ref=MCADID0002150_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-illum-selector-switch-3-pos-stay-put-24vac-dc-1no-1nc-screw-d109670fa3%3Ase-3b214c9120659e48f7b7/download?source=1)
 - Delivery: source-bundle; ZIP; 25519 bytes
 - Delivery SHA-256: 4c25f5e165e0fde29cae3c8b65079a4ffa29f568c4f564bbbf89bfc744723f33
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002150_3D-simplified.stp&p_Doc_Ref=MCADID0002150_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-illum-selector-switch-3-pos-stay-put-24vac-dc-1no-1nc-screw-d109670fa3%3Ase-acb1de0868fc98f4c983/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-green-illum-selector-switch-3-pos-stay-put-24vac-dc-1no-1nc-screw-d109670fa3/se-acb1de0868fc98f4c983)
 - Redistribution: unknown
 - Original SHA-256: 3881c43fb77f063b40562baf6f497c77c86f861822de0e2c8ced86247afa1fa6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002150_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002150_3D-simplified.stp&p_Doc_Ref=MCADID0002150_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-green-illum-selector-switch-3-pos-stay-put-24vac-dc-1no-1nc-screw-d109670fa3%3Ase-acb1de0868fc98f4c983/download?source=1)
 - Delivery: source-bundle; ZIP; 515485 bytes
 - Delivery SHA-256: 4a44f58ac7c62104726d9366afcd098602beb019a3f836165758d662689fdfde
 

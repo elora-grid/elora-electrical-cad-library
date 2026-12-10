@@ -36,7 +36,7 @@ Use the manufacturer configuration named M109SC09P Electronic Motor Starter.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: M109SC09P Electronic Motor Starter ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 22.5 × 167.9 × 148 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/Allen-Bradley-M109SC09P-Electronic-Motor-Starter-3D-CAD-Block.stp))
+- Source-model envelope: 22.5 × 167.9 × 148 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m109sc09p-electronic-motor-starter-b287939fa9%3Anhp-181426/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/Allen-Bradley-M109SC09P-Electronic-Motor-Starter-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m109sc09p-electronic-motor-starter-b287939fa9%3Anhp-181426/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-m109sc09p-electronic-motor-starter-b287939fa9/nhp-181426)
 - Redistribution: unknown
 - Original SHA-256: a909ad579ae8b32eaca1e74133cedad1e92dc84d569771d3af317610d1918412
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:08:51.556631+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/Allen-Bradley-M109SC09P-Electronic-Motor-Starter-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m109sc09p-electronic-motor-starter-b287939fa9%3Anhp-181426/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/Allen-Bradley-M109SC09P-Electronic-Motor-Starter-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-m109sc09p-electronic-motor-starter-b287939fa9%3Anhp-181426/download?source=1)
 - Delivery: source-bundle; ZIP; 395217 bytes
 - Delivery SHA-256: a48dbbd14fff89deb9761b45516c0658901916d686f875e7a6ada0340d312d45
 

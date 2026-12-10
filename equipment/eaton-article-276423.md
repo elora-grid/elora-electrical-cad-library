@@ -2,7 +2,7 @@
 
 Eaton DILA-XHIV11 — Auxiliary contact module, 2 pole, Ith= 16 A, 1 N/OE, 1 NCL, Front fixing, Screw terminals, DILA, DILM7 - DILM38. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276423) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-276423.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-276423.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276423) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-276423.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-276423.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276423)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 276423 ([source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip))
-- Manufacturer type: DILA-XHIV11 ([source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip))
+- Manufacturer reference: 276423 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276423))
+- Manufacturer type: DILA-XHIV11 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276423))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276423))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dil\_a\_xhi\_2.stp to place the original solid geometry in your 3D assembly.
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/0f33d356-928f-4fb9-9c1e-a227548fb14c/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-276423)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_a_xhi_2.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276423%3Anative-51f2d46fc6b767ca17532b51-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-276423/native-51f2d46fc6b767ca17532b51-step)
 - Redistribution: unknown
 - Original SHA-256: 51f2d46fc6b767ca17532b519fc6f82097abaa6ad201af41fb240b2d4a5a1dd4
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_a_xhi_2.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276423%3Anative-51f2d46fc6b767ca17532b51-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dil_a_xhi_2.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276423%3Anative-51f2d46fc6b767ca17532b51-step/download?source=1)
 - Delivery: source-bundle; ZIP; 87830 bytes
 - Delivery SHA-256: 29e0c652b57071ccee7c24a8133474b59b7bfed3f9bc80240c611e565f943775
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhi-2.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276423%3Anative-b222331698032861dfe6cdac-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-276423/native-b222331698032861dfe6cdac-dwg)
 - Redistribution: unknown
 - Original SHA-256: b222331698032861dfe6cdacf789f0ef9e8b9bd3e7d6f67c9dcf6ffbd4e2a476
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhi-2.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276423%3Anative-b222331698032861dfe6cdac-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-dil-a-xhi-2.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-276423%3Anative-b222331698032861dfe6cdac-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 353640 bytes
 - Delivery SHA-256: 87ee5e0b9d301363598aeba6b41ff1f1f9d013f28a60be9ebd1754aaa23d0402
 

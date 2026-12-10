@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ZP L Foot.STEP; download the original archive and locate the named member.
-- [Official source](https://www.abtech-inc.com/downloads/466/ZP%20L%20Foot.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-zp-l-foot-2822459f774c%3Areviewed-968ce38fee829b88c614/download?source=1)
 - Archive member: ZP L Foot.STEP
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-zp-l-foot-2822459f774c/reviewed-968ce38fee829b88c614)
 - Redistribution: unknown

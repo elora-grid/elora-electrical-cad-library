@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT TBS - Steel mounting plate 192
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT TBS - Steel mounting plate 192x164 ([source](https://www.se.com/us/en/download/document/NSYAMPM1916TB_3D-CAD/))
-- Source document: NSYAMPM1916TB\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYAMPM1916TB_2D-front.dxf&p_Doc_Ref=NSYAMPM1916TB_3D-CAD&p_enDocType=CAD))
-- Source document: NSYAMPM1916TB\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYAMPM1916TB_3D-simplified.stp&p_Doc_Ref=NSYAMPM1916TB_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 168.5 × 140 × 1.5 mm ([source](https://download.se.com/files?p_File_Name=NSYAMPM1916TB_3D-simplified.stp&p_Doc_Ref=NSYAMPM1916TB_3D-CAD&p_enDocType=CAD))
+- Source document: NSYAMPM1916TB\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-tbs-steel-mounting-plate-192x164-42824bbc46%3Ase-10b5123630ff2a96c7dd/download?source=1))
+- Source document: NSYAMPM1916TB\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-tbs-steel-mounting-plate-192x164-42824bbc46%3Ase-d7bb92a0dc3360ddd3a3/download?source=1))
+- Source-model envelope: 168.5 × 140 × 1.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-tbs-steel-mounting-plate-192x164-42824bbc46%3Ase-d7bb92a0dc3360ddd3a3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYAMPM1916TB_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYAMPM1916TB_2D-front.dxf&p_Doc_Ref=NSYAMPM1916TB_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-tbs-steel-mounting-plate-192x164-42824bbc46%3Ase-10b5123630ff2a96c7dd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-tbs-steel-mounting-plate-192x164-42824bbc46/se-10b5123630ff2a96c7dd)
 - Redistribution: unknown
 - Original SHA-256: 3c1588b331668b3b6ad55fd2d91ca4ee490044b14e3ff3f961548ea51255c7df
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYAMPM1916TB_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYAMPM1916TB_2D-front.dxf&p_Doc_Ref=NSYAMPM1916TB_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-tbs-steel-mounting-plate-192x164-42824bbc46%3Ase-10b5123630ff2a96c7dd/download?source=1)
 - Delivery: original; DXF; 22468 bytes
 - Delivery SHA-256: 3c1588b331668b3b6ad55fd2d91ca4ee490044b14e3ff3f961548ea51255c7df
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYAMPM1916TB_3D-simplified.stp&p_Doc_Ref=NSYAMPM1916TB_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-tbs-steel-mounting-plate-192x164-42824bbc46%3Ase-d7bb92a0dc3360ddd3a3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-tbs-steel-mounting-plate-192x164-42824bbc46/se-d7bb92a0dc3360ddd3a3)
 - Redistribution: unknown
 - Original SHA-256: 4a4323101ba1ffaa7c28a5bba0340812512be19da3671700367d4d38f663c664
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYAMPM1916TB_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYAMPM1916TB_3D-simplified.stp&p_Doc_Ref=NSYAMPM1916TB_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-tbs-steel-mounting-plate-192x164-42824bbc46%3Ase-d7bb92a0dc3360ddd3a3/download?source=1)
 - Delivery: source-bundle; ZIP; 30855 bytes
 - Delivery SHA-256: a3a1132849c54f2107af6784c4b823ffca7d6db18fbf96be3d95c8526770cd68
 

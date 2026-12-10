@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXFTB2800_3D.stp&p_Doc_Ref=BMXFTB2800_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxftb2800%3Anative-b4b3c783618ea5288c61492f-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: b4b3c783618ea5288c61492f0999815e12d2a3b38e1cb686f904142c0e341e6f
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXFTB2800_3D.stp&p_Doc_Ref=BMXFTB2800_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxftb2800%3Anative-b4b3c783618ea5288c61492f-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXFTB2820_2D+Front+View.dxf&p_Doc_Ref=BMXFTB2820_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxftb2800%3Anative-d1bdf5f03d16556f69341e3e-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d1bdf5f03d16556f69341e3ea45d86cf3a9789aaac2b2b02210fecc3aa3968a9
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=BMXFTB2820_2D+Front+View.dxf&p_Doc_Ref=BMXFTB2820_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-bmxftb2800%3Anative-d1bdf5f03d16556f69341e3e-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

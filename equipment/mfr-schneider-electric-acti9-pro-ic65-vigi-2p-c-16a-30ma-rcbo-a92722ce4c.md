@@ -38,9 +38,9 @@ Use the manufacturer configuration named Acti9 Pro iC65 Vigi+ 2P C 16A 30mA RCBO
 
 - Manufacturer drawing identity: Acti9 Pro iC65 Vigi+ 2P C 16A 30mA RCBO ([source](https://www.se.com/us/en/download/document/SB115450_3D-CAD/))
 - Named pole configuration: 2P ([source](https://www.se.com/us/en/download/document/SB115450_3D-CAD/))
-- Source document: SB115450\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115450_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115450_3D-CAD&p_enDocType=CAD))
-- Source document: SB115450\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115450_3D-simplified.stp&p_Doc_Ref=SB115450_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35.4 × 102.4 × 73.7 mm ([source](https://download.se.com/files?p_File_Name=SB115450_3D-simplified.stp&p_Doc_Ref=SB115450_3D-CAD&p_enDocType=CAD))
+- Source document: SB115450\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-vigi-2p-c-16a-30ma-rcbo-a92722ce4c%3Ase-aebee311b8499320767d/download?source=1))
+- Source document: SB115450\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-vigi-2p-c-16a-30ma-rcbo-a92722ce4c%3Ase-b970646d5901b60eaeae/download?source=1))
+- Source-model envelope: 35.4 × 102.4 × 73.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-vigi-2p-c-16a-30ma-rcbo-a92722ce4c%3Ase-b970646d5901b60eaeae/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115450_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115450_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115450_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-vigi-2p-c-16a-30ma-rcbo-a92722ce4c%3Ase-aebee311b8499320767d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-ic65-vigi-2p-c-16a-30ma-rcbo-a92722ce4c/se-aebee311b8499320767d)
 - Redistribution: unknown
 - Original SHA-256: 4b10340a5f4d39bd2ac14536e9affc4e40211765449045cc5d7af6779453f2ed
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115450_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115450_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115450_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-vigi-2p-c-16a-30ma-rcbo-a92722ce4c%3Ase-aebee311b8499320767d/download?source=1)
 - Delivery: original; DXF; 40433 bytes
 - Delivery SHA-256: 4b10340a5f4d39bd2ac14536e9affc4e40211765449045cc5d7af6779453f2ed
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115450_3D-simplified.stp&p_Doc_Ref=SB115450_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-vigi-2p-c-16a-30ma-rcbo-a92722ce4c%3Ase-b970646d5901b60eaeae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-ic65-vigi-2p-c-16a-30ma-rcbo-a92722ce4c/se-b970646d5901b60eaeae)
 - Redistribution: unknown
 - Original SHA-256: fcae9f6871bb595864b665e8a5baee38f6481df8da3f74649f7bdbd9731a5a6c
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115450_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115450_3D-simplified.stp&p_Doc_Ref=SB115450_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-ic65-vigi-2p-c-16a-30ma-rcbo-a92722ce4c%3Ase-b970646d5901b60eaeae/download?source=1)
 - Delivery: source-bundle; ZIP; 144597 bytes
 - Delivery SHA-256: 6bb4dd700f93939c63660923829fab65e2144f46c9b74e28d6b71a3ce92b7c0b
 

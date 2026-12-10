@@ -38,9 +38,9 @@ Use the manufacturer configuration named Terminal adapter for Box con 3P G630-80
 
 - Manufacturer drawing identity: Terminal adapter for Box con 3P G630-800 ([source](https://www.se.com/us/en/download/document/LA9G3714-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LA9G3714-CAD/))
-- Source document: LA9G3714-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=LA9G3714_2D-front.dxf&p_Doc_Ref=LA9G3714-CAD&p_enDocType=CAD))
-- Source document: LA9G3714-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=FR7_3P_BCR_simplified_00.stp&p_Doc_Ref=LA9G3714-CAD&p_enDocType=CAD))
-- Source-model envelope: 244 × 135 × 10.4 mm ([source](https://download.se.com/files?p_File_Name=FR7_3P_BCR_simplified_00.stp&p_Doc_Ref=LA9G3714-CAD&p_enDocType=CAD))
+- Source document: LA9G3714-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-3p-g630-800-9243900b81%3Ase-72d5b256b176d1d89ab4/download?source=1))
+- Source document: LA9G3714-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-3p-g630-800-9243900b81%3Ase-2578750b883087df9eef/download?source=1))
+- Source-model envelope: 244 × 135 × 10.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-3p-g630-800-9243900b81%3Ase-2578750b883087df9eef/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LA9G3714-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9G3714_2D-front.dxf&p_Doc_Ref=LA9G3714-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-3p-g630-800-9243900b81%3Ase-72d5b256b176d1d89ab4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-adapter-for-box-con-3p-g630-800-9243900b81/se-72d5b256b176d1d89ab4)
 - Redistribution: unknown
 - Original SHA-256: db84a1345a0d792ad5c951111c77c7e7c9e9caa8a67860fdde5786f4e5bd0652
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G3714-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9G3714_2D-front.dxf&p_Doc_Ref=LA9G3714-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-3p-g630-800-9243900b81%3Ase-72d5b256b176d1d89ab4/download?source=1)
 - Delivery: original; DXF; 29592 bytes
 - Delivery SHA-256: db84a1345a0d792ad5c951111c77c7e7c9e9caa8a67860fdde5786f4e5bd0652
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=FR7_3P_BCR_simplified_00.stp&p_Doc_Ref=LA9G3714-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-3p-g630-800-9243900b81%3Ase-2578750b883087df9eef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-adapter-for-box-con-3p-g630-800-9243900b81/se-2578750b883087df9eef)
 - Redistribution: unknown
 - Original SHA-256: e038b334842915452bbae9c44528f6b2b240470f2bb71401d4fa3634ab6cceeb
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G3714-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=FR7_3P_BCR_simplified_00.stp&p_Doc_Ref=LA9G3714-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-adapter-for-box-con-3p-g630-800-9243900b81%3Ase-2578750b883087df9eef/download?source=1)
 - Delivery: source-bundle; ZIP; 64791 bytes
 - Delivery SHA-256: e20c24cadb490a769713806a8ff85379fccc05b8943a7f9f761d850fb2002514
 

@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ENYCASE Gesamt / Total HENSEL\_ENYCASE\_gesamt.zip 151,22 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/HENSEL_ENYCASE_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enycase%3Aeurope-hensel-enycase-ee329f70d0a9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: Not acquired
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Deckelverschlüsse / Locking device insertion HENSEL\_ENYCASE\_DK\_KF\_Verschluesse.zip 48,55 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/HENSEL_ENYCASE_DK_KF_Verschluesse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enycase%3Aeurope-hensel-enycase-df52ccb6c26c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5db285178a64ff22957d22ca3a19c4396343d9a303c929c6e0305c9f396d75a1
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Unterteile / Bottom parts HENSEL\_ENYCASE\_DK\_KF\_Unterteile.zip 5,24 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/HENSEL_ENYCASE_DK_KF_Unterteile.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enycase%3Aeurope-hensel-enycase-fc0f5929973f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: ec87d16a9fb0cec76f3c989c46ad26722538b7b23dff4a57d9461f9ce1c4a539
@@ -164,7 +164,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Leergehäuse / Empty boxes HENSEL\_ENYCASE\_DK\_KF\_Gehaeuse.zip 93,08 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/HENSEL_ENYCASE_DK_KF_Gehaeuse.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enycase%3Aeurope-hensel-enycase-419fcebf4b2b/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 62a1168a4e139a64f6bd9e01fc02a9af554c6558b9026124d88799f5d73ab5c4
@@ -200,7 +200,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Deckel / Lids HENSEL\_ENYCASE\_DK\_KF\_Deckel.zip 88,32 MB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/HENSEL_ENYCASE_DK_KF_Deckel.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enycase%3Aeurope-hensel-enycase-401ca2d38a8e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 6d65262749ee3e17eb5901470d5070cba84eeddfd2a93c63d9797acabe1b4b16
@@ -237,7 +237,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: DE-Serie / DE-Series ENYCASE\_DE-Serie.zip 149,66 KB
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYCASE_DE-Serie.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/europe-hensel-enycase%3Aeurope-hensel-enycase-e53ce920487a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 51cdd8713811a0ff9e6521da35bf6273512c689942e5eecb2fef37afef2ea514

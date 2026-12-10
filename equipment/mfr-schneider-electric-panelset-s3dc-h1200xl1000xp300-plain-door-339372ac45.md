@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT S3DC - H1200xL1000xP300 plain 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT S3DC - H1200xL1000xP300 plain door ([source](https://www.se.com/us/en/download/document/NSYS3DC121030_3D-CAD/))
-- Source document: NSYS3DC121030\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYS3DC121030_2D-front.dxf&p_Doc_Ref=NSYS3DC121030_3D-CAD&p_enDocType=CAD))
-- Source document: NSYS3DC121030\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYS3DC121030_3D-simplified.stp&p_Doc_Ref=NSYS3DC121030_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 1000 × 1200 × 309 mm ([source](https://download.se.com/files?p_File_Name=NSYS3DC121030_3D-simplified.stp&p_Doc_Ref=NSYS3DC121030_3D-CAD&p_enDocType=CAD))
+- Source document: NSYS3DC121030\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-h1200xl1000xp300-plain-door-339372ac45%3Ase-380a7657f1a7572176d3/download?source=1))
+- Source document: NSYS3DC121030\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-h1200xl1000xp300-plain-door-339372ac45%3Ase-53e9b271ef614d2cf0ca/download?source=1))
+- Source-model envelope: 1000 × 1200 × 309 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-h1200xl1000xp300-plain-door-339372ac45%3Ase-53e9b271ef614d2cf0ca/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYS3DC121030_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3DC121030_2D-front.dxf&p_Doc_Ref=NSYS3DC121030_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-h1200xl1000xp300-plain-door-339372ac45%3Ase-380a7657f1a7572176d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3dc-h1200xl1000xp300-plain-door-339372ac45/se-380a7657f1a7572176d3)
 - Redistribution: unknown
 - Original SHA-256: f66fd0d3991e671e09cf1887018fa4f893e666836005c7a58da1d55cda710e7d
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3DC121030_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3DC121030_2D-front.dxf&p_Doc_Ref=NSYS3DC121030_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-h1200xl1000xp300-plain-door-339372ac45%3Ase-380a7657f1a7572176d3/download?source=1)
 - Delivery: original; DXF; 18903 bytes
 - Delivery SHA-256: f66fd0d3991e671e09cf1887018fa4f893e666836005c7a58da1d55cda710e7d
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3DC121030_3D-simplified.stp&p_Doc_Ref=NSYS3DC121030_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-h1200xl1000xp300-plain-door-339372ac45%3Ase-53e9b271ef614d2cf0ca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3dc-h1200xl1000xp300-plain-door-339372ac45/se-53e9b271ef614d2cf0ca)
 - Redistribution: unknown
 - Original SHA-256: 8dad96564c4bfb04df48c9d6f0f1fb438b718e966aab7621e4f74ac122c0520d
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3DC121030_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3DC121030_3D-simplified.stp&p_Doc_Ref=NSYS3DC121030_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3dc-h1200xl1000xp300-plain-door-339372ac45%3Ase-53e9b271ef614d2cf0ca/download?source=1)
 - Delivery: source-bundle; ZIP; 251570 bytes
 - Delivery SHA-256: c7244765f05bcf1f32ffc629f172c3413d034c5003da1471a7af7ebb93459354
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB115211_2D-front.dxf&p_Doc_Ref=SB115211_3D-simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-kw-range-dispenser-400-a-ccs2-ccs2-5-m-cable-range-with-cable-management-paymen-cc10916877%3Anative-0b616dd6303c02c26447bcae-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dc-720-kw-range-dispenser-400-a-ccs2-ccs2-5-m-cable-range-with-cable-management-paymen-cc10916877/native-0b616dd6303c02c26447bcae-dxf)
 - Redistribution: unknown
 - Original SHA-256: 0b616dd6303c02c26447bcae9b682edb6153b938851a74ee5fb2f25d125f685b
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=SB115211_2D-front.dxf&p_Doc_Ref=SB115211_3D-simplified&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-kw-range-dispenser-400-a-ccs2-ccs2-5-m-cable-range-with-cable-management-paymen-cc10916877%3Anative-0b616dd6303c02c26447bcae-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115211_2D-front.dxf&p_Doc_Ref=SB115211_3D-simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-kw-range-dispenser-400-a-ccs2-ccs2-5-m-cable-range-with-cable-management-paymen-cc10916877%3Anative-0b616dd6303c02c26447bcae-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 82643 bytes
 - Delivery SHA-256: 46d98344a6837649df147d8da02e762af362f412ff01f0411fc83e0acb00b3b3
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB115211_3D-simplified.stp&p_Doc_Ref=SB115211_3D-simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-kw-range-dispenser-400-a-ccs2-ccs2-5-m-cable-range-with-cable-management-paymen-cc10916877%3Anative-66520cac1bf578bf8aa9800a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dc-720-kw-range-dispenser-400-a-ccs2-ccs2-5-m-cable-range-with-cable-management-paymen-cc10916877/native-66520cac1bf578bf8aa9800a-step)
 - Redistribution: unknown
 - Original SHA-256: 66520cac1bf578bf8aa9800a9c75c84d4b69c0ea862e908c9c7a1e2fd44cfb76
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=SB115211_3D-simplified.stp&p_Doc_Ref=SB115211_3D-simplified&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-kw-range-dispenser-400-a-ccs2-ccs2-5-m-cable-range-with-cable-management-paymen-cc10916877%3Anative-66520cac1bf578bf8aa9800a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115211_3D-simplified.stp&p_Doc_Ref=SB115211_3D-simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-kw-range-dispenser-400-a-ccs2-ccs2-5-m-cable-range-with-cable-management-paymen-cc10916877%3Anative-66520cac1bf578bf8aa9800a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2066205 bytes
 - Delivery SHA-256: de0a0b95fb9015f9fa7e08771d10bc017409a7410afd7f435d611e357bac70c8
 

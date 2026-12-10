@@ -36,9 +36,9 @@ Use the manufacturer configuration named Masterpact MTZ - ULP port module kit - 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Masterpact MTZ - ULP port module kit - for Masterpact MTZ1 - fixed spare part ([source](https://www.se.com/us/en/download/document/MCADPD0005149_3D-CAD/))
-- Source document: MCADPD0005149\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005149_2D-front.dxf&p_Doc_Ref=MCADPD0005149_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005149\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005149_3D-simplified.stp&p_Doc_Ref=MCADPD0005149_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 37 × 48.3 × 57.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005149_3D-simplified.stp&p_Doc_Ref=MCADPD0005149_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005149\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-ulp-port-module-kit-for-masterpact-mtz1-fixed-spare-part-7c7dd65860%3Ase-6a223142d6cebcbec54b/download?source=1))
+- Source document: MCADPD0005149\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-ulp-port-module-kit-for-masterpact-mtz1-fixed-spare-part-7c7dd65860%3Ase-c85c5f8a9e7d4a59e07b/download?source=1))
+- Source-model envelope: 37 × 48.3 × 57.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-ulp-port-module-kit-for-masterpact-mtz1-fixed-spare-part-7c7dd65860%3Ase-c85c5f8a9e7d4a59e07b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005149_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005149_2D-front.dxf&p_Doc_Ref=MCADPD0005149_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-ulp-port-module-kit-for-masterpact-mtz1-fixed-spare-part-7c7dd65860%3Ase-6a223142d6cebcbec54b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-ulp-port-module-kit-for-masterpact-mtz1-fixed-spare-part-7c7dd65860/se-6a223142d6cebcbec54b)
 - Redistribution: unknown
 - Original SHA-256: 93fcb5e6997a22df36bd3ee9a17daf17b80c74d64a0ef76e745bb8a8815a3075
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005149_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005149_2D-front.dxf&p_Doc_Ref=MCADPD0005149_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-ulp-port-module-kit-for-masterpact-mtz1-fixed-spare-part-7c7dd65860%3Ase-6a223142d6cebcbec54b/download?source=1)
 - Delivery: original; DXF; 18213 bytes
 - Delivery SHA-256: 93fcb5e6997a22df36bd3ee9a17daf17b80c74d64a0ef76e745bb8a8815a3075
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005149_3D-simplified.stp&p_Doc_Ref=MCADPD0005149_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-ulp-port-module-kit-for-masterpact-mtz1-fixed-spare-part-7c7dd65860%3Ase-c85c5f8a9e7d4a59e07b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-ulp-port-module-kit-for-masterpact-mtz1-fixed-spare-part-7c7dd65860/se-c85c5f8a9e7d4a59e07b)
 - Redistribution: unknown
 - Original SHA-256: bb30d2761af94b8dff155bd752c3a7344e88f5e5b4f92c7ba1e85969671e5f5b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005149_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005149_3D-simplified.stp&p_Doc_Ref=MCADPD0005149_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-ulp-port-module-kit-for-masterpact-mtz1-fixed-spare-part-7c7dd65860%3Ase-c85c5f8a9e7d4a59e07b/download?source=1)
 - Delivery: source-bundle; ZIP; 86145 bytes
 - Delivery SHA-256: 4db79bc7350975c78b5e5ed598eb581588f3cfe4f2b4556f26d02627a0762321
 

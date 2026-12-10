@@ -36,8 +36,8 @@ Use the manufacturer configuration named Push button, metal, projecting, green, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push button, metal, projecting, green, Ø22, spring return, booted, unmarked, 1 NO, ATEX ([source](https://www.se.com/us/en/download/document/xb4bp31ex-3d/))
-- Source document: xb4bp31ex-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=xb4bp31ex-3d&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 45.5 × 52.2 mm ([source](https://download.se.com/files?p_Doc_Ref=xb4bp31ex-3d&p_enDocType=CAD))
+- Source document: xb4bp31ex-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-projecting-green-22-spring-return-booted-unmarked-1-no-atex-d8aff550d8%3Ase-d76fb8f2944a6f2da1cb/download?source=1))
+- Source-model envelope: 29.9 × 45.5 × 52.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-projecting-green-22-spring-return-booted-unmarked-1-no-atex-d8aff550d8%3Ase-d76fb8f2944a6f2da1cb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/xb4bp31ex-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=xb4bp31ex-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-projecting-green-22-spring-return-booted-unmarked-1-no-atex-d8aff550d8%3Ase-d76fb8f2944a6f2da1cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-metal-projecting-green-22-spring-return-booted-unmarked-1-no-atex-d8aff550d8/se-d76fb8f2944a6f2da1cb)
 - Redistribution: unknown
 - Original SHA-256: 6755e55dca79b103873c7e91e9a854f71137a06de9cd88663c88719da1fc2eda
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xb4bp31ex-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=xb4bp31ex-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-metal-projecting-green-22-spring-return-booted-unmarked-1-no-atex-d8aff550d8%3Ase-d76fb8f2944a6f2da1cb/download?source=1)
 - Delivery: source-bundle; ZIP; 461586 bytes
 - Delivery SHA-256: 15a9ae33d7eeaaa3f0706faaa4e160e9505e1e8274fd91ab52736fa627e2225e
 

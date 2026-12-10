@@ -40,9 +40,9 @@ OT100F3C, OT125F3C, dxf-file, 1SCC301477F0001, transfer switch, transfer switche
 
 - Manufacturer configuration: OT100F3C, OT125F3C, dxf-file, 1SCC301477F0001, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301477F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT100-125F3C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301477F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC301477F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301477F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source document: OT100-125F3C.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT100-125F3C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 140.3 × 84.5 × 100 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT100-125F3C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC301477F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot100-125f3c-3c4b2c464d%3Aabb-ada22ab806e723ca8f27/download?source=1))
+- Source document: OT100-125F3C.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot100-125f3c-3c4b2c464d%3Aabb-3ada5ffded804a182702/download?source=1))
+- Source-model envelope: 140.3 × 84.5 × 100 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot100-125f3c-3c4b2c464d%3Aabb-3ada5ffded804a182702/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301477F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301477F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot100-125f3c-3c4b2c464d%3Aabb-ada22ab806e723ca8f27/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot100-125f3c-3c4b2c464d/abb-ada22ab806e723ca8f27)
 - Redistribution: unknown
 - Original SHA-256: f0f6d0b46848f3b1ffe1f8f62ad2d06a4c1f746f5dd935552f0ba577cfea3509
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301477F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301477F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot100-125f3c-3c4b2c464d%3Aabb-ada22ab806e723ca8f27/download?source=1)
 - Delivery: source-bundle; ZIP; 179655 bytes
 - Delivery SHA-256: 9e96f68185ac511643690eecc5ad78fc000a852dc159406126adb5747f12bb3b
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT100-125F3C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot100-125f3c-3c4b2c464d%3Aabb-3ada5ffded804a182702/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot100-125f3c-3c4b2c464d/abb-3ada5ffded804a182702)
 - Redistribution: unknown
 - Original SHA-256: 6ff134e1c78a2c598bca73b637deaae11c7a1b6b8298a36953825e5939b29957
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT100-125F3C.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT100-125F3C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot100-125f3c-3c4b2c464d%3Aabb-3ada5ffded804a182702/download?source=1)
 - Delivery: original; STEP; 1691349 bytes
 - Delivery SHA-256: 6ff134e1c78a2c598bca73b637deaae11c7a1b6b8298a36953825e5939b29957
 

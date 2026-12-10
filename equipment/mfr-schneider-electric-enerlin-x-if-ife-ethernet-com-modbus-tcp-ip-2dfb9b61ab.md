@@ -36,9 +36,9 @@ Use the manufacturer configuration named Enerlin'X IF - IFE-Ethernet com Modbus 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Enerlin'X IF - IFE-Ethernet com Modbus TCP/IP ([source](https://www.se.com/us/en/download/document/MCADPD0004777_3D-CAD/))
-- Source document: MCADPD0004777\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004777_2D-front.dxf&p_Doc_Ref=MCADPD0004777_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004777\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004777_3D-simplified.stp&p_Doc_Ref=MCADPD0004777_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 71.7 × 105.2 × 70.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004777_3D-simplified.stp&p_Doc_Ref=MCADPD0004777_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004777\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enerlin-x-if-ife-ethernet-com-modbus-tcp-ip-2dfb9b61ab%3Ase-c93ce6dca622ce22312a/download?source=1))
+- Source document: MCADPD0004777\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enerlin-x-if-ife-ethernet-com-modbus-tcp-ip-2dfb9b61ab%3Ase-0f74a4395a3b6b6a7f13/download?source=1))
+- Source-model envelope: 71.7 × 105.2 × 70.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enerlin-x-if-ife-ethernet-com-modbus-tcp-ip-2dfb9b61ab%3Ase-0f74a4395a3b6b6a7f13/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004777_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004777_2D-front.dxf&p_Doc_Ref=MCADPD0004777_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enerlin-x-if-ife-ethernet-com-modbus-tcp-ip-2dfb9b61ab%3Ase-c93ce6dca622ce22312a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-enerlin-x-if-ife-ethernet-com-modbus-tcp-ip-2dfb9b61ab/se-c93ce6dca622ce22312a)
 - Redistribution: unknown
 - Original SHA-256: c076ec9032a2c93e30a82aa51a8600153e650b8ab9b74d83817419ef35f6cbaf
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004777_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004777_2D-front.dxf&p_Doc_Ref=MCADPD0004777_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enerlin-x-if-ife-ethernet-com-modbus-tcp-ip-2dfb9b61ab%3Ase-c93ce6dca622ce22312a/download?source=1)
 - Delivery: original; DXF; 29886 bytes
 - Delivery SHA-256: c076ec9032a2c93e30a82aa51a8600153e650b8ab9b74d83817419ef35f6cbaf
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004777_3D-simplified.stp&p_Doc_Ref=MCADPD0004777_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enerlin-x-if-ife-ethernet-com-modbus-tcp-ip-2dfb9b61ab%3Ase-0f74a4395a3b6b6a7f13/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-enerlin-x-if-ife-ethernet-com-modbus-tcp-ip-2dfb9b61ab/se-0f74a4395a3b6b6a7f13)
 - Redistribution: unknown
 - Original SHA-256: bcba2da13870cb9d3334268e87944c26f6fea4f427b181f7f357687ca49eb15b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004777_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004777_3D-simplified.stp&p_Doc_Ref=MCADPD0004777_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-enerlin-x-if-ife-ethernet-com-modbus-tcp-ip-2dfb9b61ab%3Ase-0f74a4395a3b6b6a7f13/download?source=1)
 - Delivery: source-bundle; ZIP; 148330 bytes
 - Delivery SHA-256: da15e4c5b488ff79417c85c311ea08006d2ce105552eb8e5f39a41ed08334315
 

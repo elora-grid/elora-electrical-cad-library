@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS800NE-4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs800ne-4p-bottom-f84ec5801901%3Acad-motor-xs800ne-4p-bottom-dwg-211376d73fd721/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS800NE-4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs800ne-4p-bottom-f84ec5801901/cad-motor-xs800ne-4p-bottom-dwg-211376d73fd721)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS800NE-4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs800ne-4p-bottom-f84ec5801901%3Acad-motor-xs800ne-4p-bottom-dwg-211376d73fd721/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS800NE-4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs800ne-4p-bottom-f84ec5801901/cad-motor-xs800ne-4p-front-dwg-334eebf0f59b80)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR-XS800NE-4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xs800ne-4p-bottom-f84ec5801901%3Acad-motor-xs800ne-4p-bottom-dwg-211376d73fd721/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/MOTOR-XS800NE-4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xs800ne-4p-bottom-f84ec5801901/cad-motor-xs800ne-4p-top-dwg-8158daf14c610b)
 - Redistribution: unknown

@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - terminal shrouds - 4 poles -
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - terminal shrouds - 4 poles - 100...160.. 200 ..400 A ([source](https://www.se.com/us/en/download/document/MCADPD0003813_3D-CAD/))
-- Source document: MCADPD0003813\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003813_2D-front.dxf&p_Doc_Ref=MCADPD0003813_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003813\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003813_3D-simplified.stp&p_Doc_Ref=MCADPD0003813_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90.4 × 47.5 × 34.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003813_3D-simplified.stp&p_Doc_Ref=MCADPD0003813_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003813\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-shrouds-4-poles-100-160-200-400-a-226a7a3e75%3Ase-7f8db98c8442be088797/download?source=1))
+- Source document: MCADPD0003813\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-shrouds-4-poles-100-160-200-400-a-226a7a3e75%3Ase-b5a70c089a504c34fa2c/download?source=1))
+- Source-model envelope: 90.4 × 47.5 × 34.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-shrouds-4-poles-100-160-200-400-a-226a7a3e75%3Ase-b5a70c089a504c34fa2c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003813_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003813_2D-front.dxf&p_Doc_Ref=MCADPD0003813_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-shrouds-4-poles-100-160-200-400-a-226a7a3e75%3Ase-7f8db98c8442be088797/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-terminal-shrouds-4-poles-100-160-200-400-a-226a7a3e75/se-7f8db98c8442be088797)
 - Redistribution: unknown
 - Original SHA-256: 208de8c6f8baa8c4deb73fb7a75030981102081a07ab2d4a9a9d26c13b1fa392
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003813_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003813_2D-front.dxf&p_Doc_Ref=MCADPD0003813_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-shrouds-4-poles-100-160-200-400-a-226a7a3e75%3Ase-7f8db98c8442be088797/download?source=1)
 - Delivery: original; DXF; 17036 bytes
 - Delivery SHA-256: 208de8c6f8baa8c4deb73fb7a75030981102081a07ab2d4a9a9d26c13b1fa392
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003813_3D-simplified.stp&p_Doc_Ref=MCADPD0003813_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-shrouds-4-poles-100-160-200-400-a-226a7a3e75%3Ase-b5a70c089a504c34fa2c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-terminal-shrouds-4-poles-100-160-200-400-a-226a7a3e75/se-b5a70c089a504c34fa2c)
 - Redistribution: unknown
 - Original SHA-256: 156957443f80feb931977c3860d46598d394eae29ed3a4f42beb977b91b3c19e
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003813_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003813_3D-simplified.stp&p_Doc_Ref=MCADPD0003813_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-terminal-shrouds-4-poles-100-160-200-400-a-226a7a3e75%3Ase-b5a70c089a504c34fa2c/download?source=1)
 - Delivery: source-bundle; ZIP; 27856 bytes
 - Delivery SHA-256: 3be81e661039528f1925455f0984931dabd19a16f814156fc865316a266a92f7
 

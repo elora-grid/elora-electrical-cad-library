@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys Deca contactor,3P(3NO),AC-3/AC-3e
 
 - Manufacturer drawing identity: TeSys Deca contactor,3P(3NO),AC-3/AC-3e,\<=440V 25A,24V DC coil,lug-rings ([source](https://www.se.com/us/en/download/document/LC1D256BDC_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1D256BDC_3D-CAD/))
-- Source document: LC1D256BDC\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1D256BDC_2D-front.dxf&p_Doc_Ref=LC1D256BDC_3D-CAD&p_enDocType=CAD))
-- Source document: LC1D256BDC\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LC1D256BDC_3D-simplified.stp&p_Doc_Ref=LC1D256BDC_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 98.8 × 100.8 mm ([source](https://download.se.com/files?p_File_Name=LC1D256BDC_3D-simplified.stp&p_Doc_Ref=LC1D256BDC_3D-CAD&p_enDocType=CAD))
+- Source document: LC1D256BDC\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-3p-3no-ac-3-ac-3e-440v-25a-24v-dc-coil-lug-rings-dcf0f617a9%3Ase-2ea677faf842970554e9/download?source=1))
+- Source document: LC1D256BDC\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-3p-3no-ac-3-ac-3e-440v-25a-24v-dc-coil-lug-rings-dcf0f617a9%3Ase-f3cb7345656a379f73e3/download?source=1))
+- Source-model envelope: 44.8 × 98.8 × 100.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-3p-3no-ac-3-ac-3e-440v-25a-24v-dc-coil-lug-rings-dcf0f617a9%3Ase-f3cb7345656a379f73e3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D256BDC_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D256BDC_2D-front.dxf&p_Doc_Ref=LC1D256BDC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-3p-3no-ac-3-ac-3e-440v-25a-24v-dc-coil-lug-rings-dcf0f617a9%3Ase-2ea677faf842970554e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-contactor-3p-3no-ac-3-ac-3e-440v-25a-24v-dc-coil-lug-rings-dcf0f617a9/se-2ea677faf842970554e9)
 - Redistribution: unknown
 - Original SHA-256: 4a7fc3189853c6ebba211249d519983ab8dcc861f9123e09ee362d355606aa31
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D256BDC_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D256BDC_2D-front.dxf&p_Doc_Ref=LC1D256BDC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-3p-3no-ac-3-ac-3e-440v-25a-24v-dc-coil-lug-rings-dcf0f617a9%3Ase-2ea677faf842970554e9/download?source=1)
 - Delivery: original; DXF; 81449 bytes
 - Delivery SHA-256: 4a7fc3189853c6ebba211249d519983ab8dcc861f9123e09ee362d355606aa31
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LC1D256BDC_3D-simplified.stp&p_Doc_Ref=LC1D256BDC_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-3p-3no-ac-3-ac-3e-440v-25a-24v-dc-coil-lug-rings-dcf0f617a9%3Ase-f3cb7345656a379f73e3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-contactor-3p-3no-ac-3-ac-3e-440v-25a-24v-dc-coil-lug-rings-dcf0f617a9/se-f3cb7345656a379f73e3)
 - Redistribution: unknown
 - Original SHA-256: 1b237076e6727c13a3e161f649f7a73548c8e7b2efb68b8119089243b117b470
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D256BDC_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC1D256BDC_3D-simplified.stp&p_Doc_Ref=LC1D256BDC_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-contactor-3p-3no-ac-3-ac-3e-440v-25a-24v-dc-coil-lug-rings-dcf0f617a9%3Ase-f3cb7345656a379f73e3/download?source=1)
 - Delivery: source-bundle; ZIP; 209528 bytes
 - Delivery SHA-256: a94404b943e6d2cd4225af3b8625a06d31330609d4bbc8f9439264349a45d7c4
 

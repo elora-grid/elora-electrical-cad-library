@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS1250_D_B_03K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250d03k-os1250b03k-os1250da03k-6eb24b6bfd%3Anative-d68585bb4c3cb558db62699d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os1250d03k-os1250b03k-os1250da03k-6eb24b6bfd/native-d68585bb4c3cb558db62699d-step)
 - Redistribution: unknown
 - Original SHA-256: d68585bb4c3cb558db62699d0ad4e5202cc654cf31adccfc713715cec52ce8fa
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS1250_D_B_03K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250d03k-os1250b03k-os1250da03k-6eb24b6bfd%3Anative-d68585bb4c3cb558db62699d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS1250_D_B_03K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1250d03k-os1250b03k-os1250da03k-6eb24b6bfd%3Anative-d68585bb4c3cb558db62699d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1287435 bytes
 - Delivery SHA-256: aad4bf620a7297e23ab56b8838781297d17e867fba9c372a8912c7a6dc7bba6f
 

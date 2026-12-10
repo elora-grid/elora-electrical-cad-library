@@ -34,7 +34,7 @@ Use the manufacturer configuration named 10103091SH115 - Heavy DBL Throw Safety 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 10103091SH115 - Heavy DBL Throw Safety Switch-30&60A NEMA 1 Encl ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920014D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC920014D0201; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920014D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: 1SQC920014D0201; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-10103091sh115-heavy-dbl-throw-safety-switch-30-60a-nema-1-encl-0e1e77e897%3Aabb-bf837b538e6da844204b/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920014D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-10103091sh115-heavy-dbl-throw-safety-switch-30-60a-nema-1-encl-0e1e77e897%3Aabb-bf837b538e6da844204b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-10103091sh115-heavy-dbl-throw-safety-switch-30-60a-nema-1-encl-0e1e77e897/abb-bf837b538e6da844204b)
 - Redistribution: unknown
 - Original SHA-256: 638db6e471cdf1fa4e87825ec822375534c4bb110df67bef853210d91d26e473
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920014D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920014D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-10103091sh115-heavy-dbl-throw-safety-switch-30-60a-nema-1-encl-0e1e77e897%3Aabb-bf837b538e6da844204b/download?source=1)
 - Delivery: original; PDF; 474610 bytes
 - Delivery SHA-256: 638db6e471cdf1fa4e87825ec822375534c4bb110df67bef853210d91d26e473
 

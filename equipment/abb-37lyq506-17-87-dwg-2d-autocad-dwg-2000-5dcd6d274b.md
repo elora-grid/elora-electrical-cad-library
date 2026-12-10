@@ -39,14 +39,14 @@ The supplied configuration is “37LYQ506.\_17.87”. Keep those frame, mounting
 - Source configurations grouped on this page: 37LYQ506.\_17.87; 37LYQ506: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
 - Manufacturer reference: 37LYQ506.\_17.87; 37LYQ506 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 37LYQ506 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 37LYQ506.\_17.87; 37LYQ506 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 37LYQ506.\_17.87; 37LYQ506 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=SAT&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=SAT&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 37LYQ506.\_17.87; 37LYQ506 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 37LYQ506 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3Ac76096c6718c0c70cdc3/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3Ac76096c6718c0c70cdc3/download?source=1))
+- Manufacturer reference: 37LYQ506.\_17.87; 37LYQ506 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3Af040cf957899084d2c27/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3Af040cf957899084d2c27/download?source=1))
+- Manufacturer reference: 37LYQ506.\_17.87; 37LYQ506 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A9e335430676bef4a51fc/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A9e335430676bef4a51fc/download?source=1))
+- Manufacturer reference: 37LYQ506.\_17.87; 37LYQ506 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A2cbd5259eb4b8d54ed44/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A2cbd5259eb4b8d54ed44/download?source=1))
 
 ## What the equipment does
 
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 37LYQ506
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3Ac76096c6718c0c70cdc3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b/c76096c6718c0c70cdc3)
 - Redistribution: unknown
 - Original SHA-256: c76096c6718c0c70cdc3fd1cda36d128d7bc5b3305c4ee62db7160191aa11696
@@ -157,9 +157,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:31:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3Ac76096c6718c0c70cdc3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3Ac76096c6718c0c70cdc3/download?source=1)
 - Delivery: original; PDF; 120229 bytes
 - Delivery SHA-256: c76096c6718c0c70cdc3fd1cda36d128d7bc5b3305c4ee62db7160191aa11696
 
@@ -167,7 +167,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYQ506.\_17.87
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A489b29320fe5067708ba/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b/489b29320fe5067708ba)
 - Redistribution: unknown
 - Original SHA-256: 489b29320fe5067708baab3033728e003786848b7dd5beccef5082349750ffc0
@@ -176,9 +176,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A489b29320fe5067708ba/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A489b29320fe5067708ba/download?source=1)
 - Delivery: original; STEP; 19649582 bytes
 - Delivery SHA-256: 489b29320fe5067708baab3033728e003786848b7dd5beccef5082349750ffc0
 
@@ -186,7 +186,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 37LYQ506.\_17.87
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3Af040cf957899084d2c27/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b/f040cf957899084d2c27)
 - Redistribution: unknown
 - Original SHA-256: f040cf957899084d2c27da3fd6a0cfc7e862de627ac9ece077cf6c2159eb0757
@@ -195,9 +195,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:09:49Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3Af040cf957899084d2c27/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3Af040cf957899084d2c27/download?source=1)
 - Delivery: original; IGS; 39521376 bytes
 - Delivery SHA-256: f040cf957899084d2c27da3fd6a0cfc7e862de627ac9ece077cf6c2159eb0757
 
@@ -205,7 +205,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 37LYQ506.\_17.87
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=SAT&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A9e335430676bef4a51fc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b/9e335430676bef4a51fc)
 - Redistribution: unknown
 - Original SHA-256: 9e335430676bef4a51fc5a7d7cc89dc31778c0005ed60652a38be04d224b3b98
@@ -214,9 +214,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:24:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=SAT&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A9e335430676bef4a51fc/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=SAT&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A9e335430676bef4a51fc/download?source=1)
 - Delivery: original; SAT; 21738446 bytes
 - Delivery SHA-256: 9e335430676bef4a51fc5a7d7cc89dc31778c0005ed60652a38be04d224b3b98
 
@@ -224,7 +224,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYQ506.\_17.87
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A2cbd5259eb4b8d54ed44/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b/2cbd5259eb4b8d54ed44)
 - Redistribution: unknown
 - Original SHA-256: 2cbd5259eb4b8d54ed44217379acbcd16a2f037f9f19e236fbaef3ed7f7b2eae
@@ -233,9 +233,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:15:04Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A2cbd5259eb4b8d54ed44/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3A2cbd5259eb4b8d54ed44/download?source=1)
 - Delivery: original; SLDPRT; 13623340 bytes
 - Delivery SHA-256: 2cbd5259eb4b8d54ed44217379acbcd16a2f037f9f19e236fbaef3ed7f7b2eae
 
@@ -243,7 +243,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 37LYQ506.\_17.87, revision A. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYQ506._17.87&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyq506-17-87-dwg-2d-autocad-dwg-2000-5dcd6d274b%3Aofficial-dxf-a9d239c9949f4bdf81ed/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

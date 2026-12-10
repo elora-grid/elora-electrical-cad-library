@@ -40,8 +40,8 @@ Tesys D Contactor D115 3P Without Front Cover With Aux EN
 - Manufacturer configuration: Tesys D Contactor D115 3P Without Front Cover With Aux EN ([source](https://www.se.com/us/en/download/document/LC1D1155B5_CAD/))
 - Manufacturer drawing identity: Tesys D Contactor D115 3P Without Front Cover With Aux ([source](https://www.se.com/us/en/download/document/LC1D1155B5_CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1D1155B5_CAD/))
-- Source document: LC1D1155B5\_CAD; revision 01 ([source](https://download.se.com/files?p_Doc_Ref=LC1D1155B5_CAD&p_enDocType=CAD))
-- Source-model envelope: 119.9 × 132.3 × 158 mm ([source](https://download.se.com/files?p_Doc_Ref=LC1D1155B5_CAD&p_enDocType=CAD))
+- Source document: LC1D1155B5\_CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-without-front-cover-with-aux-19ac223ca1%3Ase-c2b895b89eb8f5cfbca4/download?source=1))
+- Source-model envelope: 119.9 × 132.3 × 158 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-without-front-cover-with-aux-19ac223ca1%3Ase-c2b895b89eb8f5cfbca4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D1155B5_CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D1155B5_CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-without-front-cover-with-aux-19ac223ca1%3Ase-c2b895b89eb8f5cfbca4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-d115-3p-without-front-cover-with-aux-19ac223ca1/se-c2b895b89eb8f5cfbca4)
 - Redistribution: unknown
 - Original SHA-256: e06f445a9b3b2237e00d5ac69df734686044e59b7b84c296b28930cfbed8dfcf
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D1155B5_CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D1155B5_CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-d115-3p-without-front-cover-with-aux-19ac223ca1%3Ase-c2b895b89eb8f5cfbca4/download?source=1)
 - Delivery: source-bundle; ZIP; 110922 bytes
 - Delivery SHA-256: fdede7f89ad4b513587b4a17aff62b9c1ca4ca591682bdda5a4e753ef6250e25
 

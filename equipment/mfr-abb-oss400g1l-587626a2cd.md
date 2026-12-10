@@ -36,8 +36,8 @@ Use the manufacturer configuration named OSS400G1L.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: OSS400G1L ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS400G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSS400G1L.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS400G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 130.9 × 81 × 64 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS400G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OSS400G1L.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss400g1l-587626a2cd%3Aabb-bf8181eee79eb84d58b1/download?source=1))
+- Source-model envelope: 130.9 × 81 × 64 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss400g1l-587626a2cd%3Aabb-bf8181eee79eb84d58b1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS400G1L.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSS400G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss400g1l-587626a2cd%3Aabb-bf8181eee79eb84d58b1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oss400g1l-587626a2cd/abb-bf8181eee79eb84d58b1)
 - Redistribution: unknown
 - Original SHA-256: 0f327cd2ffa1d651db0ef0dd274846c54e0e30b7e8edfdb7f734c50d3b778c20
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS400G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS400G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss400g1l-587626a2cd%3Aabb-bf8181eee79eb84d58b1/download?source=1)
 - Delivery: original; STEP; 540439 bytes
 - Delivery SHA-256: 0f327cd2ffa1d651db0ef0dd274846c54e0e30b7e8edfdb7f734c50d3b778c20
 

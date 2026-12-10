@@ -36,9 +36,9 @@ Use the manufacturer configuration named Power busbar kit, for 2 distant power m
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Power busbar kit, for 2 distant power modules, Altivar Process Modular, 2 kg ([source](https://www.se.com/us/en/download/document/MCADID0005929_3D-CAD/))
-- Source document: MCADID0005929\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005929_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005929_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005929\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005929_3D-simplified.stp&p_Doc_Ref=MCADID0005929_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 122 × 260 × 10 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005929_3D-simplified.stp&p_Doc_Ref=MCADID0005929_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005929\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-altivar-process-modular-2-kg-166153e824%3Ase-fd1af70782cbdda3f316/download?source=1))
+- Source document: MCADID0005929\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-altivar-process-modular-2-kg-166153e824%3Ase-52bcaa1e2f96bf512250/download?source=1))
+- Source-model envelope: 122 × 260 × 10 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-altivar-process-modular-2-kg-166153e824%3Ase-52bcaa1e2f96bf512250/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005929_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005929_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005929_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-altivar-process-modular-2-kg-166153e824%3Ase-fd1af70782cbdda3f316/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-altivar-process-modular-2-kg-166153e824/se-fd1af70782cbdda3f316)
 - Redistribution: unknown
 - Original SHA-256: 2f0c7b3e291995b97cd8bdff8dfd9c5fa75029d3d3041f7c310115278a17e195
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005929_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005929_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005929_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-altivar-process-modular-2-kg-166153e824%3Ase-fd1af70782cbdda3f316/download?source=1)
 - Delivery: original; DXF; 24258 bytes
 - Delivery SHA-256: 2f0c7b3e291995b97cd8bdff8dfd9c5fa75029d3d3041f7c310115278a17e195
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005929_3D-simplified.stp&p_Doc_Ref=MCADID0005929_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-altivar-process-modular-2-kg-166153e824%3Ase-52bcaa1e2f96bf512250/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-altivar-process-modular-2-kg-166153e824/se-52bcaa1e2f96bf512250)
 - Redistribution: unknown
 - Original SHA-256: b67861accd3f1922bb31c8919df0db6908164f8c24f6740abcc1300edc9361de
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005929_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005929_3D-simplified.stp&p_Doc_Ref=MCADID0005929_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-power-busbar-kit-for-2-distant-power-modules-altivar-process-modular-2-kg-166153e824%3Ase-52bcaa1e2f96bf512250/download?source=1)
 - Delivery: original; STEP; 101745 bytes
 - Delivery SHA-256: b67861accd3f1922bb31c8919df0db6908164f8c24f6740abcc1300edc9361de
 

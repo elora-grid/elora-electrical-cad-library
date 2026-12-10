@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557380-Tinned-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557380-tinned-copper-braid-lug-b60c0bc530%3Anhp-198853/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-eriflex-557380-tinned-copper-braid-lug-b60c0bc530/nhp-198853)
 - Redistribution: unknown
 - Original SHA-256: fec0c833cd6db2b0610bb45c995d4c6c4140bc6a409e775517db6f0f4e4e6450
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:00.956830+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557380-Tinned-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557380-tinned-copper-braid-lug-b60c0bc530%3Anhp-198853/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557380-Tinned-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557380-tinned-copper-braid-lug-b60c0bc530%3Anhp-198853/download?source=1)
 - Delivery: original; DWG; 34782 bytes
 - Delivery SHA-256: fec0c833cd6db2b0610bb45c995d4c6c4140bc6a409e775517db6f0f4e4e6450
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (557380-Tinned-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557380-Tinned-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557380-tinned-copper-braid-lug-b60c0bc530%3Anhp-198853/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: fec0c833cd6db2b0610bb45c995d4c6c4140bc6a409e775517db6f0f4e4e6450
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:00.956830+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557380-Tinned-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557380-tinned-copper-braid-lug-b60c0bc530%3Anhp-198853/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/557380-Tinned-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-eriflex-557380-tinned-copper-braid-lug-b60c0bc530%3Anhp-198853/download?source=1)
 - Delivery: converted; DXF; 42596 bytes
 - Delivery SHA-256: 5b3f90da90471da4c638d8b9b8dc1ed705da0a933f5e58c362e503da6dd20b0f
 

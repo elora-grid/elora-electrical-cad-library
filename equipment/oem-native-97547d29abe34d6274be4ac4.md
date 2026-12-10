@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC20_38DA.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-97547d29abe34d6274be4ac4%3Anative-b53f1c60f80629ad370df55a-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-97547d29abe34d6274be4ac4/native-b53f1c60f80629ad370df55a-dwg)
 - Redistribution: unknown
 - Original SHA-256: b53f1c60f80629ad370df55a45b3f3ade177fd39464300efde5cfde8527f9259
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC20_38DA.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-97547d29abe34d6274be4ac4%3Anative-b53f1c60f80629ad370df55a-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC20_38DA.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-97547d29abe34d6274be4ac4%3Anative-b53f1c60f80629ad370df55a-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 171645 bytes
 - Delivery SHA-256: c89ed93b0364b82e3feb9cc227af9bdc005f33989368ae51919933704a07e257
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC20_38DA.step_.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-97547d29abe34d6274be4ac4%3Anative-8d293daff537f1713f370c54-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/oem-native-97547d29abe34d6274be4ac4/native-8d293daff537f1713f370c54-zip)
 - Redistribution: unknown
 - Original SHA-256: 8d293daff537f1713f370c548713e1c35087e9cc593f5baecd466ef9cca31c2a
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Fuji Electric
-- [Hosting evidence](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC20_38DA.step_.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-97547d29abe34d6274be4ac4%3Anative-8d293daff537f1713f370c54-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://americas.fujielectric.com/wp-content/uploads/2025/08/SC20_38DA.step_.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/oem-native-97547d29abe34d6274be4ac4%3Anative-8d293daff537f1713f370c54-zip/download?source=1)
 - Delivery: original; ZIP; 1195493 bytes
 - Delivery SHA-256: 8d293daff537f1713f370c548713e1c35087e9cc593f5baecd466ef9cca31c2a
 

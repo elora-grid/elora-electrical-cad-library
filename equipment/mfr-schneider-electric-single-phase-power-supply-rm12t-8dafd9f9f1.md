@@ -36,9 +36,9 @@ Use the manufacturer configuration named SINGLE-PHASE POWER SUPPLY RM12T.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SINGLE-PHASE POWER SUPPLY RM12T ([source](https://www.se.com/us/en/download/document/MCADPP0002549_3D-CAD/))
-- Source document: MCADPP0002549\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115839_2D-front.dxf&p_Doc_Ref=MCADPP0002549_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0002549\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115839_3D-simplified.stp&p_Doc_Ref=MCADPP0002549_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 106 × 86.1 × 73.6 mm ([source](https://download.se.com/files?p_Doc_Ref=MCADPP0002549_3D-CAD&p_enDocType=CAD&p_Archive_Name=MCADPP0002549_3D-CAD.zip))
+- Source document: MCADPP0002549\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-power-supply-rm12t-8dafd9f9f1%3Ase-130c1bf2fc7ea75cedaa/download?source=1))
+- Source document: MCADPP0002549\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-power-supply-rm12t-8dafd9f9f1%3Ase-7dd85105a7a6d6931e6f/download?source=1))
+- Source-model envelope: 106 × 86.1 × 73.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-power-supply-rm12t-8dafd9f9f1%3Ase-7dd85105a7a6d6931e6f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0002549_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115839_2D-front.dxf&p_Doc_Ref=MCADPP0002549_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-power-supply-rm12t-8dafd9f9f1%3Ase-130c1bf2fc7ea75cedaa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-single-phase-power-supply-rm12t-8dafd9f9f1/se-130c1bf2fc7ea75cedaa)
 - Redistribution: unknown
 - Original SHA-256: 5e45764a1c3193325b192860315b5dcd12a67c07548e436c56c6502e241b9763
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0002549_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115839_2D-front.dxf&p_Doc_Ref=MCADPP0002549_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-power-supply-rm12t-8dafd9f9f1%3Ase-130c1bf2fc7ea75cedaa/download?source=1)
 - Delivery: original; DXF; 80081 bytes
 - Delivery SHA-256: 5e45764a1c3193325b192860315b5dcd12a67c07548e436c56c6502e241b9763
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115839_3D-simplified.stp&p_Doc_Ref=MCADPP0002549_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-power-supply-rm12t-8dafd9f9f1%3Ase-7dd85105a7a6d6931e6f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-single-phase-power-supply-rm12t-8dafd9f9f1/se-7dd85105a7a6d6931e6f)
 - Redistribution: unknown
 - Original SHA-256: ad08dc863d9501236ba2309435c14697cb0c4c7de38b42633f481f2f0e8e59eb
@@ -129,8 +129,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0002549_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115839_3D-simplified.stp&p_Doc_Ref=MCADPP0002549_3D-CAD&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPP0002549_3D-CAD&p_enDocType=CAD&p_Archive_Name=MCADPP0002549_3D-CAD.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-power-supply-rm12t-8dafd9f9f1%3Ase-7dd85105a7a6d6931e6f/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-single-phase-power-supply-rm12t-8dafd9f9f1%3Ase-7dd85105a7a6d6931e6f/download?source=1)
 - Delivery: source-bundle; ZIP; 681941 bytes
 - Delivery SHA-256: be678f3625ac526fa56da0dfa682ea68c2d288ccd90a16673ac2fa42816a01c8
 

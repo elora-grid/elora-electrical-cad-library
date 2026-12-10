@@ -37,9 +37,9 @@ Use the manufacturer configuration named Dark grey station - 1 flush pushbutton 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Dark grey station - 1 flush pushbutton Ø22 spring return ([source](https://www.se.com/us/en/download/document/MCADID0002093_3D-CAD/))
-- Source document: MCADID0002093\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002093_2D-front.dxf&p_Doc_Ref=MCADID0002093_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002090\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002090_3D-simplified.stp&p_Doc_Ref=MCADID0002090_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 68 × 63.2 × 68 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002090_3D-simplified.stp&p_Doc_Ref=MCADID0002090_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002093\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-flush-pushbutton-22-spring-return-6fe5293032%3Ase-4db4f24e91bb2a016b65/download?source=1))
+- Source document: MCADID0002090\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-flush-pushbutton-22-spring-return-6fe5293032%3Ase-f64b79d97406a8f61032/download?source=1))
+- Source-model envelope: 68 × 63.2 × 68 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-flush-pushbutton-22-spring-return-6fe5293032%3Ase-f64b79d97406a8f61032/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002093_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002093_2D-front.dxf&p_Doc_Ref=MCADID0002093_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-flush-pushbutton-22-spring-return-6fe5293032%3Ase-4db4f24e91bb2a016b65/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dark-grey-station-1-flush-pushbutton-22-spring-return-6fe5293032/se-4db4f24e91bb2a016b65)
 - Redistribution: unknown
 - Original SHA-256: 8fe06eb2f31b15f1e1edadc8932e084b5fdefa9723a19811b78e139ff77c7de5
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002093_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002093_2D-front.dxf&p_Doc_Ref=MCADID0002093_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-flush-pushbutton-22-spring-return-6fe5293032%3Ase-4db4f24e91bb2a016b65/download?source=1)
 - Delivery: original; DXF; 23258 bytes
 - Delivery SHA-256: 8fe06eb2f31b15f1e1edadc8932e084b5fdefa9723a19811b78e139ff77c7de5
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002090_3D-simplified.stp&p_Doc_Ref=MCADID0002090_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-flush-pushbutton-22-spring-return-6fe5293032%3Ase-f64b79d97406a8f61032/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dark-grey-station-1-flush-pushbutton-22-spring-return-6fe5293032/se-f64b79d97406a8f61032)
 - Redistribution: unknown
 - Original SHA-256: 9890ecae69859ff44366bef0791842f2959b66fb1b951a8e1225e6cbc90ca476
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002090_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002090_3D-simplified.stp&p_Doc_Ref=MCADID0002090_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-1-flush-pushbutton-22-spring-return-6fe5293032%3Ase-f64b79d97406a8f61032/download?source=1)
 - Delivery: source-bundle; ZIP; 218182 bytes
 - Delivery SHA-256: 1bb6eebd19039fd473784055a5204a42cc56e8632660ae5e53791fbbd6aa8c50
 

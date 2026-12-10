@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004392_2D-front.dxf&p_Doc_Ref=MCADPD0004392_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-800a-240v-ac-af7e383758%3Anative-fa617af5e9eb8376f8522209-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-b-contactor-2p-800a-240v-ac-af7e383758/native-fa617af5e9eb8376f8522209-dxf)
 - Redistribution: unknown
 - Original SHA-256: fa617af5e9eb8376f85222094a3efbc59f31aae3706fa83317882ad05c314bc9
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004392_2D-front.dxf&p_Doc_Ref=MCADPD0004392_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-800a-240v-ac-af7e383758%3Anative-fa617af5e9eb8376f8522209-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004392_2D-front.dxf&p_Doc_Ref=MCADPD0004392_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-800a-240v-ac-af7e383758%3Anative-fa617af5e9eb8376f8522209-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 281026 bytes
 - Delivery SHA-256: 43fcfaa9b5435b8eb237fd8c52feaef2a53cf5c27ae2e883c23fe2a00ccb35bf
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004392_3D-simplified.stp&p_Doc_Ref=MCADPD0004392_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-800a-240v-ac-af7e383758%3Anative-88155c401cc2d22b1207924c-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-b-contactor-2p-800a-240v-ac-af7e383758/native-88155c401cc2d22b1207924c-step)
 - Redistribution: unknown
 - Original SHA-256: 88155c401cc2d22b1207924c16d2c332b851eaaab8c9352b9c8ce8a4516df156
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADPD0004392_3D-simplified.stp&p_Doc_Ref=MCADPD0004392_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-800a-240v-ac-af7e383758%3Anative-88155c401cc2d22b1207924c-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004392_3D-simplified.stp&p_Doc_Ref=MCADPD0004392_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-b-contactor-2p-800a-240v-ac-af7e383758%3Anative-88155c401cc2d22b1207924c-step/download?source=1)
 - Delivery: source-bundle; ZIP; 3490722 bytes
 - Delivery SHA-256: c1baf868f4b7610fe03ea9ff821ecc7cce5c19ab6f8441ca939c7e40777c3a63
 

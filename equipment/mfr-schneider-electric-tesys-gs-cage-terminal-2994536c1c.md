@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GS - cage terminal.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GS - cage terminal ([source](https://www.se.com/us/en/download/document/MCADPD0003819_3D-CAD/))
-- Source document: MCADPD0003819\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003819_2D-front.dxf&p_Doc_Ref=MCADPD0003819_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003819\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003819_3D-simplified.stp&p_Doc_Ref=MCADPD0003819_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 50.6 × 37.4 × 20 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003819_3D-simplified.stp&p_Doc_Ref=MCADPD0003819_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003819\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-cage-terminal-2994536c1c%3Ase-ae1a65e3a0546360977f/download?source=1))
+- Source document: MCADPD0003819\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-cage-terminal-2994536c1c%3Ase-32f48535c4a75f5637ea/download?source=1))
+- Source-model envelope: 50.6 × 37.4 × 20 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-cage-terminal-2994536c1c%3Ase-32f48535c4a75f5637ea/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003819_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003819_2D-front.dxf&p_Doc_Ref=MCADPD0003819_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-cage-terminal-2994536c1c%3Ase-ae1a65e3a0546360977f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-cage-terminal-2994536c1c/se-ae1a65e3a0546360977f)
 - Redistribution: unknown
 - Original SHA-256: 648e18cc6011c98b673d2c3b4f0a39e65dbafd5a47d934737e316f186d9e869e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003819_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003819_2D-front.dxf&p_Doc_Ref=MCADPD0003819_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-cage-terminal-2994536c1c%3Ase-ae1a65e3a0546360977f/download?source=1)
 - Delivery: original; DXF; 33252 bytes
 - Delivery SHA-256: 648e18cc6011c98b673d2c3b4f0a39e65dbafd5a47d934737e316f186d9e869e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003819_3D-simplified.stp&p_Doc_Ref=MCADPD0003819_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-cage-terminal-2994536c1c%3Ase-32f48535c4a75f5637ea/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gs-cage-terminal-2994536c1c/se-32f48535c4a75f5637ea)
 - Redistribution: unknown
 - Original SHA-256: ccc0eb8141a27801295dfc040c20e1498e61f6e81cc16928cc2f500dfa55d8ea
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003819_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003819_3D-simplified.stp&p_Doc_Ref=MCADPD0003819_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gs-cage-terminal-2994536c1c%3Ase-32f48535c4a75f5637ea/download?source=1)
 - Delivery: source-bundle; ZIP; 58936 bytes
 - Delivery SHA-256: be13bf79049c3f816e23f1d0d7da2b74a45049af5d6f429fb4bf7194829b8cf1
 

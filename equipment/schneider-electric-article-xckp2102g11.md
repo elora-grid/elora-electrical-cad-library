@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2502G11_CAD2D-MECHANICAL_FRONT_1?dl=true)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2102g11%3Anative-17b856d732ab8d7d6bea75b0-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xckp2102g11/native-17b856d732ab8d7d6bea75b0-dxf)
 - Redistribution: unknown
 - Original SHA-256: 17b856d732ab8d7d6bea75b02606ac7d065d03b7379c843a90f818dfbd6a5c05
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XCKP2102G11)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/XCKP2502G11_CAD2D-MECHANICAL_FRONT_1?dl=true)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2102g11%3Anative-17b856d732ab8d7d6bea75b0-dxf/download?source=1)
 - [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XCKP2102G11)
 - Delivery: original; DXF; 49393 bytes
 - Delivery SHA-256: 17b856d732ab8d7d6bea75b02606ac7d065d03b7379c843a90f818dfbd6a5c05

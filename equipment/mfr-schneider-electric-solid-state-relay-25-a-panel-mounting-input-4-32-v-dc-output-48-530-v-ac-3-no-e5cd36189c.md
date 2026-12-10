@@ -37,8 +37,8 @@ Use the manufacturer configuration named Solid state relay, 25 A, panel mounting
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Solid state relay, 25 A, panel mounting, input 4…32 V DC, output 48…530 V AC, 3 NO ([source](https://www.se.com/us/en/download/document/SSP3A225BD-3d/))
-- Source document: SSP3A225BD-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=SSP3A225BD-3d&p_enDocType=CAD))
-- Source-model envelope: 103.9 × 79.7 × 35.4 mm ([source](https://download.se.com/files?p_Doc_Ref=SSP3A225BD-3d&p_enDocType=CAD))
+- Source document: SSP3A225BD-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-25-a-panel-mounting-input-4-32-v-dc-output-48-530-v-ac-3-no-e5cd36189c%3Ase-e4baeccf575f9a2578c4/download?source=1))
+- Source-model envelope: 103.9 × 79.7 × 35.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-25-a-panel-mounting-input-4-32-v-dc-output-48-530-v-ac-3-no-e5cd36189c%3Ase-e4baeccf575f9a2578c4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SSP3A225BD-3d/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=SSP3A225BD-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-25-a-panel-mounting-input-4-32-v-dc-output-48-530-v-ac-3-no-e5cd36189c%3Ase-e4baeccf575f9a2578c4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-solid-state-relay-25-a-panel-mounting-input-4-32-v-dc-output-48-530-v-ac-3-no-e5cd36189c/se-e4baeccf575f9a2578c4)
 - Redistribution: unknown
 - Original SHA-256: 80b6006c1da4b23ba1e4dfe4ea84320fe2d4096ab9ff9bbc5b791de63f4ec920
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP3A225BD-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SSP3A225BD-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-solid-state-relay-25-a-panel-mounting-input-4-32-v-dc-output-48-530-v-ac-3-no-e5cd36189c%3Ase-e4baeccf575f9a2578c4/download?source=1)
 - Delivery: source-bundle; ZIP; 494684 bytes
 - Delivery SHA-256: 09ca761ed0548af8e7e92fc40ad02c49c7fef17b9ede69daf473ceb2127f43c1
 

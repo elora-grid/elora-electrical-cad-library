@@ -36,9 +36,9 @@ Use the manufacturer configuration named Spring terminal, Feed through, grey, 2p
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Spring terminal, Feed through, grey, 2pts, 16mm² ([source](https://www.se.com/us/en/download/document/MCADPE0010494_3D-CAD/))
-- Source document: MCADPE0010494\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010494_2D-front.dxf&p_Doc_Ref=MCADPE0010494_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010494\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010494_3D-simplified.stp&p_Doc_Ref=MCADPE0010494_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 12.2 × 80.2 × 50.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010494_3D-simplified.stp&p_Doc_Ref=MCADPE0010494_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010494\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-grey-2pts-16mm-a325ed32e1%3Ase-fe8a6b0bc8101b25703f/download?source=1))
+- Source document: MCADPE0010494\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-grey-2pts-16mm-a325ed32e1%3Ase-65f7571d2eb67292a6be/download?source=1))
+- Source-model envelope: 12.2 × 80.2 × 50.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-grey-2pts-16mm-a325ed32e1%3Ase-65f7571d2eb67292a6be/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010494_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010494_2D-front.dxf&p_Doc_Ref=MCADPE0010494_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-grey-2pts-16mm-a325ed32e1%3Ase-fe8a6b0bc8101b25703f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-feed-through-grey-2pts-16mm-a325ed32e1/se-fe8a6b0bc8101b25703f)
 - Redistribution: unknown
 - Original SHA-256: 006d8ffeb276908fda4ea8d4093370f79f291ef759dcfeb6b64d9ddf790f61c5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010494_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010494_2D-front.dxf&p_Doc_Ref=MCADPE0010494_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-grey-2pts-16mm-a325ed32e1%3Ase-fe8a6b0bc8101b25703f/download?source=1)
 - Delivery: original; DXF; 35422 bytes
 - Delivery SHA-256: 006d8ffeb276908fda4ea8d4093370f79f291ef759dcfeb6b64d9ddf790f61c5
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010494_3D-simplified.stp&p_Doc_Ref=MCADPE0010494_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-grey-2pts-16mm-a325ed32e1%3Ase-65f7571d2eb67292a6be/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spring-terminal-feed-through-grey-2pts-16mm-a325ed32e1/se-65f7571d2eb67292a6be)
 - Redistribution: unknown
 - Original SHA-256: 7b0df9a5e21fe201b45d850170493c1dbad028e3fabcf99b0109d7d9a6a5ccd8
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010494_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010494_3D-simplified.stp&p_Doc_Ref=MCADPE0010494_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spring-terminal-feed-through-grey-2pts-16mm-a325ed32e1%3Ase-65f7571d2eb67292a6be/download?source=1)
 - Delivery: source-bundle; ZIP; 72193 bytes
 - Delivery SHA-256: fe0f066077e50b5523de0028cddf4c8c58b9c2c67200a7ff2d913bb7f9f524bf
 

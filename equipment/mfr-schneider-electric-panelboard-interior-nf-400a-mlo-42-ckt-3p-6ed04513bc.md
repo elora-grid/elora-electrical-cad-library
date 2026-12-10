@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NF442L4C_2D.dxf&p_Doc_Ref=NF442L4C_2D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelboard-interior-nf-400a-mlo-42-ckt-3p-6ed04513bc%3Anative-39c9354ba610fe4b44e3a607-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelboard-interior-nf-400a-mlo-42-ckt-3p-6ed04513bc/native-39c9354ba610fe4b44e3a607-dxf)
 - Redistribution: unknown
 - Original SHA-256: 39c9354ba610fe4b44e3a607d8fb90bea1ce0f895eefd565849b091213ad45cd
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NF442L4C_2D.dxf&p_Doc_Ref=NF442L4C_2D&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelboard-interior-nf-400a-mlo-42-ckt-3p-6ed04513bc%3Anative-39c9354ba610fe4b44e3a607-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NF442L4C_2D.dxf&p_Doc_Ref=NF442L4C_2D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelboard-interior-nf-400a-mlo-42-ckt-3p-6ed04513bc%3Anative-39c9354ba610fe4b44e3a607-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 1886077 bytes
 - Delivery SHA-256: 07c52b8cec864ae385c90a4de4280fb1b9fe53cdbe0c200be29f0709b51a39df
 

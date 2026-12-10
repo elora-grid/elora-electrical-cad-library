@@ -34,7 +34,7 @@ Use the manufacturer configuration named Reversing Starter, BEM750-30/BES750-30.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Reversing Starter, BEM750-30/BES750-30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=52540919-46.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch))
-- Source document: 52540919-46.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=52540919-46.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-))
+- Source document: 52540919-46.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem750-30-bes750-30-79da4f7aa1%3Aabb-12575de5dc41ecd2dd84/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=52540919-46.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem750-30-bes750-30-79da4f7aa1%3Aabb-12575de5dc41ecd2dd84/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-reversing-starter-bem750-30-bes750-30-79da4f7aa1/abb-12575de5dc41ecd2dd84)
 - Redistribution: unknown
 - Original SHA-256: 49b86369bf7e9de6b21fc04ce1d6bd79e0d5f5b038db6d1a0a67d86598726e29
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=52540919-46.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=52540919-46.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem750-30-bes750-30-79da4f7aa1%3Aabb-12575de5dc41ecd2dd84/download?source=1)
 - Delivery: original; PDF; 36109 bytes
 - Delivery SHA-256: 49b86369bf7e9de6b21fc04ce1d6bd79e0d5f5b038db6d1a0a67d86598726e29
 

@@ -36,7 +36,7 @@ OS60GJS40, OS60GJS40P, dxf-file, 1SCC318179F0001
 
 - Manufacturer configuration: OS60GJS40, OS60GJS40P, dxf-file, 1SCC318179F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318179F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS60GJS40 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318179F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318179F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318179F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC318179F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gjs40-52d8d60841%3Aabb-8fc73b90bbb71b485874/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318179F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gjs40-52d8d60841%3Aabb-8fc73b90bbb71b485874/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os60gjs40-52d8d60841/abb-8fc73b90bbb71b485874)
 - Redistribution: unknown
 - Original SHA-256: 310d4e75c151ad40842cde29d6526d9628643485fc1a02840a8dd5706e831704
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318179F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318179F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os60gjs40-52d8d60841%3Aabb-8fc73b90bbb71b485874/download?source=1)
 - Delivery: original; DXF; 3711836 bytes
 - Delivery SHA-256: 310d4e75c151ad40842cde29d6526d9628643485fc1a02840a8dd5706e831704
 

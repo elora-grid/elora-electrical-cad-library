@@ -36,8 +36,8 @@ Use the manufacturer configuration named InLine00 EFM.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: InLine00 EFM ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2371&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK105152A2371 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2371&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 48 × 59 × 101.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2371&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK105152A2371 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-efm-c93d82b4f0%3Aabb-752771b7bf161d804068/download?source=1))
+- Source-model envelope: 48 × 59 × 101.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-efm-c93d82b4f0%3Aabb-752771b7bf161d804068/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2371&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2371&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-efm-c93d82b4f0%3Aabb-752771b7bf161d804068/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline00-efm-c93d82b4f0/abb-752771b7bf161d804068)
 - Redistribution: unknown
 - Original SHA-256: 2d05028f06f295988b5a63a677144d4c52a111030649575d89ca85f4c225e0c1
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2371&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2371&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-efm-c93d82b4f0%3Aabb-752771b7bf161d804068/download?source=1)
 - Delivery: original; IGES; 561044 bytes
 - Delivery SHA-256: 2d05028f06f295988b5a63a677144d4c52a111030649575d89ca85f4c225e0c1
 

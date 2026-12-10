@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-II-48V-5000VA-230V-service-cover-screws-repositioned-%28step%29.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482505010%3Anative-95d98ec3bbb537f84810a92f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-pmp482505010/native-95d98ec3bbb537f84810a92f-step)
 - Redistribution: unknown
 - Original SHA-256: 95d98ec3bbb537f84810a92ff9585c4fa7e1c691de049d26180fcaf96d9e1623
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/MultiPlus-II-48V-5000VA-230V-service-cover-screws-repositioned-%28step%29.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482505010%3Anative-95d98ec3bbb537f84810a92f-step/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 - Delivery: original; STEP; 9767813 bytes
 - Delivery SHA-256: 95d98ec3bbb537f84810a92ff9585c4fa7e1c691de049d26180fcaf96d9e1623
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-II-48V-5000VA-230V-PMP482505010.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482505010%3Anative-74f2285e7342e65f850300d9-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-pmp482505010/native-74f2285e7342e65f850300d9-pdf)
 - Redistribution: unknown
 - Original SHA-256: 74f2285e7342e65f850300d9aec5298524282baa13b5eb1826a2e61f3838a63e
@@ -138,7 +138,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/MultiPlus-II-48V-5000VA-230V-PMP482505010.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482505010%3Anative-74f2285e7342e65f850300d9-pdf/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 - Delivery: original; PDF; 616695 bytes
 - Delivery SHA-256: 74f2285e7342e65f850300d9aec5298524282baa13b5eb1826a2e61f3838a63e
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.victronenergy.com/upload/documents/MultiPlus-II-48V-5000VA-230V-service-cover-screws-repositioned.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482505010%3Anative-5ff6390f6f0f83e9e1be44d8-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-pmp482505010/native-5ff6390f6f0f83e9e1be44d8-pdf)
 - Redistribution: unknown
 - Original SHA-256: 5ff6390f6f0f83e9e1be44d89a2edab28eb06015fcfa5ab178bf839cc7653a06
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/MultiPlus-II-48V-5000VA-230V-service-cover-screws-repositioned.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-pmp482505010%3Anative-5ff6390f6f0f83e9e1be44d8-pdf/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 - Delivery: original; PDF; 634376 bytes
 - Delivery SHA-256: 5ff6390f6f0f83e9e1be44d89a2edab28eb06015fcfa5ab178bf839cc7653a06

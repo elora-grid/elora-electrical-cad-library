@@ -36,9 +36,9 @@ Use the manufacturer configuration named Operator dialogue terminal, Advanced Pa
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Operator dialogue terminal, Advanced Panels, Magelis XBT GK ([source](https://www.se.com/us/en/download/document/MCADID0002050_3D-CAD/))
-- Source document: MCADID0002050\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002050_2D-front.dxf&p_Doc_Ref=MCADID0002050_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002050\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002050_3D-simplified.stp&p_Doc_Ref=MCADID0002050_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 220.2 × 264.9 × 61.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002050_3D-simplified.stp&p_Doc_Ref=MCADID0002050_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002050\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-operator-dialogue-terminal-advanced-panels-magelis-xbt-gk-cca837748c%3Ase-72e6df10ec1dd86eb79c/download?source=1))
+- Source document: MCADID0002050\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-operator-dialogue-terminal-advanced-panels-magelis-xbt-gk-cca837748c%3Ase-fd5c794554c3affc2c2a/download?source=1))
+- Source-model envelope: 220.2 × 264.9 × 61.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-operator-dialogue-terminal-advanced-panels-magelis-xbt-gk-cca837748c%3Ase-fd5c794554c3affc2c2a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002050_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002050_2D-front.dxf&p_Doc_Ref=MCADID0002050_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-operator-dialogue-terminal-advanced-panels-magelis-xbt-gk-cca837748c%3Ase-72e6df10ec1dd86eb79c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-operator-dialogue-terminal-advanced-panels-magelis-xbt-gk-cca837748c/se-72e6df10ec1dd86eb79c)
 - Redistribution: unknown
 - Original SHA-256: 7d0773a536ec713ab0a7536746631182510e9f6714c0cec855d2df4b519f316f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002050_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002050_2D-front.dxf&p_Doc_Ref=MCADID0002050_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-operator-dialogue-terminal-advanced-panels-magelis-xbt-gk-cca837748c%3Ase-72e6df10ec1dd86eb79c/download?source=1)
 - Delivery: original; DXF; 27614 bytes
 - Delivery SHA-256: 7d0773a536ec713ab0a7536746631182510e9f6714c0cec855d2df4b519f316f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002050_3D-simplified.stp&p_Doc_Ref=MCADID0002050_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-operator-dialogue-terminal-advanced-panels-magelis-xbt-gk-cca837748c%3Ase-fd5c794554c3affc2c2a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-operator-dialogue-terminal-advanced-panels-magelis-xbt-gk-cca837748c/se-fd5c794554c3affc2c2a)
 - Redistribution: unknown
 - Original SHA-256: 454ea7f56bb95f905f5261c8208bb8eccba81be8820f564f72c7cbe58b4c62b6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002050_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002050_3D-simplified.stp&p_Doc_Ref=MCADID0002050_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-operator-dialogue-terminal-advanced-panels-magelis-xbt-gk-cca837748c%3Ase-fd5c794554c3affc2c2a/download?source=1)
 - Delivery: source-bundle; ZIP; 189872 bytes
 - Delivery SHA-256: 149c2199628e7d8b7e190bffc08b2cf51a66ed35d33dbbc58192a1033e7ca3c5
 

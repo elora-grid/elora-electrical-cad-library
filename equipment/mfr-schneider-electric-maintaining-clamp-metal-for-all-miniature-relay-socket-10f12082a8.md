@@ -36,9 +36,9 @@ Use the manufacturer configuration named Maintaining clamp, metal, for all minia
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Maintaining clamp, metal, for all miniature relay socket ([source](https://www.se.com/us/en/download/document/rxz400-3d/))
-- Source document: rxz400-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=rxz400-3d_2D-front.DXF&p_Doc_Ref=rxz400-3d&p_enDocType=CAD))
-- Source document: rxz400-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=rxz400-3d.stp&p_Doc_Ref=rxz400-3d&p_enDocType=CAD))
-- Source-model envelope: 32.1 × 13.8 × 45.6 mm ([source](https://download.se.com/files?p_File_Name=rxz400-3d.stp&p_Doc_Ref=rxz400-3d&p_enDocType=CAD))
+- Source document: rxz400-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-metal-for-all-miniature-relay-socket-10f12082a8%3Ase-c98d18cd9a1c260d2240/download?source=1))
+- Source document: rxz400-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-metal-for-all-miniature-relay-socket-10f12082a8%3Ase-94c403758b2b893adcde/download?source=1))
+- Source-model envelope: 32.1 × 13.8 × 45.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-metal-for-all-miniature-relay-socket-10f12082a8%3Ase-94c403758b2b893adcde/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/rxz400-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=rxz400-3d_2D-front.DXF&p_Doc_Ref=rxz400-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-metal-for-all-miniature-relay-socket-10f12082a8%3Ase-c98d18cd9a1c260d2240/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-maintaining-clamp-metal-for-all-miniature-relay-socket-10f12082a8/se-c98d18cd9a1c260d2240)
 - Redistribution: unknown
 - Original SHA-256: d1191e39647d5b813c20d2bd74f8460f9b482fe4130f42b3016267f72135b312
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rxz400-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=rxz400-3d_2D-front.DXF&p_Doc_Ref=rxz400-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-metal-for-all-miniature-relay-socket-10f12082a8%3Ase-c98d18cd9a1c260d2240/download?source=1)
 - Delivery: source-bundle; ZIP; 23383 bytes
 - Delivery SHA-256: c460bb0ca4ee897859915ade763607425d4d0d5643db6430e996c5a40609b14c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=rxz400-3d.stp&p_Doc_Ref=rxz400-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-metal-for-all-miniature-relay-socket-10f12082a8%3Ase-94c403758b2b893adcde/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-maintaining-clamp-metal-for-all-miniature-relay-socket-10f12082a8/se-94c403758b2b893adcde)
 - Redistribution: unknown
 - Original SHA-256: 297513d28c1e6b5af77dca4b166864558336b05f9297e15208008aede2eac38a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rxz400-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=rxz400-3d.stp&p_Doc_Ref=rxz400-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-metal-for-all-miniature-relay-socket-10f12082a8%3Ase-94c403758b2b893adcde/download?source=1)
 - Delivery: source-bundle; ZIP; 545322 bytes
 - Delivery SHA-256: 7ef7d7bce8c565646b56552b9963260292c09ea93fb3a6dfee7bac6a77437436
 

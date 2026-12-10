@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_SUP403_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-3p-sup403-4c5f9e32c2%3Anative-a3b7faebdbe9f628269fba61-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-mcb-3p-sup403-4c5f9e32c2/native-a3b7faebdbe9f628269fba61-dxf)
 - Redistribution: unknown
 - Original SHA-256: a3b7faebdbe9f628269fba6135df18551f032c89b1af56c841313493f9fbe954
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_SUP403_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-3p-sup403-4c5f9e32c2%3Anative-a3b7faebdbe9f628269fba61-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_SUP403_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-3p-sup403-4c5f9e32c2%3Anative-a3b7faebdbe9f628269fba61-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 220005 bytes
 - Delivery SHA-256: e95029a91bedaa6d3f8d8e5673c5ea67d3a7634a57185b46912e182b88d11142
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_SUP403_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-3p-sup403-4c5f9e32c2%3Anative-9e7b157c4a8beed82136397d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-mcb-3p-sup403-4c5f9e32c2/native-9e7b157c4a8beed82136397d-step)
 - Redistribution: unknown
 - Original SHA-256: 9e7b157c4a8beed82136397d3d507bfc7831ced58ea857f0d37f63cd7726ea50
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_SUP403_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-3p-sup403-4c5f9e32c2%3Anative-9e7b157c4a8beed82136397d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_SUP403_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-mcb-3p-sup403-4c5f9e32c2%3Anative-9e7b157c4a8beed82136397d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 43240642 bytes
 - Delivery SHA-256: 408f6aedde3a3e6b2d5816bac0eb6522cb9cd669caae69ce8ff745d748e81438
 

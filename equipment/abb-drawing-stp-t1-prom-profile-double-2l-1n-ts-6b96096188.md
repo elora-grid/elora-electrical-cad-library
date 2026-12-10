@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800010F0500.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F0500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-prom-profile-double-2l-1n-ts-6b96096188%3A4f039da8e6f87ea3c545/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-stp-t1-prom-profile-double-2l-1n-ts-6b96096188/4f039da8e6f87ea3c545)
 - Redistribution: unknown
 - Original SHA-256: 4f039da8e6f87ea3c545fd39f504b0be55fb9d128fe9500f63f26c380850a599
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:30:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F0500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-prom-profile-double-2l-1n-ts-6b96096188%3A4f039da8e6f87ea3c545/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F0500.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-prom-profile-double-2l-1n-ts-6b96096188%3A4f039da8e6f87ea3c545/download?source=1)
 - Delivery: original; PDF; 117406 bytes
 - Delivery SHA-256: 4f039da8e6f87ea3c545fd39f504b0be55fb9d128fe9500f63f26c380850a599
 

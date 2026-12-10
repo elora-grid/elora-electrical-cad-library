@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted selector sw. key 455 3 po
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted selector sw. key 455 3 pos stay put key release center 2NO screw ([source](https://www.se.com/us/en/download/document/MCADID0002187_3D-CAD/))
-- Source document: MCADID0002187\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002187_2D-front.dxf&p_Doc_Ref=MCADID0002187_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002187\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002187_3D-simplified.stp&p_Doc_Ref=MCADID0002187_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 47.2 × 95.7 × 47.1 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002187_3D-simplified.stp&p_Doc_Ref=MCADID0002187_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002187\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-key-455-3-pos-stay-put-key-release-center-2no-screw-9aaada3b17%3Ase-cc5db172225de2e4767b/download?source=1))
+- Source document: MCADID0002187\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-key-455-3-pos-stay-put-key-release-center-2no-screw-9aaada3b17%3Ase-0b57cae488e4f543ce49/download?source=1))
+- Source-model envelope: 47.2 × 95.7 × 47.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-key-455-3-pos-stay-put-key-release-center-2no-screw-9aaada3b17%3Ase-0b57cae488e4f543ce49/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002187_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002187_2D-front.dxf&p_Doc_Ref=MCADID0002187_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-key-455-3-pos-stay-put-key-release-center-2no-screw-9aaada3b17%3Ase-cc5db172225de2e4767b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-sw-key-455-3-pos-stay-put-key-release-center-2no-screw-9aaada3b17/se-cc5db172225de2e4767b)
 - Redistribution: unknown
 - Original SHA-256: d4b8ab9157d6fa57c07d9573620f2dc07e1a4a23f46bf3e9cdeb48a0bac918ab
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002187_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002187_2D-front.dxf&p_Doc_Ref=MCADID0002187_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-key-455-3-pos-stay-put-key-release-center-2no-screw-9aaada3b17%3Ase-cc5db172225de2e4767b/download?source=1)
 - Delivery: source-bundle; ZIP; 30067 bytes
 - Delivery SHA-256: bc072eeb6930a983df4d67370b81107f2c6ca4c99a78619214a6e73641c7c5a0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002187_3D-simplified.stp&p_Doc_Ref=MCADID0002187_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-key-455-3-pos-stay-put-key-release-center-2no-screw-9aaada3b17%3Ase-0b57cae488e4f543ce49/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-sw-key-455-3-pos-stay-put-key-release-center-2no-screw-9aaada3b17/se-0b57cae488e4f543ce49)
 - Redistribution: unknown
 - Original SHA-256: dcd95226615bffa23ee1d71ea5cad6acf6c67164e5f61c3261a26fc27cc29a63
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002187_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002187_3D-simplified.stp&p_Doc_Ref=MCADID0002187_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-sw-key-455-3-pos-stay-put-key-release-center-2no-screw-9aaada3b17%3Ase-0b57cae488e4f543ce49/download?source=1)
 - Delivery: source-bundle; ZIP; 508605 bytes
 - Delivery SHA-256: 031e2a7482272ef004525ee57736b766461aab053933115d390257b89b23f4d9
 

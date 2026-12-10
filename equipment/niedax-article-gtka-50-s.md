@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.niedax.de/media/leaflet/en/en/pdf_documents//OPK_StepDateien/NDX_GTKA_50_S_MED_214.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-gtka-50-s%3Anative-d24f570ef740d7d1093076e6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/niedax-article-gtka-50-s/native-d24f570ef740d7d1093076e6-step)
 - Redistribution: unknown
 - Original SHA-256: d24f570ef740d7d1093076e6fc66a4dd7c5819c23a62aadbbf6d3a2a960bea01
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Niedax
 - [Hosting evidence](https://products.niedax.de/niedax_en/leafletproduct/catalog/leafletproduct/product_id/86979/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.niedax.de/media/leaflet/en/en/pdf_documents//OPK_StepDateien/NDX_GTKA_50_S_MED_214.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/niedax-article-gtka-50-s%3Anative-d24f570ef740d7d1093076e6-step/download?source=1)
 - [Rights evidence](https://products.niedax.de/niedax_en/leafletproduct/catalog/leafletproduct/product_id/86979/)
 - Delivery: original; STEP; 302402 bytes
 - Delivery SHA-256: d24f570ef740d7d1093076e6fc66a4dd7c5819c23a62aadbbf6d3a2a960bea01

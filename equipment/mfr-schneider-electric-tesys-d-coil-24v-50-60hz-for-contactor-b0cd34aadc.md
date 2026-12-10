@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys D - COIL 24V 50 60HZ FOR CONTACTO
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - COIL 24V 50 60HZ FOR CONTACTOR ([source](https://www.se.com/us/en/download/document/LX1D8B7_3D-CAD/))
-- Source document: LX1D8B7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LX1D8B7_2D-front.dxf&p_Doc_Ref=LX1D8B7_3D-CAD&p_enDocType=CAD))
-- Source document: LX1D8B7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LX1D8B7_3D-simplified.stp&p_Doc_Ref=LX1D8B7_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 110 × 156 × 51.9 mm ([source](https://download.se.com/files?p_File_Name=LX1D8B7_3D-simplified.stp&p_Doc_Ref=LX1D8B7_3D-CAD&p_enDocType=CAD))
+- Source document: LX1D8B7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-24v-50-60hz-for-contactor-b0cd34aadc%3Ase-3a880a12fe5170c413ec/download?source=1))
+- Source document: LX1D8B7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-24v-50-60hz-for-contactor-b0cd34aadc%3Ase-1226400e90dd44ddf4a8/download?source=1))
+- Source-model envelope: 110 × 156 × 51.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-24v-50-60hz-for-contactor-b0cd34aadc%3Ase-1226400e90dd44ddf4a8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LX1D8B7_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LX1D8B7_2D-front.dxf&p_Doc_Ref=LX1D8B7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-24v-50-60hz-for-contactor-b0cd34aadc%3Ase-3a880a12fe5170c413ec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-coil-24v-50-60hz-for-contactor-b0cd34aadc/se-3a880a12fe5170c413ec)
 - Redistribution: unknown
 - Original SHA-256: f089083acc37afeb40c9e84b346a872e4135d83bdaabaea6c33e10ed288b4d6c
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LX1D8B7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LX1D8B7_2D-front.dxf&p_Doc_Ref=LX1D8B7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-24v-50-60hz-for-contactor-b0cd34aadc%3Ase-3a880a12fe5170c413ec/download?source=1)
 - Delivery: original; DXF; 50618 bytes
 - Delivery SHA-256: f089083acc37afeb40c9e84b346a872e4135d83bdaabaea6c33e10ed288b4d6c
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LX1D8B7_3D-simplified.stp&p_Doc_Ref=LX1D8B7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-24v-50-60hz-for-contactor-b0cd34aadc%3Ase-1226400e90dd44ddf4a8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-coil-24v-50-60hz-for-contactor-b0cd34aadc/se-1226400e90dd44ddf4a8)
 - Redistribution: unknown
 - Original SHA-256: a1429056df31808e60f0a75f34940e8ccdd264e4650e36d7bbc17db2f944e51c
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LX1D8B7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LX1D8B7_3D-simplified.stp&p_Doc_Ref=LX1D8B7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-coil-24v-50-60hz-for-contactor-b0cd34aadc%3Ase-1226400e90dd44ddf4a8/download?source=1)
 - Delivery: source-bundle; ZIP; 301870 bytes
 - Delivery SHA-256: e397e2f5ee455b4b6a448261a7f482e9c2d294055367cc3eaf127fc03966dee6
 

@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/130/zp_2d.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-15c0f44f9e1c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-15c0f44f9e1c)
 - Redistribution: unknown
 - Original SHA-256: a370a89a2f4cbec84763c6c1ce74da54c105033038eedd3021468b000191f782
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/446/ZP%201.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-48798be98b53/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-48798be98b53)
 - Redistribution: unknown
 - Original SHA-256: 1fd8b996c5b79d439509fa08912284d24d7678e00a6ee941eb6d8d6050080422
@@ -178,7 +178,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/447/ZP%202.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-c4d13492aa65/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-c4d13492aa65)
 - Redistribution: unknown
 - Original SHA-256: ccc498503ab5833b05f3833e094ad9bf10375eb6b01ca985d2d6cf5cc9f7e9a5
@@ -205,7 +205,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/448/ZP%203.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-51626d6b2891/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-51626d6b2891)
 - Redistribution: unknown
 - Original SHA-256: 41b349419ca36bffb6fc261108da26129db6cf796aceaa788d2d356141f5130a
@@ -232,7 +232,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/449/ZP%204.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-164e51ceb098/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-164e51ceb098)
 - Redistribution: unknown
 - Original SHA-256: 21295064ccd481f41ea0adfe9cf0baf601b62ac6b9ee2c04448d5b1cdc373825
@@ -259,7 +259,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/450/ZP%205.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-6109ee039e1c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-6109ee039e1c)
 - Redistribution: unknown
 - Original SHA-256: 86cf96fd99a742b9fd2ab4bfff686ecd1afe586dff725192b20db94f487d19e9
@@ -286,7 +286,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/451/ZP%206.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-6ab92027f799/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-6ab92027f799)
 - Redistribution: unknown
 - Original SHA-256: 7f2ef81babd03f01a664032c3a19219ab01ccf832659dba0d95ad7e56f266c5c
@@ -313,7 +313,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/452/ZP%207.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-1f6d38c3a04d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-1f6d38c3a04d)
 - Redistribution: unknown
 - Original SHA-256: 5a12e9ae74e2bd96ba7be6b3c1a2a390f4c08a623861e9f748c5b7b4a57bf3c3
@@ -340,7 +340,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/454/ZP%208.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-ea9a2c15377a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-ea9a2c15377a)
 - Redistribution: unknown
 - Original SHA-256: cc92b348242667262c93097317a2fc97172b67a726c7ebff507db3409d881254
@@ -367,7 +367,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/455/ZP%209.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-1f25ebaf6be2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-1f25ebaf6be2)
 - Redistribution: unknown
 - Original SHA-256: 1385b55c9be7e3430b6124db2166bb6f902c1cdd9e8d84536b8e9e43f15d6044
@@ -394,7 +394,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/456/ZP%2010.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-0dcbc745c50f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-0dcbc745c50f)
 - Redistribution: unknown
 - Original SHA-256: 10a644d60326f96e031b325fc0f0b0b88c8b6151d27bf39a7c64fe999eef5938
@@ -421,7 +421,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/457/ZP%2011.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-c429bbad83db/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-c429bbad83db)
 - Redistribution: unknown
 - Original SHA-256: 006f876fd2e2a208273b919cc570d3e7030c628d21cb8b32c9380751b8de58db
@@ -448,7 +448,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/458/ZP%2012.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-973003f7d463/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-973003f7d463)
 - Redistribution: unknown
 - Original SHA-256: 359033ea464672fb58e75f521dc1ccdeefa3c15b120ca059277776fbd0ccb926
@@ -475,7 +475,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/459/ZP%2013.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-8f982d0bba11/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-8f982d0bba11)
 - Redistribution: unknown
 - Original SHA-256: 7a6976bd9ca99c7a7cd6b99d1b7d09f7cb950222de930b3da0bc13992c01bba9
@@ -502,7 +502,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/460/ZP%2014.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-9be89cf09cde/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-9be89cf09cde)
 - Redistribution: unknown
 - Original SHA-256: 2d562d526d04aebaa69a1f97784f5d8d5df7ecebfa13f09c2945002bad7f2275
@@ -529,7 +529,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/461/ZP%2015.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-bf25ccf8e4fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-bf25ccf8e4fa)
 - Redistribution: unknown
 - Original SHA-256: c68ec58be6dfce79b83b5bc21ead1a6ac895a0ac46e3187c5d2fc2b32b5a11cd
@@ -556,7 +556,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/462/ZP%2016.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-41b1c9d8568f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-41b1c9d8568f)
 - Redistribution: unknown
 - Original SHA-256: 6977485795aefc15af466eb9bac019233aec262add6f33ffe911cd43bc3fa89f
@@ -583,7 +583,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/463/ZP%2017.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-40ebcf0fbea3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-40ebcf0fbea3)
 - Redistribution: unknown
 - Original SHA-256: b61547cfc341264c4c4f66dd94bcc7cfb3b64a5917741ab3e4ac368912497c3f
@@ -610,7 +610,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/464/ZP%2018.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-6b48735e3ea7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-6b48735e3ea7)
 - Redistribution: unknown
 - Original SHA-256: 89b48ee050a582436a968a40aee802827c9e27da85f683803184d9f76d77296a
@@ -637,7 +637,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/465/ZP%2019.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-0f4ddd954e9c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-0f4ddd954e9c)
 - Redistribution: unknown
 - Original SHA-256: 7b3f4417855484e7dae61430c804f3c6fa2d10f18ec030b68f2229888ed5d21e
@@ -664,7 +664,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/466/ZP%20L%20Foot.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-7cac80a059ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-7cac80a059ff)
 - Redistribution: unknown
 - Original SHA-256: 3028f3cdb46a549c941bc0a24935db065531e0cabf165667188af06fc9b90f1e
@@ -691,7 +691,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: ZP enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/467/ZP%20R%20Foot.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-zp%3Auk-abtech-zp-5e074cf49e49/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-zp/uk-abtech-zp-5e074cf49e49)
 - Redistribution: unknown
 - Original SHA-256: c66a74667deda188ff415482f7247ff09027a804bdfe48489d32cf21837f0cdc

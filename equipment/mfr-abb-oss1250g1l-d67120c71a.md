@@ -38,8 +38,8 @@ stp-file, OSS1250G1L, OSS1250G1L/3, OSS1250G1L/4, 1SCA109431R1001, 1SCA107938R10
 
 - Manufacturer configuration: stp-file, OSS1250G1L, OSS1250G1L/3, OSS1250G1L/4, 1SCA109431R1001, 1SCA107938R1001, 1SCA107940R1001, TERMINAL SHROUD ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS1250G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSS1250G1L ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS1250G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSS1250G1L.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS1250G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 181.1 × 164.2 × 110 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS1250G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OSS1250G1L.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss1250g1l-d67120c71a%3Aabb-1303dc630fef01066c84/download?source=1))
+- Source-model envelope: 181.1 × 164.2 × 110 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss1250g1l-d67120c71a%3Aabb-1303dc630fef01066c84/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS1250G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSS1250G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss1250g1l-d67120c71a%3Aabb-1303dc630fef01066c84/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oss1250g1l-d67120c71a/abb-1303dc630fef01066c84)
 - Redistribution: unknown
 - Original SHA-256: cce1cbb18c04941afecc6d5ebb8a8c03ef45d868472e31082ccad757e35bae86
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS1250G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS1250G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss1250g1l-d67120c71a%3Aabb-1303dc630fef01066c84/download?source=1)
 - Delivery: source-bundle; ZIP; 154722 bytes
 - Delivery SHA-256: 4d45f2787575373919f7eac32612ebe65c3d0ad17c96d783582e83003507ecbf
 

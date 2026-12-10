@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 9AKK106103A4762
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4762&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-t1-3-pole-0a95a37ecf%3A05ce4d1ab16c1f3325f5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-t1-3-pole-0a95a37ecf/05ce4d1ab16c1f3325f5)
 - Redistribution: unknown
 - Original SHA-256: 05ce4d1ab16c1f3325f55314dca5543416dc5b6bf88a4067928158481f867c1f
@@ -142,9 +142,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4762&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-t1-3-pole-0a95a37ecf%3A05ce4d1ab16c1f3325f5/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4762&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-t1-3-pole-0a95a37ecf%3A05ce4d1ab16c1f3325f5/download?source=1)
 - Delivery: original; PDF; 122494 bytes
 - Delivery SHA-256: 05ce4d1ab16c1f3325f55314dca5543416dc5b6bf88a4067928158481f867c1f
 

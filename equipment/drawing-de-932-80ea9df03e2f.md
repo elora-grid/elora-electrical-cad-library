@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DE 932.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYCASE_DE-Serie.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-de-932-80ea9df03e2f%3Areviewed-e412a9921ea0f3d66de2/download?source=1)
 - Archive member: DE-Serie/DE 932.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

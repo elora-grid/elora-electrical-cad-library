@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH400NE-4P-BBAR-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh400ne-4p-bbar-bottom-314a3b51a1df%3Acad-xh400ne-4p-bbar-bottom-dwg-d1a42873c8573a/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH400NE-4P-BBAR-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh400ne-4p-bbar-bottom-314a3b51a1df/cad-xh400ne-4p-bbar-bottom-dwg-d1a42873c8573a)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH400NE-4P-BBAR-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh400ne-4p-bbar-bottom-314a3b51a1df%3Acad-xh400ne-4p-bbar-bottom-dwg-d1a42873c8573a/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH400NE-4P-BBAR-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh400ne-4p-bbar-bottom-314a3b51a1df/cad-xh400ne-4p-bbar-front-dwg-ca070991ff357d)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XH400NE-4P-BBAR-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xh400ne-4p-bbar-bottom-314a3b51a1df%3Acad-xh400ne-4p-bbar-bottom-dwg-d1a42873c8573a/download?source=1)
 - Archive member: Tembreak 1/Terminal Bars/XH400NE-4P-BBAR-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xh400ne-4p-bbar-bottom-314a3b51a1df/cad-xh400ne-4p-bbar-top-dwg-178f2e44401dca)
 - Redistribution: unknown

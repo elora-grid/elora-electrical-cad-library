@@ -37,7 +37,7 @@ Use the manufacturer configuration named GFS1SD1OVD Safety Footswitch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: GFS1SD1OVD Safety Footswitch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 155.9 × 138 × 266.3 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFS1SD1OVD-Safety-Footswitch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 155.9 × 138 × 266.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfs1sd1ovd-safety-footswitch-16243196fd%3Anhp-186017/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFS1SD1OVD-Safety-Footswitch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfs1sd1ovd-safety-footswitch-16243196fd%3Anhp-186017/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-gfs1sd1ovd-safety-footswitch-16243196fd/nhp-186017)
 - Redistribution: unknown
 - Original SHA-256: c25b89eadc217d7e2ac36905956fcd5f6ddc38d00bf46a157cd358b4b1b38d00
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:02:26.438046+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFS1SD1OVD-Safety-Footswitch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfs1sd1ovd-safety-footswitch-16243196fd%3Anhp-186017/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-GFS1SD1OVD-Safety-Footswitch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-gfs1sd1ovd-safety-footswitch-16243196fd%3Anhp-186017/download?source=1)
 - Delivery: original; ZIP; 822925 bytes
 - Delivery SHA-256: c25b89eadc217d7e2ac36905956fcd5f6ddc38d00bf46a157cd358b4b1b38d00
 

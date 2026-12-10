@@ -2,7 +2,7 @@
 
 Eaton PKZM0-10-T-PI — Transformer-protective circuit-breaker, 6.3 - 10 A, Push in terminals. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199172) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199172.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199172.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199172) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199172.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199172.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199172)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 199172 ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
-- Manufacturer type: PKZM0-10-T-PI ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip))
+- Manufacturer reference: 199172 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199172))
+- Manufacturer type: PKZM0-10-T-PI ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199172))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199172))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-motor-protective-circuit-breakers-mcad-3d-models-pkzm0-pi.stp to place
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/b22b0b5c-6d08-4170-adf7-bdd593a5b1d6/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199172)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-motor-protective-circuit-breakers-mcad-3d-models-pkzm0-pi.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199172%3Anative-244824d068476a84139a8e09-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199172/native-244824d068476a84139a8e09-step)
 - Redistribution: unknown
 - Original SHA-256: 244824d068476a84139a8e09b793f2f704f29cc9b794b140f8b617538c0c907d
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-motor-protective-circuit-breakers-mcad-3d-models-pkzm0-pi.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199172%3Anative-244824d068476a84139a8e09-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-motor-protective-circuit-breakers-mcad-3d-models-pkzm0-pi.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199172%3Anative-244824d068476a84139a8e09-step/download?source=1)
 - Delivery: source-bundle; ZIP; 231039 bytes
 - Delivery SHA-256: 0c8237b9d13bd615f84cd6387e11c158939dbcb6ee01fa7d2036e64125ff7a5f
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-schutzschalter-bis-32a-pi.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199172%3Anative-43045d679638b370fd113b40-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199172/native-43045d679638b370fd113b40-dwg)
 - Redistribution: unknown
 - Original SHA-256: 43045d679638b370fd113b40eb850741685e0033198558088ea5ed714eb65b1e
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-schutzschalter-bis-32a-pi.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199172%3Anative-43045d679638b370fd113b40-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-schutzschalter-bis-32a-pi.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199172%3Anative-43045d679638b370fd113b40-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 425756 bytes
 - Delivery SHA-256: 92130e476946cb6077062e2c7730798361b0c86010ad844018616de5a7182aa5
 

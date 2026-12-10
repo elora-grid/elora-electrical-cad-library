@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Supporting general arrangement PDF; not editable CAD
-- [Official source](https://www.stamford-avk.com/sites/stamfordavk/files/80-2486_Outline_DS80-2486_Rev_C.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/stamford-avk-p80-hv-s-core-sae00-coupling21%3Astamford-avk-80-2486-outline-ds80-2486-rev-c-pdf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 494d063593a774b7e9901694e2536001c5214f1086bba3fbd23b23a8ba61332d

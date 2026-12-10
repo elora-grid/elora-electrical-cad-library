@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference ml-2-2d-cad-drawings.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/2j3ezggw/ml-2-2d-cad-drawings.zip?rnd=133627573532730000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-aop-608636bf14%3A608a79b0102251d23b8d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 608a79b0102251d23b8d74b2d650d8cf5a6a919341130e378c5a707fcca52b08
@@ -97,14 +97,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:17Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/2j3ezggw/ml-2-2d-cad-drawings.zip?rnd=133627573532730000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-aop-608636bf14%3A608a79b0102251d23b8d/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ml-2-3d-step-files.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference ml-2-3d-step-files.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/w0xgfpmj/ml-2-3d-step-files.zip?rnd=133627573776900000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-aop-608636bf14%3A9770ea49aef7ae7b90fc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 9770ea49aef7ae7b90fcfe7d34158c631f974a1bc7e4a68a3c24e91e61f8102e
@@ -112,14 +112,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:23Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/w0xgfpmj/ml-2-3d-step-files.zip?rnd=133627573776900000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-aop-608636bf14%3A9770ea49aef7ae7b90fc/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ml-2-controller-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference ml-2-controller-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/e0blafoo/ml-2-controller-3d-pdf.pdf?rnd=133698354405000000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-aop-608636bf14%3A1c863f821ba8a51dece1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1c863f821ba8a51dece1d07c8eff4d9fee20ca1e5f3b6696b367b355f008c386
@@ -127,14 +127,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:50:51Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/e0blafoo/ml-2-controller-3d-pdf.pdf?rnd=133698354405000000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-aop-608636bf14%3A1c863f821ba8a51dece1/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### ml-2-eplan.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference ml-2-eplan.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/bbkmihxs/ml-2-eplan.zip?rnd=133630826188130000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-aop-608636bf14%3Afe1b173303e3211ef1d1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: fe1b173303e3211ef1d19c5df0641748953ac351ed552251400fff99e5d9034c
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:05Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/bbkmihxs/ml-2-eplan.zip?rnd=133630826188130000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-aop-608636bf14%3Afe1b173303e3211ef1d1/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

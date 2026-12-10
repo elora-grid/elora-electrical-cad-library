@@ -2,7 +2,7 @@
 
 Eaton MSC-DME-32-M32(230V50HZ) — Direct starter, 3-pole, 4 - 15 kW/400 V/AC3, 100 kA, electronic protection. Retained manufacturer CAD files and drawings for automation design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192758) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192758.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192758.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192758) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192758.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192758.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192758)
 
 - Category: Automation & controls
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 192758 ([source](https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad_files_001.zip))
-- Manufacturer type: MSC-DME-32-M32(230V50HZ) ([source](https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad_files_001.zip))
+- Manufacturer reference: 192758 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192758))
+- Manufacturer type: MSC-DME-32-M32(230V50HZ) ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192758))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192758))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use msc\_dme\_bg2.stp to place the original solid geometry in your 3D assembly. 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/10812c20-4361-4760-9591-ddbcf25589cd/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192758)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_dme_bg2.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192758%3Anative-dbb9b7dc3254038e80c0d40e-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-192758/native-dbb9b7dc3254038e80c0d40e-step)
 - Redistribution: unknown
 - Original SHA-256: dbb9b7dc3254038e80c0d40ee3bb0548f31d139d51dcbdf11ff0ba2689b2bb13
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_dme_bg2.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192758%3Anative-dbb9b7dc3254038e80c0d40e-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_dme_bg2.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192758%3Anative-dbb9b7dc3254038e80c0d40e-step/download?source=1)
 - Delivery: source-bundle; ZIP; 953929 bytes
 - Delivery SHA-256: b0d81209292461098c39cb0c271ec899781a0388ac788b9a17737338c2a29b17
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-dme-bg2.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192758%3Anative-efc35f33ce2788b42842b668-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-192758/native-efc35f33ce2788b42842b668-dwg)
 - Redistribution: unknown
 - Original SHA-256: efc35f33ce2788b42842b6686f2802e6fe5341b7e5286a3d165c7b24b16340b8
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-dme-bg2.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192758%3Anative-efc35f33ce2788b42842b668-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-dme-bg2.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192758%3Anative-efc35f33ce2788b42842b668-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 465938 bytes
 - Delivery SHA-256: 9ae9b20e3a22f1d66e90523594b55e9c7819a86cb0d9cb968f587e460d0e6b6a
 

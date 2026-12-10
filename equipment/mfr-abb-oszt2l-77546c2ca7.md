@@ -38,8 +38,8 @@ stp-file, OSZT2L, 1SCA106529R1001, INTERLOCK
 
 - Manufacturer configuration: stp-file, OSZT2L, 1SCA106529R1001, INTERLOCK ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT2L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSZT2L ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT2L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSZT2L.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT2L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 163.5 × 138.2 × 52 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT2L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OSZT2L.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oszt2l-77546c2ca7%3Aabb-d25e6bd7f673f5493df6/download?source=1))
+- Source-model envelope: 163.5 × 138.2 × 52 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oszt2l-77546c2ca7%3Aabb-d25e6bd7f673f5493df6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT2L.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT2L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oszt2l-77546c2ca7%3Aabb-d25e6bd7f673f5493df6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oszt2l-77546c2ca7/abb-d25e6bd7f673f5493df6)
 - Redistribution: unknown
 - Original SHA-256: 1d29e0e49528c9b3c0cdafd5cee39ad1b36d4cbaed1138f86ea125f4f4c5d4bf
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSZT2L.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSZT2L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oszt2l-77546c2ca7%3Aabb-d25e6bd7f673f5493df6/download?source=1)
 - Delivery: source-bundle; ZIP; 256202 bytes
 - Delivery SHA-256: dde8df1e797c5c853334edad306485c4b302c953ca15e50f208100332f08ee57
 

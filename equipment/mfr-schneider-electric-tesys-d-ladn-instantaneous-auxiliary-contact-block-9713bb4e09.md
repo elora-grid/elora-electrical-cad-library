@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - LADN instantaneous auxiliary 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - LADN instantaneous auxiliary contact block ([source](https://www.se.com/us/en/download/document/MCADPD0004372_3D-CAD/))
-- Source document: MCADPD0004372\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004372_2D-front.dxf&p_Doc_Ref=MCADPD0004372_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004372\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004372_3D-simplified.stp&p_Doc_Ref=MCADPD0004372_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 26 × 47 × 41.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004372_3D-simplified.stp&p_Doc_Ref=MCADPD0004372_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004372\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-ladn-instantaneous-auxiliary-contact-block-9713bb4e09%3Ase-18d4907b38e827b2a494/download?source=1))
+- Source document: MCADPD0004372\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-ladn-instantaneous-auxiliary-contact-block-9713bb4e09%3Ase-38764c527d1145cc6075/download?source=1))
+- Source-model envelope: 26 × 47 × 41.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-ladn-instantaneous-auxiliary-contact-block-9713bb4e09%3Ase-38764c527d1145cc6075/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004372_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004372_2D-front.dxf&p_Doc_Ref=MCADPD0004372_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-ladn-instantaneous-auxiliary-contact-block-9713bb4e09%3Ase-18d4907b38e827b2a494/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-ladn-instantaneous-auxiliary-contact-block-9713bb4e09/se-18d4907b38e827b2a494)
 - Redistribution: unknown
 - Original SHA-256: 458160856b11c4b6219dc9c251de45a40395d57cf0d05d902c52d988e28e7f47
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004372_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004372_2D-front.dxf&p_Doc_Ref=MCADPD0004372_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-ladn-instantaneous-auxiliary-contact-block-9713bb4e09%3Ase-18d4907b38e827b2a494/download?source=1)
 - Delivery: original; DXF; 27140 bytes
 - Delivery SHA-256: 458160856b11c4b6219dc9c251de45a40395d57cf0d05d902c52d988e28e7f47
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004372_3D-simplified.stp&p_Doc_Ref=MCADPD0004372_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-ladn-instantaneous-auxiliary-contact-block-9713bb4e09%3Ase-38764c527d1145cc6075/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-ladn-instantaneous-auxiliary-contact-block-9713bb4e09/se-38764c527d1145cc6075)
 - Redistribution: unknown
 - Original SHA-256: 19b843550fed64819d1145d7a9fc76438a72ac45f59360e04bb8025d2fe2dec1
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004372_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004372_3D-simplified.stp&p_Doc_Ref=MCADPD0004372_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-ladn-instantaneous-auxiliary-contact-block-9713bb4e09%3Ase-38764c527d1145cc6075/download?source=1)
 - Delivery: source-bundle; ZIP; 109762 bytes
 - Delivery SHA-256: f03574b250f8e2e43f76b154f7050974a7052b507afa891479231bfb2f2cca13
 

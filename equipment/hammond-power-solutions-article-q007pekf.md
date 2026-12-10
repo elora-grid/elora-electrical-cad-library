@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://gross-automation-prod.s3.amazonaws.com/items/1785894275033document6097730874.pdf#page=4)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-q007pekf%3Anative-cfa434c76e9c7a02e78cca94-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-q007pekf/native-cfa434c76e9c7a02e78cca94-pdf)
 - Redistribution: unknown
 - Original SHA-256: cfa434c76e9c7a02e78cca94edafdb4329ac06e3b07d242a024fa0ae9df0287a
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Hammond Power Solutions
 - [Hosting evidence](https://americas.hammondpowersolutions.com/products/low-voltage-distribution/encapsulated-transformer-for-harsh-environments-1ph-3ph-legacy)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://gross-automation-prod.s3.amazonaws.com/items/1785894275033document6097730874.pdf#page=4)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/hammond-power-solutions-article-q007pekf%3Anative-cfa434c76e9c7a02e78cca94-pdf/download?source=1)
 - [Rights evidence](https://americas.hammondpowersolutions.com/products/low-voltage-distribution/encapsulated-transformer-for-harsh-environments-1ph-3ph-legacy)
 - Delivery: original; PDF; 2491674 bytes
 - Delivery SHA-256: cfa434c76e9c7a02e78cca94edafdb4329ac06e3b07d242a024fa0ae9df0287a

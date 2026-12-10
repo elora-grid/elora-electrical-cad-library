@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1719TB8X2.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1719TB8X2 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 16.1 × 11.1 × 40.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1719TB8X2-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 16.1 × 11.1 × 40.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1719tb8x2-42393d6462%3Anhp-206131/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1719TB8X2-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1719tb8x2-42393d6462%3Anhp-206133/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1719tb8x2-42393d6462/nhp-206133)
 - Redistribution: unknown
 - Original SHA-256: 3f9700172ff97a5b1d38e9aa3a8d79fd3239ca2cd1df220360e40f33619d7a59
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:07:26.373163+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1719TB8X2-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1719tb8x2-42393d6462%3Anhp-206133/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1719TB8X2-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1719tb8x2-42393d6462%3Anhp-206133/download?source=1)
 - Delivery: source-bundle; ZIP; 139763 bytes
 - Delivery SHA-256: 41bfb0f8edc6a53198cfc249c252a63ce323cdad0df960f8cbbe75e696ccac8a
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1719TB8X2-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1719tb8x2-42393d6462%3Anhp-206131/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1719tb8x2-42393d6462/nhp-206131)
 - Redistribution: unknown
 - Original SHA-256: 478697ad55b4a0837c095dc71ffaf70a9492e5b0c15b3c1b255a22e25b11ab95
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:45:54.661994+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1719TB8X2-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1719tb8x2-42393d6462%3Anhp-206131/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10058/Allen-Bradley-1719TB8X2-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1719tb8x2-42393d6462%3Anhp-206131/download?source=1)
 - Delivery: original; ZIP; 227520 bytes
 - Delivery SHA-256: 478697ad55b4a0837c095dc71ffaf70a9492e5b0c15b3c1b255a22e25b11ab95
 

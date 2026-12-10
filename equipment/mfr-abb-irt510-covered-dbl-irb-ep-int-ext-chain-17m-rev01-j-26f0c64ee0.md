@@ -34,7 +34,7 @@ Use the manufacturer configuration named IRT510 Covered DBL IRB-EP INT-EXT Chain
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: IRT510 Covered DBL IRB-EP INT-EXT Chain 17m REV01 J ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4987&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A4987; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4987&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A4987; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irt510-covered-dbl-irb-ep-int-ext-chain-17m-rev01-j-26f0c64ee0%3Aabb-4050e884dabe627e20fa/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4987&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irt510-covered-dbl-irb-ep-int-ext-chain-17m-rev01-j-26f0c64ee0%3Aabb-4050e884dabe627e20fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-irt510-covered-dbl-irb-ep-int-ext-chain-17m-rev01-j-26f0c64ee0/abb-4050e884dabe627e20fa)
 - Redistribution: unknown
 - Original SHA-256: fd85fae93793a18f17875ee70bc9c072d220170a1e28d44fa081b18419a04ef2
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4987&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4987&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-irt510-covered-dbl-irb-ep-int-ext-chain-17m-rev01-j-26f0c64ee0%3Aabb-4050e884dabe627e20fa/download?source=1)
 - Delivery: original; ZIP; 88371 bytes
 - Delivery SHA-256: fd85fae93793a18f17875ee70bc9c072d220170a1e28d44fa081b18419a04ef2
 

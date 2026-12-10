@@ -37,7 +37,7 @@ Switch-fuse OS250B30N3
 
 - Manufacturer configuration: Switch-fuse OS250B30N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311640F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS250B30N3 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311640F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311640F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311640F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC311640F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250b30n3-f09aec29d6%3Aabb-9b2df691ebcf74f7620e/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311640F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250b30n3-f09aec29d6%3Aabb-9b2df691ebcf74f7620e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os250b30n3-f09aec29d6/abb-9b2df691ebcf74f7620e)
 - Redistribution: unknown
 - Original SHA-256: 0092e2b7896df9af5543a517a5bef18fa70bee8027e49d37c6f0640c7f889736
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311640F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311640F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os250b30n3-f09aec29d6%3Aabb-9b2df691ebcf74f7620e/download?source=1)
 - Delivery: source-bundle; ZIP; 293951 bytes
 - Delivery SHA-256: f364bbe96b8e8ab1eff72fd987bc4d9c525fe486a27665621f954d4cc07fd7fd
 

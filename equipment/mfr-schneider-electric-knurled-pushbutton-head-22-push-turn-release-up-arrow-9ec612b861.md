@@ -36,9 +36,9 @@ Use the manufacturer configuration named knurled pushbutton head Ø22 push-turn 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: knurled pushbutton head Ø22 push-turn release "up arrow" ([source](https://www.se.com/us/en/download/document/MCADID0002729_3D-CAD/))
-- Source document: MCADID0002729\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002729_2D-front.dxf&p_Doc_Ref=MCADID0002729_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002729\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002729_3D-simplified.stp&p_Doc_Ref=MCADID0002729_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.4 × 29.5 × 46.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002729_3D-simplified.stp&p_Doc_Ref=MCADID0002729_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002729\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-knurled-pushbutton-head-22-push-turn-release-up-arrow-9ec612b861%3Ase-5eae54547d41c7a7094c/download?source=1))
+- Source document: MCADID0002729\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-knurled-pushbutton-head-22-push-turn-release-up-arrow-9ec612b861%3Ase-f9a4fdf43bdbf57db943/download?source=1))
+- Source-model envelope: 29.4 × 29.5 × 46.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-knurled-pushbutton-head-22-push-turn-release-up-arrow-9ec612b861%3Ase-f9a4fdf43bdbf57db943/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002729_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002729_2D-front.dxf&p_Doc_Ref=MCADID0002729_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-knurled-pushbutton-head-22-push-turn-release-up-arrow-9ec612b861%3Ase-5eae54547d41c7a7094c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-knurled-pushbutton-head-22-push-turn-release-up-arrow-9ec612b861/se-5eae54547d41c7a7094c)
 - Redistribution: unknown
 - Original SHA-256: 583034dfee2f9b279f2b3fbb7f1bad46059b3f5b6801d079d5d0a8abee4a104e
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002729_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002729_2D-front.dxf&p_Doc_Ref=MCADID0002729_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-knurled-pushbutton-head-22-push-turn-release-up-arrow-9ec612b861%3Ase-5eae54547d41c7a7094c/download?source=1)
 - Delivery: original; DXF; 119372 bytes
 - Delivery SHA-256: 583034dfee2f9b279f2b3fbb7f1bad46059b3f5b6801d079d5d0a8abee4a104e
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002729_3D-simplified.stp&p_Doc_Ref=MCADID0002729_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-knurled-pushbutton-head-22-push-turn-release-up-arrow-9ec612b861%3Ase-f9a4fdf43bdbf57db943/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-knurled-pushbutton-head-22-push-turn-release-up-arrow-9ec612b861/se-f9a4fdf43bdbf57db943)
 - Redistribution: unknown
 - Original SHA-256: 9032c33cd02cf2fd97e8b9aee9a536cbfc63dc5e1b90eee187823396d8daff20
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002729_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002729_3D-simplified.stp&p_Doc_Ref=MCADID0002729_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-knurled-pushbutton-head-22-push-turn-release-up-arrow-9ec612b861%3Ase-f9a4fdf43bdbf57db943/download?source=1)
 - Delivery: source-bundle; ZIP; 287609 bytes
 - Delivery SHA-256: 4da21059b25a5317deb42a6fd71ef023b870bae358953ec393e62d73009e3469
 

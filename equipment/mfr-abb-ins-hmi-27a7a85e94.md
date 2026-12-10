@@ -36,8 +36,8 @@ Use the manufacturer configuration named INS-HMI.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: INS-HMI ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8439&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A8439; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8439&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 262.3 × 40.9 × 176.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8439&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A8439; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ins-hmi-27a7a85e94%3Aabb-c8a6f4b60163b0dd4925/download?source=1))
+- Source-model envelope: 262.3 × 40.9 × 176.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ins-hmi-27a7a85e94%3Aabb-c8a6f4b60163b0dd4925/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8439&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8439&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ins-hmi-27a7a85e94%3Aabb-c8a6f4b60163b0dd4925/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ins-hmi-27a7a85e94/abb-c8a6f4b60163b0dd4925)
 - Redistribution: unknown
 - Original SHA-256: 81c822801cf176ecac7118df7475e43b5354270ccb9a511127a839ed05fefd6a
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8439&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8439&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ins-hmi-27a7a85e94%3Aabb-c8a6f4b60163b0dd4925/download?source=1)
 - Delivery: source-bundle; ZIP; 752273 bytes
 - Delivery SHA-256: e2622968c9bf41e68d1c8af33596af8ae2f7f7126a2d7e8cbb7a2d45bf339e37
 

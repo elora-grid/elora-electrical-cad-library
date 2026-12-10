@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/en/mwdownloads/download/link/id/930/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yrm2-diode%3Anative-1e32b553ec15ac9b7ecbb9bb-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-yrm2-diode/native-1e32b553ec15ac9b7ecbb9bb-dwg)
 - Redistribution: unknown
 - Original SHA-256: 1e32b553ec15ac9b7ecbb9bbb6423e4b6367173bab92e6a5bf2117a39971e068
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/en/yrm2-diode.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/en/mwdownloads/download/link/id/930/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yrm2-diode%3Anative-1e32b553ec15ac9b7ecbb9bb-dwg/download?source=1)
 - [Rights evidence](https://products.pulspower.com/en/yrm2-diode.html)
 - Delivery: original; DWG; 609920 bytes
 - Delivery SHA-256: 1e32b553ec15ac9b7ecbb9bbb6423e4b6367173bab92e6a5bf2117a39971e068
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/en/mwdownloads/download/link/id/671/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yrm2-diode%3Anative-055f037501f27079b24ee7b2-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-yrm2-diode/native-055f037501f27079b24ee7b2-dxf)
 - Redistribution: unknown
 - Original SHA-256: 055f037501f27079b24ee7b2096d1b2d10d168d6e03825ab2816380a720ce326
@@ -140,7 +140,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/en/yrm2-diode.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/en/mwdownloads/download/link/id/671/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yrm2-diode%3Anative-055f037501f27079b24ee7b2-dxf/download?source=1)
 - [Rights evidence](https://products.pulspower.com/en/yrm2-diode.html)
 - Delivery: original; DXF; 3043976 bytes
 - Delivery SHA-256: 055f037501f27079b24ee7b2096d1b2d10d168d6e03825ab2816380a720ce326
@@ -149,7 +149,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/en/mwdownloads/download/link/id/395/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yrm2-diode%3Anative-a7265f764744ca00431318b4-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-yrm2-diode/native-a7265f764744ca00431318b4-edz)
 - Redistribution: unknown
 - Original SHA-256: a7265f764744ca00431318b4ff4ab2c3ab4fbbb752eb561fa31e904a3ba4e93e
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/en/yrm2-diode.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/en/mwdownloads/download/link/id/395/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-yrm2-diode%3Anative-a7265f764744ca00431318b4-edz/download?source=1)
 - [Rights evidence](https://products.pulspower.com/en/yrm2-diode.html)
 - Delivery: original; EDZ; 888748 bytes
 - Delivery SHA-256: a7265f764744ca00431318b4ff4ab2c3ab4fbbb752eb561fa31e904a3ba4e93e

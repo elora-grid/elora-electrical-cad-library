@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SM double plain door H1200 x W
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SM double plain door H1200 x W1200mm ([source](https://www.se.com/us/en/download/document/NSYSMDN12122D_3D-CAD/))
-- Source document: NSYSMDN12122D\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSMDN12122D_2D-front.dxf&p_Doc_Ref=NSYSMDN12122D_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSMDN12122D\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSMDN12122D_3D-simplified.stp&p_Doc_Ref=NSYSMDN12122D_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 1167 × 1166 × 82.7 mm ([source](https://download.se.com/files?p_File_Name=NSYSMDN12122D_3D-simplified.stp&p_Doc_Ref=NSYSMDN12122D_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSMDN12122D\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1200-x-w1200mm-2944218044%3Ase-248b082dccd19dd9ed5b/download?source=1))
+- Source document: NSYSMDN12122D\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1200-x-w1200mm-2944218044%3Ase-c0ea594e3b0d696de29f/download?source=1))
+- Source-model envelope: 1167 × 1166 × 82.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1200-x-w1200mm-2944218044%3Ase-c0ea594e3b0d696de29f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSMDN12122D_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSMDN12122D_2D-front.dxf&p_Doc_Ref=NSYSMDN12122D_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1200-x-w1200mm-2944218044%3Ase-248b082dccd19dd9ed5b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sm-double-plain-door-h1200-x-w1200mm-2944218044/se-248b082dccd19dd9ed5b)
 - Redistribution: unknown
 - Original SHA-256: 52a0fa8398fc376b1c74fead60782003f85ac74030cc4e8a5739f8c1d5485694
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSMDN12122D_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSMDN12122D_2D-front.dxf&p_Doc_Ref=NSYSMDN12122D_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1200-x-w1200mm-2944218044%3Ase-248b082dccd19dd9ed5b/download?source=1)
 - Delivery: original; DXF; 22854 bytes
 - Delivery SHA-256: 52a0fa8398fc376b1c74fead60782003f85ac74030cc4e8a5739f8c1d5485694
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSMDN12122D_3D-simplified.stp&p_Doc_Ref=NSYSMDN12122D_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1200-x-w1200mm-2944218044%3Ase-c0ea594e3b0d696de29f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sm-double-plain-door-h1200-x-w1200mm-2944218044/se-c0ea594e3b0d696de29f)
 - Redistribution: unknown
 - Original SHA-256: 05fafb71bbb1391e3903db4222a107d47990bcfa2283cc854ccadfd84ed54f15
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSMDN12122D_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSMDN12122D_3D-simplified.stp&p_Doc_Ref=NSYSMDN12122D_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sm-double-plain-door-h1200-x-w1200mm-2944218044%3Ase-c0ea594e3b0d696de29f/download?source=1)
 - Delivery: source-bundle; ZIP; 439828 bytes
 - Delivery SHA-256: 7831269c7f5912406211d79f5e930da7ee93fc3fe3ec5ebd6cc8f6b3c133b16b
 

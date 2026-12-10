@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000140_2D-front.dxf&p_Doc_Ref=MCADDE0000140_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-200-amp-enclosure-7a82f592e8%3Anative-b754d37149de3e4762b757e7-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-active-harmonic-filter-200-amp-enclosure-7a82f592e8/native-b754d37149de3e4762b757e7-dxf)
 - Redistribution: unknown
 - Original SHA-256: b754d37149de3e4762b757e72e6471ce8798f984e1c59218f62764930e350040
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000140_2D-front.dxf&p_Doc_Ref=MCADDE0000140_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-200-amp-enclosure-7a82f592e8%3Anative-b754d37149de3e4762b757e7-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000140_2D-front.dxf&p_Doc_Ref=MCADDE0000140_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-200-amp-enclosure-7a82f592e8%3Anative-b754d37149de3e4762b757e7-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 11187 bytes
 - Delivery SHA-256: cab857bc3345f67d287f29f0e2f53209ebca9fd1fc2c1c4d5b75d92025e355ba
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000140_3D-simplified.stp&p_Doc_Ref=MCADDE0000140_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-200-amp-enclosure-7a82f592e8%3Anative-4b939a84e426e1d568d7fed7-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-active-harmonic-filter-200-amp-enclosure-7a82f592e8/native-4b939a84e426e1d568d7fed7-step)
 - Redistribution: unknown
 - Original SHA-256: 4b939a84e426e1d568d7fed730449949cc21f697d019fb5a5b794b1febacf1e7
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000140_3D-simplified.stp&p_Doc_Ref=MCADDE0000140_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-200-amp-enclosure-7a82f592e8%3Anative-4b939a84e426e1d568d7fed7-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000140_3D-simplified.stp&p_Doc_Ref=MCADDE0000140_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-active-harmonic-filter-200-amp-enclosure-7a82f592e8%3Anative-4b939a84e426e1d568d7fed7-step/download?source=1)
 - Delivery: source-bundle; ZIP; 880128 bytes
 - Delivery SHA-256: d16744357b68146e9b382ae923f0b4b7c0679be66d96ee62cd3e9206e669a1f8
 

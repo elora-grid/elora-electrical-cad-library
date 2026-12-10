@@ -1,0 +1,186 @@
+# Mitsubishi Electric — RV-13FRL-Q-SH05 — Mitsubishi Electric vertical articulated industrial robot
+
+Mitsubishi Electric RV-13FRL-Q-SH05 — Mitsubishi Electric vertical articulated industrial robot. Standard long-arm vertical FR-series robot for MELSEC Q with internal wrist connections for air, gripper input and a vision sensor. Manufacturer datasheet, equipment manual and CAD files for vertical articulated industrial robot selection and layout, identified by part number RV-13FRL-Q-SH05.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-q-sh05) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-q-sh05.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-13frl-q-sh05.json) · [Official manufacturer source](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot)
+
+- Category: Automation & controls
+- Entry type: product
+- Part number: RV-13FRL-Q-SH05
+- Formats: PDF, ZIP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-12-08
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: RV-13FRL-Q-SH05 — Mitsubishi Electric vertical articulated industrial robot
+- Manufacturer: Mitsubishi Electric
+- Resource type: Product
+- Part number: RV-13FRL-Q-SH05
+- Manufacturer reference: RV-13FRL-Q-SH05
+- Maximum payload: 13 kg with the mechanical interface facing downward within ±10° of vertical
+- Rated payload: 12 kg
+- Maximum reach radius: 1388 mm
+- Degrees of freedom: 6
+- Protection degree: IP40
+- J6 operating range: −200° to +200°
+- Available files: PDF / ZIP
+- Listed file formats: PDF, ZIP
+- Listed files: 3
+- Available previews: 1 drawing previews; approximate 3D model built from the drawing
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-12-08
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: RV-13FRL-Q-SH05 ([source](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot))
+- Maximum payload: 13 kg with the mechanical interface facing downward within ±10° of vertical ([source](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot))
+- Rated payload: 12 kg ([source](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot))
+- Maximum reach radius: 1388 mm ([source](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot))
+- Degrees of freedom: 6 ([source](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot))
+- Protection degree: IP40 ([source](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot))
+- J6 operating range: −200° to +200° ([source](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot))
+- Available files: PDF / ZIP ([source](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot))
+
+## What the equipment does
+
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
+
+RV-13FRL-SH 3D CAD (STEP) is the original Mitsubishi Electric archive. Open rv13frl\_sh\_step/rv-13frl-sh.STEP inside it to place the original solid geometry in your 3D assembly.
+
+RV-13FRL-SH 3D CAD (STEP) is the original Mitsubishi Electric archive. Open rv13frl\_sh\_step/rv-13frl-sh.STEP inside it to place the original solid geometry in your 3D assembly. RV-13FRL-SH 3D CAD (IGES) is the original Mitsubishi Electric archive. Open rv13frl\_sh\_iges/rv-13frl-sh.IGS inside it to place the original solid geometry in your 3D assembly. 2D outline drawing (DXF) is the original Mitsubishi Electric archive. Its 2 indexed drawing/model members include rv13frl20frl\_rev\_A\_e\_dxf/RV-13FRL\_20FRL\_profiile\_e\_rev\_A.dxf, rv13frl20frl\_rev\_A\_e\_dxf/RV-13FRL\_20FRL\_range\_e\_rev\_A.dxf. Open the unmodified archive for its complete contents. Match the member to RV-13FRL-Q-SH05 — Mitsubishi Electric vertical articulated industrial robot before placing it.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- Match Mitsubishi Electric RV-13FRL-Q-SH05 and the exact source filename shown above.
+- The source was checked on 2026-12-08. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for RV-13FRL-Q-SH05 — Mitsubishi Electric vertical articulated industrial robot?
+
+3 inspected originals for Mitsubishi Electric RV-13FRL-Q-SH05 — Mitsubishi Electric vertical articulated industrial robot: RV-13FRL-SH 3D CAD (STEP) (ZIP); RV-13FRL-SH 3D CAD (IGES) (ZIP); 2D outline drawing (DXF) (ZIP).
+
+### Where did these Mitsubishi Electric files come from?
+
+Mitsubishi Electric supplied the original files through https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH\_RV-13FRL-Q-SH05\_15&id=spec&kisyu=%2Frobot. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [Mitsubishi Electric official source](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot)
+
+## Choosing a file
+
+RV-13FRL-SH 3D CAD (STEP) is the original Mitsubishi Electric archive. Open rv13frl\_sh\_step/rv-13frl-sh.STEP inside it to place the original solid geometry in your 3D assembly. RV-13FRL-SH 3D CAD (IGES) is the original Mitsubishi Electric archive. Open rv13frl\_sh\_iges/rv-13frl-sh.IGS inside it to place the original solid geometry in your 3D assembly. 2D outline drawing (DXF) is the original Mitsubishi Electric archive. Its 2 indexed drawing/model members include rv13frl20frl\_rev\_A\_e\_dxf/RV-13FRL\_20FRL\_profiile\_e\_rev\_A.dxf, rv13frl20frl\_rev\_A\_e\_dxf/RV-13FRL\_20FRL\_range\_e\_rev\_A.dxf. Open the unmodified archive for its complete contents. Match the member to RV-13FRL-Q-SH05 — Mitsubishi Electric vertical articulated industrial robot before placing it.
+
+## Preview
+
+![Mitsubishi Electric RV-13FRL-Q-SH05 — Mitsubishi Electric vertical articulated industrial robot: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/39/392ef6ee129091d59a0692090f21b9271a253cb6e0ef10cfbe5aa633f35c2ec4.webp)
+
+[View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-13frl-q-sh05). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
+
+## Equipment references and drawing guides
+
+- [PLC CPU module](https://eloragrid.ai/objects/ga-plc-cpu-module)
+- [HMI touchscreen](https://eloragrid.ai/objects/ga-hmi-touchscreen)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mitsubishi-electric-article-rv-13frl-q-sh05)
+
+- RV-13FRL-SH 3D CAD (STEP): public (public\_original); delivered format ZIP, contained formats STEP.
+- RV-13FRL-SH 3D CAD (IGES): public (public\_original); delivered format ZIP, contained formats IGES.
+- 2D outline drawing (DXF): public (public\_original); delivered format ZIP, contained formats DXF.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### RV-13FRL-SH 3D CAD (STEP)
+
+- Format: ZIP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mitsubishi-electric-article-rv-13frl-q-sh05%3Anative-b67262a8cfd23a2e76732d72-zip/download?source=1)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mitsubishi-electric-article-rv-13frl-q-sh05/native-b67262a8cfd23a2e76732d72-zip)
+- Redistribution: unknown
+- Original SHA-256: b67262a8cfd23a2e76732d7201a106004ef22721a44b99122ed4e7c59794f186
+- Original bytes: 7891748
+- Revision: Not recorded
+- Retrieved: 2026-12-08T10:48:03.157Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-12-09T06:26:39.852Z
+- Hosting attribution: Mitsubishi Electric
+- [Hosting evidence](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mitsubishi-electric-article-rv-13frl-q-sh05%3Anative-b67262a8cfd23a2e76732d72-zip/download?source=1)
+- [Rights evidence](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot)
+- Delivery: original; ZIP; 7891748 bytes
+- Delivery SHA-256: b67262a8cfd23a2e76732d7201a106004ef22721a44b99122ed4e7c59794f186
+
+<details>
+<summary>Archive members</summary>
+
+- rv13frl\_sh\_step/rv-13frl-sh.STEP
+
+</details>
+
+### RV-13FRL-SH 3D CAD (IGES)
+
+- Format: ZIP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mitsubishi-electric-article-rv-13frl-q-sh05%3Anative-c567b1d556c586ea3d592ee4-zip/download?source=1)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mitsubishi-electric-article-rv-13frl-q-sh05/native-c567b1d556c586ea3d592ee4-zip)
+- Redistribution: unknown
+- Original SHA-256: c567b1d556c586ea3d592ee4af9c432755e7b89721a245dae3a3645246a0a754
+- Original bytes: 7191503
+- Revision: Not recorded
+- Retrieved: 2026-12-08T10:48:03.558Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-12-09T06:26:39.852Z
+- Hosting attribution: Mitsubishi Electric
+- [Hosting evidence](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mitsubishi-electric-article-rv-13frl-q-sh05%3Anative-c567b1d556c586ea3d592ee4-zip/download?source=1)
+- [Rights evidence](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot)
+- Delivery: original; ZIP; 7191503 bytes
+- Delivery SHA-256: c567b1d556c586ea3d592ee4af9c432755e7b89721a245dae3a3645246a0a754
+
+<details>
+<summary>Archive members</summary>
+
+- rv13frl\_sh\_iges/rv-13frl-sh.IGS
+
+</details>
+
+### 2D outline drawing (DXF)
+
+- Format: ZIP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mitsubishi-electric-article-rv-13frl-q-sh05%3Anative-2d0c20808f305cf53520f1e0-zip/download?source=1)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mitsubishi-electric-article-rv-13frl-q-sh05/native-2d0c20808f305cf53520f1e0-zip)
+- Redistribution: unknown
+- Original SHA-256: 2d0c20808f305cf53520f1e09eb87384979cca07baa27f64e0f96072898ae40a
+- Original bytes: 1865197
+- Revision: Not recorded
+- Retrieved: 2026-12-08T10:48:04.400Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-12-09T06:26:39.852Z
+- Hosting attribution: Mitsubishi Electric
+- [Hosting evidence](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mitsubishi-electric-article-rv-13frl-q-sh05%3Anative-2d0c20808f305cf53520f1e0-zip/download?source=1)
+- [Rights evidence](https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?category=ex&formNm=RV-13FRL-Q-SH_RV-13FRL-Q-SH05_15&id=spec&kisyu=%2Frobot)
+- Delivery: original; ZIP; 1865197 bytes
+- Delivery SHA-256: 2d0c20808f305cf53520f1e09eb87384979cca07baa27f64e0f96072898ae40a
+
+<details>
+<summary>Archive members</summary>
+
+- rv13frl20frl\_rev\_A\_e\_dxf/RV-13FRL\_20FRL\_profiile\_e\_rev\_A.dxf
+- rv13frl20frl\_rev\_A\_e\_dxf/RV-13FRL\_20FRL\_range\_e\_rev\_A.dxf
+
+</details>
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

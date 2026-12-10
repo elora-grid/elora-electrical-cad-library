@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference lmr-122d-data-sheet-4921240220-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/fvqfq4gf/lmr-122d-data-sheet-4921240220-uk.pdf?rnd=133863285298230000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-lmr-122d-data-sheet-4921240220-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 6c499b2775ff0605d1c4f2fed6083595a7323432bd31b63d75be2a8eee6f0fa2
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:58Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/fvqfq4gf/lmr-122d-data-sheet-4921240220-uk.pdf?rnd=133863285298230000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-lmr-122d-data-sheet-4921240220-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### lmr-122d-datenblatt-4921240221-de.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference lmr-122d-datenblatt-4921240221-de.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/0gbpqcvs/lmr-122d-datenblatt-4921240221-de.pdf?rnd=133924661575100000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-lmr-122d-a35726e23b%3Aa8f8b1d7b0502f41c376/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a8f8b1d7b0502f41c3767109f871c4d9b89b2bf803186ca1cf6d97e9debb3e21
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:01Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/0gbpqcvs/lmr-122d-datenblatt-4921240221-de.pdf?rnd=133924661575100000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-lmr-122d-a35726e23b%3Aa8f8b1d7b0502f41c376/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/vfshtin0/epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip?rnd=133885726686130000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-lmr-122d-a35726e23b%3A8d42188bb857fc8d98ea/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8d42188bb857fc8d98eaa27e4a731d5c8ba8f7853bc963e575dd448c810cfd81
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:59Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/vfshtin0/epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip?rnd=133885726686130000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-lmr-122d-a35726e23b%3A8d42188bb857fc8d98ea/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### lmr-122d-fiche-technique-4921240222-fr.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference lmr-122d-fiche-technique-4921240222-fr.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/pokkumxr/lmr-122d-fiche-technique-4921240222-fr.pdf?rnd=133924662767700000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-lmr-122d-a35726e23b%3Aa55f86302eafbe063b24/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: a55f86302eafbe063b249ddf699b881a9a3b28d7a3ebcd050b5fd77bfca389ef
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:52:15Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/pokkumxr/lmr-122d-fiche-technique-4921240222-fr.pdf?rnd=133924662767700000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-lmr-122d-a35726e23b%3Aa55f86302eafbe063b24/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Empty enclosure VBFXGE2, VBFXGE4, VCFXG
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Empty enclosure VBFXGE2, VBFXGE4, VCFXGE2, VCFXGE4 for mounting a main switch disconnector, red or black handle, 60x60 ([source](https://www.se.com/us/en/download/document/MCADPD0005312_3D-CAD/))
-- Source document: MCADPD0005312\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005312_2D-front.dxf&p_Doc_Ref=MCADPD0005312_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005312\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005312_3D-simplified.stp&p_Doc_Ref=MCADPD0005312_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 180 × 150.5 × 157 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005312_3D-simplified.stp&p_Doc_Ref=MCADPD0005312_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005312\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-vbfxge2-vbfxge4-vcfxge2-vcfxge4-for-mounting-a-main-switch-disconnecto-b12d69a6e9%3Ase-70cb8786978af7de58c4/download?source=1))
+- Source document: MCADPD0005312\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-vbfxge2-vbfxge4-vcfxge2-vcfxge4-for-mounting-a-main-switch-disconnecto-b12d69a6e9%3Ase-02ca79065d7e9bbeee9c/download?source=1))
+- Source-model envelope: 180 × 150.5 × 157 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-vbfxge2-vbfxge4-vcfxge2-vcfxge4-for-mounting-a-main-switch-disconnecto-b12d69a6e9%3Ase-02ca79065d7e9bbeee9c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005312_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005312_2D-front.dxf&p_Doc_Ref=MCADPD0005312_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-vbfxge2-vbfxge4-vcfxge2-vcfxge4-for-mounting-a-main-switch-disconnecto-b12d69a6e9%3Ase-70cb8786978af7de58c4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-empty-enclosure-vbfxge2-vbfxge4-vcfxge2-vcfxge4-for-mounting-a-main-switch-disconnecto-b12d69a6e9/se-70cb8786978af7de58c4)
 - Redistribution: unknown
 - Original SHA-256: 2656a3c82460cae4fac1302dcf246e430db518db6674f9de2143ecad4c859200
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005312_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005312_2D-front.dxf&p_Doc_Ref=MCADPD0005312_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-vbfxge2-vbfxge4-vcfxge2-vcfxge4-for-mounting-a-main-switch-disconnecto-b12d69a6e9%3Ase-70cb8786978af7de58c4/download?source=1)
 - Delivery: original; DXF; 35958 bytes
 - Delivery SHA-256: 2656a3c82460cae4fac1302dcf246e430db518db6674f9de2143ecad4c859200
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005312_3D-simplified.stp&p_Doc_Ref=MCADPD0005312_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-vbfxge2-vbfxge4-vcfxge2-vcfxge4-for-mounting-a-main-switch-disconnecto-b12d69a6e9%3Ase-02ca79065d7e9bbeee9c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-empty-enclosure-vbfxge2-vbfxge4-vcfxge2-vcfxge4-for-mounting-a-main-switch-disconnecto-b12d69a6e9/se-02ca79065d7e9bbeee9c)
 - Redistribution: unknown
 - Original SHA-256: 5deeff008fa95767a453693d9417db556b7c3d33404c479a101cdd88446c5cbb
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005312_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005312_3D-simplified.stp&p_Doc_Ref=MCADPD0005312_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-empty-enclosure-vbfxge2-vbfxge4-vcfxge2-vcfxge4-for-mounting-a-main-switch-disconnecto-b12d69a6e9%3Ase-02ca79065d7e9bbeee9c/download?source=1)
 - Delivery: source-bundle; ZIP; 75897 bytes
 - Delivery SHA-256: 7158b374d5a6395774419bd71c1ea6bd743e7501f181ce92e317a22a3d18a0f7
 

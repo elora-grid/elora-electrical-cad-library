@@ -36,9 +36,9 @@ Use the manufacturer configuration named PMSet W-series W27-ACR-SOLID-24-6-125 4
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PMSet W-series W27-ACR-SOLID-24-6-125 400A I/O ([source](https://www.se.com/us/en/download/document/250000000_3D-CAD/))
-- Source document: 250000000\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=250000000_2D-front.dxf&p_Doc_Ref=250000000_3D-CAD&p_enDocType=CAD))
-- Source document: 250000000\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=250000000_3D-simplified.stp&p_Doc_Ref=250000000_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 390 × 1026.7 × 720.5 mm ([source](https://download.se.com/files?p_File_Name=250000000_3D-simplified.stp&p_Doc_Ref=250000000_3D-CAD&p_enDocType=CAD))
+- Source document: 250000000\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pmset-w-series-w27-acr-solid-24-6-125-400a-i-o-8409c026fd%3Ase-e5a2248af39f9683e5e9/download?source=1))
+- Source document: 250000000\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pmset-w-series-w27-acr-solid-24-6-125-400a-i-o-8409c026fd%3Ase-748aaf61e40b4c6e4e57/download?source=1))
+- Source-model envelope: 390 × 1026.7 × 720.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pmset-w-series-w27-acr-solid-24-6-125-400a-i-o-8409c026fd%3Ase-748aaf61e40b4c6e4e57/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/250000000_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=250000000_2D-front.dxf&p_Doc_Ref=250000000_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pmset-w-series-w27-acr-solid-24-6-125-400a-i-o-8409c026fd%3Ase-e5a2248af39f9683e5e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pmset-w-series-w27-acr-solid-24-6-125-400a-i-o-8409c026fd/se-e5a2248af39f9683e5e9)
 - Redistribution: unknown
 - Original SHA-256: 26a0175b1866f628565ca9f86ac2ff920a86438323cd4f522859d0959f4a508c
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/250000000_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=250000000_2D-front.dxf&p_Doc_Ref=250000000_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pmset-w-series-w27-acr-solid-24-6-125-400a-i-o-8409c026fd%3Ase-e5a2248af39f9683e5e9/download?source=1)
 - Delivery: original; DXF; 62824 bytes
 - Delivery SHA-256: 26a0175b1866f628565ca9f86ac2ff920a86438323cd4f522859d0959f4a508c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=250000000_3D-simplified.stp&p_Doc_Ref=250000000_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pmset-w-series-w27-acr-solid-24-6-125-400a-i-o-8409c026fd%3Ase-748aaf61e40b4c6e4e57/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pmset-w-series-w27-acr-solid-24-6-125-400a-i-o-8409c026fd/se-748aaf61e40b4c6e4e57)
 - Redistribution: unknown
 - Original SHA-256: de02f4b1160615da99d16f39c206d3a0697cc8a3f811d3240564edb360216929
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/250000000_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=250000000_3D-simplified.stp&p_Doc_Ref=250000000_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pmset-w-series-w27-acr-solid-24-6-125-400a-i-o-8409c026fd%3Ase-748aaf61e40b4c6e4e57/download?source=1)
 - Delivery: source-bundle; ZIP; 196585 bytes
 - Delivery SHA-256: 5f06776083615f5262e8e7f1f460d2a5e67d7dbdfd4a200318a9128de44476f2
 

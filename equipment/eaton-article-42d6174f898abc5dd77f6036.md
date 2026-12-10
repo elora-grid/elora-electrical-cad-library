@@ -2,7 +2,7 @@
 
 Eaton CYL FUSE \>STR \>22 x 58 80A GG 500V AC — Fuse-link, LV, 80 A, AC 500 V, 22 x 58 mm, gL/gG, IEC, with striker. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-42d6174f898abc5dd77f6036) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-42d6174f898abc5dd77f6036.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-42d6174f898abc5dd77f6036.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/012a90fa-9ac1-48dd-a99e-ae5ac1f46258/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-42d6174f898abc5dd77f6036) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-42d6174f898abc5dd77f6036.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-42d6174f898abc5dd77f6036.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-42d6174f898abc5dd77f6036)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: C22G80S ([source](https://ecat.eaton.com/downloads/012a90fa-9ac1-48dd-a99e-ae5ac1f46258/cad_files_001.zip))
-- Manufacturer type: CYL FUSE \>STR \>22 x 58 80A GG 500V AC ([source](https://ecat.eaton.com/downloads/012a90fa-9ac1-48dd-a99e-ae5ac1f46258/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/012a90fa-9ac1-48dd-a99e-ae5ac1f46258/cad_files_001.zip))
+- Manufacturer reference: C22G80S ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-42d6174f898abc5dd77f6036))
+- Manufacturer type: CYL FUSE \>STR \>22 x 58 80A GG 500V AC ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-42d6174f898abc5dd77f6036))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-42d6174f898abc5dd77f6036))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-iec-lv-fuses-mcad-3d-models-2-125a-c22x58.stp to place the original so
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/012a90fa-9ac1-48dd-a99e-ae5ac1f46258/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/012a90fa-9ac1-48dd-a99e-ae5ac1f46258/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-42d6174f898abc5dd77f6036)
 
 ## Choosing a file
 
@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-2-125a-c22x58.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-42d6174f898abc5dd77f6036%3Anative-ff73261ce96725de59e928a8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-42d6174f898abc5dd77f6036/native-ff73261ce96725de59e928a8-step)
 - Redistribution: unknown
 - Original SHA-256: ff73261ce96725de59e928a8892eef4dcdd34fcef96aea87f46952ad3cb83397
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-2-125a-c22x58.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-42d6174f898abc5dd77f6036%3Anative-ff73261ce96725de59e928a8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-iec-lv-fuses-mcad-3d-models-2-125a-c22x58.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-42d6174f898abc5dd77f6036%3Anative-ff73261ce96725de59e928a8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 2816 bytes
 - Delivery SHA-256: f022f6f114e5833c39c3497d19336d98fc269b67db82efa939b687cf55559fbe
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-iec-lv-fuses-mcad-drawings-2-125a-c22x58.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-42d6174f898abc5dd77f6036%3Anative-10672dff644ec748003a22a5-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-42d6174f898abc5dd77f6036/native-10672dff644ec748003a22a5-dwg)
 - Redistribution: unknown
 - Original SHA-256: 10672dff644ec748003a22a51d544bafc1baa935cf88167ab856001f407ad9dd
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-iec-lv-fuses-mcad-drawings-2-125a-c22x58.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-42d6174f898abc5dd77f6036%3Anative-10672dff644ec748003a22a5-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-iec-lv-fuses-mcad-drawings-2-125a-c22x58.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-42d6174f898abc5dd77f6036%3Anative-10672dff644ec748003a22a5-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 400317 bytes
 - Delivery SHA-256: 4ef797e52e907ea132fe3e229acbb8b3efc64fc50b0ea9ec8f1107b994fd0e1c
 

@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference OT40FD9N2.STP
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT40FD9N2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot40fd9n2-9dc89ec312%3A81c4d9b24002d516f4c2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-ot40fd9n2-9dc89ec312/81c4d9b24002d516f4c2)
 - Redistribution: unknown
 - Original SHA-256: 81c4d9b24002d516f4c25921ce5d3b83a8321a923ceef34c4e3aee31d309c359
@@ -143,9 +143,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:47Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT40FD9N2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot40fd9n2-9dc89ec312%3A81c4d9b24002d516f4c2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT40FD9N2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-ot40fd9n2-9dc89ec312%3A81c4d9b24002d516f4c2/download?source=1)
 - Delivery: original; STEP; 2521699 bytes
 - Delivery SHA-256: 81c4d9b24002d516f4c25921ce5d3b83a8321a923ceef34c4e3aee31d309c359
 

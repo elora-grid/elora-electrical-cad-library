@@ -36,9 +36,9 @@ Use the manufacturer configuration named 1 fan per power module - Altivar Proces
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1 fan per power module - Altivar Process Modular - 110 to 800 kW/150 to 1100 Hp ([source](https://www.se.com/us/en/download/document/MCADID0005956_3D-CAD/))
-- Source document: MCADID0005956\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005956_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005956_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005956\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005956_3D-simplified.stp&p_Doc_Ref=MCADID0005956_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90 × 177.5 × 315 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005956_3D-simplified.stp&p_Doc_Ref=MCADID0005956_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005956\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae%3Ase-97fd0af720fbe1f46d27/download?source=1))
+- Source document: MCADID0005956\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae%3Ase-5280d8c3080459acd578/download?source=1))
+- Source-model envelope: 90 × 177.5 × 315 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae%3Ase-5280d8c3080459acd578/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005956_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005956_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005956_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae%3Ase-97fd0af720fbe1f46d27/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae/se-97fd0af720fbe1f46d27)
 - Redistribution: unknown
 - Original SHA-256: 9680ad241bec296c6a24718d741dc1f0cb6f8e96153802d37f80dbbe388cda49
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005956_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005956_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005956_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae%3Ase-97fd0af720fbe1f46d27/download?source=1)
 - Delivery: original; DXF; 49741 bytes
 - Delivery SHA-256: 9680ad241bec296c6a24718d741dc1f0cb6f8e96153802d37f80dbbe388cda49
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005956_3D-simplified.stp&p_Doc_Ref=MCADID0005956_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae%3Ase-5280d8c3080459acd578/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae/se-5280d8c3080459acd578)
 - Redistribution: unknown
 - Original SHA-256: 7e882671e44ffef36faa5770590719947041f26104367aedd9c5da44c00ae153
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005956_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005956_3D-simplified.stp&p_Doc_Ref=MCADID0005956_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae%3Ase-5280d8c3080459acd578/download?source=1)
 - Delivery: source-bundle; ZIP; 235428 bytes
 - Delivery SHA-256: 37168d42fc9072f798d59ed1a35d05d2ce662c4cb4e45bd58697fd1df0a71b27
 

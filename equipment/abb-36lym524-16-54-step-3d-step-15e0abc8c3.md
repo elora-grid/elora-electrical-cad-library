@@ -44,20 +44,20 @@ The supplied configuration is “36LYM524\_16.54”. Keep those frame, mounting 
 - Manufacturer reference: 36LYM524\_16.54; 36LYM524 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_16.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_16.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
 - Model envelope: 36LYM524\_16.54.step: 420.3 × 275.5 × 286 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_16.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
-- Motor drawing designation (36LYM524): HOR 182-4T TEFC M, AEGIS INT GND ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Drawing views (36LYM524.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 36LYM524\_18.04; 36LYM524 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 36LYM524 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 36LYM524\_16.54; 36LYM524 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_16.54&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_16.54&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 36LYM524\_18.04; 36LYM524 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 36LYM524\_18.04; 36LYM524 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 36LYM524\_18.04; 36LYM524 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
+- Motor drawing designation (36LYM524): HOR 182-4T TEFC M, AEGIS INT GND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3Accd111f73316eb828738/download?source=1))
+- Drawing views (36LYM524.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3Accd111f73316eb828738/download?source=1))
+- Manufacturer reference: 36LYM524\_18.04; 36LYM524 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A5a27da22978d4b144cd0/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A5a27da22978d4b144cd0/download?source=1))
+- Manufacturer reference: 36LYM524 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3Accd111f73316eb828738/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3Accd111f73316eb828738/download?source=1))
+- Manufacturer reference: 36LYM524\_16.54; 36LYM524 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A693cc389bd6490fed1e7/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A693cc389bd6490fed1e7/download?source=1))
+- Manufacturer reference: 36LYM524\_18.04; 36LYM524 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A7029a2cc3b0cab8f8752/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A7029a2cc3b0cab8f8752/download?source=1))
+- Manufacturer reference: 36LYM524\_18.04; 36LYM524 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A60108d5205021d3f5664/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A60108d5205021d3f5664/download?source=1))
+- Manufacturer reference: 36LYM524\_18.04; 36LYM524 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A5fe9d1fe02c78ef3ba29/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A5fe9d1fe02c78ef3ba29/download?source=1))
 
 ## What the equipment does
 
@@ -139,7 +139,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 36LYM524
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3Accd111f73316eb828738/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lym524-16-54-step-3d-step-15e0abc8c3/ccd111f73316eb828738)
 - Redistribution: unknown
 - Original SHA-256: ccd111f73316eb82873808d151f57f65cedf2216322f1034a2ea41e780a9b3f9
@@ -148,9 +148,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:31:24Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3Accd111f73316eb828738/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3Accd111f73316eb828738/download?source=1)
 - Delivery: original; PDF; 113996 bytes
 - Delivery SHA-256: ccd111f73316eb82873808d151f57f65cedf2216322f1034a2ea41e780a9b3f9
 
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 36LYM524\_18.04
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A5a27da22978d4b144cd0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lym524-16-54-step-3d-step-15e0abc8c3/5a27da22978d4b144cd0)
 - Redistribution: unknown
 - Original SHA-256: 5a27da22978d4b144cd0148b95b4daff6c155ef5d3cdaa0a7bdde71564aa6345
@@ -167,9 +167,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:02Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A5a27da22978d4b144cd0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A5a27da22978d4b144cd0/download?source=1)
 - Delivery: original; DXF; 2044374 bytes
 - Delivery SHA-256: 5a27da22978d4b144cd0148b95b4daff6c155ef5d3cdaa0a7bdde71564aa6345
 
@@ -177,7 +177,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYM524\_16.54
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_16.54&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A693cc389bd6490fed1e7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lym524-16-54-step-3d-step-15e0abc8c3/693cc389bd6490fed1e7)
 - Redistribution: unknown
 - Original SHA-256: 693cc389bd6490fed1e7cc20b4b3cfeb0eae4653709fc4b9e884c33583a56bbd
@@ -186,9 +186,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:02:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_16.54&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A693cc389bd6490fed1e7/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_16.54&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A693cc389bd6490fed1e7/download?source=1)
 - Delivery: original; SLDPRT; 1516457 bytes
 - Delivery SHA-256: 693cc389bd6490fed1e7cc20b4b3cfeb0eae4653709fc4b9e884c33583a56bbd
 
@@ -196,7 +196,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 36LYM524\_18.04
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A7029a2cc3b0cab8f8752/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lym524-16-54-step-3d-step-15e0abc8c3/7029a2cc3b0cab8f8752)
 - Redistribution: unknown
 - Original SHA-256: 7029a2cc3b0cab8f875258ed67fcbcebec651fad59565a2aea1a6cacda9433b1
@@ -205,9 +205,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:13:53Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A7029a2cc3b0cab8f8752/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A7029a2cc3b0cab8f8752/download?source=1)
 - Delivery: original; IGS; 12510986 bytes
 - Delivery SHA-256: 7029a2cc3b0cab8f875258ed67fcbcebec651fad59565a2aea1a6cacda9433b1
 
@@ -215,7 +215,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYM524\_18.04
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A60108d5205021d3f5664/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lym524-16-54-step-3d-step-15e0abc8c3/60108d5205021d3f5664)
 - Redistribution: unknown
 - Original SHA-256: 60108d5205021d3f566469f7471c726b92a8280dfd905a0b691f16fd9df77bc8
@@ -224,9 +224,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:07:12Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A60108d5205021d3f5664/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A60108d5205021d3f5664/download?source=1)
 - Delivery: original; SAT; 4983727 bytes
 - Delivery SHA-256: 60108d5205021d3f566469f7471c726b92a8280dfd905a0b691f16fd9df77bc8
 
@@ -234,7 +234,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYM524\_18.04
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A5fe9d1fe02c78ef3ba29/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lym524-16-54-step-3d-step-15e0abc8c3/5fe9d1fe02c78ef3ba29)
 - Redistribution: unknown
 - Original SHA-256: 5fe9d1fe02c78ef3ba29529f0196ee3f99940be36d1c54de76e1fe647572320a
@@ -243,9 +243,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:03:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A5fe9d1fe02c78ef3ba29/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYM524_18.04&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lym524-16-54-step-3d-step-15e0abc8c3%3A5fe9d1fe02c78ef3ba29/download?source=1)
 - Delivery: original; SLDPRT; 2241536 bytes
 - Delivery SHA-256: 5fe9d1fe02c78ef3ba29529f0196ee3f99940be36d1c54de76e1fe647572320a
 

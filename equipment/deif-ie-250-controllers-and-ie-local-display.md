@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Mechanical layout/mounting CAD
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/0rxmqls4/ie-250-base-mounted-without-mio-3d-step-file.zip?rnd=133807895036000000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-controllers-and-ie-local-display%3Adeif-ie-250-base-mounted-without-mio-3d-step-file-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 731f4b4f97cff85ee05466de7dae06da6660a23cd98acba4c19f187beb5c6457
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Mechanical layout/mounting CAD
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/1jppnj2p/ie-7-local-display-2d-cad-drawing.dwg?rnd=133819168629470000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-controllers-and-ie-local-display%3Adeif-ie-7-local-display-2d-cad-drawing-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 11aff5170d7cec05ad136964f443481c73ff288305e553b7f84156466776d4f7
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Mechanical layout/mounting CAD
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/3tpoflin/ie-250-base-mounted-with-mio-3d-step-file.zip?rnd=133807894547830000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-controllers-and-ie-local-display%3Adeif-ie-250-base-mounted-with-mio-3d-step-file-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e37ad698706d545dd9c213e93fb074194e5217ed9724ca0e818e8259479f4bec
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Mechanical layout/mounting CAD
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/5csor5oc/ie-250-front-mounted-with-mio-3d-step-file.zip?rnd=133807881763230000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-controllers-and-ie-local-display%3Adeif-ie-250-front-mounted-with-mio-3d-step-file-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: fc864acc4b8341c99eeb7489f52e39bd73f2a6c2c2f1ac5cecdbb13c13724c3e
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Mechanical layout/mounting CAD
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/ehndxx31/ie-250-base-mounted-without-mio-2d-cad-drawing.dwg?rnd=133807885613400000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-controllers-and-ie-local-display%3Adeif-ie-250-base-mounted-without-mio-2d-cad-drawing-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 51b8b8320d3cc0e5075915a45ffeaa88d265dd08b84df26fa6232cf9b69e10e1
@@ -177,7 +177,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: EPLAN engineering content
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/fi5ic53h/ie-250-eplan-drawings-7-10.zip?rnd=134164976549570000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-controllers-and-ie-local-display%3Adeif-ie-250-eplan-drawings-7-10-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4d1ec34925b355b8314db1ebee66cac45b5edfcf4ab8d91ef7a4bc7d99e94096
@@ -201,7 +201,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Mechanical layout/mounting CAD
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/g3okczmt/ie-250-front-mounted-with-mio-2d-cad-drawing.dwg?rnd=133807880453200000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-controllers-and-ie-local-display%3Adeif-ie-250-front-mounted-with-mio-2d-cad-drawing-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 5c60d910fae22b806d401a643b55b8bbac025d0d82b1069b1976128c702b4155
@@ -215,7 +215,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Mechanical layout/mounting CAD
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/iwzdv0zv/ie-7-local-display-3d-step-file.zip?rnd=133819169160270000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-ie-250-controllers-and-ie-local-display%3Adeif-ie-7-local-display-3d-step-file-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: aa80cb6acc57ba948690684114bfbd1da085c65657153bc556878618d8fd39e9

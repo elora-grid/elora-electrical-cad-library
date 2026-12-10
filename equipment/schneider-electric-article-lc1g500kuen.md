@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1G500EHEN-CAD&p_File_Name=fr6_500_3p_std_asm_20211210.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1g500kuen%3Anative-d53aed23063eb26e9b2e142d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1g500kuen/native-d53aed23063eb26e9b2e142d-step)
 - Redistribution: unknown
 - Original SHA-256: d53aed23063eb26e9b2e142de942b437fae0d0111bcde7b30217a6f8cc44f3a9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LC1G500KUEN/contactor-high-power-tesys-giga-standard-version-3-pole-no-ac3-440v-500a-100250vac-dc-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1G500EHEN-CAD&p_File_Name=fr6_500_3p_std_asm_20211210.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1g500kuen%3Anative-d53aed23063eb26e9b2e142d-step/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LC1G500KUEN/contactor-high-power-tesys-giga-standard-version-3-pole-no-ac3-440v-500a-100250vac-dc-coil/)
 - Delivery: original; STEP; 6253197 bytes
 - Delivery SHA-256: d53aed23063eb26e9b2e142de942b437fae0d0111bcde7b30217a6f8cc44f3a9

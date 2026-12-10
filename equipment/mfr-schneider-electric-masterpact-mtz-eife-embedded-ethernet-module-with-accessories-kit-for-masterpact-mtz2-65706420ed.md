@@ -36,9 +36,9 @@ Use the manufacturer configuration named Masterpact MTZ - EIFE Embedded ethernet
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Masterpact MTZ - EIFE Embedded ethernet module with accessories kit for MASTERPACT MTZ2/3 Drawout ([source](https://www.se.com/us/en/download/document/MCADPD0005151_3D-CAD/))
-- Source document: MCADPD0005151\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005151_2D-front.dxf&p_Doc_Ref=MCADPD0005151_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005151\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005151_3D-simplified.stp&p_Doc_Ref=MCADPD0005151_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 51 × 48.3 × 52.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005151_3D-simplified.stp&p_Doc_Ref=MCADPD0005151_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005151\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed%3Ase-7dbf4e869b138be90722/download?source=1))
+- Source document: MCADPD0005151\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed%3Ase-e84ca88261c311bf5255/download?source=1))
+- Source-model envelope: 51 × 48.3 × 52.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed%3Ase-e84ca88261c311bf5255/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005151_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005151_2D-front.dxf&p_Doc_Ref=MCADPD0005151_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed%3Ase-7dbf4e869b138be90722/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed/se-7dbf4e869b138be90722)
 - Redistribution: unknown
 - Original SHA-256: 57fbc16e012f02f67798172c20827b87633f7769e9a8c6885a7dd3e947adac15
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005151_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005151_2D-front.dxf&p_Doc_Ref=MCADPD0005151_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed%3Ase-7dbf4e869b138be90722/download?source=1)
 - Delivery: original; DXF; 48721 bytes
 - Delivery SHA-256: 57fbc16e012f02f67798172c20827b87633f7769e9a8c6885a7dd3e947adac15
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005151_3D-simplified.stp&p_Doc_Ref=MCADPD0005151_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed%3Ase-e84ca88261c311bf5255/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed/se-e84ca88261c311bf5255)
 - Redistribution: unknown
 - Original SHA-256: 3078df40d4307bae3873c88083c83c5169cc9d74925172848d0430ff1fa9a7c6
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005151_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005151_3D-simplified.stp&p_Doc_Ref=MCADPD0005151_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed%3Ase-e84ca88261c311bf5255/download?source=1)
 - Delivery: source-bundle; ZIP; 215463 bytes
 - Delivery SHA-256: 02d0f79f9a5734ef0bcd9762cb207f5ce4249751b2e6a0e423de0c51be653b08
 

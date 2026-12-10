@@ -2,7 +2,7 @@
 
 Find the Powercon source catalogue for switchgear and assembly equipment used in switchboard or switchroom design. Select the exact product at the original source to establish available drawings and model formats. Official metal-enclosed switchgear reference brochure. Exact CAD and project GA require enquiry.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/market-powercon-engineering-sources) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/market-powercon-engineering-sources.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/market-powercon-engineering-sources.json) · [Official manufacturer source](https://www.powerconcorp.com/docs/PC-003D.pdf)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/market-powercon-engineering-sources) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/market-powercon-engineering-sources.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/market-powercon-engineering-sources.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/market-powercon-engineering-sources)
 
 - Category: Switchboards & switchgear
 - Entry type: library
@@ -34,10 +34,10 @@ This is a manufacturer source collection. Use the original catalogue to select a
 
 ## Source-linked technical facts
 
-- Evidence: manufacturer PDF; editable CAD unverified ([source](https://www.powerconcorp.com/docs/PC-003D.pdf))
-- Source collection: Powercon ([source](https://www.powerconcorp.com/docs/PC-003D.pdf))
-- Design scope: switchgear and assembly ([source](https://www.powerconcorp.com/docs/PC-003D.pdf))
-- File status: Individual products, formats and downloads must be confirmed at the source; no files acquired for this collection page. ([source](https://www.powerconcorp.com/docs/PC-003D.pdf))
+- Evidence: manufacturer PDF; editable CAD unverified ([source](https://eloragrid.ai/tools/cad-library/equipment/market-powercon-engineering-sources))
+- Source collection: Powercon ([source](https://eloragrid.ai/tools/cad-library/equipment/market-powercon-engineering-sources))
+- Design scope: switchgear and assembly ([source](https://eloragrid.ai/tools/cad-library/equipment/market-powercon-engineering-sources))
+- File status: Individual products, formats and downloads must be confirmed at the source; no files acquired for this collection page. ([source](https://eloragrid.ai/tools/cad-library/equipment/market-powercon-engineering-sources))
 
 ## What this resource helps you do
 
@@ -59,7 +59,7 @@ Find the Powercon source catalogue for switchgear and assembly equipment used in
 
 Powercon supplied the original files through https://www.powerconcorp.com/docs/PC-003D.pdf. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Powercon official source](https://www.powerconcorp.com/docs/PC-003D.pdf)
+- [Powercon official source](https://eloragrid.ai/tools/cad-library/equipment/market-powercon-engineering-sources)
 
 ## Choosing a file
 

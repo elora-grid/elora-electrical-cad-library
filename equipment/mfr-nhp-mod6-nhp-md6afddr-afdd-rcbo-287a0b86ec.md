@@ -37,7 +37,7 @@ Use the manufacturer configuration named NHP MD6AFDDR AFDD RCBO.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: NHP MD6AFDDR AFDD RCBO ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 52.5 × 74.7 × 88 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6AFDDR-AFDD-RCBO-3D-CAD-Block.stp))
+- Source-model envelope: 52.5 × 74.7 × 88 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec%3Anhp-160282/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6AFDDR-AFDD-RCBO-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec%3Anhp-157729/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec/nhp-157729)
 - Redistribution: unknown
 - Original SHA-256: 9fad1ba4f4f0fb71ca0cb420b8bf2683870d7be2a1c2e2c029f561888901c0c6
@@ -108,9 +108,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:51:15.688651+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6AFDDR-AFDD-RCBO-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec%3Anhp-157729/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6AFDDR-AFDD-RCBO-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec%3Anhp-157729/download?source=1)
 - Delivery: original; DWG; 360560 bytes
 - Delivery SHA-256: 9fad1ba4f4f0fb71ca0cb420b8bf2683870d7be2a1c2e2c029f561888901c0c6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (NHP-MD6AFDDR-AFDD-RCBO-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6AFDDR-AFDD-RCBO-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec%3Anhp-157729/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 9fad1ba4f4f0fb71ca0cb420b8bf2683870d7be2a1c2e2c029f561888901c0c6
@@ -127,9 +127,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:51:15.688651+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6AFDDR-AFDD-RCBO-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec%3Anhp-157729/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6AFDDR-AFDD-RCBO-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec%3Anhp-157729/download?source=1)
 - Delivery: converted; DXF; 1392451 bytes
 - Delivery SHA-256: 820628dcab8bc3bfb2ad3f0da9e271e605044ae4b5ab41747a0789626561fea6
 
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6AFDDR-AFDD-RCBO-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec%3Anhp-160282/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec/nhp-160282)
 - Redistribution: unknown
 - Original SHA-256: f60c64ffa8648094bf22be11f1b8f188dd8c5e344952153c638698a57c8caf1d
@@ -146,9 +146,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:05:28.472617+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6AFDDR-AFDD-RCBO-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec%3Anhp-160282/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6AFDDR-AFDD-RCBO-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6afddr-afdd-rcbo-287a0b86ec%3Anhp-160282/download?source=1)
 - Delivery: original; STEP; 964297 bytes
 - Delivery SHA-256: f60c64ffa8648094bf22be11f1b8f188dd8c5e344952153c638698a57c8caf1d
 

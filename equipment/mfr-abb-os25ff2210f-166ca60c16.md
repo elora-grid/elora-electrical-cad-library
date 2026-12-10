@@ -39,8 +39,8 @@ stp-file, OS25FF2210F, OS25FF2210F-2, 1SCA108637R1001, 1SCA108804R1001, SWITCH F
 
 - Manufacturer configuration: stp-file, OS25FF2210F, OS25FF2210F-2, 1SCA108637R1001, 1SCA108804R1001, SWITCH FUSE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS25FF2210F-2.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS25FF2210F ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS25FF2210F-2.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS25FF2210F-2.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS25FF2210F-2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 140.7 × 97.2 × 104.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS25FF2210F-2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS25FF2210F-2.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os25ff2210f-166ca60c16%3Aabb-cc253de460a3378111df/download?source=1))
+- Source-model envelope: 140.7 × 97.2 × 104.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os25ff2210f-166ca60c16%3Aabb-cc253de460a3378111df/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS25FF2210F-2.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS25FF2210F-2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os25ff2210f-166ca60c16%3Aabb-cc253de460a3378111df/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os25ff2210f-166ca60c16/abb-cc253de460a3378111df)
 - Redistribution: unknown
 - Original SHA-256: 8c8bb70f9aa8f3d66860b6d5e677068aaf464b5c902a4782f5bb9374b28df96e
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS25FF2210F-2.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS25FF2210F-2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os25ff2210f-166ca60c16%3Aabb-cc253de460a3378111df/download?source=1)
 - Delivery: source-bundle; ZIP; 550177 bytes
 - Delivery SHA-256: 6127c25ea666baaa5f78907dcbe4513eb4c6c3a323262bd533979c27a0c72cfd
 

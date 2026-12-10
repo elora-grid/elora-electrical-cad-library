@@ -34,7 +34,7 @@ Use the manufacturer configuration named 3 x AS(L).. Contactors + BEY16C-3 Conne
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 3 x AS(L).. Contactors + BEY16C-3 Connection Set for Star-Delta Starter ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900506D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB900506D3501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900506D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB900506D3501.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-x-as-l-contactors-bey16c-3-connection-set-for-star-delta-starter-e4f38c6ffe%3Aabb-1c842fc4e1b0a9b52bd6/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900506D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-x-as-l-contactors-bey16c-3-connection-set-for-star-delta-starter-e4f38c6ffe%3Aabb-1c842fc4e1b0a9b52bd6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-3-x-as-l-contactors-bey16c-3-connection-set-for-star-delta-starter-e4f38c6ffe/abb-1c842fc4e1b0a9b52bd6)
 - Redistribution: unknown
 - Original SHA-256: 85b668c41e201001eceec37e072db4a8cab5b849d6c6238e6fdb06e1778305cc
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900506D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900506D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-3-x-as-l-contactors-bey16c-3-connection-set-for-star-delta-starter-e4f38c6ffe%3Aabb-1c842fc4e1b0a9b52bd6/download?source=1)
 - Delivery: original; PDF; 161839 bytes
 - Delivery SHA-256: 85b668c41e201001eceec37e072db4a8cab5b849d6c6238e6fdb06e1778305cc
 

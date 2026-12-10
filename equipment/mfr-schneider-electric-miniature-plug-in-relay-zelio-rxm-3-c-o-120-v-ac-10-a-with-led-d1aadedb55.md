@@ -36,9 +36,9 @@ Use the manufacturer configuration named Miniature Plug-in relay - Zelio RXM 3 C
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Miniature Plug-in relay - Zelio RXM 3 C/O 120 V AC 10 A with LED ([source](https://www.se.com/us/en/download/document/MCADID0001907_3D-CAD/))
-- Source document: MCADID0001907\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001907_2D-front.dxf&p_Doc_Ref=MCADID0001907_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001907\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001907_3D-simplified.stp&p_Doc_Ref=MCADID0001907_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 21.1 × 27.9 × 46.5 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001907_3D-simplified.stp&p_Doc_Ref=MCADID0001907_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001907\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-plug-in-relay-zelio-rxm-3-c-o-120-v-ac-10-a-with-led-d1aadedb55%3Ase-c6c2bf6af466680a9ce2/download?source=1))
+- Source document: MCADID0001907\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-plug-in-relay-zelio-rxm-3-c-o-120-v-ac-10-a-with-led-d1aadedb55%3Ase-5364aa1c17db851ec5e7/download?source=1))
+- Source-model envelope: 21.1 × 27.9 × 46.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-plug-in-relay-zelio-rxm-3-c-o-120-v-ac-10-a-with-led-d1aadedb55%3Ase-5364aa1c17db851ec5e7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001907_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001907_2D-front.dxf&p_Doc_Ref=MCADID0001907_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-plug-in-relay-zelio-rxm-3-c-o-120-v-ac-10-a-with-led-d1aadedb55%3Ase-c6c2bf6af466680a9ce2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-miniature-plug-in-relay-zelio-rxm-3-c-o-120-v-ac-10-a-with-led-d1aadedb55/se-c6c2bf6af466680a9ce2)
 - Redistribution: unknown
 - Original SHA-256: 89988e9885669078250af409f023132fc6bd78390f723287eccf8416e838af40
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001907_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001907_2D-front.dxf&p_Doc_Ref=MCADID0001907_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-plug-in-relay-zelio-rxm-3-c-o-120-v-ac-10-a-with-led-d1aadedb55%3Ase-c6c2bf6af466680a9ce2/download?source=1)
 - Delivery: original; DXF; 38650 bytes
 - Delivery SHA-256: 89988e9885669078250af409f023132fc6bd78390f723287eccf8416e838af40
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001907_3D-simplified.stp&p_Doc_Ref=MCADID0001907_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-plug-in-relay-zelio-rxm-3-c-o-120-v-ac-10-a-with-led-d1aadedb55%3Ase-5364aa1c17db851ec5e7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-miniature-plug-in-relay-zelio-rxm-3-c-o-120-v-ac-10-a-with-led-d1aadedb55/se-5364aa1c17db851ec5e7)
 - Redistribution: unknown
 - Original SHA-256: 5a46cb4c813fa0d5b96843b2c018ec794dc74d9e100e038a0eef6107eeb22bfd
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001907_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001907_3D-simplified.stp&p_Doc_Ref=MCADID0001907_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-miniature-plug-in-relay-zelio-rxm-3-c-o-120-v-ac-10-a-with-led-d1aadedb55%3Ase-5364aa1c17db851ec5e7/download?source=1)
 - Delivery: source-bundle; ZIP; 88558 bytes
 - Delivery SHA-256: 88e455316c330da2d2a7b9ccc5b5d462683d56cde15355cc9299875b8f9fdb22
 

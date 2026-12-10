@@ -39,8 +39,8 @@ stp-file, OS400D22F, 1SCA022754R4080, OS400D22N2, 1SCA022753R4010, OS400D22N2-60
 
 - Manufacturer configuration: stp-file, OS400D22F, 1SCA022754R4080, OS400D22N2, 1SCA022753R4010, OS400D22N2-60, 1SCA022845R3730, OS315-400D22.stp, SWITCH FUSE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400D22.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS315-400D22 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400D22.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS315-400D22.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400D22.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 229.6 × 192.7 × 316.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400D22.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS315-400D22.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400d22-dbe93daa6c%3Aabb-e18b4430c78334df61bf/download?source=1))
+- Source-model envelope: 229.6 × 192.7 × 316.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400d22-dbe93daa6c%3Aabb-e18b4430c78334df61bf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400D22.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400D22.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400d22-dbe93daa6c%3Aabb-e18b4430c78334df61bf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os315-400d22-dbe93daa6c/abb-e18b4430c78334df61bf)
 - Redistribution: unknown
 - Original SHA-256: f1970311c382192e40b9f21344c8d5f9f95565b362aed1eef53f6ef34505629d
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400D22.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS315-400D22.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os315-400d22-dbe93daa6c%3Aabb-e18b4430c78334df61bf/download?source=1)
 - Delivery: source-bundle; ZIP; 71923 bytes
 - Delivery SHA-256: e167cde6468c6fe1dbdaa6cb3d6a5c1323d6759bd4818f4030edc4518cf9c978
 

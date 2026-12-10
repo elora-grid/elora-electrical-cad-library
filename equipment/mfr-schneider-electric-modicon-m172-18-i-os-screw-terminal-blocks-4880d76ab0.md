@@ -36,9 +36,9 @@ Use the manufacturer configuration named Modicon M172 18 I/Os Screw Terminal Blo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modicon M172 18 I/Os Screw Terminal Blocks ([source](https://www.se.com/us/en/download/document/MCADID0001954_3D-CAD/))
-- Source document: MCADID0001954\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001954_2D-front.dxf&p_Doc_Ref=MCADID0001954_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001954\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001954_3D-simplified.stp&p_Doc_Ref=MCADID0001954_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 92 × 18.2 × 136.1 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001954_3D-simplified.stp&p_Doc_Ref=MCADID0001954_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001954\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-18-i-os-screw-terminal-blocks-4880d76ab0%3Ase-5b3cb4dcc38b38c92e46/download?source=1))
+- Source document: MCADID0001954\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-18-i-os-screw-terminal-blocks-4880d76ab0%3Ase-68f3f5c356ca954f418b/download?source=1))
+- Source-model envelope: 92 × 18.2 × 136.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-18-i-os-screw-terminal-blocks-4880d76ab0%3Ase-68f3f5c356ca954f418b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001954_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001954_2D-front.dxf&p_Doc_Ref=MCADID0001954_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-18-i-os-screw-terminal-blocks-4880d76ab0%3Ase-5b3cb4dcc38b38c92e46/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modicon-m172-18-i-os-screw-terminal-blocks-4880d76ab0/se-5b3cb4dcc38b38c92e46)
 - Redistribution: unknown
 - Original SHA-256: 0fae37162cc1a581c4a995eb0866fc30f79484f778123721ebeab326ffdecffb
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001954_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001954_2D-front.dxf&p_Doc_Ref=MCADID0001954_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-18-i-os-screw-terminal-blocks-4880d76ab0%3Ase-5b3cb4dcc38b38c92e46/download?source=1)
 - Delivery: original; DXF; 59796 bytes
 - Delivery SHA-256: 0fae37162cc1a581c4a995eb0866fc30f79484f778123721ebeab326ffdecffb
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001954_3D-simplified.stp&p_Doc_Ref=MCADID0001954_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-18-i-os-screw-terminal-blocks-4880d76ab0%3Ase-68f3f5c356ca954f418b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modicon-m172-18-i-os-screw-terminal-blocks-4880d76ab0/se-68f3f5c356ca954f418b)
 - Redistribution: unknown
 - Original SHA-256: daa9fc9b74592776056361f79601e2944779ea42d7e408a12922ff2ddab5ba59
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001954_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001954_3D-simplified.stp&p_Doc_Ref=MCADID0001954_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modicon-m172-18-i-os-screw-terminal-blocks-4880d76ab0%3Ase-68f3f5c356ca954f418b/download?source=1)
 - Delivery: source-bundle; ZIP; 581162 bytes
 - Delivery SHA-256: f171090ef75820ed3d8adc14846ba916fe16c633f05ed3ceac1f4b8407e5ad42
 

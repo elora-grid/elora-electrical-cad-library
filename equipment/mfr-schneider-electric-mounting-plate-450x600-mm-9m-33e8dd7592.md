@@ -36,9 +36,9 @@ Use the manufacturer configuration named Mounting plate - 450x600 mm - 9M.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Mounting plate - 450x600 mm - 9M ([source](https://www.se.com/us/en/download/document/NSYMP9M6_3D-CAD/))
-- Source document: NSYMP9M6\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYMP9M6_2D-front.dxf&p_Doc_Ref=NSYMP9M6_3D-CAD&p_enDocType=CAD))
-- Source document: NSYMP9M6\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYMP9M6_3D-simplified.stp&p_Doc_Ref=NSYMP9M6_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 490 × 410 × 2 mm ([source](https://download.se.com/files?p_File_Name=NSYMP9M6_3D-simplified.stp&p_Doc_Ref=NSYMP9M6_3D-CAD&p_enDocType=CAD))
+- Source document: NSYMP9M6\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-450x600-mm-9m-33e8dd7592%3Ase-5df457458008830cd567/download?source=1))
+- Source document: NSYMP9M6\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-450x600-mm-9m-33e8dd7592%3Ase-26c7e7b1b9c196a48acb/download?source=1))
+- Source-model envelope: 490 × 410 × 2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-450x600-mm-9m-33e8dd7592%3Ase-26c7e7b1b9c196a48acb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYMP9M6_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYMP9M6_2D-front.dxf&p_Doc_Ref=NSYMP9M6_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-450x600-mm-9m-33e8dd7592%3Ase-5df457458008830cd567/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-450x600-mm-9m-33e8dd7592/se-5df457458008830cd567)
 - Redistribution: unknown
 - Original SHA-256: f226590d499705fe11a44448d05a972eaa54aea12ad1d82bdc513f565186983d
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYMP9M6_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYMP9M6_2D-front.dxf&p_Doc_Ref=NSYMP9M6_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-450x600-mm-9m-33e8dd7592%3Ase-5df457458008830cd567/download?source=1)
 - Delivery: original; DXF; 18763 bytes
 - Delivery SHA-256: f226590d499705fe11a44448d05a972eaa54aea12ad1d82bdc513f565186983d
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYMP9M6_3D-simplified.stp&p_Doc_Ref=NSYMP9M6_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-450x600-mm-9m-33e8dd7592%3Ase-26c7e7b1b9c196a48acb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-plate-450x600-mm-9m-33e8dd7592/se-26c7e7b1b9c196a48acb)
 - Redistribution: unknown
 - Original SHA-256: e5b8c073a64e3866b28efd62412511ca2dff42656a86d0c4028850da5f339bda
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYMP9M6_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYMP9M6_3D-simplified.stp&p_Doc_Ref=NSYMP9M6_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-plate-450x600-mm-9m-33e8dd7592%3Ase-26c7e7b1b9c196a48acb/download?source=1)
 - Delivery: original; STEP; 96571 bytes
 - Delivery SHA-256: e5b8c073a64e3866b28efd62412511ca2dff42656a86d0c4028850da5f339bda
 

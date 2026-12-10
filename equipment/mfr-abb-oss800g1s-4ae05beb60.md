@@ -38,8 +38,8 @@ stp-file, OSS800G1S, OSS800G1S/3, OSS800G1S/4, OSS800T1S, 1SCA022776R7540, 1SCA1
 
 - Manufacturer configuration: stp-file, OSS800G1S, OSS800G1S/3, OSS800G1S/4, OSS800T1S, 1SCA022776R7540, 1SCA103098R1001, 1SCA022776R7460, TERMINAL SHROUD ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OSS800G1S ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OSS800G1S.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 68.4 × 101.4 × 88 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OSS800G1S.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss800g1s-4ae05beb60%3Aabb-ac327d5b6b5ec1a5fc5d/download?source=1))
+- Source-model envelope: 68.4 × 101.4 × 88 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss800g1s-4ae05beb60%3Aabb-ac327d5b6b5ec1a5fc5d/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss800g1s-4ae05beb60%3Aabb-ac327d5b6b5ec1a5fc5d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oss800g1s-4ae05beb60/abb-ac327d5b6b5ec1a5fc5d)
 - Redistribution: unknown
 - Original SHA-256: d3dd61e08f829ec1f363970add21fd7e1b801ebb64eb4ce0d25fd81e989fc6ea
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OSS800G1S.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oss800g1s-4ae05beb60%3Aabb-ac327d5b6b5ec1a5fc5d/download?source=1)
 - Delivery: original; STEP; 557937 bytes
 - Delivery SHA-256: d3dd61e08f829ec1f363970add21fd7e1b801ebb64eb4ce0d25fd81e989fc6ea
 

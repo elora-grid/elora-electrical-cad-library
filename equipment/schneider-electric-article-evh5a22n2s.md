@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=EVH5A22N2S_3D-Simplified)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evh5a22n2s%3Anative-87f724e0b3ee437b59188ac6-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-evh5a22n2s/native-87f724e0b3ee437b59188ac6-step)
 - Redistribution: unknown
 - Original SHA-256: 87f724e0b3ee437b59188ac6699628373f44d2f2022af5f844e0d8d98241c1ed
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.clipsal.com/products/electric-vehicle-chargers/schneider-charge/charging-station-1p-n-3p-n-1xt2s-74-11-22kw-16-32a-evh5a22n2s?itemno=EVH5A22N2S)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVH5A22N2S_3D-Simplified)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evh5a22n2s%3Anative-87f724e0b3ee437b59188ac6-step/download?source=1)
 - [Rights evidence](https://www.clipsal.com/products/electric-vehicle-chargers/schneider-charge/charging-station-1p-n-3p-n-1xt2s-74-11-22kw-16-32a-evh5a22n2s?itemno=EVH5A22N2S)
 - Delivery: original; STEP; 16613866 bytes
 - Delivery SHA-256: 87f724e0b3ee437b59188ac6699628373f44d2f2022af5f844e0d8d98241c1ed
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=EVH5A22N2S_2D-Dimension)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evh5a22n2s%3Anative-36953ba8fcdc6bd0fdebf471-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-evh5a22n2s/native-36953ba8fcdc6bd0fdebf471-pdf)
 - Redistribution: unknown
 - Original SHA-256: 36953ba8fcdc6bd0fdebf4716dd8c0239c50f91d79ab3723bfbbcd47b6e09227
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.clipsal.com/products/electric-vehicle-chargers/schneider-charge/charging-station-1p-n-3p-n-1xt2s-74-11-22kw-16-32a-evh5a22n2s?itemno=EVH5A22N2S)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVH5A22N2S_2D-Dimension)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-evh5a22n2s%3Anative-36953ba8fcdc6bd0fdebf471-pdf/download?source=1)
 - [Rights evidence](https://www.clipsal.com/products/electric-vehicle-chargers/schneider-charge/charging-station-1p-n-3p-n-1xt2s-74-11-22kw-16-32a-evh5a22n2s?itemno=EVH5A22N2S)
 - Delivery: original; PDF; 480850 bytes
 - Delivery SHA-256: 36953ba8fcdc6bd0fdebf4716dd8c0239c50f91d79ab3723bfbbcd47b6e09227

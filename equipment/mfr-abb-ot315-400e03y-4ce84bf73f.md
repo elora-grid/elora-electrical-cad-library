@@ -40,9 +40,9 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC304091F0001, OT315E03Y, OT315E03Y OT400E03Y, OT400E03YP, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304091F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT315 400E03Y ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304091F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC304091F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304091F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OT315-400E03Y.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E03Y.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 184.6 × 305.5 × 240 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E03Y.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC304091F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315-400e03y-4ce84bf73f%3Aabb-dcfe0f21e103f8b47b42/download?source=1))
+- Source document: OT315-400E03Y.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315-400e03y-4ce84bf73f%3Aabb-62ad35b00840e2ac0a5e/download?source=1))
+- Source-model envelope: 184.6 × 305.5 × 240 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315-400e03y-4ce84bf73f%3Aabb-62ad35b00840e2ac0a5e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304091F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304091F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315-400e03y-4ce84bf73f%3Aabb-dcfe0f21e103f8b47b42/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot315-400e03y-4ce84bf73f/abb-dcfe0f21e103f8b47b42)
 - Redistribution: unknown
 - Original SHA-256: 49ba1ec6f07d51ea51b44d9e8806d42882ba946f2ab3a2e92964896bd9c5b836
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304091F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC304091F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315-400e03y-4ce84bf73f%3Aabb-dcfe0f21e103f8b47b42/download?source=1)
 - Delivery: source-bundle; ZIP; 202916 bytes
 - Delivery SHA-256: 85b5b8c82cd1e92328a252dae110e0e35b4fce1b3d8e80998b2727fea83a0662
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E03Y.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315-400e03y-4ce84bf73f%3Aabb-62ad35b00840e2ac0a5e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot315-400e03y-4ce84bf73f/abb-62ad35b00840e2ac0a5e)
 - Redistribution: unknown
 - Original SHA-256: e7be3ed2b5c431c4431377d0c446f9b1c6415ecbb25517461d2351fe6439e0b6
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E03Y.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E03Y.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315-400e03y-4ce84bf73f%3Aabb-62ad35b00840e2ac0a5e/download?source=1)
 - Delivery: source-bundle; ZIP; 297235 bytes
 - Delivery SHA-256: 478257ba2394932609550edc950d640206abff1c45693bf29fad6a1679e6fcf7
 

@@ -40,15 +40,15 @@ The supplied configuration is “42LYE339\_27.69”. Keep those frame, mounting 
 - Source configurations grouped on this page: 42LYE339\_27.69; 42LYE339: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
 - Manufacturer reference: 42LYE339\_27.69; 42LYE339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A))
-- Drawing views (42LYE339.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 42LYE339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 42LYE339\_27.69; 42LYE339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 42LYE339\_27.69; 42LYE339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 42LYE339\_27.69; 42LYE339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
+- Drawing views (42LYE339.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3A0fb17cbfb7a1052fb8e0/download?source=1))
+- Manufacturer reference: 42LYE339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3A0fb17cbfb7a1052fb8e0/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3A0fb17cbfb7a1052fb8e0/download?source=1))
+- Manufacturer reference: 42LYE339\_27.69; 42LYE339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Ae63d6f023d51c8f1854b/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Ae63d6f023d51c8f1854b/download?source=1))
+- Manufacturer reference: 42LYE339\_27.69; 42LYE339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Ad0197dae709e61027dbc/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Ad0197dae709e61027dbc/download?source=1))
+- Manufacturer reference: 42LYE339\_27.69; 42LYE339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3A961f634504ff85d1a155/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3A961f634504ff85d1a155/download?source=1))
 
 ## What the equipment does
 
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 42LYE339
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3A0fb17cbfb7a1052fb8e0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51/0fb17cbfb7a1052fb8e0)
 - Redistribution: unknown
 - Original SHA-256: 0fb17cbfb7a1052fb8e0c97a647430178721e9a0cd477861585f380017c77498
@@ -138,9 +138,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:35:33Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3A0fb17cbfb7a1052fb8e0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3A0fb17cbfb7a1052fb8e0/download?source=1)
 - Delivery: original; PDF; 146615 bytes
 - Delivery SHA-256: 0fb17cbfb7a1052fb8e0c97a647430178721e9a0cd477861585f380017c77498
 
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 42LYE339\_27.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Aced154aecc153a360b3f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51/ced154aecc153a360b3f)
 - Redistribution: unknown
 - Original SHA-256: ced154aecc153a360b3fbd9d29e2d134594263eedbca183494dd445f06bc19b4
@@ -157,9 +157,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:29Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Aced154aecc153a360b3f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Aced154aecc153a360b3f/download?source=1)
 - Delivery: original; STEP; 9187366 bytes
 - Delivery SHA-256: ced154aecc153a360b3fbd9d29e2d134594263eedbca183494dd445f06bc19b4
 
@@ -167,7 +167,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 42LYE339\_27.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Ae63d6f023d51c8f1854b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51/e63d6f023d51c8f1854b)
 - Redistribution: unknown
 - Original SHA-256: e63d6f023d51c8f1854b85f25b16e0f2852c4a292a842502b546e3b72c9fd3f0
@@ -176,9 +176,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:19:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Ae63d6f023d51c8f1854b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Ae63d6f023d51c8f1854b/download?source=1)
 - Delivery: original; IGS; 17848448 bytes
 - Delivery SHA-256: e63d6f023d51c8f1854b85f25b16e0f2852c4a292a842502b546e3b72c9fd3f0
 
@@ -186,7 +186,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 42LYE339\_27.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Ad0197dae709e61027dbc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51/d0197dae709e61027dbc)
 - Redistribution: unknown
 - Original SHA-256: d0197dae709e61027dbc0af4a9095cd21136e8153472befa31913022ca8ac7ac
@@ -195,9 +195,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:12:59Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Ad0197dae709e61027dbc/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3Ad0197dae709e61027dbc/download?source=1)
 - Delivery: original; SAT; 11617291 bytes
 - Delivery SHA-256: d0197dae709e61027dbc0af4a9095cd21136e8153472befa31913022ca8ac7ac
 
@@ -205,7 +205,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 42LYE339\_27.69
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3A961f634504ff85d1a155/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51/961f634504ff85d1a155)
 - Redistribution: unknown
 - Original SHA-256: 961f634504ff85d1a155ea863e63f6003894dd93147dad32e69fd1cfeb0165ae
@@ -214,9 +214,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:31Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3A961f634504ff85d1a155/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51%3A961f634504ff85d1a155/download?source=1)
 - Delivery: original; SLDPRT; 2912350 bytes
 - Delivery SHA-256: 961f634504ff85d1a155ea863e63f6003894dd93147dad32e69fd1cfeb0165ae
 

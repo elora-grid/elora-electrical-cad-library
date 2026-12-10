@@ -36,8 +36,8 @@ Use the manufacturer configuration named Control station, plastic, dark grey, 1 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control station, plastic, dark grey, 1 green flush marked I/1 red projecting marked O push buttons, Ø22 , spring return ([source](https://www.se.com/us/en/download/document/XALD214-3d/))
-- Source document: XALD214-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XALD214-3d&p_enDocType=CAD))
-- Source-model envelope: 68 × 106 × 65 mm ([source](https://download.se.com/files?p_Doc_Ref=XALD214-3d&p_enDocType=CAD))
+- Source document: XALD214-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-marked-i-1-red-projecting-marked-o-pus-2519dc48a2%3Ase-c14edf38ba02e9cd4fc9/download?source=1))
+- Source-model envelope: 68 × 106 × 65 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-marked-i-1-red-projecting-marked-o-pus-2519dc48a2%3Ase-c14edf38ba02e9cd4fc9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALD214-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XALD214-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-marked-i-1-red-projecting-marked-o-pus-2519dc48a2%3Ase-c14edf38ba02e9cd4fc9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-marked-i-1-red-projecting-marked-o-pus-2519dc48a2/se-c14edf38ba02e9cd4fc9)
 - Redistribution: unknown
 - Original SHA-256: a1b085aa8aade8a1770cb6c2e46b37dedac864422903b9322752a88e2a1dcfa3
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD214-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XALD214-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-marked-i-1-red-projecting-marked-o-pus-2519dc48a2%3Ase-c14edf38ba02e9cd4fc9/download?source=1)
 - Delivery: source-bundle; ZIP; 520193 bytes
 - Delivery SHA-256: 30c6a7661a22a8d58034e926e1f1004eb682e4c7d40c1e4610bafdd60bd9955e
 

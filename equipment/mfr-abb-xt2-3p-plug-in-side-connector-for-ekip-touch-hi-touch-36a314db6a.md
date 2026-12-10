@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT2 3p Plug-in Side connector for Ekip 
 
 - Manufacturer drawing identity: XT2 3p Plug-in Side connector for Ekip Touch/Hi-Touch ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0910&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0910&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0910; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0910&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Source-model envelope: 10 × 37.5 × 14.9 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0910&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SDH001295R0910; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-plug-in-side-connector-for-ekip-touch-hi-touch-36a314db6a%3Aabb-b7e1b0fce0560167c38c/download?source=1))
+- Source-model envelope: 10 × 37.5 × 14.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-plug-in-side-connector-for-ekip-touch-hi-touch-36a314db6a%3Aabb-b7e1b0fce0560167c38c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0910&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0910&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-plug-in-side-connector-for-ekip-touch-hi-touch-36a314db6a%3Aabb-b7e1b0fce0560167c38c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt2-3p-plug-in-side-connector-for-ekip-touch-hi-touch-36a314db6a/abb-b7e1b0fce0560167c38c)
 - Redistribution: unknown
 - Original SHA-256: a51399191b0f177f38413f4066e4917e39e8a8ce39c62b444e6d9fe8e3f59ddd
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0910&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0910&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-plug-in-side-connector-for-ekip-touch-hi-touch-36a314db6a%3Aabb-b7e1b0fce0560167c38c/download?source=1)
 - Delivery: original; STEP; 157426 bytes
 - Delivery SHA-256: a51399191b0f177f38413f4066e4917e39e8a8ce39c62b444e6d9fe8e3f59ddd
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0910.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0910&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-plug-in-side-connector-for-ekip-touch-hi-touch-36a314db6a%3Aabb-b7e1b0fce0560167c38c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a51399191b0f177f38413f4066e4917e39e8a8ce39c62b444e6d9fe8e3f59ddd
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0910&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0910&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-plug-in-side-connector-for-ekip-touch-hi-touch-36a314db6a%3Aabb-b7e1b0fce0560167c38c/download?source=1)
 - Delivery: converted; DXF; 76328 bytes
 - Delivery SHA-256: bb2e460875c7b6e5e80ac83b94b8fb6f26a06804387da9951a515f14cc3f5ade
 

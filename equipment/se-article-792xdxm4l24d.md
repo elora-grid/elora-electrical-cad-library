@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=792XDXM4L-24D_3D.stp&p_Doc_Ref=792XDXM4L-24D_3D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-792xdxm4l24d%3Anative-3274f68ca692bfc350d2f524-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3274f68ca692bfc350d2f5248bc15dfa6c867affdade00b5e904df3f443160c0
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=792XDXM4L-24D_3D.stp&p_Doc_Ref=792XDXM4L-24D_3D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-792xdxm4l24d%3Anative-3274f68ca692bfc350d2f524-step/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_enDocType=CAD&p_File_Name=792XDXM4L-24D_3D.dxf&p_Doc_Ref=792XDXM4L-24D_3D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/se-article-792xdxm4l24d%3Anative-42edda9b0cd3090d86abcfd6-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 42edda9b0cd3090d86abcfd61d82a5a0c08d2f5d96206090358634f3a4b1bb99
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: Not acquired
 - Rights review: Publisher redistribution restrictions are retained. This original and its derived preview are not rehosted; the download is supplied directly by the manufacturer.
-- [Rights evidence](https://download.se.com/files?p_enDocType=CAD&p_File_Name=792XDXM4L-24D_3D.dxf&p_Doc_Ref=792XDXM4L-24D_3D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/se-article-792xdxm4l24d%3Anative-42edda9b0cd3090d86abcfd6-dxf/download?source=1)
 - [Rights evidence](https://www.se.com/au/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/us/en/about-us/legal/terms-of-use/)
 - [Rights evidence](https://www.se.com/uk/en/about-us/legal/terms-of-use/)

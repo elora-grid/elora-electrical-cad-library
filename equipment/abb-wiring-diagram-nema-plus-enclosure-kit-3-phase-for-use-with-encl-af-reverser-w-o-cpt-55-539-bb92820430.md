@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SQC912720D0201
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912720D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-reverser-w-o-cpt-55-539-bb92820430%3A77e5f63edf0a76f3f545/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-reverser-w-o-cpt-55-539-bb92820430/77e5f63edf0a76f3f545)
 - Redistribution: unknown
 - Original SHA-256: 77e5f63edf0a76f3f545ecb126b652bc3be6cb0e66c57f5806f9b287158f9e4b
@@ -141,9 +141,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:44:12Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912720D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-reverser-w-o-cpt-55-539-bb92820430%3A77e5f63edf0a76f3f545/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912720D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-reverser-w-o-cpt-55-539-bb92820430%3A77e5f63edf0a76f3f545/download?source=1)
 - Delivery: original; PDF; 423640 bytes
 - Delivery SHA-256: 77e5f63edf0a76f3f545ecb126b652bc3be6cb0e66c57f5806f9b287158f9e4b
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named FLUSH MOUNTED BLACK FLUSH CAPS PUSHBUTT
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: FLUSH MOUNTED BLACK FLUSH CAPS PUSHBUTTON 1NO SCREW CLAMP CP GREY ([source](https://www.se.com/us/en/download/document/MCADID0002181_3D-CAD/))
-- Source document: MCADID0002181\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002181_2D-front.dxf&p_Doc_Ref=MCADID0002181_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002181\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002181_3D-simplified.stp&p_Doc_Ref=MCADID0002181_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 41.2 × 54.3 × 36.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002181_3D-simplified.stp&p_Doc_Ref=MCADID0002181_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002181\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-1no-screw-clamp-cp-grey-7fb48c532c%3Ase-6d949e670460cdfdc009/download?source=1))
+- Source document: MCADID0002181\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-1no-screw-clamp-cp-grey-7fb48c532c%3Ase-078c408df06a2478093c/download?source=1))
+- Source-model envelope: 41.2 × 54.3 × 36.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-1no-screw-clamp-cp-grey-7fb48c532c%3Ase-078c408df06a2478093c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002181_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002181_2D-front.dxf&p_Doc_Ref=MCADID0002181_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-1no-screw-clamp-cp-grey-7fb48c532c%3Ase-6d949e670460cdfdc009/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-1no-screw-clamp-cp-grey-7fb48c532c/se-6d949e670460cdfdc009)
 - Redistribution: unknown
 - Original SHA-256: a0c0a89ac3e4dfd94a90fde569daad4c7503660e1bc69f35d8e9bacefbfa9523
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002181_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002181_2D-front.dxf&p_Doc_Ref=MCADID0002181_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-1no-screw-clamp-cp-grey-7fb48c532c%3Ase-6d949e670460cdfdc009/download?source=1)
 - Delivery: source-bundle; ZIP; 26966 bytes
 - Delivery SHA-256: 43a3fed222d4b21481ea47af62d1ae5fd1a02067d8fde3d6f04bdffbbfb10feb
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002181_3D-simplified.stp&p_Doc_Ref=MCADID0002181_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-1no-screw-clamp-cp-grey-7fb48c532c%3Ase-078c408df06a2478093c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-1no-screw-clamp-cp-grey-7fb48c532c/se-078c408df06a2478093c)
 - Redistribution: unknown
 - Original SHA-256: bf63713823a9aa5d08eec61e1c566e08d337743adbae0827b2afb00a69a9f7ed
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002181_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002181_3D-simplified.stp&p_Doc_Ref=MCADID0002181_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-black-flush-caps-pushbutton-1no-screw-clamp-cp-grey-7fb48c532c%3Ase-078c408df06a2478093c/download?source=1)
 - Delivery: source-bundle; ZIP; 753383 bytes
 - Delivery SHA-256: 97cebc8557cdf84691b7e42d1f0528849d4773275fe02506e6c4c37bbf21c801
 

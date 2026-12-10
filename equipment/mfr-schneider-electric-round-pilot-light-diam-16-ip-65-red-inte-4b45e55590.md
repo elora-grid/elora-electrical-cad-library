@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=xb6av4bb_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-diam-16-ip-65-red-inte-4b45e55590%3Anative-bbba1e5274ef0bba27a2bd75-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-round-pilot-light-diam-16-ip-65-red-inte-4b45e55590/native-bbba1e5274ef0bba27a2bd75-step)
 - Redistribution: unknown
 - Original SHA-256: bbba1e5274ef0bba27a2bd7597b8b618715406f4f7375c38b2e7c18703159f4f
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=xb6av4bb_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-diam-16-ip-65-red-inte-4b45e55590%3Anative-bbba1e5274ef0bba27a2bd75-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=xb6av4bb_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-round-pilot-light-diam-16-ip-65-red-inte-4b45e55590%3Anative-bbba1e5274ef0bba27a2bd75-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1061358 bytes
 - Delivery SHA-256: 8a251079ae0900c404f12f6906e072f26aaa5b5f0e53072dbd4b70b395317454
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named ReliaMod , Meter Module With Lever Bypa
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ReliaMod , Meter Module With Lever Bypass, RMS312140CHLBR ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0330&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1TQC1333E0330; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0330&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1TQC1333E0330; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliamod-meter-module-with-lever-bypass-rms312140chlbr-a5f5396afe%3Aabb-6c0ce94fe8df425a85d9/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0330&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliamod-meter-module-with-lever-bypass-rms312140chlbr-a5f5396afe%3Aabb-6c0ce94fe8df425a85d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-reliamod-meter-module-with-lever-bypass-rms312140chlbr-a5f5396afe/abb-6c0ce94fe8df425a85d9)
 - Redistribution: unknown
 - Original SHA-256: 0244727cfa97b05bdda36e08c0b20cbd0019fa42838d8c3df36b799cca26ed07
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0330&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0330&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reliamod-meter-module-with-lever-bypass-rms312140chlbr-a5f5396afe%3Aabb-6c0ce94fe8df425a85d9/download?source=1)
 - Delivery: original; PDF; 2259980 bytes
 - Delivery SHA-256: 0244727cfa97b05bdda36e08c0b20cbd0019fa42838d8c3df36b799cca26ed07
 

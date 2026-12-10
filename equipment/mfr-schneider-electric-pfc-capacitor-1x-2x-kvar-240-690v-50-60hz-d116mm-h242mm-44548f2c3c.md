@@ -35,9 +35,9 @@ Use the manufacturer configuration named PFC Capacitor, 1x/2x kvar - 240-690V - 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PFC Capacitor, 1x/2x kvar - 240-690V - 50/60Hz - d116mm h242mm ([source](https://www.se.com/us/en/download/document/MCADDE0000113_3D-CAD/))
-- Source document: MCADDE0000113\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000113_2D-front.dxf&p_Doc_Ref=MCADDE0000113_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000113\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000113_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000113_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 116.1 × 261.8 × 115.7 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000113_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000113_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000113\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pfc-capacitor-1x-2x-kvar-240-690v-50-60hz-d116mm-h242mm-44548f2c3c%3Ase-533cb570fcc76c16d933/download?source=1))
+- Source document: MCADDE0000113\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pfc-capacitor-1x-2x-kvar-240-690v-50-60hz-d116mm-h242mm-44548f2c3c%3Ase-221e794745ca534d7cff/download?source=1))
+- Source-model envelope: 116.1 × 261.8 × 115.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pfc-capacitor-1x-2x-kvar-240-690v-50-60hz-d116mm-h242mm-44548f2c3c%3Ase-221e794745ca534d7cff/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000113_3D-CAD/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000113_2D-front.dxf&p_Doc_Ref=MCADDE0000113_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pfc-capacitor-1x-2x-kvar-240-690v-50-60hz-d116mm-h242mm-44548f2c3c%3Ase-533cb570fcc76c16d933/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pfc-capacitor-1x-2x-kvar-240-690v-50-60hz-d116mm-h242mm-44548f2c3c/se-533cb570fcc76c16d933)
 - Redistribution: unknown
 - Original SHA-256: 72f613229ca9f7e0ccc1716e0447977615486342db23a996a5fdcca4ece6b5b1
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000113_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000113_2D-front.dxf&p_Doc_Ref=MCADDE0000113_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pfc-capacitor-1x-2x-kvar-240-690v-50-60hz-d116mm-h242mm-44548f2c3c%3Ase-533cb570fcc76c16d933/download?source=1)
 - Delivery: source-bundle; ZIP; 30794 bytes
 - Delivery SHA-256: bb85ad4a9e6909936d178cf2be1e98e915a3bb77c6c96072af0915e38d23a3a3
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000113_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000113_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pfc-capacitor-1x-2x-kvar-240-690v-50-60hz-d116mm-h242mm-44548f2c3c%3Ase-221e794745ca534d7cff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pfc-capacitor-1x-2x-kvar-240-690v-50-60hz-d116mm-h242mm-44548f2c3c/se-221e794745ca534d7cff)
 - Redistribution: unknown
 - Original SHA-256: e7f62b9de01017978515c1f51c19b4ab8a863301c4a9524b5da2b51200ccc7da
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000113_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000113_3D-simplified-ec.stp&p_Doc_Ref=MCADDE0000113_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pfc-capacitor-1x-2x-kvar-240-690v-50-60hz-d116mm-h242mm-44548f2c3c%3Ase-221e794745ca534d7cff/download?source=1)
 - Delivery: source-bundle; ZIP; 286041 bytes
 - Delivery SHA-256: 914740c14d2379ce7bce0c6a9b04c3f6fcaff28cd91f53eda7285e6a5afbf3e3
 

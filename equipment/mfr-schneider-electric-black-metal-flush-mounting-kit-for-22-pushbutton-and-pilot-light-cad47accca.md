@@ -36,9 +36,9 @@ Use the manufacturer configuration named Black metal flush mounting kit for Ø22
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Black metal flush mounting kit for Ø22 pushbutton and pilot light ([source](https://www.se.com/us/en/download/document/MCADID0002451_3D-CAD/))
-- Source document: MCADID0002451\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002451_2D-front.dxf&p_Doc_Ref=MCADID0002451_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002451\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002451_3D-simplified.stp&p_Doc_Ref=MCADID0002451_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.6 × 49.3 × 48.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002451_3D-simplified.stp&p_Doc_Ref=MCADID0002451_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002451\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-metal-flush-mounting-kit-for-22-pushbutton-and-pilot-light-cad47accca%3Ase-d57332d4efceb5e4a383/download?source=1))
+- Source document: MCADID0002451\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-metal-flush-mounting-kit-for-22-pushbutton-and-pilot-light-cad47accca%3Ase-ea62dab60140ca91a94c/download?source=1))
+- Source-model envelope: 36.6 × 49.3 × 48.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-metal-flush-mounting-kit-for-22-pushbutton-and-pilot-light-cad47accca%3Ase-ea62dab60140ca91a94c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002451_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002451_2D-front.dxf&p_Doc_Ref=MCADID0002451_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-metal-flush-mounting-kit-for-22-pushbutton-and-pilot-light-cad47accca%3Ase-d57332d4efceb5e4a383/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-metal-flush-mounting-kit-for-22-pushbutton-and-pilot-light-cad47accca/se-d57332d4efceb5e4a383)
 - Redistribution: unknown
 - Original SHA-256: 18d2720af8140df5cf6c52215e4f839d8b10e48ff1b919bba6ceb7539401987b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002451_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002451_2D-front.dxf&p_Doc_Ref=MCADID0002451_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-metal-flush-mounting-kit-for-22-pushbutton-and-pilot-light-cad47accca%3Ase-d57332d4efceb5e4a383/download?source=1)
 - Delivery: original; DXF; 61550 bytes
 - Delivery SHA-256: 18d2720af8140df5cf6c52215e4f839d8b10e48ff1b919bba6ceb7539401987b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002451_3D-simplified.stp&p_Doc_Ref=MCADID0002451_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-metal-flush-mounting-kit-for-22-pushbutton-and-pilot-light-cad47accca%3Ase-ea62dab60140ca91a94c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-metal-flush-mounting-kit-for-22-pushbutton-and-pilot-light-cad47accca/se-ea62dab60140ca91a94c)
 - Redistribution: unknown
 - Original SHA-256: 19bd1341726124e87ba3e5ab9b15eef6ba63a4471c984817fcaee94ec52b19d5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002451_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002451_3D-simplified.stp&p_Doc_Ref=MCADID0002451_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-metal-flush-mounting-kit-for-22-pushbutton-and-pilot-light-cad47accca%3Ase-ea62dab60140ca91a94c/download?source=1)
 - Delivery: source-bundle; ZIP; 77101 bytes
 - Delivery SHA-256: f69d42b6f29ee67f1b247cf31e370ce5deb1a28f594ca824e8544b2a3199b6e7
 

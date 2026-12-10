@@ -2,7 +2,7 @@
 
 Eaton M22-CKC10 — Contact element, Cage Clamp, Base fixing, 1 N/O, 24 V 3 A, 220 V 230 V 240 V 6 A. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216386) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216386.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216386.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216386) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216386.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-216386.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216386)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 216386 ([source](https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad_files_001.zip))
-- Manufacturer type: M22-CKC10 ([source](https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad_files_001.zip))
+- Manufacturer reference: 216386 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216386))
+- Manufacturer type: M22-CKC10 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216386))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216386))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-contact-blocks-mcad-3d-models-m22-ckc10.stp to place the original soli
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/dbe0a365-b422-4a05-a420-1e96008c7683/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216386)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-ckc10.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216386%3Anative-79dbc7c6825a3790c237a142-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-216386/native-79dbc7c6825a3790c237a142-step)
 - Redistribution: unknown
 - Original SHA-256: 79dbc7c6825a3790c237a142f55ff6bd2fcf01a5f1f5d6d7573d4f0bcad7b115
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-ckc10.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216386%3Anative-79dbc7c6825a3790c237a142-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp02/eaton-contact-blocks-mcad-3d-models-m22-ckc10.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216386%3Anative-79dbc7c6825a3790c237a142-step/download?source=1)
 - Delivery: source-bundle; ZIP; 59039 bytes
 - Delivery SHA-256: 3bd2a089c5776be2e8d33bac69033b2cbde1a0c2394fdda0356a0a22ec95c8fa
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-cage-boden.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216386%3Anative-6ba4a11fe5b2e066ed3a4af0-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-216386/native-6ba4a11fe5b2e066ed3a4af0-dwg)
 - Redistribution: unknown
 - Original SHA-256: 6ba4a11fe5b2e066ed3a4af0a1e7770ffc1a80e3136f6239aea9bdc1e76757a5
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-cage-boden.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216386%3Anative-6ba4a11fe5b2e066ed3a4af0-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-contact-blocks-mcad-drawings-kontakt-cage-boden.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-216386%3Anative-6ba4a11fe5b2e066ed3a4af0-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 371330 bytes
 - Delivery SHA-256: ded3d4276197ea3bc406fddbc9b8ad4876d016e2c23f331c29c2580e2e480876
 

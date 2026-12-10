@@ -41,16 +41,16 @@ The supplied configuration is “10LYJ281\_26.43”. Keep those frame, mounting 
 - Source configurations grouped on this page: 10LYJ281\_26.43; 10LYJ281: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 10LYJ281\_26.43; 10LYJ281 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Motor drawing designation (10LYJ281): HORZ TEFC 284-6TSC W/STEEL FAN COVER & INT SH GND ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Drawing views (10LYJ281.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 10LYJ281 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 10LYJ281\_26.43; 10LYJ281 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 10LYJ281\_26.43; 10LYJ281 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 10LYJ281\_26.43; 10LYJ281 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
+- Motor drawing designation (10LYJ281): HORZ TEFC 284-6TSC W/STEEL FAN COVER & INT SH GND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ad26dd6ada7190093316a/download?source=1))
+- Drawing views (10LYJ281.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ad26dd6ada7190093316a/download?source=1))
+- Manufacturer reference: 10LYJ281 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ad26dd6ada7190093316a/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ad26dd6ada7190093316a/download?source=1))
+- Manufacturer reference: 10LYJ281\_26.43; 10LYJ281 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ac60233d264c312d5ba80/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ac60233d264c312d5ba80/download?source=1))
+- Manufacturer reference: 10LYJ281\_26.43; 10LYJ281 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3A8a22e10fb47638ab2d05/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3A8a22e10fb47638ab2d05/download?source=1))
+- Manufacturer reference: 10LYJ281\_26.43; 10LYJ281 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3A1c4a3e35055416093415/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3A1c4a3e35055416093415/download?source=1))
 
 ## What the equipment does
 
@@ -151,7 +151,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 10LYJ281
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ad26dd6ada7190093316a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf/d26dd6ada7190093316a)
 - Redistribution: unknown
 - Original SHA-256: d26dd6ada7190093316a12c077e2cb055a7067392398280062a68f1f037ab3e8
@@ -160,9 +160,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:37:16Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ad26dd6ada7190093316a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ad26dd6ada7190093316a/download?source=1)
 - Delivery: original; PDF; 171996 bytes
 - Delivery SHA-256: d26dd6ada7190093316a12c077e2cb055a7067392398280062a68f1f037ab3e8
 
@@ -170,7 +170,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 10LYJ281\_26.43
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ac60233d264c312d5ba80/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf/c60233d264c312d5ba80)
 - Redistribution: unknown
 - Original SHA-256: c60233d264c312d5ba80bbb71e0e71c5fb9986d063c9bd3f15de0af77a36f046
@@ -179,9 +179,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T03:59:59Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ac60233d264c312d5ba80/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Ac60233d264c312d5ba80/download?source=1)
 - Delivery: original; IGS; 32741616 bytes
 - Delivery SHA-256: c60233d264c312d5ba80bbb71e0e71c5fb9986d063c9bd3f15de0af77a36f046
 
@@ -189,7 +189,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 10LYJ281\_26.43
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3A8a22e10fb47638ab2d05/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf/8a22e10fb47638ab2d05)
 - Redistribution: unknown
 - Original SHA-256: 8a22e10fb47638ab2d054e0c5a4b5c610368e363b811ce23d59394e869be8c1e
@@ -198,9 +198,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3A8a22e10fb47638ab2d05/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3A8a22e10fb47638ab2d05/download?source=1)
 - Delivery: original; SAT; 20216753 bytes
 - Delivery SHA-256: 8a22e10fb47638ab2d054e0c5a4b5c610368e363b811ce23d59394e869be8c1e
 
@@ -208,7 +208,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 10LYJ281\_26.43
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3A1c4a3e35055416093415/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf/1c4a3e35055416093415)
 - Redistribution: unknown
 - Original SHA-256: 1c4a3e35055416093415647982f220db60a1c6b200d8dfeb46c0732352763e21
@@ -217,9 +217,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:16Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3A1c4a3e35055416093415/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3A1c4a3e35055416093415/download?source=1)
 - Delivery: original; SLDPRT; 6154336 bytes
 - Delivery SHA-256: 1c4a3e35055416093415647982f220db60a1c6b200d8dfeb46c0732352763e21
 
@@ -227,7 +227,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 10LYJ281\_26.43, revision C. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ281_26.43&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-10lyj281-26-43-dwg-2d-autocad-dwg-2000-d800269ebf%3Aofficial-dxf-1d75dfd6af98d8bcf809/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

@@ -38,8 +38,8 @@ OT400U12C, OT400U12CP, transfer switch, transfer switches
 
 - Manufacturer configuration: OT400U12C, OT400U12CP, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT400U12C ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT400U12C.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 220 × 202.5 × 251 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT400U12C.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot400u12c-3b40cdfce4%3Aabb-cad7c97614a2fa25a6b6/download?source=1))
+- Source-model envelope: 220 × 202.5 × 251 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot400u12c-3b40cdfce4%3Aabb-cad7c97614a2fa25a6b6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot400u12c-3b40cdfce4%3Aabb-cad7c97614a2fa25a6b6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot400u12c-3b40cdfce4/abb-cad7c97614a2fa25a6b6)
 - Redistribution: unknown
 - Original SHA-256: ff33f5242dc56947e43ef527f9d6b624a3db855787d1fc378dba4bffc98ce524
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT400U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT400U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot400u12c-3b40cdfce4%3Aabb-cad7c97614a2fa25a6b6/download?source=1)
 - Delivery: source-bundle; ZIP; 265811 bytes
 - Delivery SHA-256: 4ef1ba97412757f52046d059fe615d3427ef3bb438ec601a3b8306456c22bf21
 

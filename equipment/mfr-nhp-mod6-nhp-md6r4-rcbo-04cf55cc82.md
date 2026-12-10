@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6R4-RCBO-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6r4-rcbo-04cf55cc82%3Anative-d06d35f2874b1537d1fbe1da-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6r4-rcbo-04cf55cc82/native-d06d35f2874b1537d1fbe1da-dwg)
 - Redistribution: unknown
 - Original SHA-256: d06d35f2874b1537d1fbe1da219c9e55db17a612c35523e81888714d56d9346f
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6R4-RCBO-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6r4-rcbo-04cf55cc82%3Anative-d06d35f2874b1537d1fbe1da-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10041/NHP-MD6R4-RCBO-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6r4-rcbo-04cf55cc82%3Anative-d06d35f2874b1537d1fbe1da-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 440898 bytes
 - Delivery SHA-256: 5bcb226360fd3624c47244ea91e22b84de48a68ec5c6e12eab511de4be1a52de
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6R4-RCBO-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6r4-rcbo-04cf55cc82%3Anative-ac508e1ce4d35646e13226ef-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nhp-mod6-nhp-md6r4-rcbo-04cf55cc82/native-ac508e1ce4d35646e13226ef-step)
 - Redistribution: unknown
 - Original SHA-256: ac508e1ce4d35646e13226ef644dae45e151b7c7090bed1f8bc4cceeb84f6ff2
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NHP
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6R4-RCBO-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6r4-rcbo-04cf55cc82%3Anative-ac508e1ce4d35646e13226ef-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10042/NHP-MD6R4-RCBO-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nhp-mod6-nhp-md6r4-rcbo-04cf55cc82%3Anative-ac508e1ce4d35646e13226ef-step/download?source=1)
 - Delivery: source-bundle; ZIP; 8736396 bytes
 - Delivery SHA-256: dd5012f191f90815b4b42b118c7d166395116e629a67a267fa2ed319dccee5a4
 

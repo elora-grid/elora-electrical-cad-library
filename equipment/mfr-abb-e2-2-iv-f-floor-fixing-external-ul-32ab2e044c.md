@@ -38,8 +38,8 @@ E2.2 3D Drawing Emax 2 UL
 
 - Manufacturer configuration: E2.2 3D Drawing Emax 2 UL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E2.2 IV F FLOOR FIXING EXTERNAL - UL ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001336R0125; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 440 × 200 × 10 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001336R0125; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1))
+- Source-model envelope: 440 × 200 × 10 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c/abb-53c61cddbad4de652156)
 - Redistribution: unknown
 - Original SHA-256: 971143e50a8d1e4e19f603d9192cb27da5901ee28754b1ab7724ce209a09694c
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1)
 - Delivery: original; STEP; 21196 bytes
 - Delivery SHA-256: 971143e50a8d1e4e19f603d9192cb27da5901ee28754b1ab7724ce209a09694c
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0125.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 971143e50a8d1e4e19f603d9192cb27da5901ee28754b1ab7724ce209a09694c
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1)
 - Delivery: converted; DXF; 29883 bytes
 - Delivery SHA-256: c971a702b47ddfb297938efc73bbcaa136585d2daa3548c74f32a5ed01caae44
 
@@ -141,7 +141,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: 3MF
 - Purpose: mesh converted from 1SDH001336R0125.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 971143e50a8d1e4e19f603d9192cb27da5901ee28754b1ab7724ce209a09694c
@@ -152,7 +152,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1)
 - Delivery: converted; 3MF; 29365 bytes
 - Delivery SHA-256: 14b43945332cb12190bf6629441129bba2553024c677506ff83db2b931c6ba08
 
@@ -160,7 +160,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: brep solid converted from 1SDH001336R0125.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 971143e50a8d1e4e19f603d9192cb27da5901ee28754b1ab7724ce209a09694c
@@ -171,7 +171,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1)
 - Delivery: converted; IGES; 47061 bytes
 - Delivery SHA-256: 03d46eb9f30f6205b20aa4bb2176210c5ad5626f8a6e9bf59b28b7194ca08fb8
 
@@ -179,7 +179,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STL
 - Purpose: mesh converted from 1SDH001336R0125.stp.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 971143e50a8d1e4e19f603d9192cb27da5901ee28754b1ab7724ce209a09694c
@@ -190,7 +190,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e2-2-iv-f-floor-fixing-external-ul-32ab2e044c%3Aabb-53c61cddbad4de652156/download?source=1)
 - Delivery: converted; STL; 102284 bytes
 - Delivery SHA-256: 7256c2b2dda36414975dbd77a0c0c4863ddb8eb7086cfc579e68a36a8004de78
 

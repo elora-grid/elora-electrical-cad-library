@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Enclosed starters - LE3D…7 ENCL
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Enclosed starters - LE3D…7 ENCLOS S-D 1S ([source](https://www.se.com/us/en/download/document/LE3D09P7_3D-CAD/))
-- Source document: LE3D09P7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LE3D09P7_2D-front.dxf&p_Doc_Ref=LE3D09P7_3D-CAD&p_enDocType=CAD))
-- Source document: LE3D09P7\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LE3D09P7_3D-simplified.stp&p_Doc_Ref=LE3D09P7_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 186.5 × 348 × 180.6 mm ([source](https://download.se.com/files?p_File_Name=LE3D09P7_3D-simplified.stp&p_Doc_Ref=LE3D09P7_3D-CAD&p_enDocType=CAD))
+- Source document: LE3D09P7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le3d-7-enclos-s-d-1s-a7be414fce%3Ase-59e9b68571c3fc94b02e/download?source=1))
+- Source document: LE3D09P7\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le3d-7-enclos-s-d-1s-a7be414fce%3Ase-366fd366ba3b90f787c4/download?source=1))
+- Source-model envelope: 186.5 × 348 × 180.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le3d-7-enclos-s-d-1s-a7be414fce%3Ase-366fd366ba3b90f787c4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LE3D09P7_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LE3D09P7_2D-front.dxf&p_Doc_Ref=LE3D09P7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le3d-7-enclos-s-d-1s-a7be414fce%3Ase-59e9b68571c3fc94b02e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-enclosed-starters-le3d-7-enclos-s-d-1s-a7be414fce/se-59e9b68571c3fc94b02e)
 - Redistribution: unknown
 - Original SHA-256: 929e65017f7f37d8aec4953c54bdc8e5a4823072bd0192a82db2271630fee118
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LE3D09P7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LE3D09P7_2D-front.dxf&p_Doc_Ref=LE3D09P7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le3d-7-enclos-s-d-1s-a7be414fce%3Ase-59e9b68571c3fc94b02e/download?source=1)
 - Delivery: original; DXF; 26719 bytes
 - Delivery SHA-256: 929e65017f7f37d8aec4953c54bdc8e5a4823072bd0192a82db2271630fee118
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LE3D09P7_3D-simplified.stp&p_Doc_Ref=LE3D09P7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le3d-7-enclos-s-d-1s-a7be414fce%3Ase-366fd366ba3b90f787c4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-enclosed-starters-le3d-7-enclos-s-d-1s-a7be414fce/se-366fd366ba3b90f787c4)
 - Redistribution: unknown
 - Original SHA-256: 49d8a455e33eeb79cf23ddf68ed74b3054d1270a2ce8f222b1e107eeab4f8919
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LE3D09P7_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LE3D09P7_3D-simplified.stp&p_Doc_Ref=LE3D09P7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-enclosed-starters-le3d-7-enclos-s-d-1s-a7be414fce%3Ase-366fd366ba3b90f787c4/download?source=1)
 - Delivery: source-bundle; ZIP; 73222 bytes
 - Delivery SHA-256: ad2ee96e7f49dd6caa4572999f847ea66e9855035f8eec4a7bd3a4f5606ee184
 

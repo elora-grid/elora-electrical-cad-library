@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MK9962N-82-61.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/timers.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mk9962n-82-61-dd8fa793c83a%3Acad-mk9962n-82-61-dwg-77e715beb47a6c/download?source=1)
 - Archive member: Relays and Timers/Timers and Sockets/MK9962N-82-61.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

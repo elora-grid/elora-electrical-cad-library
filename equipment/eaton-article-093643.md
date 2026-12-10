@@ -2,7 +2,7 @@
 
 Eaton T5B-2-171/E — Step switches, T5B, 63 A, flush mounting, 2 contact unit(s), Contacts: 3, 45 °, maintained, With 0 (Off) position, 0-3, Design number 171. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-093643) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-093643.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-093643.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-093643) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-093643.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-093643.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-093643)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 093643 ([source](https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad_files_001.zip))
-- Manufacturer type: T5B-2-171/E ([source](https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad_files_001.zip))
+- Manufacturer reference: 093643 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-093643))
+- Manufacturer type: T5B-2-171/E ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-093643))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-093643))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use t5(b)\_2\_e.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/03f3d44a-8929-4d49-942f-3aa957b36911/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-093643)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_2_e.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-093643%3Anative-baa0837415b551a585d32891-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-093643/native-baa0837415b551a585d32891-step)
 - Redistribution: unknown
 - Original SHA-256: baa0837415b551a585d32891276cb4d8dccf264bf3325ef27c7c291be0138e20
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_2_e.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-093643%3Anative-baa0837415b551a585d32891-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/t5(b)_2_e.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-093643%3Anative-baa0837415b551a585d32891-step/download?source=1)
 - Delivery: source-bundle; ZIP; 582160 bytes
 - Delivery SHA-256: 40bf4323684fcf8d8a278aac98e4fcdfbf48b9e6dc326cca0591b20800d43978
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t5-b-2-e.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-093643%3Anative-777525767cecf93e86dbe81b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-093643/native-777525767cecf93e86dbe81b-dwg)
 - Redistribution: unknown
 - Original SHA-256: 777525767cecf93e86dbe81b958e38f5bd4661949fb696f8cb72877104fb6cb5
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t5-b-2-e.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-093643%3Anative-777525767cecf93e86dbe81b-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cam-switches-mcad-drawings-t5-b-2-e.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-093643%3Anative-777525767cecf93e86dbe81b-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 666650 bytes
 - Delivery SHA-256: c69b9825eb0d67e96e17564cd4e51191f6246c38b756549e1986e122bd50d6b5
 

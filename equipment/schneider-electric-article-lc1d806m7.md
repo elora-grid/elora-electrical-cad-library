@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://media.distributordatasolutions.com/schneider2/2020q3/documents/283a8283b2d7c5d6819a7da02460e16bced02d04.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d806m7%3Anative-646aef302c14637324b71c63-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d806m7/native-646aef302c14637324b71c63-pdf)
 - Redistribution: unknown
 - Original SHA-256: 646aef302c14637324b71c637ccf01284b515909c2c2c31dc3ed1652576adb6e
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/ie/en/product/LC1D806M7/contactor-tesys-deca-3p3no-ac3-ac3e-440v-80a-220v-ac-50-60hz-coil-lugsring-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider2/2020q3/documents/283a8283b2d7c5d6819a7da02460e16bced02d04.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d806m7%3Anative-646aef302c14637324b71c63-pdf/download?source=1)
 - [Rights evidence](https://www.se.com/ie/en/product/LC1D806M7/contactor-tesys-deca-3p3no-ac3-ac3e-440v-80a-220v-ac-50-60hz-coil-lugsring-terminals/)
 - Delivery: original; PDF; 16137 bytes
 - Delivery SHA-256: 646aef302c14637324b71c637ccf01284b515909c2c2c31dc3ed1652576adb6e

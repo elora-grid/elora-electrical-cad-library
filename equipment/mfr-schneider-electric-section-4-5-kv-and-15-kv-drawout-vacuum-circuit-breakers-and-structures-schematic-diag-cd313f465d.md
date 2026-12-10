@@ -34,7 +34,7 @@ Use the manufacturer configuration named Section 4 - 5 kV and 15 kV Drawout Vacu
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Section 4 - 5 kV and 15 kV Drawout Vacuum Circuit Breakers and Structures---Schematic Diagram - VR Breaker 5 kV and 15 kV ([source](https://www.se.com/us/en/download/document/46040-651/))
-- Source document: 46040-651; revision 1.3 ([source](https://download.se.com/files?p_File_Name=46040-651.dxf&p_Doc_Ref=46040-651&p_enDocType=CAD))
+- Source document: 46040-651; revision 1.3 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-section-4-5-kv-and-15-kv-drawout-vacuum-circuit-breakers-and-structures-schematic-diag-cd313f465d%3Ase-31215d5ada97c2380196/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=46040-651.dxf&p_Doc_Ref=46040-651&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-section-4-5-kv-and-15-kv-drawout-vacuum-circuit-breakers-and-structures-schematic-diag-cd313f465d%3Ase-31215d5ada97c2380196/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-section-4-5-kv-and-15-kv-drawout-vacuum-circuit-breakers-and-structures-schematic-diag-cd313f465d/se-31215d5ada97c2380196)
 - Redistribution: unknown
 - Original SHA-256: 53b7e1315dff8a2ea5ae3d8d8a544db0d8711db1261beff01b222f6701f3d326
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/46040-651/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=46040-651.dxf&p_Doc_Ref=46040-651&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-section-4-5-kv-and-15-kv-drawout-vacuum-circuit-breakers-and-structures-schematic-diag-cd313f465d%3Ase-31215d5ada97c2380196/download?source=1)
 - Delivery: source-bundle; ZIP; 94119 bytes
 - Delivery SHA-256: 1c2534a694c31c0eddcedf4f49febad11d13994cdbefdf77f632fe2b20d9768a
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/HMS-Anybus-Communicator-EtherIP-to-PROFIBUS-DP-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af%3Anative-9738a75320f9ee95f755829f-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af/native-9738a75320f9ee95f755829f-dxf)
 - Redistribution: unknown
 - Original SHA-256: 9738a75320f9ee95f755829f8f57b556c750f48a4cc6d5838c9c2a67d6a9f157
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Anybus
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/HMS-Anybus-Communicator-EtherIP-to-PROFIBUS-DP-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af%3Anative-9738a75320f9ee95f755829f-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/HMS-Anybus-Communicator-EtherIP-to-PROFIBUS-DP-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af%3Anative-9738a75320f9ee95f755829f-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 583491 bytes
 - Delivery SHA-256: e027c9f6ab4117ea9a1982d925649f0ef2ccc4dbd253b8678f1d4bc74bd856da
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/HMS-Anybus-Communicator-EtherIP-to-PROFIBUS-DP-STEP-3D-CAD-Block.step)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af%3Anative-f0da34bb196c054fd5f4df59-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af/native-f0da34bb196c054fd5f4df59-step)
 - Redistribution: unknown
 - Original SHA-256: f0da34bb196c054fd5f4df592a45e701b9c2ff1a679434574048fcf8bd76b066
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Anybus
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/HMS-Anybus-Communicator-EtherIP-to-PROFIBUS-DP-STEP-3D-CAD-Block.step)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af%3Anative-f0da34bb196c054fd5f4df59-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/HMS-Anybus-Communicator-EtherIP-to-PROFIBUS-DP-STEP-3D-CAD-Block.step)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af%3Anative-f0da34bb196c054fd5f4df59-step/download?source=1)
 - Delivery: source-bundle; ZIP; 10752999 bytes
 - Delivery SHA-256: 32d2e7d10aea59fd4b6f6ed35fcd37fdc728bd22a38e630ad66f019de269d33e
 

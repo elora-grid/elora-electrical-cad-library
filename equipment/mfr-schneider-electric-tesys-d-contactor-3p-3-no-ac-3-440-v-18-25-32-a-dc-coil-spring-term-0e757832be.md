@@ -40,9 +40,9 @@ Use the manufacturer configuration named TeSys D contactor - 3P(3 NO) - AC-3 - \
 
 - Manufacturer drawing identity: TeSys D contactor - 3P(3 NO) - AC-3 - \<= 440 V 18 25 32 A -DC coil - spring term ([source](https://www.se.com/us/en/download/document/MCADPP0003715_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPP0003715_3D-CAD/))
-- Source document: MCADPP0003715\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003715_2D-front.dxf&p_Doc_Ref=MCADPP0003715_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003716\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003716_3D-simplified.stp&p_Doc_Ref=MCADPP0003716_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 98.8 × 101.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003716_3D-simplified.stp&p_Doc_Ref=MCADPP0003716_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003715\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3p-3-no-ac-3-440-v-18-25-32-a-dc-coil-spring-term-0e757832be%3Ase-364aeb26eb29c577a4ab/download?source=1))
+- Source document: MCADPP0003716\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3p-3-no-ac-3-440-v-18-25-32-a-dc-coil-spring-term-0e757832be%3Ase-9b714e3b963d398710b5/download?source=1))
+- Source-model envelope: 44.8 × 98.8 × 101.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3p-3-no-ac-3-440-v-18-25-32-a-dc-coil-spring-term-0e757832be%3Ase-9b714e3b963d398710b5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003715_3D-CAD/))
 
 ## What the equipment does
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003715_2D-front.dxf&p_Doc_Ref=MCADPP0003715_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3p-3-no-ac-3-440-v-18-25-32-a-dc-coil-spring-term-0e757832be%3Ase-364aeb26eb29c577a4ab/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-3p-3-no-ac-3-440-v-18-25-32-a-dc-coil-spring-term-0e757832be/se-364aeb26eb29c577a4ab)
 - Redistribution: unknown
 - Original SHA-256: 898848f9411d3598838ea57a05cf548ffdee73375cfada6cbfe67b781e2ec6a5
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003715_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003715_2D-front.dxf&p_Doc_Ref=MCADPP0003715_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3p-3-no-ac-3-440-v-18-25-32-a-dc-coil-spring-term-0e757832be%3Ase-364aeb26eb29c577a4ab/download?source=1)
 - Delivery: original; DXF; 65697 bytes
 - Delivery SHA-256: 898848f9411d3598838ea57a05cf548ffdee73375cfada6cbfe67b781e2ec6a5
 
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003716_3D-simplified.stp&p_Doc_Ref=MCADPP0003716_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3p-3-no-ac-3-440-v-18-25-32-a-dc-coil-spring-term-0e757832be%3Ase-9b714e3b963d398710b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-3p-3-no-ac-3-440-v-18-25-32-a-dc-coil-spring-term-0e757832be/se-9b714e3b963d398710b5)
 - Redistribution: unknown
 - Original SHA-256: 6bb10fc200f102d5ac1a1e3e0fcb6fec48bfa71083d958f2e2d79d5f17b062d0
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003716_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003716_3D-simplified.stp&p_Doc_Ref=MCADPP0003716_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-3p-3-no-ac-3-440-v-18-25-32-a-dc-coil-spring-term-0e757832be%3Ase-9b714e3b963d398710b5/download?source=1)
 - Delivery: source-bundle; ZIP; 90702 bytes
 - Delivery SHA-256: 9e163d3d79703010aef2773f43fbe2c0c097c25857b03094d72c59af606f346d
 

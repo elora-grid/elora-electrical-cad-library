@@ -40,8 +40,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Manufacturer configuration: .STP FILE FOR: RCOV\_3200A-3P\_top-bot ([source](https://www.se.com/us/en/download/document/RCOV_3200A-3P_top-bot/))
 - Manufacturer drawing identity: RCOV TOP\_BOTTOM MASTERPACT MTZ2 3200 A 3P ([source](https://www.se.com/us/en/download/document/RCOV_3200A-3P_top-bot/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/RCOV_3200A-3P_top-bot/))
-- Source document: RCOV\_3200A-3P\_top-bot; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=RCOV_3200A-3P_top-bot&p_enDocType=CAD))
-- Source-model envelope: 417.4 × 394.2 × 214.3 mm ([source](https://download.se.com/files?p_Doc_Ref=RCOV_3200A-3P_top-bot&p_enDocType=CAD))
+- Source document: RCOV\_3200A-3P\_top-bot; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-3200-a-3p-ed930ec7db%3Ase-57f0658b7c136285eb93/download?source=1))
+- Source-model envelope: 417.4 × 394.2 × 214.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-3200-a-3p-ed930ec7db%3Ase-57f0658b7c136285eb93/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RCOV_3200A-3P_top-bot/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=RCOV_3200A-3P_top-bot&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-3200-a-3p-ed930ec7db%3Ase-57f0658b7c136285eb93/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-3200-a-3p-ed930ec7db/se-57f0658b7c136285eb93)
 - Redistribution: unknown
 - Original SHA-256: 4d25f62c3b37fc65de7bf07050d6482ff7e2bfcb4c490985452278611fff6b96
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RCOV_3200A-3P_top-bot/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=RCOV_3200A-3P_top-bot&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-3200-a-3p-ed930ec7db%3Ase-57f0658b7c136285eb93/download?source=1)
 - Delivery: source-bundle; ZIP; 183155 bytes
 - Delivery SHA-256: 4d219a8f5e836e397a05f598a80a0b13fc2d72914a2cffba24c69541196dec67
 

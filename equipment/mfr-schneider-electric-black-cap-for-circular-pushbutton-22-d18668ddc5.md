@@ -36,9 +36,9 @@ Use the manufacturer configuration named black cap for circular pushbutton Ø22.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: black cap for circular pushbutton Ø22 ([source](https://www.se.com/us/en/download/document/MCADID0002804_3D-CAD/))
-- Source document: MCADID0002804\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002804_2D-front.dxf&p_Doc_Ref=MCADID0002804_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002804\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002804_3D-simplified.stp&p_Doc_Ref=MCADID0002804_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 24.7 × 12.5 × 24.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002804_3D-simplified.stp&p_Doc_Ref=MCADID0002804_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002804\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-for-circular-pushbutton-22-d18668ddc5%3Ase-052e8865318536fae735/download?source=1))
+- Source document: MCADID0002804\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-for-circular-pushbutton-22-d18668ddc5%3Ase-9336a3c5d83d1e17faca/download?source=1))
+- Source-model envelope: 24.7 × 12.5 × 24.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-for-circular-pushbutton-22-d18668ddc5%3Ase-9336a3c5d83d1e17faca/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002804_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002804_2D-front.dxf&p_Doc_Ref=MCADID0002804_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-for-circular-pushbutton-22-d18668ddc5%3Ase-052e8865318536fae735/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-cap-for-circular-pushbutton-22-d18668ddc5/se-052e8865318536fae735)
 - Redistribution: unknown
 - Original SHA-256: 8a93a445dd77e576c55badeacb388456113d13fefc99e628ce95fac95ba7b840
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002804_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002804_2D-front.dxf&p_Doc_Ref=MCADID0002804_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-for-circular-pushbutton-22-d18668ddc5%3Ase-052e8865318536fae735/download?source=1)
 - Delivery: original; DXF; 25061 bytes
 - Delivery SHA-256: 8a93a445dd77e576c55badeacb388456113d13fefc99e628ce95fac95ba7b840
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002804_3D-simplified.stp&p_Doc_Ref=MCADID0002804_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-for-circular-pushbutton-22-d18668ddc5%3Ase-9336a3c5d83d1e17faca/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-black-cap-for-circular-pushbutton-22-d18668ddc5/se-9336a3c5d83d1e17faca)
 - Redistribution: unknown
 - Original SHA-256: c92d6f6167e1ddcf4fff1c9e6d85fcddd11e28e962cbdbf50050c6dd5e05e9bd
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002804_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002804_3D-simplified.stp&p_Doc_Ref=MCADID0002804_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-black-cap-for-circular-pushbutton-22-d18668ddc5%3Ase-9336a3c5d83d1e17faca/download?source=1)
 - Delivery: source-bundle; ZIP; 24890 bytes
 - Delivery SHA-256: 2c5b234d620a73030f83f6e11a5234f67ff8ec9828a733036f84fe56f4ba07ca
 

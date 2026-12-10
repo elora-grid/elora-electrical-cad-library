@@ -38,9 +38,9 @@ Use the manufacturer configuration named XB4BA42 flush pushbutton.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XB4BA42 flush pushbutton ([source](https://www.se.com/us/en/download/document/XB4BA42_3DCAD/))
-- Source document: XB4BA42\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XB4BA42_2D-front.dxf&p_Doc_Ref=XB4BA42_3DCAD&p_enDocType=CAD))
-- Source document: XB4BA42\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XB4BA42.STEP&p_Doc_Ref=XB4BA42_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 45.5 × 52.1 mm ([source](https://download.se.com/files?p_File_Name=XB4BA42.STEP&p_Doc_Ref=XB4BA42_3DCAD&p_enDocType=CAD))
+- Source document: XB4BA42\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4ba42-flush-pushbutton-c17abb745d%3Ase-e24d330ee1842aa3d672/download?source=1))
+- Source document: XB4BA42\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4ba42-flush-pushbutton-c17abb745d%3Ase-3e2d7bbe7a2afaf65c68/download?source=1))
+- Source-model envelope: 29.9 × 45.5 × 52.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4ba42-flush-pushbutton-c17abb745d%3Ase-3e2d7bbe7a2afaf65c68/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB4BA42_3DCAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XB4BA42_2D-front.dxf&p_Doc_Ref=XB4BA42_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4ba42-flush-pushbutton-c17abb745d%3Ase-e24d330ee1842aa3d672/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xb4ba42-flush-pushbutton-c17abb745d/se-e24d330ee1842aa3d672)
 - Redistribution: unknown
 - Original SHA-256: 0452fb7304f50ebfdb80275bf07c799d03c1fcfe5fb4cb9f3cade350faa2179a
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB4BA42_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XB4BA42_2D-front.dxf&p_Doc_Ref=XB4BA42_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4ba42-flush-pushbutton-c17abb745d%3Ase-e24d330ee1842aa3d672/download?source=1)
 - Delivery: original; DXF; 48950 bytes
 - Delivery SHA-256: 0452fb7304f50ebfdb80275bf07c799d03c1fcfe5fb4cb9f3cade350faa2179a
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XB4BA42.STEP&p_Doc_Ref=XB4BA42_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4ba42-flush-pushbutton-c17abb745d%3Ase-3e2d7bbe7a2afaf65c68/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xb4ba42-flush-pushbutton-c17abb745d/se-3e2d7bbe7a2afaf65c68)
 - Redistribution: unknown
 - Original SHA-256: 0fcdbe31980f8dbc96933a89a84c5519712964f8669698d2d6958e5f7525852f
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB4BA42_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XB4BA42.STEP&p_Doc_Ref=XB4BA42_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4ba42-flush-pushbutton-c17abb745d%3Ase-3e2d7bbe7a2afaf65c68/download?source=1)
 - Delivery: source-bundle; ZIP; 358860 bytes
 - Delivery SHA-256: cb5fd7fcdbefd4d3256f1261a97f7d05c85c0d459c54415675c1465aba9cd04a
 

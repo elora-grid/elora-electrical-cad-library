@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.mennekes.de/fileadmin/products_media/medien_sge2/cad_daten/stp/amtron_twincharge_t2.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-151632402%3Anative-a58cbf564a2fb25bb83395d8-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-151632402/native-a58cbf564a2fb25bb83395d8-zip)
 - Redistribution: unknown
 - Original SHA-256: a58cbf564a2fb25bb83395d81faa6564482d76daefc40d3e1ef496464dffa046
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MENNEKES
 - [Hosting evidence](https://www.mennekes.de/emobility/produkt-details/151632402/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.mennekes.de/fileadmin/products_media/medien_sge2/cad_daten/stp/amtron_twincharge_t2.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mennekes-article-151632402%3Anative-a58cbf564a2fb25bb83395d8-zip/download?source=1)
 - [Rights evidence](https://www.mennekes.de/emobility/produkt-details/151632402/)
 - Delivery: original; ZIP; 5261183 bytes
 - Delivery SHA-256: a58cbf564a2fb25bb83395d81faa6564482d76daefc40d3e1ef496464dffa046

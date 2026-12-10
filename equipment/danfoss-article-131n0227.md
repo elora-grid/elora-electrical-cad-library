@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://assets.danfoss.com/drawings/267559/ID362147718216-0101.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-131n0227%3Anative-4ae22286e6ccaeb71cf336c2-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/danfoss-article-131n0227/native-4ae22286e6ccaeb71cf336c2-pdf)
 - Redistribution: unknown
 - Original SHA-256: 4ae22286e6ccaeb71cf336c26eaa9881357bc051b71f699fd1a4de19c90759df
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Danfoss
 - [Hosting evidence](https://store.danfoss.com/us/en/p/131N0227)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.danfoss.com/drawings/267559/ID362147718216-0101.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/danfoss-article-131n0227%3Anative-4ae22286e6ccaeb71cf336c2-pdf/download?source=1)
 - [Rights evidence](https://store.danfoss.com/us/en/p/131N0227)
 - Delivery: original; PDF; 1703162 bytes
 - Delivery SHA-256: 4ae22286e6ccaeb71cf336c26eaa9881357bc051b71f699fd1a4de19c90759df

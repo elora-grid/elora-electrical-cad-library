@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MS4SA + TP48X.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/timers.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ms4sa-tp48x-202d25a2248a%3Acad-ms4sa-tp48x-dwg-87b156a3ee43ea/download?source=1)
 - Archive member: Relays and Timers/Timers and Sockets/MS4SA + TP48X.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MS4SC + TP48X.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/timers.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ms4sa-tp48x-202d25a2248a%3Acad-ms4sa-tp48x-dwg-87b156a3ee43ea/download?source=1)
 - Archive member: Relays and Timers/Timers and Sockets/MS4SC + TP48X.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

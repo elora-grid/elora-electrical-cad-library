@@ -36,9 +36,9 @@ Use the manufacturer configuration named Disconnect Switch, 30/60/100A, 250/600V
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Disconnect Switch, 30/60/100A, 250/600VAC Fused and Non-Fused ([source](https://www.se.com/us/en/download/document/9422_TC-TD-TE_OUTLINE_000/))
-- Source document: MCADPP0003181\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003181_2D-front.dxf&p_Doc_Ref=MCADPP0003181_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003181\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003181_3D-simplified.stp&p_Doc_Ref=MCADPP0003181_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 197.6 × 117.1 × 223.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003181_3D-simplified.stp&p_Doc_Ref=MCADPP0003181_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003181\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-disconnect-switch-30-60-100a-250-600vac-fused-and-non-fused-c2431bd175%3Ase-eed50a530c72d6b2684b/download?source=1))
+- Source document: MCADPP0003181\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-disconnect-switch-30-60-100a-250-600vac-fused-and-non-fused-c2431bd175%3Ase-e026e2d88774bcbbe256/download?source=1))
+- Source-model envelope: 197.6 × 117.1 × 223.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-disconnect-switch-30-60-100a-250-600vac-fused-and-non-fused-c2431bd175%3Ase-e026e2d88774bcbbe256/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9422_TC-TD-TE_OUTLINE_000/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003181_2D-front.dxf&p_Doc_Ref=MCADPP0003181_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-disconnect-switch-30-60-100a-250-600vac-fused-and-non-fused-c2431bd175%3Ase-eed50a530c72d6b2684b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-disconnect-switch-30-60-100a-250-600vac-fused-and-non-fused-c2431bd175/se-eed50a530c72d6b2684b)
 - Redistribution: unknown
 - Original SHA-256: e8d472397176958e316f29357a0a5a9239c0c7983c97c3cd9b2f51b88d79f316
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003181_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003181_2D-front.dxf&p_Doc_Ref=MCADPP0003181_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-disconnect-switch-30-60-100a-250-600vac-fused-and-non-fused-c2431bd175%3Ase-eed50a530c72d6b2684b/download?source=1)
 - Delivery: source-bundle; ZIP; 30813 bytes
 - Delivery SHA-256: f2f5c35b94e1fdc7f6ad89403af66a0673323fb14f0e47a5cacd716cd41d9b45
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003181_3D-simplified.stp&p_Doc_Ref=MCADPP0003181_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-disconnect-switch-30-60-100a-250-600vac-fused-and-non-fused-c2431bd175%3Ase-e026e2d88774bcbbe256/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-disconnect-switch-30-60-100a-250-600vac-fused-and-non-fused-c2431bd175/se-e026e2d88774bcbbe256)
 - Redistribution: unknown
 - Original SHA-256: 5d5e21168f366a69bf93b51a0680564a7abfa1ef05e0b216c2c40d12ee5d36db
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003181_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003181_3D-simplified.stp&p_Doc_Ref=MCADPP0003181_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-disconnect-switch-30-60-100a-250-600vac-fused-and-non-fused-c2431bd175%3Ase-e026e2d88774bcbbe256/download?source=1)
 - Delivery: source-bundle; ZIP; 744683 bytes
 - Delivery SHA-256: 51f2d3e9a7e94521434190c611f42892b34160f8739de2c8093e63726ff5561d
 

@@ -38,8 +38,8 @@ OEZXPK240.stp 1SCA022646R3110
 
 - Manufacturer configuration: OEZXPK240.stp 1SCA022646R3110 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK240.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXPK240 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK240.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXPK240.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK240.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 440 × 122.9 × 280 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK240.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXPK240.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpk240-ce33414f85%3Aabb-a0c345df1de91e3f3cf2/download?source=1))
+- Source-model envelope: 440 × 122.9 × 280 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpk240-ce33414f85%3Aabb-a0c345df1de91e3f3cf2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK240.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK240.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpk240-ce33414f85%3Aabb-a0c345df1de91e3f3cf2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxpk240-ce33414f85/abb-a0c345df1de91e3f3cf2)
 - Redistribution: unknown
 - Original SHA-256: 148b7ba8326930c821b11d05b1145110b79659f52ffbf26a96c64803a30ad258
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK240.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXPK240.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxpk240-ce33414f85%3Aabb-a0c345df1de91e3f3cf2/download?source=1)
 - Delivery: original; STEP; 153997 bytes
 - Delivery SHA-256: 148b7ba8326930c821b11d05b1145110b79659f52ffbf26a96c64803a30ad258
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Fan unit.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Fan unit ([source](https://www.se.com/us/en/download/document/MCADID0005699_3D-CAD/))
-- Source document: MCADID0005699\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005699_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005699_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005699\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005699_3D-simplified.stp&p_Doc_Ref=MCADID0005699_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 78.9 × 94.8 × 188 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005699_3D-simplified.stp&p_Doc_Ref=MCADID0005699_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005699\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fan-unit-b28a285eee%3Ase-c7184f15c31781b60fd6/download?source=1))
+- Source document: MCADID0005699\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fan-unit-b28a285eee%3Ase-08f6abd8ae5e867af1eb/download?source=1))
+- Source-model envelope: 78.9 × 94.8 × 188 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fan-unit-b28a285eee%3Ase-08f6abd8ae5e867af1eb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005699_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005699_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005699_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fan-unit-b28a285eee%3Ase-c7184f15c31781b60fd6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fan-unit-b28a285eee/se-c7184f15c31781b60fd6)
 - Redistribution: unknown
 - Original SHA-256: 11d6187c33f40a90f2d401136efbf7ef1f3eb6c8710a0d88075396dfd8580416
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005699_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005699_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005699_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fan-unit-b28a285eee%3Ase-c7184f15c31781b60fd6/download?source=1)
 - Delivery: original; DXF; 29575 bytes
 - Delivery SHA-256: 11d6187c33f40a90f2d401136efbf7ef1f3eb6c8710a0d88075396dfd8580416
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005699_3D-simplified.stp&p_Doc_Ref=MCADID0005699_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fan-unit-b28a285eee%3Ase-08f6abd8ae5e867af1eb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fan-unit-b28a285eee/se-08f6abd8ae5e867af1eb)
 - Redistribution: unknown
 - Original SHA-256: 990a5da47fcdc6ddce92fe66e1e514ecbc74023e9d55cac0550aead95d30b5ff
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005699_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005699_3D-simplified.stp&p_Doc_Ref=MCADID0005699_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fan-unit-b28a285eee%3Ase-08f6abd8ae5e867af1eb/download?source=1)
 - Delivery: source-bundle; ZIP; 196902 bytes
 - Delivery SHA-256: 27a485be64a1d4102e11bef9ba6cdcc0c1fe80ce841895c9943b1c902121e8f2
 

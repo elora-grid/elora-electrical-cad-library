@@ -36,9 +36,9 @@ Use the manufacturer configuration named illuminated Selector switch head Ø22 2
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: illuminated Selector switch head Ø22 2-position stay put ([source](https://www.se.com/us/en/download/document/MCADID0005581_3D-CAD/))
-- Source document: MCADID0005581\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005581_2D-front.dxf&p_Doc_Ref=MCADID0005581_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005581\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005581_3D-simplified.stp&p_Doc_Ref=MCADID0005581_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.4 × 29.5 × 46.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005581_3D-simplified.stp&p_Doc_Ref=MCADID0005581_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005581\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-selector-switch-head-22-2-position-stay-put-e1db79819b%3Ase-f75f2b66f73b798a05f3/download?source=1))
+- Source document: MCADID0005581\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-selector-switch-head-22-2-position-stay-put-e1db79819b%3Ase-332169e499c4ceaa0f50/download?source=1))
+- Source-model envelope: 29.4 × 29.5 × 46.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-selector-switch-head-22-2-position-stay-put-e1db79819b%3Ase-332169e499c4ceaa0f50/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005581_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005581_2D-front.dxf&p_Doc_Ref=MCADID0005581_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-selector-switch-head-22-2-position-stay-put-e1db79819b%3Ase-f75f2b66f73b798a05f3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-illuminated-selector-switch-head-22-2-position-stay-put-e1db79819b/se-f75f2b66f73b798a05f3)
 - Redistribution: unknown
 - Original SHA-256: dd3da9953e114a37f5f668041afadc940d9c746424fc7de39cbf11593be1a1d2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005581_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005581_2D-front.dxf&p_Doc_Ref=MCADID0005581_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-selector-switch-head-22-2-position-stay-put-e1db79819b%3Ase-f75f2b66f73b798a05f3/download?source=1)
 - Delivery: original; DXF; 21872 bytes
 - Delivery SHA-256: dd3da9953e114a37f5f668041afadc940d9c746424fc7de39cbf11593be1a1d2
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005581_3D-simplified.stp&p_Doc_Ref=MCADID0005581_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-selector-switch-head-22-2-position-stay-put-e1db79819b%3Ase-332169e499c4ceaa0f50/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-illuminated-selector-switch-head-22-2-position-stay-put-e1db79819b/se-332169e499c4ceaa0f50)
 - Redistribution: unknown
 - Original SHA-256: c9b9cbbf5c59a37764dee11303fd01f8d4e7c23e00caaa963390286e39c6c3e2
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005581_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005581_3D-simplified.stp&p_Doc_Ref=MCADID0005581_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-illuminated-selector-switch-head-22-2-position-stay-put-e1db79819b%3Ase-332169e499c4ceaa0f50/download?source=1)
 - Delivery: source-bundle; ZIP; 287470 bytes
 - Delivery SHA-256: 17720e512699d1468da7e5fa2b5cf5db0ff1877d54074b4d69477f68c455aca1
 

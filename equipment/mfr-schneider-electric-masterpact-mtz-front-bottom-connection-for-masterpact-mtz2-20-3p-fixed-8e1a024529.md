@@ -38,9 +38,9 @@ Use the manufacturer configuration named Masterpact MTZ - Front bottom connectio
 
 - Manufacturer drawing identity: Masterpact MTZ - Front bottom connection - for Masterpact MTZ2 20 - 3P fixed ([source](https://www.se.com/us/en/download/document/MCADPD0005098_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0005098_3D-CAD/))
-- Source document: MCADPD0005098\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005098_2D-front.dxf&p_Doc_Ref=MCADPD0005098_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005098\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005098_3D-simplified.stp&p_Doc_Ref=MCADPD0005098_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 342.1 × 181.6 × 72.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005098_3D-simplified.stp&p_Doc_Ref=MCADPD0005098_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005098\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-bottom-connection-for-masterpact-mtz2-20-3p-fixed-8e1a024529%3Ase-301462ada69833e7004a/download?source=1))
+- Source document: MCADPD0005098\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-bottom-connection-for-masterpact-mtz2-20-3p-fixed-8e1a024529%3Ase-7f2a49556bb6dea7d257/download?source=1))
+- Source-model envelope: 342.1 × 181.6 × 72.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-bottom-connection-for-masterpact-mtz2-20-3p-fixed-8e1a024529%3Ase-7f2a49556bb6dea7d257/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005098_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005098_2D-front.dxf&p_Doc_Ref=MCADPD0005098_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-bottom-connection-for-masterpact-mtz2-20-3p-fixed-8e1a024529%3Ase-301462ada69833e7004a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-front-bottom-connection-for-masterpact-mtz2-20-3p-fixed-8e1a024529/se-301462ada69833e7004a)
 - Redistribution: unknown
 - Original SHA-256: 4872a1d83d621f1d325bb0ef967ad723424b21cbee517f50435fd149a02eaac1
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005098_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005098_2D-front.dxf&p_Doc_Ref=MCADPD0005098_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-bottom-connection-for-masterpact-mtz2-20-3p-fixed-8e1a024529%3Ase-301462ada69833e7004a/download?source=1)
 - Delivery: original; DXF; 48325 bytes
 - Delivery SHA-256: 4872a1d83d621f1d325bb0ef967ad723424b21cbee517f50435fd149a02eaac1
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005098_3D-simplified.stp&p_Doc_Ref=MCADPD0005098_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-bottom-connection-for-masterpact-mtz2-20-3p-fixed-8e1a024529%3Ase-7f2a49556bb6dea7d257/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-front-bottom-connection-for-masterpact-mtz2-20-3p-fixed-8e1a024529/se-7f2a49556bb6dea7d257)
 - Redistribution: unknown
 - Original SHA-256: 4504aede894e85d3df62ce344133425b3d64679dd1c5cc6f6a7aae844bf7f1fd
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005098_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005098_3D-simplified.stp&p_Doc_Ref=MCADPD0005098_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-front-bottom-connection-for-masterpact-mtz2-20-3p-fixed-8e1a024529%3Ase-7f2a49556bb6dea7d257/download?source=1)
 - Delivery: source-bundle; ZIP; 54645 bytes
 - Delivery SHA-256: 698f5bf06df24fdac0a92c7dc2c73acd1f04e0a0245539450163d3f36d6c025d
 

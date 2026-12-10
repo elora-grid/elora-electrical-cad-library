@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XE2000NE-4P-RC-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xe2000ne-4p-rc-bottom-1e83be1cff94%3Acad-xe2000ne-4p-rc-bottom-dwg-fab4f7f17ecd07/download?source=1)
 - Archive member: Tembreak 1/Rear Connect/XE2000NE-4P-RC-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xe2000ne-4p-rc-bottom-1e83be1cff94/cad-xe2000ne-4p-rc-bottom-dwg-fab4f7f17ecd07)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XE2000NE-4P-RC-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xe2000ne-4p-rc-bottom-1e83be1cff94%3Acad-xe2000ne-4p-rc-bottom-dwg-fab4f7f17ecd07/download?source=1)
 - Archive member: Tembreak 1/Rear Connect/XE2000NE-4P-RC-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xe2000ne-4p-rc-bottom-1e83be1cff94/cad-xe2000ne-4p-rc-front-dwg-2206c27f9d8578)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XE2000NE-4P-RC-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xe2000ne-4p-rc-bottom-1e83be1cff94%3Acad-xe2000ne-4p-rc-bottom-dwg-fab4f7f17ecd07/download?source=1)
 - Archive member: Tembreak 1/Rear Connect/XE2000NE-4P-RC-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xe2000ne-4p-rc-bottom-1e83be1cff94/cad-xe2000ne-4p-rc-top-dwg-900aaa5f6259c9)
 - Redistribution: unknown

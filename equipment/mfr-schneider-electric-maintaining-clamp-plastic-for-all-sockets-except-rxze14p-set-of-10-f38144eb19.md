@@ -37,8 +37,8 @@ Use the manufacturer configuration named Maintaining clamp, plastic, for all soc
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Maintaining clamp, plastic, for all sockets except RXZE14P, set of 10 ([source](https://www.se.com/us/en/download/document/rxzr335-3d/))
-- Source document: rxzr335-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=rxzr335-3d&p_enDocType=CAD))
-- Source-model envelope: 26 × 26.6 × 57.1 mm ([source](https://download.se.com/files?p_Doc_Ref=rxzr335-3d&p_enDocType=CAD))
+- Source document: rxzr335-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-plastic-for-all-sockets-except-rxze14p-set-of-10-f38144eb19%3Ase-7ab19ced71daf08fc5ea/download?source=1))
+- Source-model envelope: 26 × 26.6 × 57.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-plastic-for-all-sockets-except-rxze14p-set-of-10-f38144eb19%3Ase-7ab19ced71daf08fc5ea/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/rxzr335-3d/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=rxzr335-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-plastic-for-all-sockets-except-rxze14p-set-of-10-f38144eb19%3Ase-7ab19ced71daf08fc5ea/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-maintaining-clamp-plastic-for-all-sockets-except-rxze14p-set-of-10-f38144eb19/se-7ab19ced71daf08fc5ea)
 - Redistribution: unknown
 - Original SHA-256: d4623fe872409e633e8dc291723a2b8c519372349d10bd6f949dd052d5341803
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/rxzr335-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=rxzr335-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-maintaining-clamp-plastic-for-all-sockets-except-rxze14p-set-of-10-f38144eb19%3Ase-7ab19ced71daf08fc5ea/download?source=1)
 - Delivery: source-bundle; ZIP; 437821 bytes
 - Delivery SHA-256: a001941f787c6299f19d9e2ce0624e14568a5a734113b6da76187412664a6721
 

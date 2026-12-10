@@ -38,8 +38,8 @@ OEZXP240C.stp 1SCA022338R5520
 
 - Manufacturer configuration: OEZXP240C.stp 1SCA022338R5520 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP240C.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXP240C ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP240C.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXP240C.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP240C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 403.5 × 69.5 × 231 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP240C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXP240C.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp240c-79f53a47ef%3Aabb-8c8a4b351037a5375811/download?source=1))
+- Source-model envelope: 403.5 × 69.5 × 231 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp240c-79f53a47ef%3Aabb-8c8a4b351037a5375811/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP240C.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP240C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp240c-79f53a47ef%3Aabb-8c8a4b351037a5375811/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxp240c-79f53a47ef/abb-8c8a4b351037a5375811)
 - Redistribution: unknown
 - Original SHA-256: a07c1616ab99f4ec35b606dbed07909567f24eb30051952228b397df562f6960
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP240C.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP240C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp240c-79f53a47ef%3Aabb-8c8a4b351037a5375811/download?source=1)
 - Delivery: source-bundle; ZIP; 323897 bytes
 - Delivery SHA-256: c090001433c05c8752209f04c30a5bf4da2d39b7d259cda27f2c6f82b71dbbf9
 

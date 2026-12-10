@@ -36,9 +36,9 @@ Use the manufacturer configuration named Dark grey station - white flush/red flu
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Dark grey station - white flush/red flush/black flush pushbuttons Ø22 ([source](https://www.se.com/us/en/download/document/MCADID0002094_3D-CAD/))
-- Source document: MCADID0002094\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002094_2D-front.dxf&p_Doc_Ref=MCADID0002094_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002094\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002094_3D-simplified.stp&p_Doc_Ref=MCADID0002094_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 68 × 63.1 × 136 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002094_3D-simplified.stp&p_Doc_Ref=MCADID0002094_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002094\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-white-flush-red-flush-black-flush-pushbuttons-22-416ca2a719%3Ase-1190ab8033e9d4c31103/download?source=1))
+- Source document: MCADID0002094\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-white-flush-red-flush-black-flush-pushbuttons-22-416ca2a719%3Ase-187ca960071cee3023d5/download?source=1))
+- Source-model envelope: 68 × 63.1 × 136 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-white-flush-red-flush-black-flush-pushbuttons-22-416ca2a719%3Ase-187ca960071cee3023d5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002094_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002094_2D-front.dxf&p_Doc_Ref=MCADID0002094_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-white-flush-red-flush-black-flush-pushbuttons-22-416ca2a719%3Ase-1190ab8033e9d4c31103/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dark-grey-station-white-flush-red-flush-black-flush-pushbuttons-22-416ca2a719/se-1190ab8033e9d4c31103)
 - Redistribution: unknown
 - Original SHA-256: c234a6e248f1fbc26df8edadfea82bedb541d403f0808c2ff63c2280a9273c3a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002094_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002094_2D-front.dxf&p_Doc_Ref=MCADID0002094_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-white-flush-red-flush-black-flush-pushbuttons-22-416ca2a719%3Ase-1190ab8033e9d4c31103/download?source=1)
 - Delivery: source-bundle; ZIP; 38347 bytes
 - Delivery SHA-256: 0336d53453839bb25df09a2ebcaa55d7955bdeb741e1b47877c4a0d633201165
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002094_3D-simplified.stp&p_Doc_Ref=MCADID0002094_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-white-flush-red-flush-black-flush-pushbuttons-22-416ca2a719%3Ase-187ca960071cee3023d5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dark-grey-station-white-flush-red-flush-black-flush-pushbuttons-22-416ca2a719/se-187ca960071cee3023d5)
 - Redistribution: unknown
 - Original SHA-256: bdf65b6e9653e61fd5473608d6ce732caa78b05e6d31ebf1867a2b4a37da4485
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002094_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002094_3D-simplified.stp&p_Doc_Ref=MCADID0002094_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dark-grey-station-white-flush-red-flush-black-flush-pushbuttons-22-416ca2a719%3Ase-187ca960071cee3023d5/download?source=1)
 - Delivery: source-bundle; ZIP; 832210 bytes
 - Delivery SHA-256: f9cdf314a2a30036f58c81046813a9a890532c72452d9f89ed8ba63a6396a8ef
 

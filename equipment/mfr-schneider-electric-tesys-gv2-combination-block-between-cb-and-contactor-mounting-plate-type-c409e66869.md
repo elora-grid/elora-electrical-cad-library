@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV2 - Combination block between c
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2 - Combination block between cb and contactor - mounting plate type ([source](https://www.se.com/us/en/download/document/MCADPD0003963_3D-CAD/))
-- Source document: MCADPD0003963\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003963_2D-front.dxf&p_Doc_Ref=MCADPD0003963_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003963\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003963_3D-simplified.stp&p_Doc_Ref=MCADPD0003963_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 44.8 × 44.4 × 73 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003963_3D-simplified.stp&p_Doc_Ref=MCADPD0003963_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003963\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-combination-block-between-cb-and-contactor-mounting-plate-type-c409e66869%3Ase-ad752e3d931916e49ea9/download?source=1))
+- Source document: MCADPD0003963\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-combination-block-between-cb-and-contactor-mounting-plate-type-c409e66869%3Ase-f3e2a060bafb872c5eb8/download?source=1))
+- Source-model envelope: 44.8 × 44.4 × 73 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-combination-block-between-cb-and-contactor-mounting-plate-type-c409e66869%3Ase-f3e2a060bafb872c5eb8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003963_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003963_2D-front.dxf&p_Doc_Ref=MCADPD0003963_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-combination-block-between-cb-and-contactor-mounting-plate-type-c409e66869%3Ase-ad752e3d931916e49ea9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-combination-block-between-cb-and-contactor-mounting-plate-type-c409e66869/se-ad752e3d931916e49ea9)
 - Redistribution: unknown
 - Original SHA-256: b6b2aa8ccc20e06ddca5128c1891c4de1a4d3a01add45156b6006f4f330f83c3
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003963_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003963_2D-front.dxf&p_Doc_Ref=MCADPD0003963_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-combination-block-between-cb-and-contactor-mounting-plate-type-c409e66869%3Ase-ad752e3d931916e49ea9/download?source=1)
 - Delivery: original; DXF; 17339 bytes
 - Delivery SHA-256: b6b2aa8ccc20e06ddca5128c1891c4de1a4d3a01add45156b6006f4f330f83c3
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003963_3D-simplified.stp&p_Doc_Ref=MCADPD0003963_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-combination-block-between-cb-and-contactor-mounting-plate-type-c409e66869%3Ase-f3e2a060bafb872c5eb8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-combination-block-between-cb-and-contactor-mounting-plate-type-c409e66869/se-f3e2a060bafb872c5eb8)
 - Redistribution: unknown
 - Original SHA-256: 0db78309e6479c139586e25b6738ad0273fffc52d8d791221c2fe2ff63b9655d
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003963_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003963_3D-simplified.stp&p_Doc_Ref=MCADPD0003963_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-combination-block-between-cb-and-contactor-mounting-plate-type-c409e66869%3Ase-f3e2a060bafb872c5eb8/download?source=1)
 - Delivery: source-bundle; ZIP; 41370 bytes
 - Delivery SHA-256: 733e355c5e9c90831f31155dcbbce3f27b1754729c20c8f312b84730483f39f1
 

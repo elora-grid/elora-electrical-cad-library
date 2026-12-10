@@ -34,7 +34,7 @@ Use the manufacturer configuration named M3BN(K) 588 LK 2 B35, V15, V35 WITH BEA
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: M3BN(K) 588 LK 2 B35, V15, V35 WITH BEARING FAN AT D-END AND NEMA D-FLANGE ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-8&LanguageCode=en&DocumentPartId=2D&Action=Launch))
-- Source document: 3GZF500096-8; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-8&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 3GZF500096-8; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m3bn-k-588-lk-2-b35-v15-v35-with-bearing-fan-at-d-end-and-nema-d-flange-4102285962%3Aabb-5df90096300f2043be86/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-8&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m3bn-k-588-lk-2-b35-v15-v35-with-bearing-fan-at-d-end-and-nema-d-flange-4102285962%3Aabb-5df90096300f2043be86/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-m3bn-k-588-lk-2-b35-v15-v35-with-bearing-fan-at-d-end-and-nema-d-flange-4102285962/abb-5df90096300f2043be86)
 - Redistribution: unknown
 - Original SHA-256: 3460a15e481799f12ba2f5465cdaad5225cdec950bcef4b3abe440e9a7d83008
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-8&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-8&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-m3bn-k-588-lk-2-b35-v15-v35-with-bearing-fan-at-d-end-and-nema-d-flange-4102285962%3Aabb-5df90096300f2043be86/download?source=1)
 - Delivery: original; PDF; 266099 bytes
 - Delivery SHA-256: 3460a15e481799f12ba2f5465cdaad5225cdec950bcef4b3abe440e9a7d83008
 

@@ -36,8 +36,8 @@ Use the manufacturer configuration named Control station, plastic, dark grey, 1 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Control station, plastic, dark grey, 1 green flush marked MARCHE/1 red flush marked ARRET push buttons, Ø22 , spring return ([source](https://www.se.com/us/en/download/document/XALD224-3d/))
-- Source document: XALD224-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=XALD224-3d&p_enDocType=CAD))
-- Source-model envelope: 68 × 106 × 65 mm ([source](https://download.se.com/files?p_Doc_Ref=XALD224-3d&p_enDocType=CAD))
+- Source document: XALD224-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-marked-marche-1-red-flush-marked-arret-87e3ebd6d2%3Ase-d64f68212e7b3ed1390a/download?source=1))
+- Source-model envelope: 68 × 106 × 65 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-marked-marche-1-red-flush-marked-arret-87e3ebd6d2%3Ase-d64f68212e7b3ed1390a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALD224-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=XALD224-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-marked-marche-1-red-flush-marked-arret-87e3ebd6d2%3Ase-d64f68212e7b3ed1390a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-marked-marche-1-red-flush-marked-arret-87e3ebd6d2/se-d64f68212e7b3ed1390a)
 - Redistribution: unknown
 - Original SHA-256: 6418457eae03b5071022aa17987b8f4f5524658eb702c66459a087fe2c1871ee
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD224-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XALD224-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-control-station-plastic-dark-grey-1-green-flush-marked-marche-1-red-flush-marked-arret-87e3ebd6d2%3Ase-d64f68212e7b3ed1390a/download?source=1)
 - Delivery: source-bundle; ZIP; 586934 bytes
 - Delivery SHA-256: e66e0ac3f4693a0e8858222a48539d04eadd91e2931c4726ae7a1d571550e45b
 

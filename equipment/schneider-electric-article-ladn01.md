@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/efbf8c8354789a6a738946cf2fe89d80c1a0ddec.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ladn01%3Anative-66b8856ee85ad77e99e4d397-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-ladn01/native-66b8856ee85ad77e99e4d397-step)
 - Redistribution: unknown
 - Original SHA-256: 66b8856ee85ad77e99e4d397956f5649357b82c564fc704fd5aba5d628847818
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/ca/en/product/LADN01/auxiliary-contact-block-tesys-deca-1nc-front-mounting-screw-clamp-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/efbf8c8354789a6a738946cf2fe89d80c1a0ddec.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ladn01%3Anative-66b8856ee85ad77e99e4d397-step/download?source=1)
 - [Rights evidence](https://www.se.com/ca/en/product/LADN01/auxiliary-contact-block-tesys-deca-1nc-front-mounting-screw-clamp-terminals/)
 - Delivery: original; STEP; 295692 bytes
 - Delivery SHA-256: 66b8856ee85ad77e99e4d397956f5649357b82c564fc704fd5aba5d628847818
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/a0b3b18a87a41a852f2f5caea012ae404a950f0a.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ladn01%3Anative-5a8a236079082e4a1fed9d80-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-ladn01/native-5a8a236079082e4a1fed9d80-dwg)
 - Redistribution: unknown
 - Original SHA-256: 5a8a236079082e4a1fed9d80d6a5f8d2bced0039c3f78a4c4483099944cda3d6
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/ca/en/product/LADN01/auxiliary-contact-block-tesys-deca-1nc-front-mounting-screw-clamp-terminals/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://media.distributordatasolutions.com/schneider_synd/2023q2/documents/a0b3b18a87a41a852f2f5caea012ae404a950f0a.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-ladn01%3Anative-5a8a236079082e4a1fed9d80-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/ca/en/product/LADN01/auxiliary-contact-block-tesys-deca-1nc-front-mounting-screw-clamp-terminals/)
 - Delivery: original; DWG; 20535 bytes
 - Delivery SHA-256: 5a8a236079082e4a1fed9d80d6a5f8d2bced0039c3f78a4c4483099944cda3d6

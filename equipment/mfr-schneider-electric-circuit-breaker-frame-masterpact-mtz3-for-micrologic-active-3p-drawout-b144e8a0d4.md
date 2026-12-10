@@ -38,9 +38,9 @@ Use the manufacturer configuration named Circuit breaker frame, MasterPacT MTZ3,
 
 - Manufacturer drawing identity: Circuit breaker frame, MasterPacT MTZ3, for MicroLogic Active, 3P, drawout ([source](https://www.se.com/us/en/download/document/LV948336_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LV948336_3D-CAD/))
-- Source document: LV948336\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=lv948336_2D-front.dxf&p_Doc_Ref=LV948336_3D-CAD&p_enDocType=CAD))
-- Source document: LV948336\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LV948336_3D-simplified.stp&p_Doc_Ref=LV948336_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 725.5 × 300 × 302.2 mm ([source](https://download.se.com/files?p_File_Name=LV948336_3D-simplified.stp&p_Doc_Ref=LV948336_3D-CAD&p_enDocType=CAD))
+- Source document: LV948336\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz3-for-micrologic-active-3p-drawout-b144e8a0d4%3Ase-2dab593148df93ddbbe1/download?source=1))
+- Source document: LV948336\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz3-for-micrologic-active-3p-drawout-b144e8a0d4%3Ase-f48babdea11bae253fe9/download?source=1))
+- Source-model envelope: 725.5 × 300 × 302.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz3-for-micrologic-active-3p-drawout-b144e8a0d4%3Ase-f48babdea11bae253fe9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LV948336_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=lv948336_2D-front.dxf&p_Doc_Ref=LV948336_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz3-for-micrologic-active-3p-drawout-b144e8a0d4%3Ase-2dab593148df93ddbbe1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz3-for-micrologic-active-3p-drawout-b144e8a0d4/se-2dab593148df93ddbbe1)
 - Redistribution: unknown
 - Original SHA-256: 3391672afc7888bbd97bc49dc987b84ec519be11717cf35a32a8bf2cef3a4441
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LV948336_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=lv948336_2D-front.dxf&p_Doc_Ref=LV948336_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz3-for-micrologic-active-3p-drawout-b144e8a0d4%3Ase-2dab593148df93ddbbe1/download?source=1)
 - Delivery: original; DXF; 69966 bytes
 - Delivery SHA-256: 3391672afc7888bbd97bc49dc987b84ec519be11717cf35a32a8bf2cef3a4441
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LV948336_3D-simplified.stp&p_Doc_Ref=LV948336_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz3-for-micrologic-active-3p-drawout-b144e8a0d4%3Ase-f48babdea11bae253fe9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz3-for-micrologic-active-3p-drawout-b144e8a0d4/se-f48babdea11bae253fe9)
 - Redistribution: unknown
 - Original SHA-256: 56cc0404dfef04a09bd54f7985875cf8c8d2737e378d699c47c1c49dc1d0e4e2
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LV948336_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV948336_3D-simplified.stp&p_Doc_Ref=LV948336_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz3-for-micrologic-active-3p-drawout-b144e8a0d4%3Ase-f48babdea11bae253fe9/download?source=1)
 - Delivery: source-bundle; ZIP; 716369 bytes
 - Delivery SHA-256: 699e172b032402ec99e39fc0efe094f0fc018b89a5f18be109db487ea92f5273
 

@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-20-Series-Modular-Step-Relay-DXF-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-20-series-modular-relay-cd70c3bf1d%3Anative-712b9130feaff7f7637355d1-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-20-series-modular-relay-cd70c3bf1d/native-712b9130feaff7f7637355d1-zip)
 - Redistribution: unknown
 - Original SHA-256: 712b9130feaff7f7637355d1eb706ac837df4dd0828d5da830d9dce9f9d3e812
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-20-Series-Modular-Step-Relay-DXF-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-20-series-modular-relay-cd70c3bf1d%3Anative-712b9130feaff7f7637355d1-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-20-Series-Modular-Step-Relay-DXF-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-20-series-modular-relay-cd70c3bf1d%3Anative-712b9130feaff7f7637355d1-zip/download?source=1)
 - Delivery: original; ZIP; 4053587 bytes
 - Delivery SHA-256: 712b9130feaff7f7637355d1eb706ac837df4dd0828d5da830d9dce9f9d3e812
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-20-Series-Modular-Step-Relay-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-20-series-modular-relay-cd70c3bf1d%3Anative-171dd15cc04be80a65be2955-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-finder-20-series-modular-relay-cd70c3bf1d/native-171dd15cc04be80a65be2955-zip)
 - Redistribution: unknown
 - Original SHA-256: 171dd15cc04be80a65be29557991244a90f6d84e8b7453249ca5ad97c3c33190
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Finder
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-20-Series-Modular-Step-Relay-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-20-series-modular-relay-cd70c3bf1d%3Anative-171dd15cc04be80a65be2955-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10049/Finder-20-Series-Modular-Step-Relay-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-finder-20-series-modular-relay-cd70c3bf1d%3Anative-171dd15cc04be80a65be2955-zip/download?source=1)
 - Delivery: original; ZIP; 31114801 bytes
 - Delivery SHA-256: 171dd15cc04be80a65be29557991244a90f6d84e8b7453249ca5ad97c3c33190
 

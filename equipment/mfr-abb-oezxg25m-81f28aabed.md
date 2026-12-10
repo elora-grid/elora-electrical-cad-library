@@ -38,8 +38,8 @@ OEZXG25M.stp, OEZXG25M, 1SCA136009R1001
 
 - Manufacturer configuration: OEZXG25M.stp, OEZXG25M, 1SCA136009R1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXG25M.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXG25M ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXG25M.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXG25M.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXG25M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 76.5 × 68.1 × 40.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXG25M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OEZXG25M.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxg25m-81f28aabed%3Aabb-a38ddbb9c91db19ea8d2/download?source=1))
+- Source-model envelope: 76.5 × 68.1 × 40.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxg25m-81f28aabed%3Aabb-a38ddbb9c91db19ea8d2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXG25M.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXG25M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxg25m-81f28aabed%3Aabb-a38ddbb9c91db19ea8d2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxg25m-81f28aabed/abb-a38ddbb9c91db19ea8d2)
 - Redistribution: unknown
 - Original SHA-256: 93090720c175b4b954dd1676f027d6aa13b6b2a2ec885df71144d8da60af5b74
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXG25M.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXG25M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxg25m-81f28aabed%3Aabb-a38ddbb9c91db19ea8d2/download?source=1)
 - Delivery: original; STEP; 316146 bytes
 - Delivery SHA-256: 93090720c175b4b954dd1676f027d6aa13b6b2a2ec885df71144d8da60af5b74
 

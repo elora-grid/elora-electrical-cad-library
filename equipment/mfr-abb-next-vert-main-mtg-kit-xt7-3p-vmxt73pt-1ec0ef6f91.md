@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900805D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt7-3p-vmxt73pt-1ec0ef6f91%3Anative-4fefae09fb376b422c2b9be5-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-vert-main-mtg-kit-xt7-3p-vmxt73pt-1ec0ef6f91/native-4fefae09fb376b422c2b9be5-zip)
 - Redistribution: unknown
 - Original SHA-256: 4fefae09fb376b422c2b9be5323b52a62d307051d5f5c6124be06560588617b3
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900805D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt7-3p-vmxt73pt-1ec0ef6f91%3Anative-4fefae09fb376b422c2b9be5-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900805D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-vert-main-mtg-kit-xt7-3p-vmxt73pt-1ec0ef6f91%3Anative-4fefae09fb376b422c2b9be5-zip/download?source=1)
 - Delivery: original; ZIP; 372405 bytes
 - Delivery SHA-256: 4fefae09fb376b422c2b9be5323b52a62d307051d5f5c6124be06560588617b3
 

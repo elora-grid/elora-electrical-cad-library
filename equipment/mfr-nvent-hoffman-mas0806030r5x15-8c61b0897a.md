@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MAS0806030R5X15-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mas0806030r5x15-8c61b0897a%3Anative-0ede1f8c124fabb410094faa-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-mas0806030r5x15-8c61b0897a/native-0ede1f8c124fabb410094faa-dxf)
 - Redistribution: unknown
 - Original SHA-256: 0ede1f8c124fabb410094faad3dcfa4cdd4c3fcb314da99418f3136d6dc5e12d
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: nVent HOFFMAN
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MAS0806030R5X15-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mas0806030r5x15-8c61b0897a%3Anative-0ede1f8c124fabb410094faa-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MAS0806030R5X15-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mas0806030r5x15-8c61b0897a%3Anative-0ede1f8c124fabb410094faa-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 184022 bytes
 - Delivery SHA-256: 7e46fb9a1a625dd93e0f9446324183091515fea3167b934cdea8055ec80b91c9
 

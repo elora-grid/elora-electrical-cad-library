@@ -36,9 +36,9 @@ Use the manufacturer configuration named mounting kit, Altivar Process Modular, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: mounting kit, Altivar Process Modular, 1 standard power module in 400mm cabinet ([source](https://www.se.com/us/en/download/document/MCADID0005918_3D-CAD/))
-- Source document: MCADID0005918\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005918_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005918_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005918\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005918_3D-simplified.stp&p_Doc_Ref=MCADID0005918_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 70 × 740 × 380 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005918_3D-simplified.stp&p_Doc_Ref=MCADID0005918_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005918\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-standard-power-module-in-400mm-cabinet-f5c8bea8f9%3Ase-bef0e8165500df98308d/download?source=1))
+- Source document: MCADID0005918\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-standard-power-module-in-400mm-cabinet-f5c8bea8f9%3Ase-bdccbdf0cb810d154e01/download?source=1))
+- Source-model envelope: 70 × 740 × 380 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-standard-power-module-in-400mm-cabinet-f5c8bea8f9%3Ase-bdccbdf0cb810d154e01/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005918_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005918_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005918_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-standard-power-module-in-400mm-cabinet-f5c8bea8f9%3Ase-bef0e8165500df98308d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-standard-power-module-in-400mm-cabinet-f5c8bea8f9/se-bef0e8165500df98308d)
 - Redistribution: unknown
 - Original SHA-256: c3fa15886fb62ace3ee60d8a99d73259f1a6cb6bb135ad1f8d35deaf80c50582
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005918_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005918_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005918_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-standard-power-module-in-400mm-cabinet-f5c8bea8f9%3Ase-bef0e8165500df98308d/download?source=1)
 - Delivery: original; DXF; 51020 bytes
 - Delivery SHA-256: c3fa15886fb62ace3ee60d8a99d73259f1a6cb6bb135ad1f8d35deaf80c50582
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005918_3D-simplified.stp&p_Doc_Ref=MCADID0005918_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-standard-power-module-in-400mm-cabinet-f5c8bea8f9%3Ase-bdccbdf0cb810d154e01/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-standard-power-module-in-400mm-cabinet-f5c8bea8f9/se-bdccbdf0cb810d154e01)
 - Redistribution: unknown
 - Original SHA-256: 3e6486312b541558a430a1ce213df12aff2a837dca78e45b3034cfc84ebd52ba
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005918_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005918_3D-simplified.stp&p_Doc_Ref=MCADID0005918_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-mounting-kit-altivar-process-modular-1-standard-power-module-in-400mm-cabinet-f5c8bea8f9%3Ase-bdccbdf0cb810d154e01/download?source=1)
 - Delivery: source-bundle; ZIP; 245918 bytes
 - Delivery SHA-256: 3a8397bcfb04a220ce2839bbb76589715f64c48ad3f95a32ec18dc8cc74d22be
 

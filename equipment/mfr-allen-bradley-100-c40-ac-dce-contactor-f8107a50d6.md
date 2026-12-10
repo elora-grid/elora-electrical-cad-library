@@ -36,7 +36,7 @@ Use the manufacturer configuration named 100-C40 AC DCE Contactor.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 100-C40 AC DCE Contactor ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 59.5 × 81.2 × 106.4 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C40-AC-DCE-Contactor-STP-3D-CAD-Block.zip))
+- Source-model envelope: 59.5 × 81.2 × 106.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c40-ac-dce-contactor-f8107a50d6%3Anhp-197758/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C40-AC-DCE-Contactor-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c40-ac-dce-contactor-f8107a50d6%3Anhp-197758/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100-c40-ac-dce-contactor-f8107a50d6/nhp-197758)
 - Redistribution: unknown
 - Original SHA-256: ac155efac46637c2a3f0cf5f31967060a12dfe2e97b9210892c34143d25e3aba
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:42:36.586055+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C40-AC-DCE-Contactor-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c40-ac-dce-contactor-f8107a50d6%3Anhp-197758/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100-C40-AC-DCE-Contactor-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100-c40-ac-dce-contactor-f8107a50d6%3Anhp-197758/download?source=1)
 - Delivery: original; ZIP; 166104 bytes
 - Delivery SHA-256: ac155efac46637c2a3f0cf5f31967060a12dfe2e97b9210892c34143d25e3aba
 

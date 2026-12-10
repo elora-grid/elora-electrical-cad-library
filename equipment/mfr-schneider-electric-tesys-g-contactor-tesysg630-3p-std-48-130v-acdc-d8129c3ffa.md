@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys G - Contactor TeSysG630 3P Std 48
 
 - Manufacturer drawing identity: TeSys G - Contactor TeSysG630 3P Std 48-130V ACDC ([source](https://www.se.com/us/en/download/document/MCADPD0004534_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004534_3D-CAD/))
-- Source document: MCADPD0004534\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004534_2D-front.dxf&p_Doc_Ref=MCADPD0004534_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004534\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004534_3D-simplified.stp&p_Doc_Ref=MCADPD0004534_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 210.6 × 284 × 264.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004534_3D-simplified.stp&p_Doc_Ref=MCADPD0004534_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004534\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg630-3p-std-48-130v-acdc-d8129c3ffa%3Ase-519d62d549b23f5901fc/download?source=1))
+- Source document: MCADPD0004534\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg630-3p-std-48-130v-acdc-d8129c3ffa%3Ase-4ea60b9f72a6684a8b4a/download?source=1))
+- Source-model envelope: 210.6 × 284 × 264.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg630-3p-std-48-130v-acdc-d8129c3ffa%3Ase-4ea60b9f72a6684a8b4a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004534_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004534_2D-front.dxf&p_Doc_Ref=MCADPD0004534_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg630-3p-std-48-130v-acdc-d8129c3ffa%3Ase-519d62d549b23f5901fc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-contactor-tesysg630-3p-std-48-130v-acdc-d8129c3ffa/se-519d62d549b23f5901fc)
 - Redistribution: unknown
 - Original SHA-256: 3c24d579df3bc7447257c149d7374ed043c79517cdafc29fe91dee9c935ffcb6
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004534_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004534_2D-front.dxf&p_Doc_Ref=MCADPD0004534_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg630-3p-std-48-130v-acdc-d8129c3ffa%3Ase-519d62d549b23f5901fc/download?source=1)
 - Delivery: original; DXF; 93919 bytes
 - Delivery SHA-256: 3c24d579df3bc7447257c149d7374ed043c79517cdafc29fe91dee9c935ffcb6
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004534_3D-simplified.stp&p_Doc_Ref=MCADPD0004534_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg630-3p-std-48-130v-acdc-d8129c3ffa%3Ase-4ea60b9f72a6684a8b4a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-g-contactor-tesysg630-3p-std-48-130v-acdc-d8129c3ffa/se-4ea60b9f72a6684a8b4a)
 - Redistribution: unknown
 - Original SHA-256: a5f0aec3b21871781f34576fd9b769ce883826aac243ca16564e36a3700a05cd
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004534_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004534_3D-simplified.stp&p_Doc_Ref=MCADPD0004534_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-g-contactor-tesysg630-3p-std-48-130v-acdc-d8129c3ffa%3Ase-4ea60b9f72a6684a8b4a/download?source=1)
 - Delivery: source-bundle; ZIP; 280110 bytes
 - Delivery SHA-256: 57a0b8829de5d1c6d32aff7736f8d78f1f89881b2a8473ded034abda91bb6766
 

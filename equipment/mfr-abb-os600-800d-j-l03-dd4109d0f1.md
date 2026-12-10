@@ -37,7 +37,7 @@ OS630D03, OS630D03P, OS800D03, OS800D03P, OS600J03, OS600J03P, OS800L03, OS800L0
 
 - Manufacturer configuration: OS630D03, OS630D03P, OS800D03, OS800D03P, OS600J03, OS600J03P, OS800L03, OS800L03P, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318065F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS600-800D J L03 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318065F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC318065F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318065F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC318065F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os600-800d-j-l03-dd4109d0f1%3Aabb-8307106e6eabac440574/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318065F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os600-800d-j-l03-dd4109d0f1%3Aabb-8307106e6eabac440574/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os600-800d-j-l03-dd4109d0f1/abb-8307106e6eabac440574)
 - Redistribution: unknown
 - Original SHA-256: c5ebe5cd47176450eebf7855b3df901f8f3f469e971d15f5c4990b98e4efeae3
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318065F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC318065F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os600-800d-j-l03-dd4109d0f1%3Aabb-8307106e6eabac440574/download?source=1)
 - Delivery: source-bundle; ZIP; 473279 bytes
 - Delivery SHA-256: 160d081d0fe0a4c38ea0328e53c001925e7f17c327dc3490152e8179d230b2f3
 

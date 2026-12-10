@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted flush caps pushbutton wit
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted flush caps pushbutton with LED screw ([source](https://www.se.com/us/en/download/document/MCADID0002198_3D-CAD/))
-- Source document: MCADID0002198\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002198_2D-front.dxf&p_Doc_Ref=MCADID0002198_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002198\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002198_3D-simplified.stp&p_Doc_Ref=MCADID0002198_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.4 × 53.6 × 41.2 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002198_3D-simplified.stp&p_Doc_Ref=MCADID0002198_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002198\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-with-led-screw-fd59c6b4d7%3Ase-37b870f38b00a62fa1c8/download?source=1))
+- Source document: MCADID0002198\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-with-led-screw-fd59c6b4d7%3Ase-f0451879f01bb3477bb8/download?source=1))
+- Source-model envelope: 36.4 × 53.6 × 41.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-with-led-screw-fd59c6b4d7%3Ase-f0451879f01bb3477bb8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002198_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002198_2D-front.dxf&p_Doc_Ref=MCADID0002198_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-with-led-screw-fd59c6b4d7%3Ase-37b870f38b00a62fa1c8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-with-led-screw-fd59c6b4d7/se-37b870f38b00a62fa1c8)
 - Redistribution: unknown
 - Original SHA-256: f3f21700e4a0b8d6e5e1218d0372f6c046ab131c7b1c6d8b4694366df70b594d
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002198_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002198_2D-front.dxf&p_Doc_Ref=MCADID0002198_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-with-led-screw-fd59c6b4d7%3Ase-37b870f38b00a62fa1c8/download?source=1)
 - Delivery: source-bundle; ZIP; 38823 bytes
 - Delivery SHA-256: 216995c7b3462f65a60dc71adeb337692ca84071a39ba7f7dc782acc7811213a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002198_3D-simplified.stp&p_Doc_Ref=MCADID0002198_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-with-led-screw-fd59c6b4d7%3Ase-f0451879f01bb3477bb8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-with-led-screw-fd59c6b4d7/se-f0451879f01bb3477bb8)
 - Redistribution: unknown
 - Original SHA-256: d77f3476aa543f52ff3dc4818da2cd27fbf2801c8ca519af4d9993fd507218d5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002198_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002198_3D-simplified.stp&p_Doc_Ref=MCADID0002198_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-with-led-screw-fd59c6b4d7%3Ase-f0451879f01bb3477bb8/download?source=1)
 - Delivery: source-bundle; ZIP; 867875 bytes
 - Delivery SHA-256: 10997980e469c2e1712f169ef5f2b79a3c5ad1c3151ce9232fb77512e1ae5d52
 

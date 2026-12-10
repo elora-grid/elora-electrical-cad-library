@@ -2,7 +2,7 @@
 
 Eaton PKE32/XTU-36-SOND533 — Motor-protective circuit-breaker, Complete device with standard knob, Electronic, 8 - 36 A, With overload release. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170128) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170128.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170128.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170128) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170128.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-170128.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170128)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170128 ([source](https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad_files_001.zip))
-- Manufacturer type: PKE32/XTU-36-SOND533 ([source](https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad_files_001.zip))
+- Manufacturer reference: 170128 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170128))
+- Manufacturer type: PKE32/XTU-36-SOND533 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170128))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170128))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pke12\_xtu.stp to place the original solid geometry in your 3D assembly. The
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/da415c34-bf04-4136-932f-29b01796fbba/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-170128)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke12_xtu.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170128%3Anative-8d41d47ca893a8e4145d0b17-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-170128/native-8d41d47ca893a8e4145d0b17-step)
 - Redistribution: unknown
 - Original SHA-256: 8d41d47ca893a8e4145d0b17daf61b841e64a82a303cac6ed620985f48aff132
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke12_xtu.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170128%3Anative-8d41d47ca893a8e4145d0b17-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pke12_xtu.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170128%3Anative-8d41d47ca893a8e4145d0b17-step/download?source=1)
 - Delivery: source-bundle; ZIP; 125299 bytes
 - Delivery SHA-256: 43657a7b592a0ec834e9ab4396de6a04997309133fc26cea6e1b2efee5c20175
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pke12-xtu.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170128%3Anative-bf7c4e26dede9cf12f7741cd-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-170128/native-bf7c4e26dede9cf12f7741cd-dwg)
 - Redistribution: unknown
 - Original SHA-256: bf7c4e26dede9cf12f7741cdc5c20fec528fcc06ef9e499333d6cf4bda2e76df
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pke12-xtu.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170128%3Anative-bf7c4e26dede9cf12f7741cd-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pke12-xtu.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-170128%3Anative-bf7c4e26dede9cf12f7741cd-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 395643 bytes
 - Delivery SHA-256: 1948d230df7d634c26bc97a9f68e677fa39927d5c40cdf4711c8a674c3c4274c
 

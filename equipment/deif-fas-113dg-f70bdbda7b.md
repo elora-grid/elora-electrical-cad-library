@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference fas-113dg-data-sheet-4921240114-fr.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/pdjbmoag/fas-113dg-data-sheet-4921240114-fr.pdf?rnd=133924643361700000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-fas-113dg-data-sheet-4921240114-fr/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1e86088ea649a45bbc298f4fa0ba1721bcd3d002809596c1bdba048c1dfb8bc1
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:12Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/pdjbmoag/fas-113dg-data-sheet-4921240114-fr.pdf?rnd=133924643361700000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-fas-113dg-data-sheet-4921240114-fr/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### fas-113dg-data-sheet-4921240114-uk.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference fas-113dg-data-sheet-4921240114-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/t4bmqr0f/fas-113dg-data-sheet-4921240114-uk.pdf?rnd=133862603427930000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-fas-113dg-data-sheet-4921240114-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: fc742dbb55c289fc7f615a3fee3e7a31cbfd0284be191b665b5f929ee937f988
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:15Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/t4bmqr0f/fas-113dg-data-sheet-4921240114-uk.pdf?rnd=133862603427930000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-fas-113dg-data-sheet-4921240114-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### fas-113dg-2d-cad-drawing.dwg
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference fas-113dg-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/0z1b52xw/fas-113dg-2d-cad-drawing.dwg?rnd=133632754222330000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-fas-113dg-f70bdbda7b%3A0c69090d98dc343ea8a4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0c69090d98dc343ea8a4bbe05c953523f440ae902255980659294ffac72693e7
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:45Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/0z1b52xw/fas-113dg-2d-cad-drawing.dwg?rnd=133632754222330000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-fas-113dg-f70bdbda7b%3A0c69090d98dc343ea8a4/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### fas-113dg-选型手册-4921240114-中文.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference fas-113dg-选型手册-4921240114-中文.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/jxeftphw/fas-113dg-选型手册-4921240114-中文.pdf?rnd=133924644710070000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-fas-113dg-f70bdbda7b%3A349f3d8b8775e84944f8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 349f3d8b8775e84944f86689ca7c578c6c42f42d411edddca81ec291ecf81ce1
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:55Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/jxeftphw/fas-113dg-选型手册-4921240114-中文.pdf?rnd=133924644710070000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-fas-113dg-f70bdbda7b%3A349f3d8b8775e84944f8/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 5V ([source](https://www.meanwell.com/Upload/PDF/RS-75/RS-75-SPEC.PDF#page=1))
-- Rated Current: 12A ([source](https://www.meanwell.com/Upload/PDF/RS-75/RS-75-SPEC.PDF#page=1))
-- Rated Power: 60W ([source](https://www.meanwell.com/Upload/PDF/RS-75/RS-75-SPEC.PDF#page=1))
+- Dc Voltage: 5V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-75-datasheet/download))
+- Rated Current: 12A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-75-datasheet/download))
+- Rated Power: 60W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-75-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ RS-75-3D.zip is the original MEAN WELL archive. Open RS-75-1026.stp inside it to
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=RS-75. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/RS-75/RS-75-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-75-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the RS-75 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/RS-75/RS-75-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-rs-75-5%3Afamily-cad-3de3f62291c72290/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3de3f62291c722905baddc88e6a6055b64d9a95402b34fb6e6a611a1e65a39c9

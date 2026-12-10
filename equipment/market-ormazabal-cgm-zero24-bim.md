@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: Revit family / Revit project / STEP / PDF archive
 - Purpose: Manufacturer BIM family archive. Check exact bay/option and revision before use.
-- [Official source](https://www.ormazabal.com/wp-content/uploads/2026/07/BIM_Ormazabal_cgm.zero24_v2026.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cgm-zero24-bim%3Aarchive-b69f7abdc3e1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3c7be20f27bf9d0b3e6985cba67023972662e73139e4fb99c38adeaddfdc1afd
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.ormazabal.com/wp-content/uploads/2026/07/BIM_Ormazabal_cgm.zero24_v2026.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cgm-zero24-bim%3Aarchive-b69f7abdc3e1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/market-ormazabal-cgm-zero24-bim/native-3c7be20f27bf9d0b3e6985cb-zip)
 - Redistribution: unknown
 - Original SHA-256: 3c7be20f27bf9d0b3e6985cba67023972662e73139e4fb99c38adeaddfdc1afd
@@ -136,9 +136,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Ormazabal
-- [Hosting evidence](https://www.ormazabal.com/wp-content/uploads/2026/07/BIM_Ormazabal_cgm.zero24_v2026.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cgm-zero24-bim%3Aarchive-b69f7abdc3e1/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.ormazabal.com/wp-content/uploads/2026/07/BIM_Ormazabal_cgm.zero24_v2026.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cgm-zero24-bim%3Aarchive-b69f7abdc3e1/download?source=1)
 - Delivery: original; ZIP; 47249645 bytes
 - Delivery SHA-256: 3c7be20f27bf9d0b3e6985cba67023972662e73139e4fb99c38adeaddfdc1afd
 

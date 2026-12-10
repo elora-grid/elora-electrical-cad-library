@@ -36,7 +36,7 @@ Outline drawing of two FLX-RMC connectors linked by cable (full FLX-RMC) in Draw
 
 - Manufacturer configuration: Outline drawing of two FLX-RMC connectors linked by cable (full FLX-RMC) in Drawing eXchange Format ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A0121&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: FLX-RMC ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A0121&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108468A0121; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A0121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108468A0121; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flx-rmc-06e63274b7%3Aabb-31e5470b18fbd8cf5fea/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A0121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flx-rmc-06e63274b7%3Aabb-31e5470b18fbd8cf5fea/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-flx-rmc-06e63274b7/abb-31e5470b18fbd8cf5fea)
 - Redistribution: unknown
 - Original SHA-256: a4a17a505033855f79203d06f64c806635eb02e619f80ae109da9423b43ee634
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A0121&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A0121&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-flx-rmc-06e63274b7%3Aabb-31e5470b18fbd8cf5fea/download?source=1)
 - Delivery: original; DXF; 73409 bytes
 - Delivery SHA-256: a4a17a505033855f79203d06f64c806635eb02e619f80ae109da9423b43ee634
 

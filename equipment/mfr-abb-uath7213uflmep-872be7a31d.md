@@ -36,7 +36,7 @@ UATH7213UFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UATH7213UFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATH7213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UATH7213UFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATH7213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UATH7213UFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATH7213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UATH7213UFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uath7213uflmep-872be7a31d%3Aabb-0fa10c8e8297be17996d/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UATH7213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uath7213uflmep-872be7a31d%3Aabb-0fa10c8e8297be17996d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uath7213uflmep-872be7a31d/abb-0fa10c8e8297be17996d)
 - Redistribution: unknown
 - Original SHA-256: 0582a0b4820bde03772bd6389a65edc0f3d38788543f67829e4f6f78029cff9f
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATH7213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATH7213UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uath7213uflmep-872be7a31d%3Aabb-0fa10c8e8297be17996d/download?source=1)
 - Delivery: original; PDF; 155687 bytes
 - Delivery SHA-256: 0582a0b4820bde03772bd6389a65edc0f3d38788543f67829e4f6f78029cff9f
 

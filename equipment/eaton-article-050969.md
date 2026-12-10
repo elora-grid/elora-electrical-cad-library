@@ -2,7 +2,7 @@
 
 Eaton P1-25/Z/SVA(A) — ON-OFF switches, P1, 25 A, rear mounting, 3 pole, with black thumb grip and front plate, Cylinder lock SVA. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-050969) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-050969.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-050969.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-050969) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-050969.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-050969.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-050969)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 050969 ([source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip))
-- Manufacturer type: P1-25/Z/SVA(A) ([source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip))
+- Manufacturer reference: 050969 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-050969))
+- Manufacturer type: P1-25/Z/SVA(A) ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-050969))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-050969))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-erd-mcad-3d-models-p1-z-sva.stp to place the original solid geometry i
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/9abe5205-e4eb-46f5-8c8f-172a6354ef2a/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-050969)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p1-z-sva.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-050969%3Anative-cf50ee0481fa208ed5d9b4e3-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-050969/native-cf50ee0481fa208ed5d9b4e3-step)
 - Redistribution: unknown
 - Original SHA-256: cf50ee0481fa208ed5d9b4e3f3eb16616c662999514c9c2b08d8432043d91252
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p1-z-sva.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-050969%3Anative-cf50ee0481fa208ed5d9b4e3-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-erd-mcad-3d-models-p1-z-sva.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-050969%3Anative-cf50ee0481fa208ed5d9b4e3-step/download?source=1)
 - Delivery: source-bundle; ZIP; 167375 bytes
 - Delivery SHA-256: f519e9a3b8bbaf49a2cff9046b525953744e99c7cb8072611bc6699e1fa1b8b4
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p1-z-sva.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-050969%3Anative-2536130f34c557ac1adc1433-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-050969/native-2536130f34c557ac1adc1433-dwg)
 - Redistribution: unknown
 - Original SHA-256: 2536130f34c557ac1adc1433a3b58eae61715ed1dc43b988ce41755ae5ee140c
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p1-z-sva.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-050969%3Anative-2536130f34c557ac1adc1433-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p1-z-sva.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-050969%3Anative-2536130f34c557ac1adc1433-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 384389 bytes
 - Delivery SHA-256: abec2cc886992a7a553cd783643c31cbf431c57aac9a4b40af372aa30b9db77b
 

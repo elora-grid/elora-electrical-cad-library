@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900203D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT FRONT 30W STD 245 - FT30S00245 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900203D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900203D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900203D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 746.9 × 618.2 × 37.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900203D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900203D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-30w-std-245-ft30s00245-a0c817b743%3Aabb-d421d675b50e0447ae80/download?source=1))
+- Source-model envelope: 746.9 × 618.2 × 37.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-30w-std-245-ft30s00245-a0c817b743%3Aabb-d421d675b50e0447ae80/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900203D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900203D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-30w-std-245-ft30s00245-a0c817b743%3Aabb-d421d675b50e0447ae80/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-front-30w-std-245-ft30s00245-a0c817b743/abb-d421d675b50e0447ae80)
 - Redistribution: unknown
 - Original SHA-256: 4e604e8c28c439318e34c00502f035b6974ab8719abc3f3aff07e20d309ae6af
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900203D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900203D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-30w-std-245-ft30s00245-a0c817b743%3Aabb-d421d675b50e0447ae80/download?source=1)
 - Delivery: original; ZIP; 252350 bytes
 - Delivery SHA-256: 4e604e8c28c439318e34c00502f035b6974ab8719abc3f3aff07e20d309ae6af
 

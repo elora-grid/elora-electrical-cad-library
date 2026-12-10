@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://na.noark-electric.com/wp-content/uploads/2026/10/NOARK-MxP-UL67-Panelboard-Interior-1200A-45CS-3D-CAD.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/source-b6bc65c3abda78c9cf0e%3Anative-f81a7b7a5d1109dbf4a47e31-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/source-b6bc65c3abda78c9cf0e/native-f81a7b7a5d1109dbf4a47e31-zip)
 - Redistribution: unknown
 - Original SHA-256: f81a7b7a5d1109dbf4a47e319f375267adb4ca4e84141fc366437129a30b499c
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: NOARK Electric
-- [Hosting evidence](https://na.noark-electric.com/wp-content/uploads/2026/10/NOARK-MxP-UL67-Panelboard-Interior-1200A-45CS-3D-CAD.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/source-b6bc65c3abda78c9cf0e%3Anative-f81a7b7a5d1109dbf4a47e31-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://na.noark-electric.com/wp-content/uploads/2026/10/NOARK-MxP-UL67-Panelboard-Interior-1200A-45CS-3D-CAD.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/source-b6bc65c3abda78c9cf0e%3Anative-f81a7b7a5d1109dbf4a47e31-zip/download?source=1)
 - Delivery: original; ZIP; 658206 bytes
 - Delivery SHA-256: f81a7b7a5d1109dbf4a47e319f375267adb4ca4e84141fc366437129a30b499c
 

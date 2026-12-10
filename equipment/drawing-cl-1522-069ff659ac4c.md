@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains CL-1522.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-cl-1522-069ff659ac4c%3Acad-cl-1522-dwg-87a74ecb65b1bd/download?source=1)
 - Archive member: Enclosures and Wiring/Wire Duct/Accessories/CL-1522.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -39,8 +39,8 @@ Use the manufacturer configuration named TeSys Deca 406 -3P contactor AC-3 AC Co
 
 - Manufacturer drawing identity: TeSys Deca 406 -3P contactor AC-3 AC Coil ([source](https://www.se.com/us/en/download/document/LC1D40F7-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LC1D40F7-CAD/))
-- Source document: LC1D40F7-CAD; revision 06 ([source](https://download.se.com/files?p_Doc_Ref=LC1D40F7-CAD&p_enDocType=CAD))
-- Source-model envelope: 74.8 × 127 × 115.9 mm ([source](https://download.se.com/files?p_Doc_Ref=LC1D40F7-CAD&p_enDocType=CAD))
+- Source document: LC1D40F7-CAD; revision 06 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-406-3p-contactor-ac-3-ac-coil-cc3179b01c%3Ase-fd30631531827f92e0b4/download?source=1))
+- Source-model envelope: 74.8 × 127 × 115.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-406-3p-contactor-ac-3-ac-coil-cc3179b01c%3Ase-fd30631531827f92e0b4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LC1D40F7-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D40F7-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-406-3p-contactor-ac-3-ac-coil-cc3179b01c%3Ase-fd30631531827f92e0b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-deca-406-3p-contactor-ac-3-ac-coil-cc3179b01c/se-fd30631531827f92e0b4)
 - Redistribution: unknown
 - Original SHA-256: 87aa063ec8d4ca8d78c4fa6c69f918021c0e0395121f5ebf8c1c0174547eb462
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LC1D40F7-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D40F7-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-deca-406-3p-contactor-ac-3-ac-coil-cc3179b01c%3Ase-fd30631531827f92e0b4/download?source=1)
 - Delivery: source-bundle; ZIP; 391719 bytes
 - Delivery SHA-256: 10fb1a1678db2b3cf29665646ac9ad103b5f1ad93de96137cee3fd0e51927f9e
 

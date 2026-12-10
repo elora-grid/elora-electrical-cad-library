@@ -38,7 +38,7 @@ Manufacturer reference sask-3d-pdfs.zip; sask-3d-step-files.zip; sasr-3d-step-fi
 
 - Manufacturer reference: sask-3d-pdfs.zip; sask-3d-step-files.zip; sasr-3d-step-file.stp; sasr-3d-pdf.pdf ([source](https://www.deif.com/documentation/sasr-sask/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
-- Model envelope: sasr-3d-step-file.stp: 61 × 76 × 62 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/i4vlkvlx/sasr-3d-step-file.stp?rnd=133631026785430000&v=9))
+- Model envelope: sasr-3d-step-file.stp: 61 × 76 × 62 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sasr-sask-40ddaa6030%3A7868c3268bc0205ef335/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference sask-3d-pdfs.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/3zidaf5u/sask-3d-pdfs.zip?rnd=133631022723970000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sasr-sask-40ddaa6030%3A7918fc5b5ddb044697fc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7918fc5b5ddb044697fcfafe7e7894c8897b53003903174f5b52dadc642b0dd4
@@ -100,14 +100,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:04Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/3zidaf5u/sask-3d-pdfs.zip?rnd=133631022723970000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sasr-sask-40ddaa6030%3A7918fc5b5ddb044697fc/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sask-3d-step-files.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference sask-3d-step-files.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/1ynbdtaj/sask-3d-step-files.zip?rnd=133631023758100000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sasr-sask-40ddaa6030%3Ad85f99658892b31f3e4e/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d85f99658892b31f3e4e7dd55f2d8e4d66a54584ff6eca190154ac82b64d555d
@@ -115,14 +115,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:12Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/1ynbdtaj/sask-3d-step-files.zip?rnd=133631023758100000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sasr-sask-40ddaa6030%3Ad85f99658892b31f3e4e/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sasr-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference sasr-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/i4vlkvlx/sasr-3d-step-file.stp?rnd=133631026785430000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sasr-sask-40ddaa6030%3A7868c3268bc0205ef335/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 7868c3268bc0205ef335656c4d519a64d33712090d8e44f14d8ae1fd95f37497
@@ -130,14 +130,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:53:45Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/i4vlkvlx/sasr-3d-step-file.stp?rnd=133631026785430000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sasr-sask-40ddaa6030%3A7868c3268bc0205ef335/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### sasr-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference sasr-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/epcjnoft/sasr-3d-pdf.pdf?rnd=133631025148300000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-sasr-sask-40ddaa6030%3Aeec6fe18e8531a5e3057/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: eec6fe18e8531a5e305781b2373b7afffb6f67bb28f0d7107e690c6e6603efca
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:53:49Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/epcjnoft/sasr-3d-pdf.pdf?rnd=133631025148300000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-sasr-sask-40ddaa6030%3Aeec6fe18e8531a5e3057/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

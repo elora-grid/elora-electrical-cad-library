@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://img.turll.com/media/abb-1sam200451f0001-dimensions--r2-548e5ede6aba0657114e.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam201907r1101%3Anative-548e5ede6aba0657114e9a60-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-1sam201907r1101/native-548e5ede6aba0657114e9a60-pdf)
 - Redistribution: unknown
 - Original SHA-256: 548e5ede6aba0657114e9a605106870410e469767d273044f2c0d132bf9036b5
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://new.abb.com/products/1SAM201907R1101/s1-m1-25)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://img.turll.com/media/abb-1sam200451f0001-dimensions--r2-548e5ede6aba0657114e.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1sam201907r1101%3Anative-548e5ede6aba0657114e9a60-pdf/download?source=1)
 - [Rights evidence](https://new.abb.com/products/1SAM201907R1101/s1-m1-25)
 - Delivery: original; PDF; 299393 bytes
 - Delivery SHA-256: 548e5ede6aba0657114e9a605106870410e469767d273044f2c0d132bf9036b5

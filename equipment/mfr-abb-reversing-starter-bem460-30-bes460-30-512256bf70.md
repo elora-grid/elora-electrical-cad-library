@@ -34,7 +34,7 @@ Use the manufacturer configuration named Reversing Starter, BEM460-30/BES460-30.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Reversing Starter, BEM460-30/BES460-30 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-45.DXF&LanguageCode=en&DocumentPartId=1&Action=Launch))
-- Source document: 53540919-45.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-45.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-45.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem460-30-bes460-30-512256bf70%3Aabb-a61c1228873fdbe65051/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-45.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem460-30-bes460-30-512256bf70%3Aabb-a61c1228873fdbe65051/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-reversing-starter-bem460-30-bes460-30-512256bf70/abb-a61c1228873fdbe65051)
 - Redistribution: unknown
 - Original SHA-256: 3d74606371707e73f21a61a9aa4d72657ee7117fdcd5bb65d17863a19df75ca8
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-45.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-45.PDF&LanguageCode=en&DocumentPartId=2&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-reversing-starter-bem460-30-bes460-30-512256bf70%3Aabb-a61c1228873fdbe65051/download?source=1)
 - Delivery: original; PDF; 43253 bytes
 - Delivery SHA-256: 3d74606371707e73f21a61a9aa4d72657ee7117fdcd5bb65d17863a19df75ca8
 

@@ -38,8 +38,8 @@ Use the manufacturer configuration named InLine II ZLBM00-3P.
 
 - Manufacturer drawing identity: InLine II ZLBM00-3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4255&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4255&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK106103A4258 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4258&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 49.1 × 193.9 × 839 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4258&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK106103A4258 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-zlbm00-3p-6ea8bd27f3%3Aabb-96dd606d33f71e2c0409/download?source=1))
+- Source-model envelope: 49.1 × 193.9 × 839 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-zlbm00-3p-6ea8bd27f3%3Aabb-96dd606d33f71e2c0409/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4255&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4258&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-zlbm00-3p-6ea8bd27f3%3Aabb-96dd606d33f71e2c0409/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline-ii-zlbm00-3p-6ea8bd27f3/abb-96dd606d33f71e2c0409)
 - Redistribution: unknown
 - Original SHA-256: 421c813734f3b220ee385853930b1f35e98778b524840045b520b592aad21927
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4258&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4258&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline-ii-zlbm00-3p-6ea8bd27f3%3Aabb-96dd606d33f71e2c0409/download?source=1)
 - Delivery: source-bundle; ZIP; 921274 bytes
 - Delivery SHA-256: ee94a4e3ed8acea9f8fa95e7dc5108bbee0c6391565e2888c5953462de093b32
 

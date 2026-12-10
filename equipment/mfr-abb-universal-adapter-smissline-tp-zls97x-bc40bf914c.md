@@ -34,7 +34,7 @@ Use the manufacturer configuration named universal adapter SMISSLINE TP ZLS97X.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: universal adapter SMISSLINE TP ZLS97X ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS970_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLS970\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS970_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZLS970\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-universal-adapter-smissline-tp-zls97x-bc40bf914c%3Aabb-effd476d2166983875ff/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS970_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-universal-adapter-smissline-tp-zls97x-bc40bf914c%3Aabb-effd476d2166983875ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-universal-adapter-smissline-tp-zls97x-bc40bf914c/abb-effd476d2166983875ff)
 - Redistribution: unknown
 - Original SHA-256: b218749b7e2b76ad25a55fd9c94fcd829a52987a91868821c24b423750dfe577
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS970_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS970_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-universal-adapter-smissline-tp-zls97x-bc40bf914c%3Aabb-effd476d2166983875ff/download?source=1)
 - Delivery: original; DXF; 300600 bytes
 - Delivery SHA-256: b218749b7e2b76ad25a55fd9c94fcd829a52987a91868821c24b423750dfe577
 

@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800010F0400.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F0400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-prom-profile-double-2l-1n-24671df543%3A542f96747ff25e096027/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-igs-t1-prom-profile-double-2l-1n-24671df543/542f96747ff25e096027)
 - Redistribution: unknown
 - Original SHA-256: 542f96747ff25e096027c42b2044dcb2f21174d60d2a42a5bd7dacdc426d6cd0
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:28:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F0400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-prom-profile-double-2l-1n-24671df543%3A542f96747ff25e096027/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F0400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-prom-profile-double-2l-1n-24671df543%3A542f96747ff25e096027/download?source=1)
 - Delivery: original; PDF; 102633 bytes
 - Delivery SHA-256: 542f96747ff25e096027c42b2044dcb2f21174d60d2a42a5bd7dacdc426d6cd0
 

@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 9AKK108467A1840
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sep620025r1000-2d-zhbm1250-1p-m12-dimensional-dxf-drawing-ed928fafa7%3A0fd203cd1329fbebed5f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0fd203cd1329fbebed5fddef7776a879bc3d9b28ac846c1199d3908cb49283a0
@@ -121,6 +121,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: A
 - Retrieved: 2026-11-04T00:53:22Z
 - Rights review: Copying or disclosure expressly prohibited. The original and previews derived from it remain off the public delivery list.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-1sep620025r1000-2d-zhbm1250-1p-m12-dimensional-dxf-drawing-ed928fafa7%3A0fd203cd1329fbebed5f/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

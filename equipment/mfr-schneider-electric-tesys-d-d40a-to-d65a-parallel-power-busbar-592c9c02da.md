@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys D - D40A TO D65A PARALLEL POWER B
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - D40A TO D65A PARALLEL POWER BUSBAR ([source](https://www.se.com/us/en/download/document/LA9D65A6_3D-CAD/))
-- Source document: LA9D65A6\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LA9D65A6_2D-front.dxf&p_Doc_Ref=LA9D65A6_3D-CAD&p_enDocType=CAD))
-- Source document: LA9D65A6\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LA9D65A6_3D-simplified.stp&p_Doc_Ref=LA9D65A6_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 115 × 37.5 × 22.5 mm ([source](https://download.se.com/files?p_File_Name=LA9D65A6_3D-simplified.stp&p_Doc_Ref=LA9D65A6_3D-CAD&p_enDocType=CAD))
+- Source document: LA9D65A6\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-d40a-to-d65a-parallel-power-busbar-592c9c02da%3Ase-8035636f534bd75e9f13/download?source=1))
+- Source document: LA9D65A6\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-d40a-to-d65a-parallel-power-busbar-592c9c02da%3Ase-f330d18d6a4535dbe1f5/download?source=1))
+- Source-model envelope: 115 × 37.5 × 22.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-d40a-to-d65a-parallel-power-busbar-592c9c02da%3Ase-f330d18d6a4535dbe1f5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LA9D65A6_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9D65A6_2D-front.dxf&p_Doc_Ref=LA9D65A6_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-d40a-to-d65a-parallel-power-busbar-592c9c02da%3Ase-8035636f534bd75e9f13/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-d40a-to-d65a-parallel-power-busbar-592c9c02da/se-8035636f534bd75e9f13)
 - Redistribution: unknown
 - Original SHA-256: 5cd5b668f0d1b5e6625b1ad5232776eecaab9ae4ebeade0e2ef5b4ed38cf0b95
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9D65A6_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9D65A6_2D-front.dxf&p_Doc_Ref=LA9D65A6_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-d40a-to-d65a-parallel-power-busbar-592c9c02da%3Ase-8035636f534bd75e9f13/download?source=1)
 - Delivery: original; DXF; 27890 bytes
 - Delivery SHA-256: 5cd5b668f0d1b5e6625b1ad5232776eecaab9ae4ebeade0e2ef5b4ed38cf0b95
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9D65A6_3D-simplified.stp&p_Doc_Ref=LA9D65A6_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-d40a-to-d65a-parallel-power-busbar-592c9c02da%3Ase-f330d18d6a4535dbe1f5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-d40a-to-d65a-parallel-power-busbar-592c9c02da/se-f330d18d6a4535dbe1f5)
 - Redistribution: unknown
 - Original SHA-256: 76ce6da24100e61faa7a30a812eeb0d1cb1814cdb185fc06f25de1f8083af31f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9D65A6_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9D65A6_3D-simplified.stp&p_Doc_Ref=LA9D65A6_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-d40a-to-d65a-parallel-power-busbar-592c9c02da%3Ase-f330d18d6a4535dbe1f5/download?source=1)
 - Delivery: source-bundle; ZIP; 73891 bytes
 - Delivery SHA-256: c7bbecf9e78bcda0a68965f0ceed736832755b09e7f93d89a4df430453c4bf51
 

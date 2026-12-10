@@ -80,7 +80,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Official STEP download (local retrieval unavailable)
-- [Official source](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/pwr-acc/3doutline_step/dbm20_out_step.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/tdk-dbm20%3Atdk-dbm20-step/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 1ab01bcac87297582818fadb2b5f23db9b8b1ddff0f1ab55468274aaff3878bd

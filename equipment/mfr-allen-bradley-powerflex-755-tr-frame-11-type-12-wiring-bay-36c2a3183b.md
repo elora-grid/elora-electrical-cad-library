@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755TR-Frame-11-Type-12-Wiring-Bay-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755-tr-frame-11-type-12-wiring-bay-36c2a3183b%3Anative-ea2d0231c7640fc6af5095bb-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-powerflex-755-tr-frame-11-type-12-wiring-bay-36c2a3183b/native-ea2d0231c7640fc6af5095bb-dxf)
 - Redistribution: unknown
 - Original SHA-256: ea2d0231c7640fc6af5095bbc2417210376a99060c90e6b81ac31ccb6cc27fcd
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755TR-Frame-11-Type-12-Wiring-Bay-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755-tr-frame-11-type-12-wiring-bay-36c2a3183b%3Anative-ea2d0231c7640fc6af5095bb-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755TR-Frame-11-Type-12-Wiring-Bay-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755-tr-frame-11-type-12-wiring-bay-36c2a3183b%3Anative-ea2d0231c7640fc6af5095bb-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 2994685 bytes
 - Delivery SHA-256: 89e563acadbc42809ec6201fe5add9d99736046084bbb01061fe049230543246
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TR-Frame-11-TYPE-12-WIRING-BAY-STP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755-tr-frame-11-type-12-wiring-bay-36c2a3183b%3Anative-956bc4ddebd30fc2bb184c00-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-powerflex-755-tr-frame-11-type-12-wiring-bay-36c2a3183b/native-956bc4ddebd30fc2bb184c00-zip)
 - Redistribution: unknown
 - Original SHA-256: 956bc4ddebd30fc2bb184c00a7c2b1f1cce7a1688385e68282ab153930d1f0ad
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TR-Frame-11-TYPE-12-WIRING-BAY-STP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755-tr-frame-11-type-12-wiring-bay-36c2a3183b%3Anative-956bc4ddebd30fc2bb184c00-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755-TR-Frame-11-TYPE-12-WIRING-BAY-STP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755-tr-frame-11-type-12-wiring-bay-36c2a3183b%3Anative-956bc4ddebd30fc2bb184c00-zip/download?source=1)
 - Delivery: original; ZIP; 21324332 bytes
 - Delivery SHA-256: 956bc4ddebd30fc2bb184c00a7c2b1f1cce7a1688385e68282ab153930d1f0ad
 

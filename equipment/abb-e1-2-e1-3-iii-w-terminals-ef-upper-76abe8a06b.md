@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “E1.2/E1.3 III W TE
 - Manufacturer reference: 1SDH001252R0031 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0031\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_EF\_UPPER.stp: 189 × 90 × 222.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001336R0031 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001336R0031\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_EF\_UPPER\_UL.stp: 189 × 90 × 222.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001336R0031 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-ef-upper-76abe8a06b%3Ac7b6646913ed289537a9/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-ef-upper-76abe8a06b%3Ac7b6646913ed289537a9/download?source=1))
+- Model envelope: 1SDH001336R0031\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_EF\_UPPER\_UL.stp: 189 × 90 × 222.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-ef-upper-76abe8a06b%3Ac7b6646913ed289537a9/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001336R0031
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-ef-upper-76abe8a06b%3Ac7b6646913ed289537a9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e1-2-e1-3-iii-w-terminals-ef-upper-76abe8a06b/c7b6646913ed289537a9)
 - Redistribution: unknown
 - Original SHA-256: c7b6646913ed289537a96594908a330e54abd98304841f2e51c1cd72bafc8101
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:03.108603Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-ef-upper-76abe8a06b%3Ac7b6646913ed289537a9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-ef-upper-76abe8a06b%3Ac7b6646913ed289537a9/download?source=1)
 - Delivery: original; STEP; 662793 bytes
 - Delivery SHA-256: c7b6646913ed289537a96594908a330e54abd98304841f2e51c1cd72bafc8101
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0031\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_EF\_UPPER\_UL.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-ef-upper-76abe8a06b%3Ac7b6646913ed289537a9/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c7b6646913ed289537a96594908a330e54abd98304841f2e51c1cd72bafc8101
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:53:03.108603Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-ef-upper-76abe8a06b%3Ac7b6646913ed289537a9/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0031&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e1-2-e1-3-iii-w-terminals-ef-upper-76abe8a06b%3Ac7b6646913ed289537a9/download?source=1)
 - Delivery: converted; DXF; 112859 bytes
 - Delivery SHA-256: dcbaaf0cb93f64403cb73e7e92ddaabd0b9195b6557e473bae320d8237fa1c67
 

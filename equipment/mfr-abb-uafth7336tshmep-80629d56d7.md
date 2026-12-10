@@ -36,7 +36,7 @@ UAFTH7336TSHMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UAFTH7336TSHMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH7336TSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UAFTH7336TSHMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH7336TSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UAFTH7336TSHMEP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH7336TSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: UAFTH7336TSHMEP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uafth7336tshmep-80629d56d7%3Aabb-5cf1f328e66457f33c98/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH7336TSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uafth7336tshmep-80629d56d7%3Aabb-5cf1f328e66457f33c98/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uafth7336tshmep-80629d56d7/abb-5cf1f328e66457f33c98)
 - Redistribution: unknown
 - Original SHA-256: b871d2f83eb9829d97534e7dd5169a0e4047fb3c9a3bebf5854fe1bb9575ee3b
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH7336TSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UAFTH7336TSHMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uafth7336tshmep-80629d56d7%3Aabb-5cf1f328e66457f33c98/download?source=1)
 - Delivery: original; PDF; 151385 bytes
 - Delivery SHA-256: b871d2f83eb9829d97534e7dd5169a0e4047fb3c9a3bebf5854fe1bb9575ee3b
 

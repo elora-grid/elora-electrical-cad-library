@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100S-C97DA14C-Contactor-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100s-c97da14c-contactor-1e2102729d%3Anhp-197759/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-100s-c97da14c-contactor-1e2102729d/nhp-197759)
 - Redistribution: unknown
 - Original SHA-256: 0100e9ab7f6bbbb0930239aacf719bdc3de893e1505b001f57a9b4ef74d14bb3
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:25:55.995998+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100S-C97DA14C-Contactor-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100s-c97da14c-contactor-1e2102729d%3Anhp-197759/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-100S-C97DA14C-Contactor-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-100s-c97da14c-contactor-1e2102729d%3Anhp-197759/download?source=1)
 - Delivery: original; DXF; 2934043 bytes
 - Delivery SHA-256: 0100e9ab7f6bbbb0930239aacf719bdc3de893e1505b001f57a9b4ef74d14bb3
 

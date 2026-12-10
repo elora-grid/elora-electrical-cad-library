@@ -41,23 +41,23 @@ The supplied configuration is “36LYT258\_16.71”. Keep those frame, mounting 
 - Source configurations grouped on this page: 36LYT258\_16.71; 36LYT258\_18.21; 36LYT258: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
 - Manufacturer reference: 36LYT258\_16.71; 36LYT258 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
-- Motor drawing designation (36LYT258): HORZ 182-4T TEFC B TOP MOUNT DRV INT SH GND ECS ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 36LYT258\_18.21; 36LYT258 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 36LYT258 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 36LYT258\_16.71; 36LYT258 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 36LYT258\_16.71; 36LYT258 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 36LYT258\_18.21; 36LYT258 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 36LYT258\_18.21; 36LYT258 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 36LYT258\_18.21; 36LYT258 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 36LYT258\_16.71; 36LYT258 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
+- Motor drawing designation (36LYT258): HORZ 182-4T TEFC B TOP MOUNT DRV INT SH GND ECS ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A87647fbb1d3e055e2cb6/download?source=1))
+- Manufacturer reference: 36LYT258\_18.21; 36LYT258 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A35b43527660446fb7913/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A35b43527660446fb7913/download?source=1))
+- Manufacturer reference: 36LYT258 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A87647fbb1d3e055e2cb6/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A87647fbb1d3e055e2cb6/download?source=1))
+- Manufacturer reference: 36LYT258\_16.71; 36LYT258 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A46af5af8e3bc74cdd891/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A46af5af8e3bc74cdd891/download?source=1))
+- Manufacturer reference: 36LYT258\_16.71; 36LYT258 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A3fc617ada1fc9e9e9f28/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A3fc617ada1fc9e9e9f28/download?source=1))
+- Manufacturer reference: 36LYT258\_18.21; 36LYT258 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A0adf6aa48bfb6cafb777/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A0adf6aa48bfb6cafb777/download?source=1))
+- Manufacturer reference: 36LYT258\_18.21; 36LYT258 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A748fdd55b63c30eeab94/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A748fdd55b63c30eeab94/download?source=1))
+- Manufacturer reference: 36LYT258\_18.21; 36LYT258 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A87b98627d9b4840be075/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A87b98627d9b4840be075/download?source=1))
+- Manufacturer reference: 36LYT258\_16.71; 36LYT258 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A0f363db9304e7f78bdc3/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A0f363db9304e7f78bdc3/download?source=1))
 
 ## What the equipment does
 
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 36LYT258
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A87647fbb1d3e055e2cb6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57/87647fbb1d3e055e2cb6)
 - Redistribution: unknown
 - Original SHA-256: 87647fbb1d3e055e2cb6664734a722a1874170cac2a159156889e9479d0d8d63
@@ -151,9 +151,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:31:35Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A87647fbb1d3e055e2cb6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A87647fbb1d3e055e2cb6/download?source=1)
 - Delivery: original; PDF; 119406 bytes
 - Delivery SHA-256: 87647fbb1d3e055e2cb6664734a722a1874170cac2a159156889e9479d0d8d63
 
@@ -161,7 +161,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYT258\_16.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A0f363db9304e7f78bdc3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57/0f363db9304e7f78bdc3)
 - Redistribution: unknown
 - Original SHA-256: 0f363db9304e7f78bdc381c15f2fc475bd44c08386c68c78eb40978f4af10004
@@ -170,9 +170,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:11:28Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A0f363db9304e7f78bdc3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A0f363db9304e7f78bdc3/download?source=1)
 - Delivery: original; STEP; 32269869 bytes
 - Delivery SHA-256: 0f363db9304e7f78bdc381c15f2fc475bd44c08386c68c78eb40978f4af10004
 
@@ -180,7 +180,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 36LYT258\_18.21
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A35b43527660446fb7913/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57/35b43527660446fb7913)
 - Redistribution: unknown
 - Original SHA-256: 35b43527660446fb79138a1707943ad4a84212d8e8aab65141d530540ce7081d
@@ -189,9 +189,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:01:34Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A35b43527660446fb7913/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A35b43527660446fb7913/download?source=1)
 - Delivery: original; DWG; 1307906 bytes
 - Delivery SHA-256: 35b43527660446fb79138a1707943ad4a84212d8e8aab65141d530540ce7081d
 
@@ -199,7 +199,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 36LYT258\_18.21
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3Aff3a3eb41a849faa669a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57/ff3a3eb41a849faa669a)
 - Redistribution: unknown
 - Original SHA-256: ff3a3eb41a849faa669af3470be18078c44796b794586ef3e7e32e58cf75fd45
@@ -208,9 +208,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:35Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3Aff3a3eb41a849faa669a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3Aff3a3eb41a849faa669a/download?source=1)
 - Delivery: original; STEP; 32273491 bytes
 - Delivery SHA-256: ff3a3eb41a849faa669af3470be18078c44796b794586ef3e7e32e58cf75fd45
 
@@ -218,7 +218,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYT258\_16.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A46af5af8e3bc74cdd891/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57/46af5af8e3bc74cdd891)
 - Redistribution: unknown
 - Original SHA-256: 46af5af8e3bc74cdd891ffd74fc19d3e064d7b8fc7b058a4e64b92c3d08eee71
@@ -227,9 +227,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:02:20Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A46af5af8e3bc74cdd891/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A46af5af8e3bc74cdd891/download?source=1)
 - Delivery: original; SAT; 35113080 bytes
 - Delivery SHA-256: 46af5af8e3bc74cdd891ffd74fc19d3e064d7b8fc7b058a4e64b92c3d08eee71
 
@@ -237,7 +237,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYT258\_16.71
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A3fc617ada1fc9e9e9f28/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57/3fc617ada1fc9e9e9f28)
 - Redistribution: unknown
 - Original SHA-256: 3fc617ada1fc9e9e9f28063fbbef9c5e4f697e08c3e986925fa5b979df103159
@@ -246,9 +246,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:14:54Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A3fc617ada1fc9e9e9f28/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_16.71&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A3fc617ada1fc9e9e9f28/download?source=1)
 - Delivery: original; SLDPRT; 13555784 bytes
 - Delivery SHA-256: 3fc617ada1fc9e9e9f28063fbbef9c5e4f697e08c3e986925fa5b979df103159
 
@@ -256,7 +256,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 36LYT258\_18.21
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A0adf6aa48bfb6cafb777/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57/0adf6aa48bfb6cafb777)
 - Redistribution: unknown
 - Original SHA-256: 0adf6aa48bfb6cafb777d52938e17b4760ebeae69bfe1dddd6bfd22e16e6447c
@@ -265,9 +265,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:10:55Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A0adf6aa48bfb6cafb777/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A0adf6aa48bfb6cafb777/download?source=1)
 - Delivery: original; IGS; 67955204 bytes
 - Delivery SHA-256: 0adf6aa48bfb6cafb777d52938e17b4760ebeae69bfe1dddd6bfd22e16e6447c
 
@@ -275,7 +275,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 36LYT258\_18.21
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A748fdd55b63c30eeab94/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57/748fdd55b63c30eeab94)
 - Redistribution: unknown
 - Original SHA-256: 748fdd55b63c30eeab9404833036e2c68871ecd1bfd9bae42d40132ad250c0fa
@@ -284,9 +284,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:06:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A748fdd55b63c30eeab94/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A748fdd55b63c30eeab94/download?source=1)
 - Delivery: original; SAT; 35107060 bytes
 - Delivery SHA-256: 748fdd55b63c30eeab9404833036e2c68871ecd1bfd9bae42d40132ad250c0fa
 
@@ -294,7 +294,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 36LYT258\_18.21
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A87b98627d9b4840be075/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57/87b98627d9b4840be075)
 - Redistribution: unknown
 - Original SHA-256: 87b98627d9b4840be07534e0b865ed38a91ffbd88133e8dfb087fac0c9cf9a78
@@ -303,9 +303,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:14:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A87b98627d9b4840be075/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=36LYT258_18.21&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-36lyt258-16-71-dxf-2d-autocad-dxf-2000-12e75c2c57%3A87b98627d9b4840be075/download?source=1)
 - Delivery: original; SLDPRT; 13562123 bytes
 - Delivery SHA-256: 87b98627d9b4840be07534e0b865ed38a91ffbd88133e8dfb087fac0c9cf9a78
 

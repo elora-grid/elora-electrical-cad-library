@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/IME-NEMO-96-D4-2D-CAD-blocks-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-nemo-96-d4-5ec257b9b7%3Anhp-46779/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-ime-nemo-96-d4-5ec257b9b7/nhp-46779)
 - Redistribution: unknown
 - Original SHA-256: b561ba8229698e50a42ea15077832bd7c28f64d4e90b01980b4b7adbbde00dc9
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:42:06.682939+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/IME-NEMO-96-D4-2D-CAD-blocks-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-nemo-96-d4-5ec257b9b7%3Anhp-46779/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/IME-NEMO-96-D4-2D-CAD-blocks-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-ime-nemo-96-d4-5ec257b9b7%3Anhp-46779/download?source=1)
 - Delivery: original; ZIP; 157171 bytes
 - Delivery SHA-256: b561ba8229698e50a42ea15077832bd7c28f64d4e90b01980b4b7adbbde00dc9
 

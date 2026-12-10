@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains BX-2AD2DA-3.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/brx.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-bx-2ad2da-3-d65dbe4049ed%3Acad-bx-2ad2da-3-dwg-40de17c877fedc/download?source=1)
 - Archive member: PLC Families/BRX/BX-2AD2DA-3.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

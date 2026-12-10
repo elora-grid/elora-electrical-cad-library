@@ -36,9 +36,9 @@ Use the manufacturer configuration named Legend, plastic, yellow, Ø90, for emer
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Legend, plastic, yellow, Ø90, for emergency stop, marked ARRET D'URGENCE with logo ISO13850 ([source](https://www.se.com/us/en/download/document/zby8130-3d/))
-- Source document: zby8130-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zby8130-3d_2D-front.DXF&p_Doc_Ref=zby8130-3d&p_enDocType=CAD))
-- Source document: zby8130-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=zby8130-3d.stp&p_Doc_Ref=zby8130-3d&p_enDocType=CAD))
-- Source-model envelope: 90 × 90 × 0.8 mm ([source](https://download.se.com/files?p_File_Name=zby8130-3d.stp&p_Doc_Ref=zby8130-3d&p_enDocType=CAD))
+- Source document: zby8130-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-plastic-yellow-90-for-emergency-stop-marked-arret-d-urgence-with-logo-iso13850-52d25964b4%3Ase-ab9a178097e65ff46ec2/download?source=1))
+- Source document: zby8130-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-plastic-yellow-90-for-emergency-stop-marked-arret-d-urgence-with-logo-iso13850-52d25964b4%3Ase-eb825057324070190975/download?source=1))
+- Source-model envelope: 90 × 90 × 0.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-plastic-yellow-90-for-emergency-stop-marked-arret-d-urgence-with-logo-iso13850-52d25964b4%3Ase-eb825057324070190975/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zby8130-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=zby8130-3d_2D-front.DXF&p_Doc_Ref=zby8130-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-plastic-yellow-90-for-emergency-stop-marked-arret-d-urgence-with-logo-iso13850-52d25964b4%3Ase-ab9a178097e65ff46ec2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-legend-plastic-yellow-90-for-emergency-stop-marked-arret-d-urgence-with-logo-iso13850-52d25964b4/se-ab9a178097e65ff46ec2)
 - Redistribution: unknown
 - Original SHA-256: 6895dc411ccace2d6efa4dba904c823930213c9f240e0d1c13ce2489369744d9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zby8130-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zby8130-3d_2D-front.DXF&p_Doc_Ref=zby8130-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-plastic-yellow-90-for-emergency-stop-marked-arret-d-urgence-with-logo-iso13850-52d25964b4%3Ase-ab9a178097e65ff46ec2/download?source=1)
 - Delivery: source-bundle; ZIP; 22632 bytes
 - Delivery SHA-256: d1e3934b4c67aee16f6a5128c76e867f7dc0e35ec5001245d6a36ce334494491
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=zby8130-3d.stp&p_Doc_Ref=zby8130-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-plastic-yellow-90-for-emergency-stop-marked-arret-d-urgence-with-logo-iso13850-52d25964b4%3Ase-eb825057324070190975/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-legend-plastic-yellow-90-for-emergency-stop-marked-arret-d-urgence-with-logo-iso13850-52d25964b4/se-eb825057324070190975)
 - Redistribution: unknown
 - Original SHA-256: bb21ff5a18f840f8e9c38a6d1618a1566b681d6e48ded3c279b270c7c13c4d33
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zby8130-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=zby8130-3d.stp&p_Doc_Ref=zby8130-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-legend-plastic-yellow-90-for-emergency-stop-marked-arret-d-urgence-with-logo-iso13850-52d25964b4%3Ase-eb825057324070190975/download?source=1)
 - Delivery: source-bundle; ZIP; 133284 bytes
 - Delivery SHA-256: 902595dedfd65fd78cd9b2cd4a330828c73928c61ae541929b015c40e3d5d849
 

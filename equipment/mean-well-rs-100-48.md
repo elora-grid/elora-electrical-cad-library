@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/RS-100/RS-100-SPEC.PDF#page=1))
-- Rated Current: 2.3A ([source](https://www.meanwell.com/Upload/PDF/RS-100/RS-100-SPEC.PDF#page=1))
-- Rated Power: 110.4W ([source](https://www.meanwell.com/Upload/PDF/RS-100/RS-100-SPEC.PDF#page=1))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-100-datasheet/download))
+- Rated Current: 2.3A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-100-datasheet/download))
+- Rated Power: 110.4W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-100-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ RS-100-3D.zip is the original MEAN WELL archive. Open rs-100\_asm.stp inside it 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=RS-100. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/RS-100/RS-100-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-100-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the RS-100 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/RS-100/RS-100-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-rs-100-48%3Afamily-cad-2f0531840586c476/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2f0531840586c47617864f9c9b30b7c956706d45f522ccd62b96827935cf39e7

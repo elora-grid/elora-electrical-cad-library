@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-600\_600-3P4P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-600-600-3p4p-bottom-1ba181fc3ece%3Acad-mts-600-600-3p4p-bottom-dwg-7bdb695e051429/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-600\_600-3P4P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-600-600-3p4p-bottom-1ba181fc3ece/cad-mts-600-600-3p4p-bottom-dwg-7bdb695e051429)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-600\_600-3P4P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-600-600-3p4p-bottom-1ba181fc3ece%3Acad-mts-600-600-3p4p-bottom-dwg-7bdb695e051429/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-600\_600-3P4P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-600-600-3p4p-bottom-1ba181fc3ece/cad-mts-600-600-3p4p-front-dwg-dcc494d8f4e48f)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MTS-600\_600-3P4P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mts-600-600-3p4p-bottom-1ba181fc3ece%3Acad-mts-600-600-3p4p-bottom-dwg-7bdb695e051429/download?source=1)
 - Archive member: Tembreak 1/MTS/MTS-600\_600-3P4P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-mts-600-600-3p4p-bottom-1ba181fc3ece/cad-mts-600-600-3p4p-top-dwg-d8c6b9fdf91cb9)
 - Redistribution: unknown

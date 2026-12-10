@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/tfuses.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-tfuses%3Aad-tfuses-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 224b18c5fc1884d764ab9ebc4b0aee9efef72a8df21db137d5446d634bf55d42

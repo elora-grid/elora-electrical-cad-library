@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912214D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e%3Anative-622d2024568ebae412ca7234-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e/native-622d2024568ebae412ca7234-dwg)
 - Redistribution: unknown
 - Original SHA-256: 622d2024568ebae412ca7234b6702dde76304d2dc5c58155dc9948a414a8da43
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912214D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e%3Anative-622d2024568ebae412ca7234-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912214D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e%3Anative-622d2024568ebae412ca7234-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 135588 bytes
 - Delivery SHA-256: 96032ef6f90d7f6fd4321bfd13f9ddf3019647b85a7bbcfa743693c3bf3dfed2
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912214D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e%3Anative-9e1fe29d35373edb9e3b8d45-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e/native-9e1fe29d35373edb9e3b8d45-pdf)
 - Redistribution: unknown
 - Original SHA-256: 9e1fe29d35373edb9e3b8d45b178708a034309abed941a2b10053f90238bebdf
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912214D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e%3Anative-9e1fe29d35373edb9e3b8d45-pdf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912214D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e%3Anative-9e1fe29d35373edb9e3b8d45-pdf/download?source=1)
 - Delivery: original; PDF; 116320 bytes
 - Delivery SHA-256: 9e1fe29d35373edb9e3b8d45b178708a034309abed941a2b10053f90238bebdf
 

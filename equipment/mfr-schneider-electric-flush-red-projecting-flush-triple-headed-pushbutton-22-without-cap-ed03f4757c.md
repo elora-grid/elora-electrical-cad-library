@@ -36,9 +36,9 @@ Use the manufacturer configuration named flush/red projecting/flush triple-heade
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: flush/red projecting/flush triple-headed pushbutton Ø22 without cap ([source](https://www.se.com/us/en/download/document/MCADID0002371_3D-CAD/))
-- Source document: MCADID0002371\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002371_2D-front.dxf&p_Doc_Ref=MCADID0002371_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002371\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002371_3D-simplified.stp&p_Doc_Ref=MCADID0002371_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.4 × 49.4 × 34.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002371_3D-simplified.stp&p_Doc_Ref=MCADID0002371_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002371\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-red-projecting-flush-triple-headed-pushbutton-22-without-cap-ed03f4757c%3Ase-9d23839aacaca58e4d90/download?source=1))
+- Source document: MCADID0002371\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-red-projecting-flush-triple-headed-pushbutton-22-without-cap-ed03f4757c%3Ase-126929b267190c4a9317/download?source=1))
+- Source-model envelope: 29.4 × 49.4 × 34.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-red-projecting-flush-triple-headed-pushbutton-22-without-cap-ed03f4757c%3Ase-126929b267190c4a9317/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002371_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002371_2D-front.dxf&p_Doc_Ref=MCADID0002371_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-red-projecting-flush-triple-headed-pushbutton-22-without-cap-ed03f4757c%3Ase-9d23839aacaca58e4d90/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-red-projecting-flush-triple-headed-pushbutton-22-without-cap-ed03f4757c/se-9d23839aacaca58e4d90)
 - Redistribution: unknown
 - Original SHA-256: 1d0f12052b8b03a0c3b3dece73c4117351b1cd630f930da64160d3fc29e57bf8
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002371_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002371_2D-front.dxf&p_Doc_Ref=MCADID0002371_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-red-projecting-flush-triple-headed-pushbutton-22-without-cap-ed03f4757c%3Ase-9d23839aacaca58e4d90/download?source=1)
 - Delivery: original; DXF; 34344 bytes
 - Delivery SHA-256: 1d0f12052b8b03a0c3b3dece73c4117351b1cd630f930da64160d3fc29e57bf8
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002371_3D-simplified.stp&p_Doc_Ref=MCADID0002371_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-red-projecting-flush-triple-headed-pushbutton-22-without-cap-ed03f4757c%3Ase-126929b267190c4a9317/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-red-projecting-flush-triple-headed-pushbutton-22-without-cap-ed03f4757c/se-126929b267190c4a9317)
 - Redistribution: unknown
 - Original SHA-256: 29c89e77a668b5e74875bb555a915914908502c0ad1856d8491ca42383271221
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002371_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002371_3D-simplified.stp&p_Doc_Ref=MCADID0002371_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-red-projecting-flush-triple-headed-pushbutton-22-without-cap-ed03f4757c%3Ase-126929b267190c4a9317/download?source=1)
 - Delivery: source-bundle; ZIP; 49003 bytes
 - Delivery SHA-256: ffaea5e4d38f49b4f555ef85cae2b7daf4aebd2d22eea3be388154cd81e991d9
 

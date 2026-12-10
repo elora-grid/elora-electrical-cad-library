@@ -36,9 +36,9 @@ Use the manufacturer configuration named Push-button, Harmony 9001K, metal, proj
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Push-button, Harmony 9001K, metal, projecting, black, 30mm, spring return, 1 C/O ([source](https://www.se.com/us/en/download/document/9001KR3BH13_3DCAD/))
-- Source document: 9001KR3BH13\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001KR3BH13_2D-front.dwg.DXF&p_Doc_Ref=9001KR3BH13_3DCAD&p_enDocType=CAD))
-- Source document: 9001KR3BH13\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=9001KR3BH13.STEP&p_Doc_Ref=9001KR3BH13_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 44.4 × 44.2 × 60.2 mm ([source](https://download.se.com/files?p_File_Name=9001KR3BH13.STEP&p_Doc_Ref=9001KR3BH13_3DCAD&p_enDocType=CAD))
+- Source document: 9001KR3BH13\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-harmony-9001k-metal-projecting-black-30mm-spring-return-1-c-o-699ae6b09a%3Ase-fa768829ba96eba7b426/download?source=1))
+- Source document: 9001KR3BH13\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-harmony-9001k-metal-projecting-black-30mm-spring-return-1-c-o-699ae6b09a%3Ase-6de8ba856be11c0934cb/download?source=1))
+- Source-model envelope: 44.4 × 44.2 × 60.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-harmony-9001k-metal-projecting-black-30mm-spring-return-1-c-o-699ae6b09a%3Ase-6de8ba856be11c0934cb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001KR3BH13_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001KR3BH13_2D-front.dwg.DXF&p_Doc_Ref=9001KR3BH13_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-harmony-9001k-metal-projecting-black-30mm-spring-return-1-c-o-699ae6b09a%3Ase-fa768829ba96eba7b426/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-harmony-9001k-metal-projecting-black-30mm-spring-return-1-c-o-699ae6b09a/se-fa768829ba96eba7b426)
 - Redistribution: unknown
 - Original SHA-256: caa877f1b5190f5af8deb47d047c0714267ec7c29bee73c50e18841c85b671b6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001KR3BH13_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KR3BH13_2D-front.dwg.DXF&p_Doc_Ref=9001KR3BH13_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-harmony-9001k-metal-projecting-black-30mm-spring-return-1-c-o-699ae6b09a%3Ase-fa768829ba96eba7b426/download?source=1)
 - Delivery: original; DXF; 105596 bytes
 - Delivery SHA-256: caa877f1b5190f5af8deb47d047c0714267ec7c29bee73c50e18841c85b671b6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=9001KR3BH13.STEP&p_Doc_Ref=9001KR3BH13_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-harmony-9001k-metal-projecting-black-30mm-spring-return-1-c-o-699ae6b09a%3Ase-6de8ba856be11c0934cb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-push-button-harmony-9001k-metal-projecting-black-30mm-spring-return-1-c-o-699ae6b09a/se-6de8ba856be11c0934cb)
 - Redistribution: unknown
 - Original SHA-256: 0efc0cfa4780f0322c06ea911d99da77b1a7cb00b3115b474509babd7963c833
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001KR3BH13_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=9001KR3BH13.STEP&p_Doc_Ref=9001KR3BH13_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-push-button-harmony-9001k-metal-projecting-black-30mm-spring-return-1-c-o-699ae6b09a%3Ase-6de8ba856be11c0934cb/download?source=1)
 - Delivery: source-bundle; ZIP; 282747 bytes
 - Delivery SHA-256: 8b14367f587c37c60f0666560538ecdcdf36cdb4449e2e2d6a9dfc103ac8fede
 

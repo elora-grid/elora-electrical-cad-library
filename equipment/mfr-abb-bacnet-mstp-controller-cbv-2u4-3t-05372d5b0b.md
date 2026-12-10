@@ -34,7 +34,7 @@ Use the manufacturer configuration named BACnet MSTP Controller CBV-2U4-3T.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BACnet MSTP Controller CBV-2U4-3T ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3763&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A3763; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3763&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A3763; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-mstp-controller-cbv-2u4-3t-05372d5b0b%3Aabb-166c6716e18b61ef3337/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3763&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-mstp-controller-cbv-2u4-3t-05372d5b0b%3Aabb-166c6716e18b61ef3337/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-bacnet-mstp-controller-cbv-2u4-3t-05372d5b0b/abb-166c6716e18b61ef3337)
 - Redistribution: unknown
 - Original SHA-256: 2e8203c85e79bf1544179bb78f37316126a4e08a6321c013ecaf6bd0ff3f933b
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3763&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3763&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-mstp-controller-cbv-2u4-3t-05372d5b0b%3Aabb-166c6716e18b61ef3337/download?source=1)
 - Delivery: original; DWG; 406097 bytes
 - Delivery SHA-256: 2e8203c85e79bf1544179bb78f37316126a4e08a6321c013ecaf6bd0ff3f933b
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108471A3763.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3763&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-mstp-controller-cbv-2u4-3t-05372d5b0b%3Aabb-166c6716e18b61ef3337/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2e8203c85e79bf1544179bb78f37316126a4e08a6321c013ecaf6bd0ff3f933b
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3763&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3763&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-bacnet-mstp-controller-cbv-2u4-3t-05372d5b0b%3Aabb-166c6716e18b61ef3337/download?source=1)
 - Delivery: converted; DXF; 262812 bytes
 - Delivery SHA-256: 0c88e618f13e26195a358fb132dde2e2bf4fdda37dcd080902f8923f379bd478
 

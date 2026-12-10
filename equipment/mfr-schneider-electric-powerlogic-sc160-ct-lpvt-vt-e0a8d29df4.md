@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic SC160 CT- LPVT/VT.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic SC160 CT- LPVT/VT ([source](https://www.se.com/us/en/download/document/EMS59210_3D-CAD/))
-- Source document: EMS59210\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59210_2D-front.dxf&p_Doc_Ref=EMS59210_3D-CAD&p_enDocType=CAD))
-- Source document: EMS59210\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59210_3D-simplified.stp&p_Doc_Ref=EMS59210_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 145.9 × 141.8 mm ([source](https://download.se.com/files?p_File_Name=EMS59210_3D-simplified.stp&p_Doc_Ref=EMS59210_3D-CAD&p_enDocType=CAD))
+- Source document: EMS59210\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc160-ct-lpvt-vt-e0a8d29df4%3Ase-d1f3bccdd456a4cce2d1/download?source=1))
+- Source document: EMS59210\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc160-ct-lpvt-vt-e0a8d29df4%3Ase-18ff400520277148398f/download?source=1))
+- Source-model envelope: 45 × 145.9 × 141.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc160-ct-lpvt-vt-e0a8d29df4%3Ase-18ff400520277148398f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EMS59210_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59210_2D-front.dxf&p_Doc_Ref=EMS59210_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc160-ct-lpvt-vt-e0a8d29df4%3Ase-d1f3bccdd456a4cce2d1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-sc160-ct-lpvt-vt-e0a8d29df4/se-d1f3bccdd456a4cce2d1)
 - Redistribution: unknown
 - Original SHA-256: a9da0505d2d602607a752173beeb6c413639ca93c063484a773b9ac9568de858
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59210_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59210_2D-front.dxf&p_Doc_Ref=EMS59210_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc160-ct-lpvt-vt-e0a8d29df4%3Ase-d1f3bccdd456a4cce2d1/download?source=1)
 - Delivery: original; DXF; 119145 bytes
 - Delivery SHA-256: a9da0505d2d602607a752173beeb6c413639ca93c063484a773b9ac9568de858
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59210_3D-simplified.stp&p_Doc_Ref=EMS59210_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc160-ct-lpvt-vt-e0a8d29df4%3Ase-18ff400520277148398f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-sc160-ct-lpvt-vt-e0a8d29df4/se-18ff400520277148398f)
 - Redistribution: unknown
 - Original SHA-256: 934f0eaa8309b11e94eecf67f5e3f81ec172af86565830a2d5f33d3f67a53c24
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59210_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59210_3D-simplified.stp&p_Doc_Ref=EMS59210_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-sc160-ct-lpvt-vt-e0a8d29df4%3Ase-18ff400520277148398f/download?source=1)
 - Delivery: source-bundle; ZIP; 309074 bytes
 - Delivery SHA-256: eb12a64f1bdb7124a7691b46dd108086755d348e538a99ff695c0a806edfbe8c
 

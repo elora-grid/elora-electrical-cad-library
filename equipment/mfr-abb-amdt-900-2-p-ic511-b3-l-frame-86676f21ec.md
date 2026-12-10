@@ -34,7 +34,7 @@ Use the manufacturer configuration named AMDT 900 - 2 P.– IC511- B3 L frame.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: AMDT 900 - 2 P.– IC511- B3 L frame ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ITM514980-003&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3ITM514980-003; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ITM514980-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 3ITM514980-003; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amdt-900-2-p-ic511-b3-l-frame-86676f21ec%3Aabb-425940f369af693aae4f/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3ITM514980-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amdt-900-2-p-ic511-b3-l-frame-86676f21ec%3Aabb-425940f369af693aae4f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-amdt-900-2-p-ic511-b3-l-frame-86676f21ec/abb-425940f369af693aae4f)
 - Redistribution: unknown
 - Original SHA-256: 277933299e143397d87e4db238cabc2eba2e8b1565bb4c1fba97cb450b60cca2
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3ITM514980-003&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3ITM514980-003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-amdt-900-2-p-ic511-b3-l-frame-86676f21ec%3Aabb-425940f369af693aae4f/download?source=1)
 - Delivery: original; PDF; 95730 bytes
 - Delivery SHA-256: 277933299e143397d87e4db238cabc2eba2e8b1565bb4c1fba97cb450b60cca2
 

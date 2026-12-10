@@ -37,9 +37,9 @@ Use the manufacturer configuration named XALD363B\_CAD\_2023.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XALD363B\_CAD\_2023 ([source](https://www.se.com/us/en/download/document/XALD363B_CAD_2023/))
-- Source document: XALD363B\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xald363b_2d-front.dxf&p_Doc_Ref=XALD363B_CAD_2023&p_enDocType=CAD))
-- Source document: XALD363B\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALD363B.stp&p_Doc_Ref=XALD363B_CAD_2023&p_enDocType=CAD))
-- Source-model envelope: 68 × 136 × 65 mm ([source](https://download.se.com/files?p_File_Name=XALD363B.stp&p_Doc_Ref=XALD363B_CAD_2023&p_enDocType=CAD))
+- Source document: XALD363B\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald363b-cad-2023-b860b31a4d%3Ase-709952895dee56c6891f/download?source=1))
+- Source document: XALD363B\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald363b-cad-2023-b860b31a4d%3Ase-dc561ce3e9394b7605d5/download?source=1))
+- Source-model envelope: 68 × 136 × 65 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald363b-cad-2023-b860b31a4d%3Ase-dc561ce3e9394b7605d5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALD363B_CAD_2023/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xald363b_2d-front.dxf&p_Doc_Ref=XALD363B_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald363b-cad-2023-b860b31a4d%3Ase-709952895dee56c6891f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald363b-cad-2023-b860b31a4d/se-709952895dee56c6891f)
 - Redistribution: unknown
 - Original SHA-256: 95116ee5bb66b6f35d1e9f0603e5b375d43fb2a2a5411cfa2db0a5e93806a602
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD363B_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xald363b_2d-front.dxf&p_Doc_Ref=XALD363B_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald363b-cad-2023-b860b31a4d%3Ase-709952895dee56c6891f/download?source=1)
 - Delivery: original; DXF; 40971 bytes
 - Delivery SHA-256: 95116ee5bb66b6f35d1e9f0603e5b375d43fb2a2a5411cfa2db0a5e93806a602
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALD363B.stp&p_Doc_Ref=XALD363B_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald363b-cad-2023-b860b31a4d%3Ase-dc561ce3e9394b7605d5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald363b-cad-2023-b860b31a4d/se-dc561ce3e9394b7605d5)
 - Redistribution: unknown
 - Original SHA-256: 0187675b87ad04f3d538ad55aebc393583b2423d6ae6c649dd691461bcb558a4
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD363B_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD363B.stp&p_Doc_Ref=XALD363B_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald363b-cad-2023-b860b31a4d%3Ase-dc561ce3e9394b7605d5/download?source=1)
 - Delivery: source-bundle; ZIP; 492442 bytes
 - Delivery SHA-256: a6b3fec9fdcc3c990ba14bb11c9618ea9655e7f60f0166f69839eef75dbe576d
 

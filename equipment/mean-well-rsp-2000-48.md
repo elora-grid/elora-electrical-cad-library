@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 48V ([source](https://www.meanwell.com/Upload/PDF/RSP-2000/RSP-2000-SPEC.PDF#page=2))
-- Rated Current: 42A ([source](https://www.meanwell.com/Upload/PDF/RSP-2000/RSP-2000-SPEC.PDF#page=2))
-- Rated Power: 2016W ([source](https://www.meanwell.com/Upload/PDF/RSP-2000/RSP-2000-SPEC.PDF#page=2))
+- Dc Voltage: 48V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-2000-datasheet/download))
+- Rated Current: 42A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-2000-datasheet/download))
+- Rated Power: 2016W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-2000-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ RSP-2000-3D.zip is the original MEAN WELL archive. Open RSP-2000..stp inside it 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=RSP-2000. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/RSP-2000/RSP-2000-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rsp-2000-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the RSP-2000 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/RSP-2000/RSP-2000-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-rsp-2000-48%3Afamily-cad-99cdc384f064e2e5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 99cdc384f064e2e5dfb00c6103c844e30746ae97ac9f20173edad66794db0e68

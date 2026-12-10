@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004502_3D-CAD&p_File_Name=MCADPD0004502-3D_simplified.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1e95q5%3Anative-1f3e149c72207dfcdad7de94-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1e95q5/native-1f3e149c72207dfcdad7de94-step)
 - Redistribution: unknown
 - Original SHA-256: 1f3e149c72207dfcdad7de940a25794d29f852e6df59a7bfc3116038e223a35b
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/mk/en/product/LC1E95Q5/contactoreasy-tesys-controllc1e3p3noac3-ac3e440v95a380v-ac-coil50hz/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004502_3D-CAD&p_File_Name=MCADPD0004502-3D_simplified.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1e95q5%3Anative-1f3e149c72207dfcdad7de94-step/download?source=1)
 - [Rights evidence](https://www.se.com/mk/en/product/LC1E95Q5/contactoreasy-tesys-controllc1e3p3noac3-ac3e440v95a380v-ac-coil50hz/)
 - Delivery: original; STEP; 5598980 bytes
 - Delivery SHA-256: 1f3e149c72207dfcdad7de940a25794d29f852e6df59a7bfc3116038e223a35b
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004502_3D-CAD&p_File_Name=MCADPD0004502-3D_CAD_2D-back.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1e95q5%3Anative-515edec650448ac75dd75fd9-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1e95q5/native-515edec650448ac75dd75fd9-dwg)
 - Redistribution: unknown
 - Original SHA-256: 515edec650448ac75dd75fd9e73f2eef8c42211750c3d88ff1740caa478f3090
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/mk/en/product/LC1E95Q5/contactoreasy-tesys-controllc1e3p3noac3-ac3e440v95a380v-ac-coil50hz/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004502_3D-CAD&p_File_Name=MCADPD0004502-3D_CAD_2D-back.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1e95q5%3Anative-515edec650448ac75dd75fd9-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/mk/en/product/LC1E95Q5/contactoreasy-tesys-controllc1e3p3noac3-ac3e440v95a380v-ac-coil50hz/)
 - Delivery: original; DWG; 117752 bytes
 - Delivery SHA-256: 515edec650448ac75dd75fd9e73f2eef8c42211750c3d88ff1740caa478f3090

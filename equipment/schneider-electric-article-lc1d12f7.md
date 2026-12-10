@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1D12F7_CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d12f7%3Anative-8dfda113741e76e2d1640a82-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1d12f7/native-8dfda113741e76e2d1640a82-zip)
 - Redistribution: unknown
 - Original SHA-256: 8dfda113741e76e2d1640a82103c295ab4728f61494ab63f98e2c311dd26ab50
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LC1D12F7/iec-contactor-tesys-deca-nonreversing-12a-7-5hp-at-480vac-up-to-100ka-sccr-3-phase-3-no-110vac-50-60hz-coil-open/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1D12F7_CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1d12f7%3Anative-8dfda113741e76e2d1640a82-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LC1D12F7/iec-contactor-tesys-deca-nonreversing-12a-7-5hp-at-480vac-up-to-100ka-sccr-3-phase-3-no-110vac-50-60hz-coil-open/)
 - Delivery: original; ZIP; 129955 bytes
 - Delivery SHA-256: 8dfda113741e76e2d1640a82103c295ab4728f61494ab63f98e2c311dd26ab50

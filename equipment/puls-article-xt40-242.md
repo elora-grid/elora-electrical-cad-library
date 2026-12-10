@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/sg/mwdownloads/download/link/id/1145/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-242%3Anative-bdebd2dfc498621dd26d6f34-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-xt40-242/native-bdebd2dfc498621dd26d6f34-zip)
 - Redistribution: unknown
 - Original SHA-256: bdebd2dfc498621dd26d6f340de3b6e9a7ded0bbe6303119ee14a16b4296568f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/sg/xt40-242.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/sg/mwdownloads/download/link/id/1145/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-242%3Anative-bdebd2dfc498621dd26d6f34-zip/download?source=1)
 - [Rights evidence](https://products.pulspower.com/sg/xt40-242.html)
 - Delivery: original; ZIP; 1642918 bytes
 - Delivery SHA-256: bdebd2dfc498621dd26d6f340de3b6e9a7ded0bbe6303119ee14a16b4296568f
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/sg/mwdownloads/download/link/id/655/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-242%3Anative-2bc55591b65827dda0bdd35a-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-xt40-242/native-2bc55591b65827dda0bdd35a-dxf)
 - Redistribution: unknown
 - Original SHA-256: 2bc55591b65827dda0bdd35a29f0ad20f7382ae83804f0cb5e774fa7a15fa675
@@ -137,7 +137,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/sg/xt40-242.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/sg/mwdownloads/download/link/id/655/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-242%3Anative-2bc55591b65827dda0bdd35a-dxf/download?source=1)
 - [Rights evidence](https://products.pulspower.com/sg/xt40-242.html)
 - Delivery: original; DXF; 2550607 bytes
 - Delivery SHA-256: 2bc55591b65827dda0bdd35a29f0ad20f7382ae83804f0cb5e774fa7a15fa675
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/sg/mwdownloads/download/link/id/914/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-242%3Anative-f5b0fe2c28d86cef2415fde8-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-xt40-242/native-f5b0fe2c28d86cef2415fde8-dwg)
 - Redistribution: unknown
 - Original SHA-256: f5b0fe2c28d86cef2415fde8bd341bf92e1593330f3456f0261e34851138224a
@@ -157,7 +157,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/sg/xt40-242.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/sg/mwdownloads/download/link/id/914/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-xt40-242%3Anative-f5b0fe2c28d86cef2415fde8-dwg/download?source=1)
 - [Rights evidence](https://products.pulspower.com/sg/xt40-242.html)
 - Delivery: original; DWG; 69698 bytes
 - Delivery SHA-256: f5b0fe2c28d86cef2415fde8bd341bf92e1593330f3456f0261e34851138224a

@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SQC912740D0201
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912740D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-contactor-with-cpt-55-5-8deb62a9b8%3Ad43a9f7cf77b46a5d330/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-contactor-with-cpt-55-5-8deb62a9b8/d43a9f7cf77b46a5d330)
 - Redistribution: unknown
 - Original SHA-256: d43a9f7cf77b46a5d33012bae8aa541e7e02391c479a9281e4731dc880b0d8e1
@@ -141,9 +141,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:39:48Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912740D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-contactor-with-cpt-55-5-8deb62a9b8%3Ad43a9f7cf77b46a5d330/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912740D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-wiring-diagram-nema-plus-enclosure-kit-3-phase-for-use-with-encl-af-contactor-with-cpt-55-5-8deb62a9b8%3Ad43a9f7cf77b46a5d330/download?source=1)
 - Delivery: original; PDF; 208903 bytes
 - Delivery SHA-256: d43a9f7cf77b46a5d33012bae8aa541e7e02391c479a9281e4731dc880b0d8e1
 

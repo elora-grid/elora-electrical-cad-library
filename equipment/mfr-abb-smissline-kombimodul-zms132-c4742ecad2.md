@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20KOMBIMODUL%20ZMS132&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-kombimodul-zms132-c4742ecad2%3Anative-45c993e8602ed791fe61166a-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-kombimodul-zms132-c4742ecad2/native-45c993e8602ed791fe61166a-step)
 - Redistribution: unknown
 - Original SHA-256: 45c993e8602ed791fe61166afa6fb2bc0567b1b5aa655726e44e4cf1dbba8d76
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20KOMBIMODUL%20ZMS132&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-kombimodul-zms132-c4742ecad2%3Anative-45c993e8602ed791fe61166a-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20KOMBIMODUL%20ZMS132&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-kombimodul-zms132-c4742ecad2%3Anative-45c993e8602ed791fe61166a-step/download?source=1)
 - Delivery: source-bundle; ZIP; 6151444 bytes
 - Delivery SHA-256: 7970c8c598d2e4c7c93a4e17c53bc8f4aafcf113d30bac3ff61041160412ee36
 

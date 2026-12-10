@@ -36,7 +36,7 @@ Dimensions - Drilling plan Dimension Drawing
 
 - Manufacturer configuration: Dimensions - Drilling plan Dimension Drawing ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307820.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: Contactor and MMS, BEA7/116 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307820.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307820.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307820.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307820.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mms-bea7-116-5d58080ae5%3Aabb-6385f09e17329fb49ae6/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307820.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mms-bea7-116-5d58080ae5%3Aabb-6385f09e17329fb49ae6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-mms-bea7-116-5d58080ae5/abb-6385f09e17329fb49ae6)
 - Redistribution: unknown
 - Original SHA-256: 8e98dbdaaf484c0b1f5211f4a0bcb0410e8470073ab53b5678d68fb2a5e482f6
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307820.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307820.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mms-bea7-116-5d58080ae5%3Aabb-6385f09e17329fb49ae6/download?source=1)
 - Delivery: source-bundle; ZIP; 94880 bytes
 - Delivery SHA-256: 34b3c4c3eaa94dee5f1a309788dacc1871e6d730aa6b7b5cb9b813a44d4d5f17
 

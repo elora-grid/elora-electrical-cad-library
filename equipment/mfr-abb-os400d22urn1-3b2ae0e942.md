@@ -37,7 +37,7 @@ OS400D22URN1, OS400D22URN1P, dwg-file
 
 - Manufacturer configuration: OS400D22URN1, OS400D22URN1P, dwg-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311968F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS400D22URN1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311968F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC311968F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311968F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SCC311968F0001 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d22urn1-3b2ae0e942%3Aabb-4a53c699a21fdd2fd0f6/download?source=1))
 
 ## What the equipment does
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311968F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d22urn1-3b2ae0e942%3Aabb-4a53c699a21fdd2fd0f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400d22urn1-3b2ae0e942/abb-4a53c699a21fdd2fd0f6)
 - Redistribution: unknown
 - Original SHA-256: a058bd75e50a20b7ad0fccd7921ff1ffb292d640e72e48b091a85b594c652233
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311968F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC311968F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400d22urn1-3b2ae0e942%3Aabb-4a53c699a21fdd2fd0f6/download?source=1)
 - Delivery: source-bundle; ZIP; 644283 bytes
 - Delivery SHA-256: 31ee8617a0673cd24a24c99d9980c7d9e58c1b41399d863ae790ddea73e55520
 

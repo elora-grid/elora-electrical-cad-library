@@ -40,13 +40,13 @@ The supplied configuration is “12LYG537\_33.14”. Keep those frame, mounting 
 - Source configurations grouped on this page: 12LYG537\_33.14; 12LYG537: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Manufacturer reference: 12LYG537\_33.14; 12LYG537 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D))
-- Motor drawing designation (12LYG537): HORZ TEFC 324-6T CP INV/VECTOR W/312 BRGS,THRU SH ENC.&COVER ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 12LYG537 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 12LYG537\_33.14; 12LYG537 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D))
-- Manufacturer reference: 12LYG537\_33.14; 12LYG537 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
-- Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
+- Motor drawing designation (12LYG537): HORZ TEFC 324-6T CP INV/VECTOR W/312 BRGS,THRU SH ENC.&COVER ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A41121f5aabfb5f098f5a/download?source=1))
+- Manufacturer reference: 12LYG537 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A41121f5aabfb5f098f5a/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A41121f5aabfb5f098f5a/download?source=1))
+- Manufacturer reference: 12LYG537\_33.14; 12LYG537 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A7165d90c2e446fecb528/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A7165d90c2e446fecb528/download?source=1))
+- Manufacturer reference: 12LYG537\_33.14; 12LYG537 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A335af9ded27e7861d289/download?source=1))
+- Document revision: D ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A335af9ded27e7861d289/download?source=1))
 
 ## What the equipment does
 
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 12LYG537
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A41121f5aabfb5f098f5a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76/41121f5aabfb5f098f5a)
 - Redistribution: unknown
 - Original SHA-256: 41121f5aabfb5f098f5a83120611f8a2266e5616378f5361f003c01ace46fc04
@@ -156,9 +156,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:39:57Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A41121f5aabfb5f098f5a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A41121f5aabfb5f098f5a/download?source=1)
 - Delivery: original; PDF; 210133 bytes
 - Delivery SHA-256: 41121f5aabfb5f098f5a83120611f8a2266e5616378f5361f003c01ace46fc04
 
@@ -166,7 +166,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 12LYG537\_33.14
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3Ac388820089d912a1a777/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76/c388820089d912a1a777)
 - Redistribution: unknown
 - Original SHA-256: c388820089d912a1a77790099f9a9810f58b88e01ceb5b943d07946ce1769fca
@@ -175,9 +175,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:30:03Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3Ac388820089d912a1a777/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3Ac388820089d912a1a777/download?source=1)
 - Delivery: original; STEP; 6702026 bytes
 - Delivery SHA-256: c388820089d912a1a77790099f9a9810f58b88e01ceb5b943d07946ce1769fca
 
@@ -185,7 +185,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 12LYG537\_33.14
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A7165d90c2e446fecb528/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76/7165d90c2e446fecb528)
 - Redistribution: unknown
 - Original SHA-256: 7165d90c2e446fecb52840f4655531fcdcdc88cfbc0d32e4d436460257dbee76
@@ -194,9 +194,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:18:15Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A7165d90c2e446fecb528/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A7165d90c2e446fecb528/download?source=1)
 - Delivery: original; IGS; 16285692 bytes
 - Delivery SHA-256: 7165d90c2e446fecb52840f4655531fcdcdc88cfbc0d32e4d436460257dbee76
 
@@ -204,7 +204,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 12LYG537\_33.14
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A335af9ded27e7861d289/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76/335af9ded27e7861d289)
 - Redistribution: unknown
 - Original SHA-256: 335af9ded27e7861d2893198b0a8993402f50707a03006c3617d73a3cee63fbc
@@ -213,9 +213,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:05:00Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A335af9ded27e7861d289/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3A335af9ded27e7861d289/download?source=1)
 - Delivery: original; SLDPRT; 3256320 bytes
 - Delivery SHA-256: 335af9ded27e7861d2893198b0a8993402f50707a03006c3617d73a3cee63fbc
 
@@ -223,7 +223,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer 2D CAD for document 12LYG537\_33.14, revision D. The publisher declares the format; units and geometry have not been independently inspected.
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76%3Aofficial-dxf-01fa8c2444403a7af9a4/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: Not acquired

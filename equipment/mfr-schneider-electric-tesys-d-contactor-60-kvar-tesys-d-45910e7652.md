@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys D - Contactor 60 kVAR; TeSys D.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - Contactor 60 kVAR; TeSys D ([source](https://www.se.com/us/en/download/document/MCADPD0004488_3D-CAD/))
-- Source document: MCADPD0004488\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004488_2D-front.dxf&p_Doc_Ref=MCADPD0004488_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004488\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004488_3D-simplified.stp&p_Doc_Ref=MCADPD0004488_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 84.5 × 190.2 × 150.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004488_3D-simplified.stp&p_Doc_Ref=MCADPD0004488_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004488\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-60-kvar-tesys-d-45910e7652%3Ase-34e4f5040229080f5c53/download?source=1))
+- Source document: MCADPD0004488\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-60-kvar-tesys-d-45910e7652%3Ase-890b73d2375b51a0d1c6/download?source=1))
+- Source-model envelope: 84.5 × 190.2 × 150.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-60-kvar-tesys-d-45910e7652%3Ase-890b73d2375b51a0d1c6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004488_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004488_2D-front.dxf&p_Doc_Ref=MCADPD0004488_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-60-kvar-tesys-d-45910e7652%3Ase-34e4f5040229080f5c53/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-60-kvar-tesys-d-45910e7652/se-34e4f5040229080f5c53)
 - Redistribution: unknown
 - Original SHA-256: 38258fe0502c2f8eb404e65139b3f6a62e1f101bcaf63e3ffc836e227eb43513
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004488_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004488_2D-front.dxf&p_Doc_Ref=MCADPD0004488_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-60-kvar-tesys-d-45910e7652%3Ase-34e4f5040229080f5c53/download?source=1)
 - Delivery: source-bundle; ZIP; 28413 bytes
 - Delivery SHA-256: 43a11ac033060d5db5819aaedf7a80c91282d35588f6e1fda2f249a144cf357b
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004488_3D-simplified.stp&p_Doc_Ref=MCADPD0004488_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-60-kvar-tesys-d-45910e7652%3Ase-890b73d2375b51a0d1c6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-contactor-60-kvar-tesys-d-45910e7652/se-890b73d2375b51a0d1c6)
 - Redistribution: unknown
 - Original SHA-256: 124d9a76459ffdd53a2030ee50d208799b751039261da62e4853c68b3d9f75ba
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004488_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004488_3D-simplified.stp&p_Doc_Ref=MCADPD0004488_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-contactor-60-kvar-tesys-d-45910e7652%3Ase-890b73d2375b51a0d1c6/download?source=1)
 - Delivery: source-bundle; ZIP; 327561 bytes
 - Delivery SHA-256: d9f55a10d294fa609ce457bb14b48c8b589d8532975226aadc004cc5b8491b37
 

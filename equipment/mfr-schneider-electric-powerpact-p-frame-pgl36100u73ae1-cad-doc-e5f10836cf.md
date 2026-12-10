@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerPact P-Frame - PGL36100U73AE1\_CAD
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerPact P-Frame - PGL36100U73AE1\_CAD\_DOC ([source](https://www.se.com/us/en/download/document/MCADPD0005187_3D-CAD/))
-- Source document: MCADPD0005187\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005187_2D-front.dxf&p_Doc_Ref=MCADPD0005187_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005187\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005187_3D-simplified.stp&p_Doc_Ref=MCADPD0005187_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 210.1 × 205.1 × 413 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005187_3D-simplified.stp&p_Doc_Ref=MCADPD0005187_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005187\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-p-frame-pgl36100u73ae1-cad-doc-e5f10836cf%3Ase-5acab2b0600faa76566d/download?source=1))
+- Source document: MCADPD0005187\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-p-frame-pgl36100u73ae1-cad-doc-e5f10836cf%3Ase-d76d67dd8df10effaeba/download?source=1))
+- Source-model envelope: 210.1 × 205.1 × 413 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-p-frame-pgl36100u73ae1-cad-doc-e5f10836cf%3Ase-d76d67dd8df10effaeba/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005187_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005187_2D-front.dxf&p_Doc_Ref=MCADPD0005187_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-p-frame-pgl36100u73ae1-cad-doc-e5f10836cf%3Ase-5acab2b0600faa76566d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-p-frame-pgl36100u73ae1-cad-doc-e5f10836cf/se-5acab2b0600faa76566d)
 - Redistribution: unknown
 - Original SHA-256: dd09a88a75b580d74662aad83bf9a0cf9b2dc47298c18bddda77fa1868f109c9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005187_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005187_2D-front.dxf&p_Doc_Ref=MCADPD0005187_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-p-frame-pgl36100u73ae1-cad-doc-e5f10836cf%3Ase-5acab2b0600faa76566d/download?source=1)
 - Delivery: original; DXF; 25345 bytes
 - Delivery SHA-256: dd09a88a75b580d74662aad83bf9a0cf9b2dc47298c18bddda77fa1868f109c9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005187_3D-simplified.stp&p_Doc_Ref=MCADPD0005187_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-p-frame-pgl36100u73ae1-cad-doc-e5f10836cf%3Ase-d76d67dd8df10effaeba/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-p-frame-pgl36100u73ae1-cad-doc-e5f10836cf/se-d76d67dd8df10effaeba)
 - Redistribution: unknown
 - Original SHA-256: f7c043083eb0df49e5ae79f612b388d679cfa303671e293588c6ef643910d2e9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005187_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005187_3D-simplified.stp&p_Doc_Ref=MCADPD0005187_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-p-frame-pgl36100u73ae1-cad-doc-e5f10836cf%3Ase-d76d67dd8df10effaeba/download?source=1)
 - Delivery: source-bundle; ZIP; 209327 bytes
 - Delivery SHA-256: d4d10a7c758c6f5c6a516f8f1a24a47eb0602b730a12731d8cf0405b4d63572a
 

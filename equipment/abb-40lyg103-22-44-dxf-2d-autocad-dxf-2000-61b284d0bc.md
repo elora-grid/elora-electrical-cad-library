@@ -40,15 +40,15 @@ The supplied configuration is “40LYG103\_22.44”. Keep those frame, mounting 
 - Source configurations grouped on this page: 40LYG103\_22.44; 40LYG103: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Manufacturer reference: 40LYG103\_22.44; 40LYG103 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- Drawing views (40LYG103.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 40LYG103 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 40LYG103\_22.44; 40LYG103 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 40LYG103\_22.44; 40LYG103 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 40LYG103\_22.44; 40LYG103 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
+- Drawing views (40LYG103.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A9e523f2f8e0c8ba1c7c0/download?source=1))
+- Manufacturer reference: 40LYG103 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A9e523f2f8e0c8ba1c7c0/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A9e523f2f8e0c8ba1c7c0/download?source=1))
+- Manufacturer reference: 40LYG103\_22.44; 40LYG103 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3Ad5820b6e43d23fdbfd94/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3Ad5820b6e43d23fdbfd94/download?source=1))
+- Manufacturer reference: 40LYG103\_22.44; 40LYG103 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3Adcf1722445d4d3b242d3/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3Adcf1722445d4d3b242d3/download?source=1))
+- Manufacturer reference: 40LYG103\_22.44; 40LYG103 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A37c1b55475828e8ba639/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A37c1b55475828e8ba639/download?source=1))
 
 ## What the equipment does
 
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 40LYG103
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A9e523f2f8e0c8ba1c7c0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc/9e523f2f8e0c8ba1c7c0)
 - Redistribution: unknown
 - Original SHA-256: 9e523f2f8e0c8ba1c7c0b772a7f20c4393f410a79f8ee6d46a5bcfe22b80e7a5
@@ -138,9 +138,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:33Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A9e523f2f8e0c8ba1c7c0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A9e523f2f8e0c8ba1c7c0/download?source=1)
 - Delivery: original; PDF; 140565 bytes
 - Delivery SHA-256: 9e523f2f8e0c8ba1c7c0b772a7f20c4393f410a79f8ee6d46a5bcfe22b80e7a5
 
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 40LYG103\_22.44
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A380d36a98507f2a110a3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc/380d36a98507f2a110a3)
 - Redistribution: unknown
 - Original SHA-256: 380d36a98507f2a110a305761a6a3d841f99896c47b3f2c49137d60cb7d29b7c
@@ -157,9 +157,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:29:39Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A380d36a98507f2a110a3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A380d36a98507f2a110a3/download?source=1)
 - Delivery: original; STEP; 4528171 bytes
 - Delivery SHA-256: 380d36a98507f2a110a305761a6a3d841f99896c47b3f2c49137d60cb7d29b7c
 
@@ -167,7 +167,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 40LYG103\_22.44
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3Ad5820b6e43d23fdbfd94/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc/d5820b6e43d23fdbfd94)
 - Redistribution: unknown
 - Original SHA-256: d5820b6e43d23fdbfd9434a647a52beb0cf8f6badf966442e10c1c5769f595c6
@@ -176,9 +176,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:12:44Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3Ad5820b6e43d23fdbfd94/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3Ad5820b6e43d23fdbfd94/download?source=1)
 - Delivery: original; IGS; 11284348 bytes
 - Delivery SHA-256: d5820b6e43d23fdbfd9434a647a52beb0cf8f6badf966442e10c1c5769f595c6
 
@@ -186,7 +186,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 40LYG103\_22.44
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3Adcf1722445d4d3b242d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc/dcf1722445d4d3b242d3)
 - Redistribution: unknown
 - Original SHA-256: dcf1722445d4d3b242d3e6cab2af9e02ebdb637e561bb2046a4565a520799dab
@@ -195,9 +195,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:06:23Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3Adcf1722445d4d3b242d3/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3Adcf1722445d4d3b242d3/download?source=1)
 - Delivery: original; SAT; 4341711 bytes
 - Delivery SHA-256: dcf1722445d4d3b242d3e6cab2af9e02ebdb637e561bb2046a4565a520799dab
 
@@ -205,7 +205,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 40LYG103\_22.44
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A37c1b55475828e8ba639/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc/37c1b55475828e8ba639)
 - Redistribution: unknown
 - Original SHA-256: 37c1b55475828e8ba639e9bd5231eaff5e88b973f74ae56e9fe308a72ff4b770
@@ -214,9 +214,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A37c1b55475828e8ba639/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=40LYG103_22.44&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-40lyg103-22-44-dxf-2d-autocad-dxf-2000-61b284d0bc%3A37c1b55475828e8ba639/download?source=1)
 - Delivery: original; SLDPRT; 2664960 bytes
 - Delivery SHA-256: 37c1b55475828e8ba639e9bd5231eaff5e88b973f74ae56e9fe308a72ff4b770
 

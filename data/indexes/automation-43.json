@@ -1314,6 +1314,1707 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsmp59l2",
       "recordPath": "equipment/schneider-electric-article-xcsmp59l2.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsmp59l2.json"
+    },
+    {
+      "id": "kuka-article-kr-10-r1100-2",
+      "name": "KR 10 R1100-2 — KUKA six-axis industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-10-r1100-2",
+      "recordPath": "equipment/kuka-article-kr-10-r1100-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-10-r1100-2.json"
+    },
+    {
+      "id": "yaskawa-article-ar1440",
+      "name": "AR1440 — Yaskawa six-axis arc welding robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-ar1440",
+      "recordPath": "equipment/yaskawa-article-ar1440.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-ar1440.json"
+    },
+    {
+      "id": "denso-article-cobotta",
+      "name": "COBOTTA — DENSO collaborative robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-cobotta",
+      "recordPath": "equipment/denso-article-cobotta.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-cobotta.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-10crh6030-d",
+      "name": "RH-10CRH6030-D — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-10crh6030-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-10crh6030-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-10crh6030-d.json"
+    },
+    {
+      "id": "yaskawa-article-ar1440e",
+      "name": "MOTOMAN-AR1440E",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-ar1440e",
+      "recordPath": "equipment/yaskawa-article-ar1440e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-ar1440e.json"
+    },
+    {
+      "id": "denso-article-cobotta-pro-1300",
+      "name": "COBOTTA PRO 1300 — DENSO six-axis collaborative robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-cobotta-pro-1300",
+      "recordPath": "equipment/denso-article-cobotta-pro-1300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-cobotta-pro-1300.json"
+    },
+    {
+      "id": "yaskawa-article-ar1730",
+      "name": "MOTOMAN AR1730",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-ar1730",
+      "recordPath": "equipment/yaskawa-article-ar1730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-ar1730.json"
+    },
+    {
+      "id": "denso-article-cobotta-pro-900",
+      "name": "COBOTTA PRO 900 — DENSO collaborative robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-cobotta-pro-900",
+      "recordPath": "equipment/denso-article-cobotta-pro-900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-cobotta-pro-900.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-10crh7030-d",
+      "name": "MELFA RH-10CRH7030-D",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-10crh7030-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-10crh7030-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-10crh7030-d.json"
+    },
+    {
+      "id": "yaskawa-article-ar2010",
+      "name": "MOTOMAN AR2010",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-ar2010",
+      "recordPath": "equipment/yaskawa-article-ar2010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-ar2010.json"
+    },
+    {
+      "id": "denso-article-hsr-048-055-065",
+      "name": "HSR-048/055/065 — DENSO four-axis SCARA robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-hsr-048-055-065",
+      "recordPath": "equipment/denso-article-hsr-048-055-065.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-hsr-048-055-065.json"
+    },
+    {
+      "id": "kuka-article-kr-10-r1440-2",
+      "name": "KR 10 R1440-2 — KUKA six-axis industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-10-r1440-2",
+      "recordPath": "equipment/kuka-article-kr-10-r1440-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-10-r1440-2.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-10crh8020-d",
+      "name": "MELFA RH-10CRH8020-D",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-10crh8020-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-10crh8020-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-10crh8020-d.json"
+    },
+    {
+      "id": "yaskawa-article-ar3120",
+      "name": "MOTOMAN AR3120",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-ar3120",
+      "recordPath": "equipment/yaskawa-article-ar3120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-ar3120.json"
+    },
+    {
+      "id": "denso-article-lph040",
+      "name": "LPH040 — DENSO four-axis SCARA robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-lph040",
+      "recordPath": "equipment/denso-article-lph040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-lph040.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-10crh6020-d",
+      "name": "RH-10CRH6020-D — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-10crh6020-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-10crh6020-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-10crh6020-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-10crh7020-d",
+      "name": "RH-10CRH7020-D — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-10crh7020-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-10crh7020-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-10crh7020-d.json"
+    },
+    {
+      "id": "denso-article-lph040a1",
+      "name": "LPH040A1 — DENSO four-axis SCARA robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-lph040a1",
+      "recordPath": "equipment/denso-article-lph040a1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-lph040a1.json"
+    },
+    {
+      "id": "kuka-article-kr-10-r900-2",
+      "name": "KR 10 R900-2 — KUKA six-axis industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-10-r900-2",
+      "recordPath": "equipment/kuka-article-kr-10-r900-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-10-r900-2.json"
+    },
+    {
+      "id": "yaskawa-article-ar700",
+      "name": "AR700 — Yaskawa six-axis arc welding robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-ar700",
+      "recordPath": "equipment/yaskawa-article-ar700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-ar700.json"
+    },
+    {
+      "id": "yaskawa-article-ar900",
+      "name": "AR900 — Yaskawa six-axis arc welding robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-ar900",
+      "recordPath": "equipment/yaskawa-article-ar900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-ar900.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-10crh8030-d",
+      "name": "RH-10CRH8030-D — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-10crh8030-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-10crh8030-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-10crh8030-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-20crh10042-d",
+      "name": "RH-20CRH10042-D — Mitsubishi Electric SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-20crh10042-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-20crh10042-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-20crh10042-d.json"
+    },
+    {
+      "id": "yaskawa-article-ga50",
+      "name": "GA50 — Yaskawa six-axis welding and cutting robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-ga50",
+      "recordPath": "equipment/yaskawa-article-ga50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-ga50.json"
+    },
+    {
+      "id": "denso-article-vm-6083-60b1",
+      "name": "VM-6083/60B1 — DENSO six-axis articulated industrial robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-vm-6083-60b1",
+      "recordPath": "equipment/denso-article-vm-6083-60b1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-vm-6083-60b1.json"
+    },
+    {
+      "id": "denso-article-hs-035-045-055a1",
+      "name": "HS-035/045/055A1 — DENSO SCARA robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-hs-035-045-055a1",
+      "recordPath": "equipment/denso-article-hs-035-045-055a1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-hs-035-045-055a1.json"
+    },
+    {
+      "id": "yaskawa-article-gp10",
+      "name": "GP10 — Yaskawa six-axis industrial handling robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp10",
+      "recordPath": "equipment/yaskawa-article-gp10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp10.json"
+    },
+    {
+      "id": "denso-article-vla-4025-6022",
+      "name": "VLA-4025 / 6022 — DENSO six-axis industrial robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-vla-4025-6022",
+      "recordPath": "equipment/denso-article-vla-4025-6022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-vla-4025-6022.json"
+    },
+    {
+      "id": "denso-article-vmb-2515-2518",
+      "name": "VMB-2515/2518 — DENSO six-axis articulated industrial robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-vmb-2515-2518",
+      "recordPath": "equipment/denso-article-vmb-2515-2518.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-vmb-2515-2518.json"
+    },
+    {
+      "id": "yaskawa-article-gp110",
+      "name": "GP110 — Yaskawa six-axis industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp110",
+      "recordPath": "equipment/yaskawa-article-gp110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp110.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6crh6020-d",
+      "name": "RH-6CRH6020-D — Mitsubishi Electric four-axis SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6crh6020-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6crh6020-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6crh6020-d.json"
+    },
+    {
+      "id": "kuka-article-kr-120-r3100-2",
+      "name": "KR 120 R3100-2 — KUKA six-axis industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-120-r3100-2",
+      "recordPath": "equipment/kuka-article-kr-120-r3100-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-120-r3100-2.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-3crh4018-d",
+      "name": "RH-3CRH4018-D — Mitsubishi Electric four-axis SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-3crh4018-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-3crh4018-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-3crh4018-d.json"
+    },
+    {
+      "id": "denso-article-vp-5243-6242",
+      "name": "VP-5243/6242 — DENSO five- and six-axis articulated robots",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-vp-5243-6242",
+      "recordPath": "equipment/denso-article-vp-5243-6242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-vp-5243-6242.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-20crh8542-d",
+      "name": "RH-20CRH8542-D — Mitsubishi Electric four-axis SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-20crh8542-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-20crh8542-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-20crh8542-d.json"
+    },
+    {
+      "id": "kuka-article-kr-120-r3100-2-c01",
+      "name": "KR 120 R3100-2 C01 — KUKA industrial articulated robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-120-r3100-2-c01",
+      "recordPath": "equipment/kuka-article-kr-120-r3100-2-c01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-120-r3100-2-c01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rh-6crh7020-d",
+      "name": "RH-6CRH7020-D — Mitsubishi Electric four-axis SCARA robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rh-6crh7020-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rh-6crh7020-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rh-6crh7020-d.json"
+    },
+    {
+      "id": "yaskawa-article-gp110b",
+      "name": "GP110B (7-axis Model)",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp110b",
+      "recordPath": "equipment/yaskawa-article-gp110b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp110b.json"
+    },
+    {
+      "id": "denso-article-vs-050-060",
+      "name": "VS-050/060 — DENSO six-axis articulated robots",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-vs-050-060",
+      "recordPath": "equipment/denso-article-vs-050-060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-vs-050-060.json"
+    },
+    {
+      "id": "denso-article-vs050s2",
+      "name": "VS050S2 — DENSO six-axis industrial articulated robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-vs050s2",
+      "recordPath": "equipment/denso-article-vs050s2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-vs050s2.json"
+    },
+    {
+      "id": "yaskawa-article-gp165r",
+      "name": "GP165R — Yaskawa six-axis shelf-mounted industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp165r",
+      "recordPath": "equipment/yaskawa-article-gp165r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp165r.json"
+    },
+    {
+      "id": "denso-article-vs-068-087",
+      "name": "VS-068/087 — DENSO six-axis articulated industrial robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-vs-068-087",
+      "recordPath": "equipment/denso-article-vs-068-087.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-vs-068-087.json"
+    },
+    {
+      "id": "yaskawa-article-gp12",
+      "name": "GP12 — Yaskawa industrial articulated robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp12",
+      "recordPath": "equipment/yaskawa-article-gp12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp12.json"
+    },
+    {
+      "id": "yaskawa-article-gp180",
+      "name": "GP180 — Yaskawa six-axis industrial handling robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp180",
+      "recordPath": "equipment/yaskawa-article-gp180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp180.json"
+    },
+    {
+      "id": "denso-article-vs-6556-6577",
+      "name": "VS-6556/6577 — DENSO six-axis industrial robot",
+      "manufacturer": "DENSO",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/denso-article-vs-6556-6577",
+      "recordPath": "equipment/denso-article-vs-6556-6577.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/denso-article-vs-6556-6577.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2frb-d",
+      "name": "RV-2FRB-D — Mitsubishi Electric six-axis vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2frb-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2frb-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2frb-d.json"
+    },
+    {
+      "id": "yaskawa-article-gp180-120",
+      "name": "GP180-120 — Yaskawa six-axis industrial handling robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp180-120",
+      "recordPath": "equipment/yaskawa-article-gp180-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp180-120.json"
+    },
+    {
+      "id": "kuka-article-kr-120-r3900-2-k",
+      "name": "KR 120 R3900-2 K — KUKA shelf-mounted industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-120-r3900-2-k",
+      "recordPath": "equipment/kuka-article-kr-120-r3900-2-k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-120-r3900-2-k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2frb-q",
+      "name": "RV-2FRB-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2frb-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2frb-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2frb-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2frb-r",
+      "name": "RV-2FRB-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2frb-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2frb-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2frb-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2fr-d",
+      "name": "RV-2FR-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2fr-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2fr-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2fr-d.json"
+    },
+    {
+      "id": "kuka-article-kr-12-r1810-2",
+      "name": "KR 12 R1810-2 — KUKA articulated industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-12-r1810-2",
+      "recordPath": "equipment/kuka-article-kr-12-r1810-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-12-r1810-2.json"
+    },
+    {
+      "id": "yaskawa-article-gp200r",
+      "name": "GP200R — Yaskawa shelf-mounted articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp200r",
+      "recordPath": "equipment/yaskawa-article-gp200r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp200r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-12crl-d",
+      "name": "RV-12CRL-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-12crl-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-12crl-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-12crl-d.json"
+    },
+    {
+      "id": "kuka-article-kr-12-r650-z340-cr",
+      "name": "KR 12 R650 Z340 CR — KUKA SCARA industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-12-r650-z340-cr",
+      "recordPath": "equipment/kuka-article-kr-12-r650-z340-cr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-12-r650-z340-cr.json"
+    },
+    {
+      "id": "yaskawa-article-gp20hl",
+      "name": "GP20HL — Yaskawa hollow-arm articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp20hl",
+      "recordPath": "equipment/yaskawa-article-gp20hl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp20hl.json"
+    },
+    {
+      "id": "yaskawa-article-gp215",
+      "name": "GP215 — Yaskawa six-axis industrial handling robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp215",
+      "recordPath": "equipment/yaskawa-article-gp215.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp215.json"
+    },
+    {
+      "id": "kuka-article-kr-12-r650-z400",
+      "name": "KR 12 R650 Z400 — KUKA SCARA industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-12-r650-z400",
+      "recordPath": "equipment/kuka-article-kr-12-r650-z400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-12-r650-z400.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2frlb-d",
+      "name": "RV-2FRLB-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2frlb-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2frlb-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2frlb-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2frlb-q",
+      "name": "RV-2FRLB-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2frlb-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2frlb-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2frlb-q.json"
+    },
+    {
+      "id": "kuka-article-kr-12-r750-z340-cr",
+      "name": "KR 12 R750 Z340 CR — KUKA SCARA industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-12-r750-z340-cr",
+      "recordPath": "equipment/kuka-article-kr-12-r750-z340-cr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-12-r750-z340-cr.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2frlb-r",
+      "name": "RV-2FRLB-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2frlb-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2frlb-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2frlb-r.json"
+    },
+    {
+      "id": "yaskawa-article-gp25",
+      "name": "GP25 — Yaskawa articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp25",
+      "recordPath": "equipment/yaskawa-article-gp25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp25.json"
+    },
+    {
+      "id": "kuka-article-kr-12-r750-z400",
+      "name": "KR 12 R750 Z400 — KUKA SCARA industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-12-r750-z400",
+      "recordPath": "equipment/kuka-article-kr-12-r750-z400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-12-r750-z400.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2frl-r",
+      "name": "MELFA RV-2FRL-R",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2frl-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2frl-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2frl-r.json"
+    },
+    {
+      "id": "yaskawa-article-gp250",
+      "name": "GP250 — Yaskawa articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp250",
+      "recordPath": "equipment/yaskawa-article-gp250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp250.json"
+    },
+    {
+      "id": "kuka-article-kr-12-r750-z600",
+      "name": "KR 12 R750 Z600 — KUKA SCARA industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-12-r750-z600",
+      "recordPath": "equipment/kuka-article-kr-12-r750-z600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-12-r750-z600.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2fr-q",
+      "name": "MELFA RV-2FR-Q",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2fr-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2fr-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2fr-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2frl-d",
+      "name": "RV-2FRL-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2frl-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2frl-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2frl-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2fr-r",
+      "name": "RV-2FR-R — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2fr-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2fr-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2fr-r.json"
+    },
+    {
+      "id": "yaskawa-article-gp280",
+      "name": "GP280 — Yaskawa six-axis industrial handling robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp280",
+      "recordPath": "equipment/yaskawa-article-gp280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp280.json"
+    },
+    {
+      "id": "kuka-article-kr-12-r850-z400",
+      "name": "KR 12 R850 Z400 — KUKA SCARA robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-12-r850-z400",
+      "recordPath": "equipment/kuka-article-kr-12-r850-z400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-12-r850-z400.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-2frl-q",
+      "name": "RV-2FRL-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-2frl-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-2frl-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-2frl-q.json"
+    },
+    {
+      "id": "yaskawa-article-gp280l",
+      "name": "GP280L — Yaskawa six-axis industrial handling robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp280l",
+      "recordPath": "equipment/yaskawa-article-gp280l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp280l.json"
+    },
+    {
+      "id": "kuka-article-kr-13-r850-z340-ho",
+      "name": "KR 13 R850 Z340 HO — KUKA SCARA industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-13-r850-z340-ho",
+      "recordPath": "equipment/kuka-article-kr-13-r850-z340-ho.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-13-r850-z340-ho.json"
+    },
+    {
+      "id": "yaskawa-article-gp225",
+      "name": "GP225 — Yaskawa six-axis industrial handling robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp225",
+      "recordPath": "equipment/yaskawa-article-gp225.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp225.json"
+    },
+    {
+      "id": "yaskawa-article-gp35l",
+      "name": "MOTOMAN GP35L",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp35l",
+      "recordPath": "equipment/yaskawa-article-gp35l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp35l.json"
+    },
+    {
+      "id": "yaskawa-article-gp25-12",
+      "name": "GP25-12 — Yaskawa articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp25-12",
+      "recordPath": "equipment/yaskawa-article-gp25-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp25-12.json"
+    },
+    {
+      "id": "yaskawa-article-gp4",
+      "name": "MOTOMAN GP4",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp4",
+      "recordPath": "equipment/yaskawa-article-gp4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp4.json"
+    },
+    {
+      "id": "kuka-article-kr-140-r3200-2-pa",
+      "name": "KR 140 R3200-2 PA — KUKA industrial palletizing robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-140-r3200-2-pa",
+      "recordPath": "equipment/kuka-article-kr-140-r3200-2-pa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-140-r3200-2-pa.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frc-d",
+      "name": "RV-4FRC-D — Mitsubishi Electric vertical articulated cleanroom industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frc-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frc-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frc-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frc-q",
+      "name": "RV-4FRC-Q — Mitsubishi Electric vertical articulated cleanroom industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frc-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frc-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frc-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frc-r",
+      "name": "MELFA RV-4FRC-R",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frc-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frc-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frc-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4fr-d",
+      "name": "RV-4FR-D — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4fr-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4fr-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4fr-d.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4fr-d-sh01",
+      "name": "RV-4FR-D-SH01 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4fr-d-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4fr-d-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4fr-d-sh01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4fr-d-sh02",
+      "name": "RV-4FR-D-SH02 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4fr-d-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4fr-d-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4fr-d-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4fr-d-sh03",
+      "name": "RV-4FR-D-SH03 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4fr-d-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4fr-d-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4fr-d-sh03.json"
+    },
+    {
+      "id": "yaskawa-article-gp600",
+      "name": "GP600 — Yaskawa six-axis industrial handling robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp600",
+      "recordPath": "equipment/yaskawa-article-gp600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp600.json"
+    },
+    {
+      "id": "kuka-article-kr-150-r3100-2",
+      "name": "KR 150 R3100-2 — KUKA articulated industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-150-r3100-2",
+      "recordPath": "equipment/kuka-article-kr-150-r3100-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-150-r3100-2.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4fr-d-sh04",
+      "name": "RV-4FR-D-SH04 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4fr-d-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4fr-d-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4fr-d-sh04.json"
+    },
+    {
+      "id": "yaskawa-article-gp7",
+      "name": "GP7 — Yaskawa six-axis industrial handling robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp7",
+      "recordPath": "equipment/yaskawa-article-gp7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp7.json"
+    },
+    {
+      "id": "kuka-article-kr-150-r3100-2-c01",
+      "name": "KR 150 R3100-2 C01 — KUKA articulated industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-150-r3100-2-c01",
+      "recordPath": "equipment/kuka-article-kr-150-r3100-2-c01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-150-r3100-2-c01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4fr-d-sh05",
+      "name": "RV-4FR-D-SH05 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4fr-d-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4fr-d-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4fr-d-sh05.json"
+    },
+    {
+      "id": "yaskawa-article-gp70l",
+      "name": "GP70L — Yaskawa articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp70l",
+      "recordPath": "equipment/yaskawa-article-gp70l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp70l.json"
+    },
+    {
+      "id": "yaskawa-article-gp400",
+      "name": "GP400 — Yaskawa articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp400",
+      "recordPath": "equipment/yaskawa-article-gp400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp400.json"
+    },
+    {
+      "id": "yaskawa-article-gp8",
+      "name": "GP8 — Yaskawa articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp8",
+      "recordPath": "equipment/yaskawa-article-gp8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp8.json"
+    },
+    {
+      "id": "yaskawa-article-gp400r",
+      "name": "GP400R — Yaskawa shelf-mounted articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp400r",
+      "recordPath": "equipment/yaskawa-article-gp400r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp400r.json"
+    },
+    {
+      "id": "yaskawa-article-gp88",
+      "name": "GP88 — Yaskawa industrial articulated robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp88",
+      "recordPath": "equipment/yaskawa-article-gp88.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp88.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjlc-d",
+      "name": "RV-4FRJLC-D — Mitsubishi Electric cleanroom vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjlc-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjlc-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjlc-d.json"
+    },
+    {
+      "id": "yaskawa-article-gp8l",
+      "name": "GP8L — Yaskawa industrial articulated robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp8l",
+      "recordPath": "equipment/yaskawa-article-gp8l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp8l.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjlc-q",
+      "name": "RV-4FRJLC-Q — Mitsubishi Electric industrial articulated robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjlc-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjlc-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjlc-q.json"
+    },
+    {
+      "id": "yaskawa-article-hc10dtp",
+      "name": "HC10DTP — Yaskawa collaborative articulated robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-hc10dtp",
+      "recordPath": "equipment/yaskawa-article-hc10dtp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-hc10dtp.json"
+    },
+    {
+      "id": "kuka-article-kr-16-r1100-3",
+      "name": "KR 16 R1100-3 — KUKA six-axis industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-16-r1100-3",
+      "recordPath": "equipment/kuka-article-kr-16-r1100-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-16-r1100-3.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjlc-r",
+      "name": "RV-4FRJLC-R — Mitsubishi Electric industrial articulated robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjlc-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjlc-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjlc-r.json"
+    },
+    {
+      "id": "kuka-article-kr-16-r1610-2",
+      "name": "KR 16 R1610-2 — KUKA six-axis industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-16-r1610-2",
+      "recordPath": "equipment/kuka-article-kr-16-r1610-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-16-r1610-2.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-d-sh01",
+      "name": "RV-4FRJL-D-SH01 — Mitsubishi Electric vertically articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-d-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-d-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-d-sh01.json"
+    },
+    {
+      "id": "yaskawa-article-hc20dtp",
+      "name": "HC20DTP — Yaskawa six-axis collaborative robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-hc20dtp",
+      "recordPath": "equipment/yaskawa-article-hc20dtp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-hc20dtp.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-d-sh02",
+      "name": "RV-4FRJL-D-SH02 — Mitsubishi Electric vertically articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-d-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-d-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-d-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-d-sh03",
+      "name": "RV-4FRJL-D-SH03 — Mitsubishi Electric vertically articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-d-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-d-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-d-sh03.json"
+    },
+    {
+      "id": "yaskawa-article-hc30pl",
+      "name": "Cobot HC30PL",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-hc30pl",
+      "recordPath": "equipment/yaskawa-article-hc30pl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-hc30pl.json"
+    },
+    {
+      "id": "yaskawa-article-gp50",
+      "name": "GP50 — Yaskawa articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-gp50",
+      "recordPath": "equipment/yaskawa-article-gp50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-gp50.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjlm-d",
+      "name": "RV-4FRJLM-D — Mitsubishi Electric articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjlm-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjlm-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjlm-d.json"
+    },
+    {
+      "id": "yaskawa-article-mhp45l",
+      "name": "MOTOMAN-MHP45L",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-mhp45l",
+      "recordPath": "equipment/yaskawa-article-mhp45l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-mhp45l.json"
+    },
+    {
+      "id": "kuka-article-kr-180-r3500-2-k",
+      "name": "KR 180 R3500-2 K — KUKA shelf-mounted industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-180-r3500-2-k",
+      "recordPath": "equipment/kuka-article-kr-180-r3500-2-k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-180-r3500-2-k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjlm-q",
+      "name": "RV-4FRJLM-Q — Mitsubishi Electric articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjlm-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjlm-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjlm-q.json"
+    },
+    {
+      "id": "yaskawa-article-motomini",
+      "name": "MotoMini — Yaskawa compact articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-motomini",
+      "recordPath": "equipment/yaskawa-article-motomini.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-motomini.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjlm-r",
+      "name": "RV-4FRJLM-R — Mitsubishi Electric articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjlm-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjlm-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjlm-r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-d",
+      "name": "RV-4FRJL-D — Mitsubishi Electric industrial articulated robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-d.json"
+    },
+    {
+      "id": "kuka-article-kr-180-r3500-2-k-f",
+      "name": "KR 180 R3500-2 K-F — KUKA articulated foundry robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-180-r3500-2-k-f",
+      "recordPath": "equipment/kuka-article-kr-180-r3500-2-k-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-180-r3500-2-k-f.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-q",
+      "name": "RV-4FRJL-Q — Mitsubishi Electric vertically articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-d-sh04",
+      "name": "RV-4FRJL-D-SH04 — Mitsubishi Electric articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-d-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-d-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-d-sh04.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-d-sh05",
+      "name": "RV-4FRJL-D-SH05 — Mitsubishi Electric articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-d-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-d-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-d-sh05.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-q-sh01",
+      "name": "RV-4FRJL-Q-SH01 — Mitsubishi Electric vertically articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-q-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-q-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-q-sh01.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-q-sh02",
+      "name": "RV-4FRJL-Q-SH02 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-q-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-q-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-q-sh02.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-q-sh03",
+      "name": "RV-4FRJL-Q-SH03 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-q-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-q-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-q-sh03.json"
+    },
+    {
+      "id": "yaskawa-article-mpx1950",
+      "name": "MPX1950 — Yaskawa industrial painting robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-mpx1950",
+      "recordPath": "equipment/yaskawa-article-mpx1950.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-mpx1950.json"
+    },
+    {
+      "id": "kuka-article-kr-20-r1200-z450",
+      "name": "KR 20 R1200 Z450 — KUKA SCARA robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-20-r1200-z450",
+      "recordPath": "equipment/kuka-article-kr-20-r1200-z450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-20-r1200-z450.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-q-sh04",
+      "name": "RV-4FRJL-Q-SH04 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-q-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-q-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-q-sh04.json"
+    },
+    {
+      "id": "yaskawa-article-mpx2600",
+      "name": "MPX2600 — Yaskawa industrial painting robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-mpx2600",
+      "recordPath": "equipment/yaskawa-article-mpx2600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-mpx2600.json"
+    },
+    {
+      "id": "kuka-article-kr-20-r1810-2",
+      "name": "KR 20 R1810-2 — KUKA articulated industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-20-r1810-2",
+      "recordPath": "equipment/kuka-article-kr-20-r1810-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-20-r1810-2.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-q-sh05",
+      "name": "RV-4FRJL-Q-SH05 — Mitsubishi Electric industrial articulated robot arm",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-q-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-q-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-q-sh05.json"
+    },
+    {
+      "id": "yaskawa-article-mpx3500",
+      "name": "MPX3500 — Yaskawa industrial painting robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-mpx3500",
+      "recordPath": "equipment/yaskawa-article-mpx3500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-mpx3500.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-r",
+      "name": "RV-4FRJL-R — Mitsubishi Electric industrial articulated robot arm",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-r",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-r.json"
+    },
+    {
+      "id": "yaskawa-article-mpxl2600",
+      "name": "MOTOMAN-MPXL2600",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-mpxl2600",
+      "recordPath": "equipment/yaskawa-article-mpxl2600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-mpxl2600.json"
+    },
+    {
+      "id": "kuka-article-kr-20-r1810-f",
+      "name": "KR 20 R1810 F — KUKA foundry articulated industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-20-r1810-f",
+      "recordPath": "equipment/kuka-article-kr-20-r1810-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-20-r1810-f.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-r-sh01",
+      "name": "RV-4FRJL-R-SH01 — Mitsubishi Electric industrial articulated robot arm",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-r-sh01",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-r-sh01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-r-sh01.json"
+    },
+    {
+      "id": "yaskawa-article-nex10",
+      "name": "NEX10 — Yaskawa six-axis articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-nex10",
+      "recordPath": "equipment/yaskawa-article-nex10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-nex10.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-r-sh02",
+      "name": "RV-4FRJL-R-SH02 — Mitsubishi Electric five-axis vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-r-sh02",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-r-sh02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-r-sh02.json"
+    },
+    {
+      "id": "yaskawa-article-nex20",
+      "name": "NEX20 — Yaskawa industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-nex20",
+      "recordPath": "equipment/yaskawa-article-nex20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-nex20.json"
+    },
+    {
+      "id": "kuka-article-kr-20-r2010-ks-f",
+      "name": "KR 20 R2010 KS-F — KUKA foundry industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-20-r2010-ks-f",
+      "recordPath": "equipment/kuka-article-kr-20-r2010-ks-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-20-r2010-ks-f.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-r-sh03",
+      "name": "RV-4FRJL-R-SH03 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-r-sh03",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-r-sh03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-r-sh03.json"
+    },
+    {
+      "id": "yaskawa-article-nex35",
+      "name": "NEX35 — Yaskawa industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-nex35",
+      "recordPath": "equipment/yaskawa-article-nex35.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-nex35.json"
+    },
+    {
+      "id": "kuka-article-kr-20-r3100",
+      "name": "KR 20 R3100 — KUKA six-axis industrial robot",
+      "manufacturer": "KUKA",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kuka-article-kr-20-r3100",
+      "recordPath": "equipment/kuka-article-kr-20-r3100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kuka-article-kr-20-r3100.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-r-sh04",
+      "name": "RV-4FRJL-R-SH04 — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-r-sh04",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-r-sh04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-r-sh04.json"
+    },
+    {
+      "id": "yaskawa-article-nex7",
+      "name": "NEX7 — Yaskawa industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-nex7",
+      "recordPath": "equipment/yaskawa-article-nex7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-nex7.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frjl-r-sh05",
+      "name": "RV-4FRJL-R-SH05 — Mitsubishi Electric five-axis vertically articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frjl-r-sh05",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frjl-r-sh05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frjl-r-sh05.json"
+    },
+    {
+      "id": "yaskawa-article-ph130rf",
+      "name": "PH130RF — Yaskawa articulated industrial robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-ph130rf",
+      "recordPath": "equipment/yaskawa-article-ph130rf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-ph130rf.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frlc-d",
+      "name": "RV-4FRLC-D — Mitsubishi Electric articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frlc-d",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frlc-d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frlc-d.json"
+    },
+    {
+      "id": "yaskawa-article-mpp3h",
+      "name": "MPP3H — Yaskawa delta robot",
+      "manufacturer": "Yaskawa",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/yaskawa-article-mpp3h",
+      "recordPath": "equipment/yaskawa-article-mpp3h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/yaskawa-article-mpp3h.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-rv-4frlc-q",
+      "name": "RV-4FRLC-Q — Mitsubishi Electric vertical articulated industrial robot",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-rv-4frlc-q",
+      "recordPath": "equipment/mitsubishi-electric-article-rv-4frlc-q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-rv-4frlc-q.json"
     }
   ]
 }

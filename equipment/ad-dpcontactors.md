@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/dpcontactors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-dpcontactors%3Aad-dpcontactors-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 984d1bbcfd7193843718f7511acd1cc3382a5c27b921c40d3faa6f9c42783176

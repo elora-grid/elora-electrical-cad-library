@@ -37,8 +37,8 @@ Use the manufacturer configuration named PM5562 Meter, 2 ethernet, up to 63th H,
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PM5562 Meter, 2 ethernet, up to 63th H, 1,1M 4DI/2DO 52 alarms, RMICAN seal ([source](https://www.se.com/us/en/download/document/METSEPM5562MC_3D/))
-- Source document: METSEPM5562MC\_3D; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5562MC_3D&p_enDocType=CAD))
-- Source-model envelope: 110.1 × 105.5 × 93.9 mm ([source](https://download.se.com/files?p_Doc_Ref=METSEPM5562MC_3D&p_enDocType=CAD))
+- Source document: METSEPM5562MC\_3D; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5562-meter-2-ethernet-up-to-63th-h-1-1m-4di-2do-52-alarms-rmican-seal-ae7fafa431%3Ase-36f3cbe03437bea79e1c/download?source=1))
+- Source-model envelope: 110.1 × 105.5 × 93.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5562-meter-2-ethernet-up-to-63th-h-1-1m-4di-2do-52-alarms-rmican-seal-ae7fafa431%3Ase-36f3cbe03437bea79e1c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEPM5562MC_3D/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=METSEPM5562MC_3D&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5562-meter-2-ethernet-up-to-63th-h-1-1m-4di-2do-52-alarms-rmican-seal-ae7fafa431%3Ase-36f3cbe03437bea79e1c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm5562-meter-2-ethernet-up-to-63th-h-1-1m-4di-2do-52-alarms-rmican-seal-ae7fafa431/se-36f3cbe03437bea79e1c)
 - Redistribution: unknown
 - Original SHA-256: 627bee54631c35f64b70b4e264335a12466db1b1ab5a45214f2bdeac4bc0d016
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEPM5562MC_3D/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=METSEPM5562MC_3D&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm5562-meter-2-ethernet-up-to-63th-h-1-1m-4di-2do-52-alarms-rmican-seal-ae7fafa431%3Ase-36f3cbe03437bea79e1c/download?source=1)
 - Delivery: source-bundle; ZIP; 809528 bytes
 - Delivery SHA-256: bf6c0805b6a87ddf1dcfbe203acb9a2c11e847fdf7ab356c57540a929ac36bd4
 

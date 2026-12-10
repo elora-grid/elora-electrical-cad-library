@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F3400.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F3400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-t2-pluggable-prom-high-profile-double-3l-5fd6ab9ffa%3A1fa4f1b140b1c05b8f76/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-stp-t1-t2-pluggable-prom-high-profile-double-3l-5fd6ab9ffa/1fa4f1b140b1c05b8f76)
 - Redistribution: unknown
 - Original SHA-256: 1fa4f1b140b1c05b8f76d204c6c32951bfa8772e044ebc264f2e5985eff86555
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:31Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F3400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-t2-pluggable-prom-high-profile-double-3l-5fd6ab9ffa%3A1fa4f1b140b1c05b8f76/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F3400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-t2-pluggable-prom-high-profile-double-3l-5fd6ab9ffa%3A1fa4f1b140b1c05b8f76/download?source=1)
 - Delivery: original; PDF; 128163 bytes
 - Delivery SHA-256: 1fa4f1b140b1c05b8f76d204c6c32951bfa8772e044ebc264f2e5985eff86555
 

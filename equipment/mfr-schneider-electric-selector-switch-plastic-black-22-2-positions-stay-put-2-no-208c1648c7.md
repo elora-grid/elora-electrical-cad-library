@@ -36,9 +36,9 @@ Use the manufacturer configuration named Selector switch, plastic, black, Ø22, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Selector switch, plastic, black, Ø22, 2 positions, stay put, 2 NO ([source](https://www.se.com/us/en/download/document/XB5AD23-3d/))
-- Source document: XB5AD23-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XB5AD23-3d_2D-front.DXF&p_Doc_Ref=XB5AD23-3d&p_enDocType=CAD))
-- Source document: XB5AD23-3d; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XB5AD23-3d.stp&p_Doc_Ref=XB5AD23-3d&p_enDocType=CAD))
-- Source-model envelope: 30 × 41.2 × 70.2 mm ([source](https://download.se.com/files?p_File_Name=XB5AD23-3d.stp&p_Doc_Ref=XB5AD23-3d&p_enDocType=CAD))
+- Source document: XB5AD23-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-plastic-black-22-2-positions-stay-put-2-no-208c1648c7%3Ase-4b4ac4d059cee5833577/download?source=1))
+- Source document: XB5AD23-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-plastic-black-22-2-positions-stay-put-2-no-208c1648c7%3Ase-98ef794d64aebbc14d09/download?source=1))
+- Source-model envelope: 30 × 41.2 × 70.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-plastic-black-22-2-positions-stay-put-2-no-208c1648c7%3Ase-98ef794d64aebbc14d09/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB5AD23-3d/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XB5AD23-3d_2D-front.DXF&p_Doc_Ref=XB5AD23-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-plastic-black-22-2-positions-stay-put-2-no-208c1648c7%3Ase-4b4ac4d059cee5833577/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-plastic-black-22-2-positions-stay-put-2-no-208c1648c7/se-4b4ac4d059cee5833577)
 - Redistribution: unknown
 - Original SHA-256: e6632543a28e59464b32367d97ed70c4373fd57fde675f4dda7ecb434394c644
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB5AD23-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XB5AD23-3d_2D-front.DXF&p_Doc_Ref=XB5AD23-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-plastic-black-22-2-positions-stay-put-2-no-208c1648c7%3Ase-4b4ac4d059cee5833577/download?source=1)
 - Delivery: source-bundle; ZIP; 25788 bytes
 - Delivery SHA-256: 6ccb144cb7bbf7919e4a10b06269e440ea1608514bd843aaf970efd16fa8ec5c
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XB5AD23-3d.stp&p_Doc_Ref=XB5AD23-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-plastic-black-22-2-positions-stay-put-2-no-208c1648c7%3Ase-98ef794d64aebbc14d09/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-plastic-black-22-2-positions-stay-put-2-no-208c1648c7/se-98ef794d64aebbc14d09)
 - Redistribution: unknown
 - Original SHA-256: 3e5a9165c44b2c1637fbe787398ffc2421dc16c0dca23dcbdf89f716a939b4c5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB5AD23-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XB5AD23-3d.stp&p_Doc_Ref=XB5AD23-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-plastic-black-22-2-positions-stay-put-2-no-208c1648c7%3Ase-98ef794d64aebbc14d09/download?source=1)
 - Delivery: source-bundle; ZIP; 543521 bytes
 - Delivery SHA-256: 7cf8296de3ff16a331e1bc1485f64191ae418fbc1fbc707c25ffa039e5a13422
 

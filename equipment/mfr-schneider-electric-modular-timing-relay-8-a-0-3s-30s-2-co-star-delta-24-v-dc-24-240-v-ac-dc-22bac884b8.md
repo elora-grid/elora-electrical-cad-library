@@ -36,8 +36,8 @@ Use the manufacturer configuration named Modular timing relay, 8 A, 0.3s…30s, 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular timing relay, 8 A, 0.3s…30s, 2 CO, star delta, 24 V DC / 24...240 V AC/DC ([source](https://www.se.com/us/en/download/document/re22r2qemr-3d/))
-- Source document: re22r2qemr-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=re22r2qemr-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://download.se.com/files?p_Doc_Ref=re22r2qemr-3d&p_enDocType=CAD))
+- Source document: re22r2qemr-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-3s-30s-2-co-star-delta-24-v-dc-24-240-v-ac-dc-22bac884b8%3Ase-33a6a2c5189ea1216b8f/download?source=1))
+- Source-model envelope: 22.9 × 92.8 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-3s-30s-2-co-star-delta-24-v-dc-24-240-v-ac-dc-22bac884b8%3Ase-33a6a2c5189ea1216b8f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/re22r2qemr-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=re22r2qemr-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-3s-30s-2-co-star-delta-24-v-dc-24-240-v-ac-dc-22bac884b8%3Ase-33a6a2c5189ea1216b8f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-timing-relay-8-a-0-3s-30s-2-co-star-delta-24-v-dc-24-240-v-ac-dc-22bac884b8/se-33a6a2c5189ea1216b8f)
 - Redistribution: unknown
 - Original SHA-256: 822e1d62fe7d3425864ecb7522c9186565376a62172ba16fb463d875a4a77e35
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/re22r2qemr-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=re22r2qemr-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-timing-relay-8-a-0-3s-30s-2-co-star-delta-24-v-dc-24-240-v-ac-dc-22bac884b8%3Ase-33a6a2c5189ea1216b8f/download?source=1)
 - Delivery: source-bundle; ZIP; 481861 bytes
 - Delivery SHA-256: 634e69d9f271cc37606664dd2e06c814f19a440eb75d96489d16ab28e4b0f823
 

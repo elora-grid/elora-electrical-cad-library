@@ -37,7 +37,7 @@ Use the manufacturer configuration named EEXES98ST02 HAE Safety Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EEXES98ST02 HAE Safety Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 48.9 × 43.2 × 145.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXES98ST02-HAE-Safety-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 48.9 × 43.2 × 145.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexes98st02-hae-safety-switch-51053b231b%3Anhp-185794/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXES98ST02-HAE-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexes98st02-hae-safety-switch-51053b231b%3Anhp-185794/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-eexes98st02-hae-safety-switch-51053b231b/nhp-185794)
 - Redistribution: unknown
 - Original SHA-256: d15ec32a74bc995fafef52d9b72819750a066d8be15b77dc2927f89292fb744d
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:03:17.781654+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXES98ST02-HAE-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexes98st02-hae-safety-switch-51053b231b%3Anhp-185794/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-EEXES98ST02-HAE-Safety-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-eexes98st02-hae-safety-switch-51053b231b%3Anhp-185794/download?source=1)
 - Delivery: original; ZIP; 864736 bytes
 - Delivery SHA-256: d15ec32a74bc995fafef52d9b72819750a066d8be15b77dc2927f89292fb744d
 

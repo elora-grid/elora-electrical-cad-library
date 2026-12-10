@@ -38,8 +38,8 @@ Keep the terminal-box side, mounting code and accessories stated in “M3BN 5010
 - Manufacturer reference: 3GZF500795-87 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-87&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-87&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Drawing units (3GZF500795-87.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-87&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 3GZF500795-87 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-87&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-87&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 3GZF500795-87 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bn-5010mf2-b35-v15-v35-option-566-terminal-box-adapter-lhs-52de7f13f8%3A7cd0338d0dfd56b0d9ad/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bn-5010mf2-b35-v15-v35-option-566-terminal-box-adapter-lhs-52de7f13f8%3A7cd0338d0dfd56b0d9ad/download?source=1))
 
 ## What the equipment does
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference 3GZF500795-87
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-87&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bn-5010mf2-b35-v15-v35-option-566-terminal-box-adapter-lhs-52de7f13f8%3A7cd0338d0dfd56b0d9ad/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-m3bn-5010mf2-b35-v15-v35-option-566-terminal-box-adapter-lhs-52de7f13f8/7cd0338d0dfd56b0d9ad)
 - Redistribution: unknown
 - Original SHA-256: 7cd0338d0dfd56b0d9ad58bef8a83514498f31761651b0abef251765045bd803
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:08:21Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-87&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bn-5010mf2-b35-v15-v35-option-566-terminal-box-adapter-lhs-52de7f13f8%3A7cd0338d0dfd56b0d9ad/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-87&LanguageCode=en&DocumentPartId=2D&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m3bn-5010mf2-b35-v15-v35-option-566-terminal-box-adapter-lhs-52de7f13f8%3A7cd0338d0dfd56b0d9ad/download?source=1)
 - Delivery: original; ZIP; 6031148 bytes
 - Delivery SHA-256: 7cd0338d0dfd56b0d9ad58bef8a83514498f31761651b0abef251765045bd803
 

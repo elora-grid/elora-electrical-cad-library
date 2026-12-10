@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=rsb1a160bds-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-16-a-1-co-24-v-dc-with-socket-bdc3060481%3Anative-78c4a94ec1e1c2eab40eab13-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-interface-plug-in-relay-16-a-1-co-24-v-dc-with-socket-bdc3060481/native-78c4a94ec1e1c2eab40eab13-step)
 - Redistribution: unknown
 - Original SHA-256: 78c4a94ec1e1c2eab40eab1373adb71e8eee04d1cb222baa3ba6f4a0447ed014
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=rsb1a160bds-3d&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-16-a-1-co-24-v-dc-with-socket-bdc3060481%3Anative-78c4a94ec1e1c2eab40eab13-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=rsb1a160bds-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-plug-in-relay-16-a-1-co-24-v-dc-with-socket-bdc3060481%3Anative-78c4a94ec1e1c2eab40eab13-step/download?source=1)
 - Delivery: source-bundle; ZIP; 897120 bytes
 - Delivery SHA-256: 54c291adfee58438cacf4db0ef1264ef70e3e9a8f50801040285b69e4503fef1
 

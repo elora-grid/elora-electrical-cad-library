@@ -36,7 +36,7 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307792.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A50, A63, A75 + CAL5 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307792.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307792.PDF; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307792.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A))
+- Source document: FPTE307792.PDF; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a50-a63-a75-cal5-44ad43d8fa%3Aabb-0d7cb7ef5d6dee80cafb/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307792.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a50-a63-a75-cal5-44ad43d8fa%3Aabb-0d7cb7ef5d6dee80cafb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a50-a63-a75-cal5-44ad43d8fa/abb-0d7cb7ef5d6dee80cafb)
 - Redistribution: unknown
 - Original SHA-256: 29bef109aeaf48c8408ed85496d586f0e0b8e520e47bac2faa51c13f6cfd535d
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307792.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307792.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a50-a63-a75-cal5-44ad43d8fa%3Aabb-0d7cb7ef5d6dee80cafb/download?source=1)
 - Delivery: original; PDF; 96264 bytes
 - Delivery SHA-256: 29bef109aeaf48c8408ed85496d586f0e0b8e520e47bac2faa51c13f6cfd535d
 

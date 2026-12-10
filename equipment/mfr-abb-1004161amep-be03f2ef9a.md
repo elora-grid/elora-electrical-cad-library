@@ -36,7 +36,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1004161AMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=1004161AMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: 1004161AMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=1004161AMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1004161AMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1004161AMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1004161AMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1004161amep-be03f2ef9a%3Aabb-ad34a4e6fc988c5feace/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1004161AMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1004161amep-be03f2ef9a%3Aabb-ad34a4e6fc988c5feace/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1004161amep-be03f2ef9a/abb-ad34a4e6fc988c5feace)
 - Redistribution: unknown
 - Original SHA-256: 726345310dad79154a2593f2fba6573553a8ee825f12720021a882ed00669bb7
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1004161AMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1004161AMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1004161amep-be03f2ef9a%3Aabb-ad34a4e6fc988c5feace/download?source=1)
 - Delivery: original; PDF; 35924 bytes
 - Delivery SHA-256: 726345310dad79154a2593f2fba6573553a8ee825f12720021a882ed00669bb7
 

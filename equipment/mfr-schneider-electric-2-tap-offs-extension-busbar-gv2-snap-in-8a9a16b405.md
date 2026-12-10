@@ -36,9 +36,9 @@ Use the manufacturer configuration named 2 TAP-OFFS EXTENSION BUSBAR GV2 Snap-in
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 2 TAP-OFFS EXTENSION BUSBAR GV2 Snap-in ([source](https://www.se.com/us/en/download/document/GV2G2EA_3D-CAD/))
-- Source document: GV2G2EA\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2G2EA_2D-front.dxf&p_Doc_Ref=GV2G2EA_3D-CAD&p_enDocType=CAD))
-- Source document: GV2G2EA\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=GV2G2EA_3D-simplified.stp&p_Doc_Ref=GV2G2EA_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 104.9 × 42 × 86.3 mm ([source](https://download.se.com/files?p_File_Name=GV2G2EA_3D-simplified.stp&p_Doc_Ref=GV2G2EA_3D-CAD&p_enDocType=CAD))
+- Source document: GV2G2EA\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-tap-offs-extension-busbar-gv2-snap-in-8a9a16b405%3Ase-b92f127bb1c202c097af/download?source=1))
+- Source document: GV2G2EA\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-tap-offs-extension-busbar-gv2-snap-in-8a9a16b405%3Ase-c773fabe4e3ed33da8d9/download?source=1))
+- Source-model envelope: 104.9 × 42 × 86.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-tap-offs-extension-busbar-gv2-snap-in-8a9a16b405%3Ase-c773fabe4e3ed33da8d9/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GV2G2EA_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2G2EA_2D-front.dxf&p_Doc_Ref=GV2G2EA_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-tap-offs-extension-busbar-gv2-snap-in-8a9a16b405%3Ase-b92f127bb1c202c097af/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-2-tap-offs-extension-busbar-gv2-snap-in-8a9a16b405/se-b92f127bb1c202c097af)
 - Redistribution: unknown
 - Original SHA-256: dccd9ba2003fcd3a0ae7e9037070408caec7fd8553e3dc3d48cab5f54c830f04
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2G2EA_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2G2EA_2D-front.dxf&p_Doc_Ref=GV2G2EA_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-tap-offs-extension-busbar-gv2-snap-in-8a9a16b405%3Ase-b92f127bb1c202c097af/download?source=1)
 - Delivery: original; DXF; 72788 bytes
 - Delivery SHA-256: dccd9ba2003fcd3a0ae7e9037070408caec7fd8553e3dc3d48cab5f54c830f04
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=GV2G2EA_3D-simplified.stp&p_Doc_Ref=GV2G2EA_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-tap-offs-extension-busbar-gv2-snap-in-8a9a16b405%3Ase-c773fabe4e3ed33da8d9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-2-tap-offs-extension-busbar-gv2-snap-in-8a9a16b405/se-c773fabe4e3ed33da8d9)
 - Redistribution: unknown
 - Original SHA-256: a4efa95ab9affc3d11e5593197f90d2400e6c256d72d0c46cb7ccf24a09c6fe9
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GV2G2EA_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=GV2G2EA_3D-simplified.stp&p_Doc_Ref=GV2G2EA_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-2-tap-offs-extension-busbar-gv2-snap-in-8a9a16b405%3Ase-c773fabe4e3ed33da8d9/download?source=1)
 - Delivery: source-bundle; ZIP; 198100 bytes
 - Delivery SHA-256: 570bc89b28905db5937d76f9f3ae87a36313dcaec3d955f494c919bd630d5fa1
 

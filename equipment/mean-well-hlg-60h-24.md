@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/HLG-60H/HLG-60H-SPEC.PDF#page=2))
-- Rated Current: 2.5A ([source](https://www.meanwell.com/Upload/PDF/HLG-60H/HLG-60H-SPEC.PDF#page=2))
-- Rated Power: 60W ([source](https://www.meanwell.com/Upload/PDF/HLG-60H/HLG-60H-SPEC.PDF#page=2))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-60h-datasheet/download))
+- Rated Current: 2.5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-60h-datasheet/download))
+- Rated Power: 60W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-60h-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HLG-60H-3D.zip is the original MEAN WELL archive. Open HLG-60.stp inside it to p
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HLG-60H. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HLG-60H/HLG-60H-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hlg-60h-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HLG-60H family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HLG-60H/HLG-60H-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hlg-60h-24%3Afamily-cad-48bbec2674841dc8/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 48bbec2674841dc816e656244d1cf974064cc123d5fb9a8e1fb3c66a2d23d5c6

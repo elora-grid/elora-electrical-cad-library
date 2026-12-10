@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C9_3_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C9_3_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ryg-buzzer-wall-mount-blink-6f4465f9d0%3Anative-2930ad6ce4d0324dbac5a8b6-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-ryg-buzzer-wall-mount-blink-6f4465f9d0/native-2930ad6ce4d0324dbac5a8b6-dxf)
 - Redistribution: unknown
 - Original SHA-256: 2930ad6ce4d0324dbac5a8b60adda58da9a0c8261d21ea7059fba21d78e59218
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C9_3_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C9_3_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ryg-buzzer-wall-mount-blink-6f4465f9d0%3Anative-2930ad6ce4d0324dbac5a8b6-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C9_3_LENS_3DCAD_front.dxf&p_Doc_Ref=XV6_C9_3_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ryg-buzzer-wall-mount-blink-6f4465f9d0%3Anative-2930ad6ce4d0324dbac5a8b6-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 307565 bytes
 - Delivery SHA-256: c2525649bfb11f7a2075fc1e2a9d788734b2d1c220831d5ae4133fe934ff24d6
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=XV6_C9_3_LENS_3DCAD.stp&p_Doc_Ref=XV6_C9_3_LENS_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ryg-buzzer-wall-mount-blink-6f4465f9d0%3Anative-6c909da0378bc4b54e555a49-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-60mm-24v-ryg-buzzer-wall-mount-blink-6f4465f9d0/native-6c909da0378bc4b54e555a49-step)
 - Redistribution: unknown
 - Original SHA-256: 6c909da0378bc4b54e555a4992fe687ba390de6da2725db7a4af0df346c062f5
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=XV6_C9_3_LENS_3DCAD.stp&p_Doc_Ref=XV6_C9_3_LENS_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ryg-buzzer-wall-mount-blink-6f4465f9d0%3Anative-6c909da0378bc4b54e555a49-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XV6_C9_3_LENS_3DCAD.stp&p_Doc_Ref=XV6_C9_3_LENS_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-60mm-24v-ryg-buzzer-wall-mount-blink-6f4465f9d0%3Anative-6c909da0378bc4b54e555a49-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1678803 bytes
 - Delivery SHA-256: 88d1e2ab992cf68b903e7af18cd596897091824766a421644fa6daad7b62939e
 

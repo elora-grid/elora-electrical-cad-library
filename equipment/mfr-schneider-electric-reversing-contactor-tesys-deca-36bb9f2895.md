@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LC2D80G7_2D-front.dxf&p_Doc_Ref=LC2D80G7-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-tesys-deca-36bb9f2895%3Anative-09f6873a8d73cc1c61929472-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reversing-contactor-tesys-deca-36bb9f2895/native-09f6873a8d73cc1c61929472-dxf)
 - Redistribution: unknown
 - Original SHA-256: 09f6873a8d73cc1c619294727deb9aea9dc9db051e4d6e4eb1ff20776c74a3d6
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LC2D80G7_2D-front.dxf&p_Doc_Ref=LC2D80G7-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-tesys-deca-36bb9f2895%3Anative-09f6873a8d73cc1c61929472-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC2D80G7_2D-front.dxf&p_Doc_Ref=LC2D80G7-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-tesys-deca-36bb9f2895%3Anative-09f6873a8d73cc1c61929472-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 39403 bytes
 - Delivery SHA-256: 8316beb5faad695d6dd1b5d38aa2c7afde161b8fb56e4b98061c8aed33e7f493
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LC2D80G7_3D-simplified.stp&p_Doc_Ref=LC2D80G7-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-tesys-deca-36bb9f2895%3Anative-562356f57c3086459261a04d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-reversing-contactor-tesys-deca-36bb9f2895/native-562356f57c3086459261a04d-step)
 - Redistribution: unknown
 - Original SHA-256: 562356f57c3086459261a04da8cc9eacc1693bad477d2881d2ebdbe9b9c7bdc7
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LC2D80G7_3D-simplified.stp&p_Doc_Ref=LC2D80G7-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-tesys-deca-36bb9f2895%3Anative-562356f57c3086459261a04d-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC2D80G7_3D-simplified.stp&p_Doc_Ref=LC2D80G7-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-reversing-contactor-tesys-deca-36bb9f2895%3Anative-562356f57c3086459261a04d-step/download?source=1)
 - Delivery: source-bundle; ZIP; 930957 bytes
 - Delivery SHA-256: c57a6d4fc7ad132454ef039d03dbf6ab2083981796decd8f2b1197339a3ac302
 

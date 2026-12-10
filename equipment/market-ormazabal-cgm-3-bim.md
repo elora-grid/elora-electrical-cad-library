@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: Revit family / Revit project / PDF archive
 - Purpose: Manufacturer BIM family archive. Check exact bay/option and revision before use.
-- [Official source](https://www.ormazabal.com/wp-content/uploads/2022/11/BIM-Ormazabal-cgm.3_IEC.rar)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/market-ormazabal-cgm-3-bim%3Aarchive-5d9dca972a9f/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 815258803992be4350441cc588e7ffb8d0585a0dda2ed890d20ade61cb190fd8

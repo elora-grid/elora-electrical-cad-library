@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB115107_3D-simplified.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lu9bn11l%3Anative-8ab71b16a1c51ec363e84449-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lu9bn11l/native-8ab71b16a1c51ec363e84449-step)
 - Redistribution: unknown
 - Original SHA-256: 8ab71b16a1c51ec363e8444927f2a2eadf7d7425c261b3d15c68b525b10851bb
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LU9BN11L/prewired-connection-tesys-ultra-for-lub-coil-to-communication-module-profibus/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115107_3D-simplified.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lu9bn11l%3Anative-8ab71b16a1c51ec363e84449-step/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LU9BN11L/prewired-connection-tesys-ultra-for-lub-coil-to-communication-module-profibus/)
 - Delivery: original; STEP; 1257364 bytes
 - Delivery SHA-256: 8ab71b16a1c51ec363e8444927f2a2eadf7d7425c261b3d15c68b525b10851bb
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_File_Name=SB115107_2D-right.dwg&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lu9bn11l%3Anative-34f2e87f08443726f03bc309-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lu9bn11l/native-34f2e87f08443726f03bc309-dwg)
 - Redistribution: unknown
 - Original SHA-256: 34f2e87f08443726f03bc3094f1076569a93e9c48312a5a3df4b7fecd3a45803
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LU9BN11L/prewired-connection-tesys-ultra-for-lub-coil-to-communication-module-profibus/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115107_2D-right.dwg&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lu9bn11l%3Anative-34f2e87f08443726f03bc309-dwg/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LU9BN11L/prewired-connection-tesys-ultra-for-lub-coil-to-communication-module-profibus/)
 - Delivery: original; DWG; 26807 bytes
 - Delivery SHA-256: 34f2e87f08443726f03bc3094f1076569a93e9c48312a5a3df4b7fecd3a45803

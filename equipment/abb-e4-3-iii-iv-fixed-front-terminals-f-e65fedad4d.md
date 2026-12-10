@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 1SDH002310A1201
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-3-iii-iv-fixed-front-terminals-f-e65fedad4d%3Aa33eeeb63f200e1394e2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e4-3-iii-iv-fixed-front-terminals-f-e65fedad4d/a33eeeb63f200e1394e2)
 - Redistribution: unknown
 - Original SHA-256: a33eeeb63f200e1394e21caf9a10ecb9d736df065cddebfc0440a33b853767ba
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:54:24Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-3-iii-iv-fixed-front-terminals-f-e65fedad4d%3Aa33eeeb63f200e1394e2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e4-3-iii-iv-fixed-front-terminals-f-e65fedad4d%3Aa33eeeb63f200e1394e2/download?source=1)
 - Delivery: original; PDF; 5059950 bytes
 - Delivery SHA-256: a33eeeb63f200e1394e21caf9a10ecb9d736df065cddebfc0440a33b853767ba
 

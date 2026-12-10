@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains DN-12J6Y.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-dn-12j6y-f6d0cd5fc1f0%3Acad-dn-12j6y-dwg-a62d3396d9e20c/download?source=1)
 - Archive member: Other PLC Products/DINnectors/Jumpers/DN-12J6Y.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

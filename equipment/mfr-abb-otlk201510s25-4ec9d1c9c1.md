@@ -39,8 +39,8 @@ OTLK201510S25.stp, OT16ETMM3AE, 1SCA022742R0780, OT16ETMM3AEH, 1SCA022807R0720, 
 
 - Manufacturer configuration: OTLK201510S25.stp, OT16ETMM3AE, 1SCA022742R0780, OT16ETMM3AEH, 1SCA022807R0720, OT16ETMM3TE, 1SCA022734R5980, OT16ETMM6TE, 1SCA022739R3870, OT16ETMM8TE, 1SCA022809R4230, OTL16A3M, 1SCA022612R8750, OTL16A3MH, 1SCA022774R0510, OTL16A4M, 1SCA022612R9130, OTL16A6M, 1SCA022612R9560, OTL16B3M, 1SCA022562R1260, OTL16B4M, 1SCA022562R4120, OTL16B6M, 1SCA022562R1690, OTL16BA3M, 1SCA022562R1850, OTL16BA4M, 1SCA022562R2070, OTL16BA6M, 1SCA022562R2230, OTL16BL3M, 1SCA102877R1001, OTL16BL4M, 1SCA102879R1001, ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510S25.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTLK201510S25 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510S25.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTLK201510S25.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510S25.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 150 × 139.8 × 200 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510S25.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTLK201510S25.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk201510s25-4ec9d1c9c1%3Aabb-4bf8bb8b7d08705a21d8/download?source=1))
+- Source-model envelope: 150 × 139.8 × 200 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk201510s25-4ec9d1c9c1%3Aabb-4bf8bb8b7d08705a21d8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510S25.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510S25.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk201510s25-4ec9d1c9c1%3Aabb-4bf8bb8b7d08705a21d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otlk201510s25-4ec9d1c9c1/abb-4bf8bb8b7d08705a21d8)
 - Redistribution: unknown
 - Original SHA-256: 349153d1da1732c6ad82cdafbf09486b53faaa80c5d16964447869e9071bdc9f
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510S25.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTLK201510S25.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otlk201510s25-4ec9d1c9c1%3Aabb-4bf8bb8b7d08705a21d8/download?source=1)
 - Delivery: source-bundle; ZIP; 489668 bytes
 - Delivery SHA-256: 9d716f5a8fbec875bd495cfc35684c42ab60d4affd8b6264035695bc4fec68a9
 

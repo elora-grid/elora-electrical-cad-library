@@ -38,9 +38,9 @@ Use the manufacturer configuration named PowerPact Multistandard - PowerPact BD/
 
 - Manufacturer drawing identity: PowerPact Multistandard - PowerPact BD/BG/BJ 1P EverLink circuit breaker ([source](https://www.se.com/us/en/download/document/MCADPP0003326_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADPP0003326_3D-CAD/))
-- Source document: MCADPP0003326\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003326_2D-front.dxf&p_Doc_Ref=MCADPP0003326_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003326\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003326_3D-simplified.stp&p_Doc_Ref=MCADPP0003326_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 157.9 × 105.4 × 27 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003326_3D-simplified.stp&p_Doc_Ref=MCADPP0003326_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003326\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-1p-everlink-circuit-breaker-cbd38391c7%3Ase-b1210bb577228420c098/download?source=1))
+- Source document: MCADPP0003326\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-1p-everlink-circuit-breaker-cbd38391c7%3Ase-7ab7230305ed8d0d1cdf/download?source=1))
+- Source-model envelope: 157.9 × 105.4 × 27 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-1p-everlink-circuit-breaker-cbd38391c7%3Ase-7ab7230305ed8d0d1cdf/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003326_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003326_2D-front.dxf&p_Doc_Ref=MCADPP0003326_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-1p-everlink-circuit-breaker-cbd38391c7%3Ase-b1210bb577228420c098/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-1p-everlink-circuit-breaker-cbd38391c7/se-b1210bb577228420c098)
 - Redistribution: unknown
 - Original SHA-256: 022d55738ed8ab55502a1cbf413211158121b8abbe2293e25aa3f29ee86e30c6
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003326_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003326_2D-front.dxf&p_Doc_Ref=MCADPP0003326_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-1p-everlink-circuit-breaker-cbd38391c7%3Ase-b1210bb577228420c098/download?source=1)
 - Delivery: original; DXF; 20017 bytes
 - Delivery SHA-256: 022d55738ed8ab55502a1cbf413211158121b8abbe2293e25aa3f29ee86e30c6
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003326_3D-simplified.stp&p_Doc_Ref=MCADPP0003326_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-1p-everlink-circuit-breaker-cbd38391c7%3Ase-7ab7230305ed8d0d1cdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-1p-everlink-circuit-breaker-cbd38391c7/se-7ab7230305ed8d0d1cdf)
 - Redistribution: unknown
 - Original SHA-256: aed09bf2968558b12ef74da10bf3771f4a69212a4dfa45dae83fb643312df026
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003326_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003326_3D-simplified.stp&p_Doc_Ref=MCADPP0003326_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-multistandard-powerpact-bd-bg-bj-1p-everlink-circuit-breaker-cbd38391c7%3Ase-7ab7230305ed8d0d1cdf/download?source=1)
 - Delivery: source-bundle; ZIP; 32583 bytes
 - Delivery SHA-256: 3936f54d609059404c03eed79de650a6273df5e499e4f570a1aa40f9595f0aae
 

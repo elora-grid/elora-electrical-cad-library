@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MiA\_0060\_Halter.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_BSA_geschlossen.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mia-0060-halter-7e279f240a97%3Areviewed-7e67540bcf7e2cfd9683/download?source=1)
 - Archive member: Mi\_BSA\_geschlossen/MiA\_0060\_Halter.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MiA\_0060\_Halter.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-mia-0060-halter-7e279f240a97%3Areviewed-60164f6d71b1c355d3e7/download?source=1)
 - Archive member: Mi\_BSA\_geschlossen.zip!/Mi\_BSA\_geschlossen/MiA\_0060\_Halter.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

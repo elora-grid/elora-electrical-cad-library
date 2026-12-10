@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1492 WFB4.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1492 WFB4 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 1286.7 × 1131.2 × 203.2 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1492-WFB4-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 1286.7 × 1131.2 × 203.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-wfb4-21a42b3302%3Anhp-205235/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1492-WFB4-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-wfb4-21a42b3302%3Anhp-205235/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1492-wfb4-21a42b3302/nhp-205235)
 - Redistribution: unknown
 - Original SHA-256: 25c15523134e02a5136b4d624e6574bdb53e8089da79f6f9afbb8e2cca088ea4
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:34:56.696341+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1492-WFB4-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-wfb4-21a42b3302%3Anhp-205235/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/Allen-Bradley-1492-WFB4-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1492-wfb4-21a42b3302%3Anhp-205235/download?source=1)
 - Delivery: original; ZIP; 65378 bytes
 - Delivery SHA-256: 25c15523134e02a5136b4d624e6574bdb53e8089da79f6f9afbb8e2cca088ea4
 

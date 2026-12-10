@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV2 & GV3 - auxiliary contact blo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2 & GV3 - auxiliary contact block - 2 NO ([source](https://www.se.com/us/en/download/document/GVAN20_3D-CAD/))
-- Source document: GVAN20\_3D-CAD; revision 2.0 ([source](https://download.se.com/files?p_File_Name=SB115784_2D-front.dxf&p_Doc_Ref=GVAN20_3D-CAD&p_enDocType=CAD))
-- Source document: GVAN20\_3D-CAD; revision 2.0 ([source](https://download.se.com/files?p_File_Name=SB115784_3D-simplified.stp&p_Doc_Ref=GVAN20_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 15.2 × 89 × 65.6 mm ([source](https://download.se.com/files?p_Doc_Ref=GVAN20_3D-CAD&p_enDocType=CAD&p_Archive_Name=GVAN20_3D-CAD.zip))
+- Source document: GVAN20\_3D-CAD; revision 2.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-block-2-no-5f4f2f2c68%3Ase-70f95dd4172bfc0bbf26/download?source=1))
+- Source document: GVAN20\_3D-CAD; revision 2.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-block-2-no-5f4f2f2c68%3Ase-a3d1b8ecabe3d265af66/download?source=1))
+- Source-model envelope: 15.2 × 89 × 65.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-block-2-no-5f4f2f2c68%3Ase-a3d1b8ecabe3d265af66/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/GVAN20_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115784_2D-front.dxf&p_Doc_Ref=GVAN20_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-block-2-no-5f4f2f2c68%3Ase-70f95dd4172bfc0bbf26/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-block-2-no-5f4f2f2c68/se-70f95dd4172bfc0bbf26)
 - Redistribution: unknown
 - Original SHA-256: 0cc60ff501b0e669c45a5d730baab56c390a19e35cb8db49789cad323cc6ee66
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GVAN20_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115784_2D-front.dxf&p_Doc_Ref=GVAN20_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-block-2-no-5f4f2f2c68%3Ase-70f95dd4172bfc0bbf26/download?source=1)
 - Delivery: source-bundle; ZIP; 30288 bytes
 - Delivery SHA-256: e28cf1b1f49d3893485e4b00249555a077b829c3bc97994066aaf71f336d710f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115784_3D-simplified.stp&p_Doc_Ref=GVAN20_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-block-2-no-5f4f2f2c68%3Ase-a3d1b8ecabe3d265af66/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-block-2-no-5f4f2f2c68/se-a3d1b8ecabe3d265af66)
 - Redistribution: unknown
 - Original SHA-256: 8abef4f76b46acb1acebc1076830b899f0103c9c683f802da750bb45e55bc122
@@ -129,8 +129,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/GVAN20_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115784_3D-simplified.stp&p_Doc_Ref=GVAN20_3D-CAD&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=GVAN20_3D-CAD&p_enDocType=CAD&p_Archive_Name=GVAN20_3D-CAD.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-block-2-no-5f4f2f2c68%3Ase-a3d1b8ecabe3d265af66/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv3-auxiliary-contact-block-2-no-5f4f2f2c68%3Ase-a3d1b8ecabe3d265af66/download?source=1)
 - Delivery: source-bundle; ZIP; 841274 bytes
 - Delivery SHA-256: 35189430d8c800b1dd9fbf4c1f3544df12635a375a69cc43d59d92c6f8663882
 

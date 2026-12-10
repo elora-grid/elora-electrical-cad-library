@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XM30PB-3pRC-bottom.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xm30pb-3prc-bottom-7a815c3eb56a%3Acad-xm30pb-3prc-bottom-dwg-78543b711378db/download?source=1)
 - Archive member: Tembreak 1/MCCB/XM30PB-3pRC-bottom.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xm30pb-3prc-bottom-7a815c3eb56a/cad-xm30pb-3prc-bottom-dwg-78543b711378db)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XM30PB-3pRC-front.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xm30pb-3prc-bottom-7a815c3eb56a%3Acad-xm30pb-3prc-bottom-dwg-78543b711378db/download?source=1)
 - Archive member: Tembreak 1/MCCB/XM30PB-3pRC-front.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xm30pb-3prc-bottom-7a815c3eb56a/cad-xm30pb-3prc-front-dwg-3a3ce863899d99)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains XM30PB-3pRC-top.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-xm30pb-3prc-bottom-7a815c3eb56a%3Acad-xm30pb-3prc-bottom-dwg-78543b711378db/download?source=1)
 - Archive member: Tembreak 1/MCCB/XM30PB-3pRC-top.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-xm30pb-3prc-bottom-7a815c3eb56a/cad-xm30pb-3prc-top-dwg-7d25861e9c321f)
 - Redistribution: unknown

@@ -36,7 +36,7 @@ UTH7203TFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTH7203TFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH7203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTH7203TFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH7203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTH7203TFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH7203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UTH7203TFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth7203tflmep-e3972cc45d%3Aabb-800c61b6a4e019b5c4aa/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTH7203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth7203tflmep-e3972cc45d%3Aabb-800c61b6a4e019b5c4aa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uth7203tflmep-e3972cc45d/abb-800c61b6a4e019b5c4aa)
 - Redistribution: unknown
 - Original SHA-256: 0daea6f0a36acb33ee05173443c494c7c2ed06088fb52208205cb36b411b4230
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH7203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH7203TFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth7203tflmep-e3972cc45d%3Aabb-800c61b6a4e019b5c4aa/download?source=1)
 - Delivery: original; PDF; 146060 bytes
 - Delivery SHA-256: 0daea6f0a36acb33ee05173443c494c7c2ed06088fb52208205cb36b411b4230
 

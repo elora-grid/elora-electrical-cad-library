@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=METSEPM3255_3D-Simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm3255-energy-meter-3d-cad-simplified-file-74a6b3259f%3Anative-e43cfcc8eed9605180fff0c7-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pm3255-energy-meter-3d-cad-simplified-file-74a6b3259f/native-e43cfcc8eed9605180fff0c7-step)
 - Redistribution: unknown
 - Original SHA-256: e43cfcc8eed9605180fff0c705b805d6cdb86d36513ef78798d4e99bc1c84ba2
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=METSEPM3255_3D-Simplified&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm3255-energy-meter-3d-cad-simplified-file-74a6b3259f%3Anative-e43cfcc8eed9605180fff0c7-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=METSEPM3255_3D-Simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pm3255-energy-meter-3d-cad-simplified-file-74a6b3259f%3Anative-e43cfcc8eed9605180fff0c7-step/download?source=1)
 - Delivery: source-bundle; ZIP; 964534 bytes
 - Delivery SHA-256: 7cbcc6edaebb341602068174fc53e42d30cb1c24b22a7cb7a76a6abca95aa396
 

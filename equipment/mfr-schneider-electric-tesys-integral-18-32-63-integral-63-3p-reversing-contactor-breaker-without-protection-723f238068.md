@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys Integral 18, 32, 63 - Integral 63
 
 - Manufacturer drawing identity: TeSys Integral 18, 32, 63 - Integral 63 - 3P reversing contactor breaker without protection module ([source](https://www.se.com/us/en/download/document/MCADPD0004588_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004588_3D-CAD/))
-- Source document: MCADPD0004588\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004588_2D-front.dxf&p_Doc_Ref=MCADPD0004588_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004588\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004588_3D-simplified.stp&p_Doc_Ref=MCADPD0004588_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 181 × 197.2 × 275 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004588_3D-simplified.stp&p_Doc_Ref=MCADPD0004588_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004588\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-integral-63-3p-reversing-contactor-breaker-without-protection-723f238068%3Ase-2e5ecbd5da80c7f8284e/download?source=1))
+- Source document: MCADPD0004588\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-integral-63-3p-reversing-contactor-breaker-without-protection-723f238068%3Ase-6b2ea7ac18ceee5e425c/download?source=1))
+- Source-model envelope: 181 × 197.2 × 275 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-integral-63-3p-reversing-contactor-breaker-without-protection-723f238068%3Ase-6b2ea7ac18ceee5e425c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004588_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004588_2D-front.dxf&p_Doc_Ref=MCADPD0004588_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-integral-63-3p-reversing-contactor-breaker-without-protection-723f238068%3Ase-2e5ecbd5da80c7f8284e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-integral-18-32-63-integral-63-3p-reversing-contactor-breaker-without-protection-723f238068/se-2e5ecbd5da80c7f8284e)
 - Redistribution: unknown
 - Original SHA-256: 5a7fb8cbf6fa4c393d1bd93e3198aa5a49ac2fc472f768cafc324a29302f36c3
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004588_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004588_2D-front.dxf&p_Doc_Ref=MCADPD0004588_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-integral-63-3p-reversing-contactor-breaker-without-protection-723f238068%3Ase-2e5ecbd5da80c7f8284e/download?source=1)
 - Delivery: original; DXF; 18938 bytes
 - Delivery SHA-256: 5a7fb8cbf6fa4c393d1bd93e3198aa5a49ac2fc472f768cafc324a29302f36c3
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004588_3D-simplified.stp&p_Doc_Ref=MCADPD0004588_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-integral-63-3p-reversing-contactor-breaker-without-protection-723f238068%3Ase-6b2ea7ac18ceee5e425c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-integral-18-32-63-integral-63-3p-reversing-contactor-breaker-without-protection-723f238068/se-6b2ea7ac18ceee5e425c)
 - Redistribution: unknown
 - Original SHA-256: aae55934e6806393973541e0d1c26a9aba4d9cce8f7c6a90bd781d04d12bf723
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004588_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004588_3D-simplified.stp&p_Doc_Ref=MCADPD0004588_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-integral-18-32-63-integral-63-3p-reversing-contactor-breaker-without-protection-723f238068%3Ase-6b2ea7ac18ceee5e425c/download?source=1)
 - Delivery: source-bundle; ZIP; 82691 bytes
 - Delivery SHA-256: c9194bd16d6454ade4e522b32c2717ab81ff074d5b62dbcb8c2308add8f1e5eb
 

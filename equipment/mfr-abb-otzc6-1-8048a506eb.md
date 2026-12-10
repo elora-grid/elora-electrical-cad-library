@@ -38,8 +38,8 @@ OTZC6/1, Bridging bars, MOUNTING PIECE
 
 - Manufacturer configuration: OTZC6/1, Bridging bars, MOUNTING PIECE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC6_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTZC6/1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC6_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTZC6\_1.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC6_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 106.6 × 100 × 136 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC6_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTZC6\_1.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc6-1-8048a506eb%3Aabb-beced15ce2b9c671269e/download?source=1))
+- Source-model envelope: 106.6 × 100 × 136 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc6-1-8048a506eb%3Aabb-beced15ce2b9c671269e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC6_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC6_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc6-1-8048a506eb%3Aabb-beced15ce2b9c671269e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otzc6-1-8048a506eb/abb-beced15ce2b9c671269e)
 - Redistribution: unknown
 - Original SHA-256: 20e43371edb6af2eeebb306188e289ae825cbd71d9621025553d5cf82f550e65
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTZC6_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTZC6_1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc6-1-8048a506eb%3Aabb-beced15ce2b9c671269e/download?source=1)
 - Delivery: original; STEP; 130797 bytes
 - Delivery SHA-256: 20e43371edb6af2eeebb306188e289ae825cbd71d9621025553d5cf82f550e65
 

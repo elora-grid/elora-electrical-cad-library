@@ -36,8 +36,8 @@ Use the manufacturer configuration named IEC ESC6 Connector.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: IEC ESC6 Connector ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9027&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A9027; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9027&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 189.9 × 157.3 × 348.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9027&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A9027; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-iec-esc6-connector-87a0351001%3Aabb-cb7adde5426319acec7b/download?source=1))
+- Source-model envelope: 189.9 × 157.3 × 348.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-iec-esc6-connector-87a0351001%3Aabb-cb7adde5426319acec7b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9027&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9027&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-iec-esc6-connector-87a0351001%3Aabb-cb7adde5426319acec7b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-iec-esc6-connector-87a0351001/abb-cb7adde5426319acec7b)
 - Redistribution: unknown
 - Original SHA-256: 3e89870783aa6d1f66cb29d7cfe790afd98b7e2721e167877fa7f0e4ce499ce7
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9027&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9027&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-iec-esc6-connector-87a0351001%3Aabb-cb7adde5426319acec7b/download?source=1)
 - Delivery: original; STEP; 4014113 bytes
 - Delivery SHA-256: 3e89870783aa6d1f66cb29d7cfe790afd98b7e2721e167877fa7f0e4ce499ce7
 

@@ -2,7 +2,7 @@
 
 Eaton EMS2-RO-T-3-SWD — Reversing starter, 24 V DC, 0,18 - 3 A, Push in terminals, SmartWire-DT slave. Manufacturer CAD files for wiring equipment selection and layout, identified by article 192384.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192384) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192384.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192384.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/7bcaf52b-41b8-4ac6-96d4-d11e84cd536a/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192384) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192384.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-192384.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192384%3Anative-3301b3d0b2ba448bc843d162-step/download?source=1)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 192384 ([source](https://ecat.eaton.com/downloads/7bcaf52b-41b8-4ac6-96d4-d11e84cd536a/cad_files_001.zip))
-- Manufacturer type: EMS2-RO-T-3-SWD ([source](https://ecat.eaton.com/downloads/7bcaf52b-41b8-4ac6-96d4-d11e84cd536a/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/7bcaf52b-41b8-4ac6-96d4-d11e84cd536a/cad_files_001.zip))
+- Manufacturer reference: 192384 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192384%3Anative-3301b3d0b2ba448bc843d162-step/download?source=1))
+- Manufacturer type: EMS2-RO-T-3-SWD ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192384%3Anative-3301b3d0b2ba448bc843d162-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192384%3Anative-3301b3d0b2ba448bc843d162-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use ems2\_dos\_ros\_t\_swd.stp to place the original solid geometry in your 3D a
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/7bcaf52b-41b8-4ac6-96d4-d11e84cd536a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/7bcaf52b-41b8-4ac6-96d4-d11e84cd536a/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192384%3Anative-3301b3d0b2ba448bc843d162-step/download?source=1)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/7bcaf52b-41b8-4ac6-96d4-d11e84cd536a/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192384%3Anative-3301b3d0b2ba448bc843d162-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-192384/native-3301b3d0b2ba448bc843d162-step)
 - Redistribution: unknown
 - Original SHA-256: 3301b3d0b2ba448bc843d16240752c0402ab695b1214dea27f7bc02aa3c3627b
@@ -96,10 +96,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192384)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/7bcaf52b-41b8-4ac6-96d4-d11e84cd536a/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-192384%3Anative-3301b3d0b2ba448bc843d162-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192384)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 150429 bytes
 - Delivery SHA-256: fe24987cea15ff87e4bebdc661ce33903f3453e7ad2e54306abbede81714aa7f

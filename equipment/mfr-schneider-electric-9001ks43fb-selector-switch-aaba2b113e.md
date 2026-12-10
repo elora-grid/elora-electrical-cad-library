@@ -37,8 +37,8 @@ Use the manufacturer configuration named 9001KS43FB Selector Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 9001KS43FB Selector Switch ([source](https://www.se.com/us/en/download/document/9001KS43FB_3DCAD/))
-- Source document: 9001KS43FB\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=9001KS43FB_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 46.6 × 88.8 × 51.3 mm ([source](https://download.se.com/files?p_Doc_Ref=9001KS43FB_3DCAD&p_enDocType=CAD))
+- Source document: 9001KS43FB\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001ks43fb-selector-switch-aaba2b113e%3Ase-7a88badd3385f5c96f1e/download?source=1))
+- Source-model envelope: 46.6 × 88.8 × 51.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001ks43fb-selector-switch-aaba2b113e%3Ase-7a88badd3385f5c96f1e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/9001KS43FB_3DCAD/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=9001KS43FB_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001ks43fb-selector-switch-aaba2b113e%3Ase-7a88badd3385f5c96f1e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-9001ks43fb-selector-switch-aaba2b113e/se-7a88badd3385f5c96f1e)
 - Redistribution: unknown
 - Original SHA-256: 18aec2c696b660c66be17212ce06491b3764d4e3ed00c7df12b28b251f31a1e7
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/9001KS43FB_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=9001KS43FB_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-9001ks43fb-selector-switch-aaba2b113e%3Ase-7a88badd3385f5c96f1e/download?source=1)
 - Delivery: source-bundle; ZIP; 84831 bytes
 - Delivery SHA-256: f786ecec2cc4ceb016b215bb859ccebe44cd5ae883772f40e9134a828290d81d
 

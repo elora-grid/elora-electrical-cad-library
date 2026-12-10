@@ -36,8 +36,8 @@ Use the manufacturer configuration named InLine00 a meterhousing.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: InLine00 a meterhousing ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2372&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK105152A2372 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 48 × 59 × 68 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 9AKK105152A2372 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-a-meterhousing-7dba3a4ab0%3Aabb-473989d75f3d8bd14788/download?source=1))
+- Source-model envelope: 48 × 59 × 68 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-a-meterhousing-7dba3a4ab0%3Aabb-473989d75f3d8bd14788/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2372&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-a-meterhousing-7dba3a4ab0%3Aabb-473989d75f3d8bd14788/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-inline00-a-meterhousing-7dba3a4ab0/abb-473989d75f3d8bd14788)
 - Redistribution: unknown
 - Original SHA-256: dd66d46ae4792e5a44077e7ed9323683341d96829cec7677545df355fb486f4a
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2372&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105152A2372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-inline00-a-meterhousing-7dba3a4ab0%3Aabb-473989d75f3d8bd14788/download?source=1)
 - Delivery: source-bundle; ZIP; 37693 bytes
 - Delivery SHA-256: 2e102fc4498c296a6db283a9106e98b764d3fbc5749991a68e81eac8cf883e1d
 

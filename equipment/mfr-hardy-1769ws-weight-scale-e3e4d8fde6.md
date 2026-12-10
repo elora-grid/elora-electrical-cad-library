@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Hardy-1769WS-Weight-Scale-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-hardy-1769ws-weight-scale-e3e4d8fde6%3Anative-deb212f6e7f0638b4cdc9313-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-hardy-1769ws-weight-scale-e3e4d8fde6/native-deb212f6e7f0638b4cdc9313-dxf)
 - Redistribution: unknown
 - Original SHA-256: deb212f6e7f0638b4cdc9313c266901478bd5366d1bde9d5a833f40568fe9a4c
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Hardy
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Hardy-1769WS-Weight-Scale-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-hardy-1769ws-weight-scale-e3e4d8fde6%3Anative-deb212f6e7f0638b4cdc9313-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/Hardy-1769WS-Weight-Scale-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-hardy-1769ws-weight-scale-e3e4d8fde6%3Anative-deb212f6e7f0638b4cdc9313-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 2272063 bytes
 - Delivery SHA-256: 737fc248b236d489f069caafddc2bcd9d39e8b65dc2c91ebe66a6b88b35de53b
 

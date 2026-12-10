@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=LC1DT32BD_3D-simplified-01)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1dt32bd%3Anative-13be10f158ea657c5514233a-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lc1dt32bd/native-13be10f158ea657c5514233a-zip)
 - Redistribution: unknown
 - Original SHA-256: 13be10f158ea657c5514233a8bcfe2747acb0091abf05918e63b95471243d7ee
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/my/en/product/LC1DT32BD/tesys-d-contactor-4p4-no-ac1-440-v-32-a-24-v-dc-standard-coil/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LC1DT32BD_3D-simplified-01)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lc1dt32bd%3Anative-13be10f158ea657c5514233a-zip/download?source=1)
 - [Rights evidence](https://www.se.com/my/en/product/LC1DT32BD/tesys-d-contactor-4p4-no-ac1-440-v-32-a-24-v-dc-standard-coil/)
 - Delivery: original; ZIP; 496887 bytes
 - Delivery SHA-256: 13be10f158ea657c5514233a8bcfe2747acb0091abf05918e63b95471243d7ee

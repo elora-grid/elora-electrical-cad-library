@@ -36,9 +36,9 @@ Use the manufacturer configuration named XALD2114\_CAD\_2023.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XALD2114\_CAD\_2023 ([source](https://www.se.com/us/en/download/document/XALD2114_CAD_2023/))
-- Source document: XALD2114\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xald2114_2d-front.dxf&p_Doc_Ref=XALD2114_CAD_2023&p_enDocType=CAD))
-- Source document: XALD2114\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALD2114.stp&p_Doc_Ref=XALD2114_CAD_2023&p_enDocType=CAD))
-- Source-model envelope: 69.9 × 106.7 × 63.1 mm ([source](https://download.se.com/files?p_Doc_Ref=XALD2114_CAD_2023&p_enDocType=CAD&p_Archive_Name=XALD2114_CAD_2023.zip))
+- Source document: XALD2114\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald2114-cad-2023-488171bbca%3Ase-44803d4cac983011a390/download?source=1))
+- Source document: XALD2114\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald2114-cad-2023-488171bbca%3Ase-04559fcd35aa41da01d0/download?source=1))
+- Source-model envelope: 69.9 × 106.7 × 63.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald2114-cad-2023-488171bbca%3Ase-04559fcd35aa41da01d0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALD2114_CAD_2023/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xald2114_2d-front.dxf&p_Doc_Ref=XALD2114_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald2114-cad-2023-488171bbca%3Ase-44803d4cac983011a390/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald2114-cad-2023-488171bbca/se-44803d4cac983011a390)
 - Redistribution: unknown
 - Original SHA-256: 5b97270c5b6db831c315e663cd7203910406856586a7e551ad54a2cd42b3fdf0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD2114_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xald2114_2d-front.dxf&p_Doc_Ref=XALD2114_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald2114-cad-2023-488171bbca%3Ase-44803d4cac983011a390/download?source=1)
 - Delivery: original; DXF; 72013 bytes
 - Delivery SHA-256: 5b97270c5b6db831c315e663cd7203910406856586a7e551ad54a2cd42b3fdf0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALD2114.stp&p_Doc_Ref=XALD2114_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald2114-cad-2023-488171bbca%3Ase-04559fcd35aa41da01d0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald2114-cad-2023-488171bbca/se-04559fcd35aa41da01d0)
 - Redistribution: unknown
 - Original SHA-256: 20b19531ef3b65caedf8701661a57c5ef36aa72a0a6a2a5f34ac7fa324d7f1a5
@@ -129,8 +129,8 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD2114_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD2114.stp&p_Doc_Ref=XALD2114_CAD_2023&p_enDocType=CAD)
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XALD2114_CAD_2023&p_enDocType=CAD&p_Archive_Name=XALD2114_CAD_2023.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald2114-cad-2023-488171bbca%3Ase-04559fcd35aa41da01d0/download?source=1)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald2114-cad-2023-488171bbca%3Ase-04559fcd35aa41da01d0/download?source=1)
 - Delivery: source-bundle; ZIP; 1044984 bytes
 - Delivery SHA-256: b84ccd9ade1d254e09422b587be9b1351ced566790f2b1381b893bb41ba6c51e
 

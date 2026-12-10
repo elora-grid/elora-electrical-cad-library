@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN 2 side panel busbar 300x50
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN 2 side panel busbar 300x500 RAL7035 ([source](https://www.se.com/us/en/download/document/NSYSPBCN35_3D-CAD/))
-- Source document: NSYSPBCN35\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSPBCN35_2D-front.dxf&p_Doc_Ref=NSYSPBCN35_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSPBCN35\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSPBCN35_3D-simplified.stp&p_Doc_Ref=NSYSPBCN35_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 200 × 297.5 × 467.5 mm ([source](https://download.se.com/files?p_File_Name=NSYSPBCN35_3D-simplified.stp&p_Doc_Ref=NSYSPBCN35_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSPBCN35\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-2-side-panel-busbar-300x500-ral7035-8a11d2bc6f%3Ase-196d61309bdfd6052ea2/download?source=1))
+- Source document: NSYSPBCN35\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-2-side-panel-busbar-300x500-ral7035-8a11d2bc6f%3Ase-77c935e2a5c7c9e2adf0/download?source=1))
+- Source-model envelope: 200 × 297.5 × 467.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-2-side-panel-busbar-300x500-ral7035-8a11d2bc6f%3Ase-77c935e2a5c7c9e2adf0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSPBCN35_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSPBCN35_2D-front.dxf&p_Doc_Ref=NSYSPBCN35_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-2-side-panel-busbar-300x500-ral7035-8a11d2bc6f%3Ase-196d61309bdfd6052ea2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-2-side-panel-busbar-300x500-ral7035-8a11d2bc6f/se-196d61309bdfd6052ea2)
 - Redistribution: unknown
 - Original SHA-256: d72fc9c54df97034f5de321224145b94751f7f40a10e4ffa13844279dc72ddf9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSPBCN35_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSPBCN35_2D-front.dxf&p_Doc_Ref=NSYSPBCN35_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-2-side-panel-busbar-300x500-ral7035-8a11d2bc6f%3Ase-196d61309bdfd6052ea2/download?source=1)
 - Delivery: original; DXF; 21155 bytes
 - Delivery SHA-256: d72fc9c54df97034f5de321224145b94751f7f40a10e4ffa13844279dc72ddf9
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSPBCN35_3D-simplified.stp&p_Doc_Ref=NSYSPBCN35_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-2-side-panel-busbar-300x500-ral7035-8a11d2bc6f%3Ase-77c935e2a5c7c9e2adf0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-2-side-panel-busbar-300x500-ral7035-8a11d2bc6f/se-77c935e2a5c7c9e2adf0)
 - Redistribution: unknown
 - Original SHA-256: c16b967a72673739452fe11b5a16329038e8ebb4aac9aee604c683930bd9ff8b
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSPBCN35_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSPBCN35_3D-simplified.stp&p_Doc_Ref=NSYSPBCN35_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-2-side-panel-busbar-300x500-ral7035-8a11d2bc6f%3Ase-77c935e2a5c7c9e2adf0/download?source=1)
 - Delivery: source-bundle; ZIP; 61618 bytes
 - Delivery SHA-256: 5e621b59608c16f97c94742f303ff8f52fdfa84761dacba91046938d2d36aa8f
 

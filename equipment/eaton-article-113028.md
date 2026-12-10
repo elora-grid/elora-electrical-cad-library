@@ -2,7 +2,7 @@
 
 Eaton NZMB2-A200-KCU-NA — Circuit-breaker, 3p, 200A. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113028) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-113028.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-113028.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/98ca6ee9-db17-4e64-b3d6-0032b4b36de4/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113028) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-113028.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-113028.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113028)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 113028 ([source](https://ecat.eaton.com/downloads/98ca6ee9-db17-4e64-b3d6-0032b4b36de4/cad_files_001.zip))
-- Manufacturer type: NZMB2-A200-KCU-NA ([source](https://ecat.eaton.com/downloads/98ca6ee9-db17-4e64-b3d6-0032b4b36de4/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/98ca6ee9-db17-4e64-b3d6-0032b4b36de4/cad_files_001.zip))
+- Manufacturer reference: 113028 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113028))
+- Manufacturer type: NZMB2-A200-KCU-NA ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113028))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113028))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p-na-cna-kcu.stp to place th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/98ca6ee9-db17-4e64-b3d6-0032b4b36de4/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/98ca6ee9-db17-4e64-b3d6-0032b4b36de4/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-113028)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p-na-cna-kcu.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113028%3Anative-95258788dc792c7feb150302-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-113028/native-95258788dc792c7feb150302-step)
 - Redistribution: unknown
 - Original SHA-256: 95258788dc792c7feb150302a722da8c28a347e9e1452e8d6f2ff01b0f2639e3
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p-na-cna-kcu.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113028%3Anative-95258788dc792c7feb150302-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-molded-case-switches-mcad-3d-models-nzm2-3p-na-cna-kcu.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113028%3Anative-95258788dc792c7feb150302-step/download?source=1)
 - Delivery: source-bundle; ZIP; 101028 bytes
 - Delivery SHA-256: ff9d75743bd02ee2e75969e6ea6c8aebfe4170b73cca59b03b5a1708e8b97c62
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p-na-cna-kcu.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113028%3Anative-b76ca95c9f0c45a332fb854b-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-113028/native-b76ca95c9f0c45a332fb854b-dwg)
 - Redistribution: unknown
 - Original SHA-256: b76ca95c9f0c45a332fb854bfa477c609e85c0db0159455646d3242efd659a4d
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p-na-cna-kcu.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113028%3Anative-b76ca95c9f0c45a332fb854b-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg01/eaton-molded-case-switches-mcad-drawings-nzm2-3p-na-cna-kcu.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-113028%3Anative-b76ca95c9f0c45a332fb854b-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 485879 bytes
 - Delivery SHA-256: 8313eb5feb4e89a86e66feb903343cd78d7fde5cdebb711304955689a137ffdf
 

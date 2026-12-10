@@ -36,8 +36,8 @@ Use the manufacturer configuration named LED suppressor for light block with int
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: LED suppressor for light block with integral LED, plastic, black, screw clamp terminal, 230 V AC ([source](https://www.se.com/us/en/download/document/zbzvm-3d/))
-- Source document: zbzvm-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=zbzvm-3d&p_enDocType=CAD))
-- Source-model envelope: 9.8 × 133.9 × 28.6 mm ([source](https://download.se.com/files?p_Doc_Ref=zbzvm-3d&p_enDocType=CAD))
+- Source document: zbzvm-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-led-suppressor-for-light-block-with-integral-led-plastic-black-screw-clamp-terminal-23-e26fdb0b84%3Ase-8ba5f4420bebfa8607a6/download?source=1))
+- Source-model envelope: 9.8 × 133.9 × 28.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-led-suppressor-for-light-block-with-integral-led-plastic-black-screw-clamp-terminal-23-e26fdb0b84%3Ase-8ba5f4420bebfa8607a6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/zbzvm-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=zbzvm-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-led-suppressor-for-light-block-with-integral-led-plastic-black-screw-clamp-terminal-23-e26fdb0b84%3Ase-8ba5f4420bebfa8607a6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-led-suppressor-for-light-block-with-integral-led-plastic-black-screw-clamp-terminal-23-e26fdb0b84/se-8ba5f4420bebfa8607a6)
 - Redistribution: unknown
 - Original SHA-256: 4d4cfe55124de2bf50362883b7d97465129da327a428324e0ba123d0822310a3
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/zbzvm-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=zbzvm-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-led-suppressor-for-light-block-with-integral-led-plastic-black-screw-clamp-terminal-23-e26fdb0b84%3Ase-8ba5f4420bebfa8607a6/download?source=1)
 - Delivery: source-bundle; ZIP; 753458 bytes
 - Delivery SHA-256: 789fbc73dbf82887ce8ffa41a7e4e882fed15f9adcc38106f890d4c0d8f22a04
 

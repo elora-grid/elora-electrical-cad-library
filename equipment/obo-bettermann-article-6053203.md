@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://kz.obo-bettermann.com/out/pictures/master/product/11/6053203_KSTP1.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6053203%3Anative-a04efd1c61caeb43f83deec8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/obo-bettermann-article-6053203/native-a04efd1c61caeb43f83deec8-step)
 - Redistribution: unknown
 - Original SHA-256: a04efd1c61caeb43f83deec8605d2552220e299993482978430266079d3568c7
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: OBO Bettermann
 - [Hosting evidence](https://kz.obo-bettermann.com/en/products/cable-tray-mks-35-ft-3000-200-1-no-steel-hot-dip-galvanised-6053203.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://kz.obo-bettermann.com/out/pictures/master/product/11/6053203_KSTP1.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6053203%3Anative-a04efd1c61caeb43f83deec8-step/download?source=1)
 - [Rights evidence](https://kz.obo-bettermann.com/en/products/cable-tray-mks-35-ft-3000-200-1-no-steel-hot-dip-galvanised-6053203.html)
 - Delivery: original; STEP; 301669 bytes
 - Delivery SHA-256: a04efd1c61caeb43f83deec8605d2552220e299993482978430266079d3568c7

@@ -34,8 +34,8 @@ Use the manufacturer configuration named WIRING NEMA SIZE 1 CR308C2(55-206538S1)
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: WIRING NEMA SIZE 1 CR308C2(55-206538S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch))
-- Source document: 1SQC913571D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC913571D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC913571D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-1-cr308c2-55-206538s1-59285fb3b1%3Aabb-a41b215f7cdfa2a952e0/download?source=1))
+- Source document: 1SQC913571D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-1-cr308c2-55-206538s1-59285fb3b1%3Aabb-d7fa1041b77d3ffef150/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-1-cr308c2-55-206538s1-59285fb3b1%3Aabb-a41b215f7cdfa2a952e0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-1-cr308c2-55-206538s1-59285fb3b1/abb-a41b215f7cdfa2a952e0)
 - Redistribution: unknown
 - Original SHA-256: f14da01396d7c7b3388ae9d60a7cdf29a704db7d4f020163c8c4cb357243dac6
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-1-cr308c2-55-206538s1-59285fb3b1%3Aabb-a41b215f7cdfa2a952e0/download?source=1)
 - Delivery: original; DWG; 88643 bytes
 - Delivery SHA-256: f14da01396d7c7b3388ae9d60a7cdf29a704db7d4f020163c8c4cb357243dac6
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913571D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-1-cr308c2-55-206538s1-59285fb3b1%3Aabb-a41b215f7cdfa2a952e0/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: f14da01396d7c7b3388ae9d60a7cdf29a704db7d4f020163c8c4cb357243dac6
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-1-cr308c2-55-206538s1-59285fb3b1%3Aabb-a41b215f7cdfa2a952e0/download?source=1)
 - Delivery: converted; DXF; 134842 bytes
 - Delivery SHA-256: 01142b080dcd7fbdedc1b241cab2dd73e89be17283f1e2f611b04751fedab955
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-1-cr308c2-55-206538s1-59285fb3b1%3Aabb-d7fa1041b77d3ffef150/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-wiring-nema-size-1-cr308c2-55-206538s1-59285fb3b1/abb-d7fa1041b77d3ffef150)
 - Redistribution: unknown
 - Original SHA-256: 2edad784b3995695c8ef94aa01739799d26439f7877652f0354bf74338842dc8
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913571D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-wiring-nema-size-1-cr308c2-55-206538s1-59285fb3b1%3Aabb-d7fa1041b77d3ffef150/download?source=1)
 - Delivery: original; PDF; 112145 bytes
 - Delivery SHA-256: 2edad784b3995695c8ef94aa01739799d26439f7877652f0354bf74338842dc8
 

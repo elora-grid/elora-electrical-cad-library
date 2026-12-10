@@ -36,7 +36,7 @@ Use the manufacturer configuration named MPGS06.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MPGS06 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 600 × 988.3 × 495.6 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS06-3D-CAD-Block.stp))
+- Source-model envelope: 600 × 988.3 × 495.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs06-e5bab33274%3Anhp-204859/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MPGS06-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs06-e5bab33274%3Anhp-179073/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-mpgs06-e5bab33274/nhp-179073)
 - Redistribution: unknown
 - Original SHA-256: 72a02614b47e451c6e070e7feb76ad5f59727922ba6c299497796ed285d24817
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T08:25:11.837110+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MPGS06-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs06-e5bab33274%3Anhp-179073/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/NVENT-MPGS06-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs06-e5bab33274%3Anhp-179073/download?source=1)
 - Delivery: source-bundle; ZIP; 744299 bytes
 - Delivery SHA-256: 9facbe028ab37b170659de9e1413bc1785d4ca07d8c8dfa743e64586343eea96
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS06-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs06-e5bab33274%3Anhp-204859/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-nvent-hoffman-mpgs06-e5bab33274/nhp-204859)
 - Redistribution: unknown
 - Original SHA-256: ce12d6a967df1a963f7ff30e9105b011a059c2cfce8acfc0151c4c58c590595f
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:27:58.204400+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS06-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs06-e5bab33274%3Anhp-204859/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10057/nVent-HOFFMAN-MPGS06-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-nvent-hoffman-mpgs06-e5bab33274%3Anhp-204859/download?source=1)
 - Delivery: original; STEP; 3274827 bytes
 - Delivery SHA-256: ce12d6a967df1a963f7ff30e9105b011a059c2cfce8acfc0151c4c58c590595f
 

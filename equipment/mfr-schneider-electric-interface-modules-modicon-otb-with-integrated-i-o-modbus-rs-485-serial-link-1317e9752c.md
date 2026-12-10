@@ -36,9 +36,9 @@ Use the manufacturer configuration named Interface modules Modicon OTB with inte
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Interface modules Modicon OTB with integrated I/O - Modbus RS 485 Serial link ([source](https://www.se.com/us/en/download/document/MCADID0004969_3D-CAD/))
-- Source document: MCADID0004969\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0004969_2D-front.dxf&p_Doc_Ref=MCADID0004969_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0004969\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0004969_3D-simplified.stp&p_Doc_Ref=MCADID0004969_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 54.6 × 94.3 × 71 mm ([source](https://download.se.com/files?p_File_Name=MCADID0004969_3D-simplified.stp&p_Doc_Ref=MCADID0004969_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0004969\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-modbus-rs-485-serial-link-1317e9752c%3Ase-48c7fd50dc21ebe70564/download?source=1))
+- Source document: MCADID0004969\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-modbus-rs-485-serial-link-1317e9752c%3Ase-ea43bcf8c28f0e1922ff/download?source=1))
+- Source-model envelope: 54.6 × 94.3 × 71 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-modbus-rs-485-serial-link-1317e9752c%3Ase-ea43bcf8c28f0e1922ff/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0004969_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0004969_2D-front.dxf&p_Doc_Ref=MCADID0004969_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-modbus-rs-485-serial-link-1317e9752c%3Ase-48c7fd50dc21ebe70564/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-modbus-rs-485-serial-link-1317e9752c/se-48c7fd50dc21ebe70564)
 - Redistribution: unknown
 - Original SHA-256: 83b391b7cac763a61af72cbe1b55849641a56660cb0f2b42473f79390ea3e755
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0004969_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0004969_2D-front.dxf&p_Doc_Ref=MCADID0004969_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-modbus-rs-485-serial-link-1317e9752c%3Ase-48c7fd50dc21ebe70564/download?source=1)
 - Delivery: source-bundle; ZIP; 52435 bytes
 - Delivery SHA-256: 67f2fc94ebcefe187401f21e087ce165d611000838062f0b9a5d3756a1212de0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0004969_3D-simplified.stp&p_Doc_Ref=MCADID0004969_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-modbus-rs-485-serial-link-1317e9752c%3Ase-ea43bcf8c28f0e1922ff/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-modbus-rs-485-serial-link-1317e9752c/se-ea43bcf8c28f0e1922ff)
 - Redistribution: unknown
 - Original SHA-256: 477530ab0ea86cd255ac0ef2abb0f7ebab5a32b2c20b1cadf0fc25b469ec24ea
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0004969_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0004969_3D-simplified.stp&p_Doc_Ref=MCADID0004969_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-modbus-rs-485-serial-link-1317e9752c%3Ase-ea43bcf8c28f0e1922ff/download?source=1)
 - Delivery: source-bundle; ZIP; 463447 bytes
 - Delivery SHA-256: 08dc49e69db42db404ea5caa17e28038155eb6e9989a572c1c01bc00cd21f71f
 

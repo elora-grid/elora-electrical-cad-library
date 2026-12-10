@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800020F2900.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2900.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-1n-u-5f6725a71b%3Ae79396d21d10e372b29f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-stp-t2-pluggable-prom-profile-1n-u-5f6725a71b/e79396d21d10e372b29f)
 - Redistribution: unknown
 - Original SHA-256: e79396d21d10e372b29ff7315a22bddb7a90256618ff5f776bf32be7108318fe
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:36Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2900.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-1n-u-5f6725a71b%3Ae79396d21d10e372b29f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2900.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-1n-u-5f6725a71b%3Ae79396d21d10e372b29f/download?source=1)
 - Delivery: original; PDF; 29978 bytes
 - Delivery SHA-256: e79396d21d10e372b29ff7315a22bddb7a90256618ff5f776bf32be7108318fe
 

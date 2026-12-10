@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT2 3p WITHDRAWABLE FLANGE FLD.
 
 - Manufacturer drawing identity: XT2 3p WITHDRAWABLE FLANGE FLD ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0251; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 134.5 × 7.5 × 114.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0251; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-flange-fld-c37666fc59%3Aabb-3cd29cec36f109c49893/download?source=1))
+- Source-model envelope: 134.5 × 7.5 × 114.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-flange-fld-c37666fc59%3Aabb-3cd29cec36f109c49893/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-flange-fld-c37666fc59%3Aabb-3cd29cec36f109c49893/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt2-3p-withdrawable-flange-fld-c37666fc59/abb-3cd29cec36f109c49893)
 - Redistribution: unknown
 - Original SHA-256: a6f87d4fac7c2ff71beb3a74217f608ed1e4fb41bdabfd4d8ec12ebf3527630f
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-flange-fld-c37666fc59%3Aabb-3cd29cec36f109c49893/download?source=1)
 - Delivery: original; STEP; 43415 bytes
 - Delivery SHA-256: a6f87d4fac7c2ff71beb3a74217f608ed1e4fb41bdabfd4d8ec12ebf3527630f
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0251.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-flange-fld-c37666fc59%3Aabb-3cd29cec36f109c49893/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a6f87d4fac7c2ff71beb3a74217f608ed1e4fb41bdabfd4d8ec12ebf3527630f
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0251&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt2-3p-withdrawable-flange-fld-c37666fc59%3Aabb-3cd29cec36f109c49893/download?source=1)
 - Delivery: converted; DXF; 36930 bytes
 - Delivery SHA-256: 279e2f92271806a33e950801a7452eb170a29f89466e4b38cfa6fe64ff1cd73a
 

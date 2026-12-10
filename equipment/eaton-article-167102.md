@@ -2,7 +2,7 @@
 
 Eaton FRCMM-40/4/003-A-NA — Residual current circuit breaker (RCCB), 40A, 4p, 30mA, type A. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167102) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167102.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167102.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/fb286d21-7b91-4aa5-a917-ab94b8eb6118/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167102) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167102.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-167102.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167102)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 167102 ([source](https://ecat.eaton.com/downloads/fb286d21-7b91-4aa5-a917-ab94b8eb6118/cad_files_001.zip))
-- Manufacturer type: FRCMM-40/4/003-A-NA ([source](https://ecat.eaton.com/downloads/fb286d21-7b91-4aa5-a917-ab94b8eb6118/cad_files_001.zip))
-- Available native formats: DWG ([source](https://ecat.eaton.com/downloads/fb286d21-7b91-4aa5-a917-ab94b8eb6118/cad_files_001.zip))
+- Manufacturer reference: 167102 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167102))
+- Manufacturer type: FRCMM-40/4/003-A-NA ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167102))
+- Available native formats: DWG ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167102))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-residual-current-circuit-breakers-drawings-frcmm-4p-na.dwg to insert t
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/fb286d21-7b91-4aa5-a917-ab94b8eb6118/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/fb286d21-7b91-4aa5-a917-ab94b8eb6118/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167102)
 
 ## Choosing a file
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-residual-current-circuit-breakers-drawings-frcmm-4p-na.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167102%3Anative-2119533e82bc80792112f7e5-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-167102/native-2119533e82bc80792112f7e5-dwg)
 - Redistribution: unknown
 - Original SHA-256: 2119533e82bc80792112f7e56cbcd9a0a55514b4ce8f43e951b8fcfd82265ab8
@@ -102,9 +102,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-residual-current-circuit-breakers-drawings-frcmm-4p-na.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167102%3Anative-2119533e82bc80792112f7e5-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-residual-current-circuit-breakers-drawings-frcmm-4p-na.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-167102%3Anative-2119533e82bc80792112f7e5-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 427356 bytes
 - Delivery SHA-256: 3645920410cf4747a1d31268398f7e28f1e02d23f87dbf46b2ccad17af39c4de
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Acti9 Pro iDPNa 1PN C 6A MCB.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Acti9 Pro iDPNa 1PN C 6A MCB ([source](https://www.se.com/us/en/download/document/SB115455_3D-CAD/))
-- Source document: SB115455\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115455_2D-front.dxf&p_Doc_Ref=SB115455_3D-CAD&p_enDocType=CAD))
-- Source document: SB115455\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115455_3D-simplified.stp&p_Doc_Ref=SB115455_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.5 × 88.2 × 73.6 mm ([source](https://download.se.com/files?p_File_Name=SB115455_3D-simplified.stp&p_Doc_Ref=SB115455_3D-CAD&p_enDocType=CAD))
+- Source document: SB115455\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpna-1pn-c-6a-mcb-7958302297%3Ase-d08f3a6a0b7d8daf19f6/download?source=1))
+- Source document: SB115455\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpna-1pn-c-6a-mcb-7958302297%3Ase-ae574d293df1db344b11/download?source=1))
+- Source-model envelope: 17.5 × 88.2 × 73.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpna-1pn-c-6a-mcb-7958302297%3Ase-ae574d293df1db344b11/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115455_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115455_2D-front.dxf&p_Doc_Ref=SB115455_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpna-1pn-c-6a-mcb-7958302297%3Ase-d08f3a6a0b7d8daf19f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-idpna-1pn-c-6a-mcb-7958302297/se-d08f3a6a0b7d8daf19f6)
 - Redistribution: unknown
 - Original SHA-256: 65d07db492aaa61508f98a9a1a9d78a3235885676887d61e28aa2fccde2e3aa3
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115455_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115455_2D-front.dxf&p_Doc_Ref=SB115455_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpna-1pn-c-6a-mcb-7958302297%3Ase-d08f3a6a0b7d8daf19f6/download?source=1)
 - Delivery: original; DXF; 29979 bytes
 - Delivery SHA-256: 65d07db492aaa61508f98a9a1a9d78a3235885676887d61e28aa2fccde2e3aa3
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115455_3D-simplified.stp&p_Doc_Ref=SB115455_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpna-1pn-c-6a-mcb-7958302297%3Ase-ae574d293df1db344b11/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-idpna-1pn-c-6a-mcb-7958302297/se-ae574d293df1db344b11)
 - Redistribution: unknown
 - Original SHA-256: 0eeb187945d961d6ca698866c4912b70d242573dea28c6df1ef0486ca9a08922
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115455_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115455_3D-simplified.stp&p_Doc_Ref=SB115455_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-idpna-1pn-c-6a-mcb-7958302297%3Ase-ae574d293df1db344b11/download?source=1)
 - Delivery: source-bundle; ZIP; 140263 bytes
 - Delivery SHA-256: 8c10717784b4a0fe88c2a17db661fcf33919f1293b37c3e5b2c9267db606c687
 

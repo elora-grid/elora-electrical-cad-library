@@ -36,7 +36,7 @@ Use the manufacturer configuration named FTX310PWRR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: FTX310PWRR ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 22.9 × 90.4 × 69.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/OSENSA-FTX310PWRR-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 22.9 × 90.4 × 69.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-osensa-ftx310pwrr-88085fe0e1%3Anhp-208170/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/OSENSA-FTX310PWRR-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-osensa-ftx310pwrr-88085fe0e1%3Anhp-208170/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-osensa-ftx310pwrr-88085fe0e1/nhp-208170)
 - Redistribution: unknown
 - Original SHA-256: b989379706317c4fec7b93640c020531364adbe3b97a66eb08243f1ead58058e
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:10:45.500500+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/OSENSA-FTX310PWRR-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-osensa-ftx310pwrr-88085fe0e1%3Anhp-208170/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10059/OSENSA-FTX310PWRR-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-osensa-ftx310pwrr-88085fe0e1%3Anhp-208170/download?source=1)
 - Delivery: original; ZIP; 1202650 bytes
 - Delivery SHA-256: b989379706317c4fec7b93640c020531364adbe3b97a66eb08243f1ead58058e
 

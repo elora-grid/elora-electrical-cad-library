@@ -36,7 +36,7 @@ Use the manufacturer configuration named TGSGR20SR D Handle Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TGSGR20SR D Handle Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 48 × 260.8 × 88.5 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-TGSGR20SR-D-Handle-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 48 × 260.8 × 88.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-tgsgr20sr-d-handle-switch-978086d998%3Anhp-186086/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-TGSGR20SR-D-Handle-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-tgsgr20sr-d-handle-switch-978086d998%3Anhp-186086/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-tgsgr20sr-d-handle-switch-978086d998/nhp-186086)
 - Redistribution: unknown
 - Original SHA-256: 81fb34b2b710376693b6187b270674e9446b60a21e1859d76e10023485636a1c
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:50:31.009491+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-TGSGR20SR-D-Handle-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-tgsgr20sr-d-handle-switch-978086d998%3Anhp-186086/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-TGSGR20SR-D-Handle-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-tgsgr20sr-d-handle-switch-978086d998%3Anhp-186086/download?source=1)
 - Delivery: original; ZIP; 342563 bytes
 - Delivery SHA-256: 81fb34b2b710376693b6187b270674e9446b60a21e1859d76e10023485636a1c
 

@@ -40,8 +40,8 @@ MBC33 Main Breaker Kit Hardware CAD Model
 - Manufacturer configuration: MBC33 Main Breaker Kit Hardware CAD Model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173180D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: XT1 3P M BRK KIT HDWARE ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173180D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3P ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173180D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC173180D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173180D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 284 × 197.9 × 122.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173180D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC173180D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-3p-m-brk-kit-hdware-694af8b658%3Aabb-fd24d30353eee75406e1/download?source=1))
+- Source-model envelope: 284 × 197.9 × 122.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-3p-m-brk-kit-hdware-694af8b658%3Aabb-fd24d30353eee75406e1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173180D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173180D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-3p-m-brk-kit-hdware-694af8b658%3Aabb-fd24d30353eee75406e1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt1-3p-m-brk-kit-hdware-694af8b658/abb-fd24d30353eee75406e1)
 - Redistribution: unknown
 - Original SHA-256: dccbde54f4fd5550c3697bed5f6558eefd746a38a01499aecd975ced67d6d70d
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173180D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC173180D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt1-3p-m-brk-kit-hdware-694af8b658%3Aabb-fd24d30353eee75406e1/download?source=1)
 - Delivery: original; ZIP; 1707882 bytes
 - Delivery SHA-256: dccbde54f4fd5550c3697bed5f6558eefd746a38a01499aecd975ced67d6d70d
 

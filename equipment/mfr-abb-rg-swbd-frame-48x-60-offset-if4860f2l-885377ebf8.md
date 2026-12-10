@@ -83,7 +83,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088130D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-60-offset-if4860f2l-885377ebf8%3Anative-9004443c6dd400b2feeb2ab9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-rg-swbd-frame-48x-60-offset-if4860f2l-885377ebf8/native-9004443c6dd400b2feeb2ab9-step)
 - Redistribution: unknown
 - Original SHA-256: 9004443c6dd400b2feeb2ab97298964ce31080bc4dada0ed30ff9361f533e3bb
@@ -92,9 +92,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088130D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-60-offset-if4860f2l-885377ebf8%3Anative-9004443c6dd400b2feeb2ab9-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC088130D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-rg-swbd-frame-48x-60-offset-if4860f2l-885377ebf8%3Anative-9004443c6dd400b2feeb2ab9-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1011967 bytes
 - Delivery SHA-256: d689a2428ed33d8fa09cb5298a432f8f0cae9d45f17cb4b66d814ab0b24d7df3
 

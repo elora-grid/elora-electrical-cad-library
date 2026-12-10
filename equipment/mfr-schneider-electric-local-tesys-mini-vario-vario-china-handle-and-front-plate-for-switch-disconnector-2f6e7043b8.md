@@ -36,9 +36,9 @@ Use the manufacturer configuration named Local TeSys Mini-Vario, VARIO (China) -
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Local TeSys Mini-Vario, VARIO (China) - Handle and front plate for switch disconnector ([source](https://www.se.com/us/en/download/document/MCADPP0003524_3D-CAD/))
-- Source document: MCADPP0003524\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003524_2D-front.dxf&p_Doc_Ref=MCADPP0003524_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003524\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003524_3D-simplified.stp&p_Doc_Ref=MCADPP0003524_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 140.9 × 90 × 87 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003524_3D-simplified.stp&p_Doc_Ref=MCADPP0003524_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003524\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-local-tesys-mini-vario-vario-china-handle-and-front-plate-for-switch-disconnector-2f6e7043b8%3Ase-de133571ebea5f7effc6/download?source=1))
+- Source document: MCADPP0003524\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-local-tesys-mini-vario-vario-china-handle-and-front-plate-for-switch-disconnector-2f6e7043b8%3Ase-e5fc24b450e7486aeb91/download?source=1))
+- Source-model envelope: 140.9 × 90 × 87 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-local-tesys-mini-vario-vario-china-handle-and-front-plate-for-switch-disconnector-2f6e7043b8%3Ase-e5fc24b450e7486aeb91/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003524_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003524_2D-front.dxf&p_Doc_Ref=MCADPP0003524_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-local-tesys-mini-vario-vario-china-handle-and-front-plate-for-switch-disconnector-2f6e7043b8%3Ase-de133571ebea5f7effc6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-local-tesys-mini-vario-vario-china-handle-and-front-plate-for-switch-disconnector-2f6e7043b8/se-de133571ebea5f7effc6)
 - Redistribution: unknown
 - Original SHA-256: c8dbefe4c15095a089ab929467e819ebe9676168c07e30423510f838d8620df7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003524_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003524_2D-front.dxf&p_Doc_Ref=MCADPP0003524_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-local-tesys-mini-vario-vario-china-handle-and-front-plate-for-switch-disconnector-2f6e7043b8%3Ase-de133571ebea5f7effc6/download?source=1)
 - Delivery: original; DXF; 18871 bytes
 - Delivery SHA-256: c8dbefe4c15095a089ab929467e819ebe9676168c07e30423510f838d8620df7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003524_3D-simplified.stp&p_Doc_Ref=MCADPP0003524_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-local-tesys-mini-vario-vario-china-handle-and-front-plate-for-switch-disconnector-2f6e7043b8%3Ase-e5fc24b450e7486aeb91/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-local-tesys-mini-vario-vario-china-handle-and-front-plate-for-switch-disconnector-2f6e7043b8/se-e5fc24b450e7486aeb91)
 - Redistribution: unknown
 - Original SHA-256: bb28bdc3fa2c648d771dc4c89d36310338788f7419d126d07203d4cdfb8565ca
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003524_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003524_3D-simplified.stp&p_Doc_Ref=MCADPP0003524_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-local-tesys-mini-vario-vario-china-handle-and-front-plate-for-switch-disconnector-2f6e7043b8%3Ase-e5fc24b450e7486aeb91/download?source=1)
 - Delivery: source-bundle; ZIP; 48342 bytes
 - Delivery SHA-256: 4ebcd2973a8390b00b1dfc710edb0f54664c07dfe2523f9a2d8f45644aa10695
 

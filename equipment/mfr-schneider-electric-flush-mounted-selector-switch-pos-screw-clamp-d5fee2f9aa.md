@@ -36,9 +36,9 @@ Use the manufacturer configuration named FLUSH MOUNTED selector switch POS SCREW
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: FLUSH MOUNTED selector switch POS SCREW CLAMP ([source](https://www.se.com/us/en/download/document/MCADID0002184_3D-CAD/))
-- Source document: MCADID0002184\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002184_2D-front.dxf&p_Doc_Ref=MCADID0002184_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002184\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002184_3D-simplified.stp&p_Doc_Ref=MCADID0002184_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 36.4 × 69.9 × 41.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002184_3D-simplified.stp&p_Doc_Ref=MCADID0002184_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002184\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-pos-screw-clamp-d5fee2f9aa%3Ase-ef01c8e7e23747286ff7/download?source=1))
+- Source document: MCADID0002184\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-pos-screw-clamp-d5fee2f9aa%3Ase-726df338785dde475576/download?source=1))
+- Source-model envelope: 36.4 × 69.9 × 41.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-pos-screw-clamp-d5fee2f9aa%3Ase-726df338785dde475576/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002184_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002184_2D-front.dxf&p_Doc_Ref=MCADID0002184_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-pos-screw-clamp-d5fee2f9aa%3Ase-ef01c8e7e23747286ff7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-pos-screw-clamp-d5fee2f9aa/se-ef01c8e7e23747286ff7)
 - Redistribution: unknown
 - Original SHA-256: d4c2048b4b1f00a5cd73208e07d09b0fff6d6f9b871880d9a83b96b0d2199496
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002184_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002184_2D-front.dxf&p_Doc_Ref=MCADID0002184_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-pos-screw-clamp-d5fee2f9aa%3Ase-ef01c8e7e23747286ff7/download?source=1)
 - Delivery: source-bundle; ZIP; 29876 bytes
 - Delivery SHA-256: 30a04219b5c3517cb2bde225a7ea08c3d43164f23e9ffe49208f6469694a9e51
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002184_3D-simplified.stp&p_Doc_Ref=MCADID0002184_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-pos-screw-clamp-d5fee2f9aa%3Ase-726df338785dde475576/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-pos-screw-clamp-d5fee2f9aa/se-726df338785dde475576)
 - Redistribution: unknown
 - Original SHA-256: e53420aaee4cc0a753870239f6197c951d4b42efaa52506a580874dd8b3dd4c3
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002184_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002184_3D-simplified.stp&p_Doc_Ref=MCADID0002184_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-pos-screw-clamp-d5fee2f9aa%3Ase-726df338785dde475576/download?source=1)
 - Delivery: source-bundle; ZIP; 790839 bytes
 - Delivery SHA-256: b373ef9f05321ed7e7970bf70e66b27e1165c016ee8040dfb393efe29bdf5b65
 

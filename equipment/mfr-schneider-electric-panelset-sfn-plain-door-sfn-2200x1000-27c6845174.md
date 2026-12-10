@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND2210_2D-front.dxf&p_Doc_Ref=NSYSFND2210_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x1000-27c6845174%3Anative-5f9f9908c7f07f48642d694c-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x1000-27c6845174/native-5f9f9908c7f07f48642d694c-dxf)
 - Redistribution: unknown
 - Original SHA-256: 5f9f9908c7f07f48642d694c78ffef1b8907fad754dc71920006a38605630e5a
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYSFND2210_2D-front.dxf&p_Doc_Ref=NSYSFND2210_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x1000-27c6845174%3Anative-5f9f9908c7f07f48642d694c-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND2210_2D-front.dxf&p_Doc_Ref=NSYSFND2210_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x1000-27c6845174%3Anative-5f9f9908c7f07f48642d694c-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 5390 bytes
 - Delivery SHA-256: e0052789841225cb087da30e4b2e22bd4f09c0a31ac2adec599d6f42acdb7cf0
 
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND2210_3D-simplified.stp&p_Doc_Ref=NSYSFND2210_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x1000-27c6845174%3Anative-6c6a33068f3130d774c3cf14-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x1000-27c6845174/native-6c6a33068f3130d774c3cf14-step)
 - Redistribution: unknown
 - Original SHA-256: 6c6a33068f3130d774c3cf1463d8d8485af2ce3861ab56ac967d2455640df2dc
@@ -118,9 +118,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=NSYSFND2210_3D-simplified.stp&p_Doc_Ref=NSYSFND2210_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x1000-27c6845174%3Anative-6c6a33068f3130d774c3cf14-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND2210_3D-simplified.stp&p_Doc_Ref=NSYSFND2210_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x1000-27c6845174%3Anative-6c6a33068f3130d774c3cf14-step/download?source=1)
 - Delivery: source-bundle; ZIP; 818426 bytes
 - Delivery SHA-256: 3f4dd33b491cfd6fed7361df039882b1f6eddf953f72660d7874bbf1e6435e00
 

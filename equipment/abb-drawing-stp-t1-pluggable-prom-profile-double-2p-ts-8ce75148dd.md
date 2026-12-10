@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F0200.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0200.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-pluggable-prom-profile-double-2p-ts-8ce75148dd%3A0945c6104ecf32ac91b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-stp-t1-pluggable-prom-profile-double-2p-ts-8ce75148dd/0945c6104ecf32ac91b0)
 - Redistribution: unknown
 - Original SHA-256: 0945c6104ecf32ac91b0265bcb363955010c9cabc00871bad663af9e276aacb1
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:27:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0200.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-pluggable-prom-profile-double-2p-ts-8ce75148dd%3A0945c6104ecf32ac91b0/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F0200.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t1-pluggable-prom-profile-double-2p-ts-8ce75148dd%3A0945c6104ecf32ac91b0/download?source=1)
 - Delivery: original; PDF; 96818 bytes
 - Delivery SHA-256: 0945c6104ecf32ac91b0265bcb363955010c9cabc00871bad663af9e276aacb1
 

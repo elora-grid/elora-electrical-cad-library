@@ -38,7 +38,7 @@ Manufacturer reference cio-308-2d-cad-drawing.dwg; cio-308-2d-pdf.pdf; cio-308-3
 
 - Manufacturer reference: cio-308-2d-cad-drawing.dwg; cio-308-2d-pdf.pdf; cio-308-3d-step-file.stp; cio-308-3d-pdf.pdf ([source](https://www.deif.com/documentation/cio-308/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
-- Model envelope: cio-308-3d-step-file.stp: 125.4 × 61.3 × 156.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/vxmjgcrp/cio-308-3d-step-file.stp?rnd=133626761747670000&v=9))
+- Model envelope: cio-308-3d-step-file.stp: 125.4 × 61.3 × 156.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-308-5dcd5d2e9e%3Ad90800fae1b769ab3acb/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference cio-308-2d-cad-drawing.dwg
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/3hbijsiy/cio-308-2d-cad-drawing.dwg?rnd=133626763746130000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-308-5dcd5d2e9e%3A8663af2018d7af2ce370/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 8663af2018d7af2ce3708c53b2931d5bde1d20db05c89314a37cfc783f26af70
@@ -100,14 +100,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:44Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/3hbijsiy/cio-308-2d-cad-drawing.dwg?rnd=133626763746130000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-308-5dcd5d2e9e%3A8663af2018d7af2ce370/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### cio-308-2d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference cio-308-2d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/wgqimffy/cio-308-2d-pdf.pdf?rnd=133626764784430000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-308-5dcd5d2e9e%3A781ad7fad405ef541086/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 781ad7fad405ef541086631f18436e5f0b7956db73d0b59d0f20e70d54034b5a
@@ -115,14 +115,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:41:46Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/wgqimffy/cio-308-2d-pdf.pdf?rnd=133626764784430000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-308-5dcd5d2e9e%3A781ad7fad405ef541086/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### cio-308-3d-step-file.stp
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference cio-308-3d-step-file.stp
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/vxmjgcrp/cio-308-3d-step-file.stp?rnd=133626761747670000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-308-5dcd5d2e9e%3Ad90800fae1b769ab3acb/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d90800fae1b769ab3acb2f4233f93651b5bc4a9a1920e5d2a019bf6ed0fe398a
@@ -130,14 +130,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:36Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/vxmjgcrp/cio-308-3d-step-file.stp?rnd=133626761747670000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-308-5dcd5d2e9e%3Ad90800fae1b769ab3acb/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### cio-308-3d-pdf.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference cio-308-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/2arlagyz/cio-308-3d-pdf.pdf?rnd=133639492225970000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-308-5dcd5d2e9e%3A6130e56de27dbb46b5f3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 6130e56de27dbb46b5f3a61f52ce8087c3a41b8f4d5c90d54e730bf4d992de96
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:41Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/2arlagyz/cio-308-3d-pdf.pdf?rnd=133639492225970000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-cio-308-5dcd5d2e9e%3A6130e56de27dbb46b5f3/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

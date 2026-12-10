@@ -42,9 +42,9 @@ This reference covers the connection or accessory named in “E2.2/E2.3 III W TE
 - Manufacturer reference: 1SDH001252R0112 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0112&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0112&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0112\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_SHR\_LOWER\_2500A.stp: 320 × 78.4 × 60 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0112&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001252R0114 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0114&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0114&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001252R0114\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_SHR\_UPPER\_2500A.stp: 320 × 78.4 × 60 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0114&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001252R0114 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-w-terminals-shr-lower-2500a-f46288822e%3Ae6a625fbfd4b8744c24a/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-w-terminals-shr-lower-2500a-f46288822e%3Ae6a625fbfd4b8744c24a/download?source=1))
+- Model envelope: 1SDH001252R0114\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_SHR\_UPPER\_2500A.stp: 320 × 78.4 × 60 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-w-terminals-shr-lower-2500a-f46288822e%3Ae6a625fbfd4b8744c24a/download?source=1))
 
 ## What the equipment does
 
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001252R0114
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0114&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-w-terminals-shr-lower-2500a-f46288822e%3Ae6a625fbfd4b8744c24a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e2-2-e2-3-iii-w-terminals-shr-lower-2500a-f46288822e/e6a625fbfd4b8744c24a)
 - Redistribution: unknown
 - Original SHA-256: e6a625fbfd4b8744c24a0ec4dbc9b3e3838bcf05242832c6402bc6bb2ebbc7c9
@@ -153,9 +153,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:52:50.183064Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0114&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-w-terminals-shr-lower-2500a-f46288822e%3Ae6a625fbfd4b8744c24a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0114&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-w-terminals-shr-lower-2500a-f46288822e%3Ae6a625fbfd4b8744c24a/download?source=1)
 - Delivery: original; STEP; 593778 bytes
 - Delivery SHA-256: e6a625fbfd4b8744c24a0ec4dbc9b3e3838bcf05242832c6402bc6bb2ebbc7c9
 
@@ -163,7 +163,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0114\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_SHR\_UPPER\_2500A.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0114&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-w-terminals-shr-lower-2500a-f46288822e%3Ae6a625fbfd4b8744c24a/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: e6a625fbfd4b8744c24a0ec4dbc9b3e3838bcf05242832c6402bc6bb2ebbc7c9
@@ -172,9 +172,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:52:50.183064Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0114&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-w-terminals-shr-lower-2500a-f46288822e%3Ae6a625fbfd4b8744c24a/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0114&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e2-2-e2-3-iii-w-terminals-shr-lower-2500a-f46288822e%3Ae6a625fbfd4b8744c24a/download?source=1)
 - Delivery: converted; DXF; 148064 bytes
 - Delivery SHA-256: fcec89dd1e36adbff5705f2690eb730ea06b108f1be01d5b0924b9557e4847fa
 

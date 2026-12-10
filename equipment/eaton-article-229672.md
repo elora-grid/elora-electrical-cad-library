@@ -2,7 +2,7 @@
 
 Eaton PKZM0-0,63-C — Motor-protective circuit-breaker, 3p, Ir=0.4-0.63A, spring clamp connection. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-229672) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-229672.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-229672.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-229672) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-229672.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-229672.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-229672)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 229672 ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Manufacturer type: PKZM0-0,63-C ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip))
+- Manufacturer reference: 229672 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-229672))
+- Manufacturer type: PKZM0-0,63-C ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-229672))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-229672))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pkzm0\_c.stp to place the original solid geometry in your 3D assembly. The Z
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e98e32cc-656c-4d19-91e9-fbf52df270b2/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-229672)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_c.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-229672%3Anative-830d34b9a7ba12158c951efb-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-229672/native-830d34b9a7ba12158c951efb-step)
 - Redistribution: unknown
 - Original SHA-256: 830d34b9a7ba12158c951efb9d04f621fc066720cd256503b1dbcaade1da70eb
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_c.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-229672%3Anative-830d34b9a7ba12158c951efb-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_c.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-229672%3Anative-830d34b9a7ba12158c951efb-step/download?source=1)
 - Delivery: source-bundle; ZIP; 71937 bytes
 - Delivery SHA-256: b0ae822eb616d7337718dadc0e16e8148ad3defbc5b266d061c0216083fd36c3
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm0-c.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-229672%3Anative-851feae65ce4973ed43102d0-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-229672/native-851feae65ce4973ed43102d0-dwg)
 - Redistribution: unknown
 - Original SHA-256: 851feae65ce4973ed43102d064a38db6053bbfb2885445ec238317273a2110d1
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm0-c.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-229672%3Anative-851feae65ce4973ed43102d0-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm0-c.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-229672%3Anative-851feae65ce4973ed43102d0-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 400403 bytes
 - Delivery SHA-256: d6147324d3a621377783f28bbba1ce07cca3146d7a5c9dc54828c8c599b849c2
 

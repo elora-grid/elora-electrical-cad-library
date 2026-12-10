@@ -36,9 +36,9 @@ Use the manufacturer configuration named Harmony, Solid state relay, 90 A, panel
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony, Solid state relay, 90 A, panel mount, zero voltage switching, input 90…280 V AC, output 48…660 V AC ([source](https://www.se.com/us/en/download/document/SSP1A490M7-3dCAD/))
-- Source document: SSP1A490M7-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1a490m7-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A490M7-3dCAD&p_enDocType=CAD))
-- Source document: SSP1A490M7-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=ssp1a490m7-3dCAD.stp&p_Doc_Ref=SSP1A490M7-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://download.se.com/files?p_File_Name=ssp1a490m7-3dCAD.stp&p_Doc_Ref=SSP1A490M7-3dCAD&p_enDocType=CAD))
+- Source document: SSP1A490M7-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-90-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-ou-2db832f264%3Ase-79924c2b87df9cc43dae/download?source=1))
+- Source document: SSP1A490M7-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-90-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-ou-2db832f264%3Ase-0366fcf31708d7317802/download?source=1))
+- Source-model envelope: 44.5 × 59 × 33.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-90-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-ou-2db832f264%3Ase-0366fcf31708d7317802/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SSP1A490M7-3dCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1a490m7-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A490M7-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-90-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-ou-2db832f264%3Ase-79924c2b87df9cc43dae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-90-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-ou-2db832f264/se-79924c2b87df9cc43dae)
 - Redistribution: unknown
 - Original SHA-256: 81a612652672832bb8270561ba77654c312e9323cc33a9cd1a58e0daae3a975a
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1A490M7-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1a490m7-3dCAD_2D-front.DXF&p_Doc_Ref=SSP1A490M7-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-90-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-ou-2db832f264%3Ase-79924c2b87df9cc43dae/download?source=1)
 - Delivery: original; DXF; 120526 bytes
 - Delivery SHA-256: 81a612652672832bb8270561ba77654c312e9323cc33a9cd1a58e0daae3a975a
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=ssp1a490m7-3dCAD.stp&p_Doc_Ref=SSP1A490M7-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-90-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-ou-2db832f264%3Ase-0366fcf31708d7317802/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-90-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-ou-2db832f264/se-0366fcf31708d7317802)
 - Redistribution: unknown
 - Original SHA-256: 79bb4530ac484437c7489fe6845e39e2e23f7e583ff142e5cb05cdaa4dd940e5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP1A490M7-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=ssp1a490m7-3dCAD.stp&p_Doc_Ref=SSP1A490M7-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-90-a-panel-mount-zero-voltage-switching-input-90-280-v-ac-ou-2db832f264%3Ase-0366fcf31708d7317802/download?source=1)
 - Delivery: source-bundle; ZIP; 835779 bytes
 - Delivery SHA-256: 61386cbc1ce77a6ee9819679b645fae79cece65dfcc681e8869623b2ff08cff1
 

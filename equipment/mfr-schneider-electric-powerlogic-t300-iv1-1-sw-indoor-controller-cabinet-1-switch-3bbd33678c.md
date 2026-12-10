@@ -34,7 +34,7 @@ Use the manufacturer configuration named PowerLogic T300-IV1-1 SW: indoor contro
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic T300-IV1-1 SW: indoor controller cabinet 1 switch ([source](https://www.se.com/us/en/download/document/EMS59450_3D-CAD/))
-- Source document: EMS59450\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EMS59450_2D-front.dxf&p_Doc_Ref=EMS59450_3D-CAD&p_enDocType=CAD))
+- Source document: EMS59450\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-iv1-1-sw-indoor-controller-cabinet-1-switch-3bbd33678c%3Ase-f2283782b1ba42d22daa/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EMS59450_2D-front.dxf&p_Doc_Ref=EMS59450_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-iv1-1-sw-indoor-controller-cabinet-1-switch-3bbd33678c%3Ase-f2283782b1ba42d22daa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-t300-iv1-1-sw-indoor-controller-cabinet-1-switch-3bbd33678c/se-f2283782b1ba42d22daa)
 - Redistribution: unknown
 - Original SHA-256: 34aa9954b4eb3235d6bff8a4473916bc304a0e9cccce4e9dcc712b6c1f708a80
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EMS59450_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EMS59450_2D-front.dxf&p_Doc_Ref=EMS59450_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-t300-iv1-1-sw-indoor-controller-cabinet-1-switch-3bbd33678c%3Ase-f2283782b1ba42d22daa/download?source=1)
 - Delivery: original; DXF; 53980 bytes
 - Delivery SHA-256: 34aa9954b4eb3235d6bff8a4473916bc304a0e9cccce4e9dcc712b6c1f708a80
 

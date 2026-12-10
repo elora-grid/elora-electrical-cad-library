@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic Series P5 Ethernet TP module
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic Series P5 Ethernet TP module - slot M ([source](https://www.se.com/us/en/download/document/REL51038_3D-CAD/))
-- Source document: REL51038\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL51038_2D-front.dxf&p_Doc_Ref=REL51038_3D-CAD&p_enDocType=CAD))
-- Source document: REL51038\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL51038_3D-CAD.stp&p_Doc_Ref=REL51038_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35 × 28.6 × 175.4 mm ([source](https://download.se.com/files?p_File_Name=REL51038_3D-CAD.stp&p_Doc_Ref=REL51038_3D-CAD&p_enDocType=CAD))
+- Source document: REL51038\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba%3Ase-66ab9d545a7dc25ee8ef/download?source=1))
+- Source document: REL51038\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba%3Ase-f6c8bda3c6e429aadeed/download?source=1))
+- Source-model envelope: 35 × 28.6 × 175.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba%3Ase-f6c8bda3c6e429aadeed/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/REL51038_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL51038_2D-front.dxf&p_Doc_Ref=REL51038_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba%3Ase-66ab9d545a7dc25ee8ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba/se-66ab9d545a7dc25ee8ef)
 - Redistribution: unknown
 - Original SHA-256: c52091e3a82024a088217a7913c0a3de69a583cd637749c8fd81a8ca19126d41
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL51038_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL51038_2D-front.dxf&p_Doc_Ref=REL51038_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba%3Ase-66ab9d545a7dc25ee8ef/download?source=1)
 - Delivery: original; DXF; 30423 bytes
 - Delivery SHA-256: c52091e3a82024a088217a7913c0a3de69a583cd637749c8fd81a8ca19126d41
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL51038_3D-CAD.stp&p_Doc_Ref=REL51038_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba%3Ase-f6c8bda3c6e429aadeed/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba/se-f6c8bda3c6e429aadeed)
 - Redistribution: unknown
 - Original SHA-256: 2523b70e2a223c644226dddf88dc2031ba0c43a5eb7141fadfa6f5c3e4ca8b44
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL51038_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL51038_3D-CAD.stp&p_Doc_Ref=REL51038_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba%3Ase-f6c8bda3c6e429aadeed/download?source=1)
 - Delivery: source-bundle; ZIP; 292247 bytes
 - Delivery SHA-256: e4f32fd2f65afaaa80aa786dc43fcf333d3514531a2a3797772f00cbffae1fd8
 

@@ -39,8 +39,8 @@ SWITCH FUSE, OS32GD40N1, 1SCA115575R1001, OS32GD40N2, 1SCA115867R1001, OS63GD40N
 
 - Manufacturer configuration: SWITCH FUSE, OS32GD40N1, 1SCA115575R1001, OS32GD40N2, 1SCA115867R1001, OS63GD40N1, 1SCA115577R1001, OS63GD40N2, 1SCA115581R1001, OS32-63GD40N\_.stp, stp-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GD40N_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS32-63GD40N ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GD40N_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS32-63GD40N\_.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GD40N_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 126 × 139.7 × 120.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GD40N_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS32-63GD40N\_.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gd40n-3c279ed7ed%3Aabb-c79644bd1db22dc65ffe/download?source=1))
+- Source-model envelope: 126 × 139.7 × 120.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gd40n-3c279ed7ed%3Aabb-c79644bd1db22dc65ffe/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GD40N_.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GD40N_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gd40n-3c279ed7ed%3Aabb-c79644bd1db22dc65ffe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os32-63gd40n-3c279ed7ed/abb-c79644bd1db22dc65ffe)
 - Redistribution: unknown
 - Original SHA-256: d9698fc2646854e67db221a0e8d59ea7a67a8c17103602053b8151aa772b30c3
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GD40N_.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS32-63GD40N_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os32-63gd40n-3c279ed7ed%3Aabb-c79644bd1db22dc65ffe/download?source=1)
 - Delivery: source-bundle; ZIP; 743559 bytes
 - Delivery SHA-256: f0f717524594291b817772bcab39d8d137eb5c389a29028f4faee67117fd8ff1
 

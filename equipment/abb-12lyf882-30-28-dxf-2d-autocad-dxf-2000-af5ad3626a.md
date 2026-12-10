@@ -41,14 +41,14 @@ The supplied configuration is “12LYF882\_30.28”. Keep those frame, mounting 
 - Source configurations grouped on this page: 12LYF882\_30.28; 12LYF882: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
 - Manufacturer reference: 12LYF882\_30.28; 12LYF882 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
-- Motor drawing designation (12LYF882): HORZ TEFC 324-6T W/INT SH GND ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Drawing views (12LYF882.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 12LYF882 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 12LYF882\_30.28; 12LYF882 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 12LYF882\_30.28; 12LYF882 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
+- Motor drawing designation (12LYF882): HORZ TEFC 324-6T W/INT SH GND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A497ba41b246416e63550/download?source=1))
+- Drawing views (12LYF882.pdf, page 1): drive end detail ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A497ba41b246416e63550/download?source=1))
+- Manufacturer reference: 12LYF882 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A497ba41b246416e63550/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A497ba41b246416e63550/download?source=1))
+- Manufacturer reference: 12LYF882\_30.28; 12LYF882 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3Ac4c41e2cadd4d42d1587/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3Ac4c41e2cadd4d42d1587/download?source=1))
+- Manufacturer reference: 12LYF882\_30.28; 12LYF882 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A661c1cfdc267c9895b99/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A661c1cfdc267c9895b99/download?source=1))
 
 ## What the equipment does
 
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 12LYF882
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A497ba41b246416e63550/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a/497ba41b246416e63550)
 - Redistribution: unknown
 - Original SHA-256: 497ba41b246416e6355082096929826cb2cbd99c69eb971cb1fb51fde239c759
@@ -136,9 +136,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:40:19Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A497ba41b246416e63550/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A497ba41b246416e63550/download?source=1)
 - Delivery: original; PDF; 224928 bytes
 - Delivery SHA-256: 497ba41b246416e6355082096929826cb2cbd99c69eb971cb1fb51fde239c759
 
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 12LYF882\_30.28
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A661c1cfdc267c9895b99/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a/661c1cfdc267c9895b99)
 - Redistribution: unknown
 - Original SHA-256: 661c1cfdc267c9895b999e3c6b5f21fcefe019cdb82f69c36d646eba522069de
@@ -155,9 +155,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:23:34Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A661c1cfdc267c9895b99/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3A661c1cfdc267c9895b99/download?source=1)
 - Delivery: original; STEP; 20897410 bytes
 - Delivery SHA-256: 661c1cfdc267c9895b999e3c6b5f21fcefe019cdb82f69c36d646eba522069de
 
@@ -165,7 +165,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 12LYF882\_30.28
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3Ac4c41e2cadd4d42d1587/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a/c4c41e2cadd4d42d1587)
 - Redistribution: unknown
 - Original SHA-256: c4c41e2cadd4d42d1587b2bfa4c98851a71eb94b21bef03684e4d10a9dff13cd
@@ -174,9 +174,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:35Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3Ac4c41e2cadd4d42d1587/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=12LYF882_30.28&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-12lyf882-30-28-dxf-2d-autocad-dxf-2000-af5ad3626a%3Ac4c41e2cadd4d42d1587/download?source=1)
 - Delivery: original; SLDPRT; 7407104 bytes
 - Delivery SHA-256: c4c41e2cadd4d42d1587b2bfa4c98851a71eb94b21bef03684e4d10a9dff13cd
 

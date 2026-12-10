@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 7.5V ([source](https://www.meanwell.com/Upload/PDF/HRPG-150/HRPG-150-SPEC.PDF#page=1))
-- Rated Current: 20A ([source](https://www.meanwell.com/Upload/PDF/HRPG-150/HRPG-150-SPEC.PDF#page=1))
-- Rated Power: 150W ([source](https://www.meanwell.com/Upload/PDF/HRPG-150/HRPG-150-SPEC.PDF#page=1))
+- Dc Voltage: 7.5V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-150-datasheet/download))
+- Rated Current: 20A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-150-datasheet/download))
+- Rated Power: 150W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-150-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ HRPG-150-3D.zip is the original MEAN WELL archive. Open HRPG-150.stp inside it t
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=HRPG-150. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HRPG-150/HRPG-150-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-hrpg-150-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the HRPG-150 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/HRPG-150/HRPG-150-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-hrpg-150-7-5%3Afamily-cad-32d254d918a120e3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 32d254d918a120e3625ffc9339959ed84a57cd4436be89805c0322d83820048c

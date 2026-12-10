@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2RDA038664_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ansi-vacuum-circuit-breaker-advac-38kv-8e0796b0a4%3Anative-656d0fac9ba34128dd16bd24-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ansi-vacuum-circuit-breaker-advac-38kv-8e0796b0a4/native-656d0fac9ba34128dd16bd24-step)
 - Redistribution: unknown
 - Original SHA-256: 656d0fac9ba34128dd16bd245585b764ab4284fdd2c031b37e6c4d35d7973b54
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RDA038664_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ansi-vacuum-circuit-breaker-advac-38kv-8e0796b0a4%3Anative-656d0fac9ba34128dd16bd24-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2RDA038664_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ansi-vacuum-circuit-breaker-advac-38kv-8e0796b0a4%3Anative-656d0fac9ba34128dd16bd24-step/download?source=1)
 - Delivery: source-bundle; ZIP; 36012257 bytes
 - Delivery SHA-256: 64c25846c5a80c7b24bb22e59ba85f336ef579e2e78bb1251ee0a25e03c44265
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000213_2D-front.dxf&p_Doc_Ref=MCADDE0000213_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2225-power-meter-digital-i-o-up-to-the-15th-harmonic-lcd-display-rs485-cla-0e3a1553c7%3Anative-f0412d9b5dda5716dd5d09e4-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easylogic-pm2225-power-meter-digital-i-o-up-to-the-15th-harmonic-lcd-display-rs485-cla-0e3a1553c7/native-f0412d9b5dda5716dd5d09e4-dxf)
 - Redistribution: unknown
 - Original SHA-256: f0412d9b5dda5716dd5d09e4b3d88a833548a9dba84d7839fce8811e6873ef36
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000213_2D-front.dxf&p_Doc_Ref=MCADDE0000213_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2225-power-meter-digital-i-o-up-to-the-15th-harmonic-lcd-display-rs485-cla-0e3a1553c7%3Anative-f0412d9b5dda5716dd5d09e4-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000213_2D-front.dxf&p_Doc_Ref=MCADDE0000213_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2225-power-meter-digital-i-o-up-to-the-15th-harmonic-lcd-display-rs485-cla-0e3a1553c7%3Anative-f0412d9b5dda5716dd5d09e4-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 408487 bytes
 - Delivery SHA-256: 9cf79662fc26566bd16a66069543130fb16ceb3fda97311b3ac2a6c3343fcbb6
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000213_3D-simplified.stp&p_Doc_Ref=MCADDE0000213_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2225-power-meter-digital-i-o-up-to-the-15th-harmonic-lcd-display-rs485-cla-0e3a1553c7%3Anative-62e06f7963b1ae117975e287-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easylogic-pm2225-power-meter-digital-i-o-up-to-the-15th-harmonic-lcd-display-rs485-cla-0e3a1553c7/native-62e06f7963b1ae117975e287-step)
 - Redistribution: unknown
 - Original SHA-256: 62e06f7963b1ae117975e2873b65d6aa8632fd48b4dc25af14a14f06d5860b44
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000213_3D-simplified.stp&p_Doc_Ref=MCADDE0000213_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2225-power-meter-digital-i-o-up-to-the-15th-harmonic-lcd-display-rs485-cla-0e3a1553c7%3Anative-62e06f7963b1ae117975e287-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000213_3D-simplified.stp&p_Doc_Ref=MCADDE0000213_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2225-power-meter-digital-i-o-up-to-the-15th-harmonic-lcd-display-rs485-cla-0e3a1553c7%3Anative-62e06f7963b1ae117975e287-step/download?source=1)
 - Delivery: source-bundle; ZIP; 7531914 bytes
 - Delivery SHA-256: 9c66424139a7cb1455bdeac69546f0c20633e524837e4a1f4533ccc99041c776
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named CT, Volt, Solid Core, Sz0, 50A:0.333VAC
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CT, Volt, Solid Core, Sz0, 50A:0.333VAC, S4 - 360 Set of Images ([source](https://www.se.com/us/en/download/document/LVCT20050S_3D-CAD/))
-- Source document: LVCT20050S\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVCT20050S_2D-front.dxf&p_Doc_Ref=LVCT20050S_3D-CAD&p_enDocType=CAD))
-- Source document: LVCT20050S\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVCT20050S_3D-simplified.stp&p_Doc_Ref=LVCT20050S_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 29.7 × 68.5 × 15.2 mm ([source](https://download.se.com/files?p_File_Name=LVCT20050S_3D-simplified.stp&p_Doc_Ref=LVCT20050S_3D-CAD&p_enDocType=CAD))
+- Source document: LVCT20050S\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz0-50a-0-333vac-s4-360-set-of-images-2d6d932c92%3Ase-399abc139e2eff23cdd7/download?source=1))
+- Source document: LVCT20050S\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz0-50a-0-333vac-s4-360-set-of-images-2d6d932c92%3Ase-4ce59f0e2cc4fadd6a45/download?source=1))
+- Source-model envelope: 29.7 × 68.5 × 15.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz0-50a-0-333vac-s4-360-set-of-images-2d6d932c92%3Ase-4ce59f0e2cc4fadd6a45/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LVCT20050S_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVCT20050S_2D-front.dxf&p_Doc_Ref=LVCT20050S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz0-50a-0-333vac-s4-360-set-of-images-2d6d932c92%3Ase-399abc139e2eff23cdd7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-volt-solid-core-sz0-50a-0-333vac-s4-360-set-of-images-2d6d932c92/se-399abc139e2eff23cdd7)
 - Redistribution: unknown
 - Original SHA-256: fc563db5247e10d5708e7352cf1ea343b83286b4b1b758af4669e7ee015c96de
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVCT20050S_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVCT20050S_2D-front.dxf&p_Doc_Ref=LVCT20050S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz0-50a-0-333vac-s4-360-set-of-images-2d6d932c92%3Ase-399abc139e2eff23cdd7/download?source=1)
 - Delivery: original; DXF; 39715 bytes
 - Delivery SHA-256: fc563db5247e10d5708e7352cf1ea343b83286b4b1b758af4669e7ee015c96de
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVCT20050S_3D-simplified.stp&p_Doc_Ref=LVCT20050S_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz0-50a-0-333vac-s4-360-set-of-images-2d6d932c92%3Ase-4ce59f0e2cc4fadd6a45/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-ct-volt-solid-core-sz0-50a-0-333vac-s4-360-set-of-images-2d6d932c92/se-4ce59f0e2cc4fadd6a45)
 - Redistribution: unknown
 - Original SHA-256: 8e140aa6530d38203fba71b274c117daf5a14936b2e110921d7b28605cc18408
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVCT20050S_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVCT20050S_3D-simplified.stp&p_Doc_Ref=LVCT20050S_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-ct-volt-solid-core-sz0-50a-0-333vac-s4-360-set-of-images-2d6d932c92%3Ase-4ce59f0e2cc4fadd6a45/download?source=1)
 - Delivery: source-bundle; ZIP; 41566 bytes
 - Delivery SHA-256: bb016d8c6d87db951c0ff98cab0b0f1f59d0a35c366ca8050ae4043f4dbbecc6
 

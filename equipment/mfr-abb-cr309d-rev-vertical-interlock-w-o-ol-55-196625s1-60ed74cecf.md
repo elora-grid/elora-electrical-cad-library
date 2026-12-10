@@ -34,8 +34,8 @@ Use the manufacturer configuration named CR309D REV. VERTICAL INTERLOCK W/O OL(5
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CR309D REV. VERTICAL INTERLOCK W/O OL(55-196625S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC913438D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
-- Source document: 1SQC913438D0201; revision C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
+- Source document: 1SQC913438D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-vertical-interlock-w-o-ol-55-196625s1-60ed74cecf%3Aabb-f2059a342258377ebd71/download?source=1))
+- Source document: 1SQC913438D0201; revision C ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-vertical-interlock-w-o-ol-55-196625s1-60ed74cecf%3Aabb-4d7a5d5dc573f507b67c/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-vertical-interlock-w-o-ol-55-196625s1-60ed74cecf%3Aabb-f2059a342258377ebd71/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr309d-rev-vertical-interlock-w-o-ol-55-196625s1-60ed74cecf/abb-f2059a342258377ebd71)
 - Redistribution: unknown
 - Original SHA-256: 2aaf8b9ac8180d5275912caa71d04ef224858eb5e6a49d6f7aa87e8fcb338d56
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-vertical-interlock-w-o-ol-55-196625s1-60ed74cecf%3Aabb-f2059a342258377ebd71/download?source=1)
 - Delivery: original; DWG; 328961 bytes
 - Delivery SHA-256: 2aaf8b9ac8180d5275912caa71d04ef224858eb5e6a49d6f7aa87e8fcb338d56
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC913438D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-vertical-interlock-w-o-ol-55-196625s1-60ed74cecf%3Aabb-f2059a342258377ebd71/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 2aaf8b9ac8180d5275912caa71d04ef224858eb5e6a49d6f7aa87e8fcb338d56
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-vertical-interlock-w-o-ol-55-196625s1-60ed74cecf%3Aabb-f2059a342258377ebd71/download?source=1)
 - Delivery: converted; DXF; 1089825 bytes
 - Delivery SHA-256: 4cd6baeed632041119a2935537dd4248c670f510498cc526539141d911932ef1
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-vertical-interlock-w-o-ol-55-196625s1-60ed74cecf%3Aabb-4d7a5d5dc573f507b67c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cr309d-rev-vertical-interlock-w-o-ol-55-196625s1-60ed74cecf/abb-4d7a5d5dc573f507b67c)
 - Redistribution: unknown
 - Original SHA-256: 70edef3906e4835c594f4139717c573f56970d93fd4d61ac5441863e77179108
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913438D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cr309d-rev-vertical-interlock-w-o-ol-55-196625s1-60ed74cecf%3Aabb-4d7a5d5dc573f507b67c/download?source=1)
 - Delivery: original; PDF; 58010 bytes
 - Delivery SHA-256: 70edef3906e4835c594f4139717c573f56970d93fd4d61ac5441863e77179108
 

@@ -2,7 +2,7 @@
 
 Eaton Z-SH/3N — Fuse disconnectors, 3pole+N, 10 x 38. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263880) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-263880.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-263880.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263880) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-263880.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-263880.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263880)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 263880 ([source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip))
-- Manufacturer type: Z-SH/3N ([source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip))
+- Manufacturer reference: 263880 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263880))
+- Manufacturer type: Z-SH/3N ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263880))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263880))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-fuse-switch-disconnectors-mcad-3d-models-z-sh-3p-n.stp to place the or
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263880)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-fuse-switch-disconnectors-mcad-3d-models-z-sh-3p-n.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-263880%3Anative-cd68937213e8f8722ac7e711-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-263880/native-cd68937213e8f8722ac7e711-step)
 - Redistribution: unknown
 - Original SHA-256: cd68937213e8f8722ac7e7115fc8d4531e2b9eb9363fc8d828644ee901bb2bb8
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-fuse-switch-disconnectors-mcad-3d-models-z-sh-3p-n.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-263880%3Anative-cd68937213e8f8722ac7e711-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-fuse-switch-disconnectors-mcad-3d-models-z-sh-3p-n.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-263880%3Anative-cd68937213e8f8722ac7e711-step/download?source=1)
 - Delivery: source-bundle; ZIP; 88291 bytes
 - Delivery SHA-256: 95b5148ddb7a7f36d0e4c5ce555b54c71c3d6f6d4559aa5e442479c6b682458a
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-fuse-switch-disconnectors-mcad-drawings-z-sh-3p-n.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-263880%3Anative-e264d9c77f0b52bba24780d8-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-263880/native-e264d9c77f0b52bba24780d8-dwg)
 - Redistribution: unknown
 - Original SHA-256: e264d9c77f0b52bba24780d856863b6fb2b948333d9cf38e96ed0b064be91d79
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-fuse-switch-disconnectors-mcad-drawings-z-sh-3p-n.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-263880%3Anative-e264d9c77f0b52bba24780d8-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-fuse-switch-disconnectors-mcad-drawings-z-sh-3p-n.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-263880%3Anative-e264d9c77f0b52bba24780d8-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 444903 bytes
 - Delivery SHA-256: 1d6d68f73dadd39d2ea4a05f848cab266fda82e0f5f1ce701cc6acd9315caa0a
 

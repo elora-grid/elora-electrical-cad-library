@@ -36,9 +36,9 @@ Use the manufacturer configuration named Masterpact - 24VDC Power supply AD modu
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Masterpact - 24VDC Power supply AD module 24/30 VDC ([source](https://www.se.com/us/en/download/document/MCADPD0004809_3D-CAD/))
-- Source document: MCADPD0004809\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004809_2D-front.dxf&p_Doc_Ref=MCADPD0004809_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004809\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004809_3D-simplified.stp&p_Doc_Ref=MCADPD0004809_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 2745.5 × 1715.6 × 2434.8 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004809_3D-simplified.stp&p_Doc_Ref=MCADPD0004809_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004809\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-24vdc-power-supply-ad-module-24-30-vdc-27ca34e1d0%3Ase-7aebee5cf034179ca56d/download?source=1))
+- Source document: MCADPD0004809\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-24vdc-power-supply-ad-module-24-30-vdc-27ca34e1d0%3Ase-3e6597203740fa5df910/download?source=1))
+- Source-model envelope: 2745.5 × 1715.6 × 2434.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-24vdc-power-supply-ad-module-24-30-vdc-27ca34e1d0%3Ase-3e6597203740fa5df910/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004809_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004809_2D-front.dxf&p_Doc_Ref=MCADPD0004809_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-24vdc-power-supply-ad-module-24-30-vdc-27ca34e1d0%3Ase-7aebee5cf034179ca56d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-24vdc-power-supply-ad-module-24-30-vdc-27ca34e1d0/se-7aebee5cf034179ca56d)
 - Redistribution: unknown
 - Original SHA-256: b8066d4cc05d5c63b8e7c09cf67c2311274774c11155edf436bd70e46a24aa15
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004809_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004809_2D-front.dxf&p_Doc_Ref=MCADPD0004809_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-24vdc-power-supply-ad-module-24-30-vdc-27ca34e1d0%3Ase-7aebee5cf034179ca56d/download?source=1)
 - Delivery: original; DXF; 23014 bytes
 - Delivery SHA-256: b8066d4cc05d5c63b8e7c09cf67c2311274774c11155edf436bd70e46a24aa15
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004809_3D-simplified.stp&p_Doc_Ref=MCADPD0004809_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-24vdc-power-supply-ad-module-24-30-vdc-27ca34e1d0%3Ase-3e6597203740fa5df910/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-24vdc-power-supply-ad-module-24-30-vdc-27ca34e1d0/se-3e6597203740fa5df910)
 - Redistribution: unknown
 - Original SHA-256: 143c45a35b3cfd3d88e12c112518dc0ef0e02e336bbf79872f5135be8c9ad219
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004809_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004809_3D-simplified.stp&p_Doc_Ref=MCADPD0004809_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-24vdc-power-supply-ad-module-24-30-vdc-27ca34e1d0%3Ase-3e6597203740fa5df910/download?source=1)
 - Delivery: source-bundle; ZIP; 77738 bytes
 - Delivery SHA-256: 17f5c94215d0697501a8825c63bf2982ac813e3912be71f8aa264a138adaa60a
 

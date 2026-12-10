@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800015F1900.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F1900.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-t2s-pluggable-prom-high-profile-3n-067a624fe6%3A4e8cecd105ea9f537a47/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-igs-t1-t2-t2s-pluggable-prom-high-profile-3n-067a624fe6/4e8cecd105ea9f537a47)
 - Redistribution: unknown
 - Original SHA-256: 4e8cecd105ea9f537a474930bc584f84a4fdf0381e67a6f1b2eccaef030725eb
@@ -121,9 +121,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:34:01Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F1900.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-t2s-pluggable-prom-high-profile-3n-067a624fe6%3A4e8cecd105ea9f537a47/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F1900.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-igs-t1-t2-t2s-pluggable-prom-high-profile-3n-067a624fe6%3A4e8cecd105ea9f537a47/download?source=1)
 - Delivery: original; PDF; 137282 bytes
 - Delivery SHA-256: 4e8cecd105ea9f537a474930bc584f84a4fdf0381e67a6f1b2eccaef030725eb
 

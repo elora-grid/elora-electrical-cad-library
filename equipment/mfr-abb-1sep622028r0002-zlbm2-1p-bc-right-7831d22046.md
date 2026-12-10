@@ -40,8 +40,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Manufacturer configuration: 1SEP622028R0002\_drawing\_ZLBM2-1P-BC-Right(STP-file)，ZLBM 2 ，Inline II ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8766&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: 1SEP622028R0002 ZLBM2-1P-BC-Right ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8766&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 1P ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8766&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108469A8766; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8766&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 114.5 × 174.8 × 662 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8766&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108469A8766; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622028r0002-zlbm2-1p-bc-right-7831d22046%3Aabb-eb8db17409b1bc31b4d4/download?source=1))
+- Source-model envelope: 114.5 × 174.8 × 662 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622028r0002-zlbm2-1p-bc-right-7831d22046%3Aabb-eb8db17409b1bc31b4d4/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8766&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8766&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622028r0002-zlbm2-1p-bc-right-7831d22046%3Aabb-eb8db17409b1bc31b4d4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep622028r0002-zlbm2-1p-bc-right-7831d22046/abb-eb8db17409b1bc31b4d4)
 - Redistribution: unknown
 - Original SHA-256: 14bdf28af558639602c4818d456dc76d1f752d4af03412f0f91e9f12c16224a5
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8766&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A8766&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep622028r0002-zlbm2-1p-bc-right-7831d22046%3Aabb-eb8db17409b1bc31b4d4/download?source=1)
 - Delivery: source-bundle; ZIP; 786688 bytes
 - Delivery SHA-256: 4b4b7e6e5b5f6ce85d514299e7d6f950ea168afe76df13c0ecfb5be86a8b98d8
 

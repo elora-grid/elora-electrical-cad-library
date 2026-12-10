@@ -39,8 +39,8 @@ OS1200L01, OS1200L01P, igs-file
 
 - Manufacturer configuration: OS1200L01, OS1200L01P, igs-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L01.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS1200L01 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L01.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS1200\_L01.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L01.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 426 × 295.2 × 208.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L01.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS1200\_L01.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l01-a4edd3f678%3Aabb-39f8c65e167e5d7f8bdc/download?source=1))
+- Source-model envelope: 426 × 295.2 × 208.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l01-a4edd3f678%3Aabb-39f8c65e167e5d7f8bdc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L01.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L01.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l01-a4edd3f678%3Aabb-39f8c65e167e5d7f8bdc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os1200l01-a4edd3f678/abb-39f8c65e167e5d7f8bdc)
 - Redistribution: unknown
 - Original SHA-256: efe6a87ed7cfc7f3482c3792bb8b65c250ff3f070a39cfc65d90ef675fb78fba
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L01.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS1200_L01.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os1200l01-a4edd3f678%3Aabb-39f8c65e167e5d7f8bdc/download?source=1)
 - Delivery: source-bundle; ZIP; 126302 bytes
 - Delivery SHA-256: 8234b0980190deb03d7abd2d4bda8fb60a153923b045ae154435a70ce9947319
 

@@ -2,7 +2,7 @@
 
 Eaton RASP5-5422PNT-412R000S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with manual override switch. Manufacturer CAD files for automation equipment selection and layout, identified by article 199014.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199014) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199014.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199014.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/91d5b944-e430-4bcb-be8d-15c0b3334d48/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199014) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199014.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-199014.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199014%3Anative-acd78f8bcfd711475a02d8a1-step/download?source=1)
 
 - Category: Automation & controls
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 199014 ([source](https://ecat.eaton.com/downloads/91d5b944-e430-4bcb-be8d-15c0b3334d48/cad_files_001.zip))
-- Manufacturer type: RASP5-5422PNT-412R000S1 ([source](https://ecat.eaton.com/downloads/91d5b944-e430-4bcb-be8d-15c0b3334d48/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/91d5b944-e430-4bcb-be8d-15c0b3334d48/cad_files_001.zip))
+- Manufacturer reference: 199014 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199014%3Anative-acd78f8bcfd711475a02d8a1-step/download?source=1))
+- Manufacturer type: RASP5-5422PNT-412R000S1 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199014%3Anative-acd78f8bcfd711475a02d8a1-step/download?source=1))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199014%3Anative-acd78f8bcfd711475a02d8a1-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use rasp5\_v31.stp to place the original solid geometry in your 3D assembly. The
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/91d5b944-e430-4bcb-be8d-15c0b3334d48/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/91d5b944-e430-4bcb-be8d-15c0b3334d48/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199014%3Anative-acd78f8bcfd711475a02d8a1-step/download?source=1)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/91d5b944-e430-4bcb-be8d-15c0b3334d48/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199014%3Anative-acd78f8bcfd711475a02d8a1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199014/native-acd78f8bcfd711475a02d8a1-step)
 - Redistribution: unknown
 - Original SHA-256: acd78f8bcfd711475a02d8a16bc482c4e35b7fd034a538eb765164ef03f69d84
@@ -103,10 +103,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199014)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/91d5b944-e430-4bcb-be8d-15c0b3334d48/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199014%3Anative-acd78f8bcfd711475a02d8a1-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199014)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 544425 bytes
 - Delivery SHA-256: c9d3deafd5bf0d5d93990c7c0ba3e15d3d693c1b1d5283d5fca2c3c18a1388d4
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://ecat.eaton.com/downloads/91d5b944-e430-4bcb-be8d-15c0b3334d48/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199014%3Anative-acd78f8bcfd711475a02d8a1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-199014/native-1a492ef4939fd1c7ad39eb19-dwg)
 - Redistribution: unknown
 - Original SHA-256: 1a492ef4939fd1c7ad39eb1965366e2e16b8e78015688675e953c10df46b1677
@@ -124,10 +124,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199014)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/91d5b944-e430-4bcb-be8d-15c0b3334d48/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-199014%3Anative-acd78f8bcfd711475a02d8a1-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199014)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 543661 bytes
 - Delivery SHA-256: 7b150787dd94140d72f094c3c21b8552d31e9350ddb1d8601e4c418c4b7dc8de

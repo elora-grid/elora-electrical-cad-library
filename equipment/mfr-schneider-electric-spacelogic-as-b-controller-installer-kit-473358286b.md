@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=SXWASBINS10001_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-as-b-controller-installer-kit-473358286b%3Anative-0e2436c0ddcdc23572fd57a9-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-spacelogic-as-b-controller-installer-kit-473358286b/native-0e2436c0ddcdc23572fd57a9-step)
 - Redistribution: unknown
 - Original SHA-256: 0e2436c0ddcdc23572fd57a9829b749351fe7a13f5553504682b8e47450d7d27
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=SXWASBINS10001_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-as-b-controller-installer-kit-473358286b%3Anative-0e2436c0ddcdc23572fd57a9-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SXWASBINS10001_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-spacelogic-as-b-controller-installer-kit-473358286b%3Anative-0e2436c0ddcdc23572fd57a9-step/download?source=1)
 - Delivery: source-bundle; ZIP; 728648 bytes
 - Delivery SHA-256: ee7fc36b4348c4bff62095547b7e9f29a7d83e215bd429d7014be2aa6c007d0e
 

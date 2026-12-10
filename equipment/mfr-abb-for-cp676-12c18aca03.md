@@ -38,8 +38,8 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 3D-CAD file for CP676 control panels (STEP-file) ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059108M0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: for CP676 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059108M0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 3ADR059108M0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059108M0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 392 × 307 × 63.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059108M0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 3ADR059108M0201 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-cp676-12c18aca03%3Aabb-b171056788a7ee7428c0/download?source=1))
+- Source-model envelope: 392 × 307 × 63.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-cp676-12c18aca03%3Aabb-b171056788a7ee7428c0/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059108M0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059108M0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-cp676-12c18aca03%3Aabb-b171056788a7ee7428c0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-cp676-12c18aca03/abb-b171056788a7ee7428c0)
 - Redistribution: unknown
 - Original SHA-256: dffff925685baafaf450f4152feeb807cc0cec3ad6b1f5ebe5ff3b74af42f1b5
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059108M0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3ADR059108M0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-cp676-12c18aca03%3Aabb-b171056788a7ee7428c0/download?source=1)
 - Delivery: original; ZIP; 2407860 bytes
 - Delivery SHA-256: dffff925685baafaf450f4152feeb807cc0cec3ad6b1f5ebe5ff3b74af42f1b5
 

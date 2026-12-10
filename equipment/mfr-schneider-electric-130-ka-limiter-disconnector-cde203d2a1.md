@@ -36,9 +36,9 @@ Use the manufacturer configuration named 130 KA LIMITER DISCONNECTOR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 130 KA LIMITER DISCONNECTOR ([source](https://www.se.com/us/en/download/document/SB115118_3D-CAD/))
-- Source document: SB115118\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115118_2D-front.dxf&p_Doc_Ref=SB115118_3D-CAD&p_enDocType=CAD))
-- Source document: SB115118\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115118_3D-simplified.stp&p_Doc_Ref=SB115118_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 45 × 105 × 111.7 mm ([source](https://download.se.com/files?p_File_Name=SB115118_3D-simplified.stp&p_Doc_Ref=SB115118_3D-CAD&p_enDocType=CAD))
+- Source document: SB115118\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-130-ka-limiter-disconnector-cde203d2a1%3Ase-a58485e3d87eb56b365d/download?source=1))
+- Source document: SB115118\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-130-ka-limiter-disconnector-cde203d2a1%3Ase-b700ba34ee1fd26e093c/download?source=1))
+- Source-model envelope: 45 × 105 × 111.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-130-ka-limiter-disconnector-cde203d2a1%3Ase-b700ba34ee1fd26e093c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115118_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115118_2D-front.dxf&p_Doc_Ref=SB115118_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-130-ka-limiter-disconnector-cde203d2a1%3Ase-a58485e3d87eb56b365d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-130-ka-limiter-disconnector-cde203d2a1/se-a58485e3d87eb56b365d)
 - Redistribution: unknown
 - Original SHA-256: 59f5cb400854567d6c33ffc413cd356bf0a1e57c0a6ef043124a0e2cda36c722
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115118_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115118_2D-front.dxf&p_Doc_Ref=SB115118_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-130-ka-limiter-disconnector-cde203d2a1%3Ase-a58485e3d87eb56b365d/download?source=1)
 - Delivery: original; DXF; 46851 bytes
 - Delivery SHA-256: 59f5cb400854567d6c33ffc413cd356bf0a1e57c0a6ef043124a0e2cda36c722
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115118_3D-simplified.stp&p_Doc_Ref=SB115118_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-130-ka-limiter-disconnector-cde203d2a1%3Ase-b700ba34ee1fd26e093c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-130-ka-limiter-disconnector-cde203d2a1/se-b700ba34ee1fd26e093c)
 - Redistribution: unknown
 - Original SHA-256: d024c9c08b2f233409da466bfbbd642fe8d0c84d4835e80c54b80fb16fa93686
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115118_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115118_3D-simplified.stp&p_Doc_Ref=SB115118_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-130-ka-limiter-disconnector-cde203d2a1%3Ase-b700ba34ee1fd26e093c/download?source=1)
 - Delivery: source-bundle; ZIP; 290390 bytes
 - Delivery SHA-256: 15a982b9f8a057ca326cc34cc4d47ed779be0d7a9cafc6d454eccc0d43a4c20b
 

@@ -33,7 +33,7 @@ Use the manufacturer configuration named DETUNED REACTOR 220V 60HZ 25KVAR 252HZ.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: DETUNED REACTOR 220V 60HZ 25KVAR 252HZ ([source](https://www.se.com/us/en/download/document/LVR05250B22T_3D-CAD/))
-- Source document: LVR05250B22T\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LVR05250B22T_2D-front.dxf&p_Doc_Ref=LVR05250B22T_3D-CAD&p_enDocType=CAD))
+- Source document: LVR05250B22T\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-detuned-reactor-220v-60hz-25kvar-252hz-e9db753600%3Ase-a782577c629d40ae6b70/download?source=1))
 
 ## What the equipment does
 
@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LVR05250B22T_2D-front.dxf&p_Doc_Ref=LVR05250B22T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-detuned-reactor-220v-60hz-25kvar-252hz-e9db753600%3Ase-a782577c629d40ae6b70/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-detuned-reactor-220v-60hz-25kvar-252hz-e9db753600/se-a782577c629d40ae6b70)
 - Redistribution: unknown
 - Original SHA-256: 33aa337707f853c1233660f575b7f7c5f6cc26f08cbe60251048f8259aaec6b9
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LVR05250B22T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LVR05250B22T_2D-front.dxf&p_Doc_Ref=LVR05250B22T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-detuned-reactor-220v-60hz-25kvar-252hz-e9db753600%3Ase-a782577c629d40ae6b70/download?source=1)
 - Delivery: original; DXF; 97498 bytes
 - Delivery SHA-256: 33aa337707f853c1233660f575b7f7c5f6cc26f08cbe60251048f8259aaec6b9
 

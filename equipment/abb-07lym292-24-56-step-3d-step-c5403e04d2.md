@@ -43,15 +43,15 @@ The supplied configuration is “07LYM292\_24.56”. Keep those frame, mounting 
 - Manufacturer reference: 07LYM292\_24.56; 07LYM292 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
 - Model envelope: 07LYM292\_24.56.step: 623.7 × 328.8 × 380.2 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
-- Motor drawing designation (07LYM292): STD HORZ 213-5TC TEFC V\*S MASTER VECTOR W/ BEI HS35 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYM292\_24.59; 07LYM292 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.59&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.59&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYM292 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYM292\_24.56; 07LYM292 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C))
-- Manufacturer reference: 07LYM292\_24.56; 07LYM292 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
-- Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
+- Motor drawing designation (07LYM292): STD HORZ 213-5TC TEFC V\*S MASTER VECTOR W/ BEI HS35 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A45c33c4912b330c2b998/download?source=1))
+- Manufacturer reference: 07LYM292\_24.59; 07LYM292 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A850af90cfae98d744776/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A850af90cfae98d744776/download?source=1))
+- Manufacturer reference: 07LYM292 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A45c33c4912b330c2b998/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A45c33c4912b330c2b998/download?source=1))
+- Manufacturer reference: 07LYM292\_24.56; 07LYM292 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A629f028202f2534a195d/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A629f028202f2534a195d/download?source=1))
+- Manufacturer reference: 07LYM292\_24.56; 07LYM292 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A1ef09836cca52421be38/download?source=1))
+- Document revision: C ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A1ef09836cca52421be38/download?source=1))
 
 ## What the equipment does
 
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 07LYM292
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A45c33c4912b330c2b998/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym292-24-56-step-3d-step-c5403e04d2/45c33c4912b330c2b998)
 - Redistribution: unknown
 - Original SHA-256: 45c33c4912b330c2b998d44a05b3f943a80d439a2e463478d8e942ad3847c0a9
@@ -140,9 +140,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:40:18Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A45c33c4912b330c2b998/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A45c33c4912b330c2b998/download?source=1)
 - Delivery: original; PDF; 215132 bytes
 - Delivery SHA-256: 45c33c4912b330c2b998d44a05b3f943a80d439a2e463478d8e942ad3847c0a9
 
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 07LYM292\_24.59
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.59&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A850af90cfae98d744776/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym292-24-56-step-3d-step-c5403e04d2/850af90cfae98d744776)
 - Redistribution: unknown
 - Original SHA-256: 850af90cfae98d744776f6b734f847e05649563654a5f1cfdb641c70304d20c2
@@ -159,9 +159,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.59&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A850af90cfae98d744776/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.59&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A850af90cfae98d744776/download?source=1)
 - Delivery: original; DXF; 4151474 bytes
 - Delivery SHA-256: 850af90cfae98d744776f6b734f847e05649563654a5f1cfdb641c70304d20c2
 
@@ -169,7 +169,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 07LYM292\_24.56
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A629f028202f2534a195d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym292-24-56-step-3d-step-c5403e04d2/629f028202f2534a195d)
 - Redistribution: unknown
 - Original SHA-256: 629f028202f2534a195dedcf2fa8533d522767a70a6734af2db00d064236f013
@@ -178,9 +178,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:27Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A629f028202f2534a195d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A629f028202f2534a195d/download?source=1)
 - Delivery: original; SAT; 7650792 bytes
 - Delivery SHA-256: 629f028202f2534a195dedcf2fa8533d522767a70a6734af2db00d064236f013
 
@@ -188,7 +188,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 07LYM292\_24.56
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A1ef09836cca52421be38/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-07lym292-24-56-step-3d-step-c5403e04d2/1ef09836cca52421be38)
 - Redistribution: unknown
 - Original SHA-256: 1ef09836cca52421be382d3eeef77397f3c7ecf9f19d17acad6416c5595edc47
@@ -197,9 +197,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:24:26Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A1ef09836cca52421be38/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=07LYM292_24.56&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-07lym292-24-56-step-3d-step-c5403e04d2%3A1ef09836cca52421be38/download?source=1)
 - Delivery: original; SLDPRT; 3239424 bytes
 - Delivery SHA-256: 1ef09836cca52421be382d3eeef77397f3c7ecf9f19d17acad6416c5595edc47
 

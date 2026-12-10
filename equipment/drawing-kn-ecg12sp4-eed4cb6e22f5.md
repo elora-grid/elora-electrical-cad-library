@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-ECG12SP4.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-ecg12sp4-eed4cb6e22f5%3Acad-kn-ecg12sp4-dwg-68d6b9b1a6b05e/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-ECG12SP4.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains KN-ECT12SP4.DWG; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-kn-ecg12sp4-eed4cb6e22f5%3Acad-kn-ecg12sp4-dwg-68d6b9b1a6b05e/download?source=1)
 - Archive member: Other PLC Products/Konnect-It/KN-ECT12SP4.DWG
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

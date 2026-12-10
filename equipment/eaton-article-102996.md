@@ -2,7 +2,7 @@
 
 Eaton MSC-R-32-M32(230V50HZ)/BBA — Reversing starter, 380 V 400 V 415 V: 15 kW, Ir= 25 - 32 A, 230 V 50 Hz, 240 V 60 Hz, AC voltage. Retained manufacturer CAD files and drawings for automation design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102996) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-102996.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-102996.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102996) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-102996.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-102996.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102996)
 
 - Category: Automation & controls
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 102996 ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Manufacturer type: MSC-R-32-M32(230V50HZ)/BBA ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
+- Manufacturer reference: 102996 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102996))
+- Manufacturer type: MSC-R-32-M32(230V50HZ)/BBA ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102996))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102996))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use msc\_r\_bba\_bg2.stp to place the original solid geometry in your 3D assembl
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-102996)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_r_bba_bg2.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102996%3Anative-69037d17fd29866b00fef057-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-102996/native-69037d17fd29866b00fef057-step)
 - Redistribution: unknown
 - Original SHA-256: 69037d17fd29866b00fef0573dfd001cad47976b6ab8e98fa2f44bf076014199
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_r_bba_bg2.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102996%3Anative-69037d17fd29866b00fef057-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/msc_r_bba_bg2.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102996%3Anative-69037d17fd29866b00fef057-step/download?source=1)
 - Delivery: source-bundle; ZIP; 550640 bytes
 - Delivery SHA-256: 49cbb4f061972fa15aa56f55c7bd8bd8cc142530bda6687fb273d51ee6ceac66
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-r-bba-bg2.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102996%3Anative-402b19ee88ec8eb102a0179e-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-102996/native-402b19ee88ec8eb102a0179e-dwg)
 - Redistribution: unknown
 - Original SHA-256: 402b19ee88ec8eb102a0179e368fcc8301c6c8125766a583d63e794c2a636079
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-r-bba-bg2.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102996%3Anative-402b19ee88ec8eb102a0179e-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-motor-starter-mcad-drawings-msc-r-bba-bg2.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-102996%3Anative-402b19ee88ec8eb102a0179e-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 519647 bytes
 - Delivery SHA-256: 0e019c60f50dbdd1d752537dd66954586575837160a7b72533cba8a300d4c461
 

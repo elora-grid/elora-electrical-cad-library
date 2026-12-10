@@ -38,9 +38,9 @@ Use the manufacturer configuration named Acti9 Pro C120H 3P C 63A MCB.
 
 - Manufacturer drawing identity: Acti9 Pro C120H 3P C 63A MCB ([source](https://www.se.com/us/en/download/document/SB115433_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/SB115433_3D-CAD/))
-- Source document: SB115433\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115433_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115433_3D-CAD&p_enDocType=CAD))
-- Source document: SB115433\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115433_3D-simplified.stp&p_Doc_Ref=SB115433_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 80.7 × 86.4 × 73.6 mm ([source](https://download.se.com/files?p_File_Name=SB115433_3D-simplified.stp&p_Doc_Ref=SB115433_3D-CAD&p_enDocType=CAD))
+- Source document: SB115433\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-c120h-3p-c-63a-mcb-c317366806%3Ase-0e252135ffe5c138e0e6/download?source=1))
+- Source document: SB115433\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-c120h-3p-c-63a-mcb-c317366806%3Ase-beebc66334859e9e5f67/download?source=1))
+- Source-model envelope: 80.7 × 86.4 × 73.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-c120h-3p-c-63a-mcb-c317366806%3Ase-beebc66334859e9e5f67/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115433_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115433_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115433_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-c120h-3p-c-63a-mcb-c317366806%3Ase-0e252135ffe5c138e0e6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-c120h-3p-c-63a-mcb-c317366806/se-0e252135ffe5c138e0e6)
 - Redistribution: unknown
 - Original SHA-256: ffbda632185e85e54f3f757d9b7b33448f9ec70a6ac767d07ac820eb444ec3ee
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115433_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115433_3D-simplified_2D-front.dxf&p_Doc_Ref=SB115433_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-c120h-3p-c-63a-mcb-c317366806%3Ase-0e252135ffe5c138e0e6/download?source=1)
 - Delivery: original; DXF; 38935 bytes
 - Delivery SHA-256: ffbda632185e85e54f3f757d9b7b33448f9ec70a6ac767d07ac820eb444ec3ee
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115433_3D-simplified.stp&p_Doc_Ref=SB115433_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-c120h-3p-c-63a-mcb-c317366806%3Ase-beebc66334859e9e5f67/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-acti9-pro-c120h-3p-c-63a-mcb-c317366806/se-beebc66334859e9e5f67)
 - Redistribution: unknown
 - Original SHA-256: 3f8f39e7b67faaf36c4dd27c0f84e8b2aa22e2e468b48e7c2e5e51f8d61994d0
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115433_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115433_3D-simplified.stp&p_Doc_Ref=SB115433_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-acti9-pro-c120h-3p-c-63a-mcb-c317366806%3Ase-beebc66334859e9e5f67/download?source=1)
 - Delivery: source-bundle; ZIP; 165605 bytes
 - Delivery SHA-256: 3615b888ce1a486110a5d68e29fc7b173c34f1346b39dc6ef90f4f5295f011be
 

@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/kontaktelement_schraube_front.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-k10%3Anative-f88d1a751dd35c19f20e3e37-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-k10/native-f88d1a751dd35c19f20e3e37-step)
 - Redistribution: unknown
 - Original SHA-256: f88d1a751dd35c19f20e3e37a3c17e46ea61c65b2aae08849512dcd4189092e2
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.M22-K10.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/kontaktelement_schraube_front.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-k10%3Anative-f88d1a751dd35c19f20e3e37-step/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.M22-K10.html)
 - Delivery: original; STEP; 473659 bytes
 - Delivery SHA-256: f88d1a751dd35c19f20e3e37a3c17e46ea61c65b2aae08849512dcd4189092e2
@@ -123,7 +123,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cont-blocks-mcad-drawings-kontakt-schraube-front.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-k10%3Anative-9397103210c5a339fe0a88d6-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-k10/native-9397103210c5a339fe0a88d6-dwg)
 - Redistribution: unknown
 - Original SHA-256: 9397103210c5a339fe0a88d628732e40acd5df05447ff063a7582b407719be6a
@@ -134,7 +134,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.M22-K10.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-cont-blocks-mcad-drawings-kontakt-schraube-front.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-k10%3Anative-9397103210c5a339fe0a88d6-dwg/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.M22-K10.html)
 - Delivery: original; DWG; 575424 bytes
 - Delivery SHA-256: 9397103210c5a339fe0a88d628732e40acd5df05447ff063a7582b407719be6a
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216376.edz)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-k10%3Anative-9c67f2d732e78d58110ae948-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-k10/native-9c67f2d732e78d58110ae948-edz)
 - Redistribution: unknown
 - Original SHA-256: 9c67f2d732e78d58110ae948f988325b912d9bc0f33416450553116a865185fa
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Eaton
 - [Hosting evidence](https://www.eaton.com/us/en-us/skuPage.M22-K10.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/ecad/edz/edz05/ETN.216376.edz)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-m22-k10%3Anative-9c67f2d732e78d58110ae948-edz/download?source=1)
 - [Rights evidence](https://www.eaton.com/us/en-us/skuPage.M22-K10.html)
 - Delivery: original; EDZ; 131164 bytes
 - Delivery SHA-256: 9c67f2d732e78d58110ae948f988325b912d9bc0f33416450553116a865185fa

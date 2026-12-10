@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800020F3000.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F3000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-1n-ts-u-b9b61548fe%3A67a8717532203eb30186/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-stp-t2-pluggable-prom-profile-1n-ts-u-b9b61548fe/67a8717532203eb30186)
 - Redistribution: unknown
 - Original SHA-256: 67a8717532203eb30186c4f37c8cd6030e6ddf41d567e51fd894fed57bac32ab
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:25:44Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F3000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-1n-ts-u-b9b61548fe%3A67a8717532203eb30186/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F3000.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-1n-ts-u-b9b61548fe%3A67a8717532203eb30186/download?source=1)
 - Delivery: original; PDF; 37385 bytes
 - Delivery SHA-256: 67a8717532203eb30186c4f37c8cd6030e6ddf41d567e51fd894fed57bac32ab
 

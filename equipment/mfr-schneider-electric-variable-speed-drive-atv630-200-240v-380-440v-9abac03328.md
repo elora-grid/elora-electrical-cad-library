@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0000985_2D-front.dxf&p_Doc_Ref=MCADID0000985_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv630-200-240v-380-440v-9abac03328%3Anative-ef14cc6159638d4edd773f29-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-atv630-200-240v-380-440v-9abac03328/native-ef14cc6159638d4edd773f29-dxf)
 - Redistribution: unknown
 - Original SHA-256: ef14cc6159638d4edd773f29cffc72fe42e26a864e55e7026afa3a2956c108c2
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0000985_2D-front.dxf&p_Doc_Ref=MCADID0000985_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv630-200-240v-380-440v-9abac03328%3Anative-ef14cc6159638d4edd773f29-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0000985_2D-front.dxf&p_Doc_Ref=MCADID0000985_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv630-200-240v-380-440v-9abac03328%3Anative-ef14cc6159638d4edd773f29-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 74587 bytes
 - Delivery SHA-256: b4fc36394c6845ec64e6ef1f3fc58787363a838c4e4af9330593c3f22f8b1ce8
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0000985_3D-simplified.stp&p_Doc_Ref=MCADID0000985_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv630-200-240v-380-440v-9abac03328%3Anative-be7e2284fe89d3f6d5bcaadf-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-variable-speed-drive-atv630-200-240v-380-440v-9abac03328/native-be7e2284fe89d3f6d5bcaadf-step)
 - Redistribution: unknown
 - Original SHA-256: be7e2284fe89d3f6d5bcaadf710854157722742695df94fef9fe393013126eae
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0000985_3D-simplified.stp&p_Doc_Ref=MCADID0000985_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv630-200-240v-380-440v-9abac03328%3Anative-be7e2284fe89d3f6d5bcaadf-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0000985_3D-simplified.stp&p_Doc_Ref=MCADID0000985_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-variable-speed-drive-atv630-200-240v-380-440v-9abac03328%3Anative-be7e2284fe89d3f6d5bcaadf-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1462605 bytes
 - Delivery SHA-256: c28045dc3a772be1f268b8f69df7fa46f390427c572dbcca72df077a1d45b3c4
 

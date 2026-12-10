@@ -2,7 +2,7 @@
 
 Eaton PKZM0-0,25-SC/AK — Motor-Protective Circuit-Breakers, 3-pole, Ir = 0.16 - 0.25 A, screw/spring clamp connection, rotary handle lockable. Retained manufacturer CAD files and drawings for wiring design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265346) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-265346.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-265346.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265346) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-265346.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-265346.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265346)
 
 - Category: Wiring & terminals
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 265346 ([source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip))
-- Manufacturer type: PKZM0-0,25-SC/AK ([source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip))
+- Manufacturer reference: 265346 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265346))
+- Manufacturer type: PKZM0-0,25-SC/AK ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265346))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265346))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pkzm0\_04\_sc\_ak\_gvp2.stp to place the original solid geometry in your 3D 
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/7fde5f5a-2a9e-4ee7-a25d-bf5a478ec91e/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265346)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_04_sc_ak_gvp2.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-265346%3Anative-4c2326ad941828500e0a035f-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-265346/native-4c2326ad941828500e0a035f-step)
 - Redistribution: unknown
 - Original SHA-256: 4c2326ad941828500e0a035fad9ae3db8948f7f336f131ae7784878a0e955c75
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_04_sc_ak_gvp2.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-265346%3Anative-4c2326ad941828500e0a035f-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm0_04_sc_ak_gvp2.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-265346%3Anative-4c2326ad941828500e0a035f-step/download?source=1)
 - Delivery: source-bundle; ZIP; 106003 bytes
 - Delivery SHA-256: 24afa25442c3c3a1caae0816f52c4d94f6c86473ba440c50a32b40dab51f8c04
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm0-04-sc-ak-gvp2.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-265346%3Anative-fca9cf054fb55c6ed1c01712-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-265346/native-fca9cf054fb55c6ed1c01712-dwg)
 - Redistribution: unknown
 - Original SHA-256: fca9cf054fb55c6ed1c01712cbcc8054b4a20dbda1feb2f88929a7910b3e2b1d
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm0-04-sc-ak-gvp2.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-265346%3Anative-fca9cf054fb55c6ed1c01712-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-breakers-mcad-drawings-pkzm0-04-sc-ak-gvp2.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-265346%3Anative-fca9cf054fb55c6ed1c01712-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 395500 bytes
 - Delivery SHA-256: 9db354b16156f23f91d7e31599fa58425ae0fa96c64e3140d952595e51e93be9
 

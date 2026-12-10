@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1P to 4P (Formula MCB and SD).
 
 - Manufacturer drawing identity: 1P to 4P (Formula MCB and SD) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9124&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 1P / 4P ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9124&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108471A9125; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9125&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108471A9125; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1p-to-4p-formula-mcb-and-sd-05de5bde43%3Aabb-dfad67ea0ca3369b8a6c/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9125&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1p-to-4p-formula-mcb-and-sd-05de5bde43%3Aabb-dfad67ea0ca3369b8a6c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1p-to-4p-formula-mcb-and-sd-05de5bde43/abb-dfad67ea0ca3369b8a6c)
 - Redistribution: unknown
 - Original SHA-256: 75ca9be39924eb37e90f0da67671b762d66212a6505f2448f457b8fbee15556d
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9125&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9125&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1p-to-4p-formula-mcb-and-sd-05de5bde43%3Aabb-dfad67ea0ca3369b8a6c/download?source=1)
 - Delivery: original; PDF; 265619 bytes
 - Delivery SHA-256: 75ca9be39924eb37e90f0da67671b762d66212a6505f2448f457b8fbee15556d
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001740_2D-front.dxf&p_Doc_Ref=MCADID0001740_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-asymmetrical-flashing-relay-0-1-1s-100h-24-240-vac-spring-terminal-ce28542af4%3Anative-7ee9fe3d389b403ff62daf39-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-asymmetrical-flashing-relay-0-1-1s-100h-24-240-vac-spring-terminal-ce28542af4/native-7ee9fe3d389b403ff62daf39-dxf)
 - Redistribution: unknown
 - Original SHA-256: 7ee9fe3d389b403ff62daf3993e682c037449039ff681be90d670b1b5f10e14b
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001740_2D-front.dxf&p_Doc_Ref=MCADID0001740_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-asymmetrical-flashing-relay-0-1-1s-100h-24-240-vac-spring-terminal-ce28542af4%3Anative-7ee9fe3d389b403ff62daf39-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001740_2D-front.dxf&p_Doc_Ref=MCADID0001740_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-asymmetrical-flashing-relay-0-1-1s-100h-24-240-vac-spring-terminal-ce28542af4%3Anative-7ee9fe3d389b403ff62daf39-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 23581 bytes
 - Delivery SHA-256: b44d1414807b3daf18af90a1e27402c13e60e02691163365704124ceba875fc5
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001740_3D-simplified.stp&p_Doc_Ref=MCADID0001740_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-asymmetrical-flashing-relay-0-1-1s-100h-24-240-vac-spring-terminal-ce28542af4%3Anative-678e22b4aafa477a54161089-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-asymmetrical-flashing-relay-0-1-1s-100h-24-240-vac-spring-terminal-ce28542af4/native-678e22b4aafa477a54161089-step)
 - Redistribution: unknown
 - Original SHA-256: 678e22b4aafa477a54161089927a473327842f529fc56e2a55992152db06a307
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001740_3D-simplified.stp&p_Doc_Ref=MCADID0001740_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-asymmetrical-flashing-relay-0-1-1s-100h-24-240-vac-spring-terminal-ce28542af4%3Anative-678e22b4aafa477a54161089-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001740_3D-simplified.stp&p_Doc_Ref=MCADID0001740_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-asymmetrical-flashing-relay-0-1-1s-100h-24-240-vac-spring-terminal-ce28542af4%3Anative-678e22b4aafa477a54161089-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1326299 bytes
 - Delivery SHA-256: 1b4cd937e3e917ef638b5d3e171a776914919b1d323721a12c120e33a716e8d4
 

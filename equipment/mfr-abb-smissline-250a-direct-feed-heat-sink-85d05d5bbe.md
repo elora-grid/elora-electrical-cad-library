@@ -36,8 +36,8 @@ Use the manufacturer configuration named SMISSLINE 250A Direct Feed Heat Sink.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE 250A Direct Feed Heat Sink ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2711&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108466A2711; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2711&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 88.1 × 45.4 × 35.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2711&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108466A2711; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-direct-feed-heat-sink-85d05d5bbe%3Aabb-6d39e4392af532a7307e/download?source=1))
+- Source-model envelope: 88.1 × 45.4 × 35.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-direct-feed-heat-sink-85d05d5bbe%3Aabb-6d39e4392af532a7307e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2711&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2711&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-direct-feed-heat-sink-85d05d5bbe%3Aabb-6d39e4392af532a7307e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-250a-direct-feed-heat-sink-85d05d5bbe/abb-6d39e4392af532a7307e)
 - Redistribution: unknown
 - Original SHA-256: c19c0024b9da4c8e336e3c4158a627ac14d30305399c46c4b4d566955a3feda8
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2711&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2711&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-250a-direct-feed-heat-sink-85d05d5bbe%3Aabb-6d39e4392af532a7307e/download?source=1)
 - Delivery: source-bundle; ZIP; 369660 bytes
 - Delivery SHA-256: 7988fb768d8e69e6d2a19617aa0d24e480f160d5e6c779c22c3ca8e767cf4d06
 

@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA-MG-PGM-CBL.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore_micro.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea-mg-pgm-cbl-feb5bcf7f1fa%3Acad-ea-mg-pgm-cbl-dwg-4403dcf68093a1/download?source=1)
 - Archive member: Operator Interface/Cmore Micro Graphic/EA-MG-PGM-CBL.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

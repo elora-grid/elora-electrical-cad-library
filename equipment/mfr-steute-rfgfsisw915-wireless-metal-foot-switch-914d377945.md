@@ -36,7 +36,7 @@ Use the manufacturer configuration named RFGFSISW915 Wireless Metal Foot Switch.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RFGFSISW915 Wireless Metal Foot Switch ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 172 × 149.4 × 295.7 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFGFSISW915-Wireless-Metal-Foot-Switch-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 172 × 149.4 × 295.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfgfsisw915-wireless-metal-foot-switch-914d377945%3Anhp-186056/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFGFSISW915-Wireless-Metal-Foot-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfgfsisw915-wireless-metal-foot-switch-914d377945%3Anhp-186056/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rfgfsisw915-wireless-metal-foot-switch-914d377945/nhp-186056)
 - Redistribution: unknown
 - Original SHA-256: db5ac1e19d45cf9c1b8c6b4d4f9c0ff67d699a2dd760fb72e1f40e7e3477f904
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T06:14:03.897259+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFGFSISW915-Wireless-Metal-Foot-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfgfsisw915-wireless-metal-foot-switch-914d377945%3Anhp-186056/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFGFSISW915-Wireless-Metal-Foot-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfgfsisw915-wireless-metal-foot-switch-914d377945%3Anhp-186056/download?source=1)
 - Delivery: original; ZIP; 1522285 bytes
 - Delivery SHA-256: db5ac1e19d45cf9c1b8c6b4d4f9c0ff67d699a2dd760fb72e1f40e7e3477f904
 

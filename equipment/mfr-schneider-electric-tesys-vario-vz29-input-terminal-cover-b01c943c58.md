@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys Vario - VZ29 INPUT TERMINAL COVER
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Vario - VZ29 INPUT TERMINAL COVER ([source](https://www.se.com/us/en/download/document/VZ29_3D-CAD/))
-- Source document: VZ29\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=VZ29_2D-front.dxf&p_Doc_Ref=VZ29_3D-CAD&p_enDocType=CAD))
-- Source document: VZ29\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=VZ29_3D-simplified.stp&p_Doc_Ref=VZ29_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 30 × 43.9 × 55.2 mm ([source](https://download.se.com/files?p_File_Name=VZ29_3D-simplified.stp&p_Doc_Ref=VZ29_3D-CAD&p_enDocType=CAD))
+- Source document: VZ29\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-vz29-input-terminal-cover-b01c943c58%3Ase-44f626bdbcf1713ea59e/download?source=1))
+- Source document: VZ29\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-vz29-input-terminal-cover-b01c943c58%3Ase-48cb310deb8e64264b2e/download?source=1))
+- Source-model envelope: 30 × 43.9 × 55.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-vz29-input-terminal-cover-b01c943c58%3Ase-48cb310deb8e64264b2e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/VZ29_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=VZ29_2D-front.dxf&p_Doc_Ref=VZ29_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-vz29-input-terminal-cover-b01c943c58%3Ase-44f626bdbcf1713ea59e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-vario-vz29-input-terminal-cover-b01c943c58/se-44f626bdbcf1713ea59e)
 - Redistribution: unknown
 - Original SHA-256: 0f23a5d07064f0d7fe2091ac316c96339175fd4286e740abb1029b17c92329bf
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/VZ29_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=VZ29_2D-front.dxf&p_Doc_Ref=VZ29_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-vz29-input-terminal-cover-b01c943c58%3Ase-44f626bdbcf1713ea59e/download?source=1)
 - Delivery: original; DXF; 13270 bytes
 - Delivery SHA-256: 0f23a5d07064f0d7fe2091ac316c96339175fd4286e740abb1029b17c92329bf
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=VZ29_3D-simplified.stp&p_Doc_Ref=VZ29_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-vz29-input-terminal-cover-b01c943c58%3Ase-48cb310deb8e64264b2e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-vario-vz29-input-terminal-cover-b01c943c58/se-48cb310deb8e64264b2e)
 - Redistribution: unknown
 - Original SHA-256: 44ef877ae29bdfbdd09eb351ae6816649c41434b0d097889586b9752db4cdb86
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/VZ29_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=VZ29_3D-simplified.stp&p_Doc_Ref=VZ29_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vario-vz29-input-terminal-cover-b01c943c58%3Ase-48cb310deb8e64264b2e/download?source=1)
 - Delivery: original; STEP; 59529 bytes
 - Delivery SHA-256: 44ef877ae29bdfbdd09eb351ae6816649c41434b0d097889586b9752db4cdb86
 

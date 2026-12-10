@@ -2,7 +2,7 @@
 
 Eaton FUSE 2000A 550V 3BKN/65 AR UR — Fuse-link, high speed, 2000 A, AC 550 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2eb81518542ec84c8ce13f2) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e2eb81518542ec84c8ce13f2.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e2eb81518542ec84c8ce13f2.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/e0a20224-3cf4-416f-b187-054c2a52f14b/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2eb81518542ec84c8ce13f2) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e2eb81518542ec84c8ce13f2.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-e2eb81518542ec84c8ce13f2.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2eb81518542ec84c8ce13f2)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 170M6471 ([source](https://ecat.eaton.com/downloads/e0a20224-3cf4-416f-b187-054c2a52f14b/cad_files_001.zip))
-- Manufacturer type: FUSE 2000A 550V 3BKN/65 AR UR ([source](https://ecat.eaton.com/downloads/e0a20224-3cf4-416f-b187-054c2a52f14b/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/e0a20224-3cf4-416f-b187-054c2a52f14b/cad_files_001.zip))
+- Manufacturer reference: 170M6471 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2eb81518542ec84c8ce13f2))
+- Manufacturer type: FUSE 2000A 550V 3BKN/65 AR UR ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2eb81518542ec84c8ce13f2))
+- Available native formats: STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2eb81518542ec84c8ce13f2))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-hs-square-body-fuses-mcad-3d-models-u0073.stp to place the original so
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/e0a20224-3cf4-416f-b187-054c2a52f14b/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/e0a20224-3cf4-416f-b187-054c2a52f14b/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2eb81518542ec84c8ce13f2)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-u0073.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e2eb81518542ec84c8ce13f2%3Anative-2791389506a6e4cda328e7fb-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-e2eb81518542ec84c8ce13f2/native-2791389506a6e4cda328e7fb-step)
 - Redistribution: unknown
 - Original SHA-256: 2791389506a6e4cda328e7fb250cb374af60ffa12d0be08c268ba65d5ff2d690
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-u0073.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e2eb81518542ec84c8ce13f2%3Anative-2791389506a6e4cda328e7fb-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp01/eaton-hs-square-body-fuses-mcad-3d-models-u0073.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-e2eb81518542ec84c8ce13f2%3Anative-2791389506a6e4cda328e7fb-step/download?source=1)
 - Delivery: source-bundle; ZIP; 625693 bytes
 - Delivery SHA-256: 91a17d16ad943d9af6b2f0c11412cc306045a971465c26269dfdb92957a9470c
 

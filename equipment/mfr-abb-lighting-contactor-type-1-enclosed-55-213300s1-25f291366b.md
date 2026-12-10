@@ -34,8 +34,8 @@ Use the manufacturer configuration named LIGHTING CONTACTOR TYPE 1 ENCLOSED (55-
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: LIGHTING CONTACTOR TYPE 1 ENCLOSED (55-213300S1) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch))
-- Source document: 1SQC911028D0201; revision F ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Source document: 1SQC911028D0201; revision F ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=F))
+- Source document: 1SQC911028D0201; revision F ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-type-1-enclosed-55-213300s1-25f291366b%3Aabb-ed027d97c830dd51ff1d/download?source=1))
+- Source document: 1SQC911028D0201; revision F ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-type-1-enclosed-55-213300s1-25f291366b%3Aabb-342348ec170c6acef80c/download?source=1))
 
 ## What the equipment does
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-type-1-enclosed-55-213300s1-25f291366b%3Aabb-ed027d97c830dd51ff1d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-lighting-contactor-type-1-enclosed-55-213300s1-25f291366b/abb-ed027d97c830dd51ff1d)
 - Redistribution: unknown
 - Original SHA-256: cac829c383db327a8d06d6db266c2ac5e5eb5d41ac812926d36431d23cd20fc5
@@ -105,7 +105,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-type-1-enclosed-55-213300s1-25f291366b%3Aabb-ed027d97c830dd51ff1d/download?source=1)
 - Delivery: original; DWG; 408827 bytes
 - Delivery SHA-256: cac829c383db327a8d06d6db266c2ac5e5eb5d41ac812926d36431d23cd20fc5
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (1SQC911028D0201.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-type-1-enclosed-55-213300s1-25f291366b%3Aabb-ed027d97c830dd51ff1d/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: cac829c383db327a8d06d6db266c2ac5e5eb5d41ac812926d36431d23cd20fc5
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-type-1-enclosed-55-213300s1-25f291366b%3Aabb-ed027d97c830dd51ff1d/download?source=1)
 - Delivery: converted; DXF; 1345423 bytes
 - Delivery SHA-256: 97b8b19fb3a8cfd43913b527a843cf9e941b2a53f376d864ed9dc6a61f8aacc3
 
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-type-1-enclosed-55-213300s1-25f291366b%3Aabb-342348ec170c6acef80c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-lighting-contactor-type-1-enclosed-55-213300s1-25f291366b/abb-342348ec170c6acef80c)
 - Redistribution: unknown
 - Original SHA-256: 1a55339eaddd6c3b37438ade9bad518c471dfc19d61a3d4bc7d914d277c02bff
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911028D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-lighting-contactor-type-1-enclosed-55-213300s1-25f291366b%3Aabb-342348ec170c6acef80c/download?source=1)
 - Delivery: original; PDF; 79675 bytes
 - Delivery SHA-256: 1a55339eaddd6c3b37438ade9bad518c471dfc19d61a3d4bc7d914d277c02bff
 

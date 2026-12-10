@@ -48,7 +48,7 @@ A VLT drive controls an electrical motor through the selected conversion and con
 
 Danfoss supplied the original files through https://www.danfoss.com/en/about-danfoss/our-businesses/drives/drives-expert-hub/digital-transformation/digital-engineering/. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Danfoss official source](https://assets.danfoss.com/documents/276376/AJ361178829224en-000201.pdf)
+- [Danfoss official source](https://eloragrid.ai/tools/cad-library/equipment/danfoss-vlt-configured-drawing-request)
 
 ## Choosing a file
 

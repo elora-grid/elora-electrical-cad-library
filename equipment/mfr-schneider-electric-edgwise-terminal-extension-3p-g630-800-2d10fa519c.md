@@ -38,9 +38,9 @@ Use the manufacturer configuration named Edgwise Terminal Extension 3P G630-800.
 
 - Manufacturer drawing identity: Edgwise Terminal Extension 3P G630-800 ([source](https://www.se.com/us/en/download/document/LA9G3633-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LA9G3633-CAD/))
-- Source document: LA9G3633-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=LA9G3633_2D-front.dxf&p_Doc_Ref=LA9G3633-CAD&p_enDocType=CAD))
-- Source document: LA9G3633-CAD; revision 01 ([source](https://download.se.com/files?p_File_Name=FR7_3P_EGB_simplified_00.stp&p_Doc_Ref=LA9G3633-CAD&p_enDocType=CAD))
-- Source-model envelope: 188.3 × 151.5 × 48.8 mm ([source](https://download.se.com/files?p_File_Name=FR7_3P_EGB_simplified_00.stp&p_Doc_Ref=LA9G3633-CAD&p_enDocType=CAD))
+- Source document: LA9G3633-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-edgwise-terminal-extension-3p-g630-800-2d10fa519c%3Ase-0359dbcf1accdb806a0b/download?source=1))
+- Source document: LA9G3633-CAD; revision 01 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-edgwise-terminal-extension-3p-g630-800-2d10fa519c%3Ase-d75d12c17830e6ea6642/download?source=1))
+- Source-model envelope: 188.3 × 151.5 × 48.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-edgwise-terminal-extension-3p-g630-800-2d10fa519c%3Ase-d75d12c17830e6ea6642/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LA9G3633-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LA9G3633_2D-front.dxf&p_Doc_Ref=LA9G3633-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-edgwise-terminal-extension-3p-g630-800-2d10fa519c%3Ase-0359dbcf1accdb806a0b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-edgwise-terminal-extension-3p-g630-800-2d10fa519c/se-0359dbcf1accdb806a0b)
 - Redistribution: unknown
 - Original SHA-256: 25202991495b88fa4c0dc1486a00125f15f01597e81e7adb0a8594e428f8fca7
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G3633-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LA9G3633_2D-front.dxf&p_Doc_Ref=LA9G3633-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-edgwise-terminal-extension-3p-g630-800-2d10fa519c%3Ase-0359dbcf1accdb806a0b/download?source=1)
 - Delivery: original; DXF; 48313 bytes
 - Delivery SHA-256: 25202991495b88fa4c0dc1486a00125f15f01597e81e7adb0a8594e428f8fca7
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=FR7_3P_EGB_simplified_00.stp&p_Doc_Ref=LA9G3633-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-edgwise-terminal-extension-3p-g630-800-2d10fa519c%3Ase-d75d12c17830e6ea6642/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-edgwise-terminal-extension-3p-g630-800-2d10fa519c/se-d75d12c17830e6ea6642)
 - Redistribution: unknown
 - Original SHA-256: 270a92442296cffc470e6c3ccea1baedadc20098d9bb3333491634fe28cd499c
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LA9G3633-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=FR7_3P_EGB_simplified_00.stp&p_Doc_Ref=LA9G3633-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-edgwise-terminal-extension-3p-g630-800-2d10fa519c%3Ase-d75d12c17830e6ea6642/download?source=1)
 - Delivery: source-bundle; ZIP; 38370 bytes
 - Delivery SHA-256: a39819eb1b64fa0172831b59f20d601880f61f5b0dfca1c357af98c39dba6b72
 

@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer 2D drawing for OTDCKIT600FS11; ABB document 9AKK108467A8528, revision B
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8528&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdckit600fs11-f9c212bf%3Adrawing-72d8d4dc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-otdckit600fs11-f9c212bf/drawing-72d8d4dc)
 - Redistribution: unknown
 - Original SHA-256: 7f856e72fdc3fd040ca8f3265eeded113b4af53b88eebd3f6ab66af6f3246a17
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8526&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: The released public source has the exact same normalized equipment title as the STEP model. The complete source and decoded drawing notices were checked; no explicit reproduction prohibition was identified. Copyright remains with ABB; no redistribution licence is asserted.
 - [Rights evidence](https://library.abb.com/)
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8528&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdckit600fs11-f9c212bf%3Adrawing-72d8d4dc/download?source=1)
 - Delivery: original; DWG; 1559212 bytes
 - Delivery SHA-256: 7f856e72fdc3fd040ca8f3265eeded113b4af53b88eebd3f6ab66af6f3246a17
 
@@ -135,7 +135,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108467A8528.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8528&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdckit600fs11-f9c212bf%3Adrawing-72d8d4dc/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 7f856e72fdc3fd040ca8f3265eeded113b4af53b88eebd3f6ab66af6f3246a17
@@ -147,7 +147,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8526&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: The released public source has the exact same normalized equipment title as the STEP model. The complete source and decoded drawing notices were checked; no explicit reproduction prohibition was identified. Copyright remains with ABB; no redistribution licence is asserted.
 - [Rights evidence](https://library.abb.com/)
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8528&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-otdckit600fs11-f9c212bf%3Adrawing-72d8d4dc/download?source=1)
 - Delivery: converted; DXF; 12005730 bytes
 - Delivery SHA-256: 71501070fc2e5fa4e216ee54ea27a02731371e602dd0b8e5435c33395def44ed
 

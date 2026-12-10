@@ -84,7 +84,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ESL-SSL-232018-BS.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/estopstation.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-esl-ssl-232018-bs-4c0760af29fb%3Acad-esl-ssl-232018-bs-dwg-8dafff5de954dd/download?source=1)
 - Archive member: Pushbuttons Switches Indicators/EStop Station Pushbuttons/ESL-SSL-232018-BS.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

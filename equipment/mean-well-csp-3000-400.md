@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 400V ([source](https://www.meanwell.com/Upload/PDF/CSP-3000/CSP-3000-SPEC.PDF#page=2))
-- Rated Current: 7.5A ([source](https://www.meanwell.com/Upload/PDF/CSP-3000/CSP-3000-SPEC.PDF#page=2))
-- Rated Power: 3000W ([source](https://www.meanwell.com/Upload/PDF/CSP-3000/CSP-3000-SPEC.PDF#page=2))
+- Dc Voltage: 400V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-csp-3000-datasheet/download))
+- Rated Current: 7.5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-csp-3000-datasheet/download))
+- Rated Power: 3000W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-csp-3000-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ CSP-3000-3D.zip is the original MEAN WELL archive. Open CSP-3000.stp inside it t
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=CSP-3000. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/CSP-3000/CSP-3000-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-csp-3000-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the CSP-3000 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/CSP-3000/CSP-3000-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-csp-3000-400%3Afamily-cad-d9e56531ff96602c/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d9e56531ff96602c8f74eadb9c2b9b913ed3bc2ace74c953812f537416b1d457

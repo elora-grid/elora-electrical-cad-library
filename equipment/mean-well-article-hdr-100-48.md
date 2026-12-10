@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.meanwell.com/upload/pdf/HDR-100/HDR-100-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-hdr-100-48%3Anative-2cfa7965bd5889bccd010214-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mean-well-article-hdr-100-48/native-2cfa7965bd5889bccd010214-zip)
 - Redistribution: unknown
 - Original SHA-256: 2cfa7965bd5889bccd010214e4e93e944396f109dbeb97539326fa57c62aaef3
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: MEAN WELL
 - [Hosting evidence](https://www.meanwell.com/webapp/product/search.aspx?prod=HDR-100)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.meanwell.com/upload/pdf/HDR-100/HDR-100-3D.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-article-hdr-100-48%3Anative-2cfa7965bd5889bccd010214-zip/download?source=1)
 - [Rights evidence](https://www.meanwell.com/webapp/product/search.aspx?prod=HDR-100)
 - Delivery: original; ZIP; 471258 bytes
 - Delivery SHA-256: 2cfa7965bd5889bccd010214e4e93e944396f109dbeb97539326fa57c62aaef3

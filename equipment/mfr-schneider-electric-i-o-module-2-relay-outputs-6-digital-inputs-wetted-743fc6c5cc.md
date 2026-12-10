@@ -36,9 +36,9 @@ Use the manufacturer configuration named I/O module,2 relay outputs,6 digital in
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: I/O module,2 relay outputs,6 digital inputs (wetted) ([source](https://www.se.com/us/en/download/document/MCADDE0000243_3D-CAD/))
-- Source document: MCADDE0000243\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000243_2D-front.dxf&p_Doc_Ref=MCADDE0000243_3D-CAD&p_enDocType=CAD))
-- Source document: MCADDE0000243\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADDE0000243_3D-simplified.stp&p_Doc_Ref=MCADDE0000243_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90.5 × 110.5 × 29.1 mm ([source](https://download.se.com/files?p_File_Name=MCADDE0000243_3D-simplified.stp&p_Doc_Ref=MCADDE0000243_3D-CAD&p_enDocType=CAD))
+- Source document: MCADDE0000243\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-o-module-2-relay-outputs-6-digital-inputs-wetted-743fc6c5cc%3Ase-d1f0cb9048695f29fac0/download?source=1))
+- Source document: MCADDE0000243\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-o-module-2-relay-outputs-6-digital-inputs-wetted-743fc6c5cc%3Ase-86bb4838247be6e98afb/download?source=1))
+- Source-model envelope: 90.5 × 110.5 × 29.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-o-module-2-relay-outputs-6-digital-inputs-wetted-743fc6c5cc%3Ase-86bb4838247be6e98afb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADDE0000243_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000243_2D-front.dxf&p_Doc_Ref=MCADDE0000243_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-o-module-2-relay-outputs-6-digital-inputs-wetted-743fc6c5cc%3Ase-d1f0cb9048695f29fac0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-i-o-module-2-relay-outputs-6-digital-inputs-wetted-743fc6c5cc/se-d1f0cb9048695f29fac0)
 - Redistribution: unknown
 - Original SHA-256: d588caa8ca8b8d0e61c01652b66cd4156b97350f6e8c5ea69b79fec81ce632ff
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000243_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000243_2D-front.dxf&p_Doc_Ref=MCADDE0000243_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-o-module-2-relay-outputs-6-digital-inputs-wetted-743fc6c5cc%3Ase-d1f0cb9048695f29fac0/download?source=1)
 - Delivery: original; DXF; 51721 bytes
 - Delivery SHA-256: d588caa8ca8b8d0e61c01652b66cd4156b97350f6e8c5ea69b79fec81ce632ff
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000243_3D-simplified.stp&p_Doc_Ref=MCADDE0000243_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-o-module-2-relay-outputs-6-digital-inputs-wetted-743fc6c5cc%3Ase-86bb4838247be6e98afb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-i-o-module-2-relay-outputs-6-digital-inputs-wetted-743fc6c5cc/se-86bb4838247be6e98afb)
 - Redistribution: unknown
 - Original SHA-256: 586481debea15f4bdcefff8f09d58ffc2f1f7bd79ca128b21bc1f5568dbe6d42
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADDE0000243_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000243_3D-simplified.stp&p_Doc_Ref=MCADDE0000243_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-i-o-module-2-relay-outputs-6-digital-inputs-wetted-743fc6c5cc%3Ase-86bb4838247be6e98afb/download?source=1)
 - Delivery: source-bundle; ZIP; 227074 bytes
 - Delivery SHA-256: c84908cd80e1e119bebb460680038be21496c9a0b07d18cc617bff66ced36916
 

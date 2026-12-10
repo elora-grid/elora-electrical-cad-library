@@ -36,9 +36,9 @@ Use the manufacturer configuration named PowerLogic Series P5 Ethernet HSR/PRP R
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerLogic Series P5 Ethernet HSR/PRP RJ45 RS485 RJ45 slots MN ([source](https://www.se.com/us/en/download/document/REL51048_3D-CAD/))
-- Source document: REL51048\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL51048_2D-front.dxf&p_Doc_Ref=REL51048_3D-CAD&p_enDocType=CAD))
-- Source document: REL51048\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=REL51048_3D-CAD.stp&p_Doc_Ref=REL51048_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 70.6 × 28.1 × 174.8 mm ([source](https://download.se.com/files?p_File_Name=REL51048_3D-CAD.stp&p_Doc_Ref=REL51048_3D-CAD&p_enDocType=CAD))
+- Source document: REL51048\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-rj45-rs485-rj45-slots-mn-1df745fdb6%3Ase-ef5e491c18fa5529a1ae/download?source=1))
+- Source document: REL51048\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-rj45-rs485-rj45-slots-mn-1df745fdb6%3Ase-44eae3f2db04dd6b8d4e/download?source=1))
+- Source-model envelope: 70.6 × 28.1 × 174.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-rj45-rs485-rj45-slots-mn-1df745fdb6%3Ase-44eae3f2db04dd6b8d4e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/REL51048_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL51048_2D-front.dxf&p_Doc_Ref=REL51048_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-rj45-rs485-rj45-slots-mn-1df745fdb6%3Ase-ef5e491c18fa5529a1ae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-rj45-rs485-rj45-slots-mn-1df745fdb6/se-ef5e491c18fa5529a1ae)
 - Redistribution: unknown
 - Original SHA-256: 5d535a4a5a8584e539586b671effc1073bd29fd44be42dd3909837ebfb17f112
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL51048_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL51048_2D-front.dxf&p_Doc_Ref=REL51048_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-rj45-rs485-rj45-slots-mn-1df745fdb6%3Ase-ef5e491c18fa5529a1ae/download?source=1)
 - Delivery: original; DXF; 41999 bytes
 - Delivery SHA-256: 5d535a4a5a8584e539586b671effc1073bd29fd44be42dd3909837ebfb17f112
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=REL51048_3D-CAD.stp&p_Doc_Ref=REL51048_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-rj45-rs485-rj45-slots-mn-1df745fdb6%3Ase-44eae3f2db04dd6b8d4e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-rj45-rs485-rj45-slots-mn-1df745fdb6/se-44eae3f2db04dd6b8d4e)
 - Redistribution: unknown
 - Original SHA-256: 0f75ecf48c3e506a5c13174c2fbe6b8a8c06975d2fe52b67b5edf931cf4c2fb5
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/REL51048_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=REL51048_3D-CAD.stp&p_Doc_Ref=REL51048_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-rj45-rs485-rj45-slots-mn-1df745fdb6%3Ase-44eae3f2db04dd6b8d4e/download?source=1)
 - Delivery: source-bundle; ZIP; 578925 bytes
 - Delivery SHA-256: a398b4748e437c3a30854d8955d89e6ac479a998b0bbaa09aa451b27de05500f
 

@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 3D CAD model
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10013/SQ_MixedFlow-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-mixedflow-3d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-sq-mixed-flow-fans/greenheck-sq-mixedflow-3d-dwg)
 - Redistribution: unknown
 - Original SHA-256: 9f63c0f03bb202509a5930afc235575e7e55ed2552e3753f6a119c9d5aa17679
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10013/SQ_MixedFlow-3D.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-mixedflow-3d-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10013/SQ_MixedFlow-3D.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-mixedflow-3d-dwg/download?source=1)
 - Delivery: original; DWG; 7422551 bytes
 - Delivery SHA-256: 9f63c0f03bb202509a5930afc235575e7e55ed2552e3753f6a119c9d5aa17679
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SQ\_MixedFlow-3D.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10013/SQ_MixedFlow-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-mixedflow-3d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 9f63c0f03bb202509a5930afc235575e7e55ed2552e3753f6a119c9d5aa17679
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10013/SQ_MixedFlow-3D.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-mixedflow-3d-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10013/SQ_MixedFlow-3D.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-mixedflow-3d-dwg/download?source=1)
 - Delivery: converted; DXF; 24204545 bytes
 - Delivery SHA-256: 268444284214b8ca735a33f3ae117c12a45d4c63dbef34798def33f14a699af8
 
@@ -127,7 +127,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimension drawing
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-30.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-30-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-sq-mixed-flow-fans/greenheck-sq-30-dwg)
 - Redistribution: unknown
 - Original SHA-256: ba2a73a02eba1291a18362f502fbb715885873f36d967cc42db5e53746c9b2d6
@@ -136,9 +136,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-30.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-30-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-30.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-30-dwg/download?source=1)
 - Delivery: original; DWG; 407912 bytes
 - Delivery SHA-256: ba2a73a02eba1291a18362f502fbb715885873f36d967cc42db5e53746c9b2d6
 
@@ -146,7 +146,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SQ-30.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-30.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-30-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ba2a73a02eba1291a18362f502fbb715885873f36d967cc42db5e53746c9b2d6
@@ -155,9 +155,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-30.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-30-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-30.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-30-dwg/download?source=1)
 - Delivery: converted; DXF; 234116 bytes
 - Delivery SHA-256: 251c85dd8e1f0db786352bd7f77138c2cf16820566332a0b85d94400dc61e45b
 
@@ -165,7 +165,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Revit family archive
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10013/SQ_MixedFlow_LOD200_AllSizes.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-mixedflow-lod200-allsizes-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-sq-mixed-flow-fans/greenheck-sq-mixedflow-lod200-allsizes-zip)
 - Redistribution: unknown
 - Original SHA-256: eda98a2bbfedd3916f824cbad1f28b61598f3e1f40f6a230dd09790334f79b4d
@@ -174,9 +174,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10013/SQ_MixedFlow_LOD200_AllSizes.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-mixedflow-lod200-allsizes-zip/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10013/SQ_MixedFlow_LOD200_AllSizes.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-mixed-flow-fans%3Agreenheck-sq-mixedflow-lod200-allsizes-zip/download?source=1)
 - Delivery: original; ZIP; 1530534 bytes
 - Delivery SHA-256: eda98a2bbfedd3916f824cbad1f28b61598f3e1f40f6a230dd09790334f79b4d
 

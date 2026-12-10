@@ -38,8 +38,8 @@ OT200U12C, OT200U12CP, transfer switch, transfer switches
 
 - Manufacturer configuration: OT200U12C, OT200U12CP, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT200U12C ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT200U12C.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 170 × 194 × 161 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT200U12C.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u12c-0cf6b8b8fe%3Aabb-4132b5ff3febe7429213/download?source=1))
+- Source-model envelope: 170 × 194 × 161 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u12c-0cf6b8b8fe%3Aabb-4132b5ff3febe7429213/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT200U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u12c-0cf6b8b8fe%3Aabb-4132b5ff3febe7429213/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot200u12c-0cf6b8b8fe/abb-4132b5ff3febe7429213)
 - Redistribution: unknown
 - Original SHA-256: 4a191bfe8a681f347629d8f09bac23f2ebd9ff1b749783ba5bcd2d61d019c2ea
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT200U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT200U12C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot200u12c-0cf6b8b8fe%3Aabb-4132b5ff3febe7429213/download?source=1)
 - Delivery: source-bundle; ZIP; 280448 bytes
 - Delivery SHA-256: 7b489e32dca72f2c3ee8a21eb247dd04b6efbdcb4f704b7b75ddd91d1bfdc2dd
 

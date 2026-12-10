@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001998_2D-front.dxf&p_Doc_Ref=MCADID0001998_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-fixed-axis-400-mm-work-envelope-e1dbc95168%3Anative-ce32dc0a890cb40fe032aae7-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-fixed-axis-400-mm-work-envelope-e1dbc95168/native-ce32dc0a890cb40fe032aae7-dxf)
 - Redistribution: unknown
 - Original SHA-256: ce32dc0a890cb40fe032aae7b0e2f5e08e693ae3c4ff8c00125614b32b35b73d
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001998_2D-front.dxf&p_Doc_Ref=MCADID0001998_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-fixed-axis-400-mm-work-envelope-e1dbc95168%3Anative-ce32dc0a890cb40fe032aae7-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001998_2D-front.dxf&p_Doc_Ref=MCADID0001998_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-fixed-axis-400-mm-work-envelope-e1dbc95168%3Anative-ce32dc0a890cb40fe032aae7-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 174333 bytes
 - Delivery SHA-256: 98928cd62e0eaf7913b1ea69e82e715b50c3d249fb900f5afe80ccfb93287f03
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001998_3D-simplified.stp&p_Doc_Ref=MCADID0001998_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-fixed-axis-400-mm-work-envelope-e1dbc95168%3Anative-95d051038d9bee76e292a413-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-fixed-axis-400-mm-work-envelope-e1dbc95168/native-95d051038d9bee76e292a413-step)
 - Redistribution: unknown
 - Original SHA-256: 95d051038d9bee76e292a413177abbc70e0e77edc2bb4324eea7f5e841082d2a
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADID0001998_3D-simplified.stp&p_Doc_Ref=MCADID0001998_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-fixed-axis-400-mm-work-envelope-e1dbc95168%3Anative-95d051038d9bee76e292a413-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001998_3D-simplified.stp&p_Doc_Ref=MCADID0001998_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-fixed-axis-400-mm-work-envelope-e1dbc95168%3Anative-95d051038d9bee76e292a413-step/download?source=1)
 - Delivery: source-bundle; ZIP; 4065769 bytes
 - Delivery SHA-256: 512e62a5953e15f4c797739674dafc8e1f6f5e001bbfd3d5bf1bd1625ea5b13f
 

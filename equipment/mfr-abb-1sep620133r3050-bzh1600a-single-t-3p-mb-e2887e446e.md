@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A6626&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep620133r3050-bzh1600a-single-t-3p-mb-e2887e446e%3Anative-80cad5a08f5f88e3ec4642d1-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-1sep620133r3050-bzh1600a-single-t-3p-mb-e2887e446e/native-80cad5a08f5f88e3ec4642d1-step)
 - Redistribution: unknown
 - Original SHA-256: 80cad5a08f5f88e3ec4642d1c4e91df681a9106ae03fdddd2d4876f471aa3497
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A6626&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep620133r3050-bzh1600a-single-t-3p-mb-e2887e446e%3Anative-80cad5a08f5f88e3ec4642d1-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A6626&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-1sep620133r3050-bzh1600a-single-t-3p-mb-e2887e446e%3Anative-80cad5a08f5f88e3ec4642d1-step/download?source=1)
 - Delivery: source-bundle; ZIP; 23422021 bytes
 - Delivery SHA-256: b246b9458144a8b1566b8ab5bc9396ccadabcfccf873304d9393ae54bbf023c9
 

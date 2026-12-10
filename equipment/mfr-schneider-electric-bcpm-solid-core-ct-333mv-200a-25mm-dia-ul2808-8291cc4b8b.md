@@ -36,9 +36,9 @@ Use the manufacturer configuration named BCPM Solid core CT 333mV 200A 25mm Dia 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: BCPM Solid core CT 333mV 200A 25mm Dia UL2808 ([source](https://www.se.com/us/en/download/document/METSECTLV25020U_3D-CAD/))
-- Source document: METSECTLV25020U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTLV25020U_2D-front.dxf&p_Doc_Ref=METSECTLV25020U_3D-CAD&p_enDocType=CAD))
-- Source document: METSECTLV25020U\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSECTLV25020U_3D-simplified.stp&p_Doc_Ref=METSECTLV25020U_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 55.7 × 95.4 × 15.8 mm ([source](https://download.se.com/files?p_File_Name=METSECTLV25020U_3D-simplified.stp&p_Doc_Ref=METSECTLV25020U_3D-CAD&p_enDocType=CAD))
+- Source document: METSECTLV25020U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-200a-25mm-dia-ul2808-8291cc4b8b%3Ase-32290521c7c23dbede9c/download?source=1))
+- Source document: METSECTLV25020U\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-200a-25mm-dia-ul2808-8291cc4b8b%3Ase-f1286430f7fbd069cd40/download?source=1))
+- Source-model envelope: 55.7 × 95.4 × 15.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-200a-25mm-dia-ul2808-8291cc4b8b%3Ase-f1286430f7fbd069cd40/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSECTLV25020U_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTLV25020U_2D-front.dxf&p_Doc_Ref=METSECTLV25020U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-200a-25mm-dia-ul2808-8291cc4b8b%3Ase-32290521c7c23dbede9c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bcpm-solid-core-ct-333mv-200a-25mm-dia-ul2808-8291cc4b8b/se-32290521c7c23dbede9c)
 - Redistribution: unknown
 - Original SHA-256: 9fc61beea500cd578be3992219e05e3314f061a659a27cb68271fe885667d51b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTLV25020U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTLV25020U_2D-front.dxf&p_Doc_Ref=METSECTLV25020U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-200a-25mm-dia-ul2808-8291cc4b8b%3Ase-32290521c7c23dbede9c/download?source=1)
 - Delivery: original; DXF; 34950 bytes
 - Delivery SHA-256: 9fc61beea500cd578be3992219e05e3314f061a659a27cb68271fe885667d51b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSECTLV25020U_3D-simplified.stp&p_Doc_Ref=METSECTLV25020U_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-200a-25mm-dia-ul2808-8291cc4b8b%3Ase-f1286430f7fbd069cd40/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bcpm-solid-core-ct-333mv-200a-25mm-dia-ul2808-8291cc4b8b/se-f1286430f7fbd069cd40)
 - Redistribution: unknown
 - Original SHA-256: 943ff3c75db7f50ff58b79846a4fd05ec09395aa9ca83fbe46e828f8a5f99bf0
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSECTLV25020U_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSECTLV25020U_3D-simplified.stp&p_Doc_Ref=METSECTLV25020U_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bcpm-solid-core-ct-333mv-200a-25mm-dia-ul2808-8291cc4b8b%3Ase-f1286430f7fbd069cd40/download?source=1)
 - Delivery: source-bundle; ZIP; 41595 bytes
 - Delivery SHA-256: f418f2dc91524a86e2fc1b326b4d0f91bc1c319bdadc12544286d00c4c1342bb
 

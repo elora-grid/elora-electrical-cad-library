@@ -36,9 +36,9 @@ Use the manufacturer configuration named XALD326\_CAD\_2023.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XALD326\_CAD\_2023 ([source](https://www.se.com/us/en/download/document/XALD326_CAD_2023/))
-- Source document: XALD326\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=xald326_2d-front.dxf&p_Doc_Ref=XALD326_CAD_2023&p_enDocType=CAD))
-- Source document: XALD326\_CAD\_2023; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XALD326.stp&p_Doc_Ref=XALD326_CAD_2023&p_enDocType=CAD))
-- Source-model envelope: 68 × 136 × 63 mm ([source](https://download.se.com/files?p_File_Name=XALD326.stp&p_Doc_Ref=XALD326_CAD_2023&p_enDocType=CAD))
+- Source document: XALD326\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald326-cad-2023-9065fe56a6%3Ase-2cec27cbfc6c7e2be20e/download?source=1))
+- Source document: XALD326\_CAD\_2023; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald326-cad-2023-9065fe56a6%3Ase-14f9c520e57c24c34849/download?source=1))
+- Source-model envelope: 68 × 136 × 63 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald326-cad-2023-9065fe56a6%3Ase-14f9c520e57c24c34849/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XALD326_CAD_2023/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=xald326_2d-front.dxf&p_Doc_Ref=XALD326_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald326-cad-2023-9065fe56a6%3Ase-2cec27cbfc6c7e2be20e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald326-cad-2023-9065fe56a6/se-2cec27cbfc6c7e2be20e)
 - Redistribution: unknown
 - Original SHA-256: 3450c89c184d3d25aefe16c79eca9ecd6eef4f917ed64b225c7c621b9f40c372
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD326_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xald326_2d-front.dxf&p_Doc_Ref=XALD326_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald326-cad-2023-9065fe56a6%3Ase-2cec27cbfc6c7e2be20e/download?source=1)
 - Delivery: original; DXF; 77587 bytes
 - Delivery SHA-256: 3450c89c184d3d25aefe16c79eca9ecd6eef4f917ed64b225c7c621b9f40c372
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XALD326.stp&p_Doc_Ref=XALD326_CAD_2023&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald326-cad-2023-9065fe56a6%3Ase-14f9c520e57c24c34849/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xald326-cad-2023-9065fe56a6/se-14f9c520e57c24c34849)
 - Redistribution: unknown
 - Original SHA-256: 0e278e1f4a315e257a9494bef77a358333b4b6edf1a928e38572a0deb3d6e6de
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XALD326_CAD_2023/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XALD326.stp&p_Doc_Ref=XALD326_CAD_2023&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xald326-cad-2023-9065fe56a6%3Ase-14f9c520e57c24c34849/download?source=1)
 - Delivery: source-bundle; ZIP; 904563 bytes
 - Delivery SHA-256: 832acc7b9c5d81e666f56e0bfd364ca8e297b7f1c9804bf1719893dc1bc74b61
 

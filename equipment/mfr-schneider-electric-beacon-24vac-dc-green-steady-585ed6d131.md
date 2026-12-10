@@ -36,9 +36,9 @@ Use the manufacturer configuration named Beacon 24VAC/DC, Green, Steady.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Beacon 24VAC/DC, Green, Steady ([source](https://www.se.com/us/en/download/document/XVB7L2x_3DCAD/))
-- Source document: XVB7L2x\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XVB7L2x_2D-front.dxf&p_Doc_Ref=XVB7L2x_3DCAD&p_enDocType=CAD))
-- Source document: XVB7L2x\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XVB7L2x_3D-simplified.stp&p_Doc_Ref=XVB7L2x_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 70 × 63.8 × 70.3 mm ([source](https://download.se.com/files?p_File_Name=XVB7L2x_3D-simplified.stp&p_Doc_Ref=XVB7L2x_3DCAD&p_enDocType=CAD))
+- Source document: XVB7L2x\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-steady-585ed6d131%3Ase-54046533fe7d4d87509b/download?source=1))
+- Source document: XVB7L2x\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-steady-585ed6d131%3Ase-783fdea3793bff130069/download?source=1))
+- Source-model envelope: 70 × 63.8 × 70.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-steady-585ed6d131%3Ase-783fdea3793bff130069/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XVB7L2x_3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XVB7L2x_2D-front.dxf&p_Doc_Ref=XVB7L2x_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-steady-585ed6d131%3Ase-54046533fe7d4d87509b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-beacon-24vac-dc-green-steady-585ed6d131/se-54046533fe7d4d87509b)
 - Redistribution: unknown
 - Original SHA-256: 49ba0c21727b986359b4ac37a3054ed4127d432ffa2c4ebc7cba8ae9e1f34de6
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XVB7L2x_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XVB7L2x_2D-front.dxf&p_Doc_Ref=XVB7L2x_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-steady-585ed6d131%3Ase-54046533fe7d4d87509b/download?source=1)
 - Delivery: original; DXF; 47648 bytes
 - Delivery SHA-256: 49ba0c21727b986359b4ac37a3054ed4127d432ffa2c4ebc7cba8ae9e1f34de6
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XVB7L2x_3D-simplified.stp&p_Doc_Ref=XVB7L2x_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-steady-585ed6d131%3Ase-783fdea3793bff130069/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-beacon-24vac-dc-green-steady-585ed6d131/se-783fdea3793bff130069)
 - Redistribution: unknown
 - Original SHA-256: 9cb18969c3854d45b7e284cac446a6d7016a8f7cef4c9ebfaaff81f729363358
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XVB7L2x_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XVB7L2x_3D-simplified.stp&p_Doc_Ref=XVB7L2x_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-beacon-24vac-dc-green-steady-585ed6d131%3Ase-783fdea3793bff130069/download?source=1)
 - Delivery: source-bundle; ZIP; 119250 bytes
 - Delivery SHA-256: b61be6ddac861a460c7fcf16578879e7d21abcd0ab097e4c354806283920e0e4
 

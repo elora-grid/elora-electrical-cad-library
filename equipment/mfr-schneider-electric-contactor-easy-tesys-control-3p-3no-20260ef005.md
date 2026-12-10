@@ -38,9 +38,9 @@ Use the manufacturer configuration named Contactor Easy TeSys Control 3P(3NO).
 
 - Manufacturer drawing identity: Contactor Easy TeSys Control 3P(3NO) ([source](https://www.se.com/us/en/download/document/SB115161_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/SB115161_3D-CAD/))
-- Source document: SB115161\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115161_2D-front.dxf&p_Doc_Ref=SB115161_3D-CAD&p_enDocType=CAD))
-- Source document: SB115161\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115161_3D-simplified.stp&p_Doc_Ref=SB115161_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 170.8 × 197 × 181.7 mm ([source](https://download.se.com/files?p_File_Name=SB115161_3D-simplified.stp&p_Doc_Ref=SB115161_3D-CAD&p_enDocType=CAD))
+- Source document: SB115161\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-easy-tesys-control-3p-3no-20260ef005%3Ase-dc697572a2d259bc126a/download?source=1))
+- Source document: SB115161\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-easy-tesys-control-3p-3no-20260ef005%3Ase-994a0529edae52c0509c/download?source=1))
+- Source-model envelope: 170.8 × 197 × 181.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-easy-tesys-control-3p-3no-20260ef005%3Ase-994a0529edae52c0509c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115161_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115161_2D-front.dxf&p_Doc_Ref=SB115161_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-easy-tesys-control-3p-3no-20260ef005%3Ase-dc697572a2d259bc126a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-easy-tesys-control-3p-3no-20260ef005/se-dc697572a2d259bc126a)
 - Redistribution: unknown
 - Original SHA-256: b7121f27c62e028c1fea2192094e97f5dd30131cf7144fb082f2f8efafb1e2db
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115161_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115161_2D-front.dxf&p_Doc_Ref=SB115161_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-easy-tesys-control-3p-3no-20260ef005%3Ase-dc697572a2d259bc126a/download?source=1)
 - Delivery: original; DXF; 59350 bytes
 - Delivery SHA-256: b7121f27c62e028c1fea2192094e97f5dd30131cf7144fb082f2f8efafb1e2db
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115161_3D-simplified.stp&p_Doc_Ref=SB115161_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-easy-tesys-control-3p-3no-20260ef005%3Ase-994a0529edae52c0509c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-easy-tesys-control-3p-3no-20260ef005/se-994a0529edae52c0509c)
 - Redistribution: unknown
 - Original SHA-256: e051fb1f91d82c5cdefeff84c1d691338a911890a1458d7675be39275355b1ea
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115161_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115161_3D-simplified.stp&p_Doc_Ref=SB115161_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-easy-tesys-control-3p-3no-20260ef005%3Ase-994a0529edae52c0509c/download?source=1)
 - Delivery: source-bundle; ZIP; 451539 bytes
 - Delivery SHA-256: 363d6ba02fdf6a1d663fad99def6083c7238492b87a0171b2eedbf347410af08
 

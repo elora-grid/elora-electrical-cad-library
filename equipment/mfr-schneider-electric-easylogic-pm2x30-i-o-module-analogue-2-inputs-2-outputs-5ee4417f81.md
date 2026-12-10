@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000218_2D-front.dxf&p_Doc_Ref=MCADDE0000218_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-analogue-2-inputs-2-outputs-5ee4417f81%3Anative-5ca1fde72ce6b2216262e3f2-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easylogic-pm2x30-i-o-module-analogue-2-inputs-2-outputs-5ee4417f81/native-5ca1fde72ce6b2216262e3f2-dxf)
 - Redistribution: unknown
 - Original SHA-256: 5ca1fde72ce6b2216262e3f275db63d10ca81d9cfe1d8eb90a7c184d44d2acd9
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000218_2D-front.dxf&p_Doc_Ref=MCADDE0000218_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-analogue-2-inputs-2-outputs-5ee4417f81%3Anative-5ca1fde72ce6b2216262e3f2-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000218_2D-front.dxf&p_Doc_Ref=MCADDE0000218_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-analogue-2-inputs-2-outputs-5ee4417f81%3Anative-5ca1fde72ce6b2216262e3f2-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 20832 bytes
 - Delivery SHA-256: 65cb6590f7d3180c83dc77d159963ab1ecf8ea55c2ae5a13a7986ead4b3ed69d
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADDE0000218_3D-simplified.stp&p_Doc_Ref=MCADDE0000218_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-analogue-2-inputs-2-outputs-5ee4417f81%3Anative-b827a9df3a6591943cae2836-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-easylogic-pm2x30-i-o-module-analogue-2-inputs-2-outputs-5ee4417f81/native-b827a9df3a6591943cae2836-step)
 - Redistribution: unknown
 - Original SHA-256: b827a9df3a6591943cae28363d0e4e9d28b7f0a4a98bae5b755471872e86ba02
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=MCADDE0000218_3D-simplified.stp&p_Doc_Ref=MCADDE0000218_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-analogue-2-inputs-2-outputs-5ee4417f81%3Anative-b827a9df3a6591943cae2836-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADDE0000218_3D-simplified.stp&p_Doc_Ref=MCADDE0000218_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-easylogic-pm2x30-i-o-module-analogue-2-inputs-2-outputs-5ee4417f81%3Anative-b827a9df3a6591943cae2836-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1418703 bytes
 - Delivery SHA-256: 789580f28c4428b72b4e88ed308c9a468cf004c282fbd0d8f9b73395ad9c0f2d
 

@@ -2,7 +2,7 @@
 
 Eaton PKZM4-XC55/2 — Top hat rail adapter plate, insulated material, B=55mm, for motor starter. Retained manufacturer CAD files and drawings for automation design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101054) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101054.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101054.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101054) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101054.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-101054.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101054)
 
 - Category: Automation & controls
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 101054 ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Manufacturer type: PKZM4-XC55/2 ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip))
+- Manufacturer reference: 101054 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101054))
+- Manufacturer type: PKZM4-XC55/2 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101054))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101054))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use pkzm4\_xc54\_2.stp to place the original solid geometry in your 3D assembly.
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/35185174-123c-4873-b7b7-f0a33f2b6140/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101054)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm4_xc54_2.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101054%3Anative-ce59d9cb90ce5f2e8c92a304-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-101054/native-ce59d9cb90ce5f2e8c92a304-step)
 - Redistribution: unknown
 - Original SHA-256: ce59d9cb90ce5f2e8c92a304f4c6412ed72ea319e06e5482952ceffe2e2eee01
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm4_xc54_2.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101054%3Anative-ce59d9cb90ce5f2e8c92a304-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/pkzm4_xc54_2.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101054%3Anative-ce59d9cb90ce5f2e8c92a304-step/download?source=1)
 - Delivery: source-bundle; ZIP; 170123 bytes
 - Delivery SHA-256: ac730c286e0749ff4c93bf88b05856abb9dbbb2245e3a9c159fb4c1b8e44d5f5
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pkzm4-xc54-2.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101054%3Anative-8f52c5842621b85061b8ae51-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-101054/native-8f52c5842621b85061b8ae51-dwg)
 - Redistribution: unknown
 - Original SHA-256: 8f52c5842621b85061b8ae51c18de0f3a2b59a1c293867f3527ab351b1b8a72d
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pkzm4-xc54-2.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101054%3Anative-8f52c5842621b85061b8ae51-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessories-mcad-drawings-pkzm4-xc54-2.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-101054%3Anative-8f52c5842621b85061b8ae51-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 365846 bytes
 - Delivery SHA-256: d0bae9f3c3b6450abb872fd90a5f0e8098ff91236a659724607d3faa0d0f9cef
 

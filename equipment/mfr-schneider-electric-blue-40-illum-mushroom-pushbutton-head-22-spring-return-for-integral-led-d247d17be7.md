@@ -36,9 +36,9 @@ Use the manufacturer configuration named blue Ø40 illum mushroom pushbutton hea
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: blue Ø40 illum mushroom pushbutton head Ø22 spring return for integral LED ([source](https://www.se.com/us/en/download/document/MCADID0002432_3D-CAD/))
-- Source document: MCADID0002432\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002432_2D-front.dxf&p_Doc_Ref=MCADID0002432_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002432\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002432_3D-simplified.stp&p_Doc_Ref=MCADID0002432_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 38.4 × 39 × 53.2 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002432_3D-simplified.stp&p_Doc_Ref=MCADID0002432_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002432\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-blue-40-illum-mushroom-pushbutton-head-22-spring-return-for-integral-led-d247d17be7%3Ase-058676ff113339484286/download?source=1))
+- Source document: MCADID0002432\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-blue-40-illum-mushroom-pushbutton-head-22-spring-return-for-integral-led-d247d17be7%3Ase-50f75ae64b901b7169fe/download?source=1))
+- Source-model envelope: 38.4 × 39 × 53.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-blue-40-illum-mushroom-pushbutton-head-22-spring-return-for-integral-led-d247d17be7%3Ase-50f75ae64b901b7169fe/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002432_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002432_2D-front.dxf&p_Doc_Ref=MCADID0002432_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-blue-40-illum-mushroom-pushbutton-head-22-spring-return-for-integral-led-d247d17be7%3Ase-058676ff113339484286/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-blue-40-illum-mushroom-pushbutton-head-22-spring-return-for-integral-led-d247d17be7/se-058676ff113339484286)
 - Redistribution: unknown
 - Original SHA-256: 3bd24dfbcb3c49db8d228003421aad73be9df2e63b67a4331e53319aaeab2fb7
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002432_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002432_2D-front.dxf&p_Doc_Ref=MCADID0002432_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-blue-40-illum-mushroom-pushbutton-head-22-spring-return-for-integral-led-d247d17be7%3Ase-058676ff113339484286/download?source=1)
 - Delivery: original; DXF; 12850 bytes
 - Delivery SHA-256: 3bd24dfbcb3c49db8d228003421aad73be9df2e63b67a4331e53319aaeab2fb7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002432_3D-simplified.stp&p_Doc_Ref=MCADID0002432_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-blue-40-illum-mushroom-pushbutton-head-22-spring-return-for-integral-led-d247d17be7%3Ase-50f75ae64b901b7169fe/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-blue-40-illum-mushroom-pushbutton-head-22-spring-return-for-integral-led-d247d17be7/se-50f75ae64b901b7169fe)
 - Redistribution: unknown
 - Original SHA-256: 8a9e46388342e352546ebe1a8f4ef9c0e63969c6c689d171e79c97bf3cd7ee18
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002432_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002432_3D-simplified.stp&p_Doc_Ref=MCADID0002432_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-blue-40-illum-mushroom-pushbutton-head-22-spring-return-for-integral-led-d247d17be7%3Ase-50f75ae64b901b7169fe/download?source=1)
 - Delivery: original; STEP; 82939 bytes
 - Delivery SHA-256: 8a9e46388342e352546ebe1a8f4ef9c0e63969c6c689d171e79c97bf3cd7ee18
 

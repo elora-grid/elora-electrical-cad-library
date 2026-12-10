@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=xapa2108_2D-front.DXF&p_Doc_Ref=xapa2108_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-station-faaf08144a%3Anative-5fbfb8c82a0c89879790a79c-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pushbutton-station-faaf08144a/native-5fbfb8c82a0c89879790a79c-dxf)
 - Redistribution: unknown
 - Original SHA-256: 5fbfb8c82a0c89879790a79c1d602cc8561e9bbdcb854455769637a21f1e1fc1
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=xapa2108_2D-front.DXF&p_Doc_Ref=xapa2108_3DCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-station-faaf08144a%3Anative-5fbfb8c82a0c89879790a79c-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=xapa2108_2D-front.DXF&p_Doc_Ref=xapa2108_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-station-faaf08144a%3Anative-5fbfb8c82a0c89879790a79c-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 52165 bytes
 - Delivery SHA-256: 78b3c8e3a6977e640cd8a2ea9a118875f9ed041d9280733d09c349e8f989d495
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XACA1436217-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-station-faaf08144a%3Anative-bb5a4ee578fcb3eae319c804-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-pushbutton-station-faaf08144a/native-bb5a4ee578fcb3eae319c804-step)
 - Redistribution: unknown
 - Original SHA-256: bb5a4ee578fcb3eae319c804ac3c3bfdd86dce7aa516452e4e5d4b6755500274
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_Doc_Ref=XACA1436217-3dCAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-station-faaf08144a%3Anative-bb5a4ee578fcb3eae319c804-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XACA1436217-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-pushbutton-station-faaf08144a%3Anative-bb5a4ee578fcb3eae319c804-step/download?source=1)
 - Delivery: source-bundle; ZIP; 850187 bytes
 - Delivery SHA-256: c6f00e80a647b3b40159eb0707dc46aff7661bfe1dc840fe03ec4e0d5f1d3ded
 

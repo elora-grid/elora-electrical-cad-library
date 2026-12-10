@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 3GZF500016-1738
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500016-1738&LanguageCode=en&DocumentPartId=M5GP&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-m5gp160-2-12-p-gen-mlb-4-mlb-6-t-gen-mlb-4-mlc-4-mlb-6-imb3-im1001-imv6-im1031-imb6-im1051-83591a57c9%3A689bffa1a7311aff402f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-m5gp160-2-12-p-gen-mlb-4-mlb-6-t-gen-mlb-4-mlc-4-mlb-6-imb3-im1001-imv6-im1031-imb6-im1051-83591a57c9/689bffa1a7311aff402f)
 - Redistribution: unknown
 - Original SHA-256: 689bffa1a7311aff402fac0511eddc4970f08eaa5fd61d85b03ff6750a27c619
@@ -101,9 +101,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:45:10Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500016-1738&LanguageCode=en&DocumentPartId=M5GP&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m5gp160-2-12-p-gen-mlb-4-mlb-6-t-gen-mlb-4-mlc-4-mlb-6-imb3-im1001-imv6-im1031-imb6-im1051-83591a57c9%3A689bffa1a7311aff402f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500016-1738&LanguageCode=en&DocumentPartId=M5GP&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-m5gp160-2-12-p-gen-mlb-4-mlb-6-t-gen-mlb-4-mlc-4-mlb-6-imb3-im1001-imv6-im1031-imb6-im1051-83591a57c9%3A689bffa1a7311aff402f/download?source=1)
 - Delivery: original; PDF; 550256 bytes
 - Delivery SHA-256: 689bffa1a7311aff402fac0511eddc4970f08eaa5fd61d85b03ff6750a27c619
 

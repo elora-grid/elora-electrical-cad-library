@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 3D CAD model
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/SQ-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-3d-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-sq-fans/greenheck-sq-3d-dwg)
 - Redistribution: unknown
 - Original SHA-256: ff731b8be5241b09f45be0fa6db7fb68b0f6209a712d4a85b8436a1823e21ea3
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10004/SQ-3D.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-3d-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10004/SQ-3D.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-3d-dwg/download?source=1)
 - Delivery: original; DWG; 2684652 bytes
 - Delivery SHA-256: ff731b8be5241b09f45be0fa6db7fb68b0f6209a712d4a85b8436a1823e21ea3
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SQ-3D.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10004/SQ-3D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-3d-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: ff731b8be5241b09f45be0fa6db7fb68b0f6209a712d4a85b8436a1823e21ea3
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10004/SQ-3D.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-3d-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10004/SQ-3D.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-3d-dwg/download?source=1)
 - Delivery: converted; DXF; 11357635 bytes
 - Delivery SHA-256: c6571e6a2fde4d02d9687fb94c9a5b47af57c6041a8822baa587b1a21e0670f4
 
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: 2D dimension drawing
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-24.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-24-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/greenheck-sq-fans/greenheck-sq-24-dwg)
 - Redistribution: unknown
 - Original SHA-256: a77a8f6cdbb693693eb39844093a7ede3313c8b4d0318a570ff9ff87c774376d
@@ -135,9 +135,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-24.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-24-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-24.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-24-dwg/download?source=1)
 - Delivery: original; DWG; 407904 bytes
 - Delivery SHA-256: a77a8f6cdbb693693eb39844093a7ede3313c8b4d0318a570ff9ff87c774376d
 
@@ -145,7 +145,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (SQ-24.dwg).
-- [Official source](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-24.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-24-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: a77a8f6cdbb693693eb39844093a7ede3313c8b4d0318a570ff9ff87c774376d
@@ -154,9 +154,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Greenheck
-- [Hosting evidence](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-24.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-24-dwg/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://content.greenheck.com/public/DAMProd/Original/10012/SQ-24.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/greenheck-sq-fans%3Agreenheck-sq-24-dwg/download?source=1)
 - Delivery: converted; DXF; 234248 bytes
 - Delivery SHA-256: d569e83dd5253ab623eb797c06653f05c924ee8e2660f09e893120c0e94d24c4
 

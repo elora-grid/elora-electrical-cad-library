@@ -34,7 +34,7 @@ Use the manufacturer configuration named ABB ASKI load management for E-mobility
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: ABB ASKI load management for E-mobility (Use case \< 32 wallboxes) 2 Profi Controller ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2757&LanguageCode=de&DocumentPartId=_Drawing%202%20PDF&Action=Launch))
-- Source document: 9AKK108472A2757; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2757&LanguageCode=de&DocumentPartId=_Drawing%202%20PDF&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108472A2757; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-aski-load-management-for-e-mobility-use-case-32-wallboxes-2-profi-controller-eb3437bdbe%3Aabb-f8a382dfa0b1b822ac1e/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2757&LanguageCode=de&DocumentPartId=_Drawing%202%20PDF&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-aski-load-management-for-e-mobility-use-case-32-wallboxes-2-profi-controller-eb3437bdbe%3Aabb-f8a382dfa0b1b822ac1e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-abb-aski-load-management-for-e-mobility-use-case-32-wallboxes-2-profi-controller-eb3437bdbe/abb-f8a382dfa0b1b822ac1e)
 - Redistribution: unknown
 - Original SHA-256: 7253c59fedc624b9aa1a0c65f7b1f195d92ec5a9dee0ba2b248196bb1d51684f
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2757&LanguageCode=de&DocumentPartId=_Drawing%202%20PDF&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2757&LanguageCode=de&DocumentPartId=_Drawing%202%20PDF&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-abb-aski-load-management-for-e-mobility-use-case-32-wallboxes-2-profi-controller-eb3437bdbe%3Aabb-f8a382dfa0b1b822ac1e/download?source=1)
 - Delivery: original; PDF; 597321 bytes
 - Delivery SHA-256: 7253c59fedc624b9aa1a0c65f7b1f195d92ec5a9dee0ba2b248196bb1d51684f
 

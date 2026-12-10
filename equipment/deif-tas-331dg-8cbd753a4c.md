@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference tas-331dg-3d-pdf.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/32rcpxbb/tas-331dg-3d-pdf.pdf?rnd=134224415976100000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-tas-331dg-8cbd753a4c%3A36a027e4c47104c54f34/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 36a027e4c47104c54f340c10bffb420c6c8aea92ecbf45bbef6401a27157ae59
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:44:57Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/32rcpxbb/tas-331dg-3d-pdf.pdf?rnd=134224415976100000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-tas-331dg-8cbd753a4c%3A36a027e4c47104c54f34/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

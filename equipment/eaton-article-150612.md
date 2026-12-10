@@ -2,7 +2,7 @@
 
 Eaton XV-152-D8-10TVRC-10 — Touch panel, 24 V DC, 10.4z, TFTcolor, ethernet, RS232, RS485, profibus, PLC. Manufacturer CAD files for communications equipment selection and layout, identified by article 150612.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150612) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-150612.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-150612.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150612) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-150612.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-150612.json) · [Official manufacturer source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150612%3Anative-45afa1e1a791eb23eaf3f22d-step/download?source=1)
 
 - Category: Communications
 - Entry type: product
@@ -34,9 +34,9 @@ Check the exact manufacturer article and selected configuration against the orig
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 150612 ([source](https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad_files_001.zip))
-- Manufacturer type: XV-152-D8-10TVRC-10 ([source](https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad_files_001.zip))
-- Available native formats: STEP ([source](https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad_files_001.zip))
+- Manufacturer reference: 150612 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150612%3Anative-45afa1e1a791eb23eaf3f22d-step/download?source=1))
+- Manufacturer type: XV-152-D8-10TVRC-10 ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150612%3Anative-45afa1e1a791eb23eaf3f22d-step/download?source=1))
+- Available native formats: STEP ([source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150612%3Anative-45afa1e1a791eb23eaf3f22d-step/download?source=1))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use cds\_xv\_152\_16.stp to place the original solid geometry in your 3D assembl
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150612%3Anative-45afa1e1a791eb23eaf3f22d-step/download?source=1)
 
 ## Choosing a file
 
@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad_files_001.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150612%3Anative-45afa1e1a791eb23eaf3f22d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-150612/native-45afa1e1a791eb23eaf3f22d-step)
 - Redistribution: unknown
 - Original SHA-256: 45afa1e1a791eb23eaf3f22df1020b4ea30d5b67c337bd7650edab7d1f363a6e
@@ -96,10 +96,10 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-18T05:37:13.981462+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Hosting evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150612)
 - Rights review: Manufacturer copyright retained. Download Center partner guidance and website terms reviewed; an explicit public redistribution licence remains unverified. Hosted under the reviewed no-explicit-prohibition policy; no separate written permission or explicit licence is claimed.
-- [Rights evidence](https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad_files_001.zip)
-- [Rights evidence](https://ecat.eaton.com/downloads/06.02_TD_Manual_DC_Download_Center_V5_EXTERNAL_version.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-150612%3Anative-45afa1e1a791eb23eaf3f22d-step/download?source=1)
+- [Rights evidence](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150612)
 - [Rights evidence](https://www.eaton.com/us/en-us/company/policies-and-statements/terms-and-conditions.html)
 - Delivery: source-bundle; ZIP; 176249 bytes
 - Delivery SHA-256: 39c1f2a805a735ef3763537dab2ca1e5356041521f537c44578f59e0451deac8

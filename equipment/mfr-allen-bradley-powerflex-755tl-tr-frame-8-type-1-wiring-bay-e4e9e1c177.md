@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755TL-TR-Frame-8-Type-1-Wiring-Bay-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-8-type-1-wiring-bay-e4e9e1c177%3Anative-7577f9a00fcd469a49a64297-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-powerflex-755tl-tr-frame-8-type-1-wiring-bay-e4e9e1c177/native-7577f9a00fcd469a49a64297-dxf)
 - Redistribution: unknown
 - Original SHA-256: 7577f9a00fcd469a49a6429763b9918e07f412bec3c348a659bc5897db99d3de
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755TL-TR-Frame-8-Type-1-Wiring-Bay-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-8-type-1-wiring-bay-e4e9e1c177%3Anative-7577f9a00fcd469a49a64297-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10054/Allen-Bradley-PowerFlex-755TL-TR-Frame-8-Type-1-Wiring-Bay-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-powerflex-755tl-tr-frame-8-type-1-wiring-bay-e4e9e1c177%3Anative-7577f9a00fcd469a49a64297-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 2275761 bytes
 - Delivery SHA-256: 4dbbd76e19827b01ed86c2f79c91db7e4f449c703f1dfcb4f435038015f2dc26
 

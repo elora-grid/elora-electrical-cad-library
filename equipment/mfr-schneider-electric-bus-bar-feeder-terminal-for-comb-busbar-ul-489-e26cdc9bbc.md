@@ -36,9 +36,9 @@ Use the manufacturer configuration named Bus bar feeder terminal for comb busbar
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Bus bar feeder terminal for comb busbar UL 489 ([source](https://www.se.com/us/en/download/document/MCADFD0002526_3D-CAD/))
-- Source document: MCADFD0002526\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002526_2D-front.dxf&p_Doc_Ref=MCADFD0002526_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002526\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002526_3D-simplified.stp&p_Doc_Ref=MCADFD0002526_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.6 × 82.6 × 31.1 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002526_3D-simplified.stp&p_Doc_Ref=MCADFD0002526_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002526\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bus-bar-feeder-terminal-for-comb-busbar-ul-489-e26cdc9bbc%3Ase-8d252b1b512314c83cc8/download?source=1))
+- Source document: MCADFD0002526\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bus-bar-feeder-terminal-for-comb-busbar-ul-489-e26cdc9bbc%3Ase-5c7f4b2c95c6ef69985b/download?source=1))
+- Source-model envelope: 17.6 × 82.6 × 31.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bus-bar-feeder-terminal-for-comb-busbar-ul-489-e26cdc9bbc%3Ase-5c7f4b2c95c6ef69985b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002526_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002526_2D-front.dxf&p_Doc_Ref=MCADFD0002526_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bus-bar-feeder-terminal-for-comb-busbar-ul-489-e26cdc9bbc%3Ase-8d252b1b512314c83cc8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bus-bar-feeder-terminal-for-comb-busbar-ul-489-e26cdc9bbc/se-8d252b1b512314c83cc8)
 - Redistribution: unknown
 - Original SHA-256: 3fd06361ff139add8b384c327c0a491b2e90fd5fa313fc67fadf54b1fd0acd64
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002526_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002526_2D-front.dxf&p_Doc_Ref=MCADFD0002526_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bus-bar-feeder-terminal-for-comb-busbar-ul-489-e26cdc9bbc%3Ase-8d252b1b512314c83cc8/download?source=1)
 - Delivery: original; DXF; 29678 bytes
 - Delivery SHA-256: 3fd06361ff139add8b384c327c0a491b2e90fd5fa313fc67fadf54b1fd0acd64
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002526_3D-simplified.stp&p_Doc_Ref=MCADFD0002526_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bus-bar-feeder-terminal-for-comb-busbar-ul-489-e26cdc9bbc%3Ase-5c7f4b2c95c6ef69985b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-bus-bar-feeder-terminal-for-comb-busbar-ul-489-e26cdc9bbc/se-5c7f4b2c95c6ef69985b)
 - Redistribution: unknown
 - Original SHA-256: 61e808b6085e0fed3c9852be69419e2a33c5fdf95b2b7321f428b7fe31a1654f
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002526_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002526_3D-simplified.stp&p_Doc_Ref=MCADFD0002526_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-bus-bar-feeder-terminal-for-comb-busbar-ul-489-e26cdc9bbc%3Ase-5c7f4b2c95c6ef69985b/download?source=1)
 - Delivery: source-bundle; ZIP; 73298 bytes
 - Delivery SHA-256: c0d2c5d996385ac54503a004a0eb730968a90a566a9e5d6618f2c51bc907ee4b
 

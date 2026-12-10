@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-4-Wall-Mount-IP54-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-4-wall-mount-ip54-6b37c3f77f%3Anative-a4f633f66d1a86ebcbd084c8-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-4-wall-mount-ip54-6b37c3f77f/native-a4f633f66d1a86ebcbd084c8-step)
 - Redistribution: unknown
 - Original SHA-256: a4f633f66d1a86ebcbd084c8f9cfe4152922f584ed1a25d648fcfe025a37d49f
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Allen-Bradley
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-4-Wall-Mount-IP54-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-4-wall-mount-ip54-6b37c3f77f%3Anative-a4f633f66d1a86ebcbd084c8-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Rockwell-PowerFlex-PF753755-Frame-4-Wall-Mount-IP54-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-rockwell-powerflex-pf753755-frame-4-wall-mount-ip54-6b37c3f77f%3Anative-a4f633f66d1a86ebcbd084c8-step/download?source=1)
 - Delivery: source-bundle; ZIP; 759161 bytes
 - Delivery SHA-256: 291f1f3d4856b31d7bbfe8ec17b920f0aa715764f6f11a6d8d5b3fbd0a7f073c
 

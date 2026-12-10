@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN and Spacial SM Plain door 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN and Spacial SM Plain door 1600x600 ([source](https://www.se.com/us/en/download/document/NSYSFND166_3D-CAD/))
-- Source document: NSYSFND166\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND166_2D-front.dxf&p_Doc_Ref=NSYSFND166_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFND166\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND166_3D-simplified.stp&p_Doc_Ref=NSYSFND166_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 572 × 1582 × 82.7 mm ([source](https://download.se.com/files?p_File_Name=NSYSFND166_3D-simplified.stp&p_Doc_Ref=NSYSFND166_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSFND166\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b%3Ase-dddb6faa3d7a76af872f/download?source=1))
+- Source document: NSYSFND166\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b%3Ase-7df5c18383007ac89edb/download?source=1))
+- Source-model envelope: 572 × 1582 × 82.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b%3Ase-7df5c18383007ac89edb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFND166_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND166_2D-front.dxf&p_Doc_Ref=NSYSFND166_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b%3Ase-dddb6faa3d7a76af872f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b/se-dddb6faa3d7a76af872f)
 - Redistribution: unknown
 - Original SHA-256: c2704a5f4cf89356705fbdddc6347822381b409c60be21e48ca859d1d8bd48e4
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND166_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND166_2D-front.dxf&p_Doc_Ref=NSYSFND166_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b%3Ase-dddb6faa3d7a76af872f/download?source=1)
 - Delivery: original; DXF; 30692 bytes
 - Delivery SHA-256: c2704a5f4cf89356705fbdddc6347822381b409c60be21e48ca859d1d8bd48e4
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND166_3D-simplified.stp&p_Doc_Ref=NSYSFND166_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b%3Ase-7df5c18383007ac89edb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b/se-7df5c18383007ac89edb)
 - Redistribution: unknown
 - Original SHA-256: f9c870e591c0eb0ce55e9bd2ef07130d26ba24d8da4aa885309ecf699f7120fb
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND166_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND166_3D-simplified.stp&p_Doc_Ref=NSYSFND166_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b%3Ase-7df5c18383007ac89edb/download?source=1)
 - Delivery: source-bundle; ZIP; 639334 bytes
 - Delivery SHA-256: a7801d6cf281c5ff6c5e230cdbf510b8d170f05d232c8cd3eff0891fa5d81c44
 

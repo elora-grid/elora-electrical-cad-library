@@ -36,7 +36,7 @@ UATH7330UFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UATH7330UFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATH7330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UATH7330UFLMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATH7330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UATH7330UFLMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UATH7330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UATH7330UFLMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uath7330uflmep-a26a6deb5d%3Aabb-94510fbc5296ced050e9/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UATH7330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uath7330uflmep-a26a6deb5d%3Aabb-94510fbc5296ced050e9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uath7330uflmep-a26a6deb5d/abb-94510fbc5296ced050e9)
 - Redistribution: unknown
 - Original SHA-256: cfdc14682b0989c42ce05c03bd352443346abe005a83dc6cd61cf6a60326ccda
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATH7330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UATH7330UFLMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uath7330uflmep-a26a6deb5d%3Aabb-94510fbc5296ced050e9/download?source=1)
 - Delivery: original; PDF; 141861 bytes
 - Delivery SHA-256: cfdc14682b0989c42ce05c03bd352443346abe005a83dc6cd61cf6a60326ccda
 

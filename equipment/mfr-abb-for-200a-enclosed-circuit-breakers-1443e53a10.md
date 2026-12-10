@@ -34,7 +34,7 @@ Use the manufacturer configuration named for 200A Enclosed Circuit Breakers.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: for 200A Enclosed Circuit Breakers ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0242&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1TQC163000Z0242; revision AA ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0242&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA))
+- Source document: 1TQC163000Z0242; revision AA ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-200a-enclosed-circuit-breakers-1443e53a10%3Aabb-d978ff91d6bed7796665/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0242&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-200a-enclosed-circuit-breakers-1443e53a10%3Aabb-d978ff91d6bed7796665/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-200a-enclosed-circuit-breakers-1443e53a10/abb-d978ff91d6bed7796665)
 - Redistribution: unknown
 - Original SHA-256: df1da73c77642a53a8a75668d45d4609e48cdec3ca0ef501b0376842b7c37df8
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0242&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0242&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-200a-enclosed-circuit-breakers-1443e53a10%3Aabb-d978ff91d6bed7796665/download?source=1)
 - Delivery: original; PDF; 464469 bytes
 - Delivery SHA-256: df1da73c77642a53a8a75668d45d4609e48cdec3ca0ef501b0376842b7c37df8
 

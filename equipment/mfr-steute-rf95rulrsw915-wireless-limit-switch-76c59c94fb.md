@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RF95RULRSW915-Wireless-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rf95rulrsw915-wireless-limit-switch-76c59c94fb%3Anative-d882f3108b675b4c3c9e7126-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rf95rulrsw915-wireless-limit-switch-76c59c94fb/native-d882f3108b675b4c3c9e7126-zip)
 - Redistribution: unknown
 - Original SHA-256: d882f3108b675b4c3c9e71263ab5418598351046ee0039cb100208347a6681c7
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Steute
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RF95RULRSW915-Wireless-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rf95rulrsw915-wireless-limit-switch-76c59c94fb%3Anative-d882f3108b675b4c3c9e7126-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RF95RULRSW915-Wireless-Limit-Switch-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rf95rulrsw915-wireless-limit-switch-76c59c94fb%3Anative-d882f3108b675b4c3c9e7126-zip/download?source=1)
 - Delivery: original; ZIP; 110791 bytes
 - Delivery SHA-256: d882f3108b675b4c3c9e71263ab5418598351046ee0039cb100208347a6681c7
 

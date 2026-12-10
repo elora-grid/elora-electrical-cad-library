@@ -2,7 +2,7 @@
 
 Eaton TM-2-8292/E/SVB — Control circuit switches, TM, 10 A, flush mounting, Contacts: 3, Emergency switching off, red rotary handle, yellow locking ring. Retained manufacturer CAD files and drawings for switchgear design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-045484) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-045484.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-045484.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-045484) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-045484.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-045484.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-045484)
 
 - Category: Switchboards & switchgear
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 045484 ([source](https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad_files_001.zip))
-- Manufacturer type: TM-2-8292/E/SVB ([source](https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad_files_001.zip))
+- Manufacturer reference: 045484 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-045484))
+- Manufacturer type: TM-2-8292/E/SVB ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-045484))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-045484))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use tm2\_e\_svb.stp to place the original solid geometry in your 3D assembly. Th
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/bac5e888-5036-4ef2-9471-ef5d22501549/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-045484)
 
 ## Choosing a file
 
@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm2_e_svb.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-045484%3Anative-457ff7a14c6a2250c805b539-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-045484/native-457ff7a14c6a2250c805b539-step)
 - Redistribution: unknown
 - Original SHA-256: 457ff7a14c6a2250c805b539a67481700591bead9d47b8639d52bbcc35ed84a8
@@ -104,9 +104,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm2_e_svb.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-045484%3Anative-457ff7a14c6a2250c805b539-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/tm2_e_svb.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-045484%3Anative-457ff7a14c6a2250c805b539-step/download?source=1)
 - Delivery: source-bundle; ZIP; 188880 bytes
 - Delivery SHA-256: 334e103052669ec1f25a3eba7009a18dd89de7d205c67a02b680e203b6b90bea
 
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-tm2-e-svb.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-045484%3Anative-2b6a4ea2b53bafcb912f30a5-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-045484/native-2b6a4ea2b53bafcb912f30a5-dwg)
 - Redistribution: unknown
 - Original SHA-256: 2b6a4ea2b53bafcb912f30a503f2eb9aa9daf473e051a183f959896a02a2eab2
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-tm2-e-svb.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-045484%3Anative-2b6a4ea2b53bafcb912f30a5-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg02/eaton-accessory-mcad-drawings-tm2-e-svb.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-045484%3Anative-2b6a4ea2b53bafcb912f30a5-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1354951 bytes
 - Delivery SHA-256: 2878294fcab4300b826d64b3279340708594da803cca0c0b6a02b6a33ba9b107
 

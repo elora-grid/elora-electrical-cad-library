@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADID0003393_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2118p16%3Anative-db0ff793e29e8e79240aee02-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xckp2118p16/native-db0ff793e29e8e79240aee02-zip)
 - Redistribution: unknown
 - Original SHA-256: db0ff793e29e8e79240aee025ae5fbd0eee6f97d8cc144fab08e5e4d76545cd4
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.telemecaniquesensors.com/ca/en/product/reference/XCKP2118P16)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADID0003393_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xckp2118p16%3Anative-db0ff793e29e8e79240aee02-zip/download?source=1)
 - [Rights evidence](https://www.telemecaniquesensors.com/ca/en/product/reference/XCKP2118P16)
 - Delivery: original; ZIP; 300862 bytes
 - Delivery SHA-256: db0ff793e29e8e79240aee025ae5fbd0eee6f97d8cc144fab08e5e4d76545cd4

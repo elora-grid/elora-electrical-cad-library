@@ -39,9 +39,9 @@ DC SD Terminal Screw - 3D CAD EN
 
 - Manufacturer configuration: DC SD Terminal Screw - 3D CAD EN ([source](https://www.se.com/us/en/download/document/EDS01A10B1_3D-CAD/))
 - Manufacturer drawing identity: DC SD Terminal Screw ([source](https://www.se.com/us/en/download/document/EDS01A10B1_3D-CAD/))
-- Source document: EDS01A10B\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EDS01A10B_2D-front.dxf&p_Doc_Ref=EDS01A10B_3D-CAD&p_enDocType=CAD))
-- Source document: EDS01A10B1\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=EDS01A10B1_3D-simplified.stp&p_Doc_Ref=EDS01A10B1_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 21.9 × 62 × 22.2 mm ([source](https://download.se.com/files?p_File_Name=EDS01A10B1_3D-simplified.stp&p_Doc_Ref=EDS01A10B1_3D-CAD&p_enDocType=CAD))
+- Source document: EDS01A10B\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-sd-terminal-screw-ed42fbe180%3Ase-d6a1968a6e6a56612789/download?source=1))
+- Source document: EDS01A10B1\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-sd-terminal-screw-ed42fbe180%3Ase-cac1a8d92b1461a996f6/download?source=1))
+- Source-model envelope: 21.9 × 62 × 22.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-sd-terminal-screw-ed42fbe180%3Ase-cac1a8d92b1461a996f6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/EDS01A10B1_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=EDS01A10B_2D-front.dxf&p_Doc_Ref=EDS01A10B_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-sd-terminal-screw-ed42fbe180%3Ase-d6a1968a6e6a56612789/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dc-sd-terminal-screw-ed42fbe180/se-d6a1968a6e6a56612789)
 - Redistribution: unknown
 - Original SHA-256: 5c63a318f016fcffd80776cb4fd7ec3b91b5b222a9da7ea98e2a19d1e34d149a
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EDS01A10B_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EDS01A10B_2D-front.dxf&p_Doc_Ref=EDS01A10B_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-sd-terminal-screw-ed42fbe180%3Ase-d6a1968a6e6a56612789/download?source=1)
 - Delivery: original; DXF; 16566 bytes
 - Delivery SHA-256: 5c63a318f016fcffd80776cb4fd7ec3b91b5b222a9da7ea98e2a19d1e34d149a
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=EDS01A10B1_3D-simplified.stp&p_Doc_Ref=EDS01A10B1_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-sd-terminal-screw-ed42fbe180%3Ase-cac1a8d92b1461a996f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dc-sd-terminal-screw-ed42fbe180/se-cac1a8d92b1461a996f6)
 - Redistribution: unknown
 - Original SHA-256: fa89eb0e33f97c39392bad3aa85e1316a199e2bbd852c458eb1ac5511de6f9a4
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/EDS01A10B1_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=EDS01A10B1_3D-simplified.stp&p_Doc_Ref=EDS01A10B1_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-sd-terminal-screw-ed42fbe180%3Ase-cac1a8d92b1461a996f6/download?source=1)
 - Delivery: original; STEP; 71753 bytes
 - Delivery SHA-256: fa89eb0e33f97c39392bad3aa85e1316a199e2bbd852c458eb1ac5511de6f9a4
 

@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 2CTC800020F3400.PDF
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F3400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-pv-u-7ca8756491%3A9e8d6e5f86c9eaa23a72/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-drawing-stp-t2-pluggable-prom-profile-pv-u-7ca8756491/9e8d6e5f86c9eaa23a72)
 - Redistribution: unknown
 - Original SHA-256: 9e8d6e5f86c9eaa23a72a0b0f8788b9d95421a3cbe86975da3f52feeb8308ec3
@@ -123,9 +123,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:28:50Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F3400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-pv-u-7ca8756491%3A9e8d6e5f86c9eaa23a72/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F3400.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-drawing-stp-t2-pluggable-prom-profile-pv-u-7ca8756491%3A9e8d6e5f86c9eaa23a72/download?source=1)
 - Delivery: original; PDF; 101215 bytes
 - Delivery SHA-256: 9e8d6e5f86c9eaa23a72a0b0f8788b9d95421a3cbe86975da3f52feeb8308ec3
 

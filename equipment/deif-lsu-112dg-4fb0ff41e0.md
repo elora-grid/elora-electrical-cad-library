@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference lsu-112dg-data-sheet-4921240118-uk.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/cjcmn4fo/lsu-112dg-data-sheet-4921240118-uk.pdf?rnd=133863297213570000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/documents/deif-lsu-112dg-data-sheet-4921240118-uk/download)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 0205cb75129846250727d818b599ac9042a3293b72fc24402ade0b7d65e97820
@@ -98,14 +98,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:42:59Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/cjcmn4fo/lsu-112dg-data-sheet-4921240118-uk.pdf?rnd=133863297213570000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/documents/deif-lsu-112dg-data-sheet-4921240118-uk/download)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### lsu-112dg-fiche-technique-4921240345-fr.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference lsu-112dg-fiche-technique-4921240345-fr.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/0zwnqg01/lsu-112dg-fiche-technique-4921240345-fr.pdf?rnd=133924695103030000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-112dg-4fb0ff41e0%3Ad88291ce76a2f2acf0cd/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: d88291ce76a2f2acf0cdbdb56bfeb677b25eb60253cfc8924af58f775a2f5b3f
@@ -113,14 +113,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T00:43:02Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/0zwnqg01/lsu-112dg-fiche-technique-4921240345-fr.pdf?rnd=133924695103030000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-112dg-4fb0ff41e0%3Ad88291ce76a2f2acf0cd/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### fas-has-lsu-3d-step-file.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference fas-has-lsu-3d-step-file.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/5ych0mkj/fas-has-lsu-3d-step-file.zip?rnd=133929104986670000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-112dg-4fb0ff41e0%3Adc16ab7f81757263e1f5/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: dc16ab7f81757263e1f5674b6779069c03592d73cad76f76d5ac2dd54a4eb3f1
@@ -128,14 +128,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:52:12Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/5ych0mkj/fas-has-lsu-3d-step-file.zip?rnd=133929104986670000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-112dg-4fb0ff41e0%3Adc16ab7f81757263e1f5/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### lsu-112dg-选型手册-4921240118-中文.pdf
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference lsu-112dg-选型手册-4921240118-中文.pdf
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/cxubrn0y/lsu-112dg-选型手册-4921240118-中文.pdf?rnd=133924696430470000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-112dg-4fb0ff41e0%3Adadacc45c4e6af770064/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: dadacc45c4e6af770064a474882ec1c5bc1f10a5f35154565f138013502e8786
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:52:17Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/cxubrn0y/lsu-112dg-选型手册-4921240118-中文.pdf?rnd=133924696430470000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-lsu-112dg-4fb0ff41e0%3Adadacc45c4e6af770064/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

@@ -36,7 +36,7 @@ Use the manufacturer configuration named 800F AL01.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 800F AL01 ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 41.1 × 56.9 × 33.3 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AL01-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 41.1 × 56.9 × 33.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-al01-7dc6d098da%3Anhp-192057/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AL01-DXF-2D-CAD-Block.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-al01-7dc6d098da%3Anhp-192157/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800f-al01-7dc6d098da/nhp-192157)
 - Redistribution: unknown
 - Original SHA-256: ab3e4912b48866dfa883085b56d7d7b5090195b5612cfd111273ba953ad1d041
@@ -106,9 +106,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:54:21.340131+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AL01-DXF-2D-CAD-Block.dxf)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-al01-7dc6d098da%3Anhp-192157/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AL01-DXF-2D-CAD-Block.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-al01-7dc6d098da%3Anhp-192157/download?source=1)
 - Delivery: original; DXF; 464395 bytes
 - Delivery SHA-256: ab3e4912b48866dfa883085b56d7d7b5090195b5612cfd111273ba953ad1d041
 
@@ -116,7 +116,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AL01-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-al01-7dc6d098da%3Anhp-192057/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-800f-al01-7dc6d098da/nhp-192057)
 - Redistribution: unknown
 - Original SHA-256: a86432a68e7cd7cc655f3e315504a8451a9e284cd0c505366bb53b38945bbe71
@@ -125,9 +125,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:42:03.095191+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AL01-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-al01-7dc6d098da%3Anhp-192057/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10051/Allen-Bradley-800F-AL01-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-800f-al01-7dc6d098da%3Anhp-192057/download?source=1)
 - Delivery: original; ZIP; 153845 bytes
 - Delivery SHA-256: a86432a68e7cd7cc655f3e315504a8451a9e284cd0c505366bb53b38945bbe71
 

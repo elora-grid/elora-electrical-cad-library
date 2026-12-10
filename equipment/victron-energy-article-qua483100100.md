@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://www.victronenergy.com/upload/documents/Quattro-48V-10000VA-120V-%28stp%29.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-qua483100100%3Anative-caa16a666e2b8ff56126cd98-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-qua483100100/native-caa16a666e2b8ff56126cd98-step)
 - Redistribution: unknown
 - Original SHA-256: caa16a666e2b8ff56126cd98223a2365834f20c441b1a3fb5d1fe48fe9af30d0
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/quattro)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/Quattro-48V-10000VA-120V-%28stp%29.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-qua483100100%3Anative-caa16a666e2b8ff56126cd98-step/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/quattro)
 - Delivery: original; STEP; 26535838 bytes
 - Delivery SHA-256: caa16a666e2b8ff56126cd98223a2365834f20c441b1a3fb5d1fe48fe9af30d0
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://www.victronenergy.com/upload/documents/Quattro-48V-10000VA-120V.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-qua483100100%3Anative-48fa830f49da67701feaabb1-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-article-qua483100100/native-48fa830f49da67701feaabb1-pdf)
 - Redistribution: unknown
 - Original SHA-256: 48fa830f49da67701feaabb1b29f5a3ea77c916bc1d7bae862cbaa7428744b8c
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Victron Energy
 - [Hosting evidence](https://www.victronenergy.com/inverters-chargers/quattro)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/Quattro-48V-10000VA-120V.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-article-qua483100100%3Anative-48fa830f49da67701feaabb1-pdf/download?source=1)
 - [Rights evidence](https://www.victronenergy.com/inverters-chargers/quattro)
 - Delivery: original; PDF; 1079975 bytes
 - Delivery SHA-256: 48fa830f49da67701feaabb1b29f5a3ea77c916bc1d7bae862cbaa7428744b8c

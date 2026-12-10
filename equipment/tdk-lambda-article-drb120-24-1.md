@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/3doutline_iges/drb120_out_iges.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-drb120-24-1%3Anative-56235e30c06c70ae713bfc2f-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/tdk-lambda-article-drb120-24-1/native-56235e30c06c70ae713bfc2f-zip)
 - Redistribution: unknown
 - Original SHA-256: 56235e30c06c70ae713bfc2f36ee3252bab9653ac89822bf6be12c4a82e4ffd4
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: TDK-Lambda
 - [Hosting evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DRB120-24-1)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/3doutline_iges/drb120_out_iges.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-drb120-24-1%3Anative-56235e30c06c70ae713bfc2f-zip/download?source=1)
 - [Rights evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DRB120-24-1)
 - Delivery: original; ZIP; 9706713 bytes
 - Delivery SHA-256: 56235e30c06c70ae713bfc2f36ee3252bab9653ac89822bf6be12c4a82e4ffd4
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/2doutline_dxf/drb120-24-1_out_dxf.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-drb120-24-1%3Anative-b5bafcd3a3384f0811b954be-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/tdk-lambda-article-drb120-24-1/native-b5bafcd3a3384f0811b954be-zip)
 - Redistribution: unknown
 - Original SHA-256: b5bafcd3a3384f0811b954be0d0430fab1d4f06bfe682c64769e949da22cf7f4
@@ -142,7 +142,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: TDK-Lambda
 - [Hosting evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DRB120-24-1)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://product.tdk.com/system/files/dam/doc/product/power/switching-power/ac-dc-converter/2doutline_dxf/drb120-24-1_out_dxf.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/tdk-lambda-article-drb120-24-1%3Anative-b5bafcd3a3384f0811b954be-zip/download?source=1)
 - [Rights evidence](https://product.tdk.com/en/search/power/switching-power/ac-dc-converter/info?part_no=DRB120-24-1)
 - Delivery: original; ZIP; 480201 bytes
 - Delivery SHA-256: b5bafcd3a3384f0811b954be0d0430fab1d4f06bfe682c64769e949da22cf7f4

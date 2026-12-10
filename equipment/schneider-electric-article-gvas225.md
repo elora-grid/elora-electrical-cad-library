@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004110_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gvas225%3Anative-e4bd72cde80643bcc2cf5fc2-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-gvas225/native-e4bd72cde80643bcc2cf5fc2-zip)
 - Redistribution: unknown
 - Original SHA-256: e4bd72cde80643bcc2cf5fc208589c19380a37f00b1326756fa2ede8ca4a39ed
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/GVAS225/shunt-release-mx-tesys-deca-220240v-ac-50hz/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004110_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-gvas225%3Anative-e4bd72cde80643bcc2cf5fc2-zip/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/GVAS225/shunt-release-mx-tesys-deca-220240v-ac-50hz/)
 - Delivery: original; ZIP; 176365 bytes
 - Delivery SHA-256: e4bd72cde80643bcc2cf5fc208589c19380a37f00b1326756fa2ede8ca4a39ed

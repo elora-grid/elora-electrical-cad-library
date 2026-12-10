@@ -39,8 +39,8 @@ OT315E22C, OT400E22C, OT315E22CP, OT400E22CP, transfer switch, transfer switches
 
 - Manufacturer configuration: OT315E22C, OT400E22C, OT315E22CP, OT400E22CP, transfer switch, transfer switches ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OT315-400E22C ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OT315-400E22C.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 185 × 202.5 × 265 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OT315-400E22C.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315-400e22c-9dfb69cd75%3Aabb-1e7d46e74c7e8ec87064/download?source=1))
+- Source-model envelope: 185 × 202.5 × 265 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315-400e22c-9dfb69cd75%3Aabb-1e7d46e74c7e8ec87064/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315-400e22c-9dfb69cd75%3Aabb-1e7d46e74c7e8ec87064/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ot315-400e22c-9dfb69cd75/abb-1e7d46e74c7e8ec87064)
 - Redistribution: unknown
 - Original SHA-256: b80b0045344b4500af7cfeb47362ccfe1ba0bc174307ff29f3db3819a551efeb
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OT315-400E22C.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ot315-400e22c-9dfb69cd75%3Aabb-1e7d46e74c7e8ec87064/download?source=1)
 - Delivery: source-bundle; ZIP; 273786 bytes
 - Delivery SHA-256: ebf19a116b3031b230c559b095943e8689f7742a707bb66f5f20ca142181db4d
 

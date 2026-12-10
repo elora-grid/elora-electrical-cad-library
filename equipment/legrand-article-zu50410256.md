@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://assets.legrand.com/pim/DOCUMENT/cm222600_0308a0310a.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-zu50410256%3Anative-d74334d9497744d97824421e-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-zu50410256/native-d74334d9497744d97824421e-pdf)
 - Redistribution: unknown
 - Original SHA-256: d74334d9497744d97824421e750c80b227f39668a3978dc3887acb129c4d6b1d
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/element-droit-canalisation-electrique-prefabriquee-mr-800a-5-fenetres)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/DOCUMENT/cm222600_0308a0310a.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-zu50410256%3Anative-d74334d9497744d97824421e-pdf/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/element-droit-canalisation-electrique-prefabriquee-mr-800a-5-fenetres)
 - Delivery: original; PDF; 569370 bytes
 - Delivery SHA-256: d74334d9497744d97824421e750c80b227f39668a3978dc3887acb129c4d6b1d

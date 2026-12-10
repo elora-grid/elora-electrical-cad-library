@@ -36,9 +36,9 @@ Use the manufacturer configuration named Photo-electric sensors OsiSense XU, acc
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Photo-electric sensors OsiSense XU, accessories, reflective adhesive tape non polarised 50X10mm ([source](https://www.se.com/us/en/download/document/MCADID0005948_3D-CAD/))
-- Source document: MCADID0005948\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=mcadid0005948_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005948_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0005948\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0005948_3D-simplified.stp&p_Doc_Ref=MCADID0005948_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 10 × 1 × 50 mm ([source](https://download.se.com/files?p_File_Name=MCADID0005948_3D-simplified.stp&p_Doc_Ref=MCADID0005948_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0005948\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-photo-electric-sensors-osisense-xu-accessories-reflective-adhesive-tape-non-polarised-f9b5143a0e%3Ase-f37cf6de232dd2a13bd1/download?source=1))
+- Source document: MCADID0005948\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-photo-electric-sensors-osisense-xu-accessories-reflective-adhesive-tape-non-polarised-f9b5143a0e%3Ase-0cf2e2d794eb5993b70b/download?source=1))
+- Source-model envelope: 10 × 1 × 50 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-photo-electric-sensors-osisense-xu-accessories-reflective-adhesive-tape-non-polarised-f9b5143a0e%3Ase-0cf2e2d794eb5993b70b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0005948_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=mcadid0005948_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005948_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-photo-electric-sensors-osisense-xu-accessories-reflective-adhesive-tape-non-polarised-f9b5143a0e%3Ase-f37cf6de232dd2a13bd1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-photo-electric-sensors-osisense-xu-accessories-reflective-adhesive-tape-non-polarised-f9b5143a0e/se-f37cf6de232dd2a13bd1)
 - Redistribution: unknown
 - Original SHA-256: a548eae840733ff170b7a2c314214f57a3b77f1f5324cb44bf2b129c88d5ffff
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005948_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=mcadid0005948_3d-simplified_2D-front.dxf&p_Doc_Ref=MCADID0005948_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-photo-electric-sensors-osisense-xu-accessories-reflective-adhesive-tape-non-polarised-f9b5143a0e%3Ase-f37cf6de232dd2a13bd1/download?source=1)
 - Delivery: original; DXF; 12847 bytes
 - Delivery SHA-256: a548eae840733ff170b7a2c314214f57a3b77f1f5324cb44bf2b129c88d5ffff
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0005948_3D-simplified.stp&p_Doc_Ref=MCADID0005948_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-photo-electric-sensors-osisense-xu-accessories-reflective-adhesive-tape-non-polarised-f9b5143a0e%3Ase-0cf2e2d794eb5993b70b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-photo-electric-sensors-osisense-xu-accessories-reflective-adhesive-tape-non-polarised-f9b5143a0e/se-0cf2e2d794eb5993b70b)
 - Redistribution: unknown
 - Original SHA-256: d9035e0803e6980f4e84d8d662abd4588bbd23b833e3450a61543b85c94d2c8d
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0005948_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0005948_3D-simplified.stp&p_Doc_Ref=MCADID0005948_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-photo-electric-sensors-osisense-xu-accessories-reflective-adhesive-tape-non-polarised-f9b5143a0e%3Ase-0cf2e2d794eb5993b70b/download?source=1)
 - Delivery: original; STEP; 9254 bytes
 - Delivery SHA-256: d9035e0803e6980f4e84d8d662abd4588bbd23b833e3450a61543b85c94d2c8d
 

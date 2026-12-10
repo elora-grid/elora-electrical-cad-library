@@ -37,9 +37,9 @@ Use the manufacturer configuration named PowerPact - BDA140903.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PowerPact - BDA140903 ([source](https://www.se.com/us/en/download/document/MCADPP0003251_3D-CAD/))
-- Source document: MCADPP0003251\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003251_2D-front.dxf&p_Doc_Ref=MCADPP0003251_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPP0003251\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPP0003251_3D-simplified.stp&p_Doc_Ref=MCADPP0003251_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 37.9 × 138.8 × 246.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPP0003251_3D-simplified.stp&p_Doc_Ref=MCADPP0003251_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPP0003251\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-bda140903-7c31d6bc20%3Ase-edd702ecf6fa498a0bfa/download?source=1))
+- Source document: MCADPP0003251\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-bda140903-7c31d6bc20%3Ase-f5e46ea1e5d9e57f4029/download?source=1))
+- Source-model envelope: 37.9 × 138.8 × 246.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-bda140903-7c31d6bc20%3Ase-f5e46ea1e5d9e57f4029/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPP0003251_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003251_2D-front.dxf&p_Doc_Ref=MCADPP0003251_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-bda140903-7c31d6bc20%3Ase-edd702ecf6fa498a0bfa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-bda140903-7c31d6bc20/se-edd702ecf6fa498a0bfa)
 - Redistribution: unknown
 - Original SHA-256: d1301b220ddfc9c35256eb6a559ab1de30459b6a28da7659fa0de873432494b7
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003251_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003251_2D-front.dxf&p_Doc_Ref=MCADPP0003251_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-bda140903-7c31d6bc20%3Ase-edd702ecf6fa498a0bfa/download?source=1)
 - Delivery: original; DXF; 45760 bytes
 - Delivery SHA-256: d1301b220ddfc9c35256eb6a559ab1de30459b6a28da7659fa0de873432494b7
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0003251_3D-simplified.stp&p_Doc_Ref=MCADPP0003251_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-bda140903-7c31d6bc20%3Ase-f5e46ea1e5d9e57f4029/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-powerpact-bda140903-7c31d6bc20/se-f5e46ea1e5d9e57f4029)
 - Redistribution: unknown
 - Original SHA-256: 5d79df5c3702a75568ecf215e2bca909e57de85f993f2fc5851cbeea0f5ce097
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPP0003251_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0003251_3D-simplified.stp&p_Doc_Ref=MCADPP0003251_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-powerpact-bda140903-7c31d6bc20%3Ase-f5e46ea1e5d9e57f4029/download?source=1)
 - Delivery: source-bundle; ZIP; 238061 bytes
 - Delivery SHA-256: 14f5a8e02c36ef4bc947c715313ed7c117fe93095583bd158cae36dc40218cdc
 

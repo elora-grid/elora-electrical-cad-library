@@ -36,8 +36,8 @@ Use the manufacturer configuration named Harmony, Solid state relay, 50 A, panel
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Harmony, Solid state relay, 50 A, panel mount, zero voltage switching, input 180…280 V AC, output 48…530 V AC ([source](https://www.se.com/us/en/download/document/SSP3A250P7-3dCAD/))
-- Source document: SSP3A250P7-3dCAD; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=SSP3A250P7-3dCAD&p_enDocType=CAD))
-- Source-model envelope: 103.9 × 79.7 × 35.4 mm ([source](https://download.se.com/files?p_Doc_Ref=SSP3A250P7-3dCAD&p_enDocType=CAD))
+- Source document: SSP3A250P7-3dCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-panel-mount-zero-voltage-switching-input-180-280-v-ac-o-5f2ebc696f%3Ase-33b5bc37615f0986595b/download?source=1))
+- Source-model envelope: 103.9 × 79.7 × 35.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-panel-mount-zero-voltage-switching-input-180-280-v-ac-o-5f2ebc696f%3Ase-33b5bc37615f0986595b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SSP3A250P7-3dCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=SSP3A250P7-3dCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-panel-mount-zero-voltage-switching-input-180-280-v-ac-o-5f2ebc696f%3Ase-33b5bc37615f0986595b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-harmony-solid-state-relay-50-a-panel-mount-zero-voltage-switching-input-180-280-v-ac-o-5f2ebc696f/se-33b5bc37615f0986595b)
 - Redistribution: unknown
 - Original SHA-256: efccdf99092702d1302282883364490be5c7a3740da53f956cae2b2d6069eed7
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SSP3A250P7-3dCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=SSP3A250P7-3dCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-harmony-solid-state-relay-50-a-panel-mount-zero-voltage-switching-input-180-280-v-ac-o-5f2ebc696f%3Ase-33b5bc37615f0986595b/download?source=1)
 - Delivery: source-bundle; ZIP; 438873 bytes
 - Delivery SHA-256: 61e28219c46d4e59bbd22dc715923d0a75fa386ebfd39839f3f27a8e1e1795d7
 

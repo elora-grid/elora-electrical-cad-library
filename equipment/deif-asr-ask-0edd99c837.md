@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference asr-3d-pdfs.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/v10pph0x/asr-3d-pdfs.zip?rnd=133631019771930000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-asr-ask-0edd99c837%3Ae37b359afd579f01aa38/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: e37b359afd579f01aa38b649eb28024ee06e6a153a79a03f861a7927cf2a1967
@@ -96,14 +96,14 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:09Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/v10pph0x/asr-3d-pdfs.zip?rnd=133631019771930000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-asr-ask-0edd99c837%3Ae37b359afd579f01aa38/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 ### asr-3d-step-files.zip
 
 - Format: ZIP
 - Purpose: Manufacturer drawing reference asr-3d-step-files.zip
-- [Official source](https://deif-cdn-umbraco.azureedge.net/media/lkohvkrh/asr-3d-step-files.zip?rnd=133631020895700000&v=9)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/deif-asr-ask-0edd99c837%3A50bf2402cd9ec4ee7c20/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 50bf2402cd9ec4ee7c2047444b55931aee4767cb733730f76903043c878e67a8
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Revision: Not recorded
 - Retrieved: 2026-11-04T01:51:26Z
 - Rights review: The DEIF terms apply across its group websites and require written permission for public copying, republication, uploading and distribution.
-- [Rights evidence](https://deif-cdn-umbraco.azureedge.net/media/lkohvkrh/asr-3d-step-files.zip?rnd=133631020895700000&v=9)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/deif-asr-ask-0edd99c837%3A50bf2402cd9ec4ee7c20/download?source=1)
 - [Rights evidence](https://www.deif.com/terms-of-use/)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

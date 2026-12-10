@@ -38,9 +38,9 @@ Use the manufacturer configuration named Masterpact MTZ - 4P vertical connection
 
 - Manufacturer drawing identity: Masterpact MTZ - 4P vertical connection adapters - spare part ([source](https://www.se.com/us/en/download/document/MCADPD0005066_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0005066_3D-CAD/))
-- Source document: MCADPD0005066\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005066_2D-front.dxf&p_Doc_Ref=MCADPD0005066_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005066\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005066_3D-simplified.stp&p_Doc_Ref=MCADPD0005066_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 89 × 101 × 254.3 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005066_3D-simplified.stp&p_Doc_Ref=MCADPD0005066_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005066\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-4p-vertical-connection-adapters-spare-part-11a7dd1d55%3Ase-98e57e2140d4cb2555d1/download?source=1))
+- Source document: MCADPD0005066\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-4p-vertical-connection-adapters-spare-part-11a7dd1d55%3Ase-8bb946253198ab1812dc/download?source=1))
+- Source-model envelope: 89 × 101 × 254.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-4p-vertical-connection-adapters-spare-part-11a7dd1d55%3Ase-8bb946253198ab1812dc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005066_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005066_2D-front.dxf&p_Doc_Ref=MCADPD0005066_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-4p-vertical-connection-adapters-spare-part-11a7dd1d55%3Ase-98e57e2140d4cb2555d1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-4p-vertical-connection-adapters-spare-part-11a7dd1d55/se-98e57e2140d4cb2555d1)
 - Redistribution: unknown
 - Original SHA-256: 0436d00858c26637bb89402de90228dfd29d01e0567b78f9b2f238c42dc6ccae
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005066_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005066_2D-front.dxf&p_Doc_Ref=MCADPD0005066_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-4p-vertical-connection-adapters-spare-part-11a7dd1d55%3Ase-98e57e2140d4cb2555d1/download?source=1)
 - Delivery: original; DXF; 14331 bytes
 - Delivery SHA-256: 0436d00858c26637bb89402de90228dfd29d01e0567b78f9b2f238c42dc6ccae
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005066_3D-simplified.stp&p_Doc_Ref=MCADPD0005066_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-4p-vertical-connection-adapters-spare-part-11a7dd1d55%3Ase-8bb946253198ab1812dc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-masterpact-mtz-4p-vertical-connection-adapters-spare-part-11a7dd1d55/se-8bb946253198ab1812dc)
 - Redistribution: unknown
 - Original SHA-256: 75029bfb5d4370fce2a6cb72244b44239d6a5bb48f8e11b6ce4a5357e6224089
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005066_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005066_3D-simplified.stp&p_Doc_Ref=MCADPD0005066_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-masterpact-mtz-4p-vertical-connection-adapters-spare-part-11a7dd1d55%3Ase-8bb946253198ab1812dc/download?source=1)
 - Delivery: original; STEP; 55984 bytes
 - Delivery SHA-256: 75029bfb5d4370fce2a6cb72244b44239d6a5bb48f8e11b6ce4a5357e6224089
 

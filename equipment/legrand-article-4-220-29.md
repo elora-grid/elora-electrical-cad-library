@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://assets.legrand.com/pim/DOCUMENT/cm222600_0387a0389a.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-4-220-29%3Anative-fd1c817d3535875a8ed4a717-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-4-220-29/native-fd1c817d3535875a8ed4a717-pdf)
 - Redistribution: unknown
 - Original SHA-256: fd1c817d3535875a8ed4a7175e08de1b05af5c97636e2082c96f0f8b39d3717c
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-70ka-400v-3p-320a)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/DOCUMENT/cm222600_0387a0389a.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-4-220-29%3Anative-fd1c817d3535875a8ed4a717-pdf/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-70ka-400v-3p-320a)
 - Delivery: original; PDF; 238427 bytes
 - Delivery SHA-256: fd1c817d3535875a8ed4a7175e08de1b05af5c97636e2082c96f0f8b39d3717c

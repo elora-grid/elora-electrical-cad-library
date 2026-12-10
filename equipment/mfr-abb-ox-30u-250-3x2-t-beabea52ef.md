@@ -38,8 +38,8 @@ Automatic Transfer Switches TruONE, OX\_30U-250\_3X2\_T\_, stp-file, 3D
 
 - Manufacturer configuration: Automatic Transfer Switches TruONE, OX\_30U-250\_3X2\_T\_, stp-file, 3D ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X2_T_&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OX 30U-250 3X2 T ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X2_T_&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OX\_30U-250\_3X2\_T\_; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X2_T_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 304.5 × 181.2 × 329.7 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X2_T_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OX\_30U-250\_3X2\_T\_; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-30u-250-3x2-t-beabea52ef%3Aabb-c0c9cc65d7eded266504/download?source=1))
+- Source-model envelope: 304.5 × 181.2 × 329.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-30u-250-3x2-t-beabea52ef%3Aabb-c0c9cc65d7eded266504/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X2_T_&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X2_T_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-30u-250-3x2-t-beabea52ef%3Aabb-c0c9cc65d7eded266504/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ox-30u-250-3x2-t-beabea52ef/abb-c0c9cc65d7eded266504)
 - Redistribution: unknown
 - Original SHA-256: 967b1acecd26ad4bb2b6efec8e86ab1ca6a4925563f6f9fc1020ffe1b5ceddd2
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X2_T_&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X2_T_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ox-30u-250-3x2-t-beabea52ef%3Aabb-c0c9cc65d7eded266504/download?source=1)
 - Delivery: source-bundle; ZIP; 599710 bytes
 - Delivery SHA-256: 9c22b18d682cba966eab896ea22275366664ea59fb008b9ea216921a0b621c89
 

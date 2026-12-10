@@ -36,9 +36,9 @@ Use the manufacturer configuration named XB4BD\_\_ selector switch 3D.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: XB4BD\_\_ selector switch 3D ([source](https://www.se.com/us/en/download/document/XB4BD__3DCAD/))
-- Source document: XB4BD\_\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XB4BD___2D-front.dxf&p_Doc_Ref=XB4BD__3DCAD&p_enDocType=CAD))
-- Source document: XB4BD\_\_3DCAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=XB4BD__3DCAD.stp&p_Doc_Ref=XB4BD__3DCAD&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 46.2 × 70 mm ([source](https://download.se.com/files?p_File_Name=XB4BD__3DCAD.stp&p_Doc_Ref=XB4BD__3DCAD&p_enDocType=CAD))
+- Source document: XB4BD\_\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bd-selector-switch-3d-c28fbc2e45%3Ase-ea23bcb5dc1406490f5f/download?source=1))
+- Source document: XB4BD\_\_3DCAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bd-selector-switch-3d-c28fbc2e45%3Ase-452b1e35f2b412bd43a5/download?source=1))
+- Source-model envelope: 29.9 × 46.2 × 70 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bd-selector-switch-3d-c28fbc2e45%3Ase-452b1e35f2b412bd43a5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/XB4BD__3DCAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=XB4BD___2D-front.dxf&p_Doc_Ref=XB4BD__3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bd-selector-switch-3d-c28fbc2e45%3Ase-ea23bcb5dc1406490f5f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xb4bd-selector-switch-3d-c28fbc2e45/se-ea23bcb5dc1406490f5f)
 - Redistribution: unknown
 - Original SHA-256: e0280ca6c0e33032c39d7d8ffcb8f22405a2c1047af150aa537d0f3a567d2ab1
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB4BD__3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XB4BD___2D-front.dxf&p_Doc_Ref=XB4BD__3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bd-selector-switch-3d-c28fbc2e45%3Ase-ea23bcb5dc1406490f5f/download?source=1)
 - Delivery: original; DXF; 102518 bytes
 - Delivery SHA-256: e0280ca6c0e33032c39d7d8ffcb8f22405a2c1047af150aa537d0f3a567d2ab1
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=XB4BD__3DCAD.stp&p_Doc_Ref=XB4BD__3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bd-selector-switch-3d-c28fbc2e45%3Ase-452b1e35f2b412bd43a5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-xb4bd-selector-switch-3d-c28fbc2e45/se-452b1e35f2b412bd43a5)
 - Redistribution: unknown
 - Original SHA-256: 424ab0630d204301acfff7832773ca61a2f4d89347fe768586337f7265c6b349
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/XB4BD__3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=XB4BD__3DCAD.stp&p_Doc_Ref=XB4BD__3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-xb4bd-selector-switch-3d-c28fbc2e45%3Ase-452b1e35f2b412bd43a5/download?source=1)
 - Delivery: source-bundle; ZIP; 505550 bytes
 - Delivery SHA-256: c4cf8b16bc6672a434575ab4c5d44810661752036392b586f5ce5cde1cd62410
 

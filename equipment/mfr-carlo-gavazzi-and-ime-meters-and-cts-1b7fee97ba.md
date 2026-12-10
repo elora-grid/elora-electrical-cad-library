@@ -82,7 +82,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Carlo-Gavazzi-and-IME-Meters-and-CTs-CAD-Files-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-carlo-gavazzi-and-ime-meters-and-cts-1b7fee97ba%3Anative-43a3388ec1a4a830a9e81108-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-carlo-gavazzi-and-ime-meters-and-cts-1b7fee97ba/native-43a3388ec1a4a830a9e81108-zip)
 - Redistribution: unknown
 - Original SHA-256: 43a3388ec1a4a830a9e81108aa2ce5911d14262faa7683a2615219db9ef854f0
@@ -91,9 +91,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Carlo Gavazzi
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Carlo-Gavazzi-and-IME-Meters-and-CTs-CAD-Files-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-carlo-gavazzi-and-ime-meters-and-cts-1b7fee97ba%3Anative-43a3388ec1a4a830a9e81108-zip/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10028/Carlo-Gavazzi-and-IME-Meters-and-CTs-CAD-Files-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-carlo-gavazzi-and-ime-meters-and-cts-1b7fee97ba%3Anative-43a3388ec1a4a830a9e81108-zip/download?source=1)
 - Delivery: original; ZIP; 4869730 bytes
 - Delivery SHA-256: 43a3388ec1a4a830a9e81108aa2ce5911d14262faa7683a2615219db9ef854f0
 

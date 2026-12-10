@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307804.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a45-a50-a75-wb75-a-9f3d916e8f%3Anative-f849fb0f9653df255a073d49-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-contactors-a45-a50-a75-wb75-a-9f3d916e8f/native-f849fb0f9653df255a073d49-dxf)
 - Redistribution: unknown
 - Original SHA-256: f849fb0f9653df255a073d49a5ed8ecc8a4551bfc7eb93bc376ccce05556e1f3
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307804.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a45-a50-a75-wb75-a-9f3d916e8f%3Anative-f849fb0f9653df255a073d49-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307804.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-contactors-a45-a50-a75-wb75-a-9f3d916e8f%3Anative-f849fb0f9653df255a073d49-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 109707 bytes
 - Delivery SHA-256: 5cb5e44d767dc411a29065caea77c8bf0d8cd3e0dd58a380b4251674dbd049b7
 

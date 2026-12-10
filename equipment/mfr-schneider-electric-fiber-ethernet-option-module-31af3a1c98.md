@@ -36,9 +36,9 @@ Use the manufacturer configuration named Fiber-Ethernet Option Module.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Fiber-Ethernet Option Module ([source](https://www.se.com/us/en/download/document/METSEPMFIBER_3D-CAD/))
-- Source document: METSEPMFIBER\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEPMFIBER_2D-front.dxf&p_Doc_Ref=METSEPMFIBER_3D-CAD&p_enDocType=CAD))
-- Source document: METSEPMFIBER\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=METSEPMFIBER_3D-SIMPLIFIED.stp&p_Doc_Ref=METSEPMFIBER_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 28.4 × 100.2 × 90.8 mm ([source](https://download.se.com/files?p_File_Name=METSEPMFIBER_3D-SIMPLIFIED.stp&p_Doc_Ref=METSEPMFIBER_3D-CAD&p_enDocType=CAD))
+- Source document: METSEPMFIBER\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fiber-ethernet-option-module-31af3a1c98%3Ase-4036e30949f05e4477f0/download?source=1))
+- Source document: METSEPMFIBER\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fiber-ethernet-option-module-31af3a1c98%3Ase-9825262cce2e5b1d0565/download?source=1))
+- Source-model envelope: 28.4 × 100.2 × 90.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fiber-ethernet-option-module-31af3a1c98%3Ase-9825262cce2e5b1d0565/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/METSEPMFIBER_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEPMFIBER_2D-front.dxf&p_Doc_Ref=METSEPMFIBER_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fiber-ethernet-option-module-31af3a1c98%3Ase-4036e30949f05e4477f0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fiber-ethernet-option-module-31af3a1c98/se-4036e30949f05e4477f0)
 - Redistribution: unknown
 - Original SHA-256: 10fa7db14646268777adef79c4e8d9fc425771043ba48e48fafc3b97651d1224
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEPMFIBER_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEPMFIBER_2D-front.dxf&p_Doc_Ref=METSEPMFIBER_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fiber-ethernet-option-module-31af3a1c98%3Ase-4036e30949f05e4477f0/download?source=1)
 - Delivery: original; DXF; 24668 bytes
 - Delivery SHA-256: 10fa7db14646268777adef79c4e8d9fc425771043ba48e48fafc3b97651d1224
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=METSEPMFIBER_3D-SIMPLIFIED.stp&p_Doc_Ref=METSEPMFIBER_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fiber-ethernet-option-module-31af3a1c98%3Ase-9825262cce2e5b1d0565/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-fiber-ethernet-option-module-31af3a1c98/se-9825262cce2e5b1d0565)
 - Redistribution: unknown
 - Original SHA-256: 2b168710cba5d086483fa2e4a37163a02a186c345897ad3764bf3edeaa418417
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/METSEPMFIBER_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=METSEPMFIBER_3D-SIMPLIFIED.stp&p_Doc_Ref=METSEPMFIBER_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-fiber-ethernet-option-module-31af3a1c98%3Ase-9825262cce2e5b1d0565/download?source=1)
 - Delivery: source-bundle; ZIP; 116932 bytes
 - Delivery SHA-256: 9f2c0606b4cdc2b2cfd173968a019b192fe6af967f6bf9af8ec6bde8ca7be8ba
 

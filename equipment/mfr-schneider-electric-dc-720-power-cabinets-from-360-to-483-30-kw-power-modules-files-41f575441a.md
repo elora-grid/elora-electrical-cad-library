@@ -36,9 +36,9 @@ Use the manufacturer configuration named DC 720 Power cabinets, from 360 to 483 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: DC 720 Power cabinets, from 360 to 483 - 30 kW Power Modules files ([source](https://www.se.com/us/en/download/document/SB115207_3D-simplified/))
-- Source document: SB115207\_3D-simplified; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115207_2D-front.dxf&p_Doc_Ref=SB115207_3D-simplified&p_enDocType=CAD))
-- Source document: SB115207\_3D-simplified; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115207_3D-simplified.stp&p_Doc_Ref=SB115207_3D-simplified&p_enDocType=CAD))
-- Source-model envelope: 1541 × 2205.9 × 1219.3 mm ([source](https://download.se.com/files?p_File_Name=SB115207_3D-simplified.stp&p_Doc_Ref=SB115207_3D-simplified&p_enDocType=CAD))
+- Source document: SB115207\_3D-simplified; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-power-cabinets-from-360-to-483-30-kw-power-modules-files-41f575441a%3Ase-f47126aed9863ddb2a4e/download?source=1))
+- Source document: SB115207\_3D-simplified; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-power-cabinets-from-360-to-483-30-kw-power-modules-files-41f575441a%3Ase-de1300eda76efbe559f7/download?source=1))
+- Source-model envelope: 1541 × 2205.9 × 1219.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-power-cabinets-from-360-to-483-30-kw-power-modules-files-41f575441a%3Ase-de1300eda76efbe559f7/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115207_3D-simplified/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115207_2D-front.dxf&p_Doc_Ref=SB115207_3D-simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-power-cabinets-from-360-to-483-30-kw-power-modules-files-41f575441a%3Ase-f47126aed9863ddb2a4e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dc-720-power-cabinets-from-360-to-483-30-kw-power-modules-files-41f575441a/se-f47126aed9863ddb2a4e)
 - Redistribution: unknown
 - Original SHA-256: 350a9d26edf5368542345376653d519b995dd16953daeb3f25df5151d546ec4e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115207_3D-simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115207_2D-front.dxf&p_Doc_Ref=SB115207_3D-simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-power-cabinets-from-360-to-483-30-kw-power-modules-files-41f575441a%3Ase-f47126aed9863ddb2a4e/download?source=1)
 - Delivery: source-bundle; ZIP; 25208 bytes
 - Delivery SHA-256: 11680e4efde33b683198b58307e810a4dca0c131c847d8b1363dfee4f089c8d4
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115207_3D-simplified.stp&p_Doc_Ref=SB115207_3D-simplified&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-power-cabinets-from-360-to-483-30-kw-power-modules-files-41f575441a%3Ase-de1300eda76efbe559f7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-dc-720-power-cabinets-from-360-to-483-30-kw-power-modules-files-41f575441a/se-de1300eda76efbe559f7)
 - Redistribution: unknown
 - Original SHA-256: 6a0d7a58da045cf77a4ee39572787b7ce8707e214db8e48d5aa9383668ced849
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115207_3D-simplified/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115207_3D-simplified.stp&p_Doc_Ref=SB115207_3D-simplified&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-dc-720-power-cabinets-from-360-to-483-30-kw-power-modules-files-41f575441a%3Ase-de1300eda76efbe559f7/download?source=1)
 - Delivery: source-bundle; ZIP; 453994 bytes
 - Delivery SHA-256: 1aa069086a970358ce04118f952b60f679e4bc6b566ae6e701b5e35bf715c483
 

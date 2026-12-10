@@ -44,33 +44,33 @@ The supplied configuration is “37LYN339\_17.89”. Keep those frame, mounting 
 - Source configurations grouped on this page: 37LYN339\_17.89; 37LYN339\_20.51; 37LYN339\_19.01; 37LYN339: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Manufacturer reference: 37LYN339\_17.89; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Model envelope: 37LYN339\_17.89.step: 453.1 × 311.7 × 330.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Motor drawing designation (37LYN339): HOR 213-5T TEFC M, BALDOR INT SHAFT GND ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339\_20.51; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B))
-- Model envelope: 37LYN339\_20.51.step: 519.8 × 311.7 × 330.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339\_17.89; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339\_19.01; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339\_20.51; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339\_17.89; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339\_17.89; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339\_20.51; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339\_20.51; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339\_19.01; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339\_19.01; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
-- Manufacturer reference: 37LYN339\_19.01; 37LYN339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
-- Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
+- Model envelope: 37LYN339\_17.89.step: 453.1 × 311.7 × 330.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A8510f56a9420200acae4/download?source=1))
+- Motor drawing designation (37LYN339): HOR 213-5T TEFC M, BALDOR INT SHAFT GND ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A5a42d79b3f232efc09f2/download?source=1))
+- Manufacturer reference: 37LYN339\_20.51; 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A251afe395d5d9543062f/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A251afe395d5d9543062f/download?source=1))
+- Model envelope: 37LYN339\_20.51.step: 519.8 × 311.7 × 330.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A3c8a49bc64d420108462/download?source=1))
+- Manufacturer reference: 37LYN339\_17.89; 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A8510f56a9420200acae4/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A8510f56a9420200acae4/download?source=1))
+- Manufacturer reference: 37LYN339\_19.01; 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Aa356457da3dc9adcfade/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Aa356457da3dc9adcfade/download?source=1))
+- Manufacturer reference: 37LYN339\_20.51; 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A3c8a49bc64d420108462/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A3c8a49bc64d420108462/download?source=1))
+- Manufacturer reference: 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A5a42d79b3f232efc09f2/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A5a42d79b3f232efc09f2/download?source=1))
+- Manufacturer reference: 37LYN339\_17.89; 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ae6a80e90ba8f95f319ae/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ae6a80e90ba8f95f319ae/download?source=1))
+- Manufacturer reference: 37LYN339\_17.89; 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A28534e9176f50e6b5c14/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A28534e9176f50e6b5c14/download?source=1))
+- Manufacturer reference: 37LYN339\_20.51; 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A90485a1063e9aeaf6883/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A90485a1063e9aeaf6883/download?source=1))
+- Manufacturer reference: 37LYN339\_20.51; 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A81e1835816bace22beec/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A81e1835816bace22beec/download?source=1))
+- Manufacturer reference: 37LYN339\_19.01; 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ac9c20b5b3a66e4f5328c/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ac9c20b5b3a66e4f5328c/download?source=1))
+- Manufacturer reference: 37LYN339\_19.01; 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A072a07f85426b2a5c40b/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A072a07f85426b2a5c40b/download?source=1))
+- Manufacturer reference: 37LYN339\_19.01; 37LYN339 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ae799bb66c5f4b2504c6d/download?source=1))
+- Document revision: B ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ae799bb66c5f4b2504c6d/download?source=1))
 
 ## What the equipment does
 
@@ -158,7 +158,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 37LYN339
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A5a42d79b3f232efc09f2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/5a42d79b3f232efc09f2)
 - Redistribution: unknown
 - Original SHA-256: 5a42d79b3f232efc09f22b00e269e1f20387da28dddfcb11850c43e59a2f6cb5
@@ -167,9 +167,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:31:43Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A5a42d79b3f232efc09f2/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A5a42d79b3f232efc09f2/download?source=1)
 - Delivery: original; PDF; 119614 bytes
 - Delivery SHA-256: 5a42d79b3f232efc09f22b00e269e1f20387da28dddfcb11850c43e59a2f6cb5
 
@@ -177,7 +177,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYN339\_17.89
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A8510f56a9420200acae4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/8510f56a9420200acae4)
 - Redistribution: unknown
 - Original SHA-256: 8510f56a9420200acae4003e14902a21a7298f18f4835e22d75436248c7dfbda
@@ -186,9 +186,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A8510f56a9420200acae4/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A8510f56a9420200acae4/download?source=1)
 - Delivery: original; STEP; 7280688 bytes
 - Delivery SHA-256: 8510f56a9420200acae4003e14902a21a7298f18f4835e22d75436248c7dfbda
 
@@ -196,7 +196,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 37LYN339\_20.51
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A251afe395d5d9543062f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/251afe395d5d9543062f)
 - Redistribution: unknown
 - Original SHA-256: 251afe395d5d9543062f67a7bf61ff3bf351be5d8c0f2795d3e7677717357a0b
@@ -205,9 +205,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:02:57Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A251afe395d5d9543062f/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A251afe395d5d9543062f/download?source=1)
 - Delivery: original; DXF; 1948472 bytes
 - Delivery SHA-256: 251afe395d5d9543062f67a7bf61ff3bf351be5d8c0f2795d3e7677717357a0b
 
@@ -215,7 +215,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 37LYN339\_20.51
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A3c8a49bc64d420108462/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/3c8a49bc64d420108462)
 - Redistribution: unknown
 - Original SHA-256: 3c8a49bc64d420108462ed39ca43ce993048be85a6697c006abc7ba2eaabce51
@@ -224,9 +224,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:09:34Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A3c8a49bc64d420108462/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A3c8a49bc64d420108462/download?source=1)
 - Delivery: original; STEP; 7279854 bytes
 - Delivery SHA-256: 3c8a49bc64d420108462ed39ca43ce993048be85a6697c006abc7ba2eaabce51
 
@@ -234,7 +234,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer drawing reference 37LYN339\_19.01
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Aa356457da3dc9adcfade/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/a356457da3dc9adcfade)
 - Redistribution: unknown
 - Original SHA-256: a356457da3dc9adcfade758929bf83c7f1e1d702068a2f79e2ec16a7d8a5ed13
@@ -243,9 +243,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:59:13Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Aa356457da3dc9adcfade/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Aa356457da3dc9adcfade/download?source=1)
 - Delivery: original; DWG; 514402 bytes
 - Delivery SHA-256: a356457da3dc9adcfade758929bf83c7f1e1d702068a2f79e2ec16a7d8a5ed13
 
@@ -253,7 +253,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 37LYN339\_17.89
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ae6a80e90ba8f95f319ae/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/e6a80e90ba8f95f319ae)
 - Redistribution: unknown
 - Original SHA-256: e6a80e90ba8f95f319ae051a0dd9bb4690389d4fafe8e8fdd87a0e229a602e4a
@@ -262,9 +262,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:07:51Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ae6a80e90ba8f95f319ae/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ae6a80e90ba8f95f319ae/download?source=1)
 - Delivery: original; SAT; 5717715 bytes
 - Delivery SHA-256: e6a80e90ba8f95f319ae051a0dd9bb4690389d4fafe8e8fdd87a0e229a602e4a
 
@@ -272,7 +272,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYN339\_17.89
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A28534e9176f50e6b5c14/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/28534e9176f50e6b5c14)
 - Redistribution: unknown
 - Original SHA-256: 28534e9176f50e6b5c1439bba664348a584e0c0ce1b3a89df9d92a7239e4e502
@@ -281,9 +281,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:44Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A28534e9176f50e6b5c14/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_17.89&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A28534e9176f50e6b5c14/download?source=1)
 - Delivery: original; SLDPRT; 3057152 bytes
 - Delivery SHA-256: 28534e9176f50e6b5c1439bba664348a584e0c0ce1b3a89df9d92a7239e4e502
 
@@ -291,7 +291,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 37LYN339\_20.51
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A90485a1063e9aeaf6883/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/90485a1063e9aeaf6883)
 - Redistribution: unknown
 - Original SHA-256: 90485a1063e9aeaf688399f1ac746411953ce9de9e62f551db9fe45bd4ba56af
@@ -300,9 +300,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:07:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A90485a1063e9aeaf6883/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A90485a1063e9aeaf6883/download?source=1)
 - Delivery: original; SAT; 5698488 bytes
 - Delivery SHA-256: 90485a1063e9aeaf688399f1ac746411953ce9de9e62f551db9fe45bd4ba56af
 
@@ -310,7 +310,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYN339\_20.51
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A81e1835816bace22beec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/81e1835816bace22beec)
 - Redistribution: unknown
 - Original SHA-256: 81e1835816bace22beec72eea5657ea89ad92336118b4911746cc96145c49624
@@ -319,9 +319,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:46Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A81e1835816bace22beec/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_20.51&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A81e1835816bace22beec/download?source=1)
 - Delivery: original; SLDPRT; 3057152 bytes
 - Delivery SHA-256: 81e1835816bace22beec72eea5657ea89ad92336118b4911746cc96145c49624
 
@@ -329,7 +329,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 37LYN339\_19.01
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ac9c20b5b3a66e4f5328c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/c9c20b5b3a66e4f5328c)
 - Redistribution: unknown
 - Original SHA-256: c9c20b5b3a66e4f5328c7fd25dd0e71d2ca43aab4670a102b0c13b9468cf4c68
@@ -338,9 +338,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:19:30Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ac9c20b5b3a66e4f5328c/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ac9c20b5b3a66e4f5328c/download?source=1)
 - Delivery: original; IGS; 17652058 bytes
 - Delivery SHA-256: c9c20b5b3a66e4f5328c7fd25dd0e71d2ca43aab4670a102b0c13b9468cf4c68
 
@@ -348,7 +348,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SAT
 - Purpose: Manufacturer drawing reference 37LYN339\_19.01
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A072a07f85426b2a5c40b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/072a07f85426b2a5c40b)
 - Redistribution: unknown
 - Original SHA-256: 072a07f85426b2a5c40b596efb310ad58b5292ece8f37be62127694e12ff8452
@@ -357,9 +357,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:07:58Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A072a07f85426b2a5c40b/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3A072a07f85426b2a5c40b/download?source=1)
 - Delivery: original; SAT; 5710728 bytes
 - Delivery SHA-256: 072a07f85426b2a5c40b596efb310ad58b5292ece8f37be62127694e12ff8452
 
@@ -367,7 +367,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 37LYN339\_19.01
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ae799bb66c5f4b2504c6d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166/e799bb66c5f4b2504c6d)
 - Redistribution: unknown
 - Original SHA-256: e799bb66c5f4b2504c6df62aa985ae470449d65c08d218fba652464ad4b25858
@@ -376,9 +376,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:45Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ae799bb66c5f4b2504c6d/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=37LYN339_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-37lyn339-17-89-dwg-2d-autocad-dwg-2000-0ed066e166%3Ae799bb66c5f4b2504c6d/download?source=1)
 - Delivery: original; SLDPRT; 3056128 bytes
 - Delivery SHA-256: e799bb66c5f4b2504c6df62aa985ae470449d65c08d218fba652464ad4b25858
 

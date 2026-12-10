@@ -34,7 +34,7 @@ Use the manufacturer configuration named Dimensioned S200, S200L, S200M.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Dimensioned S200, S200L, S200M ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC022007F0010&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 2CDC022007F0010; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC022007F0010&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 2CDC022007F0010; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dimensioned-s200-s200l-s200m-45a8d359fa%3Aabb-e9a4a30cf4cfdd9f6d44/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=2CDC022007F0010&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dimensioned-s200-s200l-s200m-45a8d359fa%3Aabb-e9a4a30cf4cfdd9f6d44/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-dimensioned-s200-s200l-s200m-45a8d359fa/abb-e9a4a30cf4cfdd9f6d44)
 - Redistribution: unknown
 - Original SHA-256: def7175dcecf60ed5e5cc0304ec1c4f09306fb2df132d3b9e2d9516d7d1dea7b
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC022007F0010&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=2CDC022007F0010&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-dimensioned-s200-s200l-s200m-45a8d359fa%3Aabb-e9a4a30cf4cfdd9f6d44/download?source=1)
 - Delivery: original; PDF; 431415 bytes
 - Delivery SHA-256: def7175dcecf60ed5e5cc0304ec1c4f09306fb2df132d3b9e2d9516d7d1dea7b
 

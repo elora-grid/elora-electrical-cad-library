@@ -36,8 +36,8 @@ Use the manufacturer configuration named LED PILOT LIGHT LED 24 V.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: LED PILOT LIGHT LED 24 V ([source](https://www.se.com/us/en/download/document/ZBVB3_3DCAD/))
-- Source document: ZBVB3\_3DCAD; revision 1.2 ([source](https://download.se.com/files?p_Doc_Ref=ZBVB3_3DCAD&p_enDocType=CAD))
-- Source-model envelope: 9.8 × 45.1 × 33 mm ([source](https://download.se.com/files?p_Doc_Ref=ZBVB3_3DCAD&p_enDocType=CAD))
+- Source document: ZBVB3\_3DCAD; revision 1.2 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-led-pilot-light-led-24-v-26b0214065%3Ase-d28e5c0b1da7fc0a9a6b/download?source=1))
+- Source-model envelope: 9.8 × 45.1 × 33 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-led-pilot-light-led-24-v-26b0214065%3Ase-d28e5c0b1da7fc0a9a6b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/ZBVB3_3DCAD/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=ZBVB3_3DCAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-led-pilot-light-led-24-v-26b0214065%3Ase-d28e5c0b1da7fc0a9a6b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-led-pilot-light-led-24-v-26b0214065/se-d28e5c0b1da7fc0a9a6b)
 - Redistribution: unknown
 - Original SHA-256: ee0d40b2ceed1782271b352286e8a9ca02cee2623b5dadd95b39e93f721810ea
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/ZBVB3_3DCAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=ZBVB3_3DCAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-led-pilot-light-led-24-v-26b0214065%3Ase-d28e5c0b1da7fc0a9a6b/download?source=1)
 - Delivery: source-bundle; ZIP; 572047 bytes
 - Delivery SHA-256: 49b6b37fb598967b6bb07a6fc5f1cc02206477e12c6720970e0ce4ea9d92596e
 

@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900338D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT Front 45W Vertical Main 280 - FT45VM0280 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900338D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900338D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900338D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 1127.9 × 707.1 × 39.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900338D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900338D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-vertical-main-280-ft45vm0280-cb40117e62%3Aabb-3dea6b7a4853dae54e7f/download?source=1))
+- Source-model envelope: 1127.9 × 707.1 × 39.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-vertical-main-280-ft45vm0280-cb40117e62%3Aabb-3dea6b7a4853dae54e7f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900338D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900338D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-vertical-main-280-ft45vm0280-cb40117e62%3Aabb-3dea6b7a4853dae54e7f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-front-45w-vertical-main-280-ft45vm0280-cb40117e62/abb-3dea6b7a4853dae54e7f)
 - Redistribution: unknown
 - Original SHA-256: 37fb5fddd730db8ad3c6159e84e3eafef1a260616699895333e038684aeb4d2b
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900338D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900338D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-front-45w-vertical-main-280-ft45vm0280-cb40117e62%3Aabb-3dea6b7a4853dae54e7f/download?source=1)
 - Delivery: original; ZIP; 327251 bytes
 - Delivery SHA-256: 37fb5fddd730db8ad3c6159e84e3eafef1a260616699895333e038684aeb4d2b
 

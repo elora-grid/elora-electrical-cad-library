@@ -39,8 +39,8 @@ SWITCH FUSE, OS63GD11K, 1SCA128855R1001, OS63GD11K.stp, stp-file
 
 - Manufacturer configuration: SWITCH FUSE, OS63GD11K, 1SCA128855R1001, OS63GD11K.stp, stp-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GD11K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS63GD11K ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GD11K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS63GD11K.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GD11K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 126 × 108 × 164.4 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GD11K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS63GD11K.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os63gd11k-c62e606ee6%3Aabb-c438a4579f3de7e721dc/download?source=1))
+- Source-model envelope: 126 × 108 × 164.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os63gd11k-c62e606ee6%3Aabb-c438a4579f3de7e721dc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GD11K.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS63GD11K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os63gd11k-c62e606ee6%3Aabb-c438a4579f3de7e721dc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os63gd11k-c62e606ee6/abb-c438a4579f3de7e721dc)
 - Redistribution: unknown
 - Original SHA-256: 0142b0b08c0716d650c645847b6ec35ef54927c3abb28f916da09e065cec17d0
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS63GD11K.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS63GD11K.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os63gd11k-c62e606ee6%3Aabb-c438a4579f3de7e721dc/download?source=1)
 - Delivery: source-bundle; ZIP; 597866 bytes
 - Delivery SHA-256: e6467e80e07c2adc298f9ba1026e5c555c1ee85781523f9b1ace6504b94d88a9
 

@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE ZLS725.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE ZLS725 ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS725_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLS725\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS725_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZLS725\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls725-26aee2373d%3Aabb-fa55009e8ee8d5d87b5f/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS725_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls725-26aee2373d%3Aabb-fa55009e8ee8d5d87b5f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-zls725-26aee2373d/abb-fa55009e8ee8d5d87b5f)
 - Redistribution: unknown
 - Original SHA-256: 31170ff98c2421ac5ae0faa5d848cff0f5e24d1ef5ed19f0a36f061e5b0a59ce
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS725_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS725_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-zls725-26aee2373d%3Aabb-fa55009e8ee8d5d87b5f/download?source=1)
 - Delivery: original; DXF; 338995 bytes
 - Delivery SHA-256: 31170ff98c2421ac5ae0faa5d848cff0f5e24d1ef5ed19f0a36f061e5b0a59ce
 

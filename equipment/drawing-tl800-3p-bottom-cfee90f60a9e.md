@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains TL800-3p-bottom.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-tl800-3p-bottom-cfee90f60a9e%3Acad-tl800-3p-bottom-dwg-58adf5d32eb26e/download?source=1)
 - Archive member: Tembreak 1/MCCB/TL800-3p-bottom.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-tl800-3p-bottom-cfee90f60a9e/cad-tl800-3p-bottom-dwg-58adf5d32eb26e)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains TL800-3p-front.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-tl800-3p-bottom-cfee90f60a9e%3Acad-tl800-3p-bottom-dwg-58adf5d32eb26e/download?source=1)
 - Archive member: Tembreak 1/MCCB/TL800-3p-front.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-tl800-3p-bottom-cfee90f60a9e/cad-tl800-3p-front-dwg-93e157ec88bfab)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains TL800-3p-top.DWG; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-tl800-3p-bottom-cfee90f60a9e%3Acad-tl800-3p-bottom-dwg-58adf5d32eb26e/download?source=1)
 - Archive member: Tembreak 1/MCCB/TL800-3p-top.DWG
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-tl800-3p-bottom-cfee90f60a9e/cad-tl800-3p-top-dwg-d5d6b9f0151830)
 - Redistribution: unknown

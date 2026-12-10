@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys D - REVERSING CONTACTOR.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys D - REVERSING CONTACTOR ([source](https://www.se.com/us/en/download/document/MCADPD0004130_3D-CAD/))
-- Source document: MCADPD0004126\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004126_2D-front.dxf&p_Doc_Ref=MCADPD0004126_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004130\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004130_3D-simplified.stp&p_Doc_Ref=MCADPD0004130_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 89.7 × 80 × 86 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004130_3D-simplified.stp&p_Doc_Ref=MCADPD0004130_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004126\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3398d77089%3Ase-ffc3a55301f45dee48f4/download?source=1))
+- Source document: MCADPD0004130\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3398d77089%3Ase-7eef8a952066fa8efd32/download?source=1))
+- Source-model envelope: 89.7 × 80 × 86 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3398d77089%3Ase-7eef8a952066fa8efd32/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004130_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004126_2D-front.dxf&p_Doc_Ref=MCADPD0004126_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3398d77089%3Ase-ffc3a55301f45dee48f4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-reversing-contactor-3398d77089/se-ffc3a55301f45dee48f4)
 - Redistribution: unknown
 - Original SHA-256: a91e3081b83287272fed6a0490585565705196401c1fe0b5d2ee90afd791e328
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004126_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004126_2D-front.dxf&p_Doc_Ref=MCADPD0004126_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3398d77089%3Ase-ffc3a55301f45dee48f4/download?source=1)
 - Delivery: original; DXF; 55920 bytes
 - Delivery SHA-256: a91e3081b83287272fed6a0490585565705196401c1fe0b5d2ee90afd791e328
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004130_3D-simplified.stp&p_Doc_Ref=MCADPD0004130_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3398d77089%3Ase-7eef8a952066fa8efd32/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-reversing-contactor-3398d77089/se-7eef8a952066fa8efd32)
 - Redistribution: unknown
 - Original SHA-256: ab3561a72244022ef57df7feaa30fbeaffae97b2e4dc2265f17aca990a248aa5
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004130_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004130_3D-simplified.stp&p_Doc_Ref=MCADPD0004130_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3398d77089%3Ase-7eef8a952066fa8efd32/download?source=1)
 - Delivery: source-bundle; ZIP; 131090 bytes
 - Delivery SHA-256: 3daf043a9f8e2c1ea34f73ae56997b7f042f258ccc9d47c02a66103f4450d432
 

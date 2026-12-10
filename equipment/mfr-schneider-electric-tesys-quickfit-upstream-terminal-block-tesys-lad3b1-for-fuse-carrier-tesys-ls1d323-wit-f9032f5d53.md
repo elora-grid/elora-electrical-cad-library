@@ -37,9 +37,9 @@ Use the manufacturer configuration named TeSys Quickfit - Upstream terminal bloc
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys Quickfit - Upstream terminal block TeSys LAD3B1 for fuse carrier TeSys LS1D323, with spring terminals ([source](https://www.se.com/us/en/download/document/MCADPD0004337_3D-CAD/))
-- Source document: MCADPD0004337\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004337_2D-front.dxf&p_Doc_Ref=MCADPD0004337_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004337\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004337_3D-simplified.stp&p_Doc_Ref=MCADPD0004337_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 90.1 × 67 × 89.5 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004337_3D-simplified.stp&p_Doc_Ref=MCADPD0004337_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004337\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-quickfit-upstream-terminal-block-tesys-lad3b1-for-fuse-carrier-tesys-ls1d323-wit-f9032f5d53%3Ase-8aa55f419d61d130596f/download?source=1))
+- Source document: MCADPD0004337\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-quickfit-upstream-terminal-block-tesys-lad3b1-for-fuse-carrier-tesys-ls1d323-wit-f9032f5d53%3Ase-f5ca894e0b47acf29ef8/download?source=1))
+- Source-model envelope: 90.1 × 67 × 89.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-quickfit-upstream-terminal-block-tesys-lad3b1-for-fuse-carrier-tesys-ls1d323-wit-f9032f5d53%3Ase-f5ca894e0b47acf29ef8/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004337_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004337_2D-front.dxf&p_Doc_Ref=MCADPD0004337_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-quickfit-upstream-terminal-block-tesys-lad3b1-for-fuse-carrier-tesys-ls1d323-wit-f9032f5d53%3Ase-8aa55f419d61d130596f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-quickfit-upstream-terminal-block-tesys-lad3b1-for-fuse-carrier-tesys-ls1d323-wit-f9032f5d53/se-8aa55f419d61d130596f)
 - Redistribution: unknown
 - Original SHA-256: bcb4a0a136ea7b8de69d93815992f9e9360325ed66a8c4515affea47e8c32d29
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004337_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004337_2D-front.dxf&p_Doc_Ref=MCADPD0004337_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-quickfit-upstream-terminal-block-tesys-lad3b1-for-fuse-carrier-tesys-ls1d323-wit-f9032f5d53%3Ase-8aa55f419d61d130596f/download?source=1)
 - Delivery: original; DXF; 18178 bytes
 - Delivery SHA-256: bcb4a0a136ea7b8de69d93815992f9e9360325ed66a8c4515affea47e8c32d29
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004337_3D-simplified.stp&p_Doc_Ref=MCADPD0004337_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-quickfit-upstream-terminal-block-tesys-lad3b1-for-fuse-carrier-tesys-ls1d323-wit-f9032f5d53%3Ase-f5ca894e0b47acf29ef8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-quickfit-upstream-terminal-block-tesys-lad3b1-for-fuse-carrier-tesys-ls1d323-wit-f9032f5d53/se-f5ca894e0b47acf29ef8)
 - Redistribution: unknown
 - Original SHA-256: fedabff990522d2e0e4d4d5c09e8bedafcd0209b84883e2589d5ddcaaf60e329
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004337_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004337_3D-simplified.stp&p_Doc_Ref=MCADPD0004337_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-quickfit-upstream-terminal-block-tesys-lad3b1-for-fuse-carrier-tesys-ls1d323-wit-f9032f5d53%3Ase-f5ca894e0b47acf29ef8/download?source=1)
 - Delivery: source-bundle; ZIP; 51517 bytes
 - Delivery SHA-256: 4ec0ed1ef924c296dcea03474e6816189802dba3307d9da76c9dee96e95a9c8f
 

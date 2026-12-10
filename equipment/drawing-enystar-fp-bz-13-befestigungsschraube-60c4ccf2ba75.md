@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ENYSTAR\_FP\_BZ\_13\_Befestigungsschraube.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-enystar-fp-bz-13-befestigungsschraube-60c4ccf2ba75%3Areviewed-b928b46cc35f36e09d2a/download?source=1)
 - Archive member: ENYSTAR\_Zubehoer.zip!/ENYSTAR\_Zubehör/ENYSTAR\_FP\_BZ\_13\_Befestigungsschraube.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains ENYSTAR\_FP\_BZ\_13\_Befestigungsschraube.stp; download the original archive and locate the named member.
-- [Official source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Zubehoer.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-enystar-fp-bz-13-befestigungsschraube-60c4ccf2ba75%3Areviewed-6fdc2a17931959d70565/download?source=1)
 - Archive member: ENYSTAR\_Zubehör/ENYSTAR\_FP\_BZ\_13\_Befestigungsschraube.stp
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

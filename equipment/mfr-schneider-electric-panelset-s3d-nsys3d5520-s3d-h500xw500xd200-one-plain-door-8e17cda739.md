@@ -37,9 +37,9 @@ Use the manufacturer configuration named PanelSeT S3D - NSYS3D5520 - S3D H500xW5
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT S3D - NSYS3D5520 - S3D H500xW500xD200 one plain door ([source](https://www.se.com/us/en/download/document/NSYS3D5520_3D-CAD/))
-- Source document: NSYS3D5520\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D5520_2D-front.dxf&p_Doc_Ref=NSYS3D5520_3D-CAD&p_enDocType=CAD))
-- Source document: NSYS3D5520\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=NSYS3D5520_3D-Simplified.stp&p_Doc_Ref=NSYS3D5520_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 500 × 500.8 × 209.2 mm ([source](https://download.se.com/files?p_File_Name=NSYS3D5520_3D-Simplified.stp&p_Doc_Ref=NSYS3D5520_3D-CAD&p_enDocType=CAD))
+- Source document: NSYS3D5520\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5520-s3d-h500xw500xd200-one-plain-door-8e17cda739%3Ase-844884ded97cb8709cd3/download?source=1))
+- Source document: NSYS3D5520\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5520-s3d-h500xw500xd200-one-plain-door-8e17cda739%3Ase-3ba545ab9b6fc96e0230/download?source=1))
+- Source-model envelope: 500 × 500.8 × 209.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5520-s3d-h500xw500xd200-one-plain-door-8e17cda739%3Ase-3ba545ab9b6fc96e0230/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYS3D5520_3D-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D5520_2D-front.dxf&p_Doc_Ref=NSYS3D5520_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5520-s3d-h500xw500xd200-one-plain-door-8e17cda739%3Ase-844884ded97cb8709cd3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d5520-s3d-h500xw500xd200-one-plain-door-8e17cda739/se-844884ded97cb8709cd3)
 - Redistribution: unknown
 - Original SHA-256: aa618c1d9a158fdd17be55e25cc35278748e15738456d111dbd105cf1306009f
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D5520_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D5520_2D-front.dxf&p_Doc_Ref=NSYS3D5520_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5520-s3d-h500xw500xd200-one-plain-door-8e17cda739%3Ase-844884ded97cb8709cd3/download?source=1)
 - Delivery: source-bundle; ZIP; 34474 bytes
 - Delivery SHA-256: 42426e6fe7e2d9cbcd51cb7b0aef1f873827546c5e9cc9a86b218f267a0cd8d8
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYS3D5520_3D-Simplified.stp&p_Doc_Ref=NSYS3D5520_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5520-s3d-h500xw500xd200-one-plain-door-8e17cda739%3Ase-3ba545ab9b6fc96e0230/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-s3d-nsys3d5520-s3d-h500xw500xd200-one-plain-door-8e17cda739/se-3ba545ab9b6fc96e0230)
 - Redistribution: unknown
 - Original SHA-256: b92faa1cba0a6af490096ce507e3b6acefea598201235e32b3c1583569b12d39
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYS3D5520_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYS3D5520_3D-Simplified.stp&p_Doc_Ref=NSYS3D5520_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-s3d-nsys3d5520-s3d-h500xw500xd200-one-plain-door-8e17cda739%3Ase-3ba545ab9b6fc96e0230/download?source=1)
 - Delivery: source-bundle; ZIP; 836692 bytes
 - Delivery SHA-256: b515a04370b134496428e6406e554687e36822695a4aa2832ce051cfa4e74d7e
 

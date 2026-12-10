@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: 3D mechanical model
-- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-ORI121221040-Orion-XS-12-12-70A-DC-DC-battery-charger-3D.STEP)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-orion-xs-12-12-70a%3Avictron-energy-dimensiondrawing-ori121221040-orion-xs-12-12-70a-dc-dc-battery-charger-3d-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victron-energy-orion-xs-12-12-70a/victron-energy-dimensiondrawing-ori121221040-orion-xs-12-12-70a-dc-dc-battery-charger-3d-step)
 - Redistribution: unknown
 - Original SHA-256: bed3b70e5c77effd4893a3b833f0c7642e14ed15489d4532af53fe014ee5051b
@@ -95,9 +95,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Victron Energy
-- [Hosting evidence](https://www.victronenergy.com/upload/documents/DimensionDrawing-ORI121221040-Orion-XS-12-12-70A-DC-DC-battery-charger-3D.STEP)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-orion-xs-12-12-70a%3Avictron-energy-dimensiondrawing-ori121221040-orion-xs-12-12-70a-dc-dc-battery-charger-3d-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://www.victronenergy.com/upload/documents/DimensionDrawing-ORI121221040-Orion-XS-12-12-70A-DC-DC-battery-charger-3D.STEP)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/victron-energy-orion-xs-12-12-70a%3Avictron-energy-dimensiondrawing-ori121221040-orion-xs-12-12-70a-dc-dc-battery-charger-3d-step/download?source=1)
 - Delivery: original; STEP; 41799059 bytes
 - Delivery SHA-256: bed3b70e5c77effd4893a3b833f0c7642e14ed15489d4532af53fe014ee5051b
 

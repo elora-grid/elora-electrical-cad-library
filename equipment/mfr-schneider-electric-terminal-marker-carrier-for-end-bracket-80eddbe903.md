@@ -36,9 +36,9 @@ Use the manufacturer configuration named Terminal marker carrier for end bracket
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Terminal marker carrier for end bracket ([source](https://www.se.com/us/en/download/document/MCADPE0010448_3D-CAD/))
-- Source document: MCADPE0010448\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010448_2D-front.dxf&p_Doc_Ref=MCADPE0010448_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010448\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010448_3D-simplified.stp&p_Doc_Ref=MCADPE0010448_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 21.6 × 26 × 10 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010448_3D-simplified.stp&p_Doc_Ref=MCADPE0010448_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010448\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-marker-carrier-for-end-bracket-80eddbe903%3Ase-43c009f0b6472c1d41b4/download?source=1))
+- Source document: MCADPE0010448\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-marker-carrier-for-end-bracket-80eddbe903%3Ase-87a7c1a7dd1a16fb7882/download?source=1))
+- Source-model envelope: 21.6 × 26 × 10 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-marker-carrier-for-end-bracket-80eddbe903%3Ase-87a7c1a7dd1a16fb7882/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010448_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010448_2D-front.dxf&p_Doc_Ref=MCADPE0010448_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-marker-carrier-for-end-bracket-80eddbe903%3Ase-43c009f0b6472c1d41b4/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-marker-carrier-for-end-bracket-80eddbe903/se-43c009f0b6472c1d41b4)
 - Redistribution: unknown
 - Original SHA-256: ac3a658b76bf83eefe74e823ed053c3b1a60d0e45d6ca9c8de5d3769092ddcc0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010448_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010448_2D-front.dxf&p_Doc_Ref=MCADPE0010448_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-marker-carrier-for-end-bracket-80eddbe903%3Ase-43c009f0b6472c1d41b4/download?source=1)
 - Delivery: original; DXF; 13415 bytes
 - Delivery SHA-256: ac3a658b76bf83eefe74e823ed053c3b1a60d0e45d6ca9c8de5d3769092ddcc0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010448_3D-simplified.stp&p_Doc_Ref=MCADPE0010448_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-marker-carrier-for-end-bracket-80eddbe903%3Ase-87a7c1a7dd1a16fb7882/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-terminal-marker-carrier-for-end-bracket-80eddbe903/se-87a7c1a7dd1a16fb7882)
 - Redistribution: unknown
 - Original SHA-256: 1e66fcda271703a6b004265ad692bab10c817d7a83a4c52de30080407c039ede
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010448_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010448_3D-simplified.stp&p_Doc_Ref=MCADPE0010448_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-terminal-marker-carrier-for-end-bracket-80eddbe903%3Ase-87a7c1a7dd1a16fb7882/download?source=1)
 - Delivery: original; STEP; 14700 bytes
 - Delivery SHA-256: 1e66fcda271703a6b004265ad692bab10c817d7a83a4c52de30080407c039ede
 

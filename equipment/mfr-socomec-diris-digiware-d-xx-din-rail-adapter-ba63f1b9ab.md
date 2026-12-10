@@ -90,7 +90,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-Digiware-D-xx-Din-Rail-Adapter-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-d-xx-din-rail-adapter-ba63f1b9ab%3Anhp-173052/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-digiware-d-xx-din-rail-adapter-ba63f1b9ab/nhp-173052)
 - Redistribution: unknown
 - Original SHA-256: ae221790802dc2bb1ee1fb2a64dbceffe571350d667bff25981c7eb0b1448dc5
@@ -99,9 +99,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:36:30.130096+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-Digiware-D-xx-Din-Rail-Adapter-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-d-xx-din-rail-adapter-ba63f1b9ab%3Anhp-173052/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10044/Socomec-Diris-Digiware-D-xx-Din-Rail-Adapter-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-d-xx-din-rail-adapter-ba63f1b9ab%3Anhp-173052/download?source=1)
 - Delivery: original; ZIP; 90148 bytes
 - Delivery SHA-256: ae221790802dc2bb1ee1fb2a64dbceffe571350d667bff25981c7eb0b1448dc5
 
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Socomec-Diris-Digiware-D-xx-Din-Rail-Adapter-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-d-xx-din-rail-adapter-ba63f1b9ab%3Anhp-177993/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-diris-digiware-d-xx-din-rail-adapter-ba63f1b9ab/nhp-177993)
 - Redistribution: unknown
 - Original SHA-256: 7e24365fd0673f639c2952db30abcbbde01f98d84b96f05475fc777fa44a7e2d
@@ -133,9 +133,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:01.730690+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Socomec-Diris-Digiware-D-xx-Din-Rail-Adapter-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-d-xx-din-rail-adapter-ba63f1b9ab%3Anhp-177993/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Socomec-Diris-Digiware-D-xx-Din-Rail-Adapter-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-diris-digiware-d-xx-din-rail-adapter-ba63f1b9ab%3Anhp-177993/download?source=1)
 - Delivery: original; ZIP; 35169 bytes
 - Delivery SHA-256: 7e24365fd0673f639c2952db30abcbbde01f98d84b96f05475fc777fa44a7e2d
 

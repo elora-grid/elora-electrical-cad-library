@@ -33,9 +33,9 @@ Manufacturer documentation. Confirm regional approvals for the selected model.
 
 ## Source-linked technical facts
 
-- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/RS-150/RS-150-SPEC.PDF#page=1))
-- Rated Current: 6.5A ([source](https://www.meanwell.com/Upload/PDF/RS-150/RS-150-SPEC.PDF#page=1))
-- Rated Power: 156W ([source](https://www.meanwell.com/Upload/PDF/RS-150/RS-150-SPEC.PDF#page=1))
+- Dc Voltage: 24V ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-150-datasheet/download))
+- Rated Current: 6.5A ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-150-datasheet/download))
+- Rated Power: 156W ([source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-150-datasheet/download))
 
 ## What the equipment does
 
@@ -59,7 +59,7 @@ RS-150-3D.zip is the original MEAN WELL archive. Open rs-150\_asm.stp inside it 
 
 MEAN WELL supplied the original files through https://www.meanwell.com/webapp/product/search.aspx?prod=RS-150. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/RS-150/RS-150-SPEC.PDF)
+- [MEAN WELL official source](https://eloragrid.ai/api/cad/v1/documents/mean-well-rs-150-datasheet/download)
 
 ## Choosing a file
 
@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer CAD package for the RS-150 family. Confirm the drawing dimensions and selected variant before use.
-- [Official source](https://www.meanwell.com/upload/pdf/RS-150/RS-150-3D.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mean-well-rs-150-24%3Afamily-cad-c7e05f0d4f3d41f3/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c7e05f0d4f3d41f3f2753660f6c1f4afa77257779891f00593cd2c1332b44321

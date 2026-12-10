@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_File_Name=MCADPP0002854_3D-simplified.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv847926sp%3Anative-7377f9090134c88cb03089af-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-lv847926sp/native-7377f9090134c88cb03089af-step)
 - Redistribution: unknown
 - Original SHA-256: 7377f9090134c88cb03089afe7818f91561912daef388663a7cb301d3bf02551
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/product/LV847926SP/mechanical-interlocking-masterpact-mtz2-mtz3-fixed-drawout-cable-interlocking-1-adaptation-fixture-kit-spare-part/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPP0002854_3D-simplified.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-lv847926sp%3Anative-7377f9090134c88cb03089af-step/download?source=1)
 - [Rights evidence](https://www.se.com/us/en/product/LV847926SP/mechanical-interlocking-masterpact-mtz2-mtz3-fixed-drawout-cable-interlocking-1-adaptation-fixture-kit-spare-part/)
 - Delivery: original; STEP; 373942 bytes
 - Delivery SHA-256: 7377f9090134c88cb03089afe7818f91561912daef388663a7cb301d3bf02551

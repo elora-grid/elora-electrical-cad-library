@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/enclosurefans.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-enclosurefans%3Aad-enclosurefans-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: f9066c6590a31859a715e522de3479411a5d2e129f13cddb4ab09f08a2be182b

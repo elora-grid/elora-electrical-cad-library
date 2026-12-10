@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains CFS-AUX.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cfsdisconnects.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-cfs-aux-05d56d754a93%3Acad-cfs-aux-dwg-1eb16e753ddf19/download?source=1)
 - Archive member: Power Products/Gladiator CFS Series Disconnects/CFS-AUX.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://assets.legrand.com/pim/DOCUMENT/cm222600_0395-0396a.pdf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-420013%3Anative-00c89d31b8835612d9979745-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-420013/native-00c89d31b8835612d9979745-pdf)
 - Redistribution: unknown
 - Original SHA-256: 00c89d31b8835612d99797452a55200334182fe20274c7d8d2e58a4599f14523
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3160-pouvoir-de-coupure-16ka-400v-4p-63a)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/DOCUMENT/cm222600_0395-0396a.pdf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-420013%3Anative-00c89d31b8835612d9979745-pdf/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3160-pouvoir-de-coupure-16ka-400v-4p-63a)
 - Delivery: original; PDF; 131277 bytes
 - Delivery SHA-256: 00c89d31b8835612d99797452a55200334182fe20274c7d8d2e58a4599f14523

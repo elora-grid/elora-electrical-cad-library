@@ -36,8 +36,8 @@ Use the manufacturer configuration named for PBMC0002 system pro E power.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: for PBMC0002 system pro E power ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000003&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1STD000003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
-- Source-model envelope: 619 × 101.5 × 30.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1STD000003 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-pbmc0002-system-pro-e-power-a61b9d4a67%3Aabb-c8328642ee24fb4d3b86/download?source=1))
+- Source-model envelope: 619 × 101.5 × 30.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-pbmc0002-system-pro-e-power-a61b9d4a67%3Aabb-c8328642ee24fb4d3b86/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000003&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-pbmc0002-system-pro-e-power-a61b9d4a67%3Aabb-c8328642ee24fb4d3b86/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-for-pbmc0002-system-pro-e-power-a61b9d4a67/abb-c8328642ee24fb4d3b86)
 - Redistribution: unknown
 - Original SHA-256: ac17a8f81d3c232706e4cca822fd5de377d71cb01adc9d7cc6a36ebb9c867550
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000003&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1STD000003&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-for-pbmc0002-system-pro-e-power-a61b9d4a67%3Aabb-c8328642ee24fb4d3b86/download?source=1)
 - Delivery: original; ZIP; 246648 bytes
 - Delivery SHA-256: ac17a8f81d3c232706e4cca822fd5de377d71cb01adc9d7cc6a36ebb9c867550
 

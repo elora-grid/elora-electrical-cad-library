@@ -38,8 +38,8 @@ Use the manufacturer configuration named XT4 3p FIXED ES LOW.
 
 - Manufacturer drawing identity: XT4 3p FIXED ES LOW ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0555&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Named pole configuration: 3p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0555&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001295R0555; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0555&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 130 × 12 × 83 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0555&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001295R0555; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-fixed-es-low-656e3865a4%3Aabb-957e473c9daa71962748/download?source=1))
+- Source-model envelope: 130 × 12 × 83 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-fixed-es-low-656e3865a4%3Aabb-957e473c9daa71962748/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0555&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0555&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-fixed-es-low-656e3865a4%3Aabb-957e473c9daa71962748/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-xt4-3p-fixed-es-low-656e3865a4/abb-957e473c9daa71962748)
 - Redistribution: unknown
 - Original SHA-256: d6f25040eac35dad17340a77f1321f65cb5c5a4a4b49c75c74de15c57abe982b
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0555&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0555&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-fixed-es-low-656e3865a4%3Aabb-957e473c9daa71962748/download?source=1)
 - Delivery: original; STEP; 85320 bytes
 - Delivery SHA-256: d6f25040eac35dad17340a77f1321f65cb5c5a4a4b49c75c74de15c57abe982b
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001295R0555.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0555&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-fixed-es-low-656e3865a4%3Aabb-957e473c9daa71962748/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: d6f25040eac35dad17340a77f1321f65cb5c5a4a4b49c75c74de15c57abe982b
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0555&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0555&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-xt4-3p-fixed-es-low-656e3865a4%3Aabb-957e473c9daa71962748/download?source=1)
 - Delivery: converted; DXF; 45904 bytes
 - Delivery SHA-256: 94cb7ad0a2191758a0246a273fc9360181951bf8490af4cfc713bb1c2d9f8970
 

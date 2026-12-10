@@ -85,7 +85,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains T1K-01DC.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/tio.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-t1k-01dc-9e0a2d3acd47%3Acad-t1k-01dc-dwg-4dc3c0e6356c40/download?source=1)
 - Archive member: Other PLC Products/Terminator Field IO/T1K-01DC.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

@@ -36,7 +36,7 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307804.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A45, A50, A75 + WB75-A ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307804.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307804.PDF; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307804.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A))
+- Source document: FPTE307804.PDF; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a45-a50-a75-wb75-a-ceb80c21c3%3Aabb-6d1fadba55d1c029561a/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307804.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a45-a50-a75-wb75-a-ceb80c21c3%3Aabb-6d1fadba55d1c029561a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a45-a50-a75-wb75-a-ceb80c21c3/abb-6d1fadba55d1c029561a)
 - Redistribution: unknown
 - Original SHA-256: 1a28ef64398e77cbaf41b4beeb33b25072603b153ce84756bd35cb9771d5a0bc
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307804.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307804.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a45-a50-a75-wb75-a-ceb80c21c3%3Aabb-6d1fadba55d1c029561a/download?source=1)
 - Delivery: original; PDF; 94962 bytes
 - Delivery SHA-256: 1a28ef64398e77cbaf41b4beeb33b25072603b153ce84756bd35cb9771d5a0bc
 

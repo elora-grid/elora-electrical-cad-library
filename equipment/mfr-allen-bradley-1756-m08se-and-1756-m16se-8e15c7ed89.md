@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-M08SE-AND-1756-M16SE-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-m08se-and-1756-m16se-8e15c7ed89%3Anhp-198621/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1756-m08se-and-1756-m16se-8e15c7ed89/nhp-198621)
 - Redistribution: unknown
 - Original SHA-256: 3d6d1429671053f2efeb1afd50a7a4af5fd6ba4b283dea4a06747b0550967e02
@@ -100,9 +100,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:02.179305+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-M08SE-AND-1756-M16SE-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-m08se-and-1756-m16se-8e15c7ed89%3Anhp-198621/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-M08SE-AND-1756-M16SE-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-m08se-and-1756-m16se-8e15c7ed89%3Anhp-198621/download?source=1)
 - Delivery: original; DWG; 35291 bytes
 - Delivery SHA-256: 3d6d1429671053f2efeb1afd50a7a4af5fd6ba4b283dea4a06747b0550967e02
 
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1756-M08SE-AND-1756-M16SE-DWG-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-M08SE-AND-1756-M16SE-DWG-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-m08se-and-1756-m16se-8e15c7ed89%3Anhp-198621/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 3d6d1429671053f2efeb1afd50a7a4af5fd6ba4b283dea4a06747b0550967e02
@@ -119,9 +119,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:02.179305+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-M08SE-AND-1756-M16SE-DWG-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-m08se-and-1756-m16se-8e15c7ed89%3Anhp-198621/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-M08SE-AND-1756-M16SE-DWG-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1756-m08se-and-1756-m16se-8e15c7ed89%3Anhp-198621/download?source=1)
 - Delivery: converted; DXF; 137051 bytes
 - Delivery SHA-256: 70fe32b44d59ddd617b301ded3304b18cf78e9e00c55abf70a09886fffaa8e9c
 

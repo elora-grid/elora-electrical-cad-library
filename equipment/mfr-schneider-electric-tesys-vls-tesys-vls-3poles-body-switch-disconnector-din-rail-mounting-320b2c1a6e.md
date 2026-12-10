@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys VLS - TeSys VLS- 3Poles- Body swi
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys VLS - TeSys VLS- 3Poles- Body switch disconnector - Din rail mounting ([source](https://www.se.com/us/en/download/document/MCADPD0005339_3D-CAD/))
-- Source document: MCADPD0005339\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005339_2D-front.dxf&p_Doc_Ref=MCADPD0005339_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0005339\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0005339_3D-simplified.stp&p_Doc_Ref=MCADPD0005339_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 70 × 76 × 100 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0005339_3D-simplified.stp&p_Doc_Ref=MCADPD0005339_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0005339\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-din-rail-mounting-320b2c1a6e%3Ase-07dc5c12042ed37bb511/download?source=1))
+- Source document: MCADPD0005339\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-din-rail-mounting-320b2c1a6e%3Ase-461bc2b4666583018467/download?source=1))
+- Source-model envelope: 70 × 76 × 100 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-din-rail-mounting-320b2c1a6e%3Ase-461bc2b4666583018467/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0005339_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005339_2D-front.dxf&p_Doc_Ref=MCADPD0005339_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-din-rail-mounting-320b2c1a6e%3Ase-07dc5c12042ed37bb511/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-din-rail-mounting-320b2c1a6e/se-07dc5c12042ed37bb511)
 - Redistribution: unknown
 - Original SHA-256: 983294faebc3c43e069616935a077b304ac2412ca6a9c99479712a4ba222bc9f
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005339_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005339_2D-front.dxf&p_Doc_Ref=MCADPD0005339_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-din-rail-mounting-320b2c1a6e%3Ase-07dc5c12042ed37bb511/download?source=1)
 - Delivery: original; DXF; 22345 bytes
 - Delivery SHA-256: 983294faebc3c43e069616935a077b304ac2412ca6a9c99479712a4ba222bc9f
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0005339_3D-simplified.stp&p_Doc_Ref=MCADPD0005339_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-din-rail-mounting-320b2c1a6e%3Ase-461bc2b4666583018467/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-din-rail-mounting-320b2c1a6e/se-461bc2b4666583018467)
 - Redistribution: unknown
 - Original SHA-256: 57ab59fa9e02d07bf879e906649cc7c40a683f807e9c08c821029619205d9db7
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0005339_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0005339_3D-simplified.stp&p_Doc_Ref=MCADPD0005339_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-vls-tesys-vls-3poles-body-switch-disconnector-din-rail-mounting-320b2c1a6e%3Ase-461bc2b4666583018467/download?source=1)
 - Delivery: source-bundle; ZIP; 96223 bytes
 - Delivery SHA-256: 2d9e93e0105b3827800d9e9d63a5fca5d102f11957b5401eaa1fd8845a196c8b
 

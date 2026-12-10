@@ -36,9 +36,9 @@ Use the manufacturer configuration named SCREW TERMINAL, KNIFE DISCONNECT, 2 POI
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SCREW TERMINAL, KNIFE DISCONNECT, 2 POIN ([source](https://www.se.com/us/en/download/document/MCADPE0010572_3D-CAD/))
-- Source document: MCADPE0010572\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010572_2D-front.dxf&p_Doc_Ref=MCADPE0010572_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPE0010572\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPE0010572_3D-simplified.stp&p_Doc_Ref=MCADPE0010572_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 68.3 × 56.2 × 5 mm ([source](https://download.se.com/files?p_File_Name=MCADPE0010572_3D-simplified.stp&p_Doc_Ref=MCADPE0010572_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPE0010572\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2-poin-fe469299a9%3Ase-797761dabfcf244919a8/download?source=1))
+- Source document: MCADPE0010572\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2-poin-fe469299a9%3Ase-a7d1ca43a0281aa5b0d5/download?source=1))
+- Source-model envelope: 68.3 × 56.2 × 5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2-poin-fe469299a9%3Ase-a7d1ca43a0281aa5b0d5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPE0010572_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010572_2D-front.dxf&p_Doc_Ref=MCADPE0010572_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2-poin-fe469299a9%3Ase-797761dabfcf244919a8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-knife-disconnect-2-poin-fe469299a9/se-797761dabfcf244919a8)
 - Redistribution: unknown
 - Original SHA-256: 90594de146834e5721b107f1288f2cc07c9408e42676438d0d77f474b8e165b0
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010572_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010572_2D-front.dxf&p_Doc_Ref=MCADPE0010572_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2-poin-fe469299a9%3Ase-797761dabfcf244919a8/download?source=1)
 - Delivery: original; DXF; 31263 bytes
 - Delivery SHA-256: 90594de146834e5721b107f1288f2cc07c9408e42676438d0d77f474b8e165b0
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPE0010572_3D-simplified.stp&p_Doc_Ref=MCADPE0010572_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2-poin-fe469299a9%3Ase-a7d1ca43a0281aa5b0d5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-screw-terminal-knife-disconnect-2-poin-fe469299a9/se-a7d1ca43a0281aa5b0d5)
 - Redistribution: unknown
 - Original SHA-256: 69399d203f5b875f93c508a7fdf2ee5e339352ad5b6ae171cd9cbd1e185d6203
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPE0010572_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPE0010572_3D-simplified.stp&p_Doc_Ref=MCADPE0010572_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-screw-terminal-knife-disconnect-2-poin-fe469299a9%3Ase-a7d1ca43a0281aa5b0d5/download?source=1)
 - Delivery: source-bundle; ZIP; 64867 bytes
 - Delivery SHA-256: a917dafee1b844b6a2bdd54c944ad94b6faa7135545a2e9f8a52319600b98e70
 

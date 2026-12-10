@@ -38,9 +38,9 @@ Use the manufacturer configuration named TeSys F - TeSys F contactor - 3P (3 NO)
 
 - Manufacturer drawing identity: TeSys F - TeSys F contactor - 3P (3 NO) - AC-1 - \<= 440 V 1260 A - coil 550...600 V AC ([source](https://www.se.com/us/en/download/document/MCADPD0004506_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004506_3D-CAD/))
-- Source document: MCADPD0004506\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004506_2D-front.dxf&p_Doc_Ref=MCADPD0004506_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004506\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004506_3D-simplified.stp&p_Doc_Ref=MCADPD0004506_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 309 × 338 × 254.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004506_3D-simplified.stp&p_Doc_Ref=MCADPD0004506_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004506\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-f-contactor-3p-3-no-ac-1-440-v-1260-a-coil-550-600-v-ac-8d840131b0%3Ase-620ba830abd0c875b4a0/download?source=1))
+- Source document: MCADPD0004506\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-f-contactor-3p-3-no-ac-1-440-v-1260-a-coil-550-600-v-ac-8d840131b0%3Ase-8f7348ddfec56383148b/download?source=1))
+- Source-model envelope: 309 × 338 × 254.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-f-contactor-3p-3-no-ac-1-440-v-1260-a-coil-550-600-v-ac-8d840131b0%3Ase-8f7348ddfec56383148b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004506_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004506_2D-front.dxf&p_Doc_Ref=MCADPD0004506_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-f-contactor-3p-3-no-ac-1-440-v-1260-a-coil-550-600-v-ac-8d840131b0%3Ase-620ba830abd0c875b4a0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-tesys-f-contactor-3p-3-no-ac-1-440-v-1260-a-coil-550-600-v-ac-8d840131b0/se-620ba830abd0c875b4a0)
 - Redistribution: unknown
 - Original SHA-256: d218ab840895bc35fd8352680196432ddc3af76ab7ae9329259f61c5309defb6
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004506_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004506_2D-front.dxf&p_Doc_Ref=MCADPD0004506_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-f-contactor-3p-3-no-ac-1-440-v-1260-a-coil-550-600-v-ac-8d840131b0%3Ase-620ba830abd0c875b4a0/download?source=1)
 - Delivery: original; DXF; 89145 bytes
 - Delivery SHA-256: d218ab840895bc35fd8352680196432ddc3af76ab7ae9329259f61c5309defb6
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004506_3D-simplified.stp&p_Doc_Ref=MCADPD0004506_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-f-contactor-3p-3-no-ac-1-440-v-1260-a-coil-550-600-v-ac-8d840131b0%3Ase-8f7348ddfec56383148b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-f-tesys-f-contactor-3p-3-no-ac-1-440-v-1260-a-coil-550-600-v-ac-8d840131b0/se-8f7348ddfec56383148b)
 - Redistribution: unknown
 - Original SHA-256: 91acf7b8488ea2fb78e569b0d7ed90b83733023d4fd76e8020de5131e89dd35f
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004506_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004506_3D-simplified.stp&p_Doc_Ref=MCADPD0004506_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-f-tesys-f-contactor-3p-3-no-ac-1-440-v-1260-a-coil-550-600-v-ac-8d840131b0%3Ase-8f7348ddfec56383148b/download?source=1)
 - Delivery: source-bundle; ZIP; 257066 bytes
 - Delivery SHA-256: 3654ad874f982968411b63667ad427b512109f1facbbc5703f76430a7bdc1869
 

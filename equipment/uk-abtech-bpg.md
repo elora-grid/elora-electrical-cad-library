@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/127/bpg.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-75f72224e23e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-75f72224e23e)
 - Redistribution: unknown
 - Original SHA-256: 4908f8d73874a44eaf051107f493df7451e6e4df9ba9c90b9c32b9bd2dfc3d85
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/173/BPG%201.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-c597571f8938/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-c597571f8938)
 - Redistribution: unknown
 - Original SHA-256: 45c0b7aa7fe55289178d25459d77a29e90f0ad94a914c9fcb3b3feea46ac56f5
@@ -177,7 +177,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/174/BPG%202.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-cd765479e4d3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-cd765479e4d3)
 - Redistribution: unknown
 - Original SHA-256: d884895c06595fd1aa32c98aa744f691b91d0859201418e3f2cc42039b73d4d0
@@ -204,7 +204,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/175/BPG%203.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-33a39cf76254/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-33a39cf76254)
 - Redistribution: unknown
 - Original SHA-256: 9e3204c48741ce619a40f596b2e1ee3f42a145c3cfc4122822169340516b2814
@@ -231,7 +231,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/176/BPG%204.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-b7671d7e04d8/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-b7671d7e04d8)
 - Redistribution: unknown
 - Original SHA-256: 9c1a41f0ae81118d7d126349482985fad20551d8ddeea0fd0e9ecf5a3f80362b
@@ -258,7 +258,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/177/BPG%205.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-0e744383028e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-0e744383028e)
 - Redistribution: unknown
 - Original SHA-256: 1e25b2dd2f36b668c8b35c05f7df4e6a81deb41cddd197b022c4a51a097a1b75
@@ -285,7 +285,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/178/BPG%206.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-1fe21e968dc3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-1fe21e968dc3)
 - Redistribution: unknown
 - Original SHA-256: 2de2d773bf4752eb1b10c789ecdf38a5862dd562a2f98ccb42c660661b9ad065
@@ -312,7 +312,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/179/BPG%207.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-77854523724c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-77854523724c)
 - Redistribution: unknown
 - Original SHA-256: dc500ab56ffd427e41bd4144f8911ebadad4624eb91593e6c899fc7ed06e2e78
@@ -339,7 +339,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/180/BPG%208.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-098cc29d3cc0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-098cc29d3cc0)
 - Redistribution: unknown
 - Original SHA-256: bcf7d62352dcfaf8a6eb55cf9ff44370e685153ab4e6ba64ad96d317c841fc4f
@@ -366,7 +366,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/181/BPG%209.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-f8c2c622b75d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-f8c2c622b75d)
 - Redistribution: unknown
 - Original SHA-256: c46014a2370df1461c3f9a393512a4888b5a806d0debc82abf239ca2c8f71b21
@@ -393,7 +393,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/182/BPG%2010.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-8d02d57a83fa/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-8d02d57a83fa)
 - Redistribution: unknown
 - Original SHA-256: 5a8c7e1a5e44bd45368fe77698e2dd6bcb7718bb61d520f55b77a82662187e60
@@ -420,7 +420,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/183/BPG%2011.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-77063c8d0967/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-77063c8d0967)
 - Redistribution: unknown
 - Original SHA-256: 50c1bcde49a99d145806532db28a99afbe351c9db7faa7119230c4470a279316
@@ -447,7 +447,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/184/BPG%2012.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-529ceadc0af7/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-529ceadc0af7)
 - Redistribution: unknown
 - Original SHA-256: 1ec60a7fd8779f1a4da541a785c3e5e9bcfef0bfd2c0aa792390293db27396b1
@@ -474,7 +474,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/185/BPG%2013.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-2fe6f1c352b0/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-2fe6f1c352b0)
 - Redistribution: unknown
 - Original SHA-256: 844d90ddf3eada2fca975d04204927df7ab0965b8a13dd5a64f19730cd245035
@@ -501,7 +501,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/186/BPG%2013.5.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-26810ebd415e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-26810ebd415e)
 - Redistribution: unknown
 - Original SHA-256: a9558cc1361b47e1d8a48b44bd1f8943a99c8de4b6aa03dfd6ecdfeb84fbb265
@@ -528,7 +528,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/187/BPG%2014.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-9a6e58af3a11/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-9a6e58af3a11)
 - Redistribution: unknown
 - Original SHA-256: 207a39070341dd1353b0fe7a359e74454ed8e0fd1d3bf847f5c0a21adab19f5d
@@ -555,7 +555,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/188/BPG%2015.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-69550aee06ee/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-69550aee06ee)
 - Redistribution: unknown
 - Original SHA-256: c39a6c57a8e01a2bc8602a81fe05e78d08092982aab479d9abc983ec7a743b0d
@@ -582,7 +582,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: BPG enclosure CAD
-- [Official source](https://www.abtech-inc.com/downloads/269/BPGF_DWG.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/uk-abtech-bpg%3Auk-abtech-bpg-c65bf04cd2e2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/uk-abtech-bpg/uk-abtech-bpg-c65bf04cd2e2)
 - Redistribution: unknown
 - Original SHA-256: f55b2d655b8ea56c0172b3996ee5d19474a7deed22ad10637f8d9e634b502480

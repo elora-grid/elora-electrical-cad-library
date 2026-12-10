@@ -36,9 +36,9 @@ Use the manufacturer configuration named Electro relay sensor CTVT 7-70A.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Electro relay sensor CTVT 7-70A ([source](https://www.se.com/us/en/download/document/LTMTCTV70L_3D-CAD/))
-- Source document: LTMTCTV70L\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LTMTCTV70L_2D-front.dxf&p_Doc_Ref=LTMTCTV70L_3D-CAD&p_enDocType=CAD))
-- Source document: LTMTCTV70L\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LTMTCTV70L_3D-simplified.stp&p_Doc_Ref=LTMTCTV70L_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 55 × 126.6 × 59.8 mm ([source](https://download.se.com/files?p_File_Name=LTMTCTV70L_3D-simplified.stp&p_Doc_Ref=LTMTCTV70L_3D-CAD&p_enDocType=CAD))
+- Source document: LTMTCTV70L\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-7-70a-b999255264%3Ase-eb72e7c7e896e0434214/download?source=1))
+- Source document: LTMTCTV70L\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-7-70a-b999255264%3Ase-41cf7965eba69b37b4a6/download?source=1))
+- Source-model envelope: 55 × 126.6 × 59.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-7-70a-b999255264%3Ase-41cf7965eba69b37b4a6/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LTMTCTV70L_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LTMTCTV70L_2D-front.dxf&p_Doc_Ref=LTMTCTV70L_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-7-70a-b999255264%3Ase-eb72e7c7e896e0434214/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ctvt-7-70a-b999255264/se-eb72e7c7e896e0434214)
 - Redistribution: unknown
 - Original SHA-256: 13430b6f5dfdc3a24f434b6e78a55f7a4a8f728d2b3f33a9ec2c1e3c858bca9b
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LTMTCTV70L_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LTMTCTV70L_2D-front.dxf&p_Doc_Ref=LTMTCTV70L_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-7-70a-b999255264%3Ase-eb72e7c7e896e0434214/download?source=1)
 - Delivery: original; DXF; 32759 bytes
 - Delivery SHA-256: 13430b6f5dfdc3a24f434b6e78a55f7a4a8f728d2b3f33a9ec2c1e3c858bca9b
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LTMTCTV70L_3D-simplified.stp&p_Doc_Ref=LTMTCTV70L_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-7-70a-b999255264%3Ase-41cf7965eba69b37b4a6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-electro-relay-sensor-ctvt-7-70a-b999255264/se-41cf7965eba69b37b4a6)
 - Redistribution: unknown
 - Original SHA-256: 20356c0dbf60b56635bd63f4ee666f76cdc08c409c228d312882e56faeed2b0a
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LTMTCTV70L_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LTMTCTV70L_3D-simplified.stp&p_Doc_Ref=LTMTCTV70L_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-electro-relay-sensor-ctvt-7-70a-b999255264%3Ase-41cf7965eba69b37b4a6/download?source=1)
 - Delivery: source-bundle; ZIP; 163507 bytes
 - Delivery SHA-256: a62c5b6e8ef93eeab87981616bf4c616d3009acdd067108036c2c701d5bd375a
 

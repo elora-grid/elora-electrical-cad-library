@@ -34,7 +34,7 @@ Use the manufacturer configuration named MS116 Manual Motor Starter + BEA16-3 Co
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: MS116 Manual Motor Starter + BEA16-3 Connection link + 2 x AS(L).. Contactors + BER16C-3 Connection Set for Reversing Starter ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900509D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SBB900509D3501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900509D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 1SBB900509D3501.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-manual-motor-starter-bea16-3-connection-link-2-x-as-l-contactors-ber16c-3-connection-set-for-re-d65498f6b5%3Aabb-ab23a130c8266de1b53f/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900509D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-manual-motor-starter-bea16-3-connection-link-2-x-as-l-contactors-ber16c-3-connection-set-for-re-d65498f6b5%3Aabb-ab23a130c8266de1b53f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-ms116-manual-motor-starter-bea16-3-connection-link-2-x-as-l-contactors-ber16c-3-connection-set-for-re-d65498f6b5/abb-ab23a130c8266de1b53f)
 - Redistribution: unknown
 - Original SHA-256: ab5464a5faed2f4b936e8c21dcd8f21e06cc5309921e03226f4748f21d8e2d82
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900509D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900509D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-ms116-manual-motor-starter-bea16-3-connection-link-2-x-as-l-contactors-ber16c-3-connection-set-for-re-d65498f6b5%3Aabb-ab23a130c8266de1b53f/download?source=1)
 - Delivery: original; PDF; 249170 bytes
 - Delivery SHA-256: ab5464a5faed2f4b936e8c21dcd8f21e06cc5309921e03226f4748f21d8e2d82
 

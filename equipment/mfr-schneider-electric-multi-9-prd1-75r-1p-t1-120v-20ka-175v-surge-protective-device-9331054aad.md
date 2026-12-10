@@ -38,9 +38,9 @@ Use the manufacturer configuration named Multi 9 PRD1 75r 1P T1 120V 20kA 175V S
 
 - Manufacturer drawing identity: Multi 9 PRD1 75r 1P T1 120V 20kA 175V Surge Protective Device ([source](https://www.se.com/us/en/download/document/MCADFD0002491_3D-CAD/))
 - Named pole configuration: 1P ([source](https://www.se.com/us/en/download/document/MCADFD0002491_3D-CAD/))
-- Source document: MCADFD0002491\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115266_2D-front.dxf&p_Doc_Ref=MCADFD0002491_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002491\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115266_3D-simplified.stp&p_Doc_Ref=MCADFD0002491_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 17.5 × 106.8 × 71.5 mm ([source](https://download.se.com/files?p_File_Name=SB115266_3D-simplified.stp&p_Doc_Ref=MCADFD0002491_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002491\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-1p-t1-120v-20ka-175v-surge-protective-device-9331054aad%3Ase-e5b24e03f5556b49bf32/download?source=1))
+- Source document: MCADFD0002491\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-1p-t1-120v-20ka-175v-surge-protective-device-9331054aad%3Ase-94890134efed400853fb/download?source=1))
+- Source-model envelope: 17.5 × 106.8 × 71.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-1p-t1-120v-20ka-175v-surge-protective-device-9331054aad%3Ase-94890134efed400853fb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002491_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115266_2D-front.dxf&p_Doc_Ref=MCADFD0002491_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-1p-t1-120v-20ka-175v-surge-protective-device-9331054aad%3Ase-e5b24e03f5556b49bf32/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-prd1-75r-1p-t1-120v-20ka-175v-surge-protective-device-9331054aad/se-e5b24e03f5556b49bf32)
 - Redistribution: unknown
 - Original SHA-256: 6715a1be5aa11cf5e26b40d13aac912bf8bcf61e6d41bed42dbbfd7b11b7a4f7
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002491_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115266_2D-front.dxf&p_Doc_Ref=MCADFD0002491_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-1p-t1-120v-20ka-175v-surge-protective-device-9331054aad%3Ase-e5b24e03f5556b49bf32/download?source=1)
 - Delivery: original; DXF; 44527 bytes
 - Delivery SHA-256: 6715a1be5aa11cf5e26b40d13aac912bf8bcf61e6d41bed42dbbfd7b11b7a4f7
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115266_3D-simplified.stp&p_Doc_Ref=MCADFD0002491_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-1p-t1-120v-20ka-175v-surge-protective-device-9331054aad%3Ase-94890134efed400853fb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-prd1-75r-1p-t1-120v-20ka-175v-surge-protective-device-9331054aad/se-94890134efed400853fb)
 - Redistribution: unknown
 - Original SHA-256: f82d98e7343543dd1c0164a0cc376c0e3110ceb1c363ebc68cd43a2420c0c195
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002491_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115266_3D-simplified.stp&p_Doc_Ref=MCADFD0002491_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-prd1-75r-1p-t1-120v-20ka-175v-surge-protective-device-9331054aad%3Ase-94890134efed400853fb/download?source=1)
 - Delivery: source-bundle; ZIP; 625591 bytes
 - Delivery SHA-256: 4149aadb9c6f767ff1856977ec8f9f7dd1d40bf55b7e2c275e1c2d7061cb0a84
 

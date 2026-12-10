@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/Socomec-Countis-QCT-C-55-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-countis-qct-c-55-80caa6f003%3Anhp-181490/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-countis-qct-c-55-80caa6f003/nhp-181490)
 - Redistribution: unknown
 - Original SHA-256: c1d464ab407bfd8aa8497fd6bb496e865f6446ff2957ae01f179d268f9682b7e
@@ -101,9 +101,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:54:40.302034+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/Socomec-Countis-QCT-C-55-2D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-countis-qct-c-55-80caa6f003%3Anhp-181490/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/Socomec-Countis-QCT-C-55-2D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-countis-qct-c-55-80caa6f003%3Anhp-181490/download?source=1)
 - Delivery: original; ZIP; 476124 bytes
 - Delivery SHA-256: c1d464ab407bfd8aa8497fd6bb496e865f6446ff2957ae01f179d268f9682b7e
 
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/Socomec-Countis-QCT-C-55-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-countis-qct-c-55-80caa6f003%3Anhp-181493/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-socomec-countis-qct-c-55-80caa6f003/nhp-181493)
 - Redistribution: unknown
 - Original SHA-256: 8c91d720601b7f2b9be0109b75609530b00aa8e4c1586a36474f63e604c9d063
@@ -135,9 +135,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:53:45.284357+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/Socomec-Countis-QCT-C-55-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-countis-qct-c-55-80caa6f003%3Anhp-181493/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10046/Socomec-Countis-QCT-C-55-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-socomec-countis-qct-c-55-80caa6f003%3Anhp-181493/download?source=1)
 - Delivery: original; ZIP; 446501 bytes
 - Delivery SHA-256: 8c91d720601b7f2b9be0109b75609530b00aa8e4c1586a36474f63e604c9d063
 

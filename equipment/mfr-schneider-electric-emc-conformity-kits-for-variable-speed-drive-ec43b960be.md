@@ -35,9 +35,9 @@ Use the manufacturer configuration named EMC conformity kits - for variable spee
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: EMC conformity kits - for variable speed drive ([source](https://www.se.com/us/en/download/document/MCADID0001630_3D-CAD/))
-- Source document: MCADID0001632\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001632_2D-front.dxf&p_Doc_Ref=MCADID0001632_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0001632\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0001632_3D-simplified.stp&p_Doc_Ref=MCADID0001632_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 135 × 21 × 56.4 mm ([source](https://download.se.com/files?p_File_Name=MCADID0001632_3D-simplified.stp&p_Doc_Ref=MCADID0001632_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0001632\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emc-conformity-kits-for-variable-speed-drive-ec43b960be%3Ase-7f886304d28c2bb1f912/download?source=1))
+- Source document: MCADID0001632\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emc-conformity-kits-for-variable-speed-drive-ec43b960be%3Ase-afe75a1f1af919cd994f/download?source=1))
+- Source-model envelope: 135 × 21 × 56.4 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emc-conformity-kits-for-variable-speed-drive-ec43b960be%3Ase-afe75a1f1af919cd994f/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0001630_3D-CAD/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001632_2D-front.dxf&p_Doc_Ref=MCADID0001632_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emc-conformity-kits-for-variable-speed-drive-ec43b960be%3Ase-7f886304d28c2bb1f912/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emc-conformity-kits-for-variable-speed-drive-ec43b960be/se-7f886304d28c2bb1f912)
 - Redistribution: unknown
 - Original SHA-256: e113094f2305dc96637744a5d56a473b7a3c05fd2a868e27a48e6e859bd57d15
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001632_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001632_2D-front.dxf&p_Doc_Ref=MCADID0001632_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emc-conformity-kits-for-variable-speed-drive-ec43b960be%3Ase-7f886304d28c2bb1f912/download?source=1)
 - Delivery: original; DXF; 38772 bytes
 - Delivery SHA-256: e113094f2305dc96637744a5d56a473b7a3c05fd2a868e27a48e6e859bd57d15
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0001632_3D-simplified.stp&p_Doc_Ref=MCADID0001632_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emc-conformity-kits-for-variable-speed-drive-ec43b960be%3Ase-afe75a1f1af919cd994f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-emc-conformity-kits-for-variable-speed-drive-ec43b960be/se-afe75a1f1af919cd994f)
 - Redistribution: unknown
 - Original SHA-256: 492aa6c5bbca6aee908b41820a56e03233cacbd0f869f7adc1f8dae62e9c809f
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0001632_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0001632_3D-simplified.stp&p_Doc_Ref=MCADID0001632_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-emc-conformity-kits-for-variable-speed-drive-ec43b960be%3Ase-afe75a1f1af919cd994f/download?source=1)
 - Delivery: source-bundle; ZIP; 45676 bytes
 - Delivery SHA-256: ec2eaa3e86d7ccd67aeb16b56f7adfd8778d1c4056e6a6eb0f094a2173727455
 

@@ -86,7 +86,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA7-T10C\_cutout-new.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea7-t10c-cutout-new-bb8ef8ba0479%3Acad-ea7-t10c-cutout-new-dwg-4e9a8a08219fa0/download?source=1)
 - Archive member: Operator Interface/Cmore/EA7-T10C\_cutout-new.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains EA7-T10C\_new.dwg; download the original archive and locate the named member.
-- [Official source](https://ftp.automationdirect.com/support/drawings/cmore.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-ea7-t10c-cutout-new-bb8ef8ba0479%3Acad-ea7-t10c-cutout-new-dwg-4e9a8a08219fa0/download?source=1)
 - Archive member: Operator Interface/Cmore/EA7-T10C\_new.dwg
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted

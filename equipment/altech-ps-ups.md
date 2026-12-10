@@ -87,7 +87,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer 3D mechanical model
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_UPS/PS_UPS.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-ups%3Aaltech-ps-ups-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/altech-ps-ups/altech-ps-ups-step)
 - Redistribution: unknown
 - Original SHA-256: ebd4b5c36869315175b2fc2329854de53ed03d91ba8abbd1ef667fc55355c1f5
@@ -96,9 +96,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: Altech Corporation
-- [Hosting evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_UPS/PS_UPS.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-ups%3Aaltech-ps-ups-step/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_UPS/PS_UPS.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-ups%3Aaltech-ps-ups-step/download?source=1)
 - Delivery: original; STEP; 6420698 bytes
 - Delivery SHA-256: ebd4b5c36869315175b2fc2329854de53ed03d91ba8abbd1ef667fc55355c1f5
 
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_UPS/PS_UPS_D.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-ups%3Aaltech-ps-ups-dwg/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 28cfbc084e7cf5bcae9c39fd9f2443913d826cfb2e853ddc4c2fa10bac579a89
@@ -115,13 +115,13 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PS\_UPS DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_UPS/PS_UPS_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-ups%3Aaltech-ps-ups-dxf/download?source=1)
 
 ### PS\_UPS\_D.dxf
 
 - Format: DXF
 - Purpose: Manufacturer 2D mechanical outline
-- [Official source](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_UPS/PS_UPS_D.dxf)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-ups%3Aaltech-ps-ups-dxf/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 3589eaca1a17342e1e1702959641ca1a02cd38113c6250c13b649c21313db015
@@ -130,6 +130,6 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-10-29
 - Rights review: The official PS\_UPS DXF title block contains a confidentiality/reproduction restriction. Treat the complete matching drawing set as publisher-only; no files are rehosted and no derived previews are supplied.
 - [Rights evidence](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
-- [Rights evidence](https://legacy.altechcorp.com/CAD/20/Power%20Supplies/Accessories/PS_UPS/PS_UPS_D.dxf)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/altech-ps-ups%3Aaltech-ps-ups-dxf/download?source=1)
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

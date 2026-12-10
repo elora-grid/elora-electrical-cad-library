@@ -36,9 +36,9 @@ Use the manufacturer configuration named CONTACTOR SPRING.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CONTACTOR SPRING ([source](https://www.se.com/us/en/download/document/SB115789_3D-CAD/))
-- Source document: SB115789\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115789_2D-front.dxf&p_Doc_Ref=SB115789_3D-CAD&p_enDocType=CAD))
-- Source document: SB115789\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=SB115789_3D-simplified.stp&p_Doc_Ref=SB115789_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 38.9 × 38 × 39.1 mm ([source](https://download.se.com/files?p_File_Name=SB115789_3D-simplified.stp&p_Doc_Ref=SB115789_3D-CAD&p_enDocType=CAD))
+- Source document: SB115789\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-spring-82db4e926f%3Ase-b38e3f0380a5b0769716/download?source=1))
+- Source document: SB115789\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-spring-82db4e926f%3Ase-220a72de34f024aa9554/download?source=1))
+- Source-model envelope: 38.9 × 38 × 39.1 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-spring-82db4e926f%3Ase-220a72de34f024aa9554/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/SB115789_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115789_2D-front.dxf&p_Doc_Ref=SB115789_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-spring-82db4e926f%3Ase-b38e3f0380a5b0769716/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-spring-82db4e926f/se-b38e3f0380a5b0769716)
 - Redistribution: unknown
 - Original SHA-256: 2ad3ec7c457ccd321ed3c6d38eab1d4595a6a0e603a5af6c8a87113ec8ec88d9
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115789_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115789_2D-front.dxf&p_Doc_Ref=SB115789_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-spring-82db4e926f%3Ase-b38e3f0380a5b0769716/download?source=1)
 - Delivery: source-bundle; ZIP; 69103 bytes
 - Delivery SHA-256: 167e798505c121b4a25ad4e5b0896a1adbfcf98b222b152a9055465a22532462
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=SB115789_3D-simplified.stp&p_Doc_Ref=SB115789_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-spring-82db4e926f%3Ase-220a72de34f024aa9554/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-contactor-spring-82db4e926f/se-220a72de34f024aa9554)
 - Redistribution: unknown
 - Original SHA-256: 43fe07382599ea6a71ea6fb771fae8ac67a0447db39c175374f49fc664917735
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/SB115789_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=SB115789_3D-simplified.stp&p_Doc_Ref=SB115789_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-contactor-spring-82db4e926f%3Ase-220a72de34f024aa9554/download?source=1)
 - Delivery: source-bundle; ZIP; 769807 bytes
 - Delivery SHA-256: 19bf881fb775f852fa68e63944b97780ebac0b8b4e17b6a6a78d285e47d3629b
 

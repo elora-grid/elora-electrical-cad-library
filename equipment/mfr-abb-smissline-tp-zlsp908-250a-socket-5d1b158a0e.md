@@ -34,7 +34,7 @@ Use the manufacturer configuration named SMISSLINE TP ZLSP908 250A socket.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: SMISSLINE TP ZLSP908 250A socket ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP908_2D&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: SMISSLINE TP\_ZLSP908\_2D; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP908_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: SMISSLINE TP\_ZLSP908\_2D; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp908-250a-socket-5d1b158a0e%3Aabb-ffebaa3d18c5c7393335/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP908_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp908-250a-socket-5d1b158a0e%3Aabb-ffebaa3d18c5c7393335/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-smissline-tp-zlsp908-250a-socket-5d1b158a0e/abb-ffebaa3d18c5c7393335)
 - Redistribution: unknown
 - Original SHA-256: 11727dd98ac249d218aeb51b1c821fb7f67c1cde076de8e566c51164aecf414a
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP908_2D&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLSP908_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-smissline-tp-zlsp908-250a-socket-5d1b158a0e%3Aabb-ffebaa3d18c5c7393335/download?source=1)
 - Delivery: original; DXF; 3861173 bytes
 - Delivery SHA-256: 11727dd98ac249d218aeb51b1c821fb7f67c1cde076de8e566c51164aecf414a
 

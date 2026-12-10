@@ -2,7 +2,7 @@
 
 Eaton DC1-127D0FN-A6SCE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 1.5 kW, IP66/NEMA 4X, Radio interference suppression filter, Local controls, FS1. Retained manufacturer CAD files and drawings for power quality design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185811) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-185811.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-185811.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185811) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-185811.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-185811.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185811)
 
 - Category: Power quality & drives
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 185811 ([source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip))
-- Manufacturer type: DC1-127D0FN-A6SCE1 ([source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip))
+- Manufacturer reference: 185811 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185811))
+- Manufacturer type: DC1-127D0FN-A6SCE1 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185811))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185811))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use dc1\_fs1\_ip66.stp to place the original solid geometry in your 3D assembly.
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/557204fe-5029-4146-b741-de2837fec929/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185811)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dc1_fs1_ip66.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185811%3Anative-f42afe2ea751a930b2e5df00-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-185811/native-f42afe2ea751a930b2e5df00-step)
 - Redistribution: unknown
 - Original SHA-256: f42afe2ea751a930b2e5df0041bb32e1af480f4ace329e8551c681cb73c58930
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dc1_fs1_ip66.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185811%3Anative-f42afe2ea751a930b2e5df00-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/dc1_fs1_ip66.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185811%3Anative-f42afe2ea751a930b2e5df00-step/download?source=1)
 - Delivery: source-bundle; ZIP; 90614 bytes
 - Delivery SHA-256: 52de4c842bcf091f846c93d2ddca56e4cf060201979390c9cf231e314040c2a1
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-micro-compact-drives-mcad-drawings-dc1-fs1-ip66.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185811%3Anative-489ddd98a58a7e8a522279be-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-185811/native-489ddd98a58a7e8a522279be-dwg)
 - Redistribution: unknown
 - Original SHA-256: 489ddd98a58a7e8a522279bee4050e364319a880422340f384298cb81ca760ee
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-micro-compact-drives-mcad-drawings-dc1-fs1-ip66.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185811%3Anative-489ddd98a58a7e8a522279be-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-micro-compact-drives-mcad-drawings-dc1-fs1-ip66.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-185811%3Anative-489ddd98a58a7e8a522279be-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 1294798 bytes
 - Delivery SHA-256: 8e652fabf4c6c49177e0ba96bd810f8439f2138fb79e9b009a9d6de1fe39eb25
 

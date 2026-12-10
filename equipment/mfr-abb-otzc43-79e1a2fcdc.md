@@ -38,8 +38,8 @@ OTZC43, 1SCA022868R0710, Bridging bars, MOUNTING PIECE 3-POLE
 
 - Manufacturer configuration: OTZC43, 1SCA022868R0710, Bridging bars, MOUNTING PIECE 3-POLE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC43.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTZC43 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC43.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTZC43.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC43.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 68 × 136 × 50 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC43.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTZC43.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc43-79e1a2fcdc%3Aabb-8077513f81c359ee7aa2/download?source=1))
+- Source-model envelope: 68 × 136 × 50 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc43-79e1a2fcdc%3Aabb-8077513f81c359ee7aa2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC43.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC43.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc43-79e1a2fcdc%3Aabb-8077513f81c359ee7aa2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otzc43-79e1a2fcdc/abb-8077513f81c359ee7aa2)
 - Redistribution: unknown
 - Original SHA-256: 3e5a32a28b084a6e9d3bb97252e8951c2382e2e31c16603c268b35027ac46edf
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTZC43.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTZC43.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otzc43-79e1a2fcdc%3Aabb-8077513f81c359ee7aa2/download?source=1)
 - Delivery: original; STEP; 63984 bytes
 - Delivery SHA-256: 3e5a32a28b084a6e9d3bb97252e8951c2382e2e31c16603c268b35027ac46edf
 

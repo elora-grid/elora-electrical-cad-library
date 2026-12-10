@@ -39,8 +39,8 @@ SAFETY SWITCH, STP-FILE, OTPK562813PII.stp OT160EVFCC3A, 1SCA148655R1001, OT160E
 
 - Manufacturer configuration: SAFETY SWITCH, STP-FILE, OTPK562813PII.stp OT160EVFCC3A, 1SCA148655R1001, OT160EVFCC3T, 1SCA148656R1001, OT200KFCC3A, 1SCA022278R1340, OT200KFCC3T, 1SCA022260R5370, OT250KFCC3A, 1SCA022278R1930, OT250KFCC3T, 1SCA022276R8830 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK562813PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTPK562813PII ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK562813PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTPK562813PII.STP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK562813PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 279 × 559.5 × 175.3 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK562813PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: OTPK562813PII.STP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk562813pii-a70f16474f%3Aabb-217813aee835c686bf4b/download?source=1))
+- Source-model envelope: 279 × 559.5 × 175.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk562813pii-a70f16474f%3Aabb-217813aee835c686bf4b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK562813PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK562813PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk562813pii-a70f16474f%3Aabb-217813aee835c686bf4b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otpk562813pii-a70f16474f/abb-217813aee835c686bf4b)
 - Redistribution: unknown
 - Original SHA-256: ec8a1c5363ce3ad175a184ab63adb6b49a26100f05b48dad1c6d7fd9f8f12f83
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTPK562813PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTPK562813PII.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otpk562813pii-a70f16474f%3Aabb-217813aee835c686bf4b/download?source=1)
 - Delivery: source-bundle; ZIP; 863135 bytes
 - Delivery SHA-256: f267f79c2df7ed13dbfef7a2bc2fa40635ecbc55014e511afa9d27da81727b09
 

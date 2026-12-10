@@ -38,9 +38,9 @@ TeSys K AUX CONTACT BLOCK EN
 
 - Manufacturer configuration: TeSys K AUX CONTACT BLOCK EN ([source](https://www.se.com/us/en/download/document/LA1KN226-CAD/))
 - Manufacturer drawing identity: TeSys K AUX CONTACT BLOCK ([source](https://www.se.com/us/en/download/document/LA1KN226-CAD/))
-- Source document: MCADPD0004169\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004169_2D-front.dxf&p_Doc_Ref=MCADPD0004169_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004169\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004169_3D-simplified.stp&p_Doc_Ref=MCADPD0004169_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 38.9 × 37.3 × 39.2 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004169_3D-simplified.stp&p_Doc_Ref=MCADPD0004169_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004169\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-aux-contact-block-21c4815361%3Ase-e5aebb08645308db59f6/download?source=1))
+- Source document: MCADPD0004169\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-aux-contact-block-21c4815361%3Ase-8ae4bf42d3bb5dd05df3/download?source=1))
+- Source-model envelope: 38.9 × 37.3 × 39.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-aux-contact-block-21c4815361%3Ase-8ae4bf42d3bb5dd05df3/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LA1KN226-CAD/))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004169_2D-front.dxf&p_Doc_Ref=MCADPD0004169_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-aux-contact-block-21c4815361%3Ase-e5aebb08645308db59f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-k-aux-contact-block-21c4815361/se-e5aebb08645308db59f6)
 - Redistribution: unknown
 - Original SHA-256: 363db0142ff80a0fca6f4bf8fb5f744cad86b752034bd058479a9cd3ba1cb621
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004169_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004169_2D-front.dxf&p_Doc_Ref=MCADPD0004169_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-aux-contact-block-21c4815361%3Ase-e5aebb08645308db59f6/download?source=1)
 - Delivery: original; DXF; 35331 bytes
 - Delivery SHA-256: 363db0142ff80a0fca6f4bf8fb5f744cad86b752034bd058479a9cd3ba1cb621
 
@@ -120,7 +120,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004169_3D-simplified.stp&p_Doc_Ref=MCADPD0004169_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-aux-contact-block-21c4815361%3Ase-8ae4bf42d3bb5dd05df3/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-k-aux-contact-block-21c4815361/se-8ae4bf42d3bb5dd05df3)
 - Redistribution: unknown
 - Original SHA-256: ab8454e8a005e63ac7bbbf5baec2ad24f2c7259670bd2b92acfd42b18d03bca0
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004169_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004169_3D-simplified.stp&p_Doc_Ref=MCADPD0004169_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-k-aux-contact-block-21c4815361%3Ase-8ae4bf42d3bb5dd05df3/download?source=1)
 - Delivery: source-bundle; ZIP; 112171 bytes
 - Delivery SHA-256: 6648ae881dd7c5cc115a97220315bb8e90319cdc84264469982d941695d6596b
 

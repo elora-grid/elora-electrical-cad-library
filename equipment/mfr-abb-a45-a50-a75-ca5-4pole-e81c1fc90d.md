@@ -36,7 +36,7 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307800.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
 - Manufacturer drawing identity: A45, A50, A75 + CA5 4pole ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307800.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch))
-- Source document: FPTE307800.PDF; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307800.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A))
+- Source document: FPTE307800.PDF; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a45-a50-a75-ca5-4pole-e81c1fc90d%3Aabb-20e6de6cdc634be4f582/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307800.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a45-a50-a75-ca5-4pole-e81c1fc90d%3Aabb-20e6de6cdc634be4f582/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a45-a50-a75-ca5-4pole-e81c1fc90d/abb-20e6de6cdc634be4f582)
 - Redistribution: unknown
 - Original SHA-256: 94a69130dc2fb68b0362f79e023e62b489f7c05c51fd8b62cbb5a2441973adf6
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307800.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307800.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a45-a50-a75-ca5-4pole-e81c1fc90d%3Aabb-20e6de6cdc634be4f582/download?source=1)
 - Delivery: original; PDF; 103196 bytes
 - Delivery SHA-256: 94a69130dc2fb68b0362f79e023e62b489f7c05c51fd8b62cbb5a2441973adf6
 

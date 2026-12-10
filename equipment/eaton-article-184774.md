@@ -2,7 +2,7 @@
 
 Eaton EMR6-R400-A-2 — Insulation monitoring relays, 0 - 400 V AC, 0 - 600 V DC, 1 - 100 kΩ. Retained manufacturer CAD files and drawings for protection design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184774) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184774.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184774.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184774) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184774.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-184774.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184774)
 
 - Category: Protection & metering
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 184774 ([source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip))
-- Manufacturer type: EMR6-R400-A-2 ([source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip))
+- Manufacturer reference: 184774 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184774))
+- Manufacturer type: EMR6-R400-A-2 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184774))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184774))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use emr6\_r400.stp to place the original solid geometry in your 3D assembly. The
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/8dae1809-b5f2-4203-9d61-33b4a20413b7/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-184774)
 
 ## Choosing a file
 
@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/emr6_r400.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184774%3Anative-ff444f155f9b56fb39860cec-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-184774/native-ff444f155f9b56fb39860cec-step)
 - Redistribution: unknown
 - Original SHA-256: ff444f155f9b56fb39860cecb52a40ea6351a0d961bc6bfa0f8bdebf92e84a92
@@ -97,9 +97,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/emr6_r400.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184774%3Anative-ff444f155f9b56fb39860cec-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/emr6_r400.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184774%3Anative-ff444f155f9b56fb39860cec-step/download?source=1)
 - Delivery: source-bundle; ZIP; 263408 bytes
 - Delivery SHA-256: 5c4a564fa5a51ce55eb308a052e8058ca600a21b1ab71fa0b0f5bbbe92f2dba8
 
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-monitoring-relays-mcad-drawings-emr6-r400.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184774%3Anative-92510c056727eff995f3d820-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-184774/native-92510c056727eff995f3d820-dwg)
 - Redistribution: unknown
 - Original SHA-256: 92510c056727eff995f3d820f67729e6621bae151ecbb1024ee06ba37d7f7143
@@ -116,9 +116,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-monitoring-relays-mcad-drawings-emr6-r400.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184774%3Anative-92510c056727eff995f3d820-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-monitoring-relays-mcad-drawings-emr6-r400.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-184774%3Anative-92510c056727eff995f3d820-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 410013 bytes
 - Delivery SHA-256: d7ef8701f8c5d9435f1fc1d4d8dd37c43197fb0903e65f99ab773be93aa712e6
 

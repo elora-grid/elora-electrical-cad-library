@@ -36,9 +36,9 @@ Use the manufacturer configuration named Flush mounted selector switch Ø30.5 lo
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Flush mounted selector switch Ø30.5 long handle 3 pos stay put 2NO ([source](https://www.se.com/us/en/download/document/MCADID0002148_3D-CAD/))
-- Source document: MCADID0002148\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002148_2D-front.dxf&p_Doc_Ref=MCADID0002148_3D-CAD&p_enDocType=CAD))
-- Source document: MCADID0002148\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADID0002148_3D-simplified.stp&p_Doc_Ref=MCADID0002148_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 35.9 × 93.3 × 53.3 mm ([source](https://download.se.com/files?p_File_Name=MCADID0002148_3D-simplified.stp&p_Doc_Ref=MCADID0002148_3D-CAD&p_enDocType=CAD))
+- Source document: MCADID0002148\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-long-handle-3-pos-stay-put-2no-810c13101d%3Ase-e6a30b888b5b7be38b02/download?source=1))
+- Source document: MCADID0002148\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-long-handle-3-pos-stay-put-2no-810c13101d%3Ase-f874c37feb83f80432c2/download?source=1))
+- Source-model envelope: 35.9 × 93.3 × 53.3 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-long-handle-3-pos-stay-put-2no-810c13101d%3Ase-f874c37feb83f80432c2/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADID0002148_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002148_2D-front.dxf&p_Doc_Ref=MCADID0002148_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-long-handle-3-pos-stay-put-2no-810c13101d%3Ase-e6a30b888b5b7be38b02/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-30-5-long-handle-3-pos-stay-put-2no-810c13101d/se-e6a30b888b5b7be38b02)
 - Redistribution: unknown
 - Original SHA-256: db54e150b4f42a1e0a1d3101440a1ffece1e2c83645c4d50bc1d6acdfd904dd2
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002148_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002148_2D-front.dxf&p_Doc_Ref=MCADID0002148_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-long-handle-3-pos-stay-put-2no-810c13101d%3Ase-e6a30b888b5b7be38b02/download?source=1)
 - Delivery: source-bundle; ZIP; 30003 bytes
 - Delivery SHA-256: 1e99b71038869f38449c05a8495e6f639791165df656550b0bfb2acd745064f7
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADID0002148_3D-simplified.stp&p_Doc_Ref=MCADID0002148_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-long-handle-3-pos-stay-put-2no-810c13101d%3Ase-f874c37feb83f80432c2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-flush-mounted-selector-switch-30-5-long-handle-3-pos-stay-put-2no-810c13101d/se-f874c37feb83f80432c2)
 - Redistribution: unknown
 - Original SHA-256: a0641ee22f2bf7c16d0459aa9ee7cc65657b8c6a6bd766957e58168cb1207114
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADID0002148_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADID0002148_3D-simplified.stp&p_Doc_Ref=MCADID0002148_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-flush-mounted-selector-switch-30-5-long-handle-3-pos-stay-put-2no-810c13101d%3Ase-f874c37feb83f80432c2/download?source=1)
 - Delivery: source-bundle; ZIP; 481587 bytes
 - Delivery SHA-256: 396b9030ee85f0ebed2f443518603aaf798aa18b362c6beeaa333a07fdf7aa48
 

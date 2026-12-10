@@ -77,7 +77,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Product-family CAD archive (DWG)
-- [Official source](https://ftp.automationdirect.com/support/drawings/22mm_enc_legend.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/ad-22mm_enc_legend%3Aad-22mm_enc_legend-zip/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: restricted
 - Original SHA-256: 4d90fcd10ed8eb2736def19357c02a03db14d2d63628b30dac21fca53969ad03

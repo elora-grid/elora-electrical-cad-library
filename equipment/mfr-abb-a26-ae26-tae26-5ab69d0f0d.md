@@ -37,8 +37,8 @@ Dimensions - Drilling plan
 
 - Manufacturer configuration: Dimensions - Drilling plan ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307670.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: A26, AE26, TAE26 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307670.DWG&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: FPTE307670.DXF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307670.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
-- Source document: FPTE307670.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307670.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-))
+- Source document: FPTE307670.DXF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ae26-tae26-5ab69d0f0d%3Aabb-9e9074c69e04668c2c7f/download?source=1))
+- Source document: FPTE307670.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ae26-tae26-5ab69d0f0d%3Aabb-f7c145aae77c7b5212f2/download?source=1))
 
 ## What the equipment does
 
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307670.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ae26-tae26-5ab69d0f0d%3Aabb-9e9074c69e04668c2c7f/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a26-ae26-tae26-5ab69d0f0d/abb-9e9074c69e04668c2c7f)
 - Redistribution: unknown
 - Original SHA-256: 87c2baaadc67e282b75c4fa1d244e0c96e3cbb1e07a98aebaff4c7371218e600
@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307670.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307670.DXF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ae26-tae26-5ab69d0f0d%3Aabb-9e9074c69e04668c2c7f/download?source=1)
 - Delivery: source-bundle; ZIP; 103852 bytes
 - Delivery SHA-256: 81e980093891c506c32061be6d8c3d30badf10e35473b9f3665c0c8bd2b5b485
 
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307670.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ae26-tae26-5ab69d0f0d%3Aabb-f7c145aae77c7b5212f2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-a26-ae26-tae26-5ab69d0f0d/abb-f7c145aae77c7b5212f2)
 - Redistribution: unknown
 - Original SHA-256: 4d58e5d8a2d71ddf07b1158248e381ce21e6a38c998f94e3778ab3f19fd5acb7
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307670.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307670.PDF&LanguageCode=en&DocumentPartId=1%2F1&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-a26-ae26-tae26-5ab69d0f0d%3Aabb-f7c145aae77c7b5212f2/download?source=1)
 - Delivery: original; PDF; 104644 bytes
 - Delivery SHA-256: 4d58e5d8a2d71ddf07b1158248e381ce21e6a38c998f94e3778ab3f19fd5acb7
 

@@ -39,9 +39,9 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 
 - Manufacturer configuration: 1SCC301944F0001, OTM40, OTM63, OTM80, OTM100, OTM125, dxf-file ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301944F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTM40-125F3M ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301944F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SCC301944F0001; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301944F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source document: OTM30-125F3M.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM30-125F3M.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 160 × 100 × 99.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM30-125F3M.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SCC301944F0001; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm40-125f3m-b39ca9bd0a%3Aabb-0d8d4267d2c4f73e2bfd/download?source=1))
+- Source document: OTM30-125F3M.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm40-125f3m-b39ca9bd0a%3Aabb-f4d5d942e787a6592aec/download?source=1))
+- Source-model envelope: 160 × 100 × 99.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm40-125f3m-b39ca9bd0a%3Aabb-f4d5d942e787a6592aec/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301944F0001&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301944F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm40-125f3m-b39ca9bd0a%3Aabb-0d8d4267d2c4f73e2bfd/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm40-125f3m-b39ca9bd0a/abb-0d8d4267d2c4f73e2bfd)
 - Redistribution: unknown
 - Original SHA-256: d417083672a95baa77387d6530dbd60d36b24fb3156c7ef8cca44ee6d264bf82
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301944F0001&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SCC301944F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm40-125f3m-b39ca9bd0a%3Aabb-0d8d4267d2c4f73e2bfd/download?source=1)
 - Delivery: source-bundle; ZIP; 715778 bytes
 - Delivery SHA-256: 8eca8d586b7fd697b7e52c3b9126084cf88510ebb2391ea68e65c63087b14f43
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTM30-125F3M.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm40-125f3m-b39ca9bd0a%3Aabb-f4d5d942e787a6592aec/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm40-125f3m-b39ca9bd0a/abb-f4d5d942e787a6592aec)
 - Redistribution: unknown
 - Original SHA-256: 28d762ed90c1e8051e3b021e0a819e179ea6def5235af5696575d66bbdfa2e43
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM30-125F3M.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM30-125F3M.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm40-125f3m-b39ca9bd0a%3Aabb-f4d5d942e787a6592aec/download?source=1)
 - Delivery: source-bundle; ZIP; 314360 bytes
 - Delivery SHA-256: 425febbaaa60bd4f6c736d9d9ca7354b879d5ef24cd52592bee4550de31691c0
 

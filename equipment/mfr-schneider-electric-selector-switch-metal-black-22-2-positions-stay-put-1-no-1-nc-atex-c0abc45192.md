@@ -36,8 +36,8 @@ Use the manufacturer configuration named Selector switch, metal, black, Ø22, 2 
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Selector switch, metal, black, Ø22, 2 positions, stay put, 1 NO+1 NC, ATEX ([source](https://www.se.com/us/en/download/document/xb4bd25ex-3d/))
-- Source document: xb4bd25ex-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=xb4bd25ex-3d&p_enDocType=CAD))
-- Source-model envelope: 29.9 × 46.3 × 70.2 mm ([source](https://download.se.com/files?p_Doc_Ref=xb4bd25ex-3d&p_enDocType=CAD))
+- Source document: xb4bd25ex-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-metal-black-22-2-positions-stay-put-1-no-1-nc-atex-c0abc45192%3Ase-8bbf31f98e2ea001fb06/download?source=1))
+- Source-model envelope: 29.9 × 46.3 × 70.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-metal-black-22-2-positions-stay-put-1-no-1-nc-atex-c0abc45192%3Ase-8bbf31f98e2ea001fb06/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/xb4bd25ex-3d/))
 
 ## What the equipment does
@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=xb4bd25ex-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-metal-black-22-2-positions-stay-put-1-no-1-nc-atex-c0abc45192%3Ase-8bbf31f98e2ea001fb06/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-selector-switch-metal-black-22-2-positions-stay-put-1-no-1-nc-atex-c0abc45192/se-8bbf31f98e2ea001fb06)
 - Redistribution: unknown
 - Original SHA-256: 96350863c70a5f2faa8a5fcdb4f07bdd8dfedfd96e90b8b3652583487b413b73
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/xb4bd25ex-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=xb4bd25ex-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-selector-switch-metal-black-22-2-positions-stay-put-1-no-1-nc-atex-c0abc45192%3Ase-8bbf31f98e2ea001fb06/download?source=1)
 - Delivery: source-bundle; ZIP; 531873 bytes
 - Delivery SHA-256: 70dcc41bc655334ff6debd498cc4fa69ef28dcf1656f9e0814dcbf6eb949aa04
 

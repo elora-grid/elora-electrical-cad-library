@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR XMD-XS1250NE-3P-Bottom.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xmd-xs1250ne-3p-bottom-2c32d02d71ca%3Acad-motor-xmd-xs1250ne-3p-bottom-dwg-b17b0c3c176972/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/XS1250-1600 XMD/MOTOR XMD-XS1250NE-3P-Bottom.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xmd-xs1250ne-3p-bottom-2c32d02d71ca/cad-motor-xmd-xs1250ne-3p-bottom-dwg-b17b0c3c176972)
 - Redistribution: unknown
@@ -124,7 +124,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR XMD-XS1250NE-3P-Front.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xmd-xs1250ne-3p-bottom-2c32d02d71ca%3Acad-motor-xmd-xs1250ne-3p-bottom-dwg-b17b0c3c176972/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/XS1250-1600 XMD/MOTOR XMD-XS1250NE-3P-Front.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xmd-xs1250ne-3p-bottom-2c32d02d71ca/cad-motor-xmd-xs1250ne-3p-front-dwg-bd4b6033a4d504)
 - Redistribution: unknown
@@ -154,7 +154,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Contains MOTOR XMD-XS1250NE-3P-Top.dwg; download the original archive and locate the named member.
-- [Official source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/drawing-motor-xmd-xs1250ne-3p-bottom-2c32d02d71ca%3Acad-motor-xmd-xs1250ne-3p-bottom-dwg-b17b0c3c176972/download?source=1)
 - Archive member: Tembreak 1/Motor Operated/XS1250-1600 XMD/MOTOR XMD-XS1250NE-3P-Top.dwg
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/drawing-motor-xmd-xs1250ne-3p-bottom-2c32d02d71ca/cad-motor-xmd-xs1250ne-3p-top-dwg-47569fa2162be2)
 - Redistribution: unknown

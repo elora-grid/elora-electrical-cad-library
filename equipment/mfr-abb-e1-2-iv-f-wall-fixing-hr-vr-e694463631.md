@@ -38,8 +38,8 @@ E1.2 3D Drawing Emax 2
 
 - Manufacturer configuration: E1.2 3D Drawing Emax 2 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0064&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: E1.2 IV F WALL FIXING HR VR ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0064&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: 1SDH001252R0064; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0064&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 370 × 3 × 350 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0064&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SDH001252R0064; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-wall-fixing-hr-vr-e694463631%3Aabb-ac339a19afbe8d2d84ef/download?source=1))
+- Source-model envelope: 370 × 3 × 350 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-wall-fixing-hr-vr-e694463631%3Aabb-ac339a19afbe8d2d84ef/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0064&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0064&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-wall-fixing-hr-vr-e694463631%3Aabb-ac339a19afbe8d2d84ef/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-e1-2-iv-f-wall-fixing-hr-vr-e694463631/abb-ac339a19afbe8d2d84ef)
 - Redistribution: unknown
 - Original SHA-256: 02cbe9c9895b1651da6188a0dc9bad48af6699a3b87bede6aa079ae7766bc5e3
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0064&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0064&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-wall-fixing-hr-vr-e694463631%3Aabb-ac339a19afbe8d2d84ef/download?source=1)
 - Delivery: original; STEP; 67090 bytes
 - Delivery SHA-256: 02cbe9c9895b1651da6188a0dc9bad48af6699a3b87bede6aa079ae7766bc5e3
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001252R0064.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0064&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-wall-fixing-hr-vr-e694463631%3Aabb-ac339a19afbe8d2d84ef/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 02cbe9c9895b1651da6188a0dc9bad48af6699a3b87bede6aa079ae7766bc5e3
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0064&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0064&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-e1-2-iv-f-wall-fixing-hr-vr-e694463631%3Aabb-ac339a19afbe8d2d84ef/download?source=1)
 - Delivery: converted; DXF; 35443 bytes
 - Delivery SHA-256: 78225c5649b85a929ae721f5a6da2343f469deaa237308baaeee5716829c9b27
 

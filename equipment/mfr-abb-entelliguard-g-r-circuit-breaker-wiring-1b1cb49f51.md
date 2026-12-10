@@ -36,7 +36,7 @@ ABB acquired GE Industrial Solutions in 2018. This is a legacy-GE document with 
 
 - Manufacturer configuration: ABB acquired GE Industrial Solutions in 2018. This is a legacy-GE document with legacy document number 10109762PV1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=4TLB000281&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: EntelliGuard G/R Circuit Breaker Wiring ([source](https://search.abb.com/library/Download.aspx?DocumentID=4TLB000281&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 4TLB000281; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=4TLB000281&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 4TLB000281; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-entelliguard-g-r-circuit-breaker-wiring-1b1cb49f51%3Aabb-f7f8badbc0a48ebb6beb/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=4TLB000281&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-entelliguard-g-r-circuit-breaker-wiring-1b1cb49f51%3Aabb-f7f8badbc0a48ebb6beb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-entelliguard-g-r-circuit-breaker-wiring-1b1cb49f51/abb-f7f8badbc0a48ebb6beb)
 - Redistribution: unknown
 - Original SHA-256: 796f9ec770b9df336261479b7befebe029ae925c47662c41e4c1ffed0eed4ba7
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=4TLB000281&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=4TLB000281&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-entelliguard-g-r-circuit-breaker-wiring-1b1cb49f51%3Aabb-f7f8badbc0a48ebb6beb/download?source=1)
 - Delivery: original; PDF; 125114 bytes
 - Delivery SHA-256: 796f9ec770b9df336261479b7befebe029ae925c47662c41e4c1ffed0eed4ba7
 

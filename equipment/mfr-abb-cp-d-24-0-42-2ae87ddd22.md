@@ -34,7 +34,7 @@ Use the manufacturer configuration named CP-D 24/0.42.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: CP-D 24/0.42 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0864&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 9AKK108464A0864; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0864&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 9AKK108464A0864; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-d-24-0-42-2ae87ddd22%3Aabb-149ecb41acd4780405b1/download?source=1))
 
 ## What the equipment does
 
@@ -92,7 +92,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0864&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-d-24-0-42-2ae87ddd22%3Aabb-149ecb41acd4780405b1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-cp-d-24-0-42-2ae87ddd22/abb-149ecb41acd4780405b1)
 - Redistribution: unknown
 - Original SHA-256: 7c8bda4a5f955a9b20bd1efa2e0161c57051b7d9fb3100eb7c06e523886fc0ae
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0864&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0864&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-d-24-0-42-2ae87ddd22%3Aabb-149ecb41acd4780405b1/download?source=1)
 - Delivery: original; DWG; 242632 bytes
 - Delivery SHA-256: 7c8bda4a5f955a9b20bd1efa2e0161c57051b7d9fb3100eb7c06e523886fc0ae
 
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (9AKK108464A0864.dwg).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0864&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-d-24-0-42-2ae87ddd22%3Aabb-149ecb41acd4780405b1/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: 7c8bda4a5f955a9b20bd1efa2e0161c57051b7d9fb3100eb7c06e523886fc0ae
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0864&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108464A0864&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-cp-d-24-0-42-2ae87ddd22%3Aabb-149ecb41acd4780405b1/download?source=1)
 - Delivery: converted; DXF; 110204 bytes
 - Delivery SHA-256: b0e6728c2f2f0043d9d10755f7909d8f1662f0402f853228c958c8a7ea826991
 

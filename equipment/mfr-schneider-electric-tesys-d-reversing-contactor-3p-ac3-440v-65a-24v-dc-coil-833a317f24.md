@@ -39,9 +39,9 @@ Use the manufacturer configuration named TeSys D - Reversing contactor-3P-AC3 44
 
 - Manufacturer drawing identity: TeSys D - Reversing contactor-3P-AC3 440V 65A 24V DC coil ([source](https://www.se.com/us/en/download/document/MCADPD0004566_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/MCADPD0004566_3D-CAD/))
-- Source document: MCADPD0004566\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004566_2D-front.dxf&p_Doc_Ref=MCADPD0004566_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004566\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004566_3D-simplified.stp&p_Doc_Ref=MCADPD0004566_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 118.6 × 121.2 × 119.6 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004566_3D-simplified.stp&p_Doc_Ref=MCADPD0004566_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004566\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-440v-65a-24v-dc-coil-833a317f24%3Ase-835a2da105d6e74065b2/download?source=1))
+- Source document: MCADPD0004566\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-440v-65a-24v-dc-coil-833a317f24%3Ase-17c893be339a782a6f8a/download?source=1))
+- Source-model envelope: 118.6 × 121.2 × 119.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-440v-65a-24v-dc-coil-833a317f24%3Ase-17c893be339a782a6f8a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004566_3D-CAD/))
 
 ## What the equipment does
@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004566_2D-front.dxf&p_Doc_Ref=MCADPD0004566_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-440v-65a-24v-dc-coil-833a317f24%3Ase-835a2da105d6e74065b2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-440v-65a-24v-dc-coil-833a317f24/se-835a2da105d6e74065b2)
 - Redistribution: unknown
 - Original SHA-256: afc619052792cfd7238eeeefd07eed3a2ab194af79c8dd599eae5efcad234807
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004566_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004566_2D-front.dxf&p_Doc_Ref=MCADPD0004566_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-440v-65a-24v-dc-coil-833a317f24%3Ase-835a2da105d6e74065b2/download?source=1)
 - Delivery: original; DXF; 122011 bytes
 - Delivery SHA-256: afc619052792cfd7238eeeefd07eed3a2ab194af79c8dd599eae5efcad234807
 
@@ -122,7 +122,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004566_3D-simplified.stp&p_Doc_Ref=MCADPD0004566_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-440v-65a-24v-dc-coil-833a317f24%3Ase-17c893be339a782a6f8a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-440v-65a-24v-dc-coil-833a317f24/se-17c893be339a782a6f8a)
 - Redistribution: unknown
 - Original SHA-256: c688fdb1f31c670dbab1839f7cd0caf67771f9ccab28fc438a2b9556d7e052b4
@@ -133,7 +133,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004566_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004566_3D-simplified.stp&p_Doc_Ref=MCADPD0004566_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-reversing-contactor-3p-ac3-440v-65a-24v-dc-coil-833a317f24%3Ase-17c893be339a782a6f8a/download?source=1)
 - Delivery: source-bundle; ZIP; 113897 bytes
 - Delivery SHA-256: 0235061c882e7fcc177d38ae1000d2e652728ef0ce0b0d69d97435d9acd9ec71
 

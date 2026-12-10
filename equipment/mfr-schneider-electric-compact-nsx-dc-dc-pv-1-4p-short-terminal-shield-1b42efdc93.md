@@ -38,9 +38,9 @@ Use the manufacturer configuration named Compact NSX DC / DC PV - 1 4P SHORT TER
 
 - Manufacturer drawing identity: Compact NSX DC / DC PV - 1 4P SHORT TERMINAL SHIELD ([source](https://www.se.com/us/en/download/document/MCADPD0004758_3D-CAD/))
 - Named pole configuration: 4P ([source](https://www.se.com/us/en/download/document/MCADPD0004758_3D-CAD/))
-- Source document: MCADPD0004758\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004758_2D-front.dxf&p_Doc_Ref=MCADPD0004758_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0004758\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0004758_3D-simplified.stp&p_Doc_Ref=MCADPD0004758_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 139.7 × 45.8 × 80.7 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0004758_3D-simplified.stp&p_Doc_Ref=MCADPD0004758_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0004758\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-4p-short-terminal-shield-1b42efdc93%3Ase-52ad648cfe400b6a4980/download?source=1))
+- Source document: MCADPD0004758\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-4p-short-terminal-shield-1b42efdc93%3Ase-57f92e8f45b8baa1b621/download?source=1))
+- Source-model envelope: 139.7 × 45.8 × 80.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-4p-short-terminal-shield-1b42efdc93%3Ase-57f92e8f45b8baa1b621/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0004758_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004758_2D-front.dxf&p_Doc_Ref=MCADPD0004758_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-4p-short-terminal-shield-1b42efdc93%3Ase-52ad648cfe400b6a4980/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-4p-short-terminal-shield-1b42efdc93/se-52ad648cfe400b6a4980)
 - Redistribution: unknown
 - Original SHA-256: ccd1fd3c2abed5619bf02c0919d87bd42c6ef188c23cca36bd26f9a53a99321c
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004758_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004758_2D-front.dxf&p_Doc_Ref=MCADPD0004758_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-4p-short-terminal-shield-1b42efdc93%3Ase-52ad648cfe400b6a4980/download?source=1)
 - Delivery: original; DXF; 37200 bytes
 - Delivery SHA-256: ccd1fd3c2abed5619bf02c0919d87bd42c6ef188c23cca36bd26f9a53a99321c
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0004758_3D-simplified.stp&p_Doc_Ref=MCADPD0004758_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-4p-short-terminal-shield-1b42efdc93%3Ase-57f92e8f45b8baa1b621/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-4p-short-terminal-shield-1b42efdc93/se-57f92e8f45b8baa1b621)
 - Redistribution: unknown
 - Original SHA-256: 7790cd9f959e1c4b950ef0ac723fcae9ca907ae41e90875234ee779b83348aed
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0004758_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0004758_3D-simplified.stp&p_Doc_Ref=MCADPD0004758_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-4p-short-terminal-shield-1b42efdc93%3Ase-57f92e8f45b8baa1b621/download?source=1)
 - Delivery: source-bundle; ZIP; 121061 bytes
 - Delivery SHA-256: fccf8314ccdef5af3a1c6b0e3afcbcd48e9f058c3e64869e2fff7b6d38bc06b0
 

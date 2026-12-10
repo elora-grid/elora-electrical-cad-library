@@ -34,7 +34,7 @@ Use the manufacturer configuration named Contactor and MCCB, BEA 400H/S5.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Contactor and MCCB, BEA 400H/S5 ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-68.DXF&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 53540919-68.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-68.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
+- Source document: 53540919-68.PDF ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-400h-s5-3ba0ec2e12%3Aabb-20348cf0671803a06c71/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-68.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-400h-s5-3ba0ec2e12%3Aabb-20348cf0671803a06c71/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-contactor-and-mccb-bea-400h-s5-3ba0ec2e12/abb-20348cf0671803a06c71)
 - Redistribution: unknown
 - Original SHA-256: cf6fd9599a5dfb53fd595469a44023094019b23bc121fcaee465dbf9cf32a57c
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-68.PDF&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=53540919-68.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-contactor-and-mccb-bea-400h-s5-3ba0ec2e12%3Aabb-20348cf0671803a06c71/download?source=1)
 - Delivery: original; PDF; 75817 bytes
 - Delivery SHA-256: cf6fd9599a5dfb53fd595469a44023094019b23bc121fcaee465dbf9cf32a57c
 

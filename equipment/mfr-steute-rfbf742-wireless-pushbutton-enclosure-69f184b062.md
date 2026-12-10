@@ -36,7 +36,7 @@ Use the manufacturer configuration named RFBF742 Wireless Pushbutton Enclosure.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: RFBF742 Wireless Pushbutton Enclosure ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 70 × 111.5 × 56 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFBF742-Wireless-Pushbutton-Enclosure-STEP-3D-CAD-Block.zip))
+- Source-model envelope: 70 × 111.5 × 56 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfbf742-wireless-pushbutton-enclosure-69f184b062%3Anhp-186065/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -96,7 +96,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFBF742-Wireless-Pushbutton-Enclosure-STEP-3D-CAD-Block.zip)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfbf742-wireless-pushbutton-enclosure-69f184b062%3Anhp-186065/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-steute-rfbf742-wireless-pushbutton-enclosure-69f184b062/nhp-186065)
 - Redistribution: unknown
 - Original SHA-256: c8e59a2e585670a21e1ddf45db727c47ad1654b1683e1d00cbf4a2991e1fbf87
@@ -105,9 +105,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:31:19.364502+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFBF742-Wireless-Pushbutton-Enclosure-STEP-3D-CAD-Block.zip)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfbf742-wireless-pushbutton-enclosure-69f184b062%3Anhp-186065/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10048/Steute-RFBF742-Wireless-Pushbutton-Enclosure-STEP-3D-CAD-Block.zip)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-steute-rfbf742-wireless-pushbutton-enclosure-69f184b062%3Anhp-186065/download?source=1)
 - Delivery: original; ZIP; 41302 bytes
 - Delivery SHA-256: c8e59a2e585670a21e1ddf45db727c47ad1654b1683e1d00cbf4a2991e1fbf87
 

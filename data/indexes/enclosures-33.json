@@ -2564,6 +2564,61 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121380",
       "recordPath": "equipment/eaton-article-121380.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121380.json"
+    },
+    {
+      "id": "a-n-wallis-article-epp-001-w",
+      "name": "EPP 001 W — Heavy Duty Earth Inspection Housings",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-epp-001-w",
+      "recordPath": "equipment/a-n-wallis-article-epp-001-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-epp-001-w.json"
+    },
+    {
+      "id": "a-n-wallis-article-epp-002-w",
+      "name": "EPP 002 W — Heavy Duty Earth Inspection Housings",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-epp-002-w",
+      "recordPath": "equipment/a-n-wallis-article-epp-002-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-epp-002-w.json"
+    },
+    {
+      "id": "a-n-wallis-article-epp-100-w",
+      "name": "EPP 100 W — Heavy Duty Earth Inspection Housings",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-epp-100-w",
+      "recordPath": "equipment/a-n-wallis-article-epp-100-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-epp-100-w.json"
+    },
+    {
+      "id": "a-n-wallis-article-epp-200-w",
+      "name": "EPP 200 W — Heavy Duty Earth Inspection Housings",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-epp-200-w",
+      "recordPath": "equipment/a-n-wallis-article-epp-200-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-epp-200-w.json"
+    },
+    {
+      "id": "a-n-wallis-article-erh-21",
+      "name": "Light Duty Earth Inspection Housings — ERH 21",
+      "manufacturer": "A.N. Wallis",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erh-21",
+      "recordPath": "equipment/a-n-wallis-article-erh-21.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erh-21.json"
     }
   ]
 }

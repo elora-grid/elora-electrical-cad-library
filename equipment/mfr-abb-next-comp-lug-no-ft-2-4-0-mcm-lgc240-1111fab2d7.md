@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900473D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT COMP LUG NO FT 2 - 4/0 mcm - LGC240 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900473D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900473D0201; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900473D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 361.9 × 43.4 × 294.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900473D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: 1SQC900473D0201; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-2-4-0-mcm-lgc240-1111fab2d7%3Aabb-2040f46e53b6a52d9697/download?source=1))
+- Source-model envelope: 361.9 × 43.4 × 294.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-2-4-0-mcm-lgc240-1111fab2d7%3Aabb-2040f46e53b6a52d9697/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900473D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900473D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-2-4-0-mcm-lgc240-1111fab2d7%3Aabb-2040f46e53b6a52d9697/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-comp-lug-no-ft-2-4-0-mcm-lgc240-1111fab2d7/abb-2040f46e53b6a52d9697)
 - Redistribution: unknown
 - Original SHA-256: d5cfad4bbac0977682dc9e837ddecb5254c9e0d3676b6ca3616b7ede34886f7c
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900473D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900473D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-comp-lug-no-ft-2-4-0-mcm-lgc240-1111fab2d7%3Aabb-2040f46e53b6a52d9697/download?source=1)
 - Delivery: original; ZIP; 179451 bytes
 - Delivery SHA-256: d5cfad4bbac0977682dc9e837ddecb5254c9e0d3676b6ca3616b7ede34886f7c
 

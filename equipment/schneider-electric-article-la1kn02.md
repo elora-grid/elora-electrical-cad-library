@@ -103,7 +103,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=MCADPD0004169_3D-CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la1kn02%3Anative-2a69ba09d00a7fa78656225a-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-la1kn02/native-2a69ba09d00a7fa78656225a-zip)
 - Redistribution: unknown
 - Original SHA-256: 2a69ba09d00a7fa78656225ab49eb39a9f95faa6434ef4ef5a6e7199706c22e9
@@ -114,7 +114,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.clipsal.com/products/industrial/tesys/auxiliary-contact-block-tesys-k-2ncfront-mounting-screw-clamp-terminals-la1kn02?itemno=LA1KN02)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=MCADPD0004169_3D-CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la1kn02%3Anative-2a69ba09d00a7fa78656225a-zip/download?source=1)
 - [Rights evidence](https://www.clipsal.com/products/industrial/tesys/auxiliary-contact-block-tesys-k-2ncfront-mounting-screw-clamp-terminals-la1kn02?itemno=LA1KN02)
 - Delivery: original; ZIP; 274258 bytes
 - Delivery SHA-256: 2a69ba09d00a7fa78656225ab49eb39a9f95faa6434ef4ef5a6e7199706c22e9
@@ -144,7 +144,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer dimension drawing
-- [Official source](https://download.se.com/files?p_Doc_Ref=LA1KN02_2DSalesDrawing)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la1kn02%3Anative-91eb8d5e85cc12e35e66f59f-pdf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-la1kn02/native-91eb8d5e85cc12e35e66f59f-pdf)
 - Redistribution: unknown
 - Original SHA-256: 91eb8d5e85cc12e35e66f59f0766b7857e4a43ad84402d56b2a1eead04df140f
@@ -155,7 +155,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.clipsal.com/products/industrial/tesys/auxiliary-contact-block-tesys-k-2ncfront-mounting-screw-clamp-terminals-la1kn02?itemno=LA1KN02)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=LA1KN02_2DSalesDrawing)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-la1kn02%3Anative-91eb8d5e85cc12e35e66f59f-pdf/download?source=1)
 - [Rights evidence](https://www.clipsal.com/products/industrial/tesys/auxiliary-contact-block-tesys-k-2ncfront-mounting-screw-clamp-terminals-la1kn02?itemno=LA1KN02)
 - Delivery: original; PDF; 11735 bytes
 - Delivery SHA-256: 91eb8d5e85cc12e35e66f59f0766b7857e4a43ad84402d56b2a1eead04df140f

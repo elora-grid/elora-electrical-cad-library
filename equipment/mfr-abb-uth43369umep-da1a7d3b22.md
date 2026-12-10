@@ -36,7 +36,7 @@ UTH43369UMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 
 - Manufacturer configuration: UTH43369UMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH43369UMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: UTH43369UMEP ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH43369UMEP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: UTH43369UMEP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UTH43369UMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: UTH43369UMEP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth43369umep-da1a7d3b22%3Aabb-eb0eb66d5eb8106b0999/download?source=1))
 
 ## What the equipment does
 
@@ -93,7 +93,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Original manufacturer drawing sheet
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=UTH43369UMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth43369umep-da1a7d3b22%3Aabb-eb0eb66d5eb8106b0999/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-uth43369umep-da1a7d3b22/abb-eb0eb66d5eb8106b0999)
 - Redistribution: unknown
 - Original SHA-256: 8dff664b1868be70cd4725c2ba3945c69267f3e88bc1e8117071128643f9f19a
@@ -104,7 +104,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH43369UMEP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=UTH43369UMEP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-uth43369umep-da1a7d3b22%3Aabb-eb0eb66d5eb8106b0999/download?source=1)
 - Delivery: original; PDF; 41789 bytes
 - Delivery SHA-256: 8dff664b1868be70cd4725c2ba3945c69267f3e88bc1e8117071128643f9f19a
 

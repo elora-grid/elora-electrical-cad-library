@@ -34,7 +34,7 @@ Use the manufacturer configuration named S3X interlock for side mounted breakers
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: S3X interlock for side mounted breakers ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032451&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch))
-- Source document: ITSCE-605032451; revision E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032451&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
+- Source document: ITSCE-605032451; revision E ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3x-interlock-for-side-mounted-breakers-9336049191%3Aabb-aa0fbfdcab418cbe15b2/download?source=1))
 
 ## What the equipment does
 
@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032451&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3x-interlock-for-side-mounted-breakers-9336049191%3Aabb-aa0fbfdcab418cbe15b2/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-s3x-interlock-for-side-mounted-breakers-9336049191/abb-aa0fbfdcab418cbe15b2)
 - Redistribution: unknown
 - Original SHA-256: 707ddd35a6c813dabfba6d3224ec8b2a572ab528b12385afe37aac444e110610
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032451&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-605032451&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-s3x-interlock-for-side-mounted-breakers-9336049191%3Aabb-aa0fbfdcab418cbe15b2/download?source=1)
 - Delivery: source-bundle; ZIP; 59851 bytes
 - Delivery SHA-256: b2959e7a447a678c5f023e99af11eaed3f2913c3f9ee999042291568c9492d2d
 

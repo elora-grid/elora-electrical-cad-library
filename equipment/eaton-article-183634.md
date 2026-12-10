@@ -2,7 +2,7 @@
 
 Eaton IZMX40H3-P08F-1 — Circuit-breaker, 3 pole, 800A, 105 kA, P measurement, IEC, Fixed. Retained manufacturer CAD files and drawings for breakers design and equipment layout.
 
-[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183634) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183634.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183634.json) · [Official manufacturer source](https://ecat.eaton.com/downloads/c2b29cb3-5a5f-4c13-aea5-52113427a801/cad_files_001.zip)
+[Equipment page and downloads](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183634) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183634.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-183634.json) · [Official manufacturer source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183634)
 
 - Category: Breakers & accessories
 - Entry type: product
@@ -34,9 +34,9 @@ Use the exact manufacturer reference and configuration named on this page; alter
 
 ## Source-linked technical facts
 
-- Manufacturer reference: 183634 ([source](https://ecat.eaton.com/downloads/c2b29cb3-5a5f-4c13-aea5-52113427a801/cad_files_001.zip))
-- Manufacturer type: IZMX40H3-P08F-1 ([source](https://ecat.eaton.com/downloads/c2b29cb3-5a5f-4c13-aea5-52113427a801/cad_files_001.zip))
-- Available native formats: DWG / STEP ([source](https://ecat.eaton.com/downloads/c2b29cb3-5a5f-4c13-aea5-52113427a801/cad_files_001.zip))
+- Manufacturer reference: 183634 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183634))
+- Manufacturer type: IZMX40H3-P08F-1 ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183634))
+- Available native formats: DWG / STEP ([source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183634))
 
 ## What the equipment does
 
@@ -60,7 +60,7 @@ Use eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp to place the original solid geo
 
 Eaton supplied the original files through https://ecat.eaton.com/downloads/c2b29cb3-5a5f-4c13-aea5-52113427a801/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
-- [Eaton official source](https://ecat.eaton.com/downloads/c2b29cb3-5a5f-4c13-aea5-52113427a801/cad_files_001.zip)
+- [Eaton official source](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183634)
 
 ## Choosing a file
 
@@ -94,7 +94,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183634%3Anative-2e3444e8b344c90993330796-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-183634/native-2e3444e8b344c90993330796-step)
 - Redistribution: unknown
 - Original SHA-256: 2e3444e8b344c90993330796d05892f016515cee45c9ff674872d969b605cbfb
@@ -103,9 +103,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183634%3Anative-2e3444e8b344c90993330796-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/stp03/eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183634%3Anative-2e3444e8b344c90993330796-step/download?source=1)
 - Delivery: source-bundle; ZIP; 81507 bytes
 - Delivery SHA-256: b6af5230b946533710c168473123cf00374f92cb0b4438c8a50335563a58a313
 
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer DWG CAD file
-- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-acb-mcad-drawings-izmx40-3p-fixed.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183634%3Anative-d41e8008b00da4d5e6b13165-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-183634/native-d41e8008b00da4d5e6b13165-dwg)
 - Redistribution: unknown
 - Original SHA-256: d41e8008b00da4d5e6b1316532c7d419326720c63dc9ad89986a7231dd8a8206
@@ -122,9 +122,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Eaton
-- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-acb-mcad-drawings-izmx40-3p-fixed.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183634%3Anative-d41e8008b00da4d5e6b13165-dwg/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-acb-mcad-drawings-izmx40-3p-fixed.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/eaton-article-183634%3Anative-d41e8008b00da4d5e6b13165-dwg/download?source=1)
 - Delivery: source-bundle; ZIP; 457119 bytes
 - Delivery SHA-256: e3a73cd29c79846ebc78a308628a928c38283fbf47212ed047c68f9a6ab6d9b0
 

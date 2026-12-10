@@ -43,9 +43,9 @@ The supplied configuration is “E6.2 IV FS F”. Keep those frame, mounting and
 - Manufacturer reference: 1SDH001252R0250 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0250\_1PA\_001\_01\_E6.2\_IV\_FS\_F.stp: 1070 × 270 × 371 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Manufacturer reference: 1SDH001336R0250 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Model envelope: 1SDH001336R0250\_1PA\_001\_00\_E6.2\_IV\_F\_FS\_UL.stp: 1070 × 270 × 371 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Manufacturer reference: 1SDH001336R0250 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-iv-fs-f-ce92fdd3e5%3Aabac1b5da5e6fe402777/download?source=1))
+- Document revision: A ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-iv-fs-f-ce92fdd3e5%3Aabac1b5da5e6fe402777/download?source=1))
+- Model envelope: 1SDH001336R0250\_1PA\_001\_00\_E6.2\_IV\_F\_FS\_UL.stp: 1070 × 270 × 371 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-iv-fs-f-ce92fdd3e5%3Aabac1b5da5e6fe402777/download?source=1))
 
 ## What the equipment does
 
@@ -143,7 +143,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 1SDH001336R0250
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-iv-fs-f-ce92fdd3e5%3Aabac1b5da5e6fe402777/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-e6-2-iv-fs-f-ce92fdd3e5/abac1b5da5e6fe402777)
 - Redistribution: unknown
 - Original SHA-256: abac1b5da5e6fe4027773bd8d80e68f878703420ecfb704046eedd72a5d98081
@@ -152,9 +152,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:57:01.100319Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-iv-fs-f-ce92fdd3e5%3Aabac1b5da5e6fe402777/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-iv-fs-f-ce92fdd3e5%3Aabac1b5da5e6fe402777/download?source=1)
 - Delivery: original; STEP; 2014394 bytes
 - Delivery SHA-256: abac1b5da5e6fe4027773bd8d80e68f878703420ecfb704046eedd72a5d98081
 
@@ -162,7 +162,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original STEP (1SDH001336R0250\_1PA\_001\_00\_E6.2\_IV\_F\_FS\_UL.stp).
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-iv-fs-f-ce92fdd3e5%3Aabac1b5da5e6fe402777/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: abac1b5da5e6fe4027773bd8d80e68f878703420ecfb704046eedd72a5d98081
@@ -171,9 +171,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-03T01:57:01.100319Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-iv-fs-f-ce92fdd3e5%3Aabac1b5da5e6fe402777/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0250&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-e6-2-iv-fs-f-ce92fdd3e5%3Aabac1b5da5e6fe402777/download?source=1)
 - Delivery: converted; DXF; 273846 bytes
 - Delivery SHA-256: cc80ae282662c8f77b38cc9e940479aa6d117d88522a43588d23893d7a52beb3
 

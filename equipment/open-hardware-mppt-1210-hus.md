@@ -88,7 +88,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/dcdc.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-1210-hus/a0c386ace7cef04c25985b522b478e124d3d936f/kicad/dcdc.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-1210-hus%3Aopen-hardware-mppt-1210-hus-a054d904c5b9/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-1210-hus/open-hardware-mppt-1210-hus-a054d904c5b9)
 - Redistribution: permitted
 - Original SHA-256: 892f482421b88e08e24e48b39a7163fae1fdea2a822f9dc88c95f69284a9373c
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/mcu.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-1210-hus/a0c386ace7cef04c25985b522b478e124d3d936f/kicad/mcu.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-1210-hus%3Aopen-hardware-mppt-1210-hus-c5a4365b2f7c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-1210-hus/open-hardware-mppt-1210-hus-c5a4365b2f7c)
 - Redistribution: permitted
 - Original SHA-256: 1fd184e486d7caef5d405a01368a5b18841a35eec313eeabaf5659550f59a56b
@@ -128,7 +128,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: KICAD_PCB
 - Purpose: kicad/mppt-1210-hus.kicad\_pcb
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-1210-hus/a0c386ace7cef04c25985b522b478e124d3d936f/kicad/mppt-1210-hus.kicad_pcb)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-1210-hus%3Aopen-hardware-mppt-1210-hus-ea0ad8785c71/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-1210-hus/open-hardware-mppt-1210-hus-ea0ad8785c71)
 - Redistribution: permitted
 - Original SHA-256: 1804304f68d5fe7f57b351e57465771fccc4fdb30b734f8b321d2b65753e1dd3
@@ -148,7 +148,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/mppt-1210-hus.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-1210-hus/a0c386ace7cef04c25985b522b478e124d3d936f/kicad/mppt-1210-hus.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-1210-hus%3Aopen-hardware-mppt-1210-hus-a1360dbee931/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-1210-hus/open-hardware-mppt-1210-hus-a1360dbee931)
 - Redistribution: permitted
 - Original SHA-256: b2661f80dfd551821f97f669e1df4e6b9930175b51acf4445254a64e6117e544
@@ -168,7 +168,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SCH
 - Purpose: kicad/power\_supply.sch
-- [Official source](https://raw.githubusercontent.com/LibreSolar/mppt-1210-hus/a0c386ace7cef04c25985b522b478e124d3d936f/kicad/power_supply.sch)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/open-hardware-mppt-1210-hus%3Aopen-hardware-mppt-1210-hus-413cefa5d38e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/open-hardware-mppt-1210-hus/open-hardware-mppt-1210-hus-413cefa5d38e)
 - Redistribution: permitted
 - Original SHA-256: 005c91f05c8211b2abbf0e9da0ec9f5a302c5c8ba3fb85da5ecc9559d8b1a3f6

@@ -38,8 +38,8 @@ CAD model
 
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900946D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: NEXT EIF FRAME 16 30 CENTER - EIF1630C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900946D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900946D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900946D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 685.8 × 682.6 × 29.8 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900946D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900946D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-eif-frame-16-30-center-eif1630c-4a08918f0e%3Aabb-04bb19508a2d8ccbdc08/download?source=1))
+- Source-model envelope: 685.8 × 682.6 × 29.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-eif-frame-16-30-center-eif1630c-4a08918f0e%3Aabb-04bb19508a2d8ccbdc08/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900946D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900946D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-eif-frame-16-30-center-eif1630c-4a08918f0e%3Aabb-04bb19508a2d8ccbdc08/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-eif-frame-16-30-center-eif1630c-4a08918f0e/abb-04bb19508a2d8ccbdc08)
 - Redistribution: unknown
 - Original SHA-256: abe01d9c012652f4074d4aceded73e043cf2904d7d013848a80e9e2dd6b5574e
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900946D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900946D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-eif-frame-16-30-center-eif1630c-4a08918f0e%3Aabb-04bb19508a2d8ccbdc08/download?source=1)
 - Delivery: original; ZIP; 428902 bytes
 - Delivery SHA-256: abe01d9c012652f4074d4aceded73e043cf2904d7d013848a80e9e2dd6b5574e
 

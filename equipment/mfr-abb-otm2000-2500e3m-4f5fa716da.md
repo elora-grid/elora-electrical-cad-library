@@ -39,8 +39,8 @@ MOTORIZED SWITCH, OTM2000E3M230C, 1SCA115372R1001, OTM2500E3M230C, 1SCA115373R10
 
 - Manufacturer configuration: MOTORIZED SWITCH, OTM2000E3M230C, 1SCA115372R1001, OTM2500E3M230C, 1SCA115373R1001, STP-FILE ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM2000-2500E3M.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OTM2000-2500E3M ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM2000-2500E3M.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OTM2000-2500E3M.STP; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM2000-2500E3M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 226 × 376.4 × 657.6 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM2000-2500E3M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OTM2000-2500E3M.STP; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm2000-2500e3m-4f5fa716da%3Aabb-480000a6682005deb3b5/download?source=1))
+- Source-model envelope: 226 × 376.4 × 657.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm2000-2500e3m-4f5fa716da%3Aabb-480000a6682005deb3b5/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM2000-2500E3M.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTM2000-2500E3M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm2000-2500e3m-4f5fa716da%3Aabb-480000a6682005deb3b5/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-otm2000-2500e3m-4f5fa716da/abb-480000a6682005deb3b5)
 - Redistribution: unknown
 - Original SHA-256: 373fd8c5cfb5ca72144c4da9d240ee6c2c5d637dc0a7f5d5782def975644f48a
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM2000-2500E3M.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTM2000-2500E3M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-otm2000-2500e3m-4f5fa716da%3Aabb-480000a6682005deb3b5/download?source=1)
 - Delivery: source-bundle; ZIP; 734360 bytes
 - Delivery SHA-256: 76a6eead02a868dd7d7800efe5fede340d4be417e13b327bc977075fefdf103b
 

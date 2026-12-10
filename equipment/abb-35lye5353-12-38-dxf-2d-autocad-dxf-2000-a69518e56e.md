@@ -40,16 +40,16 @@ The supplied configuration is “35LYE5353\_12.38”. Keep those frame, mounting
 - Source configurations grouped on this page: 35LYE5353\_12.38; 35LYE5353\_13.38; 35LYE5353: Dimension Sheet ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_12.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
 - Manufacturer reference: 35LYE5353\_12.38; 35LYE5353 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_12.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_12.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 35LYE5353\_13.38; 35LYE5353 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 35LYE5353 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 35LYE5353\_13.38; 35LYE5353 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 35LYE5353\_13.38; 35LYE5353 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F))
-- Manufacturer reference: 35LYE5353\_12.38; 35LYE5353 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_12.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
-- Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_12.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
+- Manufacturer reference: 35LYE5353\_13.38; 35LYE5353 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A0f8ab5b9242cc7e362ed/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A0f8ab5b9242cc7e362ed/download?source=1))
+- Manufacturer reference: 35LYE5353 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Aae3ac75d02b1f7d6bb42/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Aae3ac75d02b1f7d6bb42/download?source=1))
+- Manufacturer reference: 35LYE5353\_13.38; 35LYE5353 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Ac915f524c6ce57e4eb06/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Ac915f524c6ce57e4eb06/download?source=1))
+- Manufacturer reference: 35LYE5353\_13.38; 35LYE5353 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A7d56850966ba43e45d8e/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A7d56850966ba43e45d8e/download?source=1))
+- Manufacturer reference: 35LYE5353\_12.38; 35LYE5353 ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A85f2580d4395238c80f6/download?source=1))
+- Document revision: F ([source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A85f2580d4395238c80f6/download?source=1))
 
 ## What the equipment does
 
@@ -131,7 +131,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: PDF
 - Purpose: Manufacturer drawing reference 35LYE5353
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Aae3ac75d02b1f7d6bb42/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e/ae3ac75d02b1f7d6bb42)
 - Redistribution: unknown
 - Original SHA-256: ae3ac75d02b1f7d6bb42f81e6f0dc582912b1ef331c9153dff82b401534a85d8
@@ -140,9 +140,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T00:32:39Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Aae3ac75d02b1f7d6bb42/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Aae3ac75d02b1f7d6bb42/download?source=1)
 - Delivery: original; PDF; 130033 bytes
 - Delivery SHA-256: ae3ac75d02b1f7d6bb42f81e6f0dc582912b1ef331c9153dff82b401534a85d8
 
@@ -150,7 +150,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 35LYE5353\_12.38
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_12.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A85f2580d4395238c80f6/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e/85f2580d4395238c80f6)
 - Redistribution: unknown
 - Original SHA-256: 85f2580d4395238c80f6fdfe37315ed6a42134bf31571a5b12ef1b0d3fe7a581
@@ -159,9 +159,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:10:39Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_12.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A85f2580d4395238c80f6/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_12.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A85f2580d4395238c80f6/download?source=1)
 - Delivery: original; STEP; 9301738 bytes
 - Delivery SHA-256: 85f2580d4395238c80f6fdfe37315ed6a42134bf31571a5b12ef1b0d3fe7a581
 
@@ -169,7 +169,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer drawing reference 35LYE5353\_13.38
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A0f8ab5b9242cc7e362ed/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e/0f8ab5b9242cc7e362ed)
 - Redistribution: unknown
 - Original SHA-256: 0f8ab5b9242cc7e362ed7e5d2bb90256fb73fcc47264317a5c5965ab85a749ed
@@ -178,9 +178,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:04:53Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A0f8ab5b9242cc7e362ed/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A0f8ab5b9242cc7e362ed/download?source=1)
 - Delivery: original; DXF; 3124541 bytes
 - Delivery SHA-256: 0f8ab5b9242cc7e362ed7e5d2bb90256fb73fcc47264317a5c5965ab85a749ed
 
@@ -188,7 +188,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer drawing reference 35LYE5353\_13.38
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Af4d00627bc4ac14584ee/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e/f4d00627bc4ac14584ee)
 - Redistribution: unknown
 - Original SHA-256: f4d00627bc4ac14584ee3d7be4a8bf6b9ff9664bd88a6fdd1061ebea751f59c3
@@ -197,9 +197,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T04:28:09Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Af4d00627bc4ac14584ee/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Af4d00627bc4ac14584ee/download?source=1)
 - Delivery: original; STEP; 9293057 bytes
 - Delivery SHA-256: f4d00627bc4ac14584ee3d7be4a8bf6b9ff9664bd88a6fdd1061ebea751f59c3
 
@@ -207,7 +207,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGS
 - Purpose: Manufacturer drawing reference 35LYE5353\_13.38
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Ac915f524c6ce57e4eb06/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e/c915f524c6ce57e4eb06)
 - Redistribution: unknown
 - Original SHA-256: c915f524c6ce57e4eb0692d6c937d03ec3937d401bfa8bc01b6039506a458abb
@@ -216,9 +216,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:22:56Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Ac915f524c6ce57e4eb06/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3Ac915f524c6ce57e4eb06/download?source=1)
 - Delivery: original; IGS; 20675316 bytes
 - Delivery SHA-256: c915f524c6ce57e4eb0692d6c937d03ec3937d401bfa8bc01b6039506a458abb
 
@@ -226,7 +226,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: SLDPRT
 - Purpose: Manufacturer drawing reference 35LYE5353\_13.38
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A7d56850966ba43e45d8e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e/7d56850966ba43e45d8e)
 - Redistribution: unknown
 - Original SHA-256: 7d56850966ba43e45d8e41e88be8aa40a602c7d1ad30833eb84494adc89471c2
@@ -235,9 +235,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-04T01:05:26Z
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
 - Hosting attribution: ABB
-- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A7d56850966ba43e45d8e/download?source=1)
 - Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5353_13.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=F)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-35lye5353-12-38-dxf-2d-autocad-dxf-2000-a69518e56e%3A7d56850966ba43e45d8e/download?source=1)
 - Delivery: original; SLDPRT; 3632648 bytes
 - Delivery SHA-256: 7d56850966ba43e45d8e41e88be8aa40a602c7d1ad30833eb84494adc89471c2
 

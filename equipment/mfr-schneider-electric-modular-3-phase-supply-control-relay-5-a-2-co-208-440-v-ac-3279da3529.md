@@ -37,8 +37,8 @@ Use the manufacturer configuration named Modular 3-phase supply control relay, 5
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Modular 3-phase supply control relay, 5 A, 2 CO, 208...440 V AC ([source](https://www.se.com/us/en/download/document/RM22TA33-3d/))
-- Source document: RM22TA33-3d; revision 1.0 ([source](https://download.se.com/files?p_Doc_Ref=RM22TA33-3d&p_enDocType=CAD))
-- Source-model envelope: 22.9 × 95.4 × 79.5 mm ([source](https://download.se.com/files?p_Doc_Ref=RM22TA33-3d&p_enDocType=CAD))
+- Source document: RM22TA33-3d; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-supply-control-relay-5-a-2-co-208-440-v-ac-3279da3529%3Ase-7b2e595ee9086fe3954c/download?source=1))
+- Source-model envelope: 22.9 × 95.4 × 79.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-supply-control-relay-5-a-2-co-208-440-v-ac-3279da3529%3Ase-7b2e595ee9086fe3954c/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/RM22TA33-3d/))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_Doc_Ref=RM22TA33-3d&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-supply-control-relay-5-a-2-co-208-440-v-ac-3279da3529%3Ase-7b2e595ee9086fe3954c/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-modular-3-phase-supply-control-relay-5-a-2-co-208-440-v-ac-3279da3529/se-7b2e595ee9086fe3954c)
 - Redistribution: unknown
 - Original SHA-256: 128e96e5ad1efc3dc1adb48a4d3b12b45d74ee326ef67b76578b357424d32ccd
@@ -109,7 +109,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/RM22TA33-3d/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=RM22TA33-3d&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-modular-3-phase-supply-control-relay-5-a-2-co-208-440-v-ac-3279da3529%3Ase-7b2e595ee9086fe3954c/download?source=1)
 - Delivery: source-bundle; ZIP; 513017 bytes
 - Delivery SHA-256: 910d0d0d6c6c28433d478f32c20f3c36cc1dff4d335c7dd9188d8389165716cc
 

@@ -36,9 +36,9 @@ Use the manufacturer configuration named Multi 9 Vigi N40 40A 3PPN Adaptable res
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: Multi 9 Vigi N40 40A 3PPN Adaptable residual current device ([source](https://www.se.com/us/en/download/document/MCADFD0002531_3D-CAD/))
-- Source document: MCADFD0002531\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002531_2D-front.dxf&p_Doc_Ref=MCADFD0002531_3D-CAD&p_enDocType=CAD))
-- Source document: MCADFD0002531\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADFD0002531_3D-simplified.stp&p_Doc_Ref=MCADFD0002531_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 105.5 × 96.9 × 72.8 mm ([source](https://download.se.com/files?p_File_Name=MCADFD0002531_3D-simplified.stp&p_Doc_Ref=MCADFD0002531_3D-CAD&p_enDocType=CAD))
+- Source document: MCADFD0002531\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-vigi-n40-40a-3ppn-adaptable-residual-current-device-80cfc3fa09%3Ase-e8c4d20b3efd1575134d/download?source=1))
+- Source document: MCADFD0002531\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-vigi-n40-40a-3ppn-adaptable-residual-current-device-80cfc3fa09%3Ase-ecb6ebfdf93051f5472e/download?source=1))
+- Source-model envelope: 105.5 × 96.9 × 72.8 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-vigi-n40-40a-3ppn-adaptable-residual-current-device-80cfc3fa09%3Ase-ecb6ebfdf93051f5472e/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADFD0002531_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002531_2D-front.dxf&p_Doc_Ref=MCADFD0002531_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-vigi-n40-40a-3ppn-adaptable-residual-current-device-80cfc3fa09%3Ase-e8c4d20b3efd1575134d/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-vigi-n40-40a-3ppn-adaptable-residual-current-device-80cfc3fa09/se-e8c4d20b3efd1575134d)
 - Redistribution: unknown
 - Original SHA-256: 2db01f1307ec6187e3243a17da353355f1088178401bafd7c019c594e254bd07
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002531_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002531_2D-front.dxf&p_Doc_Ref=MCADFD0002531_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-vigi-n40-40a-3ppn-adaptable-residual-current-device-80cfc3fa09%3Ase-e8c4d20b3efd1575134d/download?source=1)
 - Delivery: original; DXF; 44494 bytes
 - Delivery SHA-256: 2db01f1307ec6187e3243a17da353355f1088178401bafd7c019c594e254bd07
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADFD0002531_3D-simplified.stp&p_Doc_Ref=MCADFD0002531_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-vigi-n40-40a-3ppn-adaptable-residual-current-device-80cfc3fa09%3Ase-ecb6ebfdf93051f5472e/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-multi-9-vigi-n40-40a-3ppn-adaptable-residual-current-device-80cfc3fa09/se-ecb6ebfdf93051f5472e)
 - Redistribution: unknown
 - Original SHA-256: 88523dc09e061bacbfb8e7ee1b918630b40fdd037f88529d02acd13f979b8863
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADFD0002531_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADFD0002531_3D-simplified.stp&p_Doc_Ref=MCADFD0002531_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-multi-9-vigi-n40-40a-3ppn-adaptable-residual-current-device-80cfc3fa09%3Ase-ecb6ebfdf93051f5472e/download?source=1)
 - Delivery: source-bundle; ZIP; 234972 bytes
 - Delivery SHA-256: 54cc1d6b765f48b925cc9d78257cb55c03230e5fde10a63f3b392680693ac84c
 

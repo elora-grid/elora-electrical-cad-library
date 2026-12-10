@@ -36,7 +36,7 @@ Use the manufacturer configuration named 1769L16ERBB1B.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: 1769L16ERBB1B ([source](https://www.nhpnz.co.nz/Resources/Downloads))
-- Source-model envelope: 100.1 × 144 × 104.9 mm ([source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L16ERBB1B-3D-CAD-Block.stp))
+- Source-model envelope: 100.1 × 144 × 104.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l16erbb1b-e8df6e462d%3Anhp-178122/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.nhpnz.co.nz/Resources/Downloads))
 
 ## What the equipment does
@@ -98,7 +98,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Original manufacturer DWG geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L16ERBB1B-Top-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l16erbb1b-e8df6e462d%3Anhp-178291/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1769l16erbb1b-e8df6e462d/nhp-178291)
 - Redistribution: unknown
 - Original SHA-256: c916e48ce4cc79f7f851ab15ff46b0a07536eba6d77ecd26d6692b3039ccbda4
@@ -107,9 +107,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:29:35.769049+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L16ERBB1B-Top-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l16erbb1b-e8df6e462d%3Anhp-178291/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L16ERBB1B-Top-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l16erbb1b-e8df6e462d%3Anhp-178291/download?source=1)
 - Delivery: original; DWG; 16353 bytes
 - Delivery SHA-256: c916e48ce4cc79f7f851ab15ff46b0a07536eba6d77ecd26d6692b3039ccbda4
 
@@ -117,7 +117,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: DXF converted from the manufacturer's original DWG (Allen-Bradley-1769L16ERBB1B-Top-2D-CAD-Block.dwg).
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L16ERBB1B-Top-2D-CAD-Block.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l16erbb1b-e8df6e462d%3Anhp-178291/download?source=1)
 - Site download: unavailable; use the official source or Request CAD on the equipment page.
 - Redistribution: unknown
 - Original SHA-256: c916e48ce4cc79f7f851ab15ff46b0a07536eba6d77ecd26d6692b3039ccbda4
@@ -126,9 +126,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:29:35.769049+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L16ERBB1B-Top-2D-CAD-Block.dwg)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l16erbb1b-e8df6e462d%3Anhp-178291/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L16ERBB1B-Top-2D-CAD-Block.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l16erbb1b-e8df6e462d%3Anhp-178291/download?source=1)
 - Delivery: converted; DXF; 62618 bytes
 - Delivery SHA-256: 4fdb5226f1d2ae00960128d90be25d828946467e3a0496042878612aef1b8391
 
@@ -136,7 +136,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L16ERBB1B-3D-CAD-Block.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l16erbb1b-e8df6e462d%3Anhp-178122/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-allen-bradley-1769l16erbb1b-e8df6e462d/nhp-178122)
 - Redistribution: unknown
 - Original SHA-256: e6f0b300a4ae38813bee479131b4b1532b312f9ed83eb019239e746345d42595
@@ -145,9 +145,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: 2026-11-11T05:53:17.027783+00:00
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-11
 - Hosting attribution: NHP Electrical Engineering Products
-- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L16ERBB1B-3D-CAD-Block.stp)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l16erbb1b-e8df6e462d%3Anhp-178122/download?source=1)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10045/Allen-Bradley-1769L16ERBB1B-3D-CAD-Block.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-allen-bradley-1769l16erbb1b-e8df6e462d%3Anhp-178122/download?source=1)
 - Delivery: source-bundle; ZIP; 73594 bytes
 - Delivery SHA-256: 0f20913c4be363085ebd0b64b856883bc870de272e1a2727b3b44ffb18ef02a4
 

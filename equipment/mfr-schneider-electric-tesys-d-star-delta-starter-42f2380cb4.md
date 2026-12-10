@@ -89,7 +89,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer DXF CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LC3D80B7_2D-front.dxf&p_Doc_Ref=LC3D80B7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-star-delta-starter-42f2380cb4%3Anative-f96b438fd491f1779bb7fda4-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-star-delta-starter-42f2380cb4/native-f96b438fd491f1779bb7fda4-dxf)
 - Redistribution: unknown
 - Original SHA-256: f96b438fd491f1779bb7fda476e41f5d17d65e6f2b0c9ac0303eb5a1486f1580
@@ -98,9 +98,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LC3D80B7_2D-front.dxf&p_Doc_Ref=LC3D80B7_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-star-delta-starter-42f2380cb4%3Anative-f96b438fd491f1779bb7fda4-dxf/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC3D80B7_2D-front.dxf&p_Doc_Ref=LC3D80B7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-star-delta-starter-42f2380cb4%3Anative-f96b438fd491f1779bb7fda4-dxf/download?source=1)
 - Delivery: source-bundle; ZIP; 55210 bytes
 - Delivery SHA-256: 5c27a4d75f7e0eef6276a7f0e81c0a7c2d6e658b036871172ded1d86cc1101d8
 
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer STEP CAD file
-- [Official source](https://download.se.com/files?p_File_Name=LC3D80B7_3D-simplified.stp&p_Doc_Ref=LC3D80B7_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-star-delta-starter-42f2380cb4%3Anative-ed51c78815a0e8a5c1876dd7-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-d-star-delta-starter-42f2380cb4/native-ed51c78815a0e8a5c1876dd7-step)
 - Redistribution: unknown
 - Original SHA-256: ed51c78815a0e8a5c1876dd7170b76e27acf45f76e9600bc748ce39dd6718021
@@ -117,9 +117,9 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Retrieved: Not acquired
 - Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
 - Hosting attribution: Schneider Electric
-- [Hosting evidence](https://download.se.com/files?p_File_Name=LC3D80B7_3D-simplified.stp&p_Doc_Ref=LC3D80B7_3D-CAD&p_enDocType=CAD)
+- [Hosting evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-star-delta-starter-42f2380cb4%3Anative-ed51c78815a0e8a5c1876dd7-step/download?source=1)
 - Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LC3D80B7_3D-simplified.stp&p_Doc_Ref=LC3D80B7_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-d-star-delta-starter-42f2380cb4%3Anative-ed51c78815a0e8a5c1876dd7-step/download?source=1)
 - Delivery: source-bundle; ZIP; 1214836 bytes
 - Delivery SHA-256: 53c16d6a6a72f84bf8db3cdab0c7a7432bb8e395bebea22a6c1593b803185631
 

@@ -39,8 +39,8 @@ igs-file, OS400DS40FK, 1SCA022871R3150, SWITCH FUSE, SIDE OPERATED
 
 - Manufacturer configuration: igs-file, OS400DS40FK, 1SCA022871R3150, SWITCH FUSE, SIDE OPERATED ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS40FK.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OS400DS40FK ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS40FK.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OS400DS40FK.IGS; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS40FK.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 229.6 × 205.7 × 369.2 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS40FK.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: OS400DS40FK.IGS; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400ds40fk-23ef27ae3d%3Aabb-135a0acce9e8eedca0f1/download?source=1))
+- Source-model envelope: 229.6 × 205.7 × 369.2 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400ds40fk-23ef27ae3d%3Aabb-135a0acce9e8eedca0f1/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS40FK.IGS&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -101,7 +101,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: IGES
 - Purpose: Original manufacturer IGES geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS40FK.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400ds40fk-23ef27ae3d%3Aabb-135a0acce9e8eedca0f1/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-os400ds40fk-23ef27ae3d/abb-135a0acce9e8eedca0f1)
 - Redistribution: unknown
 - Original SHA-256: 747f39ab98759df867c795f4ea228b7413af154999e484420659d92e0bc044d3
@@ -112,7 +112,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS40FK.IGS&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OS400DS40FK.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-os400ds40fk-23ef27ae3d%3Aabb-135a0acce9e8eedca0f1/download?source=1)
 - Delivery: source-bundle; ZIP; 274096 bytes
 - Delivery SHA-256: 398a39414e098f815e90ba2bbf92e94759231fbf6811c77f0530cea3befee9fe
 

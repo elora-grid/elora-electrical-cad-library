@@ -36,9 +36,9 @@ Use the manufacturer configuration named TeSys GV2 - GV2G445 - 4 TAP-OFFS BUSBAR
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: TeSys GV2 - GV2G445 - 4 TAP-OFFS BUSBAR GV2 63A 45MM PITCH ([source](https://www.se.com/us/en/download/document/MCADPD0003984_3D-CAD/))
-- Source document: MCADPD0003984\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003984_2D-front.dxf&p_Doc_Ref=MCADPD0003984_3D-CAD&p_enDocType=CAD))
-- Source document: MCADPD0003984\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=MCADPD0003984_3D-simplified.stp&p_Doc_Ref=MCADPD0003984_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 178.6 × 30.5 × 10.9 mm ([source](https://download.se.com/files?p_File_Name=MCADPD0003984_3D-simplified.stp&p_Doc_Ref=MCADPD0003984_3D-CAD&p_enDocType=CAD))
+- Source document: MCADPD0003984\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2g445-4-tap-offs-busbar-gv2-63a-45mm-pitch-1fa67c26b1%3Ase-8e598d893eb7bbf7165b/download?source=1))
+- Source document: MCADPD0003984\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2g445-4-tap-offs-busbar-gv2-63a-45mm-pitch-1fa67c26b1%3Ase-44106255f297271c350b/download?source=1))
+- Source-model envelope: 178.6 × 30.5 × 10.9 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2g445-4-tap-offs-busbar-gv2-63a-45mm-pitch-1fa67c26b1%3Ase-44106255f297271c350b/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/MCADPD0003984_3D-CAD/))
 
 ## What the equipment does
@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003984_2D-front.dxf&p_Doc_Ref=MCADPD0003984_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2g445-4-tap-offs-busbar-gv2-63a-45mm-pitch-1fa67c26b1%3Ase-8e598d893eb7bbf7165b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-gv2g445-4-tap-offs-busbar-gv2-63a-45mm-pitch-1fa67c26b1/se-8e598d893eb7bbf7165b)
 - Redistribution: unknown
 - Original SHA-256: cb5be38344568b0d2ed04151f69ff8fa54a3e6a0df5cce84777fe1fcf7475347
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003984_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003984_2D-front.dxf&p_Doc_Ref=MCADPD0003984_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2g445-4-tap-offs-busbar-gv2-63a-45mm-pitch-1fa67c26b1%3Ase-8e598d893eb7bbf7165b/download?source=1)
 - Delivery: original; DXF; 51164 bytes
 - Delivery SHA-256: cb5be38344568b0d2ed04151f69ff8fa54a3e6a0df5cce84777fe1fcf7475347
 
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=MCADPD0003984_3D-simplified.stp&p_Doc_Ref=MCADPD0003984_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2g445-4-tap-offs-busbar-gv2-63a-45mm-pitch-1fa67c26b1%3Ase-44106255f297271c350b/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-tesys-gv2-gv2g445-4-tap-offs-busbar-gv2-63a-45mm-pitch-1fa67c26b1/se-44106255f297271c350b)
 - Redistribution: unknown
 - Original SHA-256: 33bc0ec218d21a25ce356d0a46f194e26080557fd6bea7f7cbc47404d94c0232
@@ -129,7 +129,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/MCADPD0003984_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=MCADPD0003984_3D-simplified.stp&p_Doc_Ref=MCADPD0003984_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-tesys-gv2-gv2g445-4-tap-offs-busbar-gv2-63a-45mm-pitch-1fa67c26b1%3Ase-44106255f297271c350b/download?source=1)
 - Delivery: source-bundle; ZIP; 107037 bytes
 - Delivery SHA-256: a25d55bfec9f8d94430590082e41115b4c4aae05a96eb13794116780b2323afa
 

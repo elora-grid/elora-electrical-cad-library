@@ -91,7 +91,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: EDZ
 - Purpose: Manufacturer native CAD file
-- [Official source](https://cdn.omnical.co/doc/482f973f-1617-4c72-b473-888ae04c3013/18305261)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1saz741201r1055%3Anative-2c09deef0e48dcf551f9c790-edz/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-1saz741201r1055/native-2c09deef0e48dcf551f9c790-edz)
 - Redistribution: unknown
 - Original SHA-256: 2c09deef0e48dcf551f9c790c597e4eb336e5cfe7c721ca38036f223e4db01a6
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://new.abb.com/products/1SAZ741201R1055/tf42-38b)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://cdn.omnical.co/doc/482f973f-1617-4c72-b473-888ae04c3013/18305261)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/abb-article-1saz741201r1055%3Anative-2c09deef0e48dcf551f9c790-edz/download?source=1)
 - [Rights evidence](https://new.abb.com/products/1SAZ741201R1055/tf42-38b)
 - Delivery: original; EDZ; 850729 bytes
 - Delivery SHA-256: 2c09deef0e48dcf551f9c790c597e4eb336e5cfe7c721ca38036f223e4db01a6

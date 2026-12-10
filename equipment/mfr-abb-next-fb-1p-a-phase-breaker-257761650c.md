@@ -40,8 +40,8 @@ CAD model
 - Manufacturer configuration: CAD model ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900461D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: neXT FB 1p A phase breaker ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900461D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Named pole configuration: 1p ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900461D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: 1SQC900461D0201; revision A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900461D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
-- Source-model envelope: 34.8 × 264.2 × 178.5 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900461D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
+- Source document: 1SQC900461D0201; revision A ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-fb-1p-a-phase-breaker-257761650c%3Aabb-adf60cde80a5203483dc/download?source=1))
+- Source-model envelope: 34.8 × 264.2 × 178.5 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-fb-1p-a-phase-breaker-257761650c%3Aabb-adf60cde80a5203483dc/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900461D0201&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Original manufacturer CAD archive
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900461D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-fb-1p-a-phase-breaker-257761650c%3Aabb-adf60cde80a5203483dc/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-next-fb-1p-a-phase-breaker-257761650c/abb-adf60cde80a5203483dc)
 - Redistribution: unknown
 - Original SHA-256: ab9d8ba105e1dc1d5cdb774fb373a908a7b8b48dcd43429ad3ba47929fcb86eb
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900461D0201&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SQC900461D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-next-fb-1p-a-phase-breaker-257761650c%3Aabb-adf60cde80a5203483dc/download?source=1)
 - Delivery: original; ZIP; 611869 bytes
 - Delivery SHA-256: ab9d8ba105e1dc1d5cdb774fb373a908a7b8b48dcd43429ad3ba47929fcb86eb
 

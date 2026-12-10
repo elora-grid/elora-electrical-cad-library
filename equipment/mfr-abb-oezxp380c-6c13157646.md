@@ -38,8 +38,8 @@ OEZXP380C.stp 1SCA022338R6170
 
 - Manufacturer configuration: OEZXP380C.stp 1SCA022338R6170 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP380C.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 - Manufacturer drawing identity: OEZXP380C ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP380C.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
-- Source document: OEZXP380C.STP; revision B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP380C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
-- Source-model envelope: 803.5 × 331 × 62 mm ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP380C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
+- Source document: OEZXP380C.STP; revision B ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp380c-6c13157646%3Aabb-572d2de9fb0f05edfd6a/download?source=1))
+- Source-model envelope: 803.5 × 331 × 62 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp380c-6c13157646%3Aabb-572d2de9fb0f05edfd6a/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP380C.STP&LanguageCode=en&DocumentPartId=&Action=Launch))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP380C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp380c-6c13157646%3Aabb-572d2de9fb0f05edfd6a/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-abb-oezxp380c-6c13157646/abb-572d2de9fb0f05edfd6a)
 - Redistribution: unknown
 - Original SHA-256: 61c88c781c4b497a14ce5f10a106762c6c4c95adf04182b3871901456971ce38
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: ABB
 - [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP380C.STP&LanguageCode=en&DocumentPartId=&Action=Launch)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OEZXP380C.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-abb-oezxp380c-6c13157646%3Aabb-572d2de9fb0f05edfd6a/download?source=1)
 - Delivery: source-bundle; ZIP; 315068 bytes
 - Delivery SHA-256: 61731641922a649a1937af1b0aaaebb91b0a7e33974770470ca38e9614435ac0
 

@@ -107,7 +107,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://kz.obo-bettermann.com/out/pictures/master/product/11/6036510_KSTP1.stp)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6036510%3Anative-2cf50b565ba1cea92abcfb42-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/obo-bettermann-article-6036510/native-2cf50b565ba1cea92abcfb42-step)
 - Redistribution: unknown
 - Original SHA-256: 2cf50b565ba1cea92abcfb4215656e4399593a8c0f15bf793b62f98cd26e913f
@@ -118,7 +118,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: OBO Bettermann
 - [Hosting evidence](https://kz.obo-bettermann.com/en/products/90-bend-35-ft-100-steel-hot-dip-galvanised-zinc-6036510.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://kz.obo-bettermann.com/out/pictures/master/product/11/6036510_KSTP1.stp)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/obo-bettermann-article-6036510%3Anative-2cf50b565ba1cea92abcfb42-step/download?source=1)
 - [Rights evidence](https://kz.obo-bettermann.com/en/products/90-bend-35-ft-100-steel-hot-dip-galvanised-zinc-6036510.html)
 - Delivery: original; STEP; 791894 bytes
 - Delivery SHA-256: 2cf50b565ba1cea92abcfb4215656e4399593a8c0f15bf793b62f98cd26e913f

@@ -38,9 +38,9 @@ Use the manufacturer configuration named Circuit breaker frame, MasterPact MTZ2 
 
 - Manufacturer drawing identity: Circuit breaker frame, MasterPact MTZ2 42H1 drawout for MicroLogic X, 4200A, 66kA/415VAC (Icu), 3P ([source](https://www.se.com/us/en/download/document/LV849322_3D-CAD/))
 - Named pole configuration: 3P ([source](https://www.se.com/us/en/download/document/LV849322_3D-CAD/))
-- Source document: LV849322\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LV849322_2D-front.dxf&p_Doc_Ref=LV849322_3D-CAD&p_enDocType=CAD))
-- Source document: LV849322\_3D-CAD; revision 1.0 ([source](https://download.se.com/files?p_File_Name=LV849322_3D-simplified.stp&p_Doc_Ref=LV849322_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 377.9 × 301.1 × 332.6 mm ([source](https://download.se.com/files?p_File_Name=LV849322_3D-simplified.stp&p_Doc_Ref=LV849322_3D-CAD&p_enDocType=CAD))
+- Source document: LV849322\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz2-42h1-drawout-for-micrologic-x-4200a-66ka-415vac-7de835abe8%3Ase-3a4e1f2c308591946399/download?source=1))
+- Source document: LV849322\_3D-CAD; revision 1.0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz2-42h1-drawout-for-micrologic-x-4200a-66ka-415vac-7de835abe8%3Ase-053b2fb61c3687616cbb/download?source=1))
+- Source-model envelope: 377.9 × 301.1 × 332.6 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz2-42h1-drawout-for-micrologic-x-4200a-66ka-415vac-7de835abe8%3Ase-053b2fb61c3687616cbb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/LV849322_3D-CAD/))
 
 ## What the equipment does
@@ -102,7 +102,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=LV849322_2D-front.dxf&p_Doc_Ref=LV849322_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz2-42h1-drawout-for-micrologic-x-4200a-66ka-415vac-7de835abe8%3Ase-3a4e1f2c308591946399/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz2-42h1-drawout-for-micrologic-x-4200a-66ka-415vac-7de835abe8/se-3a4e1f2c308591946399)
 - Redistribution: unknown
 - Original SHA-256: 0201aecbb0a5eaf96a5225847a623415235f19789e7afc0eccb3074cc43be079
@@ -113,7 +113,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LV849322_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV849322_2D-front.dxf&p_Doc_Ref=LV849322_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz2-42h1-drawout-for-micrologic-x-4200a-66ka-415vac-7de835abe8%3Ase-3a4e1f2c308591946399/download?source=1)
 - Delivery: original; DXF; 79244 bytes
 - Delivery SHA-256: 0201aecbb0a5eaf96a5225847a623415235f19789e7afc0eccb3074cc43be079
 
@@ -121,7 +121,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=LV849322_3D-simplified.stp&p_Doc_Ref=LV849322_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz2-42h1-drawout-for-micrologic-x-4200a-66ka-415vac-7de835abe8%3Ase-053b2fb61c3687616cbb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz2-42h1-drawout-for-micrologic-x-4200a-66ka-415vac-7de835abe8/se-053b2fb61c3687616cbb)
 - Redistribution: unknown
 - Original SHA-256: 54b4a4fc7d75b3620de036775afb0e2966ef77252854770adf759fa6a7c391ec
@@ -132,7 +132,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/LV849322_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=LV849322_3D-simplified.stp&p_Doc_Ref=LV849322_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz2-42h1-drawout-for-micrologic-x-4200a-66ka-415vac-7de835abe8%3Ase-053b2fb61c3687616cbb/download?source=1)
 - Delivery: source-bundle; ZIP; 570123 bytes
 - Delivery SHA-256: f81d3344779ee5a5b2cf7a488e1451e27a804a011c9c4974c0c9ed10db7561c8
 

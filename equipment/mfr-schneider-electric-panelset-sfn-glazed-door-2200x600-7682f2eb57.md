@@ -36,9 +36,9 @@ Use the manufacturer configuration named PanelSeT SFN Glazed door 2200x600.
 ## Source-linked technical facts
 
 - Manufacturer drawing identity: PanelSeT SFN Glazed door 2200x600 ([source](https://www.se.com/us/en/download/document/NSYSFND226T_3D-CAD/))
-- Source document: NSYSFND226T\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND226T_2D-front.dxf&p_Doc_Ref=NSYSFND226T_3D-CAD&p_enDocType=CAD))
-- Source document: NSYSFND226T\_3D-CAD; revision V0 ([source](https://download.se.com/files?p_File_Name=NSYSFND226T_3D-simplified.stp&p_Doc_Ref=NSYSFND226T_3D-CAD&p_enDocType=CAD))
-- Source-model envelope: 572 × 2182 × 82.7 mm ([source](https://download.se.com/files?p_File_Name=NSYSFND226T_3D-simplified.stp&p_Doc_Ref=NSYSFND226T_3D-CAD&p_enDocType=CAD))
+- Source document: NSYSFND226T\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-glazed-door-2200x600-7682f2eb57%3Ase-0cca516debf4c59dfe42/download?source=1))
+- Source document: NSYSFND226T\_3D-CAD; revision V0 ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-glazed-door-2200x600-7682f2eb57%3Ase-682ec645beab7ff4f7eb/download?source=1))
+- Source-model envelope: 572 × 2182 × 82.7 mm ([source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-glazed-door-2200x600-7682f2eb57%3Ase-682ec645beab7ff4f7eb/download?source=1))
 - 2D preview basis: The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions. ([source](https://www.se.com/us/en/download/document/NSYSFND226T_3D-CAD/))
 
 ## What the equipment does
@@ -100,7 +100,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Original manufacturer DXF geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND226T_2D-front.dxf&p_Doc_Ref=NSYSFND226T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-glazed-door-2200x600-7682f2eb57%3Ase-0cca516debf4c59dfe42/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-glazed-door-2200x600-7682f2eb57/se-0cca516debf4c59dfe42)
 - Redistribution: unknown
 - Original SHA-256: 637565613e1de591be698cd2dd6df6ede6b9671def5ff3e9a66c8b5533e919a5
@@ -111,7 +111,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND226T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND226T_2D-front.dxf&p_Doc_Ref=NSYSFND226T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-glazed-door-2200x600-7682f2eb57%3Ase-0cca516debf4c59dfe42/download?source=1)
 - Delivery: original; DXF; 30749 bytes
 - Delivery SHA-256: 637565613e1de591be698cd2dd6df6ede6b9671def5ff3e9a66c8b5533e919a5
 
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Original manufacturer STEP geometry
-- [Official source](https://download.se.com/files?p_File_Name=NSYSFND226T_3D-simplified.stp&p_Doc_Ref=NSYSFND226T_3D-CAD&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-glazed-door-2200x600-7682f2eb57%3Ase-682ec645beab7ff4f7eb/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mfr-schneider-electric-panelset-sfn-glazed-door-2200x600-7682f2eb57/se-682ec645beab7ff4f7eb)
 - Redistribution: unknown
 - Original SHA-256: 9d7b8374610dc41b1c60e728693d66d3c448cc1a14adfd43523d73c622010e9e
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/us/en/download/document/NSYSFND226T_3D-CAD/)
 - Rights review: Public manufacturer/supplier CAD original inspected with its included notices; no explicit applicable reproduction prohibition identified. Rights remain unknown.
-- [Rights evidence](https://download.se.com/files?p_File_Name=NSYSFND226T_3D-simplified.stp&p_Doc_Ref=NSYSFND226T_3D-CAD&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/mfr-schneider-electric-panelset-sfn-glazed-door-2200x600-7682f2eb57%3Ase-682ec645beab7ff4f7eb/download?source=1)
 - Delivery: source-bundle; ZIP; 178432 bytes
 - Delivery SHA-256: 52b738eafaa81217852ec1513971dfdde1c30e4547f4479656878702e99b2024
 

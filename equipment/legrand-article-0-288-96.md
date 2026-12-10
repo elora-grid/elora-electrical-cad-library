@@ -97,7 +97,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://assets.legrand.com/pim/AUTRE/028896.dwg)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-0-288-96%3Anative-93d7167d3438b3f88161f10c-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-0-288-96/native-93d7167d3438b3f88161f10c-dwg)
 - Redistribution: unknown
 - Original SHA-256: 93d7167d3438b3f88161f10c5f864eb65b04b4b2aaa72f5069bf729be6e7c23c
@@ -108,7 +108,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Legrand
 - [Hosting evidence](https://www.legrand.fr/pro/catalogue/kit-de-raccordement-pour-dmx3-taille-1-version-debrochable-3p-pour-raccordement-vertical-ou-horizontal)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://assets.legrand.com/pim/AUTRE/028896.dwg)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/legrand-article-0-288-96%3Anative-93d7167d3438b3f88161f10c-dwg/download?source=1)
 - [Rights evidence](https://www.legrand.fr/pro/catalogue/kit-de-raccordement-pour-dmx3-taille-1-version-debrochable-3p-pour-raccordement-vertical-ou-horizontal)
 - Delivery: original; DWG; 44876 bytes
 - Delivery SHA-256: 93d7167d3438b3f88161f10c5f864eb65b04b4b2aaa72f5069bf729be6e7c23c

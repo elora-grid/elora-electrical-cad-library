@@ -95,7 +95,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DWG
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/en/mwdownloads/download/link/id/939/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm1-wall%3Anative-93d8e2b103df66bb9abea491-dwg/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-zm1-wall/native-93d8e2b103df66bb9abea491-dwg)
 - Redistribution: unknown
 - Original SHA-256: 93d8e2b103df66bb9abea491cf9405a1d4d0c025f8e26df6eb19bd46696f8e95
@@ -106,7 +106,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/en/zm1-wall.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/en/mwdownloads/download/link/id/939/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm1-wall%3Anative-93d8e2b103df66bb9abea491-dwg/download?source=1)
 - [Rights evidence](https://products.pulspower.com/en/zm1-wall.html)
 - Delivery: original; DWG; 28110 bytes
 - Delivery SHA-256: 93d8e2b103df66bb9abea491cf9405a1d4d0c025f8e26df6eb19bd46696f8e95
@@ -115,7 +115,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: DXF
 - Purpose: Manufacturer native CAD file
-- [Official source](https://products.pulspower.com/en/mwdownloads/download/link/id/680/)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm1-wall%3Anative-754a5cecf5ba710d817b762a-dxf/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/puls-article-zm1-wall/native-754a5cecf5ba710d817b762a-dxf)
 - Redistribution: unknown
 - Original SHA-256: 754a5cecf5ba710d817b762aaf6f4b84a9e5ca6a65915f9640014b576f1bd30b
@@ -126,7 +126,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: PULS
 - [Hosting evidence](https://products.pulspower.com/en/zm1-wall.html)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://products.pulspower.com/en/mwdownloads/download/link/id/680/)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/puls-article-zm1-wall%3Anative-754a5cecf5ba710d817b762a-dxf/download?source=1)
 - [Rights evidence](https://products.pulspower.com/en/zm1-wall.html)
 - Delivery: original; DXF; 91850 bytes
 - Delivery SHA-256: 754a5cecf5ba710d817b762aaf6f4b84a9e5ca6a65915f9640014b576f1bd30b

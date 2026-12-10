@@ -99,7 +99,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: STEP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Doc_Ref=XB5AW34B1_NEW_2024&p_File_Name=XB5AW34B1.stp&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5aw34b1%3Anative-51dccf21894f5f5155f7bd98-step/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb5aw34b1/native-51dccf21894f5f5155f7bd98-step)
 - Redistribution: unknown
 - Original SHA-256: 51dccf21894f5f5155f7bd98f326edc74a573b07502042b4eed531d89d0fc521
@@ -110,7 +110,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/XB5AW34B1/illuminated-push-button-harmony-xb5-universal-led-plastic-red-flush-22mm-spring-return-1no-24v-ac/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Doc_Ref=XB5AW34B1_NEW_2024&p_File_Name=XB5AW34B1.stp&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5aw34b1%3Anative-51dccf21894f5f5155f7bd98-step/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/XB5AW34B1/illuminated-push-button-harmony-xb5-universal-led-plastic-red-flush-22mm-spring-return-1no-24v-ac/)
 - Delivery: original; STEP; 3250279 bytes
 - Delivery SHA-256: 51dccf21894f5f5155f7bd98f326edc74a573b07502042b4eed531d89d0fc521
@@ -119,7 +119,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 
 - Format: ZIP
 - Purpose: Manufacturer native CAD file
-- [Official source](https://download.se.com/files?p_Archive_Name=XB5AW34B1_NEW_2024.zip&p_Doc_Ref=XB5AW34B1_NEW_2024&p_enDocType=CAD)
+- [Official source](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5aw34b1%3Anative-cc3f6fb8e69eb84e215db34f-zip/download?source=1)
 - [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xb5aw34b1/native-cc3f6fb8e69eb84e215db34f-zip)
 - Redistribution: unknown
 - Original SHA-256: cc3f6fb8e69eb84e215db34fd9d0e2b6561ac23986286f740ee09dd39f8c4eaf
@@ -130,7 +130,7 @@ Website downloads require email registration. Standard API/MCP files have a limi
 - Hosting attribution: Schneider Electric
 - [Hosting evidence](https://www.se.com/uk/en/product/XB5AW34B1/illuminated-push-button-harmony-xb5-universal-led-plastic-red-flush-22mm-spring-return-1no-24v-ac/)
 - Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
-- [Rights evidence](https://download.se.com/files?p_Archive_Name=XB5AW34B1_NEW_2024.zip&p_Doc_Ref=XB5AW34B1_NEW_2024&p_enDocType=CAD)
+- [Rights evidence](https://eloragrid.ai/api/cad/v1/artifacts/schneider-electric-article-xb5aw34b1%3Anative-cc3f6fb8e69eb84e215db34f-zip/download?source=1)
 - [Rights evidence](https://www.se.com/uk/en/product/XB5AW34B1/illuminated-push-button-harmony-xb5-universal-led-plastic-red-flush-22mm-spring-return-1no-24v-ac/)
 - Delivery: original; ZIP; 1254803 bytes
 - Delivery SHA-256: cc3f6fb8e69eb84e215db34fd9d0e2b6561ac23986286f740ee09dd39f8c4eaf
